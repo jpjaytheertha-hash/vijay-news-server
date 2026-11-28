@@ -58,8 +58,19 @@ start_stream() {
   fi
   CUR="$B|$P|$P2"; : > "$PROG"
   echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2"
+  if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
+    # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
+    # Needs a server that can re-encode 1080p25 (Oracle Always Free Ampere A1) – enabled by that file.
+    local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
+    local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
+    VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  INDIA & WORLD NEWS 24x7':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
+    TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
+      -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+      -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 -f flv "$URL" &
+  else
   ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy \
     -progress "$PROG" -stats_period 5 -f flv "$URL" &
+  fi
   PID=$!
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
