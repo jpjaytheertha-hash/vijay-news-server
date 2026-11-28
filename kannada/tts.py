@@ -99,7 +99,9 @@ def _join(parts):
 # Vijay, 25 Nov 2026: "the pronunciation of mattu is incorrect".
 # Vijay, 27 Nov: "ಬಣ್ಣಿಸಲಾಗಿದೆ is pronounced wrong as 'bannalisalagide'" – the voice stumbles on ಣ್ಣಿಸ; say the
 # same meaning with ವರ್ಣಿಸಲಾಗಿದೆ (clear and natural). Spoken text only – on-screen text is unchanged.
-SAY_INSTEAD = {"ಬಣ್ಣಿಸಲಾಗಿದೆ": "ವರ್ಣಿಸಲಾಗಿದೆ", "ಬಣ್ಣಿಸಿದ್ದಾರೆ": "ವರ್ಣಿಸಿದ್ದಾರೆ", "ಬಣ್ಣಿಸಿದರು": "ವರ್ಣಿಸಿದರು", "ಬಣ್ಣಿಸಿದೆ": "ವರ್ಣಿಸಿದೆ"}
+# Vijay, 27 Nov 23:04: "ಮತ್ತು is again pronounced maTTu … rules to be followed strictly" – he chose: the voice says ಹಾಗೂ
+# wherever the script has ಮತ್ತು (guaranteed, no hard T). On-screen text keeps ಮತ್ತು. ಮತ್ತೆ ("again") is a different word – unchanged.
+SAY_INSTEAD = {"ಮತ್ತು": "ಹಾಗೂ", "ಬಣ್ಣಿಸಲಾಗಿದೆ": "ವರ್ಣಿಸಲಾಗಿದೆ", "ಬಣ್ಣಿಸಿದ್ದಾರೆ": "ವರ್ಣಿಸಿದ್ದಾರೆ", "ಬಣ್ಣಿಸಿದರು": "ವರ್ಣಿಸಿದರು", "ಬಣ್ಣಿಸಿದೆ": "ವರ್ಣಿಸಿದೆ"}
 # Vijay, 27 Nov: "the word FINAL should be pronounced as in English" – ಫ here is the English 'f', not 'ph'
 ENGLISH_F_HINT = (" English loanwords are said the way Indian TV anchors say them (Indian English, not American or British): ಫ಼ೈನಲ್ = 'fai-nal' with a clear 'f' and the 'nal' fully spoken, "
                   "ಸೆಮಿಫ಼ೈನಲ್ = 'semi-fainal' said as ONE word in one breath with no pause, ಕ್ವಾರ್ಟರ್‌ಫ಼ೈನಲ್ likewise one word "
@@ -161,20 +163,46 @@ def romanise(word):
         elif c == "ಃ": out.append("h")
     return "".join(out)
 
-def letter_notes(text, limit=12):
-    """English-only pronunciation notes for the dental/retroflex words of this text."""
+def letter_notes(text, limit=None):
+    """English-only pronunciation notes for EVERY dental/retroflex word of this text (Vijay, 27 Nov 23:11:
+    ta/da wrong "in some places" – the old 12-word limit left most words of a long story without a note,
+    and doubled ತ್ತ/ದ್ದ (ಸುದ್ದಿ, -ುತ್ತಿದೆ, -ದ್ದಾರೆ) had no rule of their own)."""
     import re as _re
-    dental, retro = [], []
-    for w in _re.findall(r"[ಀ-೿‌]+", text):
+    dental, double, retro = [], [], []
+    for w in _re.findall(r"[\u0C80-\u0CFF\u200c]+", text):
         r_ = romanise(w)
         if not r_: continue
-        if any(c in w for c in "ತಥದಧ") and r_ not in dental: dental.append(r_)
+        if _re.search("ತ್ತ|ದ್ದ|ತ್ಥ|ದ್ಧ", w):
+            if r_ not in double: double.append(r_)
+        elif any(c in w for c in "ತಥದಧ") and r_ not in dental: dental.append(r_)
         if any(c in w for c in "ಟಠಡಢ") and r_ not in retro: retro.append(r_)
-    if not dental and not retro: return ""
-    n = " PRONUNCIATION CHECK FOR THIS TEXT (instructions only – never read these romanised words aloud): "
-    if dental: n += "these words have the SOFT DENTAL th/dh (tongue on the back of the upper teeth, like Hindi त/द; never a hard English T/D): " + ", ".join(dental[:limit]) + ". "
-    if retro: n += "these words have the HARD RETROFLEX T/D (tongue curled back): " + ", ".join(retro[:limit]) + ". "
+    if not (dental or double or retro): return ""
+    cut = (lambda L: L) if not limit else (lambda L: L[:limit])
+    n = (" PRONUNCIATION CHECK FOR THIS TEXT (instructions only – never read these romanised words aloud). "
+         "RULE: in Kannada every th/dh is a SOFT DENTAL sound (tongue touching the back of the upper front teeth, "
+         "like Hindi त/द in 'pathar', 'dil'); Kannada has NO English T or D. Only the letters written here as capital "
+         "T/D are retroflex. "
+         "FINAL VOWELS: every Kannada word keeps its last vowel exactly as written – a word ending in a consonant + a "
+         "(Bhaaratha, shaasana, kaarana, samaya, vishaya) is said WITH the final a, clearly but softly; never cut it like Hindi "
+         "(never Bharat, shasan, karan). Read like a Kannada TV anchor: warm, natural pace, human pauses at commas and full stops. ")
+    if double: n += ("DOUBLED SOFT DENTAL (hold it a little longer but keep it soft – 'th-th', 'dh-dh', like Hindi "
+                     "'patthar', 'uddeshya'; NEVER a hard 'TT' or 'DD'): " + ", ".join(cut(double)) + ". ")
+    if dental: n += "SOFT DENTAL th/dh: " + ", ".join(cut(dental)) + ". "
+    if retro: n += "HARD RETROFLEX T/D (tongue curled back): " + ", ".join(cut(retro)) + ". "
     return n
+
+# Vijay, 27 Nov 18:03: "again 'Final' pronunciation is incorrect" – that bulletin used the Microsoft backup voice
+# (Puck quota used up), which ignores the English-f mark ಫ಼ and says 'ph'. For the Microsoft voice, English
+# loanwords with ಫ಼ are given in English letters (it reads them the Indian way: 'final', 'semifinal').
+EDGE_LATIN = [("ಕ್ವಾರ್ಟರ್‌ಫ಼ೈನಲ್", "quarterfinal"), ("ಸೆಮಿಫ಼ೈನಲ್", "semifinal"), ("ಫ಼ೈನಲ್", "final"),
+              ("ಫ಼ೈನಾನ್ಶಿಯಲ್", "financial"), ("ಫ಼ೈನಾನ್ಸ್", "finance"), ("ಟ್ರೋಫ಼ಿ", "trophy"), ("ಆಫ಼ೀಸ್", "office"),
+              ("ಫ಼ೋನ್", "phone"), ("ಫ಼್ರೀ", "free"), ("ಫ಼ಿಲ್ಮ್", "film"), ("ಫ಼ುಟ್‌ಬಾಲ್", "football")]
+
+def edge_text(t):
+    import re as _re
+    for k, v in EDGE_LATIN: t = t.replace(k + "\u200c", v + " ").replace(k, v + " ")
+    return _re.sub(r"[ ]{2,}", " ", t)
+
 
 def normalize(text, spell=True):
     for k, v in ENGLISH_WORDS:
@@ -207,7 +235,7 @@ def normalize(text, spell=True):
 def _edge(text, wav):
     import edge_tts
     mp3 = wav[:-4] + ".mp3"
-    asyncio.run(edge_tts.Communicate(normalize(text), VOICE, rate=RATE, pitch=PITCH).save(mp3))
+    asyncio.run(edge_tts.Communicate(edge_text(normalize(text)), VOICE, rate=RATE, pitch=PITCH).save(mp3))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3,
                     "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=80,loudnorm=I=-16:TP=-1.5",
                     "-ar", "44100", "-ac", "1", wav], check=True)
@@ -231,40 +259,44 @@ def _gemini_pcm(prompt):
     when one model's free quota is used up, the next model is tried (each has its own quota)."""
     import json, base64, urllib.request, urllib.error, time
     import numpy as np
-    key = open(GEMINI_KEYFILE).read().strip()
+    # Vijay, 27 Nov: "make it almost real time human reading" – the Microsoft backup voice sounds robotic, so every
+    # free Google key is tried (each Google project has its own free daily quota): ~/.vijaynews_gemini_key,
+    # ~/.vijaynews_gemini_key2, ~/.vijaynews_gemini_key3 (Vijay types the keys himself).
+    keys = [k_ for k_ in (open(f).read().strip() for f in [GEMINI_KEYFILE] + [GEMINI_KEYFILE + str(n_) for n_ in (2, 3, 4)] if os.path.exists(f)) if k_]
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
-    for model in [m for m in GEMINI_MODELS if m not in _SPENT]:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(4):
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                         headers={"Content-Type": "application/json", "x-goog-api-key": key})
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    data = json.load(r)
-                try:
-                    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                    return np.frombuffer(pcm, dtype=np.int16)
-                except (KeyError, IndexError):
-                    why = (data.get("candidates") or [{}])[0].get("finishReason") or str(data.get("promptFeedback", ""))[:120]
-                    last = RuntimeError(f"Google TTS returned no audio ({why})")
-                    if attempt < 1: time.sleep(20); continue
-                    raise last
-            except urllib.error.HTTPError as e:
-                msg = e.read().decode("utf-8", "ignore")
-                if e.code in (500, 503) and attempt < 3:
-                    time.sleep(20 * (attempt + 1)); continue
-                if e.code == 429:
-                    daily = "perday" in msg.lower().replace("_", "").replace(" ", "") or "per day" in msg.lower()
-                    if not daily and attempt < 1:
-                        time.sleep(65); continue   # per-minute limit: wait once
-                    print(f"  quota used up on {model} – trying next model", flush=True)
-                    _SPENT.add(model); last = RuntimeError(f"Google TTS HTTP 429 per day: {model}"); break
-                if e.code == 404:
-                    _SPENT.add(model); last = RuntimeError(f"Google TTS model not available: {model}"); break
-                raise RuntimeError(f"Google TTS HTTP {e.code}: {msg[:300]}")
+    for ki, key in enumerate(keys):
+      for model in [m for m in GEMINI_MODELS if (ki, m) not in _SPENT]:
+          url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+          for attempt in range(4):
+              req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                           headers={"Content-Type": "application/json", "x-goog-api-key": key})
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      data = json.load(r)
+                  try:
+                      pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                      return np.frombuffer(pcm, dtype=np.int16)
+                  except (KeyError, IndexError):
+                      why = (data.get("candidates") or [{}])[0].get("finishReason") or str(data.get("promptFeedback", ""))[:120]
+                      last = RuntimeError(f"Google TTS returned no audio ({why})")
+                      if attempt < 1: time.sleep(20); continue
+                      raise last
+              except urllib.error.HTTPError as e:
+                  msg = e.read().decode("utf-8", "ignore")
+                  if e.code in (500, 503) and attempt < 3:
+                      time.sleep(20 * (attempt + 1)); continue
+                  if e.code == 429:
+                      daily = "perday" in msg.lower().replace("_", "").replace(" ", "") or "per day" in msg.lower()
+                      if not daily and attempt < 1:
+                          time.sleep(65); continue   # per-minute limit: wait once
+                      print(f"  quota used up on {model} (key {ki + 1}) – trying next", flush=True)
+                      _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS HTTP 429 per day: {model}"); break
+                  if e.code == 404:
+                      _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS model not available: {model}"); break
+                  raise RuntimeError(f"Google TTS HTTP {e.code}: {msg[:300]}")
     raise last or RuntimeError("Google TTS: no model available")
 
 def _post(raw, wav):
@@ -366,7 +398,7 @@ def synth_batch(items, work, groups=None):
             if k not in todo: out[k] = np.load(cache_path(k))
         if not todo: return
         style = HEAD_STYLE if any(k.startswith("h") for k in todo) else BATCH_STYLE
-        _notes = letter_notes(" ".join(normalize(text[k]) for k in todo), limit=20)
+        _notes = letter_notes(" ".join(normalize(text[k]) for k in todo))
         prompt = style + _notes + "\n\n" + "\n\n".join(f"{n+1}. {normalize(text[k])}" for n, k in enumerate(todo))
         try:
             a = _gemini_pcm(prompt) if len(todo) > 1 else _gemini_pcm((GEMINI_STYLE.rstrip()[:-5] if GEMINI_STYLE.rstrip().endswith("Text:") else GEMINI_STYLE) + letter_notes(normalize(text[todo[0]])) + " Text:\n" + normalize(text[todo[0]]))

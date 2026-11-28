@@ -125,16 +125,28 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
             tw = mb.text_w(s["tag"], 40) + 50
             d.rounded_rectangle((60 + x, 1030, 60 + x + tw, 1100), 14, fill=mb.RED); mb.draw_text(d, 85 + x, 1080, s["tag"], 40)
             mb.draw_text(d, 90 + x + tw, 1080, "• " + s.get("place", ""), 38, fill=mb.GOLD)
-            for j, l in enumerate(mb.wrap(s["headline"], 74, 960)[:3]): mb.draw_text(d, 60 + x, 1210 + j * 100, l, 74)
-            hl_n = len(mb.wrap(s["headline"], 74, 960)[:3])
+            # Vijay, 28 Nov: "the shorts texts overlap" – a 3-line headline pushed the key-point box onto the red
+            # "ಪೂರ್ಣ ಸುದ್ದಿ…" button (y 1660). Long headlines now shrink to fit 2 lines, and the box always ends above y 1630.
+            hs = 74; hl = mb.wrap(s["headline"], hs, 960)
+            for hs_ in (66, 60):
+                if len(hl) <= 2: break
+                hs = hs_; hl = mb.wrap(s["headline"], hs, 960)
+            hl = hl[:3]; lh = int(hs * 1.35)
+            for j, l in enumerate(hl): mb.draw_text(d, 60 + x, 1210 + j * lh, l, hs)
+            hl_last = 1210 + (len(hl) - 1) * lh
             if len(sel) == 1 and s.get("facts"):   # one-story Short: the story's key points, one after another
                 fs = s["facts"]; fk = min(len(fs) - 1, int(lt / max(0.1, ln / len(fs)))); fa = mb.ease((lt - fk * ln / len(fs)) / 0.4)
-                y0 = 1210 + hl_n * 100 + 20
-                lines = mb.wrap(fs[fk], 46, 900)[:2]
+                LIMIT = 1630   # red button starts at 1660
+                y0 = hl_last + int(hs * 1.62)
+                for fz in (46, 40, 36):
+                    fl = int(fz * 1.35); lines = mb.wrap(fs[fk], fz, 900)[:2]
+                    bh = int(40 * fz / 46) + fl * len(lines)
+                    if y0 + bh <= LIMIT: break
+                y0 = min(y0, LIMIT - bh)
                 ovl = Image.new("RGBA", (SW, SH), (0, 0, 0, 0)); od2 = ImageDraw.Draw(ovl)
-                od2.rounded_rectangle((60, y0, 1020, y0 + 40 + 62 * len(lines)), 20, fill=(255, 255, 255, int(30 * fa)))
-                od2.rectangle((60, y0, 68, y0 + 40 + 62 * len(lines)), fill=mb.GOLD + (int(255 * fa),))
-                for j, l in enumerate(lines): mb.draw_text(od2, 95, y0 + 70 + j * 62, l, 46, fill=(255, 255, 255, int(255 * fa)))
+                od2.rounded_rectangle((60, y0, 1020, y0 + bh), 20, fill=(255, 255, 255, int(30 * fa)))
+                od2.rectangle((60, y0, 68, y0 + bh), fill=mb.GOLD + (int(255 * fa),))
+                for j, l in enumerate(lines): mb.draw_text(od2, 95, y0 + int(70 * fz / 46) + j * fl, l, fz, fill=(255, 255, 255, int(255 * fa)))
                 fr.alpha_composite(ovl); d = ImageDraw.Draw(fr)
             elif i in pics and s.get("stat"):
                 d.text((60 + x, 1590), s["stat"], font=mb.font("beb", 110), fill=mb.GOLD, anchor="ls")
@@ -152,7 +164,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
             lt = tt - t; a = mb.ease(lt / 0.5)
             big = brand.mark(300); fr.alpha_composite(big, (390, 640))
             mb.draw_text(d, 540, 1080, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
-            mb.draw_text(d, 540, 1180, "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ 6ಕ್ಕೆ ಹೊಸ ಸುದ್ದಿ", 44, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 1180, "@VijayNewsKannada", 44, fill=mb.GOLD, anchor="m")   # Vijay 27 Nov: no "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ" line
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".part.mp4", out)

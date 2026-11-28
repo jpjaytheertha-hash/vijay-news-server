@@ -110,8 +110,27 @@ def queries(s):
 
 
 def _get(url):
-    r = subprocess.run(["curl", "-sSfL", "-m", "30", url], capture_output=True)
-    return json.loads(r.stdout) if r.returncode == 0 and r.stdout else {}
+    # 28 Nov: Pixabay rate limit (HTTP 429, ~100 calls/min) silently returned {} and dropped shots.
+    # Now: 24 h on-disk cache per search + retry with a pause on any error.
+    import hashlib, time
+    cdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build", "px_cache")
+    os.makedirs(cdir, exist_ok=True)
+    cf = os.path.join(cdir, hashlib.md5(url.split("key=")[0].encode() + url.split("&", 1)[-1].encode()).hexdigest() + ".json")
+    if os.path.exists(cf) and time.time() - os.path.getmtime(cf) < 86400:
+        try: return json.load(open(cf))
+        except Exception: pass
+    for wait in (0, 20, 45):
+        if wait: print(f"pixabay retry in {wait}s", flush=True); time.sleep(wait)
+        r = subprocess.run(["curl", "-sSL", "-m", "30", "-w", "\n%{http_code}", url], capture_output=True)
+        body, _, code = r.stdout.rpartition(b"\n")
+        if r.returncode == 0 and code.strip() == b"200" and body:
+            try:
+                d = json.loads(body); json.dump(d, open(cf, "w")); return d
+            except Exception: pass
+        c_ = code.strip().decode(errors="ignore")
+        print("pixabay HTTP", c_ or r.returncode, flush=True)
+        if c_.startswith("4") and c_ != "429": break   # bad request: retrying will not help
+    return {}
 
 
 def _download(url, dest):

@@ -173,9 +173,16 @@ class BRoll:
                                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
             self.n, self.last = 0, None; self._read()
         else:
-            im = Image.open(path).convert("RGB"); z = 1.18
-            sc = max(self.BW * z / im.width, self.BH * z / im.height)
-            self.img = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)
+            # Vijay, 28 Nov: "Modi's image goes out of screen" – a still is never cropped any more: the WHOLE photo is
+            # shown (contain) over a blurred, darkened fill of itself, with only a gentle 5% centred zoom.
+            im = Image.open(path).convert("RGB")
+            sc = max(self.BW / im.width, self.BH / im.height)
+            bg = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.BILINEAR)
+            bg = bg.crop(((bg.width - self.BW) // 2, (bg.height - self.BH) // 2, (bg.width - self.BW) // 2 + self.BW, (bg.height - self.BH) // 2 + self.BH))
+            bg = Image.blend(bg.filter(ImageFilter.GaussianBlur(28)), Image.new("RGB", bg.size, (8, 12, 24)), 0.35)
+            fc = min(self.BW * 0.97 / im.width, self.BH * 0.97 / im.height)
+            fg = im.resize((max(1, int(im.width * fc)), max(1, int(im.height * fc))), Image.LANCZOS)
+            bg.paste(fg, ((self.BW - fg.width) // 2, (self.BH - fg.height) // 2)); self.img = bg
     def _read(self):
         b = self.p.stdout.read(self.BW * self.BH * 3)
         if len(b) < self.BW * self.BH * 3: return False
@@ -186,11 +193,13 @@ class BRoll:
             while self.n < want and self._read(): pass
             return self.last
         u = min(1, max(0, lt / self.len)); u = u * u * (3 - 2 * u)
-        iw, ih = self.img.size; cw = int(iw - (iw - self.BW * 1.0) * u * 0.85); ch = int(cw * self.BH / self.BW)
-        x0 = int((iw - cw) * (0.35 + 0.3 * u)); y0 = int((ih - ch) * 0.45)
+        iw, ih = self.img.size; cw = int(iw / (1 + 0.05 * u)); ch = int(cw * self.BH / self.BW)
+        x0 = (iw - cw) // 2; y0 = (ih - ch) // 2
         return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
     def close(self):
         if self.video and self.p.poll() is None: self.p.kill()
+
+TEXTIMG = set()   # Vijay, 28 Nov 13:08: shots that carry their own text (our graphics, posters) – no front text over them
 
 class MultiBRoll:
     """Vijay, 27 Nov: 2–3 short clips for one story (topic, place landmark, second topic) – the story time is
@@ -254,6 +263,8 @@ def build_credit():
     v = np.clip(1 - rad * 1.6, 0, 1)
     CR_BG = Image.fromarray(np.stack([18 + 30 * v, 10 + 18 * v, 4 + 6 * v, np.full_like(v, 255)], -1).astype(np.uint8), "RGBA")
     rs = np.random.default_rng(7); SPARK = rs.random((90, 4))
+    _ip = os.path.join(HERE, "branding", "vijay_ai_icon.png")
+    CR_ICON = Image.open(_ip).convert("RGBA").resize((240, 240), Image.LANCZOS) if os.path.exists(_ip) else None
     def credit_frame(lt, ln):
         fr = CR_BG.copy(); d = ImageDraw.Draw(fr)
         for (sx, sy, ss, sp) in SPARK:   # drifting gold dust
@@ -264,6 +275,8 @@ def build_credit():
         a = ease((lt - 0.2) / 0.6)
         if a > 0:
             q = CR_A.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(q, (W // 2 - q.width // 2, 250))
+            if CR_ICON is not None:   # Vijay, 27 Nov: his own photo (original colours) in a gold ring above "A"
+                q = CR_ICON.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(q, (W // 2 - q.width // 2, 14))
         if lt >= hit - 0.25:
             sc = 1.0 + 0.25 * max(0, 1 - back((lt - hit + 0.25) / 0.45)); al = min(1, (lt - hit + 0.25) / 0.25)
             nm = CR_NAME if sc == 1 else CR_NAME.resize((int(CR_NAME.width * sc), int(CR_NAME.height * sc)), Image.BILINEAR)
@@ -289,6 +302,13 @@ def spoken_intro(t):
     """Vijay, 27 Nov: the presenter in the opener already says "ನಮಸ್ಕಾರ, ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ" – the voice must not
     repeat it in a different pronunciation, so the spoken intro starts after the greeting (when the opener is used)."""
     import re as _re
+    # Vijay, 28 Nov 07:13: a recorded date goes wrong when the loop runs past midnight (it cannot change at 00:01),
+    # so the spoken intro never says the date or weekday; the live strip shows the Mac's date and changes by itself.
+    _M = "ಜನವರಿ|ಫೆಬ್ರವರಿ|ಮಾರ್ಚ್|ಏಪ್ರಿಲ್|ಜೂನ್|ಜುಲೈ|ಆಗಸ್ಟ್|ಸೆಪ್ಟೆಂಬರ್|ಅಕ್ಟೋಬರ್|ನವೆಂಬರ್|ಡಿಸೆಂಬರ್"
+    _D = "ಭಾನುವಾರ|ಸೋಮವಾರ|ಮಂಗಳವಾರ|ಬುಧವಾರ|ಗುರುವಾರ|ಶುಕ್ರವಾರ|ಶನಿವಾರ"
+    _K = "\u0C80-\u0CFF"
+    _W = r"(?<![" + _K + r"])((" + _M + r"|" + _D + r")[" + _K + r"]*|ಮೇ(?![" + _K + r"]))"
+    t = _re.sub(r"[^.!?]*" + _W + r"[^.!?]*[.!?]\s*", "", t).strip() or t
     if not os.path.exists(os.path.join(HERE, "opener", "opener.mp4")): return t
     return _re.sub(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)\s*[,.]?\s*ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ\s*[.!]?\s*", "", t) or t
 
@@ -329,7 +349,7 @@ def main(cfg_path, out_mp4):
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
     clips = {}
-    batched = False
+    batched = False; _PUCK_OUTRO = None
     has_clip = any(os.path.exists(os.path.join(adir, k + e)) for k, _ in texts for e in (".mp4", ".mov", ".webm"))
     if not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
         for attempt in range(3):   # Google "Puck" is the channel voice: try hard before falling back
@@ -363,8 +383,13 @@ def main(cfg_path, out_mp4):
                       f"intro {'ok' if 'intro' in have else 'skipped'}, outro {'ok' if 'outro' in have else 'skipped'})", flush=True)
             else:
                 print(f"-> only {len(keep)} stories in Puck – using the Microsoft backup voice for the whole bulletin", flush=True)
+                # Vijay, 27 Nov: "'vijay news noduttiri' is pronounced like bot, make it human" – the sign-off is the same
+                # every day, so the human Puck recording of it is reused even when the rest uses the backup voice.
+                if "outro" in have: _PUCK_OUTRO = have["outro"]; print("-> sign-off: Puck recording reused", flush=True)
     for k, txt in texts:
         p = os.path.join(work, k + ".wav")
+        if k == "outro" and not batched and _PUCK_OUTRO is not None:
+            import tts as _t; _t.write_clip(_PUCK_OUTRO, work, "outro"); voices[k] = load(p); continue
         clip = next((os.path.join(adir, k + e) for e in (".mp4", ".mov", ".webm") if os.path.exists(os.path.join(adir, k + e))), None)
         if clip:
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-vn", "-ar", str(SR), "-ac", "1", p], check=True)
@@ -447,7 +472,9 @@ def main(cfg_path, out_mp4):
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
     chrome.alpha_composite(LOGO_S, (60, 40))
     chrome.alpha_composite(WM_BUG, (166, 50))
-    draw_text(cd, W - 60, 96, cfg["date_kn"], 30, fill=GREY, anchor="r")
+    # Vijay, 28 Nov 00:57: a fixed date went stale after midnight (screen said Friday 27 on Saturday 28).
+    # The live date + time is drawn by the stream (GO_LIVE clock box); this corner shows a badge instead.
+    # (28 Nov 01:14, Vijay) the corner stays clear: "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" is in the stream's bottom strip (branding/strip_label.png)
     cd.rectangle((0, H - 110, W, H - 46), fill=WHITE); cd.rectangle((0, H - 46, W, H), fill=NAVY)
     cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "ಮುಖ್ಯಾಂಶಗಳು", 34, anchor="m")
     cd.rectangle((0, H - 112, W, H - 108), fill=GOLD)
@@ -476,7 +503,7 @@ def main(cfg_path, out_mp4):
                 import hashlib as _h; sp_, st_, kd_ = [], [], []
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
-                for sh in s["shots"][:4]:
+                for sh in s["shots"][:6]:
                     p_ = None; kind_ = "pixabay"
                     img = (sh or {}).get("image")
                     if img:
@@ -491,14 +518,23 @@ def main(cfg_path, out_mp4):
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
                             if os.path.exists(q_): p_ = q_
                         kind_ = "official" if sh.get("credit") else "ai"
+                    elif sh.get("query") and (sh.get("place") or any(w_ in sh["query"].lower() for w_ in ("skyline", "palace", "vidhana", "india gate", "landmark", "tower", "big ben", "marine drive", "charminar", "temple", "fort", "beach", "city"))):
+                        # place / landmark shot: the place's own name must be in the clip's tags (same search as place clips)
+                        try:
+                            _tmp = dict(s); _tmp["place_query"] = sh["query"]; _tmp["place_query_active"] = True
+                            p_ = _px.place_clip(_tmp, _used, os.path.join(cdir, "broll"))
+                        except Exception as e: print("place shot skipped:", e, flush=True)
                     elif sh.get("query"):
                         # geography: a line that names a foreign place may show that place even inside an Indian story
                         s["place_query_active"] = any(f_ in sh["query"].lower() for f_ in _px.FOREIGN_TAGS)
                         try: p_, _k = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True, photos=True, qlist=[sh["query"]], need=sh.get("need"))
                         except Exception as e: print("shot skipped:", e, flush=True)
+                    if not p_: print("SHOT MISSING story", i + 1, ":", (sh.get("line") or "")[:30], "|", sh.get("query") or (sh.get("image") or "")[-40:], flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
                         sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_)
+                        if sh.get("textimg") or os.path.basename(p_).startswith("vn_"): TEXTIMG.add(os.path.basename(p_))
+                        s.setdefault("_shot_credits", []).append(("ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"]) if sh.get("credit") else None)
                         if kind_ == "official" and not s.get("credit"): s["credit"] = "ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"]
                 s.pop("place_query_active", None)
                 if sp_:
@@ -573,9 +609,10 @@ def main(cfg_path, out_mp4):
                 except Exception as e: print("visual skipped for story", i + 1, ":", e, flush=True)
     SPR = {}; _SPL = {}; RB = {}
     ROLL_DIM = Image.new("RGBA", (W, H), (6, 12, 30, 105))   # darken the headline background video a little
-    def sp_label(i):   # "ವಿಡಿಯೋ ಕೃಪೆ: …" label for real footage (never the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label)
+    def sp_label(i, txt=None):   # "ವಿಡಿಯೋ ಕೃಪೆ: …" label for real footage (never the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label); txt = per-shot credit
+        if txt: i = ("t", txt)
         if i not in _SPL:
-            txt = stories[i].get("credit", "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"); w_ = int(text_w(txt, 24)) + 40
+            txt = txt or stories[i].get("credit", "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"); w_ = int(text_w(txt, 24)) + 40
             im = Image.new("RGBA", (w_, 44), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
             dd.rounded_rectangle((0, 0, w_ - 1, 43), 10, fill=(0, 0, 0, 170)); draw_text(dd, w_ // 2, 32, txt, 24, anchor="m", bold=False)
             _SPL[i] = im
@@ -615,22 +652,24 @@ def main(cfg_path, out_mp4):
             sw = font("beb", 130).getlength(s["stat"])
             d.text((x + 120, ys), s["stat"], font=font("beb", 130), fill=GOLD, anchor="ls")
             for j, ln in enumerate(wrap(s["stat_label"], 34, 1000 - sw - 150)[:2]): draw_text(d, x + 150 + sw, ys - 50 + j * 44, ln, 34)
-            draw_text(d, x, 948, s["source"] + f"   |   ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=GREY, bold=False)
+            draw_text(d, x, 948, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=GREY, bold=False)   # Vijay, 28 Nov 15:26: no news sources on screen
             panels.append((p, ys - 4)); continue
         if i in brolls and FULLB:
-            x = 90; tagw = text_w(s["tag"], 32); FXS[i] = (90, 1060)
+            # Vijay, 28 Nov 08:43: on the story slide the number is small, top left; the news text is big and fills the screen.
+            x = 90; tagw = text_w(s["tag"], 32); FXS[i] = (90, 1560)
             rrect(d, (x, 222, x + tagw + 44, 282), 12, RED); draw_text(d, x + 22, 266, s["tag"], 32)
             draw_text(d, x + tagw + 70, 266, "• " + s["place"], 32, fill=GOLD)
-            hl = wrap(s["headline"], 64, 1150)
-            for j, ln in enumerate(hl[:2]): draw_text(d, x, 372 + j * 88, ln, 64)
-            # stat in a small box, bottom right
-            sf = 96 if len(s["stat"]) <= 6 else 72; sw_ = font("beb", sf).getlength(s["stat"])
-            lab = wrap(s["stat_label"], 28, 380)[:2]; bw_ = int(max(sw_, max([text_w(l, 28) for l in lab] or [0])) + 70)
-            bx0 = W - 90 - bw_; rrect(d, (bx0, 680, W - 90, 900), 22, (8, 14, 34, 190)); d.rectangle((bx0, 680, W - 90, 688), fill=GOLD)
-            d.text((bx0 + bw_ / 2, 800), s["stat"], font=font("beb", sf), fill=GOLD, anchor="ms")
-            for j, l in enumerate(lab): draw_text(d, bx0 + bw_ / 2, 845 + j * 36, l, 28, anchor="m")
-            draw_text(d, x, 940, s["source"] + f"   |   ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=(225, 225, 225), bold=False)
-            panels.append((p, 372 + len(hl[:2]) * 88 - 40)); continue
+            # small stat chip, top left (above the tag)
+            sfnt = font("beb", 50); sw_ = sfnt.getlength(s["stat"]); lab = wrap(s["stat_label"], 26, 560)[:1]
+            cw = int(sw_ + 40 + (text_w(lab[0], 26) + 30 if lab else 0))
+            rrect(d, (x, 146, x + cw, 206), 12, (8, 14, 34, 215)); d.rectangle((x, 146, x + 6, 206), fill=GOLD)
+            d.text((x + 22, 196), s["stat"], font=sfnt, fill=GOLD, anchor="ls")
+            if lab: draw_text(d, x + 22 + sw_ + 18, 188, lab[0], 26)
+            hl = wrap(s["headline"], 80, 1560)
+            for j, ln in enumerate(hl[:2]): rrect(d, (x - 20, 312 + j * 104, x + text_w(ln, 80) + 30, 400 + j * 104), 14, (6, 12, 30, 150))
+            for j, ln in enumerate(hl[:2]): draw_text(d, x, 382 + j * 104, ln, 80)
+            draw_text(d, x, 940, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=(225, 225, 225), bold=False)   # no news sources on screen
+            panels.append((p, 382 + len(hl[:2]) * 104 - 50)); continue
         rrect(d, (90, 200, 720, 900), 36, (255, 255, 255, 18)); rrect(d, (90, 200, 720, 212), 6, RED)
         if i in brolls:
             sz = 150 if len(s["stat"]) <= 5 else 110
@@ -647,13 +686,14 @@ def main(cfg_path, out_mp4):
         draw_text(d, x + tagw + 70, 266, "• " + s["place"], 32, fill=GOLD)
         hl = wrap(s["headline"], 70, 1040)
         for j, ln in enumerate(hl[:2]): draw_text(d, x, 380 + j * 96, ln, 70)
-        draw_text(d, x, 912, s["source"], 26, fill=GREY, bold=False)
+        pass   # Vijay, 28 Nov 15:26: news sources are never shown; only picture/video credits
         panels.append((p, 380 + len(hl[:2]) * 96))
 
     FMAXW = W - FX - 140   # text width available for a fact line
+    MW_BIG = lambda mw: mw >= 1500   # full-screen story slide (big text)
     def fact_plan(s, y0, FX=FX, FMAXW=FMAXW):
         # Vijay, 26 Nov: facts must be shown complete – wrap to 2 lines and shrink the font until all fit (never cut).
-        for size in (40, 36, 33, 30, 28):
+        for size in ((58, 54, 50, 46, 42, 38, 34, 30, 28) if MW_BIG(FMAXW) else (40, 36, 33, 30, 28)):
             lh = int(size * 1.3); rows = [wrap(f, size, FMAXW)[:3] for f in s["facts"]]
             hts = [len(r) * lh + 30 for r in rows]
             if y0 + 20 + sum(hts) + 12 * (len(hts) - 1) <= (915 if FX < 400 else 925) and all(len(wrap(f, size, FMAXW)) <= 2 for f in s["facts"]):
@@ -763,7 +803,11 @@ def main(cfg_path, out_mp4):
             # Vijay, 27 Nov: "when showing bulletin headlines also show their relevant videos in the background"
             if data in brolls and FULLB and os.environ.get("VN_ROLL_VIDEO", "1") == "1":
                 if data not in RB:
-                    b_ = brolls[data]; RB[data] = BRoll(b_.paths[0] if hasattr(b_, "paths") else b_.path, ln, (W, H))
+                    b_ = brolls[data]
+                    # Vijay, 28 Nov 14:35 "headline and background video mismatched": the rundown shows the story's first REAL
+                    # picture/clip – never one of our number graphics or a poster/magazine cover with its own text.
+                    _cand = [x for x in (b_.paths if hasattr(b_, "paths") else [b_.path]) if os.path.basename(x) not in TEXTIMG]
+                    RB[data] = BRoll((_cand or (b_.paths if hasattr(b_, "paths") else [b_.path]))[0], ln, (W, H))
                     for k_ in [k_ for k_ in RB if k_ != data and RB[k_]]: RB[k_].close(); RB[k_] = None
                 fr = base(t, with_chrome=False); v_ = RB[data].at(lt)
                 if v_ is not None:
@@ -779,8 +823,9 @@ def main(cfg_path, out_mp4):
             d.rectangle((x0, 690, x0 + W, 700), fill=GOLD)
             d.rectangle((x0, 430, x0 + 250, 690), fill=(150, 6, 18))
             d.text((x0 + 125, 615), f"{data+1:02d}", font=font("beb", 190), fill=WHITE, anchor="ms")
-            hl = wrap(s["headline"], 66, 1500)
-            for j, l in enumerate(hl[:2]): draw_text(d, x0 + 300, 545 + j * 84 - (40 if len(hl) > 1 else 0), l, 66)
+            hz_ = 78; hl = wrap(s["headline"], hz_, 1560)   # Vijay, 28 Nov 12:47: big headline letters
+            if len(hl) > 2: hz_ = 66; hl = wrap(s["headline"], hz_, 1560)
+            for j, l in enumerate(hl[:2]): draw_text(d, x0 + 300, 560 + j * (hz_ + 16) - ((hz_ + 16) // 2 if len(hl) > 1 else 0), l, hz_)
             draw_text(d, x0 + 300, 760, s["tag"] + " • " + s["place"], 34, fill=GREY)
             fr.alpha_composite(p)
 
@@ -793,38 +838,52 @@ def main(cfg_path, out_mp4):
             d.polygon([(x - 300, 0), (x + W + 300, 0), (x + W, H), (x - 600, H)], fill=RED)
             d.polygon([(x + W + 300, 0), (x + W + 380, 0), (x + W + 80, H), (x + W, H)], fill=GOLD)
             if 0.3 < lt < ln - 0.3:
+                # Vijay, 28 Nov 12:47: story number at the TOP LEFT, headline in BIG letters filling the screen
+                num = f"{data+1:02d}"; nf_ = font("beb", 170)
+                d.text((x + 110, 250), num, font=nf_, fill=WHITE, anchor="ls")
                 sec = s.get("section")
-                if sec and (data == 0 or stories[data - 1].get("section") != sec):
-                    draw_text(d, x + W // 2, 190, sec, 84, fill=(255, 225, 120), anchor="m")
-                d.text((x + W // 2, 470), f"{data+1:02d}", font=font("beb", 260), fill=(255, 255, 255, 70), anchor="ms")
-                for j, l in enumerate(wrap(s["headline"], 76, 1500)[:2]):
-                    draw_text(d, x + W // 2, 620 + j * 100, l, 76, anchor="m")
-                draw_text(d, x + W // 2, 790, s["tag"] + " • " + s["place"], 36, fill=(255, 235, 180), anchor="m")
+                if sec: draw_text(d, x + 110 + nf_.getlength(num) + 40, 225, sec, 60, fill=(255, 225, 120))
+                hs_ = 132
+                while hs_ > 84 and len(wrap(s["headline"], hs_, 1700)) > 3: hs_ -= 6
+                hl_ = wrap(s["headline"], hs_, 1700)[:3]; lh_ = int(hs_ * 1.32)
+                y_ = 600 - (len(hl_) - 1) * lh_ // 2 + hs_ // 3
+                for j, l in enumerate(hl_):
+                    draw_text(d, x + W // 2, y_ + j * lh_, l, hs_, anchor="m")
+                draw_text(d, x + W // 2, 950, s["tag"] + " • " + s["place"], 44, fill=(255, 235, 180), anchor="m")
             fr.alpha_composite(p)
 
         elif kind == "story":
             s = stories[data]; p, y0 = panels[data]
+            _txt = False   # current shot is a picture with its own text -> show it clean (Vijay, 28 Nov 13:08)
+            if data in brolls and FULLB:
+                _bb = brolls[data]
+                _pp = _bb.paths[_bb.index(max(0, lt))] if hasattr(_bb, "paths") else getattr(_bb, "path", "")
+                _txt = os.path.basename(_pp or "") in TEXTIMG and lt >= 0.45
             if data in brolls and FULLB:
                 fr = base(t, with_chrome=False); bim = brolls[data].at(lt)
                 if bim is not None:
                     v = bim.convert("RGBA"); al = min(1, lt / 0.5)
                     fr = v if al >= 1 else Image.blend(fr, v, al)
-                fr.alpha_composite(GRAD); fr.alpha_composite(chrome)
+                if not _txt: fr.alpha_composite(GRAD)
+                fr.alpha_composite(chrome)
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
             if lt < 0.45:
                 q = p.copy(); al = min(1, lt / 0.2); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                 fr.alpha_composite(q, (int((1 - a) * 260), 0))
-            else: fr.alpha_composite(p)
+            elif not _txt: fr.alpha_composite(p)
             nf = len(s["facts"]); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
             shown = sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
-                if _kd:   # shot plan: label each clip by its own source
-                    if _kd == "official": fr.alpha_composite(sp_label(data), (W - 90 - sp_label(data).width, 150))
+                if _kd and _txt and os.path.basename(_bb.paths[_seg] if hasattr(_bb, "paths") else "").startswith("vn_"): pass   # our graphic carries its own credit
+                elif _kd:   # shot plan: label each clip by its own source
+                    if _kd == "official":
+                        _sc = stories[data].get("_shot_credits") or []; _lb = sp_label(data, _sc[_seg] if _seg < len(_sc) else None)
+                        fr.alpha_composite(_lb, (W - 90 - _lb.width, 150))
                     else: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 90 - (300 if _kd == "pixabay" else 250), 150))
                 elif stories[data].get("special_clip") or (stories[data].get("_official") and _seg < OFFN.get(data, 1)):
                     fr.alpha_composite(sp_label(data), (W - 90 - sp_label(data).width, 150))
@@ -835,7 +894,7 @@ def main(cfg_path, out_mp4):
                     al = min(1, lt / 0.4); m = brolls[data].mask if al >= 1 else brolls[data].mask.point(lambda v: int(v * al))
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
-            if shown: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
+            if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
             if HAS_A and f"s{data}" in clips: add_anchor(fr, f"s{data}", t)
             else:
                 d = ImageDraw.Draw(fr)
@@ -889,11 +948,11 @@ def main(cfg_path, out_mp4):
             wmc = brand.wordmark(84, kn=False); wmc.putalpha(wmc.getchannel("A").point(lambda v: int(v * a)))
             fr2.alpha_composite(wmc, (W // 2 - wmc.width // 2, 500))
             draw_text(d2, W // 2, 720, "ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು", 52, fill=GOLD + (int(255 * a),), anchor="m")
-            b = ease((lt - 1.0) / 0.5); bw = text_w("ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ 6ಕ್ಕೆ", 44) + 120
+            b = ease((lt - 1.0) / 0.5); bw = text_w("24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 44) + 120
             pulse = 1 + 0.03 * math.sin(lt * 5)
             bx0, by0 = W // 2 - bw * pulse / 2, 770
             rrect(d2, (bx0, by0, bx0 + bw * pulse, by0 + 92 * pulse), 46, RED + (int(255 * b),))
-            draw_text(d2, W // 2, by0 + 62 * pulse, "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ 6ಕ್ಕೆ", 44, fill=(255, 255, 255, int(255 * b)), anchor="m")
+            draw_text(d2, W // 2, by0 + 62 * pulse, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 44, fill=(255, 255, 255, int(255 * b)), anchor="m")
             fr.alpha_composite(fr2)
 
         k = max([math.exp(-(t - h) * 9) for h in HITS if 0 <= t - h < 0.5] + [0])

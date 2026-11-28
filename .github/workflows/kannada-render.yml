@@ -75,8 +75,15 @@ jobs:
         run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "Vijay News Kannada – live files" --notes "Newest Kannada bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
       - name: Promo (when missing, when promo.py changed, or when asked)
         run: |
-          STAMP=$(cat promo.py promo_clips/*.mp4 audio2/*.wav | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
+          # 28 Nov: the promo approved on the Mac (promo_ready.mp4) is published as it is – no cloud re-render
+          # (a cloud promo render would use the voice quota and an older script).
+          if [ -s promo_ready.mp4 ]; then
+            RS="ready-$(md5sum promo_ready.mp4 | cut -c1-12)"
+            if [ "$RS" != "$OLD" ]; then cp promo_ready.mp4 promo.mp4; echo "$RS" > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber; else echo "promo unchanged"; fi
+            exit 0
+          fi
+          STAMP=$(cat promo.py promo_clips/*.mp4 audio2/*.wav | md5sum | cut -c1-12)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
             python3 promo.py promo.mp4 2>&1 | tail -3
             echo "$STAMP" > promo_stamp.txt
