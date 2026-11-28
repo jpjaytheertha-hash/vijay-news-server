@@ -50,7 +50,7 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 
 ### 2d. Branding, LIVE label, date and time, news strip
 - "English" appears ONCE near the logo: the gold ENGLISH edition tag centred under VIJAY NEWS between hairline rules (`brand.wordmark`). Under it: "● LIVE 24x7" and the tagline "India & the World • Accurate. Verified. Fast."; the handle @VijayNewsEnglish only on end cards, small.
-- Time stamp: every bulletin carries "UPDATED <dd-mm-yyyy> | <hh:mm AM/PM> IST" at the bottom left (render time, IST). The cloud stream copies the video without re-encoding, so a ticking clock is not possible on the free server; the stamp is the honest equivalent.
+- Bottom-left strip (Vijay, 28 Nov 18:49, like the Kannada channel): red "LIVE" | date (dd-mm-yyyy, IST) | "INDIA & WORLD NEWS 24x7". The cloud stream copies the video without re-encoding, so a clock time would freeze at the render time and look wrong later; the date is shown instead. A ticking clock needs a server that can re-encode (e.g. Oracle's free Ampere A1 when capacity allows).
 - The top-right corner stays clear; never bake a fixed date anywhere else.
 - **The headline strip scrolls smoothly** (Vijay, 28 Nov 15:30: "breaking n cuts, strain to eyes"): exactly 5 px every frame (125 px/s, `TICK_PX`), never a fractional speed.
 

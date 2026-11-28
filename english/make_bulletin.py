@@ -446,14 +446,15 @@ def main(cfg_path, out_mp4):
     cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "HEADLINES", 34, anchor="m")
     cd.rectangle((0, H - 112, W, H - 108), fill=GOLD)
     draw_text(cd, W - 60, H - 14, ("Fully AI-produced news channel • AI presenter & voice" if HAS_A else "Fully AI-produced news channel • AI voice • Illustrative graphics"), 22, fill=GREY, bold=False, anchor="r")
-    # Vijay, 28 Nov: time stamp like the Kannada channel. The cloud stream copies the video without re-encoding
-    # (the free server cannot draw a ticking clock), so the bulletin carries its own "UPDATED" date and time (IST).
+    # Vijay, 28 Nov 18:49: "change it to LIVE as we did in kannada channel" – red LIVE | date | channel line, like the
+    # Kannada strip. The cloud stream copies the video without re-drawing it, so a clock time would freeze at the
+    # render time; the strip shows the date (IST) instead of a frozen time.
     if os.environ.get("VN_STAMP", "1") == "1":
         import datetime as _d2
         now_ = _d2.datetime.now(_d2.timezone(_d2.timedelta(hours=5, minutes=30)))
-        stamp_ = now_.strftime("%d-%m-%Y  |  %I:%M %p IST").lstrip("0")
-        lw = text_w("UPDATED", 22) + 26; sw_ = text_w(stamp_, 22) + 28
-        cd.rectangle((24, H - 40, 24 + lw, H - 10), fill=RED); draw_text(cd, 24 + lw // 2, H - 17, "UPDATED", 22, anchor="m")
+        stamp_ = now_.strftime("%d-%m-%Y") + "  |  INDIA & WORLD NEWS 24x7"
+        lw = text_w("LIVE", 22) + 30; sw_ = text_w(stamp_, 22) + 28
+        cd.rectangle((24, H - 40, 24 + lw, H - 10), fill=(225, 29, 46)); draw_text(cd, 24 + lw // 2, H - 17, "LIVE", 22, anchor="m")
         cd.rectangle((24 + lw, H - 40, 24 + lw + sw_, H - 10), fill=(11, 26, 58)); draw_text(cd, 24 + lw + 14, H - 17, stamp_, 22, bold=True)
 
     def base(t, with_chrome=True, ticker=True):
