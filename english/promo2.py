@@ -83,6 +83,16 @@ def main(out):
     LAB = Image.new("RGBA", (lab_w, 40), (0, 0, 0, 0)); ld = ImageDraw.Draw(LAB)
     ld.rounded_rectangle((0, 0, lab_w - 1, 39), 10, fill=(0, 0, 0, 150)); mb.draw_text(ld, lab_w // 2, 29, "Representative visuals", 22, anchor="m", bold=False)
     BUG = brand.wordmark(40)
+    # Vijay, 28 Nov: "do the best so that it looks rich and premium" – the corner logo always sits on a dark
+    # glass plate with a thin gold line, over a soft top vignette, so bright studio lights never wash it out
+    TOP = Image.new("RGBA", (W, 260), (0, 0, 0, 0)); td = ImageDraw.Draw(TOP)
+    for y in range(260): td.line((0, y, W, y), fill=(3, 8, 22, int(150 * (1 - y / 260) ** 1.7)))
+    pw, ph = BUG.width + 56, BUG.height + 34
+    PLATE = Image.new("RGBA", (pw, ph), (0, 0, 0, 0)); pd = ImageDraw.Draw(PLATE)
+    pd.rounded_rectangle((0, 0, pw - 1, ph - 1), 14, fill=(6, 12, 32, 185))
+    pd.rounded_rectangle((0, 0, pw - 1, ph - 1), 14, outline=(255, 255, 255, 28), width=1)
+    pd.rectangle((24, ph - 7, pw - 24, ph - 5), fill=GOLD + (230,))
+    PLATE.alpha_composite(BUG, (28, 15))
     lw2 = int(mb.text_w("AI illustrative visual", 22, False)) + 40
     LABAI = Image.new("RGBA", (lw2, 40), (0, 0, 0, 0)); la = ImageDraw.Draw(LABAI)
     la.rounded_rectangle((0, 0, lw2 - 1, 39), 10, fill=(0, 0, 0, 150)); mb.draw_text(la, lw2 // 2, 29, "AI illustrative visual", 22, anchor="m", bold=False)
@@ -111,7 +121,8 @@ def main(out):
                 x = 120 - int((1 - a) * 80)
                 d.rectangle((x, 905, x + int(min(tw_, 1680) * a), 913), fill=RED)          # red wipe line
                 d.text((x, 885), txt, font=f, fill=(255, 255, 255, int(255 * a)), anchor="ls")
-            L.alpha_composite(BUG, (W - BUG.width - 60, 50)); L.alpha_composite(LABAI if k in ai else LAB, (60, 50))
+            fr.alpha_composite(TOP)
+            L.alpha_composite(PLATE, (W - PLATE.width - 46, 36)); L.alpha_composite(LABAI if k in ai else LAB, (60, 50))
             fr.alpha_composite(L)
             if lt < 0.12 and k:                                  # quick white flash cut between shots
                 fr = Image.blend(fr, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 0.35 * (1 - lt / 0.12))
