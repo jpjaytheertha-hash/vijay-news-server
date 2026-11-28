@@ -92,7 +92,7 @@ def main(out):
         k = max(i for i, s in enumerate(starts) if s <= tt); lt = tt - starts[k]
         if k < len(SHOTS):
             if k != seg:
-                seg = k; cur = promo.Clip(got[k], 1.0) if k in got else None
+                seg = k; cur = promo.Clip(got[k], 0.0 if k in ai else 1.0) if k in got else None
             fr = None
             if cur is not None and cur.next() is not None:
                 z = 1.0 + 0.04 * (lt / SHOTS[k][0])          # slow push-in: premium feel
