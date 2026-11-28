@@ -1,0 +1,35 @@
+name: earthenhues-voice
+# One-off: Indian-English voiceover for the Earthen Hues (Lake Botanica) wish promo (Vijay, 29 Nov).
+# Reads sponsor/earthenhues_vo.txt (one line = one clip) and publishes per-line MP3s for Neerja and Prabhat
+# to the release "earthenhues-voice". Does not touch the bulletins, promo or stream.
+on:
+  push:
+    branches: [main]
+    paths: ['sponsor/earthenhues_vo.txt', '.github/workflows/earthenhues-voice.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts
+      - name: Voice
+        run: |
+          mkdir out
+          for v in en-IN-NeerjaExpressiveNeural en-IN-PrabhatNeural; do
+            n=1
+            while IFS= read -r line; do
+              [ -n "$line" ] || continue
+              f="out/${v}_line${n}.mp3"
+              for i in 1 2 3; do edge-tts --voice "$v" --rate=+0% --text "$line" --write-media "$f" && [ -s "$f" ] && break; sleep 5; done
+              n=$((n+1))
+            done < sponsor/earthenhues_vo.txt
+          done
+          ls -la out
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view earthenhues-voice -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create earthenhues-voice -R "$GITHUB_REPOSITORY" --title "Earthen Hues promo voice" --notes "Voiceover lines for the Earthen Hues Lake Botanica wish promo" --latest=false
+          gh release upload earthenhues-voice out/*.mp3 -R "$GITHUB_REPOSITORY" --clobber
