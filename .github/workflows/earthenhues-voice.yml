@@ -1,35 +1,42 @@
 name: earthenhues-voice
-# One-off: Indian-English voiceover for the Earthen Hues (Lake Botanica) wish promo (Vijay, 29 Nov).
-# Reads sponsor/earthenhues_vo.txt (one line = one clip) and publishes per-line MP3s for Neerja and Prabhat
-# to the release "earthenhues-voice". Does not touch the bulletins, promo or stream.
+# One-off voiceover for the Earthen Hues (Lake Botanica) wish promo and the bulletin wish card (Vijay, 29 Nov).
+# Vijay: "use the same voice ... in our vijay news kannada project for earthenhues promo" = Google Gemini "Puck",
+# recorded here ONLY with the English channel's own key (GEMINI_EN_KEY) – never the Kannada key (rulebook §3).
+# Publishes to the release "earthenhues-voice". Does not touch the bulletins, promo or stream.
 on:
   push:
     branches: [main]
-    paths: ['sponsor/earthenhues_vo.txt', '.github/workflows/earthenhues-voice.yml']
+    paths: ['sponsor/earthenhues_vo.txt', 'sponsor/earthenhues_wish.txt', '.github/workflows/earthenhues-voice.yml']
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   voice:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q edge-tts
-      - name: Voice
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
+      - name: Puck (English key only)
+        env: { GEMINI_EN: "${{ secrets.GEMINI_EN_KEY }}" }
+        working-directory: english
         run: |
-          mkdir out
-          for v in en-IN-NeerjaExpressiveNeural en-IN-PrabhatNeural; do
-            n=1
-            while IFS= read -r line; do
-              [ -n "$line" ] || continue
-              f="out/${v}_line${n}.mp3"
-              for i in 1 2 3; do edge-tts --voice "$v" --rate=+0% --text "$line" --write-media "$f" && [ -s "$f" ] && break; sleep 5; done
-              n=$((n+1))
-            done < sponsor/earthenhues_vo.txt
-          done
-          ls -la out
+          mkdir -p ../out
+          if [ -z "$GEMINI_EN" ]; then echo "NO_ENGLISH_GEMINI_KEY" > ../out/puck_status.txt; exit 0; fi
+          umask 077; printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+          python3 - <<'PY' > ../out/puck_status.txt 2>&1 || true
+          import tts
+          for name, f in (("promo", "../sponsor/earthenhues_vo.txt"), ("wish", "../sponsor/earthenhues_wish.txt")):
+              txt = " ".join(l.strip() for l in open(f) if l.strip())
+              try:
+                  tts._gemini(txt, f"../out/puck_{name}.wav"); print(name, "ok")
+              except Exception as e:
+                  print(name, "FAILED", type(e).__name__, str(e)[:300])
+          PY
+          cat ../out/puck_status.txt
       - name: Publish
-        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          gh release view earthenhues-voice -R "$GITHUB_REPOSITORY" > /dev/null 2>&1 || gh release create earthenhues-voice -R "$GITHUB_REPOSITORY" --title "Earthen Hues promo voice" --notes "Voiceover lines for the Earthen Hues Lake Botanica wish promo" --latest=false
-          gh release upload earthenhues-voice out/*.mp3 -R "$GITHUB_REPOSITORY" --clobber
+          gh release view earthenhues-voice > /dev/null 2>&1 || gh release create earthenhues-voice --title "Earthen Hues promo voice" --notes "Voiceover for the Earthen Hues Lake Botanica wish" --latest=false
+          gh release upload earthenhues-voice out/* --clobber
