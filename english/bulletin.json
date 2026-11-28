@@ -64,6 +64,78 @@
    "sources_checked": "PMO India (X), PIB, IANS"
   },
   {
+   "tag": "NATIONAL",
+   "section": "National",
+   "place": "Madurai, Tamil Nadu",
+   "headline": "Karthigai Deepam lit atop Thiruparankundram hill after Supreme Court order",
+   "headline_spoken": "The Karthigai Deepam has been lit on the Deepathoon atop Thiruparankundram hill in Madurai, after a Supreme Court order.",
+   "stat": "5 PM",
+   "stat_label": "lamp lit on the Deepathoon",
+   "facts": [
+    "Lamp lit on the Deepathoon stone pillar at 5 pm on Saturday",
+    "Two Supreme Court-appointed retired judges supervised",
+    "Tight security by armed CRPF personnel"
+   ],
+   "body": "The Karthigai Deepam was lit on the Deepathoon, the stone pillar at the top of Thiruparankundram hill in Madurai, at five o'clock on Saturday evening. Two retired judges appointed by the Supreme Court supervised the lighting, as thousands of devotees watched under tight security by armed CRPF personnel. A day earlier, the Supreme Court had suspended the temple's board of trustees and ordered the lamp to be lit, after its earlier order for November twenty-fourth was not carried out. The court called that failure flagrant disobedience. For devotees who had sought this for years, the lighting marked the end of a long legal battle.",
+   "sources_checked": "ANI, Business Standard, The News Minute",
+   "image_query": "temple lamp india",
+   "image_queries": [
+    "madurai temple",
+    "oil lamp festival india"
+   ],
+   "place_query": "madurai",
+   "shots": [
+    {
+     "line": "The Karthigai Deepam was lit",
+     "query": "oil lamp fire night",
+     "need": [
+      "lamp",
+      "diya",
+      "flame",
+      "fire"
+     ]
+    },
+    {
+     "line": "Two retired judges appointed",
+     "query": "india police security crowd",
+     "need": [
+      "police",
+      "security",
+      "crowd"
+     ]
+    },
+    {
+     "line": "A day earlier, the Supreme Court",
+     "query": "supreme court india",
+     "need": [
+      "court",
+      "justice",
+      "gavel"
+     ]
+    },
+    {
+     "line": "The court called that failure",
+     "query": "court gavel",
+     "need": [
+      "gavel",
+      "court",
+      "justice"
+     ]
+    },
+    {
+     "line": "For devotees who had sought",
+     "query": "hindu temple devotees india",
+     "need": [
+      "temple",
+      "devotee",
+      "prayer",
+      "worship"
+     ]
+    }
+   ],
+   "icon": "globe"
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
@@ -348,17 +420,17 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Bhopal",
-   "headline": "India face China in the Women's Asian Champions Trophy final",
-   "headline_spoken": "India's women's hockey team faces China in the Asian Champions Trophy final tonight.",
-   "stat": "6-2",
-   "stat_label": "India's semi-final win over Malaysia",
+   "headline": "India beat China 3-1 to win a record fourth Women's Asian Champions Trophy",
+   "headline_spoken": "India's women beat China three-one in Bhopal to win a record fourth Asian Champions Trophy.",
+   "stat": "3-1",
+   "stat_label": "India's win over China in the final",
    "icon": "thermo",
    "facts": [
-    "India beat Malaysia 6-2 to reach the final",
-    "The final against China is at 7 PM in Bhopal",
-    "India chase a third straight title and fourth overall"
+    "India beat China 3-1 in the final in Bhopal",
+    "Deepika scored twice, Ishika once",
+    "A record fourth title for India"
    ],
-   "body": "Indian women's hockey has a big night ahead. The defending champions take on China in the final of the Women's Asian Champions Trophy in Bhopal at seven this evening. India reached the final unbeaten, thrashing Malaysia six-two in the semi-final on Friday, with Deepika leading the scoring charts. A win would give India a third straight title and a record fourth crown, in front of a home crowd.",
+   "body": "India's women's hockey team are Asian champions once again. They beat China three-one in the final of the Women's Asian Champions Trophy in Bhopal on Saturday night. India trailed by a goal at half-time, then struck three times in the third quarter to turn the match around. Deepika scored twice and Ishika added the third. It is a record fourth title for India, making them the most successful team in the history of the tournament.",
    "image_query": "field hockey match",
    "image_queries": [
     "field hockey match",
@@ -367,36 +439,46 @@
    "place_query": "",
    "shots": [
     {
-     "line": "Indian women's hockey",
+     "line": "India's women's hockey team",
      "query": "field hockey",
      "need": [
       "hockey"
      ]
     },
     {
-     "line": "The defending champions",
-     "query": "bhopal",
-     "need": [
-      "bhopal"
-     ]
-    },
-    {
-     "line": "India reached the final",
+     "line": "They beat China three-one",
      "query": "field hockey match",
      "need": [
       "hockey"
      ]
     },
     {
-     "line": "A win would give",
-     "query": "stadium crowd",
+     "line": "India trailed by a goal",
+     "query": "stadium crowd cheering",
      "need": [
       "stadium",
-      "crowd"
+      "crowd",
+      "fans"
+     ]
+    },
+    {
+     "line": "Deepika scored twice",
+     "query": "field hockey goal",
+     "need": [
+      "hockey"
+     ]
+    },
+    {
+     "line": "It is a record fourth title",
+     "query": "trophy celebration",
+     "need": [
+      "trophy",
+      "celebration",
+      "winner"
      ]
     }
    ],
-   "sources_checked": "ESPN, Daijiworld, Dainik Jagran"
+   "sources_checked": "ANI, IANS, India TV, myKhel"
   },
   {
    "section": "Cinema News",

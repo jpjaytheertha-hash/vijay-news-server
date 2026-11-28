@@ -452,7 +452,7 @@ def main(cfg_path, out_mp4):
     if os.environ.get("VN_STAMP", "1") == "1":
         import datetime as _d2
         now_ = _d2.datetime.now(_d2.timezone(_d2.timedelta(hours=5, minutes=30)))
-        stamp_ = now_.strftime("%d-%m-%Y") + "  |  INDIA & WORLD NEWS 24x7"
+        stamp_ = (os.environ.get("VN_STAMP_DATE") or now_.strftime("%d-%m-%Y")) + "  |  INDIA & WORLD NEWS 24x7"   # midnight edition passes tomorrow's date
         lw = text_w("LIVE", 22) + 30; sw_ = text_w(stamp_, 22) + 28
         cd.rectangle((24, H - 40, 24 + lw, H - 10), fill=(225, 29, 46)); draw_text(cd, 24 + lw // 2, H - 17, "LIVE", 22, anchor="m")
         cd.rectangle((24 + lw, H - 40, 24 + lw + sw_, H - 10), fill=(11, 26, 58)); draw_text(cd, 24 + lw + 14, H - 17, stamp_, 22, bold=True)
@@ -641,6 +641,55 @@ def main(cfg_path, out_mp4):
             y += h + 12
         return p
 
+    # Vijay, 29 Nov: "the text lines are blocking the image and videos behind. So show one line at a time … Show the
+    # text what the audio reads. Make it a rule." – on full-screen pictures the story is captioned: ONE caption
+    # (max 2 short lines) at a time, the words being read right now, on a slim band at the bottom; the headline
+    # shows for the first seconds and then shrinks to a small tag chip, so the picture stays clear.
+    CAP_SIZE, CAP_W = 44, 1560
+    _capc, _chipc = {}, {}
+    def caption_plan(s, ln):
+        key = (s["headline"], round(ln, 2))
+        if key in _capc: return _capc[key]
+        import re as _re
+        sents = [x for x in _re.split(r"(?<=[.!?])\s+", s.get("body", "").strip()) if x]
+        chunks = []   # (text lines, weight)
+        for sn in sents:
+            for sz in (CAP_SIZE, 40, 37):          # one sentence = one caption wherever it fits in 2 lines
+                lines = wrap(sn, sz, CAP_W)
+                if len(lines) <= 2: break
+            if len(lines) > 2:                      # long sentence: split into balanced captions, no orphan words
+                sz = CAP_SIZE; lines = wrap(sn, sz, CAP_W); n = -(-len(lines) // 2); per = -(-len(lines) // n)
+                groups = [lines[k:k + per] for k in range(0, len(lines), per)]
+            else: groups = [lines]
+            for gi, g in enumerate(groups):
+                chunks.append(((sz,) + tuple(g), sum(len(x) for x in g) + (14 if gi == len(groups) - 1 else 4)))
+        t0, t1 = 0.35, max(0.9, ln - 0.75); tot = sum(w for _, w in chunks) or 1; t = t0; plan = []
+        for g, w in chunks:
+            d_ = (t1 - t0) * w / tot; plan.append((t, t + d_, g)); t += d_
+        _capc[key] = plan; return plan
+    def caption_layer(g, a):
+        key = tuple(g); sz, lines = g[0], list(g[1:])
+        if key not in _capc:
+            lh = int(sz * 1.32); bw = int(max(text_w(x, sz) for x in lines)) + 80; bh = lh * len(lines) + 34
+            im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.rounded_rectangle((0, 0, bw - 1, bh - 1), 16, fill=(4, 10, 28, 196)); d.rectangle((0, 0, 7, bh), fill=GOLD)
+            for k, x in enumerate(lines): draw_text(d, 44, 17 + int(sz * 1.02) + k * lh, x, sz)
+            _capc[key] = im
+        im = _capc[key]
+        if a < 1:
+            im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+        return im
+    def tag_chip(s):
+        if s["headline"] not in _chipc:
+            tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
+            im = Image.new("RGBA", (int(tw_ + pw_ + 120), 56), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.rounded_rectangle((0, 0, im.width - 1, 55), 12, fill=(4, 10, 28, 170))
+            d.rounded_rectangle((0, 0, tw_ + 40, 55), 12, fill=RED); draw_text(d, 20, 39, s["tag"], 28)
+            draw_text(d, tw_ + 62, 39, "• " + s["place"], 28, fill=GOLD)
+            _chipc[s["headline"]] = im
+        return _chipc[s["headline"]]
+    HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.8"))
+
     strap = Image.new("RGBA", (760, 84), (0, 0, 0, 0)); sd_ = ImageDraw.Draw(strap)
     an = cfg.get("anchor_name", "AI Anchor"); aw = text_w(an, 34) + 50
     sd_.rectangle((0, 0, aw, 84), fill=RED); draw_text(sd_, 25, 56, an, 34)
@@ -734,7 +783,7 @@ def main(cfg_path, out_mp4):
                 while text_w(hl_, fs_) > (1080 if HAS_A else 1600) and " " in hl_: hl_ = hl_.rsplit(" ", 1)[0] + "…"
                 draw_text(d, x + bx_ + 30, y, hl_, fs_, fill=(255, 255, 255))
                 if not big_:
-                    sec_ = {"NATIONAL": GOLD, "INTERNATIONAL": (140, 230, 170), "BUSINESS": (120, 190, 255), "TECH": (215, 150, 255), "SCIENCE": (215, 150, 255), "SPORTS": (255, 140, 90), "CINEMA": (255, 120, 180)}.get(s.get("tag"), GREY)
+                    sec_ = {"NATIONAL": GOLD, "INTERNATIONAL": (140, 230, 170), "BUSINESS": (120, 190, 255), "TECH": (215, 150, 255), "SCIENCE": (110, 220, 230), "EDUCATION": (110, 220, 230), "SPORTS": (255, 140, 90), "CINEMA": (255, 120, 180)}.get(s.get("tag"), GREY)
                     d.rectangle((x - 18, y - bx_ + 14, x - 12, y + 14), fill=sec_)
             add_anchor(fr, "intro", t, show_strap=True)
 
@@ -788,13 +837,26 @@ def main(cfg_path, out_mp4):
                 o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
-            if lt < 0.45:
+            CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
+            if CAPS:
+                if lt < HEAD_HOLD + 0.5:   # headline panel at the start, fading out
+                    al = min(1, lt / 0.2) * (1 - max(0, lt - HEAD_HOLD) / 0.5)
+                    q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
+                    fr.alpha_composite(q, (int((1 - a) * 260), 0))
+                if lt > HEAD_HOLD:
+                    ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 200))
+                for c0, c1, g in caption_plan(s, ln):
+                    if c0 <= lt < c1 and lt >= HEAD_HOLD - 0.2:
+                        ca = min(1, (lt - max(c0, HEAD_HOLD - 0.2)) / 0.18, (c1 - lt) / 0.12)
+                        cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 958 - cl.height))
+                        break
+            elif lt < 0.45:
                 q = p.copy(); al = min(1, lt / 0.2); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                 fr.alpha_composite(q, (int((1 - a) * 260), 0))
             else: fr.alpha_composite(p)
             nf = len(s["facts"]); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
-            shown = sum(1 for v in t_in if v > 0)
+            shown = 0 if CAPS else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None

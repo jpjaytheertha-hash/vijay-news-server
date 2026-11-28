@@ -36,6 +36,16 @@ fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
 refresh() {
   curl -fsS --http1.1 --retry 3 -m 30 -H "Accept: application/vnd.github+json" "$API" -o release.json.new && mv release.json.new release.json
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4)
+  # Vijay, 29 Nov: the date must change at midnight. The midnight edition (rendered ~23:35 with TOMORROW's date)
+  # is downloaded early but held until that date begins, then switched in at once (checked every ~20 s).
+  HELD=""; HOLD_UNTIL=""
+  local bdu bd; bdu=$(jq -r '.assets[] | select(.name=="bulletin_date.txt") | .browser_download_url' release.json 2>/dev/null)
+  if [ -n "$bdu" ] && [ "$bdu" != "null" ]; then
+    bd=$(curl -fsSL --http1.1 -m 20 "$bdu" 2>/dev/null | head -c 10)
+    if [ -n "$bd" ] && [[ "$bd" > "$(date +%F)" ]] && [ -n "$CUR" ] && [ -s "${CUR%%|*}" ]; then
+      HELD="$B"; HOLD_UNTIL="$bd"; B="${CUR%%|*}"
+    fi
+  fi
 }
 start_stream() {
   : > playlist.txt
@@ -54,13 +64,14 @@ start_stream() {
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4; do [ -e "$f" ] || continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
 sleep 15   # let YouTube close any previous connection first
 T=0
 while true; do
+  if [ -n "$HOLD_UNTIL" ] && [[ ! "$(date +%F)" < "$HOLD_UNTIL" ]]; then echo "$(date '+%F %H:%M') new date $HOLD_UNTIL – midnight edition on air"; T=0; fi
   if [ $T -le 0 ]; then refresh; T=9; fi     # check GitHub every ~3 minutes (well inside the free API limit)
   T=$((T-1))
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)

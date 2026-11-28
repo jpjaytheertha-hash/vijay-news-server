@@ -89,6 +89,8 @@ mix = {}
 for s in stories: mix[s.get("tag", "?")] = mix.get(s.get("tag", "?"), 0) + 1
 OK("mix: " + ", ".join(f"{k} {v}" for k, v in mix.items()))
 if len(stories) < 26: Wn(f"{len(stories)} stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)")
+if not any(k in mix for k in ("EDUCATION", "SCIENCE")):
+    Wn("no EDUCATION / SCIENCE story – rule is 1-2 per bulletin (students)")
 for k in ("NATIONAL", "INTERNATIONAL"):
     if mix.get(k, 0) == 0: F(f"no {k} story")
 noclip = [i for i in range(1, len(stories) + 1) if not re.search(rf"^visual for story {i} :", log, re.M)]
