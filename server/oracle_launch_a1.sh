@@ -4,7 +4,7 @@
 # Why: a live ticking clock on the stream needs re-encoding, which the E2.1.Micro cannot do (Vijay, 29 Nov).
 # Hyderabad is often "Out of host capacity" for A1 – this keeps retrying (every 60 s, up to TRIES times).
 set -u
-C="${OCI_TENANCY:?run this in Oracle Cloud Shell}"; NAME=vijay-news-a1; TRIES="${TRIES:-60}"
+C="${OCI_TENANCY:?run this in Oracle Cloud Shell}"; NAME=vijay-news-a1; TRIES="${TRIES:-90}"
 EXIST=$(oci compute instance list -c "$C" --display-name "$NAME" --lifecycle-state RUNNING --query 'data[0].id' --raw-output 2>/dev/null || true)
 if [ -n "$EXIST" ] && [ "$EXIST" != "null" ]; then echo "already exists: $EXIST"; else
   SUB=$(oci network subnet list -c "$C" --query 'data[?"prohibit-public-ip-on-vnic"==`false`] | [0].id' --raw-output)
@@ -25,11 +25,11 @@ CI
            --subnet-id "$SUB" --assign-public-ip true --display-name "$NAME" --ssh-authorized-keys-file ~/.ssh/vn_micro.pub \
            --user-data-file ~/vn_cloudinit_a1.sh --wait-for-state RUNNING --query 'data.id' --raw-output > ~/vn_a1_id.txt 2> ~/vn_a1_err.txt; then
         EXIST=$(tail -1 ~/vn_a1_id.txt); break 2; fi
-      if grep -qi "capacity" ~/vn_a1_err.txt; then echo "$(date +%H:%M) $AD out of A1 capacity (try $try/$TRIES)"; continue; fi
+      if grep -qi "capacity\|TooManyRequests\|InternalError\|ServiceUnavailable" ~/vn_a1_err.txt; then echo "$(date +%H:%M) $AD busy: $(grep -o '"code": "[A-Za-z]*"\|capacity' ~/vn_a1_err.txt | head -1) (try $try/$TRIES)"; continue; fi
       if grep -qi "LimitExceeded\|quota" ~/vn_a1_err.txt; then echo "A1 free limit reached:"; cat ~/vn_a1_err.txt; exit 1; fi
       cat ~/vn_a1_err.txt; exit 1
     done
-    sleep 60
+    sleep 120
   done
   [ -n "${EXIST:-}" ] || { echo "no A1 capacity after $TRIES tries – run again later"; exit 2; }
 fi
