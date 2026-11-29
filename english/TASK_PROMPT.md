@@ -33,10 +33,10 @@ COPYRIGHT: never copy wording from any outlet or post; write every line yourself
 
 STEP 4 – Write english/bulletin.json in exactly this structure (UTF-8, valid JSON):
 {
- "channel": "Vijay News English", "channel_en": "VIJAY NEWS ENGLISH", "byline": "A Vijay Melpal Production",
+ "channel": "Vijay News", "channel_en": "VIJAY NEWS", "byline": "A Vijay Melpal Production",
  "date_en": "<Weekday>, <day> <Month> <year>",
- "intro": "Hello and welcome to Vijay News English. It is <weekday>, the <day in words> of <Month>. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
- "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News English.",
+ "intro": "Hello and welcome to Vijay News. It is <weekday>, the <day in words> of <Month>. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
  "stories": [ 12 × {
    "section": "National News" | "International News" | "Business News" | "Sports News" | "Cinema News" | "Tech News",
    "tag": "NATIONAL" | "INTERNATIONAL" | "BUSINESS" | "SPORTS" | "CINEMA" | "TECH",

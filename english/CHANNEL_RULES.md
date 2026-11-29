@@ -62,7 +62,8 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - Announcements slightly above the music (voice gain 1.3, music bed 0.18).
 - Flow: spoken English, short sentences, one idea each, natural connectors; complete spoken headlines (`headline_spoken`); numbers and dates as words; ₹ → "rupees", Rs → "rupees", PM/CM spelled out by `tts.normalize()`.
 - **No spoken date or weekday** (the loop runs past midnight): `spoken_intro()` drops any intro sentence with a month or weekday.
-- The outro says "Keep watching Vijay News English" once.
+- The outro says "Keep watching Vijay News" once.
+- **Say and show "Vijay News", never "Vijay News English"** (Vijay, 29 Nov: "dont say 'Vijay news english' just say 'Vijay News'" – news, promos, Shorts, cards). The gold ENGLISH edition tag under the logo and the handle @VijayNewsEnglish stay as they are.
 - Every word Vijay reports as mispronounced gets a permanent fix the same day (`tts.normalize`) and is listed here.
 
 ## 4. Content: India-level national + international

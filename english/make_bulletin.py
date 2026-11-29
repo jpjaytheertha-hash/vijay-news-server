@@ -330,7 +330,7 @@ def main(cfg_path, out_mp4):
     cfg["outro"] = re.sub(r"\s+", " ", o).strip()
     # Vijay, 26 Nov 2026: the bulletin runs in a loop – never "see you tomorrow"; always the same closing line
     # (one fixed sentence, so its Puck recording is reused every time).
-    cfg["outro"] = os.environ.get("VN_OUTRO", "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News English.")
+    cfg["outro"] = os.environ.get("VN_OUTRO", "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.")
     work = os.path.join(HERE, "build"); os.makedirs(work, exist_ok=True)
     A = lambda n: load(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), n))
     intro_m, sting_m, bed_m, outro_m = A("intro.wav"), A("sting.wav"), A("bed.wav"), A("outro.wav")
@@ -382,6 +382,18 @@ def main(cfg_path, out_mp4):
             engine = synth(txt, p, "edge" if os.environ.get("VN_TTS", "auto") == "gemini" else os.environ.get("VN_TTS", "auto"))
         voices[k] = load(p)
     HAS_A = len(clips) > 0
+    # Vijay, 29 Nov: "before a new news segment starts add a slide saying 'wishing Vijay News all the best by Lake Botanica
+    # Villa Plots by Earthenhues estates' – add audio also to this card" (a friend's good wishes, not a paid ad).
+    WISH = os.environ.get("VN_WISH", "1") == "1" and os.path.exists(os.path.join(HERE, "sponsor", "lake_botanica_wish_bg.jpg"))
+    wish_v = None
+    if WISH:
+        wp = os.path.join(work, "wish_earthenhues.wav")
+        try:
+            if not os.path.exists(wp):
+                synth("Wishing Vijay News all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, "edge")
+            wish_v = load(wp)
+        except Exception as e:
+            print("wish card voice failed (card shown with music only):", str(e)[:120], flush=True)
     AH = 860  # presenter height on screen
     readers = {}
     def anchor_frame(k, lt):
@@ -396,7 +408,11 @@ def main(cfg_path, out_mp4):
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
     for i, s in enumerate(cfg["stories"]):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
+    segkey = lambda x: re.sub(r"\s*news$", "", (x or "").strip().lower())   # "National" == "National News"
     for i, s in enumerate(cfg["stories"]):
+        if WISH and (i == 0 or segkey(cfg["stories"][i - 1].get("section")) != segkey(s.get("section"))):
+            WL = (dur(wish_v) if wish_v is not None else 3.5) + 1.6
+            tl.append(("wish", t, WL, i)); t_voice[f"wish{i}"] = t + 0.6; t += WL
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
         tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
     tl.append(("close", t, dur(voices["outro"]) + 6.5, None)); t_voice["outro"] = t + 0.4; t += tl[-1][2]
@@ -417,6 +433,11 @@ def main(cfg_path, out_mp4):
     for kind, st, ln, d in tl:
         if kind == "sting": put(sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
+        if kind == "wish":
+            put(sting_m, st - 0.6, 0.55)
+            n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
+            fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
+            put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
         if kind in ("list", "story", "roll", "sting"):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
@@ -424,6 +445,10 @@ def main(cfg_path, out_mp4):
     put(outro_m, CLOSE[1] + CLOSE[2] - 7.0, 0.9)
     for kind, st, ln, d in tl:
         if kind == "credit": put(sig_m, st, 1.0)
+    for k, st in list(t_voice.items()):
+        if k.startswith("wish"):
+            if wish_v is not None: put(wish_v, st, float(os.environ.get("VN_VOICE_GAIN", "1.3")))
+            del t_voice[k]
     for k, st in t_voice.items(): put(voices[k], st, 0.0 if os.environ.get("VN_NOVOICE") else float(os.environ.get("VN_VOICE_GAIN", "1.3")))   # Vijay, 27 Nov: "keep announcements slightly high"
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
@@ -705,6 +730,35 @@ def main(cfg_path, out_mp4):
             if a > 0: fr.alpha_composite(strap, (int(cx - 380 + (1 - a) * 100), H - 230))
 
     credit_frame = build_credit()
+    if WISH:   # wish card: real Lake Botanica drone photo, slow push-in, dark veil, centred wish
+        WBG = Image.open(os.path.join(HERE, "sponsor", "lake_botanica_wish_bg.jpg")).convert("RGB").resize((int(W * 1.08), int(H * 1.08)))
+        veil = Image.new("RGBA", (W, H), (0, 0, 0, 0)); vd = ImageDraw.Draw(veil)
+        for y in range(H): vd.line((0, y, W, y), fill=(6, 16, 10, int(120 + 70 * abs(y - H / 2) / (H / 2))))
+        WTXT = Image.new("RGBA", (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(WTXT)
+        draw_text(wd, W // 2, 250, "B E S T   W I S H E S", 34, fill=GOLD, anchor="m")
+        draw_text(wd, W // 2, 420, "Wishing Vijay News", 104, anchor="m")
+        draw_text(wd, W // 2, 545, "all the very best", 104, fill=GOLD, anchor="m")
+        wd.rectangle((W // 2 - 260, 600, W // 2 + 260, 605), fill=GOLD)
+        draw_text(wd, W // 2, 705, "Lake Botanica Villa Plots", 72, anchor="m")
+        draw_text(wd, W // 2, 785, "by Earthen Hues Estates", 48, fill=(235, 225, 200), bold=False, anchor="m")
+        draw_text(wd, W - 50, H - 34, "Lake Botanica, North Bengaluru • actual site photo", 22, fill=(220, 220, 220), bold=False, anchor="r")
+        WSH = WTXT.split()[3].filter(ImageFilter.GaussianBlur(6))
+        WSHADOW = Image.merge("RGBA", (*Image.new("RGB", (W, H)).split(), WSH.point(lambda v: int(v * 0.8))))
+    def wish_frame(lt, ln):
+        z = 1.08 - 0.08 * (1 - min(1, lt / ln))   # 1.00 → 1.08 push-in
+        cw, ch = int(W / z * 1.08 / 1.08), int(H / z * 1.08 / 1.08)
+        bw, bh = WBG.size; cx_, cy_ = bw // 2, bh // 2
+        sc = 1.0 / (1.08 / z)
+        crop = WBG.crop((int(cx_ - bw * sc / 2), int(cy_ - bh * sc / 2), int(cx_ + bw * sc / 2), int(cy_ + bh * sc / 2))).resize((W, H))
+        fr = crop.convert("RGBA"); fr.alpha_composite(veil)
+        a = ease((lt - 0.25) / 0.6)
+        if a > 0:
+            layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); layer.alpha_composite(WSHADOW); layer.alpha_composite(WTXT)
+            if a < 1: layer.putalpha(layer.split()[3].point(lambda v: int(v * a)))
+            fr.alpha_composite(layer, (0, int((1 - a) * 30)))
+        if lt < 0.3: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (1 - lt / 0.3)))))
+        if lt > ln - 0.3: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * min(1, (lt - ln + 0.3) / 0.3)))))
+        return fr
     # headline roll: a fresh reader of each story's first clip (the story's own reader keeps its position)
     ROLL_DIM = Image.new("RGBA", (W, H), (6, 10, 28, 105))
     _roll = {"i": None, "r": None}
@@ -878,6 +932,9 @@ def main(cfg_path, out_mp4):
 
         elif kind == "credit":
             fr = credit_frame(lt, ln)
+
+        elif kind == "wish":
+            fr = wish_frame(lt, ln)
 
         elif lt >= CLOSE[2] - 7.5 + 8 * 60 / 140:  # BIG TEXT closing slide
             h0 = lt - (ln - 7.5 + 8 * 60 / 140)

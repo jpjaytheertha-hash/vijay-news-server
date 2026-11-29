@@ -118,7 +118,7 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
             cf = credit(tt - t - END, CR).convert("RGB").resize((SW, int(SW * 1080 / 1920)), Image.LANCZOS)
             fr = Image.new("RGBA", (SW, SH), (6, 4, 2, 255)); fr.paste(cf, (0, (SH - cf.height) // 2))
             d = ImageDraw.Draw(fr)
-            mb.draw_text(d, 540, 560, "VIJAY NEWS ENGLISH", 64, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 560, "VIJAY NEWS", 64, fill=mb.GOLD, anchor="m")
             mb.draw_text(d, 540, 1420, "India's 100% AI news channel", 52, fill=(235, 225, 200), anchor="m")
         else:   # end card
             lt = tt - t; a = mb.ease(lt / 0.5)

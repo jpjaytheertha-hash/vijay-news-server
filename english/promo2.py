@@ -37,8 +37,8 @@ SHOTS = [
      [("indian highway traffic", [["india", "indian"], ["highway", "road", "traffic", "street"]]),
       ("india road", [["india", "indian"], ["road", "street", "traffic"]])]),
 ]
-END = 2.6   # logo card: "Vijay News English. Live, twenty-four by seven."
-END_LINE = "Vijay News English. Live, twenty-four by seven."
+END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
+END_LINE = "Vijay News. Live, twenty-four by seven."
 
 def main(out):
     work = os.path.join(HERE, "build_promo2"); os.makedirs(work, exist_ok=True)
