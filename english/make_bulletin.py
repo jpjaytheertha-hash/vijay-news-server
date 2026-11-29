@@ -681,15 +681,20 @@ def main(cfg_path, out_mp4):
         sents = [x for x in _re.split(r"(?<=[.!?])\s+", s.get("body", "").strip()) if x]
         chunks = []   # (text lines, weight)
         for sn in sents:
-            for sz in (CAP_SIZE, 40, 37):          # one sentence = one caption wherever it fits in 2 lines
-                lines = wrap(sn, sz, CAP_W)
-                if len(lines) <= 2: break
-            if len(lines) > 2:                      # long sentence: split into balanced captions, no orphan words
-                sz = CAP_SIZE; lines = wrap(sn, sz, CAP_W); n = -(-len(lines) // 2); per = -(-len(lines) // n)
-                groups = [lines[k:k + per] for k in range(0, len(lines), per)]
-            else: groups = [lines]
+            # Vijay, 29 Nov 06:33: "make one text line at a time" – every caption is ONE line; a long sentence is
+            # split into evenly balanced single lines (no orphan words), each shown while it is being read.
+            sz = CAP_SIZE; words = sn.split(); n = max(1, len(wrap(sn, sz, CAP_W)))
+            while True:
+                tgt = sum(len(w) + 1 for w in words) / n; groups, cur = [], []
+                for w in words:
+                    if cur and len(" ".join(cur + [w])) > tgt * 1.08 and len(groups) < n - 1:
+                        groups.append(" ".join(cur)); cur = []
+                    cur.append(w)
+                groups.append(" ".join(cur))
+                if all(text_w(g, sz) <= CAP_W for g in groups) or n > 12: break
+                n += 1
             for gi, g in enumerate(groups):
-                chunks.append(((sz,) + tuple(g), sum(len(x) for x in g) + (14 if gi == len(groups) - 1 else 4)))
+                chunks.append(((sz, g), len(g) + (14 if gi == len(groups) - 1 else 3)))
         t0, t1 = 0.35, max(0.9, ln - 0.75); tot = sum(w for _, w in chunks) or 1; t = t0; plan = []
         for g, w in chunks:
             d_ = (t1 - t0) * w / tot; plan.append((t, t + d_, g)); t += d_
