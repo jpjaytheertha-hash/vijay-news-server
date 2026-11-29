@@ -18,6 +18,10 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - **Patching a video that is on air:** re-encode to a NEW, newer file name; create `build/qc/<new>.pending` BEFORE writing it; `.ok` once complete.
 - **Changing the stream overlay** (`build/clock_filter.txt`): applies at the next stream start (`touch promo.mp4` restarts it). Make the same change in `GO_LIVE.command` line 78.
 
+
+## 0a. NOTHING goes on air without QC (Vijay, 29 Nov 2026 17:13 – STRICT)
+"Think and write, do not take it live without QC." Every render lands in release `kannada-qc` (not on air). Only after the intro/outro words (greeting matches the edition, no stale time-of-day words such as "ಬೆಳಗಿನ ಸುದ್ದಿ" – at 5 PM the morning intro was still saying it) and the frames of every story have been checked is it promoted with the "Kannada promote to live" workflow. Then check the live frame (new edition + LIVE | date | time strip). The intro sentence never names a time of day; only the greeting changes (ಶುಭೋದಯ → ನಮಸ್ಕಾರ at 11:00; ಶುಭ ಸಂಜೆ in the evening edition).
+
 ## 1. QC before publishing
 - A render is held off air until `build/qc/<video>.ok` exists. `qc_sheet.py` makes `build/qc/<video>.jpg` (one row per story, every shot, start point, source).
 - The reviewer runs the shot checklist (2a) on every frame and checks the voice (`render.log`: "voice: gemini" = human Puck).

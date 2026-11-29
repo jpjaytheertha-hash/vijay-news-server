@@ -1,7 +1,8 @@
 # Vijay News KANNADA – renders the bulletin in the cloud (free GitHub Actions; the Mac is not needed).
 # Trigger: a new kannada/bulletin.json (or a picture in kannada/pictures/) pushed by the scheduled bulletin task,
 #          or "Run workflow" by hand.
-# Output: release "kannada-live" → bulletin.mp4, promo.mp4, short_1..5.mp4, status.txt
+# Output: release "kannada-qc" → bulletin.mp4, short_1..5.mp4, status.txt (waits for QC; then "Kannada promote to live" copies it to "kannada-live")
+#         promo.mp4 still goes straight to "kannada-live" (approved promo file)
 # The Oracle stream server (server/stream.sh kannada) downloads bulletin.mp4 + promo.mp4 and streams them 24x7.
 # Puck voice: repository secret GEMINI_KEY (typed by Vijay). Without it the Microsoft Kannada voice is used.
 name: Kannada bulletin render
@@ -104,5 +105,9 @@ jobs:
           [ -s bulletin.mp4 ] || exit 0
           n=0; for f in $(ls -t shorts/short_*.mp4 2>/dev/null | head -5 | sort); do n=$((n+1)); cp "$f" "short_$n.mp4"; done
           { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|visual for story|shots for story|official media|pixabay|opener|Voice|voice|-> )" render.log; } > status.txt
-          gh release upload "$REL" bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
-          echo "### Rendered" >> $GITHUB_STEP_SUMMARY; cat status.txt >> $GITHUB_STEP_SUMMARY
+          # Vijay, 29 Nov 17:13: "do not take it live without QC" – the new bulletin goes to the QC release
+          # "kannada-qc" only. It reaches the live stream (release kannada-live) only when the
+          # "Kannada promote to live" workflow is run after the frame + intro QC has passed.
+          gh release view kannada-qc > /dev/null 2>&1 || gh release create kannada-qc --title "Vijay News Kannada – waiting for QC" --notes "New render waiting for QC. NOT on air. Run the 'Kannada promote to live' workflow after QC passes." --latest=false
+          gh release upload kannada-qc bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          echo "### Rendered – waiting for QC (release kannada-qc, NOT on air yet)" >> $GITHUB_STEP_SUMMARY; cat status.txt >> $GITHUB_STEP_SUMMARY

@@ -1,0 +1,32 @@
+# Vijay News KANNADA – puts a QC-passed render on air.
+# Vijay, 29 Nov 2026 17:13: "Think and write, do not take it live without QC."
+# The render workflow publishes to release "kannada-qc"; this copies that bulletin (+ status, Shorts) to "kannada-live",
+# where the stream (Mac GO_LIVE_CLOUD / Oracle stream.sh) picks it up within ~3 minutes.
+# Run it ONLY after the frame + intro QC of the kannada-qc render has passed. Input "qc" = one line of what was checked.
+name: Kannada promote to live
+on:
+  workflow_dispatch:
+    inputs:
+      qc:
+        description: 'QC passed – what was checked (frames, intro greeting/edition words, voice)'
+        required: true
+concurrency:
+  group: kannada-promote
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  promote:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Copy the QC-passed render to the live release
+        run: |
+          mkdir q && cd q
+          gh release download kannada-qc -p 'bulletin.mp4' -p 'status.txt' -p 'short_*.mp4'
+          test -s bulletin.mp4
+          { cat status.txt; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s status.txt
+          gh release upload kannada-live bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          echo "### On air: $(head -1 status.txt)" >> $GITHUB_STEP_SUMMARY
