@@ -412,7 +412,7 @@ def main(cfg_path, out_mp4):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     segkey = lambda x: re.sub(r"\s*news$", "", (x or "").strip().lower())   # "National" == "National News"
     for i, s in enumerate(cfg["stories"]):
-        if WISH and (i == 0 or segkey(cfg["stories"][i - 1].get("section")) != segkey(s.get("section"))):
+        if WISH and os.environ.get("VN_WISH_IN_BULLETIN") == "1" and (i == 0 or segkey(cfg["stories"][i - 1].get("section")) != segkey(s.get("section"))):
             WL = (dur(wish_v) if wish_v is not None else 3.5) + 1.6
             tl.append(("wish", t, WL, i)); t_voice[f"wish{i}"] = t + 0.6; t += WL
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
@@ -423,6 +423,13 @@ def main(cfg_path, out_mp4):
     sig_m = load(sig_p) if os.path.exists(sig_p) else None
     if sig_m is not None:   # end card: "A VIJAY MELPAL PRODUCTION" in big gold letters with signature music
         tl.append(("credit", t, len(sig_m) / SR, None)); t += tl[-1][2]
+    # Vijay, 29 Nov 07:15: "the earthenhues card is appearing repeatedly, it should appear once in 30 min" – the card
+    # is no longer inside the bulletin; VN_WISH_ONLY=1 renders it alone (wish.mp4) and the stream plays it once per
+    # ~30-minute cycle (server/stream.sh).
+    WISH_ONLY = os.environ.get("VN_WISH_ONLY") == "1"
+    if WISH_ONLY:
+        WL = (dur(wish_v) if wish_v is not None else 3.5) + 1.6
+        tl = [("wish", 0.0, WL, 0)]; t_voice = {"wish0": 0.6}; t = WL; CLOSE = ("close", -999.0, 0.0, None)
     total = t
     CLOSE_HIT = CLOSE[2] - 7.5 + 8 * 60 / 140  # outro music final impact (music2)
     HITS = [HIT1, HIT2] + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
@@ -430,8 +437,9 @@ def main(cfg_path, out_mp4):
 
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
     def put(sig, at, g):
+        if at < 0: sig = sig[int(-at * SR):]; at = 0
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
-    put(intro_m, 0, 0.95)
+    if not WISH_ONLY: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
         if kind == "sting": put(sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
@@ -997,6 +1005,7 @@ def main(cfg_path, out_mp4):
         ff.stdin.write(fr.convert("RGB").tobytes())
         if fi % 250 == 0: print(f"frame {fi}/{nframes}", flush=True)
     ff.stdin.close(); ff.wait()
+    if WISH_ONLY: print("done", out_mp4, f"{total:.1f}s wish card", flush=True); return
     add_opener(out_mp4, work)
     try:   # vertical YouTube Short of the top stories (uploaded by the scheduled task)
         # Vijay, 26 Nov: each Short = ONE news story (its full spoken report), then the usual end card + production card.

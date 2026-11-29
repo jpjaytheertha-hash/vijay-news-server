@@ -82,6 +82,14 @@ jobs:
             python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
+      - name: Earthen Hues wish card clip (played once per ~30-min cycle by the stream server)
+        run: |
+          STAMP=$(cat make_bulletin.py brand.py sponsor/* | md5sum | cut -c1-12)
+          OLD=$(gh release download "$REL" -p wish_stamp.txt -O - 2>/dev/null || true)
+          if [ "$STAMP" != "$OLD" ] && [ -f sponsor/lake_botanica_wish_bg.jpg ]; then
+            VN_WISH_ONLY=1 VN_SHORTS=0 python3 make_bulletin.py bulletin.json wish.mp4 2>&1 | grep -v '^frame' | tail -3
+            if [ -s wish.mp4 ]; then echo "$STAMP" > wish_stamp.txt; gh release upload "$REL" wish.mp4 wish_stamp.txt --clobber; fi
+          else echo "wish card unchanged"; fi
       - name: Render bulletin
         run: |
           [ -s bulletin.json ] || { echo "no english/bulletin.json yet"; exit 0; }
