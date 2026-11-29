@@ -58,7 +58,8 @@ start_stream() {
   # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over, once in 2 hours".
   # With civic.mp4 the looped playlist covers ~2 hours: four ~30-min blocks (each ending with the wish card as
   # before), and civic.mp4 plays once, straight after the first bulletin. Without civic.mp4 nothing changes.
-  local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 cvdone=0
+  local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 cvdone=0 sl=0 a
+  local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
   db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}; dp2=$(vdur "$P2"); dp2=${dp2:-0}
   PB="$P"; PA="${P2:-$P}"                      # promo before / promo after (the same promo when there is only one)
   [ -z "$PB" ] && PB="$P2"
@@ -73,17 +74,19 @@ start_stream() {
         # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
         # the 61 s English Earthen Hues / Lake Botanica promo (ehpromo.mp4) after EVERY news slot (~every 27 min).
         [ -n "$EH" ] && { printf "file '%s'\n" "$DIR/$EH" >> playlist.txt; cyc=$((cyc + $(vdur "$EH"))); }
+        # Vijay, 29 Nov 10:09 / 11:16 "play live": the three "fully AI news channel" promos (aipromo1-3.mp4) – ONE after
+        # every news slot (~every 27 min), taking turns 1→2→3. (Once per 2-slot block never aired: the playlist restarts
+        # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
+        if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
         k=$((k + 1)); [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break
       done
     else
       [ -n "$P" ] && { printf "file '%s'\n" "$DIR/$P" >> playlist.txt; cyc=$((cyc + dp)); }
     fi
-    # Vijay, 29 Nov 10:09: the three "fully AI news channel" promos (aipromo1-3.mp4, channel BGM + official end card)
-    # go on air – ONE per ~30-minute block, taking turns, just before the wish card. None published → nothing changes.
-    local AIS=() a; for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
-    if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( blk % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); fi
     [ -n "$WC" ] && [ -z "$EH" ] && printf "file '%s'\n" "$DIR/$WC" >> playlist.txt   # the full promo replaces the short wish clip
     tot=$((tot + cyc)); blk=$((blk + 1))
+    # keep adding blocks until every AI promo has had its turn (the playlist loops, so 1→2→3 must all be in it)
+    if [ ${#AIS[@]} -gt 0 ] && [ $((sl % ${#AIS[@]})) -ne 0 ] && [ $blk -lt 8 ] && [ $cyc -gt 0 ]; then continue; fi
     [ -z "$CV" ] || [ $((tot + cyc / 2)) -ge 7200 ] || [ $blk -ge 8 ] || [ $cyc -le 0 ] && break
   done
   CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH"; : > "$PROG"
