@@ -21,9 +21,9 @@ jobs:
       - run: |
           cd kannada/promo_clips/ai_channel
           which ffprobe || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
-          for f in aipromo1.mp4 aipromo2.mp4 aipromo3.mp4; do
+          for f in aipromo2.mp4 aipromo3.mp4; do
             s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 "$f" | tr '\n' ' ')
             echo "$f: $s"
             case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
           done
-          gh release upload kannada-live aipromo1.mp4 aipromo2.mp4 aipromo3.mp4 --clobber
+          gh release upload kannada-live aipromo2.mp4 aipromo3.mp4 --clobber   # aipromo1 removed (Vijay, 29 Nov 19:17)

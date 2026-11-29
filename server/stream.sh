@@ -23,6 +23,8 @@ PROG="$DIR/progress.txt"; PID=""; CUR=""
 fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
   local id url f
   id=$(jq -r --arg n "$1" '.assets[] | select(.name==$n) | .id' release.json 2>/dev/null)
+  # an AI promo taken OFF the release is taken off air (Vijay, 29 Nov 19:17 "remove aipromo1") – no fallback to the old copy
+  if { [ -z "$id" ] || [ "$id" = "null" ]; } && [[ "$1" == aipromo* ]] && jq -e '.assets' release.json > /dev/null 2>&1; then return; fi
   [ -z "$id" ] || [ "$id" = "null" ] && { ls -t "${1%.mp4}"_*.mp4 2>/dev/null | head -1; return; }
   f="${1%.mp4}_$id.mp4"
   if [ ! -s "$f" ]; then
