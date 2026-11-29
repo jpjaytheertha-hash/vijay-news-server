@@ -217,6 +217,54 @@ class BRoll:
     def close(self):
         if self.video and self.p.poll() is None: self.p.kill()
 
+# --- one-line captions (Vijay, 29 Nov 06:32) ---
+HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.0"))
+CAP_SIZE, CAP_W = 46, 1560
+_capc, _capl, _chipc = {}, {}, {}
+def caption_plan(s, ln):
+    """[(start, end, line)] – the story body split into single screen lines, timed by length over the reading."""
+    key = (s["headline"], round(ln, 2))
+    if key in _capc: return _capc[key]
+    import re as _re
+    sents, cur = [], []
+    for wd in s.get("body", "").replace("\n", " ").split():   # sentence ends at . ! ? – but not after an initial like "ಎಸ್."
+        cur.append(wd)
+        core = wd.rstrip(".!?।")
+        initial = len(core) <= 3 and (len(core) <= 1 or core[-1] in "್ಂ")   # ಎಸ್. ಎಂ. ಡಿ.ಕೆ – not a sentence end
+        if wd[-1:] in ".!?।" and not initial: sents.append(" ".join(cur)); cur = []
+    if cur: sents.append(" ".join(cur))
+    chunks = []
+    for sn in sents:
+        lines = wrap(sn, CAP_SIZE, CAP_W); n = len(lines); mw = CAP_W
+        while n > 1 and mw > 600:   # balanced lines, no one-word orphan line
+            l2 = wrap(sn, CAP_SIZE, mw - 40)
+            if len(l2) > n: break
+            lines, mw = l2, mw - 40
+        for k, l in enumerate(lines): chunks.append((l, len(l) + (12 if k == len(lines) - 1 else 2)))
+    t0, t1 = 0.35, max(0.9, ln - 0.6); tot = sum(w for _, w in chunks) or 1; t = t0; plan = []
+    for l, w in chunks:
+        d_ = (t1 - t0) * w / tot; plan.append((t, t + d_, l)); t += d_
+    _capc[key] = plan; return plan
+def caption_layer(line, a):
+    if line not in _capl:
+        bw = int(text_w(line, CAP_SIZE)) + 84; bh = int(CAP_SIZE * 1.32) + 30
+        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, bw - 1, bh - 1), 16, fill=(4, 10, 28, 196)); d.rectangle((0, 0, 7, bh), fill=GOLD)
+        draw_text(d, 46, 15 + int(CAP_SIZE * 1.02), line, CAP_SIZE)
+        _capl[line] = im
+    im = _capl[line]
+    if a < 1:
+        im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+    return im
+def tag_chip(s):
+    if s["headline"] not in _chipc:
+        tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
+        im = Image.new("RGBA", (int(tw_ + pw_ + 120), 56), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, im.width - 1, 55), 12, fill=(4, 10, 28, 170))
+        d.rounded_rectangle((0, 0, int(tw_ + 40), 55), 12, fill=RED); draw_text(d, 20, 40, s["tag"], 28)
+        draw_text(d, tw_ + 62, 40, "• " + s["place"], 28, fill=GOLD)
+        _chipc[s["headline"]] = im
+    return _chipc[s["headline"]]
 TEXTIMG = set()   # Vijay, 28 Nov 13:08: shots that carry their own text (our graphics, posters) – no front text over them
 
 class MultiBRoll:
@@ -887,13 +935,28 @@ def main(cfg_path, out_mp4):
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
-            if lt < 0.45:
+            CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
+            if CAPS:
+                # Vijay, 29 Nov 06:32: one text line at a time so the picture/video behind is seen in full –
+                # headline for the first seconds, then a small tag chip + ONE caption line (the words being read).
+                if lt < HEAD_HOLD + 0.5 and not _txt:
+                    al = min(1, lt / 0.2) * (1 - max(0, lt - HEAD_HOLD) / 0.5)
+                    q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
+                    fr.alpha_composite(q, (int((1 - a) * 260), 0))
+                if lt > HEAD_HOLD and not _txt:
+                    fr.alpha_composite(tag_chip(s), (90, 160))
+                    for c0, c1, line in caption_plan(s, ln):
+                        if c0 <= lt < c1:
+                            ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.15, (c1 - lt) / 0.1)
+                            cl = caption_layer(line, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 952 - cl.height))
+                            break
+            elif lt < 0.45:
                 q = p.copy(); al = min(1, lt / 0.2); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                 fr.alpha_composite(q, (int((1 - a) * 260), 0))
             elif not _txt: fr.alpha_composite(p)
             nf = len(s["facts"]); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
-            shown = sum(1 for v in t_in if v > 0)
+            shown = 0 if CAPS else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
