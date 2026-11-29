@@ -50,6 +50,11 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - Backgrounds: real full-HD footage (Indian flag, Parliament, landmarks), fetched at render time (nothing extra stored).
 - Never say or show "morning and evening", "twice a day" or bulletin times anywhere.
 
+### 2e. Earthen Hues wish card (a friend's good wishes, NOT a paid ad – no "Advertisement" label)
+- Vijay, 29 Nov: "before a new news segment starts add a slide saying 'wishing Vijay News all the best by Lake Botanica Villa Plots by Earthenhues estates' – add audio also to this card."
+- `make_bulletin.py` "wish" card (~7 s) before the first story of every new section (National, International, Business, Sports, Cinema, Tech…): real Lake Botanica drone photo (`english/sponsor/lake_botanica_wish_bg.jpg`, labelled "actual site photo"), Earthen Hues' own light logo (`english/sponsor/earthenhues_logo.png`), the wish text, sting + bed, and the spoken line in Google Gemini **Puck** (same voice as the Kannada Earthen Hues promo), recorded with the English key: `english/sponsor/earthenhues_wish_voice.wav`. `VN_WISH=0` turns it off.
+- Earthen Hues promo videos (about 30 s, real drone footage; Puck / Neerja / Prabhat versions): Mac `Desktop/earthenhues/earthenhues drone shots/_promo/`. Voice job: `.github/workflows/earthenhues-voice.yml` (release `earthenhues-voice`).
+
 ### 2d. Branding, LIVE label, date and time, news strip
 - "English" appears ONCE near the logo: the gold ENGLISH edition tag centred under VIJAY NEWS between hairline rules (`brand.wordmark`). Under it: "● LIVE 24x7" and the tagline "India & the World • Accurate. Verified. Fast."; the handle @VijayNewsEnglish only on end cards, small.
 - Bottom-left strip (Vijay, 28 Nov 18:49, like the Kannada channel): red "LIVE" | date (dd-mm-yyyy, IST) | "INDIA & WORLD NEWS 24x7".
@@ -59,7 +64,7 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - **The headline strip scrolls smoothly** (Vijay, 28 Nov 15:30: "breaking n cuts, strain to eyes"): exactly 5 px every frame (125 px/s, `TICK_PX`), never a fractional speed.
 
 ## 3. Voice: human Indian-English reading
-- Voice chosen by Vijay (28 Nov): Microsoft **en-IN-NeerjaExpressiveNeural**, rate **+10%**. A Google Gemini voice is used only with the English channel's OWN key (`GEMINI_EN_KEY` secret, typed by Vijay) – never the Kannada key.
+- Voice chosen by Vijay (28 Nov): Microsoft **en-IN-NeerjaExpressiveNeural**, rate **+10%**. A Google Gemini voice is used only with the English channel's OWN key (`GEMINI_EN_KEY` secret, typed by Vijay, added 29 Nov) – never the Kannada key. The render workflow pins `VN_TTS: edge`, so the bulletin stays on Neerja; the English key is used only for the Earthen Hues pieces until Vijay asks to switch the bulletin to Puck.
 - Announcements slightly above the music (voice gain 1.3, music bed 0.18).
 - Flow: spoken English, short sentences, one idea each, natural connectors; complete spoken headlines (`headline_spoken`); numbers and dates as words; ₹ → "rupees", Rs → "rupees", PM/CM spelled out by `tts.normalize()`.
 - **No spoken date or weekday** (the loop runs past midnight): `spoken_intro()` drops any intro sentence with a month or weekday.
