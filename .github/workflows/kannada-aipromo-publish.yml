@@ -1,0 +1,29 @@
+# Publishes the three Kannada "ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ" channel promos (kannada/promo_clips/ai_channel/aipromo1-3.mp4,
+# Kannada versions of the English ones) to the kannada-live release. Run by hand only, after Vijay approves them.
+# server/stream.sh then plays ONE per ~30-minute block (taking turns), just before the wish card – same as English.
+# Made by kannada/promo_clips/ai_channel/_source/render_kn.py: channel audio2/ music, official Kannada end card;
+# 1920x1080 25 fps, H.264 High 4.0, AAC 44.1 kHz stereo = joins the stream with -c copy.
+name: Kannada AI promos publish
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kannada-render
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd kannada/promo_clips/ai_channel
+          which ffprobe || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          for f in aipromo1.mp4 aipromo2.mp4 aipromo3.mp4; do
+            s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 "$f" | tr '\n' ' ')
+            echo "$f: $s"
+            case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
+          done
+          gh release upload kannada-live aipromo1.mp4 aipromo2.mp4 aipromo3.mp4 --clobber
