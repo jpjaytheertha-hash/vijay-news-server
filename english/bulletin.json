@@ -30,35 +30,24 @@
    "shots": [
     {
      "line": "India played host",
-     "query": "indian ocean ship",
-     "need": [
-      "ocean",
-      "sea",
-      "ship"
-     ]
+     "image": "https://pbs.twimg.com/media/HYHTyZnbwAAK84-?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
     },
     {
      "line": "Prime Minister Narendra",
-     "query": "new delhi",
-     "need": [
-      "delhi"
-     ]
+     "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
      "line": "They were in the capital",
-     "query": "conference meeting hall",
-     "need": [
-      "conference",
-      "meeting"
-     ]
+     "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
     },
     {
      "line": "India holds the chair",
-     "query": "container port",
-     "need": [
-      "port",
-      "container"
-     ]
+     "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)",
+     "textimg": true
     }
    ],
    "sources_checked": "PMO India (X), PIB, IANS"
@@ -87,53 +76,46 @@
    "shots": [
     {
      "line": "The Karthigai Deepam was lit",
-     "query": "oil lamp fire night",
+     "query": "karthigai deepam lamp hill",
      "need": [
-      "lamp",
+      "deepam",
+      "karthigai",
       "diya",
-      "flame",
-      "fire"
+      "lamp"
      ]
     },
     {
      "line": "Two retired judges appointed",
-     "query": "india police security crowd",
-     "need": [
-      "police",
-      "security",
-      "crowd"
-     ]
+     "image": "https://pbs.twimg.com/media/HMjmzi-a0AAuqqc?format=jpg&name=large",
+     "credit": "CRPF (X) • File photo"
     },
     {
      "line": "A day earlier, the Supreme Court",
-     "query": "supreme court india",
+     "query": "supreme court of india building",
      "need": [
-      "court",
-      "justice",
-      "gavel"
+      "supreme court"
      ]
     },
     {
      "line": "The court called that failure",
-     "query": "court gavel",
+     "query": "supreme court of india",
      "need": [
-      "gavel",
-      "court",
-      "justice"
+      "supreme court"
      ]
     },
     {
      "line": "For devotees who had sought",
-     "query": "hindu temple devotees india",
+     "query": "murugan temple tamil nadu devotees",
      "need": [
       "temple",
       "devotee",
-      "prayer",
-      "worship"
+      "murugan",
+      "tamil"
      ]
     }
    ],
-   "icon": "globe"
+   "icon": "globe",
+   "no_official": "No government, temple (HR&CE), Tamil Nadu police, CRPF or minister account posted the 28 Nov lighting; only news channels and a party account did (not allowed). CRPF file photo used for the CRPF line."
   },
   {
    "section": "National News",
@@ -167,11 +149,8 @@
     },
     {
      "line": "Commerce and Industry",
-     "query": "business conference",
-     "need": [
-      "conference",
-      "meeting"
-     ]
+     "image": "https://pbs.twimg.com/media/HYNOA_-bcAAJbTE?format=jpg&name=large",
+     "credit": "Piyush Goyal (X) • File photo"
     },
     {
      "line": "Both sides want",
@@ -218,29 +197,25 @@
    "shots": [
     {
      "line": "President Droupadi Murmu",
-     "query": "mizoram",
-     "need": [
-      "mizoram",
-      "aizawl"
-     ]
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X)"
     },
     {
      "line": "Her main engagement",
-     "query": "graduation ceremony",
+     "query": "graduation ceremony india students",
      "need": [
-      "graduation"
+      "graduation",
+      "convocation"
      ]
     },
     {
      "line": "The state government says",
-     "query": "indian police",
-     "need": [
-      "police"
-     ]
+     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
+     "credit": "President of India (X)"
     },
     {
      "line": "For the students graduating",
-     "query": "graduation caps students",
+     "query": "indian students graduation caps",
      "need": [
       "graduation",
       "student"
@@ -273,30 +248,21 @@
    "shots": [
     {
      "line": "A campaign that touches",
-     "query": "indian village women",
-     "need": [
-      "village",
-      "women",
-      "woman"
-     ]
+     "image": "https://pbs.twimg.com/media/HYBmQWQa4AAkwK8?format=jpg&name=large",
+     "credit": "Ministry of WCD (X)",
+     "textimg": true
     },
     {
      "line": "The Ministry of Women",
-     "query": "indian school girls",
-     "need": [
-      "school",
-      "girl",
-      "student"
-     ]
+     "image": "https://pbs.twimg.com/media/HYC5mpIaAAAhqSa?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
      "line": "The campaign works with",
-     "query": "indian classroom",
-     "need": [
-      "classroom",
-      "school",
-      "student"
-     ]
+     "image": "https://pbs.twimg.com/media/HYB5nCea0AAnJHa?format=jpg&name=large",
+     "credit": "Ministry of WCD (X)",
+     "textimg": true
     }
    ],
    "sources_checked": "Ministry of Women and Child Development (PIB)"
@@ -348,15 +314,16 @@
     },
     {
      "line": "For India, which imports",
-     "query": "petrol pump india",
+     "query": "indian petrol pump fuel",
      "need": [
       "petrol",
       "fuel",
-      "gas station"
+      "pump"
      ]
     }
    ],
-   "sources_checked": "Reuters, Bloomberg, CNN"
+   "sources_checked": "Reuters, Bloomberg, CNN",
+   "no_official": "International story; no Indian or Saudi official account posted pictures of the attacks – stock tanker/refinery shots kept, India line now shows an Indian petrol pump."
   },
   {
    "section": "Business News",
@@ -382,9 +349,11 @@
    "shots": [
     {
      "line": "It was a rough Friday",
-     "query": "mumbai",
+     "query": "bombay stock exchange building mumbai",
      "need": [
-      "mumbai"
+      "stock exchange",
+      "bse",
+      "dalal"
      ]
     },
     {
@@ -406,15 +375,15 @@
     },
     {
      "line": "Profit-taking in IT",
-     "query": "indian rupee",
+     "query": "indian rupee notes",
      "need": [
       "rupee",
-      "money",
-      "currency"
+      "inr"
      ]
     }
    ],
-   "sources_checked": "Business Standard, IANS"
+   "sources_checked": "Business Standard, IANS",
+   "no_official": "BSE/NSE posted no picture for Friday's close; Mumbai, chart and Indian rupee stock shots used (dollar-note photo removed)."
   },
   {
    "section": "Sports News",
@@ -440,42 +409,30 @@
    "shots": [
     {
      "line": "India's women's hockey team",
-     "query": "field hockey",
-     "need": [
-      "hockey"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOi-7FawAAJVRk?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "They beat China three-one",
-     "query": "field hockey match",
-     "need": [
-      "hockey"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOYXuFagAA8piH?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "India trailed by a goal",
-     "query": "stadium crowd cheering",
-     "need": [
-      "stadium",
-      "crowd",
-      "fans"
-     ]
+     "image": "https://pbs.twimg.com/media/HYODF3ebQAAF1Q9?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
     },
     {
      "line": "Deepika scored twice",
-     "query": "field hockey goal",
-     "need": [
-      "hockey"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOzFpcakAEfZo7?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "It is a record fourth title",
-     "query": "trophy celebration",
-     "need": [
-      "trophy",
-      "celebration",
-      "winner"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOObCbagAA2h0F?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
     }
    ],
    "sources_checked": "ANI, IANS, India TV, myKhel"
@@ -484,18 +441,18 @@
    "section": "Cinema News",
    "tag": "CINEMA",
    "place": "Goa",
-   "headline": "IFFI 2026 closes in Goa as the Golden Peacock is announced",
-   "headline_spoken": "The International Film Festival of India closes in Goa today with the Golden Peacock award.",
+   "headline": "Portuguese film Aquí wins IFFI's Golden Peacock",
+   "headline_spoken": "The Portuguese film Aquí has won the Golden Peacock at the International Film Festival of India.",
    "stat": "86",
    "stat_label": "countries with films at IFFI",
    "icon": "pin",
    "facts": [
-    "The 57th IFFI closes in Goa on November 28",
-    "The Golden Peacock carries a prize of 51 lakh rupees",
-    "Anthony Chen's We Are All Strangers closes the festival"
+    "Aquí by Tiago Guedes wins the Golden Peacock",
+    "Rishab Shetty wins best actor for Kantara",
+    "The 57th IFFI ended in Goa on November 28"
    ],
-   "body": "After nine days of world cinema, the fifty-seventh International Film Festival of India closes in Goa today. The festival, themed Stories Without Borders and directed by Ashutosh Gowariker, brought films from eighty-six countries. The closing ceremony will award the Golden Peacock for best film, which carries a prize of fifty-one lakh rupees. Singaporean director Anthony Chen's We Are All Strangers is the closing film.",
-   "image_query": "film festival cinema",
+   "body": "The fifty-seventh International Film Festival of India has ended in Goa, and its top prize is going to Portugal. Aquí, a Spanish-language drama by Portuguese director Tiago Guedes, won the Golden Peacock for best film on Saturday evening. The award carries a prize of fifty-one lakh rupees, shared by the director and the producer. There was cheer for Indian cinema too, as Rishab Shetty won best actor for Kantara: A Legend, Chapter One. The nine-day festival brought films from eighty-six countries to Goa.",
+   "image_query": "film festival red carpet",
    "image_queries": [
     "film festival cinema",
     "movie theater audience"
@@ -503,40 +460,33 @@
    "place_query": "goa beach",
    "shots": [
     {
-     "line": "After nine days",
-     "query": "goa",
-     "need": [
-      "goa"
-     ]
+     "line": "The fifty-seventh International",
+     "image": "https://pbs.twimg.com/media/HYNg6RbbsAARhWy?format=jpg&name=large",
+     "credit": "PIB India (X)"
     },
     {
-     "line": "The festival, themed",
-     "query": "cinema film reel",
-     "need": [
-      "cinema",
-      "film",
-      "movie"
-     ]
+     "line": "Aquí, a Spanish-language",
+     "image": "https://pbs.twimg.com/media/HYN96bKaMAE0fqs?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
-     "line": "The closing ceremony",
-     "query": "peacock",
-     "need": [
-      "peacock"
-     ]
+     "line": "The award carries",
+     "image": "https://pbs.twimg.com/media/HYNhGeXaIAAbERb?format=jpg&name=large",
+     "credit": "PIB India (X)"
     },
     {
-     "line": "Singaporean director",
-     "query": "movie theater audience",
-     "need": [
-      "cinema",
-      "theater",
-      "theatre",
-      "audience"
-     ]
+     "line": "There was cheer",
+     "image": "https://pbs.twimg.com/media/HYOOhAXbcAAii6W?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The nine-day festival",
+     "image": "https://pbs.twimg.com/media/HYNhDWhbMAAsynk?format=jpg&name=large",
+     "credit": "PIB India (X)"
     }
    ],
-   "sources_checked": "IFFI, Business Upturn, Argus News"
+   "sources_checked": "PIB India (X), Variety, Onmanorama, ETV Bharat"
   },
   {
    "section": "Tech News",
@@ -569,18 +519,13 @@
     },
     {
      "line": "America's Federal",
-     "query": "rocket launch",
-     "need": [
-      "rocket",
-      "launch"
-     ]
+     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
+     "credit": "SpaceX (X)"
     },
     {
      "line": "Supporters say",
-     "query": "solar panels",
-     "need": [
-      "solar"
-     ]
+     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
+     "credit": "SpaceX (X)"
     },
     {
      "line": "But the approval",
@@ -651,7 +596,8 @@
      ]
     }
    ],
-   "sources_checked": "Reuters via AI Affairs, Distill Intelligence"
+   "sources_checked": "Reuters via AI Affairs, Distill Intelligence",
+   "no_official": "No official picture from the US Commerce Department or Z.ai of this rule; stock chips/servers/Beijing kept."
   }
  ]
 }

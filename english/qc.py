@@ -101,12 +101,28 @@ elif log: OK("every story has a clip or photo")
 for i, s in enumerate(stories, 1):
     nsent = len([x for x in re.split(r"(?<=[.!?])\s+", s.get("body", "").strip()) if x])
     plan = len(s.get("shots", []))
-    if plan < min(nsent, 4): F(f"story {i}: {plan} planned shots for {nsent} sentences (one shot per line)")
+    if plan < min(nsent, 6): F(f"story {i}: {plan} planned shots for {nsent} sentences (one shot per line)")
     m = re.search(rf"^shots for story {i} : (.*)$", log, re.M)
     if log and plan:
         got = len(m.group(1).split(", ")) if m else 0
-        if got < min(plan, 4): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, 4)} planned shots found")
+        if got < min(plan, 6): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, 6)} planned shots found")
+        if m and "(official)" not in m.group(1) and any("image" in (sh or {}) for sh in s.get("shots", [])):
+            F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")
+
+# Vijay, 29 Nov 07:29: "for all the news use actual image and video … prime minister news not showing PM Modi's photo or
+# video … follow strictly": every story needs at least one REAL picture/video from the official account of the person,
+# team, organiser or body in it ("image" + "credit" shot). Only when no official account has posted anything may a story
+# go without – and then "no_official" must say what was checked; that is reported as a LIMIT, never silently.
+for i, s in enumerate(stories, 1):
+    off = [sh for sh in s.get("shots", []) if (sh or {}).get("image") and (sh or {}).get("credit")]
+    if not off and not s.get("no_official"): F(f"story {i}: no real official picture/video (add an image+credit shot, or no_official with what was checked)")
+    elif not off: Wn(f"story {i}: LIMIT no official picture/video – {s['no_official'][:120]}")
+    # a named VIP must be SHOWN: PM, President, ministers named in the body need their own official picture
+    for who, keys in (("PM Modi", ("Narendra Modi", "Prime Minister Modi")), ("President Murmu", ("Droupadi Murmu", "President Murmu"))):
+        if any(k in s.get("body", "") for k in keys) and not any(any(h in (sh.get("credit") or "") for h in ("PMO", "narendramodi", "Narendra Modi", "PIB", "MEA", "President", "rashtrapatibhvn", "Jaishankar")) for sh in off):
+            F(f"story {i}: {who} is named but no official photo/video of {who} is planned")
+if stories and all(any((sh or {}).get("image") for sh in s.get("shots", [])) for s in stories): OK("every story has a real official picture/video")
 
 # foreign place clip on an Indian story (rulebook 2a.3)
 FOREIGN = ("shanghai", "beijing", "china", "dubai", "london", "new york", "washington", "paris", "tokyo", "moscow", "sydney", "toronto", "berlin", "singapore")

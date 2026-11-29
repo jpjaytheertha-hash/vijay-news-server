@@ -179,11 +179,28 @@ class BRoll:
         self.mask = Image.new("L", (self.BW, self.BH), 0); ImageDraw.Draw(self.mask).rounded_rectangle((0, 0, self.BW - 1, self.BH - 1), 28, fill=255)
         if self.video:
             vf = f"fps={FPS},scale={self.BW}:{self.BH}:force_original_aspect_ratio=increase,crop={self.BW}:{self.BH}"
+            try:   # Vijay, 29 Nov: real official videos (often vertical) are shown whole over a blurred fill, never cut
+                wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                                     "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip().split(",")
+                ar = int(wh[0]) / int(wh[1])
+                if abs(ar - self.BW / self.BH) > 0.12:
+                    vf = (f"fps={FPS},split[a][b];[a]scale={self.BW}:{self.BH}:force_original_aspect_ratio=increase,crop={self.BW}:{self.BH},"
+                          f"boxblur=30:2,eq=brightness=-0.18[bg];[b]scale={self.BW}:{self.BH}:force_original_aspect_ratio=decrease[fg];"
+                          f"[bg][fg]overlay=(W-w)/2:(H-h)/2")
+            except Exception: pass
             self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", path, "-an", "-vf", vf,
                                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
             self.n, self.last = 0, None; self._read()
         else:
             im = Image.open(path).convert("RGB"); z = 1.18
+            if abs(im.width / im.height - self.BW / self.BH) > 0.12:
+                # rule 2 photo framing: the whole photo/poster, faces never cut – contain-fit over a blurred, darker fill
+                from PIL import ImageFilter, ImageEnhance
+                cs = max(self.BW / im.width, self.BH / im.height); bg = im.resize((int(im.width * cs) + 1, int(im.height * cs) + 1))
+                bg = bg.crop(((bg.width - self.BW) // 2, (bg.height - self.BH) // 2, (bg.width - self.BW) // 2 + self.BW, (bg.height - self.BH) // 2 + self.BH))
+                bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(40))).enhance(0.65)
+                fs = min(self.BW * 0.94 / im.width, self.BH * 0.94 / im.height); fg = im.resize((int(im.width * fs), int(im.height * fs)), Image.LANCZOS)
+                bg.paste(fg, ((self.BW - fg.width) // 2, (self.BH - fg.height) // 2)); im = bg; z = 1.04
             sc = max(self.BW * z / im.width, self.BH * z / im.height)
             self.img = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)
     def _read(self):
@@ -510,10 +527,10 @@ def main(cfg_path, out_mp4):
         for i, s in enumerate(stories):
             # Vijay, 28 Nov: "the script and video images at the backend must match" – per-line shot plan (Kannada rulebook 2)
             if s.get("shots") and not s.get("broll") and FULLB:
-                import hashlib as _h; sp_, st_, kd_ = [], [], []
+                import hashlib as _h; sp_, st_, kd_, cr_ = [], [], [], []
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
-                for sh in s["shots"][:4]:
+                for sh in s["shots"][:6]:
                     p_ = None; kind_ = "pixabay"
                     img = (sh or {}).get("image")
                     if img:
@@ -535,13 +552,13 @@ def main(cfg_path, out_mp4):
                         except Exception as e: print("shot skipped:", e, flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
-                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_)
+                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append(("Photo: " + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
                         if kind_ == "official" and not s.get("credit"): s["credit"] = "Photo: " + sh["credit"]
                 s.pop("place_query_active", None)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
                         if st_[j] is None: st_[j] = j / len(st_)
-                    s["broll"] = sp_[0]; s["_shots"] = (sp_, st_, kd_); BSRC[i] = "pixabay" if kd_[0] == "pixabay" else "ai"
+                    s["broll"] = sp_[0]; s["_shots"] = (sp_, st_, kd_); s["_credits"] = cr_; BSRC[i] = "pixabay" if kd_[0] == "pixabay" else "ai"
                     if sp_[0].lower().endswith(".mp4"):
                         _st = _px.still_from_video(sp_[0])
                         if _st: s["broll_still"] = _st
@@ -576,7 +593,8 @@ def main(cfg_path, out_mp4):
                         except Exception as e: print("extra clips skipped for story", i + 1, ":", e, flush=True)
                     if s.get("_shots") and FULLB:
                         sp_, st_, kd_ = s["_shots"]; more = sp_[1:]
-                        brolls[i] = MultiBRoll(sp_, ln, (W, H), st_, kd_) if len(sp_) > 1 else BRoll(sp_[0], ln, (W, H))
+                        brolls[i] = MultiBRoll(sp_, ln, (W, H), st_, kd_)   # also for one shot, so an official photo keeps its own credit
+                        brolls[i].credits = s.get("_credits")
                     elif more and ln >= 12:
                         brolls[i] = MultiBRoll([bp] + more[:2], ln, (W, H))
                     else:
@@ -939,7 +957,9 @@ def main(cfg_path, out_mp4):
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
-                if _kd == "official" and stories[data].get("credit"): fr.alpha_composite(credit_label(stories[data]["credit"]), (W - 90 - credit_label(stories[data]["credit"]).width, 150))
+                if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
+                    _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
+                    fr.alpha_composite(credit_label(_ct), (W - 90 - credit_label(_ct).width, 150))
                 elif _kd: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 90 - (300 if _kd == "pixabay" else 250), 150))
                 else: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (W - 90 - (300 if BSRC.get(data) == "pixabay" else 250), 150))
             elif data in brolls:
