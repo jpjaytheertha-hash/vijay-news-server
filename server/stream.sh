@@ -36,7 +36,7 @@ fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
 refresh() {
   curl -fsS --http1.1 --retry 3 -m 30 -H "Accept: application/vnd.github+json" "$API" -o release.json.new && mv release.json.new release.json
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4)
-  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4)
+  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4)
   # Vijay, 29 Nov: the date must change at midnight. The midnight edition (rendered ~23:35 with TOMORROW's date)
   # is downloaded early but held until that date begins, then switched in at once (checked every ~20 s).
   HELD=""; HOLD_UNTIL=""
@@ -70,6 +70,9 @@ start_stream() {
         printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
         if [ -n "$CV" ] && [ $cvdone -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cvdone=1; cyc=$((cyc + $(vdur "$CV"))); fi
         [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
+        # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
+        # the 61 s English Earthen Hues / Lake Botanica promo (ehpromo.mp4) after EVERY news slot (~every 27 min).
+        [ -n "$EH" ] && { printf "file '%s'\n" "$DIR/$EH" >> playlist.txt; cyc=$((cyc + $(vdur "$EH"))); }
         k=$((k + 1)); [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break
       done
     else
@@ -79,12 +82,12 @@ start_stream() {
     # go on air – ONE per ~30-minute block, taking turns, just before the wish card. None published → nothing changes.
     local AIS=() a; for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
     if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( blk % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); fi
-    [ -n "$WC" ] && printf "file '%s'\n" "$DIR/$WC" >> playlist.txt
+    [ -n "$WC" ] && [ -z "$EH" ] && printf "file '%s'\n" "$DIR/$WC" >> playlist.txt   # the full promo replaces the short wish clip
     tot=$((tot + cyc)); blk=$((blk + 1))
     [ -z "$CV" ] || [ $((tot + cyc / 2)) -ge 7200 ] || [ $blk -ge 8 ] || [ $cyc -le 0 ] && break
   done
-  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3"; : > "$PROG"
-  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 (cycle ~$((tot/60)) min, $blk blocks)"
+  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH"; : > "$PROG"
+  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
     # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
     # Needs a server that can re-encode 1080p25 (Oracle Always Free Ampere A1) – enabled by that file.
@@ -102,7 +105,7 @@ start_stream() {
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
@@ -112,6 +115,7 @@ SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/
 # then look for new ones while streaming.
 B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1); WC=$(ls -t wish_*.mp4 2>/dev/null | head -1); CV=$(ls -t civic_*.mp4 2>/dev/null | head -1)
 A1=$(ls -t aipromo1_*.mp4 2>/dev/null | head -1); A2=$(ls -t aipromo2_*.mp4 2>/dev/null | head -1); A3=$(ls -t aipromo3_*.mp4 2>/dev/null | head -1)
+EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1)
 T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do
@@ -129,7 +133,7 @@ while true; do
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
     start_stream; cleanup_old
-  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3" != "$CUR" ]; then
+  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH" != "$CUR" ]; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream

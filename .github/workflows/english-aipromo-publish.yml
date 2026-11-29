@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['english/promo_clips/ai_channel/aipromo*.mp4']
+    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', 'english/promo_clips/earthenhues/ehpromo.mp4']
 permissions:
   contents: write
 concurrency:
@@ -30,3 +30,8 @@ jobs:
             case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
           done
           gh release upload english-live aipromo1.mp4 aipromo2.mp4 aipromo3.mp4 --clobber
+          # Vijay, 29 Nov 11:44: the English Earthen Hues / Lake Botanica promo after every news slot (stream.sh).
+          cd ../earthenhues
+          s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 ehpromo.mp4 | tr '\n' ' ')
+          echo "ehpromo.mp4: $s"
+          case "$s" in *"1920,1080,25/1"*"44100"*) gh release upload english-live ehpromo.mp4 --clobber;; *) echo "::error::ehpromo.mp4 does not match the stream format"; exit 1;; esac
