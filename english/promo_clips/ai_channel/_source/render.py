@@ -21,6 +21,22 @@ F_MED = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
 F_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 _fc = {}
+sys.path.insert(0, "/home/claude/vijay-news-server/english")
+import brand as _brand   # the channel's own logo: red V tile + VIJAY [NEWS] wordmark with gold ENGLISH tag
+_lc = {}
+def logo(kind, size):
+    k = (kind, int(size))
+    if k not in _lc:
+        _lc[k] = _brand.mark(int(size)) if kind == "mark" else _brand.wordmark(int(size))
+    return _lc[k]
+
+def paste(ctx, im, x, y, a):
+    """alpha-composite an RGBA logo onto the frame at (x, y) with opacity a"""
+    if a <= 0.003:
+        return
+    if a < 1:
+        im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+    ctx.img.paste(im, (int(x), int(y)), im)
 def font(path, size):
     k = (path, int(size))
     if k not in _fc:
@@ -151,18 +167,10 @@ def chrome(d, ctx, T, a):
     if a <= 0:
         return
     # top-left corner logo (top-right stays clear): VIJAY NEWS, gold ENGLISH tag, LIVE 24x7 pill
-    m = 52 * s
-    d.text((m, m), "VIJAY NEWS", font=font(F_DISPLAY, 34 * s), fill=rgba(WHITE, a), anchor="lt")
-    wv = font(F_DISPLAY, 34 * s).getlength("VIJAY NEWS")
-    fe = font(F_BODY, 16 * s)
-    ey = m + 50 * s
-    tr = 5 * s
-    ew = sum(fe.getlength(c) for c in "ENGLISH") + tr * 6
-    ex = m + (wv - ew) / 2
-    d.line([(m, ey), (ex - 8 * s, ey)], fill=rgba(GOLD, a * 0.8), width=1)
-    d.line([(ex + ew + 8 * s, ey), (m + wv, ey)], fill=rgba(GOLD, a * 0.8), width=1)
-    for c in "ENGLISH":
-        d.text((ex, ey), c, font=fe, fill=rgba(GOLD, a), anchor="lm"); ex += fe.getlength(c) + tr
+    m = 60 * s
+    paste(ctx, logo("mark", 84 * s), 60 * s, 40 * s, a)
+    paste(ctx, logo("word", 30 * s), 166 * s, 50 * s, a)
+    ey = 40 * s + 84 * s - 4 * s
     pulse = 0.6 + 0.4 * math.sin(T * 5)
     py = ey + 34 * s
     pw, ph = 126 * s, 30 * s
@@ -338,45 +346,33 @@ def emblem(d, ctx, cx, cy, R, t, a):
 
 def sc_logo(d, ctx, t, dur, a, p):
     s = ctx.s
-    cy = ctx.H * (0.38 if ctx.portrait else 0.30)
-    R = 110 * s
-    emblem(d, ctx, ctx.W / 2, cy, R, t, a)
-    wp = ramp(t, 0.9, 0.6)
-    fy = cy + R + 105 * s
-    fw = font(F_DISPLAY, 128 * s)
-    text_c(d, ctx, "VIJAY NEWS", fw, fy, WHITE, a * wp, dy=(1 - wp) * 30 * s)
-    # gold ENGLISH edition tag centred under VIJAY NEWS between hairline rules (shown once)
-    ep = ramp(t, 1.2, 0.6)
-    ey = fy + 98 * s
-    f_e = font(F_BODY, 38 * s)
-    tr = 18 * s
-    tw = sum(f_e.getlength(ch) for ch in "ENGLISH") + tr * 6
-    x = (ctx.W - tw) / 2
-    half = fw.getlength("VIJAY NEWS") / 2 * ep
-    d.line([(ctx.W / 2 - half, ey), (x - 26 * s, ey)], fill=rgba(GOLD, a * ep * 0.8), width=max(1, int(2 * s)))
-    d.line([(x + tw + 26 * s, ey), (ctx.W / 2 + half, ey)], fill=rgba(GOLD, a * ep * 0.8), width=max(1, int(2 * s)))
-    for ch in "ENGLISH":
-        d.text((x, ey), ch, font=f_e, fill=rgba(GOLD, a * ep), anchor="lm")
-        x += f_e.getlength(ch) + tr
+    cy = ctx.H * (0.30 if ctx.portrait else 0.27)
+    # red V tile scales in
+    mp = ramp(t, 0.1, 0.7)
+    ms = 230 * s * (0.75 + 0.25 * mp)
+    m = logo("mark", ms)
+    paste(ctx, m, (ctx.W - m.width) / 2, cy - m.height / 2, a * mp)
+    # VIJAY [NEWS] wordmark with the gold ENGLISH edition tag (english/brand.py wordmark)
+    wp = ramp(t, 0.8, 0.6)
+    w = logo("word", 100 * s)
+    wy = cy + 115 * s + 40 * s + (1 - wp) * 30 * s
+    paste(ctx, w, (ctx.W - w.width) / 2, wy, a * wp)
     # ● LIVE 24x7
-    lp = ramp(t, 1.6, 0.5)
-    ly = ey + 80 * s
+    lp = ramp(t, 1.5, 0.5)
+    ly = cy + 115 * s + 40 * s + w.height + 60 * s
     pw, ph = 210 * s, 50 * s
     d.rounded_rectangle([ctx.W / 2 - pw / 2, ly - ph / 2, ctx.W / 2 + pw / 2, ly + ph / 2], radius=int(10 * s), fill=rgba(RED, a * lp))
     pulse = 0.6 + 0.4 * math.sin(t * 5)
     d.ellipse([ctx.W / 2 - pw / 2 + 18 * s, ly - 8 * s, ctx.W / 2 - pw / 2 + 34 * s, ly + 8 * s], fill=rgba(WHITE, a * lp * pulse))
     d.text((ctx.W / 2 + 14 * s, ly + 1 * s), "LIVE 24x7", font=font(F_BODY, 30 * s), fill=rgba(WHITE, a * lp), anchor="mm")
     # tagline
-    tp = ramp(t, 2.0, 0.6)
+    tp = ramp(t, 1.9, 0.6)
     tf = font(F_MED, (40 if ctx.portrait else 46) * s)
-    tag = "India & the World • Accurate. Verified. Fast."
-    lines = wrap(tag, tf, ctx.W * 0.86) if ctx.portrait else [tag]
-    if ctx.portrait and len(lines) > 1:
-        lines = ["India & the World", "Accurate. Verified. Fast."]
+    lines = ["India & the World", "Accurate. Verified. Fast."] if ctx.portrait else ["India & the World • Accurate. Verified. Fast."]
     for i, ln in enumerate(lines):
-        text_c(d, ctx, ln, tf, ly + 95 * s + i * 58 * s, WHITE, a * tp, dy=(1 - tp) * 20 * s)
-    up = ramp(t, 2.6, 0.6)
-    text_c(d, ctx, "FULLY AI-PRODUCED NEWS", font(F_MONO, 28 * s), ly + (95 + 58 * len(lines) + 30) * s, MUTED, a * up, tracking=6 * s)
+        text_c(d, ctx, ln, tf, ly + 85 * s + i * 58 * s, WHITE, a * tp, dy=(1 - tp) * 20 * s)
+    up = ramp(t, 2.5, 0.6)
+    text_c(d, ctx, "FULLY AI-PRODUCED NEWS", font(F_MONO, 28 * s), ly + (85 + 58 * len(lines) + 25) * s, MUTED, a * up, tracking=6 * s)
 
 def sc_endcard(d, ctx, t, dur, a, p):
     s = ctx.s
@@ -462,6 +458,7 @@ def draw_frame(ctx, clip, T, tl):
         ch_a = 0.0
     elif not p.get("chrome", True):
         ch_a = 1 - clamp(t / 0.5)
+    ctx.img = img
     chrome(d, ctx, T, ch_a)
     fn(d, ctx, t, dur, a, p)
     # final fade to black on last 0.6s

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', 'english/promo_clips/earthenhues/ehpromo.mp4']
+    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', '.github/workflows/english-aipromo-publish.yml', 'english/promo_clips/earthenhues/ehpromo.mp4']
 permissions:
   contents: write
 concurrency:
@@ -24,12 +24,15 @@ jobs:
       - run: |
           cd english/promo_clips/ai_channel
           which ffprobe || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
-          for f in aipromo1.mp4 aipromo2.mp4 aipromo3.mp4; do
+          # Vijay, 29 Nov 21:27: aipromo1 (no noise) and aipromo2 (how we report) removed – only aipromo3 (always on,
+          # channel logo) stays. Taking them off the release takes them off air (stream.sh: no fallback to old copies).
+          for old in aipromo1.mp4 aipromo2.mp4; do gh release delete-asset english-live "$old" -y 2>/dev/null && echo "deleted $old" || echo "$old not on the release"; done
+          for f in aipromo3.mp4; do
             s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 "$f" | tr '\n' ' ')
             echo "$f: $s"
             case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
           done
-          gh release upload english-live aipromo1.mp4 aipromo2.mp4 aipromo3.mp4 --clobber
+          gh release upload english-live aipromo3.mp4 --clobber
           # Vijay, 29 Nov 11:44: the English Earthen Hues / Lake Botanica promo after every news slot (stream.sh).
           cd ../earthenhues
           s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 ehpromo.mp4 | tr '\n' ' ')
