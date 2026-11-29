@@ -69,7 +69,8 @@ start_stream() {
       while :; do
         [ -n "$PB" ] && { printf "file '%s'\n" "$DIR/$PB" >> playlist.txt; cyc=$((cyc + $( [ "$PB" = "$P" ] && echo $dp || echo $dp2 ))); }
         printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
-        if [ -n "$CV" ] && [ $cvdone -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cvdone=1; cyc=$((cyc + $(vdur "$CV"))); fi
+        # civic promo after news slot 1, 5, 9… (one slot ≈ 30 min → about every 2 hours, Vijay 29 Nov)
+        if [ -n "$CV" ] && [ $((cvdone % 4)) -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV"))); fi; cvdone=$((cvdone + 1))
         [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
         # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
         # the 61 s English Earthen Hues / Lake Botanica promo (ehpromo.mp4) after EVERY news slot (~every 27 min).
