@@ -1,0 +1,34 @@
+# Kannada Earthen Hues / Lake Botanica promo (Vijay, 29 Nov 13:15: "use the same video [as the English channel],
+# just change audio and text to kannada"). One Sarvam "Chaitra" clip per line (kannada/voice/eh_promo_kn_lines.txt),
+# published to the release "kannada-voice" as ehkn_L01.wav … – the promo video is cut to these lengths.
+name: Kannada EH promo voice
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/voice/eh_promo_kn_lines.txt']
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    defaults: { run: { working-directory: kannada } }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
+      - name: Sarvam Chaitra, one clip per line
+        env: { SARVAM: "${{ secrets.SARVAM_KEY }}" }
+        run: |
+          umask 077; printf %s "$SARVAM" > ~/.vijaynews_sarvam_key
+          mkdir -p ehkn
+          python3 -c "
+          import tts
+          for i, l in enumerate([x.strip() for x in open('voice/eh_promo_kn_lines.txt') if x.strip()], 1):
+              tts._sarvam(l, f'ehkn/ehkn_L{i:02d}.wav'); print(i, 'ok')
+          "
+          for f in ehkn/*.wav; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done | tee ehkn/ehkn_durations.txt
+          gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "voice clips" --latest=false
+          gh release upload kannada-voice ehkn/*.wav ehkn/ehkn_durations.txt --clobber
