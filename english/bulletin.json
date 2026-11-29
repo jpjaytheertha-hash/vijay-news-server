@@ -832,11 +832,11 @@
    "shots": [
     {
      "line": "Spain is voting today",
-     "query": "ballot box voting",
+     "query": "madrid congress of deputies building",
      "need": [
-      "ballot",
-      "vote",
-      "election"
+      "madrid",
+      "congress",
+      "parliament"
      ]
     },
     {
@@ -970,9 +970,10 @@
     },
     {
      "line": "Houthi militants struck",
-     "query": "oil refinery",
+     "query": "oil refinery flare stack",
      "need": [
-      "refinery"
+      "refinery",
+      "petrochemical"
      ]
     },
     {
@@ -1439,10 +1440,8 @@
    "shots": [
     {
      "line": "Good news for Indian hockey",
-     "query": "field hockey match",
-     "need": [
-      "hockey"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOYXuGacAAUiph?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "The Supreme Court on Saturday",
@@ -1458,10 +1457,8 @@
     },
     {
      "line": "The court noted that delaying",
-     "query": "field hockey stick ball",
-     "need": [
-      "hockey"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOi-6-bMAAqUWK?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "The ruling comes a day after",
