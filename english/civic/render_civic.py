@@ -32,6 +32,8 @@ def record_voice():
             print("Google voice failed, Neerja:", str(e)[:120]); eng = tts.synth(text, w, engine="edge")
         print("voice", x["id"], eng, flush=True)
 if not os.environ.get("CIV_NO_TTS"): record_voice()
+import brand as BR, make_bulletin as MB   # the channel's own logo + bulletin helpers (Vijay, 29 Nov 21:54: "use channel logo")
+LOGO_S, WM_BUG = BR.mark(84), BR.wordmark(30)         # exactly the bulletin's corner logo (make_bulletin: LOGO_S @ (60,40), WM_BUG @ (166,50))
 script = {x["id"]: x["text"] for x in json.load(open(os.path.join(BASE, "script.json")))}
 
 # ---- shot plan: one shot per sentence --------------------------------------
@@ -80,16 +82,14 @@ def wrap(d, text, f, maxw):
     if cur: lines.append(cur)
     return lines
 
-def brand(d):
-    # top-left wordmark; top-right stays clear
-    d.rounded_rectangle((48, 40, 420, 128), 14, fill=(10, 22, 48, 215))
-    d.text((70, 46), "VIJAY NEWS", font=font(F_BOLD, 44), fill=WHITE)
-    d.text((72, 98), "CIVIC SENSE  •  PUBLIC MESSAGE", font=font(F_SEMI, 20), fill=GOLD)
+def brand(im):
+    # the channel's corner logo, same size and place as in the bulletin; top-right stays clear
+    im.alpha_composite(LOGO_S, (60, 40)); im.alpha_composite(WM_BUG, (166, 50))
 
 def label_chip(d, text):
     f = font(F_SEMI, 26); w = d.textlength(text, font=f)
-    d.rounded_rectangle((48, 150, 48 + w + 40, 196), 10, fill=(0, 0, 0, 150))
-    d.text((68, 156), text, font=f, fill=WHITE)
+    d.rounded_rectangle((60, 150, 60 + w + 40, 196), 10, fill=(0, 0, 0, 150))
+    d.text((80, 156), text, font=f, fill=WHITE)
 
 def caption_chunks(text):
     # split into sentences, then pair so each caption fits in 2 lines
@@ -191,7 +191,7 @@ def icon(d, kind, cx, cy):
 
 def card_png(kind, a, path):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    if kind != "end": brand(d)
+    if kind not in ("end", "title"): brand(im)
     if kind == "card":
         d.rounded_rectangle((120, 230, 1800, 830), 36, fill=(10, 22, 48, 225))
         icon(d, a["icon"], 520, 500)
@@ -221,12 +221,20 @@ def card_png(kind, a, path):
             d.text((620, y - 4), t, font=font(F_BOLD, 58), fill=WHITE)
     elif kind == "title":
         d.rectangle((0, 0, W, H), fill=(5, 12, 30, 150))
-        d.text((W // 2, 330), "VIJAY NEWS", font=font(F_BOLD, 64), fill=WHITE, anchor="ma")
-        d.text((W // 2, 430), "CIVIC SENSE", font=font(F_BLACK, 170), fill=GOLD, anchor="ma")
-        d.line((660, 640, 1260, 640), fill=GOLD, width=4)
-        d.text((W // 2, 670), "A small message for every one of us", font=font(F_SEMI, 48), fill=WHITE, anchor="ma")
-    elif kind == "end":
-        pass   # the official logo lockup is the background; the gold credit card follows
+        lk = BR.lockup(150); im.alpha_composite(lk, (W // 2 - lk.width // 2, 170))
+        d.text((W // 2, 400), "CIVIC SENSE", font=font(F_BLACK, 170), fill=GOLD, anchor="ma")
+        d.line((660, 610, 1260, 610), fill=GOLD, width=4)
+        d.text((W // 2, 640), "A small message for every one of us", font=font(F_SEMI, 48), fill=WHITE, anchor="ma")
+    elif kind == "end":   # built like the bulletin's closing card (same background, mark, wordmark, LIVE 24x7 pill)
+        im.paste(MB.make_bg().crop((0, 0, W, H)).convert("RGBA"), (0, 0))
+        im.alpha_composite(BR.mark(400).resize((260, 260), Image.LANCZOS), (W // 2 - 130, 200))
+        wm = BR.wordmark(84); im.alpha_composite(wm, (W // 2 - wm.width // 2, 490))
+        d = ImageDraw.Draw(im)
+        MB.draw_text(d, W // 2, 735, "For a better India", 52, fill=MB.GOLD, anchor="m")
+        bw = MB.text_w("LIVE 24x7", 44) + 160; bx0 = W // 2 - bw / 2
+        MB.rrect(d, (bx0, 785, bx0 + bw, 877), 46, MB.RED)
+        MB.draw_text(d, W // 2 + 20, 847, "LIVE 24x7", 44, anchor="m")
+        dx = W // 2 + 20 - MB.text_w("LIVE 24x7", 44) // 2 - 34; d.ellipse((dx - 10, 821, dx + 10, 841), fill=WHITE)
     im.save(path)
 
 def bg_video(src, ss, length, out, blur=False, then=None):
@@ -268,13 +276,11 @@ for sid, kind, a in PLAN:
     elif kind in ("quote", "check"): bg_video("c7", 1, L, bg, blur=True)
     elif kind == "title": bg_video("c1", 0, L, bg, blur=True)
     else:
-        ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo3.mp4"); st = os.path.join(TMP, "lockup.png")
-        run(["ffmpeg", "-y", "-v", "error", "-sseof", "-8.6", "-i", ai, "-frames:v", "1", st])
-        run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", st, "-t", f"{L:.3f}", "-r", str(FPS), "-vf", "format=yuv420p",
-             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", bg])
+        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=c=black:s={W}x{H}:r={FPS}", "-t", f"{L:.3f}",
+             "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", bg])
     ov = os.path.join(TMP, f"{sid}_ov.png")
     if kind == "clip":
-        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); brand(d); label_chip(d, a["label"]); im.save(ov)
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); brand(im); label_chip(d, a["label"]); im.save(ov)
     else: card_png(kind, a, ov)
     # captions timed to the voice by character share
     chunks = caption_chunks(script[sid]) if kind not in ("title", "end") else []
@@ -322,8 +328,18 @@ run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(TMP, "video.mp4"), "-i", 
      f"[v][b][i][o]{sting_lbl}amix=inputs={4 + len(STINGS)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,"
      f"afade=t=in:d=0.03,afade=t=out:st={t_total-0.35:.3f}:d=0.35[a]",
      "-map", "0:v", "-map", "[a]", "-t", f"{t_total:.3f}", "-c:v", "copy", "-c:a", "pcm_s16le", "-f", "matroska", main])
-ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo3.mp4")
-run(["ffmpeg", "-y", "-v", "error", "-i", main, "-sseof", "-7.5", "-i", ai,
+CR, credit = 7.5, os.path.join(TMP, "credit.mkv")
+cf = MB.build_credit()
+ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                       "-i", os.path.join(A2, "signature.wav"), "-stream_loop", "-1", "-i", os.path.join(A2, "bed.wav"),
+                       "-filter_complex", f"[1]aresample=44100,volume={MB.CREDIT_SIG_GAIN},apad[s];[2]aresample=44100,atrim=0:{CR},"
+                       f"volume={MB.CREDIT_BED_GAIN},afade=t=in:d=0.5,afade=t=out:st={CR-0.5}:d=0.5[b];[s][b]amix=inputs=2:duration=longest:normalize=0,"
+                       f"atrim=0:{CR},afade=t=out:st={CR-0.4}:d=0.4,aformat=channel_layouts=stereo[a]",
+                       "-map", "0:v", "-map", "[a]", "-t", f"{CR}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p",
+                       "-c:a", "pcm_s16le", credit], stdin=subprocess.PIPE)
+for i in range(int(CR * FPS)): ff.stdin.write(cf(i / FPS, CR).convert("RGB").tobytes())
+ff.stdin.close(); ff.wait()
+run(["ffmpeg", "-y", "-v", "error", "-i", main, "-i", credit,
      "-filter_complex", "[0:v]fps=25,setsar=1,format=yuv420p[v0];[1:v]fps=25,setsar=1,format=yuv420p[v1];"
      "[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];"
      "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
