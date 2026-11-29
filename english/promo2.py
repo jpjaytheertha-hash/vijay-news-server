@@ -41,6 +41,7 @@ END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
 END_LINE = "Vijay News. Watch us live, twenty-four by seven."
 
 def main(out):
+    global SHOTS, END
     work = os.path.join(HERE, "build_promo2"); os.makedirs(work, exist_ok=True)
     # ---- footage: reuse the promo's careful Pixabay picker (full HD, real camera footage, tag groups)
     promo.PROMO_BROLL = {k: qs for k, (_, _, _, qs) in enumerate(SHOTS)}
@@ -54,7 +55,6 @@ def main(out):
     print("promo2 footage:", {k: os.path.basename(v) for k, v in got.items()}, flush=True)
     # Vijay, 29 Nov 07:53: the end line lost "Live" – a voice line longer than its shot ran into the next line and
     # the logo card cut the end. Record every line first; each shot lasts at least its line + a breath.
-    global SHOTS, END
     vo = []
     for k, (d, line, _, _) in enumerate(SHOTS + [(END, END_LINE, "", [])]):
         w = os.path.join(work, f"v{k}.wav"); synth(line, w)
