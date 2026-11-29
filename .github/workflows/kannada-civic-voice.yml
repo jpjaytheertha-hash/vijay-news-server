@@ -4,6 +4,11 @@
 name: Kannada civic promo voice
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: 'comma-separated scene ids to re-record (e.g. s01,s15); empty = all'
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -23,12 +28,15 @@ jobs:
       - name: Record (Puck only)
         env:
           GEMINI: ${{ secrets.GEMINI_KEY }}
+          ONLY: ${{ inputs.only }}
         run: |
           umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
           mkdir -p civic_vo
           python3 - <<'PY'
-          import json, tts
+          import json, os, tts
           items = [tuple(x) for x in json.load(open('voice/civic_promo.json'))]
+          only = [x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()]
+          if only: items = [x for x in items if x[0] in only]
           k = [i for i, _ in items]
           print(tts.synth_batch(items, 'civic_vo', groups=[[x] for x in k]))
           PY
