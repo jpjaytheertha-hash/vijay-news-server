@@ -385,6 +385,8 @@ def main(cfg_path, out_mp4):
             # WHOLE bulletin; Neerja only if Google fails too.
             os.environ["VN_TTS"] = "gemini" if os.path.exists(GEMINI_KEYFILE) else "edge"
             print(f"-> backup voice: {'Google Kore' if os.environ['VN_TTS'] == 'gemini' else 'Microsoft Neerja'}", flush=True)
+    tts_mode = os.environ.get("VN_TTS", "auto")   # Vijay, 29 Nov 10:30: "try puck first" -> puck: Puck, then Sarvam Ritu, then Neerja
+    if tts_mode == "puck": os.environ["VN_TTS"] = "gemini"
     if not batched and not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
         for attempt in range(3):   # Google "Puck" is the channel voice: try hard before falling back
             try:
@@ -417,6 +419,14 @@ def main(cfg_path, out_mp4):
                       f"intro {'ok' if 'intro' in have else 'skipped'}, outro {'ok' if 'outro' in have else 'skipped'})", flush=True)
             else:
                 print(f"-> only {len(keep)} stories in Puck – using the Microsoft backup voice for the whole bulletin", flush=True)
+    if tts_mode == "puck" and not batched and not has_clip:
+        if os.path.exists(SARVAM_KEYFILE):
+            try:
+                print("-> Puck not available – whole bulletin in Sarvam Ritu", flush=True)
+                engine = sarvam_all(texts, work); batched = True
+            except Exception as e:
+                print("-> Sarvam failed too – Microsoft backup voice:", str(e)[:200], flush=True)
+        if not batched: os.environ["VN_TTS"] = "edge"
     for k, txt in texts:
         p = os.path.join(work, k + ".wav")
         clip = next((os.path.join(adir, k + e) for e in (".mp4", ".mov", ".webm") if os.path.exists(os.path.join(adir, k + e))), None)

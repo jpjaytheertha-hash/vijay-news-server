@@ -18,9 +18,9 @@ on:
         type: boolean
         default: false
       voice:
-        description: 'sarvam (Bulbul Ritu, default; backup Google Kore), gemini (Kore) or edge (Neerja)'
+        description: 'puck (Google Puck, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
         type: string
-        default: 'sarvam'
+        default: 'puck'
 concurrency:
   group: english-render
   cancel-in-progress: false
@@ -42,12 +42,14 @@ jobs:
       # Vijay, 29 Nov 10:20: "go with ritu, also I am going paid for google AI studio, use that if required".
       # Sarvam Ritu reads the whole bulletin; if Sarvam fails (key/credit/service) the WHOLE bulletin is read by Google Kore
       # (paid AI Studio), and only if that fails too by Microsoft Neerja – never two voices in one bulletin.
-      VN_TTS: ${{ inputs.voice || 'sarvam' }}
+      # Vijay, 29 Nov 10:30: "try puck first" – Google Puck (paid AI Studio) reads the whole bulletin; if Google fails,
+      # the WHOLE bulletin is read by Sarvam Ritu, then Microsoft Neerja.
+      VN_TTS: ${{ inputs.voice || 'puck' }}
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
       VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
       VN_MIN_PUCK_STORIES: '999'
-      VN_GEMINI_VOICE: Kore
+      VN_GEMINI_VOICE: Puck   # Vijay, 29 Nov 10:30 "try puck first" (was Kore)
       # Vijay, 29 Nov 10:26: "google ai studio is set, paid, utilise" – the Google backup voice (Kore) now reads each story
       # on its own (best, most natural – no 8-story batches cut apart at pauses) with no free-tier waits.
       VN_BODY_GROUP: '1'
@@ -92,7 +94,7 @@ jobs:
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
-            VN_TTS=sarvam python3 promo.py promo.mp4 2>&1 | tail -3
+            VN_TTS=gemini python3 promo.py promo.mp4 2>&1 | tail -3
             echo "$STAMP" > promo_stamp.txt
             gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
           else echo "promo unchanged"; fi
@@ -101,7 +103,7 @@ jobs:
           STAMP=$(cat promo2.py music_promo2.py tts.py brand.py $(ls promo2_assets/shot* 2>/dev/null) | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo2_stamp.txt -O - 2>/dev/null || true)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
-            VN_TTS=sarvam python3 promo2.py promo2.mp4 2>&1 | tail -4
+            VN_TTS=gemini python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
       - name: Earthen Hues wish card clip (played once per ~30-min cycle by the stream server)
