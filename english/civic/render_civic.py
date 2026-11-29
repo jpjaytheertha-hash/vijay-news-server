@@ -268,7 +268,7 @@ for sid, kind, a in PLAN:
     elif kind in ("quote", "check"): bg_video("c7", 1, L, bg, blur=True)
     elif kind == "title": bg_video("c1", 0, L, bg, blur=True)
     else:
-        ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo1.mp4"); st = os.path.join(TMP, "lockup.png")
+        ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo3.mp4"); st = os.path.join(TMP, "lockup.png")
         run(["ffmpeg", "-y", "-v", "error", "-sseof", "-8.6", "-i", ai, "-frames:v", "1", st])
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", st, "-t", f"{L:.3f}", "-r", str(FPS), "-vf", "format=yuv420p",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", bg])
@@ -322,7 +322,7 @@ run(["ffmpeg", "-y", "-v", "error", "-i", os.path.join(TMP, "video.mp4"), "-i", 
      f"[v][b][i][o]{sting_lbl}amix=inputs={4 + len(STINGS)}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,"
      f"afade=t=in:d=0.03,afade=t=out:st={t_total-0.35:.3f}:d=0.35[a]",
      "-map", "0:v", "-map", "[a]", "-t", f"{t_total:.3f}", "-c:v", "copy", "-c:a", "pcm_s16le", "-f", "matroska", main])
-ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo1.mp4")
+ai = os.path.join(EN, "promo_clips", "ai_channel", "aipromo3.mp4")
 run(["ffmpeg", "-y", "-v", "error", "-i", main, "-sseof", "-7.5", "-i", ai,
      "-filter_complex", "[0:v]fps=25,setsar=1,format=yuv420p[v0];[1:v]fps=25,setsar=1,format=yuv420p[v1];"
      "[0:a]aresample=44100,aformat=channel_layouts=stereo[a0];[1:a]aresample=44100,aformat=channel_layouts=stereo[a1];"
