@@ -1,0 +1,38 @@
+# Records the civic sense promo narration (kannada/voice/civic_promo.json, 15 scenes) in the Puck voice only,
+# 5 scenes per Gemini request (3 requests), and publishes civic_voice.zip (one wav per scene) to "kannada-voice".
+# Vijay, 29 Nov 09:24: "add puck voice. No more robot voice". Never falls back to another voice.
+name: Kannada civic promo voice
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip > /dev/null && pip install -q numpy scipy requests
+      - name: Record (Puck only)
+        env:
+          GEMINI: ${{ secrets.GEMINI_KEY }}
+        run: |
+          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
+          mkdir -p civic_vo
+          python3 - <<'PY'
+          import json, tts
+          items = [tuple(x) for x in json.load(open('voice/civic_promo.json'))]
+          k = [i for i, _ in items]
+          print(tts.synth_batch(items, 'civic_vo', groups=[k[0:5], k[5:10], k[10:15]]))
+          PY
+          cd civic_vo && for f in s*.wav; do case "$f" in *.g24.wav) ;; *) echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)";; esac; done
+          zip -q ../civic_voice.zip $(ls s*.wav | grep -v g24)
+          cd .. && gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "Puck narration clips"
+          gh release upload kannada-voice civic_voice.zip --clobber

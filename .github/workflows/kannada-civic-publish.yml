@@ -1,0 +1,25 @@
+# Publishes kannada/civic_promo.mp4 (civic sense promo, Vijay 29 Nov 06:15) to the kannada-live release as civic.mp4.
+# server/stream.sh plays civic.mp4 once per ~2-hour playlist cycle, straight after a bulletin.
+name: Kannada civic promo publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/civic_promo.mp4']
+permissions:
+  contents: write
+concurrency:
+  group: kannada-render
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd kannada
+          ffprobe -v error -show_entries format=duration -of csv=p=0 civic_promo.mp4 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; ffprobe -v error -show_entries format=duration -of csv=p=0 civic_promo.mp4; }
+          cp civic_promo.mp4 civic.mp4
+          gh release upload kannada-live civic.mp4 --clobber
