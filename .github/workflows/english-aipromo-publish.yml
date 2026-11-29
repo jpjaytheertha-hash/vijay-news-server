@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: english-render
+  group: english-aipromo   # own queue: a bulletin render must not cancel this upload (it touches different files)
   cancel-in-progress: false
 jobs:
   publish:
