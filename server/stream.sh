@@ -79,8 +79,12 @@ cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free ser
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
-sleep 15   # let YouTube close any previous connection first
+# Vijay, 29 Nov: "live stream affected, fix it properly so that it should not break in future" – a 3-minute
+# download before going live made YouTube end the broadcast. Now: go live at once with the files already here,
+# then look for new ones while streaming.
+B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1)
 T=0
+if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do
   if [ -n "$HOLD_UNTIL" ] && [[ ! "$(date +%F)" < "$HOLD_UNTIL" ]]; then echo "$(date '+%F %H:%M') new date $HOLD_UNTIL – midnight edition on air"; T=0; fi
   if [ $T -le 0 ]; then refresh; T=9; fi     # check GitHub every ~3 minutes (well inside the free API limit)
@@ -88,12 +92,12 @@ while true; do
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)
   if [ -z "$B" ] && [ -z "$P" ]; then echo "$(date '+%F %H:%M') waiting for the first video from GitHub…"; sleep 60; T=0; continue; fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
-    [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 20 s"; sleep 20; }
+    [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
     start_stream; cleanup_old
   elif [ "$B|$P|$P2" != "$CUR" ]; then
-    echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 20; start_stream; cleanup_old
+    echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
-    echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 20; start_stream
+    echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   fi
   sleep 20
 done
