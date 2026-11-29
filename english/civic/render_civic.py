@@ -45,10 +45,12 @@ PLAN = [
  ("s04", "clip", {"src": "c2", "ss": 0, "then": ("c3", 9), "label": "Bikes on the footpath • Bengaluru"}),
  ("s05", "clip", {"src": "c7", "ss": 0, "label": "Bengaluru"}),
  ("s06", "clip", {"src": "c1", "ss": 0, "then": ("c6", 5), "label": "Bengaluru"}),
- ("s07", "card", {"icon": "walk", "head": "THE FOOTPATH IS FOR PEOPLE", "sub": "Cross only at the zebra crossing or signal", "bg": ("c7", 6)}),
- ("s08", "card", {"icon": "nospit", "head": "DO NOT SPIT", "sub": "Not on roads, walls, buses or trains", "bg": ("c3", 3)}),
+ # Vijay, 29 Nov 22:08: "add AI video for walking on footpath, spitting in public, rushing people, in Indian context"
+ # – Canva AI clips (src/ai_*.mp4, fetched by english-civic-fetch.yml), labelled as AI per rule 2b/2a.7
+ ("s07", "clip", {"src": "ai_footpath", "ss": 0, "label": "AI illustrative visual"}),
+ ("s08", "clip", {"src": "ai_spit", "ss": 0.8, "label": "AI illustrative visual"}),
  ("s09", "card", {"icon": "bins", "head": "DO NOT LITTER", "sub": "Use the dustbin • Give wet and dry waste separately", "bg": ("c3", 14)}),
- ("s10", "card", {"icon": "queue", "head": "STAND IN LINE", "sub": "Bus stop • Railway station • Airport", "bg": ("c1", 1)}),
+ ("s10", "clip", {"src": "ai_rush", "ss": 0, "label": "AI illustrative visual"}),
  ("s11", "card", {"icon": "seat", "head": "LET THEM GET DOWN FIRST", "sub": "Offer your seat to those who need it more", "bg": ("c6", 2)}),
  ("s12", "card", {"icon": "plane", "head": "NO RUSH ON FLIGHTS", "sub": "Every passenger has a seat • Wait for your row", "bg": ("c7", 2)}),
  ("s13", "quote", {"head": "Your degree does not show your education.", "head2": "Your behaviour in public does."}),
@@ -245,7 +247,10 @@ def bg_video(src, ss, length, out, blur=False, then=None):
     for i, (s, st) in enumerate(srcs):
         p = os.path.join(BASE, "src", s + ".mp4"); L = dur(p)
         st = min(st, max(0, L - each - 0.1))
-        vf = f"scale={W}:{H}:flags=lanczos,fps={FPS},zoompan=z='min(1+0.0008*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}"
+        slow = ""
+        if s.startswith("ai_") and L - st < each:      # AI clips are 8 s: slow down (max 1.5x) rather than loop visibly
+            k = min(1.5, each / max(0.5, L - st)); slow = f"setpts={k:.4f}*PTS,"
+        vf = f"{slow}scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},fps={FPS},zoompan=z='min(1+0.0008*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}"
         if blur: vf += ",gblur=sigma=22,eq=brightness=-0.18:saturation=0.8"
         loop = ["-stream_loop", "-1"] if L < st + each else []
         o = f"{out}.p{i}.mp4"
