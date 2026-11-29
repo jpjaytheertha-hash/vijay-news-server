@@ -555,6 +555,124 @@
    "no_official": "Checked Delhi Fire Services and Delhi Police X: no picture of this fire; no fire scene shown – representative street, fire engine and e-rickshaw visuals only."
   },
   {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "Mann Ki Baat: PM urges youth to say no to drugs",
+   "headline_spoken": "In the hundred and fortieth Mann Ki Baat, Prime Minister Narendra Modi urged young people to stay away from drugs and praised the Bihar Museum's world ranking.",
+   "stat": "140",
+   "stat_label": "Mann Ki Baat episode",
+   "icon": "calendar",
+   "facts": [
+    "PM opens 140th episode with a warning on drug abuse",
+    "Sanchar Saathi has prevented over 5,000 crore rupees in fraud",
+    "Bihar Museum ranked ninth among world's top 100"
+   ],
+   "body": "Prime Minister Narendra Modi began the hundred and fortieth episode of Mann Ki Baat on Sunday with a strong message on drug addiction, calling it a major challenge to the dreams of young people, and spoke with a young man who had overcome it. He said the government's Sanchar Saathi app has helped trace about fourteen lakh lost phones and prevented more than five thousand crore rupees in possible cyber-fraud losses. He praised the Bihar Museum in Patna, which has been ranked ninth on a list of the world's hundred best museums, the highest from Asia. He also said the Fit India campaign Sundays on Cycle has completed one hundred editions.",
+   "sources_checked": "The Week, Oneindia, Nation Press (IANS), PIB English rendering",
+   "image_query": "indian radio microphone",
+   "image_queries": [
+    "indian radio microphone",
+    "bihar museum patna"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi began",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
+     "credit": "Mann Ki Baat, PMO (X)",
+     "textimg": true
+    },
+    {
+     "line": "He said the government's Sanchar Saathi",
+     "query": "indian man smartphone",
+     "need": [
+      "phone",
+      "smartphone"
+     ]
+    },
+    {
+     "line": "He praised the Bihar Museum",
+     "query": "museum gallery visitors india",
+     "need": [
+      "museum"
+     ]
+    },
+    {
+     "line": "He also said the Fit India",
+     "query": "people cycling city morning",
+     "need": [
+      "cycl",
+      "bicycle"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Ramgarh, Jharkhand",
+   "headline": "13 killed as SUV hits heavy vehicle in Jharkhand",
+   "headline_spoken": "Thirteen people, including five women and two children, were killed when their SUV rammed into a heavy vehicle in Jharkhand's Ramgarh district early on Sunday.",
+   "stat": "13",
+   "stat_label": "people killed",
+   "icon": "pin",
+   "facts": [
+    "Crash on Ranchi–Patna highway around 2.30 am",
+    "Five women and two children among the dead",
+    "PM announces 2 lakh rupees for each victim's family"
+   ],
+   "body": "A road crash in Jharkhand has killed thirteen people early on Sunday. Police say a speeding SUV rammed into a heavy vehicle on the Ranchi to Patna highway near Painki village in Ramgarh district, at around half past two in the morning. Five women and two children are among the dead, and one person is critically injured. The Prime Minister's Office expressed grief and announced two lakh rupees from the national relief fund for the family of each person who died. Police are investigating the cause, and the crash is a painful reminder about speed and night driving on highways.",
+   "sources_checked": "The Indian Express, PIB (PM's condolence), News Nation",
+   "image_query": "indian highway night",
+   "image_queries": [
+    "indian highway night",
+    "police car lights"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A road crash in Jharkhand",
+     "query": "indian highway night traffic",
+     "need": [
+      "highway",
+      "road"
+     ]
+    },
+    {
+     "line": "Police say a speeding SUV",
+     "query": "police car lights night",
+     "need": [
+      "police"
+     ]
+    },
+    {
+     "line": "Five women and two children",
+     "query": "hospital corridor india",
+     "need": [
+      "hospital"
+     ]
+    },
+    {
+     "line": "The Prime Minister's Office expressed",
+     "query": "candles memorial",
+     "need": [
+      "candle"
+     ]
+    },
+    {
+     "line": "Police are investigating the cause",
+     "query": "highway traffic night india",
+     "need": [
+      "highway",
+      "traffic",
+      "road"
+     ]
+    }
+   ],
+   "no_official": "Jharkhand Police and Ramgarh district posts had only crash-scene photos (not shown by rule); stock highway and police visuals, no crash footage."
+  },
+  {
    "tag": "INTERNATIONAL",
    "section": "International News",
    "place": "Los Angeles, USA",
@@ -1254,18 +1372,18 @@
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Christchurch, New Zealand",
-   "headline": "Jurel's 88 keeps India in second Test",
-   "headline_spoken": "Dhruv Jurel's fighting eighty-eight has taken India to two hundred and forty-six in the second Test in Christchurch, a hundred and ten behind New Zealand.",
-   "stat": "246",
-   "stat_label": "India's first innings",
+   "headline": "New Zealand lead by 243 despite Jurel's fighting 88",
+   "headline_spoken": "New Zealand lead India by two hundred and forty-three runs at the end of day three in Christchurch, despite Dhruv Jurel's fighting eighty-eight.",
+   "stat": "243",
+   "stat_label": "New Zealand's lead at stumps",
    "icon": "globe",
    "facts": [
     "Dhruv Jurel top-scores with 88 off 170 balls",
     "India all out for 246 in reply to New Zealand's 356",
-    "New Zealand 36 for 1 at tea, leading by 146"
+    "New Zealand 133 for 3 at stumps, leading by 243"
    ],
-   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At the time of this report, at tea on day three, New Zealand were thirty-six for one in their second innings, a lead of one hundred and forty-six, after Jasprit Bumrah bowled captain Tom Latham.",
-   "sources_checked": "BCCI (X), Yahoo Sports, Deccan Herald, The Hans India, New Straits Times, Nation Press (IANS)",
+   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At stumps on day three, New Zealand were one hundred and thirty-three for three in their second innings, a lead of two hundred and forty-three, with Devon Conway making fifty-one and Jasprit Bumrah taking two wickets.",
+   "sources_checked": "BCCI (X), The Tribune (ANI), Outlook India, Cricket World",
    "image_query": "cricket test match",
    "image_queries": [
     "cricket test match",
@@ -1295,7 +1413,7 @@
      "textimg": true
     },
     {
-     "line": "At the time of",
+     "line": "At stumps on day three",
      "query": "cricket stadium crowd",
      "need": [
       "cricket",
