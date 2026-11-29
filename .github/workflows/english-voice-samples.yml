@@ -33,4 +33,4 @@ jobs:
       - name: Publish
         run: |
           gh release view english-voice-samples >/dev/null 2>&1 || gh release create english-voice-samples --title "English voice samples (Sarvam)" --notes "Same news text in each candidate voice." --latest=false
-          gh release upload english-voice-samples voice_samples/* --clobber
+          gh release upload english-voice-samples voice_samples/*.mp3 voice_samples/*.txt --clobber
