@@ -108,16 +108,17 @@
     },
     {
      "line": "A day earlier, the Supreme Court",
-     "query": "supreme court of india building",
+     "query": "judge gavel court",
      "need": [
-      "supreme court"
+      "gavel"
      ]
     },
     {
      "line": "The court called that failure",
-     "query": "supreme court of india",
+     "query": "law books court gavel",
      "need": [
-      "supreme court"
+      "gavel",
+      "law"
      ]
     },
     {
@@ -512,11 +513,11 @@
    "shots": [
     {
      "line": "A fire at a house in Vishwas Nagar",
-     "query": "delhi residential street houses",
+     "query": "india residential apartment building",
      "need": [
-      "delhi",
-      "street",
-      "house"
+      "apartment",
+      "building",
+      "residential"
      ]
     },
     {
@@ -976,11 +977,12 @@
     },
     {
      "line": "For India, which imports",
-     "query": "indian petrol pump fuel",
+     "query": "fuel nozzle car refuel",
      "need": [
-      "petrol",
-      "fuel",
-      "pump"
+      "nozzle",
+      "refuel",
+      "gas station",
+      "petrol"
      ]
     },
     {
@@ -1105,11 +1107,10 @@
     },
     {
      "line": "The plan includes a nine million",
-     "query": "petrochemical plant pipes",
+     "query": "petrochemical refinery pipes",
      "need": [
-      "plant",
       "refinery",
-      "industrial"
+      "petrochemical"
      ]
     },
     {
@@ -1445,18 +1446,15 @@
     },
     {
      "line": "The Supreme Court on Saturday",
-     "query": "supreme court of india building",
+     "query": "judge gavel court",
      "need": [
-      "supreme court"
+      "gavel"
      ]
     },
     {
      "line": "The elections will now go ahead",
-     "query": "ballot box voting",
-     "need": [
-      "ballot",
-      "vote"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOYXuFagAA8piH?format=jpg&name=large",
+     "credit": "Hockey India (X)"
     },
     {
      "line": "The court noted that delaying",
@@ -1514,9 +1512,12 @@
     },
     {
      "line": "That puts it among",
-     "query": "cinema theatre audience",
+     "query": "movie theater audience",
      "need": [
-      "cinema"
+      "theater",
+      "theatre",
+      "audience",
+      "cinema hall"
      ]
     },
     {
