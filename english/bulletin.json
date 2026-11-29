@@ -772,10 +772,10 @@
     },
     {
      "line": "An explosion near a",
-     "query": "empty classroom desks",
+     "query": "kabul city afghanistan",
      "need": [
-      "classroom",
-      "school"
+      "kabul",
+      "afghanistan"
      ]
     },
     {
@@ -1114,19 +1114,17 @@
     },
     {
      "line": "Commercial operations are targeted",
-     "query": "construction site india workers",
+     "query": "oil refinery night",
      "need": [
-      "construction"
+      "refinery"
      ]
     },
     {
      "line": "The project is expected",
-     "query": "andhra pradesh coast",
+     "query": "oil tanker port",
      "need": [
-      "andhra",
-      "coast",
-      "beach",
-      "sea"
+      "tanker",
+      "port"
      ]
     }
    ],
@@ -1500,7 +1498,8 @@
     {
      "line": "Ramayana is rewriting",
      "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
-     "credit": "DNEG, the film's producer (X)"
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
     },
     {
      "line": "Nitesh Tiwari's film, starring",
@@ -1510,7 +1509,8 @@
     {
      "line": "In India it has",
      "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
-     "credit": "DNEG, the film's producer (X)"
+     "credit": "DNEG, the film's producer (X)",
+     "start": 5.0
     },
     {
      "line": "That puts it among",
@@ -1522,7 +1522,8 @@
     {
      "line": "The film opened in",
      "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
-     "credit": "DNEG, the film's producer (X)"
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
     }
    ]
   },
@@ -1942,10 +1943,9 @@
     },
     {
      "line": "It is the first time",
-     "query": "african children smiling",
+     "query": "uganda kampala",
      "need": [
-      "children",
-      "child"
+      "uganda"
      ]
     }
    ],

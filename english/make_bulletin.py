@@ -587,6 +587,14 @@ def main(cfg_path, out_mp4):
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
                             if os.path.exists(q_): p_ = q_
                         kind_ = "official" if sh.get("credit") else "ai"
+                        # "start": seconds to skip at the head of an official video (studio logo / intro swirl), so the
+                        # line opens on the real footage (Vijay, 29 Nov: Ramayana clips opened on DNEG's logo intro)
+                        if p_ and p_.endswith(".mp4") and float(sh.get("start") or 0) > 0:
+                            ss_ = float(sh["start"]); cut_ = p_[:-4] + f"_ss{ss_:g}.mp4"
+                            if not os.path.exists(cut_):
+                                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", p_, "-an",
+                                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
+                            if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
                     elif sh.get("query"):
                         # geography: a line that names a foreign place may show that place even inside an Indian story
                         s["place_query_active"] = any(f_ in sh["query"].lower() for f_ in _px.FOREIGN_TAGS)
