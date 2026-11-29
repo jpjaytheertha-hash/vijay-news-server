@@ -31,8 +31,13 @@ jobs:
               out.append(f"== {f} ({dur:.1f} s)")
               for a, b in parts:
                   subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a), "-t", str(b - a), "-i", f, "-ac", "1", "-ar", "16000", "a.wav"], check=True)
-                  segs, _ = m.transcribe("a.wav", beam_size=5, vad_filter=False)
-                  for s in segs: out.append(f"  {a + s.start:7.1f}-{a + s.end:7.1f}  {s.text.strip()}")
+                  try:
+                      import wave, numpy as np
+                      w = wave.open("a.wav"); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+                      segs, _ = m.transcribe(x, beam_size=5, vad_filter=False)   # array in: no PyAV decoding
+                      for s in segs: out.append(f"  {a + s.start:7.1f}-{a + s.end:7.1f}  {s.text.strip()}")
+                  except Exception as e:
+                      out.append(f"  (could not transcribe {a:.0f}-{b:.0f} s: {str(e)[:120]})")
           open("audio_check.txt", "w").write("\n".join(out) + "\n"); print("\n".join(out))
           EOF
           gh release upload english-live audio_check.txt -R "$GITHUB_REPOSITORY" --clobber
