@@ -1,12 +1,12 @@
 name: earthenhues-voice
-# One-off voiceover for the Earthen Hues (Lake Botanica) wish promo and the bulletin wish card (Vijay, 29 Nov).
-# Vijay: "use the same voice ... in our vijay news kannada project for earthenhues promo" = Google Gemini "Puck",
-# recorded here ONLY with the English channel's own key (GEMINI_EN_KEY) – never the Kannada key (rulebook §3).
-# Publishes to the release "earthenhues-voice" (re-run 29 Nov after Vijay added GEMINI_EN_KEY). Does not touch the bulletins, promo or stream.
+# Earthen Hues (Lake Botanica) wish promo for Vijay News (Vijay, 29 Nov): English version of the Kannada sponsor
+# promo. Narration in Google Gemini "Puck" (same voice as the Kannada promo) with the ENGLISH key only
+# (GEMINI_EN_KEY – never the Kannada key, rulebook §3); one line = one clip. Also the bulletin wish line and one
+# Pixabay clip per place named (representative). Publishes to release "earthenhues-voice". Bulletins untouched.
 on:
   push:
     branches: [main]
-    paths: ['sponsor/earthenhues_vo.txt', 'sponsor/earthenhues_wish.txt', 'sponsor/earthenhues_clips.txt', '.github/workflows/earthenhues-voice.yml']
+    paths: ['sponsor/**', '.github/workflows/earthenhues-voice.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,58 +19,18 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
-      - name: Puck (English key only)
+      - name: Puck lines (English key only)
         env: { GEMINI_EN: "${{ secrets.GEMINI_EN_KEY }}" }
-        working-directory: english
         run: |
-          mkdir -p ../out
-          if [ -z "$GEMINI_EN" ]; then echo "NO_ENGLISH_GEMINI_KEY" > ../out/puck_status.txt; exit 0; fi
+          mkdir -p out/puck
+          if [ -z "$GEMINI_EN" ]; then echo "NO_ENGLISH_GEMINI_KEY" > out/puck_status.txt; exit 0; fi
           umask 077; printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
-          python3 - <<'PY' > ../out/puck_status.txt 2>&1 || true
-          import tts
-          for name, f in (("promo", "../sponsor/earthenhues_vo.txt"), ("wish", "../sponsor/earthenhues_wish.txt")):
-              txt = " ".join(l.strip() for l in open(f) if l.strip())
-              try:
-                  tts._gemini(txt, f"../out/puck_{name}.wav"); print(name, "ok")
-              except Exception as e:
-                  print(name, "FAILED", type(e).__name__, str(e)[:300])
-          PY
-          cat ../out/puck_status.txt
-      - name: Microsoft Neerja + Prabhat (one MP3 per line)
-        run: |
-          mkdir -p out
-          for v in en-IN-NeerjaExpressiveNeural en-IN-PrabhatNeural; do
-            n=1
-            while IFS= read -r line; do
-              [ -n "$line" ] || continue
-              f="out/${v}_line${n}.mp3"
-              for i in 1 2 3; do edge-tts --voice "$v" --rate=+0% --text "$line" --write-media "$f" && [ -s "$f" ] && break; sleep 5; done
-              n=$((n+1))
-            done < sponsor/earthenhues_vo.txt
-            edge-tts --voice "$v" --rate=+0% --text "$(cat sponsor/earthenhues_wish.txt)" --write-media "out/${v}_wish.mp3" || true
-          done
-      - name: Location clips (Pixabay, real footage, representative)
+          python3 sponsor/eh_tools.py voice out/puck 2>&1 | tee out/puck_status.txt || true
+          cd out/puck && for f in L*.wav; do [ -f "$f" ] && cp "$f" "../puck_$f"; done; ls -la
+      - name: Location clips (Pixabay, representative)
         env: { PIXABAY: "${{ secrets.PIXABAY_KEY }}" }
-        run: |
-          mkdir -p out
-          python3 - <<'PY'
-          import os, json, urllib.request, urllib.parse
-          key = os.environ.get("PIXABAY", "")
-          for row in open("sponsor/earthenhues_clips.txt"):
-              row = row.strip()
-              if not row or not key: continue
-              name, q, need = row.split("|"); need = need.split(",")
-              u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "q": q, "per_page": 30, "safesearch": "true", "video_type": "film"})
-              hits = json.load(urllib.request.urlopen(u, timeout=60)).get("hits", [])
-              ok = [h for h in hits if any(n in h.get("tags", "").lower() for n in need) and h["videos"]["large"]["width"] >= 1920 and h.get("duration", 0) >= 5]
-              if not ok: ok = [h for h in hits if any(n in h.get("tags", "").lower() for n in need)]
-              if not ok: print(name, "NO CLIP"); continue
-              h = ok[0]; v = h["videos"]["large"] if h["videos"]["large"]["url"] else h["videos"]["medium"]
-              urllib.request.urlretrieve(v["url"], f"out/clip_{name}.mp4")
-              print(name, h["id"], v["width"], h["tags"])
-              open("out/clips.txt", "a").write(f"{name}|{h['id']}|{h['tags']}|{h['pageURL']}\n")
-          PY
+        run: python3 sponsor/eh_tools.py clips out 2>&1 | tee out/clips_status.txt || true
       - name: Publish
         run: |
-          gh release view earthenhues-voice > /dev/null 2>&1 || gh release create earthenhues-voice --title "Earthen Hues promo voice" --notes "Voiceover for the Earthen Hues Lake Botanica wish" --latest=false
-          gh release upload earthenhues-voice out/* --clobber
+          gh release view earthenhues-voice > /dev/null 2>&1 || gh release create earthenhues-voice --title "Earthen Hues promo voice" --notes "Voiceover and clips for the Earthen Hues Lake Botanica wish" --latest=false
+          gh release upload earthenhues-voice out/*.* --clobber
