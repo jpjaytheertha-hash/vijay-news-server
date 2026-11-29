@@ -23,14 +23,17 @@ CI
   n=0
   while :; do
     n=$((n+1))
+    # Vijay 29 Nov 16:58 "optimise": the account has nothing to delete (1 server, 47 GB) – the limit is Oracle's
+    # host capacity, so alternate the full 4-core size with a smaller 2-core one, which fits into far more hosts.
+    if [ $((n % 2)) -eq 1 ]; then SC='{"ocpus":4,"memoryInGBs":24}'; else SC='{"ocpus":2,"memoryInGBs":12}'; fi
     if oci compute instance launch -c "$C" --availability-domain "$AD" --shape VM.Standard.A1.Flex \
-         --shape-config '{"ocpus":4,"memoryInGBs":24}' --boot-volume-size-in-gbs 50 --image-id "$IMG" \
+         --shape-config "$SC" --boot-volume-size-in-gbs 50 --image-id "$IMG" \
          --subnet-id "$SUB" --assign-public-ip true --display-name "$NAME" --ssh-authorized-keys-file ~/.ssh/vn_micro.pub \
          --user-data-file ~/vn_cloudinit_a1.sh --wait-for-state RUNNING --query 'data.id' --raw-output > ~/vn_a1_id.txt 2> ~/vn_a1_err.txt; then
       EXIST=$(tail -1 ~/vn_a1_id.txt); break; fi
     if grep -qi "LimitExceeded\|quota" ~/vn_a1_err.txt; then log "A1 free limit reached – stopping: $(head -c 300 ~/vn_a1_err.txt)"; sleep 86400; exit 1; fi
-    [ $((n % 20)) -eq 1 ] && log "try $n: $(grep -o '"code": "[A-Za-z]*"\|[Oo]ut of host capacity' ~/vn_a1_err.txt | head -1)"
-    sleep 180
+    [ $((n % 20)) -eq 1 ] && log "try $n ($SC): $(grep -o '"code": "[A-Za-z]*"\|[Oo]ut of host capacity' ~/vn_a1_err.txt | head -1)"
+    sleep 120
   done
 fi
 IP=$(oci compute instance list-vnics --instance-id "$EXIST" --query 'data[0]."public-ip"' --raw-output)
