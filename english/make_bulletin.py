@@ -877,13 +877,19 @@ def main(cfg_path, out_mp4):
             d.polygon([(x - 300, 0), (x + W + 300, 0), (x + W, H), (x - 600, H)], fill=RED)
             d.polygon([(x + W + 300, 0), (x + W + 380, 0), (x + W + 80, H), (x + W, H)], fill=GOLD)
             if 0.3 < lt < ln - 0.3:
-                sec = s.get("section")
-                if sec and (data == 0 or stories[data - 1].get("section") != sec):
-                    draw_text(d, x + W // 2, 190, sec, 84, fill=(255, 225, 120), anchor="m")
-                d.text((x + W // 2, 470), f"{data+1:02d}", font=font("beb", 260), fill=(255, 255, 255, 70), anchor="ms")
-                for j, l in enumerate(wrap(s["headline"], 76, 1500)[:2]):
-                    draw_text(d, x + W // 2, 620 + j * 100, l, 76, anchor="m")
-                draw_text(d, x + W // 2, 790, s["tag"] + " • " + s["place"], 36, fill=(255, 235, 180), anchor="m")
+                # Vijay, 29 Nov (as on the Kannada channel, 28 Nov 12:47): story number small at the TOP LEFT with the
+                # section beside it; the headline in the BIGGEST letters that fit (up to 3 lines across 1700 px).
+                num = f"{data+1:02d}"; nf_ = font("beb", 170)
+                d.text((x + 110, 250), num, font=nf_, fill=WHITE, anchor="ls")
+                sec = s.get("section") or s.get("tag", "").title()
+                if sec: draw_text(d, x + 110 + nf_.getlength(num) + 40, 225, sec, 60, fill=(255, 225, 120))
+                hs_ = 132
+                while hs_ > 84 and len(wrap(s["headline"], hs_, 1700)) > 3: hs_ -= 6
+                hl_ = wrap(s["headline"], hs_, 1700)[:3]; lh_ = int(hs_ * 1.25)
+                y_ = 600 - (len(hl_) - 1) * lh_ // 2 + hs_ // 3
+                for j, l in enumerate(hl_):
+                    draw_text(d, x + W // 2, y_ + j * lh_, l, hs_, anchor="m")
+                draw_text(d, x + W // 2, 950, s["tag"] + " • " + s["place"], 44, fill=(255, 235, 180), anchor="m")
             fr.alpha_composite(p)
 
         elif kind == "story":
