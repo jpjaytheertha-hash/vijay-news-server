@@ -3,67 +3,77 @@
  "channel_en": "VIJAY NEWS",
  "byline": "A Vijay Melpal Production",
  "date_en": "Sunday, 29 November 2026",
- "intro": "Hello and welcome to Vijay News. It is Sunday, the twenty-ninth of November. Here are the top stories from India and around the world, with business, sports, cinema, technology and science.",
+ "intro": "Hello and welcome to Vijay News. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
  "stories": [
   {
    "tag": "BREAKING",
    "section": "Breaking News",
    "place": "New Delhi",
-   "headline": "Delimitation Bill: Parliament meets from Monday, opposition to fight it",
-   "headline_spoken": "Parliament meets in a special sitting from Monday to take up the bill that would expand the Lok Sabha to eight hundred and fifty seats, and the opposition INDIA bloc says it will fight it together.",
+   "headline": "Lok Sabha to take up bill for 850 seats on Monday",
+   "headline_spoken": "The Lok Sabha will take up a constitution amendment bill on Monday that could raise its strength to as many as eight hundred and fifty seats.",
    "stat": "850",
-   "stat_label": "proposed Lok Sabha strength",
-   "icon": "calendar",
+   "stat_label": "proposed Lok Sabha seats",
+   "icon": "globe",
    "facts": [
-    "Special sitting of Parliament from 30 Nov to 3 Dec",
-    "Bill raises Lok Sabha maximum from 550 to 850 seats",
-    "INDIA bloc decides to oppose the bill jointly"
+    "Bill would raise Lok Sabha seats from 543 to up to 850",
+    "Up to 815 seats for states and 35 for Union Territories",
+    "Lok Sabha meets Monday; Rajya Sabha on Wednesday"
    ],
-   "body": "The most talked-about political story in the country this morning is the delimitation bill. Parliament meets in a special sitting from Monday to Thursday, and the government has listed the Constitution one hundred and thirty-second amendment bill for the Lok Sabha on Monday. It would raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred and fifty, with every state getting fifty percent more seats, and it is linked to bringing in one-third reservation for women. On Saturday, the INDIA bloc decided to oppose the bill together, and Congress president Mallikarjun Kharge called it a threat to democracy. An earlier version fell short of the two-thirds majority in the Lok Sabha in April, so every vote will count this week.",
-   "sources_checked": "Business Standard, The News Minute, ETV Bharat, Onmanorama, Sansad TV (X)",
+   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. Parliament sits from Monday to Thursday.",
+   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
-    "india gate delhi"
+    "indian voters queue"
    ],
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "The most talked-about political story",
-     "query": "indian parliament building new delhi",
-     "need": [
-      "parliament"
-     ]
-    },
-    {
-     "line": "Parliament meets in a special sitting",
+     "line": "The biggest political debate",
      "image": "https://pbs.twimg.com/media/HYOfL5eaEAAoutI?format=jpg&name=large",
      "credit": "Sansad TV (X)",
      "textimg": true
     },
     {
-     "line": "It would raise the maximum strength",
+     "line": "The Lok Sabha's business",
+     "image": "https://pbs.twimg.com/media/HYOfL5fb0AA0Boh?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
+     "textimg": true
+    },
+    {
+     "line": "It could raise the",
      "query": "indian parliament building",
      "need": [
-      "parliament"
+      "parliament",
+      "new delhi",
+      "india"
      ]
     },
     {
-     "line": "On Saturday, the INDIA bloc",
-     "query": "new delhi government buildings",
+     "line": "The government links the",
+     "query": "women voters india",
      "need": [
-      "delhi"
-     ],
-     "place": true
+      "women",
+      "india",
+      "vote"
+     ]
     },
     {
-     "line": "An earlier version fell short",
-     "query": "india gate delhi",
+     "line": "Leader of the Opposition",
+     "query": "indian parliament building",
      "need": [
-      "india gate"
-     ],
-     "place": true
+      "parliament",
+      "india"
+     ]
+    },
+    {
+     "line": "Parliament sits from Monday",
+     "query": "parliament house india",
+     "need": [
+      "parliament",
+      "india"
+     ]
     }
    ]
   },
@@ -136,17 +146,17 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
-   "headline": "PM Modi meets foreign ministers of 23 Indian Ocean nations",
-   "headline_spoken": "Prime Minister Narendra Modi met foreign ministers from twenty-three Indian Ocean nations in New Delhi.",
-   "stat": "23",
-   "stat_label": "Indian Ocean Rim member states",
+   "headline": "India pledges 500,000 dollars to Indian Ocean grouping",
+   "headline_spoken": "India has announced a grant of five hundred thousand dollars for the Indian Ocean Rim Association.",
+   "stat": "$500K",
+   "stat_label": "India's grant to IORA",
    "icon": "globe",
    "facts": [
-    "India hosted the 25th IORA Council of Ministers in Delhi",
-    "Ministers of Sri Lanka, Maldives and Mauritius attended",
-    "India chairs the Indian Ocean Rim Association till 2027"
+    "India gives $500,000 to strengthen the 23-nation IORA",
+    "Two new IORA centres of excellence to be set up in India",
+    "Ministers adopt the Delhi Communique 2026"
    ],
-   "body": "India played host to the Indian Ocean this week. Prime Minister Narendra Modi met foreign ministers and heads of delegation from all twenty-three member states of the Indian Ocean Rim Association in New Delhi on Friday. They were in the capital for the grouping's twenty-fifth Council of Ministers, chaired by External Affairs Minister S Jaishankar. India holds the chair until 2027, and the focus is on trade, maritime security and the blue economy.",
+   "body": "India has made a fresh commitment to its Indian Ocean neighbours. At the twenty-fifth meeting of the Indian Ocean Rim Association's ministers in New Delhi, India announced a grant of five hundred thousand dollars to strengthen the grouping. Prime Minister Narendra Modi met the foreign ministers and heads of delegation of all twenty-three member states. The members endorsed two Indian centres of excellence, an ocean science hub in Goa and a maritime law centre in Gujarat. They also adopted the Delhi Communique, calling for safe seas and free navigation. India chairs the grouping until 2027.",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
@@ -155,28 +165,110 @@
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "India played host",
-     "image": "https://pbs.twimg.com/media/HYHTyZnbwAAK84-?format=jpg&name=large",
+     "line": "India has made a",
+     "image": "https://pbs.twimg.com/media/HYH8tksbEAA08rP?format=jpg&name=large",
      "credit": "Dr S Jaishankar (X)"
     },
     {
-     "line": "Prime Minister Narendra",
+     "line": "At the twenty-fifth meeting",
+     "image": "https://pbs.twimg.com/media/HYH8tk0bgAAVptg?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "Prime Minister Narendra Modi",
      "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
      "credit": "Narendra Modi (X)"
     },
     {
-     "line": "They were in the capital",
+     "line": "The members endorsed two",
      "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
      "credit": "Dr S Jaishankar (X)"
     },
     {
-     "line": "India holds the chair",
+     "line": "They also adopted the",
      "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
      "credit": "Dr S Jaishankar (X)",
      "textimg": true
+    },
+    {
+     "line": "India chairs the grouping",
+     "query": "indian ocean ship",
+     "need": [
+      "ocean",
+      "ship",
+      "sea"
+     ]
     }
    ],
-   "sources_checked": "PMO India (X), PIB, IANS"
+   "sources_checked": "MEA, Dr S Jaishankar (X), Xinhua, IANS via Menafn, Millennium Post"
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Sikkim and West Bengal",
+   "headline": "All 14 tunnels dug on Sikkim's first rail line",
+   "headline_spoken": "Digging is complete on all fourteen tunnels of the Sivok to Rangpo railway, Sikkim's first rail link.",
+   "stat": "14",
+   "stat_label": "tunnels completed",
+   "icon": "globe",
+   "facts": [
+    "Tunnel 10, the longest at 5.3 km, has broken through",
+    "All 14 tunnels on the Sivok-Rangpo line now excavated",
+    "Line will give Sikkim its first railway link"
+   ],
+   "body": "Sikkim has moved a big step closer to its first train. Indian Railways has broken through Tunnel Number Ten on the Sivok to Rangpo line, at five point three kilometres the longest on the route. With it, digging is complete on all fourteen tunnels of the project. The line runs about forty-five kilometres through Darjeeling and Kalimpong in West Bengal to Pakyong district in Sikkim, and around eighty-six percent of it is inside tunnels. Track laying and other finishing work come next.",
+   "sources_checked": "Ministry of Railways press note, News On AIR, Daily Pioneer, Argus",
+   "image_query": "railway tunnel construction",
+   "image_queries": [
+    "railway tunnel construction",
+    "himalaya mountain railway"
+   ],
+   "place_query": "sikkim mountains",
+   "shots": [
+    {
+     "line": "Sikkim has moved a",
+     "query": "railway tunnel construction",
+     "need": [
+      "tunnel",
+      "construction"
+     ]
+    },
+    {
+     "line": "Indian Railways has broken",
+     "query": "railway tunnel mountain",
+     "need": [
+      "tunnel",
+      "railway"
+     ]
+    },
+    {
+     "line": "With it, digging is",
+     "query": "himalaya mountain railway",
+     "need": [
+      "mountain",
+      "railway",
+      "train"
+     ]
+    },
+    {
+     "line": "The line runs about",
+     "query": "sikkim mountains valley",
+     "need": [
+      "sikkim",
+      "mountain",
+      "himalaya"
+     ]
+    },
+    {
+     "line": "Track laying and other",
+     "query": "indian railway track work",
+     "need": [
+      "railway",
+      "track"
+     ]
+    }
+   ],
+   "no_official": "Checked Ministry of Railways (@RailMinIndia), NF Railway and the Railway Minister on X for 27–29 Nov: no post with this tunnel's photos found; stock tunnel/mountain shots used."
   },
   {
    "section": "National News",
@@ -352,47 +444,274 @@
    "no_official": "Checked Delhi Fire Services and Delhi Police X: no picture of this fire; no fire scene shown – representative street, fire engine and e-rickshaw visuals only."
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi",
-   "headline": "Two years of India's campaign against child marriage",
-   "headline_spoken": "India marked two years of its nationwide campaign to end child marriage.",
-   "stat": "2",
-   "stat_label": "years of Bal Vivah Mukt Bharat",
-   "icon": "calendar",
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Los Angeles, USA",
+   "headline": "Magnitude 5 earthquake shakes Los Angeles",
+   "headline_spoken": "A magnitude five earthquake has shaken the Los Angeles area, followed by dozens of aftershocks.",
+   "stat": "5.0",
+   "stat_label": "magnitude of the earthquake",
+   "icon": "globe",
    "facts": [
-    "Bal Vivah Mukt Bharat campaign completes two years",
-    "A national event marked the milestone on November 27",
-    "The campaign targets a child-marriage-free India"
+    "Quake struck off Manhattan Beach at 9:30 am Saturday",
+    "More than 40 aftershocks, one of magnitude 4.5",
+    "Windows broke at LAX; no major damage found"
    ],
-   "body": "A campaign that touches millions of families completed two years this week. The Ministry of Women and Child Development held a national event on Friday to mark two years of Bal Vivah Mukt Bharat, the nationwide drive against child marriage. The campaign works with states, schools and village communities to keep girls in education and stop early marriages, which harm their health and their futures.",
-   "image_query": "indian school girls classroom",
+   "body": "Los Angeles has felt its strongest earthquake in more than a decade. A magnitude five quake struck off the coast near Manhattan Beach at about nine thirty on Saturday morning, local time. More than forty aftershocks followed, including one of magnitude four point five just after eleven forty. Windows shattered in a walkway at Los Angeles International Airport, but the mayor said there were no reports of major damage. The city's fire department completed a check of more than one hundred neighbourhoods.",
+   "sources_checked": "USGS (X), LAFD (X), CNN, NBC News, Fox Weather, KTLA",
+   "image_query": "los angeles city skyline",
    "image_queries": [
-    "indian school girls classroom",
-    "indian village women"
+    "los angeles city skyline",
+    "seismograph earthquake"
    ],
-   "place_query": "",
+   "place_query": "los angeles city",
    "shots": [
     {
-     "line": "A campaign that touches",
-     "image": "https://pbs.twimg.com/media/HYBmQWQa4AAkwK8?format=jpg&name=large",
-     "credit": "Ministry of WCD (X)",
-     "textimg": true
+     "line": "Los Angeles has felt",
+     "query": "los angeles city skyline",
+     "need": [
+      "los angeles",
+      "city"
+     ]
     },
     {
-     "line": "The Ministry of Women",
-     "image": "https://pbs.twimg.com/media/HYC5mpIaAAAhqSa?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
+     "line": "A magnitude five quake",
+     "query": "manhattan beach california",
+     "need": [
+      "beach",
+      "california",
+      "pier"
+     ]
     },
     {
-     "line": "The campaign works with",
-     "image": "https://pbs.twimg.com/media/HYB5nCea0AAnJHa?format=jpg&name=large",
-     "credit": "Ministry of WCD (X)",
-     "textimg": true
+     "line": "More than forty aftershocks",
+     "query": "seismograph earthquake",
+     "need": [
+      "seismograph",
+      "earthquake"
+     ]
+    },
+    {
+     "line": "Windows shattered in a",
+     "query": "airport terminal",
+     "need": [
+      "airport",
+      "terminal"
+     ]
+    },
+    {
+     "line": "The city's fire department",
+     "query": "fire department truck",
+     "need": [
+      "fire",
+      "truck"
+     ]
     }
    ],
-   "sources_checked": "Ministry of Women and Child Development (PIB)"
+   "no_official": "USGS (@USGS_Quakes) and LAFD (@LAFD) posted text-only alerts (M 5.0 and M 4.5, 6 km WSW of Manhattan Beach) with no photo; stock city/seismograph shots used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Jerusalem, Israel",
+   "headline": "Netanyahu offers to let rival Eisenkot be PM first",
+   "headline_spoken": "Israel's caretaker prime minister Benjamin Netanyahu has offered his rival Gadi Eisenkot the first turn as prime minister in a power-sharing deal.",
+   "stat": "2",
+   "stat_label": "leaders in rotation talks",
+   "icon": "globe",
+   "facts": [
+    "Netanyahu proposes a rotating unity government",
+    "Eisenkot would serve first as prime minister",
+    "Coalition talks between the two set for Sunday"
+   ],
+   "body": "Israeli politics took a surprise turn on Saturday. Caretaker Prime Minister Benjamin Netanyahu offered a unity government in which his main rival, Gadi Eisenkot, would serve first as prime minister under a rotation deal. Eisenkot, who already has coalition agreements with several parties, called for immediate talks to test whether the offer is serious. The two sides agreed to meet on Sunday. Opposition leaders Yair Lapid and Yair Golan dismissed the proposal, while Eisenkot has promised to announce a new government before the official deadline in December.",
+   "sources_checked": "Al Jazeera, Euronews, CNN, Arab News, The New Arab",
+   "image_query": "knesset israel parliament",
+   "image_queries": [
+    "knesset israel parliament",
+    "jerusalem old city"
+   ],
+   "place_query": "jerusalem old city",
+   "shots": [
+    {
+     "line": "Israeli politics took a",
+     "query": "jerusalem old city",
+     "need": [
+      "jerusalem",
+      "israel"
+     ]
+    },
+    {
+     "line": "Caretaker Prime Minister Benjamin",
+     "query": "knesset israel parliament",
+     "need": [
+      "knesset",
+      "parliament"
+     ]
+    },
+    {
+     "line": "Eisenkot, who already has",
+     "query": "politicians meeting table",
+     "need": [
+      "meeting",
+      "politics"
+     ]
+    },
+    {
+     "line": "The two sides agreed",
+     "query": "jerusalem city view",
+     "need": [
+      "jerusalem",
+      "city"
+     ]
+    },
+    {
+     "line": "Opposition leaders Yair Lapid",
+     "query": "parliament building",
+     "need": [
+      "parliament",
+      "government"
+     ]
+    }
+   ],
+   "no_official": "Netanyahu's offer on @netanyahu was text only; no official photo of the talks yet; stock Jerusalem/Knesset shots used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Taipei, Taiwan",
+   "headline": "Taiwan local polls: KMT keeps Taipei, DPP wins Taichung",
+   "headline_spoken": "In Taiwan's local elections, the Kuomintang has kept Taipei while the ruling party has won back Taichung.",
+   "stat": "22",
+   "stat_label": "cities and counties voted",
+   "icon": "globe",
+   "facts": [
+    "KMT's Chiang Wan-an re-elected Taipei mayor",
+    "DPP wins Taichung, ending eight years of KMT rule",
+    "Voters chose about 11,000 local posts"
+   ],
+   "body": "Taiwan voted on Saturday in local elections watched closely by China. The opposition Kuomintang kept the capital, Taipei, where Mayor Chiang Wan-an won re-election after his rival conceded. The ruling Democratic Progressive Party won back Taichung, the island's second most populous city, ending eight years of Kuomintang rule there. It also held its southern strongholds of Tainan and Kaohsiung, its best local result in a decade. About eleven thousand posts were filled across twenty-two cities and counties.",
+   "sources_checked": "Focus Taiwan (CEC results), Al Jazeera, Nacionale, Taipei Times via TLDR",
+   "image_query": "taipei city skyline",
+   "image_queries": [
+    "taipei city skyline",
+    "voting ballot box"
+   ],
+   "place_query": "taipei city skyline",
+   "shots": [
+    {
+     "line": "Taiwan voted on Saturday",
+     "query": "taipei city skyline",
+     "need": [
+      "taipei",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "The opposition Kuomintang kept",
+     "query": "taipei 101 tower",
+     "need": [
+      "taipei",
+      "taiwan"
+     ]
+    },
+    {
+     "line": "The ruling Democratic Progressive",
+     "query": "taichung city taiwan",
+     "need": [
+      "taichung",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "It also held its",
+     "query": "kaohsiung taiwan city",
+     "need": [
+      "kaohsiung",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "About eleven thousand posts",
+     "query": "voting ballot box",
+     "need": [
+      "vote",
+      "ballot",
+      "election"
+     ]
+    }
+   ],
+   "no_official": "Taiwan's Central Election Commission posts results on its website only; no official X photos; stock city/ballot shots used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Kunar, Afghanistan",
+   "headline": "Blast near school in Afghanistan kills ten students",
+   "headline_spoken": "An explosion at a mining explosives store next to a school in eastern Afghanistan has killed at least ten students.",
+   "stat": "10",
+   "stat_label": "students killed",
+   "icon": "globe",
+   "facts": [
+    "Explosion hit a school in Kunar province on Saturday",
+    "At least 10 students killed, more than 110 injured",
+    "Officials blame a mining explosives depot nearby"
+   ],
+   "body": "A school day ended in tragedy in eastern Afghanistan on Saturday. An explosion near a school in the Asadabad district of Kunar province killed at least ten students and injured more than one hundred and ten people, most of them children. Officials said the blast began at a nearby depot where mining companies stored explosives. Early findings point to negligence and poor safety. Rescue work is over and an investigation is under way.",
+   "sources_checked": "Taliban Interior Ministry statement on X, CNN, AFP via Yahoo, Quartz, HNGN",
+   "image_query": "afghanistan mountains valley",
+   "image_queries": [
+    "afghanistan mountains valley",
+    "empty classroom desks"
+   ],
+   "place_query": "afghanistan mountains",
+   "shots": [
+    {
+     "line": "A school day ended",
+     "query": "afghanistan mountains valley",
+     "need": [
+      "afghanistan",
+      "mountain"
+     ]
+    },
+    {
+     "line": "An explosion near a",
+     "query": "empty classroom desks",
+     "need": [
+      "classroom",
+      "school"
+     ]
+    },
+    {
+     "line": "Officials said the blast",
+     "query": "mining quarry rocks",
+     "need": [
+      "mining",
+      "quarry"
+     ]
+    },
+    {
+     "line": "Early findings point to",
+     "query": "ambulance hospital",
+     "need": [
+      "ambulance",
+      "hospital"
+     ]
+    },
+    {
+     "line": "Rescue work is over",
+     "query": "mountain village afghanistan",
+     "need": [
+      "village",
+      "afghanistan",
+      "mountain"
+     ]
+    }
+   ],
+   "no_official": "Only the Taliban Interior Ministry's text statement; no usable official photo, and pictures of injured children are never shown; neutral stock shots used."
   },
   {
    "tag": "INTERNATIONAL",
@@ -467,68 +786,70 @@
   {
    "tag": "INTERNATIONAL",
    "section": "International News",
-   "place": "Taiwan",
-   "headline": "Taiwan local polls: KMT keeps Taipei as DPP gains ground",
-   "headline_spoken": "In Taiwan's local elections, the opposition Kuomintang held on to Taipei, while the ruling Democratic Progressive Party won more cities and counties than last time.",
-   "stat": "11-10",
-   "stat_label": "KMT and DPP local wins",
+   "place": "Ukraine",
+   "headline": "Russia launches 162 drones at Ukraine overnight",
+   "headline_spoken": "Russia has launched one hundred and sixty-two drones at Ukraine in one night, as Ukraine marked its Holodomor remembrance day.",
+   "stat": "162",
+   "stat_label": "drones launched overnight",
    "icon": "globe",
    "facts": [
-    "Taipei mayor Chiang Wan-an wins a second term",
-    "Unofficial count: KMT 11, DPP 10 of 22 races",
-    "DPP wins Taichung, Tainan and Kaohsiung"
+    "Ukraine says 141 of 162 drones were shot down or jammed",
+    "Missile strike hit Kharkiv on Saturday morning",
+    "Ukraine marked Holodomor Remembrance Day"
    ],
-   "body": "Taiwan held its nine-in-one local elections on Saturday, and the result is close. On the unofficial count, the opposition Kuomintang won eleven of the twenty-two mayor and county chief races, and the ruling Democratic Progressive Party won ten, a big improvement on its five wins four years ago. Taipei mayor Chiang Wan-an won a second term with more than fifty-three percent of the vote. The Kuomintang also kept New Taipei and Taoyuan, while the ruling party took Taichung, Tainan and Kaohsiung. Two very close races are headed for recounts, and the result is being seen as a mid-term test for President Lai Ching-te.",
-   "sources_checked": "Taipei Times, TaiwanPlus, Focus Taiwan (CNA), SBS News",
-   "image_query": "taipei city skyline",
+   "body": "The war in Ukraine brought another heavy night. Russia launched one hundred and sixty-two drones, and Ukraine's air force said one hundred and forty-one were shot down or jammed. A missile hit a district of Kharkiv on Saturday morning, and rescue work ended in Nizhyn after an earlier strike killed seven people. Ukraine, for its part, targeted oil facilities inside Russia. The attacks came as Ukrainians remembered the victims of the Holodomor famine of the nineteen-thirties.",
+   "sources_checked": "Ukrinform, Kyiv Independent, RBC-Ukraine, Ukraine General Staff via EMPR",
+   "image_query": "kyiv city ukraine",
    "image_queries": [
-    "taipei city skyline",
-    "ballot box voting"
+    "kyiv city ukraine",
+    "candles memorial"
    ],
-   "place_query": "Taipei 101",
+   "place_query": "kyiv city",
    "shots": [
     {
-     "line": "Taiwan held its nine-in-one",
-     "query": "taipei city skyline",
+     "line": "The war in Ukraine",
+     "query": "kyiv city ukraine",
      "need": [
-      "taipei"
-     ],
-     "place": true
-    },
-    {
-     "line": "On the unofficial count",
-     "query": "ballot box voting",
-     "need": [
-      "ballot",
-      "vote"
+      "kyiv",
+      "ukraine",
+      "city"
      ]
     },
     {
-     "line": "Taipei mayor Chiang Wan-an",
-     "query": "taipei 101 tower",
+     "line": "Russia launched one hundred",
+     "query": "air defense night sky",
      "need": [
-      "taipei"
-     ],
-     "place": true
-    },
-    {
-     "line": "The Kuomintang also kept",
-     "query": "kaohsiung city taiwan",
-     "need": [
-      "kaohsiung",
-      "taiwan"
+      "night",
+      "sky",
+      "defense"
      ]
     },
     {
-     "line": "Two very close races",
-     "query": "taiwan city street night",
+     "line": "A missile hit a",
+     "query": "kharkiv ukraine city",
      "need": [
-      "taiwan",
-      "taipei"
+      "kharkiv",
+      "ukraine"
+     ]
+    },
+    {
+     "line": "Ukraine, for its part,",
+     "query": "oil refinery",
+     "need": [
+      "refinery",
+      "oil"
+     ]
+    },
+    {
+     "line": "The attacks came as",
+     "query": "candles memorial",
+     "need": [
+      "candle",
+      "memorial"
      ]
     }
    ],
-   "no_official": "Central Election Commission and party accounts posted only Chinese-language result graphics; stock Taipei and voting visuals."
+   "no_official": "Ukraine Air Force (@KpsZSU) posted no photos for 28–29 Nov; stock Kyiv/memorial shots used."
   },
   {
    "section": "International News",
@@ -544,7 +865,7 @@
     "Houthi militants hit Saudi Arabia's Jazan refinery",
     "Tankers were attacked near the Strait of Hormuz"
    ],
-   "body": "The oil market is nervous again. Brent crude settled near ninety-five dollars a barrel on Friday and posted its first weekly gain in November, after attacks on tankers in and around the Strait of Hormuz and on Saudi energy sites. Houthi militants struck Saudi Arabia's Jazan refinery on Thursday. For India, which imports most of its oil, higher crude prices can mean costlier fuel and pressure on the rupee.",
+   "body": "The oil market is nervous again. Brent crude settled near ninety-five dollars a barrel on Friday and posted its first weekly gain in November, after attacks on tankers in and around the Strait of Hormuz and on Saudi energy sites. Houthi militants struck Saudi Arabia's Jazan refinery on Thursday. For India, which imports most of its oil, higher crude prices can mean costlier fuel and pressure on the rupee. OPEC plus oil producers meet on Sunday to decide output for the coming year.",
    "image_query": "oil tanker ship sea",
    "image_queries": [
     "oil tanker ship sea",
@@ -583,175 +904,272 @@
       "fuel",
       "pump"
      ]
+    },
+    {
+     "line": "OPEC plus oil producers",
+     "query": "oil pump jack",
+     "need": [
+      "oil",
+      "pump"
+     ]
     }
    ],
-   "sources_checked": "Reuters, Bloomberg, CNN",
+   "sources_checked": "Reuters, Bloomberg, CNN, Business Standard (OPEC+), Rio Times",
    "no_official": "International story; no Indian or Saudi official account posted pictures of the attacks – stock tanker/refinery shots kept, India line now shows an Indian petrol pump."
   },
   {
-   "section": "Business News",
    "tag": "BUSINESS",
+   "section": "Business News",
    "place": "Mumbai",
-   "headline": "Sensex falls nearly 1,000 points as oil prices climb",
-   "headline_spoken": "The Sensex fell nearly one thousand points as rising oil prices hit market mood.",
-   "stat": "-989",
-   "stat_label": "Sensex points on Friday",
-   "icon": "calendar",
+   "headline": "Sensex, Nifty end four-week winning run",
+   "headline_spoken": "The Sensex and the Nifty have ended a four-week winning run, as oil prices rose and the rupee weakened.",
+   "stat": "-0.69%",
+   "stat_label": "Sensex over the week",
+   "icon": "globe",
    "facts": [
-    "Sensex fell 989 points to close at 83,339",
-    "Nifty 50 lost 277 points to end at 25,607",
-    "IT, auto and bank shares led the selling"
+    "Sensex fell 0.69% in the week to 83,339",
+    "Nifty lost 0.75% to close at 25,607",
+    "Rupee near 93 to the dollar as crude rose"
    ],
-   "body": "It was a rough Friday on Dalal Street. The Sensex fell nine hundred and eighty-nine points, or about one point two percent, to close at eighty-three thousand three hundred and thirty-nine. The Nifty fifty slipped two hundred and seventy-seven points to twenty-five thousand six hundred and seven. Profit-taking in IT, auto and banking shares, higher crude oil prices and uncertainty over the India-US trade deal weighed on investors, while metal stocks held up.",
-   "image_query": "mumbai stock exchange building",
+   "body": "Indian shares ended a four-week winning run this week. The Sensex fell zero point six nine percent over the holiday-shortened week to close at eighty-three thousand three hundred and thirty-nine. The Nifty fifty lost zero point seven five percent to end at twenty-five thousand six hundred and seven. Higher crude oil prices, a weaker rupee near ninety-three to the dollar and uncertainty over the India-US trade deal weighed on investors. Mid-cap shares eased slightly while small-caps gained.",
+   "sources_checked": "HDFC Sky, The Hans India, Navia, The Hawk (IANS figures), Sunday Guardian",
+   "image_query": "bombay stock exchange building",
    "image_queries": [
-    "mumbai stock exchange building",
-    "stock market trading screen"
+    "bombay stock exchange building",
+    "indian rupee notes"
    ],
    "place_query": "Mumbai Marine Drive",
    "shots": [
     {
-     "line": "It was a rough Friday",
-     "query": "bombay stock exchange building mumbai",
+     "line": "Indian shares ended a",
+     "query": "bombay stock exchange building",
      "need": [
-      "stock exchange",
-      "bse",
-      "dalal"
+      "stock",
+      "exchange",
+      "mumbai"
      ]
     },
     {
-     "line": "The Sensex fell",
-     "query": "stock market chart",
+     "line": "The Sensex fell zero",
+     "query": "stock market chart screen",
      "need": [
       "stock",
       "chart",
-      "trading"
+      "market"
      ]
     },
     {
-     "line": "The Nifty fifty",
-     "query": "stock trading screen",
+     "line": "The Nifty fifty lost",
+     "query": "stock trading screen numbers",
      "need": [
+      "stock",
       "trading",
-      "stock"
+      "screen"
      ]
     },
     {
-     "line": "Profit-taking in IT",
+     "line": "Higher crude oil prices,",
      "query": "indian rupee notes",
      "need": [
       "rupee",
-      "inr"
+      "india",
+      "money"
+     ]
+    },
+    {
+     "line": "Mid-cap shares eased slightly",
+     "query": "stock market chart",
+     "need": [
+      "stock",
+      "chart"
      ]
     }
    ],
-   "sources_checked": "Business Standard, IANS",
-   "no_official": "BSE/NSE posted no picture for Friday's close; Mumbai, chart and Indian rupee stock shots used (dollar-note photo removed)."
+   "no_official": "BSE/NSE posted no weekly-close pictures; stock market graphics used."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Mumbai",
+   "headline": "RBI plans a 'stop switch' to block fraud payments",
+   "headline_spoken": "The Reserve Bank of India has proposed a stop switch that lets customers instantly block digital payments from their bank accounts.",
+   "stat": "14 Dec",
+   "stat_label": "last date for public comments",
+   "icon": "globe",
+   "facts": [
+    "Customers could block all outgoing digital debits at once",
+    "A trusted person could approve big transfers",
+    "Customers could set their own payment limits"
+   ],
+   "body": "The Reserve Bank of India wants to give bank customers more power against online fraud. Its draft rules propose a stop switch to block all outgoing digital payments at once if a customer fears a scam. Customers could also switch off single payment channels and set their own transaction limits. For large transfers, a trusted person such as a family member could be asked to approve the payment. The public can comment on the draft until December fourteenth.",
+   "sources_checked": "RBI draft directions, Business Standard, The Tribune, RMA India",
+   "image_query": "mobile banking phone payment",
+   "image_queries": [
+    "mobile banking phone payment",
+    "reserve bank of india building"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "The Reserve Bank of",
+     "query": "reserve bank of india building",
+     "need": [
+      "reserve bank",
+      "rbi",
+      "india"
+     ]
+    },
+    {
+     "line": "Its draft rules propose",
+     "query": "mobile banking phone payment",
+     "need": [
+      "phone",
+      "payment",
+      "banking"
+     ]
+    },
+    {
+     "line": "Customers could also switch",
+     "query": "upi payment phone india",
+     "need": [
+      "phone",
+      "payment"
+     ]
+    },
+    {
+     "line": "For large transfers, a",
+     "query": "family elderly phone",
+     "need": [
+      "family",
+      "phone"
+     ]
+    },
+    {
+     "line": "The public can comment",
+     "query": "calendar date",
+     "need": [
+      "calendar"
+     ]
+    }
+   ],
+   "no_official": "Checked @RBI on X for 22–29 Nov: posts were on MSMEs and damaged notes, none on this draft; stock banking/phone shots used."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Goa",
+   "headline": "Royal Enfield launches its first 750cc motorcycle",
+   "headline_spoken": "Royal Enfield has launched the Himalayan seven fifty, its first seven hundred and fifty c c motorcycle, from four point eight nine lakh rupees.",
+   "stat": "₹4.89L",
+   "stat_label": "starting price, ex-showroom",
+   "icon": "globe",
+   "facts": [
+    "Himalayan 750 starts at Rs 4.89 lakh ex-showroom",
+    "New 743cc twin-cylinder engine with 63 Nm torque",
+    "Bookings across India open on December 1"
+   ],
+   "body": "India's best-known motorcycle maker has gone bigger. Royal Enfield launched the Himalayan seven fifty at its Motoverse festival in Goa, priced from four lakh eighty-nine thousand rupees, ex-showroom. It is the company's first seven hundred and fifty c c bike, with a new seven hundred and forty-three c c twin-cylinder engine. The adventure tourer comes in three versions, up to six lakh twenty-nine thousand rupees. Bookings across India open on December first.",
+   "sources_checked": "Autocar India, Autocar Professional, Business Today, ETV Bharat, BikeDekho",
+   "image_query": "adventure motorcycle mountain road",
+   "image_queries": [
+    "adventure motorcycle mountain road",
+    "motorcycle rider road trip"
+   ],
+   "place_query": "goa beach",
+   "shots": [
+    {
+     "line": "India's best-known motorcycle maker",
+     "query": "adventure motorcycle mountain road",
+     "need": [
+      "motorcycle",
+      "mountain"
+     ]
+    },
+    {
+     "line": "Royal Enfield launched the",
+     "query": "motorcycle rider road trip",
+     "need": [
+      "motorcycle",
+      "rider"
+     ]
+    },
+    {
+     "line": "It is the company's",
+     "query": "motorcycle engine close up",
+     "need": [
+      "motorcycle",
+      "engine"
+     ]
+    },
+    {
+     "line": "The adventure tourer comes",
+     "query": "motorcycle showroom",
+     "need": [
+      "motorcycle",
+      "showroom"
+     ]
+    },
+    {
+     "line": "Bookings across India open",
+     "query": "motorcycle highway india",
+     "need": [
+      "motorcycle",
+      "road"
+     ]
+    }
+   ],
+   "no_official": "@royalenfield's posts for 27–29 Nov show the Motoverse concert, not the Himalayan 750; stock motorcycle shots used (no brand logos)."
   },
   {
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Christchurch, New Zealand",
-   "headline": "Dhruv Jurel's 88 keeps India in the second Test",
-   "headline_spoken": "Dhruv Jurel's fighting eighty-eight helped India reach two hundred and forty-six in the second Test in Christchurch, but New Zealand lead by one hundred and ten.",
-   "stat": "88",
-   "stat_label": "Dhruv Jurel's innings",
-   "icon": "pin",
+   "headline": "Jurel's 88 keeps India in second Test",
+   "headline_spoken": "Dhruv Jurel's fighting eighty-eight has taken India to two hundred and forty-six in the second Test in Christchurch, a hundred and ten behind New Zealand.",
+   "stat": "246",
+   "stat_label": "India's first innings",
+   "icon": "globe",
    "facts": [
+    "Dhruv Jurel top-scores with 88 off 170 balls",
     "India all out for 246 in reply to New Zealand's 356",
-    "Wicketkeeper Dhruv Jurel top-scores with 88",
-    "New Zealand lead by 110 runs after first innings"
+    "New Zealand lead by 110 runs on day three"
    ],
-   "body": "Dhruv Jurel was the name everyone was talking about this morning. In the second Test in Christchurch, India were in trouble at one hundred and sixteen for six, but Jurel batted with great patience and made a fighting eighty-eight. He added useful partnerships with Akash Deep and debutant Gurnoor Brar, and saluted the crowd after reaching his fifty. India were finally all out for two hundred and forty-six, in reply to New Zealand's three hundred and fifty-six. That gives New Zealand a first-innings lead of one hundred and ten runs, so India's bowlers have work to do.",
-   "sources_checked": "BCCI (X), IANS, ABC News (AP), Sportskeeda",
-   "image_query": "cricket match stadium",
+   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At the time of this report, New Zealand were set to bat again with that lead.",
+   "sources_checked": "BCCI (X), Yahoo Sports, Deccan Herald, The Hans India, New Straits Times",
+   "image_query": "cricket test match",
    "image_queries": [
-    "cricket match stadium",
-    "cricket batsman"
+    "cricket test match",
+    "cricket stadium crowd"
    ],
-   "place_query": "Christchurch city",
+   "place_query": "christchurch new zealand",
    "shots": [
     {
-     "line": "Dhruv Jurel was the name",
+     "line": "Dhruv Jurel has kept",
+     "image": "https://pbs.twimg.com/media/HYP_jWKbQAAnGfj?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "The wicketkeeper-batter made a",
      "image": "https://pbs.twimg.com/media/HYQcWl1a8AAAtVz?format=jpg&name=large",
      "credit": "BCCI (X)"
     },
     {
-     "line": "In the second Test in Christchurch",
-     "query": "cricket batsman batting",
-     "need": [
-      "cricket"
-     ]
-    },
-    {
-     "line": "He added useful partnerships",
-     "image": "https://pbs.twimg.com/media/HYQQq5BaMAEZWmf?format=jpg&name=large",
+     "line": "India were six down",
+     "image": "https://pbs.twimg.com/media/HYP_kK8aUAEPNIB?format=jpg&name=large",
      "credit": "BCCI (X)"
     },
     {
-     "line": "India were finally all out",
+     "line": "India were all out",
      "image": "https://pbs.twimg.com/media/HYQen9AboAADyxR?format=jpg&name=large",
      "credit": "BCCI (X)",
      "textimg": true
     },
     {
-     "line": "That gives New Zealand",
-     "query": "cricket match stadium",
+     "line": "At the time of",
+     "query": "cricket stadium crowd",
      "need": [
-      "cricket"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "SPORTS",
-   "section": "Sports News",
-   "place": "Geneva, Switzerland",
-   "headline": "Gukesh and Sindarov draw again, title match level at 2-2",
-   "headline_spoken": "World champion Gukesh and challenger Javokhir Sindarov drew game four of the World Chess Championship, and the match is level at two points each.",
-   "stat": "2-2",
-   "stat_label": "score after four games",
-   "icon": "pin",
-   "facts": [
-    "Game four ends in a draw after 34 moves",
-    "Gukesh surprised his rival with a rare opening move",
-    "Match score level at 2-2 in Geneva"
-   ],
-   "body": "The World Chess Championship in Geneva remains wide open. India's world champion D Gukesh, playing with the white pieces, surprised his challenger Javokhir Sindarov of Uzbekistan with a rare move in the opening. Sindarov thought for eighteen minutes, defended very accurately, and the game ended in a draw by repetition after thirty-four moves. That leaves the score level at two points each. Gukesh said the two players are going neck and neck, with many games still to come.",
-   "sources_checked": "FIDE (X), ANI (via The Tribune), ChessBase India",
-   "image_query": "chess board pieces",
-   "image_queries": [
-    "chess board pieces",
-    "chess tournament"
-   ],
-   "place_query": "Geneva lake",
-   "shots": [
-    {
-     "line": "The World Chess Championship in Geneva",
-     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
-     "credit": "FIDE (X)"
-    },
-    {
-     "line": "India's world champion D Gukesh",
-     "image": "https://pbs.twimg.com/media/HYO96B9X0AAVD5T?format=jpg&name=large",
-     "credit": "FIDE (X)"
-    },
-    {
-     "line": "Sindarov thought for eighteen minutes",
-     "image": "https://pbs.twimg.com/media/HYO96BkXEAA6scc?format=jpg&name=large",
-     "credit": "FIDE (X)"
-    },
-    {
-     "line": "That leaves the score level",
-     "image": "https://pbs.twimg.com/media/HYOrneHXMAAjkB3?format=jpg&name=large",
-     "credit": "FIDE (X)",
-     "textimg": true
-    },
-    {
-     "line": "Gukesh said the two players",
-     "query": "chess board pieces",
-     "need": [
-      "chess"
+      "cricket",
+      "stadium"
      ]
     }
    ]
@@ -809,6 +1227,132 @@
    "sources_checked": "ANI, IANS, India TV, myKhel"
   },
   {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Geneva, Switzerland",
+   "headline": "Gukesh and Sindarov level at 2-2 after four games",
+   "headline_spoken": "World chess champion Gukesh and challenger Javokhir Sindarov are level at two points each after four games of their title match.",
+   "stat": "2-2",
+   "stat_label": "score after four games",
+   "icon": "globe",
+   "facts": [
+    "Game four drawn in 34 moves",
+    "Gukesh pressed with white; Sindarov defended well",
+    "Ten games left in the 14-game match"
+   ],
+   "body": "The world chess championship is wide open. India's world champion Gukesh Dommaraju and Uzbek challenger Javokhir Sindarov drew game four, leaving the score at two points each. Playing with the white pieces, Gukesh sprang an early surprise and kept up the pressure. Sindarov defended accurately, and the game ended in a draw after thirty-four moves. Ten games remain in the fourteen-game match.",
+   "sources_checked": "FIDE (X), ESPN, Chess.com, The Guardian, ANI",
+   "image_query": "chess board pieces",
+   "image_queries": [
+    "chess board pieces",
+    "chess pieces close up"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The world chess championship",
+     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "India's world champion Gukesh",
+     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Playing with the white",
+     "query": "chess board pieces",
+     "need": [
+      "chess",
+      "board"
+     ]
+    },
+    {
+     "line": "Sindarov defended accurately, and",
+     "query": "chess pieces close up",
+     "need": [
+      "chess",
+      "pieces"
+     ]
+    },
+    {
+     "line": "Ten games remain in",
+     "query": "chess clock",
+     "need": [
+      "chess",
+      "clock"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "CINEMA",
+   "section": "Cinema News",
+   "place": "Mumbai",
+   "headline": "Ramayana crosses 1,800 crore rupees worldwide",
+   "headline_spoken": "Nitesh Tiwari's Ramayana has crossed one thousand eight hundred crore rupees worldwide, one of the biggest totals ever for an Indian film.",
+   "stat": "₹1,800cr",
+   "stat_label": "worldwide gross in 24 days",
+   "icon": "globe",
+   "facts": [
+    "Ramayana passes Rs 1,800 crore worldwide in 24 days",
+    "Crossed Rs 1,000 crore net in India on day 23",
+    "Now among the top three Indian films of all time"
+   ],
+   "body": "Ramayana is rewriting the box office record book. Nitesh Tiwari's film, starring Ranbir Kapoor, Yash and Sai Pallavi, has crossed one thousand eight hundred crore rupees worldwide in twenty-four days. In India it has crossed one thousand crore rupees net, only the fourth Indian film to do so. That puts it among the three biggest Indian films ever, past Baahubali Two. The film opened in cinemas on November fifth.",
+   "sources_checked": "ETV Bharat, DNA India, Sacnilk tracking, Pragativadi, The Week",
+   "image_query": "cinema theatre audience",
+   "image_queries": [
+    "cinema theatre audience",
+    "film reel projector"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ramayana is rewriting the",
+     "query": "cinema theatre audience",
+     "need": [
+      "cinema",
+      "audience",
+      "theatre"
+     ]
+    },
+    {
+     "line": "Nitesh Tiwari's film, starring",
+     "query": "movie theater seats",
+     "need": [
+      "cinema",
+      "theater"
+     ]
+    },
+    {
+     "line": "In India it has",
+     "query": "film reel projector",
+     "need": [
+      "film",
+      "projector"
+     ]
+    },
+    {
+     "line": "That puts it among",
+     "query": "popcorn cinema",
+     "need": [
+      "popcorn",
+      "cinema"
+     ]
+    },
+    {
+     "line": "The film opened on",
+     "query": "indian cinema hall",
+     "need": [
+      "cinema",
+      "india"
+     ]
+    }
+   ],
+   "no_official": "No official handle for the film or its producers found posting box-office cards for 25–29 Nov; neutral cinema-hall shots used (no film stills)."
+  },
+  {
    "section": "Cinema News",
    "tag": "CINEMA",
    "place": "Goa",
@@ -860,55 +1404,61 @@
    "sources_checked": "PIB India (X), Variety, Onmanorama, ETV Bharat"
   },
   {
-   "section": "Tech News",
    "tag": "TECH",
-   "place": "Washington",
-   "headline": "US approves SpaceX plan for one million AI satellites",
-   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
-   "stat": "1 mn",
-   "stat_label": "satellites approved for AI computing",
+   "section": "Tech News",
+   "place": "New Delhi",
+   "headline": "India launches Chariot-1 AI models for Indian languages",
+   "headline_spoken": "India has launched Chariot-1, home-grown AI models for Indian languages, under the IndiaAI Mission.",
+   "stat": "11",
+   "stat_label": "Indian languages supported",
    "icon": "globe",
    "facts": [
-    "FCC gave SpaceX conditional approval on November 25",
-    "The Starmind satellites would run AI data centres",
-    "First satellite must be in orbit by November 2033"
+    "Chariot-1 language and voice models built in India",
+    "Launched by MeitY Secretary S Krishnan",
+    "Backed by the IndiaAI Mission"
    ],
-   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
-   "image_query": "rocket launch",
+   "body": "India has added another home-grown AI model to its line-up. The Chariot-1 models, built by Chariot Artificial Intelligence under the IndiaAI Mission, were launched at Bharat Mandapam in New Delhi. Electronics and IT Secretary S Krishnan unveiled them. The suite has a large language model and a text-to-speech model, both trained from scratch in India. They work across eleven Indian languages and are designed to run on modest computing power.",
+   "sources_checked": "PIB (MeitY), IndiaAI (X), The Tribune (ANI), Entrepreneur India, DD India",
+   "image_query": "computer code screen",
    "image_queries": [
-    "rocket launch",
-    "satellite space"
+    "computer code screen",
+    "data center servers"
    ],
-   "place_query": "",
+   "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "Could the next data",
-     "query": "satellite orbit",
+     "line": "India has added another",
+     "image": "https://pbs.twimg.com/media/HYCHriZbsAAXUD-?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The Chariot-1 models, built",
+     "image": "https://pbs.twimg.com/media/HX97JtJa8AAdZRN?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "Electronics and IT Secretary",
+     "image": "https://pbs.twimg.com/media/HYCHtBsbEAEKefX?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The suite has a",
+     "query": "computer code screen",
      "need": [
-      "satellite"
+      "code",
+      "computer",
+      "screen"
      ]
     },
     {
-     "line": "America's Federal",
-     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
-     "credit": "SpaceX (X)"
-    },
-    {
-     "line": "Supporters say",
-     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
-     "credit": "SpaceX (X)"
-    },
-    {
-     "line": "But the approval",
-     "query": "telescope stars",
+     "line": "They work across eleven",
+     "query": "data center servers",
      "need": [
-      "telescope",
-      "stars",
-      "astronomy"
+      "server",
+      "data"
      ]
     }
-   ],
-   "sources_checked": "TechCrunch, Jerusalem Post"
+   ]
   },
   {
    "tag": "TECH",
@@ -978,82 +1528,240 @@
    "no_official": "Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals."
   },
   {
-   "tag": "SCIENCE",
-   "section": "Science News",
-   "place": "Entebbe, Uganda",
-   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
-   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
-   "stat": "224",
-   "stat_label": "volunteers aged 1 to 65",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Washington",
+   "headline": "US approves SpaceX plan for one million AI satellites",
+   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
+   "stat": "1 mn",
+   "stat_label": "satellites approved for AI computing",
    "icon": "globe",
    "facts": [
-    "First mRNA Ebola vaccine trial on African soil",
-    "Targets the Bundibugyo strain of the virus",
-    "First test of this vaccine in children from age one"
+    "FCC gave SpaceX conditional approval on November 25",
+    "The Starmind satellites would run AI data centres",
+    "First satellite must be in orbit by November 2033"
    ],
-   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
-   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
-   "image_query": "laboratory scientist vaccine",
+   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
+   "image_query": "rocket launch",
    "image_queries": [
-    "laboratory scientist vaccine",
-    "vaccine vial syringe"
+    "rocket launch",
+    "satellite space"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "Here is a science story",
-     "query": "students science classroom",
+     "line": "Could the next data",
+     "query": "satellite orbit",
      "need": [
-      "student",
-      "classroom",
-      "science"
+      "satellite"
      ]
     },
     {
-     "line": "Uganda has started Africa's first",
-     "query": "vaccine vial syringe",
-     "need": [
-      "vaccine",
-      "syringe",
-      "vial"
-     ]
+     "line": "America's Federal",
+     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
+     "credit": "SpaceX (X)"
     },
     {
-     "line": "An mRNA vaccine carries",
-     "query": "dna molecule animation",
-     "need": [
-      "dna",
-      "molecule",
-      "cell"
-     ]
+     "line": "Supporters say",
+     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
+     "credit": "SpaceX (X)"
     },
     {
-     "line": "This vaccine targets the Bundibugyo",
-     "query": "laboratory scientist microscope",
+     "line": "But the approval",
+     "query": "telescope stars",
      "need": [
-      "laboratory",
-      "scientist",
-      "microscope"
-     ]
-    },
-    {
-     "line": "The Uganda Virus Research Institute",
-     "query": "doctor vaccination arm",
-     "need": [
-      "vaccin",
-      "injection"
-     ]
-    },
-    {
-     "line": "It is the first time",
-     "query": "african children smiling",
-     "need": [
-      "children",
-      "child"
+      "telescope",
+      "stars",
+      "astronomy"
      ]
     }
    ],
-   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
+   "sources_checked": "TechCrunch, Jerusalem Post"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Beijing",
+   "headline": "New US computing rules slow Chinese AI models",
+   "headline_spoken": "New US computing rules are slowing the release of Chinese AI models.",
+   "stat": "750",
+   "stat_label": "H100-class chips licence threshold",
+   "icon": "globe",
+   "facts": [
+    "A US rule now needs licences for big overseas computing",
+    "Z.ai's GLM-5.5 model missed its November launch",
+    "The release may slip into 2027"
+   ],
+   "body": "The global race in artificial intelligence just got harder for Chinese developers. A new US rule, in force since November nineteenth, requires licences for large overseas computing arrangements, roughly above the power of seven hundred and fifty advanced Nvidia chips. Chinese labs have been renting such capacity abroad. Z dot ai's next major model, GLM five point five, has missed its November launch and could slip into 2027.",
+   "image_query": "computer chip",
+   "image_queries": [
+    "computer chip",
+    "data center servers"
+   ],
+   "place_query": "Shanghai city",
+   "shots": [
+    {
+     "line": "The global race",
+     "query": "artificial intelligence computer",
+     "need": [
+      "computer",
+      "technology",
+      "ai"
+     ]
+    },
+    {
+     "line": "A new US rule",
+     "query": "computer chip",
+     "need": [
+      "chip",
+      "processor",
+      "circuit"
+     ]
+    },
+    {
+     "line": "Chinese labs have",
+     "query": "data center server",
+     "need": [
+      "server",
+      "data center"
+     ]
+    },
+    {
+     "line": "Z dot ai's next major",
+     "query": "beijing city",
+     "need": [
+      "beijing",
+      "china"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters via AI Affairs, Distill Intelligence",
+   "no_official": "No official picture from the US Commerce Department or Z.ai of this rule; stock chips/servers/Beijing kept."
+  },
+  {
+   "tag": "EDUCATION",
+   "section": "Education News",
+   "place": "Chennai, Tamil Nadu",
+   "headline": "IIT Madras brings in six-month internships for B.Tech",
+   "headline_spoken": "IIT Madras will give its B.Tech students six-month internships from January 2027, instead of the usual two months.",
+   "stat": "6",
+   "stat_label": "months of internship",
+   "icon": "globe",
+   "facts": [
+    "B.Tech students get six months in industry",
+    "Starts January 2027, in the sixth semester",
+    "Aim: real projects and more job offers"
+   ],
+   "body": "Here is news for engineering students. IIT Madras is replacing the usual two-month summer internship with a six-month internship for its B.Tech students. It starts in January 2027, in the sixth semester, for students who joined in 2024 and later. Longer stints let students work on real projects and learn how companies work. The institute hopes it will also bring more pre-placement job offers.",
+   "sources_checked": "IIT Madras (X), NewsBytes, Careers360, Education Times, BozokMedia",
+   "image_query": "indian engineering students",
+   "image_queries": [
+    "indian engineering students",
+    "students working laptops office"
+   ],
+   "place_query": "chennai city",
+   "shots": [
+    {
+     "line": "Here is news for",
+     "query": "indian engineering students",
+     "need": [
+      "students",
+      "india",
+      "engineering"
+     ]
+    },
+    {
+     "line": "IIT Madras is replacing",
+     "query": "university campus india",
+     "need": [
+      "campus",
+      "university"
+     ]
+    },
+    {
+     "line": "It starts in January",
+     "query": "students working laptops office",
+     "need": [
+      "office",
+      "students",
+      "laptop"
+     ]
+    },
+    {
+     "line": "Longer stints let students",
+     "query": "young engineers factory",
+     "need": [
+      "engineer",
+      "factory"
+     ]
+    },
+    {
+     "line": "The institute hopes it",
+     "query": "job interview handshake",
+     "need": [
+      "interview",
+      "handshake"
+     ]
+    }
+   ],
+   "no_official": "@iitmadras announced it on X (status 2126263198118764992) without a photo; stock student/campus shots used."
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Bengaluru, Pune and Delhi NCR",
+   "headline": "Three Indian scientists win Tata Transformation Prize",
+   "headline_spoken": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize, two crore rupees each, for work on farming, cleaner industry and healing wounds.",
+   "stat": "₹2cr",
+   "stat_label": "prize for each winner",
+   "icon": "globe",
+   "facts": [
+    "IISc's plasma-activated water could replace some fertiliser",
+    "CSIR-NCL's process cuts solvent use in factories",
+    "Shiv Nadar's stem-cell work targets diabetic wounds"
+   ],
+   "body": "Three Indian scientists have been honoured for research that could change daily life. Professor Lakshminarayana Rao of the Indian Institute of Science is making nitrogen-rich water from air, water and electricity, a cleaner alternative to fertiliser. Doctor Amol Kulkarni of CSIR-National Chemical Laboratory in Pune is helping factories cut harmful solvents. Doctor Colin Jamora of Shiv Nadar University is using stem cells from hair follicles to heal diabetic foot wounds. Each wins two crore rupees to take the work from the lab to the real world.",
+   "sources_checked": "New York Academy of Sciences (X), IISc (X), CSIR-NCL (X), BioSpectrum, Adda247",
+   "image_query": "science laboratory india",
+   "image_queries": [
+    "science laboratory india",
+    "farm irrigation india"
+   ],
+   "place_query": "Bangalore city skyline",
+   "shots": [
+    {
+     "line": "Three Indian scientists have",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Professor Lakshminarayana Rao of",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Amol Kulkarni of",
+     "image": "https://pbs.twimg.com/media/HX3dhe-a8AAZqnB?format=jpg&name=large",
+     "credit": "CSIR-NCL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Colin Jamora of",
+     "image": "https://pbs.twimg.com/media/HX0o5SeWMAE1CqL?format=jpg&name=large",
+     "credit": "New York Academy of Sciences (X)",
+     "textimg": true
+    },
+    {
+     "line": "Each wins two crore",
+     "query": "science laboratory india",
+     "need": [
+      "laboratory",
+      "science"
+     ]
+    }
+   ]
   }
  ]
 }
