@@ -61,11 +61,8 @@
     },
     {
      "line": "Leader of the Opposition",
-     "query": "indian parliament building",
-     "need": [
-      "parliament",
-      "india"
-     ]
+     "image": "https://pbs.twimg.com/media/HYODds4awAACUSx.jpg?name=large",
+     "credit": "Rahul Gandhi (X)"
     },
     {
      "line": "Parliament sits from Monday",
@@ -101,13 +98,8 @@
    "shots": [
     {
      "line": "The Karthigai Deepam was lit",
-     "query": "karthigai deepam lamp hill",
-     "need": [
-      "deepam",
-      "karthigai",
-      "diya",
-      "lamp"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126663963496812545/vid/avc1/1280x720/ioofy6VHRp6saLFP.mp4",
+     "credit": "G Kishan Reddy, Union Minister (X)"
     },
     {
      "line": "Two retired judges appointed",
@@ -130,15 +122,11 @@
     },
     {
      "line": "For devotees who had sought",
-     "query": "madurai meenakshi temple tower",
-     "need": [
-      "madurai",
-      "meenakshi"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126642496147226624/vid/avc1/432x768/eg50oRICvxQk0V0L.mp4",
+     "credit": "Nirmala Sitharaman, Union Minister (X)"
     }
    ],
-   "icon": "globe",
-   "no_official": "No government, temple (HR&CE), Tamil Nadu police, CRPF or minister account posted the 28 Nov lighting; only news channels and a party account did (not allowed). CRPF file photo used for the CRPF line."
+   "icon": "globe"
   },
   {
    "section": "National News",
@@ -224,12 +212,9 @@
    "place_query": "sikkim mountains",
    "shots": [
     {
-     "line": "Sikkim has moved a",
-     "query": "railway tunnel construction",
-     "need": [
-      "tunnel",
-      "construction"
-     ]
+     "line": "Sikkim has moved",
+     "image": "https://pbs.twimg.com/media/HYQzTttaYAAJQnd.jpg?name=large",
+     "credit": "Ministry of Railways (X)"
     },
     {
      "line": "Indian Railways has broken",
@@ -265,8 +250,7 @@
       "track"
      ]
     }
-   ],
-   "no_official": "Checked Ministry of Railways (@RailMinIndia), NF Railway and the Railway Minister on X for 27–29 Nov: no post with this tunnel's photos found; stock tunnel/mountain shots used."
+   ]
   },
   {
    "tag": "NATIONAL",
@@ -605,27 +589,19 @@
     },
     {
      "line": "A magnitude five quake",
-     "query": "manhattan beach california",
-     "need": [
-      "beach",
-      "california",
-      "pier"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOs7IpacAALbzY.jpg?name=large",
+     "credit": "Cal OES (X)"
     },
     {
      "line": "More than forty aftershocks",
-     "query": "seismograph earthquake",
-     "need": [
-      "seismograph",
-      "earthquake"
-     ]
+     "image": "https://pbs.twimg.com/media/HYPNAZ6bMAAN2Is.jpg?name=large",
+     "credit": "Cal OES (X)"
     },
     {
      "line": "Windows shattered in a",
-     "query": "airport terminal",
+     "query": "los angeles international airport",
      "need": [
-      "airport",
-      "terminal"
+      "airport"
      ]
     },
     {
@@ -637,7 +613,7 @@
      ]
     }
    ],
-   "no_official": "USGS (@USGS_Quakes) and LAFD (@LAFD) posted text-only alerts (M 5.0 and M 4.5, 6 km WSW of Manhattan Beach) with no photo; stock city/seismograph shots used."
+   "no_official": "Cal OES alert cards used for the quake lines; LAFD, LAX and the mayor posted no photos of the quake."
   },
   {
    "tag": "INTERNATIONAL",
@@ -672,26 +648,18 @@
     },
     {
      "line": "Caretaker Prime Minister Benjamin",
-     "query": "knesset israel parliament",
-     "need": [
-      "knesset",
-      "parliament"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2125641575392808960/vid/avc1/1280x720/M8dU_Cl6ZsUpIh-Q.mp4",
+     "credit": "Benjamin Netanyahu (X) • File video"
     },
     {
      "line": "Eisenkot, who already has",
-     "query": "knesset jerusalem",
-     "need": [
-      "knesset"
-     ]
+     "image": "https://pbs.twimg.com/media/HXkmk8YXAAAZyl3.jpg?name=large",
+     "credit": "Gadi Eisenkot (X) • File photo"
     },
     {
      "line": "The two sides agreed",
-     "query": "jerusalem city view",
-     "need": [
-      "jerusalem",
-      "city"
-     ]
+     "image": "https://pbs.twimg.com/media/HXtpxd2WIAAjz6h.jpg?name=large",
+     "credit": "Gadi Eisenkot (X) • File photo"
     },
     {
      "line": "Opposition leaders Yair Lapid",
@@ -702,7 +670,7 @@
      ]
     }
    ],
-   "no_official": "Netanyahu's offer on @netanyahu was text only; no official photo of the talks yet; stock Jerusalem/Knesset shots used."
+   "no_official": "Netanyahu and Eisenkot shown from their own X accounts; Yair Lapid and Yair Golan posted no usable photo in the last week – Knesset stock on their line."
   },
   {
    "tag": "INTERNATIONAL",
@@ -874,22 +842,14 @@
      ]
     },
     {
-     "line": "Prime Minister Pedro Sanchez called",
-     "query": "madrid spain parliament building",
-     "need": [
-      "madrid",
-      "spain"
-     ],
-     "place": true
+     "line": "Prime Minister Pedro Sanchez",
+     "image": "https://video.twimg.com/amplify_video/2126437043173543936/vid/avc1/1920x1080/7qlH013cncXQNHuu.mp4",
+     "credit": "Pedro Sánchez (X)"
     },
     {
      "line": "Voters will fill all",
-     "query": "people voting polling station",
-     "need": [
-      "vote",
-      "voting",
-      "ballot"
-     ]
+     "image": "https://pbs.twimg.com/media/HYNvzoIXIAANeSA.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
     },
     {
      "line": "Most opinion polls put",
@@ -901,15 +861,11 @@
     },
     {
      "line": "Polls close at eight",
-     "query": "madrid city night",
-     "need": [
-      "madrid",
-      "night"
-     ],
-     "place": true
+     "image": "https://pbs.twimg.com/media/HYNv095W8AEg1OM.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
     }
    ],
-   "no_official": "Spanish government and Junta Electoral Central accounts had no election-day picture at writing time; stock Madrid and voting visuals."
+   "no_official": "Sánchez and the Interior Ministry's election centre from their own X accounts; Feijóo's recent posts had no clear photo of him – Madrid stock on his line."
   },
   {
    "tag": "INTERNATIONAL",
@@ -970,11 +926,8 @@
     },
     {
      "line": "The attacks came as",
-     "query": "candles memorial",
-     "need": [
-      "candle",
-      "memorial"
-     ]
+     "image": "https://pbs.twimg.com/media/HYNvk8CWkAAPfo5.jpg?name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
     }
    ],
    "no_official": "Ukraine Air Force (@KpsZSU) posted no photos for 28–29 Nov; stock Kyiv/memorial shots used."
@@ -1275,28 +1228,28 @@
    "shots": [
     {
      "line": "India's best-known motorcycle maker",
-     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/top-banner/new/himalayan-750-poster.jpg",
-     "credit": "Photo: Royal Enfield (official website)"
+     "image": "https://video.twimg.com/amplify_video/2117598691414724608/vid/avc1/1666x1080/brkplkg6HIee6hCQ.mp4",
+     "credit": "Royal Enfield (X)"
     },
     {
      "line": "Royal Enfield launched the",
-     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/book-a-test-ride.mp4",
-     "credit": "Video: Royal Enfield (official website)"
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/top-banner/new/himalayan-750-poster.jpg",
+     "credit": "Royal Enfield (official website)"
     },
     {
      "line": "It is the company's",
      "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/specifications/new/engine.jpg",
-     "credit": "Photo: Royal Enfield (official website)"
+     "credit": "Royal Enfield (official website)"
     },
     {
      "line": "The adventure tourer comes",
-     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/gallery/desktop/gallery-1.jpeg",
-     "credit": "Photo: Royal Enfield (official website)"
+     "image": "https://video.twimg.com/amplify_video/2118231478396153856/vid/avc1/1480x1080/rpBssl7Vm6AL12m_.mp4",
+     "credit": "Royal Enfield (X)"
     },
     {
      "line": "Bookings across India open",
-     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/specifications/new/wheels-new.jpg",
-     "credit": "Photo: Royal Enfield (official website)"
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/gallery/desktop/gallery-1.jpeg",
+     "credit": "Royal Enfield (official website)"
     }
    ]
   },

@@ -18,6 +18,12 @@ SPOKEN = [
     (r"\bCM\b", "Chief Minister"), (r"\bPM\b", "Prime Minister"), (r"\bISRO\b", "Isro"), (r"\bNASA\b", "Nasa"),
     (r"\bT20I?\b", "T-twenty"), (r"\bODI\b", "O D I"), (r"\bIST\b", "I S T"), (r"\s*[–—]\s*", ", "),
 ]
+# Vijay, 29 Nov 09:17 / 09:28: "the word LIVE is pronounced as LIV. Correct it asap" – the broadcast word (live news,
+# watch us live, LIVE 24x7) must sound like "lyve". The verb (people live, to live, who live) keeps its own sound.
+_VERB_BEFORE = (r"(?<!\bwe )(?<!\bthey )(?<!\byou )(?<!\bi )(?<!\bto )(?<!\bwho )(?<!\bpeople )(?<!\bfamilies )"
+                r"(?<!\bresidents )(?<!\bcan )(?<!\bwill )(?<!\bcould )(?<!\bwould )(?<!\bmust )(?<!\bshould )"
+                r"(?<!\bstill )(?<!\bthat )(?<!\bwhich )(?<!\bmillions )(?<!\bcrore )(?<!\blakh )(?<!\bthousands )")
+SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):

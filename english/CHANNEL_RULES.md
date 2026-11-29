@@ -79,6 +79,8 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - The outro says "Keep watching Vijay News" once.
 - **Say and show "Vijay News", never "Vijay News English"** (Vijay, 29 Nov: "dont say 'Vijay news english' just say 'Vijay News'" – news, promos, Shorts, cards). The gold ENGLISH edition tag under the logo and the handle @VijayNewsEnglish stay as they are.
 - Every word Vijay reports as mispronounced gets a permanent fix the same day (`tts.normalize`) and is listed here.
+  - **live** (broadcast sense: live news, watch us live, LIVE 24x7) → said "lyve", never "liv" (Vijay, 29 Nov 09:17/09:28). The verb (people live, to live) is left as it is.
+- **No audio cut or overlap at the joins** (Vijay, 29 Nov 09:17): every file in the stream loop ends its sound exactly with its last frame (short fade, `_end_fade`); the outro ends exactly where the end-card signature starts; the presenter closer is cut in at the exact end-card frame (no 2-second rounding); inserted clips have sound and picture forced to the same length.
 
 ## 4. Content: India-level national + international
 - **Bulletin length 25–30 minutes, about 26 stories:** 6 national, 6 international, 3 business/markets, 3 sport, 2 cinema, 4 tech (AI, digital platforms, IT/startups, gadgets), **1–2 education & science** (tag `EDUCATION` or `SCIENCE`), 1 viral people story (last).

@@ -182,12 +182,13 @@ def main(out):
             if not puck: synth(line, wav)
             if os.path.exists(wav): put(load(wav), t + 0.8, 1.0)
         t += d
-    put(outro, base_total - 7.0, 0.8)
+    put(outro, base_total - len(outro) / SR, 0.8)   # ends exactly where the end card's signature starts (was 0.5 s overlap)
     if CR:   # "A VIJAY MELPAL PRODUCTION" with the brand signature + bed, slightly higher (Vijay, 29 Nov 07:59)
         sg = load(sig_p); put(sg, base_total, mb.CREDIT_SIG_GAIN)
         n = len(sg)   # the promo's bed (0.22) already runs under the card – lift it to the card's bed level
         put(np.tile(bed, (n // len(bed) + 1, 1))[:n], base_total, max(0.0, mb.CREDIT_BED_GAIN - 0.22))
     mix /= max(1.0, np.abs(mix).max() / 0.95)
+    mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
     bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.wordmark(90); WMS = brand.wordmark(46, kn=False)
@@ -308,10 +309,14 @@ def main(out):
     ow = os.path.join(HERE, "branding", "office_walkthrough_en.mp4")
     if CR and os.path.exists(ow):
         cut = base_total; tmp = out[:-4] + "_ow.mp4"
+        # Vijay, 29 Nov: sound and picture of the walkthrough forced to the SAME length, or the end card's sound
+        # drifts and the promo's audio runs into the next file of the stream loop (overlap / cut)
+        owd = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=duration",
+                                    "-of", "csv=p=0", ow], capture_output=True, text=True).stdout.strip() or 0)
         r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-i", ow, "-filter_complex",
             f"[0:v]trim=0:{cut},setpts=PTS-STARTPTS[v1];[0:a]atrim=0:{cut},asetpts=PTS-STARTPTS,afade=t=out:st={cut - 0.3}:d=0.3[a1];"
-            f"[1:v]fps={FPS},scale={W}:{H},setsar=1,setpts=PTS-STARTPTS[v2];[1:a]aresample=44100,loudnorm=I=-16:TP=-1.5,asetpts=PTS-STARTPTS[a2];"
-            f"[0:v]trim={cut},setpts=PTS-STARTPTS[v3];[0:a]atrim={cut},asetpts=PTS-STARTPTS,afade=t=in:d=0.2[a3];"
+            f"[1:v]fps={FPS},scale={W}:{H},setsar=1,trim=0:{owd},setpts=PTS-STARTPTS[v2];[1:a]aresample=44100,loudnorm=I=-16:TP=-1.5,apad,atrim=0:{owd},afade=t=out:st={max(0, owd - 0.25)}:d=0.25,asetpts=PTS-STARTPTS[a2];"
+            f"[0:v]trim={cut}:{total},setpts=PTS-STARTPTS[v3];[0:a]apad,atrim={cut}:{total},asetpts=PTS-STARTPTS,afade=t=in:d=0.2,afade=t=out:st={max(0, total - cut - 0.35)}:d=0.35[a3];"
             "[v1][a1][v2][a2][v3][a3]concat=n=3:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
             "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", *mb.vrate(),
             "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", tmp])

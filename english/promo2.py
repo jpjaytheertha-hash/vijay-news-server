@@ -77,6 +77,7 @@ def main(out):
         i = int((t + 0.15) * SR); j = min(len(mix), i + len(v)); mix[i:j] += v[:j - i] * 1.35
         t += d
     mix /= max(1.0, np.abs(mix).max() / 0.95)
+    mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
     LOGO = brand.mark(240); WM = brand.wordmark(90)

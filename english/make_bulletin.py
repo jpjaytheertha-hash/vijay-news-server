@@ -267,7 +267,15 @@ def paste_clip(fr, im, cx, bottom):
         fr.alpha_composite(im.crop((sx0, sy0, sx0 + x1 - max(0, x0), sy0 + y1 - max(0, y0))), (max(0, x0), max(0, y0)))
 
 # Vijay, 29 Nov 07:59: "for 'A vijay melpal production' add the brand BGM with slightly high volume"
-CREDIT_SIG_GAIN = float(os.environ.get("VN_CREDIT_SIG", "1.35"))   # audio2/signature.wav (was 1.0)
+def _end_fade(mix, total, sr, fin=0.03, fout=0.35):
+    """Vijay, 29 Nov: no audio cut or click where one file ends and the next starts in the stream loop – the sound
+    stops with the picture: tiny fade-in, short fade-out ending exactly at the last frame, silence after it."""
+    e = min(len(mix), int(total * sr)); a = int(fin * sr); b = min(e, int(fout * sr))
+    if a: mix[:a] *= np.linspace(0, 1, a)[:, None]
+    if b: mix[e - b:e] *= np.linspace(1, 0, b)[:, None]
+    mix[e:] = 0
+
+CREDIT_SIG_GAIN =float(os.environ.get("VN_CREDIT_SIG", "1.35"))   # audio2/signature.wav (was 1.0)
 CREDIT_BED_GAIN = float(os.environ.get("VN_CREDIT_BED", "0.30"))   # audio2/bed.wav under the card
 
 def build_credit():
@@ -473,7 +481,8 @@ def main(cfg_path, out_mp4):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
             put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
-    put(outro_m, CLOSE[1] + CLOSE[2] - 7.0, 0.9)
+    # the outro (7.5 s) ends exactly where the end card's signature starts – it used to run 0.5 s into it (overlap)
+    put(outro_m, CLOSE[1] + CLOSE[2] - len(outro_m) / SR, 0.9)
     for kind, st, ln, d in tl:
         if kind == "credit":   # Vijay, 29 Nov 07:59: brand BGM under "A VIJAY MELPAL PRODUCTION", slightly higher
             put(sig_m, st, CREDIT_SIG_GAIN)
@@ -484,6 +493,7 @@ def main(cfg_path, out_mp4):
             del t_voice[k]
     for k, st in t_voice.items(): put(voices[k], st, 0.0 if os.environ.get("VN_NOVOICE") else float(os.environ.get("VN_VOICE_GAIN", "1.3")))   # Vijay, 27 Nov: "keep announcements slightly high"
     mix /= max(1.0, np.abs(mix).max() / 0.95)
+    _end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
 
     # ------------------------------------------------ graphics
@@ -1108,17 +1118,26 @@ def add_opener(out_mp4, work):
                                           capture_output=True, text=True).stdout.strip() or 0) if os.path.exists(sig) else 0.0
         if cl and credit_len > 0:
             # body (copied) up to the end card, then the closer, then the end card (re-encoded, same format)
-            t_cr = math.floor((total - credit_len) / 2.0) * 2.0   # on a keyframe (GOP = 50 frames = 2 s) → clean join
-            body = out_mp4 + ".body.mp4"; tail = out_mp4 + ".credit.mp4"; ce = os.path.join(work, "closer_enc.mp4")
+            # Vijay, 29 Nov 09:17: "the promo audio gets cut in some places at the end. And overlaps some places".
+            # The end card used to start on the keyframe BEFORE it (rounded down to 2 s): up to 2 s of the outro was cut
+            # before the closer and then played again after it, over the end card. Now: body copied up to that keyframe,
+            # the few frames up to the EXACT end-card start re-encoded (outro fades out cleanly), then closer, then card.
+            t_card = total - credit_len
+            t_cr = math.floor(t_card / 2.0) * 2.0   # keyframe (GOP = 50 frames = 2 s) → clean copy join
+            body = out_mp4 + ".body.mp4"; mid = out_mp4 + ".mid.mp4"; tail = out_mp4 + ".credit.mp4"; ce = os.path.join(work, "closer_enc.mp4")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-t", str(t_cr - cut),
                             "-c", "copy", "-movflags", "+faststart", body], check=True)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t_cr), "-i", out_mp4,
-                            "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
-                            *vrate(), "-r", str(FPS), "-pix_fmt", "yuv420p",
-                            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", tail], check=True)
+            def reenc(a, b, dst, af):
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.3f}", "-i", out_mp4, *(["-t", f"{b - a:.3f}"] if b else []),
+                                "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
+                                *vrate(), "-r", str(FPS), "-pix_fmt", "yuv420p", "-af", af,
+                                "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", dst], check=True)
+            if t_card - t_cr > 0.04:
+                reenc(t_cr, t_card, mid, "afade=t=out:st=%.3f:d=%.3f" % (max(0.0, t_card - t_cr - 0.35), min(0.35, t_card - t_cr)))
+            reenc(t_card, None, tail, "afade=t=in:d=0.05")
             enc(cl, ce)
-            parts += [body, ce, tail]
-            tmp = [body, tail]
+            parts += [body] + ([mid] if os.path.exists(mid) and t_card - t_cr > 0.04 else []) + [ce, tail]
+            tmp = [body, mid, tail]
         else:
             body = out_mp4
             if cut > 0:
