@@ -551,10 +551,11 @@
     },
     {
      "line": "Eisenkot, who already has",
-     "query": "politicians meeting table",
+     "query": "conference room meeting people",
      "need": [
+      "conference",
       "meeting",
-      "politics"
+      "people"
      ]
     },
     {
@@ -1038,9 +1039,10 @@
     },
     {
      "line": "For large transfers, a",
-     "query": "family elderly phone",
+     "query": "man using smartphone banking app",
      "need": [
-      "family",
+      "smartphone",
+      "man",
       "phone"
      ]
     },
