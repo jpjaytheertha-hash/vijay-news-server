@@ -31,7 +31,7 @@ jobs:
         working-directory: english
     env:
       TZ: Asia/Kolkata
-      VN_TTS: auto
+      VN_TTS: edge   # Vijay chose Neerja for the bulletin (28 Nov); GEMINI_EN_KEY (added 29 Nov) is for the Earthen Hues wish voice only, until he says otherwise
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
       VN_VBITRATE: '12000'   # constant 12 Mbps: sharper video + keeps the free Oracle stream server from looking idle
       GH_TOKEN: ${{ github.token }}
