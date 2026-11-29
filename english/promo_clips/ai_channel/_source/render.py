@@ -490,7 +490,7 @@ def make_audio(tl, total, path):
     mix = np.zeros((int((total + 1) * SRc), 2), np.float32)
     def put(sig_, at, g):
         i = max(0, int(at * SRc)); j = min(len(mix), i + len(sig_)); mix[i:j] += sig_[:j - i] * g
-    nb = int(card_t0 * SRc)
+    nb = int(total * SRc)   # bed under the whole piece, end card included (like promo.py)
     b = np.tile(bed, (nb // len(bed) + 1, 1))[:nb]
     fade = np.minimum(1, (nb - np.arange(nb)) / (0.8 * SRc))[:, None]
     put(b * fade, 0, 0.22)
@@ -499,7 +499,10 @@ def make_audio(tl, total, path):
         if fn is not sc_endcard:
             put(sting, t0 - 0.65, 0.5)
     put(outro, card_t0 - len(outro) / SRc, 0.8)  # outro ends exactly where the end card starts (rule 2c)
-    put(sig, card_t0, 1.0)
+    # end card "slightly high volume" (Vijay 29 Nov 07:59): signature up + bed raised to 0.30 (CREDIT_BED_GAIN)
+    put(sig, card_t0, 0.55)  # tuned so the card sits ~+3 dB over the piece, as measured in the channel promo (−14.9 vs −18.2 dB); these promos have no voice, so 1.35 came out +6 dB
+    nc = int((total - card_t0) * SRc)
+    put(np.tile(bed, (nc // len(bed) + 1, 1))[:nc] * np.minimum(1, (nc - np.arange(nc)) / (0.8 * SRc))[:, None], card_t0, 0.30 - 0.22)
     mix = mix[:int(total * SRc)]
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     tmp = path + ".44k.wav"
