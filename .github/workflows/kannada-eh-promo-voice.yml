@@ -19,15 +19,16 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
-      - name: Sarvam Chaitra, one clip per line
-        env: { SARVAM: "${{ secrets.SARVAM_KEY }}" }
+      - name: Google Puck (male), one clip per line – Vijay 29 Nov 13:33 "the pronounciation is not right, use puck male voice"
+        env: { GEMINI: "${{ secrets.GEMINI_KEY }}" }
         run: |
-          umask 077; printf %s "$SARVAM" > ~/.vijaynews_sarvam_key
+          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
           mkdir -p ehkn
           python3 -c "
           import tts
-          for i, l in enumerate([x.strip() for x in open('voice/eh_promo_kn_lines.txt') if x.strip()], 1):
-              tts._sarvam(l, f'ehkn/ehkn_L{i:02d}.wav'); print(i, 'ok')
+          lines=[x.strip() for x in open('voice/eh_promo_kn_lines.txt') if x.strip()]
+          items=[(f'ehkn_L{i:02d}', l) for i, l in enumerate(lines, 1)]
+          tts.synth_batch(items, 'ehkn', groups=[[k for k, _ in items]]); print('puck ok', len(items))
           "
           for f in ehkn/*.wav; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done | tee ehkn/ehkn_durations.txt
           gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "voice clips" --latest=false

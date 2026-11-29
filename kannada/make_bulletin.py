@@ -420,7 +420,7 @@ def main(cfg_path, out_mp4):
     # Vijay, 29 Nov 11:11 ("do whatever you think is good"): Sarvam "Chaitra" is the Kannada voice – no daily cap
     # (Gemini TTS is capped at 100 requests/day even on the paid tier, shared with the English channel).
     # Order: Sarvam → Puck → Microsoft (last resort). VN_KN_VOICE=puck puts Puck first again.
-    if not has_clip and os.environ.get("VN_KN_VOICE", "sarvam") == "sarvam" and os.environ.get("VN_SARVAM", "1") == "1":
+    if not has_clip and os.environ.get("VN_KN_VOICE", "puck") == "sarvam" and os.environ.get("VN_SARVAM", "1") == "1":
         import tts as _t0
         if os.path.exists(_t0.SARVAM_KEYFILE):
             try:
@@ -439,7 +439,7 @@ def main(cfg_path, out_mp4):
                 if daily or attempt == 2:
                     break
                 import time; time.sleep(300)
-        if not batched and os.environ.get("VN_SARVAM", "1") == "1" and os.environ.get("VN_KN_VOICE", "sarvam") != "sarvam":
+        if not batched and os.environ.get("VN_SARVAM", "1") == "1" and os.environ.get("VN_KN_VOICE", "puck") != "sarvam":
             # Vijay, 29 Nov 10:12: Puck out of free quota → Sarvam "Chaitra" (human voice) for the WHOLE bulletin
             # instead of dropping stories or using the robotic Microsoft voice.
             import tts as _t
