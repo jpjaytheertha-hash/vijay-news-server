@@ -1,0 +1,2125 @@
+{
+ "channel": "Vijay News",
+ "channel_en": "VIJAY NEWS",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Sunday, 29 November 2026",
+ "intro": "Hello and welcome to Vijay News. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
+ "stories": [
+  {
+   "tag": "BREAKING",
+   "section": "Breaking News",
+   "place": "New Delhi",
+   "headline": "Lok Sabha to take up bill for 850 seats on Monday",
+   "headline_spoken": "The Lok Sabha will take up a constitution amendment bill on Monday that could raise its strength to as many as eight hundred and fifty seats.",
+   "stat": "850",
+   "stat_label": "proposed Lok Sabha seats",
+   "icon": "globe",
+   "facts": [
+    "Bill would raise Lok Sabha seats from 543 to up to 850",
+    "Up to 815 seats for states and 35 for Union Territories",
+    "DMK sticks with support despite Rahul Gandhi's appeal"
+   ],
+   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. On Sunday, Rahul Gandhi publicly appealed to DMK chief M K Stalin to oppose the bill, but Stalin reaffirmed his party's support, saying Tamil Nadu's share of seats is protected in writing. Parliament sits from Monday to Thursday.",
+   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook, Free Press Journal, The Week, The Statesman",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "indian voters queue"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "The biggest political debate",
+     "image": "https://pbs.twimg.com/media/HYOfL5eaEAAoutI?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Lok Sabha's business",
+     "image": "https://pbs.twimg.com/media/HYOfL5fb0AA0Boh?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
+     "textimg": true
+    },
+    {
+     "line": "It could raise the",
+     "query": "indian parliament building",
+     "need": [
+      "parliament",
+      "new delhi",
+      "india"
+     ]
+    },
+    {
+     "line": "The government links the",
+     "query": "women voters india",
+     "need": [
+      "women",
+      "india",
+      "vote"
+     ]
+    },
+    {
+     "line": "Leader of the Opposition",
+     "image": "https://pbs.twimg.com/media/HYODds4awAACUSx.jpg?name=large",
+     "credit": "Rahul Gandhi (X)"
+    },
+    {
+     "line": "Parliament sits from Monday",
+     "query": "parliament house india",
+     "need": [
+      "parliament",
+      "india"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National",
+   "place": "Madurai, Tamil Nadu",
+   "headline": "Karthigai Deepam lit atop Thiruparankundram hill after Supreme Court order",
+   "headline_spoken": "The Karthigai Deepam has been lit on the Deepathoon atop Thiruparankundram hill in Madurai, after a Supreme Court order.",
+   "stat": "5 PM",
+   "stat_label": "lamp lit on the Deepathoon",
+   "facts": [
+    "Lamp lit on the Deepathoon stone pillar at 5 pm on Saturday",
+    "Two Supreme Court-appointed retired judges supervised",
+    "Tight security by armed CRPF personnel"
+   ],
+   "body": "The Karthigai Deepam was lit on the Deepathoon, the stone pillar at the top of Thiruparankundram hill in Madurai, at five o'clock on Saturday evening. Two retired judges appointed by the Supreme Court supervised the lighting, as thousands of devotees watched under tight security by armed CRPF personnel. A day earlier, the Supreme Court had suspended the temple's board of trustees and ordered the lamp to be lit, after its earlier order for November twenty-fourth was not carried out. The court called that failure flagrant disobedience. For devotees who had sought this for years, the lighting marked the end of a long legal battle.",
+   "sources_checked": "ANI, Business Standard, The News Minute",
+   "image_query": "temple lamp india",
+   "image_queries": [
+    "madurai temple",
+    "oil lamp festival india"
+   ],
+   "place_query": "madurai",
+   "shots": [
+    {
+     "line": "The Karthigai Deepam was lit",
+     "image": "https://video.twimg.com/amplify_video/2126663963496812545/vid/avc1/1280x720/ioofy6VHRp6saLFP.mp4",
+     "credit": "G Kishan Reddy, Union Minister (X)"
+    },
+    {
+     "line": "Two retired judges appointed",
+     "image": "https://pbs.twimg.com/media/HMjmzi-a0AAuqqc?format=jpg&name=large",
+     "credit": "CRPF (X) • File photo"
+    },
+    {
+     "line": "A day earlier, the Supreme Court",
+     "query": "judge gavel court",
+     "need": [
+      "gavel"
+     ]
+    },
+    {
+     "line": "The court called that failure",
+     "query": "law books court gavel",
+     "need": [
+      "gavel",
+      "law"
+     ]
+    },
+    {
+     "line": "For devotees who had sought",
+     "image": "https://video.twimg.com/amplify_video/2126642496147226624/vid/avc1/432x768/eg50oRICvxQk0V0L.mp4",
+     "credit": "Nirmala Sitharaman, Union Minister (X)"
+    }
+   ],
+   "icon": "globe"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "India pledges 500,000 dollars to Indian Ocean grouping",
+   "headline_spoken": "India has announced a grant of five hundred thousand dollars for the Indian Ocean Rim Association.",
+   "stat": "$500K",
+   "stat_label": "India's grant to IORA",
+   "icon": "globe",
+   "facts": [
+    "India gives $500,000 to strengthen the 23-nation IORA",
+    "Two new IORA centres of excellence to be set up in India",
+    "Ministers adopt the Delhi Communique 2026"
+   ],
+   "body": "India has made a fresh commitment to its Indian Ocean neighbours. At the twenty-fifth meeting of the Indian Ocean Rim Association's ministers in New Delhi, India announced a grant of five hundred thousand dollars to strengthen the grouping. Prime Minister Narendra Modi met the foreign ministers and heads of delegation of all twenty-three member states. The members endorsed two Indian centres of excellence, an ocean science hub in Goa and a maritime law centre in Gujarat. They also adopted the Delhi Communique, calling for safe seas and free navigation. India chairs the grouping until 2027.",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "ocean cargo ship"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India has made a",
+     "image": "https://pbs.twimg.com/media/HYH8tksbEAA08rP?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "At the twenty-fifth meeting",
+     "image": "https://pbs.twimg.com/media/HYH8tk0bgAAVptg?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "Prime Minister Narendra Modi",
+     "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "The members endorsed two",
+     "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "They also adopted the",
+     "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)",
+     "textimg": true
+    },
+    {
+     "line": "India chairs the grouping",
+     "query": "indian ocean ship",
+     "need": [
+      "ocean",
+      "ship",
+      "sea"
+     ]
+    }
+   ],
+   "sources_checked": "MEA, Dr S Jaishankar (X), Xinhua, IANS via Menafn, Millennium Post"
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Sikkim and West Bengal",
+   "headline": "All 14 tunnels dug on Sikkim's first rail line",
+   "headline_spoken": "Digging is complete on all fourteen tunnels of the Sivok to Rangpo railway, Sikkim's first rail link.",
+   "stat": "14",
+   "stat_label": "tunnels completed",
+   "icon": "globe",
+   "facts": [
+    "Tunnel 10, the longest at 5.3 km, has broken through",
+    "All 14 tunnels on the Sivok-Rangpo line now excavated",
+    "Line will give Sikkim its first railway link"
+   ],
+   "body": "Sikkim has moved a big step closer to its first train. Indian Railways has broken through Tunnel Number Ten on the Sivok to Rangpo line, at five point three kilometres the longest on the route. With it, digging is complete on all fourteen tunnels of the project. The line runs about forty-five kilometres through Darjeeling and Kalimpong in West Bengal to Pakyong district in Sikkim, and around eighty-six percent of it is inside tunnels. Track laying and other finishing work come next.",
+   "sources_checked": "Ministry of Railways press note, News On AIR, Daily Pioneer, Argus",
+   "image_query": "railway tunnel construction",
+   "image_queries": [
+    "railway tunnel construction",
+    "himalaya mountain railway"
+   ],
+   "place_query": "sikkim mountains",
+   "shots": [
+    {
+     "line": "Sikkim has moved",
+     "image": "https://pbs.twimg.com/media/HYQzTttaYAAJQnd.jpg?name=large",
+     "credit": "Ministry of Railways (X)"
+    },
+    {
+     "line": "Indian Railways has broken",
+     "query": "railway tunnel mountain",
+     "need": [
+      "tunnel",
+      "railway"
+     ]
+    },
+    {
+     "line": "With it, digging is",
+     "query": "himalaya mountain railway",
+     "need": [
+      "mountain",
+      "railway",
+      "train"
+     ]
+    },
+    {
+     "line": "The line runs about",
+     "query": "sikkim mountains valley",
+     "need": [
+      "sikkim",
+      "mountain",
+      "himalaya"
+     ]
+    },
+    {
+     "line": "Track laying and other",
+     "query": "indian railway track work",
+     "need": [
+      "railway",
+      "track"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Farakka, West Bengal",
+   "headline": "Ganga water treaty with Bangladesh expires in two weeks",
+   "headline_spoken": "The Ganga water-sharing treaty between India and Bangladesh expires on December twelfth, and there is still no new agreement.",
+   "stat": "Dec 12",
+   "stat_label": "treaty expiry date",
+   "icon": "calendar",
+   "facts": [
+    "1996 treaty shares the Ganga's dry-season flow",
+    "It runs out on 12 December after thirty years",
+    "Bangladesh wants a guarantee clause in a new pact"
+   ],
+   "body": "A thirty-year-old agreement that decides how India and Bangladesh share the Ganga's water runs out in just two weeks. The treaty, signed in December nineteen ninety-six, divides the river's flow at the Farakka barrage during the dry months from January to May. It expires on December twelfth, and no timetable for a new agreement has been announced. Bangladesh says it wants a fresh treaty with a guarantee of its minimum share, while India's foreign ministry says talks continue through the Joint Rivers Commission. Millions of farmers and fishing families on both sides of the border depend on this water.",
+   "sources_checked": "The Tribune (ANI), The Week, ISAS (NUS), Outlook",
+   "image_query": "ganga river india",
+   "image_queries": [
+    "ganga river india",
+    "farakka barrage"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A thirty-year-old agreement",
+     "query": "ganga river india",
+     "need": [
+      "ganga",
+      "ganges",
+      "river"
+     ]
+    },
+    {
+     "line": "The treaty, signed in December",
+     "query": "river barrage dam gates",
+     "need": [
+      "barrage",
+      "dam"
+     ]
+    },
+    {
+     "line": "It expires on December twelfth",
+     "query": "ganges river boats",
+     "need": [
+      "river",
+      "boat"
+     ]
+    },
+    {
+     "line": "Bangladesh says it wants",
+     "query": "dhaka city bangladesh",
+     "need": [
+      "dhaka",
+      "bangladesh"
+     ],
+     "place": true
+    },
+    {
+     "line": "Millions of farmers",
+     "query": "indian farmer rice field",
+     "need": [
+      "farmer",
+      "paddy",
+      "rice",
+      "field"
+     ]
+    }
+   ],
+   "no_official": "MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "Dense fog alert for Delhi, Haryana and Punjab",
+   "headline_spoken": "The weather office has issued a dense fog alert for Delhi, Haryana, Punjab and Chandigarh this morning.",
+   "stat": "9°C",
+   "stat_label": "Delhi's minimum temperature",
+   "icon": "thermo",
+   "facts": [
+    "Dense fog warning for Delhi, Haryana, Punjab, Chandigarh",
+    "Delhi minimum near 9 degrees, maximum near 27",
+    "Rain likely in parts of south India"
+   ],
+   "body": "Winter is settling in across north India. The India Meteorological Department has warned of dense fog this morning in Delhi, Haryana, Punjab and Chandigarh, with low visibility on roads during the early hours. In Delhi, the minimum temperature is around nine degrees, rising to about twenty-seven by the afternoon under clear skies. Meanwhile, parts of south India could see rain. If you are driving early, use low-beam headlights, keep your distance and allow extra time.",
+   "sources_checked": "India.com, NewsBytes, Aaj Samaaj (IMD forecast)",
+   "image_query": "foggy road india",
+   "image_queries": [
+    "foggy road india",
+    "delhi winter morning"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Winter is settling in",
+     "query": "foggy morning india",
+     "need": [
+      "fog",
+      "mist"
+     ]
+    },
+    {
+     "line": "The India Meteorological Department",
+     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
+     "credit": "India Meteorological Department (X)"
+    },
+    {
+     "line": "In Delhi, the minimum temperature",
+     "query": "india gate delhi",
+     "need": [
+      "india gate"
+     ],
+     "place": true
+    },
+    {
+     "line": "Meanwhile, parts of south India",
+     "query": "rain india street",
+     "need": [
+      "rain"
+     ]
+    },
+    {
+     "line": "If you are driving early",
+     "query": "car headlights fog night",
+     "need": [
+      "fog",
+      "headlight"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "India and US close to a trade deal, says Piyush Goyal",
+   "headline_spoken": "Commerce Minister Piyush Goyal says the India-US trade deal is close to the finish line.",
+   "stat": "Close",
+   "stat_label": "stage of India-US trade talks",
+   "icon": "calendar",
+   "facts": [
+    "Goyal says the US trade deal is close to culmination",
+    "Talks aim to avoid higher US tariffs on Indian goods",
+    "Comments came after remarks by the US trade chief"
+   ],
+   "body": "A long-awaited trade deal between India and the United States may finally be near. Commerce and Industry Minister Piyush Goyal told an industry conference on Friday that the deal is close to culmination, and that the process which held it back is now taking shape. Both sides want to avoid higher American tariffs on Indian exports. For exporters of textiles, engineering goods and medicines, a deal could bring much-needed certainty.",
+   "image_query": "indian port containers",
+   "image_queries": [
+    "indian port containers",
+    "indian factory workers"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A long-awaited trade",
+     "query": "container port",
+     "need": [
+      "container",
+      "port"
+     ]
+    },
+    {
+     "line": "Commerce and Industry",
+     "image": "https://pbs.twimg.com/media/HYNOA_-bcAAJbTE?format=jpg&name=large",
+     "credit": "Piyush Goyal (X) • File photo"
+    },
+    {
+     "line": "Both sides want",
+     "query": "cargo ship containers",
+     "need": [
+      "container",
+      "cargo"
+     ]
+    },
+    {
+     "line": "For exporters of textiles",
+     "query": "textile factory",
+     "need": [
+      "textile",
+      "fabric",
+      "loom",
+      "sewing"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters, News India Times"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Aizawl, Mizoram",
+   "headline": "President Murmu begins a three-day visit to Mizoram",
+   "headline_spoken": "President Droupadi Murmu begins a three-day visit to Mizoram today.",
+   "stat": "3",
+   "stat_label": "days in Mizoram",
+   "icon": "calendar",
+   "facts": [
+    "President Murmu is in Mizoram from November 28 to 30",
+    "She is chief guest at the Mizoram University convocation",
+    "More than 11 state departments are coordinating arrangements"
+   ],
+   "body": "President Droupadi Murmu begins a three-day visit to Mizoram today. Her main engagement is the convocation of Mizoram University at Tanhril in Aizawl, where she is the chief guest. The state government says more than eleven departments are working together on security, traffic and protocol for the visit. For the students graduating this year, the ceremony brings the nation's highest office to their campus.",
+   "image_query": "aizawl mizoram",
+   "image_queries": [
+    "aizawl mizoram",
+    "university graduation ceremony india"
+   ],
+   "place_query": "aizawl mizoram",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu",
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Her main engagement",
+     "query": "aizawl mizoram city",
+     "need": [
+      "aizawl",
+      "mizoram"
+     ]
+    },
+    {
+     "line": "The state government says",
+     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "For the students graduating",
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X)"
+    }
+   ],
+   "sources_checked": "UNI, The Sentinel"
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Shahdara, Delhi",
+   "headline": "Four killed in house fire in Delhi's Vishwas Nagar",
+   "headline_spoken": "Four people have died in a fire at a house in Vishwas Nagar in east Delhi early on Sunday.",
+   "stat": "4",
+   "stat_label": "people killed in the fire",
+   "icon": "pin",
+   "facts": [
+    "Fire broke out in a house in Vishwas Nagar before dawn",
+    "Firefighters brought six people out of the building",
+    "An e-rickshaw charging point is suspected as the cause"
+   ],
+   "body": "A fire at a house in Vishwas Nagar, in east Delhi's Shahdara district, has killed four people early on Sunday. The Delhi Fire Services received the call a little after four in the morning and sent four fire tenders. Firefighters brought six people out from the mezzanine floor and rushed them to hospital, but four could not be saved, and two others are being treated for burns. Officials say the fire appears to have started at an e-rickshaw charging point on the ground floor, though the exact cause is still being investigated. It is a painful reminder to keep battery charging away from living spaces and exits.",
+   "sources_checked": "IANS (via The Hans India, Free Press Journal), ANI (via Daily Prabhat, The News Mill)",
+   "image_query": "fire engine india",
+   "image_queries": [
+    "fire engine india",
+    "electric rickshaw india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A fire at a house in Vishwas Nagar",
+     "query": "india residential apartment building",
+     "need": [
+      "apartment",
+      "building",
+      "residential"
+     ]
+    },
+    {
+     "line": "The Delhi Fire Services received",
+     "query": "fire engine india",
+     "need": [
+      "fire truck",
+      "fire engine",
+      "firefighter"
+     ]
+    },
+    {
+     "line": "Firefighters brought six people",
+     "query": "ambulance india hospital",
+     "need": [
+      "ambulance",
+      "hospital"
+     ]
+    },
+    {
+     "line": "Officials say the fire appears",
+     "query": "electric rickshaw india",
+     "need": [
+      "rickshaw"
+     ]
+    },
+    {
+     "line": "It is a painful reminder",
+     "query": "electric vehicle charging cable",
+     "need": [
+      "charging"
+     ]
+    }
+   ],
+   "no_official": "Checked Delhi Fire Services and Delhi Police X: no picture of this fire; no fire scene shown – representative street, fire engine and e-rickshaw visuals only."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "Mann Ki Baat: PM urges youth to say no to drugs",
+   "headline_spoken": "In the hundred and fortieth Mann Ki Baat, Prime Minister Narendra Modi urged young people to stay away from drugs and praised the Bihar Museum's world ranking.",
+   "stat": "140",
+   "stat_label": "Mann Ki Baat episode",
+   "icon": "calendar",
+   "facts": [
+    "PM opens 140th episode with a warning on drug abuse",
+    "Sanchar Saathi has prevented over 5,000 crore rupees in fraud",
+    "Bihar Museum ranked ninth among world's top 100"
+   ],
+   "body": "Prime Minister Narendra Modi began the hundred and fortieth episode of Mann Ki Baat on Sunday with a strong message on drug addiction, calling it a major challenge to the dreams of young people, and spoke with a young man who had overcome it. He said the government's Sanchar Saathi app has helped trace about fourteen lakh lost phones and prevented more than five thousand crore rupees in possible cyber-fraud losses. He praised the Bihar Museum in Patna, which has been ranked ninth on a list of the world's hundred best museums, the highest from Asia. He also said the Fit India campaign Sundays on Cycle has completed one hundred editions.",
+   "sources_checked": "The Week, Oneindia, Nation Press (IANS), PIB English rendering",
+   "image_query": "indian radio microphone",
+   "image_queries": [
+    "indian radio microphone",
+    "bihar museum patna"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi began",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
+     "credit": "Mann Ki Baat, PMO (X)",
+     "textimg": true
+    },
+    {
+     "line": "He said the government's Sanchar Saathi",
+     "query": "indian man smartphone",
+     "need": [
+      "phone",
+      "smartphone"
+     ]
+    },
+    {
+     "line": "He praised the Bihar Museum",
+     "query": "museum gallery visitors india",
+     "need": [
+      "museum"
+     ]
+    },
+    {
+     "line": "He also said the Fit India",
+     "query": "people cycling city morning",
+     "need": [
+      "cycl",
+      "bicycle"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Ramgarh, Jharkhand",
+   "headline": "13 killed as SUV hits heavy vehicle in Jharkhand",
+   "headline_spoken": "Thirteen people, including five women and two children, were killed when their SUV rammed into a heavy vehicle in Jharkhand's Ramgarh district early on Sunday.",
+   "stat": "13",
+   "stat_label": "people killed",
+   "icon": "pin",
+   "facts": [
+    "Crash on Ranchi–Patna highway around 2.30 am",
+    "Five women and two children among the dead",
+    "PM announces 2 lakh rupees for each victim's family"
+   ],
+   "body": "A road crash in Jharkhand has killed thirteen people early on Sunday. Police say a speeding SUV rammed into a heavy vehicle on the Ranchi to Patna highway near Painki village in Ramgarh district, at around half past two in the morning. Five women and two children are among the dead, and one person is critically injured. The Prime Minister's Office expressed grief and announced two lakh rupees from the national relief fund for the family of each person who died. Police are investigating the cause, and the crash is a painful reminder about speed and night driving on highways.",
+   "sources_checked": "The Indian Express, PIB (PM's condolence), News Nation",
+   "image_query": "indian highway night",
+   "image_queries": [
+    "indian highway night",
+    "police car lights"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A road crash in Jharkhand",
+     "query": "indian highway night traffic",
+     "need": [
+      "highway",
+      "road"
+     ]
+    },
+    {
+     "line": "Police say a speeding SUV",
+     "query": "police car lights night",
+     "need": [
+      "police"
+     ]
+    },
+    {
+     "line": "Five women and two children",
+     "query": "hospital corridor india",
+     "need": [
+      "hospital"
+     ]
+    },
+    {
+     "line": "The Prime Minister's Office expressed",
+     "query": "candles memorial",
+     "need": [
+      "candle"
+     ]
+    },
+    {
+     "line": "Police are investigating the cause",
+     "query": "highway traffic night india",
+     "need": [
+      "highway",
+      "traffic",
+      "road"
+     ]
+    }
+   ],
+   "no_official": "Jharkhand Police and Ramgarh district posts had only crash-scene photos (not shown by rule); stock highway and police visuals, no crash footage."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Los Angeles, USA",
+   "headline": "Magnitude 5 earthquake shakes Los Angeles",
+   "headline_spoken": "A magnitude five earthquake has shaken the Los Angeles area, followed by dozens of aftershocks.",
+   "stat": "5.0",
+   "stat_label": "magnitude of the earthquake",
+   "icon": "globe",
+   "facts": [
+    "Quake struck off Manhattan Beach at 9:30 am Saturday",
+    "More than 40 aftershocks, one of magnitude 4.5",
+    "Windows broke at LAX; no major damage found"
+   ],
+   "body": "Los Angeles has felt its strongest earthquake in more than a decade. A magnitude five quake struck off the coast near Manhattan Beach at about nine thirty on Saturday morning, local time. More than forty aftershocks followed, including one of magnitude four point five just after eleven forty. Windows shattered in a walkway at Los Angeles International Airport, but the mayor said there were no reports of major damage. The city's fire department completed a check of more than one hundred neighbourhoods.",
+   "sources_checked": "USGS (X), LAFD (X), CNN, NBC News, Fox Weather, KTLA",
+   "image_query": "los angeles city skyline",
+   "image_queries": [
+    "los angeles city skyline",
+    "seismograph earthquake"
+   ],
+   "place_query": "los angeles city",
+   "shots": [
+    {
+     "line": "Los Angeles has felt",
+     "query": "los angeles city skyline",
+     "need": [
+      "los angeles",
+      "city"
+     ]
+    },
+    {
+     "line": "A magnitude five quake",
+     "image": "https://pbs.twimg.com/media/HYOs7IpacAALbzY.jpg?name=large",
+     "credit": "Cal OES (X)"
+    },
+    {
+     "line": "More than forty aftershocks",
+     "image": "https://pbs.twimg.com/media/HYPNAZ6bMAAN2Is.jpg?name=large",
+     "credit": "Cal OES (X)"
+    },
+    {
+     "line": "Windows shattered in a",
+     "query": "los angeles international airport",
+     "need": [
+      "airport"
+     ]
+    },
+    {
+     "line": "The city's fire department",
+     "query": "fire department truck",
+     "need": [
+      "fire",
+      "truck"
+     ]
+    }
+   ],
+   "no_official": "Cal OES alert cards used for the quake lines; LAFD, LAX and the mayor posted no photos of the quake."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Jerusalem, Israel",
+   "headline": "Netanyahu offers to let rival Eisenkot be PM first",
+   "headline_spoken": "Israel's caretaker prime minister Benjamin Netanyahu has offered his rival Gadi Eisenkot the first turn as prime minister in a power-sharing deal.",
+   "stat": "2",
+   "stat_label": "leaders in rotation talks",
+   "icon": "globe",
+   "facts": [
+    "Netanyahu proposes a rotating unity government",
+    "Eisenkot would serve first as prime minister",
+    "Coalition talks between the two set for Sunday"
+   ],
+   "body": "Israeli politics took a surprise turn on Saturday. Caretaker Prime Minister Benjamin Netanyahu offered a unity government in which his main rival, Gadi Eisenkot, would serve first as prime minister under a rotation deal. Eisenkot, who already has coalition agreements with several parties, called for immediate talks to test whether the offer is serious. The two sides agreed to meet on Sunday. Opposition leaders Yair Lapid and Yair Golan dismissed the proposal, while Eisenkot has promised to announce a new government before the official deadline in December.",
+   "sources_checked": "Al Jazeera, Euronews, CNN, Arab News, The New Arab",
+   "image_query": "knesset israel parliament",
+   "image_queries": [
+    "knesset israel parliament",
+    "jerusalem old city"
+   ],
+   "place_query": "jerusalem old city",
+   "shots": [
+    {
+     "line": "Israeli politics took a",
+     "query": "jerusalem old city",
+     "need": [
+      "jerusalem",
+      "israel"
+     ]
+    },
+    {
+     "line": "Caretaker Prime Minister Benjamin",
+     "image": "https://video.twimg.com/amplify_video/2125641575392808960/vid/avc1/1280x720/M8dU_Cl6ZsUpIh-Q.mp4",
+     "credit": "Benjamin Netanyahu (X) • File video"
+    },
+    {
+     "line": "Eisenkot, who already has",
+     "image": "https://pbs.twimg.com/media/HXkmk8YXAAAZyl3.jpg?name=large",
+     "credit": "Gadi Eisenkot (X) • File photo"
+    },
+    {
+     "line": "The two sides agreed",
+     "image": "https://pbs.twimg.com/media/HXtpxd2WIAAjz6h.jpg?name=large",
+     "credit": "Gadi Eisenkot (X) • File photo"
+    },
+    {
+     "line": "Opposition leaders Yair Lapid",
+     "query": "israel flag jerusalem",
+     "need": [
+      "israel",
+      "israeli"
+     ]
+    }
+   ],
+   "no_official": "Netanyahu and Eisenkot shown from their own X accounts; Yair Lapid and Yair Golan posted no usable photo in the last week – Knesset stock on their line."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Taipei, Taiwan",
+   "headline": "Taiwan local polls: KMT keeps Taipei, DPP wins Taichung",
+   "headline_spoken": "In Taiwan's local elections, the Kuomintang has kept Taipei while the ruling party has won back Taichung.",
+   "stat": "22",
+   "stat_label": "cities and counties voted",
+   "icon": "globe",
+   "facts": [
+    "KMT's Chiang Wan-an re-elected Taipei mayor",
+    "DPP wins Taichung, ending eight years of KMT rule",
+    "Voters chose about 11,000 local posts"
+   ],
+   "body": "Taiwan voted on Saturday in local elections watched closely by China. The opposition Kuomintang kept the capital, Taipei, where Mayor Chiang Wan-an won re-election after his rival conceded. The ruling Democratic Progressive Party won back Taichung, the island's second most populous city, ending eight years of Kuomintang rule there. It also held its southern strongholds of Tainan and Kaohsiung, its best local result in a decade. About eleven thousand posts were filled across twenty-two cities and counties.",
+   "sources_checked": "Focus Taiwan (CEC results), Al Jazeera, Nacionale, Taipei Times via TLDR",
+   "image_query": "taipei city skyline",
+   "image_queries": [
+    "taipei city skyline",
+    "voting ballot box"
+   ],
+   "place_query": "taipei city skyline",
+   "shots": [
+    {
+     "line": "Taiwan voted on Saturday",
+     "query": "taipei city skyline",
+     "need": [
+      "taipei",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "The opposition Kuomintang kept",
+     "query": "taipei 101 tower",
+     "need": [
+      "taipei",
+      "taiwan"
+     ]
+    },
+    {
+     "line": "The ruling Democratic Progressive",
+     "query": "taichung city taiwan",
+     "need": [
+      "taichung",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "It also held its",
+     "query": "kaohsiung taiwan city",
+     "need": [
+      "kaohsiung",
+      "taiwan",
+      "city"
+     ]
+    },
+    {
+     "line": "About eleven thousand posts",
+     "query": "voting ballot box",
+     "need": [
+      "vote",
+      "ballot",
+      "election"
+     ]
+    }
+   ],
+   "no_official": "Taiwan's Central Election Commission posts results on its website only; no official X photos; stock city/ballot shots used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Kunar, Afghanistan",
+   "headline": "Blast near school in Afghanistan kills ten students",
+   "headline_spoken": "An explosion at a mining explosives store next to a school in eastern Afghanistan has killed at least ten students.",
+   "stat": "10",
+   "stat_label": "students killed",
+   "icon": "globe",
+   "facts": [
+    "Explosion hit a school in Kunar province on Saturday",
+    "At least 10 students killed, more than 110 injured",
+    "Officials blame a mining explosives depot nearby"
+   ],
+   "body": "A school day ended in tragedy in eastern Afghanistan on Saturday. An explosion near a school in the Asadabad district of Kunar province killed at least ten students and injured more than one hundred and ten people, most of them children. Officials said the blast began at a nearby depot where mining companies stored explosives. Early findings point to negligence and poor safety. Rescue work is over and an investigation is under way.",
+   "sources_checked": "Taliban Interior Ministry statement on X, CNN, AFP via Yahoo, Quartz, HNGN",
+   "image_query": "afghanistan mountains valley",
+   "image_queries": [
+    "afghanistan mountains valley",
+    "empty classroom desks"
+   ],
+   "place_query": "afghanistan mountains",
+   "shots": [
+    {
+     "line": "A school day ended",
+     "query": "afghanistan mountains valley",
+     "need": [
+      "afghanistan",
+      "mountain"
+     ]
+    },
+    {
+     "line": "An explosion near a",
+     "query": "kabul city afghanistan",
+     "need": [
+      "kabul",
+      "afghanistan"
+     ]
+    },
+    {
+     "line": "Officials said the blast",
+     "query": "mining quarry rocks",
+     "need": [
+      "mining",
+      "quarry"
+     ]
+    },
+    {
+     "line": "Early findings point to",
+     "query": "ambulance hospital",
+     "need": [
+      "ambulance",
+      "hospital"
+     ]
+    },
+    {
+     "line": "Rescue work is over",
+     "query": "mountain village afghanistan",
+     "need": [
+      "village",
+      "afghanistan",
+      "mountain"
+     ]
+    }
+   ],
+   "no_official": "Only the Taliban Interior Ministry's text statement; no usable official photo, and pictures of injured children are never shown; neutral stock shots used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Spain",
+   "headline": "Spain votes today in a snap general election",
+   "headline_spoken": "Spain is voting today in a snap general election that could change who governs the country.",
+   "stat": "350",
+   "stat_label": "seats in Spain's Congress",
+   "icon": "calendar",
+   "facts": [
+    "Polls open 9 am to 8 pm Madrid time on Sunday",
+    "Election called after housing decrees failed in parliament",
+    "Opinion polls put the conservative PP ahead"
+   ],
+   "body": "Spain is voting today in a snap general election, its sixth in about eleven years. Prime Minister Pedro Sanchez called the vote in October after parliament rejected his emergency housing decrees. Voters will fill all three hundred and fifty seats in the Congress of Deputies, along with the Senate. Most opinion polls put the conservative People's Party, led by Alberto Nunez Feijoo, ahead of Sanchez's Socialists, with the far-right Vox likely to decide who can form a government. Polls close at eight in the evening Madrid time, which is half past midnight in India.",
+   "sources_checked": "The Star (Reuters), Khaleej Times, Latin Times, Rio Times",
+   "image_query": "madrid spain city",
+   "image_queries": [
+    "madrid spain city",
+    "ballot box voting"
+   ],
+   "place_query": "Madrid city",
+   "shots": [
+    {
+     "line": "Spain is voting today",
+     "query": "madrid congress of deputies building",
+     "need": [
+      "madrid",
+      "congress",
+      "parliament"
+     ]
+    },
+    {
+     "line": "Prime Minister Pedro Sanchez",
+     "image": "https://video.twimg.com/amplify_video/2126437043173543936/vid/avc1/1920x1080/7qlH013cncXQNHuu.mp4",
+     "credit": "Pedro Sánchez (X)"
+    },
+    {
+     "line": "Voters will fill all",
+     "image": "https://pbs.twimg.com/media/HYNvzoIXIAANeSA.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
+    },
+    {
+     "line": "Most opinion polls put",
+     "query": "madrid city street",
+     "need": [
+      "madrid"
+     ],
+     "place": true
+    },
+    {
+     "line": "Polls close at eight",
+     "image": "https://pbs.twimg.com/media/HYNv095W8AEg1OM.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
+    }
+   ],
+   "no_official": "Sánchez and the Interior Ministry's election centre from their own X accounts; Feijóo's recent posts had no clear photo of him – Madrid stock on his line."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Ukraine",
+   "headline": "Russia launches 162 drones at Ukraine overnight",
+   "headline_spoken": "Russia has launched one hundred and sixty-two drones at Ukraine in one night, as Ukraine marked its Holodomor remembrance day.",
+   "stat": "162",
+   "stat_label": "drones launched overnight",
+   "icon": "globe",
+   "facts": [
+    "Ukraine says 141 of 162 drones were shot down or jammed",
+    "Missile strike hit Kharkiv on Saturday morning",
+    "Ukraine marked Holodomor Remembrance Day"
+   ],
+   "body": "The war in Ukraine brought another heavy night. Russia launched one hundred and sixty-two drones, and Ukraine's air force said one hundred and forty-one were shot down or jammed. A missile hit a district of Kharkiv on Saturday morning, and rescue work ended in Nizhyn after an earlier strike killed seven people. Ukraine, for its part, targeted oil facilities inside Russia. The attacks came as Ukrainians remembered the victims of the Holodomor famine of the nineteen-thirties.",
+   "sources_checked": "Ukrinform, Kyiv Independent, RBC-Ukraine, Ukraine General Staff via EMPR",
+   "image_query": "kyiv city ukraine",
+   "image_queries": [
+    "kyiv city ukraine",
+    "candles memorial"
+   ],
+   "place_query": "kyiv city",
+   "shots": [
+    {
+     "line": "The war in Ukraine",
+     "query": "kyiv city ukraine",
+     "need": [
+      "kyiv",
+      "ukraine",
+      "city"
+     ]
+    },
+    {
+     "line": "Russia launched one hundred",
+     "query": "air defense night sky",
+     "need": [
+      "night",
+      "sky",
+      "defense"
+     ]
+    },
+    {
+     "line": "A missile hit a",
+     "query": "kharkiv ukraine city",
+     "need": [
+      "kharkiv",
+      "ukraine"
+     ]
+    },
+    {
+     "line": "Ukraine, for its part,",
+     "query": "oil refinery",
+     "need": [
+      "refinery",
+      "oil"
+     ]
+    },
+    {
+     "line": "The attacks came as",
+     "image": "https://pbs.twimg.com/media/HYNvk8CWkAAPfo5.jpg?name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
+    }
+   ],
+   "no_official": "Ukraine Air Force (@KpsZSU) posted no photos for 28–29 Nov; stock Kyiv/memorial shots used."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Middle East",
+   "headline": "Attacks on tankers and Saudi oil sites push oil prices higher",
+   "headline_spoken": "Fresh attacks on oil tankers and Saudi energy sites have pushed oil prices higher.",
+   "stat": "$95",
+   "stat_label": "Brent crude per barrel, Friday",
+   "icon": "globe",
+   "facts": [
+    "Brent crude posted its first weekly gain this month",
+    "Houthi militants hit Saudi Arabia's Jazan refinery",
+    "Tankers were attacked near the Strait of Hormuz"
+   ],
+   "body": "The oil market is nervous again. Brent crude settled near ninety-five dollars a barrel on Friday and posted its first weekly gain in November, after attacks on tankers in and around the Strait of Hormuz and on Saudi energy sites. Houthi militants struck Saudi Arabia's Jazan refinery on Thursday. For India, which imports most of its oil, higher crude prices can mean costlier fuel and pressure on the rupee. OPEC plus oil producers meet on Sunday to decide output for the coming year.",
+   "image_query": "oil tanker ship sea",
+   "image_queries": [
+    "oil tanker ship sea",
+    "oil refinery"
+   ],
+   "place_query": "Dubai skyline",
+   "shots": [
+    {
+     "line": "The oil market is nervous",
+     "query": "oil tanker ship",
+     "need": [
+      "tanker",
+      "oil"
+     ]
+    },
+    {
+     "line": "Brent crude settled",
+     "query": "oil pump jack",
+     "need": [
+      "oil",
+      "pump"
+     ]
+    },
+    {
+     "line": "Houthi militants struck",
+     "query": "oil refinery flare stack",
+     "need": [
+      "refinery",
+      "petrochemical"
+     ]
+    },
+    {
+     "line": "For India, which imports",
+     "query": "fuel nozzle car refuel",
+     "need": [
+      "nozzle",
+      "refuel",
+      "gas station",
+      "petrol"
+     ]
+    },
+    {
+     "line": "OPEC plus oil producers",
+     "query": "oil pump jack",
+     "need": [
+      "oil",
+      "pump"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters, Bloomberg, CNN, Business Standard (OPEC+), Rio Times",
+   "no_official": "International story; no Indian or Saudi official account posted pictures of the attacks – stock tanker/refinery shots kept, India line now shows an Indian petrol pump."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Mumbai",
+   "headline": "Sensex, Nifty end four-week winning run",
+   "headline_spoken": "The Sensex and the Nifty have ended a four-week winning run, as oil prices rose and the rupee weakened.",
+   "stat": "-0.69%",
+   "stat_label": "Sensex over the week",
+   "icon": "globe",
+   "facts": [
+    "Sensex fell 0.69% in the week to 83,339",
+    "Nifty lost 0.75% to close at 25,607",
+    "Rupee near 93 to the dollar as crude rose"
+   ],
+   "body": "Indian shares ended a four-week winning run this week. The Sensex fell zero point six nine percent over the holiday-shortened week to close at eighty-three thousand three hundred and thirty-nine. The Nifty fifty lost zero point seven five percent to end at twenty-five thousand six hundred and seven. Higher crude oil prices, a weaker rupee near ninety-three to the dollar and uncertainty over the India-US trade deal weighed on investors. Mid-cap shares eased slightly while small-caps gained.",
+   "sources_checked": "HDFC Sky, The Hans India, Navia, The Hawk (IANS figures), Sunday Guardian",
+   "image_query": "bombay stock exchange building",
+   "image_queries": [
+    "bombay stock exchange building",
+    "indian rupee notes"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "Indian shares ended a",
+     "query": "bombay stock exchange building",
+     "need": [
+      "stock",
+      "exchange",
+      "mumbai"
+     ]
+    },
+    {
+     "line": "The Sensex fell zero",
+     "query": "stock market chart screen",
+     "need": [
+      "stock",
+      "chart",
+      "market"
+     ]
+    },
+    {
+     "line": "The Nifty fifty lost",
+     "query": "stock trading screen numbers",
+     "need": [
+      "stock",
+      "trading",
+      "screen"
+     ]
+    },
+    {
+     "line": "Higher crude oil prices,",
+     "query": "indian rupee notes",
+     "need": [
+      "rupee",
+      "india",
+      "money"
+     ]
+    },
+    {
+     "line": "Mid-cap shares eased slightly",
+     "query": "stock market chart",
+     "need": [
+      "stock",
+      "chart"
+     ]
+    }
+   ],
+   "no_official": "BSE/NSE posted no weekly-close pictures; stock market graphics used."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Ramayapatnam, Andhra Pradesh",
+   "headline": "BPCL approves 1.27 lakh crore rupee refinery in Andhra Pradesh",
+   "headline_spoken": "Bharat Petroleum has approved a refinery and petrochemical complex in Andhra Pradesh worth about one point two seven lakh crore rupees.",
+   "stat": "₹1.27L cr",
+   "stat_label": "estimated project cost",
+   "icon": "pin",
+   "facts": [
+    "BPCL board clears greenfield complex at Ramayapatnam",
+    "Plan: 9 million tonne refinery with ethylene cracker",
+    "Commercial operations targeted for July 2032"
+   ],
+   "body": "One of India's biggest industrial investments got the green light on Saturday. The board of the state-owned Bharat Petroleum Corporation approved a new refinery and petrochemical complex at Ramayapatnam in Andhra Pradesh, at an estimated cost of one lakh, twenty-six thousand, six hundred and fifty-six crore rupees. The plan includes a nine million tonne a year refinery and a large ethylene cracker to make petrochemicals. Commercial operations are targeted for July twenty thirty-two, subject to government and regulatory approvals. The project is expected to bring jobs and new industry to the Nellore region and cut India's dependence on imported fuel and plastics.",
+   "sources_checked": "Business Today, The Hans India, Asianet Newsable (ANI), NewsBytes",
+   "image_query": "oil refinery india",
+   "image_queries": [
+    "oil refinery india",
+    "andhra pradesh coast"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "One of India's biggest industrial investments",
+     "query": "oil refinery india",
+     "need": [
+      "refinery"
+     ]
+    },
+    {
+     "line": "The board of the state-owned",
+     "query": "indian petrol pump",
+     "need": [
+      "petrol",
+      "fuel"
+     ]
+    },
+    {
+     "line": "The plan includes a nine million",
+     "query": "petrochemical refinery pipes",
+     "need": [
+      "refinery",
+      "petrochemical"
+     ]
+    },
+    {
+     "line": "Commercial operations are targeted",
+     "query": "oil refinery night",
+     "need": [
+      "refinery"
+     ]
+    },
+    {
+     "line": "The project is expected",
+     "query": "oil tanker port",
+     "need": [
+      "tanker",
+      "port"
+     ]
+    }
+   ],
+   "no_official": "BPCL's X account posted no picture of the board decision (exchange filing only); stock refinery and coast visuals."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Mumbai",
+   "headline": "RBI plans a 'stop switch' to block fraud payments",
+   "headline_spoken": "The Reserve Bank of India has proposed a stop switch that lets customers instantly block digital payments from their bank accounts.",
+   "stat": "14 Dec",
+   "stat_label": "last date for public comments",
+   "icon": "globe",
+   "facts": [
+    "Customers could block all outgoing digital debits at once",
+    "A trusted person could approve big transfers",
+    "Customers could set their own payment limits"
+   ],
+   "body": "The Reserve Bank of India wants to give bank customers more power against online fraud. Its draft rules propose a stop switch to block all outgoing digital payments at once if a customer fears a scam. Customers could also switch off single payment channels and set their own transaction limits. For large transfers, a trusted person such as a family member could be asked to approve the payment. The public can comment on the draft until December fourteenth.",
+   "sources_checked": "RBI draft directions, Business Standard, The Tribune, RMA India",
+   "image_query": "mobile banking phone payment",
+   "image_queries": [
+    "mobile banking phone payment",
+    "reserve bank of india building"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "The Reserve Bank of",
+     "query": "reserve bank of india building",
+     "need": [
+      "reserve bank",
+      "rbi",
+      "india"
+     ]
+    },
+    {
+     "line": "Its draft rules propose",
+     "query": "mobile banking phone payment",
+     "need": [
+      "phone",
+      "payment",
+      "banking"
+     ]
+    },
+    {
+     "line": "Customers could also switch",
+     "query": "upi payment phone india",
+     "need": [
+      "phone",
+      "payment"
+     ]
+    },
+    {
+     "line": "For large transfers, a",
+     "query": "upi qr code payment india shop",
+     "need": [
+      "upi",
+      "qr code",
+      "payment"
+     ]
+    },
+    {
+     "line": "The public can comment",
+     "query": "mumbai city skyline",
+     "need": [
+      "mumbai"
+     ]
+    }
+   ],
+   "no_official": "Checked @RBI on X for 22–29 Nov: posts were on MSMEs and damaged notes, none on this draft; stock banking/phone shots used."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Goa",
+   "headline": "Royal Enfield launches its first 750cc motorcycle",
+   "headline_spoken": "Royal Enfield has launched the Himalayan seven fifty, its first seven hundred and fifty c c motorcycle, from four point eight nine lakh rupees.",
+   "stat": "₹4.89L",
+   "stat_label": "starting price, ex-showroom",
+   "icon": "globe",
+   "facts": [
+    "Himalayan 750 starts at Rs 4.89 lakh ex-showroom",
+    "New 743cc twin-cylinder engine with 63 Nm torque",
+    "Bookings across India open on December 1"
+   ],
+   "body": "India's best-known motorcycle maker has gone bigger. Royal Enfield launched the Himalayan seven fifty at its Motoverse festival in Goa, priced from four lakh eighty-nine thousand rupees, ex-showroom. It is the company's first seven hundred and fifty c c bike, with a new seven hundred and forty-three c c twin-cylinder engine. The adventure tourer comes in three versions, up to six lakh twenty-nine thousand rupees. Bookings across India open on December first.",
+   "sources_checked": "Autocar India, Autocar Professional, Business Today, ETV Bharat, BikeDekho",
+   "image_query": "royal enfield motorcycle",
+   "image_queries": [
+    "royal enfield motorcycle",
+    "adventure motorcycle"
+   ],
+   "place_query": "goa",
+   "shots": [
+    {
+     "line": "India's best-known motorcycle maker",
+     "image": "https://video.twimg.com/amplify_video/2117598691414724608/vid/avc1/1666x1080/brkplkg6HIee6hCQ.mp4",
+     "credit": "Royal Enfield (X)"
+    },
+    {
+     "line": "Royal Enfield launched the",
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/top-banner/new/himalayan-750-poster.jpg",
+     "credit": "Royal Enfield (official website)"
+    },
+    {
+     "line": "It is the company's",
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/specifications/new/engine.jpg",
+     "credit": "Royal Enfield (official website)"
+    },
+    {
+     "line": "The adventure tourer comes",
+     "image": "https://video.twimg.com/amplify_video/2118231478396153856/vid/avc1/1480x1080/rpBssl7Vm6AL12m_.mp4",
+     "credit": "Royal Enfield (X)"
+    },
+    {
+     "line": "Bookings across India open",
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/gallery/desktop/gallery-1.jpeg",
+     "credit": "Royal Enfield (official website)"
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Christchurch, New Zealand",
+   "headline": "New Zealand lead by 243 despite Jurel's fighting 88",
+   "headline_spoken": "New Zealand lead India by two hundred and forty-three runs at the end of day three in Christchurch, despite Dhruv Jurel's fighting eighty-eight.",
+   "stat": "243",
+   "stat_label": "New Zealand's lead at stumps",
+   "icon": "globe",
+   "facts": [
+    "Dhruv Jurel top-scores with 88 off 170 balls",
+    "India all out for 246 in reply to New Zealand's 356",
+    "New Zealand 133 for 3 at stumps, leading by 243"
+   ],
+   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At stumps on day three, New Zealand were one hundred and thirty-three for three in their second innings, a lead of two hundred and forty-three, with Devon Conway making fifty-one and Jasprit Bumrah taking two wickets.",
+   "sources_checked": "BCCI (X), The Tribune (ANI), Outlook India, Cricket World",
+   "image_query": "cricket test match",
+   "image_queries": [
+    "cricket test match",
+    "cricket stadium crowd"
+   ],
+   "place_query": "christchurch new zealand",
+   "shots": [
+    {
+     "line": "Dhruv Jurel has kept",
+     "image": "https://pbs.twimg.com/media/HYP_jWKbQAAnGfj?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "The wicketkeeper-batter made a",
+     "image": "https://pbs.twimg.com/media/HYQcWl1a8AAAtVz?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "India were six down",
+     "image": "https://pbs.twimg.com/media/HYP_kK8aUAEPNIB?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "India were all out",
+     "image": "https://pbs.twimg.com/media/HYQen9AboAADyxR?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "At stumps on day three",
+     "query": "cricket stadium crowd",
+     "need": [
+      "cricket",
+      "stadium"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Bhopal",
+   "headline": "India beat China 3-1 to win a record fourth Women's Asian Champions Trophy",
+   "headline_spoken": "India's women beat China three-one in Bhopal to win a record fourth Asian Champions Trophy.",
+   "stat": "3-1",
+   "stat_label": "India's win over China in the final",
+   "icon": "thermo",
+   "facts": [
+    "India beat China 3-1 in the final in Bhopal",
+    "Deepika scored twice, Ishika once",
+    "A record fourth title for India"
+   ],
+   "body": "India's women's hockey team are Asian champions once again. They beat China three-one in the final of the Women's Asian Champions Trophy in Bhopal on Saturday night. India trailed by a goal at half-time, then struck three times in the third quarter to turn the match around. Deepika scored twice and Ishika added the third. It is a record fourth title for India, making them the most successful team in the history of the tournament.",
+   "image_query": "field hockey match",
+   "image_queries": [
+    "field hockey match",
+    "field hockey stadium crowd"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's women's hockey team",
+     "image": "https://pbs.twimg.com/media/HYOi-7FawAAJVRk?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "They beat China three-one",
+     "image": "https://pbs.twimg.com/media/HYOYXuFagAA8piH?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "India trailed by a goal",
+     "image": "https://pbs.twimg.com/media/HYODF3ebQAAF1Q9?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Deepika scored twice",
+     "image": "https://pbs.twimg.com/media/HYOzFpcakAEfZo7?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "It is a record fourth title",
+     "image": "https://pbs.twimg.com/media/HYOObCbagAA2h0F?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
+    }
+   ],
+   "sources_checked": "ANI, IANS, India TV, myKhel"
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Geneva, Switzerland",
+   "headline": "Gukesh and Sindarov level at 2-2 after four games",
+   "headline_spoken": "World chess champion Gukesh and challenger Javokhir Sindarov are level at two points each after four games of their title match.",
+   "stat": "2-2",
+   "stat_label": "score after four games",
+   "icon": "globe",
+   "facts": [
+    "Game four drawn in 34 moves",
+    "Gukesh pressed with white; Sindarov defended well",
+    "Ten games left in the 14-game match"
+   ],
+   "body": "The world chess championship is wide open. India's world champion Gukesh Dommaraju and Uzbek challenger Javokhir Sindarov drew game four, leaving the score at two points each. Playing with the white pieces, Gukesh sprang an early surprise and kept up the pressure. Sindarov defended accurately, and the game ended in a draw after thirty-four moves. Ten games remain in the fourteen-game match.",
+   "sources_checked": "FIDE (X), ESPN, Chess.com, The Guardian, ANI",
+   "image_query": "chess board pieces",
+   "image_queries": [
+    "chess board pieces",
+    "chess pieces close up"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The world chess championship",
+     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "India's world champion Gukesh",
+     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Playing with the white",
+     "query": "chess board pieces",
+     "need": [
+      "chess",
+      "board"
+     ]
+    },
+    {
+     "line": "Sindarov defended accurately, and",
+     "query": "chess pieces close up",
+     "need": [
+      "chess",
+      "pieces"
+     ]
+    },
+    {
+     "line": "Ten games remain in",
+     "query": "chess clock",
+     "need": [
+      "chess",
+      "clock"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Caracas, Venezuela",
+   "headline": "India's Ethan Vaz and Savitha Shri win junior world chess titles",
+   "headline_spoken": "India's Ethan Vaz and Savitha Shri have both been crowned under-twenty world chess champions in Caracas, a rare double for the country.",
+   "stat": "2",
+   "stat_label": "junior world titles for India",
+   "icon": "pin",
+   "facts": [
+    "Ethan Vaz wins the open Under-20 world title",
+    "Savitha Shri B wins the girls' Under-20 world title",
+    "Both crowns won in Caracas, Venezuela"
+   ],
+   "body": "Here is a proud moment for young Indians. At the World Junior Chess Championship in Caracas, Venezuela, Ethan Vaz has won the open under-twenty title. Savitha Shri won the girls' under-twenty crown, giving India a rare double on the same day. Both teenagers stood on the top step of the podium with the Indian flag. For students who play chess at school, it shows how far steady practice can take you, and it comes while India's Gukesh defends his world crown in Geneva.",
+   "sources_checked": "FIDE (X), The Indian Awaaz",
+   "image_query": "chess tournament young players",
+   "image_queries": [
+    "chess tournament young players",
+    "chess board pieces"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a proud moment",
+     "query": "students playing chess school",
+     "need": [
+      "chess"
+     ]
+    },
+    {
+     "line": "At the World Junior Chess Championship",
+     "image": "https://pbs.twimg.com/media/HYPgDBBW0AAZNYb?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Savitha Shri won the girls'",
+     "image": "https://pbs.twimg.com/media/HYPgD5BXsAA836r?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Both teenagers stood on",
+     "image": "https://pbs.twimg.com/media/HYPgDBBW0AAZNYb?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "For students who play chess",
+     "query": "chess board pieces",
+     "need": [
+      "chess"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "New Delhi",
+   "headline": "Supreme Court clears Hockey India elections for 5 December",
+   "headline_spoken": "The Supreme Court has cleared the way for Hockey India's elections on December fifth.",
+   "stat": "5 Dec",
+   "stat_label": "Hockey India election date",
+   "icon": "calendar",
+   "facts": [
+    "Supreme Court sets aside two Orissa High Court orders",
+    "Hockey India polls to go ahead on 5 December",
+    "Delay could have risked trouble with world body FIH"
+   ],
+   "body": "Good news for Indian hockey off the field too. The Supreme Court on Saturday set aside two orders of the Orissa High Court that had stopped Hockey India's election process. The elections will now go ahead as planned on December fifth. The court noted that delaying the polls could have led to serious consequences, including action by the world body, the International Hockey Federation. The ruling comes a day after India's women won a record fourth Asian Champions Trophy.",
+   "sources_checked": "The Bridge (PTI), Khanlist (PTI), Hockey India statement",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    "field hockey match"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Good news for Indian hockey",
+     "image": "https://pbs.twimg.com/media/HYOYXuGacAAUiph?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "The Supreme Court on Saturday",
+     "query": "judge gavel court",
+     "need": [
+      "gavel"
+     ]
+    },
+    {
+     "line": "The elections will now go ahead",
+     "image": "https://pbs.twimg.com/media/HYOYXuFagAA8piH?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "The court noted that delaying",
+     "image": "https://pbs.twimg.com/media/HYOi-6-bMAAqUWK?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "The ruling comes a day after",
+     "image": "https://pbs.twimg.com/media/HYOi-7FawAAJVRk?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    }
+   ]
+  },
+  {
+   "tag": "CINEMA",
+   "section": "Cinema News",
+   "place": "Mumbai",
+   "headline": "Ramayana crosses 1,800 crore rupees worldwide",
+   "headline_spoken": "Nitesh Tiwari's Ramayana has crossed one thousand eight hundred crore rupees worldwide, one of the biggest totals ever for an Indian film.",
+   "stat": "₹1,800cr",
+   "stat_label": "worldwide gross in 24 days",
+   "icon": "globe",
+   "facts": [
+    "Ramayana passes Rs 1,800 crore worldwide in 24 days",
+    "Crossed Rs 1,000 crore net in India on day 23",
+    "Now among the top three Indian films of all time"
+   ],
+   "body": "Ramayana is rewriting the box office record book. Nitesh Tiwari's film, starring Ranbir Kapoor, Yash and Sai Pallavi, has crossed one thousand eight hundred crore rupees worldwide in twenty-four days. In India it has crossed one thousand crore rupees net, only the fourth Indian film to do so. That puts it among the three biggest Indian films ever, past Baahubali Two. The film opened in cinemas on November fifth.",
+   "sources_checked": "ETV Bharat, DNA India, Sacnilk tracking, Pragativadi, The Week",
+   "image_query": "cinema theatre audience",
+   "image_queries": [
+    "cinema theatre audience",
+    "film reel projector"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ramayana is rewriting",
+     "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
+    },
+    {
+     "line": "Nitesh Tiwari's film, starring",
+     "image": "https://pbs.twimg.com/media/Gu6kvr3WMAExmGe.jpg?name=large",
+     "credit": "Yash (X) • Film poster"
+    },
+    {
+     "line": "In India it has",
+     "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 5.0
+    },
+    {
+     "line": "That puts it among",
+     "query": "movie theater audience",
+     "need": [
+      "theater",
+      "theatre",
+      "audience",
+      "cinema hall"
+     ]
+    },
+    {
+     "line": "The film opened in",
+     "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
+    }
+   ]
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Goa",
+   "headline": "Portuguese film Aquí wins IFFI's Golden Peacock",
+   "headline_spoken": "The Portuguese film Aquí has won the Golden Peacock at the International Film Festival of India.",
+   "stat": "86",
+   "stat_label": "countries with films at IFFI",
+   "icon": "pin",
+   "facts": [
+    "Aquí by Tiago Guedes wins the Golden Peacock",
+    "Rishab Shetty wins best actor for Kantara",
+    "The 57th IFFI ended in Goa on November 28"
+   ],
+   "body": "The fifty-seventh International Film Festival of India has ended in Goa, and its top prize is going to Portugal. Aquí, a Spanish-language drama by Portuguese director Tiago Guedes, won the Golden Peacock for best film on Saturday evening. The award carries a prize of fifty-one lakh rupees, shared by the director and the producer. There was cheer for Indian cinema too, as Rishab Shetty won best actor for Kantara: A Legend, Chapter One. The nine-day festival brought films from eighty-six countries to Goa.",
+   "image_query": "film festival red carpet",
+   "image_queries": [
+    "film festival cinema",
+    "movie theater audience"
+   ],
+   "place_query": "goa beach",
+   "shots": [
+    {
+     "line": "The fifty-seventh International",
+     "image": "https://pbs.twimg.com/media/HYNg6RbbsAARhWy?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Aquí, a Spanish-language",
+     "image": "https://pbs.twimg.com/media/HYN96bKaMAE0fqs?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The award carries",
+     "image": "https://pbs.twimg.com/media/HYNhGeXaIAAbERb?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "There was cheer",
+     "image": "https://pbs.twimg.com/media/HYOOhAXbcAAii6W?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The nine-day festival",
+     "image": "https://pbs.twimg.com/media/HYNhDWhbMAAsynk?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ],
+   "sources_checked": "PIB India (X), Variety, Onmanorama, ETV Bharat"
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "New Delhi",
+   "headline": "India launches Chariot-1 AI models for Indian languages",
+   "headline_spoken": "India has launched Chariot-1, home-grown AI models for Indian languages, under the IndiaAI Mission.",
+   "stat": "11",
+   "stat_label": "Indian languages supported",
+   "icon": "globe",
+   "facts": [
+    "Chariot-1 language and voice models built in India",
+    "Launched by MeitY Secretary S Krishnan",
+    "Backed by the IndiaAI Mission"
+   ],
+   "body": "India has added another home-grown AI model to its line-up. The Chariot-1 models, built by Chariot Artificial Intelligence under the IndiaAI Mission, were launched at Bharat Mandapam in New Delhi. Electronics and IT Secretary S Krishnan unveiled them. The suite has a large language model and a text-to-speech model, both trained from scratch in India. They work across eleven Indian languages and are designed to run on modest computing power.",
+   "sources_checked": "PIB (MeitY), IndiaAI (X), The Tribune (ANI), Entrepreneur India, DD India",
+   "image_query": "computer code screen",
+   "image_queries": [
+    "computer code screen",
+    "data center servers"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India has added another",
+     "image": "https://pbs.twimg.com/media/HYCHriZbsAAXUD-?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The Chariot-1 models, built",
+     "image": "https://pbs.twimg.com/media/HX97JtJa8AAdZRN?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "Electronics and IT Secretary",
+     "image": "https://pbs.twimg.com/media/HYCHtBsbEAEKefX?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The suite has a",
+     "query": "computer code screen",
+     "need": [
+      "code",
+      "computer",
+      "screen"
+     ]
+    },
+    {
+     "line": "They work across eleven",
+     "query": "data center servers",
+     "need": [
+      "server",
+      "data"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "United States",
+   "headline": "Nvidia pauses AI server shipments to four Southeast Asian nations",
+   "headline_spoken": "Nvidia has told its partners to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia after new American export rules.",
+   "stat": "4",
+   "stat_label": "countries hit by the pause",
+   "icon": "globe",
+   "facts": [
+    "Shipments to Malaysia, Singapore, Thailand, Indonesia paused",
+    "Follows new US chip export rules from 19 November",
+    "Server makers Dell and Supermicro have told buyers"
+   ],
+   "body": "The world's most valuable chip company, Nvidia, has asked its manufacturing partners to stop shipping servers with its AI chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new American export rules that came into force on November nineteenth and now require licences for advanced chips going to these countries. Washington wants to close a route that Chinese companies are believed to use, renting Nvidia computing power from data centres in Southeast Asia. Server makers such as Dell and Supermicro have told buyers their orders are on hold. It is not yet clear how long the pause will last, and it could slow the region's data centre boom.",
+   "sources_checked": "Business Standard (Reuters), Taipei Times, Analytics India Magazine, Quartz",
+   "image_query": "data center server racks",
+   "image_queries": [
+    "data center server racks",
+    "computer chip closeup"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The world's most valuable chip company",
+     "query": "computer chip closeup",
+     "need": [
+      "chip",
+      "processor",
+      "circuit"
+     ]
+    },
+    {
+     "line": "The move follows new American",
+     "query": "singapore skyline",
+     "need": [
+      "singapore"
+     ],
+     "place": true
+    },
+    {
+     "line": "Washington wants to close",
+     "query": "data center server racks",
+     "need": [
+      "server",
+      "data center"
+     ]
+    },
+    {
+     "line": "Server makers such as Dell",
+     "query": "server room technician",
+     "need": [
+      "server"
+     ]
+    },
+    {
+     "line": "It is not yet clear",
+     "query": "kuala lumpur skyline",
+     "need": [
+      "kuala lumpur",
+      "malaysia"
+     ],
+     "place": true
+    }
+   ],
+   "no_official": "Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals."
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Washington",
+   "headline": "US approves SpaceX plan for one million AI satellites",
+   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
+   "stat": "1 mn",
+   "stat_label": "satellites approved for AI computing",
+   "icon": "globe",
+   "facts": [
+    "FCC gave SpaceX conditional approval on November 25",
+    "The Starmind satellites would run AI data centres",
+    "First satellite must be in orbit by November 2033"
+   ],
+   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
+   "image_query": "rocket launch",
+   "image_queries": [
+    "rocket launch",
+    "satellite space"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Could the next data",
+     "query": "satellite orbit",
+     "need": [
+      "satellite"
+     ]
+    },
+    {
+     "line": "America's Federal",
+     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "Supporters say",
+     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "But the approval",
+     "query": "telescope stars",
+     "need": [
+      "telescope",
+      "stars",
+      "astronomy"
+     ]
+    }
+   ],
+   "sources_checked": "TechCrunch, Jerusalem Post"
+  },
+  {
+   "tag": "EDUCATION",
+   "section": "Education News",
+   "place": "Chennai, Tamil Nadu",
+   "headline": "IIT Madras brings in six-month internships for B.Tech",
+   "headline_spoken": "IIT Madras will give its B.Tech students six-month internships from January 2027, instead of the usual two months.",
+   "stat": "6",
+   "stat_label": "months of internship",
+   "icon": "globe",
+   "facts": [
+    "B.Tech students get six months in industry",
+    "Starts January 2027, in the sixth semester",
+    "Aim: real projects and more job offers"
+   ],
+   "body": "Here is news for engineering students. IIT Madras is replacing the usual two-month summer internship with a six-month internship for its B.Tech students. It starts in January 2027, in the sixth semester, for students who joined in 2024 and later. Longer stints let students work on real projects and learn how companies work. The institute hopes it will also bring more pre-placement job offers.",
+   "sources_checked": "IIT Madras (X), NewsBytes, Careers360, Education Times, BozokMedia",
+   "image_query": "indian engineering students",
+   "image_queries": [
+    "indian engineering students",
+    "students working laptops office"
+   ],
+   "place_query": "chennai city",
+   "shots": [
+    {
+     "line": "Here is news for",
+     "query": "indian engineering students",
+     "need": [
+      "students",
+      "india",
+      "engineering"
+     ]
+    },
+    {
+     "line": "IIT Madras is replacing",
+     "image": "https://video.twimg.com/amplify_video/2126263052656087041/vid/avc1/848x478/5XvrlDj9z0eZKyZg.mp4",
+     "credit": "IIT Madras (X)"
+    },
+    {
+     "line": "It starts in January",
+     "query": "students working laptops office",
+     "need": [
+      "office",
+      "students",
+      "laptop"
+     ]
+    },
+    {
+     "line": "Longer stints let students",
+     "query": "young engineers factory",
+     "need": [
+      "engineer",
+      "factory"
+     ]
+    },
+    {
+     "line": "The institute hopes it",
+     "query": "job interview handshake",
+     "need": [
+      "interview",
+      "handshake"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Bengaluru, Pune and Delhi NCR",
+   "headline": "Three Indian scientists win Tata Transformation Prize",
+   "headline_spoken": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize, two crore rupees each, for work on farming, cleaner industry and healing wounds.",
+   "stat": "₹2cr",
+   "stat_label": "prize for each winner",
+   "icon": "globe",
+   "facts": [
+    "IISc's plasma-activated water could replace some fertiliser",
+    "CSIR-NCL's process cuts solvent use in factories",
+    "Shiv Nadar's stem-cell work targets diabetic wounds"
+   ],
+   "body": "Three Indian scientists have been honoured for research that could change daily life. Professor Lakshminarayana Rao of the Indian Institute of Science is making nitrogen-rich water from air, water and electricity, a cleaner alternative to fertiliser. Doctor Amol Kulkarni of CSIR-National Chemical Laboratory in Pune is helping factories cut harmful solvents. Doctor Colin Jamora of Shiv Nadar University is using stem cells from hair follicles to heal diabetic foot wounds. Each wins two crore rupees to take the work from the lab to the real world.",
+   "sources_checked": "New York Academy of Sciences (X), IISc (X), CSIR-NCL (X), BioSpectrum, Adda247",
+   "image_query": "science laboratory india",
+   "image_queries": [
+    "science laboratory india",
+    "farm irrigation india"
+   ],
+   "place_query": "Bangalore city skyline",
+   "shots": [
+    {
+     "line": "Three Indian scientists have",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Professor Lakshminarayana Rao of",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Amol Kulkarni of",
+     "image": "https://pbs.twimg.com/media/HX3dhe-a8AAZqnB?format=jpg&name=large",
+     "credit": "CSIR-NCL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Colin Jamora of",
+     "image": "https://pbs.twimg.com/media/HX0o5SeWMAE1CqL?format=jpg&name=large",
+     "credit": "New York Academy of Sciences (X)",
+     "textimg": true
+    },
+    {
+     "line": "Each wins two crore",
+     "query": "science laboratory india",
+     "need": [
+      "laboratory",
+      "science"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Entebbe, Uganda",
+   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
+   "stat": "224",
+   "stat_label": "volunteers aged 1 to 65",
+   "icon": "globe",
+   "facts": [
+    "First mRNA Ebola vaccine trial on African soil",
+    "Targets the Bundibugyo strain of the virus",
+    "First test of this vaccine in children from age one"
+   ],
+   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
+   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
+   "image_query": "laboratory scientist vaccine",
+   "image_queries": [
+    "laboratory scientist vaccine",
+    "vaccine vial syringe"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a science story",
+     "query": "students science classroom",
+     "need": [
+      "student",
+      "classroom",
+      "science"
+     ]
+    },
+    {
+     "line": "Uganda has started Africa's first",
+     "query": "vaccine vial syringe",
+     "need": [
+      "vaccine",
+      "syringe",
+      "vial"
+     ]
+    },
+    {
+     "line": "An mRNA vaccine carries",
+     "query": "dna molecule animation",
+     "need": [
+      "dna",
+      "molecule",
+      "cell"
+     ]
+    },
+    {
+     "line": "This vaccine targets the Bundibugyo",
+     "query": "laboratory scientist microscope",
+     "need": [
+      "laboratory",
+      "scientist",
+      "microscope"
+     ]
+    },
+    {
+     "line": "The Uganda Virus Research Institute",
+     "query": "doctor vaccination arm",
+     "need": [
+      "vaccin",
+      "injection"
+     ]
+    },
+    {
+     "line": "It is the first time",
+     "query": "uganda kampala",
+     "need": [
+      "uganda"
+     ]
+    }
+   ],
+   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
+  }
+ ]
+}

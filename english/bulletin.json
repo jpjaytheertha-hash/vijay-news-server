@@ -18,10 +18,10 @@
    "facts": [
     "Bill would raise Lok Sabha seats from 543 to up to 850",
     "Up to 815 seats for states and 35 for Union Territories",
-    "Lok Sabha meets Monday; Rajya Sabha on Wednesday"
+    "DMK sticks with support despite Rahul Gandhi's appeal"
    ],
-   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. Parliament sits from Monday to Thursday.",
-   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook",
+   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. On Sunday, Rahul Gandhi publicly appealed to DMK chief M K Stalin to oppose the bill, but Stalin reaffirmed his party's support, saying Tamil Nadu's share of seats is protected in writing. Parliament sits from Monday to Thursday.",
+   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook, Free Press Journal, The Week, The Statesman",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
@@ -1529,6 +1529,60 @@
      "need": [
       "chess",
       "clock"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Caracas, Venezuela",
+   "headline": "India's Ethan Vaz and Savitha Shri win junior world chess titles",
+   "headline_spoken": "India's Ethan Vaz and Savitha Shri have both been crowned under-twenty world chess champions in Caracas, a rare double for the country.",
+   "stat": "2",
+   "stat_label": "junior world titles for India",
+   "icon": "pin",
+   "facts": [
+    "Ethan Vaz wins the open Under-20 world title",
+    "Savitha Shri B wins the girls' Under-20 world title",
+    "Both crowns won in Caracas, Venezuela"
+   ],
+   "body": "Here is a proud moment for young Indians. At the World Junior Chess Championship in Caracas, Venezuela, Ethan Vaz has won the open under-twenty title. Savitha Shri won the girls' under-twenty crown, giving India a rare double on the same day. Both teenagers stood on the top step of the podium with the Indian flag. For students who play chess at school, it shows how far steady practice can take you, and it comes while India's Gukesh defends his world crown in Geneva.",
+   "sources_checked": "FIDE (X), The Indian Awaaz",
+   "image_query": "chess tournament young players",
+   "image_queries": [
+    "chess tournament young players",
+    "chess board pieces"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a proud moment",
+     "query": "students playing chess school",
+     "need": [
+      "chess"
+     ]
+    },
+    {
+     "line": "At the World Junior Chess Championship",
+     "image": "https://pbs.twimg.com/media/HYPgDBBW0AAZNYb?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Savitha Shri won the girls'",
+     "image": "https://pbs.twimg.com/media/HYPgD5BXsAA836r?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Both teenagers stood on",
+     "image": "https://pbs.twimg.com/media/HYPgDBBW0AAZNYb?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "For students who play chess",
+     "query": "chess board pieces",
+     "need": [
+      "chess"
      ]
     }
    ]
