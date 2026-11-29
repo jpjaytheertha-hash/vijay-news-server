@@ -20,7 +20,7 @@ SEGMENTS = [
     # (Vijay, 29 Nov 07:44: the "written in our own words" card removed)
     ("clip", 9, "A fully AI-produced English news channel, live twenty-four by seven.", "Fully AI-produced • LIVE 24x7"),
     ("ai100", 8, "Vijay News. India's one hundred percent AI news channel!", "India's 100% AI news channel"),
-    ("cta", 10, "Vijay News. Live, twenty-four by seven.", "@VijayNewsEnglish"),
+    ("cta", 10, "Watch Vijay News live, twenty-four by seven.", "@VijayNewsEnglish"),
 ]
 
 # Vijay, 28 Nov: "for english news other promos, use indian flag, indian parliament, and other videos with good

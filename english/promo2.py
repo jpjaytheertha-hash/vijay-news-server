@@ -38,7 +38,7 @@ SHOTS = [
       ("india road", [["india", "indian"], ["road", "street", "traffic"]])]),
 ]
 END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
-END_LINE = "Vijay News. Live, twenty-four by seven."
+END_LINE = "Vijay News. Watch us live, twenty-four by seven."
 
 def main(out):
     work = os.path.join(HERE, "build_promo2"); os.makedirs(work, exist_ok=True)
@@ -52,6 +52,19 @@ def main(out):
             pth = os.path.join(HERE, "promo2_assets", f"shot{k}{ext}")
             if os.path.exists(pth): got[k] = pth; ai[k] = True
     print("promo2 footage:", {k: os.path.basename(v) for k, v in got.items()}, flush=True)
+    # Vijay, 29 Nov 07:53: the end line lost "Live" – a voice line longer than its shot ran into the next line and
+    # the logo card cut the end. Record every line first; each shot lasts at least its line + a breath.
+    global SHOTS, END
+    vo = []
+    for k, (d, line, _, _) in enumerate(SHOTS + [(END, END_LINE, "", [])]):
+        w = os.path.join(work, f"v{k}.wav"); synth(line, w)
+        sr_, v = wavfile.read(w); v = v.astype(np.float32) / 32768
+        v = np.stack([v, v], 1) if v.ndim == 1 else v
+        if sr_ != SR:   # tts writes 44.1 kHz; resample defensively
+            idx = np.linspace(0, len(v) - 1, int(len(v) * SR / sr_)).astype(int); v = v[idx]
+        vo.append(v)
+    SHOTS = [(max(d, len(vo[k]) / SR + 0.45), line, txt, qs) for k, (d, line, txt, qs) in enumerate(SHOTS)]
+    END = max(END, len(vo[-1]) / SR + 1.0)
     total = sum(s[0] for s in SHOTS) + END
     # ---- audio: positive theme + voice lines (slightly above the music)
     mus = os.path.join(work, "positive.wav")
@@ -60,11 +73,7 @@ def main(out):
     mix = np.zeros((int((total + 0.5) * SR), 2), np.float32); mix[:len(m)] += m[:len(mix)] * 0.55
     t = 0.0; starts = []
     for k, (d, line, _, _) in enumerate(SHOTS + [(END, END_LINE, "", [])]):
-        starts.append(t); w = os.path.join(work, f"v{k}.wav"); synth(line, w)
-        sr_, v = wavfile.read(w); v = v.astype(np.float32) / 32768
-        v = np.stack([v, v], 1) if v.ndim == 1 else v
-        if sr_ != SR:   # tts writes 44.1 kHz; resample defensively
-            idx = np.linspace(0, len(v) - 1, int(len(v) * SR / sr_)).astype(int); v = v[idx]
+        starts.append(t); v = vo[k]
         i = int((t + 0.15) * SR); j = min(len(mix), i + len(v)); mix[i:j] += v[:j - i] * 1.35
         t += d
     mix /= max(1.0, np.abs(mix).max() / 0.95)

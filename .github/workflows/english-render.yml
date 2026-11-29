@@ -31,7 +31,9 @@ jobs:
         working-directory: english
     env:
       TZ: Asia/Kolkata
-      VN_TTS: edge   # Vijay chose Neerja for the bulletin (28 Nov); GEMINI_EN_KEY (added 29 Nov) is for the Earthen Hues wish voice only, until he says otherwise
+      VN_TTS: gemini   # Vijay, 29 Nov 08:00: "still like a bot … near to human female voice, Indian female accent" – Google Gemini (GEMINI_EN_KEY), Indian woman newsreader; Neerja is the automatic backup
+      VN_GEMINI_VOICE: Kore
+      VN_BODY_GROUP: '8'   # 8 stories per Google request: a 28-story bulletin = 5 requests (free daily quota); cached, so 3-hourly updates only pay for new stories
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
       VN_VBITRATE: '12000'   # constant 12 Mbps: sharper video + keeps the free Oracle stream server from looking idle
       GH_TOKEN: ${{ github.token }}
@@ -70,7 +72,7 @@ jobs:
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
-            python3 promo.py promo.mp4 2>&1 | tail -3
+            VN_TTS=edge python3 promo.py promo.mp4 2>&1 | tail -3
             echo "$STAMP" > promo_stamp.txt
             gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
           else echo "promo unchanged"; fi
@@ -79,7 +81,7 @@ jobs:
           STAMP=$(cat promo2.py music_promo2.py tts.py brand.py $(ls promo2_assets/shot* 2>/dev/null) | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo2_stamp.txt -O - 2>/dev/null || true)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
-            python3 promo2.py promo2.mp4 2>&1 | tail -4
+            VN_TTS=edge python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
       - name: Earthen Hues wish card clip (played once per ~30-min cycle by the stream server)

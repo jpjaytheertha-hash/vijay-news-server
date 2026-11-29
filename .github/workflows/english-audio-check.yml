@@ -1,0 +1,38 @@
+# Vijay, 29 Nov 07:53: "it … says 24x7, misses to say LIVE … check properly for all".
+# Transcribes what is actually SPOKEN in the published English promo, promo2, wish card and the start/end of the
+# bulletin (speech-to-text, faster-whisper), so a cut or swallowed word is caught by ear, not by guess.
+# Output: release english-live → audio_check.txt
+name: English audio check
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["English bulletin render"]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install -q faster-whisper && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Transcribe
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for f in promo.mp4 promo2.mp4 wish.mp4 bulletin.mp4; do gh release download english-live -R "$GITHUB_REPOSITORY" -p $f || true; done
+          python3 - <<'EOF'
+          import os, subprocess
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small.en", device="cpu", compute_type="int8")
+          out = []
+          for f in ("promo.mp4", "promo2.mp4", "wish.mp4", "bulletin.mp4"):
+              if not os.path.exists(f): out.append(f"== {f}: missing"); continue
+              dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout or 0)
+              parts = [(0, dur)] if f != "bulletin.mp4" else [(0, 90), (max(0, dur - 60), dur)]
+              out.append(f"== {f} ({dur:.1f} s)")
+              for a, b in parts:
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a), "-t", str(b - a), "-i", f, "-ac", "1", "-ar", "16000", "a.wav"], check=True)
+                  segs, _ = m.transcribe("a.wav", beam_size=5, vad_filter=False)
+                  for s in segs: out.append(f"  {a + s.start:7.1f}-{a + s.end:7.1f}  {s.text.strip()}")
+          open("audio_check.txt", "w").write("\n".join(out) + "\n"); print("\n".join(out))
+          EOF
+          gh release upload english-live audio_check.txt -R "$GITHUB_REPOSITORY" --clobber

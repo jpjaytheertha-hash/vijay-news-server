@@ -51,7 +51,7 @@ GEMINI_KEYFILE = os.path.expanduser("~/.vijaynews_en_gemini_key")
 GEMINI_MODEL = os.environ.get("VN_GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
 GEMINI_VOICE = os.environ.get("VN_GEMINI_VOICE", "Puck")   # female: Kore, Aoede · male: Charon, Puck
 # Vijay, 27 Nov: "India English tone, but a standard real one, near to normal human speaking or reading tone and pronunciations"
-VOICE_BRIEF = ("a standard Indian English newsreader on a national English news channel: a natural, educated Indian English "
+VOICE_BRIEF = ("a warm, confident Indian woman newsreader – a standard Indian English newsreader on a national English news channel: a natural, educated Indian English "
                "accent that is clear and neutral – never exaggerated, never American or British, never sing-song or robotic. "
                "Speak like a real person reading the news to the viewer: normal conversational pace, natural pauses and "
                "intonation, slight emphasis on the key fact, relaxed and confident. Indian names, places and words "
