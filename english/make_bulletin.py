@@ -843,7 +843,7 @@ def main(cfg_path, out_mp4):
                 while text_w(hl_, fs_) > (1080 if HAS_A else 1600) and " " in hl_: hl_ = hl_.rsplit(" ", 1)[0] + "…"
                 draw_text(d, x + bx_ + 30, y, hl_, fs_, fill=(255, 255, 255))
                 if not big_:
-                    sec_ = {"NATIONAL": GOLD, "INTERNATIONAL": (140, 230, 170), "BUSINESS": (120, 190, 255), "TECH": (215, 150, 255), "SCIENCE": (110, 220, 230), "EDUCATION": (110, 220, 230), "SPORTS": (255, 140, 90), "CINEMA": (255, 120, 180)}.get(s.get("tag"), GREY)
+                    sec_ = {"BREAKING": (255, 90, 90), "NATIONAL": GOLD, "INTERNATIONAL": (140, 230, 170), "BUSINESS": (120, 190, 255), "TECH": (215, 150, 255), "SCIENCE": (110, 220, 230), "EDUCATION": (110, 220, 230), "SPORTS": (255, 140, 90), "CINEMA": (255, 120, 180)}.get(s.get("tag"), GREY)
                     d.rectangle((x - 18, y - bx_ + 14, x - 12, y + 14), fill=sec_)
             add_anchor(fr, "intro", t, show_strap=True)
 

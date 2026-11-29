@@ -2,6 +2,8 @@
 >
 > **No news sources on air:** check every story in 2+ reliable sources and list them only in `"sources_checked"` (never shown or spoken); write the story completely in our own words – never "Reuters reported", never a "Source:" line. Credits only for pictures/video.
 >
+> **Every edition: check X trending (India + worldwide) first; a big confirmed topic becomes a BREAKING story at the top (CHANNEL_RULES 4a). Quality over quantity – 1–2 solid new additions beat filler.**
+>
 > **Every bulletin: 1–2 EDUCATION / SCIENCE stories for students** (achievement, research, innovation, space, exams/scholarships), explained simply.
 >
 > **Read `english/CHANNEL_RULES.md` first – it is STRICT and wins over anything below** (26 stories / 25–30 min, 2 sources checked per story but never named on air, no spoken date, one shot per line, QC gate).
