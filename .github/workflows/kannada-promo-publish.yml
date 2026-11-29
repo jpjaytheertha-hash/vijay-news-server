@@ -1,0 +1,26 @@
+# Publishes kannada/promo_ready.mp4 (promo approved on the Mac) to the kannada-live release as promo.mp4,
+# without re-rendering the bulletin. Vijay, 29 Nov 06:21: Earthen Hues promo after every bulletin
+# → promo_ready.mp4 = channel promo + Earthen Hues promo (bulletin → promo → Earthen Hues → bulletin …).
+name: Kannada promo publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/promo_ready.mp4']
+permissions:
+  contents: write
+concurrency:
+  group: kannada-render
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd kannada
+          ffprobe -v error -show_entries format=duration -of csv=p=0 promo_ready.mp4 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; ffprobe -v error -show_entries format=duration -of csv=p=0 promo_ready.mp4; }
+          cp promo_ready.mp4 promo.mp4; echo "ready-$(md5sum promo_ready.mp4 | cut -c1-12)" > promo_stamp.txt
+          gh release upload kannada-live promo.mp4 promo_stamp.txt --clobber
