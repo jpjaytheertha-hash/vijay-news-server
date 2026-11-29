@@ -2,55 +2,70 @@
  "channel": "Vijay News",
  "channel_en": "VIJAY NEWS",
  "byline": "A Vijay Melpal Production",
- "date_en": "Saturday, 28 November 2026",
- "intro": "Hello and welcome to Vijay News. It is Saturday, the twenty-eighth of November. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "date_en": "Sunday, 29 November 2026",
+ "intro": "Hello and welcome to Vijay News. It is Sunday, the twenty-ninth of November. Here are the top stories from India and around the world, with business, sports, cinema, technology and science.",
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
  "stories": [
   {
-   "section": "National News",
-   "tag": "NATIONAL",
+   "tag": "BREAKING",
+   "section": "Breaking News",
    "place": "New Delhi",
-   "headline": "PM Modi meets foreign ministers of 23 Indian Ocean nations",
-   "headline_spoken": "Prime Minister Narendra Modi met foreign ministers from twenty-three Indian Ocean nations in New Delhi.",
-   "stat": "23",
-   "stat_label": "Indian Ocean Rim member states",
-   "icon": "globe",
+   "headline": "Delimitation Bill: Parliament meets from Monday, opposition to fight it",
+   "headline_spoken": "Parliament meets in a special sitting from Monday to take up the bill that would expand the Lok Sabha to eight hundred and fifty seats, and the opposition INDIA bloc says it will fight it together.",
+   "stat": "850",
+   "stat_label": "proposed Lok Sabha strength",
+   "icon": "calendar",
    "facts": [
-    "India hosted the 25th IORA Council of Ministers in Delhi",
-    "Ministers of Sri Lanka, Maldives and Mauritius attended",
-    "India chairs the Indian Ocean Rim Association till 2027"
+    "Special sitting of Parliament from 30 Nov to 3 Dec",
+    "Bill raises Lok Sabha maximum from 550 to 850 seats",
+    "INDIA bloc decides to oppose the bill jointly"
    ],
-   "body": "India played host to the Indian Ocean this week. Prime Minister Narendra Modi met foreign ministers and heads of delegation from all twenty-three member states of the Indian Ocean Rim Association in New Delhi on Friday. They were in the capital for the grouping's twenty-fifth Council of Ministers, chaired by External Affairs Minister S Jaishankar. India holds the chair until 2027, and the focus is on trade, maritime security and the blue economy.",
+   "body": "The most talked-about political story in the country this morning is the delimitation bill. Parliament meets in a special sitting from Monday to Thursday, and the government has listed the Constitution one hundred and thirty-second amendment bill for the Lok Sabha on Monday. It would raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred and fifty, with every state getting fifty percent more seats, and it is linked to bringing in one-third reservation for women. On Saturday, the INDIA bloc decided to oppose the bill together, and Congress president Mallikarjun Kharge called it a threat to democracy. An earlier version fell short of the two-thirds majority in the Lok Sabha in April, so every vote will count this week.",
+   "sources_checked": "Business Standard, The News Minute, ETV Bharat, Onmanorama, Sansad TV (X)",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
-    "ocean cargo ship"
+    "india gate delhi"
    ],
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "India played host",
-     "image": "https://pbs.twimg.com/media/HYHTyZnbwAAK84-?format=jpg&name=large",
-     "credit": "Dr S Jaishankar (X)"
+     "line": "The most talked-about political story",
+     "query": "indian parliament building new delhi",
+     "need": [
+      "parliament"
+     ]
     },
     {
-     "line": "Prime Minister Narendra",
-     "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "They were in the capital",
-     "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
-     "credit": "Dr S Jaishankar (X)"
-    },
-    {
-     "line": "India holds the chair",
-     "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
-     "credit": "Dr S Jaishankar (X)",
+     "line": "Parliament meets in a special sitting",
+     "image": "https://pbs.twimg.com/media/HYOfL5eaEAAoutI?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
      "textimg": true
+    },
+    {
+     "line": "It would raise the maximum strength",
+     "query": "indian parliament building",
+     "need": [
+      "parliament"
+     ]
+    },
+    {
+     "line": "On Saturday, the INDIA bloc",
+     "query": "new delhi government buildings",
+     "need": [
+      "delhi"
+     ],
+     "place": true
+    },
+    {
+     "line": "An earlier version fell short",
+     "query": "india gate delhi",
+     "need": [
+      "india gate"
+     ],
+     "place": true
     }
-   ],
-   "sources_checked": "PMO India (X), PIB, IANS"
+   ]
   },
   {
    "tag": "NATIONAL",
@@ -116,6 +131,52 @@
    ],
    "icon": "globe",
    "no_official": "No government, temple (HR&CE), Tamil Nadu police, CRPF or minister account posted the 28 Nov lighting; only news channels and a party account did (not allowed). CRPF file photo used for the CRPF line."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "PM Modi meets foreign ministers of 23 Indian Ocean nations",
+   "headline_spoken": "Prime Minister Narendra Modi met foreign ministers from twenty-three Indian Ocean nations in New Delhi.",
+   "stat": "23",
+   "stat_label": "Indian Ocean Rim member states",
+   "icon": "globe",
+   "facts": [
+    "India hosted the 25th IORA Council of Ministers in Delhi",
+    "Ministers of Sri Lanka, Maldives and Mauritius attended",
+    "India chairs the Indian Ocean Rim Association till 2027"
+   ],
+   "body": "India played host to the Indian Ocean this week. Prime Minister Narendra Modi met foreign ministers and heads of delegation from all twenty-three member states of the Indian Ocean Rim Association in New Delhi on Friday. They were in the capital for the grouping's twenty-fifth Council of Ministers, chaired by External Affairs Minister S Jaishankar. India holds the chair until 2027, and the focus is on trade, maritime security and the blue economy.",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "ocean cargo ship"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India played host",
+     "image": "https://pbs.twimg.com/media/HYHTyZnbwAAK84-?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "Prime Minister Narendra",
+     "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "They were in the capital",
+     "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "India holds the chair",
+     "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)",
+     "textimg": true
+    }
+   ],
+   "sources_checked": "PMO India (X), PIB, IANS"
   },
   {
    "section": "National News",
@@ -225,6 +286,72 @@
    "sources_checked": "UNI, The Sentinel"
   },
   {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Shahdara, Delhi",
+   "headline": "Four killed in house fire in Delhi's Vishwas Nagar",
+   "headline_spoken": "Four people have died in a fire at a house in Vishwas Nagar in east Delhi early on Sunday.",
+   "stat": "4",
+   "stat_label": "people killed in the fire",
+   "icon": "pin",
+   "facts": [
+    "Fire broke out in a house in Vishwas Nagar before dawn",
+    "Firefighters brought six people out of the building",
+    "An e-rickshaw charging point is suspected as the cause"
+   ],
+   "body": "A fire at a house in Vishwas Nagar, in east Delhi's Shahdara district, has killed four people early on Sunday. The Delhi Fire Services received the call a little after four in the morning and sent four fire tenders. Firefighters brought six people out from the mezzanine floor and rushed them to hospital, but four could not be saved, and two others are being treated for burns. Officials say the fire appears to have started at an e-rickshaw charging point on the ground floor, though the exact cause is still being investigated. It is a painful reminder to keep battery charging away from living spaces and exits.",
+   "sources_checked": "IANS (via The Hans India, Free Press Journal), ANI (via Daily Prabhat, The News Mill)",
+   "image_query": "fire engine india",
+   "image_queries": [
+    "fire engine india",
+    "electric rickshaw india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A fire at a house in Vishwas Nagar",
+     "query": "delhi residential street houses",
+     "need": [
+      "delhi",
+      "street",
+      "house"
+     ]
+    },
+    {
+     "line": "The Delhi Fire Services received",
+     "query": "fire engine india",
+     "need": [
+      "fire truck",
+      "fire engine",
+      "firefighter"
+     ]
+    },
+    {
+     "line": "Firefighters brought six people",
+     "query": "ambulance india hospital",
+     "need": [
+      "ambulance",
+      "hospital"
+     ]
+    },
+    {
+     "line": "Officials say the fire appears",
+     "query": "electric rickshaw india",
+     "need": [
+      "rickshaw"
+     ]
+    },
+    {
+     "line": "It is a painful reminder",
+     "query": "electric vehicle charging cable",
+     "need": [
+      "charging"
+     ]
+    }
+   ],
+   "no_official": "Checked Delhi Fire Services and Delhi Police X: no picture of this fire; no fire scene shown – representative street, fire engine and e-rickshaw visuals only."
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
@@ -266,6 +393,142 @@
     }
    ],
    "sources_checked": "Ministry of Women and Child Development (PIB)"
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Spain",
+   "headline": "Spain votes today in a snap general election",
+   "headline_spoken": "Spain is voting today in a snap general election that could change who governs the country.",
+   "stat": "350",
+   "stat_label": "seats in Spain's Congress",
+   "icon": "calendar",
+   "facts": [
+    "Polls open 9 am to 8 pm Madrid time on Sunday",
+    "Election called after housing decrees failed in parliament",
+    "Opinion polls put the conservative PP ahead"
+   ],
+   "body": "Spain is voting today in a snap general election, its sixth in about eleven years. Prime Minister Pedro Sanchez called the vote in October after parliament rejected his emergency housing decrees. Voters will fill all three hundred and fifty seats in the Congress of Deputies, along with the Senate. Most opinion polls put the conservative People's Party, led by Alberto Nunez Feijoo, ahead of Sanchez's Socialists, with the far-right Vox likely to decide who can form a government. Polls close at eight in the evening Madrid time, which is half past midnight in India.",
+   "sources_checked": "The Star (Reuters), Khaleej Times, Latin Times, Rio Times",
+   "image_query": "madrid spain city",
+   "image_queries": [
+    "madrid spain city",
+    "ballot box voting"
+   ],
+   "place_query": "Madrid city",
+   "shots": [
+    {
+     "line": "Spain is voting today",
+     "query": "ballot box voting",
+     "need": [
+      "ballot",
+      "vote",
+      "election"
+     ]
+    },
+    {
+     "line": "Prime Minister Pedro Sanchez called",
+     "query": "madrid spain parliament building",
+     "need": [
+      "madrid",
+      "spain"
+     ],
+     "place": true
+    },
+    {
+     "line": "Voters will fill all",
+     "query": "people voting polling station",
+     "need": [
+      "vote",
+      "voting",
+      "ballot"
+     ]
+    },
+    {
+     "line": "Most opinion polls put",
+     "query": "madrid city street",
+     "need": [
+      "madrid"
+     ],
+     "place": true
+    },
+    {
+     "line": "Polls close at eight",
+     "query": "madrid city night",
+     "need": [
+      "madrid",
+      "night"
+     ],
+     "place": true
+    }
+   ],
+   "no_official": "Spanish government and Junta Electoral Central accounts had no election-day picture at writing time; stock Madrid and voting visuals."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Taiwan",
+   "headline": "Taiwan local polls: KMT keeps Taipei as DPP gains ground",
+   "headline_spoken": "In Taiwan's local elections, the opposition Kuomintang held on to Taipei, while the ruling Democratic Progressive Party won more cities and counties than last time.",
+   "stat": "11-10",
+   "stat_label": "KMT and DPP local wins",
+   "icon": "globe",
+   "facts": [
+    "Taipei mayor Chiang Wan-an wins a second term",
+    "Unofficial count: KMT 11, DPP 10 of 22 races",
+    "DPP wins Taichung, Tainan and Kaohsiung"
+   ],
+   "body": "Taiwan held its nine-in-one local elections on Saturday, and the result is close. On the unofficial count, the opposition Kuomintang won eleven of the twenty-two mayor and county chief races, and the ruling Democratic Progressive Party won ten, a big improvement on its five wins four years ago. Taipei mayor Chiang Wan-an won a second term with more than fifty-three percent of the vote. The Kuomintang also kept New Taipei and Taoyuan, while the ruling party took Taichung, Tainan and Kaohsiung. Two very close races are headed for recounts, and the result is being seen as a mid-term test for President Lai Ching-te.",
+   "sources_checked": "Taipei Times, TaiwanPlus, Focus Taiwan (CNA), SBS News",
+   "image_query": "taipei city skyline",
+   "image_queries": [
+    "taipei city skyline",
+    "ballot box voting"
+   ],
+   "place_query": "Taipei 101",
+   "shots": [
+    {
+     "line": "Taiwan held its nine-in-one",
+     "query": "taipei city skyline",
+     "need": [
+      "taipei"
+     ],
+     "place": true
+    },
+    {
+     "line": "On the unofficial count",
+     "query": "ballot box voting",
+     "need": [
+      "ballot",
+      "vote"
+     ]
+    },
+    {
+     "line": "Taipei mayor Chiang Wan-an",
+     "query": "taipei 101 tower",
+     "need": [
+      "taipei"
+     ],
+     "place": true
+    },
+    {
+     "line": "The Kuomintang also kept",
+     "query": "kaohsiung city taiwan",
+     "need": [
+      "kaohsiung",
+      "taiwan"
+     ]
+    },
+    {
+     "line": "Two very close races",
+     "query": "taiwan city street night",
+     "need": [
+      "taiwan",
+      "taipei"
+     ]
+    }
+   ],
+   "no_official": "Central Election Commission and party accounts posted only Chinese-language result graphics; stock Taipei and voting visuals."
   },
   {
    "section": "International News",
@@ -384,6 +647,114 @@
    ],
    "sources_checked": "Business Standard, IANS",
    "no_official": "BSE/NSE posted no picture for Friday's close; Mumbai, chart and Indian rupee stock shots used (dollar-note photo removed)."
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Christchurch, New Zealand",
+   "headline": "Dhruv Jurel's 88 keeps India in the second Test",
+   "headline_spoken": "Dhruv Jurel's fighting eighty-eight helped India reach two hundred and forty-six in the second Test in Christchurch, but New Zealand lead by one hundred and ten.",
+   "stat": "88",
+   "stat_label": "Dhruv Jurel's innings",
+   "icon": "pin",
+   "facts": [
+    "India all out for 246 in reply to New Zealand's 356",
+    "Wicketkeeper Dhruv Jurel top-scores with 88",
+    "New Zealand lead by 110 runs after first innings"
+   ],
+   "body": "Dhruv Jurel was the name everyone was talking about this morning. In the second Test in Christchurch, India were in trouble at one hundred and sixteen for six, but Jurel batted with great patience and made a fighting eighty-eight. He added useful partnerships with Akash Deep and debutant Gurnoor Brar, and saluted the crowd after reaching his fifty. India were finally all out for two hundred and forty-six, in reply to New Zealand's three hundred and fifty-six. That gives New Zealand a first-innings lead of one hundred and ten runs, so India's bowlers have work to do.",
+   "sources_checked": "BCCI (X), IANS, ABC News (AP), Sportskeeda",
+   "image_query": "cricket match stadium",
+   "image_queries": [
+    "cricket match stadium",
+    "cricket batsman"
+   ],
+   "place_query": "Christchurch city",
+   "shots": [
+    {
+     "line": "Dhruv Jurel was the name",
+     "image": "https://pbs.twimg.com/media/HYQcWl1a8AAAtVz?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "In the second Test in Christchurch",
+     "query": "cricket batsman batting",
+     "need": [
+      "cricket"
+     ]
+    },
+    {
+     "line": "He added useful partnerships",
+     "image": "https://pbs.twimg.com/media/HYQQq5BaMAEZWmf?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "India were finally all out",
+     "image": "https://pbs.twimg.com/media/HYQen9AboAADyxR?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "That gives New Zealand",
+     "query": "cricket match stadium",
+     "need": [
+      "cricket"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Geneva, Switzerland",
+   "headline": "Gukesh and Sindarov draw again, title match level at 2-2",
+   "headline_spoken": "World champion Gukesh and challenger Javokhir Sindarov drew game four of the World Chess Championship, and the match is level at two points each.",
+   "stat": "2-2",
+   "stat_label": "score after four games",
+   "icon": "pin",
+   "facts": [
+    "Game four ends in a draw after 34 moves",
+    "Gukesh surprised his rival with a rare opening move",
+    "Match score level at 2-2 in Geneva"
+   ],
+   "body": "The World Chess Championship in Geneva remains wide open. India's world champion D Gukesh, playing with the white pieces, surprised his challenger Javokhir Sindarov of Uzbekistan with a rare move in the opening. Sindarov thought for eighteen minutes, defended very accurately, and the game ended in a draw by repetition after thirty-four moves. That leaves the score level at two points each. Gukesh said the two players are going neck and neck, with many games still to come.",
+   "sources_checked": "FIDE (X), ANI (via The Tribune), ChessBase India",
+   "image_query": "chess board pieces",
+   "image_queries": [
+    "chess board pieces",
+    "chess tournament"
+   ],
+   "place_query": "Geneva lake",
+   "shots": [
+    {
+     "line": "The World Chess Championship in Geneva",
+     "image": "https://pbs.twimg.com/media/HYPh7HwXoAACDyp?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "India's world champion D Gukesh",
+     "image": "https://pbs.twimg.com/media/HYO96B9X0AAVD5T?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Sindarov thought for eighteen minutes",
+     "image": "https://pbs.twimg.com/media/HYO96BkXEAA6scc?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "That leaves the score level",
+     "image": "https://pbs.twimg.com/media/HYOrneHXMAAjkB3?format=jpg&name=large",
+     "credit": "FIDE (X)",
+     "textimg": true
+    },
+    {
+     "line": "Gukesh said the two players",
+     "query": "chess board pieces",
+     "need": [
+      "chess"
+     ]
+    }
+   ]
   },
   {
    "section": "Sports News",
@@ -540,39 +911,31 @@
    "sources_checked": "TechCrunch, Jerusalem Post"
   },
   {
-   "section": "Tech News",
    "tag": "TECH",
-   "place": "Beijing",
-   "headline": "New US computing rules slow Chinese AI models",
-   "headline_spoken": "New US computing rules are slowing the release of Chinese AI models.",
-   "stat": "750",
-   "stat_label": "H100-class chips licence threshold",
+   "section": "Tech News",
+   "place": "United States",
+   "headline": "Nvidia pauses AI server shipments to four Southeast Asian nations",
+   "headline_spoken": "Nvidia has told its partners to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia after new American export rules.",
+   "stat": "4",
+   "stat_label": "countries hit by the pause",
    "icon": "globe",
    "facts": [
-    "A US rule now needs licences for big overseas computing",
-    "Z.ai's GLM-5.5 model missed its November launch",
-    "The release may slip into 2027"
+    "Shipments to Malaysia, Singapore, Thailand, Indonesia paused",
+    "Follows new US chip export rules from 19 November",
+    "Server makers Dell and Supermicro have told buyers"
    ],
-   "body": "The global race in artificial intelligence just got harder for Chinese developers. A new US rule, in force since November nineteenth, requires licences for large overseas computing arrangements, roughly above the power of seven hundred and fifty advanced Nvidia chips. Chinese labs have been renting such capacity abroad. Z dot ai's next major model, GLM five point five, has missed its November launch and could slip into 2027.",
-   "image_query": "computer chip",
+   "body": "The world's most valuable chip company, Nvidia, has asked its manufacturing partners to stop shipping servers with its AI chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new American export rules that came into force on November nineteenth and now require licences for advanced chips going to these countries. Washington wants to close a route that Chinese companies are believed to use, renting Nvidia computing power from data centres in Southeast Asia. Server makers such as Dell and Supermicro have told buyers their orders are on hold. It is not yet clear how long the pause will last, and it could slow the region's data centre boom.",
+   "sources_checked": "Business Standard (Reuters), Taipei Times, Analytics India Magazine, Quartz",
+   "image_query": "data center server racks",
    "image_queries": [
-    "computer chip",
-    "data center servers"
+    "data center server racks",
+    "computer chip closeup"
    ],
-   "place_query": "Shanghai city",
+   "place_query": "",
    "shots": [
     {
-     "line": "The global race",
-     "query": "artificial intelligence computer",
-     "need": [
-      "computer",
-      "technology",
-      "ai"
-     ]
-    },
-    {
-     "line": "A new US rule",
-     "query": "computer chip",
+     "line": "The world's most valuable chip company",
+     "query": "computer chip closeup",
      "need": [
       "chip",
       "processor",
@@ -580,24 +943,117 @@
      ]
     },
     {
-     "line": "Chinese labs have",
-     "query": "data center server",
+     "line": "The move follows new American",
+     "query": "singapore skyline",
+     "need": [
+      "singapore"
+     ],
+     "place": true
+    },
+    {
+     "line": "Washington wants to close",
+     "query": "data center server racks",
      "need": [
       "server",
       "data center"
      ]
     },
     {
-     "line": "Z dot ai's next major",
-     "query": "beijing city",
+     "line": "Server makers such as Dell",
+     "query": "server room technician",
      "need": [
-      "beijing",
-      "china"
+      "server"
+     ]
+    },
+    {
+     "line": "It is not yet clear",
+     "query": "kuala lumpur skyline",
+     "need": [
+      "kuala lumpur",
+      "malaysia"
+     ],
+     "place": true
+    }
+   ],
+   "no_official": "Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals."
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Entebbe, Uganda",
+   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
+   "stat": "224",
+   "stat_label": "volunteers aged 1 to 65",
+   "icon": "globe",
+   "facts": [
+    "First mRNA Ebola vaccine trial on African soil",
+    "Targets the Bundibugyo strain of the virus",
+    "First test of this vaccine in children from age one"
+   ],
+   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
+   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
+   "image_query": "laboratory scientist vaccine",
+   "image_queries": [
+    "laboratory scientist vaccine",
+    "vaccine vial syringe"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a science story",
+     "query": "students science classroom",
+     "need": [
+      "student",
+      "classroom",
+      "science"
+     ]
+    },
+    {
+     "line": "Uganda has started Africa's first",
+     "query": "vaccine vial syringe",
+     "need": [
+      "vaccine",
+      "syringe",
+      "vial"
+     ]
+    },
+    {
+     "line": "An mRNA vaccine carries",
+     "query": "dna molecule animation",
+     "need": [
+      "dna",
+      "molecule",
+      "cell"
+     ]
+    },
+    {
+     "line": "This vaccine targets the Bundibugyo",
+     "query": "laboratory scientist microscope",
+     "need": [
+      "laboratory",
+      "scientist",
+      "microscope"
+     ]
+    },
+    {
+     "line": "The Uganda Virus Research Institute",
+     "query": "doctor vaccination arm",
+     "need": [
+      "vaccin",
+      "injection"
+     ]
+    },
+    {
+     "line": "It is the first time",
+     "query": "african children smiling",
+     "need": [
+      "children",
+      "child"
      ]
     }
    ],
-   "sources_checked": "Reuters via AI Affairs, Distill Intelligence",
-   "no_official": "No official picture from the US Commerce Department or Z.ai of this rule; stock chips/servers/Beijing kept."
+   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
   }
  ]
 }

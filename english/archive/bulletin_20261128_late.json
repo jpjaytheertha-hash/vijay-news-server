@@ -1,0 +1,603 @@
+{
+ "channel": "Vijay News",
+ "channel_en": "VIJAY NEWS",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Saturday, 28 November 2026",
+ "intro": "Hello and welcome to Vijay News. It is Saturday, the twenty-eighth of November. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
+ "stories": [
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "PM Modi meets foreign ministers of 23 Indian Ocean nations",
+   "headline_spoken": "Prime Minister Narendra Modi met foreign ministers from twenty-three Indian Ocean nations in New Delhi.",
+   "stat": "23",
+   "stat_label": "Indian Ocean Rim member states",
+   "icon": "globe",
+   "facts": [
+    "India hosted the 25th IORA Council of Ministers in Delhi",
+    "Ministers of Sri Lanka, Maldives and Mauritius attended",
+    "India chairs the Indian Ocean Rim Association till 2027"
+   ],
+   "body": "India played host to the Indian Ocean this week. Prime Minister Narendra Modi met foreign ministers and heads of delegation from all twenty-three member states of the Indian Ocean Rim Association in New Delhi on Friday. They were in the capital for the grouping's twenty-fifth Council of Ministers, chaired by External Affairs Minister S Jaishankar. India holds the chair until 2027, and the focus is on trade, maritime security and the blue economy.",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "ocean cargo ship"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India played host",
+     "image": "https://pbs.twimg.com/media/HYHTyZnbwAAK84-?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "Prime Minister Narendra",
+     "image": "https://pbs.twimg.com/media/HYIbf4RaQAA6Z29?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "They were in the capital",
+     "image": "https://pbs.twimg.com/media/HYHTyZFbAAAspb4?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "India holds the chair",
+     "image": "https://pbs.twimg.com/media/HYHTyZAbUAAP45C?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)",
+     "textimg": true
+    }
+   ],
+   "sources_checked": "PMO India (X), PIB, IANS"
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National",
+   "place": "Madurai, Tamil Nadu",
+   "headline": "Karthigai Deepam lit atop Thiruparankundram hill after Supreme Court order",
+   "headline_spoken": "The Karthigai Deepam has been lit on the Deepathoon atop Thiruparankundram hill in Madurai, after a Supreme Court order.",
+   "stat": "5 PM",
+   "stat_label": "lamp lit on the Deepathoon",
+   "facts": [
+    "Lamp lit on the Deepathoon stone pillar at 5 pm on Saturday",
+    "Two Supreme Court-appointed retired judges supervised",
+    "Tight security by armed CRPF personnel"
+   ],
+   "body": "The Karthigai Deepam was lit on the Deepathoon, the stone pillar at the top of Thiruparankundram hill in Madurai, at five o'clock on Saturday evening. Two retired judges appointed by the Supreme Court supervised the lighting, as thousands of devotees watched under tight security by armed CRPF personnel. A day earlier, the Supreme Court had suspended the temple's board of trustees and ordered the lamp to be lit, after its earlier order for November twenty-fourth was not carried out. The court called that failure flagrant disobedience. For devotees who had sought this for years, the lighting marked the end of a long legal battle.",
+   "sources_checked": "ANI, Business Standard, The News Minute",
+   "image_query": "temple lamp india",
+   "image_queries": [
+    "madurai temple",
+    "oil lamp festival india"
+   ],
+   "place_query": "madurai",
+   "shots": [
+    {
+     "line": "The Karthigai Deepam was lit",
+     "query": "karthigai deepam lamp hill",
+     "need": [
+      "deepam",
+      "karthigai",
+      "diya",
+      "lamp"
+     ]
+    },
+    {
+     "line": "Two retired judges appointed",
+     "image": "https://pbs.twimg.com/media/HMjmzi-a0AAuqqc?format=jpg&name=large",
+     "credit": "CRPF (X) • File photo"
+    },
+    {
+     "line": "A day earlier, the Supreme Court",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme court"
+     ]
+    },
+    {
+     "line": "The court called that failure",
+     "query": "supreme court of india",
+     "need": [
+      "supreme court"
+     ]
+    },
+    {
+     "line": "For devotees who had sought",
+     "query": "murugan temple tamil nadu devotees",
+     "need": [
+      "temple",
+      "devotee",
+      "murugan",
+      "tamil"
+     ]
+    }
+   ],
+   "icon": "globe",
+   "no_official": "No government, temple (HR&CE), Tamil Nadu police, CRPF or minister account posted the 28 Nov lighting; only news channels and a party account did (not allowed). CRPF file photo used for the CRPF line."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "India and US close to a trade deal, says Piyush Goyal",
+   "headline_spoken": "Commerce Minister Piyush Goyal says the India-US trade deal is close to the finish line.",
+   "stat": "Close",
+   "stat_label": "stage of India-US trade talks",
+   "icon": "calendar",
+   "facts": [
+    "Goyal says the US trade deal is close to culmination",
+    "Talks aim to avoid higher US tariffs on Indian goods",
+    "Comments came after remarks by the US trade chief"
+   ],
+   "body": "A long-awaited trade deal between India and the United States may finally be near. Commerce and Industry Minister Piyush Goyal told an industry conference on Friday that the deal is close to culmination, and that the process which held it back is now taking shape. Both sides want to avoid higher American tariffs on Indian exports. For exporters of textiles, engineering goods and medicines, a deal could bring much-needed certainty.",
+   "image_query": "indian port containers",
+   "image_queries": [
+    "indian port containers",
+    "indian factory workers"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A long-awaited trade",
+     "query": "container port",
+     "need": [
+      "container",
+      "port"
+     ]
+    },
+    {
+     "line": "Commerce and Industry",
+     "image": "https://pbs.twimg.com/media/HYNOA_-bcAAJbTE?format=jpg&name=large",
+     "credit": "Piyush Goyal (X) • File photo"
+    },
+    {
+     "line": "Both sides want",
+     "query": "cargo ship containers",
+     "need": [
+      "container",
+      "cargo"
+     ]
+    },
+    {
+     "line": "For exporters of textiles",
+     "query": "textile factory",
+     "need": [
+      "textile",
+      "fabric",
+      "loom",
+      "sewing"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters, News India Times"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Aizawl, Mizoram",
+   "headline": "President Murmu begins a three-day visit to Mizoram",
+   "headline_spoken": "President Droupadi Murmu begins a three-day visit to Mizoram today.",
+   "stat": "3",
+   "stat_label": "days in Mizoram",
+   "icon": "calendar",
+   "facts": [
+    "President Murmu is in Mizoram from November 28 to 30",
+    "She is chief guest at the Mizoram University convocation",
+    "More than 11 state departments are coordinating arrangements"
+   ],
+   "body": "President Droupadi Murmu begins a three-day visit to Mizoram today. Her main engagement is the convocation of Mizoram University at Tanhril in Aizawl, where she is the chief guest. The state government says more than eleven departments are working together on security, traffic and protocol for the visit. For the students graduating this year, the ceremony brings the nation's highest office to their campus.",
+   "image_query": "aizawl mizoram",
+   "image_queries": [
+    "aizawl mizoram",
+    "university graduation ceremony india"
+   ],
+   "place_query": "aizawl mizoram",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu",
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Her main engagement",
+     "query": "graduation ceremony india students",
+     "need": [
+      "graduation",
+      "convocation"
+     ]
+    },
+    {
+     "line": "The state government says",
+     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "For the students graduating",
+     "query": "indian students graduation caps",
+     "need": [
+      "graduation",
+      "student"
+     ]
+    }
+   ],
+   "sources_checked": "UNI, The Sentinel"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "Two years of India's campaign against child marriage",
+   "headline_spoken": "India marked two years of its nationwide campaign to end child marriage.",
+   "stat": "2",
+   "stat_label": "years of Bal Vivah Mukt Bharat",
+   "icon": "calendar",
+   "facts": [
+    "Bal Vivah Mukt Bharat campaign completes two years",
+    "A national event marked the milestone on November 27",
+    "The campaign targets a child-marriage-free India"
+   ],
+   "body": "A campaign that touches millions of families completed two years this week. The Ministry of Women and Child Development held a national event on Friday to mark two years of Bal Vivah Mukt Bharat, the nationwide drive against child marriage. The campaign works with states, schools and village communities to keep girls in education and stop early marriages, which harm their health and their futures.",
+   "image_query": "indian school girls classroom",
+   "image_queries": [
+    "indian school girls classroom",
+    "indian village women"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A campaign that touches",
+     "image": "https://pbs.twimg.com/media/HYBmQWQa4AAkwK8?format=jpg&name=large",
+     "credit": "Ministry of WCD (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Ministry of Women",
+     "image": "https://pbs.twimg.com/media/HYC5mpIaAAAhqSa?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The campaign works with",
+     "image": "https://pbs.twimg.com/media/HYB5nCea0AAnJHa?format=jpg&name=large",
+     "credit": "Ministry of WCD (X)",
+     "textimg": true
+    }
+   ],
+   "sources_checked": "Ministry of Women and Child Development (PIB)"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Middle East",
+   "headline": "Attacks on tankers and Saudi oil sites push oil prices higher",
+   "headline_spoken": "Fresh attacks on oil tankers and Saudi energy sites have pushed oil prices higher.",
+   "stat": "$95",
+   "stat_label": "Brent crude per barrel, Friday",
+   "icon": "globe",
+   "facts": [
+    "Brent crude posted its first weekly gain this month",
+    "Houthi militants hit Saudi Arabia's Jazan refinery",
+    "Tankers were attacked near the Strait of Hormuz"
+   ],
+   "body": "The oil market is nervous again. Brent crude settled near ninety-five dollars a barrel on Friday and posted its first weekly gain in November, after attacks on tankers in and around the Strait of Hormuz and on Saudi energy sites. Houthi militants struck Saudi Arabia's Jazan refinery on Thursday. For India, which imports most of its oil, higher crude prices can mean costlier fuel and pressure on the rupee.",
+   "image_query": "oil tanker ship sea",
+   "image_queries": [
+    "oil tanker ship sea",
+    "oil refinery"
+   ],
+   "place_query": "Dubai skyline",
+   "shots": [
+    {
+     "line": "The oil market is nervous",
+     "query": "oil tanker ship",
+     "need": [
+      "tanker",
+      "oil"
+     ]
+    },
+    {
+     "line": "Brent crude settled",
+     "query": "oil pump jack",
+     "need": [
+      "oil",
+      "pump"
+     ]
+    },
+    {
+     "line": "Houthi militants struck",
+     "query": "oil refinery",
+     "need": [
+      "refinery"
+     ]
+    },
+    {
+     "line": "For India, which imports",
+     "query": "indian petrol pump fuel",
+     "need": [
+      "petrol",
+      "fuel",
+      "pump"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters, Bloomberg, CNN",
+   "no_official": "International story; no Indian or Saudi official account posted pictures of the attacks – stock tanker/refinery shots kept, India line now shows an Indian petrol pump."
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai",
+   "headline": "Sensex falls nearly 1,000 points as oil prices climb",
+   "headline_spoken": "The Sensex fell nearly one thousand points as rising oil prices hit market mood.",
+   "stat": "-989",
+   "stat_label": "Sensex points on Friday",
+   "icon": "calendar",
+   "facts": [
+    "Sensex fell 989 points to close at 83,339",
+    "Nifty 50 lost 277 points to end at 25,607",
+    "IT, auto and bank shares led the selling"
+   ],
+   "body": "It was a rough Friday on Dalal Street. The Sensex fell nine hundred and eighty-nine points, or about one point two percent, to close at eighty-three thousand three hundred and thirty-nine. The Nifty fifty slipped two hundred and seventy-seven points to twenty-five thousand six hundred and seven. Profit-taking in IT, auto and banking shares, higher crude oil prices and uncertainty over the India-US trade deal weighed on investors, while metal stocks held up.",
+   "image_query": "mumbai stock exchange building",
+   "image_queries": [
+    "mumbai stock exchange building",
+    "stock market trading screen"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "It was a rough Friday",
+     "query": "bombay stock exchange building mumbai",
+     "need": [
+      "stock exchange",
+      "bse",
+      "dalal"
+     ]
+    },
+    {
+     "line": "The Sensex fell",
+     "query": "stock market chart",
+     "need": [
+      "stock",
+      "chart",
+      "trading"
+     ]
+    },
+    {
+     "line": "The Nifty fifty",
+     "query": "stock trading screen",
+     "need": [
+      "trading",
+      "stock"
+     ]
+    },
+    {
+     "line": "Profit-taking in IT",
+     "query": "indian rupee notes",
+     "need": [
+      "rupee",
+      "inr"
+     ]
+    }
+   ],
+   "sources_checked": "Business Standard, IANS",
+   "no_official": "BSE/NSE posted no picture for Friday's close; Mumbai, chart and Indian rupee stock shots used (dollar-note photo removed)."
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Bhopal",
+   "headline": "India beat China 3-1 to win a record fourth Women's Asian Champions Trophy",
+   "headline_spoken": "India's women beat China three-one in Bhopal to win a record fourth Asian Champions Trophy.",
+   "stat": "3-1",
+   "stat_label": "India's win over China in the final",
+   "icon": "thermo",
+   "facts": [
+    "India beat China 3-1 in the final in Bhopal",
+    "Deepika scored twice, Ishika once",
+    "A record fourth title for India"
+   ],
+   "body": "India's women's hockey team are Asian champions once again. They beat China three-one in the final of the Women's Asian Champions Trophy in Bhopal on Saturday night. India trailed by a goal at half-time, then struck three times in the third quarter to turn the match around. Deepika scored twice and Ishika added the third. It is a record fourth title for India, making them the most successful team in the history of the tournament.",
+   "image_query": "field hockey match",
+   "image_queries": [
+    "field hockey match",
+    "field hockey stadium crowd"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's women's hockey team",
+     "image": "https://pbs.twimg.com/media/HYOi-7FawAAJVRk?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "They beat China three-one",
+     "image": "https://pbs.twimg.com/media/HYOYXuFagAA8piH?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "India trailed by a goal",
+     "image": "https://pbs.twimg.com/media/HYODF3ebQAAF1Q9?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Deepika scored twice",
+     "image": "https://pbs.twimg.com/media/HYOzFpcakAEfZo7?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    },
+    {
+     "line": "It is a record fourth title",
+     "image": "https://pbs.twimg.com/media/HYOObCbagAA2h0F?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
+    }
+   ],
+   "sources_checked": "ANI, IANS, India TV, myKhel"
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Goa",
+   "headline": "Portuguese film Aquí wins IFFI's Golden Peacock",
+   "headline_spoken": "The Portuguese film Aquí has won the Golden Peacock at the International Film Festival of India.",
+   "stat": "86",
+   "stat_label": "countries with films at IFFI",
+   "icon": "pin",
+   "facts": [
+    "Aquí by Tiago Guedes wins the Golden Peacock",
+    "Rishab Shetty wins best actor for Kantara",
+    "The 57th IFFI ended in Goa on November 28"
+   ],
+   "body": "The fifty-seventh International Film Festival of India has ended in Goa, and its top prize is going to Portugal. Aquí, a Spanish-language drama by Portuguese director Tiago Guedes, won the Golden Peacock for best film on Saturday evening. The award carries a prize of fifty-one lakh rupees, shared by the director and the producer. There was cheer for Indian cinema too, as Rishab Shetty won best actor for Kantara: A Legend, Chapter One. The nine-day festival brought films from eighty-six countries to Goa.",
+   "image_query": "film festival red carpet",
+   "image_queries": [
+    "film festival cinema",
+    "movie theater audience"
+   ],
+   "place_query": "goa beach",
+   "shots": [
+    {
+     "line": "The fifty-seventh International",
+     "image": "https://pbs.twimg.com/media/HYNg6RbbsAARhWy?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Aquí, a Spanish-language",
+     "image": "https://pbs.twimg.com/media/HYN96bKaMAE0fqs?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The award carries",
+     "image": "https://pbs.twimg.com/media/HYNhGeXaIAAbERb?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "There was cheer",
+     "image": "https://pbs.twimg.com/media/HYOOhAXbcAAii6W?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The nine-day festival",
+     "image": "https://pbs.twimg.com/media/HYNhDWhbMAAsynk?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ],
+   "sources_checked": "PIB India (X), Variety, Onmanorama, ETV Bharat"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Washington",
+   "headline": "US approves SpaceX plan for one million AI satellites",
+   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
+   "stat": "1 mn",
+   "stat_label": "satellites approved for AI computing",
+   "icon": "globe",
+   "facts": [
+    "FCC gave SpaceX conditional approval on November 25",
+    "The Starmind satellites would run AI data centres",
+    "First satellite must be in orbit by November 2033"
+   ],
+   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
+   "image_query": "rocket launch",
+   "image_queries": [
+    "rocket launch",
+    "satellite space"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Could the next data",
+     "query": "satellite orbit",
+     "need": [
+      "satellite"
+     ]
+    },
+    {
+     "line": "America's Federal",
+     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "Supporters say",
+     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "But the approval",
+     "query": "telescope stars",
+     "need": [
+      "telescope",
+      "stars",
+      "astronomy"
+     ]
+    }
+   ],
+   "sources_checked": "TechCrunch, Jerusalem Post"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Beijing",
+   "headline": "New US computing rules slow Chinese AI models",
+   "headline_spoken": "New US computing rules are slowing the release of Chinese AI models.",
+   "stat": "750",
+   "stat_label": "H100-class chips licence threshold",
+   "icon": "globe",
+   "facts": [
+    "A US rule now needs licences for big overseas computing",
+    "Z.ai's GLM-5.5 model missed its November launch",
+    "The release may slip into 2027"
+   ],
+   "body": "The global race in artificial intelligence just got harder for Chinese developers. A new US rule, in force since November nineteenth, requires licences for large overseas computing arrangements, roughly above the power of seven hundred and fifty advanced Nvidia chips. Chinese labs have been renting such capacity abroad. Z dot ai's next major model, GLM five point five, has missed its November launch and could slip into 2027.",
+   "image_query": "computer chip",
+   "image_queries": [
+    "computer chip",
+    "data center servers"
+   ],
+   "place_query": "Shanghai city",
+   "shots": [
+    {
+     "line": "The global race",
+     "query": "artificial intelligence computer",
+     "need": [
+      "computer",
+      "technology",
+      "ai"
+     ]
+    },
+    {
+     "line": "A new US rule",
+     "query": "computer chip",
+     "need": [
+      "chip",
+      "processor",
+      "circuit"
+     ]
+    },
+    {
+     "line": "Chinese labs have",
+     "query": "data center server",
+     "need": [
+      "server",
+      "data center"
+     ]
+    },
+    {
+     "line": "Z dot ai's next major",
+     "query": "beijing city",
+     "need": [
+      "beijing",
+      "china"
+     ]
+    }
+   ],
+   "sources_checked": "Reuters via AI Affairs, Distill Intelligence",
+   "no_official": "No official picture from the US Commerce Department or Z.ai of this rule; stock chips/servers/Beijing kept."
+  }
+ ]
+}
