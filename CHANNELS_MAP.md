@@ -23,7 +23,7 @@ the repo – only where they live. Vijay types every key himself.
 | Server | Shape | Use |
 |---|---|---|
 | `vijay-news-stream` · 129.225.114.117 | VM.Standard.E2.1.Micro (Always Free) | streams **English** now (copies the video, no clock) |
-| `vijay-news-a1` (being created, retries in Cloud Shell `~/a1.log`) | VM.Standard.A1.Flex 4 OCPU / 24 GB (Always Free) | English stream WITH live clock; has room for Kannada too (its own `@kannada` service, its own key file) |
+| `vijay-news-a1` (being created – the micro server retries every 3 min, 24x7: service `vijaynews-a1-retry`, log `~/a1.log`, result `~/A1_IP` on the micro; its own Oracle API key, ₹0) | VM.Standard.A1.Flex 4 OCPU / 24 GB (Always Free) | English stream WITH live clock; has room for Kannada too (its own `@kannada` service, its own key file) |
 SSH key for both: Cloud Shell `~/.ssh/vn_micro`. Billing watch: scheduled task "Oracle Cloud ₹0 billing watch" (Mondays).
 
 ## Rules for any change
