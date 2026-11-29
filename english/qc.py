@@ -33,7 +33,8 @@ else:
     else: OK(f"length {dur / 60:.1f} min")
     if not vs.startswith("1920,1080,25/1"): F(f"video format {vs} – must be 1920x1080 25 fps (the stream joins files without re-encoding)")
     else: OK("1920x1080 25 fps")
-    if br < 9000: Wn(f"bitrate {br:.0f} kbps – keep ~12 Mbps so the free Oracle server never looks idle")
+    if br < 7000: Wn(f"bitrate {br:.0f} kbps – keep ~8 Mbps (2 GB release limit) so the free Oracle server never looks idle")
+    if os.path.getsize(mp4) > 2_000_000_000: F(f"bulletin.mp4 is {os.path.getsize(mp4) / 1e9:.2f} GB – over the 2 GB release limit, lower VN_VBITRATE")
     else: OK(f"bitrate {br:.0f} kbps")
     vol = subprocess.run(["ffmpeg", "-v", "info", "-t", "180", "-i", mp4, "-af", "volumedetect", "-vn", "-f", "null", "-"],
                          capture_output=True, text=True).stderr

@@ -43,7 +43,7 @@ jobs:
       VN_GEMINI_VOICE: Kore
       VN_BODY_GROUP: '8'   # 8 stories per Google request: a 28-story bulletin = 5 requests (free daily quota); cached, so 3-hourly updates only pay for new stories
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
-      VN_VBITRATE: '12000'   # constant 12 Mbps: sharper video + keeps the free Oracle stream server from looking idle
+      VN_VBITRATE: '8000'   # 29 Nov: 12 Mbps made a 26-min bulletin 2.3 GB – over GitHub's 2 GB release limit, so it was not published. 8 Mbps: 30 min = 1.8 GB
       GH_TOKEN: ${{ github.token }}
       REL: english-live
     steps:
