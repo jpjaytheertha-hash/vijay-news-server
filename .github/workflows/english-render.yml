@@ -17,6 +17,10 @@ on:
         description: 'Also re-make the promo video'
         type: boolean
         default: false
+      voice:
+        description: 'edge (Neerja, free, default) or gemini (Kore – uses the shared free Google quota)'
+        type: string
+        default: 'edge'
 concurrency:
   group: english-render
   cancel-in-progress: false
@@ -31,7 +35,11 @@ jobs:
         working-directory: english
     env:
       TZ: Asia/Kolkata
-      VN_TTS: gemini   # Vijay, 29 Nov 08:00: "still like a bot … near to human female voice, Indian female accent" – Google Gemini (GEMINI_EN_KEY), Indian woman newsreader; Neerja is the automatic backup
+      # Vijay, 29 Nov 09:34: "go with free, later when quota gets free you can use" – the free Gemini quota is SHARED with the
+      # Kannada channel (same Google project), so English uses Neerja by default and the human female voice (Gemini Kore)
+      # only in a render started with voice=gemini after Kannada's daily Puck render; all-or-nothing (never a mixed bulletin).
+      VN_TTS: ${{ inputs.voice || 'edge' }}
+      VN_MIN_PUCK_STORIES: '999'
       VN_GEMINI_VOICE: Kore
       VN_BODY_GROUP: '8'   # 8 stories per Google request: a 28-story bulletin = 5 requests (free daily quota); cached, so 3-hourly updates only pay for new stories
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
