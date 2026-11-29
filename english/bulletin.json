@@ -269,6 +269,140 @@
    "no_official": "Checked Ministry of Railways (@RailMinIndia), NF Railway and the Railway Minister on X for 27–29 Nov: no post with this tunnel's photos found; stock tunnel/mountain shots used."
   },
   {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Farakka, West Bengal",
+   "headline": "Ganga water treaty with Bangladesh expires in two weeks",
+   "headline_spoken": "The Ganga water-sharing treaty between India and Bangladesh expires on December twelfth, and there is still no new agreement.",
+   "stat": "Dec 12",
+   "stat_label": "treaty expiry date",
+   "icon": "calendar",
+   "facts": [
+    "1996 treaty shares the Ganga's dry-season flow",
+    "It runs out on 12 December after thirty years",
+    "Bangladesh wants a guarantee clause in a new pact"
+   ],
+   "body": "A thirty-year-old agreement that decides how India and Bangladesh share the Ganga's water runs out in just two weeks. The treaty, signed in December nineteen ninety-six, divides the river's flow at the Farakka barrage during the dry months from January to May. It expires on December twelfth, and no timetable for a new agreement has been announced. Bangladesh says it wants a fresh treaty with a guarantee of its minimum share, while India's foreign ministry says talks continue through the Joint Rivers Commission. Millions of farmers and fishing families on both sides of the border depend on this water.",
+   "sources_checked": "The Tribune (ANI), The Week, ISAS (NUS), Outlook",
+   "image_query": "ganga river india",
+   "image_queries": [
+    "ganga river india",
+    "farakka barrage"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A thirty-year-old agreement",
+     "query": "ganga river india",
+     "need": [
+      "ganga",
+      "ganges",
+      "river"
+     ]
+    },
+    {
+     "line": "The treaty, signed in December",
+     "query": "river barrage dam gates",
+     "need": [
+      "barrage",
+      "dam"
+     ]
+    },
+    {
+     "line": "It expires on December twelfth",
+     "query": "ganges river boats",
+     "need": [
+      "river",
+      "boat"
+     ]
+    },
+    {
+     "line": "Bangladesh says it wants",
+     "query": "dhaka city bangladesh",
+     "need": [
+      "dhaka",
+      "bangladesh"
+     ],
+     "place": true
+    },
+    {
+     "line": "Millions of farmers",
+     "query": "indian farmer rice field",
+     "need": [
+      "farmer",
+      "paddy",
+      "rice",
+      "field"
+     ]
+    }
+   ],
+   "no_official": "MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "Dense fog alert for Delhi, Haryana and Punjab",
+   "headline_spoken": "The weather office has issued a dense fog alert for Delhi, Haryana, Punjab and Chandigarh this morning.",
+   "stat": "9°C",
+   "stat_label": "Delhi's minimum temperature",
+   "icon": "thermo",
+   "facts": [
+    "Dense fog warning for Delhi, Haryana, Punjab, Chandigarh",
+    "Delhi minimum near 9 degrees, maximum near 27",
+    "Rain likely in parts of south India"
+   ],
+   "body": "Winter is settling in across north India. The India Meteorological Department has warned of dense fog this morning in Delhi, Haryana, Punjab and Chandigarh, with low visibility on roads during the early hours. In Delhi, the minimum temperature is around nine degrees, rising to about twenty-seven by the afternoon under clear skies. Meanwhile, parts of south India could see rain. If you are driving early, use low-beam headlights, keep your distance and allow extra time.",
+   "sources_checked": "India.com, NewsBytes, Aaj Samaaj (IMD forecast)",
+   "image_query": "foggy road india",
+   "image_queries": [
+    "foggy road india",
+    "delhi winter morning"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Winter is settling in",
+     "query": "foggy morning india",
+     "need": [
+      "fog",
+      "mist"
+     ]
+    },
+    {
+     "line": "The India Meteorological Department",
+     "query": "foggy road cars headlights",
+     "need": [
+      "fog"
+     ]
+    },
+    {
+     "line": "In Delhi, the minimum temperature",
+     "query": "india gate delhi",
+     "need": [
+      "india gate"
+     ],
+     "place": true
+    },
+    {
+     "line": "Meanwhile, parts of south India",
+     "query": "rain india street",
+     "need": [
+      "rain"
+     ]
+    },
+    {
+     "line": "If you are driving early",
+     "query": "car headlights fog night",
+     "need": [
+      "fog",
+      "headlight"
+     ]
+    }
+   ],
+   "no_official": "IMD's X account had no new image for today's fog warning at writing time; stock fog visuals."
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
@@ -984,6 +1118,73 @@
   {
    "tag": "BUSINESS",
    "section": "Business News",
+   "place": "Ramayapatnam, Andhra Pradesh",
+   "headline": "BPCL approves 1.27 lakh crore rupee refinery in Andhra Pradesh",
+   "headline_spoken": "Bharat Petroleum has approved a refinery and petrochemical complex in Andhra Pradesh worth about one point two seven lakh crore rupees.",
+   "stat": "₹1.27L cr",
+   "stat_label": "estimated project cost",
+   "icon": "pin",
+   "facts": [
+    "BPCL board clears greenfield complex at Ramayapatnam",
+    "Plan: 9 million tonne refinery with ethylene cracker",
+    "Commercial operations targeted for July 2032"
+   ],
+   "body": "One of India's biggest industrial investments got the green light on Saturday. The board of the state-owned Bharat Petroleum Corporation approved a new refinery and petrochemical complex at Ramayapatnam in Andhra Pradesh, at an estimated cost of one lakh, twenty-six thousand, six hundred and fifty-six crore rupees. The plan includes a nine million tonne a year refinery and a large ethylene cracker to make petrochemicals. Commercial operations are targeted for July twenty thirty-two, subject to government and regulatory approvals. The project is expected to bring jobs and new industry to the Nellore region and cut India's dependence on imported fuel and plastics.",
+   "sources_checked": "Business Today, The Hans India, Asianet Newsable (ANI), NewsBytes",
+   "image_query": "oil refinery india",
+   "image_queries": [
+    "oil refinery india",
+    "andhra pradesh coast"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "One of India's biggest industrial investments",
+     "query": "oil refinery india",
+     "need": [
+      "refinery"
+     ]
+    },
+    {
+     "line": "The board of the state-owned",
+     "query": "indian petrol pump",
+     "need": [
+      "petrol",
+      "fuel"
+     ]
+    },
+    {
+     "line": "The plan includes a nine million",
+     "query": "petrochemical plant pipes",
+     "need": [
+      "plant",
+      "refinery",
+      "industrial"
+     ]
+    },
+    {
+     "line": "Commercial operations are targeted",
+     "query": "construction site india workers",
+     "need": [
+      "construction"
+     ]
+    },
+    {
+     "line": "The project is expected",
+     "query": "andhra pradesh coast",
+     "need": [
+      "andhra",
+      "coast",
+      "beach",
+      "sea"
+     ]
+    }
+   ],
+   "no_official": "BPCL's X account posted no picture of the board decision (exchange filing only); stock refinery and coast visuals."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
    "place": "Mumbai",
    "headline": "RBI plans a 'stop switch' to block fraud payments",
    "headline_spoken": "The Reserve Bank of India has proposed a stop switch that lets customers instantly block digital payments from their bank accounts.",
@@ -1127,10 +1328,10 @@
    "facts": [
     "Dhruv Jurel top-scores with 88 off 170 balls",
     "India all out for 246 in reply to New Zealand's 356",
-    "New Zealand lead by 110 runs on day three"
+    "New Zealand 36 for 1 at tea, leading by 146"
    ],
-   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At the time of this report, New Zealand were set to bat again with that lead.",
-   "sources_checked": "BCCI (X), Yahoo Sports, Deccan Herald, The Hans India, New Straits Times",
+   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At the time of this report, at tea on day three, New Zealand were thirty-six for one in their second innings, a lead of one hundred and forty-six, after Jasprit Bumrah bowled captain Tom Latham.",
+   "sources_checked": "BCCI (X), Yahoo Sports, Deccan Herald, The Hans India, New Straits Times, Nation Press (IANS)",
    "image_query": "cricket test match",
    "image_queries": [
     "cricket test match",
@@ -1281,6 +1482,65 @@
    ]
   },
   {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "New Delhi",
+   "headline": "Supreme Court clears Hockey India elections for 5 December",
+   "headline_spoken": "The Supreme Court has cleared the way for Hockey India's elections on December fifth.",
+   "stat": "5 Dec",
+   "stat_label": "Hockey India election date",
+   "icon": "calendar",
+   "facts": [
+    "Supreme Court sets aside two Orissa High Court orders",
+    "Hockey India polls to go ahead on 5 December",
+    "Delay could have risked trouble with world body FIH"
+   ],
+   "body": "Good news for Indian hockey off the field too. The Supreme Court on Saturday set aside two orders of the Orissa High Court that had stopped Hockey India's election process. The elections will now go ahead as planned on December fifth. The court noted that delaying the polls could have led to serious consequences, including action by the world body, the International Hockey Federation. The ruling comes a day after India's women won a record fourth Asian Champions Trophy.",
+   "sources_checked": "The Bridge (PTI), Khanlist (PTI), Hockey India statement",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    "field hockey match"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Good news for Indian hockey",
+     "query": "field hockey match",
+     "need": [
+      "hockey"
+     ]
+    },
+    {
+     "line": "The Supreme Court on Saturday",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme court"
+     ]
+    },
+    {
+     "line": "The elections will now go ahead",
+     "query": "ballot box voting",
+     "need": [
+      "ballot",
+      "vote"
+     ]
+    },
+    {
+     "line": "The court noted that delaying",
+     "query": "field hockey stick ball",
+     "need": [
+      "hockey"
+     ]
+    },
+    {
+     "line": "The ruling comes a day after",
+     "image": "https://pbs.twimg.com/media/HYOi-7FawAAJVRk?format=jpg&name=large",
+     "credit": "Hockey India (X)"
+    }
+   ]
+  },
+  {
    "tag": "CINEMA",
    "section": "Cinema News",
    "place": "Mumbai",
@@ -1337,7 +1597,7 @@
      ]
     },
     {
-     "line": "The film opened on",
+     "line": "The film opened in",
      "query": "indian cinema hall",
      "need": [
       "cinema",
@@ -1574,66 +1834,6 @@
    "sources_checked": "TechCrunch, Jerusalem Post"
   },
   {
-   "section": "Tech News",
-   "tag": "TECH",
-   "place": "Beijing",
-   "headline": "New US computing rules slow Chinese AI models",
-   "headline_spoken": "New US computing rules are slowing the release of Chinese AI models.",
-   "stat": "750",
-   "stat_label": "H100-class chips licence threshold",
-   "icon": "globe",
-   "facts": [
-    "A US rule now needs licences for big overseas computing",
-    "Z.ai's GLM-5.5 model missed its November launch",
-    "The release may slip into 2027"
-   ],
-   "body": "The global race in artificial intelligence just got harder for Chinese developers. A new US rule, in force since November nineteenth, requires licences for large overseas computing arrangements, roughly above the power of seven hundred and fifty advanced Nvidia chips. Chinese labs have been renting such capacity abroad. Z dot ai's next major model, GLM five point five, has missed its November launch and could slip into 2027.",
-   "image_query": "computer chip",
-   "image_queries": [
-    "computer chip",
-    "data center servers"
-   ],
-   "place_query": "Shanghai city",
-   "shots": [
-    {
-     "line": "The global race",
-     "query": "artificial intelligence computer",
-     "need": [
-      "computer",
-      "technology",
-      "ai"
-     ]
-    },
-    {
-     "line": "A new US rule",
-     "query": "computer chip",
-     "need": [
-      "chip",
-      "processor",
-      "circuit"
-     ]
-    },
-    {
-     "line": "Chinese labs have",
-     "query": "data center server",
-     "need": [
-      "server",
-      "data center"
-     ]
-    },
-    {
-     "line": "Z dot ai's next major",
-     "query": "beijing city",
-     "need": [
-      "beijing",
-      "china"
-     ]
-    }
-   ],
-   "sources_checked": "Reuters via AI Affairs, Distill Intelligence",
-   "no_official": "No official picture from the US Commerce Department or Z.ai of this rule; stock chips/servers/Beijing kept."
-  },
-  {
    "tag": "EDUCATION",
    "section": "Education News",
    "place": "Chennai, Tamil Nadu",
@@ -1757,6 +1957,84 @@
      ]
     }
    ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Entebbe, Uganda",
+   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
+   "stat": "224",
+   "stat_label": "volunteers aged 1 to 65",
+   "icon": "globe",
+   "facts": [
+    "First mRNA Ebola vaccine trial on African soil",
+    "Targets the Bundibugyo strain of the virus",
+    "First test of this vaccine in children from age one"
+   ],
+   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
+   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
+   "image_query": "laboratory scientist vaccine",
+   "image_queries": [
+    "laboratory scientist vaccine",
+    "vaccine vial syringe"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a science story",
+     "query": "students science classroom",
+     "need": [
+      "student",
+      "classroom",
+      "science"
+     ]
+    },
+    {
+     "line": "Uganda has started Africa's first",
+     "query": "vaccine vial syringe",
+     "need": [
+      "vaccine",
+      "syringe",
+      "vial"
+     ]
+    },
+    {
+     "line": "An mRNA vaccine carries",
+     "query": "dna molecule animation",
+     "need": [
+      "dna",
+      "molecule",
+      "cell"
+     ]
+    },
+    {
+     "line": "This vaccine targets the Bundibugyo",
+     "query": "laboratory scientist microscope",
+     "need": [
+      "laboratory",
+      "scientist",
+      "microscope"
+     ]
+    },
+    {
+     "line": "The Uganda Virus Research Institute",
+     "query": "doctor vaccination arm",
+     "need": [
+      "vaccin",
+      "injection"
+     ]
+    },
+    {
+     "line": "It is the first time",
+     "query": "african children smiling",
+     "need": [
+      "children",
+      "child"
+     ]
+    }
+   ],
+   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
   }
  ]
 }
