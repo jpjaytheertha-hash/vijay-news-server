@@ -27,3 +27,4 @@ jobs:
             case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
           done
           gh release upload kannada-live aipromo2.mp4 aipromo3.mp4 --clobber   # aipromo1 removed (Vijay, 29 Nov 19:17)
+          gh release delete-asset kannada-live aipromo1.mp4 -y || true                 # off air (stream.sh drops a removed AI promo)
