@@ -944,7 +944,7 @@ def main(cfg_path, out_mp4):
                     q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD and not _txt:
-                    fr.alpha_composite(tag_chip(s), (90, 160))
+                    if lt > HEAD_HOLD + 0.5: fr.alpha_composite(tag_chip(s), (90, 160))   # after the headline has faded out
                     for c0, c1, line in caption_plan(s, ln):
                         if c0 <= lt < c1:
                             ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.15, (c1 - lt) / 0.1)
