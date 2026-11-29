@@ -209,7 +209,7 @@ def synth_batch(items, work, groups=None):
             parts = split_on_pauses(a, len(todo), [len(normalize(text[k])) for k in todo]) if len(todo) > 1 else [a]
             for k, part in zip(todo, parts):
                 np.save(cache_path(k), part); out[k] = part
-            time.sleep(22)  # stay under the free per-minute limit
+            time.sleep(float(os.environ.get("VN_GEMINI_SLEEP", "22")))  # free tier per-minute limit; paid tier: short
         except Exception as e:
             msg = str(e)
             print(f"  Google voice part ({len(todo)} clips) failed:", msg[:160], flush=True)
@@ -319,9 +319,15 @@ def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
             try:
                 _sarvam(text, wav); return "sarvam"
             except Exception as e:
-                print("Sarvam voice unavailable, using Microsoft voice:", str(e)[:160], flush=True)
+                print("Sarvam voice unavailable:", str(e)[:160], flush=True)
         else:
-            print("No Sarvam key (SARVAM_KEY secret) – using Microsoft voice", flush=True)
+            print("No Sarvam key (SARVAM_KEY secret)", flush=True)
+        # Vijay, 29 Nov 10:26: "google ai studio is set, paid, utilise" – the human Google voice before Microsoft
+        if os.path.exists(GEMINI_KEYFILE):
+            try:
+                _gemini(text, wav); return "gemini"
+            except Exception as e:
+                print("Google voice unavailable, using Microsoft voice:", str(e)[:120], flush=True)
         engine = "edge"
     if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):  # single clips: opt-in only (free tier ~10 requests/day)
         try:
