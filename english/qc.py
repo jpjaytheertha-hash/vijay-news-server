@@ -107,7 +107,8 @@ for i, s in enumerate(stories, 1):
     m = re.search(rf"^shots for story {i} : (.*)$", log, re.M)
     if log and plan:
         got = len(m.group(1).split(", ")) if m else 0
-        if got < min(plan, 6): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, 6)} planned shots found")
+        if got == 0 and plan: F(f"story {i}: NO picture at all – 0 of {plan} planned shots found (stock fetch failed?)")
+        elif got < min(plan, 6): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, 6)} planned shots found")
         if m and "(official)" not in m.group(1) and any("image" in (sh or {}) for sh in s.get("shots", [])):
             F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")

@@ -103,9 +103,22 @@ def queries(s):
     return out
 
 
+_CACHE = {}
 def _get(url):
-    r = subprocess.run(["curl", "-sSfL", "-m", "30", url], capture_output=True)
-    return json.loads(r.stdout) if r.returncode == 0 and r.stdout else {}
+    """Pixabay allows ~100 requests a minute; a 32-story bulletin asks for more. 29 Nov: after story 12 every request
+    failed silently and 12 stories got no picture at all. Now: cache repeats, wait and retry on 429/5xx, log failures."""
+    if url in _CACHE: return _CACHE[url]
+    import time
+    for attempt in range(6):
+        r = subprocess.run(["curl", "-sSL", "-m", "30", "-w", "\n%{http_code}", url], capture_output=True, text=True)
+        body, _, code = (r.stdout or "").rpartition("\n")
+        if code == "200" and body:
+            try: _CACHE[url] = json.loads(body); return _CACHE[url]
+            except ValueError: pass
+        if code in ("429", "500", "502", "503", "504", "000"):
+            wait = 20 * (attempt + 1); print(f"pixabay HTTP {code} – waiting {wait}s (rate limit)", flush=True); time.sleep(wait); continue
+        print(f"pixabay request failed: HTTP {code}", flush=True); break
+    return {}
 
 
 def _download(url, dest):
