@@ -54,8 +54,10 @@ jobs:
         env:
           PIXABAY: ${{ secrets.PIXABAY_KEY }}
           GEMINI: ${{ secrets.GEMINI_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
         run: |
           umask 077
+          if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_sarvam_key; else echo "::warning::SARVAM_KEY secret missing"; fi
           if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
           if [ -n "$GEMINI" ]; then printf %s "$GEMINI" > ~/.vijaynews_gemini_key; else echo "::warning::GEMINI_KEY secret missing – Microsoft Kannada voice instead of Puck"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true

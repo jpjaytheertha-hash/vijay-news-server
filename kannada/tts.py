@@ -445,6 +445,77 @@ def _espeak(text, wav):
                     "highpass=f=90,lowpass=f=7000,acompressor=threshold=-18dB:ratio=3,volume=1.4",
                     "-ar", "44100", "-ac", "1", wav], check=True)
 
+# ---------------------------------------------------------------------------------------------------------------
+# Sarvam Bulbul – Kannada (Vijay, 29 Nov 10:06: "use chaitra"; 10:12: "you can use sarvam … go ahead and use").
+# Vijay's own playground settings: kn-IN, chaitra_kn_narration, bulbul:v4-flash, pace 1.15, loudness 1.1.
+# Key: GitHub secret SARVAM_KEY -> ~/.vijaynews_sarvam_key (typed by Vijay, never in the code). Paid per character
+# (~Rs 20 per 10,000 chars) – every clip is cached by its text, so a re-render only pays for new/changed text.
+SARVAM_KEYFILE = os.path.expanduser("~/.vijaynews_sarvam_key")
+SARVAM_MODEL = os.environ.get("VN_SARVAM_MODEL", "bulbul:v4-flash")
+SARVAM_VOICE = os.environ.get("VN_SARVAM_VOICE", "chaitra_kn_narration")
+SARVAM_PACE = float(os.environ.get("VN_SARVAM_PACE", "1.15"))
+SARVAM_LOUD = float(os.environ.get("VN_SARVAM_LOUDNESS", "1.1"))
+SARVAM_LANG = "kn-IN"
+_SARVAM_NO_LOUD = False
+
+def _sarvam_chunks(text, limit=2000):
+    if len(text) <= limit: return [text]
+    out, cur = [], ""
+    for s_ in re.split(r"(?<=[.!?।])\s+", text):
+        if cur and len(cur) + 1 + len(s_) > limit: out.append(cur); cur = s_
+        else: cur = (cur + " " + s_).strip()
+    if cur: out.append(cur)
+    return out
+
+def _sarvam_req(text):
+    global _SARVAM_NO_LOUD
+    import json, base64, urllib.request, time
+    key = open(SARVAM_KEYFILE).read().strip()
+    last = None
+    for attempt in range(4):
+        body = {"text": text, "target_language_code": SARVAM_LANG, "speaker": SARVAM_VOICE, "model": SARVAM_MODEL,
+                "pace": SARVAM_PACE, "speech_sample_rate": 24000, "output_audio_codec": "wav"}
+        if not _SARVAM_NO_LOUD: body["loudness"] = SARVAM_LOUD
+        try:
+            req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=json.dumps(body).encode(),
+                                         headers={"api-subscription-key": key, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = json.load(r)
+            return b"".join(base64.b64decode(a) for a in data["audios"])
+        except Exception as e:
+            last = e; code = getattr(e, "code", None)
+            detail = getattr(e, "read", lambda: b"")()[:300]
+            print(f"  Sarvam voice retry {attempt + 1}: {type(e).__name__} {code or ''} {detail!r}", flush=True)
+            if code == 400 and b"loudness" in detail and not _SARVAM_NO_LOUD:
+                _SARVAM_NO_LOUD = True; continue          # this model takes no loudness – send without it
+            if code in (400, 401, 402, 403): break
+            time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"Sarvam TTS failed: {last}")
+
+def _sarvam(text, wav):
+    import hashlib
+    t = normalize(text)
+    cache_dir = os.path.join(os.path.dirname(os.path.abspath(wav)), "sarvam_cache"); os.makedirs(cache_dir, exist_ok=True)
+    h = hashlib.md5("|".join([SARVAM_MODEL, SARVAM_VOICE, str(SARVAM_PACE), str(SARVAM_LOUD), SARVAM_LANG, t]).encode()).hexdigest()[:12]
+    cached = os.path.join(cache_dir, h + ".wav")
+    if not os.path.exists(cached):
+        parts = []
+        for n, c in enumerate(_sarvam_chunks(t)):
+            pw = cached[:-4] + f".p{n}.wav"; open(pw, "wb").write(_sarvam_req(c)); parts.append(pw)
+        if len(parts) == 1: os.replace(parts[0], cached)
+        else:
+            lst = cached[:-4] + ".txt"; open(lst, "w").write("".join(f"file '{q}'\n" for q in parts))
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, cached], check=True)
+    # same loudness/format as the other voices
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", cached, "-af", "loudnorm=I=-16:TP=-1.5",
+                    "-ar", "44100", "-ac", "1", wav], check=True)
+
+def sarvam_all(items, work):
+    """Every clip of a bulletin in the Sarvam voice – all-or-nothing, so a bulletin never mixes two voices."""
+    for k, txt in items:
+        _sarvam(txt, os.path.join(work, k + ".wav"))
+    return "sarvam"
+
 def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
     if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):  # single clips: opt-in only (free tier ~10 requests/day)
         try:

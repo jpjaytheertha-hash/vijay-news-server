@@ -428,6 +428,18 @@ def main(cfg_path, out_mp4):
                 if daily or attempt == 2:
                     break
                 import time; time.sleep(300)
+        if not batched and os.environ.get("VN_SARVAM", "1") == "1":
+            # Vijay, 29 Nov 10:12: Puck out of free quota → Sarvam "Chaitra" (human voice) for the WHOLE bulletin
+            # instead of dropping stories or using the robotic Microsoft voice.
+            import tts as _t
+            if os.path.exists(_t.SARVAM_KEYFILE):
+                try:
+                    print("Voice: Sarvam Bulbul 'Chaitra' (kn-IN)…", flush=True)
+                    engine = _t.sarvam_all(texts, work); batched = True
+                except Exception as e:
+                    print("-> Sarvam voice failed:", str(e)[:200], flush=True)
+            else:
+                print("-> no Sarvam key (SARVAM_KEY secret)", flush=True)
         if not batched:
             # Vijay (25 Nov 2026): keep the good Puck reader – never switch the whole bulletin to the
             # Microsoft voice just because a few clips are missing. Stories without a Puck recording are
