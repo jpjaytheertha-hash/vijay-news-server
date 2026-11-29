@@ -6,7 +6,7 @@ name: earthenhues-voice
 on:
   push:
     branches: [main]
-    paths: ['sponsor/earthenhues_vo.txt', 'sponsor/earthenhues_wish.txt', '.github/workflows/earthenhues-voice.yml']
+    paths: ['sponsor/earthenhues_vo.txt', 'sponsor/earthenhues_wish.txt', 'sponsor/earthenhues_clips.txt', '.github/workflows/earthenhues-voice.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -49,6 +49,27 @@ jobs:
             done < sponsor/earthenhues_vo.txt
             edge-tts --voice "$v" --rate=+0% --text "$(cat sponsor/earthenhues_wish.txt)" --write-media "out/${v}_wish.mp3" || true
           done
+      - name: Location clips (Pixabay, real footage, representative)
+        env: { PIXABAY: "${{ secrets.PIXABAY_KEY }}" }
+        run: |
+          mkdir -p out
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          key = os.environ.get("PIXABAY", "")
+          for row in open("sponsor/earthenhues_clips.txt"):
+              row = row.strip()
+              if not row or not key: continue
+              name, q, need = row.split("|"); need = need.split(",")
+              u = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": key, "q": q, "per_page": 30, "safesearch": "true", "video_type": "film"})
+              hits = json.load(urllib.request.urlopen(u, timeout=60)).get("hits", [])
+              ok = [h for h in hits if any(n in h.get("tags", "").lower() for n in need) and h["videos"]["large"]["width"] >= 1920 and h.get("duration", 0) >= 5]
+              if not ok: ok = [h for h in hits if any(n in h.get("tags", "").lower() for n in need)]
+              if not ok: print(name, "NO CLIP"); continue
+              h = ok[0]; v = h["videos"]["large"] if h["videos"]["large"]["url"] else h["videos"]["medium"]
+              urllib.request.urlretrieve(v["url"], f"out/clip_{name}.mp4")
+              print(name, h["id"], v["width"], h["tags"])
+              open("out/clips.txt", "a").write(f"{name}|{h['id']}|{h['tags']}|{h['pageURL']}\n")
+          PY
       - name: Publish
         run: |
           gh release view earthenhues-voice > /dev/null 2>&1 || gh release create earthenhues-voice --title "Earthen Hues promo voice" --notes "Voiceover for the Earthen Hues Lake Botanica wish" --latest=false
