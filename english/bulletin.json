@@ -1301,6 +1301,72 @@
    ]
   },
   {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Vienna, Austria",
+   "headline": "OPEC+ keeps oil output unchanged for early 2027",
+   "headline_spoken": "The OPEC plus group of oil producers has decided to keep its production targets unchanged for the first three months of twenty twenty-seven.",
+   "stat": "Q1",
+   "stat_label": "2027 output targets held steady",
+   "icon": "globe",
+   "facts": [
+    "OPEC+ holds output targets steady for January to March",
+    "Plan for new 2027 quotas delayed by capacity dispute",
+    "War in the Gulf keeps disrupting oil exports"
+   ],
+   "body": "The world's biggest group of oil producers has decided not to change course for now. At its online meetings on Sunday, OPEC plus agreed to keep its oil production targets unchanged for January to March twenty twenty-seven. The group had planned to set fresh targets for next year, based on its first-ever review of how much oil each member can really produce, but disagreements over that review, including from Iraq and Kazakhstan, delayed the decision. The war involving Iran continues to disrupt exports from the Gulf. For India, which buys most of its crude from abroad, steady supply decisions help keep fuel prices predictable.",
+   "sources_checked": "US News (Reuters), Globe TV, QNC News (Bloomberg), Investing.com",
+   "image_query": "oil tanker sea",
+   "image_queries": [
+    "oil tanker sea",
+    "oil pump jack"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The world's biggest group",
+     "query": "oil pump jack sunset",
+     "need": [
+      "oil",
+      "pump"
+     ]
+    },
+    {
+     "line": "At its online meetings",
+     "query": "video conference meeting screen",
+     "need": [
+      "meeting",
+      "conference",
+      "video call"
+     ]
+    },
+    {
+     "line": "The group had planned",
+     "query": "oil refinery night",
+     "need": [
+      "refinery"
+     ]
+    },
+    {
+     "line": "The war involving Iran",
+     "query": "oil tanker sea",
+     "need": [
+      "tanker",
+      "ship"
+     ]
+    },
+    {
+     "line": "For India, which buys",
+     "query": "indian petrol pump",
+     "need": [
+      "petrol",
+      "fuel"
+     ]
+    }
+   ],
+   "no_official": "OPEC's X account had only the text statement; stock oil visuals."
+  },
+  {
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Christchurch, New Zealand",
