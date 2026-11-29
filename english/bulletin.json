@@ -355,10 +355,8 @@
     },
     {
      "line": "The India Meteorological Department",
-     "query": "foggy road cars headlights",
-     "need": [
-      "fog"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
+     "credit": "India Meteorological Department (X)"
     },
     {
      "line": "In Delhi, the minimum temperature",
@@ -383,8 +381,7 @@
       "headlight"
      ]
     }
-   ],
-   "no_official": "IMD's X account had no new image for today's fog warning at writing time; stock fog visuals."
+   ]
   },
   {
    "section": "National News",
@@ -1501,48 +1498,33 @@
    "place_query": "",
    "shots": [
     {
-     "line": "Ramayana is rewriting the",
-     "query": "cinema theatre audience",
-     "need": [
-      "cinema",
-      "audience",
-      "theatre"
-     ]
+     "line": "Ramayana is rewriting",
+     "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
+     "credit": "DNEG, the film's producer (X)"
     },
     {
      "line": "Nitesh Tiwari's film, starring",
-     "query": "movie theater seats",
-     "need": [
-      "cinema",
-      "theater"
-     ]
+     "image": "https://pbs.twimg.com/media/Gu6kvr3WMAExmGe.jpg?name=large",
+     "credit": "Yash (X) • Film poster"
     },
     {
      "line": "In India it has",
-     "query": "film reel projector",
-     "need": [
-      "film",
-      "projector"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
+     "credit": "DNEG, the film's producer (X)"
     },
     {
      "line": "That puts it among",
-     "query": "popcorn cinema",
+     "query": "cinema theatre audience",
      "need": [
-      "popcorn",
       "cinema"
      ]
     },
     {
      "line": "The film opened in",
-     "query": "indian cinema hall",
-     "need": [
-      "cinema",
-      "india"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
+     "credit": "DNEG, the film's producer (X)"
     }
-   ],
-   "no_official": "No official handle for the film or its producers found posting box-office cards for 25–29 Nov; neutral cinema-hall shots used (no film stills)."
+   ]
   },
   {
    "section": "Cinema News",
@@ -1804,11 +1786,8 @@
     },
     {
      "line": "IIT Madras is replacing",
-     "query": "university campus india",
-     "need": [
-      "campus",
-      "university"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126263052656087041/vid/avc1/848x478/5XvrlDj9z0eZKyZg.mp4",
+     "credit": "IIT Madras (X)"
     },
     {
      "line": "It starts in January",
@@ -1835,8 +1814,7 @@
       "handshake"
      ]
     }
-   ],
-   "no_official": "@iitmadras announced it on X (status 2126263198118764992) without a photo; stock student/campus shots used."
+   ]
   },
   {
    "tag": "SCIENCE",
