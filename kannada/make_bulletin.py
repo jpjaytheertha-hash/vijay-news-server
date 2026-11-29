@@ -49,6 +49,24 @@ def draw_text(d, x, y, text, size, fill=WHITE, bold=True, anchor="l"):
         d.text((x, y), s, font=f, fill=fill, anchor="ls"); x += f.getlength(s)
     return w
 
+# Vijay, 29 Nov: numbers like "1100 ಕೋಟಿ", "12 ಲಕ್ಷ", "₹5,000" showed boxes – Bebas has no Kannada or ₹.
+# Latin digits/signs stay in Bebas; Kannada letters and ₹ use Noto Sans Kannada Bold (smaller, same baseline).
+_BEB_OK = set(" 0123456789.,:;%+-–/xX&ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'\"()#")
+def stat_runs(text, size):
+    out = []
+    for ch in text:
+        k = "beb" if ch in _BEB_OK else "kn"
+        if out and out[-1][0] == k: out[-1][1] += ch
+        else: out.append([k, ch])
+    return [(font(k, size if k == "beb" else int(size * (0.8 if t.strip() == "₹" else 0.6))), t) for k, t in out]
+def stat_w(text, size): return sum(f.getlength(t) for f, t in stat_runs(text, size))
+def stat_draw(d, x, y, text, size, fill, anchor="ls"):
+    w = stat_w(text, size)
+    if anchor == "ms": x -= w / 2
+    for f, t in stat_runs(text, size):
+        d.text((x, y), t, font=f, fill=fill, anchor="ls"); x += f.getlength(t)
+    return w
+
 def wrap(text, size, maxw, bold=True):
     lines, cur = [], ""
     for wd in text.split(" "):
@@ -649,8 +667,8 @@ def main(cfg_path, out_mp4):
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 340 + j * 82, ln, 60)
             ys = 340 + (len(hl[:2]) - 1) * 82 + 150
             p.alpha_composite(icon(s["icon"], 96), (x, ys - 96))
-            sw = font("beb", 130).getlength(s["stat"])
-            d.text((x + 120, ys), s["stat"], font=font("beb", 130), fill=GOLD, anchor="ls")
+            sw = stat_w(s["stat"], 130)
+            stat_draw(d, x + 120, ys, s["stat"], 130, GOLD)
             for j, ln in enumerate(wrap(s["stat_label"], 34, 1000 - sw - 150)[:2]): draw_text(d, x + 150 + sw, ys - 50 + j * 44, ln, 34)
             draw_text(d, x, 948, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=GREY, bold=False)   # Vijay, 28 Nov 15:26: no news sources on screen
             panels.append((p, ys - 4)); continue
@@ -660,10 +678,10 @@ def main(cfg_path, out_mp4):
             rrect(d, (x, 222, x + tagw + 44, 282), 12, RED); draw_text(d, x + 22, 266, s["tag"], 32)
             draw_text(d, x + tagw + 70, 266, "• " + s["place"], 32, fill=GOLD)
             # small stat chip, top left (above the tag)
-            sfnt = font("beb", 50); sw_ = sfnt.getlength(s["stat"]); lab = wrap(s["stat_label"], 26, 560)[:1]
+            sw_ = stat_w(s["stat"], 50); lab = wrap(s["stat_label"], 26, 560)[:1]
             cw = int(sw_ + 40 + (text_w(lab[0], 26) + 30 if lab else 0))
             rrect(d, (x, 146, x + cw, 206), 12, (8, 14, 34, 215)); d.rectangle((x, 146, x + 6, 206), fill=GOLD)
-            d.text((x + 22, 196), s["stat"], font=sfnt, fill=GOLD, anchor="ls")
+            stat_draw(d, x + 22, 196, s["stat"], 50, GOLD)
             if lab: draw_text(d, x + 22 + sw_ + 18, 188, lab[0], 26)
             hl = wrap(s["headline"], 80, 1560)
             for j, ln in enumerate(hl[:2]): rrect(d, (x - 20, 312 + j * 104, x + text_w(ln, 80) + 30, 400 + j * 104), 14, (6, 12, 30, 150))
@@ -673,12 +691,12 @@ def main(cfg_path, out_mp4):
         rrect(d, (90, 200, 720, 900), 36, (255, 255, 255, 18)); rrect(d, (90, 200, 720, 212), 6, RED)
         if i in brolls:
             sz = 150 if len(s["stat"]) <= 5 else 110
-            d.text((405, 720), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
+            stat_draw(d, 405, 720, s["stat"], sz, GOLD, anchor="ms")
             for j, ln in enumerate(wrap(s["stat_label"], 34, 580)[:2]): draw_text(d, 405, 776 + j * 44, ln, 34, anchor="m")
         else:
           p.alpha_composite(icon(s["icon"], 150), (330, 250))
           sz = 260 if len(s["stat"]) <= 3 else (200 if len(s["stat"]) <= 5 else 150)
-          d.text((405, 590), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
+          stat_draw(d, 405, 590, s["stat"], sz, GOLD, anchor="ms")
           for j, ln in enumerate(wrap(s["stat_label"], 40, 560)): draw_text(d, 405, 660 + j * 54, ln, 40, anchor="m")
         draw_text(d, 405, 860, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 28, fill=GREY, anchor="m", bold=False)
         x = 800; tagw = text_w(s["tag"], 32)
