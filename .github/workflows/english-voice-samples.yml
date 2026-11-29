@@ -1,0 +1,36 @@
+# Vijay News ENGLISH – Sarvam voice samples (Vijay, 29 Nov: "use sarvam"). Run by hand; the mp3s go to the
+# release "english-voice-samples" so Vijay can listen and pick the bulletin reader.
+name: English voice samples (Sarvam)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Only these voices (comma list, empty = all candidates)'
+        type: string
+        default: ''
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: english
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ONLY: ${{ inputs.only }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Key (repository secret SARVAM_KEY)
+        env:
+          SARVAM: ${{ secrets.SARVAM_KEY }}
+        run: |
+          [ -n "$SARVAM" ] || { echo "::error::SARVAM_KEY secret missing"; exit 1; }
+          umask 077; printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key
+      - run: python3 sarvam_samples.py bulletin.json
+      - name: Publish
+        run: |
+          gh release view english-voice-samples >/dev/null 2>&1 || gh release create english-voice-samples --title "English voice samples (Sarvam)" --notes "Same news text in each candidate voice." --latest=false
+          gh release upload english-voice-samples voice_samples/* --clobber

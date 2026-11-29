@@ -6,7 +6,7 @@ import json, os, sys, subprocess, math, re
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.io import wavfile
-from tts import synth, synth_batch, GEMINI_KEYFILE
+from tts import synth, synth_batch, GEMINI_KEYFILE, SARVAM_KEYFILE, sarvam_all
 import brand
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -369,7 +369,19 @@ def main(cfg_path, out_mp4):
     clips = {}
     batched = False
     has_clip = any(os.path.exists(os.path.join(adir, k + e)) for k, _ in texts for e in (".mp4", ".mov", ".webm"))
-    if not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
+    if not has_clip and os.environ.get("VN_TTS", "auto") == "sarvam":
+        # Vijay, 29 Nov 09:50: Sarvam Bulbul for a human voice. All-or-nothing: if any clip fails (no key, no credit,
+        # service down) the WHOLE bulletin is read by the Microsoft backup voice – never two voices in one bulletin.
+        if os.path.exists(SARVAM_KEYFILE):
+            try:
+                print("Voice: Sarvam Bulbul", flush=True)
+                engine = sarvam_all(texts, work); batched = True
+            except Exception as e:
+                print("-> Sarvam voice failed, using the Microsoft backup voice for the whole bulletin:", str(e)[:200], flush=True)
+        else:
+            print("-> no Sarvam key (SARVAM_KEY secret) – Microsoft backup voice", flush=True)
+        if not batched: os.environ["VN_TTS"] = "edge"
+    elif not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
         for attempt in range(3):   # Google "Puck" is the channel voice: try hard before falling back
             try:
                 print("Voice: Google Gemini 'Puck' (3 requests)…", flush=True)

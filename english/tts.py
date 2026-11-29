@@ -242,6 +242,70 @@ def puck_cached(items, work):
 def write_clip(audio, work, k):
     raw = os.path.join(work, k + ".g24.wav"); _write24(audio, raw); _post(raw, os.path.join(work, k + ".wav"))
 
+# ---------------------------------------------------------------------------------------------------------------
+# Sarvam Bulbul (Vijay, 29 Nov 09:50: "use sarvam" – the Microsoft / free-Google voices sounded robotic).
+# Key: GitHub secret SARVAM_KEY -> ~/.vijaynews_en_sarvam_key (typed by Vijay, never in the code).
+# Paid per character (Bulbul v3 Rs 30 / v4 Flash Rs 20 per 10,000 chars) – every clip is cached by its text, so a
+# re-render only pays for new or changed stories.
+SARVAM_KEYFILE = os.path.expanduser("~/.vijaynews_en_sarvam_key")
+SARVAM_MODEL = os.environ.get("VN_SARVAM_MODEL", "bulbul:v3")
+SARVAM_VOICE = os.environ.get("VN_SARVAM_VOICE", "ritu")       # female, to match the female AI presenter
+SARVAM_PACE = float(os.environ.get("VN_SARVAM_PACE", "1.05"))
+SARVAM_LANG = os.environ.get("VN_SARVAM_LANG", "en-IN")
+
+def _sarvam_chunks(text, limit=2300):
+    """Split at sentence ends so every request is under Sarvam's 2,500-character limit."""
+    if len(text) <= limit: return [text]
+    out, cur = [], ""
+    for s in re.split(r"(?<=[.!?])\s+", text):
+        if cur and len(cur) + 1 + len(s) > limit: out.append(cur); cur = s
+        else: cur = (cur + " " + s).strip()
+    if cur: out.append(cur)
+    return out
+
+def _sarvam_req(text):
+    import json, base64, urllib.request, time
+    key = open(SARVAM_KEYFILE).read().strip()
+    body = {"text": text, "target_language_code": SARVAM_LANG, "speaker": SARVAM_VOICE, "model": SARVAM_MODEL,
+            "pace": SARVAM_PACE, "speech_sample_rate": 24000, "output_audio_codec": "wav"}
+    last = None
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=json.dumps(body).encode(),
+                                         headers={"api-subscription-key": key, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = json.load(r)
+            return b"".join(base64.b64decode(a) for a in data["audios"])
+        except Exception as e:
+            last = e; code = getattr(e, "code", None)
+            detail = getattr(e, "read", lambda: b"")()[:300]
+            print(f"  Sarvam voice retry {attempt + 1}: {type(e).__name__} {code or ''} {detail!r}", flush=True)
+            if code in (400, 401, 402, 403): break        # bad text / key / no credit – retrying will not help
+            time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"Sarvam TTS failed: {last}")
+
+def _sarvam(text, wav):
+    import hashlib
+    t = normalize(text)
+    cache_dir = os.path.join(os.path.dirname(os.path.abspath(wav)), "sarvam_cache"); os.makedirs(cache_dir, exist_ok=True)
+    h = hashlib.md5("|".join([SARVAM_MODEL, SARVAM_VOICE, str(SARVAM_PACE), SARVAM_LANG, t]).encode()).hexdigest()[:12]
+    cached = os.path.join(cache_dir, h + ".wav")
+    if not os.path.exists(cached):
+        parts = []
+        for n, c in enumerate(_sarvam_chunks(t)):
+            pw = cached[:-4] + f".p{n}.wav"; open(pw, "wb").write(_sarvam_req(c)); parts.append(pw)
+        if len(parts) == 1: os.replace(parts[0], cached)
+        else:
+            lst = cached[:-4] + ".txt"; open(lst, "w").write("".join(f"file '{q}'\n" for q in parts))
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, cached], check=True)
+    _post(cached, wav)
+
+def sarvam_all(items, work):
+    """All clips of a bulletin in the Sarvam voice – all-or-nothing, so a bulletin never mixes two voices."""
+    for k, txt in items:
+        _sarvam(txt, os.path.join(work, k + ".wav"))
+    return "sarvam"
+
 def _espeak(text, wav):
     raw = wav[:-4] + ".raw.wav"
     subprocess.run(["espeak-ng", "-v", "en", "-s", "135", "-p", "45", "-w", raw, normalize(text)], check=True)
@@ -250,6 +314,15 @@ def _espeak(text, wav):
                     "-ar", "44100", "-ac", "1", wav], check=True)
 
 def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
+    if engine == "sarvam":
+        if os.path.exists(SARVAM_KEYFILE):
+            try:
+                _sarvam(text, wav); return "sarvam"
+            except Exception as e:
+                print("Sarvam voice unavailable, using Microsoft voice:", str(e)[:160], flush=True)
+        else:
+            print("No Sarvam key (SARVAM_KEY secret) – using Microsoft voice", flush=True)
+        engine = "edge"
     if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):  # single clips: opt-in only (free tier ~10 requests/day)
         try:
             _gemini(text, wav); return "gemini"

@@ -18,7 +18,7 @@ on:
         type: boolean
         default: false
       voice:
-        description: 'edge (Neerja, free, default) or gemini (Kore – uses the shared free Google quota)'
+        description: 'edge (Neerja, default until Vijay picks the Sarvam voice), sarvam (Bulbul) or gemini (Kore)'
         type: string
         default: 'edge'
 concurrency:
@@ -38,7 +38,12 @@ jobs:
       # Vijay, 29 Nov 09:34: "go with free, later when quota gets free you can use" – the free Gemini quota is SHARED with the
       # Kannada channel (same Google project), so English uses Neerja by default and the human female voice (Gemini Kore)
       # only in a render started with voice=gemini after Kannada's daily Puck render; all-or-nothing (never a mixed bulletin).
+      # Vijay, 29 Nov 09:50: "audio on both channel is like robotic, I need human kind of a audio" -> "use sarvam".
+      # Sarvam Bulbul will read the whole bulletin once Vijay picks the voice from the samples (english-voice-samples
+      # release); until then the default stays Neerja. With sarvam, a missing key/credit falls back to Neerja for the WHOLE bulletin.
       VN_TTS: ${{ inputs.voice || 'edge' }}
+      VN_SARVAM_MODEL: bulbul:v3
+      VN_SARVAM_VOICE: ritu   # placeholder – set to the voice Vijay picks
       VN_MIN_PUCK_STORIES: '999'
       VN_GEMINI_VOICE: Kore
       VN_BODY_GROUP: '8'   # 8 stories per Google request: a 28-story bulletin = 5 requests (free daily quota); cached, so 3-hourly updates only pay for new stories
@@ -68,10 +73,12 @@ jobs:
         env:
           PIXABAY: ${{ secrets.PIXABAY_KEY }}
           GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
         run: |
           umask 077
           if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
           if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
+          if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; else echo "::warning::SARVAM_KEY secret missing – Microsoft backup voice"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true
       - name: Release for the live files
         run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "Vijay News English – live files" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
