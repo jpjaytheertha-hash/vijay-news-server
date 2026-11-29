@@ -1055,40 +1055,79 @@ def main(cfg_path, out_mp4):
     print("done", out_mp4, f"{total:.1f}s", "voice:", engine)
 
 def add_opener(out_mp4, work):
-    """If opener/opener.mp4 exists (AI presenter greeting, English), put it in front of the bulletin.
-    The clip is re-encoded to the bulletin's exact format, with an "AI Presenter" label, then joined without re-encoding the bulletin."""
-    op = next((os.path.join(HERE, "opener", n) for n in ("opener.mp4", "opener.mov") if os.path.exists(os.path.join(HERE, "opener", n))), None)
-    if not op: return
-    try:
-        lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
-        tw = text_w("AI Presenter", 30) + 40
-        d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI Presenter", 30, bold=False)
-        lab.alpha_composite(brand.wordmark(46, kn=False), (W - brand.wordmark(46, kn=False).width - 60, 50))
-        lp = os.path.join(work, "opener_label.png"); lab.save(lp)
-        oe = os.path.join(work, "opener_enc.mp4")
-        has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", op],
+    """AI presenter clips around the bulletin (Vijay, 29 Nov 06:28 / 07:34):
+      opener/opener.mp4  – greeting, put in front of the bulletin;
+      opener/closer.mp4  – sign-off, put just before the "A VIJAY MELPAL PRODUCTION" end card.
+    Clips are re-encoded to the bulletin's exact format, then joined without re-encoding the bulletin.
+    A clip with its own branding (in-set logo, corner logo, AI PRESENTER lower third and the channel BGM, marker file
+    opener/BRANDED) is used as it is; an unbranded clip gets the small "AI Presenter" label."""
+    od = os.path.join(HERE, "opener")
+    op = next((os.path.join(od, n) for n in ("opener.mp4", "opener.mov") if os.path.exists(os.path.join(od, n))), None)
+    cl = next((os.path.join(od, n) for n in ("closer.mp4", "closer.mov") if os.path.exists(os.path.join(od, n))), None)
+    if not op and not cl: return
+    branded = os.path.exists(os.path.join(od, "BRANDED"))
+
+    def enc(src, dst, limit=None):
+        has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", src],
                                capture_output=True, text=True).stdout.strip() != ""
-        ain = ["-i", op] if has_a else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", op, "-i", lp, *ain, "-filter_complex",
-                        f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]",
-                        "-map", "[vo]", "-map", "2:a", "-t", "12",
+        ain = ["-i", src] if has_a else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        if branded:
+            fc = f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p[vo]"
+            extra = []
+        else:
+            lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
+            tw = text_w("AI Presenter", 30) + 40
+            d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI Presenter", 30, bold=False)
+            lp = os.path.join(work, "opener_label.png"); lab.save(lp)
+            fc = f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]"
+            extra = ["-i", lp]
+        amap = "2:a" if not branded else "1:a"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, *extra, *ain, "-filter_complex", fc,
+                        "-map", "[vo]", "-map", amap, *(["-t", str(limit)] if limit else []),
                         "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
                         *vrate(), "-r", str(FPS),
                         "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9",
-                        "-shortest", "-movflags", "+faststart", oe], check=True)
-        lst = os.path.join(work, "opener_concat.txt"); joined = out_mp4 + ".join.mp4"
+                        "-shortest", "-movflags", "+faststart", dst], check=True)
+
+    try:
+        parts = []
+        if op:
+            oe = os.path.join(work, "opener_enc.mp4"); enc(op, oe, None if branded else 12); parts.append(oe)
         # Vijay, 26 Nov: after the presenter's greeting, skip the first 6 s of the 10 s title animation (no long gap)
-        cut = float(os.environ.get("VN_OPEN_CUT", "6.0")); body = out_mp4
-        if cut > 0:
-            body = out_mp4 + ".cut.mp4"
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-c", "copy", "-movflags", "+faststart", body], check=True)
-        open(lst, "w").write(f"file '{os.path.abspath(oe)}'\nfile '{os.path.abspath(body)}'\n")
+        cut = float(os.environ.get("VN_OPEN_CUT", "6.0")) if op else 0.0
+        total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_mp4],
+                                     capture_output=True, text=True).stdout.strip())
+        sig = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "signature.wav")
+        credit_len = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", sig],
+                                          capture_output=True, text=True).stdout.strip() or 0) if os.path.exists(sig) else 0.0
+        if cl and credit_len > 0:
+            # body (copied) up to the end card, then the closer, then the end card (re-encoded, same format)
+            t_cr = math.floor((total - credit_len) / 2.0) * 2.0   # on a keyframe (GOP = 50 frames = 2 s) → clean join
+            body = out_mp4 + ".body.mp4"; tail = out_mp4 + ".credit.mp4"; ce = os.path.join(work, "closer_enc.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-t", str(t_cr - cut),
+                            "-c", "copy", "-movflags", "+faststart", body], check=True)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t_cr), "-i", out_mp4,
+                            "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
+                            *vrate(), "-r", str(FPS), "-pix_fmt", "yuv420p",
+                            "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", tail], check=True)
+            enc(cl, ce)
+            parts += [body, ce, tail]
+            tmp = [body, tail]
+        else:
+            body = out_mp4
+            if cut > 0:
+                body = out_mp4 + ".cut.mp4"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-c", "copy", "-movflags", "+faststart", body], check=True)
+            parts.append(body); tmp = [body] if body != out_mp4 else []
+        lst = os.path.join(work, "opener_concat.txt"); joined = out_mp4 + ".join.mp4"
+        open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", joined], check=True)
         os.replace(joined, out_mp4)
-        if body != out_mp4 and os.path.exists(body): os.remove(body)
-        print("opener added:", os.path.basename(op), flush=True)
+        for p in tmp:
+            if os.path.exists(p): os.remove(p)
+        print("presenter clips added:", ", ".join(os.path.basename(p) for p in (op, cl) if p), flush=True)
     except Exception as e:
-        print("opener skipped:", e, flush=True)
+        print("presenter clips skipped:", e, flush=True)
 
 if __name__ == "__main__":
     try:   # Vijay (25 Nov 2026): upload the previous day's editions as normal videos, then free the Mac

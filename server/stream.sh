@@ -49,16 +49,20 @@ refresh() {
 }
 vdur() { [ -n "$1" ] && ffprobe -v error -show_entries format=duration -of csv=p=0 "$1" 2>/dev/null | cut -d. -f1; }
 start_stream() {
-  # Playlist = one ~30-minute cycle, looped: bulletin, promo, bulletin, promo 2, … until ~30 min, then the
-  # Earthen Hues wish card ONCE (Vijay, 29 Nov 07:15: "it should appear once in 30 min").
+  # Playlist = one ~30-minute cycle, looped. Every news slot is wrapped in channel promos
+  # (Vijay, 29 Nov 07:41: "add promos of the channel before and after each new news slot"):
+  #   promo → bulletin (AI presenter opener … closer) → promo 2, repeated until ~30 min,
+  # then the Earthen Hues wish card ONCE (Vijay, 29 Nov 07:15: "it should appear once in 30 min").
   : > playlist.txt
-  local db dp cyc=0 k=0
-  db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}
+  local db dp dp2 cyc=0 k=0 PB PA
+  db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}; dp2=$(vdur "$P2"); dp2=${dp2:-0}
+  PB="$P"; PA="${P2:-$P}"                      # promo before / promo after (the same promo when there is only one)
+  [ -z "$PB" ] && PB="$P2"
   if [ -n "$B" ] && [ "$db" -gt 0 ]; then
     while :; do
+      [ -n "$PB" ] && { printf "file '%s'\n" "$DIR/$PB" >> playlist.txt; cyc=$((cyc + $( [ "$PB" = "$P" ] && echo $dp || echo $dp2 ))); }
       printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
-      if [ $((k % 2)) -eq 1 ] && [ -n "$P2" ]; then printf "file '%s'\n" "$DIR/$P2" >> playlist.txt; cyc=$((cyc + 15))
-      elif [ -n "$P" ]; then printf "file '%s'\n" "$DIR/$P" >> playlist.txt; cyc=$((cyc + dp)); fi
+      [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
       k=$((k + 1)); [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break
     done
   else
