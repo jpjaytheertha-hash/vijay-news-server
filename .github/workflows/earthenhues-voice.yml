@@ -2,7 +2,7 @@ name: earthenhues-voice
 # One-off voiceover for the Earthen Hues (Lake Botanica) wish promo and the bulletin wish card (Vijay, 29 Nov).
 # Vijay: "use the same voice ... in our vijay news kannada project for earthenhues promo" = Google Gemini "Puck",
 # recorded here ONLY with the English channel's own key (GEMINI_EN_KEY) – never the Kannada key (rulebook §3).
-# Publishes to the release "earthenhues-voice". Does not touch the bulletins, promo or stream.
+# Publishes to the release "earthenhues-voice" (re-run 29 Nov after Vijay added GEMINI_EN_KEY). Does not touch the bulletins, promo or stream.
 on:
   push:
     branches: [main]

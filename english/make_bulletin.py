@@ -389,7 +389,9 @@ def main(cfg_path, out_mp4):
     if WISH:
         wp = os.path.join(work, "wish_earthenhues.wav")
         try:
-            if not os.path.exists(wp):
+            rec = os.path.join(HERE, "sponsor", "earthenhues_wish_voice.wav")   # pre-recorded line (Puck), if present
+            if os.path.exists(rec): wp = rec
+            elif not os.path.exists(wp):
                 synth("Wishing Vijay News all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, "edge")
             wish_v = load(wp)
         except Exception as e:
@@ -735,12 +737,16 @@ def main(cfg_path, out_mp4):
         veil = Image.new("RGBA", (W, H), (0, 0, 0, 0)); vd = ImageDraw.Draw(veil)
         for y in range(H): vd.line((0, y, W, y), fill=(6, 16, 10, int(120 + 70 * abs(y - H / 2) / (H / 2))))
         WTXT = Image.new("RGBA", (W, H), (0, 0, 0, 0)); wd = ImageDraw.Draw(WTXT)
-        draw_text(wd, W // 2, 250, "B E S T   W I S H E S", 34, fill=GOLD, anchor="m")
-        draw_text(wd, W // 2, 420, "Wishing Vijay News", 104, anchor="m")
-        draw_text(wd, W // 2, 545, "all the very best", 104, fill=GOLD, anchor="m")
-        wd.rectangle((W // 2 - 260, 600, W // 2 + 260, 605), fill=GOLD)
-        draw_text(wd, W // 2, 705, "Lake Botanica Villa Plots", 72, anchor="m")
-        draw_text(wd, W // 2, 785, "by Earthen Hues Estates", 48, fill=(235, 225, 200), bold=False, anchor="m")
+        _lp = os.path.join(HERE, "sponsor", "earthenhues_logo.png")   # Earthen Hues' own logo (light version, from Vijay)
+        if os.path.exists(_lp):
+            _lg = Image.open(_lp).convert("RGBA"); _lg = _lg.resize((int(_lg.width * 150 / _lg.height), 150), Image.LANCZOS)
+            WTXT.alpha_composite(_lg, (W // 2 - _lg.width // 2, 70))
+        draw_text(wd, W // 2, 290, "B E S T   W I S H E S", 34, fill=GOLD, anchor="m")
+        draw_text(wd, W // 2, 450, "Wishing Vijay News", 104, anchor="m")
+        draw_text(wd, W // 2, 570, "all the very best", 104, fill=GOLD, anchor="m")
+        wd.rectangle((W // 2 - 260, 625, W // 2 + 260, 630), fill=GOLD)
+        draw_text(wd, W // 2, 725, "Lake Botanica Villa Plots", 72, anchor="m")
+        draw_text(wd, W // 2, 800, "by Earthen Hues Estates", 48, fill=(235, 225, 200), bold=False, anchor="m")
         draw_text(wd, W - 50, H - 34, "Lake Botanica, North Bengaluru • actual site photo", 22, fill=(220, 220, 220), bold=False, anchor="r")
         WSH = WTXT.split()[3].filter(ImageFilter.GaussianBlur(6))
         WSHADOW = Image.merge("RGBA", (*Image.new("RGB", (W, H)).split(), WSH.point(lambda v: int(v * 0.8))))
