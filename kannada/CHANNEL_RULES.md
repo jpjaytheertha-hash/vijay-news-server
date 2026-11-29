@@ -72,7 +72,8 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - Never bake a fixed date into a render; the top-right corner of the bulletin stays clear (`make_bulletin.py`). `date_kn` in bulletin.json is no longer shown on screen.
 
 ## 3. Voice: near-real-time HUMAN reading
-- On air the news is always read by Google Gemini "Puck" (warm anchor tone, natural flow and pauses). Never robotic.
+- **Kannada voice = Sarvam "Chaitra"** (Vijay, 29 Nov 10:06 "use chaitra", 11:11 "do whatever you think is good"): Sarvam Bulbul `bulbul:v4-flash`, speaker `chaitra_kn_narration`, kn-IN, pace 1.15, loudness 1.1 – the whole bulletin in one voice (key: GitHub secret SARVAM_KEY; ~₹40–60 per bulletin, clips cached by text). Order: Sarvam → Google "Puck" → Microsoft (last resort only, never auto-published). Reason: Google's voice models are capped at 100 requests/day even on the paid tier (account 2, Tier 1), shared with the English channel. A Sarvam render is an approved human voice (no `.msvoice` hold). Pronunciation fixes go into the text (`SAY_INSTEAD`) since Sarvam takes no style prompt.
+- Never robotic.
 - Microsoft voice is backup only; the sign-off always uses the cached Puck recording.
 - Morning bulletin before 13:30 IST (Puck quota used up): fresh news wins – if the pictures pass QC, approve the backup-voice version; at 13:40 the Mac re-renders it in Puck (auto-approved, on air ~13:50). Afternoon/evening: strict human voice – hold a backup-voice render while the current Puck bulletin is less than ~9 hours old.
 - Puck quota resets 13:30 IST, per Google account; keys `~/.vijaynews_gemini_key`…`key4` (Vijay types keys). Re-render rarely.
