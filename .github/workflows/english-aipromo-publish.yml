@@ -1,0 +1,32 @@
+# Publishes the three "fully AI news channel" promos (english/promo_clips/ai_channel/aipromo1-3.mp4) to the
+# english-live release, without re-rendering anything. Vijay, 29 Nov 10:09: put them on air.
+# server/stream.sh plays ONE per ~30-minute block (taking turns), just before the Earthen Hues wish card.
+# Made with the channel's own audio2/ music and the official "A VIJAY MELPAL PRODUCTION" card
+# (Vijay, 29 Nov 07:27: "always use this brand BGM"); 1920x1080 25 fps, H.264 High 4.0, AAC 44.1 kHz stereo = stream -c copy.
+name: English AI promos publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['english/promo_clips/ai_channel/aipromo*.mp4']
+permissions:
+  contents: write
+concurrency:
+  group: english-render
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd english/promo_clips/ai_channel
+          which ffprobe || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          for f in aipromo1.mp4 aipromo2.mp4 aipromo3.mp4; do
+            s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 "$f" | tr '\n' ' ')
+            echo "$f: $s"
+            case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::$f does not match the stream format"; exit 1;; esac
+          done
+          gh release upload english-live aipromo1.mp4 aipromo2.mp4 aipromo3.mp4 --clobber
