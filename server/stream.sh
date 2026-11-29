@@ -55,10 +55,12 @@ start_stream() {
   #   promo → bulletin (AI presenter opener … closer) → promo 2, repeated until ~30 min,
   # then the Earthen Hues wish card ONCE (Vijay, 29 Nov 07:15: "it should appear once in 30 min").
   : > playlist.txt
-  # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over, once in 2 hours".
-  # With civic.mp4 the looped playlist covers ~2 hours: four ~30-min blocks (each ending with the wish card as
-  # before), and civic.mp4 plays once, straight after the first bulletin. Without civic.mp4 nothing changes.
-  local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 cvdone=0 sl=0 a
+  # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over". It plays straight after
+  # news slot 1, 1+CE, 1+2CE… (a slot ≈ 27-30 min). English: CE=2 → about once an hour (Vijay 18:22 "make it 1 hour
+  # cycle"); Kannada: CE=4 → about every 2 hours. The playlist always holds a multiple of CE news slots, so the spacing
+  # stays even where it loops. Without civic.mp4 nothing changes.
+  local CE; case "$CH" in english) CE=${VN_CIVIC_EVERY:-2} ;; *) CE=${VN_CIVIC_EVERY:-4} ;; esac
+  local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
   db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}; dp2=$(vdur "$P2"); dp2=${dp2:-0}
   PB="$P"; PA="${P2:-$P}"                      # promo before / promo after (the same promo when there is only one)
@@ -69,8 +71,8 @@ start_stream() {
       while :; do
         [ -n "$PB" ] && { printf "file '%s'\n" "$DIR/$PB" >> playlist.txt; cyc=$((cyc + $( [ "$PB" = "$P" ] && echo $dp || echo $dp2 ))); }
         printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
-        # civic promo after news slot 1, 5, 9… (one slot ≈ 30 min → about every 2 hours, Vijay 29 Nov)
-        if [ -n "$CV" ] && [ $((cvdone % 4)) -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV"))); fi; cvdone=$((cvdone + 1))
+        if [ -n "$CV" ] && [ $((ns % CE)) -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV"))); fi
+        ns=$((ns + 1))
         [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
         # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
         # the 61 s English Earthen Hues / Lake Botanica promo (ehpromo.mp4) after EVERY news slot (~every 27 min).
@@ -79,7 +81,9 @@ start_stream() {
         # every news slot (~every 27 min), taking turns 1→2→3. (Once per 2-slot block never aired: the playlist restarts
         # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
         if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
-        k=$((k + 1)); [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break
+        k=$((k + 1))
+        if [ -n "$CV" ]; then [ $((ns % CE)) -eq 0 ] && break     # with civic.mp4 a block = CE news slots (civic after the 1st)
+        else [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break; fi
       done
     else
       [ -n "$P" ] && { printf "file '%s'\n" "$DIR/$P" >> playlist.txt; cyc=$((cyc + dp)); }
@@ -87,8 +91,13 @@ start_stream() {
     [ -n "$WC" ] && [ -z "$EH" ] && printf "file '%s'\n" "$DIR/$WC" >> playlist.txt   # the full promo replaces the short wish clip
     tot=$((tot + cyc)); blk=$((blk + 1))
     # keep adding blocks until every AI promo has had its turn (the playlist loops, so 1→2→3 must all be in it)
-    if [ ${#AIS[@]} -gt 0 ] && [ $((sl % ${#AIS[@]})) -ne 0 ] && [ $blk -lt 8 ] && [ $cyc -gt 0 ]; then continue; fi
-    [ -z "$CV" ] || [ $((tot + cyc / 2)) -ge 7200 ] || [ $blk -ge 8 ] || [ $cyc -le 0 ] && break
+    # keep going until the loop point is clean: every AI promo has had its turn AND (with civic.mp4) the number of
+    # news slots is a multiple of CE, so the civic spacing also holds where the playlist wraps (max 16 blocks)
+    if [ $blk -lt 16 ] && [ $cyc -gt 0 ]; then
+      [ ${#AIS[@]} -gt 0 ] && [ $((sl % ${#AIS[@]})) -ne 0 ] && continue
+      [ -n "$CV" ] && [ $((ns % CE)) -ne 0 ] && continue
+    fi
+    break
   done
   CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH"; : > "$PROG"
   echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH (cycle ~$((tot/60)) min, $blk blocks)"

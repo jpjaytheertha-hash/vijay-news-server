@@ -1,0 +1,60 @@
+# Civic Sense promo for the English stream (Vijay, 29 Nov 06:16: "play civic sense promos after every news segment
+# gets over … at least 2 mins"; 18:22 "make it 1 hour cycle"; 18:25 "know your responsibility, act like a civilised
+# citizen, save country's reputation"). Records the narration in the bulletin voice (Google Kore with the English
+# key; Microsoft Neerja as backup), renders english/civic/render_civic.py with the channel music (audio2/) and the
+# official "A VIJAY MELPAL PRODUCTION" card, checks the stream format and publishes civic.mp4 to english-live.
+# server/stream.sh plays civic.mp4 after every 2nd news slot (about once an hour).
+name: English civic promo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['english/civic/**', '.github/workflows/english-civic.yml']
+permissions:
+  contents: write
+concurrency:
+  group: english-civic      # own queue: a bulletin render must not cancel this upload
+  cancel-in-progress: false
+jobs:
+  civic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VN_TTS: gemini
+      VN_GEMINI_VOICE: Kore      # same voice as the bulletin (english-render.yml)
+      VN_GEMINI_SLEEP: '2'
+    defaults:
+      run:
+        working-directory: english
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: english/requirements.txt
+      - run: pip install -q -r requirements.txt
+      - name: Keys (from repository secrets – never stored in the code)
+        env:
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+        run: |
+          umask 077
+          if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; else echo "::warning::GEMINI_EN_KEY missing – Neerja voice"; fi
+      - name: Render
+        run: |
+          python3 civic/render_civic.py civic/voice civic.mp4 2>&1 | tee civic.log | grep -E "^(voice|s[0-9]|DONE|Google)" || true
+          test -s civic.mp4
+      - name: Check format and publish
+        run: |
+          s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 civic.mp4 | tr '\n' ' ')
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 civic.mp4 | cut -d. -f1)
+          echo "civic.mp4: $s / ${d}s"
+          case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::civic.mp4 does not match the stream format"; exit 1;; esac
+          [ "$d" -ge 120 ] || { echo "::error::civic.mp4 shorter than 2 minutes"; exit 1; }
+          ffmpeg -v error -y -i civic.mp4 -vf "fps=1/6,scale=480:-1,tile=4x7" -frames:v 1 civic_qc_sheet.jpg
+          grep -E "^voice" civic.log > civic_voice.txt || true
+          gh release upload english-live civic.mp4 civic_qc_sheet.jpg civic_voice.txt --clobber
+          echo "### civic.mp4 published (${d}s)" >> $GITHUB_STEP_SUMMARY; cat civic_voice.txt >> $GITHUB_STEP_SUMMARY
