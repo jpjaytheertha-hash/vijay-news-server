@@ -41,7 +41,10 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
     n = len(mix); put(np.tile(bed, (n // len(bed) + 1, 1))[:n], 0, 0.18)
     for i, st, ln in segs:
         put(sting, st - 0.55, 0.6); put(voices[f"h{i}"], st + 0.35, 1.05)
-    if CR: put(mb.load(sig), t + END, 1.0)   # gold "A VIJAY MELPAL PRODUCTION" with the beats
+    if CR:   # gold "A VIJAY MELPAL PRODUCTION" with the brand signature + bed, slightly higher (Vijay, 29 Nov 07:59)
+        sg = mb.load(sig); put(sg, t + END, mb.CREDIT_SIG_GAIN)
+        # the Short's bed (0.18) already runs under the card – lift it to the card's bed level
+        put(np.tile(bed, (len(sg) // len(bed) + 1, 1))[:len(sg)], t + END, max(0.0, mb.CREDIT_BED_GAIN - 0.18))
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     wav = os.path.join(work, "short_mix.wav"); wavfile.write(wav, SR, (mix * 32767).astype(np.int16))
 

@@ -266,6 +266,10 @@ def paste_clip(fr, im, cx, bottom):
     if x1 > max(0, x0) and y1 > max(0, y0):
         fr.alpha_composite(im.crop((sx0, sy0, sx0 + x1 - max(0, x0), sy0 + y1 - max(0, y0))), (max(0, x0), max(0, y0)))
 
+# Vijay, 29 Nov 07:59: "for 'A vijay melpal production' add the brand BGM with slightly high volume"
+CREDIT_SIG_GAIN = float(os.environ.get("VN_CREDIT_SIG", "1.35"))   # audio2/signature.wav (was 1.0)
+CREDIT_BED_GAIN = float(os.environ.get("VN_CREDIT_BED", "0.30"))   # audio2/bed.wav under the card
+
 def build_credit():
     """returns credit_frame(lt, ln) -> RGBA frame of the gold 'A VIJAY MELPAL PRODUCTION' end card"""
     def gold_text(txt, fnt, spacing=0):
@@ -471,7 +475,9 @@ def main(cfg_path, out_mp4):
             put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
     put(outro_m, CLOSE[1] + CLOSE[2] - 7.0, 0.9)
     for kind, st, ln, d in tl:
-        if kind == "credit": put(sig_m, st, 1.0)
+        if kind == "credit":   # Vijay, 29 Nov 07:59: brand BGM under "A VIJAY MELPAL PRODUCTION", slightly higher
+            put(sig_m, st, CREDIT_SIG_GAIN)
+            n = len(sig_m); put(np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n] * np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.5 * SR))[:, None], st, CREDIT_BED_GAIN)
     for k, st in list(t_voice.items()):
         if k.startswith("wish"):
             if wish_v is not None: put(wish_v, st, float(os.environ.get("VN_VOICE_GAIN", "1.3")))

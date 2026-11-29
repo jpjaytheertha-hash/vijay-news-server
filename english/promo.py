@@ -183,7 +183,10 @@ def main(out):
             if os.path.exists(wav): put(load(wav), t + 0.8, 1.0)
         t += d
     put(outro, base_total - 7.0, 0.8)
-    if CR: put(load(sig_p), base_total, 1.0)   # "A VIJAY MELPAL PRODUCTION" with the beats signature
+    if CR:   # "A VIJAY MELPAL PRODUCTION" with the brand signature + bed, slightly higher (Vijay, 29 Nov 07:59)
+        sg = load(sig_p); put(sg, base_total, mb.CREDIT_SIG_GAIN)
+        n = len(sg)   # the promo's bed (0.22) already runs under the card – lift it to the card's bed level
+        put(np.tile(bed, (n // len(bed) + 1, 1))[:n], base_total, max(0.0, mb.CREDIT_BED_GAIN - 0.22))
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
