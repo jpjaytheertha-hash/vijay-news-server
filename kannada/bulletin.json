@@ -25,41 +25,26 @@
    "shots": [
     {
      "line": "ರಾಜ್ಯ ತೀವ್ರ ಬರದಿಂದ",
-     "query": "dry cracked farmland drought",
-     "need": [
-      "drought"
-     ]
+     "image": "https://pbs.twimg.com/media/HWhStKRaUAA-8oD.jpg",
+     "credit": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಶನಿವಾರ ಸುದ್ದಿಗೋಷ್ಠಿ",
-     "query": "Vidhana Soudha Bangalore",
-     "place": true
-    },
-    {
-     "line": "ಸರ್ವಪಕ್ಷ ನಿಯೋಗದೊಂದಿಗೆ",
-     "query": "India Gate Delhi",
-     "place": true
+     "image": "https://pbs.twimg.com/media/HWxTeWbbsAA0UM_.jpg",
+     "credit": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಬೆಳಗಾವಿಯ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ",
-     "query": "indian protest rally flags",
-     "need": [
-      "protest"
-     ]
-    },
-    {
-     "line": "ಈ ವಿಷಯ ಸಚಿವ ಸಂಪುಟದಲ್ಲೂ",
-     "query": "court gavel law books",
-     "need": [
-      "gavel"
-     ]
+     "query": "Suvarna Vidhana Soudha Belagavi",
+     "place": true
     },
     {
      "line": "ಬರದಿಂದ ಬೆಳೆ ಕಳೆದುಕೊಂಡ",
-     "query": "indian farmer dry field",
-     "need": [
-      "farmer"
-     ]
+     "image": "https://pbs.twimg.com/media/HWhStKrbAAAekPD.jpg",
+     "credit": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     }
    ],
    "image_query": "dry farmland drought",
@@ -141,10 +126,8 @@
    "shots": [
     {
      "line": "ಇಂದು ತುಮಕೂರು ರಸ್ತೆಯಲ್ಲಿ",
-     "query": "india highway traffic jam",
-     "need": [
-      "traffic"
-     ]
+     "image": "https://pbs.twimg.com/media/HYDcIklbAAAGbtt.jpg",
+     "credit": "ಡಿಸಿಪಿ ಸಂಚಾರ ಪಶ್ಚಿಮ, ಬೆಂಗಳೂರು (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ತುಮಕೂರು ರಸ್ತೆಯ ಬೆಂಗಳೂರು",
@@ -245,7 +228,8 @@
     "water tap dripping",
     "water tanker truck"
    ],
-   "place_query": "Bangalore city skyline"
+   "place_query": "Bangalore city skyline",
+   "no_official": "BWSSB / GBA X checked – no pictures of the dry borewells"
   },
   {
    "section": "ರಾಜ್ಯ ಸುದ್ದಿ",
@@ -332,7 +316,8 @@
     "peanuts groundnuts",
     "indian street market"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "GBA / police X checked – only private posts about Kadalekai Parishe"
   },
   {
    "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -353,10 +338,9 @@
    "shots": [
     {
      "line": "ದೇಶದ ರಾಜಕೀಯ ನಕ್ಷೆಯನ್ನೇ",
-     "query": "india map",
-     "need": [
-      "map"
-     ]
+     "image": "https://pbs.twimg.com/media/HYMZwc3b0AEJOcR.jpg",
+     "credit": "ಎಂ.ಕೆ. ಸ್ಟಾಲಿನ್ (ಎಕ್ಸ್)",
+     "textimg": true
     },
     {
      "line": "ಈ ಹಿಂದೆ ಮಸೂದೆಯನ್ನು",
@@ -382,10 +366,9 @@
     },
     {
      "line": "ಡಿಎಂಕೆಯ ಈ ನಿಲುವು",
-     "query": "smartphone social media scrolling",
-     "need": [
-      "smartphone"
-     ]
+     "image": "https://pbs.twimg.com/media/HYMZxFobYAAdYUL.jpg",
+     "credit": "ಎಂ.ಕೆ. ಸ್ಟಾಲಿನ್ (ಎಕ್ಸ್)",
+     "textimg": true
     }
    ],
    "image_query": "india parliament",
@@ -414,8 +397,8 @@
    "shots": [
     {
      "line": "ಉತ್ತರ ಹಾಗೂ ದಕ್ಷಿಣ",
-     "query": "Varanasi ghats Ganges",
-     "place": true
+     "image": "https://video.twimg.com/amplify_video/2126911300433534976/vid/avc1/1080x1920/NzJ6MUPQ6U75woX0.mp4",
+     "credit": "ಕೇಂದ್ರ ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಸಂಗಮಮ್ ಆರಂಭವಾಗಿರುವುದಕ್ಕೆ",
@@ -433,22 +416,18 @@
     },
     {
      "line": "ವಿದ್ಯಾರ್ಥಿಗಳು, ಶಿಕ್ಷಕರು",
-     "query": "Madurai temple Tamil Nadu",
-     "place": true
+     "image": "https://pbs.twimg.com/media/HYOVu__a8AEnqAL.jpg",
+     "credit": "ಕೇಂದ್ರ ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಕೇಂದ್ರ ಶಿಕ್ಷಣ ಸಚಿವ",
-     "query": "indian students university campus",
-     "need": [
-      "students"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOVu_5bwAAFuZy.jpg",
+     "credit": "ಕೇಂದ್ರ ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಭಾಷೆ ಬೇರೆಯಾದರೂ ಸಂಸ್ಕೃತಿ",
-     "query": "Varanasi evening aarti",
-     "need": [
-      "varanasi"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126909186227482624/vid/avc1/1080x1920/1eSw3ubao2cLNn4U.mp4",
+     "credit": "ಕೇಂದ್ರ ಶಿಕ್ಷಣ ಸಚಿವಾಲಯ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "Varanasi ghats",
@@ -477,29 +456,23 @@
    "shots": [
     {
      "line": "ಹೆಣ್ಣುಮಕ್ಕಳು ಸ್ವಾವಲಂಬಿಗಳಾಗಲು",
-     "query": "indian woman sewing machine",
-     "need": [
-      "sewing"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126895019328180224/vid/avc1/1080x1920/_9FWtgTAwxgFTvjI.mp4",
+     "credit": "ಅನ್ನಪೂರ್ಣಾ ದೇವಿ, ಕೇಂದ್ರ ಸಚಿವೆ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಕೇಂದ್ರ ಮಹಿಳಾ ಮತ್ತು",
-     "query": "Haridwar Ganga ghat",
-     "place": true
+     "image": "https://pbs.twimg.com/media/HYOCKWbbwAAtkcf.jpg",
+     "credit": "ಅನ್ನಪೂರ್ಣಾ ದೇವಿ, ಕೇಂದ್ರ ಸಚಿವೆ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಯುವತಿಯರು ಹಾಗೂ ಹದಿಹರೆಯದ",
-     "query": "indian girls computer training",
-     "need": [
-      "computer"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOCJ6BaIAAut4j.jpg",
+     "credit": "ಅನ್ನಪೂರ್ಣಾ ದೇವಿ, ಕೇಂದ್ರ ಸಚಿವೆ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಹಿಂದುಳಿದ ಹಾಗೂ ದೂರದ",
-     "query": "indian village women",
-     "need": [
-      "village"
-     ]
+     "image": "https://pbs.twimg.com/media/HYOCKx6asAAw1I7.jpg",
+     "credit": "ಅನ್ನಪೂರ್ಣಾ ದೇವಿ, ಕೇಂದ್ರ ಸಚಿವೆ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "indian women working",
@@ -620,7 +593,8 @@
     "Jerusalem",
     "Israel flag"
    ],
-   "place_query": "Tel Aviv skyline"
+   "place_query": "Tel Aviv skyline",
+   "no_official": "Netanyahu / Eisenkot X – only party campaign posts, not used"
   },
   {
    "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -669,7 +643,8 @@
     "Madrid Spain",
     "ballot box election"
    ],
-   "place_query": "Madrid city Spain"
+   "place_query": "Madrid city Spain",
+   "no_official": "Spanish government X not checked in time"
   },
   {
    "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -697,10 +672,8 @@
     },
     {
      "line": "ಫ್ರಾನ್ಸ್, ಪೋಲೆಂಡ್, ಬ್ರಿಟನ್",
-     "query": "workers strike protest",
-     "need": [
-      "protest"
-     ]
+     "image": "https://pbs.twimg.com/media/HYCtNyEWsAAoP2P.jpg",
+     "credit": "ಯುಎನ್‌ಐ ಗ್ಲೋಬಲ್ ಯೂನಿಯನ್ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಕಾರ್ಮಿಕ ಒಕ್ಕೂಟಗಳು ಸೇರಿದಂತೆ",
@@ -772,17 +745,13 @@
     },
     {
      "line": "ನೂರು ಬೃಹತ್ ಬಲೂನುಗಳು",
-     "query": "parade balloons street",
-     "need": [
-      "parade"
-     ]
+     "image": "https://pbs.twimg.com/media/FFC4qIKWYAY1G81.jpg",
+     "credit": "ಮೇಸೀಸ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡು ವರ್ಷಗಳಿಂದ ತಯಾರಿ",
-     "query": "giant inflatable balloon",
-     "need": [
-      "balloon"
-     ]
+     "image": "https://video.twimg.com/ext_tw_video/1463909710122393604/pu/vid/720x720/_OlXFAW3fBX1Mnml.mp4?tag=12",
+     "credit": "ಮೇಸೀಸ್ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ"
     }
    ],
    "image_query": "parade balloons",
@@ -1127,7 +1096,8 @@
     "artificial intelligence",
     "court gavel"
    ],
-   "place_query": "San Francisco skyline"
+   "place_query": "San Francisco skyline",
+   "no_official": "Apple / OpenAI – no official picture of the lawsuit"
   },
   {
    "section": "ಟೆಕ್ ಸುದ್ದಿ",
@@ -1187,7 +1157,8 @@
     "cyber security",
     "computer code"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "expert warning – no official picture"
   },
   {
    "section": "ಟೆಕ್ ಸುದ್ದಿ",
@@ -1254,7 +1225,8 @@
     "online shopping",
     "shopping bags"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "Adobe report – no official picture"
   },
   {
    "section": "ಟೆಕ್ ಸುದ್ದಿ",
@@ -1314,7 +1286,8 @@
     "startup office team",
     "business chart"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "startup funding round-up – no single official source"
   },
   {
    "section": "ಟೆಕ್ ಸುದ್ದಿ",
@@ -1335,24 +1308,18 @@
    "shots": [
     {
      "line": "ಬಾಹ್ಯಾಕಾಶದಲ್ಲಿರುವ ಗಗನಯಾತ್ರಿಗಳಿಗೆ",
-     "query": "international space station orbit",
-     "need": [
-      "space"
-     ]
+     "image": "https://pbs.twimg.com/media/HYKp4N-XYAArkQJ.jpg",
+     "credit": "ನಾರ್ತ್ರಪ್ ಗ್ರಮ್ಮನ್ (ಎಕ್ಸ್)"
     },
     {
      "line": "ನಾಸಾ ಪರವಾಗಿ ನಾರ್ತ್ರಪ್",
-     "query": "spacecraft space earth",
-     "need": [
-      "space"
-     ]
+     "image": "https://pbs.twimg.com/media/HX_Rle0XUAAVZ7a.jpg",
+     "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಫ್ಲೋರಿಡಾದ ಕೇಪ್ ಕೆನವೆರಲ್‌ನಿಂದ",
-     "query": "rocket launch",
-     "need": [
-      "rocket"
-     ]
+     "image": "https://pbs.twimg.com/media/HYO3kUJXkAAT6sG.jpg",
+     "credit": "ನಾಸಾ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣ (ಎಕ್ಸ್)"
     },
     {
      "line": "ಉಡಾವಣೆಗೆ ಅನುಕೂಲಕರ ಹವಾಮಾನ",
@@ -1363,10 +1330,8 @@
     },
     {
      "line": "ಇದು ನಾರ್ತ್ರಪ್ ಗ್ರಮ್ಮನ್",
-     "query": "earth from space",
-     "need": [
-      "earth"
-     ]
+     "image": "https://pbs.twimg.com/media/HX_Rl1eW0AAYL-f.jpg",
+     "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "rocket launch",
@@ -1427,7 +1392,8 @@
     "gold jewellery",
     "gold bars"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "gold price – our own figures"
   },
   {
    "section": "ವೈರಲ್ ಸುದ್ದಿ",
@@ -1487,7 +1453,8 @@
     "indian train",
     "railway station india"
    ],
-   "place_query": ""
+   "place_query": "",
+   "no_official": "Railways / IRCTC X checked – nothing on the vada complaint"
   }
  ]
 }
