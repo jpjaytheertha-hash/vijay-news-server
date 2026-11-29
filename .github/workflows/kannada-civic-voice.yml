@@ -1,5 +1,5 @@
 # Records the civic sense promo narration (kannada/voice/civic_promo.json, 15 scenes) in the Puck voice only,
-# 5 scenes per Gemini request (3 requests), and publishes civic_voice.zip (one wav per scene) to "kannada-voice".
+# one Gemini request per scene (15 requests; 5-scene requests could not be split safely), and publishes civic_voice.zip (one wav per scene) to "kannada-voice".
 # Vijay, 29 Nov 09:24: "add puck voice. No more robot voice". Never falls back to another voice.
 name: Kannada civic promo voice
 on:
@@ -30,7 +30,7 @@ jobs:
           import json, tts
           items = [tuple(x) for x in json.load(open('voice/civic_promo.json'))]
           k = [i for i, _ in items]
-          print(tts.synth_batch(items, 'civic_vo', groups=[k[0:5], k[5:10], k[10:15]]))
+          print(tts.synth_batch(items, 'civic_vo', groups=[[x] for x in k]))
           PY
           cd civic_vo && for f in s*.wav; do case "$f" in *.g24.wav) ;; *) echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)";; esac; done
           zip -q ../civic_voice.zip $(ls s*.wav | grep -v g24)
