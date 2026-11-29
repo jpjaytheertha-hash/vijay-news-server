@@ -329,12 +329,16 @@ def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
             except Exception as e:
                 print("Google voice unavailable, using Microsoft voice:", str(e)[:120], flush=True)
         engine = "edge"
-    if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):  # single clips: opt-in only (free tier ~10 requests/day)
-        try:
-            _gemini(text, wav); return "gemini"
-        except Exception as e:
-            if engine == "gemini": raise
-            print("Gemini TTS unavailable, using Microsoft voice:", type(e).__name__, str(e)[:120])
+    if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):
+        # Google sometimes returns "no audio (OTHER)" for one line (29 Nov 11:00: promo2 was left in Neerja because of it) –
+        # paid tier now, so try the same line again before giving up
+        import time
+        for attempt in range(4):
+            try:
+                _gemini(text, wav); return "gemini"
+            except Exception as e:
+                print(f"  Google voice retry {attempt + 1}: {str(e)[:120]}", flush=True); last = e; time.sleep(4 * (attempt + 1))
+        raise last
     if engine in ("auto", "edge", "gemini"):
         try:
             _edge(text, wav); return "edge"
