@@ -255,7 +255,7 @@ _CL = {}
 def credit_label(txt):
     """Top-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)")."""
     if txt not in _CL:
-        w_ = text_w(txt, 22, False) + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0)); d_ = ImageDraw.Draw(im)
+        w_ = int(round(text_w(txt, 22, False))) + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0)); d_ = ImageDraw.Draw(im)
         d_.rounded_rectangle((0, 0, w_ - 1, 39), 10, fill=(0, 0, 0, 150)); draw_text(d_, w_ // 2, 29, txt, 22, anchor="m", bold=False)
         _CL[txt] = im
     return _CL[txt]

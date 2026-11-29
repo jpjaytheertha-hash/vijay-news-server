@@ -95,7 +95,7 @@ jobs:
           [ -s bulletin.json ] || { echo "no english/bulletin.json yet"; exit 0; }
           for try in 1 2; do   # one more full attempt if a free service hiccups
             if [ "${{ github.event_name }}" = "schedule" ]; then export VN_STAMP_DATE=$(date -d tomorrow +%d-%m-%Y); fi
-            python3 make_bulletin.py bulletin.json bulletin.mp4 2>&1 | grep -v '^frame' | tee render.log
+            set -o pipefail; python3 make_bulletin.py bulletin.json bulletin.mp4 2>&1 | grep -v '^frame' | tee render.log
             [ -s bulletin.mp4 ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
           done
           test -s bulletin.mp4

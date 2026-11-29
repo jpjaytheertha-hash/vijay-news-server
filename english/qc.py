@@ -27,6 +27,8 @@ else:
     vs = probe(["-select_streams", "v:0", "-show_entries", "stream=width,height,r_frame_rate", "-of", "csv=p=0"])
     br = float(probe(["-show_entries", "format=bit_rate", "-of", "csv=p=0"]) or 0) / 1000
     if dur < 60: F(f"duration {dur:.0f} s – too short")
+    # 29 Nov: a crashed render left a 3-min file (headlines only) that was published – every story needs ~30 s
+    elif dur < 25 * len(stories): F(f"duration {dur:.0f} s for {len(stories)} stories – render incomplete (crash?)")
     elif not 25 * 60 <= dur <= 30 * 60: Wn(f"length {dur / 60:.1f} min – rule is 25-30 min (about 26 stories)")
     else: OK(f"length {dur / 60:.1f} min")
     if not vs.startswith("1920,1080,25/1"): F(f"video format {vs} – must be 1920x1080 25 fps (the stream joins files without re-encoding)")
