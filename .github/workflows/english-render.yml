@@ -18,7 +18,7 @@ on:
         type: boolean
         default: false
       voice:
-        description: 'puck (Google Puck, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
+        description: 'puck (Google voice VN_GEMINI_VOICE – Kore, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
         type: string
         default: 'puck'
 concurrency:
@@ -49,7 +49,7 @@ jobs:
       VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
       VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
       VN_MIN_PUCK_STORIES: '999'
-      VN_GEMINI_VOICE: Puck   # Vijay, 29 Nov 10:30 "try puck first" (was Kore)
+      VN_GEMINI_VOICE: Kore   # Vijay, 29 Nov 10:36: "try something similar female, it must be sounding like real human" (Puck is male; the AI presenter is female)
       # Vijay, 29 Nov 10:26: "google ai studio is set, paid, utilise" – the Google backup voice (Kore) now reads each story
       # on its own (best, most natural – no 8-story batches cut apart at pauses) with no free-tier waits.
       VN_BODY_GROUP: '1'
