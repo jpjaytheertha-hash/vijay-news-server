@@ -118,6 +118,8 @@ def _download(url, dest):
     return False
 
 
+GENERIC_NEED = {"man", "woman", "people", "person", "india", "indian", "city", "student", "students", "government", "news", "meeting", "conference"}
+
 def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=None):
     """Order (Vijay, 27 Nov: videos, Indian where the story is Indian): Indian video -> general video ->
     Indian photo -> general photo. Returns (path, "video"|"photo") or (None, None)."""
@@ -128,7 +130,12 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
     def ok(q, h):
         t = (h.get("tags") or "").lower()
         if not _fits(q, t): return False
-        if need and not any(x in t for x in need): return False
+        # Vijay, 29 Nov: RBI story showed monkeys – "man" matched "human"/"macaque" as a substring. Need words now
+        # match whole words of the clip's tags only, and generic words alone never qualify a clip.
+        if need:
+            import re as _re
+            nz = [x for x in need if x.lower() not in GENERIC_NEED] or need
+            if not any(_re.search(r"(?<![a-z])" + _re.escape(x.lower()) + r"(?![a-z])", t) for x in nz): return False
         if q.startswith("indian ") and not any(x in t for x in INDIA_TAGS): return False
         if india and not s.get("place_query_active") and any(x in t for x in FOREIGN_TAGS): return False   # no dollars, foreign flags or cities for Indian news (a line naming a foreign place may show it)
         return True
