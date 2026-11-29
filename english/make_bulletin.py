@@ -371,7 +371,7 @@ def main(cfg_path, out_mp4):
     has_clip = any(os.path.exists(os.path.join(adir, k + e)) for k, _ in texts for e in (".mp4", ".mov", ".webm"))
     if not has_clip and os.environ.get("VN_TTS", "auto") == "sarvam":
         # Vijay, 29 Nov 09:50: Sarvam Bulbul for a human voice. All-or-nothing: if any clip fails (no key, no credit,
-        # service down) the WHOLE bulletin is read by the Microsoft backup voice – never two voices in one bulletin.
+        # service down) the WHOLE bulletin is read by the backup voice – never two voices in one bulletin.
         if os.path.exists(SARVAM_KEYFILE):
             try:
                 print("Voice: Sarvam Bulbul", flush=True)
@@ -379,9 +379,13 @@ def main(cfg_path, out_mp4):
             except Exception as e:
                 print("-> Sarvam voice failed, using the Microsoft backup voice for the whole bulletin:", str(e)[:200], flush=True)
         else:
-            print("-> no Sarvam key (SARVAM_KEY secret) – Microsoft backup voice", flush=True)
-        if not batched: os.environ["VN_TTS"] = "edge"
-    elif not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
+            print("-> no Sarvam key (SARVAM_KEY secret)", flush=True)
+        if not batched:
+            # Vijay, 29 Nov 10:20: Google AI Studio is now paid – the backup is the human Google voice (Kore) for the
+            # WHOLE bulletin; Neerja only if Google fails too.
+            os.environ["VN_TTS"] = "gemini" if os.path.exists(GEMINI_KEYFILE) else "edge"
+            print(f"-> backup voice: {'Google Kore' if os.environ['VN_TTS'] == 'gemini' else 'Microsoft Neerja'}", flush=True)
+    if not batched and not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
         for attempt in range(3):   # Google "Puck" is the channel voice: try hard before falling back
             try:
                 print("Voice: Google Gemini 'Puck' (3 requests)…", flush=True)
