@@ -31,7 +31,8 @@ Structure (UTF-8 JSON):
 ```
 Greeting: morning edition "ಶುಭೋದಯ" (it is switched to "ನಮಸ್ಕಾರ" at 11:00 by a separate task); evening edition "ಶುಭ ಸಂಜೆ". No spoken date or weekday in the intro. Never "subscribe", never "ಮತ್ತೆ ಸಿಗೋಣ", never bulletin times. Prices: ಏರಿಕೆ/ಇಳಿಕೆ. On-screen text: ರೂ. not ₹.
 Shots: one per sentence, matching WHO/WHAT/WHERE (CHANNEL_RULES 2, 2a checklist). Official media first; then our own number graphics (make them ONLY with `kannada/gfx_cards.py` card(), save in `kannada/pictures/vn_<topic>.jpg`, look at each); then Pixabay stock queries; then AI pictures (Canva, at most a few, labelled automatically). A picture you download (official photo/video, AI export) goes into `kannada/pictures/<source>_<topic>.<ext>` in the repo and the shot uses `"image": "pictures/<file>"`.
-Validate with python3: JSON parses; every shot "line" is found in its body; every story has headline_spoken and shots; no "ಮೂಲ" text in body; facts complete.
+**Official pictures are compulsory (CHANNEL_RULES 2f):** before writing shots, for EVERY story list the people, bodies, events and products in it and search X (Latest, `from:<official handle> <keyword>`, `filter:images`/`filter:videos`) and the official websites for their own photos/videos. Every story needs ≥1 official shot (named person on the line that names them; fresh event video on the event lines), otherwise `"no_official": "<accounts checked>"`. Then the whole-bulletin pass: print a table story → sentences → shots and fix anything that only matches a word.
+Validate with python3: count stories with an official shot (image/video with credit) – must be all stories except those with no_official; JSON parses; every shot "line" is found in its body; every story has headline_spoken and shots; no "ಮೂಲ" text in body; facts complete.
 Also save a copy as `kannada/archive/bulletin_<YYYYMMDD>_am.json` (morning) or `_pm.json` (evening).
 
 ## 5. Deliver = push
