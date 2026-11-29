@@ -57,23 +57,47 @@ start_stream() {
   #   promo → bulletin (AI presenter opener … closer) → promo 2, repeated until ~30 min,
   # then the Earthen Hues wish card ONCE (Vijay, 29 Nov 07:15: "it should appear once in 30 min").
   : > playlist.txt
-  # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over". It plays straight after
-  # news slot 1, 1+CE, 1+2CE… (a slot ≈ 27-30 min). English: CE=2 → about once an hour (Vijay 18:22 "make it 1 hour
-  # cycle"); Kannada: CE=4 → about every 2 hours. The playlist always holds a multiple of CE news slots, so the spacing
-  # stays even where it loops. Without civic.mp4 nothing changes.
+  # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over", once every CE news slots
+  # (a slot ≈ 27-30 min). English: CE=2 → about once an hour (Vijay 18:22 "make it 1 hour cycle"); Kannada: CE=4 →
+  # about every 2 hours. The playlist holds a multiple of CE slots, so the spacing stays even where it loops.
+  # The playlist starts over whenever ANY file changes (new edition, promo, stream.sh) – on 29 Nov 19:08–20:20 that
+  # happened every ~25 min, so a civic placed after slot 1 never aired. Now civic goes at the TOP of the playlist
+  # (plays right after a restart) unless it aired less than ~CE slots ago; then it is pushed back by whole slots.
+  # civic_next = when the civic in the current playlist is due; it counts as aired (civic_aired) only if no restart
+  # came first. Without civic.mp4 nothing changes.
   local CE; case "$CH" in english) CE=${VN_CIVIC_EVERY:-2} ;; *) CE=${VN_CIVIC_EVERY:-4} ;; esac
+  local now cvoff=0 cvmid=0 cvset=0 cvlast cvnext cvslot d; now=$(date +%s)
   local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
   db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}; dp2=$(vdur "$P2"); dp2=${dp2:-0}
   PB="$P"; PA="${P2:-$P}"                      # promo before / promo after (the same promo when there is only one)
   [ -z "$PB" ] && PB="$P2"
+  if [ -n "$CV" ]; then
+    cvnext=$(cat "$DIR/civic_next" 2>/dev/null)
+    [ -n "$cvnext" ] && [ "$cvnext" -le "$now" ] && echo "$cvnext" > "$DIR/civic_aired"   # it was reached before this restart
+    rm -f "$DIR/civic_next"
+    cvlast=$(cat "$DIR/civic_aired" 2>/dev/null); cvlast=${cvlast:-0}
+    cvslot=$(( db + dp + dp2 + $(vdur "$EH" || echo 0) + 35 )); [ "$cvslot" -gt 300 ] || cvslot=1620
+    # earliest spot ≥ ~CE slots after the last civic: top of slot k (k slots in) or right after slot k's bulletin
+    for k in $(seq 0 $((CE - 1))); do for m in 0 1; do
+      d=$(( k * cvslot + m * (db + dp) )); cvoff=$k; cvmid=$m
+      [ $(( now - cvlast + d )) -ge $(( CE * cvslot - 300 )) ] && break 2
+    done; done
+  fi
   while :; do
     cyc=0; k=0
     if [ -n "$B" ] && [ "$db" -gt 0 ]; then
       while :; do
+        if [ -n "$CV" ] && [ $cvmid -eq 0 ] && [ $(( (ns + CE - cvoff) % CE )) -eq 0 ]; then
+          [ $cvset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/civic_next"; cvset=1; }
+          printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV")))
+        fi
         [ -n "$PB" ] && { printf "file '%s'\n" "$DIR/$PB" >> playlist.txt; cyc=$((cyc + $( [ "$PB" = "$P" ] && echo $dp || echo $dp2 ))); }
         printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
-        if [ -n "$CV" ] && [ $((ns % CE)) -eq 0 ]; then printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV"))); fi
+        if [ -n "$CV" ] && [ $cvmid -eq 1 ] && [ $(( (ns + CE - cvoff) % CE )) -eq 0 ]; then
+          [ $cvset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/civic_next"; cvset=1; }
+          printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV")))
+        fi
         ns=$((ns + 1))
         [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
         # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
@@ -84,7 +108,7 @@ start_stream() {
         # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
         if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
         k=$((k + 1))
-        if [ -n "$CV" ]; then [ $((ns % CE)) -eq 0 ] && break     # with civic.mp4 a block = CE news slots (civic after the 1st)
+        if [ -n "$CV" ]; then [ $((ns % CE)) -eq 0 ] && break     # with civic.mp4 a block = CE news slots
         else [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break; fi
       done
     else
