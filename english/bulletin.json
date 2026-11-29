@@ -10,18 +10,18 @@
    "tag": "BREAKING",
    "section": "Breaking News",
    "place": "New Delhi",
-   "headline": "Lok Sabha to take up bill for 850 seats on Monday",
-   "headline_spoken": "The Lok Sabha will take up a constitution amendment bill on Monday that could raise its strength to as many as eight hundred and fifty seats.",
+   "headline": "DMK holds firm on 850-seat bill as Parliament meets Monday",
+   "headline_spoken": "The DMK has turned down the INDIA bloc's appeal to oppose the delimitation bill, on the eve of Parliament's special sitting that could raise the Lok Sabha to eight hundred and fifty seats.",
    "stat": "850",
    "stat_label": "proposed Lok Sabha seats",
    "icon": "globe",
    "facts": [
     "Bill would raise Lok Sabha seats from 543 to up to 850",
     "Up to 815 seats for states and 35 for Union Territories",
-    "DMK sticks with support despite Rahul Gandhi's appeal"
+    "DMK holds firm after INDIA bloc leaders meet Stalin"
    ],
-   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. On Sunday, Rahul Gandhi publicly appealed to DMK chief M K Stalin to oppose the bill, but Stalin reaffirmed his party's support, saying Tamil Nadu's share of seats is protected in writing. Parliament sits from Monday to Thursday.",
-   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook, Free Press Journal, The Week, The Statesman",
+   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. On Sunday evening, Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi and Mamata Banerjee met DMK chief M K Stalin at his home in Chennai for about an hour, but Stalin turned down their appeal and said Tamil Nadu's interests come first. Parliament sits from Monday to Thursday.",
+   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook, Free Press Journal, The Week, The Statesman, Oneindia, Bombay Samachar, ANI (Daily Prabhat)",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
@@ -743,9 +743,9 @@
    "facts": [
     "Netanyahu proposes a rotating unity government",
     "Eisenkot would serve first as prime minister",
-    "Coalition talks between the two set for Sunday"
+    "First round of talks held on Sunday, no breakthrough yet"
    ],
-   "body": "Israeli politics took a surprise turn on Saturday. Caretaker Prime Minister Benjamin Netanyahu offered a unity government in which his main rival, Gadi Eisenkot, would serve first as prime minister under a rotation deal. Eisenkot, who already has coalition agreements with several parties, called for immediate talks to test whether the offer is serious. The two sides agreed to meet on Sunday. Opposition leaders Yair Lapid and Yair Golan dismissed the proposal, while Eisenkot has promised to announce a new government before the official deadline in December.",
+   "body": "Israeli politics took a surprise turn on Saturday. Caretaker Prime Minister Benjamin Netanyahu offered a unity government in which his main rival, Gadi Eisenkot, would serve first as prime minister under a rotation deal. Eisenkot, who already has coalition agreements with several parties, called for immediate talks to test whether the offer is serious. Negotiating teams from both parties held a first round of talks on Sunday, with no breakthrough so far. Opposition leaders Yair Lapid and Yair Golan dismissed the proposal, while Eisenkot has promised to announce a new government before the official deadline in December.",
    "sources_checked": "Al Jazeera, Euronews, CNN, Arab News, The New Arab",
    "image_query": "knesset israel parliament",
    "image_queries": [
@@ -773,7 +773,7 @@
      "credit": "Gadi Eisenkot (X) • File photo"
     },
     {
-     "line": "The two sides agreed",
+     "line": "Negotiating teams from both",
      "image": "https://pbs.twimg.com/media/HXtpxd2WIAAjz6h.jpg?name=large",
      "credit": "Gadi Eisenkot (X) • File photo"
     },
@@ -1047,74 +1047,6 @@
     }
    ],
    "no_official": "Ukraine Air Force (@KpsZSU) posted no photos for 28–29 Nov; stock Kyiv/memorial shots used."
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Middle East",
-   "headline": "Attacks on tankers and Saudi oil sites push oil prices higher",
-   "headline_spoken": "Fresh attacks on oil tankers and Saudi energy sites have pushed oil prices higher.",
-   "stat": "$95",
-   "stat_label": "Brent crude per barrel, Friday",
-   "icon": "globe",
-   "facts": [
-    "Brent crude posted its first weekly gain this month",
-    "Houthi militants hit Saudi Arabia's Jazan refinery",
-    "Tankers were attacked near the Strait of Hormuz"
-   ],
-   "body": "The oil market is nervous again. Brent crude settled near ninety-five dollars a barrel on Friday and posted its first weekly gain in November, after attacks on tankers in and around the Strait of Hormuz and on Saudi energy sites. Houthi militants struck Saudi Arabia's Jazan refinery on Thursday. For India, which imports most of its oil, higher crude prices can mean costlier fuel and pressure on the rupee. OPEC plus oil producers meet on Sunday to decide output for the coming year.",
-   "image_query": "oil tanker ship sea",
-   "image_queries": [
-    "oil tanker ship sea",
-    "oil refinery"
-   ],
-   "place_query": "Dubai skyline",
-   "shots": [
-    {
-     "line": "The oil market is nervous",
-     "query": "oil tanker ship",
-     "need": [
-      "tanker",
-      "oil"
-     ]
-    },
-    {
-     "line": "Brent crude settled",
-     "query": "oil pump jack",
-     "need": [
-      "oil",
-      "pump"
-     ]
-    },
-    {
-     "line": "Houthi militants struck",
-     "query": "oil refinery flare stack",
-     "need": [
-      "refinery",
-      "petrochemical"
-     ]
-    },
-    {
-     "line": "For India, which imports",
-     "query": "fuel nozzle car refuel",
-     "need": [
-      "nozzle",
-      "refuel",
-      "gas station",
-      "petrol"
-     ]
-    },
-    {
-     "line": "OPEC plus oil producers",
-     "query": "oil pump jack",
-     "need": [
-      "oil",
-      "pump"
-     ]
-    }
-   ],
-   "sources_checked": "Reuters, Bloomberg, CNN, Business Standard (OPEC+), Rio Times",
-   "no_official": "International story; no Indian or Saudi official account posted pictures of the attacks – stock tanker/refinery shots kept, India line now shows an Indian petrol pump."
   },
   {
    "tag": "BUSINESS",
