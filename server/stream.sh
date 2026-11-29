@@ -88,6 +88,7 @@ cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free ser
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
+SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/null; U=0
 # Vijay, 29 Nov: "live stream affected, fix it properly so that it should not break in future" – a 3-minute
 # download before going live made YouTube end the broadcast. Now: go live at once with the files already here,
 # then look for new ones while streaming.
@@ -96,7 +97,13 @@ T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do
   if [ -n "$HOLD_UNTIL" ] && [[ ! "$(date +%F)" < "$HOLD_UNTIL" ]]; then echo "$(date '+%F %H:%M') new date $HOLD_UNTIL – midnight edition on air"; T=0; fi
-  if [ $T -le 0 ]; then refresh; T=9; fi     # check GitHub every ~3 minutes (well inside the free API limit)
+  if [ $T -le 0 ]; then refresh; T=9; U=$((U+1)); fi     # check GitHub every ~3 minutes (well inside the free API limit)
+  # Self-update (Vijay, 29 Nov: no Oracle sign-in needed for changes): every ~30 min pull the repo; if this
+  # script changed, exit – systemd restarts it within 3 s and it goes live again at once with the local files.
+  if [ "${U:-0}" -ge 10 ]; then U=0
+    if git -C "$HOME/vijay-news-server" pull -q --ff-only 2>/dev/null && ! cmp -s "$0" "$SELF_COPY"; then
+      echo "$(date '+%F %H:%M') stream.sh updated – reloading"; stop_stream; exit 0; fi
+  fi
   T=$((T-1))
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)
   if [ -z "$B" ] && [ -z "$P" ]; then echo "$(date '+%F %H:%M') waiting for the first video from GitHub…"; sleep 60; T=0; continue; fi
