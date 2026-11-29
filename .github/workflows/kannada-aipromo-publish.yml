@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: kannada-render
+  group: kannada-aipromo-publish   # own group: a pending run in kannada-render gets cancelled by the next render
   cancel-in-progress: false
 jobs:
   publish:
