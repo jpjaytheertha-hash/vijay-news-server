@@ -39,6 +39,15 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - **No front text over a picture that has its own text** (posters, press notes: `"textimg": true`).
 - **Photo framing:** every still is shown whole (contain-fit over a blurred fill); the main person's face is never cut.
 
+### 2f. Every picture must belong to its line – STRICT (Vijay, 29 Nov 09:19 / 09:22: "use smart brain and show relevant video and images" … "Read each story carefully and arrange required images and videos to be shown. It's a reputation question on my channel. Many news shows irrelevant videos and images. Think collectively.")
+- **Read the whole story first, then plan the shots** like an editor: for each sentence ask "what is the viewer hearing right now?" and show exactly that – the person, the event, the product, the place. A shot that merely shares a WORD with the line is wrong (Himalayan bike ≠ Himalayan mountains; a temple story never gets a different temple).
+- **Fresh event = fresh footage.** When leaders, ministers, departments or organisers posted video of the event (e.g. Karthigai Deepam lighting, 28 Nov, videos by Union Ministers), that video is used on the lines about the event – never an old file photo or stock while real video exists. Search X for the event (Explore/Latest, `filter:videos`, `from:` the ministers/officials concerned) with Vijay's logged-in X account and take the mp4 (rule 4a).
+- **Named person = their picture on that line**, from their own/official account (a file photo/video is labelled "File photo"/"File video" when not from today). If no usable picture exists, `no_official` says which accounts were checked.
+- **Products, films, companies: show the thing itself** (rule 2 "Show the THING, not the word"): maker's website/newsroom/X photos and videos.
+- **Never generic or filler stock** where an official visual exists; stock only for lines with no person/event to show, and it must plainly match the line's topic AND place.
+- **Whole-bulletin pass before every push:** list every story's shots next to its sentences and check all of them together (rule 2a for each). Any doubtful shot is replaced before rendering – not after Vijay spots it.
+- Credits are written WITHOUT the word "Photo:" in bulletin.json (`"credit": "Royal Enfield (X)"`) – the renderer adds it.
+
 ### 2a. Shot checklist (before generating and again at QC; any "no" → replace or drop)
 1. Why does it exist? 2. Relevant? 3. Right place (India looks Indian; foreign stories show that country)? 4. Accurate (numbers in 2 sources; old photo labelled "File photo")? 5. Legal (approved source, correct credit)? 6. Clean (no other channel's logos/tickers, no garbled text, no real person in AI, nothing graphic)? 7. Labelled right ("AI illustrative visual", "Representative visual • Pixabay", "Photo: <source>", "Vijay News Graphics")?
 
