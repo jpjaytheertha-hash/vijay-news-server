@@ -148,13 +148,27 @@ def _has(word, tags):
     st = word.rstrip("s")
     return bool(_re.search(r"(?<![a-z])" + _re.escape(st[:7] if len(st) > 7 else st), tags))
 
+GENERIC_CTX = {"building", "buildings", "view", "landscape", "light", "lights", "night", "plant", "people", "man", "woman",
+    "architecture", "travel", "water", "nature", "close", "closeup", "screen", "great", "hall", "aerial", "old", "big", "small",
+    "work", "working", "office", "public", "official", "officials", "house", "centre", "center", "area", "scene", "street"}
+CONFLICT = [("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
+    ("stadium", "bleachers", "soccer", "football", "arena"), ("storm", "clouds", "cloudy", "thunderstorm"),
+    ("christmas", "halloween", "easter", "santa"), ("wedding", "bride", "groom"), ("great wall",),
+    ("dog", "cat", "monkey", "macaque", "puppy", "kitten"), ("toy", "lego", "miniature"), ("covid", "coronavirus", "pandemic")]
+
 def context_score(q, tags, context="", need=None, place=""):
     """Vijay, 30 Nov: "the video search should be whole context not just one word from the news pointer".
     A clip must match the WHOLE line, not one word: at least 2 main words of the search (all of them when it has
     only 1–2), and it is ranked by how much of the spoken sentence, the need words and the place its tags cover.
     Returns -1 when the clip does not fit the context."""
     t = (tags or "").lower()
-    qw = list(dict.fromkeys(w for w in _words(q)))
+    ctx_all = " ".join([q, context or "", " ".join(need or []), place or ""]).lower()
+    # 30 Nov QC: a clip whose tags carry an off-topic subject the line never mentions is rejected (cannabis photo for
+    # "scales of justice", a football stadium for Spain's parliament, a Trump/Biden ballot for Spain's vote, storm clouds
+    # for a refinery at night)
+    for grp in CONFLICT:
+        if any(_has(c, t) for c in grp) and not any(c in ctx_all for c in grp): return -1
+    qw = list(dict.fromkeys(w for w in _words(q) if w not in GENERIC_CTX))   # generic words never count as a match
     hit_q = [w for w in qw if _has(w, t)]
     if qw and len(hit_q) < min(2, len(qw)): return -1
     cw = [w for w in dict.fromkeys(_words(context)) if w not in qw]
