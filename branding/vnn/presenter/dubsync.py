@@ -23,9 +23,20 @@ def merge_to(p, n):
         p[i:i + 2] = [(p[i][0], p[i + 1][1])]
     return p
 
+def best_groups(G, V):
+    """Split the guide phrases into len(V) contiguous groups whose lengths best match the voice phrases."""
+    import itertools
+    k = len(V); best = None
+    for cuts in itertools.combinations(range(1, len(G)), k - 1):
+        b = (0,) + cuts + (len(G),); grp = [(G[b[i]][0], G[b[i + 1] - 1][1]) for i in range(k)]
+        cost = sum(abs(np.log((v1 - v0) / (g1 - g0))) for (g0, g1), (v0, v1) in zip(grp, V))
+        if best is None or cost < best[0]: best = (cost, grp)
+    return best[1]
+
 guide, voice, out = sys.argv[1:4]
 G, gdur = phrases(guide); V, _ = phrases(voice)
-n = min(len(G), len(V)); G, V = merge_to(G, n), merge_to(V, n)
+if len(V) > len(G): V = merge_to(V, len(G))
+G = best_groups(G, V) if len(G) > len(V) else G
 parts, labels = [], []
 for k, ((g0, g1), (v0, v1)) in enumerate(zip(G, V)):
     tempo = float(np.clip((v1 - v0) / (g1 - g0), 0.85, 1.15)); dur = (v1 - v0) / tempo
