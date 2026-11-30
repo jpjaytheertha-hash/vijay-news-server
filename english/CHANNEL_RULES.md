@@ -105,6 +105,7 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - **Name: "VNN English" / "VNN" (Vijay, 30 Nov 2026 – replaces the 29 Nov rule "say Vijay News, never Vijay News English").** See the VNN BRAND section at the top. The handle @VijayNewsEnglish stays until Vijay renames it.
 - Every word Vijay reports as mispronounced gets a permanent fix the same day (`tts.normalize`) and is listed here.
   - **live** (broadcast sense: live news, watch us live, LIVE 24x7) → said "lyve", never "liv" (Vijay, 29 Nov 09:17/09:28). The verb (people live, to live) is left as it is.
+  - **VNN** → said "Vee En En", three letters with even spacing – never "VN … N" with a gap before the last N (Vijay, 30 Nov 15:37).
 - **No audio cut or overlap at the joins** (Vijay, 29 Nov 09:17): every file in the stream loop ends its sound exactly with its last frame (short fade, `_end_fade`); the outro ends exactly where the end-card signature starts; the presenter closer is cut in at the exact end-card frame (no 2-second rounding); inserted clips have sound and picture forced to the same length.
 
 ## 4. Content: India-level national + international
