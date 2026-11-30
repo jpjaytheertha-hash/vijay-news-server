@@ -13,8 +13,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SR = 1920, 1080, 25, 44100
 HIT1, HIT2, OPEN_LEN = 1.2, 8.06, 10.2  # logo slam / final hit / opening length (match music2.py)
 F = lambda n: os.path.join(HERE, "fonts", n)
-NAVY, NAVY2 = (8, 18, 44), (16, 36, 82)
-RED, GOLD, WHITE, GREY = (225, 29, 46), (245, 183, 10), (255, 255, 255), (170, 182, 205)
+# VNN rebrand (Vijay, 30 Nov 2026): crimson, charcoal and white (the old navy became charcoal; gold stays only for numbers)
+NAVY, NAVY2 = (24, 26, 30), (44, 47, 54)
+RED, GOLD, WHITE, GREY = (200, 16, 46), (245, 183, 10), (255, 255, 255), (176, 180, 188)
 
 _fc = {}
 def font(kind, size):
@@ -111,7 +112,7 @@ def make_bg():
         for xx in range(30, W + 600, 60): d.ellipse((xx, yy, xx + 3, yy + 3), fill=(255, 255, 255, 18))
     img = Image.alpha_composite(img.convert("RGBA"), ov)
     glow = Image.new("RGBA", img.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-    gd.ellipse((W - 500, -400, W + 700, 700), fill=(225, 29, 46, 50)); gd.ellipse((-500, 600, 700, 1600), fill=(60, 110, 255, 40))
+    gd.ellipse((W - 500, -400, W + 700, 700), fill=(225, 29, 46, 50)); gd.ellipse((-500, 600, 700, 1600), fill=(255, 255, 255, 16))
     return Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(160))).convert("RGB")
 
 def logo(size):
@@ -376,7 +377,7 @@ def spoken_intro(t):
     _W = r"(?<![" + _K + r"])((" + _M + r"|" + _D + r")[" + _K + r"]*|ಮೇ(?![" + _K + r"]))"
     t = _re.sub(r"[^.!?]*" + _W + r"[^.!?]*[.!?]\s*", "", t).strip() or t
     if not os.path.exists(os.path.join(HERE, "opener", "opener.mp4")): return t
-    return _re.sub(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)\s*[,.]?\s*ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ\s*[.!]?\s*", "", t) or t
+    return _re.sub(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)\s*[,.]?\s*(ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ|ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ) ಸ್ವಾಗತ\s*[.!]?\s*", "", t) or t
 
 def spoken_headline(h):
     """Vijay, 27 Nov: headlines must sound like a human anchor, not a bot – speak them as a sentence:
@@ -387,6 +388,12 @@ def spoken_headline(h):
 
 def main(cfg_path, out_mp4):
     cfg = json.load(open(cfg_path))
+    # VNN rebrand (Vijay, 30 Nov 2026): the channel name is fixed here, and any old name in the texts becomes VNN
+    cfg["channel"] = brand.CHANNEL; cfg["channel_en"] = "VNN"
+    for _k in ("intro", "outro"): cfg[_k] = brand.rebrand(cfg.get(_k, ""))
+    for _s in cfg.get("stories", []):
+        for _k in ("headline", "headline_spoken", "body"): 
+            if _k in _s: _s[_k] = brand.rebrand(_s[_k])
     # Vijay, 27 Nov: special video stories (real footage with its own sound, e.g. an officer singing at Rajyotsava).
     # specials/live.json = [{..story fields.., "special_clip": "specials/x.mp4", "credit": "...", "until": "YYYY-MM-DD"}]
     # Each active special is added after the news stories of EVERY bulletin until its date: the anchor introduces it
@@ -407,10 +414,12 @@ def main(cfg_path, out_mp4):
     cfg["outro"] = re.sub(r"\s+", " ", o).strip()
     # Vijay, 26 Nov 2026: the bulletin runs in a loop – never "ಸಂಜೆ/ನಾಳೆ ಮತ್ತೆ ಸಿಗೋಣ"; always the same closing line
     # (one fixed sentence, so its Puck recording is reused every time).
-    cfg["outro"] = os.environ.get("VN_OUTRO", "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ವಿಜಯ್ ನ್ಯೂಸ್ ನೋಡುತ್ತಿರಿ. ನಮಸ್ಕಾರ.")
+    cfg["outro"] = os.environ.get("VN_OUTRO", "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.")
     work = os.path.join(HERE, "build"); os.makedirs(work, exist_ok=True)
     A = lambda n: load(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), n))
     intro_m, sting_m, bed_m, outro_m = A("intro.wav"), A("sting.wav"), A("bed.wav"), A("outro.wav")
+    # VNN rebrand (30 Nov 2026): BREAKING stories get the breaking-news sound of the VNN sound family
+    _bp = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "breaking.wav"); breaking_m = A("breaking.wav") if os.path.exists(_bp) else sting_m
     texts = [("intro", spoken_intro(cfg["intro"]))] + [(f"h{i}", s.get("headline_spoken") or spoken_headline(s["headline"])) for i, s in enumerate(cfg["stories"])] + [(f"s{i}", s["body"]) for i, s in enumerate(cfg["stories"])] + [("outro", cfg["outro"])]
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
@@ -529,7 +538,7 @@ def main(cfg_path, out_mp4):
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
     put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
-        if kind == "sting": put(sting_m, st - 0.6, 0.75)
+        if kind == "sting": put(breaking_m if str(cfg["stories"][d].get("tag", "")).upper() in ("BREAKING", "ಬ್ರೇಕಿಂಗ್") else sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
         if kind in ("list", "story", "roll", "sting"):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
@@ -550,8 +559,8 @@ def main(cfg_path, out_mp4):
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
 
     # ------------------------------------------------ graphics
-    bg = make_bg(); LOGO = brand.mark(400); LOGO_S = brand.mark(84)
-    WM_OPEN = brand.wordmark(100); WM_BUG = brand.wordmark(30); WM_CLOSE = brand.wordmark(84); WM_BIG_NK = brand.wordmark(150, kn=False); BIGM = brand.mark(260)
+    bg = make_bg(); LOGO = brand.primary(190); LOGO_S = brand.bug(62)   # VNN rebrand (30 Nov 2026): one corner bug, VNN + language tab
+    WM_OPEN = brand.network_text(34, extra=brand.LANG); WM_BUG = Image.new("RGBA", (1, 1), (0, 0, 0, 0)); WM_CLOSE = brand.wordmark(84); WM_BIG_NK = brand.network_text(40); BIGM = brand.primary(250)
     stories = cfg["stories"]
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
@@ -566,7 +575,7 @@ def main(cfg_path, out_mp4):
     # (28 Nov 01:14, Vijay) the corner stays clear: "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" is in the stream's bottom strip (branding/strip_label.png)
     cd.rectangle((0, H - 110, W, H - 46), fill=WHITE); cd.rectangle((0, H - 46, W, H), fill=NAVY)
     cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "ಮುಖ್ಯಾಂಶಗಳು", 34, anchor="m")
-    cd.rectangle((0, H - 112, W, H - 108), fill=GOLD)
+    cd.rectangle((0, H - 112, W, H - 108), fill=brand.CRIMSON)
     draw_text(cd, W - 60, H - 14, ("ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ • AI ನಿರೂಪಕಿ ಮತ್ತು ಧ್ವನಿ" if HAS_A else "ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ • AI ಧ್ವನಿ • ಸಾಂಕೇತಿಕ ಗ್ರಾಫಿಕ್ಸ್"), 22, fill=GREY, bold=False, anchor="r")
 
     def base(t, with_chrome=True, ticker=True):
@@ -845,7 +854,7 @@ def main(cfg_path, out_mp4):
                 fr = punch(fr, max(0, 1 - ll / 0.25) * 0.6, fi)
             if lt >= HIT1:
                 a = ease((lt - HIT1) / 0.35); sc = 1.35 - 0.35 * a
-                L = LOGO.resize((int(420 * sc), int(420 * sc)), Image.LANCZOS)
+                L = LOGO.resize((int(LOGO.width * sc), int(LOGO.height * sc)), Image.LANCZOS)
                 L.putalpha(L.getchannel("A").point(lambda v: int(v * a)))
                 fr.alpha_composite(L, (W // 2 - L.width // 2, 300 - L.height // 2 + 40))
                 if lt < HIT1 + .25: fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(180 * (1 - (lt - HIT1) / .25)))))
@@ -858,7 +867,7 @@ def main(cfg_path, out_mp4):
                     m = Image.new("L", wm.size, 0); ImageDraw.Draw(m).rectangle((0, 0, cut, wm.height), fill=255)
                     wm.putalpha(Image.composite(wm.getchannel("A"), m, m))
                     txt.alpha_composite(wm, (W // 2 - wm.width // 2, 590 + int((1 - rv) * 30)))
-                    if rv < 1: td2.rectangle((W // 2 - wm.width // 2 + cut, 590, W // 2 - wm.width // 2 + cut + 10, 590 + wm.height), fill=GOLD)
+                    if rv < 1: td2.rectangle((W // 2 - wm.width // 2 + cut, 590, W // 2 - wm.width // 2 + cut + 10, 590 + wm.height), fill=brand.CRIMSON)
                 c = ease((lt - 4.5) / 0.6)
                 draw_text(td2, W // 2, 860, "ನಿಖರ ಸುದ್ದಿ • ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ", 40, fill=(255, 255, 255, int(220 * c)), anchor="m")
                 fr.alpha_composite(txt)
@@ -925,7 +934,9 @@ def main(cfg_path, out_mp4):
             elif lt < ln - 0.45: x = 0
             else: x = (W + 600) * ease((lt - (ln - 0.45)) / 0.45)
             d.polygon([(x - 300, 0), (x + W + 300, 0), (x + W, H), (x - 600, H)], fill=RED)
-            d.polygon([(x + W + 300, 0), (x + W + 380, 0), (x + W + 80, H), (x + W, H)], fill=GOLD)
+            d.polygon([(x + W + 300, 0), (x + W + 380, 0), (x + W + 80, H), (x + W, H)], fill=WHITE)
+            # VNN transition wipe: the VNN block rides the wipe and sits bottom-right of the story card
+            _vb = brand.primary(96); p.alpha_composite(_vb, (int(x + W - _vb.width - 150), H - 250))
             if 0.3 < lt < ln - 0.3:
                 # Vijay, 28 Nov 12:47: story number at the TOP LEFT, headline in BIG letters filling the screen
                 num = f"{data+1:02d}"; nf_ = font("beb", 170)
@@ -1030,9 +1041,10 @@ def main(cfg_path, out_mp4):
                 d.rectangle((xx, y, xx + 700, y + 14), fill=(RED if k % 2 else (120, 14, 26)))
             sc = 1.35 - 0.35 * back(h0 / 0.35)
             big = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(big)
-            big.alpha_composite(BIGM, (W // 2 - BIGM.width // 2, 150))
+            big.alpha_composite(BIGM, (W // 2 - BIGM.width // 2, 170))
             big.alpha_composite(WM_BIG_NK, (W // 2 - WM_BIG_NK.width // 2, 470))
-            if h0 > 0.35: draw_text(bd, W // 2, 740, cfg["channel"], 96, fill=GOLD, anchor="m")
+            if h0 > 0.35: draw_text(bd, W // 2, 690, cfg["channel"], 84, fill=WHITE, anchor="m")
+            if h0 > 0.5 and brand.transition_on(): draw_text(bd, W // 2, 890, brand.TRANSITION, 46, fill=(225, 228, 235), bold=False, anchor="m")
             if h0 > 0.7:
                 bd.rectangle((W // 2 - 520, 790, W // 2 + 520, 796), fill=RED)
             if sc != 1:
@@ -1047,11 +1059,12 @@ def main(cfg_path, out_mp4):
         else:  # close
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.6)
-            L = LOGO.resize((260, 260), Image.LANCZOS); fr.alpha_composite(L, (W // 2 - 130, 200))
+            L = brand.slate(250); fr.alpha_composite(L, (W // 2 - L.width // 2, 380))
             fr2 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d2 = ImageDraw.Draw(fr2)
-            wmc = brand.wordmark(84, kn=False); wmc.putalpha(wmc.getchannel("A").point(lambda v: int(v * a)))
+            wmc = Image.new("RGBA", (1, 1), (0, 0, 0, 0)); wmc.putalpha(wmc.getchannel("A").point(lambda v: int(v * a)))
             fr2.alpha_composite(wmc, (W // 2 - wmc.width // 2, 500))
-            draw_text(d2, W // 2, 720, "ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು", 52, fill=GOLD + (int(255 * a),), anchor="m")
+            draw_text(d2, W // 2, 720, "ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು", 52, fill=(255, 255, 255, int(255 * a)), anchor="m")
+            if brand.transition_on(): draw_text(d2, W // 2, 935, brand.TRANSITION, 34, fill=(215, 220, 230, int(255 * a)), bold=False, anchor="m")
             b = ease((lt - 1.0) / 0.5); bw = text_w("24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 44) + 120
             pulse = 1 + 0.03 * math.sin(lt * 5)
             bx0, by0 = W // 2 - bw * pulse / 2, 770

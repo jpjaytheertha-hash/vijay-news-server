@@ -1,4 +1,4 @@
-"""Vijay News ENGLISH voice. Google Gemini TTS (only with its OWN key file ~/.vijaynews_en_gemini_key, so the
+"""VNN English (Vijay News Network) voice. Google Gemini TTS (only with its OWN key file ~/.vijaynews_en_gemini_key, so the
 Kannada channel's free Puck quota is never used up) -> otherwise Microsoft neural Indian-English voice via edge-tts.
 Usage: synth(text, out_wav).  Env: VN_VOICE (en-IN-PrabhatNeural | en-IN-NeerjaNeural), VN_RATE, VN_PITCH."""
 import subprocess, shutil, os, asyncio, re
@@ -24,6 +24,9 @@ _VERB_BEFORE = (r"(?<!\bwe )(?<!\bthey )(?<!\byou )(?<!\bi )(?<!\bto )(?<!\bwho 
                 r"(?<!\bresidents )(?<!\bcan )(?<!\bwill )(?<!\bcould )(?<!\bwould )(?<!\bmust )(?<!\bshould )"
                 r"(?<!\bstill )(?<!\bthat )(?<!\bwhich )(?<!\bmillions )(?<!\bcrore )(?<!\blakh )(?<!\bthousands )")
 SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
+# VNN rebrand (Vijay, 30 Nov 2026): "make sure TTS pronounces VNN as V-N-N (letters), not as a word".
+# Spaced capitals with hyphens are read letter by letter by Gemini, Sarvam and Microsoft alike.
+SPOKEN.insert(0, (r"\bVNN\b", "V-N-N"))
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):

@@ -1,4 +1,4 @@
-# Vijay News ENGLISH – renders the bulletin in the cloud (free GitHub Actions; the Mac is not needed).
+# VNN ENGLISH (Vijay News Network) – renders the bulletin in the cloud (free GitHub Actions; the Mac is not needed).
 # Trigger: a new english/bulletin.json pushed by the scheduled bulletin task (or "Run workflow" by hand).
 # Output: release "english-live" → bulletin.mp4, promo.mp4, short_1..4.mp4, status.txt
 # The Oracle stream server (server/stream.sh english) downloads bulletin.mp4 + promo.mp4 and streams them 24x7.
@@ -22,7 +22,8 @@ on:
         type: string
         default: 'puck'
 concurrency:
-  group: english-render
+  # test renders from a branch never queue in front of the live renders
+  group: english-render-${{ github.ref_name }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -57,7 +58,8 @@ jobs:
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
       VN_VBITRATE: '8000'   # 29 Nov: 12 Mbps made a 26-min bulletin 2.3 GB – over GitHub's 2 GB release limit, so it was not published. 8 Mbps: 30 min = 1.8 GB
       GH_TOKEN: ${{ github.token }}
-      REL: english-live
+      # a render started from any branch other than main goes to a TEST release – never on air
+      REL: ${{ github.ref_name == 'main' && 'english-live' || 'english-vnn-test' }}
     steps:
       - uses: actions/checkout@v4
       - name: System packages
@@ -88,7 +90,7 @@ jobs:
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; else echo "::warning::SARVAM_KEY secret missing – Microsoft backup voice"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true
       - name: Release for the live files
-        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "Vijay News English – live files" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN English – files ($REL)" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
       - name: Promo (when missing, when promo.py changed, or when asked)
         run: |
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)

@@ -1,71 +1,88 @@
-"""Vijay News brand identity: geometric 'V' mark + wordmark (original design)."""
-import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+"""VNN – Vijay News Network brand (Vijay, 30 Nov 2026: rebrand from "Vijay News" to "VNN").
+Every on-air logo is a resize of the master PNGs in branding/vnn/ (made by branding/vnn/make_logo.py at the repo
+root), so the bug, slates, Shorts and promos match the published logo files exactly. Colours: crimson, charcoal, white.
+API kept from the old brand.py: mark(s), wordmark(h, kn=True), lockup(s); new: bug(h), slate(h), primary(h)."""
+from PIL import Image, ImageDraw
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RED_A, RED_B, GOLD, WHITE = (236, 22, 36), (150, 6, 18), (255, 190, 20), (255, 255, 255)
+V = os.path.join(HERE, "branding", "vnn")
+LANG = "KANNADA"                      # this channel's language tab
+CHANNEL = "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ"                # on-screen channel name
+CRIMSON, CRIMSON_D, CHARCOAL, WHITE = (200, 16, 46), (158, 11, 34), (30, 32, 36), (255, 255, 255)
+RED_A, RED_B, GOLD = CRIMSON, CRIMSON_D, WHITE     # old names still imported by some scripts
+_cache = {}
 
-def _grad(s, a, b):
-    g = np.linspace(0, 1, s)
-    m = (g[:, None] + g[None, :]) / 2
-    arr = np.array(a, np.float32) * (1 - m[..., None]) + np.array(b, np.float32) * m[..., None]
-    return Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
+def _load(name):
+    if name not in _cache: _cache[name] = Image.open(os.path.join(V, name)).convert("RGBA")
+    return _cache[name]
+
+def _h(name, h):
+    im = _load(name); return im.resize((max(1, int(im.width * h / im.height)), int(h)), Image.LANCZOS)
 
 def mark(s):
-    """Rounded-square red tile with a geometric V chevron split white | gold (original design)."""
-    S = s * 4
-    tile = _grad(S, RED_A, RED_B)
-    mask = Image.new("L", (S, S), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, S - 1, S - 1), int(S * .16), fill=255)
-    out = Image.new("RGBA", (S, S), (0, 0, 0, 0)); out.paste(tile, (0, 0), mask)
-    L, R, T, Bt, cx, w = S * .16, S * .84, S * .22, S * .80, S * .5, S * .19
-    vmask = Image.new("L", (S, S), 0); vd = ImageDraw.Draw(vmask)
-    vd.polygon([(L, T), (L + w, T), (cx, Bt - w * 1.55), (R - w, T), (R, T), (cx + w * .08, Bt), (cx - w * .08, Bt)], fill=255)
-    gap = int(S * .022)
-    left = Image.new("L", (S, S), 0); ImageDraw.Draw(left).rectangle((0, 0, cx - gap, S), fill=255)
-    right = Image.new("L", (S, S), 0); ImageDraw.Draw(right).rectangle((cx + gap, 0, S, S), fill=255)
-    from PIL import ImageChops
-    out.paste(Image.new("RGBA", (S, S), WHITE), (0, 0), ImageChops.multiply(vmask, left))
-    # gold arm sits slightly lower = forward motion
-    rm = ImageChops.multiply(vmask, right); rm = ImageChops.offset(rm, 0, int(S * .035))
-    out.paste(Image.new("RGBA", (S, S), GOLD), (0, 0), ImageChops.multiply(rm, mask))
-    # thin underline bar = broadcast horizon
-    ImageDraw.Draw(out).rectangle((S * .34, S * .865, S * .66, S * .882), fill=WHITE)
-    return out.resize((s, s), Image.LANCZOS)
+    """Square VNN icon (crimson tile, white VNN), s x s, softly rounded corners."""
+    im = _load("vnn_icon_1x1.png").resize((s, s), Image.LANCZOS)
+    m = Image.new("L", (s, s), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, s - 1, s - 1), int(s * .08), fill=255)
+    im.putalpha(Image.composite(im.getchannel("A"), m, m)); return im
 
-def _f(name, size):
-    return ImageFont.truetype(os.path.join(HERE, "fonts", name), size, layout_engine=ImageFont.Layout.RAQM)
+def primary(h):
+    """The crimson VNN block, h px high."""
+    return _h("vnn_primary_dark.png", h)
 
-def wordmark(h, kn=True, kn_text="ವಿಜಯ್ ನ್ಯೂಸ್"):
-    """'VIJAY' + red 'NEWS' block, optional Kannada line. h = cap height-ish in px."""
-    fz = int(h * 1.35); f = _f("inter-latin-800-normal.ttf", fz)
-    w1 = f.getlength("VIJAY"); w2 = f.getlength("NEWS")
-    pad = int(fz * .22); gap = int(fz * .18)
-    W = int(w1 + gap + w2 + pad * 2) + 4; Hh = int(fz * 1.05) + (int(fz * .62) if kn else 0)
-    im = Image.new("RGBA", (W, Hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    base = int(fz * .88)
-    d.text((0, base), "VIJAY", font=f, fill=WHITE, anchor="ls")
-    x2 = w1 + gap
-    d.rounded_rectangle((x2, base - fz * .80, x2 + w2 + pad * 2, base + fz * .12), int(fz * .12), fill=RED_A)
-    d.text((x2 + pad, base), "NEWS", font=f, fill=WHITE, anchor="ls")
-    if kn:
-        fk = _f("NotoSansKannada-700.ttf", int(fz * .40))
-        d.text((2, base + fz * .58), kn_text, font=fk, fill=GOLD, anchor="ls")
-    return im
+def bug(h=64):
+    """Corner bug: VNN + language tab (dark-background colours), h px high."""
+    return _h(f"vnn_{LANG.lower()}_dark.png", h)
+
+def slate(h):
+    """Intro / end-slate lockup: VNN + language tab with 'VIJAY NEWS NETWORK' underneath; h = total height."""
+    return _h(f"vnn_{LANG.lower()}_network_dark.png", h)
+
+def wordmark(h, kn=True, kn_text=None):
+    """Old call sites: with kn → the language lockup (same height as the old wordmark+tag, ~2.25 h);
+    kn=False → the plain VNN block (~1.42 h)."""
+    return bug(int(h * 2.0)) if kn else primary(int(h * 1.42))
 
 def lockup(mark_size):
-    m = mark(mark_size); wm = wordmark(int(mark_size * .38))
-    gap = int(mark_size * .22)
-    im = Image.new("RGBA", (m.width + gap + wm.width, max(m.height, wm.height)), (0, 0, 0, 0))
-    im.alpha_composite(m, (0, (im.height - m.height) // 2)); im.alpha_composite(wm, (m.width + gap, (im.height - wm.height) // 2 + int(mark_size * .06)))
+    return slate(mark_size)
+
+# ---------------------------------------------------------------- text helpers
+import re as _re, datetime as _dt
+from PIL import ImageFont
+NETWORK = "VIJAY NEWS NETWORK"
+# Vijay, 30 Nov 2026: for the first 4 weeks the end slate and descriptions carry this line
+TRANSITION = "ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್\u200cಎನ್"
+TRANSITION_UNTIL = "2026-12-28"
+
+def transition_on(today=None):
+    today = today or (_dt.datetime.utcnow() + _dt.timedelta(hours=5, minutes=30)).date()
+    return today.isoformat() <= TRANSITION_UNTIL
+
+def network_text(h, color=WHITE, extra=""):
+    """'VIJAY NEWS NETWORK' (+ optional ' • ENGLISH'), tracked caps, h px cap height-ish."""
+    f = ImageFont.truetype(os.path.join(HERE, "fonts", "inter-latin-600-normal.ttf"), int(h * 1.35))
+    s = NETWORK + (("  •  " + extra) if extra else ""); sp = int(h * .32)
+    W = int(sum(f.getlength(c) for c in s) + sp * (len(s) - 1)) + 4
+    im = Image.new("RGBA", (W, int(h * 1.6)), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 0
+    for c in s:
+        d.text((x, int(h * 1.25)), c, font=f, fill=color, anchor="ls"); x += f.getlength(c) + sp
     return im
 
+OLD_NAMES = [(r"ವಿಜಯ್\s*ನ್ಯೂಸ್\u200c?\s*ಕನ್ನಡ\u200c?ಕ್ಕೆ\s*ಸ್ವಾಗತ|ವಿಜಯ್\s*ನ್ಯೂಸ್\u200c?ಗೆ\s*ಸ್ವಾಗತ", "ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ"),
+             (r"ವಿಜಯ್\s*ನ್ಯೂಸ್\s*ನೋಡುತ್ತಿರಿ", "ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ ನೋಡುತ್ತಿರಿ"),
+             (r"ವಿಜಯ್\s*ನ್ಯೂಸ್(?!\s*ನೆಟ್)", "ವಿಎನ್\u200cಎನ್"),
+             (r"(?i)vijay news kannada", "VNN Kannada"), (r"(?i)\bvijay news\b(?! network)", "VNN"),
+             (r"#VijayNews(Kannada)?\b", "#VNNKannada")]
+
+def rebrand(t):
+    """Safety net: any old channel name in a bulletin text (intro, headline, body) becomes the VNN wording, so an
+    edition written from an old template still says VNN on air."""
+    if not isinstance(t, str): return t
+    for a, b in OLD_NAMES: t = _re.sub(a, b, t)
+    return t
+
 if __name__ == "__main__":
-    sheet = Image.new("RGBA", (1600, 900), (8, 18, 44, 255))
-    sheet.alpha_composite(mark(360), (80, 80))
-    sheet.alpha_composite(lockup(180), (560, 150))
-    sheet.alpha_composite(lockup(90), (560, 420))
-    light = Image.new("RGBA", (1600, 330), (245, 246, 250, 255)); light.alpha_composite(mark(200), (80, 60))
-    wm = wordmark(70); light.alpha_composite(wm, (330, 100))
-    sheet.alpha_composite(light, (0, 570))
-    sheet.convert("RGB").save("chk/logo_sheet.png")
+    sheet = Image.new("RGBA", (1600, 900), CHARCOAL + (255,))
+    sheet.alpha_composite(mark(300), (80, 80)); sheet.alpha_composite(slate(300), (450, 80))
+    sheet.alpha_composite(bug(64), (80, 500)); sheet.alpha_composite(primary(140), (80, 620))
+    os.makedirs("chk", exist_ok=True); sheet.convert("RGB").save("chk/logo_sheet.png")

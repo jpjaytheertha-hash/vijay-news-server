@@ -107,8 +107,8 @@ ENGLISH_F_HINT = (" English loanwords are said the way Indian TV anchors say the
                   "ಸೆಮಿಫ಼ೈನಲ್ = 'semi-fainal' said as ONE word in one breath with no pause, ಕ್ವಾರ್ಟರ್‌ಫ಼ೈನಲ್ likewise one word "
                   "(never an aspirated 'ph'); likewise ಫುಟ್‌ಬಾಲ್ = 'football', ಫೋನ್ = 'phone', ಫೇಸ್‌ಬುಕ್ = 'Facebook', ಫಿಲ್ಮ್ = 'film'. Wherever a ಫ carries a dot (ಫ಼) it is the English 'f' sound (ಆಫ಼್ = 'off', ಫ಼್ರೀ = 'free', ಟ್ರೋಫ಼ಿ = 'trophy'). "
                   "Read ONLY the numbered/given text – never add a greeting, a sign-off or the channel name that is not in the text. "
-                  "If the text itself contains the channel's sign-off line, say it warmly like a TV anchor: 'Vijay News' as in English, then the "
-                  "Kannada verb with a long 'O', retroflex d, a light soft dental 'tti', no stress on the end.")   # e.g. {"ಮತ್ತು": "ಹಾಗೂ"} – Vijay chose to keep ಮತ್ತು with the corrected pronunciation hint (25 Nov)
+                  "The channel name ವಿಎನ್‌ಎನ್ is the three English letters V-N-N, each said clearly ('vee-en-en'), never as one word; "
+                  "if the text contains the channel's sign-off line, say it warmly like a TV anchor.")   # e.g. {"ಮತ್ತು": "ಹಾಗೂ"} – Vijay chose to keep ಮತ್ತು with the corrected pronunciation hint (25 Nov)
 
 # Vijay, 27 Nov: "the word FINAL should be pronounced as in English" (in every script: bulletin, promo, Shorts, both
 # voices) – English sports words are given to the voice in English letters, so neither voice says 'phainal'.
@@ -205,6 +205,7 @@ def edge_text(t):
 
 
 def normalize(text, spell=True):
+    text = re.sub(r"\bVNN\b", "ವಿಎನ್\u200cಎನ್", text)   # VNN rebrand, 30 Nov 2026: always the Kannada letters V-N-N
     for k, v in ENGLISH_WORDS:
         text = re.sub(k + "\u200c?", v + ("\u200c" if re.match(r"[\u0C80-\u0CFF]", v) else " "), text)   # Kannada keeps its suffix joined (ಫ಼ೈನಲ್‌ಗೆ)
     text = re.sub(r"[\u0C80-\u0CFF\u200c]+", lambda m: _english_f(m.group(0)), text)
