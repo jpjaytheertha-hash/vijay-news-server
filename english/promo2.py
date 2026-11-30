@@ -38,7 +38,7 @@ SHOTS = [
       ("india road", [["india", "indian"], ["road", "street", "traffic"]])]),
 ]
 END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
-END_LINE = "Vijay News. Watch us live, twenty-four by seven."
+END_LINE = "VNN. Watch us live, twenty-four by seven."
 
 def main(out):
     global SHOTS, END
@@ -80,7 +80,7 @@ def main(out):
     mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
-    LOGO = brand.mark(240); WM = brand.wordmark(90)
+    LOGO = Image.new("RGBA", (1, 1), (0, 0, 0, 0)); WM = brand.full(250)   # VNN: one lockup, no second square logo
     bg = mb.make_bg()
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast",
@@ -141,7 +141,7 @@ def main(out):
             L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
             q = mb.back(lt / 0.45); s_ = max(0.01, min(q, 1.1))
             lg = LOGO.resize((max(1, int(240 * s_)), max(1, int(240 * s_)))); L.alpha_composite(lg, (W // 2 - lg.width // 2, 250 - (lg.height - 240) // 2))
-            if lt > 0.3: L.alpha_composite(WM, (W // 2 - WM.width // 2, 540))
+            if lt > 0.3: L.alpha_composite(WM, (W // 2 - WM.width // 2, 400))
             b = mb.ease((lt - 0.7) / 0.4)
             if b > 0:
                 bw = mb.text_w("LIVE 24x7", 54) + 190; bx = W // 2 - bw / 2

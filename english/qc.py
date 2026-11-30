@@ -143,7 +143,7 @@ for i, s in enumerate(stories, 1):
         if hit: F(f"story {i} (Indian) used a foreign place clip: {hit}")
 
 # ---------- report
-rep = ["Vijay News English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
+rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]
 open("qc_report.txt", "w").write("\n".join(rep) + "\n"); print("\n".join(rep))
 sys.exit(1 if fails else 0)

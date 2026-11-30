@@ -24,6 +24,8 @@ _VERB_BEFORE = (r"(?<!\bwe )(?<!\bthey )(?<!\byou )(?<!\bi )(?<!\bto )(?<!\bwho 
                 r"(?<!\bresidents )(?<!\bcan )(?<!\bwill )(?<!\bcould )(?<!\bwould )(?<!\bmust )(?<!\bshould )"
                 r"(?<!\bstill )(?<!\bthat )(?<!\bwhich )(?<!\bmillions )(?<!\bcrore )(?<!\blakh )(?<!\bthousands )")
 SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
+# VNN rebrand (Vijay, 30 Nov 2026): "make sure TTS pronounces VNN as V-N-N (letters), not as a word"
+SPOKEN.append((r"\bVNN\b", "V-N-N"))
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):

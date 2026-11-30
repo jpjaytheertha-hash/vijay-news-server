@@ -1,4 +1,4 @@
-"""Vijay News English — 'Fully AI News Channel' promo renderer.
+"""VNN English (Vijay News Network) — 'Fully AI News Channel' promo renderer.
 Usage: python3 render.py <clip_id> <landscape|portrait> [--frames t1,t2,...]
 """
 import sys, os, math, subprocess, wave
@@ -21,13 +21,14 @@ F_MED = "/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf"
 F_MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 _fc = {}
-sys.path.insert(0, "/home/claude/vijay-news-server/english")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))   # english/
 import brand as _brand   # the channel's own logo: red V tile + VIJAY [NEWS] wordmark with gold ENGLISH tag
 _lc = {}
 def logo(kind, size):
     k = (kind, int(size))
     if k not in _lc:
-        _lc[k] = _brand.mark(int(size)) if kind == "mark" else _brand.wordmark(int(size))
+        _lc[k] = {"bug": lambda: _brand.bug(int(size)), "full": lambda: _brand.full(int(size)),
+                  "none": lambda: Image.new("RGBA", (1, 1), (0, 0, 0, 0))}.get(kind, lambda: _brand.mark(int(size)))()
     return _lc[k]
 
 def paste(ctx, im, x, y, a):
@@ -168,8 +169,7 @@ def chrome(d, ctx, T, a):
         return
     # top-left corner logo (top-right stays clear): VIJAY NEWS, gold ENGLISH tag, LIVE 24x7 pill
     m = 60 * s
-    paste(ctx, logo("mark", 84 * s), 60 * s, 40 * s, a)
-    paste(ctx, logo("word", 30 * s), 166 * s, 50 * s, a)
+    paste(ctx, logo("bug", 62 * s), 60 * s, 40 * s, a)   # VNN rebrand: the bulletin's VNN ENGLISH corner bug
     ey = 40 * s + 84 * s - 4 * s
     pulse = 0.6 + 0.4 * math.sin(T * 5)
     py = ey + 34 * s
@@ -350,11 +350,11 @@ def sc_logo(d, ctx, t, dur, a, p):
     # red V tile scales in
     mp = ramp(t, 0.1, 0.7)
     ms = 230 * s * (0.75 + 0.25 * mp)
-    m = logo("mark", ms)
+    m = logo("full", ms * 1.25)   # VNN rebrand: VNN ENGLISH + VIJAY NEWS NETWORK lockup
     paste(ctx, m, (ctx.W - m.width) / 2, cy - m.height / 2, a * mp)
     # VIJAY [NEWS] wordmark with the gold ENGLISH edition tag (english/brand.py wordmark)
     wp = ramp(t, 0.8, 0.6)
-    w = logo("word", 100 * s)
+    w = logo("none", 1)
     wy = cy + 115 * s + 40 * s + (1 - wp) * 30 * s
     paste(ctx, w, (ctx.W - w.width) / 2, wy, a * wp)
     # ● LIVE 24x7

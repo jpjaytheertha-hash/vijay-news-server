@@ -254,6 +254,10 @@ class MultiBRoll:
 _CL = {}
 def credit_label(txt):
     """Top-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)")."""
+    if txt not in _CL and "VNN" in txt:   # our own graphics: VNN as the logo, never plain text (Vijay 30 Nov 13:06)
+        t_ = brand.logo_text(txt, 22, weight=600); w_ = t_.width + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0))
+        ImageDraw.Draw(im).rounded_rectangle((0, 0, w_ - 1, 39), 10, fill=(0, 0, 0, 150)); im.alpha_composite(t_, (20, (40 - t_.height) // 2 + 2))
+        _CL[txt] = im
     if txt not in _CL:
         w_ = int(round(text_w(txt, 22, False))) + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0)); d_ = ImageDraw.Draw(im)
         d_.rounded_rectangle((0, 0, w_ - 1, 39), 10, fill=(0, 0, 0, 150)); draw_text(d_, w_ // 2, 29, txt, 22, anchor="m", bold=False)
@@ -343,7 +347,7 @@ def spoken_intro(t):
     sents = _re.split(r"(?<=[.!?])\s+", t.strip())
     t = " ".join(x for x in sents if not _re.search(DATEW, x, _re.I)) or t
     if not os.path.exists(os.path.join(HERE, "opener", "opener.mp4")): return t
-    return _re.sub(r"^\s*(Hello|Good morning|Good evening|Namaskara)\s*[,.]?\s*(and\s+)?welcome to Vijay News( English)?\s*[.!]?\s*", "", t, flags=_re.I) or t
+    return _re.sub(r"^\s*(Hello|Good morning|Good evening|Namaskara)\s*[,.]?\s*(and\s+)?welcome to (Vijay News|VNN)( English)?\s*[.!]?\s*", "", t, flags=_re.I) or t
 
 def spoken_headline(h):
     """Vijay, 27 Nov: headlines must sound like a human anchor, not a bot – speak them as a sentence:
@@ -359,10 +363,18 @@ def main(cfg_path, out_mp4):
     cfg["outro"] = re.sub(r"\s+", " ", o).strip()
     # Vijay, 26 Nov 2026: the bulletin runs in a loop – never "see you tomorrow"; always the same closing line
     # (one fixed sentence, so its Puck recording is reused every time).
-    cfg["outro"] = os.environ.get("VN_OUTRO", "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.")
+    # VNN rebrand (Vijay, 30 Nov 2026): "You're watching VNN, Vijay News Network." replaces "Keep watching Vijay News."
+    cfg["outro"] = os.environ.get("VN_OUTRO", "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.")
+    # the channel name on screen and in the greeting always comes from brand.py, whatever an older bulletin.json says
+    cfg["channel"], cfg["channel_en"] = brand.NAME, "VNN"
+    cfg["intro"] = re.sub(r"welcome to Vijay News( English)?", "welcome to VNN English", cfg.get("intro", ""), flags=re.I)
+    cfg["intro"] = re.sub(r"Vijay News( English)?", "VNN English", cfg["intro"], flags=re.I)
     work = os.path.join(HERE, "build"); os.makedirs(work, exist_ok=True)
     A = lambda n: load(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), n))
     intro_m, sting_m, bed_m, outro_m = A("intro.wav"), A("sting.wav"), A("bed.wav"), A("outro.wav")
+    # VNN sound family (30 Nov 2026): BREAKING stories get the urgent breaking.wav on their story card (same length/hit)
+    breaking_m = A("breaking.wav") if os.path.exists(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "breaking.wav")) else sting_m
+    _isbrk = lambda s_: "BREAKING" in (str(s_.get("tag", "")) + str(s_.get("section", ""))).upper() or "ಬ್ರೇಕಿಂಗ್" in (str(s_.get("tag", "")) + str(s_.get("section", "")))
     texts = [("intro", spoken_intro(cfg["intro"]))] + [(f"h{i}", s.get("headline_spoken") or spoken_headline(s["headline"])) for i, s in enumerate(cfg["stories"])] + [(f"s{i}", s["body"]) for i, s in enumerate(cfg["stories"])] + [("outro", cfg["outro"])]
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
@@ -442,12 +454,12 @@ def main(cfg_path, out_mp4):
     WISH = os.environ.get("VN_WISH", "1") == "1" and os.path.exists(os.path.join(HERE, "sponsor", "lake_botanica_wish_bg.jpg"))
     wish_v = None
     if WISH:
-        wp = os.path.join(work, "wish_earthenhues.wav")
+        wp = os.path.join(work, "wish_earthenhues_vnn.wav")   # VNN rebrand: new file names so no old "Vijay News" recording is reused
         try:
-            rec = os.path.join(HERE, "sponsor", "earthenhues_wish_voice.wav")   # pre-recorded line (Puck), if present
+            rec = os.path.join(HERE, "sponsor", "earthenhues_wish_voice_vnn.wav")   # pre-recorded line (Puck), if present
             if os.path.exists(rec): wp = rec
             elif not os.path.exists(wp):
-                synth("Wishing Vijay News all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, "edge")
+                synth("Wishing VNN all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, os.environ.get("VN_TTS", "auto"))
             wish_v = load(wp)
         except Exception as e:
             print("wish card voice failed (card shown with music only):", str(e)[:120], flush=True)
@@ -496,7 +508,7 @@ def main(cfg_path, out_mp4):
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
     if not WISH_ONLY: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
-        if kind == "sting": put(sting_m, st - 0.6, 0.75)
+        if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
         if kind == "wish":
             put(sting_m, st - 0.6, 0.55)
@@ -523,8 +535,14 @@ def main(cfg_path, out_mp4):
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
 
     # ------------------------------------------------ graphics
-    bg = make_bg(); LOGO = brand.mark(400); LOGO_S = brand.mark(84)
-    WM_OPEN = brand.wordmark(100); WM_BUG = brand.wordmark(30); WM_CLOSE = brand.wordmark(84); WM_BIG_NK = brand.wordmark(150, kn=False); BIGM = brand.mark(260)
+    bg = make_bg()
+    # VNN rebrand (Vijay, 30 Nov 2026): "VNN" on small elements (corner bug), "VNN – Vijay News Network" on the intro
+    # and end slates. LOGO = the full slate lockup (VNN ENGLISH over VIJAY NEWS NETWORK), BUG = the corner bug.
+    LOGO = brand.full(300); BUG = brand.bug(62); WM_BIG = brand.full(300); LOGO_CLOSE = brand.full(250)
+    def _txtimg(s_, size_, fill_=WHITE):
+        w_ = int(text_w(s_, size_)) + 24; im_ = Image.new("RGBA", (w_, int(size_ * 1.7)), (0, 0, 0, 0))
+        draw_text(ImageDraw.Draw(im_), w_ // 2, int(size_ * 0.85), s_, size_, fill=fill_, anchor="m"); return im_
+    WM_OPEN = _txtimg("LIVE 24x7", 64)
     stories = cfg["stories"]
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
@@ -533,8 +551,7 @@ def main(cfg_path, out_mp4):
     for k in range(2): draw_text(td, k * tw, 46, tick_txt, 36, fill=NAVY)
 
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
-    chrome.alpha_composite(LOGO_S, (60, 40))
-    chrome.alpha_composite(WM_BUG, (166, 50))
+    chrome.alpha_composite(BUG, (60, 50))   # VNN corner bug (same corner and footprint as the old logo)
     # Kannada rulebook 2d: never bake a fixed date into the top-right corner (it stays clear); the "UPDATED" stamp shows the time
     cd.rectangle((0, H - 110, W, H - 46), fill=WHITE); cd.rectangle((0, H - 46, W, H), fill=NAVY)
     cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "HEADLINES", 34, anchor="m")
@@ -801,7 +818,7 @@ def main(cfg_path, out_mp4):
     strap = Image.new("RGBA", (760, 84), (0, 0, 0, 0)); sd_ = ImageDraw.Draw(strap)
     an = cfg.get("anchor_name", "AI Anchor"); aw = text_w(an, 34) + 50
     sd_.rectangle((0, 0, aw, 84), fill=RED); draw_text(sd_, 25, 56, an, 34)
-    sd_.rectangle((aw, 0, 760, 84), fill=(255, 255, 255, 235)); draw_text(sd_, aw + 25, 56, cfg["channel"], 34, fill=NAVY)
+    sd_.rectangle((aw, 0, 760, 84), fill=(255, 255, 255, 235)); _cb = brand.bug(52); strap.alpha_composite(_cb, (aw + 25, 16))   # VNN: the logo, never plain text
     ACX = 1490  # presenter centre x
 
     def add_anchor(fr, k, t, show_strap=False, cx=ACX):
@@ -823,7 +840,7 @@ def main(cfg_path, out_mp4):
             _lg = Image.open(_lp).convert("RGBA"); _lg = _lg.resize((int(_lg.width * 150 / _lg.height), 150), Image.LANCZOS)
             WTXT.alpha_composite(_lg, (W // 2 - _lg.width // 2, 70))
         draw_text(wd, W // 2, 290, "B E S T   W I S H E S", 34, fill=GOLD, anchor="m")
-        draw_text(wd, W // 2, 450, "Wishing Vijay News", 104, anchor="m")
+        _wl = brand.logo_text("Wishing VNN", 104); WTXT.alpha_composite(_wl, (W // 2 - _wl.width // 2, 450 - int(104 * 0.62)))   # VNN as the logo
         draw_text(wd, W // 2, 570, "all the very best", 104, fill=GOLD, anchor="m")
         wd.rectangle((W // 2 - 260, 625, W // 2 + 260, 630), fill=GOLD)
         draw_text(wd, W // 2, 725, "Lake Botanica Villa Plots", 72, anchor="m")
@@ -886,8 +903,10 @@ def main(cfg_path, out_mp4):
                 fr = punch(fr, max(0, 1 - ll / 0.25) * 0.6, fi)
             if lt >= HIT1:
                 a = ease((lt - HIT1) / 0.35); sc = 1.35 - 0.35 * a
-                L = LOGO.resize((int(420 * sc), int(420 * sc)), Image.LANCZOS)
+                L = LOGO.resize((int(LOGO.width * sc), int(LOGO.height * sc)), Image.LANCZOS)
                 L.putalpha(L.getchannel("A").point(lambda v: int(v * a)))
+                _pl = Image.new("RGBA", (L.width + 80, L.height + 50), (8, 10, 16, int(200 * a)))   # dark plate: no streak runs through the lockup
+                fr.alpha_composite(_pl, (W // 2 - _pl.width // 2, 300 - _pl.height // 2 + 40))
                 fr.alpha_composite(L, (W // 2 - L.width // 2, 300 - L.height // 2 + 40))
                 if lt < HIT1 + .25: fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(180 * (1 - (lt - HIT1) / .25)))))
                 if HIT2 <= lt < HIT2 + .2: fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(140 * (1 - (lt - HIT2) / .2)))))
@@ -1039,9 +1058,8 @@ def main(cfg_path, out_mp4):
                 d.rectangle((xx, y, xx + 700, y + 14), fill=(RED if k % 2 else (120, 14, 26)))
             sc = 1.35 - 0.35 * back(h0 / 0.35)
             big = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(big)
-            big.alpha_composite(BIGM, (W // 2 - BIGM.width // 2, 150))
-            big.alpha_composite(WM_BIG_NK, (W // 2 - WM_BIG_NK.width // 2, 470))
-            if h0 > 0.35: draw_text(bd, W // 2, 740, cfg["channel"], 96, fill=GOLD, anchor="m")
+            big.alpha_composite(WM_BIG, (W // 2 - WM_BIG.width // 2, 300))
+            if h0 > 0.35: draw_text(bd, W // 2, 740, "LIVE 24x7", 96, fill=GOLD, anchor="m")
             if h0 > 0.7:
                 bd.rectangle((W // 2 - 520, 790, W // 2 + 520, 796), fill=RED)
             if sc != 1:
@@ -1056,10 +1074,10 @@ def main(cfg_path, out_mp4):
         else:  # close
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.6)
-            L = LOGO.resize((260, 260), Image.LANCZOS); fr.alpha_composite(L, (W // 2 - 130, 200))
+            L = LOGO_CLOSE; fr.alpha_composite(L, (W // 2 - L.width // 2, 190))
             fr2 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d2 = ImageDraw.Draw(fr2)
-            wmc = brand.wordmark(84); wmc.putalpha(wmc.getchannel("A").point(lambda v: int(v * a)))
-            fr2.alpha_composite(wmc, (W // 2 - wmc.width // 2, 490))
+            if brand.rebrand_note_active(os.environ.get("VN_STAMP_DATE_ISO")):   # first 4 weeks after the rebrand (Vijay, 30 Nov 2026)
+                _rn = brand.logo_text(brand.REBRAND_NOTE, 44); _rn.putalpha(_rn.getchannel("A").point(lambda v: int(v * a))); fr2.alpha_composite(_rn, (W // 2 - _rn.width // 2, 560 - 28))   # VNN as the logo
             draw_text(d2, W // 2, 735, "Thank you for watching", 52, fill=GOLD + (int(255 * a),), anchor="m")
             b = ease((lt - 1.0) / 0.5); bw = text_w("LIVE 24x7", 44) + 160
             pulse = 1 + 0.03 * math.sin(lt * 5)

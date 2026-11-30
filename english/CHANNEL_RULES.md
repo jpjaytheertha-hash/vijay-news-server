@@ -1,4 +1,4 @@
-# Vijay News English — Channel Rules (STRICT, ONE PACKAGE)
+# VNN English (formerly Vijay News English) — Channel Rules (STRICT, ONE PACKAGE)
 
 Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring all the strict rules there in the kannada channel to this channel too and have a qc in place"; "get all the rule book from the project Vijay News Kannada and just change the script to english and audio to english. and news coverage should be national and international at india level and international level news").
 
@@ -7,6 +7,18 @@ Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring al
 **Deliver, don't explain.** When something is blocked (no stock clip, a login wall, a cooldown, a video only as a stream, faces in footage), find the next way and finish: another official source, our own graphic, an AI picture, a different angle of the same keyword. Report a limit only when no way exists, with the exact cause and what was done instead.
 
 **Kept separate from Kannada:** own folder (`english/` in the repo, `VijayNews/English/` on the Mac), own keys, own release (`english-live`), own stream service (`vijaynews-stream@english`), own channel (@VijayNewsEnglish, UCxjASXuE7XMOMKaCPmML0Cw). Never touch the Kannada files from English work.
+
+
+## VNN BRAND (Vijay, 30 Nov 2026 – rebrand from "Vijay News"; this section wins over any older line below)
+- **Name:** the channel is **VNN English**; full form **VNN – Vijay News Network**. Never show or say "Vijay News" or "Vijay News English" as the channel name any more (only inside the full form "Vijay News Network", and in the transition line below).
+- **Small elements** (corner bug, ticker, lower thirds, chips): "VNN". **Intro and end slates:** "VNN – Vijay News Network" (`brand.full()`).
+- **Logo:** only the VNN logo from `english/branding/vnn/` via `brand.py` (`mark`, `bug`, `full`, `wordmark`) – the channel's current colours: red #E11D2E, navy #102452, gold #F5B70A, white (Vijay 30 Nov 11:06). Never redraw it with AI; never use the old red/gold "V" tile.
+- **Anchor lines:** greeting "Hello and welcome to VNN English." – sign-off "You're watching VNN, Vijay News Network." (fixed in make_bulletin.py). VNN is always read as the three letters V-N-N (`tts.py`), never as a word.
+- **Our graphics credit:** "VNN Graphics".
+- **Uploads and posts:** titles end "| VNN English"; descriptions say "VNN English (Vijay News Network)"; hashtags **#VNN #VNNEnglish** (+ #IndiaNews and 1–2 topic tags) – never #VijayNews.
+- **Transition line, first 4 weeks (until 28 Dec 2026):** end slate and every video/Short description carry "Vijay News is now VNN" (`brand.rebrand_note_active()` switches it off by itself).
+- **Handles and links stay** (@VijayNewsEnglish, @VijayNews24x7 on X, youtube.com/@VijayNewsEnglish/live) until Vijay renames them by hand; then update them here.
+- "A VIJAY MELPAL PRODUCTION" end card, its signature music, the voice, the timing and the layout are unchanged.
 
 ## 0. Change control
 - **Once the news is running fine, do not change it.** Only fix what Vijay reports, or a clear break (wrong visuals, a voice glitch, the stream down).
@@ -69,12 +81,12 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - **Civic Sense promo, once an hour** (Vijay, 29 Nov 06:16: "play civic sense promos after every news segment gets over … at least 2 mins … do not park vehicle on road side, footpath … public behavior is a sign of your education … a country will be judged … do not rush in any train or bus or flight for seats … do not spit, do not dump garbage"; 18:22 "make it 1 hour cycle"; 18:25 "know your responsibility, act like a civilised citizen, save country's reputation"): `civic.mp4` (~2.5 min) plays straight after every 2nd news slot (`server/stream.sh`, even number of slots per playlist so the spacing holds across the loop). Source `english/civic/` (Vijay's own Bengaluru clips in `src/`, `script.json`, `render_civic.py`); workflow `english-civic.yml` records the narration in the bulletin voice (Google Kore, Neerja backup), uses `audio2/` music and the official end card, checks the stream format and publishes to `english-live`. Never the Kannada civic promo on the English stream. **Channel logo only** (Vijay, 29 Nov 21:54: "logo used is wrong. Use channel logo. And maintain consistency across"): every scene carries the bulletin's own corner logo (`brand.mark(84)` @ (60,40) + `brand.wordmark(30)` @ (166,50)); the title uses `brand.lockup`; the closing slide is built like the bulletin's closing card (`make_bg`, `brand.mark`, `brand.wordmark(84)`, red LIVE 24x7 pill); the gold credit card comes from `make_bulletin.build_credit()` – never a frame cut from another promo, never a hand-drawn "VIJAY NEWS" text.
 
 ### 2e. Earthen Hues wish card (a friend's good wishes, NOT a paid ad – no "Advertisement" label)
-- Vijay, 29 Nov: "before a new news segment starts add a slide saying 'wishing Vijay News all the best by Lake Botanica Villa Plots by Earthenhues estates' – add audio also to this card."
+- Vijay, 29 Nov: "before a new news segment starts add a slide saying 'wishing Vijay News all the best by Lake Botanica Villa Plots by Earthenhues estates' – add audio also to this card." Since the VNN rebrand (30 Nov 2026) the card and its voice say "Wishing VNN all the very best…".
 - **Once in ~30 minutes, not inside the bulletin** (Vijay, 29 Nov 07:15: "the earthenhues card is appearing repeatedly, it should appear once in 30 min"): the card is rendered alone as `wish.mp4` (`VN_WISH_ONLY=1`, ~8 s: real Lake Botanica drone photo `english/sponsor/lake_botanica_wish_bg.jpg`, Earthen Hues' own logo, the wish text, sting + bed, the spoken line `english/sponsor/earthenhues_wish_voice.wav` in Puck) and the stream server plays it ONCE per ~30-minute cycle (promo, bulletin, promo 2, promo, bulletin, promo 2 … ≈ 28–30 min, then the card). `VN_WISH_IN_BULLETIN=1` would bring back the old per-section card.
 - Earthen Hues promo videos (about 30 s, real drone footage; Puck / Neerja / Prabhat versions): Mac `Desktop/earthenhues/earthenhues drone shots/_promo/`. Voice job: `.github/workflows/earthenhues-voice.yml` (release `earthenhues-voice`).
 
 ### 2d. Branding, LIVE label, date and time, news strip
-- "English" appears ONCE near the logo: the gold ENGLISH edition tag centred under VIJAY NEWS between hairline rules (`brand.wordmark`). Under it: "● LIVE 24x7" and the tagline "India & the World • Accurate. Verified. Fast."; the handle @VijayNewsEnglish only on end cards, small.
+- "ENGLISH" appears in the VNN logo itself (charcoal edition block of `brand.bug()` / `brand.full()`). Under it: "● LIVE 24x7" and the tagline "India & the World • Accurate. Verified. Fast."; the handle @VijayNewsEnglish only on end cards, small.
 - Bottom-left strip (Vijay, 28 Nov 18:49, like the Kannada channel): red "LIVE" | date (dd-mm-yyyy, IST) | "INDIA & WORLD NEWS 24x7".
 - **The date changes at midnight** (Vijay, 29 Nov 00:07: "The date didn't change at 00:01"): a MIDNIGHT EDITION renders every night at 23:35 IST with tomorrow's date (workflow schedule); the stream server downloads it early, holds it (`bulletin_date.txt`) and switches it in within ~1 minute of 00:00.
 - **Live time** (same message: "also time is not displaying"): a ticking clock needs the stream to be re-encoded with the clock drawn in, which the free micro server cannot do. Plan: move the English stream to Oracle's free Ampere A1 server (4 cores, ₹0) and draw "LIVE | date | hh:mm AM/PM IST" live, exactly like the Kannada Mac; until then the strip shows the date only (a frozen time would be wrong).
@@ -86,8 +98,8 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - Announcements slightly above the music (voice gain 1.3, music bed 0.18).
 - Flow: spoken English, short sentences, one idea each, natural connectors; complete spoken headlines (`headline_spoken`); numbers and dates as words; ₹ → "rupees", Rs → "rupees", PM/CM spelled out by `tts.normalize()`.
 - **No spoken date or weekday** (the loop runs past midnight): `spoken_intro()` drops any intro sentence with a month or weekday.
-- The outro says "Keep watching Vijay News" once.
-- **Say and show "Vijay News", never "Vijay News English"** (Vijay, 29 Nov: "dont say 'Vijay news english' just say 'Vijay News'" – news, promos, Shorts, cards). The gold ENGLISH edition tag under the logo and the handle @VijayNewsEnglish stay as they are.
+- The outro says "You're watching VNN, Vijay News Network." once (was "Keep watching Vijay News" until 30 Nov 2026).
+- **Name: "VNN English" / "VNN" (Vijay, 30 Nov 2026 – replaces the 29 Nov rule "say Vijay News, never Vijay News English").** See the VNN BRAND section at the top. The handle @VijayNewsEnglish stays until Vijay renames it.
 - Every word Vijay reports as mispronounced gets a permanent fix the same day (`tts.normalize`) and is listed here.
   - **live** (broadcast sense: live news, watch us live, LIVE 24x7) → said "lyve", never "liv" (Vijay, 29 Nov 09:17/09:28). The verb (people live, to live) is left as it is.
 - **No audio cut or overlap at the joins** (Vijay, 29 Nov 09:17): every file in the stream loop ends its sound exactly with its last frame (short fade, `_end_fade`); the outro ends exactly where the end-card signature starts; the presenter closer is cut in at the exact end-card frame (no 2-second rounding); inserted clips have sound and picture forced to the same length.

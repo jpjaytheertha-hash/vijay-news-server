@@ -33,7 +33,7 @@ def record_voice():
         print("voice", x["id"], eng, flush=True)
 if not os.environ.get("CIV_NO_TTS"): record_voice()
 import brand as BR, make_bulletin as MB   # the channel's own logo + bulletin helpers (Vijay, 29 Nov 21:54: "use channel logo")
-LOGO_S, WM_BUG = BR.mark(84), BR.wordmark(30)         # exactly the bulletin's corner logo (make_bulletin: LOGO_S @ (60,40), WM_BUG @ (166,50))
+LOGO_S, WM_BUG = BR.bug(62), Image.new("RGBA", (1, 1), (0, 0, 0, 0))   # VNN rebrand: the bulletin's single VNN ENGLISH corner bug         # exactly the bulletin's corner logo (make_bulletin: LOGO_S @ (60,40), WM_BUG @ (166,50))
 script = {x["id"]: x["text"] for x in json.load(open(os.path.join(BASE, "script.json")))}
 
 # ---- shot plan: one shot per sentence --------------------------------------
@@ -204,7 +204,7 @@ def card_png(kind, a, path):
         y0 = 340 + len(lines) * 110 + 20
         for i, l in enumerate(sub):
             d.text((900, y0 + i * 58), l, font=font(F_SEMI, 44), fill=WHITE)
-        d.text((1780, 800), "Vijay News Graphics", font=font(F_SEMI, 22), fill=(200, 200, 200), anchor="rd")
+        _g = BR.logo_text("VNN Graphics", 22, fill=(200, 200, 200, 255), weight=600); im.alpha_composite(_g, (1780 - _g.width, 800 - _g.height))
     elif kind == "quote":
         d.rounded_rectangle((160, 260, 1760, 800), 36, fill=(10, 22, 48, 230))
         d.text((240, 250), "“", font=font(F_BLACK, 260), fill=GOLD)

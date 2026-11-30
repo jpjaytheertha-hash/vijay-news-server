@@ -2,8 +2,8 @@
 import ast, math, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-SRC = "/mnt/user-data/uploads/VijayNews/English/vijay-news-english/make_bulletin.py"
-FD = "/mnt/user-data/uploads/VijayNews/English/vijay-news-english/fonts"
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "make_bulletin.py")
+FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "fonts")
 tree = ast.parse(open(SRC).read())
 keep = [n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in ("build_credit", "back", "ease")]
 _fc = {}
