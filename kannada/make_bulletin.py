@@ -420,6 +420,11 @@ def main(cfg_path, out_mp4):
     breaking_m = A("breaking.wav") if os.path.exists(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "breaking.wav")) else sting_m
     _isbrk = lambda s_: "BREAKING" in (str(s_.get("tag", "")) + str(s_.get("section", ""))).upper() or "ಬ್ರೇಕಿಂಗ್" in (str(s_.get("tag", "")) + str(s_.get("section", "")))
     texts = [("intro", spoken_intro(cfg["intro"]))] + [(f"h{i}", s.get("headline_spoken") or spoken_headline(s["headline"])) for i, s in enumerate(cfg["stories"])] + [(f"s{i}", s["body"]) for i, s in enumerate(cfg["stories"])] + [("outro", cfg["outro"])]
+    # VNN (Vijay, 30 Nov 2026 11:39 "the kannada pronounciation is wrong"): the Canva presenter clip is SILENT (a namaste);
+    # the channel's own voice says the greeting over it – same time-of-day word as the intro.
+    if os.path.exists(os.path.join(HERE, "opener", "SILENT")) and os.path.exists(os.path.join(HERE, "opener", "opener.mp4")):
+        _g = re.match(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)", cfg.get("intro", ""))
+        texts.append(("greet", f"{_g.group(1) if _g else 'ನಮಸ್ಕಾರ'}, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ."))
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
     clips = {}
@@ -1125,12 +1130,17 @@ def add_opener(out_mp4, work):
         has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", op],
                                capture_output=True, text=True).stdout.strip() != ""
         ain = ["-i", op] if has_a else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        gw = os.path.join(work, "greet.wav"); afx = ""; amap = "2:a"
+        if os.path.exists(os.path.join(HERE, "opener", "SILENT")) and os.path.exists(gw):   # VNN: Puck greeting over the silent namaste
+            ain = ["-i", gw]; amap = "[ga]"
+            afx = ";[2:a]aresample=44100,aformat=channel_layouts=stereo,adelay=900:all=1,apad,loudnorm=I=-14:TP=-1.2:LRA=9[ga]"
+            print("opener: silent presenter + voice greeting", flush=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", op, "-i", lp, *ain, "-filter_complex",
-                        f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]",
-                        "-map", "[vo]", "-map", "2:a", "-t", "12",
+                        f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]" + afx,
+                        "-map", "[vo]", "-map", amap, "-t", "12",
                         "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
                         "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-r", str(FPS),
-                        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", *([] if afx else ["-af", "loudnorm=I=-14:TP=-1.2:LRA=9"]),
                         "-shortest", "-movflags", "+faststart", oe], check=True)
         lst = os.path.join(work, "opener_concat.txt"); joined = out_mp4 + ".join.mp4"
         # Vijay, 26 Nov: after the presenter's greeting, skip the first 6 s of the 10 s title animation (no long gap)
