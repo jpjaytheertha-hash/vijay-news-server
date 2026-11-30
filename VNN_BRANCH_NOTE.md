@@ -10,3 +10,6 @@ From this branch, only these are offered to `rebrand-vnn`. Take them if useful; 
 
 ## Vijay, 30 Nov 11:27 – music decision
 Use the ORIGINAL intro (A) and outro (A): "Intro A old VijayNews · and this Outro A old VijayNews, use these". `rebrand-vnn` already has the original intro, outro and sting in both channels (checked byte for byte). Keep them; do not add the new VNN sound family.
+
+## Vijay, 30 Nov 11:41 – Kannada presenter voice
+The Canva clip said the Kannada wrongly (ನಮಸ್ಕಾರ, ಕನ್ನಡ and VNN). Vijay chose to dub it with the channel Puck voice, take 1 ("ನಮಸ್ಕಾರ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ.", spelt ವಿಎನ್‌ಎನ್): `handoff/canva_presenter/kn_opener_voice_puck.wav`. "ವಿಎನ್‌ಎನ್" is the spelling that Puck says correctly.
