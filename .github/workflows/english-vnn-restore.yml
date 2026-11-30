@@ -1,0 +1,34 @@
+# ROLLBACK for the VNN rebrand – run ONLY when Vijay says "back up to old" / "back to Vijay News" (30 Nov 2026).
+# Puts the backed-up old "Vijay News English" files back on air at once: copies every file of release
+# vijay-news-backup-english into english-live (the Oracle stream picks it up within ~3 min). The code rollback
+# (git revert -m 1 of the English VNN merge on main + the old English task names/prompts from the project doc
+# claude/vnn-rebrand-english.md) is done by Claude.
+name: English – restore old Vijay News (rollback)
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type BACK TO VIJAY NEWS to confirm'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: english-render-main
+  cancel-in-progress: false
+jobs:
+  restore:
+    if: github.event.inputs.confirm == 'BACK TO VIJAY NEWS'
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Put the old Vijay News English files back on air
+        run: |
+          set -e
+          mkdir r && cd r
+          gh release download vijay-news-backup-english
+          test -s bulletin.mp4
+          { cat status.txt; echo "RESTORED from vijay-news-backup-english: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s status.txt
+          gh release upload english-live * --clobber
+          echo "### Old Vijay News English back on air" >> $GITHUB_STEP_SUMMARY
