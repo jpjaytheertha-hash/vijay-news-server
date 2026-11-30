@@ -282,6 +282,19 @@ def _line_sentence(body, line):
     return body[i:j + 1]
 
 
+_TAGC = {}
+def tag_chip_img(s):
+    """Section + place label under the logo (26 px): one image for the headline panel and the chip after it."""
+    k = (s["tag"], s["place"])
+    if k not in _TAGC:
+        tw_ = text_w(s["tag"], 26); pw_ = text_w("• " + s["place"], 26)
+        im = Image.new("RGBA", (int(tw_ + pw_ + 84), 46), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, im.width - 1, 45), 10, fill=(4, 10, 28, 170))
+        d.rounded_rectangle((0, 0, tw_ + 36, 45), 10, fill=RED); draw_text(d, 18, 33, s["tag"], 26)
+        draw_text(d, tw_ + 56, 33, "• " + s["place"], 26, fill=GOLD)
+        _TAGC[k] = im
+    return _TAGC[k]
+
 def credit_label(txt):
     """Top-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)")."""
     if txt not in _CL and "VNN" in txt:   # our own graphics: VNN as the logo, never plain text (Vijay 30 Nov 13:06)
@@ -745,9 +758,9 @@ def main(cfg_path, out_mp4):
             draw_text(d, x, 948, f"Story {i+1} / {len(stories)}", 24, fill=GREY, bold=False)
             panels.append((p, ys - 4)); continue
         if i in brolls and FULLB:
-            x = 90; tagw = text_w(s["tag"], 32); FXS[i] = (90, 1060)
-            rrect(d, (x, 222, x + tagw + 44, 282), 12, RED); draw_text(d, x + 22, 266, s["tag"], 32)
-            draw_text(d, x + tagw + 70, 266, "• " + s["place"], 32, fill=GOLD)
+            # Vijay, 30 Nov 18:44: section/place label smaller (26 px, box 222–268) and identical to the chip below.
+            x = 90; tagw = text_w(s["tag"], 26); FXS[i] = (90, 1060)
+            p.alpha_composite(tag_chip_img(s), (x, 222))
             hl = wrap(s["headline"], 64, 1150)
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 372 + j * 88, ln, 64)
             # stat in a small box, bottom right
@@ -844,16 +857,9 @@ def main(cfg_path, out_mp4):
             im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
         return im
     def tag_chip(s):
-        if s["headline"] not in _chipc:
-            # Vijay, 30 Nov 15:02: the label must not jump when the headline panel hands over to this chip –
-            # same size (32), same box (y 222–282) and same text positions as the panel's tag (x 90).
-            tw_ = text_w(s["tag"], 32); pw_ = text_w("• " + s["place"], 32)
-            im = Image.new("RGBA", (int(tw_ + pw_ + 100), 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-            d.rounded_rectangle((0, 0, im.width - 1, 59), 12, fill=(4, 10, 28, 170))
-            d.rounded_rectangle((0, 0, tw_ + 44, 59), 12, fill=RED); draw_text(d, 22, 44, s["tag"], 32)
-            draw_text(d, tw_ + 70, 44, "• " + s["place"], 32, fill=GOLD)
-            _chipc[s["headline"]] = im
-        return _chipc[s["headline"]]
+        # Vijay, 30 Nov 15:02 + 18:44: the label must not jump or change when the headline panel hands over to this
+        # chip – the panel uses this very image at the same spot (90, 222).
+        return tag_chip_img(s)
     HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.8"))
 
     strap = Image.new("RGBA", (760, 84), (0, 0, 0, 0)); sd_ = ImageDraw.Draw(strap)
