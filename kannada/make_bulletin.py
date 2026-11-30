@@ -1117,10 +1117,7 @@ def add_opener(out_mp4, work):
     op = next((os.path.join(HERE, "opener", n) for n in ("opener.mp4", "opener.mov") if os.path.exists(os.path.join(HERE, "opener", n))), None)
     if not op: return
     try:
-        lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
-        tw = text_w("AI ನಿರೂಪಕ", 30) + 40
-        d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI ನಿರೂಪಕ", 30, bold=False)
-        lab.alpha_composite(brand.wordmark(46, kn=False), (W - brand.wordmark(46, kn=False).width - 60, 50))
+        lab = brand.presenter_overlay(W, H, "AI ನಿರೂಪಕ", "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ  •  ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್")   # VNN rebrand
         lp = os.path.join(work, "opener_label.png"); lab.save(lp)
         oe = os.path.join(work, "opener_enc.mp4")
         has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", op],

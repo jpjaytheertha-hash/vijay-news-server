@@ -1141,9 +1141,7 @@ def add_opener(out_mp4, work):
             fc = f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,format=yuv420p[vo]"
             extra = []
         else:
-            lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
-            tw = text_w("AI Presenter", 30) + 40
-            d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI Presenter", 30, bold=False)
+            lab = brand.presenter_overlay(W, H, "AI PRESENTER")   # VNN rebrand: bug + VNN lower third over the Canva clip
             lp = os.path.join(work, "opener_label.png"); lab.save(lp)
             fc = f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]"
             extra = ["-i", lp]

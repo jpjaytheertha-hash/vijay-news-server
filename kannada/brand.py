@@ -81,6 +81,38 @@ def rebrand(t):
     for a, b in OLD_NAMES: t = _re.sub(a, b, t)
     return t
 
+def _segs(text):
+    """Split text into runs of Kannada / non-Kannada characters (Noto Kannada has no Latin letters or bullets)."""
+    out = []
+    for c in text:
+        k = "\u0C80" <= c <= "\u0CFF" or c in "\u200c\u200d"
+        if out and out[-1][1] == k: out[-1][0] += c
+        else: out.append([c, k])
+    return out
+
+def mixed_text(d, x, y, text, size, fill, weight=800):
+    """Draw text on baseline y from x, Kannada runs in Noto Kannada, the rest in Inter. Returns the width."""
+    fk = ImageFont.truetype(os.path.join(HERE, "fonts", "NotoSansKannada-700.ttf"), size, layout_engine=ImageFont.Layout.RAQM)
+    fl = ImageFont.truetype(os.path.join(HERE, "fonts", f"inter-latin-{weight}-normal.ttf"), size)
+    x0 = x
+    for run, k in _segs(text):
+        f = fk if k else fl; d.text((x, y), run, font=f, fill=fill, anchor="ls"); x += f.getlength(run)
+    return x - x0
+
+def presenter_overlay(W=1920, H=1080, label="AI PRESENTER", line=None):
+    """Overlay for the Canva AI-presenter clips (they carry no logo or text of their own): the corner bug and a
+    VNN lower third. Returns an RGBA image W x H."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    im.alpha_composite(bug(62), (60, 40))
+    line = line or (NETWORK + "  •  " + LANG)
+    scratch = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    tw = int(mixed_text(scratch, 0, 50, line, 34, CHARCOAL)) + 76; lw = int(mixed_text(scratch, 0, 50, label, 26, WHITE)) + 44
+    x0, y0 = 120, H - 235
+    d.rectangle((x0, y0, x0 + lw, y0 + 46), fill=CRIMSON); mixed_text(d, x0 + 22, y0 + 34, label, 26, WHITE)
+    d.rectangle((x0, y0 + 46, x0 + tw, y0 + 118), fill=WHITE); d.rectangle((x0, y0 + 46, x0 + 10, y0 + 118), fill=CRIMSON)
+    mixed_text(d, x0 + 38, y0 + 96, line, 34, CHARCOAL)
+    return im
+
 if __name__ == "__main__":
     sheet = Image.new("RGBA", (1600, 900), CHARCOAL + (255,))
     sheet.alpha_composite(mark(300), (80, 80)); sheet.alpha_composite(slate(300), (450, 80))
