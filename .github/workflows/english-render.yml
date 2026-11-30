@@ -22,7 +22,7 @@ on:
         type: string
         default: 'puck'
 concurrency:
-  group: english-render
+  group: english-render-${{ github.ref_name }}   # a branch test render never holds up the live renders
   cancel-in-progress: false
 permissions:
   contents: write
