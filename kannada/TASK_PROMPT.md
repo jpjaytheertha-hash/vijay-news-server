@@ -23,7 +23,7 @@ Structure (UTF-8 JSON):
   "intro": "<greeting>, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
   "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
   "stories": [ { "section", "tag", "place", "headline" (≤45 chars, on screen), "headline_spoken" (one complete spoken sentence, numbers as words),
-                "stat" (≤5 chars), "stat_label", "icon", "facts" [3], "source" (our record only – never shown or spoken),
+                "stat" (≤5 chars), "stat_label", "icon", "facts" [3] (the first 2 are the on-screen HIGHLIGHT lines – Vijay 30 Nov 19:58: short summaries, ≤ ~40 chars, key fact/number, no full stop; optional "highlights" [1-2] overrides them), "source" (our record only – never shown or spoken),
                 "body" (spoken script, numbers/dates as words), "shots" [ {"line": "<first 3–5 words of the sentence, verbatim from body>",
                 "query": "<English stock search>" | "image": "<https URL or pictures/<file>>", "credit": "<official owner> (ಎಕ್ಸ್)",
                 "need": [...], "place": true, "textimg": true for posters/press notes } ],

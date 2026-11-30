@@ -256,6 +256,29 @@ def caption_layer(line, a):
     if a < 1:
         im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     return im
+# --- highlight lines (Vijay, 30 Nov 19:58: "instead [of the running script] have a summarised highlighted line
+# stable, per news topic 1-2 such sub header text … place it where the current script appearing") ---
+HL_SIZE, HL_W = 50, 1500
+_hll = {}
+def highlight_plan(s, ln):
+    """[(start, end, line)]: 1–2 stable summary lines per story (s["highlights"], else the first 2 facts),
+    the story time after the headline split evenly between them."""
+    hls = [h.strip() for h in (s.get("highlights") or s.get("facts") or [])[:2] if h and h.strip()]
+    if not hls: return []
+    t0, t1 = HEAD_HOLD, max(HEAD_HOLD + 1.0, ln - 0.3); d_ = (t1 - t0) / len(hls)
+    return [(t0 + k * d_, t0 + (k + 1) * d_, h) for k, h in enumerate(hls)]
+def highlight_layer(line, a):
+    if line not in _hll:
+        lines = wrap(line, HL_SIZE, HL_W)[:2]; lh = int(HL_SIZE * 1.32)
+        bw = int(max(text_w(l, HL_SIZE) for l in lines)) + 96; bh = lh * len(lines) + 34
+        im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, bw - 1, bh - 1), 16, fill=(4, 10, 28, 214)); d.rectangle((0, 0, 9, bh), fill=GOLD)
+        for j, l in enumerate(lines): draw_text(d, 52, 17 + int(HL_SIZE * 1.02) + j * lh, l, HL_SIZE)
+        _hll[line] = im
+    im = _hll[line]
+    if a < 1:
+        im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
+    return im
 def tag_chip(s):
     if s["headline"] not in _chipc:
         tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
@@ -989,7 +1012,15 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD and not _txt:
                     if lt > HEAD_HOLD + 0.5: fr.alpha_composite(tag_chip(s), (90, 160))   # after the headline has faded out
-                    for c0, c1, line in caption_plan(s, ln):
+                    if os.environ.get("VN_CAP_MODE", "highlights") == "highlights":
+                        # Vijay, 30 Nov 19:58: 1–2 stable highlight lines per story, not the running script
+                        for c0, c1, line in highlight_plan(s, ln):
+                            if c0 <= lt < c1:
+                                ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.3, (c1 - lt) / 0.25)
+                                cl = highlight_layer(line, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 952 - cl.height))
+                                break
+                    else:
+                      for c0, c1, line in caption_plan(s, ln):
                         if c0 <= lt < c1:
                             ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.15, (c1 - lt) / 0.1)
                             cl = caption_layer(line, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 952 - cl.height))
