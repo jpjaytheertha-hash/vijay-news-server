@@ -21,11 +21,20 @@ URL="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
 # (@VijayNews24x7, Live Studio RTMP source). Optional: only when Vijay has saved the X server URL + key with
 # stream_keys.sh x-english. X is a side output (onfail=ignore): if X drops, YouTube keeps streaming untouched.
 XFILE="$HOME/.vijaynews_${CH:0:2}_x_stream"
+# Vijay, 30 Nov 07:57: the same feed also LIVE on the Facebook Page (stream_keys.sh fb-english → persistent key).
+# Facebook ends a live video after 8 hours, so with Facebook on, the stream reconnects every ~7 h 40 min (a new
+# Facebook live post starts on the same persistent key; YouTube blips ~2 s).
+FBFILE="$HOME/.vijaynews_${CH:0:2}_fb_stream"
+SIDES=""
+for SF in "$XFILE" "$FBFILE"; do
+  if [ -s "$SF" ]; then
+    SU="$(sed -n 1p "$SF" | tr -d '\r')"; SK="$(sed -n 2p "$SF" | tr -d '\r')"
+    SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore]${SU%/}/$SK"
+  fi
+done
 OUT=(-f flv "$URL")
-if [ -s "$XFILE" ] && [ "$(wc -l < "$XFILE")" -ge 1 ]; then
-  XURL="$(sed -n 1p "$XFILE" | tr -d '\r')"; XKEY="$(sed -n 2p "$XFILE" | tr -d '\r')"; XURL="${XURL%/}/$XKEY"
-  OUT=(-map 0:v -map 0:a? -tag:v 7 -tag:a 10 -f tee "[f=flv:flvflags=no_duration_filesize:onfail=abort]$URL|[f=flv:flvflags=no_duration_filesize:onfail=ignore]$XURL")
-fi
+[ -n "$SIDES" ] && OUT=(-map 0:v -map 0:a? -tag:v 7 -tag:a 10 -f tee "[f=flv:flvflags=no_duration_filesize:onfail=abort]$URL$SIDES")
+FB_MAX=27600
 PROG="$DIR/progress.txt"; PID=""; CUR=""
 
 # fetch(): download a release asset if its id changed → file <name>_<id>.mp4 ; prints the local file name
@@ -149,7 +158,7 @@ start_stream() {
   ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy \
     -progress "$PROG" -stats_period 5 "${OUT[@]}" &
   fi
-  PID=$!
+  PID=$!; STARTED=$(date +%s)
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
@@ -183,6 +192,8 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH" != "$CUR" ]; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
+  elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
+    echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 1; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   fi
