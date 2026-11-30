@@ -121,13 +121,14 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
             cf = credit(tt - t - END, CR).convert("RGB").resize((SW, int(SW * 1080 / 1920)), Image.LANCZOS)
             fr = Image.new("RGBA", (SW, SH), (6, 4, 2, 255)); fr.paste(cf, (0, (SH - cf.height) // 2))
             d = ImageDraw.Draw(fr)
-            mb.draw_text(d, 540, 560, "VIJAY NEWS", 64, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 560, "VNN ENGLISH", 64, fill=mb.GOLD, anchor="m")
             mb.draw_text(d, 540, 1420, "India's 100% AI news channel", 52, fill=(235, 225, 200), anchor="m")
         else:   # end card
             lt = tt - t; a = mb.ease(lt / 0.5)
             big = brand.mark(300); fr.alpha_composite(big, (390, 640))
             mb.draw_text(d, 540, 1080, "English News  •  LIVE 24x7", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
             mb.draw_text(d, 540, 1180, "India & the World  •  Accurate. Verified. Fast.", 40, fill=mb.GOLD, anchor="m")
+            if brand.rebrand_note_active(): mb.draw_text(d, 540, 1270, brand.REBRAND_NOTE, 40, fill=(255, 255, 255, int(220 * a)), anchor="m")   # VNN, first 4 weeks
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".part.mp4", out)

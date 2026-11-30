@@ -158,13 +158,14 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
             cf = credit(tt - t - END, CR).convert("RGB").resize((SW, int(SW * 1080 / 1920)), Image.LANCZOS)
             fr = Image.new("RGBA", (SW, SH), (6, 4, 2, 255)); fr.paste(cf, (0, (SH - cf.height) // 2))
             d = ImageDraw.Draw(fr)
-            mb.draw_text(d, 540, 560, "ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ", 64, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 560, brand.NAME, 64, fill=mb.GOLD, anchor="m")
             mb.draw_text(d, 540, 1420, "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್", 52, fill=(235, 225, 200), anchor="m")
         else:   # end card
             lt = tt - t; a = mb.ease(lt / 0.5)
             big = brand.mark(300); fr.alpha_composite(big, (390, 640))
             mb.draw_text(d, 540, 1080, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
-            mb.draw_text(d, 540, 1180, "@VijayNewsKannada", 44, fill=mb.GOLD, anchor="m")   # Vijay 27 Nov: no "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ" line
+            mb.draw_text(d, 540, 1180, "@VijayNewsKannada", 44, fill=mb.GOLD, anchor="m")
+            if brand.rebrand_note_active(): mb.draw_text(d, 540, 1270, brand.REBRAND_NOTE, 40, fill=(255, 255, 255, int(220 * a)), anchor="m")   # VNN, first 4 weeks   # Vijay 27 Nov: no "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ" line
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".part.mp4", out)

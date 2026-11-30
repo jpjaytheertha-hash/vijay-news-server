@@ -38,7 +38,7 @@ SHOTS = [
       ("india road", [["india", "indian"], ["road", "street", "traffic"]])]),
 ]
 END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
-END_LINE = "Vijay News. Watch us live, twenty-four by seven."
+END_LINE = "VNN. Watch us live, twenty-four by seven."
 
 def main(out):
     global SHOTS, END

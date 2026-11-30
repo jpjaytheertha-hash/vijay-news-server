@@ -57,7 +57,8 @@ jobs:
       VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
       VN_VBITRATE: '8000'   # 29 Nov: 12 Mbps made a 26-min bulletin 2.3 GB – over GitHub's 2 GB release limit, so it was not published. 8 Mbps: 30 min = 1.8 GB
       GH_TOKEN: ${{ github.token }}
-      REL: english-live
+      # Any branch other than main renders into the private test release vnn-test-english – never on air.
+      REL: ${{ github.ref == 'refs/heads/main' && 'english-live' || 'vnn-test-english' }}
     steps:
       - uses: actions/checkout@v4
       - name: System packages
@@ -88,7 +89,7 @@ jobs:
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; else echo "::warning::SARVAM_KEY secret missing – Microsoft backup voice"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true
       - name: Release for the live files
-        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "Vijay News English – live files" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
       - name: Promo (when missing, when promo.py changed, or when asked)
         run: |
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)

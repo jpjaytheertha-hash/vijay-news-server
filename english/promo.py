@@ -14,13 +14,13 @@ GOLD, RED, WHITE, NAVY, GREY = mb.GOLD, mb.RED, mb.WHITE, mb.NAVY, mb.GREY
 
 # (kind, seconds, voice line, on-screen text)
 SEGMENTS = [
-    ("clip", 9, "Vijay News. Accurate news from India and the world.", "Accurate news • India & the World"),
+    ("clip", 9, "VNN, Vijay News Network. Accurate news from India and the world.", "Accurate news • India & the World"),
     ("words", 9, "The biggest national, international and business stories, all in one place.", "INDIA|WORLD|BUSINESS"),
     ("clip", 9, "Every story checked with more than one reliable source.", "Verified news • 2+ sources"),
     # (Vijay, 29 Nov 07:44: the "written in our own words" card removed)
     ("clip", 9, "A fully AI-produced English news channel, live twenty-four by seven.", "Fully AI-produced • LIVE 24x7"),
-    ("ai100", 8, "Vijay News. India's one hundred percent AI news channel!", "India's 100% AI news channel"),
-    ("cta", 10, "Watch Vijay News live, twenty-four by seven.", "@VijayNewsEnglish"),
+    ("ai100", 8, "VNN. India's fully AI-produced news channel!", "India's 100% AI news channel"),
+    ("cta", 10, "Watch VNN live, twenty-four by seven.", "@VijayNewsEnglish"),
 ]
 
 # Vijay, 28 Nov: "for english news other promos, use indian flag, indian parliament, and other videos with good
