@@ -816,7 +816,7 @@ def main(cfg_path, out_mp4):
     HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.8"))
 
     strap = Image.new("RGBA", (760, 84), (0, 0, 0, 0)); sd_ = ImageDraw.Draw(strap)
-    an = cfg.get("anchor_name", "AI Anchor"); aw = text_w(an, 34) + 50
+    an = cfg.get("anchor_name", "AI Anchor"); aw = int(text_w(an, 34)) + 50
     sd_.rectangle((0, 0, aw, 84), fill=RED); draw_text(sd_, 25, 56, an, 34)
     sd_.rectangle((aw, 0, 760, 84), fill=(255, 255, 255, 235)); _cb = brand.bug(52); strap.alpha_composite(_cb, (aw + 25, 16))   # VNN: the logo, never plain text
     ACX = 1490  # presenter centre x
