@@ -1,0 +1,37 @@
+# VNN rebrand (Kannada): records the few lines that change from "ವಿಜಯ್ ನ್ಯೂಸ್" to "ವಿಎನ್‌ಎನ್" in the existing promos,
+# in the SAME channel voice (Google Puck), one request for all lines. Lines: branding/vnn/kn_voice_lines.txt
+# ("<key>|<Kannada line>" per line). Result: release vnn-presenter-dub, files <key>.wav (+ .g24.wav). Branch only.
+name: Kannada – VNN voice lines (branch)
+on:
+  push:
+    branches: [rebrand-vnn]
+    paths: ['branding/vnn/kn_voice_lines.txt']
+permissions:
+  contents: write
+concurrency:
+  group: kannada-vnn-voice
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    defaults: { run: { working-directory: kannada } }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
+      - name: Google Puck, one request for all lines
+        env: { GEMINI: "${{ secrets.GEMINI_KEY }}" }
+        run: |
+          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
+          mkdir -p vnnv
+          python3 -c "
+          import tts
+          items=[tuple(x.strip().split('|',1)) for x in open('../branding/vnn/kn_voice_lines.txt') if '|' in x]
+          tts.synth_batch(items, 'vnnv', groups=[[k for k, _ in items]]); print('puck ok', len(items))
+          "
+          ls -la vnnv
+          for f in vnnv/*.wav; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done
+          gh release view vnn-presenter-dub >/dev/null 2>&1 || gh release create vnn-presenter-dub --title "VNN presenter / promo voice takes" --notes "voice takes" --latest=false
+          gh release upload vnn-presenter-dub vnnv/*.wav --clobber

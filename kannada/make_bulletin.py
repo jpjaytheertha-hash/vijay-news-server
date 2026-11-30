@@ -376,7 +376,7 @@ def spoken_intro(t):
     _W = r"(?<![" + _K + r"])((" + _M + r"|" + _D + r")[" + _K + r"]*|ಮೇ(?![" + _K + r"]))"
     t = _re.sub(r"[^.!?]*" + _W + r"[^.!?]*[.!?]\s*", "", t).strip() or t
     if not os.path.exists(os.path.join(HERE, "opener", "opener.mp4")): return t
-    return _re.sub(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)\s*[,.]?\s*ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ\s*[.!]?\s*", "", t) or t
+    return _re.sub(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)\s*[,.]?\s*(ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ|ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ)\s*ಸ್ವಾಗತ\s*[.!]?\s*", "", t) or t
 
 def spoken_headline(h):
     """Vijay, 27 Nov: headlines must sound like a human anchor, not a bot – speak them as a sentence:
@@ -407,11 +407,24 @@ def main(cfg_path, out_mp4):
     cfg["outro"] = re.sub(r"\s+", " ", o).strip()
     # Vijay, 26 Nov 2026: the bulletin runs in a loop – never "ಸಂಜೆ/ನಾಳೆ ಮತ್ತೆ ಸಿಗೋಣ"; always the same closing line
     # (one fixed sentence, so its Puck recording is reused every time).
-    cfg["outro"] = os.environ.get("VN_OUTRO", "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ವಿಜಯ್ ನ್ಯೂಸ್ ನೋಡುತ್ತಿರಿ. ನಮಸ್ಕಾರ.")
+    # VNN rebrand (Vijay, 30 Nov 2026): "ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ." replaces "ವಿಜಯ್ ನ್ಯೂಸ್ ನೋಡುತ್ತಿರಿ."
+    cfg["outro"] = os.environ.get("VN_OUTRO", "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.")
+    # the channel name on screen and in the greeting always comes from brand.py, whatever an older bulletin.json says
+    cfg["channel"], cfg["channel_en"] = brand.NAME, "VNN"
+    cfg["intro"] = re.sub(r"ವಿಜಯ್\s*ನ್ಯೂಸ್\u200c?ಗೆ\s*ಸ್ವಾಗತ", "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ", cfg.get("intro", ""))
+    cfg["intro"] = re.sub(r"ವಿಜಯ್\s*ನ್ಯೂಸ್(\s*ಕನ್ನಡ)?", "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ", cfg["intro"])
     work = os.path.join(HERE, "build"); os.makedirs(work, exist_ok=True)
     A = lambda n: load(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), n))
     intro_m, sting_m, bed_m, outro_m = A("intro.wav"), A("sting.wav"), A("bed.wav"), A("outro.wav")
+    # VNN sound family (30 Nov 2026): BREAKING stories get the urgent breaking.wav on their story card (same length/hit)
+    breaking_m = A("breaking.wav") if os.path.exists(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "breaking.wav")) else sting_m
+    _isbrk = lambda s_: "BREAKING" in (str(s_.get("tag", "")) + str(s_.get("section", ""))).upper() or "ಬ್ರೇಕಿಂಗ್" in (str(s_.get("tag", "")) + str(s_.get("section", "")))
     texts = [("intro", spoken_intro(cfg["intro"]))] + [(f"h{i}", s.get("headline_spoken") or spoken_headline(s["headline"])) for i, s in enumerate(cfg["stories"])] + [(f"s{i}", s["body"]) for i, s in enumerate(cfg["stories"])] + [("outro", cfg["outro"])]
+    # VNN (Vijay, 30 Nov 2026 11:39 "the kannada pronounciation is wrong"): the Canva presenter clip is SILENT (a namaste);
+    # the channel's own voice says the greeting over it – same time-of-day word as the intro.
+    if os.path.exists(os.path.join(HERE, "opener", "SILENT")) and os.path.exists(os.path.join(HERE, "opener", "opener.mp4")):
+        _g = re.match(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)", cfg.get("intro", ""))
+        texts.append(("greet", f"{_g.group(1) if _g else 'ನಮಸ್ಕಾರ'}, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ."))
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
     clips = {}
@@ -529,7 +542,7 @@ def main(cfg_path, out_mp4):
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
     put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
-        if kind == "sting": put(sting_m, st - 0.6, 0.75)
+        if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
         if kind in ("list", "story", "roll", "sting"):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
@@ -550,8 +563,14 @@ def main(cfg_path, out_mp4):
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
 
     # ------------------------------------------------ graphics
-    bg = make_bg(); LOGO = brand.mark(400); LOGO_S = brand.mark(84)
-    WM_OPEN = brand.wordmark(100); WM_BUG = brand.wordmark(30); WM_CLOSE = brand.wordmark(84); WM_BIG_NK = brand.wordmark(150, kn=False); BIGM = brand.mark(260)
+    bg = make_bg()
+    # VNN rebrand (Vijay, 30 Nov 2026): "VNN" on small elements (corner bug), "VNN – Vijay News Network" on the intro
+    # and end slates. LOGO = the full slate lockup (VNN KANNADA over VIJAY NEWS NETWORK), BUG = the corner bug.
+    LOGO = brand.full(300); BUG = brand.bug(62); WM_BIG = brand.full(300); LOGO_CLOSE = brand.full(250)
+    def _txtimg(s_, size_, fill_=WHITE):
+        w_ = int(text_w(s_, size_)) + 24; im_ = Image.new("RGBA", (w_, int(size_ * 1.7)), (0, 0, 0, 0))
+        draw_text(ImageDraw.Draw(im_), w_ // 2, int(size_ * 0.85), s_, size_, fill=fill_, anchor="m"); return im_
+    WM_OPEN = _txtimg(brand.FULL, 64)
     stories = cfg["stories"]
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
@@ -559,8 +578,7 @@ def main(cfg_path, out_mp4):
     for k in range(2): draw_text(td, k * tw, 46, tick_txt, 36, fill=NAVY)
 
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
-    chrome.alpha_composite(LOGO_S, (60, 40))
-    chrome.alpha_composite(WM_BUG, (166, 50))
+    chrome.alpha_composite(BUG, (60, 50))   # VNN corner bug (same corner and footprint as the old logo)
     # Vijay, 28 Nov 00:57: a fixed date went stale after midnight (screen said Friday 27 on Saturday 28).
     # The live date + time is drawn by the stream (GO_LIVE clock box); this corner shows a badge instead.
     # (28 Nov 01:14, Vijay) the corner stays clear: "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" is in the stream's bottom strip (branding/strip_label.png)
@@ -835,6 +853,7 @@ def main(cfg_path, out_mp4):
             # streaks
             for k in range(14):
                 y = (k * 83 + 40) % H; x = (lt * (900 + k * 70) + k * 300) % (W + 800) - 400
+                if 560 <= y <= 700 or 820 <= y <= 900: continue   # no streak across the network name / tagline (looked struck through)
                 d.rectangle((x, y, x + 260 + k * 10, y + 3), fill=(255, 255, 255, 60))
             if lt < HIT1:
                 words = ["ಸತ್ಯ", "ನಿಖರ", "ವೇಗ"]; wi = min(2, int(lt / (HIT1 / 3))); ll = lt - wi * HIT1 / 3
@@ -845,8 +864,10 @@ def main(cfg_path, out_mp4):
                 fr = punch(fr, max(0, 1 - ll / 0.25) * 0.6, fi)
             if lt >= HIT1:
                 a = ease((lt - HIT1) / 0.35); sc = 1.35 - 0.35 * a
-                L = LOGO.resize((int(420 * sc), int(420 * sc)), Image.LANCZOS)
+                L = LOGO.resize((int(LOGO.width * sc), int(LOGO.height * sc)), Image.LANCZOS)
                 L.putalpha(L.getchannel("A").point(lambda v: int(v * a)))
+                _pl = Image.new("RGBA", (L.width + 80, L.height + 50), (8, 10, 16, int(200 * a)))   # dark plate: no streak runs through the lockup
+                fr.alpha_composite(_pl, (W // 2 - _pl.width // 2, 300 - _pl.height // 2 + 40))
                 fr.alpha_composite(L, (W // 2 - L.width // 2, 300 - L.height // 2 + 40))
                 if lt < HIT1 + .25: fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(180 * (1 - (lt - HIT1) / .25)))))
                 if HIT2 <= lt < HIT2 + .2: fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(140 * (1 - (lt - HIT2) / .2)))))
@@ -1008,7 +1029,7 @@ def main(cfg_path, out_mp4):
         elif kind == "spclip":   # special: the real clip full screen with its own sound, headline strip + credit
             if data not in SPR: SPR[data] = BRoll(stories[data]["special_clip"], ln, (W, H))
             fr = SPR[data].at(lt).convert("RGBA")
-            fr.alpha_composite(LOGO_S, (60, 40)); fr.alpha_composite(WM_BUG, (166, 50))
+            fr.alpha_composite(BUG, (60, 50))
             fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, 52))
             a = ease(min(1, lt / 0.5)) * (1 if lt < ln - 0.6 else max(0, (ln - lt) / 0.6))
             if a > 0:
@@ -1030,9 +1051,8 @@ def main(cfg_path, out_mp4):
                 d.rectangle((xx, y, xx + 700, y + 14), fill=(RED if k % 2 else (120, 14, 26)))
             sc = 1.35 - 0.35 * back(h0 / 0.35)
             big = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(big)
-            big.alpha_composite(BIGM, (W // 2 - BIGM.width // 2, 150))
-            big.alpha_composite(WM_BIG_NK, (W // 2 - WM_BIG_NK.width // 2, 470))
-            if h0 > 0.35: draw_text(bd, W // 2, 740, cfg["channel"], 96, fill=GOLD, anchor="m")
+            big.alpha_composite(WM_BIG, (W // 2 - WM_BIG.width // 2, 300))
+            if h0 > 0.35: draw_text(bd, W // 2, 740, brand.FULL, 96, fill=GOLD, anchor="m")
             if h0 > 0.7:
                 bd.rectangle((W // 2 - 520, 790, W // 2 + 520, 796), fill=RED)
             if sc != 1:
@@ -1047,10 +1067,10 @@ def main(cfg_path, out_mp4):
         else:  # close
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.6)
-            L = LOGO.resize((260, 260), Image.LANCZOS); fr.alpha_composite(L, (W // 2 - 130, 200))
+            L = LOGO_CLOSE; fr.alpha_composite(L, (W // 2 - L.width // 2, 190))
             fr2 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d2 = ImageDraw.Draw(fr2)
-            wmc = brand.wordmark(84, kn=False); wmc.putalpha(wmc.getchannel("A").point(lambda v: int(v * a)))
-            fr2.alpha_composite(wmc, (W // 2 - wmc.width // 2, 500))
+            if brand.rebrand_note_active(os.environ.get("VN_STAMP_DATE_ISO")):   # first 4 weeks after the rebrand (Vijay, 30 Nov 2026)
+                draw_text(d2, W // 2, 560, brand.REBRAND_NOTE, 44, fill=(255, 255, 255, int(235 * a)), anchor="m")
             draw_text(d2, W // 2, 720, "ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು", 52, fill=GOLD + (int(255 * a),), anchor="m")
             b = ease((lt - 1.0) / 0.5); bw = text_w("24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 44) + 120
             pulse = 1 + 0.03 * math.sin(lt * 5)
@@ -1102,20 +1122,26 @@ def add_opener(out_mp4, work):
     if not op: return
     try:
         lab = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lab)
-        tw = text_w("AI ನಿರೂಪಕ", 30) + 40
-        d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI ನಿರೂಪಕ", 30, bold=False)
-        lab.alpha_composite(brand.wordmark(46, kn=False), (W - brand.wordmark(46, kn=False).width - 60, 50))
+        if not os.path.exists(os.path.join(HERE, "opener", "BRANDED")):   # VNN Canva clip carries its own bug + lower third
+            tw = text_w("AI ನಿರೂಪಕ", 30) + 40
+            d.rounded_rectangle((60, 50, 60 + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, 80, 88, "AI ನಿರೂಪಕ", 30, bold=False)
+            lab.alpha_composite(brand.wordmark(46, kn=False), (W - brand.wordmark(46, kn=False).width - 60, 50))
         lp = os.path.join(work, "opener_label.png"); lab.save(lp)
         oe = os.path.join(work, "opener_enc.mp4")
         has_a = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", op],
                                capture_output=True, text=True).stdout.strip() != ""
         ain = ["-i", op] if has_a else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        gw = os.path.join(work, "greet.wav"); afx = ""; amap = "2:a"
+        if os.path.exists(os.path.join(HERE, "opener", "SILENT")) and os.path.exists(gw):   # VNN: Puck greeting over the silent namaste
+            ain = ["-i", gw]; amap = "[ga]"
+            afx = ";[2:a]aresample=44100,aformat=channel_layouts=stereo,adelay=900:all=1,apad,loudnorm=I=-14:TP=-1.2:LRA=9[ga]"
+            print("opener: silent presenter + voice greeting", flush=True)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", op, "-i", lp, *ain, "-filter_complex",
-                        f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]",
-                        "-map", "[vo]", "-map", "2:a", "-t", "12",
+                        f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[v];[v][1:v]overlay=0:0,format=yuv420p[vo]" + afx,
+                        "-map", "[vo]", "-map", amap, "-t", "12",
                         "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
                         "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-r", str(FPS),
-                        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", *([] if afx else ["-af", "loudnorm=I=-14:TP=-1.2:LRA=9"]),
                         "-shortest", "-movflags", "+faststart", oe], check=True)
         lst = os.path.join(work, "opener_concat.txt"); joined = out_mp4 + ".join.mp4"
         # Vijay, 26 Nov: after the presenter's greeting, skip the first 6 s of the 10 s title animation (no long gap)

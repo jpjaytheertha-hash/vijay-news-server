@@ -171,11 +171,11 @@ def metadata(day, ed):
     en_date = f"{day.day} {day:%B %Y}"
     kn_ed = "ಬೆಳಗಿನ ಸುದ್ದಿ" if ed == "am" else "ಸಂಜೆ 6ರ ಸುದ್ದಿ"
     en_ed = "Morning" if ed == "am" else "Evening 6 PM"
-    title = f"{kn_ed} | {kn_date} | Vijay News Kannada"
+    title = f"{kn_ed} | {kn_date} | VNN Kannada"
     if len(title) > 100:
-        title = f"{kn_ed} | {en_date} | Vijay News Kannada"
-    lines = [f"ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ – {kn_ed}, {kn_date}",
-             f"Vijay News Kannada – {en_ed} bulletin of {day:%A}, {en_date}.", ""]
+        title = f"{kn_ed} | {en_date} | VNN Kannada"
+    lines = [f"ವಿಎನ್‌ಎನ್ ಕನ್ನಡ – {kn_ed}, {kn_date}",
+             f"VNN Kannada (Vijay News Network) – {en_ed} bulletin of {day:%A}, {en_date}.", ""]
     stories = b.get("stories") or []
     if stories:
         lines.append("ಈ ಸುದ್ದಿಗಳಲ್ಲಿ:")
@@ -184,12 +184,14 @@ def metadata(day, ed):
     lines += ["24x7 ಲೈವ್: https://www.youtube.com/@VijayNewsKannada/live",
               "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್ – AI voice and AI illustrative pictures (labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); "
               "facts checked with 2+ reliable sources.",
-              "A Vijay Melpal Production.", "",
-              "#KannadaNews #KannadaNewsLive #VijayNewsKannada #KarnatakaNews #BengaluruNews"]
+              "A Vijay Melpal Production.", ""]
+    import brand as _b   # VNN rebrand: "ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್‌ಎನ್" for the first 4 weeks
+    if _b.rebrand_note_active(): lines += [_b.REBRAND_NOTE + " / " + _b.REBRAND_NOTE_EN, ""]
+    lines += ["#VNN #VNNKannada #KannadaNews #KarnatakaNews #BengaluruNews"]
     desc = "\n".join(lines).replace("<", "").replace(">", "")
     while len(desc.encode("utf-8")) > 4900:
         desc = desc[:-100]
-    tags = ["Kannada news", "Kannada news live", "Vijay News Kannada", "Karnataka news", "Bengaluru news",
+    tags = ["Kannada news", "Kannada news live", "VNN Kannada", "VNN", "Vijay News Network", "Karnataka news", "Bengaluru news",
             "ಕನ್ನಡ ಸುದ್ದಿ", "ಕನ್ನಡ ನ್ಯೂಸ್", f"Kannada news {en_date}", "AI news"]
     return title, desc, tags
 

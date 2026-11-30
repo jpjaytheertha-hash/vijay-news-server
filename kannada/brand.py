@@ -1,71 +1,74 @@
-"""Vijay News brand identity: geometric 'V' mark + wordmark (original design)."""
-import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+"""VNN – Vijay News Network brand identity (rebrand from "Vijay News", Vijay 30 Nov 2026).
+
+The logo is designed once as vectors (branding/vnn/build_logo.py -> SVG + PNG) and the PNG masters are committed in
+branding/vnn/ of this channel folder. This module only scales those masters, so every render, Short, promo and card
+shows exactly the same logo. Function names are unchanged so existing callers keep working:
+
+  mark(s)                      square VNN icon (crimson, white VNN, charcoal band), s x s
+  wordmark(h, kn=True, ...)    kn=True: corner-bug lockup  [VNN][KANNADA]; kn=False: the VNN block alone
+  bug(h)                       corner bug of height h  ("VNN" on small elements – Vijay 30 Nov)
+  full(h, dark=True)           slate lockup: VNN KANNADA over VIJAY NEWS NETWORK (intro and end slates)
+  lockup(mark_size)            = full(mark_size)
+Colours: red #E11D2E, navy #102452, gold #F5B70A, white (the current on-screen colours).
+"""
 import os
+from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RED_A, RED_B, GOLD, WHITE = (236, 22, 36), (150, 6, 18), (255, 190, 20), (255, 255, 255)
+EDITION = "kannada"                      # this channel's edition (english/brand.py says "english")
+NAME_EN = "VNN Kannada"                 # on-screen / text name, Latin
+NAME = "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ"                 # on-screen / text name, Kannada
+FULL_EN = "VNN – Vijay News Network"
+FULL = "ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್"
+REBRAND_NOTE = "ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್‌ಎನ್"   # shown for the first 4 weeks (end slate, descriptions)
+REBRAND_NOTE_EN = "Vijay News is now VNN"
+REBRAND_NOTE_UNTIL = "2026-12-28"        # 4 weeks from the 30 Nov 2026 rebrand; after this date the note disappears
 
-def _grad(s, a, b):
-    g = np.linspace(0, 1, s)
-    m = (g[:, None] + g[None, :]) / 2
-    arr = np.array(a, np.float32) * (1 - m[..., None]) + np.array(b, np.float32) * m[..., None]
-    return Image.fromarray(arr.astype(np.uint8)).convert("RGBA")
+# legacy colour names kept for callers that import them
+RED_A, RED_B, GOLD, WHITE = (200, 16, 46), (165, 13, 38), (255, 190, 20), (255, 255, 255)
+CRIMSON, CHARCOAL = (200, 16, 46), (35, 38, 43)
+
+_cache = {}
+def _master(name):
+    if name not in _cache:
+        _cache[name] = Image.open(os.path.join(HERE, "branding", "vnn", name + ".png")).convert("RGBA")
+    return _cache[name]
+
+def _h(im, h):
+    h = max(1, int(round(h)))
+    return im.resize((max(1, int(round(im.width * h / im.height))), h), Image.LANCZOS)
+
+def rebrand_note_active(today=None):
+    import datetime as _d
+    today = today or _d.date.today().isoformat()
+    return today <= REBRAND_NOTE_UNTIL
 
 def mark(s):
-    """Rounded-square red tile with a geometric V chevron split white | gold (original design)."""
-    S = s * 4
-    tile = _grad(S, RED_A, RED_B)
-    mask = Image.new("L", (S, S), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, S - 1, S - 1), int(S * .16), fill=255)
-    out = Image.new("RGBA", (S, S), (0, 0, 0, 0)); out.paste(tile, (0, 0), mask)
-    L, R, T, Bt, cx, w = S * .16, S * .84, S * .22, S * .80, S * .5, S * .19
-    vmask = Image.new("L", (S, S), 0); vd = ImageDraw.Draw(vmask)
-    vd.polygon([(L, T), (L + w, T), (cx, Bt - w * 1.55), (R - w, T), (R, T), (cx + w * .08, Bt), (cx - w * .08, Bt)], fill=255)
-    gap = int(S * .022)
-    left = Image.new("L", (S, S), 0); ImageDraw.Draw(left).rectangle((0, 0, cx - gap, S), fill=255)
-    right = Image.new("L", (S, S), 0); ImageDraw.Draw(right).rectangle((cx + gap, 0, S, S), fill=255)
-    from PIL import ImageChops
-    out.paste(Image.new("RGBA", (S, S), WHITE), (0, 0), ImageChops.multiply(vmask, left))
-    # gold arm sits slightly lower = forward motion
-    rm = ImageChops.multiply(vmask, right); rm = ImageChops.offset(rm, 0, int(S * .035))
-    out.paste(Image.new("RGBA", (S, S), GOLD), (0, 0), ImageChops.multiply(rm, mask))
-    # thin underline bar = broadcast horizon
-    ImageDraw.Draw(out).rectangle((S * .34, S * .865, S * .66, S * .882), fill=WHITE)
-    return out.resize((s, s), Image.LANCZOS)
+    """Square VNN icon, s x s px."""
+    return _master("icon").resize((int(s), int(s)), Image.LANCZOS)
 
-def _f(name, size):
-    return ImageFont.truetype(os.path.join(HERE, "fonts", name), size, layout_engine=ImageFont.Layout.RAQM)
+def bug(h):
+    """Corner bug  [VNN][KANNADA], height h px."""
+    return _h(_master(f"bug_{EDITION}"), h)
 
-def wordmark(h, kn=True, kn_text="ವಿಜಯ್ ನ್ಯೂಸ್"):
-    """'VIJAY' + red 'NEWS' block, optional Kannada line. h = cap height-ish in px."""
-    fz = int(h * 1.35); f = _f("inter-latin-800-normal.ttf", fz)
-    w1 = f.getlength("VIJAY"); w2 = f.getlength("NEWS")
-    pad = int(fz * .22); gap = int(fz * .18)
-    W = int(w1 + gap + w2 + pad * 2) + 4; Hh = int(fz * 1.05) + (int(fz * .62) if kn else 0)
-    im = Image.new("RGBA", (W, Hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    base = int(fz * .88)
-    d.text((0, base), "VIJAY", font=f, fill=WHITE, anchor="ls")
-    x2 = w1 + gap
-    d.rounded_rectangle((x2, base - fz * .80, x2 + w2 + pad * 2, base + fz * .12), int(fz * .12), fill=RED_A)
-    d.text((x2 + pad, base), "NEWS", font=f, fill=WHITE, anchor="ls")
-    if kn:
-        fk = _f("NotoSansKannada-700.ttf", int(fz * .40))
-        d.text((2, base + fz * .58), kn_text, font=fk, fill=GOLD, anchor="ls")
-    return im
+def full(h, dark=True, edition=True):
+    """Slate lockup with VIJAY NEWS NETWORK underneath, height h px (dark=True: white text for dark backgrounds)."""
+    n = f"full_{EDITION}_{'dark' if dark else 'light'}" if edition else f"full_{'dark' if dark else 'light'}"
+    return _h(_master(n), h)
+
+def wordmark(h, kn=True, kn_text=None):
+    """Old API. h = the old cap height; the old wordmark was ~1.42*h tall – the new one keeps that height so
+    layouts do not move. kn=True -> bug with edition, kn=False -> VNN block only."""
+    return _h(_master(f"bug_{EDITION}" if kn else "primary"), h * 1.42)
 
 def lockup(mark_size):
-    m = mark(mark_size); wm = wordmark(int(mark_size * .38))
-    gap = int(mark_size * .22)
-    im = Image.new("RGBA", (m.width + gap + wm.width, max(m.height, wm.height)), (0, 0, 0, 0))
-    im.alpha_composite(m, (0, (im.height - m.height) // 2)); im.alpha_composite(wm, (m.width + gap, (im.height - wm.height) // 2 + int(mark_size * .06)))
-    return im
+    return full(mark_size)
 
 if __name__ == "__main__":
-    sheet = Image.new("RGBA", (1600, 900), (8, 18, 44, 255))
-    sheet.alpha_composite(mark(360), (80, 80))
-    sheet.alpha_composite(lockup(180), (560, 150))
-    sheet.alpha_composite(lockup(90), (560, 420))
-    light = Image.new("RGBA", (1600, 330), (245, 246, 250, 255)); light.alpha_composite(mark(200), (80, 60))
-    wm = wordmark(70); light.alpha_composite(wm, (330, 100))
-    sheet.alpha_composite(light, (0, 570))
+    os.makedirs("chk", exist_ok=True)
+    sheet = Image.new("RGBA", (1600, 900), (14, 15, 18, 255))
+    sheet.alpha_composite(mark(300), (60, 60)); sheet.alpha_composite(full(260), (420, 80))
+    sheet.alpha_composite(bug(64), (60, 420)); sheet.alpha_composite(wordmark(30), (60, 520)); sheet.alpha_composite(wordmark(46, kn=False), (60, 600))
+    light = Image.new("RGBA", (1600, 230), (244, 244, 242, 255)); light.alpha_composite(full(180, dark=False), (60, 25))
+    sheet.alpha_composite(light, (0, 670))
     sheet.convert("RGB").save("chk/logo_sheet.png")

@@ -1,4 +1,4 @@
-# Vijay News Kannada – edition task (morning 06:01 / evening 17:01 IST)
+# VNN Kannada (formerly Vijay News Kannada) – edition task (morning 06:01 / evening 17:01 IST)
 
 Since 29 Nov 2026 the Kannada channel (@VijayNewsKannada, owner Vijay) is rendered by GitHub Actions; the live stream (since 29 Nov 17:08 from the Mac's GO_LIVE_CLOUD.command with the clock, later the Oracle A1 server) plays the release `kannada-live`. Never write to the Mac, never wait for the Mac's live.log. **A new render goes to release `kannada-qc` and reaches air only via the "Kannada promote to live" workflow after QC (step 6).** Work unattended; ask no questions.
 
@@ -18,10 +18,10 @@ WebSearch/WebFetch the day's news; confirm every fact in ≥2 reliable sources; 
 ## 4. Write `kannada/bulletin.json`
 Structure (UTF-8 JSON):
 ```
-{ "channel": "ವಿಜಯ್ ನ್ಯೂಸ್", "channel_en": "VIJAY NEWS", "byline": "A Vijaymelpal Production",
+{ "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ", "channel_en": "VNN", "byline": "A Vijaymelpal Production",
   "date_kn": "<Kannada month> <day>, <year> | <Kannada weekday>",
-  "intro": "<greeting>, ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
-  "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ವಿಜಯ್ ನ್ಯೂಸ್ ನೋಡುತ್ತಿರಿ. ನಮಸ್ಕಾರ.",
+  "intro": "<greeting>, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
+  "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
   "stories": [ { "section", "tag", "place", "headline" (≤45 chars, on screen), "headline_spoken" (one complete spoken sentence, numbers as words),
                 "stat" (≤5 chars), "stat_label", "icon", "facts" [3], "source" (our record only – never shown or spoken),
                 "body" (spoken script, numbers/dates as words), "shots" [ {"line": "<first 3–5 words of the sentence, verbatim from body>",
@@ -55,4 +55,4 @@ Also save a copy as `kannada/archive/bulletin_<YYYYMMDD>_am.json` (morning) or `
 5. **Only when everything passes**: `gh workflow run "Kannada promote to live" -R jpjaytheertha-hash/vijay-news-server -f qc="<what you checked>"`, wait for it to succeed, then after ~5 min open youtube.com/@VijayNewsKannada/live: isLiveNow true, the live frame shows the new edition AND the LIVE | date | time IST strip. If QC never passes, do NOT promote – the previous edition stays on air; say so in the notification.
 
 ## NOTIFY
-One PushNotification (load with ToolSearch): "Vijay News Kannada <morning/6 PM> edition: <3 headline keywords> — on air ✓ (<voice>, <n> stories, <min> min, QC fixes <n>) · X: <n> stories" or "— NOT on air: <exact reason>".
+One PushNotification (load with ToolSearch): "VNN Kannada <morning/6 PM> edition: <3 headline keywords> — on air ✓ (<voice>, <n> stories, <min> min, QC fixes <n>) · X: <n> stories" or "— NOT on air: <exact reason>".

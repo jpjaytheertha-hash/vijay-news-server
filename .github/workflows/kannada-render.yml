@@ -32,7 +32,9 @@ jobs:
       TZ: Asia/Kolkata
       VN_TTS: auto
       GH_TOKEN: ${{ github.token }}
-      REL: kannada-live
+      # Any branch other than main renders into the test release vnn-test-kannada – never kannada-qc / kannada-live.
+      REL: ${{ github.ref == 'refs/heads/main' && 'kannada-live' || 'vnn-test-kannada' }}
+      QC_REL: ${{ github.ref == 'refs/heads/main' && 'kannada-qc' || 'vnn-test-kannada' }}
     steps:
       - uses: actions/checkout@v4
       - name: System packages
@@ -75,7 +77,7 @@ jobs:
           if n: json.dump(d, open(p, "w"), ensure_ascii=False, indent=1); print("picture paths fixed:", n)
           EOF
       - name: Release for the live files
-        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "Vijay News Kannada – live files" --notes "Newest Kannada bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Newest Kannada bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
       - name: Promo (when missing, when promo.py changed, or when asked)
         run: |
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
@@ -108,6 +110,6 @@ jobs:
           # Vijay, 29 Nov 17:13: "do not take it live without QC" – the new bulletin goes to the QC release
           # "kannada-qc" only. It reaches the live stream (release kannada-live) only when the
           # "Kannada promote to live" workflow is run after the frame + intro QC has passed.
-          gh release view kannada-qc > /dev/null 2>&1 || gh release create kannada-qc --title "Vijay News Kannada – waiting for QC" --notes "New render waiting for QC. NOT on air. Run the 'Kannada promote to live' workflow after QC passes." --latest=false
-          gh release upload kannada-qc bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          gh release view "$QC_REL" > /dev/null 2>&1 || gh release create "$QC_REL" --title "VNN Kannada – waiting for QC" --notes "New render waiting for QC. NOT on air. Run the 'Kannada promote to live' workflow after QC passes." --latest=false
+          gh release upload "$QC_REL" bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
           echo "### Rendered – waiting for QC (release kannada-qc, NOT on air yet)" >> $GITHUB_STEP_SUMMARY; cat status.txt >> $GITHUB_STEP_SUMMARY

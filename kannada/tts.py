@@ -101,14 +101,14 @@ def _join(parts):
 # same meaning with ವರ್ಣಿಸಲಾಗಿದೆ (clear and natural). Spoken text only – on-screen text is unchanged.
 # Vijay, 27 Nov 23:04: "ಮತ್ತು is again pronounced maTTu … rules to be followed strictly" – he chose: the voice says ಹಾಗೂ
 # wherever the script has ಮತ್ತು (guaranteed, no hard T). On-screen text keeps ಮತ್ತು. ಮತ್ತೆ ("again") is a different word – unchanged.
-SAY_INSTEAD = {"ಮತ್ತು": "ಹಾಗೂ", "ಬಣ್ಣಿಸಲಾಗಿದೆ": "ವರ್ಣಿಸಲಾಗಿದೆ", "ಬಣ್ಣಿಸಿದ್ದಾರೆ": "ವರ್ಣಿಸಿದ್ದಾರೆ", "ಬಣ್ಣಿಸಿದರು": "ವರ್ಣಿಸಿದರು", "ಬಣ್ಣಿಸಿದೆ": "ವರ್ಣಿಸಿದೆ"}
+SAY_INSTEAD = {"VNN": "ವಿಎನ್‌ಎನ್", "ಮತ್ತು": "ಹಾಗೂ", "ಬಣ್ಣಿಸಲಾಗಿದೆ": "ವರ್ಣಿಸಲಾಗಿದೆ", "ಬಣ್ಣಿಸಿದ್ದಾರೆ": "ವರ್ಣಿಸಿದ್ದಾರೆ", "ಬಣ್ಣಿಸಿದರು": "ವರ್ಣಿಸಿದರು", "ಬಣ್ಣಿಸಿದೆ": "ವರ್ಣಿಸಿದೆ"}
 # Vijay, 27 Nov: "the word FINAL should be pronounced as in English" – ಫ here is the English 'f', not 'ph'
 ENGLISH_F_HINT = (" English loanwords are said the way Indian TV anchors say them (Indian English, not American or British): ಫ಼ೈನಲ್ = 'fai-nal' with a clear 'f' and the 'nal' fully spoken, "
                   "ಸೆಮಿಫ಼ೈನಲ್ = 'semi-fainal' said as ONE word in one breath with no pause, ಕ್ವಾರ್ಟರ್‌ಫ಼ೈನಲ್ likewise one word "
                   "(never an aspirated 'ph'); likewise ಫುಟ್‌ಬಾಲ್ = 'football', ಫೋನ್ = 'phone', ಫೇಸ್‌ಬುಕ್ = 'Facebook', ಫಿಲ್ಮ್ = 'film'. Wherever a ಫ carries a dot (ಫ಼) it is the English 'f' sound (ಆಫ಼್ = 'off', ಫ಼್ರೀ = 'free', ಟ್ರೋಫ಼ಿ = 'trophy'). "
                   "Read ONLY the numbered/given text – never add a greeting, a sign-off or the channel name that is not in the text. "
-                  "If the text itself contains the channel's sign-off line, say it warmly like a TV anchor: 'Vijay News' as in English, then the "
-                  "Kannada verb with a long 'O', retroflex d, a light soft dental 'tti', no stress on the end.")   # e.g. {"ಮತ್ತು": "ಹಾಗೂ"} – Vijay chose to keep ಮತ್ತು with the corrected pronunciation hint (25 Nov)
+                  "The channel name ವಿಎನ್‌ಎನ್ is the three English letters V-N-N, said one by one like an international news network ('vee en en'), never as a word. "
+                  "If the text itself contains the channel's sign-off line, say it warmly like a TV anchor.")   # e.g. {"ಮತ್ತು": "ಹಾಗೂ"} – Vijay chose to keep ಮತ್ತು with the corrected pronunciation hint (25 Nov)
 
 # Vijay, 27 Nov: "the word FINAL should be pronounced as in English" (in every script: bulletin, promo, Shorts, both
 # voices) – English sports words are given to the voice in English letters, so neither voice says 'phainal'.
@@ -585,7 +585,7 @@ def trim_signoff(clips, sr=24000):
     o = mono(clips["outro"]); ps = [p for p in pauses(o) if p[0] > 0.5]
     if len(ps) < 2: return []
     a0, a1 = ps[-2][1], ps[-1][0]          # the line between the last two pauses = "Vijay News noduttiri"
-    if not 0.6 < a1 - a0 < 2.5: return []
+    if not 0.6 < a1 - a0 < 3.6: return []   # VNN sign-off "ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ" is a little longer
     n = 40; f = np.linspace(0, sr / 2, 257); m = lambda x: 2595 * np.log10(1 + x / 700); im = lambda y: 700 * (10 ** (y / 2595) - 1)
     pts = im(np.linspace(m(80), m(7600), n + 2)); FB = np.zeros((n, 257))
     for i in range(n):

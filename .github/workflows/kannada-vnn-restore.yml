@@ -1,0 +1,33 @@
+# ROLLBACK for the VNN rebrand – run ONLY when Vijay says "back up to old" (Vijay, 30 Nov 2026 12:00).
+# Puts the backed-up old "Vijay News" Kannada files back on air at once: copies every file of release
+# vijay-news-backup-kannada into kannada-live (the Oracle stream picks it up within ~3 min). The code rollback
+# (git revert of the VNN merge on main + the old Kannada task prompts) is done by Claude as in branding/vnn/ROLLBACK.md.
+name: Kannada – restore old Vijay News (rollback)
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type BACK TO VIJAY NEWS to confirm'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: kannada-promote
+  cancel-in-progress: false
+jobs:
+  restore:
+    if: github.event.inputs.confirm == 'BACK TO VIJAY NEWS'
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Put the old Vijay News files back on air
+        run: |
+          set -e
+          mkdir r && cd r
+          gh release download vijay-news-backup-kannada
+          test -s bulletin.mp4
+          { cat status.txt; echo "RESTORED from vijay-news-backup-kannada: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s status.txt
+          gh release upload kannada-live * --clobber
+          echo "### Old Vijay News Kannada back on air (files from vijay-news-backup-kannada)" >> $GITHUB_STEP_SUMMARY

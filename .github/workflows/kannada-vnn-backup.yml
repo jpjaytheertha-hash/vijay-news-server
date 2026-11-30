@@ -1,0 +1,43 @@
+# ROLLBACK SAFETY for the VNN rebrand (Vijay, 30 Nov 2026 12:00: "if anything goes wrong, we should be able to revert
+# back to vijay news as we had till yesterday. i will say back up to old, then do that").
+# Copies EVERY file of release kannada-live (the old "Vijay News" bulletin, promo, civic, AI promos, Shorts as on air
+# before VNN) into the release vijay-news-backup-kannada, tagged at the given pre-VNN commit of main. Copies only –
+# it never changes kannada-live or anything on air. Runs when branding/vnn/backup_request.txt changes on rebrand-vnn.
+name: Kannada – backup old Vijay News (pre-VNN)
+on:
+  push:
+    branches: [rebrand-vnn]
+    paths: ['branding/vnn/backup_request.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kannada-vnn-backup
+  cancel-in-progress: false
+jobs:
+  backup:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BK: vijay-news-backup-kannada
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: rebrand-vnn }
+      - name: Copy kannada-live into the backup release
+        run: |
+          set -e
+          SHA=$(awk '/^pre_vnn_main_commit:/{print $2}' branding/vnn/backup_request.txt)
+          test -n "$SHA"
+          if gh release view "$BK" > /dev/null 2>&1; then
+            echo "Backup release already exists – kept as it is (the FIRST backup is the true pre-VNN state)."; gh release view "$BK"; exit 0
+          fi
+          mkdir bk && cd bk
+          gh release download kannada-live
+          ls -la
+          head -3 status.txt
+          gh release create "$BK" --target "$SHA" --prerelease \
+            --title "BACKUP – Vijay News Kannada before the VNN rebrand" \
+            --notes "Rollback point (Vijay, 30 Nov 2026). Tag = main at $SHA, the last pre-VNN code. Files = exact copy of kannada-live as on air before VNN. Restore: branding/vnn/ROLLBACK.md (workflow 'Kannada – restore old Vijay News'). Never deleted; never on air by itself." \
+            *
+          echo "### Backup made: release $BK at $SHA" >> $GITHUB_STEP_SUMMARY; ls >> $GITHUB_STEP_SUMMARY
