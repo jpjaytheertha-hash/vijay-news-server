@@ -2,869 +2,1216 @@
  "channel": "VNN English",
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
- "date_en": "Monday, 30 November 2026",
+ "date_en": "Tuesday, 1 December 2026",
  "intro": "Hello and welcome to VNN English. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [
   {
    "tag": "BREAKING",
    "section": "Breaking News",
-   "place": "New Delhi",
-   "headline": "India's economy grows 7.9% in July-September quarter",
-   "headline_spoken": "India's economy has grown by seven point nine percent in the July to September quarter, faster than expected.",
-   "stat": "7.9%",
-   "stat_label": "GDP growth, July-September",
-   "icon": "globe",
-   "facts": [
-    "Real GDP grows 7.9% in the second quarter",
-    "Growth up from 7.8% in the April-June quarter",
-    "Manufacturing grows 9.3%, construction 9.8%"
-   ],
-   "sources_checked": "PIB India (X), MoSPI / GoIStats (X), Narendra Modi (X), DD News (PIB), Hindustan Times, Business Standard",
-   "body": "India's economy grew by seven point nine percent in the July to September quarter, beating most economists' estimates. Growth picked up from seven point eight percent in the previous quarter, and was well above the Reserve Bank of India's estimate of seven point two percent. Prime Minister Narendra Modi called the figures momentous, saying India remains a global bright spot and that reforms will continue. Factories and construction led the way, with manufacturing growing more than nine percent. Farm growth slowed to about two percent, as poor weather cut foodgrain output. Investment rose more than ten percent, and household spending grew seven point one percent, a sign of steady demand.",
-   "image_query": "indian factory workers manufacturing",
-   "image_queries": [
-    "indian factory workers manufacturing",
-    "indian construction site workers"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "India's economy grew by seven",
-     "image": "https://pbs.twimg.com/media/HYYIyWPa0AAmEZa?format=jpg&name=large",
-     "credit": "MoSPI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Growth picked up from",
-     "image": "https://pbs.twimg.com/media/HYYIh8magAAhF4P?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
-    },
-    {
-     "line": "Prime Minister Narendra Modi called",
-     "image": "https://pbs.twimg.com/media/HYXQPyGakAAmomN?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "Factories and construction led",
-     "image": "https://pbs.twimg.com/media/HYYIky1agAAuVE5?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
-    },
-    {
-     "line": "Farm growth slowed to",
-     "query": "indian farmers paddy field harvest",
-     "need": [
-      "farmer",
-      "field"
-     ]
-    },
-    {
-     "line": "Investment rose more than",
-     "query": "indian shoppers busy market street",
-     "need": [
-      "market",
-      "shopping"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "BREAKING",
-   "section": "Breaking News",
-   "place": "New Delhi",
-   "headline": "Lok Sabha debates delimitation bills amid Opposition protests",
-   "headline_spoken": "The Lok Sabha has taken up the delimitation and women's quota bills, amid loud Opposition protests, with a vote due after a long debate.",
+   "place": "New Delhi, Delhi",
+   "headline": "Lok Sabha votes today on women's quota and seat expansion",
+   "headline_spoken": "The Lok Sabha votes today on the bills that tie women's reservation to a bigger, redrawn Parliament.",
    "stat": "850",
-   "stat_label": "proposed Lok Sabha seats",
+   "stat_label": "Proposed max Lok Sabha seats",
    "icon": "globe",
    "facts": [
-    "Law Minister Meghwal introduces the delimitation bills",
-    "Lok Sabha could grow to as many as 850 seats",
-    "Lok Sabha to vote after a debate of over 14 hours"
+    "Voting in the Lok Sabha is set for 4 pm today",
+    "The House sat well past midnight debating the bills",
+    "Every state's seat count would rise by a uniform 50%"
    ],
-   "body": "Prime Minister Narendra Modi has appealed to MPs of every party to back one-third reservation for women in the Lok Sabha and state assemblies. On the first day of Parliament's special sitting, Law Minister Arjun Ram Meghwal introduced the revised delimitation bill and the constitutional amendment, amid loud Opposition protests. The plan would let the Lok Sabha grow to as many as eight hundred and fifty seats, and the House will vote on it after a debate of more than fourteen hours. Congress MP K C Venugopal called it an attack on the soul of the country. Home Minister Amit Shah replied that the amendment becomes law only if more than half the state assemblies approve it, and that quotas for Scheduled Castes and Scheduled Tribes stay protected.",
-   "sources_checked": "Sansad TV (X), ANI, NewsDrum (PTI), ETV Bharat live blog, The Hans India, Asianet Newsable, The Open Press (13:47 IST), ETV Bharat live blog (Business Advisory Committee: debate then vote)",
-   "image_query": "indian parliament building",
+   "body": "The Lok Sabha will vote today on bills that link one-third reservation for women to a fresh redrawing of constituencies. The vote is set for four in the afternoon, after members debated late into last night. The Constitution amendment would raise the maximum strength of the Lok Sabha to eight hundred and fifty. Home Minister Amit Shah said the bill is constitutional and the delimitation body will be independent. Congress leader Gaurav Gogoi questioned redrawing seats before the census is complete. The amendment needs a two-thirds majority of members present and voting.",
+   "sources_checked": "The Tribune https://www.tribuneindia.com/news/india/parliament-special-session-govt-opposition-spar-over-delimitation-rahul-takes-swipe-at-dmk-ncp-sp/ ; ANI https://aninews.in/news/national/general-news/lok-sabha-allots-16-hours-for-discussion-on-delimitation-bill-voting-scheduled-for-tuesday-4-pm20261130103340/ ; India TV https://www.indiatvnews.com/news/india/lok-sabha-allots-16-hours-for-delimitation-bill-discussion-voting-scheduled-for-tuesday-at-4-pm-2026-11-30-1060716 ; Indian Republic (midnight sitting) https://www.indianrepublic.in/2026/12/lok-sabha-delimitation-bills-midnight-debate-vote-132nd-amendment.html ; delimitation.in bill tracker https://delimitation.in/bills/132nd-amendment/",
+   "image_query": "indian parliament building new delhi",
    "image_queries": [
-    "indian parliament building",
-    "indian voters queue"
+    "indian parliament building new delhi",
+    "indian voters queue polling booth"
    ],
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi has appealed",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
-     "credit": "Mann Ki Baat, PMO (X)",
-     "textimg": true
-    },
-    {
-     "line": "On the first day of Parliament's",
      "image": "https://video.twimg.com/amplify_video/2127305063056228352/vid/avc1/1920x1080/uN1fHwLCz_XfpafS.mp4",
-     "credit": "Sansad TV (X)",
+     "credit": "Sansad TV (X) • File video",
      "textimg": true,
-     "start": 1.0
+     "start": 1.0,
+     "line": "The Lok Sabha will vote"
     },
     {
-     "line": "The plan would let",
-     "image": "https://pbs.twimg.com/media/HYOfL5fb0AA0Boh?format=jpg&name=large",
-     "credit": "Sansad TV (X)",
-     "textimg": true
+     "query": "indian parliament building new delhi",
+     "need": [
+      "parliament",
+      "india"
+     ],
+     "line": "The vote is set for"
     },
     {
-     "line": "Congress MP K C Venugopal",
-     "image": "https://pbs.twimg.com/media/HYWmoieaMAAQRz5?format=jpg&name=large",
-     "credit": "Sansad TV (X)",
-     "textimg": true
+     "query": "indian voters queue polling booth",
+     "need": [
+      "voters",
+      "india"
+     ],
+     "line": "The Constitution amendment would raise"
     },
     {
-     "line": "Home Minister Amit Shah replied",
      "image": "https://video.twimg.com/amplify_video/2127303470596472832/vid/avc1/1920x1080/uxR5lCvWNSqXHrMK.mp4",
-     "credit": "Sansad TV (X)",
+     "credit": "Sansad TV (X) • File video",
      "textimg": true,
-     "start": 1.0
+     "start": 1.0,
+     "line": "Home Minister Amit Shah said"
+    },
+    {
+     "query": "indian parliament building evening",
+     "need": [
+      "parliament",
+      "building"
+     ],
+     "line": "Congress leader Gaurav Gogoi questioned"
+    },
+    {
+     "query": "indian women voters ink finger",
+     "need": [
+      "women",
+      "vote"
+     ],
+     "line": "The amendment needs a two-thirds"
     }
    ]
   },
   {
    "tag": "NATIONAL",
    "section": "National News",
-   "place": "New Delhi",
-   "headline": "PM Modi lunches with women MPs at Parliament canteen",
-   "headline_spoken": "Prime Minister Narendra Modi has had lunch with women MPs from across parties, as the Lok Sabha debated the women's quota bills.",
-   "stat": "25",
-   "stat_label": "women MPs at the lunch",
+   "place": "New Delhi, Delhi",
+   "headline": "SC orders banks to free frozen cyber fraud funds in 48 hours",
+   "headline_spoken": "The Supreme Court has told banks to return frozen cyber fraud money to victims within forty-eight hours of a refund order.",
+   "stat": "48 HRS",
+   "stat_label": "Deadline to release frozen funds",
    "icon": "pin",
    "facts": [
-    "PM Modi lunches with women MPs in Parliament",
-    "Women MPs from several parties join the lunch",
-    "Lok Sabha debates one-third seats for women"
+    "The order came in the court's digital arrest scams case",
+    "Delays are allowed only with written, specific reasons",
+    "RBI asked to consider tougher bank-liability safeguards"
    ],
-   "sources_checked": "Narendra Modi (X), The Tribune, Deccan Herald, Business Standard",
-   "body": "Prime Minister Narendra Modi had lunch with women MPs from across parties at the Parliament House canteen, as the Lok Sabha debated the delimitation and women's reservation bills. Around twenty-five women MPs joined him at the table. Shiromani Akali Dal MP Harsimrat Kaur Badal and the DMK's Kanimozhi sat beside him, and Supriya Sule of the NCP Sharad Pawar party was also there. The Prime Minister later wrote that the menu had good food, great conversations and plenty of excitement about more women in the legislatures. The bills would reserve one-third of the seats in the Lok Sabha and state assemblies for women.",
-   "image_query": "indian women parliament members",
+   "body": "The Supreme Court has told banks to release money frozen in cyber fraud cases within forty-eight hours of a refund order. A bench of Justices Joymalya Bagchi and V Mohana gave the direction while hearing its case on digital arrest scams. Banks can delay only for specific reasons recorded in writing. The court asked the Reserve Bank of India to consider tightening its proposed rules on bank liability. Attorney General R Venkataramani said the central bank is seeking comments on its draft changes. The bench also flagged the continued use of mule accounts by fraudsters.",
+   "sources_checked": "Free Press Journal https://www.freepressjournal.in/india/supreme-court-directs-banks-to-release-frozen-cyber-fraud-funds-within-48-hours-of-refund-orders ; Deccan Herald (PTI) https://www.deccanherald.com/india/digital-arrest-scam-banks-must-release-frozen-funds-to-victims-within-48-hours-of-refund-orders-says-sc-4236848 ; DT Next https://www.dtnext.in/news/national/digital-fraud-sc-says-banks-must-release-frozen-funds-to-victims-within-48-hours-of-refund-orders ; India Legal https://indialegallive.com/constitutional-law-news/courts-news/supreme-court-directs-banks-to-release-frozen-cyber-fraud-funds-to-victims-within-48-hours-of-refund-orders/",
+   "image_query": "supreme court india building",
    "image_queries": [
-    "indian women parliament members",
-    "indian parliament building"
+    "supreme court india building",
+    "supreme court india judges bench"
    ],
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi had lunch",
-     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
-     "credit": "Narendra Modi (X)",
-     "start": 8.0
-    },
-    {
-     "line": "Around twenty-five women MPs",
-     "image": "https://pbs.twimg.com/media/HYXLIgOa0AAbnnD?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "Shiromani Akali Dal MP",
-     "image": "https://pbs.twimg.com/media/HYXLIgIa0AAy9cB?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "The Prime Minister later wrote",
-     "image": "https://pbs.twimg.com/media/HYXQOJwaQAA25JG?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "The bills would reserve",
-     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
-     "credit": "Narendra Modi (X)",
-     "start": 28.0
-    }
-   ]
-  },
-  {
-   "tag": "NATIONAL",
-   "section": "National News",
-   "place": "New Delhi",
-   "headline": "Supreme Court refuses to stay six-stanza Vande Mataram order",
-   "headline_spoken": "The Supreme Court has refused to put on hold the Centre's order on singing all six stanzas of Vande Mataram.",
-   "stat": "6",
-   "stat_label": "stanzas in the order",
-   "icon": "pin",
-   "facts": [
-    "No interim stay on the Centre's six-stanza order",
-    "Court says the Centre must first file its reply",
-    "Petitions say four verses go against secularism"
-   ],
-   "body": "The Supreme Court has refused to stay the Centre's order on singing all six stanzas of the national song, Vande Mataram. A bench of Justices Joymalya Bagchi and V Mohana said interim relief cannot be given at this stage. The petitioners, including Carnatic singer T M Krishna, argue that the last four verses go against the secular character of the country. The court said the order must be read in line with the law it has already laid down. It said whether any fundamental right is hit can be decided only after the Centre files its reply and the case is heard in full.",
-   "sources_checked": "Deccan Herald (PTI), LiveLaw, Siasat (PTI), Kashmir Observer",
-   "image_query": "supreme court of india building",
-   "image_queries": [
-    "supreme court of india building",
-    "judge gavel court"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "The Supreme Court has refused",
-     "image": "https://video.twimg.com/amplify_video/2118940307719073792/vid/avc1/720x1280/XBts9FvqlTgvqv5G.mp4",
-     "credit": "Ministry of Culture (X) • File video"
-    },
-    {
-     "line": "A bench of Justices",
-     "query": "scales of justice statue",
+     "query": "supreme court india building",
      "need": [
-      "justice",
-      "scales"
-     ]
+      "court",
+      "india"
+     ],
+     "line": "The Supreme Court has told"
     },
     {
-     "line": "The petitioners, including Carnatic",
-     "query": "judge gavel wooden",
+     "query": "supreme court india judges bench",
      "need": [
-      "gavel",
+      "court",
       "judge"
-     ]
+     ],
+     "line": "A bench of Justices Joymalya"
     },
     {
-     "line": "The court said the",
-     "query": "law books gavel",
+     "query": "indian bank branch customers counter",
      "need": [
-      "law",
-      "gavel",
-      "books"
-     ]
+      "bank",
+      "customer"
+     ],
+     "line": "Banks can delay only for"
     },
     {
-     "line": "It said whether any",
-     "query": "scales of justice gavel",
+     "query": "indian rupee notes bank cash",
      "need": [
-      "justice",
-      "scales",
-      "gavel"
-     ]
+      "rupee",
+      "money"
+     ],
+     "line": "The court asked the Reserve"
+    },
+    {
+     "query": "indian man smartphone online banking",
+     "need": [
+      "smartphone",
+      "banking"
+     ],
+     "line": "Attorney General R Venkataramani said"
+    },
+    {
+     "query": "hacker laptop cyber fraud screen",
+     "need": [
+      "hacker",
+      "laptop"
+     ],
+     "line": "The bench also flagged the"
     }
-   ]
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Supreme Court shown from the official institution library (MIB / Sansad TV)."
   },
   {
-   "section": "National News",
    "tag": "NATIONAL",
-   "place": "New Delhi",
-   "headline": "Rajnath Singh hails DRDO reforms at directors' meet",
-   "headline_spoken": "Defence Minister Rajnath Singh has praised reforms at the Defence Research and Development Organisation, at its directors' conference in New Delhi.",
-   "stat": "42nd",
-   "stat_label": "DRDO Directors' Conference",
-   "icon": "pin",
+   "section": "National News",
+   "place": "New Delhi, Delhi",
+   "headline": "India marks World AIDS Day, 10 states hit HIV targets",
+   "headline_spoken": "India marks World AIDS Day today, honouring ten states that have met global HIV targets.",
+   "stat": "250",
+   "stat_label": "Districts meeting 95-95-95 goal",
+   "icon": "calendar",
    "facts": [
-    "Scientists get more financial powers to cut delays",
-    "DRDO technologies handed over to Indian industry",
-    "Two-day DRDO meet charts the defence tech roadmap"
+    "Ten states have met all three 95-95-95 benchmarks",
+    "The targets cover testing, treatment and viral suppression",
+    "This year's theme is Ending AIDS Starts with Access"
    ],
-   "sources_checked": "RMO India / DefenceMinIndia (X, speech posts 30 Nov), Rajnath Singh (X), DRDO (X), News On AIR",
-   "body": "Defence Minister Rajnath Singh says the Defence Research and Development Organisation has done remarkable work on reforms in the last two to three years. Speaking at its forty-second Directors' Conference in New Delhi, he recalled setting up a review committee to push structural and procedural changes. He said giving scientists more financial powers will speed up decisions, cut needless delays and help research projects finish on time. Many technologies developed by the organisation have also been handed to Indian defence companies, a step he called a landmark for self-reliance. The two-day meeting of laboratory directors is charting the technology roadmap for the armed forces.",
-   "image_query": "indian defence scientists laboratory",
+   "body": "India marks World AIDS Day today with a national event in New Delhi. Union Minister of State for Health Anupriya Patel will lead the observance. It is organised by the National AIDS Control Organisation. Ten states and two hundred and fifty districts will be honoured for reaching the global ninety-five, ninety-five, ninety-five targets. Those goals measure how many people with HIV know their status, get treatment and keep the virus suppressed. The health ministry said several other states are making steady progress. This year's theme is Ending AIDS Starts with Access.",
+   "sources_checked": "DD News https://ddnews.gov.in/en/anupriya-patel-to-lead-world-aids-day-2026-observance-as-10-states-250-districts-achieve-95-95-95-targets/ ; Daijiworld (IANS) https://daijiworld.com/news/newsDisplay?newsID=1336734 ; IBTimes India https://www.ibtimes.co.in/world-aids-day-2026-govt-recognise-states-districts-progress-hiv-control-908802",
+   "image_query": "red ribbon aids awareness day",
    "image_queries": [
-    "indian defence scientists laboratory",
-    "missile launch test"
+    "red ribbon aids awareness day",
+    "indian doctor hospital patient consultation"
    ],
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "Defence Minister Rajnath Singh says",
-     "image": "https://pbs.twimg.com/media/HYSVrWbbYAAbmMw?format=jpg&name=large",
-     "credit": "Rajnath Singh (X) • File photo"
+     "query": "red ribbon aids awareness day",
+     "need": [
+      "ribbon",
+      "aids"
+     ],
+     "line": "India marks World AIDS Day"
     },
     {
-     "line": "Speaking at its forty-second",
-     "query": "conference hall delegates meeting india",
+     "query": "indian doctor hospital patient consultation",
      "need": [
-      "conference",
-      "meeting",
-      "hall"
-     ]
+      "doctor",
+      "hospital"
+     ],
+     "line": "Union Minister of State for"
     },
     {
-     "line": "He said giving scientists",
-     "query": "scientist laboratory research computer",
+     "query": "indian health workers clinic meeting",
      "need": [
-      "scientist",
+      "health",
+      "clinic"
+     ],
+     "line": "It is organised by the"
+    },
+    {
+     "query": "blood test laboratory sample hiv",
+     "need": [
+      "blood",
       "laboratory"
-     ]
+     ],
+     "line": "Ten states and two hundred"
     },
     {
-     "line": "Many technologies developed by",
-     "query": "missile launch test rocket",
+     "query": "doctor prescribing medicine tablets patient",
      "need": [
-      "missile",
-      "launch"
-     ]
+      "medicine",
+      "doctor"
+     ],
+     "line": "Those goals measure how many"
     },
     {
-     "line": "The two-day meeting of",
-     "image": "https://pbs.twimg.com/media/HYSVrWVaUAA1yev?format=jpg&name=large",
-     "credit": "Rajnath Singh (X) • File photo"
+     "query": "indian nurse hospital ward patients",
+     "need": [
+      "nurse",
+      "hospital"
+     ],
+     "line": "The health ministry said several"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; PIB_India, MoHFW_INDIA and NACO_India posts for today not reachable; stock used."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Kohima, Nagaland",
+   "headline": "President Murmu opens 27th Hornbill Festival in Nagaland",
+   "headline_spoken": "President Droupadi Murmu opens the twenty-seventh Hornbill Festival in Nagaland today.",
+   "stat": "10",
+   "stat_label": "Days of the Hornbill Festival",
+   "icon": "calendar",
+   "facts": [
+    "The festival is held at Naga Heritage Village, Kisama",
+    "It runs until 10 December with 300-plus events",
+    "Opening day is also Nagaland's Statehood Day"
+   ],
+   "body": "President Droupadi Murmu will open the twenty-seventh Hornbill Festival in Nagaland today. The ten-day celebration is held at the Naga Heritage Village in Kisama, near Kohima. It showcases the dance, food, crafts and traditions of the state's major tribes. Several countries and one partner state from the Northeast are expected to take part. The opening also falls on Nagaland's Statehood Day. The President arrived in Dimapur earlier and was received by Governor Nand Kishore Yadav and Chief Minister Neiphiu Rio.",
+   "sources_checked": "Nagaland Tribune https://nagalandtribune.in/president-murmu-to-grace-27th-hornbill-festival-inauguration-on-december-1-kohima/ ; DD News https://ddnews.gov.in/en/nagaland-gears-up-for-27th-edition-of-iconic-hornbill-festival/ ; Nation Press (IANS) https://www.nationpress.com/national/murmu-in-nagaland-to-open-hornbill-festival ; Eastern Mirror https://www.easternmirrornagaland.com/president-droupadi-murmu-to-inaugurate-hornbill-festival-on-december-1",
+   "image_query": "naga tribal dance festival nagaland",
+   "image_queries": [
+    "naga tribal dance festival nagaland",
+    "tribal handicrafts bamboo weaving india"
+   ],
+   "place_query": "Kohima Nagaland",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X) • File photo",
+     "line": "President Droupadi Murmu will open"
+    },
+    {
+     "query": "naga tribal dance festival nagaland",
+     "need": [
+      "dance",
+      "tribal"
+     ],
+     "line": "The ten-day celebration is held"
+    },
+    {
+     "query": "tribal handicrafts bamboo weaving india",
+     "need": [
+      "craft",
+      "bamboo"
+     ],
+     "line": "It showcases the dance, food,"
+    },
+    {
+     "query": "tribal dancers traditional costume festival",
+     "need": [
+      "dancers",
+      "traditional"
+     ],
+     "line": "Several countries and one partner"
+    },
+    {
+     "query": "nagaland hills village kohima",
+     "need": [
+      "hills",
+      "village"
+     ],
+     "line": "The opening also falls on"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
+     "credit": "President of India (X) • File photo",
+     "line": "The President arrived in Dimapur"
     }
    ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Kolkata, West Bengal",
+   "headline": "SC keeps Kolkata civic polls on hold, wants HC verdict soon",
+   "headline_spoken": "The Supreme Court has kept Kolkata's civic polls on hold and asked the High Court to settle the ward dispute within six weeks.",
+   "stat": "209",
+   "stat_label": "Proposed Kolkata civic wards",
+   "icon": "pin",
+   "facts": [
+    "Wards would rise from 144 to 209 under the new map",
+    "A Calcutta HC division bench will now hear the case",
+    "No poll notification until the High Court decides"
+   ],
+   "body": "The Supreme Court has barred the West Bengal State Election Commission from notifying Kolkata's civic elections for now. The dispute is over a new ward map that raises the number of wards from one hundred and forty-four to two hundred and nine. The court moved the challenge to a division bench of the Calcutta High Court. It asked the High Court to decide the case, preferably within six weeks. The bench said it was not giving any view on the merits. Polls for the Kolkata Municipal Corporation will stay on hold until then.",
+   "sources_checked": "The Pioneer (PTI) https://dailypioneer.com/india/sc-directs-calcutta-hc-to-resolve-kolkata-ward-delimitation-row-in-6-weeks ; Millennium Post https://www.millenniumpost.in/bengal/supreme-court-shifts-kmc-delimitation-case-to-calcutta-hc-division-bench-685172 ; India Legal https://indialegallive.com/constitutional-law-news/courts-news/supreme-court-bars-bengal-election-commission-from-notifying-kolkata-civic-polls-asks-calcutta-high-court-to-decide-delimitation-challenge-within-six-weeks/",
+   "image_query": "supreme court india building",
+   "image_queries": [
+    "supreme court india building",
+    "kolkata city street traffic"
+   ],
+   "place_query": "Kolkata howrah bridge",
+   "shots": [
+    {
+     "query": "supreme court india building",
+     "need": [
+      "court",
+      "india"
+     ],
+     "line": "The Supreme Court has barred"
+    },
+    {
+     "query": "kolkata city street traffic",
+     "need": [
+      "kolkata",
+      "street"
+     ],
+     "line": "The dispute is over a"
+    },
+    {
+     "query": "calcutta high court building kolkata",
+     "need": [
+      "court",
+      "kolkata"
+     ],
+     "line": "The court moved the challenge"
+    },
+    {
+     "query": "indian court gavel judge justice",
+     "need": [
+      "gavel",
+      "justice"
+     ],
+     "line": "It asked the High Court"
+    },
+    {
+     "query": "supreme court india judges bench",
+     "need": [
+      "court",
+      "judge"
+     ],
+     "line": "The bench said it was"
+    },
+    {
+     "query": "indian voters queue polling booth",
+     "need": [
+      "voters",
+      "india"
+     ],
+     "line": "Polls for the Kolkata Municipal"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Supreme Court from the official institution library; Calcutta High Court and SEC West Bengal handles not reachable."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi, Delhi",
+   "headline": "Delhi logs its cleanest November air since 2015",
+   "headline_spoken": "Delhi has recorded its cleanest November air in more than a decade, though pollution stayed in the poor range.",
+   "stat": "299",
+   "stat_label": "Delhi's average AQI in November",
+   "icon": "thermo",
+   "facts": [
+    "The monthly average still sits in the poor category",
+    "The index read 286 early on the last day of the month",
+    "Pollution board data shows the lowest November since 2015"
+   ],
+   "body": "Delhi has just ended its cleanest November in more than a decade. Data from the Central Pollution Control Board puts the average air quality index for the month at two hundred and ninety-nine. That is the best figure for the month since two thousand and fifteen. Officials credit fewer farm fires and better winds for the change. But the reading is still in the poor category, so the air remains unhealthy, especially for children and older people. Doctors advise masks and less outdoor exercise on smoggy mornings.",
+   "sources_checked": "Outlook https://www.outlookindia.com/national/delhi-records-cleanest-november-since-2015-aqi-still-poor-at-286 ; AIR News https://www.airnews.in/articles/77b3cdee0b-delhi-november-aqi-drops-15-5-to-299-marking-cleanest-air-since-2015 ; Nature World News https://www.natureworldnews.com/articles/74149/20261130/delhi-course-its-cleanest-november-since-2015-no-day-severe-air.htm",
+   "image_query": "delhi smog india gate haze",
+   "image_queries": [
+    "delhi smog india gate haze",
+    "air quality monitor pollution city"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "query": "delhi smog india gate haze",
+     "need": [
+      "smog",
+      "delhi"
+     ],
+     "line": "Delhi has just ended its"
+    },
+    {
+     "query": "air quality monitor pollution city",
+     "need": [
+      "pollution",
+      "air"
+     ],
+     "line": "Data from the Central Pollution"
+    },
+    {
+     "query": "new delhi skyline blue sky",
+     "need": [
+      "delhi",
+      "sky"
+     ],
+     "line": "That is the best figure"
+    },
+    {
+     "query": "farmers field stubble burning india",
+     "need": [
+      "field",
+      "burning"
+     ],
+     "line": "Officials credit fewer farm fires"
+    },
+    {
+     "query": "indian city traffic smog haze",
+     "need": [
+      "traffic",
+      "smog"
+     ],
+     "line": "But the reading is still"
+    },
+    {
+     "query": "indian man wearing mask pollution",
+     "need": [
+      "mask",
+      "pollution"
+     ],
+     "line": "Doctors advise masks and less"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; CPCB and IMD posts not reachable; stock used."
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "Bhopal, Madhya Pradesh",
+   "headline": "MP to rebuild all run-down govt schools within two years",
+   "headline_spoken": "Madhya Pradesh says it will renovate all its run-down government schools within two years.",
+   "stat": "323CR",
+   "stat_label": "Uniform aid sent (rupees)",
+   "icon": "pin",
+   "facts": [
+    "About 53.81 lakh pupils in Classes 1 to 8 got the aid",
+    "Each student received 600 rupees for uniforms",
+    "Over 19.4 lakh girls got 58.2 crore for hygiene kits"
+   ],
+   "body": "Madhya Pradesh Chief Minister Mohan Yadav says every dilapidated government school in the state will be renovated within two years. He made the announcement at an event in Bhopal. The state also transferred three hundred and twenty-three crore rupees for school uniforms. About fifty-three lakh students in classes one to eight received six hundred rupees each. More than nineteen lakh girls got funds for sanitary napkins. The Chief Minister also laid the foundation stone for a new teacher training institute.",
+   "sources_checked": "Free Press Journal https://www.freepressjournal.in/bhopal/mp-cm-mohan-yadav-announces-renovation-of-all-dilapidated-government-schools-within-two-years-transfers-323-crore-in-uniform-allowance ; Indian Masterminds https://indianmasterminds.com/news/mp-uniform-scheme-2026-323-crore-students-hygiene-kits6-254325/ ; People's Update https://peoplesupdate.com/mp-cm-mohan-yadav-uniform-scheme-323-crore-school-reconstruction-181418 ; Deccan Herald (state brand release) https://www.deccanherald.com/dhbrandpr/cm-dr-yadav-to-transfer-323-cr-for-uniforms-into-bank-accounts-of-5381-lakh-students-4236300",
+   "image_query": "indian government school building village",
+   "image_queries": [
+    "indian government school building village",
+    "bhopal city lake madhya pradesh"
+   ],
+   "place_query": "Bhopal Madhya Pradesh",
+   "shots": [
+    {
+     "query": "indian government school building village",
+     "need": [
+      "school",
+      "india"
+     ],
+     "line": "Madhya Pradesh Chief Minister Mohan"
+    },
+    {
+     "query": "bhopal city lake madhya pradesh",
+     "need": [
+      "bhopal",
+      "lake"
+     ],
+     "line": "He made the announcement at"
+    },
+    {
+     "query": "indian rupee notes counting cash",
+     "need": [
+      "rupee",
+      "money"
+     ],
+     "line": "The state also transferred three"
+    },
+    {
+     "query": "indian school children uniform classroom",
+     "need": [
+      "school",
+      "children"
+     ],
+     "line": "About fifty-three lakh students in"
+    },
+    {
+     "query": "indian girls students school walking",
+     "need": [
+      "girls",
+      "students"
+     ],
+     "line": "More than nineteen lakh girls"
+    },
+    {
+     "query": "indian teacher classroom blackboard students",
+     "need": [
+      "teacher",
+      "classroom"
+     ],
+     "line": "The Chief Minister also laid"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; CMMadhyaPradesh and Jansampark MP posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Strait of Hormuz, Iran",
+   "headline": "US jet destroys Iranian drone boat laying mines in Hormuz",
+   "headline_spoken": "The United States says it has blown up an Iranian drone boat that was trying to lay sea mines in the Strait of Hormuz.",
+   "stat": "4,000+",
+   "stat_label": "ships escorted through Hormuz",
+   "icon": "globe",
+   "facts": [
+    "The boat was hit before any mines went into the sea",
+    "Trump says US has zero tolerance for mine laying",
+    "Iran says talks with Washington show no new progress"
+   ],
+   "body": "The United States military says it has destroyed an Iranian drone boat that was trying to lay sea mines in the Strait of Hormuz. United States Central Command said its forces watched the Islamic Revolutionary Guard Corps launch the unmanned vessel. A military aircraft then struck it with a precision weapon before any mines went into the water. President Donald Trump said Washington has zero tolerance for mine laying in the waterway. Officials say more than four thousand merchant ships have crossed the strait under American protection. Iran's Foreign Minister Abbas Araghchi says talks with Washington have made no new progress.",
+   "sources_checked": "Ynetnews https://www.ynetnews.com/article/symr5p91ql ; CBS12/Sinclair https://cbs12.com/news/nation-world/us-central-command-centcom-destroys-iranian-vessel-attempting-to-lay-mines-in-strait-of-hormuz-rockets-irgc-international-shipping-commerce-president-donald-trump-crude-oil-gulf-partners ; Jerusalem Post https://www.jpost.com/middle-east/iran-news/article-916548 ; Al Arabiya headline https://english.alarabiya.net/News/middle-east/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-strait-of-hormuz ; Araghchi: Al Jazeera https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says + ANI https://aninews.in/news/world/middle-east/no-new-developments-in-talks-with-us-araghchi-says-two-day-plan-still-on-table-to-end-conflict20261129224842/",
+   "image_query": "navy warship sea strait patrol",
+   "image_queries": [
+    "navy warship sea strait patrol",
+    "military command center screens operation"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "navy warship sea strait patrol",
+     "need": [
+      "warship",
+      "sea"
+     ],
+     "line": "The United States military says"
+    },
+    {
+     "query": "military command center screens operation",
+     "need": [
+      "military",
+      "screens"
+     ],
+     "line": "United States Central Command said"
+    },
+    {
+     "query": "military fighter jet flying sky",
+     "need": [
+      "fighter",
+      "jet"
+     ],
+     "line": "A military aircraft then struck"
+    },
+    {
+     "query": "oil tanker ship sea strait",
+     "need": [
+      "tanker",
+      "ship"
+     ],
+     "line": "President Donald Trump said Washington"
+    },
+    {
+     "query": "cargo ships sailing sea convoy",
+     "need": [
+      "cargo",
+      "ship"
+     ],
+     "line": "Officials say more than four"
+    },
+    {
+     "query": "tehran city skyline iran",
+     "need": [
+      "tehran",
+      "iran"
+     ],
+     "line": "Iran's Foreign Minister Abbas Araghchi"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; US CENTCOM and Iran foreign ministry posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Dandong, China",
+   "headline": "Kim Jong Un's armoured train crosses into China",
+   "headline_spoken": "North Korean leader Kim Jong Un has crossed into China by train on his way to Beijing for his first ever state visit.",
+   "stat": "7th",
+   "stat_label": "Kim trip to China as leader",
+   "icon": "globe",
+   "facts": [
+    "Train crossed the bridge from Sinuiju to Dandong",
+    "Kim expected back in North Korea after two days",
+    "First Kim and Xi meeting in six months"
+   ],
+   "body": "North Korean leader Kim Jong Un has crossed into China aboard his armoured train for his first ever state visit. The train passed over the bridge from Sinuiju to the Chinese border city of Dandong overnight. He is expected to reach Beijing later today for talks with President Xi Jinping. South Korea's National Intelligence Service says Kim will spend two days in China before heading home. It is his seventh trip to China as leader, and Washington is watching for any message on possible talks between Kim and President Donald Trump.",
+   "sources_checked": "SBS News https://news.sbs.co.kr/english/article.do?news_id=N1008871022 and https://news.sbs.co.kr/english/article.do?news_id=N1008871029 ; Seoul Economic Daily https://en.sedaily.com/world/2026/12/01/kim-jong-uns-train-crosses-into-china-for-state-visit ; Newsweek https://www.newsweek.com/kim-jong-uns-moving-fortress-armored-train-is-heading-to-china-12778688 (NEW DEVELOPMENT vs yesterday's announcement: he has now crossed the border; crossing time is from Japanese/Korean media, not yet officially confirmed by Pyongyang or Beijing)",
+   "image_query": "train crossing bridge river night",
+   "image_queries": [
+    "train crossing bridge river night",
+    "railway bridge river border crossing"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "train crossing bridge river night",
+     "need": [
+      "train",
+      "bridge"
+     ],
+     "line": "North Korean leader Kim Jong"
+    },
+    {
+     "query": "railway bridge river border crossing",
+     "need": [
+      "bridge",
+      "river"
+     ],
+     "line": "The train passed over the"
+    },
+    {
+     "query": "beijing city tiananmen square china",
+     "need": [
+      "beijing",
+      "china"
+     ],
+     "line": "He is expected to reach"
+    },
+    {
+     "query": "seoul city skyline south korea",
+     "need": [
+      "seoul",
+      "korea"
+     ],
+     "line": "South Korea's National Intelligence Service"
+    },
+    {
+     "query": "washington white house building",
+     "need": [
+      "white house",
+      "washington"
+     ],
+     "line": "It is his seventh trip"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; KCNA / Chinese foreign ministry posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "New York, United States",
+   "headline": "Gaza envoy tells UN Israel only partly kept truce terms",
+   "headline_spoken": "The top Board of Peace envoy for Gaza has told the United Nations that Israel has only partly kept its ceasefire promises, and that Hamas must disarm.",
+   "stat": "2",
+   "stat_label": "nations sending first ISF troops",
+   "icon": "globe",
+   "facts": [
+    "First troops to come from Morocco and Uganda",
+    "Israel says reconstruction waits until Hamas disarms",
+    "Envoy warns delays only strengthen radicals"
+   ],
+   "body": "Nickolay Mladenov, the Board of Peace envoy for Gaza, told the United Nations Security Council that Israel has only partly kept its commitments, including halting military operations. He also told Hamas to stop all armed activity and disarm. Mladenov welcomed Israel's approval of a first pilot deployment of the International Stabilisation Force. Israel says the first troops will come from Morocco and Uganda. United States Ambassador Mike Waltz said Hamas must still give up its weapons. Mladenov, former British Prime Minister Tony Blair and envoy Jared Kushner were due to brief President Donald Trump.",
+   "sources_checked": "Jerusalem Post https://www.jpost.com/middle-east/article-916631 ; AP via KCRA https://www.kcra.com/article/board-peace-officials-trump-un-gaza-developments/74566836 ; Al Jazeera https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas ; Globe and Mail https://www.theglobeandmail.com/world/article-board-of-peace-trump-un-gaza/ ; UN https://www.un.org/unispal/document/high-representative-for-gaza-nickolay-mladenovs-briefing-to-the-security-council/",
+   "image_query": "united nations headquarters building new york",
+   "image_queries": [
+    "united nations headquarters building new york",
+    "gaza city destroyed buildings rubble"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "united nations headquarters building new york",
+     "need": [
+      "united nations",
+      "building"
+     ],
+     "line": "Nickolay Mladenov, the Board of"
+    },
+    {
+     "query": "gaza city destroyed buildings rubble",
+     "need": [
+      "gaza",
+      "buildings"
+     ],
+     "line": "He also told Hamas to"
+    },
+    {
+     "query": "united nations flags meeting hall",
+     "need": [
+      "united nations",
+      "flags"
+     ],
+     "line": "Mladenov welcomed Israel's approval of"
+    },
+    {
+     "query": "soldiers peacekeepers vehicles patrol",
+     "need": [
+      "soldiers",
+      "patrol"
+     ],
+     "line": "Israel says the first troops"
+    },
+    {
+     "query": "united nations headquarters flags new york",
+     "need": [
+      "united nations",
+      "flags"
+     ],
+     "line": "United States Ambassador Mike Waltz"
+    },
+    {
+     "query": "washington white house building",
+     "need": [
+      "white house",
+      "washington"
+     ],
+     "line": "Mladenov, former British Prime Minister"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; UN, Board of Peace and US mission posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Narva, Estonia",
+   "headline": "Estonia shuts road border with Russia over sabotage fears",
+   "headline_spoken": "Estonia has closed its road border with Russia for at least six months, blaming Moscow for a sabotage plot.",
+   "stat": "6 mo",
+   "stat_label": "Minimum border closure period",
+   "icon": "globe",
+   "facts": [
+    "All five road crossings to Russia are now shut",
+    "Closure will last for at least six months",
+    "About 200 people crossed in the final hours"
+   ],
+   "body": "Estonia has shut its land border crossings with Russia, citing national security after a foiled sabotage plot against a drone factory. The closure took effect last night, and the government says all five road crossings will stay shut for at least six months. Prime Minister Kristen Michal said the move would make attacks harder to carry out, while Interior Minister Igor Taro blamed hostile actions by Russia. Around two hundred people rushed across at the Narva crossing in the final hours, according to border crossing chief Antti Eensalu. Moscow denies involvement and says people on both sides will suffer.",
+   "sources_checked": "ABC News Australia https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528 ; RTE https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/ ; France 24 https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
+   "image_query": "border checkpoint barrier road crossing",
+   "image_queries": [
+    "border checkpoint barrier road crossing",
+    "narva castle river estonia russia"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "border checkpoint barrier road crossing",
+     "need": [
+      "border",
+      "checkpoint"
+     ],
+     "line": "Estonia has shut its land"
+    },
+    {
+     "query": "narva castle river estonia russia",
+     "need": [
+      "narva",
+      "estonia"
+     ],
+     "line": "The closure took effect last"
+    },
+    {
+     "query": "tallinn old town estonia city",
+     "need": [
+      "tallinn",
+      "estonia"
+     ],
+     "line": "Prime Minister Kristen Michal said"
+    },
+    {
+     "query": "people walking border crossing bridge",
+     "need": [
+      "border",
+      "bridge"
+     ],
+     "line": "Around two hundred people rushed"
+    },
+    {
+     "query": "moscow kremlin red square russia",
+     "need": [
+      "moscow",
+      "kremlin"
+     ],
+     "line": "Moscow denies involvement and says"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Estonian government and police posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Gangneung, South Korea",
+   "headline": "Wind-driven wildfire forces evacuations in South Korea",
+   "headline_spoken": "A fast-moving wildfire whipped up by strong winds has forced people from their homes near the South Korean city of Gangneung.",
+   "stat": "160",
+   "stat_label": "firefighters sent to the blaze",
+   "icon": "thermo",
+   "facts": [
+    "Fire broke out in forest at about three in the morning",
+    "Flames reached the Donghae Expressway",
+    "Helicopters set to join firefighting at daybreak"
+   ],
+   "body": "A wildfire is spreading fast through forest near the South Korean coastal city of Gangneung. The blaze broke out before dawn and strong winds pushed it toward homes. Nearby residents were ordered to a shelter, and university students were moved out of their dormitories. About one hundred and sixty firefighters and fifty-one pieces of equipment were sent to the scene. Authorities raised the alert to level two and closed an expressway exit. Helicopters were set to join at first light, and no injuries have been confirmed.",
+   "sources_checked": "Korea Herald https://www.koreaherald.com/article/10954522 ; SBS News https://news.sbs.co.kr/english/article.do?news_id=N1008871061 and https://news.sbs.co.kr/english/article.do?news_id=N1008871047 (developing: check for updates on area burned and casualties)",
+   "image_query": "forest wildfire flames hill smoke",
+   "image_queries": [
+    "forest wildfire flames hill smoke",
+    "wildfire smoke strong wind trees"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "forest wildfire flames hill smoke",
+     "need": [
+      "wildfire",
+      "forest"
+     ],
+     "line": "A wildfire is spreading fast"
+    },
+    {
+     "query": "wildfire smoke strong wind trees",
+     "need": [
+      "smoke",
+      "wind"
+     ],
+     "line": "The blaze broke out before"
+    },
+    {
+     "query": "people evacuation shelter gym blankets",
+     "need": [
+      "evacuation",
+      "shelter"
+     ],
+     "line": "Nearby residents were ordered to"
+    },
+    {
+     "query": "firefighters fire truck forest fire",
+     "need": [
+      "firefighters",
+      "fire"
+     ],
+     "line": "About one hundred and sixty"
+    },
+    {
+     "query": "highway road smoke wildfire",
+     "need": [
+      "highway",
+      "smoke"
+     ],
+     "line": "Authorities raised the alert to"
+    },
+    {
+     "query": "firefighting helicopter water bucket fire",
+     "need": [
+      "helicopter",
+      "fire"
+     ],
+     "line": "Helicopters were set to join"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Korea Forest Service and Gangwon fire posts not reachable; stock used."
   },
   {
    "tag": "INTERNATIONAL",
    "section": "International News",
    "place": "Washington, United States",
-   "headline": "Trump calls PM Modi a great leader ahead of G20 summit",
-   "headline_spoken": "United States President Donald Trump has called Prime Minister Narendra Modi a great leader, ahead of their expected meeting at the G20 summit.",
-   "stat": "14-15",
-   "stat_label": "December: G20 summit in Miami",
+   "headline": "Schumer faces Van Hollen in Senate Democrat leader vote",
+   "headline_spoken": "Senate Democrats vote today on whether Chuck Schumer stays as their leader or hands over to challenger Chris Van Hollen.",
+   "stat": "18-8",
+   "stat_label": "public backers, Schumer v rival",
    "icon": "globe",
    "facts": [
-    "Trump calls Modi a great leader and great man",
-    "Trump says India's economy is doing well",
-    "Talks expected at the G20 in Miami, 14-15 December"
+    "Vote is held behind closed doors by secret ballot",
+    "New senators-elect also get a vote",
+    "Democrats won the Senate in the midterm elections"
    ],
-   "body": "United States President Donald Trump has once again praised Prime Minister Narendra Modi. Speaking to reporters, he called Mr Modi a great leader and a great man, said India's economy is doing well, and added that he is a big fan. The two leaders last met at the Quad summit in Manila earlier this month. They are expected to hold talks at the G20 summit in Miami on the fourteenth and fifteenth of December. The warm words come as both sides try to close a trade deal, after American tariffs on Indian goods strained ties this year.",
-   "sources_checked": "The Week (PTI), Telangana Today (PTI), The Statesman, Morung Express",
-   "image_query": "white house washington",
+   "body": "Democrats in the United States Senate vote today on who will lead them after their midterm election gains. Longtime leader Chuck Schumer faces a challenge from Maryland Senator Chris Van Hollen. The vote takes place behind closed doors by secret ballot. Returning senators and newly elected senators will both take part. Eighteen senators have publicly backed Schumer, while eight have declared support for Van Hollen. Many others have kept their choice private, and the winner is set to become Senate Majority Leader when the new Congress meets.",
+   "sources_checked": "Washington Post https://www.washingtonpost.com/politics/2026/11/30/schumer-seeks-fend-off-leadership-challenge-van-hollen/ ; Talking Points Memo https://talkingpointsmemo.com/live-blog/senate-dems-set-to-vote-on-their-next-leader-tuesday ; The Banner https://www.thebanner.com/politics-power/national-politics/van-hollen-schumer-majority-lead-V3D4UCNBMBHB3JUBRQQWGAIVDA/ ; The Hill https://thehill.com/homenews/senate/6223801-democrats-clash-majority-leader-election/ (SCHEDULED: result expected after ~15:00 UTC, i.e. late evening IST; update if result is in)",
+   "image_query": "us capitol building washington dome",
    "image_queries": [
-    "white house washington",
-    "miami city skyline"
+    "us capitol building washington dome",
+    "us capitol building senate washington"
    ],
    "place_query": "Washington capitol",
    "shots": [
     {
-     "line": "United States President Donald",
-     "image": "https://pbs.twimg.com/media/HLB5zwiagAA67my?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "Speaking to reporters, he",
-     "image": "https://pbs.twimg.com/media/HLB5zwiagAA67my?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "The two leaders last",
-     "image": "https://pbs.twimg.com/media/HXVGieLawAEwBnh?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "They are expected to",
-     "query": "miami beach city skyline florida",
+     "query": "us capitol building washington dome",
      "need": [
-      "miami",
-      "skyline",
-      "florida"
+      "capitol",
+      "washington"
      ],
-     "place": true
+     "line": "Democrats in the United States"
     },
     {
-     "line": "The warm words come",
-     "query": "cargo containers port ship",
+     "query": "us capitol building senate washington",
      "need": [
-      "container",
-      "port"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "Beijing, China",
-   "headline": "Kim Jong Un to make a state visit to China",
-   "headline_spoken": "North Korean leader Kim Jong Un will soon make a state visit to China at the invitation of President Xi Jinping.",
-   "stat": "7th",
-   "stat_label": "Kim visit to China since 2018",
-   "icon": "globe",
-   "facts": [
-    "Announced by both Beijing and Pyongyang on Monday",
-    "No date given yet for the state visit",
-    "Second Kim–Xi meeting this year after Xi's June trip"
-   ],
-   "body": "North Korean leader Kim Jong Un will soon make a state visit to China. Both governments announced the trip on Monday, saying it comes at the invitation of President Xi Jinping. No date has been given yet. It would be the second meeting between the two leaders this year, after Xi travelled to Pyongyang in June, and Kim's seventh trip to China since twenty eighteen. China is North Korea's biggest backer and trading partner, and the visit comes as both sides deepen ties.",
-   "sources_checked": "Reuters (US News), ANI, CNBC, ABC News Australia, SBS",
-   "image_query": "beijing china city",
-   "image_queries": [
-    "beijing china city",
-    "tiananmen square beijing"
-   ],
-   "place_query": "beijing city",
-   "shots": [
-    {
-     "line": "North Korean leader Kim Jong",
-     "query": "tiananmen square beijing",
-     "need": [
-      "beijing",
-      "tiananmen",
-      "china"
+      "capitol",
+      "senate"
      ],
-     "place": true
+     "line": "Longtime leader Chuck Schumer faces"
     },
     {
-     "line": "Both governments announced the",
-     "query": "china flag beijing tiananmen square",
+     "query": "ballot box voting paper hand",
      "need": [
-      "china",
-      "beijing",
+      "ballot",
+      "vote"
+     ],
+     "line": "The vote takes place behind"
+    },
+    {
+     "query": "us capitol building evening washington",
+     "need": [
+      "capitol",
+      "washington"
+     ],
+     "line": "Returning senators and newly elected"
+    },
+    {
+     "query": "washington dc capitol street flags",
+     "need": [
+      "washington",
+      "capitol"
+     ],
+     "line": "Eighteen senators have publicly backed"
+    },
+    {
+     "query": "us capitol dome american flag",
+     "need": [
+      "capitol",
       "flag"
-     ]
-    },
-    {
-     "line": "No date has been given",
-     "query": "beijing china city",
-     "need": [
-      "beijing",
-      "china"
      ],
-     "place": true
-    },
-    {
-     "line": "It would be the second",
-     "query": "great hall of the people beijing",
-     "need": [
-      "beijing",
-      "china"
-     ]
-    },
-    {
-     "line": "China is North Korea's biggest",
-     "query": "cargo ship containers",
-     "need": [
-      "cargo",
-      "ship",
-      "port"
-     ]
+     "line": "Many others have kept their"
     }
    ],
-   "no_official": "No official photo released with the announcement; Beijing visuals as representative."
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "The Hague, Netherlands",
-   "headline": "Duterte's trial opens at the International Criminal Court",
-   "headline_spoken": "The trial of former Philippine president Rodrigo Duterte opens today at the International Criminal Court in The Hague.",
-   "stat": "3",
-   "stat_label": "counts of crimes against humanity",
-   "icon": "globe",
-   "facts": [
-    "First Asian former head of state to face trial at the ICC",
-    "Charges linked to killings in his anti-drugs campaign",
-    "He denies the charges and is presumed innocent"
-   ],
-   "body": "The trial of former Philippine president Rodrigo Duterte opens today at the International Criminal Court in The Hague. He faces three counts of crimes against humanity, linked to killings during his campaign against drugs as Davao mayor and as president. The charges are to be read out at the start of the trial. Judges found him fit to stand trial in October, and he has been in the court's custody since March last year. He is the first former head of state from Asia to be tried by the court, and he denies the charges.",
-   "sources_checked": "International Criminal Court (Q&A, case page), Philstar, Jurist, Al Jazeera, International Criminal Court (X)",
-   "image_query": "the hague netherlands",
-   "image_queries": [
-    "the hague netherlands",
-    "courtroom gavel"
-   ],
-   "place_query": "the hague city",
-   "shots": [
-    {
-     "line": "The trial of former Philippine",
-     "image": "https://pbs.twimg.com/media/HYW03EHXoAAfumS?format=jpg&name=large",
-     "credit": "International Criminal Court (X)",
-     "textimg": true
-    },
-    {
-     "line": "He faces three counts",
-     "query": "judge gavel wooden",
-     "need": [
-      "gavel",
-      "judge"
-     ]
-    },
-    {
-     "line": "The charges are to be",
-     "query": "courtroom judges hearing",
-     "need": [
-      "courtroom",
-      "judge",
-      "judges"
-     ]
-    },
-    {
-     "line": "Judges found him fit",
-     "query": "law books gavel",
-     "need": [
-      "law",
-      "gavel",
-      "books"
-     ]
-    },
-    {
-     "line": "He is the first former",
-     "query": "manila philippines city",
-     "need": [
-      "manila",
-      "philippines"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "Spain",
-   "headline": "Spain's right wins majority, Sanchez concedes",
-   "headline_spoken": "Spain's conservative People's Party and the far-right Vox have won a majority in Sunday's election, ending Pedro Sanchez's eight years as prime minister.",
-   "stat": "184",
-   "stat_label": "seats for PP and Vox together",
-   "icon": "calendar",
-   "facts": [
-    "PP 132, Socialists 116, Vox 52 of 350 seats",
-    "Right-wing bloc crosses the 176-seat majority mark",
-    "Sanchez concedes after eight years in power"
-   ],
-   "body": "Spain has voted for a change of government. Prime Minister Pedro Sanchez conceded defeat and called the conservative leader Alberto Nunez Feijoo to congratulate him. With almost all votes counted, Feijoo's People's Party won one hundred and thirty-two of the three hundred and fifty seats, and Sanchez's Socialists won one hundred and sixteen. The far-right Vox won fifty-two, so together the right holds about one hundred and eighty-four seats, above the one hundred and seventy-six needed for a majority. Feijoo is set to become prime minister with Vox's support, which would give the far right its first role in a Spanish government since the Franco dictatorship.",
-   "sources_checked": "Anadolu Agency, ANI (Al Jazeera), France 24, Kyiv Independent",
-   "image_query": "madrid spain city",
-   "image_queries": [
-    "madrid spain city",
-    "ballot box voting"
-   ],
-   "place_query": "Madrid city",
-   "shots": [
-    {
-     "line": "Spain has voted for",
-     "query": "madrid congress of deputies building",
-     "need": [
-      "madrid",
-      "congress",
-      "parliament"
-     ]
-    },
-    {
-     "line": "Prime Minister Pedro Sanchez conceded",
-     "image": "https://video.twimg.com/amplify_video/2126437043173543936/vid/avc1/1920x1080/7qlH013cncXQNHuu.mp4",
-     "credit": "Pedro Sánchez (X)"
-    },
-    {
-     "line": "With almost all votes counted",
-     "image": "https://pbs.twimg.com/media/HYNvzoIXIAANeSA.jpg?name=large",
-     "credit": "Ministry of the Interior, Spain (X)"
-    },
-    {
-     "line": "The far-right Vox won",
-     "query": "spain parliament congress deputies madrid",
-     "need": [
-      "madrid",
-      "parliament",
-      "congress",
-      "spain"
-     ],
-     "place": true
-    },
-    {
-     "line": "Feijoo is set to become",
-     "image": "https://pbs.twimg.com/media/HYNv095W8AEg1OM.jpg?name=large",
-     "credit": "Ministry of the Interior, Spain (X)"
-    }
-   ],
-   "no_official": "Sánchez and the Interior Ministry's election centre from their own X accounts; Feijóo's recent posts had no clear photo of him – Madrid stock on his line."
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Islamabad, Pakistan",
-   "headline": "Pakistan to send troops to defend Saudi Arabia",
-   "headline_spoken": "Pakistan says it will send troops to Saudi Arabia to strengthen its defences against attacks by Yemen's Houthi rebels.",
-   "stat": "3",
-   "stat_label": "nations in the August defence pact",
-   "icon": "globe",
-   "facts": [
-    "Pakistan's military gives no troop numbers or dates",
-    "First known deployment under the Saudi-Turkey pact",
-    "Houthis say Oman has offered a ceasefire plan"
-   ],
-   "sources_checked": "AP (via PBS NewsHour), Middle East Eye, Euronews, ABC News",
-   "body": "Pakistan says it will send troops to Saudi Arabia to strengthen the kingdom's defences against attacks by Yemen's Houthi rebels. The military said the deployment would add to Saudi Arabia's defensive strength amid new security concerns, but it gave no numbers or timetable. It is Pakistan's first known deployment under the defence pact it signed with Saudi Arabia and Turkey in August, which treats an attack on one member as an attack on all. Since the summer, the Houthis have fired missiles and drones at Saudi oil, aviation and military sites. The Houthis now say Oman has proposed a ceasefire, and that they are ready to talk.",
-   "image_query": "riyadh city skyline",
-   "image_queries": [
-    "riyadh city skyline",
-    "soldiers desert patrol"
-   ],
-   "place_query": "islamabad faisal mosque",
-   "no_official": "Pakistan's military (OfficialDGISPR), Government of Pakistan, PM Shehbaz Sharif, Defence Minister Khawaja Asif, Pakistan Foreign Office and Saudi Ministry of Defence on X – no photo or video of the deployment posted",
-   "shots": [
-    {
-     "line": "Pakistan says it will send",
-     "query": "islamabad faisal mosque pakistan",
-     "need": [
-      "islamabad",
-      "mosque"
-     ]
-    },
-    {
-     "line": "The military said the",
-     "query": "soldiers desert military patrol",
-     "need": [
-      "soldiers",
-      "desert"
-     ]
-    },
-    {
-     "line": "It is Pakistan's first known",
-     "query": "riyadh city skyline saudi arabia",
-     "need": [
-      "riyadh",
-      "skyline"
-     ]
-    },
-    {
-     "line": "Since the summer, the Houthis",
-     "query": "oil refinery saudi arabia desert",
-     "need": [
-      "oil",
-      "refinery"
-     ]
-    },
-    {
-     "line": "The Houthis now say",
-     "query": "muscat oman city coast",
-     "need": [
-      "muscat",
-      "oman"
-     ]
-    }
-   ]
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; US Senate and senators' posts not reachable; stock used."
   },
   {
    "tag": "BUSINESS",
    "section": "Business News",
-   "place": "Mumbai",
-   "headline": "Sensex soars 1,682 points, Nifty ends above 26,150",
-   "headline_spoken": "Indian shares closed sharply higher, with the Sensex soaring more than sixteen hundred points as foreign investors kept buying.",
-   "stat": "1,682",
-   "stat_label": "Sensex points gained at close",
+   "place": "New Delhi, India",
+   "headline": "Core sector output jumps 10.9 percent",
+   "headline_spoken": "India's eight core industries grew ten point nine percent in the latest monthly data, the fastest in more than a year.",
+   "stat": "10.9%",
+   "stat_label": "Core sector growth, October",
    "icon": "globe",
    "facts": [
-    "Sensex closes up 1,682 points at 85,021",
-    "Nifty fifty settles above the 26,150 mark",
-    "Banks, IT and metal shares lead the rally"
+    "Core sector output grew 10.9 percent in October",
+    "Iron ore rose 26.4 percent, coal 23.1 percent",
+    "Fertiliser fell 12.2 percent, crude oil 4.1 percent"
    ],
-   "body": "Indian shares had one of their best days in months. The Sensex closed one thousand six hundred and eighty-two points higher, at about eighty-five thousand and twenty-one. The Nifty fifty settled above twenty-six thousand one hundred and fifty. Foreign investors have now been buyers for thirteen sessions in a row, and their steady buying lifted the market. Banking, IT and metal shares led the rally, with gains seen across sectors.",
-   "sources_checked": "Business Standard (closing bell), Goodreturns (closing bell), India TV (market updates)",
-   "image_query": "bombay stock exchange building",
+   "body": "India's eight core industries have posted their strongest growth in more than a year. Data released by the Ministry of Commerce and Industry last evening shows output rose ten point nine percent in the latest month, up from a revised eight point two percent the month before. Iron ore led the gains with growth of twenty six point four percent, while coal rose twenty three point one percent and electricity twenty one point six percent. Cement output climbed fifteen point four percent. Fertiliser, natural gas and crude oil production shrank. For the first seven months of the financial year, core sector growth stands at six percent.",
+   "sources_checked": "DD News https://ddnews.gov.in/en/indias-core-industries-output-grows-10-9-in-october-led-by-iron-ore-coal-and-electricity/ ; Deccan Herald https://www.deccanherald.com/business/core-sectors-growth-rises-to-109-in-october-coal-iron-ore-electricity-key-drivers-4225433 ; Daily Pioneer https://dailypioneer.com/india/indias-core-sector-growth-hits-109-in-october-led-by-electricity-and-coal",
+   "image_query": "indian steel plant factory workers",
    "image_queries": [
-    "bombay stock exchange building",
-    "indian rupee notes"
+    "indian steel plant factory workers",
+    "indian factory production line workers"
    ],
-   "place_query": "Mumbai Marine Drive",
+   "place_query": "",
    "shots": [
     {
-     "line": "Indian shares had one",
-     "query": "bombay stock exchange building",
+     "query": "indian steel plant factory workers",
      "need": [
-      "stock",
-      "exchange",
-      "mumbai"
-     ]
-    },
-    {
-     "line": "The Sensex closed one",
-     "query": "stock market chart screen",
-     "need": [
-      "stock",
-      "chart",
-      "market"
-     ]
-    },
-    {
-     "line": "The Nifty fifty settled",
-     "query": "stock trading screen numbers",
-     "need": [
-      "stock",
-      "trading",
-      "screen"
-     ]
-    },
-    {
-     "line": "Foreign investors have now",
-     "query": "indian rupee notes",
-     "need": [
-      "rupee",
-      "india"
-     ]
-    },
-    {
-     "line": "Banking, IT and metal",
-     "query": "mumbai city skyline",
-     "need": [
-      "mumbai",
-      "city"
+      "steel",
+      "factory"
      ],
-     "place": true
+     "line": "India's eight core industries have"
+    },
+    {
+     "query": "indian factory production line workers",
+     "need": [
+      "factory",
+      "workers"
+     ],
+     "line": "Data released by the Ministry"
+    },
+    {
+     "query": "open cast coal mine trucks india",
+     "need": [
+      "coal",
+      "mine"
+     ],
+     "line": "Iron ore led the gains"
+    },
+    {
+     "query": "cement factory plant production",
+     "need": [
+      "cement",
+      "factory"
+     ],
+     "line": "Cement output climbed fifteen point"
+    },
+    {
+     "query": "natural gas pipeline plant",
+     "need": [
+      "gas",
+      "pipeline"
+     ],
+     "line": "Fertiliser, natural gas and crude"
+    },
+    {
+     "query": "power plant electricity transmission towers",
+     "need": [
+      "electricity",
+      "power"
+     ],
+     "line": "For the first seven months"
     }
    ],
-   "no_official": "NSE (X) and BSE (X) checked: only listing-ceremony photos today, nothing on the market move – market graphics used."
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Ministry of Commerce/DPIIT and PIB posts not reachable; stock used."
   },
   {
-   "tag": "SPORTS",
-   "section": "Sports News",
-   "place": "Christchurch, New Zealand",
-   "headline": "Rahul fifty takes India to 115 for 1, need 303 more",
-   "headline_spoken": "KL Rahul's fifty has taken India to one hundred and fifteen for one at stumps on day four in Christchurch, needing three hundred and three more to win.",
-   "stat": "303",
-   "stat_label": "runs India need on day five",
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "New Delhi, India",
+   "headline": "Fiscal deficit hits 56.3 percent of full-year target",
+   "headline_spoken": "India's fiscal deficit reached nine point five four lakh crore rupees by the end of October, over half the full-year target.",
+   "stat": "56.3%",
+   "stat_label": "Of FY27 deficit target used",
    "icon": "globe",
    "facts": [
-    "India 115 for 1 at stumps chasing 418",
-    "KL Rahul 50 not out, Devdutt Padikkal 36 not out",
-    "India need 303 more on the final day"
+    "Deficit stood at 9.54 lakh crore rupees by October end",
+    "That is 56.3 percent of the full-year budget target",
+    "A year earlier the figure was 52.6 percent of target"
    ],
-   "body": "India are still alive in their record chase of four hundred and eighteen in Christchurch. At stumps on day four they were one hundred and fifteen for one. Vice-captain KL Rahul made his twenty-second Test fifty and is unbeaten on fifty, with Devdutt Padikkal on thirty-six. The pair have added seventy-two runs, batting through strong winds that brought down trees near the ground. Yashasvi Jaiswal was the only wicket to fall, for twenty-two. India need three hundred and three more on the final day, with nine wickets in hand.",
-   "sources_checked": "BCCI (X), The Tribune (ANI), Prothom Alo (AFP), Deccan Chronicle, Outlook India",
-   "image_query": "cricket test match",
+   "body": "The central government's fiscal deficit widened to nine point five four lakh crore rupees in the first seven months of the financial year. Figures from the Controller General of Accounts show this is fifty six point three percent of the full-year target. At the same point last year, the government had used fifty two point six percent of its target. The budget aims to hold the deficit at four point three percent of gross domestic product, or nearly seventeen lakh crore rupees. Net tax revenue reached thirteen point five seven lakh crore rupees, while total spending touched about twenty nine lakh crore rupees.",
+   "sources_checked": "ETV Bharat (PTI) https://www.etvbharat.com/en/business/indias-fiscal-deficit-touches-56-dot-3-percent-of-full-year-target-in-october-2026-cga-data-enn26113005249 ; The Hans India https://www.thehansindia.com/business/market-compass/fiscal-deficit-hits-563-of-target-1147299 ; Nation Press https://www.nationpress.com/business/fiscal-deficit-at-indian-rupee954-lakh-crore-in-7-months",
+   "image_query": "indian rupee notes counting cash",
    "image_queries": [
-    "cricket test match",
-    "cricket stadium crowd"
+    "indian rupee notes counting cash",
+    "accountant calculator financial documents desk"
    ],
-   "place_query": "christchurch new zealand",
+   "place_query": "",
    "shots": [
     {
-     "line": "India are still alive",
-     "image": "https://pbs.twimg.com/media/HYWcJ5fasAAz3fG?format=jpg&name=large",
-     "credit": "BCCI (X)",
-     "textimg": true
-    },
-    {
-     "line": "At stumps on day",
-     "image": "https://pbs.twimg.com/media/HYWcJ5fasAAz3fG?format=jpg&name=large",
-     "credit": "BCCI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Vice-captain KL Rahul made",
-     "image": "https://pbs.twimg.com/media/HYWYBaxbwAAhaTQ?format=jpg&name=large",
-     "credit": "BCCI (X)"
-    },
-    {
-     "line": "The pair have added",
-     "image": "https://pbs.twimg.com/media/HYWP8S3agAAjFaE?format=jpg&name=large",
-     "credit": "BCCI (X)"
-    },
-    {
-     "line": "Yashasvi Jaiswal was the",
-     "image": "https://pbs.twimg.com/media/HYQcWl1a8AAAtVz?format=jpg&name=large",
-     "credit": "BCCI (X)"
-    },
-    {
-     "line": "India need three hundred",
-     "query": "christchurch new zealand",
+     "query": "indian rupee notes counting cash",
      "need": [
-      "christchurch",
-      "new zealand"
+      "rupee",
+      "money"
      ],
-     "place": true
+     "line": "The central government's fiscal deficit"
+    },
+    {
+     "query": "accountant calculator financial documents desk",
+     "need": [
+      "calculator",
+      "documents"
+     ],
+     "line": "Figures from the Controller General"
+    },
+    {
+     "query": "indian rupee coins notes stack",
+     "need": [
+      "rupee",
+      "coins"
+     ],
+     "line": "At the same point last"
+    },
+    {
+     "query": "indian parliament building new delhi",
+     "need": [
+      "parliament",
+      "india"
+     ],
+     "line": "The budget aims to hold"
+    },
+    {
+     "query": "indian road construction highway workers",
+     "need": [
+      "construction",
+      "road"
+     ],
+     "line": "Net tax revenue reached thirteen"
     }
-   ]
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Finance Ministry and CGA posts not reachable; stock used."
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "New York, United States",
+   "headline": "Wall Street ends higher as tech stocks rally",
+   "headline_spoken": "Wall Street closed higher overnight, with technology shares leading the rally on the last trading day of the month.",
+   "stat": "+1.4%",
+   "stat_label": "Nasdaq gain overnight",
+   "icon": "globe",
+   "facts": [
+    "The Nasdaq rose 349.71 points to close at 24,479.21",
+    "The S&P 500 gained 0.6 percent to end at 7,344.73",
+    "The Dow added 48.79 points to finish at 50,823.73"
+   ],
+   "body": "Wall Street closed higher last night on the final trading day of the month, led by technology shares. The Nasdaq Composite gained three hundred and forty nine points, or one point four percent, to end at twenty four thousand four hundred and seventy nine. The Standard and Poor's five hundred index rose zero point six percent, while the Dow Jones Industrial Average added a modest forty nine points. Chip and artificial intelligence stocks bounced back, and a fear gauge of market volatility fell sharply. Investors now await American jobs data later this week and a Federal Reserve meeting next week.",
+   "sources_checked": "AP via WRAL https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/ ; AP via WTOP https://wtop.com/national/2026/11/how-major-us-stock-indexes-fared-monday-11-30-2026 ; Vista Partners https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "image_query": "new york stock exchange wall street",
+   "image_queries": [
+    "new york stock exchange wall street",
+    "stock market trading screen numbers"
+   ],
+   "place_query": "New York city skyline",
+   "shots": [
+    {
+     "query": "new york stock exchange wall street",
+     "need": [
+      "stock exchange",
+      "wall street"
+     ],
+     "line": "Wall Street closed higher last"
+    },
+    {
+     "query": "stock market trading screen numbers",
+     "need": [
+      "stock",
+      "screen"
+     ],
+     "line": "The Nasdaq Composite gained three"
+    },
+    {
+     "query": "stock market chart rising screen",
+     "need": [
+      "stock",
+      "chart"
+     ],
+     "line": "The Standard and Poor's five"
+    },
+    {
+     "query": "computer chip semiconductor circuit board",
+     "need": [
+      "chip",
+      "semiconductor"
+     ],
+     "line": "Chip and artificial intelligence stocks"
+    },
+    {
+     "query": "wall street sign new york",
+     "need": [
+      "wall street",
+      "new york"
+     ],
+     "line": "Investors now await American jobs"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; NYSE and Nasdaq posts not reachable; stock used."
   },
   {
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Geneva, Switzerland",
-   "headline": "Sindarov beats Gukesh in game five to lead 3-2",
-   "headline_spoken": "Challenger Javokhir Sindarov has beaten Gukesh in game five to take a three-two lead in the world chess championship.",
-   "stat": "3-2",
-   "stat_label": "Sindarov leads after five games",
+   "headline": "Sindarov beats Gukesh again, leads title match 4-2",
+   "headline_spoken": "Javokhir Sindarov beat Gukesh Dommaraju in twenty five moves to take a four to two lead in the World Chess Championship.",
+   "stat": "4-2",
+   "stat_label": "Sindarov lead after six games",
    "icon": "globe",
    "facts": [
-    "Sindarov wins game five with white in 47 moves",
-    "Gukesh resigned in a losing rook endgame",
-    "Nine games left in the 14-game title match"
+    "Sindarov won game six with black pieces in 25 moves",
+    "He now leads Gukesh 4-2 in the 14-game title match",
+    "A player needs 7.5 points to win the world crown"
    ],
-   "body": "India's Gukesh Dommaraju is behind for the first time in his world title defence. Uzbek challenger Javokhir Sindarov won game five with the white pieces, taking a three to two lead. A costly mistake in the middlegame left Gukesh in a losing rook ending, and he resigned after forty-seven moves. Sindarov said he was happy with the win, but that nine games are still to come. Gukesh said there is no need to panic, and he has the white pieces in game six.",
-   "sources_checked": "FIDE (X), ESPN, The Tribune (ANI)",
-   "image_query": "chess board pieces",
+   "body": "India's world champion Gukesh Dommaraju is now two points behind in his title defence. Uzbekistan's Javokhir Sindarov won game six with the black pieces, forcing Gukesh to resign after just twenty five moves. Sindarov chose a sharp Sicilian Defence and sacrificed material early, and Gukesh made costly errors while short on time. It was Sindarov's second straight win, and he now leads four to two in the fourteen game match. The first player to seven and a half points takes the title. After a rest day today, game seven is set for tomorrow, with Sindarov holding the white pieces.",
+   "sources_checked": "The Tribune https://www.tribuneindia.com/news/chess-match/world-chess-championship-sindarov-strikes-again-takes-commanding-4-2-lead-as-gukesh-crumbles-under-time-pressure ; Gazeta.uz https://www.gazeta.uz/en/2026/12/01/sindarov-gukesh-6/ ; Asianet Newsable https://newsable.asianetnews.com/sports/javokhir-sindarov-defeats-d-gukesh-to-take-4-2-lead-in-chess-match-articleshow-i3sphdr ; Chessiro https://chessiro.com/gukesh-vs-sindarov/game-6",
+   "image_query": "chess board pieces game hand move",
    "image_queries": [
-    "chess board pieces",
-    "chess pieces close up"
+    "chess board pieces game hand move",
+    "chess pieces king board close"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "India's Gukesh Dommaraju is behind",
      "image": "https://pbs.twimg.com/media/HYUpneoXkAAo7xk?format=jpg&name=large",
-     "credit": "FIDE (X)"
+     "credit": "FIDE (X) • File photo",
+     "line": "India's world champion Gukesh Dommaraju"
     },
     {
-     "line": "Uzbek challenger Javokhir Sindarov",
      "image": "https://pbs.twimg.com/media/HYUpneYXkAA7v9i?format=jpg&name=large",
-     "credit": "FIDE (X)"
+     "credit": "FIDE (X) • File photo",
+     "line": "Uzbekistan's Javokhir Sindarov won game"
     },
     {
-     "line": "A costly mistake in the middlegame",
-     "image": "https://pbs.twimg.com/media/HYUpnebXIAAOeAz?format=jpg&name=large",
-     "credit": "FIDE (X)"
-    },
-    {
-     "line": "Sindarov said he was happy",
-     "image": "https://pbs.twimg.com/media/HYUH8lSXgAAvCEw?format=jpg&name=large",
-     "credit": "FIDE (X)",
-     "textimg": true
-    },
-    {
-     "line": "Gukesh said there is no need",
-     "query": "chess board pieces tournament game",
+     "query": "chess board pieces game hand move",
      "need": [
       "chess",
-      "board",
+      "board"
+     ],
+     "line": "Sindarov chose a sharp Sicilian"
+    },
+    {
+     "query": "chess pieces king board close",
+     "need": [
+      "chess",
+      "king"
+     ],
+     "line": "It was Sindarov's second straight"
+    },
+    {
+     "query": "chess clock tournament game",
+     "need": [
+      "chess",
+      "clock"
+     ],
+     "line": "The first player to seven"
+    },
+    {
+     "query": "chess board pieces tournament",
+     "need": [
+      "chess",
       "tournament"
-     ]
-    }
-   ]
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "place": "South Africa",
-   "headline": "Marco Jansen quits the IPL with immediate effect",
-   "headline_spoken": "South African all-rounder Marco Jansen has retired from the Indian Premier League with immediate effect, ahead of next month's player auction.",
-   "stat": "45",
-   "stat_label": "IPL wickets in 48 matches",
-   "icon": "globe",
-   "facts": [
-    "Jansen retires from the IPL ahead of the auction",
-    "He cites long spells away from home and family",
-    "Punjab Kings lose their seven crore rupee all-rounder"
-   ],
-   "sources_checked": "india.com, m9 News, SportsCafe; Punjab Kings (X) checked – no post yet",
-   "body": "South African all-rounder Marco Jansen has retired from the Indian Premier League with immediate effect. The twenty-six-year-old said balancing international cricket with long spells away from home had become increasingly hard, and that his commitment to South Africa remains unwavering. Jansen played for Punjab Kings, who had signed him for seven crore rupees. In six IPL seasons he took forty-five wickets in forty-eight matches. His exit leaves Punjab Kings looking for a new fast-bowling all-rounder at the player auction in December.",
-   "image_query": "cricket fast bowler bowling",
-   "image_queries": [
-    "cricket fast bowler bowling",
-    "cricket stadium night match"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "South African all-rounder Marco Jansen",
-     "image": "https://pbs.twimg.com/media/HEvvj0QaIAAB5Iz?format=jpg&name=large",
-     "credit": "Punjab Kings (X) • File photo"
-    },
-    {
-     "line": "The twenty-six-year-old said",
-     "image": "https://pbs.twimg.com/media/HBIKbFvaMAAQZqI?format=jpg&name=large",
-     "credit": "Punjab Kings (X) • File photo",
-     "textimg": true
-    },
-    {
-     "line": "Jansen played for Punjab Kings",
-     "query": "cricket fast bowler bowling stadium",
-     "need": [
-      "cricket",
-      "bowler"
-     ]
-    },
-    {
-     "line": "In six IPL seasons",
-     "query": "cricket stadium crowd night match",
-     "need": [
-      "cricket",
-      "stadium",
-      "crowd"
-     ]
-    },
-    {
-     "line": "His exit leaves Punjab",
-     "image": "https://pbs.twimg.com/media/HEvvj0QaIAAB5Iz?format=jpg&name=large",
-     "credit": "Punjab Kings (X) • File photo"
+     ],
+     "line": "After a rest day today,"
     }
    ]
   },
@@ -872,214 +1219,702 @@
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Nagpur, Maharashtra",
-   "headline": "Jitesh fifty, Limbani four-for give Baroda win over Delhi",
-   "headline_spoken": "Jitesh Sharma's quick fifty and Raj Limbani's four wickets have given Baroda a seven-wicket win over Delhi in the Syed Mushtaq Ali Trophy.",
-   "stat": "4/25",
-   "stat_label": "Raj Limbani's career-best figures",
-   "icon": "pin",
+   "headline": "Andhra stun Mumbai in Mushtaq Ali Super League",
+   "headline_spoken": "Andhra chased down one hundred and eighty nine to beat Mumbai by four wickets with two balls to spare.",
+   "stat": "52*",
+   "stat_label": "SDNV Prasad off 26 balls",
+   "icon": "globe",
    "facts": [
-    "Baroda beat Delhi by seven wickets in Nagpur",
-    "Delhi lose their last seven wickets for 14 runs",
-    "Jitesh Sharma hits 55 not out off just 26 balls"
+    "Mumbai made 188 for 8 in their 20 overs",
+    "Andhra reached 194 for 6 in 19.4 overs",
+    "SDNV Prasad hit an unbeaten 52 off 26 balls"
    ],
-   "sources_checked": "BCCI Domestic (X), IANS (via IANS Live / The Hans India), ESPNcricinfo match report",
-   "body": "Jitesh Sharma's blazing fifty has given Baroda a winning start in the Super League of the Syed Mushtaq Ali Trophy, India's domestic Twenty20 championship. In Nagpur, Baroda beat Delhi by seven wickets. Fast-bowling all-rounder Raj Limbani took a career-best four for twenty-five, as Delhi lost their last seven wickets for just fourteen runs and were all out for one hundred and fifty. Yash Dhull top-scored for Delhi with fifty-two. Jitesh then hit an unbeaten fifty-five off just twenty-six balls, finishing the chase with a six in the fifteenth over. Limbani was named player of the match.",
-   "image_query": "cricket match stadium",
+   "body": "Andhra pulled off a thrilling chase to beat Mumbai by four wickets in the Super League of the Syed Mushtaq Ali Trophy. Mumbai posted one hundred and eighty eight for eight, with Suryakumar Yadav top scoring with forty seven off twenty five balls and Shivam Dube adding forty. Satyanarayana Raju took three wickets for Andhra. In reply, Andhra needed seven runs off the final over. SDNV Prasad finished the job with a four and a six, ending unbeaten on fifty two off just twenty six balls. It was Mumbai's first defeat of the tournament.",
+   "sources_checked": "ESPNcricinfo https://www.espn.co.uk/cricket/series/8661/report/1546789/andhra-vs-mumbai-super-league-group-b-syed-mushtaq-ali-trophy-2026-27 ; Telangana Today https://telanganatoday.com/smat-2026-andhra-chase-189-to-beat-mumbai ; CricTracker https://www.crictracker.com/cricket-news/andhra-stun-mumbai-to-hand-them-first-defeat-in-smat-2026-27-super-league-3924/",
+   "image_query": "cricket batsman hitting ball stadium",
    "image_queries": [
-    "cricket match stadium",
-    "cricket fans cheering"
+    "cricket batsman hitting ball stadium",
+    "cricket batsman shot stadium night"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "Jitesh Sharma's blazing fifty",
-     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 0.5,
-     "dur": 12
+     "query": "cricket batsman hitting ball stadium",
+     "need": [
+      "cricket",
+      "batsman"
+     ],
+     "line": "Andhra pulled off a thrilling"
     },
     {
-     "line": "In Nagpur, Baroda beat",
-     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 86,
-     "dur": 18
+     "query": "cricket batsman shot stadium night",
+     "need": [
+      "cricket",
+      "stadium"
+     ],
+     "line": "Mumbai posted one hundred and"
     },
     {
-     "line": "Fast-bowling all-rounder Raj Limbani",
-     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 0.5,
-     "dur": 40
+     "query": "cricket bowler bowling stadium",
+     "need": [
+      "cricket",
+      "bowler"
+     ],
+     "line": "Satyanarayana Raju took three wickets"
     },
     {
-     "line": "Yash Dhull top-scored",
-     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 40,
-     "dur": 20
+     "query": "cricket match stadium crowd lights",
+     "need": [
+      "cricket",
+      "crowd"
+     ],
+     "line": "In reply, Andhra needed seven"
     },
     {
-     "line": "Jitesh then hit",
-     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 12,
-     "dur": 74
+     "query": "cricket batsman six celebration",
+     "need": [
+      "cricket",
+      "celebration"
+     ],
+     "line": "SDNV Prasad finished the job"
     },
     {
-     "line": "Limbani was named",
-     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
-     "credit": "BCCI Domestic (X)",
-     "textimg": true,
-     "start": 60,
-     "dur": 16
+     "query": "cricket players walking field team",
+     "need": [
+      "cricket",
+      "players"
+     ],
+     "line": "It was Mumbai's first defeat"
     }
-   ]
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; BCCI Domestic posts not reachable; stock used."
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Nagpur, Maharashtra",
+   "headline": "Deepak Chahar four-for sinks Punjab in 10.4 overs",
+   "headline_spoken": "Deepak Chahar took four wickets as Rajasthan crushed Punjab by eight wickets with fifty six balls to spare.",
+   "stat": "4/20",
+   "stat_label": "Deepak Chahar bowling figures",
+   "icon": "globe",
+   "facts": [
+    "Punjab were bowled out for just 104 runs",
+    "Rajasthan won by eight wickets in 10.4 overs",
+    "Captain Deepak Chahar took four wickets for 20"
+   ],
+   "body": "Rajasthan opened their Syed Mushtaq Ali Trophy Super League campaign with a crushing eight wicket win over Punjab. Captain Deepak Chahar led the way with four wickets for twenty runs, including Abhishek Sharma and Naman Dhir off consecutive deliveries in the powerplay. Nilesh Tank chipped in with three wickets as Punjab collapsed to one hundred and four all out. Rajasthan then raced to the target in just ten point four overs, with fifty six balls to spare. Abhijeet Tomar and Mahipal Lomror finished unbeaten, and Rajasthan now top their Super League group.",
+   "sources_checked": "ESPNcricinfo https://www.espn.co.uk/cricket/series/8661/report/1546787/rajasthan-vs-punjab-super-league-group-b-syed-mushtaq-ali-trophy-2026-27 ; CricTracker https://www.crictracker.com/cricket-news/deepak-chahar-powers-rajasthan-to-eight-wicket-win-over-punjab-in-syed-mushtaq-ali-trophy-3439/",
+   "image_query": "cricket team celebration wicket field",
+   "image_queries": [
+    "cricket team celebration wicket field",
+    "cricket bowler bowling stadium"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "cricket team celebration wicket field",
+     "need": [
+      "cricket",
+      "celebration"
+     ],
+     "line": "Rajasthan opened their Syed Mushtaq"
+    },
+    {
+     "query": "cricket bowler bowling stadium",
+     "need": [
+      "cricket",
+      "bowler"
+     ],
+     "line": "Captain Deepak Chahar led the"
+    },
+    {
+     "query": "cricket wicket stumps bowled ball",
+     "need": [
+      "cricket",
+      "wicket"
+     ],
+     "line": "Nilesh Tank chipped in with"
+    },
+    {
+     "query": "cricket batsman hitting ball stadium",
+     "need": [
+      "cricket",
+      "batsman"
+     ],
+     "line": "Rajasthan then raced to the"
+    },
+    {
+     "query": "cricket match stadium crowd lights",
+     "need": [
+      "cricket",
+      "crowd"
+     ],
+     "line": "Abhijeet Tomar and Mahipal Lomror"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; BCCI Domestic posts not reachable; stock used."
+  },
+  {
+   "tag": "CINEMA",
+   "section": "Cinema News",
+   "place": "Los Angeles, USA",
+   "headline": "Hunger Games prequel tops Thanksgiving box office",
+   "headline_spoken": "The new Hunger Games prequel has crossed four hundred and nineteen million dollars worldwide after winning the American Thanksgiving holiday.",
+   "stat": "$419M",
+   "stat_label": "Sunrise on the Reaping worldwide",
+   "icon": "globe",
+   "facts": [
+    "Sunrise on the Reaping earned $83.6 million over the holiday",
+    "Its worldwide total has now reached $419.2 million",
+    "Focker in Law second, Disney's Hexed third"
+   ],
+   "body": "The latest Hunger Games film has ruled the American Thanksgiving holiday at the box office. The Hunger Games: Sunrise on the Reaping, from studio Lionsgate, earned an estimated eighty three point six million dollars across the five day holiday weekend in North America. That takes its worldwide total to about four hundred and nineteen million dollars. Disney's new animated film Hexed had a slower start and finished third. Universal's comedy Focker in Law came in second. The strong holiday gives cinemas a welcome boost heading into the busy year-end season.",
+   "sources_checked": "Awards Radar (https://awardsradar.com/2026/11/29/box-office-report-november-29/); Forbes Middle East (https://forbesmiddleeast.com/consumer/entertainment/hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-weekend-box-office-with-$836-million); Hollywood Reporter headline (https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-reaping-thanksgiving-box-office-hexed-1236764376/); Variety (https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/)",
+   "image_query": "cinema audience watching movie theatre",
+   "image_queries": [
+    "cinema audience watching movie theatre",
+    "movie theatre screen projector seats"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "cinema audience watching movie theatre",
+     "need": [
+      "cinema",
+      "audience"
+     ],
+     "line": "The latest Hunger Games film"
+    },
+    {
+     "query": "movie theatre screen projector seats",
+     "need": [
+      "theatre",
+      "screen"
+     ],
+     "line": "The Hunger Games: Sunrise on"
+    },
+    {
+     "query": "box office cinema tickets queue",
+     "need": [
+      "cinema",
+      "tickets"
+     ],
+     "line": "That takes its worldwide total"
+    },
+    {
+     "query": "popcorn cinema audience movie",
+     "need": [
+      "popcorn",
+      "cinema"
+     ],
+     "line": "Disney's new animated film Hexed"
+    },
+    {
+     "query": "hollywood sign los angeles hills",
+     "need": [
+      "hollywood",
+      "sign"
+     ],
+     "line": "Universal's comedy Focker in Law"
+    },
+    {
+     "query": "cinema hall audience seats screen",
+     "need": [
+      "cinema",
+      "seats"
+     ],
+     "line": "The strong holiday gives cinemas"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Lionsgate and The Hunger Games posts not reachable; stock used."
+  },
+  {
+   "tag": "CINEMA",
+   "section": "Cinema News",
+   "place": "New York, USA",
+   "headline": "Gotham Awards open Hollywood's awards season",
+   "headline_spoken": "Hollywood's awards season gets its first big night as the Gotham Film Awards are handed out in New York.",
+   "stat": "36th",
+   "stat_label": "edition of the Gotham Awards",
+   "icon": "globe",
+   "facts": [
+    "The Invite, All of a Sudden and Clarissa lead nominations",
+    "Ryusuke Hamaguchi and Mike Leigh compete for best director",
+    "Danny Boyle and Ellen Burstyn receive special tributes"
+   ],
+   "body": "The awards season for independent cinema begins in New York with the thirty sixth Gotham Film Awards. The Invite, written by Rashida Jones and Will McCormack, leads the nominations alongside Japanese filmmaker Ryusuke Hamaguchi's All of a Sudden and the Nigerian drama Clarissa. Hamaguchi competes for best director against Mike Leigh, Andrey Zvyagintsev, Sandra Wollner and Jane Schoenbrun. Lead performance nominees include Ian McKellen, Julianne Moore, Mahershala Ali and Korean star Jeon Do-yeon. British director Danny Boyle and veteran actor Ellen Burstyn will receive special tributes. The Gothams are often seen as an early signal for the Oscars.",
+   "sources_checked": "The Gotham (https://thegotham.org/press/the-gothams-nominations-36th-edition/); TheWrap (https://thewrap.com/industry-news/awards/gotham-awards-2026-nominations/); Screen Daily (https://www.screendaily.com/news/36th-annual-gotham-awards-nominees-announced/5221793.article); Yahoo/Gold Derby live page (https://www.yahoo.com/entertainment/movies/articles/watch-2026-gotham-awards-winners-210000827.html)",
+   "image_query": "red carpet awards ceremony cameras",
+   "image_queries": [
+    "red carpet awards ceremony cameras",
+    "film award trophy stage ceremony"
+   ],
+   "place_query": "New York city skyline",
+   "shots": [
+    {
+     "query": "red carpet awards ceremony cameras",
+     "need": [
+      "red carpet",
+      "awards"
+     ],
+     "line": "The awards season for independent"
+    },
+    {
+     "query": "film award trophy stage ceremony",
+     "need": [
+      "award",
+      "trophy"
+     ],
+     "line": "The Invite, written by Rashida"
+    },
+    {
+     "query": "film director camera set shooting",
+     "need": [
+      "film",
+      "camera"
+     ],
+     "line": "Hamaguchi competes for best director"
+    },
+    {
+     "query": "actors red carpet photographers flash",
+     "need": [
+      "red carpet",
+      "photographers"
+     ],
+     "line": "Lead performance nominees include Ian"
+    },
+    {
+     "query": "award ceremony audience applause stage",
+     "need": [
+      "ceremony",
+      "applause"
+     ],
+     "line": "British director Danny Boyle and"
+    },
+    {
+     "query": "film award trophy gold statue",
+     "need": [
+      "award",
+      "trophy"
+     ],
+     "line": "The Gothams are often seen"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; The Gotham Film & Media Institute posts not reachable; stock used."
   },
   {
    "tag": "TECH",
    "section": "Tech News",
-   "place": "San Francisco, USA",
-   "headline": "Anthropic delays its next AI model to boost safety",
-   "headline_spoken": "AI company Anthropic has delayed the training of its next major model by at least six weeks, to strengthen safety and security.",
-   "stat": "6 wks",
-   "stat_label": "delay to next model's training",
+   "place": "Las Vegas, USA",
+   "headline": "Amazon takes on Office with AI Docs, Sheets, Slides",
+   "headline_spoken": "Amazon Web Services has unveiled its own artificial intelligence powered documents, spreadsheets and slides to take on Microsoft and Google.",
+   "stat": "$20",
+   "stat_label": "per user a month, Quick plan",
    "icon": "globe",
    "facts": [
-    "Anthropic pushes next model training to January",
-    "Over 100 engineers move to safety and security work",
-    "CEO Dario Amodei calls for AI safety laws"
+    "Quick Docs enters preview in December 2026",
+    "Quick Sheets supports more than 500 spreadsheet functions",
+    "Over 150,000 Amazon staff use the Docs technology monthly"
    ],
-   "sources_checked": "Dario Amodei (X), Anthropic essay 'We Must Pace the Frontier' part 2, TechCrunch, The Decoder",
-   "body": "One of the world's leading artificial intelligence companies has chosen to slow itself down. Anthropic chief executive Dario Amodei says the company has pushed back training its next major model by at least six weeks, to January. He says the extra time will go into tighter security and better safety. More than one hundred engineers are moving to safety and security work. In a new essay, Amodei calls for laws requiring mandatory safety tests, and a pause of sixty to ninety days before a far more powerful model helps build the next one. Critics say the company's lobbying does not always match these calls.",
-   "image_query": "artificial intelligence data center",
+   "body": "Amazon Web Services has launched a direct challenge to Microsoft Office and Google Workspace. At its annual re:Invent conference in Las Vegas, the company unveiled Quick Docs, Quick Sheets and Quick Slides, built so that people and artificial intelligence agents can work on the same file together. Quick Docs opens for preview this month, while Sheets and Slides follow early next year. Amazon said the technology behind Quick Docs is already used by more than one hundred and fifty thousand of its own employees every month. The apps come within the existing Quick plan, which starts at twenty dollars per user a month.",
+   "sources_checked": "Digital Trends (https://www.digitaltrends.com/computing/amazon-is-the-latest-to-build-its-own-docs-sheets-and-slides-to-take-on-microsoft-and-google/); The Stack (https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/); AI Magazine (https://aimagazine.com/news/aws-quick-brings-ai-agents-into-docs-sheets-slides)",
+   "image_query": "office worker laptop document typing",
    "image_queries": [
-    "artificial intelligence data center",
-    "software engineers office computers"
-   ],
-   "place_query": "San Francisco skyline",
-   "shots": [
-    {
-     "line": "One of the world's leading",
-     "query": "artificial intelligence data center servers",
-     "need": [
-      "server",
-      "data"
-     ]
-    },
-    {
-     "line": "Anthropic chief executive Dario Amodei",
-     "image": "https://video.twimg.com/amplify_video/2123815200075747328/vid/avc1/1440x1080/2is8N2x6wuQ-B4Gs.mp4",
-     "credit": "Anthropic (X) • File video",
-     "start": 119.0,
-     "dur": 3.5,
-     "slow": 2
-    },
-    {
-     "line": "He says the extra time",
-     "query": "cyber security computer code screen",
-     "need": [
-      "security",
-      "code"
-     ]
-    },
-    {
-     "line": "More than one hundred engineers",
-     "query": "software engineers working office computers",
-     "need": [
-      "office",
-      "computer"
-     ]
-    },
-    {
-     "line": "In a new essay",
-     "image": "https://video.twimg.com/amplify_video/2123815200075747328/vid/avc1/1440x1080/2is8N2x6wuQ-B4Gs.mp4",
-     "credit": "Anthropic (X) • File video",
-     "start": 119.0,
-     "dur": 3.5,
-     "slow": 2
-    },
-    {
-     "line": "Critics say the company's",
-     "query": "government building lawmakers capitol",
-     "need": [
-      "capitol",
-      "government"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "SCIENCE",
-   "section": "Science News",
-   "place": "Kharagpur, West Bengal",
-   "headline": "IIT Kharagpur students win bronze at world biology contest",
-   "headline_spoken": "A student team from IIT Kharagpur has won a bronze medal at the world's largest synthetic biology competition.",
-   "stat": "463",
-   "stat_label": "teams in the iGEM competition",
-   "icon": "globe",
-   "facts": [
-    "IIT Kharagpur team wins bronze at iGEM 2026",
-    "Project aims at early detection of cancer relapse",
-    "Institute's first iGEM medal in over a decade"
-   ],
-   "sources_checked": "IIT Kharagpur (X, official statement), IANS (via Punjab Kesari English)",
-   "body": "A team of students from IIT Kharagpur has won a bronze medal at one of the world's biggest student science contests. The International Genetically Engineered Machine competition drew four hundred and sixty-three teams from around the world. Team BioEnGene built a synthetic biology platform that could help doctors spot the early return of cancer through continuous testing. It is the institute's first medal at the contest in more than a decade. The nine-member team was led by Bhanvi Kumar and guided by three professors. For students, it shows how biology and engineering together can tackle real health problems.",
-   "image_query": "indian students science laboratory",
-   "image_queries": [
-    "indian students science laboratory",
-    "laboratory microscope research"
+    "office worker laptop document typing",
+    "tech conference stage presentation audience"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "A team of students from IIT Kharagpur",
-     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
-     "credit": "IIT Kharagpur (X)",
-     "textimg": true
-    },
-    {
-     "line": "The International Genetically Engineered",
-     "query": "students biotechnology laboratory research",
+     "query": "office worker laptop document typing",
      "need": [
-      "laboratory",
-      "research"
-     ]
+      "laptop",
+      "office"
+     ],
+     "line": "Amazon Web Services has launched"
     },
     {
-     "line": "Team BioEnGene built",
-     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
-     "credit": "IIT Kharagpur (X)",
-     "textimg": true
-    },
-    {
-     "line": "It is the institute's first",
-     "query": "scientist laboratory test tubes pipette",
+     "query": "tech conference stage presentation audience",
      "need": [
-      "laboratory",
-      "scientist"
-     ]
+      "conference",
+      "stage"
+     ],
+     "line": "At its annual re:Invent conference"
     },
     {
-     "line": "The nine-member team",
-     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
-     "credit": "IIT Kharagpur (X)",
-     "textimg": true
-    },
-    {
-     "line": "For students, it shows",
-     "query": "indian students laboratory microscope",
+     "query": "spreadsheet charts computer screen office",
      "need": [
-      "microscope",
+      "spreadsheet",
+      "screen"
+     ],
+     "line": "Quick Docs opens for preview"
+    },
+    {
+     "query": "office employees working computers team",
+     "need": [
+      "office",
+      "computers"
+     ],
+     "line": "Amazon said the technology behind"
+    },
+    {
+     "query": "person laptop presentation slides screen",
+     "need": [
+      "laptop",
+      "presentation"
+     ],
+     "line": "The apps come within the"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; AWS and Amazon newsroom posts not reachable; stock used."
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "Mumbai, India",
+   "headline": "Instagram brings Reels to Indian TV screens",
+   "headline_spoken": "Meta is bringing Instagram to television screens in India, letting families watch Reels on the big screen.",
+   "stat": "5",
+   "stat_label": "accounts allowed per TV",
+   "icon": "globe",
+   "facts": [
+    "App works on Apple TV, Fire TV and Google TV devices",
+    "Users can cast Reels from phones over the same Wi-Fi",
+    "Up to five Instagram accounts can be added per TV"
+   ],
+   "body": "Meta is taking Instagram to the living room in India. At its House of Instagram creator event in Mumbai, the company announced that Instagram for TV will roll out across the country in the coming days. The app will work on Apple TV, Amazon Fire TV and Google TV devices, with Reels and Stories playing in widescreen. Viewers can browse Reels sorted into interest based channels, control playback with a remote, or cast videos from their phone over the same Wi-Fi network. Up to five accounts can be added on one television, so family members can switch profiles. The company says the app is built for watching short videos together as a family.",
+   "sources_checked": "SMEStreet (https://smestreet.in/technology/meta-instagram-for-tv-launch-india-12852374); Social Samosa (https://www.socialsamosa.com/news-2/instagram-for-tv-launch-india-coming-days-12853463); afaqs (https://www.afaqs.com/news/digital/instagram-for-tv-to-launch-in-india-bringing-reels-to-the-big-screen-12848317); Futurum (https://futurumgroup.com/insights/meta-brings-instagram-to-indias-living-room-via-ctv/)",
+   "image_query": "family watching television living room",
+   "image_queries": [
+    "family watching television living room",
+    "mumbai city skyline marine drive"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "query": "family watching television living room",
+     "need": [
+      "family",
+      "television"
+     ],
+     "line": "Meta is taking Instagram to"
+    },
+    {
+     "query": "mumbai city skyline marine drive",
+     "need": [
+      "mumbai",
+      "city"
+     ],
+     "line": "At its House of Instagram"
+    },
+    {
+     "query": "smart tv streaming apps screen remote",
+     "need": [
+      "tv",
+      "remote"
+     ],
+     "line": "The app will work on"
+    },
+    {
+     "query": "person scrolling short videos smartphone",
+     "need": [
+      "smartphone",
+      "videos"
+     ],
+     "line": "Viewers can browse Reels sorted"
+    },
+    {
+     "query": "indian family watching television together",
+     "need": [
+      "family",
+      "television"
+     ],
+     "line": "Up to five accounts can"
+    },
+    {
+     "query": "family sofa television remote control",
+     "need": [
+      "family",
+      "remote"
+     ],
+     "line": "The company says the app"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Instagram and Meta India posts not reachable; stock used."
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "Bengaluru, India",
+   "headline": "Bengaluru rocket startup Astrobase raises 75 million dollars",
+   "headline_spoken": "Bengaluru space startup Astrobase has raised seventy-five million dollars to build reusable rockets.",
+   "stat": "$75M",
+   "stat_label": "Series A funding raised",
+   "icon": "globe",
+   "facts": [
+    "Peak XV Partners led the Series A funding round",
+    "Everest engine runs on methane and liquid oxygen",
+    "First orbital launch is targeted for early 2029"
+   ],
+   "body": "Bengaluru space startup Astrobase Space Technologies has raised seventy-five million dollars to build reusable rockets. The Series A round was led by Peak XV Partners, with a unit of the Abu Dhabi Investment Authority, Stargazer Fund and All In Capital also joining. The company was founded in twenty twenty-four by CoinDCX co-founder Neeraj Khandelwal and former Indian Space Research Organisation propulsion scientist Devakumar Thammisetty. The money will fund its Everest engine, which burns methane and liquid oxygen, along with its first flight vehicle and new testing and manufacturing sites. Astrobase is aiming for its first orbital launch in early twenty twenty-nine.",
+   "sources_checked": "TICE News https://www.tice.news/tice-dispatch/indian-startup-news-astrobase-rocket-fintech-ai-12854421 ; Daily Pioneer https://dailypioneer.com/technology/astrobase-800-crore-andhra-pradesh-testing-site-500-crore-karnataka-facility ; Tech Startups https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/",
+   "image_query": "rocket engine test fire flame",
+   "image_queries": [
+    "rocket engine test fire flame",
+    "startup founders meeting office investors"
+   ],
+   "place_query": "Bangalore city skyline",
+   "shots": [
+    {
+     "query": "rocket engine test fire flame",
+     "need": [
+      "rocket",
+      "engine"
+     ],
+     "line": "Bengaluru space startup Astrobase Space"
+    },
+    {
+     "query": "startup founders meeting office investors",
+     "need": [
+      "startup",
+      "meeting"
+     ],
+     "line": "The Series A round was"
+    },
+    {
+     "query": "engineers working rocket engine factory",
+     "need": [
+      "engineers",
+      "rocket"
+     ],
+     "line": "The company was founded in"
+    },
+    {
+     "query": "rocket engine fire test stand",
+     "need": [
+      "rocket",
+      "test"
+     ],
+     "line": "The money will fund its"
+    },
+    {
+     "query": "rocket launch lift off sky",
+     "need": [
+      "rocket",
+      "launch"
+     ],
+     "line": "Astrobase is aiming for its"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Astrobase and Peak XV posts not reachable; stock used."
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "Munich, Germany",
+   "headline": "Germany's Isar Aerospace unveils 101-metre reusable rocket",
+   "headline_spoken": "German startup Isar Aerospace has unveiled a giant reusable rocket that can carry fifty tonnes into orbit.",
+   "stat": "50 t",
+   "stat_label": "Payload to low Earth orbit",
+   "icon": "globe",
+   "facts": [
+    "Spectrum Super Heavy will stand 101 metres tall",
+    "New Munich factory can build 40 rockets a year",
+    "First test flight is targeted within five years"
+   ],
+   "body": "German launch startup Isar Aerospace has unveiled plans for a giant reusable rocket called Spectrum Super Heavy. Chief executive and co-founder Daniel Metzler revealed the design as the company opened its new headquarters and factory near Munich. The rocket will stand one hundred and one metres tall and carry up to fifty tonnes to low Earth orbit. Isar is targeting a first test flight within five years, while the new forty thousand square metre site can turn out up to forty of its smaller Spectrum rockets each year. German research and space minister Dorothee Baer called the opening a day of celebration for Germany and Europe.",
+   "sources_checked": "Isar Aerospace press release https://isaraerospace.com/press/isar-aerospace-inaugurates-series-production-and-unveils-reusable-super-heavy-launcher ; Reuters via Yahoo Finance UK https://uk.finance.yahoo.com/news/german-startup-isar-aerospace-build-160457071.html ; heise online https://www.heise.de/en/news/Isar-Aerospace-plans-Spectrum-Super-Heavy-rocket-11543360.html",
+   "image_query": "rocket launch pad lift off",
+   "image_queries": [
+    "rocket launch pad lift off",
+    "munich city germany skyline"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "rocket launch pad lift off",
+     "need": [
+      "rocket",
+      "launch"
+     ],
+     "line": "German launch startup Isar Aerospace"
+    },
+    {
+     "query": "munich city germany skyline",
+     "need": [
+      "munich",
+      "germany"
+     ],
+     "line": "Chief executive and co-founder Daniel"
+    },
+    {
+     "query": "rocket launch sky smoke trail",
+     "need": [
+      "rocket",
+      "sky"
+     ],
+     "line": "The rocket will stand one"
+    },
+    {
+     "query": "factory workers aerospace assembly hall",
+     "need": [
+      "factory",
+      "aerospace"
+     ],
+     "line": "Isar is targeting a first"
+    },
+    {
+     "query": "germany flag european union flags",
+     "need": [
+      "germany",
+      "flag"
+     ],
+     "line": "German research and space minister"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Isar Aerospace posts not reachable; stock used."
+  },
+  {
+   "tag": "EDUCATION",
+   "section": "Education News",
+   "place": "Aizawl, Mizoram",
+   "headline": "Mizoram University awards 6,043 degrees, women win most golds",
+   "headline_spoken": "Mizoram University has handed out more than six thousand degrees, with women winning seven in every ten gold medals.",
+   "stat": "6,043",
+   "stat_label": "Degrees at Mizoram University",
+   "icon": "calendar",
+   "facts": [
+    "170 PhD degrees were awarded at the 21st convocation",
+    "Women won about 70 per cent of the gold medals",
+    "The event closed the university's silver jubilee year"
+   ],
+   "body": "Mizoram University has awarded six thousand and forty-three degrees at its twenty-first convocation in Aizawl. President Droupadi Murmu attended the ceremony, which also closed the university's silver jubilee celebrations. One hundred and seventy scholars received doctorates. Nearly half of the students are women, and they won about seventy per cent of the gold medals. The President urged young scholars in the Northeast to turn traditional knowledge into scientific innovation. Governor Vijay Kumar Singh and Chief Minister Lalduhoma also attended.",
+   "sources_checked": "Organiser https://organiser.org/2026/11/30/429877/bharat/mizoram/mizoram-president-murmu-urges-northeast-universities-to-turn-indigenous-wisdom-into-scientific-innovation/ ; Explore Mizoram https://www.exploremizoram.com/2026/11/president-droupadi-murmu-graces-mizoram.html ; President of India press release https://presidentofindia.nic.in/press_releases/president-india-graces-convocation-ceremony-mizoram-university-and-closing-ceremony (page did not load; listed in search) ; Nation Press https://www.nationpress.com/national/murmu-at-mzu-convocation-silver-jubilee",
+   "image_query": "indian university graduation ceremony students gowns",
+   "image_queries": [
+    "indian university graduation ceremony students gowns",
+    "indian women students graduation caps"
+   ],
+   "place_query": "Aizawl Mizoram",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "line": "Mizoram University has awarded six"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "line": "President Droupadi Murmu attended the"
+    },
+    {
+     "query": "indian university graduation ceremony students gowns",
+     "need": [
+      "graduation",
       "students"
-     ]
+     ],
+     "line": "One hundred and seventy scholars"
+    },
+    {
+     "query": "indian women students graduation caps",
+     "need": [
+      "women",
+      "graduation"
+     ],
+     "line": "Nearly half of the students"
+    },
+    {
+     "query": "indian students university campus library",
+     "need": [
+      "students",
+      "university"
+     ],
+     "line": "The President urged young scholars"
+    },
+    {
+     "query": "aizawl city hills mizoram",
+     "need": [
+      "aizawl",
+      "hills"
+     ],
+     "line": "Governor Vijay Kumar Singh and"
     }
    ]
+  },
+  {
+   "tag": "VIRAL",
+   "section": "Viral News",
+   "place": "Kottayam, Kerala, India",
+   "headline": "Kerala cop pulls young man off rail track and hugs him",
+   "headline_spoken": "A police officer in Kerala is winning hearts after he saved a young man on a railway track and then held him in a warm hug.",
+   "stat": "2 hrs",
+   "stat_label": "messages before the rescue",
+   "icon": "pin",
+   "facts": [
+    "Officer rushed to the spot on his motorbike",
+    "A train passed on the next track during the rescue",
+    "Officer promised to help sort out the youth's troubles"
+   ],
+   "body": "Station House Officer Ajmal Shah of Chingavanam in Kottayam district received distress messages from a young man for nearly two hours. The young man was lying on a railway track near the station. The officer called him, kept talking and rushed to the spot on his motorbike. He and his team pulled the youth to safety as a train passed on the next track. A video shows the officer hugging him and promising to help solve his problems. Anyone who is struggling is urged to reach out for help.",
+   "sources_checked": "Asianet Newsable https://newsable.asianetnews.com/kerala-news/we-wont-let-you-die-kottayam-cop-comforts-youth-after-saving-him-from-railway-tracks-watch-articleshow-kozhwgo ; Manorama News https://www.manoramanews.com/kerala/spotlight/2026/11/29/kottayam-police-rescue-youth-from-railway-tracks-si-ajmal-shah-win-hearts.html ; Madhyamam https://www.madhyamam.com/kerala/kottayam-chingavanam-sho-ajmal-shah-saves-youth-life-railway-track-1576971 (NOTE: rescue was night of 28 Nov, video viral 29-30 Nov, so ~48h; suicide-related: youth is unnamed, do not show his face; consider adding a helpline)",
+   "image_query": "indian police officer uniform kerala",
+   "image_queries": [
+    "indian police officer uniform kerala",
+    "indian railway track station kerala"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "query": "indian police officer uniform kerala",
+     "need": [
+      "police",
+      "india"
+     ],
+     "line": "Station House Officer Ajmal Shah"
+    },
+    {
+     "query": "indian railway track station kerala",
+     "need": [
+      "railway",
+      "track"
+     ],
+     "line": "The young man was lying"
+    },
+    {
+     "query": "indian police motorcycle road",
+     "need": [
+      "police",
+      "motorcycle"
+     ],
+     "line": "The officer called him, kept"
+    },
+    {
+     "query": "indian passenger train passing track",
+     "need": [
+      "train",
+      "track"
+     ],
+     "line": "He and his team pulled"
+    },
+    {
+     "query": "two men hugging comfort support",
+     "need": [
+      "hug",
+      "men"
+     ],
+     "line": "A video shows the officer"
+    },
+    {
+     "query": "helpline phone call support hand",
+     "need": [
+      "phone",
+      "call"
+     ],
+     "line": "Anyone who is struggling is"
+    }
+   ],
+   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Kerala Police posts not reachable; stock used, the young man is never shown."
   }
  ]
 }
