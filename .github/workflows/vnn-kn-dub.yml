@@ -1,0 +1,35 @@
+# VNN rebrand (branch vnn-rebrand only): records the Kannada presenter opener line in the channel's own Puck voice,
+# three spellings of V-N-N, so Vijay can pick the take that says "vee-en-en" right. Goes to release vnn-presenter-dub
+# (never kannada-voice / kannada-qc / kannada-live).
+name: VNN Kannada opener dub
+on:
+  push:
+    branches: [vnn-rebrand]
+    paths: ['handoff/canva_presenter/kn_opener_lines.txt', '.github/workflows/vnn-kn-dub.yml']
+permissions:
+  contents: write
+jobs:
+  dub:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests
+      - name: Record 3 takes (Puck)
+        env:
+          GEMINI: ${{ secrets.GEMINI_KEY }}
+        run: |
+          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
+          n=0; while IFS= read -r L; do [ -z "$L" ] && continue; n=$((n+1))
+            python3 -c "import tts,sys; print(tts.synth(sys.argv[1], 'kn_opener_take$n.wav', engine='gemini'))" "$L"
+            ffmpeg -loglevel error -y -i kn_opener_take$n.wav -b:a 192k kn_opener_take$n.mp3
+          done < ../handoff/canva_presenter/kn_opener_lines.txt
+          gh release view vnn-presenter-dub >/dev/null 2>&1 || gh release create vnn-presenter-dub --title "VNN presenter dub takes (test, not on air)" --notes "Kannada opener line in Puck, 3 spellings of V-N-N" --latest=false
+          gh release upload vnn-presenter-dub kn_opener_take*.wav kn_opener_take*.mp3 --clobber
