@@ -838,22 +838,16 @@
      "line": "ಭಾನುವಾರ ಒಂದೇ ದಿನ"
     },
     {
-     "query": "movie clapperboard film shooting",
-     "need": [
-      "clapperboard",
-      "film",
-      "movie"
-     ],
-     "line": "ತಾಯಿ ಲಕ್ಷ್ಮಿ ಪಾತ್ರದಲ್ಲಿ"
+     "line": "ತಾಯಿ ಲಕ್ಷ್ಮಿ ಪಾತ್ರದಲ್ಲಿ",
+     "image": "pictures/vn_lakshmiputhra_cast.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+     "textimg": true
     },
     {
-     "query": "people watching movie cinema hall",
-     "need": [
-      "cinema",
-      "theater",
-      "movie"
-     ],
-     "line": "ಹಾಸ್ಯದ ಜೊತೆಗೆ ತಾಯಿ–ಮಗನ"
+     "line": "ಹಾಸ್ಯದ ಜೊತೆಗೆ ತಾಯಿ–ಮಗನ",
+     "image": "pictures/vn_lakshmiputhra_cast.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+     "textimg": true
     },
     {
      "query": "film camera movie set",
@@ -865,10 +859,10 @@
     }
    ],
    "no_official": "ಈ ಓಟದಲ್ಲಿ ಎಕ್ಸ್/ಕ್ರೋಮ್ ಲಭ್ಯವಿರಲಿಲ್ಲ; ಎಪಿ ಅರ್ಜುನ್ ಫಿಲ್ಮ್ಸ್, @Chikkanna ಅಧಿಕೃತ ಖಾತೆಗಳ ಪೋಸ್ಟರ್ ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ",
-   "image_query": "cinema theatre",
+   "image_query": "film camera",
    "image_queries": [
-    "cinema",
-    "movie"
+    "film camera",
+    "movie camera"
    ],
    "place_query": "Bengaluru"
   },
@@ -897,16 +891,15 @@
     },
     {
      "line": "ಜನಪ್ರಿಯ ಹಿಂದಿ ವೆಬ್",
-     "image": "pictures/vn_ott_week.jpg",
+     "image": "pictures/vn_panchayat5.jpg",
      "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
      "textimg": true
     },
     {
-     "query": "north india village road",
-     "need": [
-      "village"
-     ],
-     "line": "ಜಿತೇಂದ್ರ ಕುಮಾರ್, ನೀನಾ"
+     "line": "ಜಿತೇಂದ್ರ ಕುಮಾರ್, ನೀನಾ",
+     "image": "pictures/vn_panchayat5.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+     "textimg": true
     },
     {
      "image": "pictures/vn_ott_week.jpg",
@@ -924,7 +917,7 @@
     },
     {
      "line": "ಹಳ್ಳಿಯ ಸರಳ ಬದುಕನ್ನು",
-     "image": "pictures/vn_ott_week.jpg",
+     "image": "pictures/vn_panchayat5.jpg",
      "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
      "textimg": true
     }
@@ -932,8 +925,8 @@
    "no_official": "ಈ ಓಟದಲ್ಲಿ ಎಕ್ಸ್/ಕ್ರೋಮ್ ಲಭ್ಯವಿರಲಿಲ್ಲ; @PrimeVideoIN, @NetflixIndia ಪೋಸ್ಟರ್‌ಗಳು ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ",
    "image_query": "watching television",
    "image_queries": [
-    "television",
-    "village india"
+    "watching television",
+    "television remote"
    ],
    "place_query": "India"
   },
