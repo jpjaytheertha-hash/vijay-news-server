@@ -806,11 +806,13 @@ def main(cfg_path, out_mp4):
         return im
     def tag_chip(s):
         if s["headline"] not in _chipc:
-            tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
-            im = Image.new("RGBA", (int(tw_ + pw_ + 120), 56), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-            d.rounded_rectangle((0, 0, im.width - 1, 55), 12, fill=(4, 10, 28, 170))
-            d.rounded_rectangle((0, 0, tw_ + 40, 55), 12, fill=RED); draw_text(d, 20, 39, s["tag"], 28)
-            draw_text(d, tw_ + 62, 39, "• " + s["place"], 28, fill=GOLD)
+            # Vijay, 30 Nov 15:02: the label must not jump when the headline panel hands over to this chip –
+            # same size (32), same box (y 222–282) and same text positions as the panel's tag (x 90).
+            tw_ = text_w(s["tag"], 32); pw_ = text_w("• " + s["place"], 32)
+            im = Image.new("RGBA", (int(tw_ + pw_ + 100), 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.rounded_rectangle((0, 0, im.width - 1, 59), 12, fill=(4, 10, 28, 170))
+            d.rounded_rectangle((0, 0, tw_ + 44, 59), 12, fill=RED); draw_text(d, 22, 44, s["tag"], 32)
+            draw_text(d, tw_ + 70, 44, "• " + s["place"], 32, fill=GOLD)
             _chipc[s["headline"]] = im
         return _chipc[s["headline"]]
     HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.8"))
@@ -1010,7 +1012,7 @@ def main(cfg_path, out_mp4):
                     q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD:
-                    ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 200))
+                    ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 222))
                 for c0, c1, g in caption_plan(s, ln):
                     if c0 <= lt < c1 and lt >= HEAD_HOLD - 0.2:
                         ca = min(1, (lt - max(c0, HEAD_HOLD - 0.2)) / 0.18, (c1 - lt) / 0.12)
