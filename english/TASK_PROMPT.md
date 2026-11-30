@@ -2,6 +2,8 @@
 >
 > **WHOLE-CONTEXT STOCK SEARCH (Vijay, 30 Nov 15:07):** each stock shot's `query` = 3–6 words describing the whole spoken line (who + what + where, story context), `need` = 2+ specific words of that scene – never one keyword lifted from the sentence. Read the render log's "[tags: …]" for every stock clip and the QC sheet frame; replace any clip that matches only a word.
 >
+> **NAMED INSTITUTION = ITS OFFICIAL FOOTAGE (Vijay, 30 Nov 15:44):** Supreme Court, Parliament, Lok Sabha, Rajya Sabha, Rashtrapati Bhavan, ISRO come automatically from `institutions.json`; for any other institution a story names (RBI, Election Commission, a High Court, a state assembly, an airport…) find its own official video/photo on X and either put it in the shot or add it to `institutions.json` after checking its frames.
+>
 > **EVERY 3 HOURS:** keep current stories, update overtaken ones, drop >24 h old, add 2–3 NEW stories (CHANNEL_RULES 4b).
 >
 > **Shots (script and pictures must match):** every story has `"shots": [{"line": "<first words of the sentence>", "query": "<stock search for exactly that line>", "need": ["<tag that must be in the clip>", …]}, …]` – one per sentence (max 4), or `{"line":…, "image": "https://<official photo/video>", "credit": "PIB (X)"}` for an official picture. QC fails a story whose sentences have no planned shot.

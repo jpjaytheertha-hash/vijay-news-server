@@ -1,0 +1,122 @@
+{
+ "_about": "Official visuals of named Indian institutions (Vijay, 30 Nov 15:44: 'when supreme court of india is said show video of the supreme court from the official source video, when parliament of india, show video of the parliament. similarly for other news'). make_bulletin.py uses these automatically on any stock shot whose spoken sentence names the institution; a story may still plan its own fresher official shot, which always wins. Every entry was checked frame by frame on 30 Nov 2026; start/dur/slow pick the part that shows the place itself. Add new institutions the same way (official account only, credit, verified start).",
+ "institutions": [
+  {
+   "name": "Lok Sabha",
+   "match": [
+    "lok sabha",
+    "speaker om birla",
+    "lower house"
+   ],
+   "media": [
+    {
+     "image": "https://pbs.twimg.com/media/HYWYz9naoAAooTM?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYDQCthaUAAriwm?format=jpg&name=large",
+     "credit": "Lok Sabha Secretariat (X) • File photo"
+    }
+   ]
+  },
+  {
+   "name": "Rajya Sabha",
+   "match": [
+    "rajya sabha",
+    "upper house"
+   ],
+   "media": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2084921200200036352/vid/avc1/1920x1080/gy-3hndIYeEDpun-.mp4",
+     "start": 0,
+     "dur": 4,
+     "credit": "Sansad TV (X) • File video"
+    }
+   ]
+  },
+  {
+   "name": "Rashtrapati Bhavan",
+   "match": [
+    "rashtrapati bhavan",
+    "president's house"
+   ],
+   "media": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2053412502189543424/vid/avc1/1920x1080/5hUZKyX8WeZJLiYp.mp4",
+     "start": 2,
+     "dur": 6,
+     "credit": "President of India (X) • File video"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2053412502189543424/vid/avc1/1920x1080/5hUZKyX8WeZJLiYp.mp4",
+     "start": 58,
+     "dur": 8,
+     "credit": "President of India (X) • File video"
+    }
+   ]
+  },
+  {
+   "name": "Supreme Court of India",
+   "match": [
+    "supreme court",
+    "chief justice of india",
+    "\\bcji\\b",
+    "apex court"
+   ],
+   "media": [
+    {
+     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
+     "start": 3,
+     "dur": 5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    }
+   ]
+  },
+  {
+   "name": "ISRO launch",
+   "match": [
+    "\\bisro\\b",
+    "sriharikota",
+    "pslv",
+    "gslv",
+    "lvm3"
+   ],
+   "media": [
+    {
+     "image": "https://video.twimg.com/ext_tw_video/1873921824335003648/pu/vid/avc1/1184x720/7sik3wswg6SQWuct.mp4",
+     "start": 20,
+     "dur": 12,
+     "credit": "ISRO (X) • File video"
+    }
+   ]
+  },
+  {
+   "name": "Parliament of India",
+   "match": [
+    "parliament",
+    "sansad",
+    "winter session",
+    "monsoon session",
+    "budget session",
+    "both houses"
+   ],
+   "media": [
+    {
+     "image": "https://video.twimg.com/ext_tw_video/1662725039593259008/pu/vid/1270x720/3kwVbaV8qKfQShzn.mp4",
+     "start": 0,
+     "dur": 3,
+     "slow": 2.5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYDQBqUaIAAb92F?format=jpg&name=large",
+     "credit": "Lok Sabha Secretariat (X) • File photo"
+    }
+   ]
+  }
+ ]
+}

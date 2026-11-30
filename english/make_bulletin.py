@@ -252,6 +252,28 @@ class MultiBRoll:
             if b: b.close()
 
 _CL = {}
+_INST = None
+_INST_USE = {}
+def institution_shot(body, sh):
+    """Vijay, 30 Nov 15:44: when a line names the Supreme Court, Parliament, Rashtrapati Bhavan, ISRO … show that
+    institution's own official video/photo (institutions.json), not stock. Only replaces a STOCK shot – a story's own
+    planned official picture always wins. Different media are rotated so a repeated name doesn't repeat the clip."""
+    global _INST
+    if not sh or sh.get("image") or not sh.get("query"): return sh
+    if _INST is None:
+        try: _INST = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "institutions.json")))["institutions"]
+        except Exception: _INST = []
+    import re as _re
+    sent = _line_sentence(body, sh.get("line", "")).lower()
+    for inst in _INST:
+        if any(_re.search(m, sent) for m in inst["match"]):
+            k = _INST_USE.get(inst["name"], 0); _INST_USE[inst["name"]] = k + 1
+            m = dict(inst["media"][k % len(inst["media"])]); m["line"] = sh.get("line", "")
+            print(f"institution shot: {inst['name']} for line '{sh.get('line','')[:40]}'", flush=True)
+            return m
+    return sh
+
+
 def _line_sentence(body, line):
     """The full spoken sentence a shot covers (Vijay, 30 Nov: search by the whole context, not one word)."""
     i = body.find(line or "")
@@ -598,6 +620,7 @@ def main(cfg_path, out_mp4):
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
                 for sh in s["shots"][:6]:
+                    sh = institution_shot(s.get("body", ""), sh)   # named institution -> its official visual (30 Nov)
                     p_ = None; kind_ = "pixabay"
                     img = (sh or {}).get("image")
                     if img:
@@ -614,10 +637,14 @@ def main(cfg_path, out_mp4):
                         kind_ = "official" if sh.get("credit") else "ai"
                         # "start": seconds to skip at the head of an official video (studio logo / intro swirl), so the
                         # line opens on the real footage (Vijay, 29 Nov: Ramayana clips opened on DNEG's logo intro)
-                        if p_ and p_.endswith(".mp4") and float(sh.get("start") or 0) > 0:
-                            ss_ = float(sh["start"]); cut_ = p_[:-4] + f"_ss{ss_:g}.mp4"
+                        # "dur": keep only that many seconds (the part showing the place itself); "slow": play it slower
+                        # so a short official aerial covers the line without a visible loop (30 Nov institution library)
+                        if p_ and p_.endswith(".mp4") and (float(sh.get("start") or 0) > 0 or sh.get("dur") or sh.get("slow")):
+                            ss_ = float(sh.get("start") or 0); du_ = float(sh.get("dur") or 0); sl_ = float(sh.get("slow") or 1)
+                            cut_ = p_[:-4] + f"_ss{ss_:g}_d{du_:g}_x{sl_:g}.mp4"
                             if not os.path.exists(cut_):
-                                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", p_, "-an",
+                                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", p_, "-an"]
+                                               + (["-t", f"{du_:.2f}"] if du_ else []) + (["-vf", f"setpts={sl_:g}*PTS"] if sl_ != 1 else []) + [
                                                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
                             if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
                     elif sh.get("query"):
@@ -627,7 +654,7 @@ def main(cfg_path, out_mp4):
                         except Exception as e: print("shot skipped:", e, flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
-                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append(("Photo: " + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
+                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append((("Video: " if ".mp4" in (sh.get("image") or "").split("?")[0] else "Photo: ") + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
                         if kind_ == "official" and not s.get("credit"): s["credit"] = "Photo: " + sh["credit"]
                 s.pop("place_query_active", None)
                 if sp_:

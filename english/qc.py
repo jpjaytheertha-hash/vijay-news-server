@@ -1,3 +1,4 @@
+import os
 """Vijay News English – QC gate before publishing (CHANNEL_RULES.md section 1).
 python3 qc.py bulletin.json bulletin.mp4 render.log  ->  qc_report.txt + qc_sheet.jpg ; exit 1 = HOLD (not published).
 
@@ -129,6 +130,16 @@ for i, s in enumerate(stories, 1):
 # go without – and then "no_official" must say what was checked; that is reported as a LIMIT, never silently.
 for i, s in enumerate(stories, 1):
     off = [sh for sh in s.get("shots", []) if (sh or {}).get("image") and (sh or {}).get("credit")]
+    # a stock shot whose sentence names an institution gets its official visual at render time (institutions.json, 30 Nov)
+    try:
+        import re as _re
+        _inst = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "institutions.json")))["institutions"]
+        for sh in s.get("shots", []):
+            if (sh or {}).get("query") and not sh.get("image"):
+                b_ = s.get("body", ""); i_ = b_.find(sh.get("line", "")); sent_ = b_[i_:i_ + 220].split(". ")[0].lower() if i_ >= 0 else ""
+                for it in _inst:
+                    if any(_re.search(m, sent_) for m in it["match"]): off.append({"credit": it["media"][0]["credit"], "image": it["media"][0]["image"]}); break
+    except Exception: pass
     if not off and not s.get("no_official"): F(f"story {i}: no real official picture/video (add an image+credit shot, or no_official with what was checked)")
     elif not off: Wn(f"story {i}: LIMIT no official picture/video – {s['no_official'][:120]}")
     # a named VIP must be SHOWN: PM, President, ministers named in the body need their own official picture
