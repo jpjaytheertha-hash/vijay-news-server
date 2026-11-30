@@ -97,8 +97,9 @@ jobs:
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
           if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
             VN_TTS=gemini python3 promo.py promo.mp4 2>&1 | tail -3
-            echo "$STAMP" > promo_stamp.txt
-            gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
+            # a promo that cannot be voiced must never hold up the bulletin: the last good promo stays on air
+            if [ -s promo.mp4 ]; then echo "$STAMP" > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
+            else echo "::warning::promo not re-made (voice unavailable) – the previous promo stays on air"; fi
           else echo "promo unchanged"; fi
       - name: Promo 2 – 15 s premium behind-the-scenes promo (when missing or changed)
         if: github.ref == 'refs/heads/main' || inputs.promo
