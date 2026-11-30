@@ -1,0 +1,38 @@
+# VNN rebrand (branch vnn-rebrand only): records the two Earthen Hues lines that name the channel, in the same Puck
+# voice and English Gemini key as before, so the wish card and the Earthen Hues promo say "VNN". Release vnn-en-lines
+# (test files, never on air by themselves).
+name: VNN English Earthen Hues lines
+on:
+  push:
+    branches: [vnn-rebrand]
+    paths: ['handoff/eh_lines.txt', '.github/workflows/vnn-en-lines.yml']
+permissions:
+  contents: write
+jobs:
+  lines:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: english
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VN_GEMINI_VOICE: Puck
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: rebrand-vnn }
+      - uses: actions/checkout@v4
+        with: { path: mine }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
+      - name: Record (Puck)
+        env:
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+        run: |
+          umask 077; printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+          while IFS='|' read -r k L; do [ -z "$k" ] && continue
+            python3 -c "import tts,sys; print(tts.synth(sys.argv[1], sys.argv[2], 'gemini'))" "$L" "$k.wav"
+            ffmpeg -loglevel error -y -i $k.wav -b:a 192k $k.mp3; ffprobe -v error -show_entries format=duration -of csv=p=0 $k.wav
+          done < ../mine/handoff/eh_lines.txt
+          gh release view vnn-en-lines >/dev/null 2>&1 || gh release create vnn-en-lines --title "VNN English Earthen Hues lines (test, not on air)" --notes "Puck" --latest=false
+          gh release upload vnn-en-lines *.wav *.mp3 --clobber
