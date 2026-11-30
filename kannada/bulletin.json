@@ -80,12 +80,15 @@
    "shots": [
     {
      "line": "ರಾಜ್ಯ ವಿಧಾನಮಂಡಲದ ಚಳಿಗಾಲದ",
-     "query": "Suvarna Vidhana Soudha Belagavi",
-     "place": true
+     "image": "pictures/vn_belagavi_session_v1.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಜಯ್ ನ್ಯೂಸ್ ಗ್ರಾಫಿಕ್ಸ್"
     },
     {
      "line": "ವಿಧಾನಸಭೆ ಹಾಗೂ ವಿಧಾನ",
-     "query": "Belagavi Karnataka government building"
+     "query": "indian government office files desk",
+     "need": [
+      "india"
+     ]
     },
     {
      "line": "ಪ್ರತಿ ವರ್ಷದಂತೆ ಈ",
@@ -137,10 +140,8 @@
     },
     {
      "line": "ನವೆಂಬರ್ ಹದಿನೇಳರಿಂದ ರಾಜ್ಯದ",
-     "query": "indian women protest gathering",
-     "need": [
-      "india"
-     ]
+     "image": "pictures/vn_asha_pay_v1.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಜಯ್ ನ್ಯೂಸ್ ಗ್ರಾಫಿಕ್ಸ್"
     },
     {
      "line": "ಈಗ ಅವರಿಗೆ ರಾಜ್ಯ",
@@ -243,8 +244,8 @@
    "shots": [
     {
      "line": "ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರು ಭಾರತೀಯ",
-     "query": "bombay stock exchange building mumbai",
-     "place": true
+     "image": "pictures/vn_fpi_nov_v1.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಜಯ್ ನ್ಯೂಸ್ ಗ್ರಾಫಿಕ್ಸ್"
     },
     {
      "line": "ನವೆಂಬರ್ ತಿಂಗಳಲ್ಲಿ ಅವರ",
@@ -252,7 +253,7 @@
     },
     {
      "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತರ",
-     "query": "stock market ticker board numbers"
+     "query": "stock market candlestick chart screen"
     },
     {
      "line": "ಸೆಪ್ಟೆಂಬರ್ ಹಾಗೂ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ",
@@ -345,12 +346,11 @@
    "shots": [
     {
      "line": "ಇಸ್ರೇಲ್‌ನಲ್ಲಿ ಹೊಸ ಸರ್ಕಾರ",
-     "query": "Jerusalem city view",
-     "place": true
+     "query": "Jerusalem old city panorama"
     },
     {
      "line": "ಅಕ್ಟೋಬರ್ ಇಪ್ಪತ್ತೇಳರ ಚುನಾವಣೆಯ",
-     "query": "Israel flag waving"
+     "query": "Knesset Israel parliament building"
     },
     {
      "line": "ಹಂಗಾಮಿ ಪ್ರಧಾನಿ ಬೆಂಜಮಿನ್",
@@ -551,7 +551,8 @@
    "shots": [
     {
      "line": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಚಿಪ್‌ಗಳ",
-     "query": "computer chip semiconductor close up"
+     "image": "pictures/vn_nvidia_q3_v1.jpg",
+     "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಜಯ್ ನ್ಯೂಸ್ ಗ್ರಾಫಿಕ್ಸ್"
     },
     {
      "line": "ಅಕ್ಟೋಬರ್ ಅಂತ್ಯಕ್ಕೆ ಮುಗಿದ",
