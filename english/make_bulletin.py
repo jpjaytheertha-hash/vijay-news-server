@@ -676,10 +676,14 @@ def main(cfg_path, out_mp4):
                         brolls[i] = BRoll(bp, ln, (W, H) if FULLB else None)
                     print("visual for story", i + 1, ":", ", ".join(os.path.basename(x) for x in ([bp] + more[:3] if s.get("_shots") else [bp] + (more[:2] if more and ln >= 12 else []))), flush=True)
                 except Exception as e: print("visual skipped for story", i + 1, ":", e, flush=True)
-    BLABEL = Image.new("RGBA", (250, 40), (0, 0, 0, 0)); bl = ImageDraw.Draw(BLABEL)
-    bl.rounded_rectangle((0, 0, 249, 39), 10, fill=(0, 0, 0, 150)); draw_text(bl, 125, 29, "AI illustrative visual", 22, anchor="m", bold=False)
-    PLABEL = Image.new("RGBA", (300, 40), (0, 0, 0, 0)); pl_ = ImageDraw.Draw(PLABEL)
-    pl_.rounded_rectangle((0, 0, 299, 39), 10, fill=(0, 0, 0, 150)); draw_text(pl_, 150, 29, "Representative visual • Pixabay", 22, anchor="m", bold=False)
+    # Vijay, 30 Nov 15:10: the "Representative visual" label light and small, in the bottom-right corner just above
+    # the ticker (no dark box). Official photo/video credits stay top right.
+    def _light_label(txt):
+        w_ = int(round(text_w(txt, 19, False))) + 8; im = Image.new("RGBA", (w_, 30), (0, 0, 0, 0)); d_ = ImageDraw.Draw(im)
+        draw_text(d_, 5, 23, txt, 19, fill=(0, 0, 0, 120), bold=False); draw_text(d_, 4, 22, txt, 19, fill=(255, 255, 255, 175), bold=False)
+        return im
+    BLABEL = _light_label("AI illustrative visual"); PLABEL = _light_label("Representative visual • Pixabay")
+    def _lab_pos(im): return (W - 34 - im.width, H - 110 - 6 - im.height)
     if not HAS_A: pass
     else: BSRC = {}
     if brolls:
@@ -1039,8 +1043,8 @@ def main(cfg_path, out_mp4):
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
                     fr.alpha_composite(credit_label(_ct), (W - 90 - credit_label(_ct).width, 150))
-                elif _kd: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 90 - (300 if _kd == "pixabay" else 250), 150))
-                else: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (W - 90 - (300 if BSRC.get(data) == "pixabay" else 250), 150))
+                elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
+                else: _lb = PLABEL if BSRC.get(data) == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
             elif data in brolls:
                 bim = brolls[data].at(lt)
                 if bim is not None:
