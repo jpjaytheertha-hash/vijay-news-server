@@ -17,6 +17,15 @@ exec >> stream.log 2>&1
 API="https://api.github.com/repos/$REPO/releases/tags/$CH-live"
 [ -s "$KEYFILE" ] || { echo "$(date '+%F %H:%M') no stream key for $CH – run: bash ~/vijay-news-server/server/stream_keys.sh $CH"; sleep 300; exit 1; }
 URL="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
+# Vijay, 30 Nov: "on some accounts profiles show LIVE – do it for us also" → the same feed also goes live on X
+# (@VijayNews24x7, Live Studio RTMP source). Optional: only when Vijay has saved the X server URL + key with
+# stream_keys.sh x-english. X is a side output (onfail=ignore): if X drops, YouTube keeps streaming untouched.
+XFILE="$HOME/.vijaynews_${CH:0:2}_x_stream"
+OUT=(-f flv "$URL")
+if [ -s "$XFILE" ] && [ "$(wc -l < "$XFILE")" -ge 1 ]; then
+  XURL="$(sed -n 1p "$XFILE" | tr -d '\r')"; XKEY="$(sed -n 2p "$XFILE" | tr -d '\r')"; XURL="${XURL%/}/$XKEY"
+  OUT=(-map 0:v -map 0:a? -tag:v 7 -tag:a 10 -f tee "[f=flv:flvflags=no_duration_filesize:onfail=abort]$URL|[f=flv:flvflags=no_duration_filesize:onfail=ignore]$XURL")
+fi
 PROG="$DIR/progress.txt"; PID=""; CUR=""
 
 # fetch(): download a release asset if its id changed → file <name>_<id>.mp4 ; prints the local file name
@@ -135,10 +144,10 @@ start_stream() {
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  INDIA & WORLD NEWS 24x7':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
     TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
       -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
-      -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 -f flv "$URL" &
+      -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
   else
   ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy \
-    -progress "$PROG" -stats_period 5 -f flv "$URL" &
+    -progress "$PROG" -stats_period 5 "${OUT[@]}" &
   fi
   PID=$!
 }
