@@ -191,7 +191,8 @@ def main(out):
     mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
-    bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.wordmark(90); WMS = brand.wordmark(46, kn=False)
+    bg = mb.make_bg(); LOGO = Image.new("RGBA", (1, 1), (0, 0, 0, 0)); WM = brand.full(210);   # VNN: one lockup (VNN ENGLISH + VIJAY NEWS NETWORK), no second square logo
+    WMS = brand.wordmark(46, kn=False)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", *mb.vrate(),
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", "44100", "-ac", "2",
@@ -235,7 +236,7 @@ def main(out):
                 if q > 0:
                     lg = LOGO.resize((int(220 * min(q, 1.2)), int(220 * min(q, 1.2))))
                     L.alpha_composite(lg, (120, 640 - lg.height // 2))
-                    L.alpha_composite(WM, (380, 560))
+                    L.alpha_composite(WM, (120, 520))
             w = mb.text_w(txt, 64) + 80; x0 = 120 if k else 380; y0 = 880
             if a > 0 and txt:
                 mb.rrect(d2, (x0 - 30, y0 - 78, x0 - 30 + w * a, y0 + 28), 14, RED + (230,))
@@ -288,7 +289,7 @@ def main(out):
         else:  # cta
             q = mb.back((lt - 0.3) / 0.5)
             lg = LOGO.resize((int(300 * min(q, 1.1)) or 1, int(300 * min(q, 1.1)) or 1)); L.alpha_composite(lg, (W // 2 - lg.width // 2, 140))
-            L.alpha_composite(WM, (W // 2 - WM.width // 2, 470))
+            L.alpha_composite(WM, (W // 2 - WM.width // 2, 360))
             b = mb.ease((lt - 1.2) / 0.5); pulse = 1 + 0.035 * math.sin(lt * 5)
             bw = (mb.text_w("LIVE 24x7", 54) + 190) * pulse; bx = W // 2 - bw / 2
             if b > 0:
