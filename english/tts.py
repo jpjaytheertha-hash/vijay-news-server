@@ -25,7 +25,9 @@ _VERB_BEFORE = (r"(?<!\bwe )(?<!\bthey )(?<!\byou )(?<!\bi )(?<!\bto )(?<!\bwho 
                 r"(?<!\bstill )(?<!\bthat )(?<!\bwhich )(?<!\bmillions )(?<!\bcrore )(?<!\blakh )(?<!\bthousands )")
 SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
 # VNN rebrand (Vijay, 30 Nov 2026): "make sure TTS pronounces VNN as V-N-N (letters), not as a word"
-SPOKEN.append((r"\bVNN\b", "V-N-N"))
+# Vijay, 30 Nov 15:37: "V-N-N" came out as "VN … N" (a gap before the last N) – spell the letters as words with
+# even spacing so all three are said the same way.
+SPOKEN.append((r"\bVNN\b", "Vee En En"))
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):
