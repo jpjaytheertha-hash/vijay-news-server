@@ -2,7 +2,7 @@
  "channel": "Vijay News",
  "channel_en": "VIJAY NEWS",
  "byline": "A Vijay Melpal Production",
- "date_en": "Sunday, 29 November 2026",
+ "date_en": "Monday, 30 November 2026",
  "intro": "Hello and welcome to Vijay News. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
  "stories": [
@@ -10,18 +10,18 @@
    "tag": "BREAKING",
    "section": "Breaking News",
    "place": "New Delhi",
-   "headline": "DMK holds firm on 850-seat bill as Parliament meets Monday",
-   "headline_spoken": "The DMK has turned down the INDIA bloc's appeal to oppose the delimitation bill, on the eve of Parliament's special sitting that could raise the Lok Sabha to eight hundred and fifty seats.",
+   "headline": "Parliament's special sitting opens today on 850-seat bill",
+   "headline_spoken": "Parliament begins a four-day special sitting today, and the government will introduce the bills that would expand the Lok Sabha to as many as eight hundred and fifty seats.",
    "stat": "850",
    "stat_label": "proposed Lok Sabha seats",
    "icon": "globe",
    "facts": [
-    "Bill would raise Lok Sabha seats from 543 to up to 850",
-    "Up to 815 seats for states and 35 for Union Territories",
-    "DMK holds firm after INDIA bloc leaders meet Stalin"
+    "Four-day special sitting of Parliament begins today",
+    "Lok Sabha maximum to rise from 550 to 850 seats",
+    "DMK stays with the bill after INDIA bloc leaders meet Stalin"
    ],
-   "body": "The biggest political debate of the week begins in Parliament on Monday. The Lok Sabha's business list shows the Constitution Hundred and Thirty-Second Amendment Bill, to be moved by Law Minister Arjun Ram Meghwal. It could raise the House from five hundred and forty-three seats to as many as eight hundred and fifty, with up to eight hundred and fifteen for the states and thirty-five for Union Territories. The government links the change to one-third reservation for women. Leader of the Opposition Rahul Gandhi rejected the eight hundred and fifty figure and asked for women's reservation within the present strength, while the DMK and the NCP led by Sharad Pawar have backed the proposal. On Sunday evening, Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi and Mamata Banerjee met DMK chief M K Stalin at his home in Chennai for about an hour, but Stalin turned down their appeal and said Tamil Nadu's interests come first. Parliament sits from Monday to Thursday.",
-   "sources_checked": "Sansad TV (X), ANI, The Hindu, Wikipedia bill summary, Outlook, Free Press Journal, The Week, The Statesman, Oneindia, Bombay Samachar, ANI (Daily Prabhat)",
+   "body": "The most watched political event of the week begins today. Parliament opens a four-day special sitting, and Law Minister Arjun Ram Meghwal is listed to introduce the revised delimitation bill and the Constitution one hundred and thirty-second amendment bill in the Lok Sabha. The bills would raise the maximum strength of the Lok Sabha to eight hundred and fifty, freeze each state's share of seats until twenty fifty-one, and bring in one-third reservation for women. On Sunday evening, Sonia Gandhi, Mallikarjun Kharge, Rahul Gandhi and Mamata Banerjee met DMK chief M K Stalin in Chennai, but he stood by his party's support for the bill. A constitutional amendment needs a two-thirds majority, and the government is counting on about three hundred and seventy-one votes. An earlier version fell short of that mark in April, so every vote will count this week.",
+   "sources_checked": "IANS (via Punjab Kesari), The Federal, The Open Press, Oneindia, Bombay Samachar",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
@@ -30,19 +30,19 @@
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "The biggest political debate",
+     "line": "The most watched political event",
      "image": "https://pbs.twimg.com/media/HYOfL5eaEAAoutI?format=jpg&name=large",
      "credit": "Sansad TV (X)",
      "textimg": true
     },
     {
-     "line": "The Lok Sabha's business",
+     "line": "Parliament opens a four-day special",
      "image": "https://pbs.twimg.com/media/HYOfL5fb0AA0Boh?format=jpg&name=large",
      "credit": "Sansad TV (X)",
      "textimg": true
     },
     {
-     "line": "It could raise the",
+     "line": "The bills would raise the",
      "query": "indian parliament building",
      "need": [
       "parliament",
@@ -51,7 +51,7 @@
      ]
     },
     {
-     "line": "The government links the",
+     "line": "On Sunday evening, Sonia Gandhi",
      "query": "women voters india",
      "need": [
       "women",
@@ -60,12 +60,12 @@
      ]
     },
     {
-     "line": "Leader of the Opposition",
+     "line": "A constitutional amendment needs",
      "image": "https://pbs.twimg.com/media/HYODds4awAACUSx.jpg?name=large",
      "credit": "Rahul Gandhi (X)"
     },
     {
-     "line": "Parliament sits from Monday",
+     "line": "An earlier version fell short",
      "query": "parliament house india",
      "need": [
       "parliament",
@@ -324,67 +324,6 @@
    "no_official": "MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals."
   },
   {
-   "tag": "NATIONAL",
-   "section": "National News",
-   "place": "New Delhi",
-   "headline": "Dense fog alert for Delhi, Haryana and Punjab",
-   "headline_spoken": "The weather office has issued a dense fog alert for Delhi, Haryana, Punjab and Chandigarh this morning.",
-   "stat": "9°C",
-   "stat_label": "Delhi's minimum temperature",
-   "icon": "thermo",
-   "facts": [
-    "Dense fog warning for Delhi, Haryana, Punjab, Chandigarh",
-    "Delhi minimum near 9 degrees, maximum near 27",
-    "Rain likely in parts of south India"
-   ],
-   "body": "Winter is settling in across north India. The India Meteorological Department has warned of dense fog this morning in Delhi, Haryana, Punjab and Chandigarh, with low visibility on roads during the early hours. In Delhi, the minimum temperature is around nine degrees, rising to about twenty-seven by the afternoon under clear skies. Meanwhile, parts of south India could see rain. If you are driving early, use low-beam headlights, keep your distance and allow extra time.",
-   "sources_checked": "India.com, NewsBytes, Aaj Samaaj (IMD forecast)",
-   "image_query": "foggy road india",
-   "image_queries": [
-    "foggy road india",
-    "delhi winter morning"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "Winter is settling in",
-     "query": "foggy morning india",
-     "need": [
-      "fog",
-      "mist"
-     ]
-    },
-    {
-     "line": "The India Meteorological Department",
-     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
-     "credit": "India Meteorological Department (X)"
-    },
-    {
-     "line": "In Delhi, the minimum temperature",
-     "query": "india gate delhi",
-     "need": [
-      "india gate"
-     ],
-     "place": true
-    },
-    {
-     "line": "Meanwhile, parts of south India",
-     "query": "rain india street",
-     "need": [
-      "rain"
-     ]
-    },
-    {
-     "line": "If you are driving early",
-     "query": "car headlights fog night",
-     "need": [
-      "fog",
-      "headlight"
-     ]
-    }
-   ]
-  },
-  {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
@@ -439,120 +378,6 @@
     }
    ],
    "sources_checked": "Reuters, News India Times"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Aizawl, Mizoram",
-   "headline": "President Murmu begins a three-day visit to Mizoram",
-   "headline_spoken": "President Droupadi Murmu begins a three-day visit to Mizoram today.",
-   "stat": "3",
-   "stat_label": "days in Mizoram",
-   "icon": "calendar",
-   "facts": [
-    "President Murmu is in Mizoram from November 28 to 30",
-    "She is chief guest at the Mizoram University convocation",
-    "More than 11 state departments are coordinating arrangements"
-   ],
-   "body": "President Droupadi Murmu begins a three-day visit to Mizoram today. Her main engagement is the convocation of Mizoram University at Tanhril in Aizawl, where she is the chief guest. The state government says more than eleven departments are working together on security, traffic and protocol for the visit. For the students graduating this year, the ceremony brings the nation's highest office to their campus.",
-   "image_query": "aizawl mizoram",
-   "image_queries": [
-    "aizawl mizoram",
-    "university graduation ceremony india"
-   ],
-   "place_query": "aizawl mizoram",
-   "shots": [
-    {
-     "line": "President Droupadi Murmu",
-     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "Her main engagement",
-     "query": "aizawl mizoram city",
-     "need": [
-      "aizawl",
-      "mizoram"
-     ]
-    },
-    {
-     "line": "The state government says",
-     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "For the students graduating",
-     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
-     "credit": "President of India (X)"
-    }
-   ],
-   "sources_checked": "UNI, The Sentinel"
-  },
-  {
-   "tag": "NATIONAL",
-   "section": "National News",
-   "place": "Shahdara, Delhi",
-   "headline": "Four killed in house fire in Delhi's Vishwas Nagar",
-   "headline_spoken": "Four people have died in a fire at a house in Vishwas Nagar in east Delhi early on Sunday.",
-   "stat": "4",
-   "stat_label": "people killed in the fire",
-   "icon": "pin",
-   "facts": [
-    "Fire broke out in a house in Vishwas Nagar before dawn",
-    "Firefighters brought six people out of the building",
-    "An e-rickshaw charging point is suspected as the cause"
-   ],
-   "body": "A fire at a house in Vishwas Nagar, in east Delhi's Shahdara district, has killed four people early on Sunday. The Delhi Fire Services received the call a little after four in the morning and sent four fire tenders. Firefighters brought six people out from the mezzanine floor and rushed them to hospital, but four could not be saved, and two others are being treated for burns. Officials say the fire appears to have started at an e-rickshaw charging point on the ground floor, though the exact cause is still being investigated. It is a painful reminder to keep battery charging away from living spaces and exits.",
-   "sources_checked": "IANS (via The Hans India, Free Press Journal), ANI (via Daily Prabhat, The News Mill)",
-   "image_query": "fire engine india",
-   "image_queries": [
-    "fire engine india",
-    "electric rickshaw india"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A fire at a house in Vishwas Nagar",
-     "query": "india residential apartment building",
-     "need": [
-      "apartment",
-      "building",
-      "residential"
-     ]
-    },
-    {
-     "line": "The Delhi Fire Services received",
-     "query": "fire engine india",
-     "need": [
-      "fire truck",
-      "fire engine",
-      "firefighter"
-     ]
-    },
-    {
-     "line": "Firefighters brought six people",
-     "query": "ambulance india hospital",
-     "need": [
-      "ambulance",
-      "hospital"
-     ]
-    },
-    {
-     "line": "Officials say the fire appears",
-     "query": "electric rickshaw india",
-     "need": [
-      "rickshaw"
-     ]
-    },
-    {
-     "line": "It is a painful reminder",
-     "query": "electric vehicle charging cable",
-     "need": [
-      "charging"
-     ]
-    }
-   ],
-   "no_official": "Checked Delhi Fire Services and Delhi Police X: no picture of this fire; no fire scene shown – representative street, fire engine and e-rickshaw visuals only."
   },
   {
    "tag": "NATIONAL",
@@ -675,65 +500,6 @@
   {
    "tag": "INTERNATIONAL",
    "section": "International News",
-   "place": "Los Angeles, USA",
-   "headline": "Magnitude 5 earthquake shakes Los Angeles",
-   "headline_spoken": "A magnitude five earthquake has shaken the Los Angeles area, followed by dozens of aftershocks.",
-   "stat": "5.0",
-   "stat_label": "magnitude of the earthquake",
-   "icon": "globe",
-   "facts": [
-    "Quake struck off Manhattan Beach at 9:30 am Saturday",
-    "More than 40 aftershocks, one of magnitude 4.5",
-    "Windows broke at LAX; no major damage found"
-   ],
-   "body": "Los Angeles has felt its strongest earthquake in more than a decade. A magnitude five quake struck off the coast near Manhattan Beach at about nine thirty on Saturday morning, local time. More than forty aftershocks followed, including one of magnitude four point five just after eleven forty. Windows shattered in a walkway at Los Angeles International Airport, but the mayor said there were no reports of major damage. The city's fire department completed a check of more than one hundred neighbourhoods.",
-   "sources_checked": "USGS (X), LAFD (X), CNN, NBC News, Fox Weather, KTLA",
-   "image_query": "los angeles city skyline",
-   "image_queries": [
-    "los angeles city skyline",
-    "seismograph earthquake"
-   ],
-   "place_query": "los angeles city",
-   "shots": [
-    {
-     "line": "Los Angeles has felt",
-     "query": "los angeles city skyline",
-     "need": [
-      "los angeles",
-      "city"
-     ]
-    },
-    {
-     "line": "A magnitude five quake",
-     "image": "https://pbs.twimg.com/media/HYOs7IpacAALbzY.jpg?name=large",
-     "credit": "Cal OES (X)"
-    },
-    {
-     "line": "More than forty aftershocks",
-     "image": "https://pbs.twimg.com/media/HYPNAZ6bMAAN2Is.jpg?name=large",
-     "credit": "Cal OES (X)"
-    },
-    {
-     "line": "Windows shattered in a",
-     "query": "los angeles international airport",
-     "need": [
-      "airport"
-     ]
-    },
-    {
-     "line": "The city's fire department",
-     "query": "fire department truck",
-     "need": [
-      "fire",
-      "truck"
-     ]
-    }
-   ],
-   "no_official": "Cal OES alert cards used for the quake lines; LAFD, LAX and the mayor posted no photos of the quake."
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
    "place": "Jerusalem, Israel",
    "headline": "Netanyahu offers to let rival Eisenkot be PM first",
    "headline_spoken": "Israel's caretaker prime minister Benjamin Netanyahu has offered his rival Gadi Eisenkot the first turn as prime minister in a power-sharing deal.",
@@ -787,76 +553,6 @@
     }
    ],
    "no_official": "Netanyahu and Eisenkot shown from their own X accounts; Yair Lapid and Yair Golan posted no usable photo in the last week – Knesset stock on their line."
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "Taipei, Taiwan",
-   "headline": "Taiwan local polls: KMT keeps Taipei, DPP wins Taichung",
-   "headline_spoken": "In Taiwan's local elections, the Kuomintang has kept Taipei while the ruling party has won back Taichung.",
-   "stat": "22",
-   "stat_label": "cities and counties voted",
-   "icon": "globe",
-   "facts": [
-    "KMT's Chiang Wan-an re-elected Taipei mayor",
-    "DPP wins Taichung, ending eight years of KMT rule",
-    "Voters chose about 11,000 local posts"
-   ],
-   "body": "Taiwan voted on Saturday in local elections watched closely by China. The opposition Kuomintang kept the capital, Taipei, where Mayor Chiang Wan-an won re-election after his rival conceded. The ruling Democratic Progressive Party won back Taichung, the island's second most populous city, ending eight years of Kuomintang rule there. It also held its southern strongholds of Tainan and Kaohsiung, its best local result in a decade. About eleven thousand posts were filled across twenty-two cities and counties.",
-   "sources_checked": "Focus Taiwan (CEC results), Al Jazeera, Nacionale, Taipei Times via TLDR",
-   "image_query": "taipei city skyline",
-   "image_queries": [
-    "taipei city skyline",
-    "voting ballot box"
-   ],
-   "place_query": "taipei city skyline",
-   "shots": [
-    {
-     "line": "Taiwan voted on Saturday",
-     "query": "taipei city skyline",
-     "need": [
-      "taipei",
-      "taiwan",
-      "city"
-     ]
-    },
-    {
-     "line": "The opposition Kuomintang kept",
-     "query": "taipei 101 tower",
-     "need": [
-      "taipei",
-      "taiwan"
-     ]
-    },
-    {
-     "line": "The ruling Democratic Progressive",
-     "query": "taichung city taiwan",
-     "need": [
-      "taichung",
-      "taiwan",
-      "city"
-     ]
-    },
-    {
-     "line": "It also held its",
-     "query": "kaohsiung taiwan city",
-     "need": [
-      "kaohsiung",
-      "taiwan",
-      "city"
-     ]
-    },
-    {
-     "line": "About eleven thousand posts",
-     "query": "voting ballot box",
-     "need": [
-      "vote",
-      "ballot",
-      "election"
-     ]
-    }
-   ],
-   "no_official": "Taiwan's Central Election Commission posts results on its website only; no official X photos; stock city/ballot shots used."
   },
   {
    "tag": "INTERNATIONAL",
@@ -929,18 +625,18 @@
    "tag": "INTERNATIONAL",
    "section": "International News",
    "place": "Spain",
-   "headline": "Spain votes today in a snap general election",
-   "headline_spoken": "Spain is voting today in a snap general election that could change who governs the country.",
-   "stat": "350",
-   "stat_label": "seats in Spain's Congress",
+   "headline": "Spain's right wins majority, Sanchez concedes",
+   "headline_spoken": "Spain's conservative People's Party and the far-right Vox have won a majority in Sunday's election, ending Pedro Sanchez's eight years as prime minister.",
+   "stat": "184",
+   "stat_label": "seats for PP and Vox together",
    "icon": "calendar",
    "facts": [
-    "Polls open 9 am to 8 pm Madrid time on Sunday",
-    "Election called after housing decrees failed in parliament",
-    "Opinion polls put the conservative PP ahead"
+    "PP 132, Socialists 116, Vox 52 of 350 seats",
+    "Right-wing bloc crosses the 176-seat majority mark",
+    "Sanchez concedes after eight years in power"
    ],
-   "body": "Spain is voting today in a snap general election, its sixth in about eleven years. Prime Minister Pedro Sanchez called the vote in October after parliament rejected his emergency housing decrees. Voters will fill all three hundred and fifty seats in the Congress of Deputies, along with the Senate. Most opinion polls put the conservative People's Party, led by Alberto Nunez Feijoo, ahead of Sanchez's Socialists, with the far-right Vox likely to decide who can form a government. Polls close at eight in the evening Madrid time, which is half past midnight in India.",
-   "sources_checked": "The Star (Reuters), Khaleej Times, Latin Times, Rio Times",
+   "body": "Spain has voted for a change of government. Prime Minister Pedro Sanchez conceded defeat and called the conservative leader Alberto Nunez Feijoo to congratulate him. With almost all votes counted, Feijoo's People's Party won one hundred and thirty-two of the three hundred and fifty seats, and Sanchez's Socialists won one hundred and sixteen. The far-right Vox won fifty-two, so together the right holds about one hundred and eighty-four seats, above the one hundred and seventy-six needed for a majority. Feijoo is set to become prime minister with Vox's support, which would give the far right its first role in a Spanish government since the Franco dictatorship.",
+   "sources_checked": "Anadolu Agency, ANI (Al Jazeera), France 24, Kyiv Independent",
    "image_query": "madrid spain city",
    "image_queries": [
     "madrid spain city",
@@ -949,7 +645,7 @@
    "place_query": "Madrid city",
    "shots": [
     {
-     "line": "Spain is voting today",
+     "line": "Spain has voted for",
      "query": "madrid congress of deputies building",
      "need": [
       "madrid",
@@ -958,17 +654,17 @@
      ]
     },
     {
-     "line": "Prime Minister Pedro Sanchez",
+     "line": "Prime Minister Pedro Sanchez conceded",
      "image": "https://video.twimg.com/amplify_video/2126437043173543936/vid/avc1/1920x1080/7qlH013cncXQNHuu.mp4",
      "credit": "Pedro Sánchez (X)"
     },
     {
-     "line": "Voters will fill all",
+     "line": "With almost all votes counted",
      "image": "https://pbs.twimg.com/media/HYNvzoIXIAANeSA.jpg?name=large",
      "credit": "Ministry of the Interior, Spain (X)"
     },
     {
-     "line": "Most opinion polls put",
+     "line": "The far-right Vox won",
      "query": "madrid city street",
      "need": [
       "madrid"
@@ -976,7 +672,7 @@
      "place": true
     },
     {
-     "line": "Polls close at eight",
+     "line": "Feijoo is set to become",
      "image": "https://pbs.twimg.com/media/HYNv095W8AEg1OM.jpg?name=large",
      "credit": "Ministry of the Interior, Spain (X)"
     }
@@ -1370,18 +1066,18 @@
    "tag": "SPORTS",
    "section": "Sports News",
    "place": "Christchurch, New Zealand",
-   "headline": "New Zealand lead by 243 despite Jurel's fighting 88",
-   "headline_spoken": "New Zealand lead India by two hundred and forty-three runs at the end of day three in Christchurch, despite Dhruv Jurel's fighting eighty-eight.",
-   "stat": "243",
-   "stat_label": "New Zealand's lead at stumps",
+   "headline": "India set 418 to win after Ravindra's century",
+   "headline_spoken": "New Zealand have set India a target of four hundred and eighteen to win the second Test in Christchurch, after a century from Rachin Ravindra.",
+   "stat": "418",
+   "stat_label": "India's target to win",
    "icon": "globe",
    "facts": [
     "Dhruv Jurel top-scores with 88 off 170 balls",
     "India all out for 246 in reply to New Zealand's 356",
-    "New Zealand 133 for 3 at stumps, leading by 243"
+    "New Zealand declare at 307 for 5, India need 418"
    ],
-   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. At stumps on day three, New Zealand were one hundred and thirty-three for three in their second innings, a lead of two hundred and forty-three, with Devon Conway making fifty-one and Jasprit Bumrah taking two wickets.",
-   "sources_checked": "BCCI (X), The Tribune (ANI), Outlook India, Cricket World",
+   "body": "Dhruv Jurel has kept India in the fight in Christchurch. The wicketkeeper-batter made a patient eighty-eight on day three of the second Test against New Zealand. India were six down for one hundred and sixteen overnight, but Jurel added useful stands with Akash Deep and Gurnoor Brar to help avoid the follow-on. India were all out for two hundred and forty-six in reply to New Zealand's three hundred and fifty-six, a deficit of one hundred and ten. On day four, Rachin Ravindra made one hundred and twenty, sharing a stand of one hundred and sixty-four with Daryl Mitchell, and New Zealand declared at three hundred and seven for five, setting India four hundred and eighteen to win. No team has ever chased that many in New Zealand, and it would equal the highest successful chase in Test history.",
+   "sources_checked": "BCCI (X), Nation Press (IANS), Asianet Newsable (ANI), Outlook India",
    "image_query": "cricket test match",
    "image_queries": [
     "cricket test match",
@@ -1411,7 +1107,15 @@
      "textimg": true
     },
     {
-     "line": "At stumps on day three",
+     "line": "On day four, Rachin Ravindra",
+     "query": "cricket stadium crowd",
+     "need": [
+      "cricket",
+      "stadium"
+     ]
+    },
+    {
+     "line": "No team has ever chased",
      "query": "cricket stadium crowd",
      "need": [
       "cricket",
