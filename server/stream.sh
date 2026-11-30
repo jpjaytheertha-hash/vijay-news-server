@@ -16,7 +16,21 @@ DIR="$HOME/vn-stream/$CH"; mkdir -p "$DIR"; cd "$DIR" || exit 1
 exec >> stream.log 2>&1
 API="https://api.github.com/repos/$REPO/releases/tags/$CH-live"
 [ -s "$KEYFILE" ] || { echo "$(date '+%F %H:%M') no stream key for $CH – run: bash ~/vijay-news-server/server/stream_keys.sh $CH"; sleep 300; exit 1; }
-URL="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
+URL_A="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
+URL_B="rtmp://b.rtmp.youtube.com/live2?backup=1/$(cat "$KEYFILE")"
+URL="$URL_A"; ING=primary; ING_WANT=primary; ING_AT=0
+# Vijay, 30 Nov 18:44 "Date time stamp is still not reflecting, make it go live asap": the Mac (GO_LIVE_CLOUD.command)
+# draws the LIVE | date | time strip and feeds YouTube's PRIMARY ingest; this server then feeds the BACKUP ingest, so
+# YouTube falls over to it by itself if the Mac stops (29 Nov 21:03 the Mac stalled and the broadcast ENDED).
+# Switch = repo file server/ingest_<ch>.txt "backup <epoch>" (read every ~3 min, applied within 20 s of <epoch>).
+# No file / "primary" → this server feeds primary as before.
+ingest_flag() {
+  local l; l=$(curl -fsS --http1.1 -m 15 "https://raw.githubusercontent.com/$REPO/main/server/ingest_$CH.txt?t=$(date +%s)" 2>/dev/null | head -1)
+  set -- $l
+  if [ "$1" = backup ] && [[ "$2" =~ ^[0-9]+$ ]]; then ING_WANT=backup; ING_AT=$2
+  elif [ -n "$l" ] || curl -fsS -o /dev/null -m 15 "https://raw.githubusercontent.com/$REPO/main/server/stream.sh" 2>/dev/null; then ING_WANT=primary; ING_AT=0; fi
+}
+ingest_now() { if [ "$ING_WANT" = backup ] && [ "$(date +%s)" -ge "$ING_AT" ]; then echo backup; else echo primary; fi; }
 # Vijay, 30 Nov: "on some accounts profiles show LIVE – do it for us also" → the same feed also goes live on X
 # (@VijayNews24x7, Live Studio RTMP source). Optional: only when Vijay has saved the X server URL + key with
 # stream_keys.sh x-english. X is a side output (onfail=ignore): if X drops, YouTube keeps streaming untouched.
@@ -32,8 +46,12 @@ for SF in "$XFILE" "$FBFILE"; do
     SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore]${SU%/}/$SK"
   fi
 done
-OUT=(-f flv "$URL")
-[ -n "$SIDES" ] && OUT=(-map 0:v -map 0:a? -tag:v 7 -tag:a 10 -f tee "[f=flv:flvflags=no_duration_filesize:onfail=abort]$URL$SIDES")
+set_out() {
+  [ "$ING" = backup ] && URL="$URL_B" || URL="$URL_A"
+  OUT=(-f flv "$URL")
+  [ -n "$SIDES" ] && OUT=(-map 0:v -map 0:a? -tag:v 7 -tag:a 10 -f tee "[f=flv:flvflags=no_duration_filesize:onfail=abort]$URL$SIDES")
+}
+set_out
 FB_MAX=27600
 PROG="$DIR/progress.txt"; PID=""; CUR=""
 
@@ -55,6 +73,7 @@ fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
 }
 refresh() {
   curl -fsS --http1.1 --retry 3 -m 30 -H "Accept: application/vnd.github+json" "$API" -o release.json.new && mv release.json.new release.json
+  ingest_flag
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4)
   A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4)
   # Vijay, 29 Nov: the date must change at midnight. The midnight edition (rendered ~23:35 with TOMORROW's date)
@@ -187,8 +206,12 @@ while true; do
   T=$((T-1))
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)
   if [ -z "$B" ] && [ -z "$P" ]; then echo "$(date '+%F %H:%M') waiting for the first video from GitHub…"; sleep 60; T=0; continue; fi
+  if [ "$(ingest_now)" != "$ING" ] && [ -n "$PID" ]; then
+    ING=$(ingest_now); set_out; echo "$(date '+%F %H:%M') YouTube ingest → $ING"; stop_stream; sleep 1; start_stream
+  fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
+    ING=$(ingest_now); set_out
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH" != "$CUR" ]; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
