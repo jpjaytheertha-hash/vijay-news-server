@@ -220,34 +220,36 @@
     },
     {
      "line": "A bench of Justices",
-     "query": "supreme court of india building",
+     "query": "scales of justice statue",
      "need": [
-      "court",
-      "india"
+      "justice",
+      "scales"
      ]
     },
     {
      "line": "The petitioners, including Carnatic",
-     "query": "judge gavel court",
+     "query": "judge gavel wooden",
      "need": [
-      "court",
-      "gavel"
+      "gavel",
+      "judge"
      ]
     },
     {
      "line": "The court said the",
-     "query": "law books court gavel",
+     "query": "law books gavel",
      "need": [
       "law",
-      "court"
+      "gavel",
+      "books"
      ]
     },
     {
      "line": "It said whether any",
-     "query": "supreme court of india",
+     "query": "scales of justice gavel",
      "need": [
-      "court",
-      "india"
+      "justice",
+      "scales",
+      "gavel"
      ]
     }
    ]
@@ -412,29 +414,28 @@
     },
     {
      "line": "He faces three counts",
-     "query": "judge gavel court",
+     "query": "judge gavel wooden",
      "need": [
       "gavel",
-      "court",
       "judge"
      ]
     },
     {
      "line": "The charges are to be",
-     "query": "international court courtroom judges hearing",
+     "query": "courtroom judges hearing",
      "need": [
       "courtroom",
       "judge",
-      "court"
+      "judges"
      ]
     },
     {
      "line": "Judges found him fit",
-     "query": "law books court gavel",
+     "query": "law books gavel",
      "need": [
       "law",
-      "court",
-      "gavel"
+      "gavel",
+      "books"
      ]
     },
     {
@@ -917,11 +918,10 @@
     },
     {
      "line": "The Supreme Court on Saturday",
-     "query": "judge gavel courtroom law justice",
+     "query": "judge gavel wooden",
      "need": [
       "gavel",
-      "law",
-      "justice"
+      "judge"
      ]
     },
     {
@@ -1326,11 +1326,11 @@
    "shots": [
     {
      "line": "Here is a science story",
-     "query": "students science classroom",
+     "query": "african students classroom",
      "need": [
-      "student",
-      "classroom",
-      "science"
+      "africa",
+      "african",
+      "uganda"
      ]
     },
     {
