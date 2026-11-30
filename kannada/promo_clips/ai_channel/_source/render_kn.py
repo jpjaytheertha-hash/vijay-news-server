@@ -1,4 +1,4 @@
-"""Vijay News KANNADA - 'ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ' channel promos (Kannada versions of the three English
+"""VNN KANNADA (was Vijay News) - 'ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ' channel promos (Kannada versions of the three English
 "fully AI news channel" promos, english/promo_clips/ai_channel; Vijay, 29 Nov 10:07: "there are channel promos on
 the english channel, bring it here and make it customised for kannada channel").
 
@@ -117,9 +117,16 @@ def make_bg():
 TICKER = ("ರಾಜ್ಯ • ದೇಶ • ವಿದೇಶ     •     TRP ಓಟ ಇಲ್ಲ     •     ಅಜೆಂಡಾ ಇಲ್ಲ     •     2+ ಮೂಲಗಳಲ್ಲಿ ಪರಿಶೀಲನೆ     •     "
           "ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ     •     24x7 ಲೈವ್     •     ")
 TICK_Y = H - 64 - 52            # above the stream's LIVE | date | time strip (bottom 45 px)
-BUG = brand.wordmark(34)        # VIJAY NEWS + gold ವಿಜಯ್ ನ್ಯೂಸ್, official
+BUG = brand.wordmark(34)        # VNN lockup (VNN rebrand, 30 Nov)
 MARK = brand.mark(220)
-WORD = brand.wordmark(96)
+def _word():   # under the square VNN mark: KANNADA + network name (not a second VNN – Vijay 30 Nov: "VNN appearing twice")
+    im = Image.new("RGBA", (1100, 190), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f1 = ImageFont.truetype(os.path.join(FD, FONTS["lat"]), 92); x = 550 - f1.getlength("KANNADA") / 2
+    d.text((x, 92), "KANNADA", font=f1, fill=GOLD + (255,), anchor="ls")
+    f2 = ImageFont.truetype(os.path.join(FD, FONTS["kn"]), 48, layout_engine=ImageFont.Layout.RAQM)
+    d.text((550, 170), "ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್", font=f2, fill=WHITE + (255,), anchor="ms")
+    return im.crop(im.getbbox())
+WORD = _word()
 
 def chrome(img, d, T, a):
     step = 90; off = (T * 18) % step
@@ -249,7 +256,7 @@ def sc_logo(img, d, t, dur, a, p):
     vp = ramp(t, 0.5, 0.6)
     _fade_paste(img, MARK, W / 2, cy, a * vp, 0.85 + 0.15 * vp)       # official brand mark, as it is
     wp = ramp(t, 0.9, 0.6)
-    _fade_paste(img, WORD, W / 2, cy + R + 120 + (1 - wp) * 30, a * wp)  # VIJAY NEWS + gold ವಿಜಯ್ ನ್ಯೂಸ್
+    _fade_paste(img, WORD, W / 2, cy + R + 120 + (1 - wp) * 30, a * wp)  # KANNADA + ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್
     lp = ramp(t, 1.6, 0.5); ly = cy + R + 260
     pw, ph = 250, 54
     d.rounded_rectangle([W / 2 - pw / 2, ly - ph / 2, W / 2 + pw / 2, ly + ph / 2], radius=10, fill=rgba(RED, a * lp))
@@ -268,7 +275,7 @@ CLIPS = {
     1: [   # "No noise"
         (sc_strike, 4.6, dict(words=["ಕಿರುಚಾಟ.", "ನಾಟಕ.", "TRP ಓಟ."], strike_at=2.3, kicker="ಇದರಿಂದ ಬೇಸತ್ತಿದ್ದೀರಾ?")),
         (sc_head, 3.2, dict(text="ಇದಕ್ಕೆಲ್ಲಾ ಇಲ್ಲಿ ಜಾಗವಿಲ್ಲ.", size=116, hl=("ಜಾಗವಿಲ್ಲ",), hl_color=SAFFRON)),
-        (sc_head, 4.4, dict(kicker="ಇದು ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ", text="ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ ಸುದ್ದಿ.", size=110, hl=("AI", "ನಿರ್ಮಿತ"))),
+        (sc_head, 4.4, dict(kicker="ಇದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ", text="ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ ಸುದ್ದಿ.", size=110, hl=("AI", "ನಿರ್ಮಿತ"))),
         (sc_head, 3.6, dict(kicker="ರಾಜ್ಯ • ದೇಶ • ವಿದೇಶ", text="ಕರ್ನಾಟಕ. ಭಾರತ. ಜಗತ್ತು.", size=116, hl=("ಕರ್ನಾಟಕ",), hl_color=SAFFRON)),
         (sc_pillars, 4.4, dict(kicker="ಮೂರು ನಿಯಮಗಳು", items=[("ಸತ್ಯ ಮೊದಲು", "2+ ಮೂಲಗಳಲ್ಲಿ ಪರಿಶೀಲನೆ"),
                                                          ("ಅಜೆಂಡಾ ಇಲ್ಲ", "ಯಾರ ಪರವೂ ಅಲ್ಲ"),
