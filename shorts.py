@@ -58,7 +58,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
     mb.draw_text(d, 60, 300, header, 58, fill=mb.GOLD)
     d.rounded_rectangle((60, 1660, 1020, 1770), 55, fill=mb.RED)
     mb.draw_text(d, 540, 1735, "ಪೂರ್ಣ ಸುದ್ದಿ 24x7 ಲೈವ್‌ನಲ್ಲಿ ನೋಡಿ", 48, anchor="m")
-    d.text((540, 1830), "@VijayNewsKannada", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
+    d.text((540, 1830), "@VNNKannada", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
     mb.draw_text(d, 540, 1885, "ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ • AI ಧ್ವನಿ • AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ", 28, fill=mb.GREY, anchor="m", bold=False)
 
     pics = {}

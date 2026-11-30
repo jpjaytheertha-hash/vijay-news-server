@@ -15,7 +15,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - **Our graphics credit:** "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್" (cards: "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್").
 - **Uploads and posts:** titles end "| VNN Kannada"; descriptions say "VNN Kannada (Vijay News Network)"; hashtags **#VNN #VNNKannada** (+ #KannadaNews #KarnatakaNews and 1–2 topic tags) – never #VijayNews / #VijayNewsKannada.
 - **Transition line, first 4 weeks (until 28 Dec 2026):** end slate and every video/Short description carry "ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್‌ಎನ್" / "Vijay News is now VNN" (`brand.rebrand_note_active()` switches it off by itself).
-- **Handles and links stay** (@VijayNewsKannada, youtube.com/@VijayNewsKannada/live) until Vijay renames them by hand; then update them here.
+- **YouTube handle (since 30 Nov 2026 18:20): @VNNKannada** – live link **youtube.com/@VNNKannada/live**, channel youtube.com/@VNNKannada (old @VijayNewsKannada links stop working ~14 Dec; the channel id UCU6Jmy4g_BcI4o7QvPehLdg never changes). Facebook Page: "VNN Kannada", facebook.com/VNNkannada. Instagram @vijaynewskannada stays until Vijay renames it.
 - "A VIJAY MELPAL PRODUCTION" end card, its signature music, the voice, the timing and the layout are unchanged.
 
 ## 0. Change control
@@ -83,8 +83,8 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - Cards/reels outside the bulletin follow the same rules (idea only from a major outlet, our own design, recreations labelled "ಸಾಂದರ್ಭಿಕ ಚಿತ್ರ").
 
 ### 2c. Promo
-- Order: AI presenter → ರಾಜ್ಯ|ದೇಶ|ವಿದೇಶ → verified news (no "source on every story" any more – Vijay 28 Nov 15:26; promo lines 20–21, 194, 204 to be reworded at the next Puck promo render, with Vijay's OK) → fully AI 24x7 → 100% AI → call to action (@VijayNewsKannada) → Vijay News office walkthrough (`branding/office_walkthrough_vn.mp4`) → end card with Vijay's photo.
-- Never say or show "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ…", "ಪ್ರತಿದಿನ ಎರಡು ಬಾರಿ…" or bulletin times (7:00 / 6:00) anywhere (promo, bulletin closing slide = "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", Shorts end = "@VijayNewsKannada").
+- Order: AI presenter → ರಾಜ್ಯ|ದೇಶ|ವಿದೇಶ → verified news (no "source on every story" any more – Vijay 28 Nov 15:26; promo lines 20–21, 194, 204 to be reworded at the next Puck promo render, with Vijay's OK) → fully AI 24x7 → 100% AI → call to action (@VNNKannada) → Vijay News office walkthrough (`branding/office_walkthrough_vn.mp4`) → end card with Vijay's photo.
+- Never say or show "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ…", "ಪ್ರತಿದಿನ ಎರಡು ಬಾರಿ…" or bulletin times (7:00 / 6:00) anywhere (promo, bulletin closing slide = "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", Shorts end = "@VNNKannada").
 
 ### 2d. LIVE label, date and time, clear corners (Vijay, 28 Nov 00:57–01:14)
 - The stream's bottom-left strip always shows: red "LIVE" | live date and time from the Mac's clock ("28-11-2026 | 01:05 AM IST") | "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" (`build/clock_filter.txt`, `branding/strip_label.png`, written by `GO_LIVE.command`).
@@ -129,7 +129,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - Facts in 2 reliable sources; neutral politics; empathy for workers', women's and farmers' issues; civic enforcement stories factual, mocking no one.
 - **Never mention news sources** (Vijay, 28 Nov 15:26: "from now on do not mention news sources, you may refer from multiple sources but do not mention the source, only for images and video you mention, you have to rewrite the news after you refer many sources"). Research every story in several reliable sources (still ≥2 to confirm each fact), then WRITE IT FRESH in our own Kannada words – never translate or follow one outlet's text. On screen and in speech: no "ಮೂಲ: …" line, no outlet names (Al Jazeera, ANI, IANS, Deccan Herald…), no "ಎಂದು ವರದಿಯಾಗಿದೆ / ವರದಿಗಳು ಹೇಳಿವೆ" style attribution to media. Who SAID or DID something (a minister, a ministry, a court, a company, a report that is itself the news) is still named – that is the news, not a source. Credits stay ONLY on pictures and videos ("ಚಿತ್ರ ಕೃಪೆ / ವಿಡಿಯೋ ಕೃಪೆ: <official owner>"). bulletin.json may keep "source" for our own record; make_bulletin.py no longer draws it.
 - Never ask viewers to subscribe; never say "ಮತ್ತೆ ಸಿಗೋಣ"; say "fully AI-produced", never "first Kannada AI news channel".
-- Shorts: one story each + people-centred + specials; upload only to @VijayNewsKannada, never Victory Vijay.
+- Shorts: one story each + people-centred + specials; upload only to @VNNKannada, never Victory Vijay.
 
 ## 5. Safety
 - No passwords, stream keys or payments by Claude. Never full-screen screenshots of Vijay's Mac. Oracle Cloud stays ₹0.
@@ -147,7 +147,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 
 ## Keep the same live URL (Vijay, 28 Nov 10:03: "always try to retain the old URL for live stream")
 - YouTube ENDS a broadcast when the Mac's feed is gone for several minutes (09:48–09:57 on 28 Nov ended JT7ApJbwXxA; new broadcast -n_otpxbPE0). An ended broadcast can never be resumed. Short restarts (`touch promo.mp4`, ~5–10 s) keep the same URL.
-- So: never leave the feed down; if GO_LIVE stops, restart it immediately. Share youtube.com/@VijayNewsKannada/live – it always points to the current broadcast.
+- So: never leave the feed down; if GO_LIVE stops, restart it immediately. Share youtube.com/@VNNKannada/live – it always points to the current broadcast.
 - After any feed gap, check Studio: if it shows "Stream Finished", a new broadcast is needed (Create → Go live → Stream, with Vijay's OK); if it sits on "Preparing stream", reconnect the encoder with `touch promo.mp4`.
 - **WATCHDOG.command** (28 Nov): runs in its own Terminal window; every 60 s restarts GO_LIVE if it is not running, or if the stream made no progress for 4 min. To stop the channel on purpose, first create a file `STOP_LIVE` in the folder (delete it to allow restarts). Start it with GO_LIVE (double-click both); ideally in Login Items.
 

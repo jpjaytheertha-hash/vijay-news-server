@@ -6,7 +6,7 @@ the repo – only where they live. Vijay types every key himself.
 
 | | **Vijay News English** | **Vijay News Kannada** |
 |---|---|---|
-| YouTube channel | @VijayNewsEnglish · UCxjASXuE7XMOMKaCPmML0Cw | @VijayNewsKannada · UCU6Jmy4g_BcI4o7QvPehLdg |
+| YouTube channel | @VijayNewsEnglish · UCxjASXuE7XMOMKaCPmML0Cw | @VNNKannada (was @VijayNewsKannada) · UCU6Jmy4g_BcI4o7QvPehLdg |
 | Google account | same Google login – always check the active channel name in Studio before any change | same |
 | Live broadcast | Studio → Live → current English stream (since 29 Nov 05:45: PquYBwVYw8g) | its own broadcast |
 | YouTube stream key file (on a server) | `~/.vijaynews_en_streamkey` | `~/.vijaynews_streamkey` |

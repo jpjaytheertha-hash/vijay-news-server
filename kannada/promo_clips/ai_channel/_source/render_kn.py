@@ -3,7 +3,7 @@
 the english channel, bring it here and make it customised for kannada channel").
 
 Same motion design and timing as the English ones; Kannada text written fresh (not word-for-word), the channel's own
-audio2/ music, the Kannada brand mark + wordmark, @VijayNewsKannada, and the official Kannada
+audio2/ music, the Kannada brand mark + wordmark, @VNNKannada, and the official Kannada
 "A VIJAY MELPAL PRODUCTION" end card with Vijay's photo (credit.py). Music only, no voice (so no voice quota is used).
 Ticker sits above the stream's bottom-left LIVE strip; top-right stays clear (rule 2d).
 
@@ -266,7 +266,7 @@ def sc_logo(img, d, t, dur, a, p):
     tp = ramp(t, 2.0, 0.6)
     mtext(d, W / 2, ly + 92 + (1 - tp) * 20, "ರಾಜ್ಯ • ದೇಶ • ವಿದೇಶ  |  ನಿಖರ. ಪರಿಶೀಲಿತ. ತ್ವರಿತ.", 46, rgba(WHITE, a * tp))
     up = ramp(t, 2.6, 0.6)
-    mtext(d, W / 2, ly + 165, "ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ ಕನ್ನಡ ಸುದ್ದಿ  •  @VijayNewsKannada", 32, rgba(MUTED, a * up), bold=False)
+    mtext(d, W / 2, ly + 165, "ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ ಕನ್ನಡ ಸುದ್ದಿ  •  @VNNKannada", 32, rgba(MUTED, a * up), bold=False)
 
 def sc_endcard(img, d, t, dur, a, p): pass   # drawn by credit.py
 

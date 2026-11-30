@@ -86,7 +86,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
     mb.draw_text(d, 60, 300, header, 58, fill=mb.GOLD)
     d.rounded_rectangle((60, 1660, 1020, 1770), 55, fill=mb.RED)
     mb.draw_text(d, 540, 1735, "ಪೂರ್ಣ ಸುದ್ದಿ 24x7 ಲೈವ್‌ನಲ್ಲಿ ನೋಡಿ", 48, anchor="m")
-    d.text((540, 1830), "@VijayNewsKannada", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
+    d.text((540, 1830), "@VNNKannada", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
     mb.draw_text(d, 540, 1885, "ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ • AI ಧ್ವನಿ • AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ", 28, fill=mb.GREY, anchor="m", bold=False)
 
     pics = {}
@@ -164,7 +164,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
             lt = tt - t; a = mb.ease(lt / 0.5)
             big = brand.mark(300); fr.alpha_composite(big, (390, 640))
             mb.draw_text(d, 540, 1080, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
-            mb.draw_text(d, 540, 1180, "@VijayNewsKannada", 44, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 1180, "@VNNKannada", 44, fill=mb.GOLD, anchor="m")
             if brand.rebrand_note_active(): mb.draw_text(d, 540, 1270, brand.REBRAND_NOTE, 40, fill=(255, 255, 255, int(220 * a)), anchor="m")   # VNN, first 4 weeks   # Vijay 27 Nov: no "ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಮತ್ತು ಸಂಜೆ" line
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()

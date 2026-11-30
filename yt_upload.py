@@ -22,7 +22,7 @@ TOKEN = os.path.expanduser("~/.vijaynews_yt_token.json")
 DONE = os.path.join(HERE, "uploaded_videos.txt")
 LOCK = os.path.join(HERE, ".uploading")
 LOG = os.path.join(HERE, "upload.log")
-CHANNEL_ID = "UCU6Jmy4g_BcI4o7QvPehLdg"          # Vijay News (@VijayNewsKannada) - never any other channel
+CHANNEL_ID = "UCU6Jmy4g_BcI4o7QvPehLdg"          # Vijay News (@VNNKannada) - never any other channel
 FIRST_DAY = dt.date(2026, 11, 25)                 # start with the bulletins of 25 Nov 2026
 SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
 KN_MONTHS = "ಜನವರಿ ಫೆಬ್ರವರಿ ಮಾರ್ಚ್ ಏಪ್ರಿಲ್ ಮೇ ಜೂನ್ ಜುಲೈ ಆಗಸ್ಟ್ ಸೆಪ್ಟೆಂಬರ್ ಅಕ್ಟೋಬರ್ ನವೆಂಬರ್ ಡಿಸೆಂಬರ್".split()
@@ -200,11 +200,11 @@ def metadata(day, ed):
         lines.append("ಈ ಸುದ್ದಿಗಳಲ್ಲಿ:")
         lines += [f"• {s.get('tag', '')}: {s.get('headline', '')}" for s in stories]
         lines.append("")
-    lines += ["24x7 ಲೈವ್: https://www.youtube.com/@VijayNewsKannada/live",
+    lines += ["24x7 ಲೈವ್: https://www.youtube.com/@VNNKannada/live",
               "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್ – AI voice and AI illustrative pictures (labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); "
               "facts checked with 2+ reliable sources.",
               "A Vijay Melpal Production.", "",
-              "#KannadaNews #KannadaNewsLive #VijayNewsKannada #KarnatakaNews #BengaluruNews"]
+              "#KannadaNews #KannadaNewsLive #VNN #VNNKannada #KarnatakaNews #BengaluruNews"]
     desc = "\n".join(lines).replace("<", "").replace(">", "")
     while len(desc.encode("utf-8")) > 4900:
         desc = desc[:-100]
@@ -310,10 +310,10 @@ def shorts_todo():
 
 def short_metadata(path):
     n = os.path.basename(path)
-    tail = ("\n\nಪೂರ್ಣ ಸುದ್ದಿ 24x7 ಲೈವ್: https://www.youtube.com/@VijayNewsKannada/live\n"
+    tail = ("\n\nಪೂರ್ಣ ಸುದ್ದಿ 24x7 ಲೈವ್: https://www.youtube.com/@VNNKannada/live\n"
             "Vijay News Kannada – ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್. AI voice and AI illustrative pictures "
             "(labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); facts checked with 2+ reliable sources.\nA Vijay Melpal Production.\n"
-            "#Shorts #KannadaNews #KannadaNewsLive #VijayNewsKannada #KarnatakaNews")
+            "#Shorts #KannadaNews #KannadaNewsLive #VNN #VNNKannada #KarnatakaNews")
     if n.startswith("special_"):
         sid = n[len("special_"):-4]
         try:
