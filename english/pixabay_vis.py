@@ -151,7 +151,49 @@ def _has(word, tags):
 GENERIC_CTX = {"building", "buildings", "view", "landscape", "light", "lights", "night", "plant", "people", "man", "woman",
     "architecture", "travel", "water", "nature", "close", "closeup", "screen", "great", "hall", "aerial", "old", "big", "small",
     "work", "working", "office", "public", "official", "officials", "house", "centre", "center", "area", "scene", "street"}
-CONFLICT = [("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
+# Countries / cities / national markers: a clip tagged with a place the story is not about shows the wrong country
+# (30 Nov QC: Brazil's congress for Madrid, Israel's Masada for Pakistan, Addis Ababa hall for Delhi, Prague army
+# helicopter, NASA shuttle for DRDO)
+PLACES_WORLD = ["afghanistan", "albania", "algeria", "argentina", "armenia", "australia", "austria", "azerbaijan", "bahrain",
+    "bangladesh", "belarus", "belgium", "bhutan", "bolivia", "bosnia", "brazil", "brasilia", "bulgaria", "cambodia", "cameroon",
+    "canada", "chile", "china", "beijing", "shanghai", "colombia", "croatia", "cuba", "cyprus", "czech", "prague", "denmark",
+    "egypt", "cairo", "ethiopia", "addis ababa", "finland", "france", "paris", "georgia", "germany", "berlin", "ghana", "greece",
+    "athens", "hungary", "iceland", "indonesia", "jakarta", "bali", "iran", "tehran", "iraq", "ireland", "israel", "jerusalem",
+    "tel aviv", "masada", "italy", "rome", "venice", "japan", "tokyo", "kyoto", "jordan", "kazakhstan", "kenya", "nairobi",
+    "korea", "seoul", "pyongyang", "kuwait", "laos", "lebanon", "libya", "malaysia", "kuala lumpur", "maldives", "mexico",
+    "mongolia", "morocco", "myanmar", "nepal", "kathmandu", "netherlands", "amsterdam", "hague", "new zealand", "nigeria", "norway",
+    "oman", "muscat", "pakistan", "islamabad", "karachi", "lahore", "peru", "philippines", "manila", "poland", "warsaw", "portugal",
+    "lisbon", "qatar", "doha", "romania", "russia", "moscow", "saudi", "riyadh", "mecca", "singapore", "slovakia", "slovenia",
+    "south africa", "spain", "madrid", "barcelona", "sri lanka", "colombo", "sudan", "sweden", "switzerland", "geneva", "zurich",
+    "syria", "taiwan", "taipei", "tanzania", "thailand", "bangkok", "turkey", "istanbul", "uganda", "ukraine", "kyiv", "kiev",
+    "emirates", "dubai", "abu dhabi", "england", "london", "british", "scotland", "wales", "somerset", "usa", "america", "american",
+    "new york", "manhattan", "washington", "california", "los angeles", "las vegas", "chicago", "miami", "texas", "florida", "nasa",
+    "uruguay", "uzbekistan", "venezuela", "vietnam", "hanoi", "yemen", "zambia", "zimbabwe", "europe", "european", "africa",
+    "india", "indian", "delhi", "mumbai", "bangalore", "bengaluru", "kolkata", "chennai", "hyderabad", "kerala", "goa", "varanasi",
+    "ganges", "ganga", "rajasthan", "jaipur", "agra", "punjab", "himalaya", "kashmir", "assam", "sikkim", "darjeeling", "christchurch"]
+PLACE_ALIAS = {"usa": "america united states us american washington new york", "america": "united states us american usa washington",
+    "american": "united states usa us america washington", "british": "england uk britain london", "england": "uk britain london",
+    "nasa": "united states usa america space", "brasilia": "brazil", "masada": "israel", "addis ababa": "ethiopia",
+    "prague": "czech", "pyongyang": "north korea", "ganges": "ganga india", "ganga": "ganges india", "indian": "india",
+    "himalaya": "india nepal sikkim", "darjeeling": "india west bengal", "somerset": "england uk britain"}
+
+INDIAN_PLACES = ["india", "indian", "delhi", "mumbai", "bangalore", "bengaluru", "kolkata", "chennai", "hyderabad", "kerala",
+    "goa", "varanasi", "ganges", "ganga", "rajasthan", "jaipur", "agra", "punjab", "himalaya", "kashmir", "assam", "sikkim",
+    "darjeeling", "west bengal", "bengal", "farakka", "andhra", "visakhapatnam", "tamil nadu", "karnataka", "gujarat", "bihar",
+    "odisha", "maharashtra", "uttar pradesh", "madhya pradesh", "bhopal", "mizoram", "aizawl", "madurai"]
+
+def place_conflict(tags, context):
+    """A clip tagged with a country/city that the story's place and sentence never mention -> wrong country."""
+    import re as _re
+    ctx = " " + (context or "").lower() + " "
+    for p_ in PLACES_WORLD:
+        if _re.search(r"(?<![a-z])" + _re.escape(p_) + r"(?![a-z])", tags):
+            if p_ in INDIAN_PLACES and (any(w in ctx for w in INDIA_WORDS) or any(w in ctx for w in INDIAN_PLACES)): continue
+            ok_ = [p_] + PLACE_ALIAS.get(p_, "").split()
+            if not any(_re.search(r"(?<![a-z])" + _re.escape(a) + r"(?![a-z])", ctx) for a in ok_ if a): return p_
+    return None
+
+CONFLICT = [("food", "cuisine", "dish", "meal", "recipe", "vegetable", "cabbage", "cooking"), ("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
     ("stadium", "bleachers", "soccer", "football", "arena"), ("storm", "clouds", "cloudy", "thunderstorm"),
     ("christmas", "halloween", "easter", "santa"), ("wedding", "bride", "groom"), ("great wall",),
     ("dog", "cat", "monkey", "macaque", "puppy", "kitten"), ("toy", "lego", "miniature"), ("covid", "coronavirus", "pandemic")]
@@ -168,6 +210,7 @@ def context_score(q, tags, context="", need=None, place=""):
     # for a refinery at night)
     for grp in CONFLICT:
         if any(_has(c, t) for c in grp) and not any(c in ctx_all for c in grp): return -1
+    if place_conflict(t, ctx_all): return -1
     qw = list(dict.fromkeys(w for w in _words(q) if w not in GENERIC_CTX))   # generic words never count as a match
     hit_q = [w for w in qw if _has(w, t)]
     if qw and len(hit_q) < min(2, len(qw)): return -1
@@ -188,7 +231,7 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
     def ok(q, h):
         t = (h.get("tags") or "").lower()
         if not _fits(q, t): return False
-        if context_score(q, t, context or "", need, s.get("place", "")) < 0: return False   # whole-context match (30 Nov)
+        if context_score(q, t, (context or "") + " " + s.get("body", "") + " " + s.get("headline", ""), need, s.get("place", "")) < 0: return False   # whole-context match (30 Nov)
         # Vijay, 29 Nov: RBI story showed monkeys – "man" matched "human"/"macaque" as a substring. Need words now
         # match whole words of the clip's tags only, and generic words alone never qualify a clip.
         if need:
@@ -221,7 +264,7 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
                 if not u: continue
                 dest = os.path.join(broll_dir, vid + ("_hd" if hd else "") + ".mp4")
                 if _download(u, dest):
-                    used.add(vid); print(f"pixabay video for '{q}': {vid} [tags: {(h.get('tags') or '')[:80]}]", flush=True); return dest, "video"
+                    used.add(vid); print(f"pixabay video for '{q}': {vid} [tags: {h.get('tags') or ''}]", flush=True); return dest, "video"
     if photos:
         for q in qs:
             d = _get(f"https://pixabay.com/api/?key={key}&q={urllib.parse.quote(q)}&image_type=photo&orientation=horizontal&safesearch=true&per_page=15&order=popular")
@@ -233,7 +276,7 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
                 if not u: continue
                 dest = os.path.join(broll_dir, pid + ".jpg")
                 if _download(u, dest):
-                    used.add(pid); print(f"pixabay photo for '{q}': {pid} [tags: {(h.get('tags') or '')[:80]}]", flush=True); return dest, "photo"
+                    used.add(pid); print(f"pixabay photo for '{q}': {pid} [tags: {h.get('tags') or ''}]", flush=True); return dest, "photo"
     return None, None
 
 
