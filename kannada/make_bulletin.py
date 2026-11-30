@@ -853,6 +853,7 @@ def main(cfg_path, out_mp4):
             # streaks
             for k in range(14):
                 y = (k * 83 + 40) % H; x = (lt * (900 + k * 70) + k * 300) % (W + 800) - 400
+                if 560 <= y <= 700 or 820 <= y <= 900: continue   # no streak across the network name / tagline (looked struck through)
                 d.rectangle((x, y, x + 260 + k * 10, y + 3), fill=(255, 255, 255, 60))
             if lt < HIT1:
                 words = ["ಸತ್ಯ", "ನಿಖರ", "ವೇಗ"]; wi = min(2, int(lt / (HIT1 / 3))); ll = lt - wi * HIT1 / 3
