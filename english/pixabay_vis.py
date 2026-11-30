@@ -45,7 +45,7 @@ KW = [
 # Vijay, 27 Nov: "when it is india related bank news show indian related banks, currencies etc not dollar or other
 # country essence" – clips for Indian stories must never show foreign money, flags or cities.
 FOREIGN_TAGS = ("dollar", "dollars", "usd", "euro", "pound sterling", "british pound", "yen", "yuan", "renminbi", "won",
-                "american flag", "us flag", "usa flag", "united states", "america", "wall street", "new york", "manhattan",
+                "american flag", "us flag", "usa flag", "united states", "america", "wall street", "new york", "manhattan", "spacex", "tesla",
                 "london", "british", "england", "chinese", "china", "japan", "japanese", "europe", "european", "germany",
                 "france", "canada", "australia", "dubai", "saudi", "russia", "brazil", "mexico", "bitcoin", "crypto")
 INDIA_WORDS = ("india", "indian", "bhopal", "lucknow", "ahmedabad", "patna", "chandigarh", "amritsar", "srinagar", "kochi",
@@ -173,7 +173,7 @@ PLACES_WORLD = ["afghanistan", "albania", "algeria", "argentina", "armenia", "au
     "ganges", "ganga", "rajasthan", "jaipur", "agra", "punjab", "himalaya", "kashmir", "assam", "sikkim", "darjeeling", "christchurch"]
 PLACE_ALIAS = {"usa": "america united states us american washington new york", "america": "united states us american usa washington",
     "american": "united states usa us america washington", "british": "england uk britain london", "england": "uk britain london",
-    "nasa": "united states usa america space", "brasilia": "brazil", "masada": "israel", "addis ababa": "ethiopia",
+    "nasa": "united states usa america space", "spacex": "spacex starlink musk", "tesla": "tesla musk", "brasilia": "brazil", "masada": "israel", "addis ababa": "ethiopia",
     "prague": "czech", "pyongyang": "north korea", "ganges": "ganga india", "ganga": "ganges india", "indian": "india",
     "himalaya": "india nepal sikkim", "darjeeling": "india west bengal", "somerset": "england uk britain"}
 
@@ -193,7 +193,7 @@ def place_conflict(tags, context):
             if not any(_re.search(r"(?<![a-z])" + _re.escape(a) + r"(?![a-z])", ctx) for a in ok_ if a): return p_
     return None
 
-CONFLICT = [("food", "cuisine", "dish", "meal", "recipe", "vegetable", "cabbage", "cooking"), ("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
+CONFLICT = [("airsoft", "asg", "paintball", "gunshow", "cosplay", "reenactment"), ("food", "cuisine", "dish", "meal", "recipe", "vegetable", "cabbage", "cooking"), ("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
     ("stadium", "bleachers", "soccer", "football", "arena"), ("storm", "clouds", "cloudy", "thunderstorm"),
     ("christmas", "halloween", "easter", "santa"), ("wedding", "bride", "groom"), ("great wall",),
     ("dog", "cat", "monkey", "macaque", "puppy", "kitten"), ("toy", "lego", "miniature"), ("covid", "coronavirus", "pandemic")]
