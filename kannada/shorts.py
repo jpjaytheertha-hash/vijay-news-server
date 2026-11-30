@@ -82,7 +82,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
     for k in range(-SH, SW, 90): od.line((k, 0, k + SH, SH), fill=(255, 255, 255, 9), width=18)
     BG.alpha_composite(ov); d = ImageDraw.Draw(BG)
     lg = brand.mark(150); BG.alpha_composite(lg, (60, 80))
-    wm = brand.wordmark(74, kn=False); BG.alpha_composite(wm, (230, 105))
+    wm = brand.network_text(34, extra=brand.LANG); BG.alpha_composite(wm, (240, 130))
     mb.draw_text(d, 60, 300, header, 58, fill=mb.GOLD)
     d.rounded_rectangle((60, 1660, 1020, 1770), 55, fill=mb.RED)
     mb.draw_text(d, 540, 1735, "ಪೂರ್ಣ ಸುದ್ದಿ 24x7 ಲೈವ್‌ನಲ್ಲಿ ನೋಡಿ", 48, anchor="m")
@@ -158,7 +158,7 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
             cf = credit(tt - t - END, CR).convert("RGB").resize((SW, int(SW * 1080 / 1920)), Image.LANCZOS)
             fr = Image.new("RGBA", (SW, SH), (6, 4, 2, 255)); fr.paste(cf, (0, (SH - cf.height) // 2))
             d = ImageDraw.Draw(fr)
-            mb.draw_text(d, 540, 560, "ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ", 64, fill=mb.GOLD, anchor="m")
+            mb.draw_text(d, 540, 560, "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ", 64, fill=mb.WHITE, anchor="m")
             mb.draw_text(d, 540, 1420, "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್", 52, fill=(235, 225, 200), anchor="m")
         else:   # end card
             lt = tt - t; a = mb.ease(lt / 0.5)

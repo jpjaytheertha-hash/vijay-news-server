@@ -38,7 +38,7 @@ SHOTS = [
       ("india road", [["india", "indian"], ["road", "street", "traffic"]])]),
 ]
 END = 2.6   # logo card: "Vijay News. Live, twenty-four by seven."
-END_LINE = "Vijay News. Watch us live, twenty-four by seven."
+END_LINE = "V-N-N. Watch us live, twenty-four by seven."
 
 def main(out):
     global SHOTS, END
@@ -80,7 +80,7 @@ def main(out):
     mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
-    LOGO = brand.mark(240); WM = brand.wordmark(90)
+    LOGO = brand.mark(240); WM = brand.network_text(40, extra=brand.LANG)
     bg = mb.make_bg()
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast",

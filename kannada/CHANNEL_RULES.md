@@ -1,4 +1,16 @@
-# Vijay News Kannada — Channel Rules (STRICT, ONE PACKAGE)
+# VNN Kannada (Vijay News Network) — Channel Rules (STRICT, ONE PACKAGE)
+
+## ★ VNN REBRAND – 30 Nov 2026 (STRICT; wins over any older line below that still says "ವಿಜಯ್ ನ್ಯೂಸ್" / "Vijay News")
+Vijay, 30 Nov 2026: the channels are now **VNN – Vijay News Network** (ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್). This channel is **VNN Kannada – ವಿಎನ್‌ಎನ್ ಕನ್ನಡ**.
+- **Name on screen:** "VNN" on small elements (corner bug = VNN + KANNADA tab, ticker, cards, credits "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್"); "VNN – Vijay News Network" on intro and end slates. Logo files: `branding/vnn/`. Colours: crimson #C8102E, charcoal #1E2024, white.
+- **Spoken:** intro "<ಶುಭೋದಯ|ನಮಸ್ಕಾರ|ಶುಭ ಸಂಜೆ>, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. …"; sign-off (outro, fixed in the renderer) "ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ." ವಿಎನ್‌ಎನ್ is said as the letters V-N-N. Never "ವಿಜಯ್ ನ್ಯೂಸ್" as the channel name (the end card "A VIJAY MELPAL PRODUCTION" stays).
+- **bulletin.json:** `"channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ", "channel_en": "VNN"`; credits for our own cards "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್". The renderer also converts old names (`brand.rebrand`).
+- **Hashtags:** #VNN #VNNKannada #KannadaNews (+ topic tags). Titles end "| VNN Kannada".
+- **Transition line, 1–28 Dec 2026 only:** "ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್‌ಎನ್" on the end slate (automatic) and first line of every description ("Vijay News is now VNN" in English lines).
+- **Sound:** VNN sound family in `audio2/` (intro, sting, breaking, outro); `bed.wav` and the signature unchanged.
+- **AI presenter:** old opener (saying "ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ") retired to `opener/retired_vijay_news/`; a new VNN presenter clip goes to `opener/opener.mp4` only after Vijay approves it.
+- Handles/URLs (@VijayNewsKannada) stay until Vijay renames the handle himself.
+
 
 Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude/channel-rules.md). Kept in the Mac project folder so every scheduled bulletin, Short and fix can read it.
 

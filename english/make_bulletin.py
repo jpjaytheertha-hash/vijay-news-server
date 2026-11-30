@@ -359,8 +359,11 @@ def main(cfg_path, out_mp4):
     cfg["channel"] = brand.CHANNEL; cfg["channel_en"] = "VNN"
     for _k in ("intro", "outro"): cfg[_k] = brand.rebrand(cfg.get(_k, ""))
     for _s in cfg.get("stories", []):
-        for _k in ("headline", "headline_spoken", "body"): 
+        for _k in ("headline", "headline_spoken", "body", "credit", "stat_label"):
             if _k in _s: _s[_k] = brand.rebrand(_s[_k])
+        if isinstance(_s.get("facts"), list): _s["facts"] = [brand.rebrand(x) for x in _s["facts"]]
+        for _sh in _s.get("shots", []) or []:
+            if isinstance(_sh, dict) and "credit" in _sh: _sh["credit"] = brand.rebrand(_sh["credit"])
     # Vijay, 25 Nov 2026: "never ask for subscribe" – drop any subscribe / bell request from the spoken outro
     o = re.sub(r"[^.]*(subscribe|bell icon|hit the bell)[^.]*\.", " ", cfg.get("outro", ""), flags=re.I)   # any subscribe/bell sentence
     cfg["outro"] = re.sub(r"\s+", " ", o).strip()
@@ -453,10 +456,10 @@ def main(cfg_path, out_mp4):
     if WISH:
         wp = os.path.join(work, "wish_earthenhues.wav")
         try:
-            rec = os.path.join(HERE, "sponsor", "earthenhues_wish_voice.wav")   # pre-recorded line (Puck), if present
+            rec = os.path.join(HERE, "sponsor", "earthenhues_wish_voice_vnn.wav")   # pre-recorded line (Puck), if present
             if os.path.exists(rec): wp = rec
             elif not os.path.exists(wp):
-                synth("Wishing Vijay News all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, "edge")
+                synth("Wishing V-N-N all the very best, from Lake Botanica Villa Plots, by Earthen Hues Estates.", wp, os.environ.get("VN_TTS", "auto"))
             wish_v = load(wp)
         except Exception as e:
             print("wish card voice failed (card shown with music only):", str(e)[:120], flush=True)
@@ -832,7 +835,7 @@ def main(cfg_path, out_mp4):
             _lg = Image.open(_lp).convert("RGBA"); _lg = _lg.resize((int(_lg.width * 150 / _lg.height), 150), Image.LANCZOS)
             WTXT.alpha_composite(_lg, (W // 2 - _lg.width // 2, 70))
         draw_text(wd, W // 2, 290, "B E S T   W I S H E S", 34, fill=GOLD, anchor="m")
-        draw_text(wd, W // 2, 450, "Wishing Vijay News", 104, anchor="m")
+        draw_text(wd, W // 2, 450, "Wishing VNN", 104, anchor="m")
         draw_text(wd, W // 2, 570, "all the very best", 104, fill=GOLD, anchor="m")
         wd.rectangle((W // 2 - 260, 625, W // 2 + 260, 630), fill=GOLD)
         draw_text(wd, W // 2, 725, "Lake Botanica Villa Plots", 72, anchor="m")

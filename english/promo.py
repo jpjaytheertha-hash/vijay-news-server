@@ -1,4 +1,4 @@
-"""Vijay News channel promo (~72 s): Gemini/Veo clips in promo_clips/ (optional) + brand graphics,
+"""VNN (Vijay News Network) channel promo (~72 s): Gemini/Veo clips in promo_clips/ (optional) + brand graphics,
 English voice-over and channel music (Vijay News English).  python3 promo.py promo.mp4"""
 import os, sys, glob, subprocess, math, re
 import numpy as np
@@ -14,13 +14,13 @@ GOLD, RED, WHITE, NAVY, GREY = mb.GOLD, mb.RED, mb.WHITE, mb.NAVY, mb.GREY
 
 # (kind, seconds, voice line, on-screen text)
 SEGMENTS = [
-    ("clip", 9, "Vijay News. Accurate news from India and the world.", "Accurate news • India & the World"),
+    ("clip", 9, "V-N-N. Accurate news from India and the world.", "Accurate news • India & the World"),
     ("words", 9, "The biggest national, international and business stories, all in one place.", "INDIA|WORLD|BUSINESS"),
     ("clip", 9, "Every story checked with more than one reliable source.", "Verified news • 2+ sources"),
     # (Vijay, 29 Nov 07:44: the "written in our own words" card removed)
     ("clip", 9, "A fully AI-produced English news channel, live twenty-four by seven.", "Fully AI-produced • LIVE 24x7"),
-    ("ai100", 8, "Vijay News. India's one hundred percent AI news channel!", "India's 100% AI news channel"),
-    ("cta", 10, "Watch Vijay News live, twenty-four by seven.", "@VijayNewsEnglish"),
+    ("ai100", 8, "V-N-N, Vijay News Network. Fully AI-produced news, twenty-four by seven.", "VNN • Vijay News Network"),
+    ("cta", 10, "Watch V-N-N English live, twenty-four by seven.", "@VijayNewsEnglish"),
 ]
 
 # Vijay, 28 Nov: "for english news other promos, use indian flag, indian parliament, and other videos with good
@@ -191,7 +191,8 @@ def main(out):
     mb._end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
-    bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.wordmark(90); WMS = brand.wordmark(46, kn=False)
+    bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.network_text(40, extra=brand.LANG);   # VNN icon + full name under it
+    WMS = brand.wordmark(46, kn=False)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", *mb.vrate(),
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", "44100", "-ac", "2",

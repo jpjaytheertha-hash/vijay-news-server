@@ -392,8 +392,11 @@ def main(cfg_path, out_mp4):
     cfg["channel"] = brand.CHANNEL; cfg["channel_en"] = "VNN"
     for _k in ("intro", "outro"): cfg[_k] = brand.rebrand(cfg.get(_k, ""))
     for _s in cfg.get("stories", []):
-        for _k in ("headline", "headline_spoken", "body"): 
+        for _k in ("headline", "headline_spoken", "body", "credit", "stat_label"):
             if _k in _s: _s[_k] = brand.rebrand(_s[_k])
+        if isinstance(_s.get("facts"), list): _s["facts"] = [brand.rebrand(x) for x in _s["facts"]]
+        for _sh in _s.get("shots", []) or []:
+            if isinstance(_sh, dict) and "credit" in _sh: _sh["credit"] = brand.rebrand(_sh["credit"])
     # Vijay, 27 Nov: special video stories (real footage with its own sound, e.g. an officer singing at Rajyotsava).
     # specials/live.json = [{..story fields.., "special_clip": "specials/x.mp4", "credit": "...", "until": "YYYY-MM-DD"}]
     # Each active special is added after the news stories of EVERY bulletin until its date: the anchor introduces it

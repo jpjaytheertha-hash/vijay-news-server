@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Vijay News - upload the previous day's bulletins (morning + 6 PM) as normal YouTube videos.
+"""VNN Kannada (Vijay News Network) - upload the previous day's bulletins (morning + 6 PM) as normal YouTube videos.
 
 Uses only the Python standard library and the official YouTube Data API v3.
   python3 yt_upload.py auth      one-time Google sign-in (opens the browser; saves a token on this Mac)
@@ -100,7 +100,7 @@ def auth():
     print(f"Signed in to channel: {title} ({cid})")
     if cid != CHANNEL_ID:
         os.remove(TOKEN)
-        sys.exit("That is NOT the Vijay News channel. Run the setup again and choose 'Vijay News'.")
+        sys.exit("That is NOT the VNN Kannada channel (@VijayNewsKannada). Run the setup again and choose it.")
     print("OK - daily uploads are ready.")
 
 
@@ -171,25 +171,26 @@ def metadata(day, ed):
     en_date = f"{day.day} {day:%B %Y}"
     kn_ed = "ಬೆಳಗಿನ ಸುದ್ದಿ" if ed == "am" else "ಸಂಜೆ 6ರ ಸುದ್ದಿ"
     en_ed = "Morning" if ed == "am" else "Evening 6 PM"
-    title = f"{kn_ed} | {kn_date} | Vijay News Kannada"
+    title = f"{kn_ed} | {kn_date} | VNN Kannada"
     if len(title) > 100:
-        title = f"{kn_ed} | {en_date} | Vijay News Kannada"
-    lines = [f"ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ – {kn_ed}, {kn_date}",
-             f"Vijay News Kannada – {en_ed} bulletin of {day:%A}, {en_date}.", ""]
+        title = f"{kn_ed} | {en_date} | VNN Kannada"
+    lines = (["ವಿಜಯ್ ನ್ಯೂಸ್ ಈಗ ವಿಎನ್‌ಎನ್ | Vijay News is now VNN", ""] if day.isoformat() <= "2026-12-28" else []) + \
+            [f"ವಿಎನ್‌ಎನ್ ಕನ್ನಡ – {kn_ed}, {kn_date}",
+             f"VNN Kannada (Vijay News Network) – {en_ed} bulletin of {day:%A}, {en_date}.", ""]
     stories = b.get("stories") or []
     if stories:
         lines.append("ಈ ಸುದ್ದಿಗಳಲ್ಲಿ:")
         lines += [f"• {s.get('tag', '')}: {s.get('headline', '')}" for s in stories]
         lines.append("")
     lines += ["24x7 ಲೈವ್: https://www.youtube.com/@VijayNewsKannada/live",
-              "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್ – AI voice and AI illustrative pictures (labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); "
+              "VNN Kannada is fully AI-produced – AI voice and AI illustrative pictures (labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); "
               "facts checked with 2+ reliable sources.",
               "A Vijay Melpal Production.", "",
-              "#KannadaNews #KannadaNewsLive #VijayNewsKannada #KarnatakaNews #BengaluruNews"]
+              "#VNN #VNNKannada #KannadaNews #KannadaNewsLive #KarnatakaNews #BengaluruNews"]
     desc = "\n".join(lines).replace("<", "").replace(">", "")
     while len(desc.encode("utf-8")) > 4900:
         desc = desc[:-100]
-    tags = ["Kannada news", "Kannada news live", "Vijay News Kannada", "Karnataka news", "Bengaluru news",
+    tags = ["Kannada news", "Kannada news live", "VNN Kannada", "VNN", "Vijay News Network", "Karnataka news", "Bengaluru news",
             "ಕನ್ನಡ ಸುದ್ದಿ", "ಕನ್ನಡ ನ್ಯೂಸ್", f"Kannada news {en_date}", "AI news"]
     return title, desc, tags
 

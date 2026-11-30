@@ -39,6 +39,6 @@ def card(name,title,items,src=None,sub=None):
             if tw(d,(lines[-1]+' '+w_).strip(),44)>bw-60: lines.append(w_)
             else: lines[-1]=(lines[-1]+' '+w_).strip()
         for j,l in enumerate(lines[:2]): text(d,x+bw/2,660+j*62,l,44,WHITE,'m')
-    text(d,60,975,'ವಿಜಯ್ ನ್ಯೂಸ್ ಗ್ರಾಫಿಕ್ಸ್',30,GOLD)
+    text(d,60,975,'ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್',30,GOLD)
     im.save(os.path.join(U,'pictures',name),quality=92)
 # usage: from gfx_cards import card; card("vn_<topic>_v1.jpg", title, [(big, label, GOLD|WHITE|RED), ...], None, subtitle)

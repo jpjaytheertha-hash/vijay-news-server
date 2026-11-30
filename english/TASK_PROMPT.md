@@ -12,10 +12,10 @@
 >
 > **Read `english/CHANNEL_RULES.md` first – it is STRICT and wins over anything below** (26 stories / 25–30 min, 2 sources checked per story but never named on air, no spoken date, one shot per line, QC gate).
 
-# Vijay News ENGLISH – instructions for the scheduled bulletin task
+# VNN ENGLISH (Vijay News Network) – instructions for the scheduled bulletin task
 (Read by the scheduled English bulletin task, every ~3 hours: 07:21, 10:21, 13:21, 16:21, 19:21, 22:21 IST – CHANNEL_RULES 4b.)
 
-Write the next edition of the "Vijay News English" news bulletin (YouTube channel @VijayNewsEnglish, channel id UCxjASXuE7XMOMKaCPmML0Cw, owner Vijay, vijaymelpal@gmail.com). On 27 Nov 2026 Vijay asked for an English channel "for english, India level news, all national level and international level, good quality news, same as we did for 'vijaynews kannada'", with Kannada and English kept in separate folders "so no confusion and no mess ups". It follows the same rules Vijay set for the Kannada channel: "not just political news" – the USP is "unique and quality news" incl. technology, digital media (search, Google, Meta), IT, AI, robots, automotive; sports and unique cinema stories (no gossip); never ask viewers to subscribe; the X step is compulsory; real-looking video clips for every story; the video runs in a loop all day. Work unattended; ask no questions.
+Write the next edition of the "VNN English" (VNN – Vijay News Network, formerly Vijay News) news bulletin (YouTube channel @VijayNewsEnglish, channel id UCxjASXuE7XMOMKaCPmML0Cw, owner Vijay, vijaymelpal@gmail.com). On 27 Nov 2026 Vijay asked for an English channel "for english, India level news, all national level and international level, good quality news, same as we did for 'vijaynews kannada'", with Kannada and English kept in separate folders "so no confusion and no mess ups". It follows the same rules Vijay set for the Kannada channel: "not just political news" – the USP is "unique and quality news" incl. technology, digital media (search, Google, Meta), IT, AI, robots, automotive; sports and unique cinema stories (no gossip); never ask viewers to subscribe; the X step is compulsory; real-looking video clips for every story; the video runs in a loop all day. Work unattended; ask no questions.
 
 EDITION: if the current IST time is before 14:00 this is the MORNING edition (archive suffix _am), otherwise the EVENING edition (suffix _pm).
 
@@ -39,10 +39,10 @@ COPYRIGHT: never copy wording from any outlet or post; write every line yourself
 
 STEP 4 – Write english/bulletin.json in exactly this structure (UTF-8, valid JSON):
 {
- "channel": "Vijay News", "channel_en": "VIJAY NEWS", "byline": "A Vijay Melpal Production",
+ "channel": "VNN English", "channel_en": "VNN", "byline": "A Vijay Melpal Production",
  "date_en": "<Weekday>, <day> <Month> <year>",
- "intro": "Hello and welcome to Vijay News. It is <weekday>, the <day in words> of <Month>. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
- "outro": "Those were the top stories right now. We will be back shortly with the latest updates. Keep watching Vijay News.",
+ "intro": "Hello and welcome to VNN English. It is <weekday>, the <day in words> of <Month>. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [ ~26 × {
    "section": "National News" | "International News" | "Business News" | "Sports News" | "Cinema News" | "Tech News",
    "tag": "BREAKING" | "NATIONAL" | "INTERNATIONAL" | "BUSINESS" | "SPORTS" | "CINEMA" | "TECH" | "EDUCATION" | "SCIENCE" | "VIRAL",
@@ -69,9 +69,9 @@ STEP 4b – Real-looking video clips (the cloud render downloads free Pixabay cl
 Validate with python3: about 26 stories in the CHANNEL_RULES 4 mix (BREAKING first, then NATIONAL 6, INTERNATIONAL 6, BUSINESS 3, SPORTS 3, CINEMA 2, TECH 4, EDUCATION/SCIENCE 1–2, viral last), each with a shots plan and an official shot or no_official, every field present, image_queries has 2 items, each fact 30–60 characters, no "subscribe", JSON parses.
 
 STEP 5 – Deliver: write english/bulletin.json and english/archive/bulletin_<YYYYMMDD>_<am|pm>.json in your clone, validate, then
-git add english/bulletin.json english/archive/ && git -c user.name="Vijay News Bot" -c user.email="vijaymelpal@gmail.com" commit -m "English <morning|evening> bulletin <YYYY-MM-DD>" && git -c push.negotiate=true push origin HEAD:main
-(if the push is rejected because main moved: git fetch --depth=20 origin main && git rebase origin/main, then push again; never force-push). If the repository cannot be attached or pushed after one retry, push the notification "Vijay News ENGLISH bulletin NOT delivered: <reason>" and stop.
+git add english/bulletin.json english/archive/ && git -c user.name="VNN Bot" -c user.email="vijaymelpal@gmail.com" commit -m "English <morning|evening> bulletin <YYYY-MM-DD>" && git -c push.negotiate=true push origin HEAD:main
+(if the push is rejected because main moved: git fetch --depth=20 origin main && git rebase origin/main, then push again; never force-push). If the repository cannot be attached or pushed after one retry, push the notification "VNN ENGLISH bulletin NOT delivered: <reason>" and stop.
 
 STEP 6 – Check the render: wait about 20 minutes (sleep in steps), then check the workflow run with gh (REST only): gh api "repos/jpjaytheertha-hash/vijay-news-server/actions/runs?per_page=3" --jq '.workflow_runs[] | [.name,.status,.conclusion,.head_sha,.html_url] | @tsv' – find the run for your commit. When it is completed with success, read the published status: curl -sL https://github.com/jpjaytheertha-hash/vijay-news-server/releases/download/english-live/status.txt (rendered time, voice, "visual for story N" lines). If it failed, get the failing step's log (gh api …/actions/runs/<id>/jobs) and report the reason.
 
-NOTIFY: one PushNotification: "Vijay News ENGLISH <morning/evening> bulletin: <3 short headline keywords> — rendered in the cloud ✓ (voice <edge/gemini>, clips on <n>/12 stories) · X: <n> stories from <handles>" or "— NOT rendered: <reason>".
+NOTIFY: one PushNotification: "VNN ENGLISH <morning/evening> bulletin: <3 short headline keywords> — rendered in the cloud ✓ (voice <edge/gemini>, clips on <n>/12 stories) · X: <n> stories from <handles>" or "— NOT rendered: <reason>".

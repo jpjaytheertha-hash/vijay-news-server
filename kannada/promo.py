@@ -14,15 +14,15 @@ GOLD, RED, WHITE, NAVY, GREY = mb.GOLD, mb.RED, mb.WHITE, mb.NAVY, mb.GREY
 
 # (kind, seconds, voice line, on-screen text)
 SEGMENTS = [
-    ("clip", 9, "ವಿಜಯ್ ನ್ಯೂಸ್. ನಿಖರ ಸುದ್ದಿ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ.", "ನಿಖರ ಸುದ್ದಿ • ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ"),
+    ("clip", 9, "ವಿಎನ್‌ಎನ್. ನಿಖರ ಸುದ್ದಿ, ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ.", "ನಿಖರ ಸುದ್ದಿ • ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ"),
     ("words", 9, "ರಾಜ್ಯ, ದೇಶ ಮತ್ತು ವಿದೇಶದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು, ಒಂದೇ ಕಡೆ.", "ರಾಜ್ಯ|ದೇಶ|ವಿದೇಶ"),
     ("clip", 9, "ಪ್ರತಿದಿನ ಎರಡು ಬಾರಿ, ಹೊಸ ಸುದ್ದಿ ಬುಲೆಟಿನ್.", "ಪ್ರತಿದಿನ ಎರಡು ಹೊಸ ಬುಲೆಟಿನ್"),
     ("times", 9, "ಬೆಳಿಗ್ಗೆ ಏಳು ಗಂಟೆ, ಮತ್ತು ಸಂಜೆ ಆರು ಗಂಟೆಗೆ.", ""),
     ("clip", 9, "ಹಲವು ಮೂಲಗಳಿಂದ ಪರಿಶೀಲಿಸಿದ ಸುದ್ದಿ, ಸ್ಪಷ್ಟ ಕನ್ನಡದಲ್ಲಿ.", "ಪರಿಶೀಲಿಸಿದ ಸುದ್ದಿ • ಸ್ಪಷ್ಟ ಕನ್ನಡ"),
     ("card", 9, "ಪ್ರತಿ ಸುದ್ದಿಯ ಮೂಲವನ್ನೂ ತೆರೆಯ ಮೇಲೆ ತೋರಿಸುತ್ತೇವೆ.", "ಪ್ರತಿ ಸುದ್ದಿಗೂ ಮೂಲ ಉಲ್ಲೇಖ"),
     ("clip", 9, "ಸಂಪೂರ್ಣವಾಗಿ ಎಐ ನಡೆಸುವ ಕನ್ನಡ ಸುದ್ದಿ ವಾಹಿನಿ, ದಿನದ ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯೂ ಲೈವ್.", "ಸಂಪೂರ್ಣ AI ಸುದ್ದಿ ವಾಹಿನಿ • 24 x 7 ಲೈವ್"),
-    ("ai100", 8, "ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ, ಕನ್ನಡದ ನೂರಕ್ಕೆ ನೂರು ಎಐ ನ್ಯೂಸ್ ಚಾನೆಲ್!", "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್"),
-    ("cta", 10, "ವಿಜಯ್ ನ್ಯೂಸ್ ಕನ್ನಡ – ದಿನದ ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯೂ ಲೈವ್.", "@VijayNewsKannada"),
+    ("ai100", 8, "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ, ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್. ಸಂಪೂರ್ಣ ಎಐ ನಿರ್ಮಿತ ಕನ್ನಡ ಸುದ್ದಿ!", "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್"),
+    ("cta", 10, "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ – ದಿನದ ಇಪ್ಪತ್ನಾಲ್ಕು ಗಂಟೆಯೂ ಲೈವ್.", "@VijayNewsKannada"),
 ]
 
 class Clip:
@@ -120,7 +120,8 @@ def main(out):
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
     # ---- video
-    bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.wordmark(90); WMS = brand.wordmark(46, kn=False)
+    bg = mb.make_bg(); LOGO = brand.mark(300); WM = brand.network_text(40, extra=brand.LANG);   # VNN icon + full name under it
+    WMS = brand.wordmark(46, kn=False)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k",
                            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", "44100", "-ac", "2",

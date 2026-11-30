@@ -204,7 +204,7 @@ def card_png(kind, a, path):
         y0 = 340 + len(lines) * 110 + 20
         for i, l in enumerate(sub):
             d.text((900, y0 + i * 58), l, font=font(F_SEMI, 44), fill=WHITE)
-        d.text((1780, 800), "Vijay News Graphics", font=font(F_SEMI, 22), fill=(200, 200, 200), anchor="rd")
+        d.text((1780, 800), "VNN Graphics", font=font(F_SEMI, 22), fill=(200, 200, 200), anchor="rd")
     elif kind == "quote":
         d.rounded_rectangle((160, 260, 1760, 800), 36, fill=(10, 22, 48, 230))
         d.text((240, 250), "“", font=font(F_BLACK, 260), fill=GOLD)

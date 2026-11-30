@@ -1,4 +1,16 @@
-# Vijay News English — Channel Rules (STRICT, ONE PACKAGE)
+# VNN English (Vijay News Network) — Channel Rules (STRICT, ONE PACKAGE)
+
+## ★ VNN REBRAND – 30 Nov 2026 (STRICT; wins over any older line below that still says "Vijay News")
+Vijay, 30 Nov 2026: the channels are now **VNN – Vijay News Network**. This channel is **VNN English**.
+- **Name on screen:** "VNN" on small elements (corner bug = VNN + ENGLISH tab, ticker, cards, credits "VNN Graphics"); "VNN – Vijay News Network" on intro and end slates. Logo files: `branding/vnn/` (made by `branding/vnn/make_logo.py`; never redraw them by hand). Colours: crimson #C8102E, charcoal #1E2024, white.
+- **Spoken:** intro "Hello and welcome to VNN English." (greeting may change with the time of day); sign-off (outro, fixed in the renderer) "You're watching VNN, Vijay News Network." The voice says VNN as the letters **V-N-N** (`tts.normalize`). Never say or write "Vijay News" or "Vijay News English" as the channel name; the end card "A VIJAY MELPAL PRODUCTION" stays (production credit).
+- **bulletin.json:** `"channel": "VNN English", "channel_en": "VNN"`; the renderer forces these and turns any old name in the texts into VNN (`brand.rebrand`), but write the new names anyway.
+- **Hashtags:** #VNN #VNNEnglish (+ topic tags). Titles end "| VNN English"; descriptions say "VNN (Vijay News Network)".
+- **Transition line, 1–28 Dec 2026 only:** "Vijay News is now VNN" on the end slate (automatic, `brand.transition_on()`) and as the first line of every video/post description.
+- **Sound:** VNN sound family in `audio2/` (intro, sting, breaking, outro – made by `branding/vnn/sound.py`, same lengths and levels as before); BREAKING stories get `breaking.wav`; `bed.wav` and `signature.wav` unchanged.
+- **AI presenter:** the old clips (saying "Vijay News") are retired to `opener/retired_vijay_news/`; new VNN presenter clips (Canva) go to `opener/opener.mp4` / `opener/closer.mp4` only after Vijay approves them.
+- Handles/URLs (@VijayNewsEnglish, youtube.com/@VijayNewsEnglish/live) stay exactly as they are until Vijay renames the YouTube handle himself; then update them everywhere in one commit.
+
 
 Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring all the strict rules there in the kannada channel to this channel too and have a qc in place"; "get all the rule book from the project Vijay News Kannada and just change the script to english and audio to english. and news coverage should be national and international at india level and international level news").
 
