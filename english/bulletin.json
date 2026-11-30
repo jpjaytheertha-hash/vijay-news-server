@@ -157,10 +157,11 @@
    "shots": [
     {
      "line": "A long-awaited trade",
-     "query": "container port",
+     "query": "indian container port cargo ship cranes",
      "need": [
       "container",
-      "port"
+      "port",
+      "cargo"
      ]
     },
     {
@@ -178,12 +179,12 @@
     },
     {
      "line": "For exporters of textiles",
-     "query": "textile factory",
+     "query": "indian textile factory workers looms",
      "need": [
       "textile",
-      "fabric",
+      "factory",
       "loom",
-      "sewing"
+      "fabric"
      ]
     }
    ],
@@ -291,9 +292,11 @@
     },
     {
      "line": "They are expected to",
-     "query": "miami city skyline",
+     "query": "miami beach city skyline florida",
      "need": [
-      "miami"
+      "miami",
+      "skyline",
+      "florida"
      ],
      "place": true
     },
@@ -342,9 +345,10 @@
     },
     {
      "line": "Both governments announced the",
-     "query": "china flag",
+     "query": "china flag beijing tiananmen square",
      "need": [
       "china",
+      "beijing",
       "flag"
      ]
     },
@@ -417,10 +421,11 @@
     },
     {
      "line": "The charges are to be",
-     "query": "courtroom",
+     "query": "international court courtroom judges hearing",
      "need": [
-      "court",
-      "courtroom"
+      "courtroom",
+      "judge",
+      "court"
      ]
     },
     {
@@ -486,9 +491,12 @@
     },
     {
      "line": "The far-right Vox won",
-     "query": "madrid city street",
+     "query": "spain parliament congress deputies madrid",
      "need": [
-      "madrid"
+      "madrid",
+      "parliament",
+      "congress",
+      "spain"
      ],
      "place": true
     },
@@ -595,9 +603,10 @@
    "shots": [
     {
      "line": "One of India's biggest industrial investments",
-     "query": "oil refinery india",
+     "query": "oil refinery petrochemical plant aerial india",
      "need": [
-      "refinery"
+      "refinery",
+      "petrochemical"
      ]
     },
     {
@@ -618,9 +627,10 @@
     },
     {
      "line": "Commercial operations are targeted",
-     "query": "oil refinery night",
+     "query": "oil refinery industrial plant lights night",
      "need": [
-      "refinery"
+      "refinery",
+      "industrial"
      ]
     },
     {
@@ -694,9 +704,11 @@
     },
     {
      "line": "The public can comment",
-     "query": "mumbai city skyline",
+     "query": "people reading draft rules mobile phone india",
      "need": [
-      "mumbai"
+      "phone",
+      "mobile",
+      "reading"
      ]
     }
    ],
@@ -866,10 +878,11 @@
     },
     {
      "line": "Ten games remain in",
-     "query": "chess clock",
+     "query": "chess pieces board tournament game",
      "need": [
       "chess",
-      "clock"
+      "board",
+      "tournament"
      ]
     }
    ]
@@ -904,9 +917,11 @@
     },
     {
      "line": "The Supreme Court on Saturday",
-     "query": "judge gavel court",
+     "query": "judge gavel courtroom law justice",
      "need": [
-      "gavel"
+      "gavel",
+      "law",
+      "justice"
      ]
     },
     {
@@ -1075,9 +1090,11 @@
     },
     {
      "line": "The move follows new American",
-     "query": "singapore skyline",
+     "query": "computer chips semiconductor export cargo",
      "need": [
-      "singapore"
+      "chip",
+      "semiconductor",
+      "processor"
      ],
      "place": true
     },
@@ -1091,9 +1108,11 @@
     },
     {
      "line": "Server makers such as Dell",
-     "query": "server room technician",
+     "query": "data centre server racks technician",
      "need": [
-      "server"
+      "server",
+      "data center",
+      "rack"
      ]
     },
     {
@@ -1132,9 +1151,11 @@
    "shots": [
     {
      "line": "Could the next data",
-     "query": "satellite orbit",
+     "query": "satellites orbit earth space data",
      "need": [
-      "satellite"
+      "satellite",
+      "orbit",
+      "space"
      ]
     },
     {
@@ -1149,11 +1170,11 @@
     },
     {
      "line": "But the approval",
-     "query": "telescope stars",
+     "query": "astronomers telescope night sky stars",
      "need": [
       "telescope",
-      "stars",
-      "astronomy"
+      "astronomy",
+      "stars"
      ]
     }
    ],
@@ -1349,9 +1370,11 @@
     },
     {
      "line": "It is the first time",
-     "query": "uganda kampala",
+     "query": "child vaccine injection doctor clinic africa",
      "need": [
-      "uganda"
+      "vaccine",
+      "child",
+      "injection"
      ]
     }
    ],

@@ -252,6 +252,14 @@ class MultiBRoll:
             if b: b.close()
 
 _CL = {}
+def _line_sentence(body, line):
+    """The full spoken sentence a shot covers (Vijay, 30 Nov: search by the whole context, not one word)."""
+    i = body.find(line or "")
+    if i < 0: return line or ""
+    j = min([k for k in (body.find(". ", i), body.find("? ", i), body.find("! ", i)) if k >= 0] or [len(body)])
+    return body[i:j + 1]
+
+
 def credit_label(txt):
     """Top-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)")."""
     if txt not in _CL and "VNN" in txt:   # our own graphics: VNN as the logo, never plain text (Vijay 30 Nov 13:06)
@@ -615,7 +623,7 @@ def main(cfg_path, out_mp4):
                     elif sh.get("query"):
                         # geography: a line that names a foreign place may show that place even inside an Indian story
                         s["place_query_active"] = any(f_ in sh["query"].lower() for f_ in _px.FOREIGN_TAGS)
-                        try: p_, _k = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True, photos=True, qlist=[sh["query"]], need=sh.get("need"))
+                        try: p_, _k = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True, photos=True, qlist=[sh["query"]], need=sh.get("need"), context=_line_sentence(s.get("body", ""), sh.get("line", "")))
                         except Exception as e: print("shot skipped:", e, flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1

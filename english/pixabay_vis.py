@@ -133,7 +133,38 @@ def _download(url, dest):
 
 GENERIC_NEED = {"man", "woman", "people", "person", "india", "indian", "city", "student", "students", "government", "news", "meeting", "conference"}
 
-def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=None):
+CTX_STOP = STOP | {"is", "are", "was", "were", "be", "been", "has", "have", "had", "will", "would", "can", "could", "to", "for",
+    "on", "at", "by", "with", "from", "that", "this", "it", "its", "as", "an", "or", "but", "not", "after", "before", "over",
+    "into", "about", "says", "said", "say", "their", "they", "he", "she", "his", "her", "who", "which", "more", "most", "than",
+    "also", "now", "today", "new", "first", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+    "hundred", "thousand", "lakh", "crore", "million", "per", "cent", "year", "years", "week", "day", "days", "minister", "government"}
+
+def _words(text):
+    import re as _re
+    return [w for w in _re.findall(r"[a-z]+", (text or "").lower()) if len(w) > 2 and w not in CTX_STOP]
+
+def _has(word, tags):
+    import re as _re
+    st = word.rstrip("s")
+    return bool(_re.search(r"(?<![a-z])" + _re.escape(st[:7] if len(st) > 7 else st), tags))
+
+def context_score(q, tags, context="", need=None, place=""):
+    """Vijay, 30 Nov: "the video search should be whole context not just one word from the news pointer".
+    A clip must match the WHOLE line, not one word: at least 2 main words of the search (all of them when it has
+    only 1–2), and it is ranked by how much of the spoken sentence, the need words and the place its tags cover.
+    Returns -1 when the clip does not fit the context."""
+    t = (tags or "").lower()
+    qw = list(dict.fromkeys(w for w in _words(q)))
+    hit_q = [w for w in qw if _has(w, t)]
+    if qw and len(hit_q) < min(2, len(qw)): return -1
+    cw = [w for w in dict.fromkeys(_words(context)) if w not in qw]
+    hit_c = [w for w in cw if _has(w, t)]
+    hit_n = [x for x in (need or []) if _has(x.lower(), t)]
+    hit_p = [w for w in _words(place) if _has(w, t)]
+    return 3 * len(hit_q) + 2 * len(hit_n) + len(hit_c) + 2 * len(hit_p)
+
+
+def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=None, context=None):
     """Order (Vijay, 27 Nov: videos, Indian where the story is Indian): Indian video -> general video ->
     Indian photo -> general photo. Returns (path, "video"|"photo") or (None, None)."""
     if not os.path.exists(KEYFILE): return None, None
@@ -143,6 +174,7 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
     def ok(q, h):
         t = (h.get("tags") or "").lower()
         if not _fits(q, t): return False
+        if context_score(q, t, context or "", need, s.get("place", "")) < 0: return False   # whole-context match (30 Nov)
         # Vijay, 29 Nov: RBI story showed monkeys – "man" matched "human"/"macaque" as a substring. Need words now
         # match whole words of the clip's tags only, and generic words alone never qualify a clip.
         if need:
@@ -155,12 +187,13 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
     if india and not need and os.environ.get("VN_INDIA_STRICT", "1") == "1":
         # Vijay, 27 Nov: Indian stories must LOOK Indian – try Indian-tagged clips first, then an Indian-tagged
         # PHOTO (slow zoom) – only then a general clip. A real rupee photo beats an unrelated animation.
-        r = fetch(s, used, broll_dir, want_video=want_video, photos=photos, qlist=qlist, need=INDIA_TAGS)
+        r = fetch(s, used, broll_dir, want_video=want_video, photos=photos, qlist=qlist, need=INDIA_TAGS, context=context)
         if r[0]: return r
     if want_video:
         for q in qs:
             d = _get(f"https://pixabay.com/api/videos/?key={key}&q={urllib.parse.quote(q)}&safesearch=true&per_page=15&order=popular")
-            for h in d.get("hits", []):
+            hits_ = sorted(d.get("hits", []), key=lambda h: -context_score(q, (h.get("tags") or "").lower(), context or "", need, s.get("place", "")))
+            for h in hits_:
                 vid = "pxv_%s" % h.get("id")
                 if vid in used or h.get("duration", 0) < 5 or not ok(q, h): continue
                 # Vijay, 27 Nov: "very relevant and near to real" – real camera footage only, no cartoons/animations/textures
@@ -171,18 +204,19 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
                 if not u: continue
                 dest = os.path.join(broll_dir, vid + ("_hd" if hd else "") + ".mp4")
                 if _download(u, dest):
-                    used.add(vid); print(f"pixabay video for '{q}': {vid}", flush=True); return dest, "video"
+                    used.add(vid); print(f"pixabay video for '{q}': {vid} [tags: {(h.get('tags') or '')[:80]}]", flush=True); return dest, "video"
     if photos:
         for q in qs:
             d = _get(f"https://pixabay.com/api/?key={key}&q={urllib.parse.quote(q)}&image_type=photo&orientation=horizontal&safesearch=true&per_page=15&order=popular")
-            for h in d.get("hits", []):
+            hits_ = sorted(d.get("hits", []), key=lambda h: -context_score(q, (h.get("tags") or "").lower(), context or "", need, s.get("place", "")))
+            for h in hits_:
                 pid = "pxp_%s" % h.get("id")
                 if pid in used or not ok(q, h) or any(x in (h.get("tags") or "").lower() for x in FAKE_TAGS): continue
                 u = h.get("largeImageURL") or h.get("webformatURL")
                 if not u: continue
                 dest = os.path.join(broll_dir, pid + ".jpg")
                 if _download(u, dest):
-                    used.add(pid); print(f"pixabay photo for '{q}': {pid}", flush=True); return dest, "photo"
+                    used.add(pid); print(f"pixabay photo for '{q}': {pid} [tags: {(h.get('tags') or '')[:80]}]", flush=True); return dest, "photo"
     return None, None
 
 

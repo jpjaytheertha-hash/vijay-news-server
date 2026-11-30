@@ -114,6 +114,15 @@ for i, s in enumerate(stories, 1):
             F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")
 
+# Vijay, 30 Nov 15:07: "the video search should be whole context not just one word from the news pointer":
+# every stock shot's search describes the whole line – subject + action/scene + place (3+ words) – and names 2+ need words.
+for i, s in enumerate(stories, 1):
+    for sh in s.get("shots", []):
+        if (sh or {}).get("query") and not sh.get("image"):
+            nq = len([w for w in sh["query"].split() if len(w) > 2])
+            if nq < 3 or len(sh.get("need") or []) < 2:
+                Wn(f"story {i}: thin stock search '{sh['query']}' (need {sh.get('need')}) for line '{sh.get('line','')[:40]}' – describe the whole line: subject, action, place; 2+ need words")
+
 # Vijay, 29 Nov 07:29: "for all the news use actual image and video … prime minister news not showing PM Modi's photo or
 # video … follow strictly": every story needs at least one REAL picture/video from the official account of the person,
 # team, organiser or body in it ("image" + "credit" shot). Only when no official account has posted anything may a story
