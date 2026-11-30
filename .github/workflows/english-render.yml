@@ -91,6 +91,7 @@ jobs:
       - name: Release for the live files
         run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
       - name: Promo (when missing, when promo.py changed, or when asked)
+        if: github.ref == 'refs/heads/main' || inputs.promo
         run: |
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
@@ -100,6 +101,7 @@ jobs:
             gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
           else echo "promo unchanged"; fi
       - name: Promo 2 – 15 s premium behind-the-scenes promo (when missing or changed)
+        if: github.ref == 'refs/heads/main' || inputs.promo
         run: |
           STAMP=$(cat promo2.py music_promo2.py tts.py brand.py $(ls promo2_assets/shot* 2>/dev/null) | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo2_stamp.txt -O - 2>/dev/null || true)
@@ -108,6 +110,7 @@ jobs:
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
       - name: Earthen Hues wish card clip (played once per ~30-min cycle by the stream server)
+        if: github.ref == 'refs/heads/main' || inputs.promo
         run: |
           STAMP=$(cat make_bulletin.py brand.py sponsor/* | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p wish_stamp.txt -O - 2>/dev/null || true)
