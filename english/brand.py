@@ -9,7 +9,7 @@ shows exactly the same logo. Function names are unchanged so existing callers ke
   bug(h)                       corner bug of height h  ("VNN" on small elements – Vijay 30 Nov)
   full(h, dark=True)           slate lockup: VNN ENGLISH over VIJAY NEWS NETWORK (intro and end slates)
   lockup(mark_size)            = full(mark_size)
-Colours: crimson #C8102E, charcoal #23262B, white.
+Colours: red #E11D2E, navy #102452, gold #F5B70A, white (the current on-screen colours).
 """
 import os
 from PIL import Image

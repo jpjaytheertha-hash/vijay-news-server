@@ -12,7 +12,7 @@ Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring al
 ## VNN BRAND (Vijay, 30 Nov 2026 – rebrand from "Vijay News"; this section wins over any older line below)
 - **Name:** the channel is **VNN English**; full form **VNN – Vijay News Network**. Never show or say "Vijay News" or "Vijay News English" as the channel name any more (only inside the full form "Vijay News Network", and in the transition line below).
 - **Small elements** (corner bug, ticker, lower thirds, chips): "VNN". **Intro and end slates:** "VNN – Vijay News Network" (`brand.full()`).
-- **Logo:** only the VNN logo from `english/branding/vnn/` via `brand.py` (`mark`, `bug`, `full`, `wordmark`) – crimson #C8102E, charcoal #23262B, white. Never redraw it with AI; never use the old red/gold "V" tile.
+- **Logo:** only the VNN logo from `english/branding/vnn/` via `brand.py` (`mark`, `bug`, `full`, `wordmark`) – the channel's current colours: red #E11D2E, navy #102452, gold #F5B70A, white (Vijay 30 Nov 11:06). Never redraw it with AI; never use the old red/gold "V" tile.
 - **Anchor lines:** greeting "Hello and welcome to VNN English." – sign-off "You're watching VNN, Vijay News Network." (fixed in make_bulletin.py). VNN is always read as the three letters V-N-N (`tts.py`), never as a word.
 - **Our graphics credit:** "VNN Graphics".
 - **Uploads and posts:** titles end "| VNN English"; descriptions say "VNN English (Vijay News Network)"; hashtags **#VNN #VNNEnglish** (+ #IndiaNews and 1–2 topic tags) – never #VijayNews.

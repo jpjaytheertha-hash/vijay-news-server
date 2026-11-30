@@ -10,7 +10,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 ## VNN BRAND (Vijay, 30 Nov 2026 – rebrand from "Vijay News"; this section wins over any older line below)
 - **Name:** the channel is **VNN Kannada** – on screen and in speech **ವಿಎನ್‌ಎನ್ ಕನ್ನಡ**; full form **VNN – Vijay News Network** / **ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್**. Never show or say "ವಿಜಯ್ ನ್ಯೂಸ್" / "Vijay News" as the channel name any more (only inside the full form "Vijay News Network", and in the transition line below).
 - **Small elements** (corner bug, ticker, lower thirds, chips): "VNN". **Intro and end slates:** "VNN – Vijay News Network" (`brand.full()`).
-- **Logo:** only the VNN logo from `kannada/branding/vnn/` via `brand.py` (`mark`, `bug`, `full`, `wordmark`) – crimson #C8102E, charcoal #23262B, white. Never redraw it with AI; never use the old red/gold "V" tile.
+- **Logo:** only the VNN logo from `kannada/branding/vnn/` via `brand.py` (`mark`, `bug`, `full`, `wordmark`) – the channel's current colours: red #E11D2E, navy #102452, gold #F5B70A, white (Vijay 30 Nov 11:06). Never redraw it with AI; never use the old red/gold "V" tile.
 - **Anchor lines:** greeting "<ಶುಭೋದಯ|ನಮಸ್ಕಾರ|ಶುಭ ಸಂಜೆ>, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ." – sign-off "ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ." (fixed in make_bulletin.py). VNN is always read as the three letters V-N-N (`tts.py`), never as a word.
 - **Our graphics credit:** "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್" (cards: "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್").
 - **Uploads and posts:** titles end "| VNN Kannada"; descriptions say "VNN Kannada (Vijay News Network)"; hashtags **#VNN #VNNKannada** (+ #KannadaNews #KarnatakaNews and 1–2 topic tags) – never #VijayNews / #VijayNewsKannada.

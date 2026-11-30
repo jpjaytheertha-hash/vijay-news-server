@@ -6,7 +6,7 @@ run this – they load the committed PNG masters through kannada/brand.py and en
   python3 branding/vnn/build_logo.py          -> branding/vnn/out/...
 
 Colours (Vijay, 30 Nov 2026: "keep crimson red, charcoal and white"):
-  crimson  #C8102E   charcoal #23262B   white #FFFFFF
+  red #E11D2E   navy #102452   gold #F5B70A   white #FFFFFF (the channel's current on-screen colours)
 Type: Inter ExtraBold / SemiBold (OFL), text converted to outlines so the SVGs need no font.
 """
 import os, io
@@ -20,7 +20,8 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "..", "..", "kannada", "fonts")
 OUT = os.path.join(HERE, "out")
-CRIMSON, CRIMSON_D, CHARCOAL, WHITE = "#C8102E", "#A50D26", "#23262B", "#FFFFFF"
+# Vijay, 30 Nov 11:06: "use the same colour combination as we currently have" – the bulletin's red, gold, navy, white
+CRIMSON, CRIMSON_D, CHARCOAL, WHITE, GOLD = "#E11D2E", "#960612", "#102452", "#FFFFFF", "#F5B70A"
 
 _fonts = {}
 def _font(w):
@@ -74,10 +75,11 @@ def icon(size=1000, radius=0.0, edition=None):
     if edition:
         ec = band * .30; ew = text_w(edition, 800, ec, 0.16)
         if ew > S * .50: ec *= S * .50 / ew; ew = S * .50          # stays inside a circular crop (YouTube profile)
-        e, _ = text_path(edition, 800, ec, (S - ew) / 2, area + band * .42 + ec / 2, 0.16)
+        e, _ = text_path(edition, 800, ec, (S - ew) / 2, area + band * .42 + ec / 2, 0.16, GOLD)
         ed = e
     rule = f'<rect x="{S*.5-S*.06:.1f}" y="{area - S*.012:.1f}" width="{S*.12:.1f}" height="{S*.012:.1f}" fill="{WHITE}"/>' if not edition else ""
-    body = (f'<defs>{clip}</defs>{g0}<rect width="{S}" height="{area:.1f}" fill="{CRIMSON}"/>'
+    rule = f'<rect x="{S*.5-S*.16:.1f}" y="{base + cap*.20:.1f}" width="{S*.32:.1f}" height="{S*.018:.1f}" fill="{GOLD}"/>'
+    body = (f'<defs>{clip}</defs>{g0}<rect width="{S}" height="{area:.1f}" fill="{CRIMSON}"/>{rule}'
             f'<rect y="{area:.1f}" width="{S}" height="{band:.1f}" fill="{CHARCOAL}"/>{t}{ed}{g1}')
     return body, S, S
 
@@ -86,7 +88,7 @@ def bug(cap, edition=None, dark=True):
     b, bw, bh = block_vnn(cap)
     if not edition: return b, bw, bh
     ec = cap * .50; ew = text_w(edition, 800, ec, 0.14); px = cap * .42
-    e, _ = text_path(edition, 800, ec, bw + px, bh / 2 + ec / 2, 0.14, WHITE)
+    e, _ = text_path(edition, 800, ec, bw + px, bh / 2 + ec / 2, 0.14, GOLD)
     W = bw + ew + 2 * px
     return (f'<rect x="{bw:.1f}" width="{W-bw:.1f}" height="{bh:.1f}" fill="{CHARCOAL}"/>{b}{e}'), W, bh
 
@@ -98,7 +100,7 @@ def full(cap, edition=None, dark=True):
     n = "VIJAY NEWS NETWORK"; tr = 0.12
     nc = cap * .22 * bw / text_w(n, 600, cap * .22, tr); gap = max(cap * .30, nc * .9)
     nt, _ = text_path(n, 600, nc, 0, bh + gap + nc, tr, fg)
-    rule = f'<rect y="{bh + gap * .42:.1f}" width="{bw:.1f}" height="{max(2, cap*.025):.1f}" fill="{CRIMSON}"/>'
+    rule = f'<rect y="{bh + gap * .42:.1f}" width="{bw:.1f}" height="{max(2, cap*.03):.1f}" fill="{GOLD}"/>'
     return b + rule + nt, bw, bh + gap + nc + nc * .08
 
 # ------------------------------------------------------------------ export helpers
@@ -157,7 +159,7 @@ if __name__ == "__main__":
 def channel_art():
     from PIL import ImageDraw, ImageFont, ImageFilter
     F = lambda n, s: ImageFont.truetype(os.path.join(FONTS, n), s, layout_engine=ImageFont.Layout.RAQM)
-    CR, CH = (200, 16, 46), (35, 38, 43)
+    CR, CH = (225, 29, 46), (16, 36, 82)
     KN = lambda ch: "\u0c80" <= ch <= "\u0cff" or ch in "\u200c\u200d"
     def mixed(d, xy, text, size, bold, fill, anchor="ms"):
         """Kannada runs in Noto Sans Kannada, everything else (digits, x, bullets, |) in Inter – one baseline."""
@@ -174,18 +176,18 @@ def channel_art():
             f = fk if k else fl; d.text((x, xy[1]), t, font=f, fill=fill, anchor="ls"); x += f.getlength(t)
     def banner(ed, line1, line2, f1, f2, path):
         W, H = 2560, 1440
-        im = Image.new("RGB", (W, H), (20, 22, 26)); d = ImageDraw.Draw(im)
+        im = Image.new("RGB", (W, H), (8, 18, 44)); d = ImageDraw.Draw(im)
         # quiet broadcast background: charcoal field, crimson band low-left, thin crimson rules
-        for k in range(0, H, 6): d.line((0, k, W, k), fill=(22 + (k % 12 == 0), 24, 29))
-        d.polygon([(0, 960), (1150, 960), (1030, 1440), (0, 1440)], fill=(120, 10, 28))
-        d.polygon([(1150, 960), (W, 960), (W, 972), (1147, 972)], fill=CR)
-        d.rectangle((0, 466, W, 470), fill=(60, 63, 70))
+        for k in range(0, H, 6): d.line((0, k, W, k), fill=(10, 21 + (k % 12 == 0), 50))
+        d.polygon([(0, 960), (1150, 960), (1030, 1440), (0, 1440)], fill=(150, 6, 18))
+        d.polygon([(1150, 960), (W, 960), (W, 972), (1147, 972)], fill=(245, 183, 10))
+        d.rectangle((0, 466, W, 470), fill=(16, 36, 82))
         # safe area 1546 x 423 centred: x 507..2053, y 508..931
         lk = Image.open(os.path.join(OUT, f"masters/full_{ed}_dark.png")).convert("RGBA")
         h = 228; lk = lk.resize((int(lk.width * h / lk.height), h), Image.LANCZOS)
         x0 = (W - lk.width) // 2; im.paste(lk, (x0, 532), lk)
         mixed(d, (W // 2, 835), line1, 52, True, (255, 255, 255))
-        mixed(d, (W // 2, 897), line2, 38, False, (190, 193, 200))
+        mixed(d, (W // 2, 897), line2, 38, False, (245, 183, 10))
         im.save(path, quality=92)
     os.makedirs(os.path.join(OUT, "youtube"), exist_ok=True)
     banner("kannada", "ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್ • 24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", "ರಾಜ್ಯ  |  ದೇಶ  |  ವಿದೇಶ  |  ಕ್ರೀಡೆ  |  ಸಿನಿಮಾ  |  ಟೆಕ್",
