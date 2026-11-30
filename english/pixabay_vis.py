@@ -181,6 +181,9 @@ def fetch(s, used, broll_dir, want_video=True, photos=True, qlist=None, need=Non
             import re as _re
             nz = [x for x in need if x.lower() not in GENERIC_NEED] or need
             if not any(_re.search(r"(?<![a-z])" + _re.escape(x.lower()) + r"(?![a-z])", t) for x in nz): return False
+        # Vijay, 30 Nov 15:19: a Supreme Court line showed a TENNIS court – a court of law never gets a sports court
+        if any(w in (q + " " + " ".join(need or [])).lower() for w in ("court", "judge", "justice", "gavel", "law")) and \
+           any(w in t for w in ("tennis", "basketball", "badminton", "volleyball", "squash", "sport", "ball", "racket", "playground", "food court")): return False
         if q.startswith("indian ") and not any(x in t for x in INDIA_TAGS): return False
         if india and not s.get("place_query_active") and any(x in t for x in FOREIGN_TAGS): return False   # no dollars, foreign flags or cities for Indian news (a line naming a foreign place may show it)
         return True
