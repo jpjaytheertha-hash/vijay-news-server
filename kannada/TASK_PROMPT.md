@@ -35,6 +35,13 @@ Shots: one per sentence, matching WHO/WHAT/WHERE (CHANNEL_RULES 2, 2a checklist)
 Validate with python3: count stories with an official shot (image/video with credit) – must be all stories except those with no_official; JSON parses; every shot "line" is found in its body; every story has headline_spoken and shots; no "ಮೂಲ" text in body; facts complete.
 Also save a copy as `kannada/archive/bulletin_<YYYYMMDD>_am.json` (morning) or `_pm.json` (evening).
 
+
+**Stock pictures are unreliable for abstract topics (QC on 30 Nov needed 4 extra renders):** Pixabay returned a foreign man at a laptop for every finance/market query, dollar notes for Indian money stories, bacon for "chip", a US flag for "Israel flag", Budapest for "Knesset", Central Park NY for "Freedom Park Bengaluru", chess pieces for Spanish politics. So, BEFORE the first render:
+- money / markets / economy / company results / election seat counts → our own number cards (kannada/gfx_cards.py card(), look at each) or "indian rupee notes"; never stock queries like "stock market", "trading screen", "finance", "investor".
+- a foreign parliament, flag or landmark → our card or the country's official X/Government photo; never a stock query by the building's name.
+- Bengaluru/Karnataka places → official X photos or plain Indian street/traffic queries with "need": ["india"]; never a stock query with a park/building name.
+- QC every frame; a render that fails costs ~30 min – get the shots right first time so 06:00 is met.
+
 ## 5. Deliver = push
 1. Attach the repo: mcp__claude-code-remote__add_repo (owner jpjaytheertha-hash, repo vijay-news-server, access push); `git clone --depth 5 https://github.com/jpjaytheertha-hash/vijay-news-server`.
 2. Commit `kannada/bulletin.json`, the archive copy and any new `kannada/pictures/*`; `git pull --rebase` then push to main. The push starts the "Kannada bulletin render" workflow (~30–40 min). Voice: Sarvam "Chaitra" (approved human voice, CHANNEL_RULES 3); Puck second; Microsoft last.
