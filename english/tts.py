@@ -27,7 +27,9 @@ SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
 # VNN rebrand (Vijay, 30 Nov 2026): "make sure TTS pronounces VNN as V-N-N (letters), not as a word"
 # Vijay, 30 Nov 15:37: "V-N-N" came out as "VN … N" (a gap before the last N) – spell the letters as words with
 # even spacing so all three are said the same way.
-SPOKEN.append((r"\bVNN\b", "Vee En En"))
+# Vijay, 30 Nov 18:13: "Vee En En" still came out as "VN … N" (gap before the last N) – now written as ONE
+# hyphenated word so the three letters run together evenly, and the voice brief says so too.
+SPOKEN.append((r"\bVNN\b", "Vee-en-en"))
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):
@@ -65,7 +67,8 @@ VOICE_BRIEF = ("a warm, confident Indian woman newsreader – a standard Indian 
                "accent that is clear and neutral – never exaggerated, never American or British, never sing-song or robotic. "
                "Speak like a real person reading the news to the viewer: normal conversational pace, natural pauses and "
                "intonation, slight emphasis on the key fact, relaxed and confident. Indian names, places and words "
-               "(crore, lakh, rupees, Lok Sabha) pronounced the way Indians say them; English words with standard pronunciation.")
+               "(crore, lakh, rupees, Lok Sabha) pronounced the way Indians say them; English words with standard pronunciation. 'Vee-en-en' is the channel name VNN: say the three letters V N N "
+               "smoothly and evenly in one breath, with no pause between them.")
 GEMINI_STYLE = os.environ.get("VN_GEMINI_STYLE", "Read the following English news text exactly as written, as " + VOICE_BRIEF + " Text:")
 
 GEMINI_MODELS = [GEMINI_MODEL] + [m for m in ("gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts") if m != GEMINI_MODEL]
