@@ -18,6 +18,7 @@ Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring al
 - **Uploads and posts:** titles end "| VNN English"; descriptions say "VNN English (Vijay News Network)"; hashtags **#VNN #VNNEnglish** (+ #IndiaNews and 1–2 topic tags) – never #VijayNews.
 - **Transition line, first 4 weeks (until 28 Dec 2026):** end slate and every video/Short description carry "Vijay News is now VNN" (`brand.rebrand_note_active()` switches it off by itself).
 - **Handles and links stay** (@VijayNewsEnglish, @VijayNews24x7 on X, youtube.com/@VijayNewsEnglish/live) until Vijay renames them by hand; then update them here.
+- **VNN is always the logo on screen** (Vijay, 30 Nov 13:06: "wherever we use VNN, we must use same font logo, colour etc."): any picture, card, thumbnail, cover, credit or slate that shows the word VNN draws the VNN logo block from `brand.py` (`bug`, `full`, `primary`, or `logo_text("… VNN …")` inside a line) – never VNN typed in a plain font. Earthen Hues promo and wish card: "Wishing [VNN logo]", with the VNN corner bug on screen for the whole promo (13:28).
 - "A VIJAY MELPAL PRODUCTION" end card, its signature music, the voice, the timing and the layout are unchanged.
 
 ## 0. Change control
