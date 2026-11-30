@@ -1,0 +1,1311 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Monday, 30 November 2026",
+ "intro": "Hello and welcome to VNN English. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "tag": "BREAKING",
+   "section": "Breaking News",
+   "place": "New Delhi",
+   "headline": "India's economy grows 7.9% in July-September quarter",
+   "headline_spoken": "India's economy has grown by seven point nine percent in the July to September quarter, faster than expected.",
+   "stat": "7.9%",
+   "stat_label": "GDP growth, July-September",
+   "icon": "globe",
+   "facts": [
+    "Real GDP grows 7.9% in the second quarter",
+    "Growth up from 7.8% in the April-June quarter",
+    "Manufacturing grows 9.3%, construction 9.8%"
+   ],
+   "sources_checked": "PIB India (X), MoSPI / GoIStats (X), Narendra Modi (X), DD News (PIB), Hindustan Times, Business Standard",
+   "body": "India's economy grew by seven point nine percent in the July to September quarter, beating most economists' estimates. Growth picked up from seven point eight percent in the previous quarter, and was well above the Reserve Bank of India's estimate of seven point two percent. Prime Minister Narendra Modi called the figures momentous, saying India remains a global bright spot and that reforms will continue. Factories and construction led the way, with manufacturing growing more than nine percent. Farm growth slowed to about two percent, as poor weather cut foodgrain output. Investment rose more than ten percent, and household spending grew seven point one percent, a sign of steady demand.",
+   "image_query": "indian factory workers manufacturing",
+   "image_queries": [
+    "indian factory workers manufacturing",
+    "indian construction site workers"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India's economy grew by seven",
+     "image": "https://pbs.twimg.com/media/HYYIyWPa0AAmEZa?format=jpg&name=large",
+     "credit": "MoSPI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Growth picked up from",
+     "image": "https://pbs.twimg.com/media/HYYIh8magAAhF4P?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Prime Minister Narendra Modi called",
+     "image": "https://pbs.twimg.com/media/HYXQPyGakAAmomN?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Factories and construction led",
+     "image": "https://pbs.twimg.com/media/HYYIky1agAAuVE5?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Farm growth slowed to",
+     "query": "indian farmers paddy field harvest",
+     "need": [
+      "farmer",
+      "field"
+     ]
+    },
+    {
+     "line": "Investment rose more than",
+     "query": "indian shoppers busy market street",
+     "need": [
+      "market",
+      "shopping"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "BREAKING",
+   "section": "Breaking News",
+   "place": "New Delhi",
+   "headline": "Lok Sabha debates delimitation bills amid Opposition protests",
+   "headline_spoken": "The Lok Sabha has taken up the delimitation and women's quota bills, amid loud Opposition protests, with a vote due after a long debate.",
+   "stat": "850",
+   "stat_label": "proposed Lok Sabha seats",
+   "icon": "globe",
+   "facts": [
+    "Law Minister Meghwal introduces the delimitation bills",
+    "Lok Sabha could grow to as many as 850 seats",
+    "Lok Sabha to vote after a debate of over 14 hours"
+   ],
+   "body": "Prime Minister Narendra Modi has appealed to MPs of every party to back one-third reservation for women in the Lok Sabha and state assemblies. On the first day of Parliament's special sitting, Law Minister Arjun Ram Meghwal introduced the revised delimitation bill and the constitutional amendment, amid loud Opposition protests. The plan would let the Lok Sabha grow to as many as eight hundred and fifty seats, and the House will vote on it after a debate of more than fourteen hours. Congress MP K C Venugopal called it an attack on the soul of the country. Home Minister Amit Shah replied that the amendment becomes law only if more than half the state assemblies approve it, and that quotas for Scheduled Castes and Scheduled Tribes stay protected.",
+   "sources_checked": "Sansad TV (X), ANI, NewsDrum (PTI), ETV Bharat live blog, The Hans India, Asianet Newsable, The Open Press (13:47 IST), ETV Bharat live blog (Business Advisory Committee: debate then vote)",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "indian voters queue"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has appealed",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
+     "credit": "Mann Ki Baat, PMO (X)",
+     "textimg": true
+    },
+    {
+     "line": "On the first day of Parliament's",
+     "image": "https://video.twimg.com/amplify_video/2127305063056228352/vid/avc1/1920x1080/uN1fHwLCz_XfpafS.mp4",
+     "credit": "Sansad TV (X)",
+     "textimg": true,
+     "start": 1.0
+    },
+    {
+     "line": "The plan would let",
+     "image": "https://pbs.twimg.com/media/HYOfL5fb0AA0Boh?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
+     "textimg": true
+    },
+    {
+     "line": "Congress MP K C Venugopal",
+     "image": "https://pbs.twimg.com/media/HYWmoieaMAAQRz5?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
+     "textimg": true
+    },
+    {
+     "line": "Home Minister Amit Shah replied",
+     "image": "https://video.twimg.com/amplify_video/2127303470596472832/vid/avc1/1920x1080/uxR5lCvWNSqXHrMK.mp4",
+     "credit": "Sansad TV (X)",
+     "textimg": true,
+     "start": 1.0
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "PM Modi lunches with women MPs at Parliament canteen",
+   "headline_spoken": "Prime Minister Narendra Modi has had lunch with women MPs from across parties, as the Lok Sabha debated the women's quota bills.",
+   "stat": "25",
+   "stat_label": "women MPs at the lunch",
+   "icon": "pin",
+   "facts": [
+    "PM Modi lunches with women MPs in Parliament",
+    "Women MPs from several parties join the lunch",
+    "Lok Sabha debates one-third seats for women"
+   ],
+   "sources_checked": "Narendra Modi (X), The Tribune, Deccan Herald, Business Standard",
+   "body": "Prime Minister Narendra Modi had lunch with women MPs from across parties at the Parliament House canteen, as the Lok Sabha debated the delimitation and women's reservation bills. Around twenty-five women MPs joined him at the table. Shiromani Akali Dal MP Harsimrat Kaur Badal and the DMK's Kanimozhi sat beside him, and Supriya Sule of the NCP Sharad Pawar party was also there. The Prime Minister later wrote that the menu had good food, great conversations and plenty of excitement about more women in the legislatures. The bills would reserve one-third of the seats in the Lok Sabha and state assemblies for women.",
+   "image_query": "indian women parliament members",
+   "image_queries": [
+    "indian women parliament members",
+    "indian parliament building"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi had lunch",
+     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
+     "credit": "Narendra Modi (X)",
+     "start": 8.0
+    },
+    {
+     "line": "Around twenty-five women MPs",
+     "image": "https://pbs.twimg.com/media/HYXLIgOa0AAbnnD?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Shiromani Akali Dal MP",
+     "image": "https://pbs.twimg.com/media/HYXLIgIa0AAy9cB?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "The Prime Minister later wrote",
+     "image": "https://pbs.twimg.com/media/HYXQOJwaQAA25JG?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "The bills would reserve",
+     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
+     "credit": "Narendra Modi (X)",
+     "start": 28.0
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi",
+   "headline": "Supreme Court refuses to stay six-stanza Vande Mataram order",
+   "headline_spoken": "The Supreme Court has refused to put on hold the Centre's order on singing all six stanzas of Vande Mataram.",
+   "stat": "6",
+   "stat_label": "stanzas in the order",
+   "icon": "pin",
+   "facts": [
+    "No interim stay on the Centre's six-stanza order",
+    "Court says the Centre must first file its reply",
+    "Petitions say four verses go against secularism"
+   ],
+   "body": "The Supreme Court has refused to stay the Centre's order on singing all six stanzas of the national song, Vande Mataram. A bench of Justices Joymalya Bagchi and V Mohana said interim relief cannot be given at this stage. The petitioners, including Carnatic singer T M Krishna, argue that the last four verses go against the secular character of the country. The court said the order must be read in line with the law it has already laid down. It said whether any fundamental right is hit can be decided only after the Centre files its reply and the case is heard in full.",
+   "sources_checked": "Deccan Herald (PTI), LiveLaw, Siasat (PTI), Kashmir Observer",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    "judge gavel court"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "The Supreme Court has refused",
+     "image": "https://video.twimg.com/amplify_video/2118940307719073792/vid/avc1/720x1280/XBts9FvqlTgvqv5G.mp4",
+     "credit": "Ministry of Culture (X) • File video"
+    },
+    {
+     "line": "A bench of Justices",
+     "query": "scales of justice statue",
+     "need": [
+      "justice",
+      "scales"
+     ]
+    },
+    {
+     "line": "The petitioners, including Carnatic",
+     "query": "judge gavel wooden",
+     "need": [
+      "gavel",
+      "judge"
+     ]
+    },
+    {
+     "line": "The court said the",
+     "query": "law books gavel",
+     "need": [
+      "law",
+      "gavel",
+      "books"
+     ]
+    },
+    {
+     "line": "It said whether any",
+     "query": "scales of justice gavel",
+     "need": [
+      "justice",
+      "scales",
+      "gavel"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "Rajnath Singh hails DRDO reforms at directors' meet",
+   "headline_spoken": "Defence Minister Rajnath Singh has praised reforms at the Defence Research and Development Organisation, at its directors' conference in New Delhi.",
+   "stat": "42nd",
+   "stat_label": "DRDO Directors' Conference",
+   "icon": "pin",
+   "facts": [
+    "Scientists get more financial powers to cut delays",
+    "DRDO technologies handed over to Indian industry",
+    "Two-day DRDO meet charts the defence tech roadmap"
+   ],
+   "sources_checked": "RMO India / DefenceMinIndia (X, speech posts 30 Nov), Rajnath Singh (X), DRDO (X), News On AIR",
+   "body": "Defence Minister Rajnath Singh says the Defence Research and Development Organisation has done remarkable work on reforms in the last two to three years. Speaking at its forty-second Directors' Conference in New Delhi, he recalled setting up a review committee to push structural and procedural changes. He said giving scientists more financial powers will speed up decisions, cut needless delays and help research projects finish on time. Many technologies developed by the organisation have also been handed to Indian defence companies, a step he called a landmark for self-reliance. The two-day meeting of laboratory directors is charting the technology roadmap for the armed forces.",
+   "image_query": "indian defence scientists laboratory",
+   "image_queries": [
+    "indian defence scientists laboratory",
+    "missile launch test"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Defence Minister Rajnath Singh says",
+     "image": "https://pbs.twimg.com/media/HYSVrWbbYAAbmMw?format=jpg&name=large",
+     "credit": "Rajnath Singh (X) • File photo"
+    },
+    {
+     "line": "Speaking at its forty-second",
+     "query": "conference hall delegates meeting india",
+     "need": [
+      "conference",
+      "meeting",
+      "hall"
+     ]
+    },
+    {
+     "line": "He said giving scientists",
+     "query": "scientist laboratory research computer",
+     "need": [
+      "scientist",
+      "laboratory"
+     ]
+    },
+    {
+     "line": "Many technologies developed by",
+     "query": "missile launch test rocket",
+     "need": [
+      "missile",
+      "launch"
+     ]
+    },
+    {
+     "line": "The two-day meeting of",
+     "image": "https://pbs.twimg.com/media/HYSVrWVaUAA1yev?format=jpg&name=large",
+     "credit": "Rajnath Singh (X) • File photo"
+    }
+   ]
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Washington, United States",
+   "headline": "Trump calls PM Modi a great leader ahead of G20 summit",
+   "headline_spoken": "United States President Donald Trump has called Prime Minister Narendra Modi a great leader, ahead of their expected meeting at the G20 summit.",
+   "stat": "14-15",
+   "stat_label": "December: G20 summit in Miami",
+   "icon": "globe",
+   "facts": [
+    "Trump calls Modi a great leader and great man",
+    "Trump says India's economy is doing well",
+    "Talks expected at the G20 in Miami, 14-15 December"
+   ],
+   "body": "United States President Donald Trump has once again praised Prime Minister Narendra Modi. Speaking to reporters, he called Mr Modi a great leader and a great man, said India's economy is doing well, and added that he is a big fan. The two leaders last met at the Quad summit in Manila earlier this month. They are expected to hold talks at the G20 summit in Miami on the fourteenth and fifteenth of December. The warm words come as both sides try to close a trade deal, after American tariffs on Indian goods strained ties this year.",
+   "sources_checked": "The Week (PTI), Telangana Today (PTI), The Statesman, Morung Express",
+   "image_query": "white house washington",
+   "image_queries": [
+    "white house washington",
+    "miami city skyline"
+   ],
+   "place_query": "Washington capitol",
+   "shots": [
+    {
+     "line": "United States President Donald",
+     "image": "https://pbs.twimg.com/media/HLB5zwiagAA67my?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Speaking to reporters, he",
+     "image": "https://pbs.twimg.com/media/HLB5zwiagAA67my?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "The two leaders last",
+     "image": "https://pbs.twimg.com/media/HXVGieLawAEwBnh?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "They are expected to",
+     "query": "miami beach city skyline florida",
+     "need": [
+      "miami",
+      "skyline",
+      "florida"
+     ],
+     "place": true
+    },
+    {
+     "line": "The warm words come",
+     "query": "cargo containers port ship",
+     "need": [
+      "container",
+      "port"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Beijing, China",
+   "headline": "Kim Jong Un to make a state visit to China",
+   "headline_spoken": "North Korean leader Kim Jong Un will soon make a state visit to China at the invitation of President Xi Jinping.",
+   "stat": "7th",
+   "stat_label": "Kim visit to China since 2018",
+   "icon": "globe",
+   "facts": [
+    "Announced by both Beijing and Pyongyang on Monday",
+    "No date given yet for the state visit",
+    "Second Kim–Xi meeting this year after Xi's June trip"
+   ],
+   "body": "North Korean leader Kim Jong Un will soon make a state visit to China. Both governments announced the trip on Monday, saying it comes at the invitation of President Xi Jinping. No date has been given yet. It would be the second meeting between the two leaders this year, after Xi travelled to Pyongyang in June, and Kim's seventh trip to China since twenty eighteen. China is North Korea's biggest backer and trading partner, and the visit comes as both sides deepen ties.",
+   "sources_checked": "Reuters (US News), ANI, CNBC, ABC News Australia, SBS",
+   "image_query": "beijing china city",
+   "image_queries": [
+    "beijing china city",
+    "tiananmen square beijing"
+   ],
+   "place_query": "beijing city",
+   "shots": [
+    {
+     "line": "North Korean leader Kim Jong",
+     "query": "tiananmen square beijing",
+     "need": [
+      "beijing",
+      "tiananmen",
+      "china"
+     ],
+     "place": true
+    },
+    {
+     "line": "Both governments announced the",
+     "query": "china flag beijing tiananmen square",
+     "need": [
+      "china",
+      "beijing",
+      "flag"
+     ]
+    },
+    {
+     "line": "No date has been given",
+     "query": "beijing china city",
+     "need": [
+      "beijing",
+      "china"
+     ],
+     "place": true
+    },
+    {
+     "line": "It would be the second",
+     "query": "great hall of the people beijing",
+     "need": [
+      "beijing",
+      "china"
+     ]
+    },
+    {
+     "line": "China is North Korea's biggest",
+     "query": "cargo ship containers",
+     "need": [
+      "cargo",
+      "ship",
+      "port"
+     ]
+    }
+   ],
+   "no_official": "No official photo released with the announcement; Beijing visuals as representative."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "The Hague, Netherlands",
+   "headline": "Duterte's trial opens at the International Criminal Court",
+   "headline_spoken": "The trial of former Philippine president Rodrigo Duterte opens today at the International Criminal Court in The Hague.",
+   "stat": "3",
+   "stat_label": "counts of crimes against humanity",
+   "icon": "globe",
+   "facts": [
+    "First Asian former head of state to face trial at the ICC",
+    "Charges linked to killings in his anti-drugs campaign",
+    "He denies the charges and is presumed innocent"
+   ],
+   "body": "The trial of former Philippine president Rodrigo Duterte opens today at the International Criminal Court in The Hague. He faces three counts of crimes against humanity, linked to killings during his campaign against drugs as Davao mayor and as president. The charges are to be read out at the start of the trial. Judges found him fit to stand trial in October, and he has been in the court's custody since March last year. He is the first former head of state from Asia to be tried by the court, and he denies the charges.",
+   "sources_checked": "International Criminal Court (Q&A, case page), Philstar, Jurist, Al Jazeera, International Criminal Court (X)",
+   "image_query": "the hague netherlands",
+   "image_queries": [
+    "the hague netherlands",
+    "courtroom gavel"
+   ],
+   "place_query": "the hague city",
+   "shots": [
+    {
+     "line": "The trial of former Philippine",
+     "image": "https://pbs.twimg.com/media/HYW03EHXoAAfumS?format=jpg&name=large",
+     "credit": "International Criminal Court (X)",
+     "textimg": true
+    },
+    {
+     "line": "He faces three counts",
+     "query": "judge gavel wooden",
+     "need": [
+      "gavel",
+      "judge"
+     ]
+    },
+    {
+     "line": "The charges are to be",
+     "query": "courtroom judges hearing",
+     "need": [
+      "courtroom",
+      "judge",
+      "judges"
+     ]
+    },
+    {
+     "line": "Judges found him fit",
+     "query": "law books gavel",
+     "need": [
+      "law",
+      "gavel",
+      "books"
+     ]
+    },
+    {
+     "line": "He is the first former",
+     "query": "manila philippines city",
+     "need": [
+      "manila",
+      "philippines"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "Spain",
+   "headline": "Spain's right wins majority, Sanchez concedes",
+   "headline_spoken": "Spain's conservative People's Party and the far-right Vox have won a majority in Sunday's election, ending Pedro Sanchez's eight years as prime minister.",
+   "stat": "184",
+   "stat_label": "seats for PP and Vox together",
+   "icon": "calendar",
+   "facts": [
+    "PP 132, Socialists 116, Vox 52 of 350 seats",
+    "Right-wing bloc crosses the 176-seat majority mark",
+    "Sanchez concedes after eight years in power"
+   ],
+   "body": "Spain has voted for a change of government. Prime Minister Pedro Sanchez conceded defeat and called the conservative leader Alberto Nunez Feijoo to congratulate him. With almost all votes counted, Feijoo's People's Party won one hundred and thirty-two of the three hundred and fifty seats, and Sanchez's Socialists won one hundred and sixteen. The far-right Vox won fifty-two, so together the right holds about one hundred and eighty-four seats, above the one hundred and seventy-six needed for a majority. Feijoo is set to become prime minister with Vox's support, which would give the far right its first role in a Spanish government since the Franco dictatorship.",
+   "sources_checked": "Anadolu Agency, ANI (Al Jazeera), France 24, Kyiv Independent",
+   "image_query": "madrid spain city",
+   "image_queries": [
+    "madrid spain city",
+    "ballot box voting"
+   ],
+   "place_query": "Madrid city",
+   "shots": [
+    {
+     "line": "Spain has voted for",
+     "query": "madrid congress of deputies building",
+     "need": [
+      "madrid",
+      "congress",
+      "parliament"
+     ]
+    },
+    {
+     "line": "Prime Minister Pedro Sanchez conceded",
+     "image": "https://video.twimg.com/amplify_video/2126437043173543936/vid/avc1/1920x1080/7qlH013cncXQNHuu.mp4",
+     "credit": "Pedro Sánchez (X)"
+    },
+    {
+     "line": "With almost all votes counted",
+     "image": "https://pbs.twimg.com/media/HYNvzoIXIAANeSA.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
+    },
+    {
+     "line": "The far-right Vox won",
+     "query": "spain parliament congress deputies madrid",
+     "need": [
+      "madrid",
+      "parliament",
+      "congress",
+      "spain"
+     ],
+     "place": true
+    },
+    {
+     "line": "Feijoo is set to become",
+     "image": "https://pbs.twimg.com/media/HYNv095W8AEg1OM.jpg?name=large",
+     "credit": "Ministry of the Interior, Spain (X)"
+    }
+   ],
+   "no_official": "Sánchez and the Interior Ministry's election centre from their own X accounts; Feijóo's recent posts had no clear photo of him – Madrid stock on his line."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Islamabad, Pakistan",
+   "headline": "Pakistan to send troops to defend Saudi Arabia",
+   "headline_spoken": "Pakistan says it will send troops to Saudi Arabia to strengthen its defences against attacks by Yemen's Houthi rebels.",
+   "stat": "3",
+   "stat_label": "nations in the August defence pact",
+   "icon": "globe",
+   "facts": [
+    "Pakistan's military gives no troop numbers or dates",
+    "First known deployment under the Saudi-Turkey pact",
+    "Houthis say Oman has offered a ceasefire plan"
+   ],
+   "sources_checked": "AP (via PBS NewsHour), Middle East Eye, Euronews, ABC News",
+   "body": "Pakistan says it will send troops to Saudi Arabia to strengthen the kingdom's defences against attacks by Yemen's Houthi rebels. The military said the deployment would add to Saudi Arabia's defensive strength amid new security concerns, but it gave no numbers or timetable. It is Pakistan's first known deployment under the defence pact it signed with Saudi Arabia and Turkey in August, which treats an attack on one member as an attack on all. Since the summer, the Houthis have fired missiles and drones at Saudi oil, aviation and military sites. The Houthis now say Oman has proposed a ceasefire, and that they are ready to talk.",
+   "image_query": "riyadh city skyline",
+   "image_queries": [
+    "riyadh city skyline",
+    "soldiers desert patrol"
+   ],
+   "place_query": "islamabad faisal mosque",
+   "no_official": "Pakistan's military (OfficialDGISPR), Government of Pakistan, PM Shehbaz Sharif, Defence Minister Khawaja Asif, Pakistan Foreign Office and Saudi Ministry of Defence on X – no photo or video of the deployment posted",
+   "shots": [
+    {
+     "line": "Pakistan says it will send",
+     "query": "islamabad faisal mosque pakistan",
+     "need": [
+      "islamabad",
+      "mosque"
+     ]
+    },
+    {
+     "line": "The military said the",
+     "query": "soldiers desert military patrol",
+     "need": [
+      "soldiers",
+      "desert"
+     ]
+    },
+    {
+     "line": "It is Pakistan's first known",
+     "query": "riyadh city skyline saudi arabia",
+     "need": [
+      "riyadh",
+      "skyline"
+     ]
+    },
+    {
+     "line": "Since the summer, the Houthis",
+     "query": "oil refinery saudi arabia desert",
+     "need": [
+      "oil",
+      "refinery"
+     ]
+    },
+    {
+     "line": "The Houthis now say",
+     "query": "muscat oman city coast",
+     "need": [
+      "muscat",
+      "oman"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "Mumbai",
+   "headline": "Sensex soars 1,682 points, Nifty ends above 26,150",
+   "headline_spoken": "Indian shares closed sharply higher, with the Sensex soaring more than sixteen hundred points as foreign investors kept buying.",
+   "stat": "1,682",
+   "stat_label": "Sensex points gained at close",
+   "icon": "globe",
+   "facts": [
+    "Sensex closes up 1,682 points at 85,021",
+    "Nifty fifty settles above the 26,150 mark",
+    "Banks, IT and metal shares lead the rally"
+   ],
+   "body": "Indian shares had one of their best days in months. The Sensex closed one thousand six hundred and eighty-two points higher, at about eighty-five thousand and twenty-one. The Nifty fifty settled above twenty-six thousand one hundred and fifty. Foreign investors have now been buyers for thirteen sessions in a row, and their steady buying lifted the market. Banking, IT and metal shares led the rally, with gains seen across sectors.",
+   "sources_checked": "Business Standard (closing bell), Goodreturns (closing bell), India TV (market updates)",
+   "image_query": "bombay stock exchange building",
+   "image_queries": [
+    "bombay stock exchange building",
+    "indian rupee notes"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "Indian shares had one",
+     "query": "bombay stock exchange building",
+     "need": [
+      "stock",
+      "exchange",
+      "mumbai"
+     ]
+    },
+    {
+     "line": "The Sensex closed one",
+     "query": "stock market chart screen",
+     "need": [
+      "stock",
+      "chart",
+      "market"
+     ]
+    },
+    {
+     "line": "The Nifty fifty settled",
+     "query": "stock trading screen numbers",
+     "need": [
+      "stock",
+      "trading",
+      "screen"
+     ]
+    },
+    {
+     "line": "Foreign investors have now",
+     "query": "indian rupee notes",
+     "need": [
+      "rupee",
+      "india"
+     ]
+    },
+    {
+     "line": "Banking, IT and metal",
+     "query": "mumbai city skyline",
+     "need": [
+      "mumbai",
+      "city"
+     ],
+     "place": true
+    }
+   ],
+   "no_official": "NSE (X) and BSE (X) checked: only listing-ceremony photos today, nothing on the market move – market graphics used."
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Christchurch, New Zealand",
+   "headline": "Rahul fifty takes India to 115 for 1, need 303 more",
+   "headline_spoken": "KL Rahul's fifty has taken India to one hundred and fifteen for one at stumps on day four in Christchurch, needing three hundred and three more to win.",
+   "stat": "303",
+   "stat_label": "runs India need on day five",
+   "icon": "globe",
+   "facts": [
+    "India 115 for 1 at stumps chasing 418",
+    "KL Rahul 50 not out, Devdutt Padikkal 36 not out",
+    "India need 303 more on the final day"
+   ],
+   "body": "India are still alive in their record chase of four hundred and eighteen in Christchurch. At stumps on day four they were one hundred and fifteen for one. Vice-captain KL Rahul made his twenty-second Test fifty and is unbeaten on fifty, with Devdutt Padikkal on thirty-six. The pair have added seventy-two runs, batting through strong winds that brought down trees near the ground. Yashasvi Jaiswal was the only wicket to fall, for twenty-two. India need three hundred and three more on the final day, with nine wickets in hand.",
+   "sources_checked": "BCCI (X), The Tribune (ANI), Prothom Alo (AFP), Deccan Chronicle, Outlook India",
+   "image_query": "cricket test match",
+   "image_queries": [
+    "cricket test match",
+    "cricket stadium crowd"
+   ],
+   "place_query": "christchurch new zealand",
+   "shots": [
+    {
+     "line": "India are still alive",
+     "image": "https://pbs.twimg.com/media/HYWcJ5fasAAz3fG?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "At stumps on day",
+     "image": "https://pbs.twimg.com/media/HYWcJ5fasAAz3fG?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Vice-captain KL Rahul made",
+     "image": "https://pbs.twimg.com/media/HYWYBaxbwAAhaTQ?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "The pair have added",
+     "image": "https://pbs.twimg.com/media/HYWP8S3agAAjFaE?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "Yashasvi Jaiswal was the",
+     "image": "https://pbs.twimg.com/media/HYQcWl1a8AAAtVz?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "India need three hundred",
+     "query": "christchurch new zealand",
+     "need": [
+      "christchurch",
+      "new zealand"
+     ],
+     "place": true
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Geneva, Switzerland",
+   "headline": "Sindarov beats Gukesh in game five to lead 3-2",
+   "headline_spoken": "Challenger Javokhir Sindarov has beaten Gukesh in game five to take a three-two lead in the world chess championship.",
+   "stat": "3-2",
+   "stat_label": "Sindarov leads after five games",
+   "icon": "globe",
+   "facts": [
+    "Sindarov wins game five with white in 47 moves",
+    "Gukesh resigned in a losing rook endgame",
+    "Nine games left in the 14-game title match"
+   ],
+   "body": "India's Gukesh Dommaraju is behind for the first time in his world title defence. Uzbek challenger Javokhir Sindarov won game five with the white pieces, taking a three to two lead. A costly mistake in the middlegame left Gukesh in a losing rook ending, and he resigned after forty-seven moves. Sindarov said he was happy with the win, but that nine games are still to come. Gukesh said there is no need to panic, and he has the white pieces in game six.",
+   "sources_checked": "FIDE (X), ESPN, The Tribune (ANI)",
+   "image_query": "chess board pieces",
+   "image_queries": [
+    "chess board pieces",
+    "chess pieces close up"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's Gukesh Dommaraju is behind",
+     "image": "https://pbs.twimg.com/media/HYUpneoXkAAo7xk?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Uzbek challenger Javokhir Sindarov",
+     "image": "https://pbs.twimg.com/media/HYUpneYXkAA7v9i?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "A costly mistake in the middlegame",
+     "image": "https://pbs.twimg.com/media/HYUpnebXIAAOeAz?format=jpg&name=large",
+     "credit": "FIDE (X)"
+    },
+    {
+     "line": "Sindarov said he was happy",
+     "image": "https://pbs.twimg.com/media/HYUH8lSXgAAvCEw?format=jpg&name=large",
+     "credit": "FIDE (X)",
+     "textimg": true
+    },
+    {
+     "line": "Gukesh said there is no need",
+     "query": "chess board pieces tournament game",
+     "need": [
+      "chess",
+      "board",
+      "tournament"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "South Africa",
+   "headline": "Marco Jansen quits the IPL with immediate effect",
+   "headline_spoken": "South African all-rounder Marco Jansen has retired from the Indian Premier League with immediate effect, ahead of next month's player auction.",
+   "stat": "45",
+   "stat_label": "IPL wickets in 48 matches",
+   "icon": "globe",
+   "facts": [
+    "Jansen retires from the IPL ahead of the auction",
+    "He cites long spells away from home and family",
+    "Punjab Kings lose their seven crore rupee all-rounder"
+   ],
+   "sources_checked": "india.com, m9 News, SportsCafe; Punjab Kings (X) checked – no post yet",
+   "body": "South African all-rounder Marco Jansen has retired from the Indian Premier League with immediate effect. The twenty-six-year-old said balancing international cricket with long spells away from home had become increasingly hard, and that his commitment to South Africa remains unwavering. Jansen played for Punjab Kings, who had signed him for seven crore rupees. In six IPL seasons he took forty-five wickets in forty-eight matches. His exit leaves Punjab Kings looking for a new fast-bowling all-rounder at the player auction in December.",
+   "image_query": "cricket fast bowler bowling",
+   "image_queries": [
+    "cricket fast bowler bowling",
+    "cricket stadium night match"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "South African all-rounder Marco Jansen",
+     "image": "https://pbs.twimg.com/media/HEvvj0QaIAAB5Iz?format=jpg&name=large",
+     "credit": "Punjab Kings (X) • File photo"
+    },
+    {
+     "line": "The twenty-six-year-old said",
+     "image": "https://pbs.twimg.com/media/HBIKbFvaMAAQZqI?format=jpg&name=large",
+     "credit": "Punjab Kings (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Jansen played for Punjab Kings",
+     "query": "cricket fast bowler bowling stadium",
+     "need": [
+      "cricket",
+      "bowler"
+     ]
+    },
+    {
+     "line": "In six IPL seasons",
+     "query": "cricket stadium crowd night match",
+     "need": [
+      "cricket",
+      "stadium",
+      "crowd"
+     ]
+    },
+    {
+     "line": "His exit leaves Punjab",
+     "image": "https://pbs.twimg.com/media/HEvvj0QaIAAB5Iz?format=jpg&name=large",
+     "credit": "Punjab Kings (X) • File photo"
+    }
+   ]
+  },
+  {
+   "tag": "CINEMA",
+   "section": "Cinema News",
+   "place": "Mumbai",
+   "headline": "Ramayana crosses 1,800 crore rupees worldwide",
+   "headline_spoken": "Nitesh Tiwari's Ramayana has crossed one thousand eight hundred crore rupees worldwide, one of the biggest totals ever for an Indian film.",
+   "stat": "₹1,800cr",
+   "stat_label": "worldwide gross in 24 days",
+   "icon": "globe",
+   "facts": [
+    "Ramayana passes Rs 1,800 crore worldwide in 24 days",
+    "Crossed Rs 1,000 crore net in India on day 23",
+    "Now among the top three Indian films of all time"
+   ],
+   "body": "Ramayana is rewriting the box office record book. Nitesh Tiwari's film, starring Ranbir Kapoor, Yash and Sai Pallavi, has crossed one thousand eight hundred crore rupees worldwide in twenty-four days. In India it has crossed one thousand crore rupees net, only the fourth Indian film to do so. That puts it among the three biggest Indian films ever, past Baahubali Two. The film opened in cinemas on November fifth.",
+   "sources_checked": "ETV Bharat, DNA India, Sacnilk tracking, Pragativadi, The Week",
+   "image_query": "cinema theatre audience",
+   "image_queries": [
+    "cinema theatre audience",
+    "film reel projector"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ramayana is rewriting",
+     "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
+    },
+    {
+     "line": "Nitesh Tiwari's film, starring",
+     "image": "https://pbs.twimg.com/media/Gu6kvr3WMAExmGe.jpg?name=large",
+     "credit": "Yash (X) • Film poster"
+    },
+    {
+     "line": "In India it has",
+     "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 5.0
+    },
+    {
+     "line": "That puts it among",
+     "query": "movie theater audience",
+     "need": [
+      "theater",
+      "theatre",
+      "audience",
+      "cinema hall"
+     ]
+    },
+    {
+     "line": "The film opened in",
+     "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
+     "credit": "DNEG, the film's producer (X)",
+     "start": 2.0
+    }
+   ]
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "New Delhi",
+   "headline": "India launches Chariot-1 AI models for Indian languages",
+   "headline_spoken": "India has launched Chariot-1, home-grown AI models for Indian languages, under the IndiaAI Mission.",
+   "stat": "11",
+   "stat_label": "Indian languages supported",
+   "icon": "globe",
+   "facts": [
+    "Chariot-1 language and voice models built in India",
+    "Launched by MeitY Secretary S Krishnan",
+    "The models are backed by the IndiaAI Mission"
+   ],
+   "body": "India has added another home-grown AI model to its line-up. The Chariot-1 models, built by Chariot Artificial Intelligence under the IndiaAI Mission, were launched at Bharat Mandapam in New Delhi. Electronics and IT Secretary S Krishnan unveiled them. The suite has a large language model and a text-to-speech model, both trained from scratch in India. They work across eleven Indian languages and are designed to run on modest computing power.",
+   "sources_checked": "PIB (MeitY), IndiaAI (X), The Tribune (ANI), Entrepreneur India, DD India",
+   "image_query": "computer code screen",
+   "image_queries": [
+    "computer code screen",
+    "data center servers"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India has added another",
+     "image": "https://pbs.twimg.com/media/HYCHriZbsAAXUD-?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The Chariot-1 models, built",
+     "image": "https://pbs.twimg.com/media/HX97JtJa8AAdZRN?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "Electronics and IT Secretary",
+     "image": "https://pbs.twimg.com/media/HYCHtBsbEAEKefX?format=jpg&name=large",
+     "credit": "IndiaAI (X)"
+    },
+    {
+     "line": "The suite has a",
+     "query": "computer code screen",
+     "need": [
+      "code",
+      "computer",
+      "screen"
+     ]
+    },
+    {
+     "line": "They work across eleven",
+     "query": "data center servers",
+     "need": [
+      "server",
+      "data"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "TECH",
+   "section": "Tech News",
+   "place": "United States",
+   "headline": "Nvidia pauses AI server shipments to four Southeast Asian nations",
+   "headline_spoken": "Nvidia has told its partners to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia after new American export rules.",
+   "stat": "4",
+   "stat_label": "countries hit by the pause",
+   "icon": "globe",
+   "facts": [
+    "Shipments to Malaysia, Singapore, Thailand, Indonesia paused",
+    "Follows new US chip export rules from 19 November",
+    "Server makers Dell and Supermicro have told buyers"
+   ],
+   "body": "The world's most valuable chip company, Nvidia, has asked its manufacturing partners to stop shipping servers with its AI chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new American export rules that came into force on November nineteenth and now require licences for advanced chips going to these countries. Washington wants to close a route that Chinese companies are believed to use, renting Nvidia computing power from data centres in Southeast Asia. Server makers such as Dell and Supermicro have told buyers their orders are on hold. It is not yet clear how long the pause will last, and it could slow the region's data centre boom.",
+   "sources_checked": "Business Standard (Reuters), Taipei Times, Analytics India Magazine, Quartz",
+   "image_query": "data center server racks",
+   "image_queries": [
+    "data center server racks",
+    "computer chip closeup"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The world's most valuable chip company",
+     "query": "computer chip closeup",
+     "need": [
+      "chip",
+      "processor",
+      "circuit"
+     ]
+    },
+    {
+     "line": "The move follows new American",
+     "query": "computer chips semiconductor export cargo",
+     "need": [
+      "chip",
+      "semiconductor",
+      "processor"
+     ],
+     "place": true
+    },
+    {
+     "line": "Washington wants to close",
+     "query": "data center server racks",
+     "need": [
+      "server",
+      "data center"
+     ]
+    },
+    {
+     "line": "Server makers such as Dell",
+     "query": "data centre server racks technician",
+     "need": [
+      "server",
+      "data center",
+      "rack"
+     ]
+    },
+    {
+     "line": "It is not yet clear",
+     "query": "kuala lumpur skyline",
+     "need": [
+      "kuala lumpur",
+      "malaysia"
+     ],
+     "place": true
+    }
+   ],
+   "no_official": "Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals."
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Washington",
+   "headline": "US approves SpaceX plan for one million AI satellites",
+   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
+   "stat": "1 mn",
+   "stat_label": "satellites approved for AI computing",
+   "icon": "globe",
+   "facts": [
+    "FCC gave SpaceX conditional approval on November 25",
+    "The Starmind satellites would run AI data centres",
+    "First satellite must be in orbit by November 2033"
+   ],
+   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
+   "image_query": "rocket launch",
+   "image_queries": [
+    "rocket launch",
+    "satellite space"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Could the next data",
+     "query": "satellites orbit earth space data",
+     "need": [
+      "satellite",
+      "orbit",
+      "space"
+     ]
+    },
+    {
+     "line": "America's Federal",
+     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "Supporters say",
+     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
+     "credit": "SpaceX (X)"
+    },
+    {
+     "line": "But the approval",
+     "query": "astronomers telescope night sky stars",
+     "need": [
+      "telescope",
+      "astronomy",
+      "stars"
+     ]
+    }
+   ],
+   "sources_checked": "TechCrunch, Jerusalem Post"
+  },
+  {
+   "tag": "EDUCATION",
+   "section": "Education News",
+   "place": "Chennai, Tamil Nadu",
+   "headline": "IIT Madras brings in six-month internships for B.Tech",
+   "headline_spoken": "IIT Madras will give its B.Tech students six-month internships from January 2027, instead of the usual two months.",
+   "stat": "6",
+   "stat_label": "months of internship",
+   "icon": "globe",
+   "facts": [
+    "B.Tech students get six months in industry",
+    "Starts January 2027, in the sixth semester",
+    "Aim: real projects and more job offers"
+   ],
+   "body": "Here is news for engineering students. IIT Madras is replacing the usual two-month summer internship with a six-month internship for its B.Tech students. It starts in January 2027, in the sixth semester, for students who joined in 2024 and later. Longer stints let students work on real projects and learn how companies work. The institute hopes it will also bring more pre-placement job offers.",
+   "sources_checked": "IIT Madras (X), NewsBytes, Careers360, Education Times, BozokMedia",
+   "image_query": "indian engineering students",
+   "image_queries": [
+    "indian engineering students",
+    "students working laptops office"
+   ],
+   "place_query": "chennai city",
+   "shots": [
+    {
+     "line": "Here is news for",
+     "query": "indian engineering students",
+     "need": [
+      "students",
+      "india",
+      "engineering"
+     ]
+    },
+    {
+     "line": "IIT Madras is replacing",
+     "image": "https://video.twimg.com/amplify_video/2126263052656087041/vid/avc1/848x478/5XvrlDj9z0eZKyZg.mp4",
+     "credit": "IIT Madras (X)"
+    },
+    {
+     "line": "It starts in January",
+     "query": "students working laptops office",
+     "need": [
+      "office",
+      "students",
+      "laptop"
+     ]
+    },
+    {
+     "line": "Longer stints let students",
+     "query": "young engineers factory",
+     "need": [
+      "engineer",
+      "factory"
+     ]
+    },
+    {
+     "line": "The institute hopes it",
+     "query": "job interview handshake",
+     "need": [
+      "interview",
+      "handshake"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Bengaluru, Pune and Delhi NCR",
+   "headline": "Three Indian scientists win Tata Transformation Prize",
+   "headline_spoken": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize, two crore rupees each, for work on farming, cleaner industry and healing wounds.",
+   "stat": "₹2cr",
+   "stat_label": "prize for each winner",
+   "icon": "globe",
+   "facts": [
+    "IISc's plasma-activated water could replace some fertiliser",
+    "CSIR-NCL's process cuts solvent use in factories",
+    "Shiv Nadar's stem-cell work targets diabetic wounds"
+   ],
+   "body": "Three Indian scientists have been honoured for research that could change daily life. Professor Lakshminarayana Rao of the Indian Institute of Science is making nitrogen-rich water from air, water and electricity, a cleaner alternative to fertiliser. Doctor Amol Kulkarni of CSIR-National Chemical Laboratory in Pune is helping factories cut harmful solvents. Doctor Colin Jamora of Shiv Nadar University is using stem cells from hair follicles to heal diabetic foot wounds. Each wins two crore rupees to take the work from the lab to the real world.",
+   "sources_checked": "New York Academy of Sciences (X), IISc (X), CSIR-NCL (X), BioSpectrum, Adda247",
+   "image_query": "science laboratory india",
+   "image_queries": [
+    "science laboratory india",
+    "farm irrigation india"
+   ],
+   "place_query": "Bangalore city skyline",
+   "shots": [
+    {
+     "line": "Three Indian scientists have",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Professor Lakshminarayana Rao of",
+     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
+     "credit": "IISc (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Amol Kulkarni of",
+     "image": "https://pbs.twimg.com/media/HX3dhe-a8AAZqnB?format=jpg&name=large",
+     "credit": "CSIR-NCL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Doctor Colin Jamora of",
+     "image": "https://pbs.twimg.com/media/HX0o5SeWMAE1CqL?format=jpg&name=large",
+     "credit": "New York Academy of Sciences (X)",
+     "textimg": true
+    },
+    {
+     "line": "Each wins two crore",
+     "query": "science laboratory india",
+     "need": [
+      "laboratory",
+      "science"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "Science News",
+   "place": "Entebbe, Uganda",
+   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
+   "stat": "224",
+   "stat_label": "volunteers aged 1 to 65",
+   "icon": "globe",
+   "facts": [
+    "First mRNA Ebola vaccine trial on African soil",
+    "Targets the Bundibugyo strain of the virus",
+    "First test of this vaccine in children from age one"
+   ],
+   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
+   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
+   "image_query": "laboratory scientist vaccine",
+   "image_queries": [
+    "laboratory scientist vaccine",
+    "vaccine vial syringe"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a science story",
+     "query": "african students classroom",
+     "need": [
+      "africa",
+      "african",
+      "uganda"
+     ]
+    },
+    {
+     "line": "Uganda has started Africa's first",
+     "query": "vaccine vial syringe",
+     "need": [
+      "vaccine",
+      "syringe",
+      "vial"
+     ]
+    },
+    {
+     "line": "An mRNA vaccine carries",
+     "query": "dna molecule animation",
+     "need": [
+      "dna",
+      "molecule",
+      "cell"
+     ]
+    },
+    {
+     "line": "This vaccine targets the Bundibugyo",
+     "query": "laboratory scientist microscope",
+     "need": [
+      "laboratory",
+      "scientist",
+      "microscope"
+     ]
+    },
+    {
+     "line": "The Uganda Virus Research Institute",
+     "query": "doctor vaccination arm",
+     "need": [
+      "vaccin",
+      "injection"
+     ]
+    },
+    {
+     "line": "It is the first time",
+     "query": "child vaccine injection doctor clinic africa",
+     "need": [
+      "vaccine",
+      "child",
+      "injection"
+     ]
+    }
+   ],
+   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
+  }
+ ]
+}

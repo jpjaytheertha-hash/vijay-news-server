@@ -10,6 +10,70 @@
    "tag": "BREAKING",
    "section": "Breaking News",
    "place": "New Delhi",
+   "headline": "India's economy grows 7.9% in July-September quarter",
+   "headline_spoken": "India's economy has grown by seven point nine percent in the July to September quarter, faster than expected.",
+   "stat": "7.9%",
+   "stat_label": "GDP growth, July-September",
+   "icon": "globe",
+   "facts": [
+    "Real GDP grows 7.9% in the second quarter",
+    "Growth up from 7.8% in the April-June quarter",
+    "Manufacturing grows 9.3%, construction 9.8%"
+   ],
+   "sources_checked": "PIB India (X), MoSPI / GoIStats (X), Narendra Modi (X), DD News (PIB), Hindustan Times, Business Standard",
+   "body": "India's economy grew by seven point nine percent in the July to September quarter, beating most economists' estimates. Growth picked up from seven point eight percent in the previous quarter, and was well above the Reserve Bank of India's estimate of seven point two percent. Prime Minister Narendra Modi called the figures momentous, saying India remains a global bright spot and that reforms will continue. Factories and construction led the way, with manufacturing growing more than nine percent. Farm growth slowed to about two percent, as poor weather cut foodgrain output. Investment rose more than ten percent, and household spending grew seven point one percent, a sign of steady demand.",
+   "image_query": "indian factory workers manufacturing",
+   "image_queries": [
+    "indian factory workers manufacturing",
+    "indian construction site workers"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India's economy grew by seven",
+     "image": "https://pbs.twimg.com/media/HYYIyWPa0AAmEZa?format=jpg&name=large",
+     "credit": "MoSPI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Growth picked up from",
+     "image": "https://pbs.twimg.com/media/HYYIh8magAAhF4P?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Prime Minister Narendra Modi called",
+     "image": "https://pbs.twimg.com/media/HYXQPyGakAAmomN?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Factories and construction led",
+     "image": "https://pbs.twimg.com/media/HYYIky1agAAuVE5?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Farm growth slowed to",
+     "query": "indian farmers paddy field harvest",
+     "need": [
+      "farmer",
+      "field"
+     ]
+    },
+    {
+     "line": "Investment rose more than",
+     "query": "indian shoppers busy market street",
+     "need": [
+      "market",
+      "shopping"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "BREAKING",
+   "section": "Breaking News",
+   "place": "New Delhi",
    "headline": "Lok Sabha debates delimitation bills amid Opposition protests",
    "headline_spoken": "The Lok Sabha has taken up the delimitation and women's quota bills, amid loud Opposition protests, with a vote due after a long debate.",
    "stat": "850",
@@ -66,72 +130,54 @@
   {
    "tag": "NATIONAL",
    "section": "National News",
-   "place": "Farakka, West Bengal",
-   "headline": "Ganga water treaty with Bangladesh expires in two weeks",
-   "headline_spoken": "The Ganga water-sharing treaty between India and Bangladesh expires on December twelfth, and there is still no new agreement.",
-   "stat": "Dec 12",
-   "stat_label": "treaty expiry date",
-   "icon": "calendar",
+   "place": "New Delhi",
+   "headline": "PM Modi lunches with women MPs at Parliament canteen",
+   "headline_spoken": "Prime Minister Narendra Modi has had lunch with women MPs from across parties, as the Lok Sabha debated the women's quota bills.",
+   "stat": "25",
+   "stat_label": "women MPs at the lunch",
+   "icon": "pin",
    "facts": [
-    "1996 treaty shares the Ganga's dry-season flow",
-    "It runs out on 12 December after thirty years",
-    "Bangladesh wants a guarantee clause in a new pact"
+    "PM Modi lunches with women MPs in Parliament",
+    "Women MPs from several parties join the lunch",
+    "Lok Sabha debates one-third seats for women"
    ],
-   "body": "A thirty-year-old agreement that decides how India and Bangladesh share the Ganga's water runs out in just two weeks. The treaty, signed in December nineteen ninety-six, divides the river's flow at the Farakka barrage during the dry months from January to May. It expires on December twelfth, and no timetable for a new agreement has been announced. Bangladesh says it wants a fresh treaty with a guarantee of its minimum share, while India's foreign ministry says talks continue through the Joint Rivers Commission. Millions of farmers and fishing families on both sides of the border depend on this water.",
-   "sources_checked": "The Tribune (ANI), The Week, ISAS (NUS), Outlook",
-   "image_query": "ganga river india",
+   "sources_checked": "Narendra Modi (X), The Tribune, Deccan Herald, Business Standard",
+   "body": "Prime Minister Narendra Modi had lunch with women MPs from across parties at the Parliament House canteen, as the Lok Sabha debated the delimitation and women's reservation bills. Around twenty-five women MPs joined him at the table. Shiromani Akali Dal MP Harsimrat Kaur Badal and the DMK's Kanimozhi sat beside him, and Supriya Sule of the NCP Sharad Pawar party was also there. The Prime Minister later wrote that the menu had good food, great conversations and plenty of excitement about more women in the legislatures. The bills would reserve one-third of the seats in the Lok Sabha and state assemblies for women.",
+   "image_query": "indian women parliament members",
    "image_queries": [
-    "ganga river india",
-    "farakka barrage"
+    "indian women parliament members",
+    "indian parliament building"
    ],
-   "place_query": "",
+   "place_query": "India Gate Delhi",
    "shots": [
     {
-     "line": "A thirty-year-old agreement",
-     "query": "ganga river india",
-     "need": [
-      "ganga",
-      "ganges",
-      "river"
-     ]
+     "line": "Prime Minister Narendra Modi had lunch",
+     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
+     "credit": "Narendra Modi (X)",
+     "start": 8.0
     },
     {
-     "line": "The treaty, signed in December",
-     "query": "river barrage dam gates",
-     "need": [
-      "barrage",
-      "dam"
-     ]
+     "line": "Around twenty-five women MPs",
+     "image": "https://pbs.twimg.com/media/HYXLIgOa0AAbnnD?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "It expires on December twelfth",
-     "query": "ganges river boats",
-     "need": [
-      "river",
-      "boat"
-     ]
+     "line": "Shiromani Akali Dal MP",
+     "image": "https://pbs.twimg.com/media/HYXLIgIa0AAy9cB?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "Bangladesh says it wants",
-     "query": "dhaka city bangladesh",
-     "need": [
-      "dhaka",
-      "bangladesh"
-     ],
-     "place": true
+     "line": "The Prime Minister later wrote",
+     "image": "https://pbs.twimg.com/media/HYXQOJwaQAA25JG?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "Millions of farmers",
-     "query": "indian farmer rice field",
-     "need": [
-      "farmer",
-      "paddy",
-      "rice",
-      "field"
-     ]
+     "line": "The bills would reserve",
+     "image": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4",
+     "credit": "Narendra Modi (X)",
+     "start": 28.0
     }
-   ],
-   "no_official": "MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals."
+   ]
   },
   {
    "tag": "NATIONAL",
@@ -647,76 +693,6 @@
     }
    ],
    "no_official": "NSE (X) and BSE (X) checked: only listing-ceremony photos today, nothing on the market move – market graphics used."
-  },
-  {
-   "tag": "BUSINESS",
-   "section": "Business News",
-   "place": "Mumbai",
-   "headline": "RBI plans a 'stop switch' to block fraud payments",
-   "headline_spoken": "The Reserve Bank of India has proposed a stop switch that lets customers instantly block digital payments from their bank accounts.",
-   "stat": "14 Dec",
-   "stat_label": "last date for public comments",
-   "icon": "globe",
-   "facts": [
-    "Customers could block all outgoing digital debits at once",
-    "A trusted person could approve big transfers",
-    "Customers could set their own payment limits"
-   ],
-   "body": "The Reserve Bank of India wants to give bank customers more power against online fraud. Its draft rules propose a stop switch to block all outgoing digital payments at once if a customer fears a scam. Customers could also switch off single payment channels and set their own transaction limits. For large transfers, a trusted person such as a family member could be asked to approve the payment. The public can comment on the draft until December fourteenth.",
-   "sources_checked": "RBI draft directions, Business Standard, The Tribune, RMA India",
-   "image_query": "mobile banking phone payment",
-   "image_queries": [
-    "mobile banking phone payment",
-    "reserve bank of india building"
-   ],
-   "place_query": "Mumbai Marine Drive",
-   "shots": [
-    {
-     "line": "The Reserve Bank of",
-     "query": "reserve bank of india building",
-     "need": [
-      "reserve bank",
-      "rbi",
-      "india"
-     ]
-    },
-    {
-     "line": "Its draft rules propose",
-     "query": "mobile banking phone payment",
-     "need": [
-      "phone",
-      "payment",
-      "banking"
-     ]
-    },
-    {
-     "line": "Customers could also switch",
-     "query": "upi payment phone india",
-     "need": [
-      "phone",
-      "payment"
-     ]
-    },
-    {
-     "line": "For large transfers, a",
-     "query": "upi qr code payment india shop",
-     "need": [
-      "upi",
-      "qr code",
-      "payment"
-     ]
-    },
-    {
-     "line": "The public can comment",
-     "query": "people reading draft rules mobile phone india",
-     "need": [
-      "phone",
-      "mobile",
-      "reading"
-     ]
-    }
-   ],
-   "no_official": "Checked @RBI on X for 22–29 Nov: posts were on MSMEs and damaged notes, none on this draft; stock banking/phone shots used."
   },
   {
    "tag": "SPORTS",
