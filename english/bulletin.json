@@ -869,304 +869,147 @@
    ]
   },
   {
-   "tag": "CINEMA",
-   "section": "Cinema News",
-   "place": "Mumbai",
-   "headline": "Ramayana crosses 1,800 crore rupees worldwide",
-   "headline_spoken": "Nitesh Tiwari's Ramayana has crossed one thousand eight hundred crore rupees worldwide, one of the biggest totals ever for an Indian film.",
-   "stat": "₹1,800cr",
-   "stat_label": "worldwide gross in 24 days",
-   "icon": "globe",
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Nagpur, Maharashtra",
+   "headline": "Jitesh fifty, Limbani four-for give Baroda win over Delhi",
+   "headline_spoken": "Jitesh Sharma's quick fifty and Raj Limbani's four wickets have given Baroda a seven-wicket win over Delhi in the Syed Mushtaq Ali Trophy.",
+   "stat": "4/25",
+   "stat_label": "Raj Limbani's career-best figures",
+   "icon": "pin",
    "facts": [
-    "Ramayana passes Rs 1,800 crore worldwide in 24 days",
-    "Crossed Rs 1,000 crore net in India on day 23",
-    "Now among the top three Indian films of all time"
+    "Baroda beat Delhi by seven wickets in Nagpur",
+    "Delhi lose their last seven wickets for 14 runs",
+    "Jitesh Sharma hits 55 not out off just 26 balls"
    ],
-   "body": "Ramayana is rewriting the box office record book. Nitesh Tiwari's film, starring Ranbir Kapoor, Yash and Sai Pallavi, has crossed one thousand eight hundred crore rupees worldwide in twenty-four days. In India it has crossed one thousand crore rupees net, only the fourth Indian film to do so. That puts it among the three biggest Indian films ever, past Baahubali Two. The film opened in cinemas on November fifth.",
-   "sources_checked": "ETV Bharat, DNA India, Sacnilk tracking, Pragativadi, The Week",
-   "image_query": "cinema theatre audience",
+   "sources_checked": "BCCI Domestic (X), IANS (via IANS Live / The Hans India), ESPNcricinfo match report",
+   "body": "Jitesh Sharma's blazing fifty has given Baroda a winning start in the Super League of the Syed Mushtaq Ali Trophy, India's domestic Twenty20 championship. In Nagpur, Baroda beat Delhi by seven wickets. Fast-bowling all-rounder Raj Limbani took a career-best four for twenty-five, as Delhi lost their last seven wickets for just fourteen runs and were all out for one hundred and fifty. Yash Dhull top-scored for Delhi with fifty-two. Jitesh then hit an unbeaten fifty-five off just twenty-six balls, finishing the chase with a six in the fifteenth over. Limbani was named player of the match.",
+   "image_query": "cricket match stadium",
    "image_queries": [
-    "cinema theatre audience",
-    "film reel projector"
+    "cricket match stadium",
+    "cricket fans cheering"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "Ramayana is rewriting",
-     "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
-     "credit": "DNEG, the film's producer (X)",
-     "start": 2.0
+     "line": "Jitesh Sharma's blazing fifty",
+     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 0.5,
+     "dur": 12
     },
     {
-     "line": "Nitesh Tiwari's film, starring",
-     "image": "https://pbs.twimg.com/media/Gu6kvr3WMAExmGe.jpg?name=large",
-     "credit": "Yash (X) • Film poster"
+     "line": "In Nagpur, Baroda beat",
+     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 86,
+     "dur": 18
     },
     {
-     "line": "In India it has",
-     "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
-     "credit": "DNEG, the film's producer (X)",
-     "start": 5.0
+     "line": "Fast-bowling all-rounder Raj Limbani",
+     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 0.5,
+     "dur": 40
     },
     {
-     "line": "That puts it among",
-     "query": "movie theater audience",
-     "need": [
-      "theater",
-      "theatre",
-      "audience",
-      "cinema hall"
-     ]
+     "line": "Yash Dhull top-scored",
+     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 40,
+     "dur": 20
     },
     {
-     "line": "The film opened in",
-     "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
-     "credit": "DNEG, the film's producer (X)",
-     "start": 2.0
+     "line": "Jitesh then hit",
+     "image": "https://video.twimg.com/amplify_video/2127414599490457600/vid/avc1/1280x720/XcvaygZxy-uOI89B.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 12,
+     "dur": 74
+    },
+    {
+     "line": "Limbani was named",
+     "image": "https://video.twimg.com/amplify_video/2127392702128078848/vid/avc1/1280x720/rwvbQloDIXsDRhjj.mp4",
+     "credit": "BCCI Domestic (X)",
+     "textimg": true,
+     "start": 60,
+     "dur": 16
     }
    ]
   },
   {
    "tag": "TECH",
    "section": "Tech News",
-   "place": "New Delhi",
-   "headline": "India launches Chariot-1 AI models for Indian languages",
-   "headline_spoken": "India has launched Chariot-1, home-grown AI models for Indian languages, under the IndiaAI Mission.",
-   "stat": "11",
-   "stat_label": "Indian languages supported",
+   "place": "San Francisco, USA",
+   "headline": "Anthropic delays its next AI model to boost safety",
+   "headline_spoken": "AI company Anthropic has delayed the training of its next major model by at least six weeks, to strengthen safety and security.",
+   "stat": "6 wks",
+   "stat_label": "delay to next model's training",
    "icon": "globe",
    "facts": [
-    "Chariot-1 language and voice models built in India",
-    "Launched by MeitY Secretary S Krishnan",
-    "The models are backed by the IndiaAI Mission"
+    "Anthropic pushes next model training to January",
+    "Over 100 engineers move to safety and security work",
+    "CEO Dario Amodei calls for AI safety laws"
    ],
-   "body": "India has added another home-grown AI model to its line-up. The Chariot-1 models, built by Chariot Artificial Intelligence under the IndiaAI Mission, were launched at Bharat Mandapam in New Delhi. Electronics and IT Secretary S Krishnan unveiled them. The suite has a large language model and a text-to-speech model, both trained from scratch in India. They work across eleven Indian languages and are designed to run on modest computing power.",
-   "sources_checked": "PIB (MeitY), IndiaAI (X), The Tribune (ANI), Entrepreneur India, DD India",
-   "image_query": "computer code screen",
+   "sources_checked": "Dario Amodei (X), Anthropic essay 'We Must Pace the Frontier' part 2, TechCrunch, The Decoder",
+   "body": "One of the world's leading artificial intelligence companies has chosen to slow itself down. Anthropic chief executive Dario Amodei says the company has pushed back training its next major model by at least six weeks, to January. He says the extra time will go into tighter security and better safety. More than one hundred engineers are moving to safety and security work. In a new essay, Amodei calls for laws requiring mandatory safety tests, and a pause of sixty to ninety days before a far more powerful model helps build the next one. Critics say the company's lobbying does not always match these calls.",
+   "image_query": "artificial intelligence data center",
    "image_queries": [
-    "computer code screen",
-    "data center servers"
+    "artificial intelligence data center",
+    "software engineers office computers"
    ],
-   "place_query": "India Gate Delhi",
+   "place_query": "San Francisco skyline",
    "shots": [
     {
-     "line": "India has added another",
-     "image": "https://pbs.twimg.com/media/HYCHriZbsAAXUD-?format=jpg&name=large",
-     "credit": "IndiaAI (X)"
-    },
-    {
-     "line": "The Chariot-1 models, built",
-     "image": "https://pbs.twimg.com/media/HX97JtJa8AAdZRN?format=jpg&name=large",
-     "credit": "IndiaAI (X)"
-    },
-    {
-     "line": "Electronics and IT Secretary",
-     "image": "https://pbs.twimg.com/media/HYCHtBsbEAEKefX?format=jpg&name=large",
-     "credit": "IndiaAI (X)"
-    },
-    {
-     "line": "The suite has a",
-     "query": "computer code screen",
-     "need": [
-      "code",
-      "computer",
-      "screen"
-     ]
-    },
-    {
-     "line": "They work across eleven",
-     "query": "data center servers",
+     "line": "One of the world's leading",
+     "query": "artificial intelligence data center servers",
      "need": [
       "server",
       "data"
      ]
-    }
-   ]
-  },
-  {
-   "tag": "TECH",
-   "section": "Tech News",
-   "place": "United States",
-   "headline": "Nvidia pauses AI server shipments to four Southeast Asian nations",
-   "headline_spoken": "Nvidia has told its partners to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia after new American export rules.",
-   "stat": "4",
-   "stat_label": "countries hit by the pause",
-   "icon": "globe",
-   "facts": [
-    "Shipments to Malaysia, Singapore, Thailand, Indonesia paused",
-    "Follows new US chip export rules from 19 November",
-    "Server makers Dell and Supermicro have told buyers"
-   ],
-   "body": "The world's most valuable chip company, Nvidia, has asked its manufacturing partners to stop shipping servers with its AI chips to Malaysia, Singapore, Thailand and Indonesia. The move follows new American export rules that came into force on November nineteenth and now require licences for advanced chips going to these countries. Washington wants to close a route that Chinese companies are believed to use, renting Nvidia computing power from data centres in Southeast Asia. Server makers such as Dell and Supermicro have told buyers their orders are on hold. It is not yet clear how long the pause will last, and it could slow the region's data centre boom.",
-   "sources_checked": "Business Standard (Reuters), Taipei Times, Analytics India Magazine, Quartz",
-   "image_query": "data center server racks",
-   "image_queries": [
-    "data center server racks",
-    "computer chip closeup"
-   ],
-   "place_query": "",
-   "shots": [
+    },
     {
-     "line": "The world's most valuable chip company",
-     "query": "computer chip closeup",
+     "line": "Anthropic chief executive Dario Amodei",
+     "image": "https://video.twimg.com/amplify_video/2123815200075747328/vid/avc1/1440x1080/2is8N2x6wuQ-B4Gs.mp4",
+     "credit": "Anthropic (X) • File video",
+     "start": 119.0,
+     "dur": 3.5,
+     "slow": 2
+    },
+    {
+     "line": "He says the extra time",
+     "query": "cyber security computer code screen",
      "need": [
-      "chip",
-      "processor",
-      "circuit"
+      "security",
+      "code"
      ]
     },
     {
-     "line": "The move follows new American",
-     "query": "computer chips semiconductor export cargo",
-     "need": [
-      "chip",
-      "semiconductor",
-      "processor"
-     ],
-     "place": true
-    },
-    {
-     "line": "Washington wants to close",
-     "query": "data center server racks",
-     "need": [
-      "server",
-      "data center"
-     ]
-    },
-    {
-     "line": "Server makers such as Dell",
-     "query": "data centre server racks technician",
-     "need": [
-      "server",
-      "data center",
-      "rack"
-     ]
-    },
-    {
-     "line": "It is not yet clear",
-     "query": "kuala lumpur skyline",
-     "need": [
-      "kuala lumpur",
-      "malaysia"
-     ],
-     "place": true
-    }
-   ],
-   "no_official": "Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals."
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
-   "place": "Washington",
-   "headline": "US approves SpaceX plan for one million AI satellites",
-   "headline_spoken": "The US regulator has conditionally approved SpaceX's plan for up to one million AI computing satellites.",
-   "stat": "1 mn",
-   "stat_label": "satellites approved for AI computing",
-   "icon": "globe",
-   "facts": [
-    "FCC gave SpaceX conditional approval on November 25",
-    "The Starmind satellites would run AI data centres",
-    "First satellite must be in orbit by November 2033"
-   ],
-   "body": "Could the next data centres be in space? America's Federal Communications Commission has conditionally approved SpaceX's plan to launch up to one million satellites, called Starmind, that would run artificial intelligence workloads in orbit. Supporters say solar-powered computing in space could ease AI's huge demand for energy. But the approval sets long deadlines, with the first satellite due by 2033, and astronomers have raised concerns.",
-   "image_query": "rocket launch",
-   "image_queries": [
-    "rocket launch",
-    "satellite space"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Could the next data",
-     "query": "satellites orbit earth space data",
-     "need": [
-      "satellite",
-      "orbit",
-      "space"
-     ]
-    },
-    {
-     "line": "America's Federal",
-     "image": "https://pbs.twimg.com/media/HX67aRzWkAAbWIk?format=jpg&name=large",
-     "credit": "SpaceX (X)"
-    },
-    {
-     "line": "Supporters say",
-     "image": "https://pbs.twimg.com/media/HX_H08GXQAAzWMF?format=jpg&name=large",
-     "credit": "SpaceX (X)"
-    },
-    {
-     "line": "But the approval",
-     "query": "astronomers telescope night sky stars",
-     "need": [
-      "telescope",
-      "astronomy",
-      "stars"
-     ]
-    }
-   ],
-   "sources_checked": "TechCrunch, Jerusalem Post"
-  },
-  {
-   "tag": "EDUCATION",
-   "section": "Education News",
-   "place": "Chennai, Tamil Nadu",
-   "headline": "IIT Madras brings in six-month internships for B.Tech",
-   "headline_spoken": "IIT Madras will give its B.Tech students six-month internships from January 2027, instead of the usual two months.",
-   "stat": "6",
-   "stat_label": "months of internship",
-   "icon": "globe",
-   "facts": [
-    "B.Tech students get six months in industry",
-    "Starts January 2027, in the sixth semester",
-    "Aim: real projects and more job offers"
-   ],
-   "body": "Here is news for engineering students. IIT Madras is replacing the usual two-month summer internship with a six-month internship for its B.Tech students. It starts in January 2027, in the sixth semester, for students who joined in 2024 and later. Longer stints let students work on real projects and learn how companies work. The institute hopes it will also bring more pre-placement job offers.",
-   "sources_checked": "IIT Madras (X), NewsBytes, Careers360, Education Times, BozokMedia",
-   "image_query": "indian engineering students",
-   "image_queries": [
-    "indian engineering students",
-    "students working laptops office"
-   ],
-   "place_query": "chennai city",
-   "shots": [
-    {
-     "line": "Here is news for",
-     "query": "indian engineering students",
-     "need": [
-      "students",
-      "india",
-      "engineering"
-     ]
-    },
-    {
-     "line": "IIT Madras is replacing",
-     "image": "https://video.twimg.com/amplify_video/2126263052656087041/vid/avc1/848x478/5XvrlDj9z0eZKyZg.mp4",
-     "credit": "IIT Madras (X)"
-    },
-    {
-     "line": "It starts in January",
-     "query": "students working laptops office",
+     "line": "More than one hundred engineers",
+     "query": "software engineers working office computers",
      "need": [
       "office",
-      "students",
-      "laptop"
+      "computer"
      ]
     },
     {
-     "line": "Longer stints let students",
-     "query": "young engineers factory",
-     "need": [
-      "engineer",
-      "factory"
-     ]
+     "line": "In a new essay",
+     "image": "https://video.twimg.com/amplify_video/2123815200075747328/vid/avc1/1440x1080/2is8N2x6wuQ-B4Gs.mp4",
+     "credit": "Anthropic (X) • File video",
+     "start": 119.0,
+     "dur": 3.5,
+     "slow": 2
     },
     {
-     "line": "The institute hopes it",
-     "query": "job interview handshake",
+     "line": "Critics say the company's",
+     "query": "government building lawmakers capitol",
      "need": [
-      "interview",
-      "handshake"
+      "capitol",
+      "government"
      ]
     }
    ]
@@ -1174,138 +1017,69 @@
   {
    "tag": "SCIENCE",
    "section": "Science News",
-   "place": "Bengaluru, Pune and Delhi NCR",
-   "headline": "Three Indian scientists win Tata Transformation Prize",
-   "headline_spoken": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize, two crore rupees each, for work on farming, cleaner industry and healing wounds.",
-   "stat": "₹2cr",
-   "stat_label": "prize for each winner",
+   "place": "Kharagpur, West Bengal",
+   "headline": "IIT Kharagpur students win bronze at world biology contest",
+   "headline_spoken": "A student team from IIT Kharagpur has won a bronze medal at the world's largest synthetic biology competition.",
+   "stat": "463",
+   "stat_label": "teams in the iGEM competition",
    "icon": "globe",
    "facts": [
-    "IISc's plasma-activated water could replace some fertiliser",
-    "CSIR-NCL's process cuts solvent use in factories",
-    "Shiv Nadar's stem-cell work targets diabetic wounds"
+    "IIT Kharagpur team wins bronze at iGEM 2026",
+    "Project aims at early detection of cancer relapse",
+    "Institute's first iGEM medal in over a decade"
    ],
-   "body": "Three Indian scientists have been honoured for research that could change daily life. Professor Lakshminarayana Rao of the Indian Institute of Science is making nitrogen-rich water from air, water and electricity, a cleaner alternative to fertiliser. Doctor Amol Kulkarni of CSIR-National Chemical Laboratory in Pune is helping factories cut harmful solvents. Doctor Colin Jamora of Shiv Nadar University is using stem cells from hair follicles to heal diabetic foot wounds. Each wins two crore rupees to take the work from the lab to the real world.",
-   "sources_checked": "New York Academy of Sciences (X), IISc (X), CSIR-NCL (X), BioSpectrum, Adda247",
-   "image_query": "science laboratory india",
+   "sources_checked": "IIT Kharagpur (X, official statement), IANS (via Punjab Kesari English)",
+   "body": "A team of students from IIT Kharagpur has won a bronze medal at one of the world's biggest student science contests. The International Genetically Engineered Machine competition drew four hundred and sixty-three teams from around the world. Team BioEnGene built a synthetic biology platform that could help doctors spot the early return of cancer through continuous testing. It is the institute's first medal at the contest in more than a decade. The nine-member team was led by Bhanvi Kumar and guided by three professors. For students, it shows how biology and engineering together can tackle real health problems.",
+   "image_query": "indian students science laboratory",
    "image_queries": [
-    "science laboratory india",
-    "farm irrigation india"
-   ],
-   "place_query": "Bangalore city skyline",
-   "shots": [
-    {
-     "line": "Three Indian scientists have",
-     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
-     "credit": "IISc (X)",
-     "textimg": true
-    },
-    {
-     "line": "Professor Lakshminarayana Rao of",
-     "image": "https://pbs.twimg.com/media/HX4d5PqbMAAOd9G?format=jpg&name=large",
-     "credit": "IISc (X)",
-     "textimg": true
-    },
-    {
-     "line": "Doctor Amol Kulkarni of",
-     "image": "https://pbs.twimg.com/media/HX3dhe-a8AAZqnB?format=jpg&name=large",
-     "credit": "CSIR-NCL (X)",
-     "textimg": true
-    },
-    {
-     "line": "Doctor Colin Jamora of",
-     "image": "https://pbs.twimg.com/media/HX0o5SeWMAE1CqL?format=jpg&name=large",
-     "credit": "New York Academy of Sciences (X)",
-     "textimg": true
-    },
-    {
-     "line": "Each wins two crore",
-     "query": "science laboratory india",
-     "need": [
-      "laboratory",
-      "science"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "SCIENCE",
-   "section": "Science News",
-   "place": "Entebbe, Uganda",
-   "headline": "Uganda begins Africa's first mRNA Ebola vaccine trial",
-   "headline_spoken": "Uganda has started Africa's first trial of an mRNA vaccine against the Bundibugyo strain of Ebola.",
-   "stat": "224",
-   "stat_label": "volunteers aged 1 to 65",
-   "icon": "globe",
-   "facts": [
-    "First mRNA Ebola vaccine trial on African soil",
-    "Targets the Bundibugyo strain of the virus",
-    "First test of this vaccine in children from age one"
-   ],
-   "body": "Here is a science story for students. Uganda has started Africa's first clinical trial of an mRNA vaccine against Ebola, the same kind of technology that gave the world fast Covid vaccines. An mRNA vaccine carries a short genetic message that teaches our cells to make a harmless piece of the virus, so the immune system learns to recognise it. This vaccine targets the Bundibugyo strain, which is behind a large outbreak in the neighbouring Democratic Republic of the Congo, and for which there is no approved vaccine. The Uganda Virus Research Institute and the company Moderna will test it on about two hundred and twenty-four volunteers aged one to sixty-five, checking first that it is safe. It is the first time this vaccine is being tested in children.",
-   "sources_checked": "Al Jazeera, Reuters (via Yahoo), Xinhua, Bernama",
-   "image_query": "laboratory scientist vaccine",
-   "image_queries": [
-    "laboratory scientist vaccine",
-    "vaccine vial syringe"
+    "indian students science laboratory",
+    "laboratory microscope research"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "Here is a science story",
-     "query": "african students classroom",
-     "need": [
-      "africa",
-      "african",
-      "uganda"
-     ]
+     "line": "A team of students from IIT Kharagpur",
+     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
+     "credit": "IIT Kharagpur (X)",
+     "textimg": true
     },
     {
-     "line": "Uganda has started Africa's first",
-     "query": "vaccine vial syringe",
-     "need": [
-      "vaccine",
-      "syringe",
-      "vial"
-     ]
-    },
-    {
-     "line": "An mRNA vaccine carries",
-     "query": "dna molecule animation",
-     "need": [
-      "dna",
-      "molecule",
-      "cell"
-     ]
-    },
-    {
-     "line": "This vaccine targets the Bundibugyo",
-     "query": "laboratory scientist microscope",
+     "line": "The International Genetically Engineered",
+     "query": "students biotechnology laboratory research",
      "need": [
       "laboratory",
-      "scientist",
-      "microscope"
+      "research"
      ]
     },
     {
-     "line": "The Uganda Virus Research Institute",
-     "query": "doctor vaccination arm",
+     "line": "Team BioEnGene built",
+     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
+     "credit": "IIT Kharagpur (X)",
+     "textimg": true
+    },
+    {
+     "line": "It is the institute's first",
+     "query": "scientist laboratory test tubes pipette",
      "need": [
-      "vaccin",
-      "injection"
+      "laboratory",
+      "scientist"
      ]
     },
     {
-     "line": "It is the first time",
-     "query": "child vaccine injection doctor clinic africa",
+     "line": "The nine-member team",
+     "image": "https://pbs.twimg.com/media/HYXCWzdawAARecP?format=jpg&name=large",
+     "credit": "IIT Kharagpur (X)",
+     "textimg": true
+    },
+    {
+     "line": "For students, it shows",
+     "query": "indian students laboratory microscope",
      "need": [
-      "vaccine",
-      "child",
-      "injection"
+      "microscope",
+      "students"
      ]
     }
-   ],
-   "no_official": "Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals."
+   ]
   }
  ]
 }
