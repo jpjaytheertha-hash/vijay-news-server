@@ -32,7 +32,7 @@ jobs:
           umask 077; printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
           while IFS='|' read -r k L; do [ -z "$k" ] && continue
             python3 -c "import tts,sys; print(tts.synth(sys.argv[1], sys.argv[2], 'gemini'))" "$L" "$k.wav"
-            ffmpeg -loglevel error -y -i $k.wav -b:a 192k $k.mp3; ffprobe -v error -show_entries format=duration -of csv=p=0 $k.wav
+            ffmpeg -nostdin -loglevel error -y -i $k.wav -b:a 192k $k.mp3; ffprobe -v error -show_entries format=duration -of csv=p=0 $k.wav
           done < ../mine/handoff/eh_lines.txt
           gh release view vnn-en-lines >/dev/null 2>&1 || gh release create vnn-en-lines --title "VNN English Earthen Hues lines (test, not on air)" --notes "Puck" --latest=false
           gh release upload vnn-en-lines *.wav *.mp3 --clobber
