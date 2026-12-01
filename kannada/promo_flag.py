@@ -33,7 +33,10 @@ QUERIES = {
     "city": [("bangalore city", [["bangalore", "bengaluru"]]), ("bengaluru", [["bangalore", "bengaluru"]]),
              ("bangalore traffic", [["bangalore", "bengaluru"]]), ("bangalore skyline", [["bangalore", "bengaluru"]])],
 }
-CGI_OK = {"flag"}   # a rendered waving tricolour is standard broadcast material
+CGI_OK = {"flag"}
+SKIP = {"pxv_273564"}   # QC 1 Dec: big NOKIA sign (another company's brand) – not for our promo
+# QC 1 Dec: a passer-by's face comes close to the camera ~8 s into the Vidhana Soudha clip – use 0–7 s, slowed to fill 9 s
+PLAY = {"soudha": (0.0, 7.0)}   # a rendered waving tricolour is standard broadcast material
 
 def fetch(work):
     key = open(pv.KEYFILE).read().strip(); os.makedirs(work, exist_ok=True)
@@ -51,7 +54,7 @@ def fetch(work):
                 d = pv._get(f"https://pixabay.com/api/videos/?key={key}&q={urllib.parse.quote(q)}&safesearch=true&per_page=50&order=popular")
                 for h in d.get("hits", []):
                     vid = "pxv_%s" % h.get("id")
-                    if vid in used or h.get("duration", 0) < 10 or (h.get("type", "film") != "film" and seg not in CGI_OK) or not good(h, groups): continue
+                    if vid in used or vid in SKIP or h.get("duration", 0) < 10 or (h.get("type", "film") != "film" and seg not in CGI_OK) or not good(h, groups): continue
                     v = h.get("videos", {}); r = None
                     for name in ("medium", "large"):
                         x = v.get(name) or {}
@@ -78,13 +81,16 @@ def fetch(work):
     return got
 
 class Clip:
-    def __init__(self, path, start=0.5):
+    def __init__(self, path, start=0.5, span=None, seconds=9.0):
         if path.lower().endswith((".jpg", ".jpeg", ".png")):
             src = ["-loop", "1", "-framerate", str(FPS), "-i", path]
             vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
                   f"zoompan=z='min(1+0.0009*on,1.25)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps={FPS}")
         else:
             src = ["-ss", str(start), "-i", path]; vf = f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+            if span:   # play only span seconds, slowed to fill the part
+                src = ["-ss", str(start), "-t", str(span), "-i", path]
+                vf = f"setpts={seconds / span:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
         self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", *src, "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         self.last = None
     def next(self):
@@ -112,7 +118,8 @@ def main(src, out):
         if not seg:
             enc.stdin.write(b); fi += 1; continue
         f0, f1, s, d, kind, txt, key = seg; lt = (fi - f0) / FPS
-        if cur_key != key: cur, cur_key = Clip(bg[key]), key
+        if cur_key != key:
+            st_, sp_ = PLAY.get(key, (0.5, None)); cur, cur_key = Clip(bg[key], st_, sp_, d), key
         im = cur.next()
         fr = (im or Image.frombytes("RGB", (W, H), b)).convert("RGBA")
         L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d2 = ImageDraw.Draw(L)
