@@ -26,6 +26,10 @@ jobs:
         run: |
           mkdir q && cd q
           gh release download kannada-qc -p 'bulletin.mp4' -p 'status.txt' -p 'short_*.mp4'
+          # Vijay 1 Dec 12:30: the reader must be the human-sounding Puck voice. A render that fell back to another voice
+          # (quota) is refused unless the QC note says ALLOW-BACKUP-VOICE.
+          if ! grep -q "voice: gemini" status.txt && ! echo "${{ github.event.inputs.qc }}" | grep -q "ALLOW-BACKUP-VOICE"; then
+            echo "::error::Not the Puck voice ($(grep -o 'voice: [a-z]*' status.txt | tail -1)) – not promoted"; exit 1; fi
           test -s bulletin.mp4
           { cat status.txt; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s status.txt
           gh release upload kannada-live bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
