@@ -1,0 +1,161 @@
+"""VNN Kannada studio clips (Vijay, 30 Nov 2026 22:46 / 1 Dec 06:53): the Canva studio films with the same AI anchor
+(studio/src_intro.mp4, studio/src_outro.mp4) branded for air:
+  - a 3D VNN logo (extruded, turning, with a light sweep) that flies in and lands as the corner bug,
+  - the VNN corner bug and the "AI ನಿರೂಪಕ" disclosure whenever the anchor is shown,
+  - the channel's own music (audio2/), never the clip's sound.
+Writes studio/studio_intro.mp4 (plays before the AI presenter greeting) and studio/studio_outro.mp4 (after the last
+story, before the "A VIJAY MELPAL PRODUCTION" card), both in the bulletin's exact format so they join without re-encoding.
+Run:  python3 studio_brand.py"""
+import os, subprocess, math, numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFilter
+import brand
+from make_bulletin import W, H, FPS, SR, draw_text, text_w, load
+
+HERE = os.path.dirname(os.path.abspath(__file__)); SD = os.path.join(HERE, "studio"); A2 = os.path.join(HERE, "audio2")
+GOLD = (245, 183, 10)
+
+def ease(x): x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+
+# ---------- 3D logo: the square VNN mark, extruded and turned about its vertical axis
+MARK = np.asarray(brand.mark(520).convert("RGBA")).astype(np.float32)
+MH, MW = MARK.shape[:2]
+def logo3d(size, yaw, pitch=0.12, sweep=None, depth=0.16):
+    """RGBA (size x size) image of the extruded mark; yaw/pitch in radians; sweep 0..1 = light band position."""
+    s = size; cx = cy = s / 2; f = s * 2.4; half = s * 0.30; dz = s * depth
+    def proj(x, y, z):
+        # rotate (yaw about y, pitch about x), then perspective
+        x1 = x * math.cos(yaw) + z * math.sin(yaw); z1 = -x * math.sin(yaw) + z * math.cos(yaw)
+        y1 = y * math.cos(pitch) - z1 * math.sin(pitch); z2 = y * math.sin(pitch) + z1 * math.cos(pitch)
+        k = f / (f + z2); return (cx + x1 * k, cy + y1 * k)
+    front = [proj(-half, -half, -dz / 2), proj(half, -half, -dz / 2), proj(half, half, -dz / 2), proj(-half, half, -dz / 2)]
+    back = [proj(-half, -half, dz / 2), proj(half, -half, dz / 2), proj(half, half, dz / 2), proj(-half, half, dz / 2)]
+    out = Image.new("RGBA", (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(out)
+    # side walls (only those facing the camera), dark crimson with a gold rim
+    sides = [(0, 1), (1, 2), (2, 3), (3, 0)]
+    shade = [(150, 10, 22), (120, 6, 18), (95, 4, 14), (130, 8, 20)]
+    for (a, b), col in zip(sides, shade):
+        poly = [front[a], front[b], back[b], back[a]]
+        area = sum(poly[i][0] * poly[(i + 1) % 4][1] - poly[(i + 1) % 4][0] * poly[i][1] for i in range(4))
+        if area < 0: d.polygon(poly, fill=col + (255,)); d.line(poly + [poly[0]], fill=GOLD + (200,), width=max(1, s // 220))
+    # the logo on whichever big face looks at the camera (read correctly from behind as well – a two-sided block)
+    facing = sum(front[i][0] * front[(i + 1) % 4][1] - front[(i + 1) % 4][0] * front[i][1] for i in range(4)) > 0
+    quad = front if facing else [back[1], back[0], back[3], back[2]]
+    src = np.float32([[0, 0], [MW, 0], [MW, MH], [0, MH]]); M = cv2.getPerspectiveTransform(src, np.float32(quad))
+    face = cv2.warpPerspective(MARK, M, (s, s), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0))
+    if sweep is not None:   # diagonal light band across the face
+        yy, xx = np.mgrid[0:s, 0:s].astype(np.float32); u = (xx + yy) / (2 * s)
+        band = np.exp(-((u - sweep) / 0.045) ** 2)[..., None] * 0.55
+        face[..., :3] = face[..., :3] + (255 - face[..., :3]) * band * (face[..., 3:4] / 255)
+    out.alpha_composite(Image.fromarray(np.clip(face, 0, 255).astype(np.uint8), "RGBA"))
+    return out
+
+def glow(im, col=GOLD, r=28, a=0.55):
+    al = im.getchannel("A").filter(ImageFilter.GaussianBlur(r)); g = Image.new("RGBA", im.size, col + (0,))
+    g.putalpha(al.point(lambda v: int(v * a))); g.alpha_composite(im); return g
+
+BUG = brand.bug(62)                                     # same corner bug as the bulletin (top-left, 60/50)
+BUG_XY = (60, 50)
+def ai_tag():
+    tw = text_w("AI ನಿರೂಪಕ", 30) + 40; im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    x = W - tw - 60; d.rounded_rectangle((x, 50, x + tw, 100), 10, fill=(0, 0, 0, 150)); draw_text(d, x + 20, 88, "AI ನಿರೂಪಕ", 30, bold=False)
+    return im
+AI_TAG = ai_tag()
+
+def frames(src):
+    """the Canva clip as 25 fps frames, filled to 1920x1080"""
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-vf",
+                          f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},unsharp=5:5:0.6",
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    while True:
+        b = p.stdout.read(W * H * 3)
+        if len(b) < W * H * 3: break
+        yield Image.fromarray(np.frombuffer(b, np.uint8).reshape(H, W, 3)).convert("RGBA")
+
+def encode(out, frame_iter, audio):
+    wav = out[:-4] + ".wav"; a = np.clip(audio, -1, 1)
+    import wave
+    with wave.open(wav, "wb") as w_:
+        w_.setnchannels(2); w_.setsampwidth(2); w_.setframerate(SR); w_.writeframes((a * 32767).astype("<i2").tobytes())
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                           "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-profile:v", "high",
+                           "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k",
+                           "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+                           "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    n = 0
+    for fr in frame_iter: ff.stdin.write(fr.convert("RGB").tobytes()); n += 1
+    ff.stdin.close(); ff.wait(); os.remove(wav); print("wrote", out, n / FPS, "s", flush=True)
+
+def mix(dur, parts):
+    m = np.zeros((int(dur * SR) + SR, 2), np.float32)
+    for sig, at, g in parts:
+        i = int(at * SR); j = min(len(m), i + len(sig)); m[i:j] += sig[:j - i] * g
+    return m[:int(dur * SR)]
+
+def fly_logo(fr, lt, t0, t_land, spin=2 * math.pi, big=560):
+    """3D logo: rises at centre from t0, turns once with a light sweep, then flies to the corner and becomes the bug."""
+    if lt < t0: return fr
+    p_in = ease((lt - t0) / 0.6); p_fly = ease((lt - (t_land - 0.9)) / 0.9)
+    yaw = spin * (1 - ease((lt - t0) / max(0.1, t_land - 0.9 - t0))) + (0.0)
+    sweep = ((lt - t0) / max(0.1, t_land - t0)) * 1.4 - 0.2
+    size = int(big * (0.6 + 0.4 * p_in) * (1 - 0.82 * p_fly)) or 1
+    lg = glow(logo3d(size, yaw, 0.12 * (1 - p_fly), sweep), r=max(4, size // 18), a=0.6 * (1 - p_fly))
+    cx = W / 2 + (BUG_XY[0] + BUG.width * 0.28 - W / 2) * p_fly; cy = H * 0.44 + (BUG_XY[1] + BUG.height / 2 - H * 0.44) * p_fly
+    a = p_in * (1 - ease((lt - t_land) / 0.25))
+    if a > 0.01:
+        lg2 = lg.copy(); lg2.putalpha(lg.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(lg2, (int(cx - lg.width / 2), int(cy - lg.height / 2)))
+    return fr
+
+def with_a(im, a):
+    im2 = im.copy(); im2.putalpha(im.getchannel("A").point(lambda v: int(v * a))); return im2
+
+def make_intro():
+    src = os.path.join(SD, "src_intro.mp4"); out = os.path.join(SD, "studio_intro.mp4")
+    T_LOGO, T_LAND, T_ANCHOR = 4.6, 8.2, 8.45      # 3D logo over the wide crew shot; anchor close-up from 8.45 s
+    def gen():
+        for fi, fr in enumerate(frames(src)):
+            lt = fi / FPS
+            fr = fly_logo(fr, lt, T_LOGO, T_LAND)
+            if lt >= T_LAND - 0.05: fr.alpha_composite(BUG, BUG_XY)
+            if lt >= T_ANCHOR: fr.alpha_composite(with_a(AI_TAG, ease((lt - T_ANCHOR) / 0.4)))
+            if lt < 0.4: fr = Image.blend(Image.new("RGBA", fr.size, (0, 0, 0, 255)), fr, ease(lt / 0.4))
+            yield fr
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
+    au = mix(dur, [(load(os.path.join(A2, "intro.wav")), 0.0, 0.9), (load(os.path.join(A2, "bed.wav")), 9.5, 0.35),
+                   (load(os.path.join(A2, "sting.wav")), T_LOGO - 0.1, 0.55), (load(os.path.join(A2, "sting.wav")), T_ANCHOR - 0.15, 0.4)])
+    fade = np.ones(len(au)); n = int(0.6 * SR); fade[-n:] = np.linspace(1, 0.35, n); au *= fade[:, None]
+    encode(out, gen(), au)
+
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_r = np.sqrt(((_xx - W / 2) / (W * 0.36)) ** 2 + ((_yy - H * 0.47) / (H * 0.30)) ** 2)
+_g = np.zeros((H, W, 4), np.uint8); _g[..., 3] = (np.clip(1.3 - _r, 0, 1) ** 0.8 * 185).astype(np.uint8)
+SHADE = Image.fromarray(_g, "RGBA")
+
+def make_outro():
+    src = os.path.join(SD, "src_outro.mp4"); out = os.path.join(SD, "studio_outro.mp4")
+    T_WIDE = 7.0
+    full = brand.full(260)
+    def gen():
+        for fi, fr in enumerate(frames(src)):
+            lt = fi / FPS
+            if lt < 3.4: fr.alpha_composite(with_a(AI_TAG, 1 - ease((lt - 3.0) / 0.4)))
+            fr.alpha_composite(with_a(BUG, 1 - ease((lt - T_WIDE + 0.3) / 0.3)), BUG_XY)
+            if lt >= T_WIDE - 0.3:   # the 3D logo turns in over the wide studio, then the full VNN lockup below it
+                p = ease((lt - T_WIDE + 0.3) / 0.7)
+                yaw = (1 - ease((lt - T_WIDE + 0.3) / 1.6)) * 2 * math.pi
+                lg = glow(logo3d(int(300 + 60 * p), yaw, 0.1, (lt - T_WIDE) / 2.2 * 1.4 - 0.2), r=18, a=0.55)
+                q = ease((lt - T_WIDE - 1.1) / 0.5)   # one VNN on screen: the 3D block hands over to the lockup
+                fr.alpha_composite(with_a(lg, p * (1 - q)), (W // 2 - lg.width // 2, int(H * 0.40 - lg.height / 2)))
+                if q > 0: fr.alpha_composite(with_a(SHADE, q)); fr.alpha_composite(with_a(full, q), (W // 2 - full.width // 2, int(H * 0.40 - full.height / 2)))
+                ln = ease((lt - T_WIDE - 1.4) / 0.6)
+                if ln > 0:
+                    d = ImageDraw.Draw(fr); draw_text(d, W // 2, int(H * 0.40 + full.height / 2 + 80), "ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್", 46,
+                                                       fill=(255, 255, 255, int(255 * ln)), anchor="m")
+            yield fr
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
+    bed = load(os.path.join(A2, "bed.wav")); out_m = load(os.path.join(A2, "outro.wav"))
+    au = mix(dur, [(bed, 0.0, 0.32), (load(os.path.join(A2, "sting.wav")), T_WIDE - 0.35, 0.6), (out_m, max(0.0, dur - len(out_m) / SR + 0.0), 0.0)])
+    n = int(1.2 * SR); au[-n:] *= np.linspace(1, 0.0, n)[:, None]
+    encode(out, gen(), au)
+
+if __name__ == "__main__":
+    make_intro(); make_outro()

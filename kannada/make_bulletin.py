@@ -555,6 +555,7 @@ def main(cfg_path, out_mp4):
     sig_m = load(sig_p) if os.path.exists(sig_p) else None
     if sig_m is not None:   # end card: "A VIJAY MELPAL PRODUCTION" in big gold letters with signature music
         tl.append(("credit", t, len(sig_m) / SR, None)); t += tl[-1][2]
+    global CREDIT_T; CREDIT_T = tl[-1][1] if tl[-1][0] == "credit" else t   # studio outro goes in here (add_opener)
     total = t
     CLOSE_HIT = CLOSE[2] - 7.5 + 0.6 + 8 * 60 / 140  # outro music final impact (music2; +0.6 = CLOSE_SHIFT below)
     HITS = [HIT1, HIT2] + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
@@ -1146,6 +1147,7 @@ def main(cfg_path, out_mp4):
     except Exception as e: print("special short skipped:", e, flush=True)
     print("done", out_mp4, f"{total:.1f}s", "voice:", engine)
 
+CREDIT_T = None
 def add_opener(out_mp4, work):
     """If opener/opener.mp4 exists (AI presenter: "ನಮಸ್ಕಾರ, ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ…"), put it in front of the bulletin.
     The clip is re-encoded to the bulletin's exact format, with an "AI ನಿರೂಪಕ" label, then joined without re-encoding the bulletin."""
@@ -1180,8 +1182,29 @@ def add_opener(out_mp4, work):
         if cut > 0:
             body = out_mp4 + ".cut.mp4"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-c", "copy", "-movflags", "+faststart", body], check=True)
-        open(lst, "w").write(f"file '{os.path.abspath(oe)}'\nfile '{os.path.abspath(body)}'\n")
+        parts = [oe, body]
+        # Vijay, 1 Dec 2026: Canva studio films with the same anchor – studio intro before the greeting,
+        # studio outro after the last story, before the "A VIJAY MELPAL PRODUCTION" card (studio_brand.py)
+        si, so = (os.path.join(HERE, "studio", n) for n in ("studio_intro.mp4", "studio_outro.mp4"))
+        if os.path.exists(si): parts.insert(0, si)
+        if os.path.exists(so) and CREDIT_T:
+            try:
+                ct = CREDIT_T - cut; k = math.floor(ct / 2.0) * 2.0      # keyframes every 2 s (g50 @ 25 fps)
+                enc = ["-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
+                       "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                       "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart"]
+                head, mid, tail = (out_mp4 + x for x in (".h.mp4", ".m.mp4", ".t.mp4"))
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", body, "-t", f"{k:.3f}", "-c", "copy", "-movflags", "+faststart", head], check=True)
+                if ct - k > 0.04:
+                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{k:.3f}", "-i", body, "-t", f"{ct - k:.3f}", *enc, mid], check=True)
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ct:.3f}", "-i", body, *enc, tail], check=True)
+                parts = parts[:-1] + [head] + ([mid] if os.path.exists(mid) else []) + [so, tail]
+                print("studio outro inserted at", round(ct, 2), flush=True)
+            except Exception as e: print("studio outro skipped:", e, flush=True)
+        open(lst, "w").write("".join(f"file '{os.path.abspath(x)}'\n" for x in parts))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", joined], check=True)
+        for x in (out_mp4 + ".h.mp4", out_mp4 + ".m.mp4", out_mp4 + ".t.mp4"):
+            if os.path.exists(x): os.remove(x)
         os.replace(joined, out_mp4)
         if body != out_mp4 and os.path.exists(body): os.remove(body)
         print("opener added:", os.path.basename(op), flush=True)
