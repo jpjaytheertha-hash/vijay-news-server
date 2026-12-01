@@ -323,10 +323,18 @@ def _end_fade(mix, total, sr, fin=0.03, fout=0.35):
     mix[e:] = 0
 
 CREDIT_SIG_GAIN =float(os.environ.get("VN_CREDIT_SIG", "1.35"))   # audio2/signature.wav (was 1.0)
-CREDIT_BED_GAIN = float(os.environ.get("VN_CREDIT_BED", "0.30"))   # audio2/bed.wav under the card
+CREDIT_BED_GAIN = float(os.environ.get("VN_CREDIT_BED", "0.0"))   # audio2/bed.wav under the card (0.30 until 1 Dec 2026: the new card music stands alone, the bed is in another key)
 
 def build_credit():
-    """returns credit_frame(lt, ln) -> RGBA frame of the gold 'A VIJAY MELPAL PRODUCTION' end card"""
+    """returns credit_frame(lt, ln) -> RGBA frame of the gold 'A VIJAY MELPAL PRODUCTION' end card.
+    Vijay, 1 Dec 2026 09:17: new CREST card (credit_crest.py – gold 3D VM medallion, brand-red velvet, Cinzel 3D gold)
+    with its own new music (audio2/signature.wav). VN_CREDIT_OLD=1 = the previous flat gold card below."""
+    if not os.environ.get("VN_CREDIT_OLD"):
+        try:
+            import credit_crest
+            return credit_crest.build_credit_crest()
+        except Exception as e:   # never let the end card stop a render: fall back to the previous card
+            print(f"::warning::CREST end card unavailable ({e}) – using the previous gold card")
     def gold_text(txt, fnt, spacing=0):
         """text filled with a vertical gold gradient, soft glow behind"""
         f = font(fnt[0], fnt[1]); w = int(sum(f.getlength(c) for c in txt) + spacing * (len(txt) - 1)) + 40

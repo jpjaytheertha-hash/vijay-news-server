@@ -315,7 +315,8 @@ run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", la, "-c"
 
 # channel music (rule 2c, brand BGM): bed 0.22 throughout, intro 0.55 at the start, outro 0.8 ending where the
 # gold card starts, voice x1.3, -14 LUFS; then the official gold "A VIJAY MELPAL PRODUCTION" card (7.5 s, with its own
-# signature music) taken unchanged from the published AI promo, which was made with make_bulletin.build_credit().
+# signature music) from make_bulletin.build_credit() – since 1 Dec 2026 the CREST card (credit_crest.py) with its own
+# new music (audio2/signature.wav, alone: CREDIT_BED_GAIN 0) – Vijay 1 Dec 09:17 "Use the 2nd one".
 A2 = os.path.join(EN, "audio2")
 outro_at = max(0, t_total - 7.5)
 STINGS = [starts[k] for k in ("s07", "s13", "s16") if k in starts]   # sting 0.5 before each section change (rule 2c)
