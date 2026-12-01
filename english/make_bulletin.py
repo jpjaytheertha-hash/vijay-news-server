@@ -647,7 +647,7 @@ def main(cfg_path, out_mp4):
                     if img:
                         if img.startswith("https://"):
                             ext = ".mp4" if ".mp4" in img.split("?")[0] else ".jpg"
-                            dest = os.path.join(cdir, "broll", "shot_" + _h.md5(img.split("?")[0].encode()).hexdigest()[:12] + ext)
+                            dest = os.path.join(cdir, "broll", "shot_" + _h.md5((img if "?image=" in img else img.split("?")[0]).encode()).hexdigest()[:12] + ext)
                             if not os.path.exists(dest):
                                 r = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", dest + ".part", img])
                                 if r.returncode == 0 and os.path.exists(dest + ".part") and os.path.getsize(dest + ".part") > 5000: os.replace(dest + ".part", dest)
