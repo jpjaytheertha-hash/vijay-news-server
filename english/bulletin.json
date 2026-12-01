@@ -10,18 +10,18 @@
    "tag": "BREAKING",
    "section": "Breaking News",
    "place": "New Delhi, Delhi",
-   "headline": "Lok Sabha votes today on women's quota and seat expansion",
-   "headline_spoken": "The Lok Sabha votes today on the bills that tie women's reservation to a bigger, redrawn Parliament.",
+   "headline": "Lok Sabha to vote this evening on women's quota bills",
+   "headline_spoken": "The Lok Sabha votes this evening on the bills that tie women's reservation to a bigger, redrawn Parliament.",
    "stat": "850",
    "stat_label": "Proposed max Lok Sabha seats",
    "icon": "globe",
    "facts": [
-    "Voting in the Lok Sabha is set for 4 pm today",
-    "The House sat well past midnight debating the bills",
+    "The House debated the three bills for about 13 hours",
+    "Amit Shah says the quota will come within this term",
     "Every state's seat count would rise by a uniform 50%"
    ],
-   "body": "The Lok Sabha will vote today on bills that link one-third reservation for women to a fresh redrawing of constituencies. The vote is set for four in the afternoon, after members debated late into last night. The Constitution amendment would raise the maximum strength of the Lok Sabha to eight hundred and fifty. Home Minister Amit Shah said the bill is constitutional and the delimitation body will be independent. Congress leader Gaurav Gogoi questioned redrawing seats before the census is complete. The amendment needs a two-thirds majority of members present and voting.",
-   "sources_checked": "The Tribune https://www.tribuneindia.com/news/india/parliament-special-session-govt-opposition-spar-over-delimitation-rahul-takes-swipe-at-dmk-ncp-sp/ ; ANI https://aninews.in/news/national/general-news/lok-sabha-allots-16-hours-for-discussion-on-delimitation-bill-voting-scheduled-for-tuesday-4-pm20261130103340/ ; India TV https://www.indiatvnews.com/news/india/lok-sabha-allots-16-hours-for-delimitation-bill-discussion-voting-scheduled-for-tuesday-at-4-pm-2026-11-30-1060716 ; Indian Republic (midnight sitting) https://www.indianrepublic.in/2026/12/lok-sabha-delimitation-bills-midnight-debate-vote-132nd-amendment.html ; delimitation.in bill tracker https://delimitation.in/bills/132nd-amendment/",
+   "body": "The Lok Sabha will vote this evening on bills that link one-third reservation for women to a fresh redrawing of constituencies. The House resumed the debate today after sitting late into last night, with about thirteen hours of discussion so far. The Constitution amendment would raise the maximum strength of the Lok Sabha from five hundred and fifty to eight hundred and fifty. Home Minister Amit Shah told the House that women's reservation will come into force within the present government's term. Congress leader Gaurav Gogoi questioned redrawing seats before the census is complete. The amendment needs a two-thirds majority of members present and voting.",
+   "sources_checked": "The Tribune https://www.tribuneindia.com/news/india/parliament-special-session-govt-opposition-spar-over-delimitation-rahul-takes-swipe-at-dmk-ncp-sp/ ; ANI https://aninews.in/news/national/general-news/lok-sabha-allots-16-hours-for-discussion-on-delimitation-bill-voting-scheduled-for-tuesday-4-pm20261130103340/ ; India TV https://www.indiatvnews.com/news/india/lok-sabha-allots-16-hours-for-delimitation-bill-discussion-voting-scheduled-for-tuesday-at-4-pm-2026-11-30-1060716 ; Indian Republic (midnight sitting) https://www.indianrepublic.in/2026/12/lok-sabha-delimitation-bills-midnight-debate-vote-132nd-amendment.html ; delimitation.in bill tracker https://delimitation.in/bills/132nd-amendment/ ; News On AIR 1 Dec 4:07 pm https://newsonair.gov.in/lok-sabha-resumes-discussion-on-three-key-bills-voting-to-take-place-this-evening/ ; Amit Shah (X) 1 Dec posts 2127716102272884898, 2127716925509980627 ; Sansad TV (X) 2127718460591611974",
    "image_query": "indian parliament building new delhi",
    "image_queries": [
     "indian parliament building new delhi",
@@ -37,9 +37,10 @@
      "line": "The Lok Sabha will vote"
     },
     {
-     "image": "https://pbs.twimg.com/media/HYZF9TaaEAAeN_E?format=jpg&name=large",
+     "image": "https://pbs.twimg.com/media/HYcsaq5bIAAV-GP?format=jpg&name=large",
      "credit": "Sansad TV (X)",
-     "line": "The vote is set for"
+     "line": "The House resumed the debate",
+     "textimg": true
     },
     {
      "line": "The Constitution amendment would raise",
@@ -47,11 +48,12 @@
      "credit": "Narendra Modi (X)"
     },
     {
-     "image": "https://video.twimg.com/amplify_video/2127303470596472832/vid/avc1/1920x1080/uxR5lCvWNSqXHrMK.mp4",
-     "credit": "Sansad TV (X) • File video",
+     "line": "Home Minister Amit Shah told",
+     "image": "https://video.twimg.com/amplify_video/2127715721878851584/vid/avc1/1920x1080/l9Inz76keCEdsXi3.mp4",
+     "credit": "Amit Shah (X)",
      "textimg": true,
-     "start": 1.0,
-     "line": "Home Minister Amit Shah said"
+     "start": 10,
+     "dur": 14
     },
     {
      "line": "Congress leader Gaurav Gogoi questioned",
@@ -1052,6 +1054,77 @@
    "tag": "BUSINESS",
    "section": "Business News",
    "place": "New Delhi, India",
+   "headline": "India-US trade deal at an advanced stage, says MEA",
+   "headline_spoken": "India says its trade agreement with the United States is now at an advanced stage, as talks continue in New Delhi.",
+   "stat": "25%",
+   "stat_label": "Proposed US tariff on Indian goods",
+   "icon": "globe",
+   "facts": [
+    "A US trade team is holding talks in New Delhi this week",
+    "The US has proposed tariffs of up to 25% on Indian goods",
+    "The rate could fall to 17% if a trade deal is signed"
+   ],
+   "sources_checked": "News On AIR https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-at-advanced-stage/ ; The Tribune (ANI) https://www.tribuneindia.com/news/bilateral-agreement/india-us-bilateral-trade-agreement-reaches-advanced-stage-as-talks-continue-in-delhi-mea ; The Hans India https://www.thehansindia.com/news/cities/new-delhi/india-us-trade-agreement-at-advanced-stage-talks-ongoing-mea-1147506 ; MEAIndia (X) briefing 2127689569139323128",
+   "no_official": "MEAIndia (X) posted today's briefing only as a live-stream replay (no downloadable clip); CommerceGoI and PiyushGoyal (X) checked – no trade-talk picture today, so file video/photo of Piyush Goyal used",
+   "body": "India and the United States are close to a trade agreement, the government says. External Affairs Ministry spokesperson Randhir Jaiswal said the deal is at an advanced stage and both sides want a balanced agreement. An Assistant United States Trade Representative is in New Delhi, and talks are expected to continue over the next two to three days. Commerce Minister Piyush Goyal said last week that the deal was close to being finalised. The talks matter because Washington has proposed tariffs of up to twenty five percent on Indian goods. That rate could come down to seventeen percent if the two countries sign the agreement.",
+   "image_query": "indian port shipping containers cranes",
+   "image_queries": [
+    "indian port shipping containers cranes",
+    "container ship cargo port india"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "India and the United States",
+     "image": "https://video.twimg.com/amplify_video/2123438097870606337/vid/avc1/1920x1080/z8KwKJ7Fvw4Pmbwo.mp4",
+     "credit": "Piyush Goyal (X) • File video",
+     "textimg": true,
+     "start": 2,
+     "dur": 8
+    },
+    {
+     "line": "External Affairs Ministry spokesperson Randhir",
+     "query": "indian port shipping containers cranes",
+     "need": [
+      "container",
+      "port"
+     ]
+    },
+    {
+     "line": "An Assistant United States Trade",
+     "image": "https://pbs.twimg.com/media/HYYiPI8bIAE6Uxn?format=jpg&name=large",
+     "credit": "Piyush Goyal (X) • File photo"
+    },
+    {
+     "line": "Commerce Minister Piyush Goyal said",
+     "image": "https://video.twimg.com/amplify_video/2123438097870606337/vid/avc1/1920x1080/z8KwKJ7Fvw4Pmbwo.mp4",
+     "credit": "Piyush Goyal (X) • File video",
+     "textimg": true,
+     "start": 30,
+     "dur": 8
+    },
+    {
+     "line": "The talks matter because Washington",
+     "query": "container ship cargo port loading",
+     "need": [
+      "container",
+      "ship"
+     ]
+    },
+    {
+     "line": "That rate could come down",
+     "query": "indian factory export goods workers",
+     "need": [
+      "factory",
+      "workers"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "BUSINESS",
+   "section": "Business News",
+   "place": "New Delhi, India",
    "headline": "GST collections jump 27 percent to 2.17 lakh crore",
    "headline_spoken": "India's gross G S T collections jumped twenty seven percent in November, to about two point one seven lakh crore rupees.",
    "stat": "27.2%",
@@ -1845,6 +1918,66 @@
     }
    ],
    "no_official": "Isar Aerospace press page used on 4 lines; no picture of the minister at the event on X or the press page."
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "National News",
+   "place": "Bengaluru, Karnataka",
+   "headline": "India maps its research strengths in Critical Tech Atlas",
+   "headline_spoken": "India has released its first Critical Tech Atlas, a map of where the country stands in twelve key technologies.",
+   "stat": "12",
+   "stat_label": "Critical technology domains mapped",
+   "icon": "pin",
+   "facts": [
+    "The atlas covers 12 domains and 31 sub-technologies",
+    "It draws on nearly 2 million research papers since 2003",
+    "About 1.4 lakh patent inventions were also studied"
+   ],
+   "sources_checked": "Office of the Principal Scientific Adviser (X) @PrinSciAdvOff post 2127662991227453631, 1 Dec ; News On AIR https://newsonair.gov.in/principal-scientific-adviser-unveils-first-edition-of-critical-tech-atlas-2026/",
+   "body": "India now has a map showing where its science is strong and where it lags. The Office of the Principal Scientific Adviser released the first Critical Tech Atlas at the Indian Institute of Science in Bengaluru. The atlas studies twelve technology areas and thirty one sub-technologies, from artificial intelligence and quantum computing to semiconductors and space. It draws on nearly two million research papers and about one point four lakh patent inventions from two thousand and three to twenty twenty four. Principal Scientific Adviser Ajay Kumar Sood said India must turn more of its research into products that industry can use. For students, the atlas shows which fields the country needs most, and it will be updated regularly.",
+   "image_query": "indian scientists research laboratory",
+   "image_queries": [
+    "indian scientists research laboratory",
+    "indian students university lecture hall"
+   ],
+   "place_query": "Bangalore city skyline",
+   "shots": [
+    {
+     "line": "India now has a map",
+     "image": "https://pbs.twimg.com/media/HYby_SWbEAA4swm?format=jpg&name=large",
+     "credit": "Office of the Principal Scientific Adviser (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Office of the Principal",
+     "image": "https://pbs.twimg.com/media/HYby9o_awAAeXhz?format=jpg&name=large",
+     "credit": "Office of the Principal Scientific Adviser (X)"
+    },
+    {
+     "line": "The atlas studies twelve technology",
+     "image": "https://pbs.twimg.com/media/HYcPbK4aEAEk3Fh?format=jpg&name=large",
+     "credit": "Office of the Principal Scientific Adviser (X)"
+    },
+    {
+     "line": "It draws on nearly two",
+     "query": "indian scientists research laboratory microscope",
+     "need": [
+      "laboratory",
+      "scientist"
+     ]
+    },
+    {
+     "line": "Principal Scientific Adviser Ajay Kumar",
+     "image": "https://pbs.twimg.com/media/HYby-g8bsAA09ZW?format=jpg&name=large",
+     "credit": "Office of the Principal Scientific Adviser (X)"
+    },
+    {
+     "line": "For students, the atlas shows",
+     "image": "https://pbs.twimg.com/media/HYby_SWbEAA4swm?format=jpg&name=large",
+     "credit": "Office of the Principal Scientific Adviser (X)",
+     "textimg": true
+    }
+   ]
   },
   {
    "tag": "SCIENCE",
