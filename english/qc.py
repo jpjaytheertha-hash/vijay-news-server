@@ -115,6 +115,16 @@ for i, s in enumerate(stories, 1):
             F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")
 
+# Vijay, 1 Dec 09:00: "Make sure for each news you stick to the rule of using real actual videos and images. For videos n
+# images Check official portals, X handles, etc." The 07:30 cloud update could not reach X and wrote "Chrome/X not
+# reachable" as no_official on 19 stories – that is an excuse, not a check. A no_official note must name the official
+# accounts/portals actually checked; an access excuse FAILS the edition (the last good bulletin stays on air).
+import re as _re_ex
+for i, s in enumerate(stories, 1):
+    n_ = str(s.get("no_official") or "")
+    if n_ and _re_ex.search(r"(?i)not reachable|cloud run|no device|blocked|could not (open|reach|access)|unavailable|no access", n_):
+        F(f"story {i}: no_official is an access excuse, not a check of official sources – open X/official portals and use real pictures: {n_[:90]}")
+
 # Vijay, 1 Dec 08:03: "the images for cricket news were all generic and didn't sync, please use relevant images from
 # the official handles from X or official websites. Example Bcci, Ranji trophy portals etc. Use real images. Add this as
 # a rule strictly." -> every line of a SPORTS story carries an official photo/video of THAT match/player (BCCI, BCCI

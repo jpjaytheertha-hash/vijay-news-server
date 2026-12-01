@@ -4,6 +4,8 @@
 >
 > **NAMED INSTITUTION = ITS OFFICIAL FOOTAGE (Vijay, 30 Nov 15:44):** Supreme Court, Parliament, Lok Sabha, Rajya Sabha, Rashtrapati Bhavan, ISRO come automatically from `institutions.json`; for any other institution a story names (RBI, Election Commission, a High Court, a state assembly, an airport…) find its own official video/photo on X and either put it in the shot or add it to `institutions.json` after checking its frames.
 >
+> **EVERY STORY = OFFICIAL PICTURES (Vijay, 1 Dec 09:00, strict):** check official X handles and official websites/newsrooms for every person/body/company in each story; `no_official` must list the accounts checked. If Chrome/X is not reachable in this run, DO NOT push a stock edition – send Vijay a notification and stop.
+>
 > **SPORTS = REAL MATCH PICTURES ON EVERY LINE (Vijay, 1 Dec 08:03, strict):** search X `from:BCCI OR from:BCCIdomestic OR from:ICC OR from:IPL <team/player> since:<yesterday> filter:videos` (and the federation/organiser for other sports); take each clip's mp4, watch it, set `start` to the moment the line describes (wicket, shot, celebration, handshake). No stock on sports stories – QC fails it.
 >
 > **EVERY 3 HOURS:** keep current stories, update overtaken ones, drop >24 h old, add 2–3 NEW stories (CHANNEL_RULES 4b).

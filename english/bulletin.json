@@ -37,11 +37,8 @@
      "line": "The Lok Sabha will vote"
     },
     {
-     "query": "indian parliament building new delhi",
-     "need": [
-      "parliament",
-      "india"
-     ],
+     "image": "https://pbs.twimg.com/media/HYZF9TaaEAAeN_E?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
      "line": "The vote is set for"
     },
     {
@@ -68,11 +65,8 @@
      "line": "Congress leader Gaurav Gogoi questioned"
     },
     {
-     "query": "indian women voters ink finger",
-     "need": [
-      "women",
-      "vote"
-     ],
+     "image": "https://pbs.twimg.com/media/HYX-s26aYAACk7t?format=jpg&name=large",
+     "credit": "Sansad TV (X)",
      "line": "The amendment needs a two-thirds"
     }
    ]
@@ -149,7 +143,7 @@
      "line": "The bench also flagged the"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Supreme Court shown from the official institution library (MIB / Sansad TV)."
+   "no_official": "Supreme Court lines get the Supreme Court's official footage (institutions.json); SC, RBI and I4C/Cyberdost posted no pictures of this order."
   },
   {
    "tag": "NATIONAL",
@@ -175,11 +169,9 @@
    "place_query": "India Gate Delhi",
    "shots": [
     {
-     "query": "indian doctor hospital patient consultation",
-     "need": [
-      "doctor",
-      "hospital"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2126574241965633536/vid/avc1/1080x1920/zL8lpqAGPuoe68IX.mp4",
+     "start": 3,
+     "credit": "NACO India (X)",
      "line": "India marks World AIDS Day"
     },
     {
@@ -191,11 +183,9 @@
      "line": "Union Minister of State for"
     },
     {
-     "query": "indian health workers clinic meeting",
-     "need": [
-      "health",
-      "clinic"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2126574241965633536/vid/avc1/1080x1920/zL8lpqAGPuoe68IX.mp4",
+     "start": 12,
+     "credit": "NACO India (X)",
      "line": "It is organised by the"
     },
     {
@@ -223,7 +213,7 @@
      "line": "The health ministry said several"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; PIB_India, MoHFW_INDIA and NACO_India posts for today not reachable; stock used."
+   "no_official": "Health ministry / NACO posted only Hindi-text posters for the day; NACO awareness video used on two lines."
   },
   {
    "tag": "NATIONAL",
@@ -420,7 +410,7 @@
      "line": "Polls for the Kolkata Municipal"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Supreme Court from the official institution library; Calcutta High Court and SEC West Bengal handles not reachable."
+   "no_official": "Supreme Court lines get the Supreme Court's official footage (institutions.json); SC, Calcutta High Court and the West Bengal SEC posted no pictures of this order."
   },
   {
    "tag": "NATIONAL",
@@ -454,11 +444,9 @@
      "line": "Delhi has just ended its"
     },
     {
-     "query": "air quality monitor pollution city",
-     "need": [
-      "pollution",
-      "air"
-     ],
+     "image": "https://pbs.twimg.com/media/HYX2mEIakAEswej?format=jpg&name=large",
+     "credit": "CPCB (X)",
+     "textimg": true,
      "line": "Data from the Central Pollution"
     },
     {
@@ -494,7 +482,7 @@
      "line": "Doctors advise masks and less"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; CPCB and IMD posts not reachable; stock used."
+   "no_official": "CPCB AQI bulletin used; Delhi government and CAQM posted no pictures of the November figure."
   },
   {
    "tag": "NATIONAL",
@@ -525,35 +513,26 @@
      "credit": "CM Madhya Pradesh (X)"
     },
     {
-     "query": "indian school children uniform classroom",
-     "need": [
-      "school",
-      "children"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2127440510327619584/vid/avc1/1920x1080/lhFh57Ngu9QWaSqe.mp4",
+     "start": 70,
+     "credit": "CM Madhya Pradesh (X)",
      "line": "He made the announcement at"
     },
     {
-     "query": "indian rupee notes counting cash",
-     "need": [
-      "rupee",
-      "money"
-     ],
+     "image": "https://pbs.twimg.com/media/HYYa73NbgAAakC2?format=jpg&name=large",
+     "credit": "Dr Mohan Yadav (X)",
      "line": "The state also transferred three"
     },
     {
-     "query": "indian school children uniform classroom",
-     "need": [
-      "school",
-      "children"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2127440510327619584/vid/avc1/1920x1080/lhFh57Ngu9QWaSqe.mp4",
+     "start": 100,
+     "credit": "CM Madhya Pradesh (X)",
      "line": "About fifty-three lakh students in"
     },
     {
-     "query": "indian girls students school walking",
-     "need": [
-      "girls",
-      "students"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2127440510327619584/vid/avc1/1920x1080/lhFh57Ngu9QWaSqe.mp4",
+     "start": 10,
+     "credit": "CM Madhya Pradesh (X)",
      "line": "More than nineteen lakh girls"
     },
     {
@@ -590,27 +569,20 @@
    "place_query": "",
    "shots": [
     {
-     "query": "navy warship sea strait patrol",
-     "need": [
-      "warship",
-      "sea"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2127224095620112384/vid/avc1/1920x1080/nIhwpt7apfNpBaro.mp4",
+     "start": 0,
+     "credit": "US CENTCOM (X)",
      "line": "The United States military says"
     },
     {
-     "query": "navy warship sea strait patrol",
-     "need": [
-      "warship",
-      "sea"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2127224095620112384/vid/avc1/1920x1080/nIhwpt7apfNpBaro.mp4",
+     "start": 3,
+     "credit": "US CENTCOM (X)",
      "line": "United States Central Command said"
     },
     {
-     "query": "military fighter jet flying sky",
-     "need": [
-      "fighter",
-      "jet"
-     ],
+     "image": "https://pbs.twimg.com/media/HYUh-lqXwAAHqj4?format=jpg&name=large",
+     "credit": "US CENTCOM (X) • File photo",
      "line": "A military aircraft then struck"
     },
     {
@@ -638,7 +610,7 @@
      "line": "Iran's Foreign Minister Abbas Araghchi"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; US CENTCOM and Iran foreign ministry posts not reachable; stock used."
+   "no_official": "CENTCOM strike video + file photo used; White House and Iran's foreign ministry posted no pictures for the other lines."
   },
   {
    "tag": "INTERNATIONAL",
@@ -704,7 +676,7 @@
      "line": "It is his seventh trip"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; KCNA / Chinese foreign ministry posts not reachable; stock used."
+   "no_official": "North Korea's KCNA is not on X; China's MFA and South Korea's NIS posted no pictures of the train."
   },
   {
    "tag": "INTERNATIONAL",
@@ -785,11 +757,8 @@
    "place_query": "",
    "shots": [
     {
-     "query": "united nations headquarters building new york",
-     "need": [
-      "united nations",
-      "building"
-     ],
+     "image": "https://pbs.twimg.com/media/HYJgeXIWkAAshQr?format=jpg&name=large",
+     "credit": "United Nations (X) • File photo",
      "line": "Nickolay Mladenov, the Board of"
     },
     {
@@ -833,7 +802,7 @@
      "line": "Mladenov, former British Prime Minister"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; UN, Board of Peace and US mission posts not reachable; stock used."
+   "no_official": "UN HQ photo used; UN, Board of Peace and Israeli government posted no pictures of the briefing."
   },
   {
    "tag": "INTERNATIONAL",
@@ -899,7 +868,7 @@
      "line": "Moscow denies involvement and says"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Estonian government and police posts not reachable; stock used."
+   "no_official": "Estonian government, PM Kristen Michal and police posted no pictures of the border closure on X."
   },
   {
    "tag": "INTERNATIONAL",
@@ -973,7 +942,7 @@
      "line": "Helicopters were set to join"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Korea Forest Service and Gangwon fire posts not reachable; stock used."
+   "no_official": "Korea Forest Service / Gangwon province have no English X media of the fire."
   },
   {
    "tag": "INTERNATIONAL",
@@ -1007,11 +976,8 @@
      "line": "Democrats in the United States"
     },
     {
-     "query": "us capitol building senate washington",
-     "need": [
-      "capitol",
-      "senate"
-     ],
+     "image": "https://pbs.twimg.com/media/HYJ-_GxWkAA-Ptn?format=jpg&name=large",
+     "credit": "Chuck Schumer (X) • File photo",
      "line": "Longtime leader Chuck Schumer faces"
     },
     {
@@ -1047,7 +1013,7 @@
      "line": "Many others have kept their"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; US Senate and senators' posts not reachable; stock used."
+   "no_official": "Schumer's own photo used; Van Hollen's only recent video is from 2025 with unrelated subtitles; no pictures of the closed-door vote."
   },
   {
    "tag": "BUSINESS",
@@ -1121,7 +1087,7 @@
      "line": "For the first seven months"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Ministry of Commerce/DPIIT and PIB posts not reachable; stock used."
+   "no_official": "Commerce ministry / PIB posted only the text release."
   },
   {
    "tag": "BUSINESS",
@@ -1187,7 +1153,7 @@
      "line": "Net tax revenue reached thirteen"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Finance Ministry and CGA posts not reachable; stock used."
+   "no_official": "Finance ministry / CGA posted only the text release."
   },
   {
    "tag": "BUSINESS",
@@ -1213,11 +1179,8 @@
    "place_query": "New York city skyline",
    "shots": [
     {
-     "query": "new york stock exchange wall street",
-     "need": [
-      "stock exchange",
-      "wall street"
-     ],
+     "image": "https://pbs.twimg.com/media/HYJRtFEXEAAX2vt?format=jpg&name=large",
+     "credit": "NYSE (X)",
      "line": "Wall Street closed higher last"
     },
     {
@@ -1245,15 +1208,11 @@
      "line": "Chip and artificial intelligence stocks"
     },
     {
-     "query": "wall street sign new york",
-     "need": [
-      "wall street",
-      "new york"
-     ],
+     "image": "https://pbs.twimg.com/media/HYZnNolXsAA9nG2?format=jpg&name=large",
+     "credit": "NYSE (X)",
      "line": "Investors now await American jobs"
     }
-   ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; NYSE and Nasdaq posts not reachable; stock used."
+   ]
   },
   {
    "tag": "SPORTS",
@@ -1425,8 +1384,7 @@
      "start": 23,
      "credit": "BCCI Domestic (X)"
     }
-   ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; BCCI Domestic posts not reachable; stock used."
+   ]
   },
   {
    "tag": "CINEMA",
@@ -1452,27 +1410,20 @@
    "place_query": "",
    "shots": [
     {
-     "query": "cinema audience watching movie theatre",
-     "need": [
-      "cinema",
-      "audience"
-     ],
+     "image": "https://pbs.twimg.com/media/HYTqbewXUAADTdw?format=jpg&name=large",
+     "credit": "The Hunger Games (X)",
      "line": "The latest Hunger Games film"
     },
     {
-     "query": "movie theatre screen projector seats",
-     "need": [
-      "theatre",
-      "screen"
-     ],
+     "image": "https://pbs.twimg.com/media/HYZctM2acAA9rn-?format=jpg&name=large",
+     "credit": "The Hunger Games (X)",
+     "textimg": true,
      "line": "The Hunger Games: Sunrise on"
     },
     {
-     "query": "box office cinema tickets queue",
-     "need": [
-      "cinema",
-      "tickets"
-     ],
+     "image": "https://pbs.twimg.com/media/HYUW4q3XAAALEZU?format=jpg&name=large",
+     "credit": "The Hunger Games (X)",
+     "textimg": true,
      "line": "That takes its worldwide total"
     },
     {
@@ -1500,7 +1451,7 @@
      "line": "The strong holiday gives cinemas"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Lionsgate and The Hunger Games posts not reachable; stock used."
+   "no_official": "Lionsgate / Hunger Games posters and premiere used; Disney and Universal lines kept on cinema visuals."
   },
   {
    "tag": "CINEMA",
@@ -1574,7 +1525,7 @@
      "line": "The Gothams are often seen"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; The Gotham Film & Media Institute posts not reachable; stock used."
+   "no_official": "The Gotham posted no nomination pictures on X."
   },
   {
    "tag": "TECH",
@@ -1600,19 +1551,14 @@
    "place_query": "",
    "shots": [
     {
-     "query": "office worker laptop document typing",
-     "need": [
-      "laptop",
-      "office"
-     ],
+     "image": "https://pbs.twimg.com/media/HYZY22AWYAAXhS1?format=jpg&name=large",
+     "credit": "AWS (X)",
+     "textimg": true,
      "line": "Amazon Web Services has launched"
     },
     {
-     "query": "tech conference stage presentation audience",
-     "need": [
-      "conference",
-      "stage"
-     ],
+     "image": "https://pbs.twimg.com/media/HYa_qoyWcAA0Dzw?format=jpg&name=large",
+     "credit": "AWS (X)",
      "line": "At its annual re:Invent conference"
     },
     {
@@ -1640,7 +1586,7 @@
      "line": "The apps come within the"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; AWS and Amazon newsroom posts not reachable; stock used."
+   "no_official": "AWS launch card and re:Invent stage used; no product screenshots of Quick Docs posted yet."
   },
   {
    "tag": "TECH",
@@ -1666,11 +1612,8 @@
    "place_query": "Mumbai Marine Drive",
    "shots": [
     {
-     "query": "family watching television living room",
-     "need": [
-      "family",
-      "television"
-     ],
+     "image": "https://about.fb.com/wp-content/uploads/2025/12/03_IGTV.jpg",
+     "credit": "Meta Newsroom (official website) • File photo",
      "line": "Meta is taking Instagram to"
     },
     {
@@ -1690,19 +1633,13 @@
      "line": "The app will work on"
     },
     {
-     "query": "person scrolling short videos smartphone",
-     "need": [
-      "smartphone",
-      "videos"
-     ],
+     "image": "https://about.fb.com/wp-content/uploads/2025/12/02_IGTV.jpg",
+     "credit": "Meta Newsroom (official website) • File photo",
      "line": "Viewers can browse Reels sorted"
     },
     {
-     "query": "indian family watching television together",
-     "need": [
-      "family",
-      "television"
-     ],
+     "image": "https://about.fb.com/wp-content/uploads/2025/12/01_IGTV.jpg",
+     "credit": "Meta Newsroom (official website) • File photo",
      "line": "Up to five accounts can"
     },
     {
@@ -1714,7 +1651,7 @@
      "line": "The company says the app"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Instagram and Meta India posts not reachable; stock used."
+   "no_official": "Meta newsroom app screens used; no pictures of the House of Instagram event posted by Instagram/Meta."
   },
   {
    "tag": "TECH",
@@ -1780,7 +1717,7 @@
      "line": "Astrobase is aiming for its"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Astrobase and Peak XV posts not reachable; stock used."
+   "no_official": "Astrobase has no official X media; only reposts by others."
   },
   {
    "tag": "TECH",
@@ -1846,7 +1783,7 @@
      "line": "German research and space minister"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Isar Aerospace posts not reachable; stock used."
+   "no_official": "Isar Aerospace's own handle posted nothing on X; website press page did not load; only reposts by others."
   },
   {
    "tag": "SCIENCE",
@@ -2051,7 +1988,7 @@
      "line": "Anyone who is struggling is"
     }
    ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Kerala Police posts not reachable; stock used, the young man is never shown."
+   "no_official": "Kerala Police did not post the video on its X handle; the circulating clip is from private accounts."
   }
  ]
 }
