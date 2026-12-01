@@ -885,7 +885,7 @@ def main(cfg_path, out_mp4):
                            "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", "44100", "-ac", "2", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
     nframes = int(total * FPS)
-    seg_i = 0
+    seg_i = 0; _held = None
     for fi in range(nframes):
         t = fi / FPS
         while seg_i < len(tl) - 1 and t >= tl[seg_i][1] + tl[seg_i][2]: seg_i += 1
@@ -985,6 +985,10 @@ def main(cfg_path, out_mp4):
 
         elif kind == "sting":
             fr = base(t); s = stories[data]
+            # Vijay, 1 Dec 17:28 "the slide comes at the left side of screen and disappears in no time … just before a
+            # descriptive news": the red card swept in over an EMPTY navy background (first frame = navy only). It now
+            # sweeps in over the last frame of whatever was on screen before (story picture / rundown), so no navy flashes.
+            if lt < 0.45 and _held is not None: fr = _held.copy()
             if lt >= ln - 0.5 and data in brolls and FULLB:   # Vijay, 1 Dec 08:33: no empty navy "slide" between the red card and the story
                 _b0 = brolls[data].at(0)
                 if _b0 is not None:
@@ -1135,6 +1139,7 @@ def main(cfg_path, out_mp4):
             draw_text(d2, W // 2, by0 + 62 * pulse, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 44, fill=(255, 255, 255, int(255 * b)), anchor="m")
             fr.alpha_composite(fr2)
 
+        if kind != "sting": _held = fr   # last frame before a red card (no punch shake), for its entrance
         k = max([math.exp(-(t - h) * 9) for h in HITS if 0 <= t - h < 0.5] + [0])
         if k > 0.02: fr = punch(fr, k, fi)
         ff.stdin.write(fr.convert("RGB").tobytes())
