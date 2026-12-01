@@ -1,0 +1,39 @@
+# VNN Kannada promo with real backgrounds (Indian flag, Vidhana Soudha, Bengaluru) – Vijay 1 Dec 11:43.
+# Redraws three parts of the approved kannada/promo_ready.mp4 (same text, timing and sound) and puts the result in
+# the kannada-qc release as promo_flag.mp4 – NOT on air. After QC it is committed as kannada/promo_ready.mp4,
+# which the "Kannada promo publish" workflow puts on air.
+name: Kannada promo flag (QC)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kannada-promo-flag
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: kannada/requirements.txt
+      - run: pip install -q -r requirements.txt
+      - name: Pixabay key
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+        run: umask 077; printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key
+      - run: python3 promo_flag.py promo_ready.mp4 promo_flag.mp4
+      - run: |
+          cp build_promo_flag/picked.json promo_flag_picked.json
+          gh release view kannada-qc > /dev/null 2>&1 || gh release create kannada-qc --title "Kannada QC" --notes "QC only" --latest=false
+          gh release upload kannada-qc promo_flag.mp4 promo_flag_picked.json --clobber
