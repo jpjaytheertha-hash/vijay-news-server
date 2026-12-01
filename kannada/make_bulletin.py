@@ -765,8 +765,10 @@ def main(cfg_path, out_mp4):
     GRAD = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if brolls and FULLB:
         xs = np.linspace(0, 1, W); ys = np.linspace(0, 1, H)
-        ax = np.clip(1.15 - xs / 0.62, 0, 1) ** 1.4 * 205
-        ay = np.maximum(np.clip(1 - ys / 0.20, 0, 1) * 150, np.clip((ys - 0.72) / 0.28, 0, 1) * 170)
+        # Vijay, 1 Dec 11:26 "slight dark shadow at the left hand side of the screen": the left-side darkening (for the old
+        # fact lines on the left) is gone; only light top/bottom bands remain (logo, tag chip, highlight and ticker have their own boxes)
+        ax = np.zeros_like(xs)
+        ay = np.maximum(np.clip(1 - ys / 0.14, 0, 1) * 90, np.clip((ys - 0.80) / 0.20, 0, 1) * 110)
         a = np.clip(np.maximum(ax[None, :], ay[:, None]), 0, 225).astype(np.uint8)
         GRAD = Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(a, "L")])
     FXS = {}
