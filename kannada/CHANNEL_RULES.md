@@ -33,6 +33,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 
 
 ## 0a. NOTHING goes on air without QC (Vijay, 29 Nov 2026 17:13 – STRICT)
+- **Voice check before every promote** (Vijay, 1 Dec 12:30 "the kannada audio reader has changed … roll back the old reader"): the render log must say `voice: gemini` (Puck). A render that fell back to Sarvam (Chaitra) or Microsoft is NEVER promoted without Vijay's OK – re-render in Puck after the quota reset (13:30 IST) instead. Cause on 1 Dec: no voice cache in the run + Puck quota used up → silent Sarvam fallback, promoted by mistake 12:07.
 "Think and write, do not take it live without QC." Every render lands in release `kannada-qc` (not on air). Only after the intro/outro words (greeting matches the edition, no stale time-of-day words such as "ಬೆಳಗಿನ ಸುದ್ದಿ" – at 5 PM the morning intro was still saying it) and the frames of every story have been checked is it promoted with the "Kannada promote to live" workflow. Then check the live frame (new edition + LIVE | date | time strip). The intro sentence never names a time of day; only the greeting changes (ಶುಭೋದಯ → ನಮಸ್ಕಾರ at 11:00; ಶುಭ ಸಂಜೆ in the evening edition).
 
 ## 1. QC before publishing
