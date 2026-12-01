@@ -283,6 +283,67 @@ def _line_sentence(body, line):
 
 
 _TAGC = {}
+# --- BREAKING vote story (Vijay, 1 Dec 2026 18:45: "use any recent video of the sansad and play, display the current
+# voting numbers on screen in big texts, also a floating 3d 'breaking news'"; same as the Kannada bulletin, commit c445327).
+# bulletin.json story: "breaking_votes": {"for": 316, "against": 148, "abstain": 1, "need": 310, "status": "<short line>"}
+# → the story's (Sansad TV) video full screen, a big vote panel for the whole story (in place of the caption line) and a
+# floating 3D extruded "BREAKING NEWS" title (sway, bob, light sweep). Our own design in VNN colours. ---
+_vpc = {}
+def vote_panel(bv):
+    k = json.dumps(bv, sort_keys=True)
+    if k not in _vpc:
+        im = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        items = [(str(bv["for"]), "AYES", (34, 197, 94)), (str(bv["against"]), "NOES", RED), (str(bv["need"]), "NEEDED (2/3)", GOLD)]
+        bw, gap = 470, 40; x0 = (W - 3 * bw - 2 * gap) // 2
+        for j, (num, lab, col) in enumerate(items):
+            x = x0 + j * (bw + gap)
+            rrect(d, (x, 20, x + bw, 250), 26, (6, 14, 40, 225))
+            d.rounded_rectangle((x, 20, x + bw, 250), 26, outline=col, width=6)
+            d.text((x + bw / 2, 186), num, font=font("beb", 168), fill=WHITE, anchor="ms")
+            draw_text(d, x + bw / 2, 236, lab, 36, fill=col, anchor="m")
+        st = bv.get("status") or ""
+        if bv.get("abstain") is not None: st = (st + "  •  " if st else "") + f"ABSTAIN {bv['abstain']}"
+        if st:
+            w_ = text_w(st, 36) + 60; rrect(d, ((W - w_) // 2, 266, (W + w_) // 2, 322), 14, RED + (240,))
+            draw_text(d, W // 2, 306, st, 36, anchor="m")
+        _vpc[k] = im
+    return _vpc[k]
+_b3d = {}
+def _b3d_base(depth=18, size=118):
+    if "base" not in _b3d:
+        f = font("beb", size); text = "BREAKING NEWS"; l, t_, r, b = f.getbbox(text); pad = depth + 24
+        im = Image.new("RGBA", (r - l + 2 * pad, b - t_ + 2 * pad), (0, 0, 0, 0))
+        m = Image.new("L", im.size, 0); ImageDraw.Draw(m).text((pad - l, pad - t_), text, font=f, fill=255)
+        for k in range(depth, 0, -1):   # extrusion, dark red stepping down-right
+            c = tuple(int(v * (0.3 + 0.35 * (1 - k / depth))) for v in RED)
+            im.paste(Image.new("RGBA", im.size, c + (255,)), (k, k), m)
+        g = np.zeros((im.size[1], im.size[0], 4), np.uint8); ys = np.linspace(0, 1, im.size[1])[:, None]
+        for i, (lo, hi) in enumerate(zip((255, 70, 80), (200, 20, 34))): g[..., i] = (lo * (1 - ys) + hi * ys).astype(np.uint8)
+        g[..., 3] = 255; im.paste(Image.fromarray(g), (0, 0), m)
+        e = m.filter(ImageFilter.FIND_EDGES).filter(ImageFilter.MaxFilter(3)).point(lambda v: 150 if v else 0)
+        im.paste(Image.new("RGBA", im.size, (255, 235, 235, 255)), (0, 0), e)
+        _b3d["base"] = (im, m)
+    return _b3d["base"]
+def breaking_badge(t):
+    q = round(math.sin(t * 1.3) * 0.9, 1); sw = round((t * 0.5) % 1.6 - 0.3, 2); key = (q, sw)
+    if key not in _b3d:
+        if len(_b3d) > 300: base_ = _b3d["base"]; _b3d.clear(); _b3d["base"] = base_
+        im, m = _b3d_base(); w, h = im.size; dd = q * 0.06 * h
+        dst = [(0, -dd), (w, dd), (w, h - dd), (0, h + dd)]; src = [(0, 0), (w, 0), (w, h), (0, h)]; A = []; B = []
+        for (x, y), (u, v) in zip(dst, src):
+            A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]; B += [u, v]
+        co = tuple(np.linalg.solve(np.array(A, float), np.array(B, float)))
+        out = im.transform((w, h), Image.PERSPECTIVE, co, Image.BICUBIC)
+        if 0 <= sw <= 1:
+            mm = m.transform((w, h), Image.PERSPECTIVE, co, Image.BICUBIC); cx = int(sw * w)
+            g = Image.new("L", (w, h), 0); ImageDraw.Draw(g).polygon([(cx, 0), (cx + 60, 0), (cx - 40, h), (cx - 100, h)], fill=120)
+            g = Image.composite(g.filter(ImageFilter.GaussianBlur(5)), Image.new("L", (w, h), 0), mm)
+            out.paste(Image.new("RGBA", (w, h), (255, 255, 255, 255)), (0, 0), g)
+        sh = Image.new("RGBA", (w + 40, h + 40), (0, 0, 0, 0)); sh.paste(Image.new("RGBA", (w, h), (0, 0, 0, 150)), (30, 34), out.getchannel("A"))
+        sh = sh.filter(ImageFilter.GaussianBlur(12)); sh.alpha_composite(out, (0, 0))
+        _b3d[key] = sh
+    return _b3d[key]
+
 def tag_chip_img(s):
     """Section + place label under the logo (26 px): one image for the headline panel and the chip after it."""
     k = (s["tag"], s["place"])
@@ -1076,7 +1137,7 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD:
                     ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 222))
-                for c0, c1, g in caption_plan(s, ln):
+                for c0, c1, g in ([] if s.get("breaking_votes") else caption_plan(s, ln)):   # vote panel takes the caption's place
                     if c0 <= lt < c1 and lt >= HEAD_HOLD - 0.2:
                         ca = min(1, (lt - max(c0, HEAD_HOLD - 0.2)) / 0.18, (c1 - lt) / 0.12)
                         cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 958 - cl.height))
@@ -1103,6 +1164,12 @@ def main(cfg_path, out_mp4):
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
             if shown: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
+            if s.get("breaking_votes") and lt > HEAD_HOLD:   # big vote numbers for the rest of the story
+                va = min(1, (lt - HEAD_HOLD) / 0.4); vp = vote_panel(s["breaking_votes"])
+                if va < 1: vp = vp.copy(); vp.putalpha(vp.getchannel("A").point(lambda v: int(v * va)))
+                fr.alpha_composite(vp, (0, H - 120 - 330 - 10))
+            if s.get("breaking_votes") and lt > HEAD_HOLD:   # floating 3D BREAKING NEWS (after the headline panel)
+                bb = breaking_badge(lt); fr.alpha_composite(bb, ((W - bb.width) // 2, int(140 + 10 * math.sin(lt * 2.2))))
             if HAS_A and f"s{data}" in clips: add_anchor(fr, f"s{data}", t)
             else:
                 d = ImageDraw.Draw(fr)
