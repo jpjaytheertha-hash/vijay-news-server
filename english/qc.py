@@ -115,6 +115,19 @@ for i, s in enumerate(stories, 1):
             F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")
 
+# Vijay, 1 Dec 08:03: "the images for cricket news were all generic and didn't sync, please use relevant images from
+# the official handles from X or official websites. Example Bcci, Ranji trophy portals etc. Use real images. Add this as
+# a rule strictly." -> every line of a SPORTS story carries an official photo/video of THAT match/player (BCCI, BCCI
+# Domestic, ICC, IPL/franchises, state associations, federations, organisers); no stock at all, unless the story's
+# no_official says which official accounts were checked for that match.
+for i, s in enumerate(stories, 1):
+    if (s.get("tag") or "").upper() in ("SPORTS", "SPORT", "CRICKET"):
+        stock = [sh for sh in s.get("shots", []) if (sh or {}).get("query") and not sh.get("image")]
+        if stock and not s.get("no_official"):
+            F(f"story {i}: SPORTS story with {len(stock)} stock shot(s) – use the match's own official photos/videos (BCCI, BCCI Domestic, ICC, federation, organiser) on every line: " + "; ".join(sh.get("line", "")[:30] for sh in stock))
+        elif stock:
+            Wn(f"story {i}: LIMIT sports stock shots – {s['no_official'][:120]}")
+
 # Vijay, 30 Nov 15:07: "the video search should be whole context not just one word from the news pointer":
 # every stock shot's search describes the whole line – subject + action/scene + place (3+ words) – and names 2+ need words.
 for i, s in enumerate(stories, 1):

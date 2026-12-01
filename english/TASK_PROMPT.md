@@ -4,6 +4,8 @@
 >
 > **NAMED INSTITUTION = ITS OFFICIAL FOOTAGE (Vijay, 30 Nov 15:44):** Supreme Court, Parliament, Lok Sabha, Rajya Sabha, Rashtrapati Bhavan, ISRO come automatically from `institutions.json`; for any other institution a story names (RBI, Election Commission, a High Court, a state assembly, an airport…) find its own official video/photo on X and either put it in the shot or add it to `institutions.json` after checking its frames.
 >
+> **SPORTS = REAL MATCH PICTURES ON EVERY LINE (Vijay, 1 Dec 08:03, strict):** search X `from:BCCI OR from:BCCIdomestic OR from:ICC OR from:IPL <team/player> since:<yesterday> filter:videos` (and the federation/organiser for other sports); take each clip's mp4, watch it, set `start` to the moment the line describes (wicket, shot, celebration, handshake). No stock on sports stories – QC fails it.
+>
 > **EVERY 3 HOURS:** keep current stories, update overtaken ones, drop >24 h old, add 2–3 NEW stories (CHANNEL_RULES 4b).
 >
 > **Shots (script and pictures must match):** every story has `"shots": [{"line": "<first words of the sentence>", "query": "<stock search for exactly that line>", "need": ["<tag that must be in the clip>", …]}, …]` – one per sentence (max 4), or `{"line":…, "image": "https://<official photo/video>", "credit": "PIB (X)"}` for an official picture. QC fails a story whose sentences have no planned shot.
