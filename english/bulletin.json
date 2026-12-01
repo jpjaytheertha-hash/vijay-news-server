@@ -42,12 +42,9 @@
      "line": "The vote is set for"
     },
     {
-     "query": "indian voters queue polling booth",
-     "need": [
-      "voters",
-      "india"
-     ],
-     "line": "The Constitution amendment would raise"
+     "line": "The Constitution amendment would raise",
+     "image": "https://pbs.twimg.com/media/HYXvGq8bAAAy0uj?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
      "image": "https://video.twimg.com/amplify_video/2127303470596472832/vid/avc1/1920x1080/uxR5lCvWNSqXHrMK.mp4",
@@ -1477,35 +1474,23 @@
    "place_query": "New York city skyline",
    "shots": [
     {
-     "query": "red carpet awards ceremony cameras",
-     "need": [
-      "red carpet",
-      "awards"
-     ],
+     "image": "https://s3.us-east-1.amazonaws.com/frontend.thegotham.org/ny-skyline.webp",
+     "credit": "The Gotham (official website)",
      "line": "The awards season for independent"
     },
     {
-     "query": "film award trophy stage ceremony",
-     "need": [
-      "award",
-      "trophy"
-     ],
+     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-6882-5201.jpg",
+     "credit": "The Gotham (official website)",
      "line": "The Invite, written by Rashida"
     },
     {
-     "query": "film director camera set shooting",
-     "need": [
-      "film",
-      "camera"
-     ],
+     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-6844-5142.jpg",
+     "credit": "The Gotham (official website)",
      "line": "Hamaguchi competes for best director"
     },
     {
-     "query": "actors red carpet photographers flash",
-     "need": [
-      "red carpet",
-      "photographers"
-     ],
+     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-6840-5135.jpg",
+     "credit": "The Gotham (official website)",
      "line": "Lead performance nominees include Ian"
     },
     {
@@ -1517,15 +1502,13 @@
      "line": "British director Danny Boyle and"
     },
     {
-     "query": "red carpet awards ceremony cameras",
-     "need": [
-      "red carpet",
-      "awards"
-     ],
+     "image": "https://thegothamawards.org/media/awards/the-gotham-film-awards-white.png",
+     "credit": "The Gotham (official website)",
+     "textimg": true,
      "line": "The Gothams are often seen"
     }
    ],
-   "no_official": "The Gotham posted no nomination pictures on X."
+   "no_official": "The Gotham official site stills/logo used; no tribute photos of Danny Boyle or Ellen Burstyn posted."
   },
   {
    "tag": "TECH",
@@ -1677,47 +1660,34 @@
    "place_query": "Bangalore city skyline",
    "shots": [
     {
-     "query": "rocket engine test fire flame",
-     "need": [
-      "rocket",
-      "engine"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2085655056125448192/vid/avc1/1920x1080/sexl3MYCTNwstb8C.mp4",
+     "start": 0,
+     "credit": "Astrobase (X) • File video",
      "line": "Bengaluru space startup Astrobase Space"
     },
     {
-     "query": "startup founders meeting office investors",
-     "need": [
-      "startup",
-      "meeting"
-     ],
+     "image": "https://pbs.twimg.com/media/HJU46zTaoAAaWQn?format=jpg&name=large",
+     "credit": "Astrobase (X) • File photo",
      "line": "The Series A round was"
     },
     {
-     "query": "engineers working rocket engine factory",
-     "need": [
-      "engineers",
-      "rocket"
-     ],
+     "image": "https://pbs.twimg.com/media/HKmNsBTawAA2D17?format=jpg&name=large",
+     "credit": "Astrobase (X) • File photo",
      "line": "The company was founded in"
     },
     {
-     "query": "rocket engine fire test stand",
-     "need": [
-      "rocket",
-      "test"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2117487206285918208/vid/avc1/1920x1080/jwuBnNqKUZJYDdct.mp4",
+     "start": 0,
+     "credit": "Astrobase (X) • File video",
      "line": "The money will fund its"
     },
     {
-     "query": "rocket launch lift off sky",
-     "need": [
-      "rocket",
-      "launch"
-     ],
+     "image": "https://video.twimg.com/amplify_video/2085655056125448192/vid/avc1/1920x1080/sexl3MYCTNwstb8C.mp4",
+     "start": 18,
+     "credit": "Astrobase (X) • File video",
      "line": "Astrobase is aiming for its"
     }
-   ],
-   "no_official": "Astrobase has no official X media; only reposts by others."
+   ]
   },
   {
    "tag": "TECH",
@@ -1743,35 +1713,23 @@
    "place_query": "",
    "shots": [
     {
-     "query": "rocket launch pad lift off",
-     "need": [
-      "rocket",
-      "launch"
-     ],
+     "image": "https://isaraerospace.com/images/_3430xAUTO_crop_center-center_none/Spectrum-Super-Heavy-2-C-Isar-Aerospace.png",
+     "credit": "Isar Aerospace (official website)",
      "line": "German launch startup Isar Aerospace"
     },
     {
-     "query": "munich city germany skyline",
-     "need": [
-      "munich",
-      "germany"
-     ],
+     "image": "https://isaraerospace.com/static/shared/about_look_into_factory.jpg",
+     "credit": "Isar Aerospace (official website) • File photo",
      "line": "Chief executive and co-founder Daniel"
     },
     {
-     "query": "rocket launch sky smoke trail",
-     "need": [
-      "rocket",
-      "sky"
-     ],
+     "image": "https://isaraerospace.com/images/_3430xAUTO_crop_center-center_none/Spectrum-Super-Heavy-2-C-Isar-Aerospace.png",
+     "credit": "Isar Aerospace (official website)",
      "line": "The rocket will stand one"
     },
     {
-     "query": "factory workers aerospace assembly hall",
-     "need": [
-      "factory",
-      "aerospace"
-     ],
+     "image": "https://isaraerospace.com/images/_900x900_crop_center-center_75_none/Flight-2-liftoff-wide-c-Isar-Aerospace.jpg",
+     "credit": "Isar Aerospace (official website) • File photo",
      "line": "Isar is targeting a first"
     },
     {
@@ -1783,7 +1741,7 @@
      "line": "German research and space minister"
     }
    ],
-   "no_official": "Isar Aerospace's own handle posted nothing on X; website press page did not load; only reposts by others."
+   "no_official": "Isar Aerospace press page used on 4 lines; no picture of the minister at the event on X or the press page."
   },
   {
    "tag": "SCIENCE",
@@ -1940,11 +1898,8 @@
    "place_query": "",
    "shots": [
     {
-     "query": "indian police officer uniform kerala",
-     "need": [
-      "police",
-      "india"
-     ],
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2114338813258723328/img/GUoiLBhk8kbsG7FY.jpg",
+     "credit": "Kerala Police (X) • File photo",
      "line": "Station House Officer Ajmal Shah"
     },
     {
@@ -1956,19 +1911,13 @@
      "line": "The young man was lying"
     },
     {
-     "query": "indian police motorcycle road",
-     "need": [
-      "police",
-      "motorcycle"
-     ],
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2123057814197444608/img/x-FHpkqBbyXq8Zgd.jpg",
+     "credit": "Kerala Police (X) • File photo",
      "line": "The officer called him, kept"
     },
     {
-     "query": "indian passenger train passing track",
-     "need": [
-      "train",
-      "track"
-     ],
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2109644974354833408/img/XemP8T4ZEDya6rTC.jpg",
+     "credit": "Kerala Police (X) • File photo",
      "line": "He and his team pulled"
     },
     {
@@ -1988,7 +1937,7 @@
      "line": "Anyone who is struggling is"
     }
    ],
-   "no_official": "Kerala Police did not post the video on its X handle; the circulating clip is from private accounts."
+   "no_official": "Kerala Police did not post this rescue video on X (only private accounts have it); Kerala Police file photos used on 3 lines."
   }
  ]
 }
