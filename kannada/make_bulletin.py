@@ -945,12 +945,13 @@ def main(cfg_path, out_mp4):
                     for k_ in [k_ for k_ in RB if k_ != data and RB[k_]]: RB[k_].close(); RB[k_] = None
                 fr = base(t, with_chrome=False); v_ = RB[data].at(lt)
                 if v_ is not None:
-                    v_ = v_.convert("RGBA"); fr = v_ if lt >= 0.3 else Image.blend(fr, v_, min(1, lt / 0.3))
+                    fr = v_.convert("RGBA")   # Vijay, 1 Dec 08:33 "small glitch … another slide comes and disappears": straight cut, no fade from empty navy
                 fr.alpha_composite(ROLL_DIM); fr.alpha_composite(chrome)
                 o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             a = back(lt / 0.3)
+            if seg_i > 0 and tl[seg_i - 1][0] == "roll": a = 1   # only the FIRST headline slides in; after that the bar stays and the text changes (no half-drawn bar frame)
             draw_text(d, 120, 250, "ಮುಖ್ಯಾಂಶಗಳು", 52, fill=GOLD)
             x0 = int(-W + (W + 0) * min(1, a))
             d.rectangle((x0, 430, x0 + W, 690), fill=RED)
@@ -965,6 +966,11 @@ def main(cfg_path, out_mp4):
 
         elif kind == "sting":
             fr = base(t); s = stories[data]
+            if lt >= ln - 0.5 and data in brolls and FULLB:   # Vijay, 1 Dec 08:33: no empty navy "slide" between the red card and the story
+                _b0 = brolls[data].at(0)
+                if _b0 is not None:
+                    fr = _b0.convert("RGBA"); fr.alpha_composite(GRAD); fr.alpha_composite(chrome)
+                    o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             if lt < 0.45: x = -W - 600 + (W + 600) * ease(lt / 0.45)
             elif lt < ln - 0.45: x = 0
@@ -996,8 +1002,7 @@ def main(cfg_path, out_mp4):
             if data in brolls and FULLB:
                 fr = base(t, with_chrome=False); bim = brolls[data].at(lt)
                 if bim is not None:
-                    v = bim.convert("RGBA"); al = min(1, lt / 0.5)
-                    fr = v if al >= 1 else Image.blend(fr, v, al)
+                    fr = bim.convert("RGBA")   # full picture from frame 1 (the red card's wipe already revealed it)
                 if not _txt: fr.alpha_composite(GRAD)
                 fr.alpha_composite(chrome)
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
