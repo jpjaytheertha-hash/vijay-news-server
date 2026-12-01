@@ -279,6 +279,64 @@ def highlight_layer(line, a):
     if a < 1:
         im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     return im
+# --- BREAKING vote story (Vijay, 1 Dec 18:46: "use any recent video of the Sansad and play, display the current voting
+# numbers on screen in big texts, also a floating 3D 'breaking news'") – bulletin.json story "breaking_votes":
+# {"for": 316, "against": 148, "need": 310, "status": "<one short Kannada line>"} ---
+_vpc = {}
+def vote_panel(bv):
+    k = json.dumps(bv, ensure_ascii=False, sort_keys=True)
+    if k not in _vpc:
+        im = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        items = [(str(bv["for"]), "ಪರ", GOLD), (str(bv["against"]), "ವಿರುದ್ಧ", WHITE), (str(bv["need"]), "ಅಗತ್ಯ (2/3)", WHITE)]
+        bw, gap = 470, 40; x0 = (W - 3 * bw - 2 * gap) // 2
+        for j, (num, lab, col) in enumerate(items):
+            x = x0 + j * (bw + gap)
+            rrect(d, (x, 20, x + bw, 250), 26, (6, 14, 40, 225))
+            d.rounded_rectangle((x, 20, x + bw, 250), 26, outline=col, width=6)
+            nf = font("beb", 168); d.text((x + bw / 2, 186), num, font=nf, fill=col, anchor="ms")
+            draw_text(d, x + bw / 2, 236, lab, 40, fill=(235, 238, 245), anchor="m")
+        if bv.get("status"):
+            w_ = text_w(bv["status"], 38) + 60; rrect(d, ((W - w_) // 2, 266, (W + w_) // 2, 322), 14, RED + (240,))
+            draw_text(d, W // 2, 307, bv["status"], 38, anchor="m")
+        _vpc[k] = im
+    return _vpc[k]
+_bdg = {}
+def breaking_badge(t):
+    """floating 3D 'BREAKING NEWS' slab: gentle yaw sway, bob, light sweep, gold edge and shadow"""
+    q = round(math.sin(t * 1.6) * 0.42, 2); sw = round((t * 0.45) % 1.6 - 0.3, 2)
+    key = (q, sw)
+    if key not in _bdg:
+        if len(_bdg) > 400: _bdg.clear()
+        bw, bh = 760, 150
+        face = Image.new("RGBA", (bw, bh), RED + (255,)); d = ImageDraw.Draw(face)
+        d.rectangle((0, 0, bw, 10), fill=GOLD); d.rectangle((0, bh - 10, bw, bh), fill=GOLD)
+        d.text((bw / 2, 88), "BREAKING NEWS", font=font("beb", 92), fill=WHITE, anchor="ms")
+        draw_text(d, bw / 2, 132, "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್", 34, fill=(255, 235, 160), anchor="m")
+        if 0 <= sw <= 1:   # light sweep
+            g = Image.new("L", (bw, bh), 0); gd = ImageDraw.Draw(g); cx = int(sw * bw)
+            gd.polygon([(cx - 60, 0), (cx + 20, 0), (cx - 40, bh), (cx - 120, bh)], fill=110)
+            face.paste(Image.new("RGBA", (bw, bh), (255, 255, 255, 255)), (0, 0), g)
+        # perspective (yaw): one side shrinks vertically and the width foreshortens
+        c = math.cos(q); sh = 1 - 0.18 * abs(math.sin(q)); nw = max(40, int(bw * c))
+        L, R = (bh * sh, bh) if q > 0 else (bh, bh * sh)
+        out = Image.new("RGBA", (bw + 40, bh + 60), (0, 0, 0, 0))
+        quad = [((bh - L) / 2, 0), ((bh - L) / 2 + L, 0), ((bh - R) / 2 + R, 0), ((bh - R) / 2, 0)]
+        src = face.resize((nw, bh))
+        dst = Image.new("RGBA", (nw, bh), (0, 0, 0, 0))
+        coeffs = None
+        # simple vertical squash per column (cheap 3D look)
+        for xx in range(0, nw, 4):
+            f_ = xx / max(1, nw - 1); hh = int(bh * ((1 - f_) * (L / bh) + f_ * (R / bh)))
+            col = src.crop((xx, 0, min(nw, xx + 4), bh)).resize((min(4, nw - xx), max(1, hh)))
+            dst.paste(col, (xx, (bh - hh) // 2))
+        ox = (bw + 40 - nw) // 2
+        shadow = Image.new("RGBA", dst.size, (0, 0, 0, 0)); shadow.putalpha(dst.getchannel("A").point(lambda v: int(v * 0.55)))
+        out.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)), (ox + 10, 28))
+        edge = Image.new("RGBA", dst.size, GOLD + (255,)); edge.putalpha(dst.getchannel("A"))
+        out.alpha_composite(edge, (ox + 6, 22)); out.alpha_composite(dst, (ox, 16))
+        _bdg[key] = out
+    return _bdg[key]
+
 def tag_chip(s):
     if s["headline"] not in _chipc:
         tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
@@ -1041,7 +1099,8 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD and not _txt:
                     if lt > HEAD_HOLD + 0.5: fr.alpha_composite(tag_chip(s), (90, 160))   # after the headline has faded out
-                    if os.environ.get("VN_CAP_MODE", "highlights") == "highlights":
+                    if s.get("breaking_votes"): pass   # the vote panel takes the caption's place
+                    elif os.environ.get("VN_CAP_MODE", "highlights") == "highlights":
                         # Vijay, 30 Nov 19:58: 1–2 stable highlight lines per story, not the running script
                         for c0, c1, line in highlight_plan(s, ln):
                             if c0 <= lt < c1:
@@ -1080,6 +1139,12 @@ def main(cfg_path, out_mp4):
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
             if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
+            if s.get("breaking_votes") and lt > HEAD_HOLD:
+                va = min(1, (lt - HEAD_HOLD) / 0.4); vp = vote_panel(s["breaking_votes"])
+                if va < 1: vp = vp.copy(); vp.putalpha(vp.getchannel("A").point(lambda v: int(v * va)))
+                fr.alpha_composite(vp, (0, H - 120 - 330 - 10))
+            if s.get("breaking_votes"):
+                bb = breaking_badge(t); fr.alpha_composite(bb, ((W - bb.width) // 2, int(150 + 10 * math.sin(t * 2.2))))
             if HAS_A and f"s{data}" in clips: add_anchor(fr, f"s{data}", t)
             else:
                 d = ImageDraw.Draw(fr)

@@ -38,6 +38,8 @@ else:
     s["facts"] = [f"ಪರ {ayes} • ವಿರುದ್ಧ {noes}", f"ಅಗತ್ಯ {need} – ಮಸೂದೆಗೆ ಸೋಲು"]
     tail = ""
 s["stat"], s["stat_label"] = f"{ayes}–{noes}", "ಪರ–ವಿರುದ್ಧ"
+s["breaking_votes"] = {"for": ayes, "against": noes, "need": need,
+    "status": "ಮೊದಲ ಮತದಾನ • ಅಂತಿಮ ಫಲಿತಾಂಶ ಪ್ರಕಟವಾಗಬೇಕಿದೆ" if consider else ("ಮಸೂದೆ ಅಂಗೀಕಾರ • ಮುಂದೆ ರಾಜ್ಯಸಭೆ" if passed else "ಮಸೂದೆಗೆ ಸೋಲು")}
 s["section"] = "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್"
 rest = ("ಸೋಮವಾರ ತಡರಾತ್ರಿವರೆಗೆ ನಡೆದ ಚರ್ಚೆ ಇಂದು ಮತ್ತೆ ಮುಂದುವರಿದು, ಒಟ್ಟು ಸುಮಾರು ಹದಿಮೂರು ಗಂಟೆಗಳ ಕಾಲ ನಡೆಯಿತು. "
         "ಸ್ವತಂತ್ರ ಪುನರ್ವಿಂಗಡಣಾ ಆಯೋಗ ರಚಿಸಲಾಗುವುದು ಎಂದು ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ ಸದನಕ್ಕೆ ಭರವಸೆ ನೀಡಿದರು. "
@@ -46,10 +48,10 @@ s["body"] = first + tail + rest
 sh = s["shots"]
 sh[0]["line"] = "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಹಾಗೂ ಮಹಿಳಾ"
 sh[1]["line"] = "ಸೋಮವಾರ ತಡರಾತ್ರಿವರೆಗೆ ನಡೆದ"
-sh[2] = {"line": "ಮಸೂದೆಯ ಪರವಾಗಿ", "image": "pictures/vn_delimit_result.jpg", "credit": "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್", "textimg": True}
+sh[2]["line"] = "ಮಸೂದೆಯ ಪರವಾಗಿ"   # Sansad TV voting video; the numbers are on screen (breaking_votes panel)
 sh[3]["line"] = "ಸ್ವತಂತ್ರ ಪುನರ್ವಿಂಗಡಣಾ ಆಯೋಗ"
 sh[4]["line"] = "ಜನಗಣತಿ ಪೂರ್ಣಗೊಳ್ಳುವ ಮೊದಲೇ"
-del sh[5:]
+del sh[5:]   # 5 shots
 for x in sh: assert x["line"] in s["body"], x["line"]
 json.dump(d, open(p, "w"), ensure_ascii=False, indent=1)
 print("story 1:", s["headline"]); print(s["body"])
