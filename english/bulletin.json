@@ -289,6 +289,68 @@
   {
    "tag": "NATIONAL",
    "section": "National News",
+   "place": "New Delhi, Delhi",
+   "headline": "BSF marks 62nd Raising Day, parade moved to Delhi",
+   "headline_spoken": "The Border Security Force marks its sixty second Raising Day, with the main parade moved to Delhi.",
+   "stat": "62",
+   "stat_label": "BSF Raising Day",
+   "icon": "calendar",
+   "facts": [
+    "BSF was raised on 1 December 1965",
+    "It guards India's borders with Pakistan, Bangladesh",
+    "Parade shifted from Churachandpur to New Delhi"
+   ],
+   "sources_checked": "BSF (X) @BSF_India post 1 Dec 2026 ; The Wire https://m.thewire.in/article/security/bsf-shifts-62nd-raising-day-celebrations-from-manipur-to-delhi-due-to-security-concerns ; Imphal Times https://www.imphaltimes.com/news/bsf-shifts-raising-day-parade-from-manipur-to-delhi-security-concerns-cast-shadow-on-normalcy-claims/ ; The Hawk (CM Yogi greets BSF on 62nd Raising Day) ; X trending #BSFRaisingDay",
+   "body": "The Border Security Force is marking its sixty second Raising Day today. Raised on the first of December, nineteen sixty five, the force guards India's borders with Pakistan and Bangladesh, across deserts, rivers, marshes and mountains. This year's main parade was moved to New Delhi at the last minute, after security inputs about the original venue in Churachandpur, Manipur. Around three thousand personnel had been preparing there for weeks, and camels had even been brought in from Rajasthan. Union ministers and chief ministers sent greetings to the jawans and their families this morning, and Raising Day was among the top trends in India.",
+   "image_query": "indian border security soldiers fence",
+   "image_queries": [
+    "indian border security soldiers fence",
+    "indian soldiers marching parade ceremony"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "The Border Security Force is marking",
+     "image": "https://video.twimg.com/amplify_video/2127578332783058944/vid/avc1/1920x1080/lxVwUGAPkqDW5-DM.mp4",
+     "credit": "BSF (X)",
+     "start": 0.5,
+     "dur": 9
+    },
+    {
+     "line": "Raised on the first of December",
+     "image": "https://video.twimg.com/amplify_video/2127578332783058944/vid/avc1/1920x1080/lxVwUGAPkqDW5-DM.mp4",
+     "credit": "BSF (X)",
+     "start": 36,
+     "dur": 9
+    },
+    {
+     "line": "This year's main parade was moved",
+     "query": "indian soldiers marching parade ceremony",
+     "need": [
+      "parade",
+      "soldiers"
+     ]
+    },
+    {
+     "line": "Around three thousand personnel had",
+     "query": "camels walking rajasthan desert india",
+     "need": [
+      "camel",
+      "desert"
+     ]
+    },
+    {
+     "line": "Union ministers and chief ministers",
+     "image": "https://video.twimg.com/amplify_video/2127578332783058944/vid/avc1/1920x1080/lxVwUGAPkqDW5-DM.mp4",
+     "credit": "BSF (X)",
+     "start": 66,
+     "dur": 9
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
    "place": "Kolkata, West Bengal",
    "headline": "SC keeps Kolkata civic polls on hold, wants HC verdict soon",
    "headline_spoken": "The Supreme Court has kept Kolkata's civic polls on hold and asked the High Court to settle the ward dispute within six weeks.",
@@ -449,7 +511,7 @@
     "Over 19.4 lakh girls got 58.2 crore for hygiene kits"
    ],
    "body": "Madhya Pradesh Chief Minister Mohan Yadav says every dilapidated government school in the state will be renovated within two years. He made the announcement at an event in Bhopal. The state also transferred three hundred and twenty-three crore rupees for school uniforms. About fifty-three lakh students in classes one to eight received six hundred rupees each. More than nineteen lakh girls got funds for sanitary napkins. The Chief Minister also laid the foundation stone for a new teacher training institute.",
-   "sources_checked": "Free Press Journal https://www.freepressjournal.in/bhopal/mp-cm-mohan-yadav-announces-renovation-of-all-dilapidated-government-schools-within-two-years-transfers-323-crore-in-uniform-allowance ; Indian Masterminds https://indianmasterminds.com/news/mp-uniform-scheme-2026-323-crore-students-hygiene-kits6-254325/ ; People's Update https://peoplesupdate.com/mp-cm-mohan-yadav-uniform-scheme-323-crore-school-reconstruction-181418 ; Deccan Herald (state brand release) https://www.deccanherald.com/dhbrandpr/cm-dr-yadav-to-transfer-323-cr-for-uniforms-into-bank-accounts-of-5381-lakh-students-4236300",
+   "sources_checked": "Free Press Journal https://www.freepressjournal.in/bhopal/mp-cm-mohan-yadav-announces-renovation-of-all-dilapidated-government-schools-within-two-years-transfers-323-crore-in-uniform-allowance ; Indian Masterminds https://indianmasterminds.com/news/mp-uniform-scheme-2026-323-crore-students-hygiene-kits6-254325/ ; People's Update https://peoplesupdate.com/mp-cm-mohan-yadav-uniform-scheme-323-crore-school-reconstruction-181418 ; Deccan Herald (state brand release) https://www.deccanherald.com/dhbrandpr/cm-dr-yadav-to-transfer-323-cr-for-uniforms-into-bank-accounts-of-5381-lakh-students-4236300 ; CM Madhya Pradesh (X) @CMMadhyaPradesh post 30 Nov",
    "image_query": "indian government school building village",
    "image_queries": [
     "indian government school building village",
@@ -458,12 +520,9 @@
    "place_query": "Bhopal Madhya Pradesh",
    "shots": [
     {
-     "query": "indian government school building village",
-     "need": [
-      "school",
-      "india"
-     ],
-     "line": "Madhya Pradesh Chief Minister Mohan"
+     "line": "Madhya Pradesh Chief Minister Mohan",
+     "image": "https://pbs.twimg.com/media/HYX4iTZbkAAHopD?format=jpg&name=large",
+     "credit": "CM Madhya Pradesh (X)"
     },
     {
      "query": "indian school children uniform classroom",
@@ -505,8 +564,7 @@
      ],
      "line": "The Chief Minister also laid"
     }
-   ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; CMMadhyaPradesh and Jansampark MP posts not reachable; stock used."
+   ]
   },
   {
    "tag": "INTERNATIONAL",
@@ -647,6 +705,61 @@
     }
    ],
    "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; KCNA / Chinese foreign ministry posts not reachable; stock used."
+  },
+  {
+   "tag": "INTERNATIONAL",
+   "section": "International News",
+   "place": "The Hague, Netherlands",
+   "headline": "Duterte's crimes against humanity trial opens at ICC",
+   "headline_spoken": "Former Philippine President Rodrigo Duterte's trial for crimes against humanity has opened at the International Criminal Court.",
+   "stat": "100",
+   "stat_label": "Witnesses the prosecution plans",
+   "icon": "globe",
+   "facts": [
+    "Duterte pleaded not guilty to all three charges",
+    "Charges cover killings in his 'war on drugs'",
+    "More than 500 victims are represented at trial"
+   ],
+   "sources_checked": "International Criminal Court press release https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court ; ICC (X) @IntlCrimCourt ; ThePrint (Reuters) https://theprint.in/world/ex-philippine-leader-duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening-2/3113812/ ; Manila Times ; The Standard HK",
+   "body": "Former Philippine President Rodrigo Duterte has gone on trial at the International Criminal Court in The Hague. He faces three counts of murder and attempted murder as crimes against humanity, linked to his so-called war on drugs, first as mayor of Davao City and then as president. Duterte pleaded not guilty to all the charges. Deputy Prosecutor Nazhat Shameem Khan told the judges that no one is above the law, and that the victims, including women and children, were denied any due process. Lawyers for more than five hundred victims will speak next, and the prosecution plans to call about one hundred witnesses.",
+   "image_query": "international court hague building",
+   "image_queries": [
+    "international court hague building",
+    "manila city philippines street"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Former Philippine President Rodrigo Duterte has",
+     "image": "https://pbs.twimg.com/media/HYW03EHXoAAfumS?format=jpg&name=large",
+     "credit": "International Criminal Court (X)",
+     "textimg": true
+    },
+    {
+     "line": "He faces three counts of murder",
+     "query": "manila city philippines street traffic",
+     "need": [
+      "manila",
+      "philippines"
+     ]
+    },
+    {
+     "line": "Duterte pleaded not guilty to",
+     "image": "https://pbs.twimg.com/media/HYZGz_JX0AAMLK5?format=jpg&name=large",
+     "credit": "International Criminal Court (X)",
+     "textimg": true
+    },
+    {
+     "line": "Deputy Prosecutor Nazhat Shameem Khan",
+     "image": "https://pbs.twimg.com/media/HYX49KYWkAExdoq?format=png&name=large",
+     "credit": "International Criminal Court (X)"
+    },
+    {
+     "line": "Lawyers for more than five",
+     "image": "https://pbs.twimg.com/media/HYY5x-KWwAA1CmD?format=jpg&name=large",
+     "credit": "International Criminal Court (X)"
+    }
+   ]
   },
   {
    "tag": "INTERNATIONAL",
@@ -1224,7 +1337,7 @@
     "SDNV Prasad hit an unbeaten 52 off 26 balls"
    ],
    "body": "Andhra pulled off a thrilling chase to beat Mumbai by four wickets in the Super League of the Syed Mushtaq Ali Trophy. Mumbai posted one hundred and eighty eight for eight, with Suryakumar Yadav top scoring with forty seven off twenty five balls and Shivam Dube adding forty. Satyanarayana Raju took three wickets for Andhra. In reply, Andhra needed seven runs off the final over. SDNV Prasad finished the job with a four and a six, ending unbeaten on fifty two off just twenty six balls. It was Mumbai's first defeat of the tournament.",
-   "sources_checked": "ESPNcricinfo https://www.espn.co.uk/cricket/series/8661/report/1546789/andhra-vs-mumbai-super-league-group-b-syed-mushtaq-ali-trophy-2026-27 ; Telangana Today https://telanganatoday.com/smat-2026-andhra-chase-189-to-beat-mumbai ; CricTracker https://www.crictracker.com/cricket-news/andhra-stun-mumbai-to-hand-them-first-defeat-in-smat-2026-27-super-league-3924/",
+   "sources_checked": "ESPNcricinfo https://www.espn.co.uk/cricket/series/8661/report/1546789/andhra-vs-mumbai-super-league-group-b-syed-mushtaq-ali-trophy-2026-27 ; Telangana Today https://telanganatoday.com/smat-2026-andhra-chase-189-to-beat-mumbai ; CricTracker https://www.crictracker.com/cricket-news/andhra-stun-mumbai-to-hand-them-first-defeat-in-smat-2026-27-super-league-3924/ ; BCCI Domestic (X) @BCCIdomestic videos 30 Nov",
    "image_query": "cricket batsman hitting ball stadium",
    "image_queries": [
     "cricket batsman hitting ball stadium",
@@ -1233,12 +1346,11 @@
    "place_query": "",
    "shots": [
     {
-     "query": "cricket batsman hitting ball stadium",
-     "need": [
-      "cricket",
-      "batsman"
-     ],
-     "line": "Andhra pulled off a thrilling"
+     "line": "Andhra pulled off a thrilling",
+     "image": "https://video.twimg.com/amplify_video/2127427112252669952/vid/avc1/1920x1080/HknmWPcv-kJP-lNz.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 0.5,
+     "dur": 12
     },
     {
      "query": "cricket batsman shot stadium night",
@@ -1249,12 +1361,9 @@
      "line": "Mumbai posted one hundred and"
     },
     {
-     "query": "cricket bowler bowling stadium",
-     "need": [
-      "cricket",
-      "bowler"
-     ],
-     "line": "Satyanarayana Raju took three wickets"
+     "line": "Satyanarayana Raju took three wickets",
+     "image": "https://video.twimg.com/amplify_video/2127368399592587264/vid/avc1/1920x1080/xYDwlxhEYGrAZgSd.mp4",
+     "credit": "BCCI Domestic (X)"
     },
     {
      "query": "cricket match stadium crowd lights",
@@ -1265,12 +1374,11 @@
      "line": "In reply, Andhra needed seven"
     },
     {
-     "query": "cricket batsman six celebration",
-     "need": [
-      "cricket",
-      "celebration"
-     ],
-     "line": "SDNV Prasad finished the job"
+     "line": "SDNV Prasad finished the job",
+     "image": "https://video.twimg.com/amplify_video/2127427112252669952/vid/avc1/1920x1080/HknmWPcv-kJP-lNz.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 28,
+     "dur": 12
     },
     {
      "query": "cricket players walking field team",
@@ -1280,8 +1388,7 @@
      ],
      "line": "It was Mumbai's first defeat"
     }
-   ],
-   "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; BCCI Domestic posts not reachable; stock used."
+   ]
   },
   {
    "tag": "SPORTS",
@@ -1768,6 +1875,73 @@
     }
    ],
    "no_official": "Cloud run: Chrome/X not reachable (no device link), X media hosts blocked from the cloud; Isar Aerospace posts not reachable; stock used."
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "National News",
+   "place": "Rawatbhata, Rajasthan",
+   "headline": "Rajasthan's RAPP-8 nuclear reactor reaches first criticality",
+   "headline_spoken": "India's fourth home-grown seven hundred megawatt nuclear reactor, at Rawatbhata in Rajasthan, has reached first criticality.",
+   "stat": "700",
+   "stat_label": "Megawatts – RAPP-8 reactor",
+   "icon": "pin",
+   "facts": [
+    "RAPP-8 is India's fourth indigenous 700 MW reactor",
+    "Criticality means a steady, controlled chain reaction",
+    "Power generation is expected within weeks"
+   ],
+   "sources_checked": "Department of Atomic Energy (X) @DAEIndia 30 Nov 2026 ; Deccan Herald https://www.deccanherald.com/science/rajasthan-atomic-power-station-attains-nuclear-criticality-pm-modi-4237135 ; idrw.org https://idrw.org/rapp-8-first-criticality-indigenous-700mw-nuclear-reactor/ ; Inshorts ; PM Narendra Modi (X) post",
+   "body": "A new nuclear reactor in Rajasthan has started up. The eighth unit of the Rajasthan Atomic Power Project at Rawatbhata reached first criticality on Monday night, the Department of Atomic Energy said. Criticality means the reactor now runs a steady, controlled nuclear chain reaction, before it makes electricity. It is India's fourth home-grown seven hundred megawatt pressurised heavy water reactor. It reached the milestone within two weeks of getting the safety regulator's approval, and power should flow to the grid in the coming weeks. For students, it shows India building its own clean energy, with a target of one hundred gigawatts of nuclear power by twenty forty seven.",
+   "image_query": "nuclear power plant cooling towers",
+   "image_queries": [
+    "nuclear power plant cooling towers",
+    "high voltage power lines india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A new nuclear reactor in Rajasthan",
+     "image": "https://pbs.twimg.com/media/HYZGa00bQAA4oYh?format=jpg&name=large",
+     "credit": "Department of Atomic Energy (X)"
+    },
+    {
+     "line": "The eighth unit of the Rajasthan",
+     "image": "https://pbs.twimg.com/media/HYZGa00bQAA4oYh?format=jpg&name=large",
+     "credit": "Department of Atomic Energy (X)"
+    },
+    {
+     "line": "Criticality means the reactor now",
+     "query": "nuclear reactor control room engineers",
+     "need": [
+      "control",
+      "room"
+     ]
+    },
+    {
+     "line": "It is India's fourth home-grown",
+     "query": "nuclear power plant cooling towers steam",
+     "need": [
+      "nuclear",
+      "cooling"
+     ]
+    },
+    {
+     "line": "It reached the milestone within",
+     "query": "high voltage power lines transmission tower",
+     "need": [
+      "power",
+      "lines"
+     ]
+    },
+    {
+     "line": "For students, it shows India",
+     "query": "indian students science classroom learning",
+     "need": [
+      "students",
+      "classroom"
+     ]
+    }
+   ]
   },
   {
    "tag": "EDUCATION",
