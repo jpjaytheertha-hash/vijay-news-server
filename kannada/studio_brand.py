@@ -110,18 +110,21 @@ def with_a(im, a):
 
 def make_intro():
     src = os.path.join(SD, "src_intro.mp4"); out = os.path.join(SD, "studio_intro.mp4")
-    T_LOGO, T_LAND, T_ANCHOR = 4.6, 8.2, 8.45      # 3D logo over the wide crew shot; anchor close-up from 8.45 s
+    T_LOGO, T_LAND, T_ANCHOR = 4.4, 7.6, 8.0      # 3D logo over the wide crew shot; anchor close-up from 8.45 s
+    # Vijay, 1 Dec 16:14: the Canva clip's own close-up (a different man at the desk, from 8.45 s) "sits and waits" – looks odd.
+    # The intro now ENDS when the logo has landed: wide studio shot (anchor far) → 3D logo → straight to our anchor's ನಮಸ್ಕಾರ.
+    END = T_ANCHOR - 0.04   # the clip cuts to the close-up at 8.04 s
     def gen():
         for fi, fr in enumerate(frames(src)):
             lt = fi / FPS
+            if lt >= END: break
             fr = fly_logo(fr, lt, T_LOGO, T_LAND)
             if lt >= T_LAND - 0.05: fr.alpha_composite(BUG, BUG_XY)
             if lt >= T_ANCHOR: fr.alpha_composite(with_a(AI_TAG, ease((lt - T_ANCHOR) / 0.4)))
             if lt < 0.4: fr = Image.blend(Image.new("RGBA", fr.size, (0, 0, 0, 255)), fr, ease(lt / 0.4))
             yield fr
-    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
-    au = mix(dur, [(load(os.path.join(A2, "intro.wav")), 0.0, 0.9), (load(os.path.join(A2, "bed.wav")), 9.5, 0.35),
-                   (load(os.path.join(A2, "sting.wav")), T_LOGO - 0.1, 0.55), (load(os.path.join(A2, "sting.wav")), T_ANCHOR - 0.15, 0.4)])
+    dur = END
+    au = mix(dur, [(load(os.path.join(A2, "intro.wav")), 0.0, 0.9), (load(os.path.join(A2, "sting.wav")), T_LOGO - 0.1, 0.55)])
     fade = np.ones(len(au)); n = int(0.6 * SR); fade[-n:] = np.linspace(1, 0.35, n); au *= fade[:, None]
     encode(out, gen(), au)
 

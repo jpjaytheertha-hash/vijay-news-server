@@ -124,16 +124,21 @@ def main(src, out):
         fr = (im or Image.frombytes("RGB", (W, H), b)).convert("RGBA")
         L = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d2 = ImageDraw.Draw(L)
         if kind == "words":
-            fr.alpha_composite(DIM)
+            # Vijay, 1 Dec 16:14: "covered with black shadow, make it no shadow let it be normal" – flag at full brightness;
+            # only the words carry a thin dark outline so they stay readable on the white stripe
+            def outlined(x, y, t, sz, fill):
+                o = max(2, sz // 28)
+                for dx, dy in ((-o, 0), (o, 0), (0, -o), (0, o), (-o, -o), (o, o), (-o, o), (o, -o)):
+                    mb.draw_text(d2, x + dx, y + dy, t, sz, fill=(8, 16, 40, 230), anchor="m")
+                mb.draw_text(d2, x, y, t, sz, fill=fill, anchor="m")
             for j, wd in enumerate(txt.split("|")):
                 q = mb.back((lt - 0.6 - j * 0.9) / 0.4)
                 if q > 0:
                     sz = max(10, int(150 * min(q, 1.15))); x = W // 2 + (j - 1) * 560
-                    mb.draw_text(d2, x, 600, wd, sz, fill=(GOLD if j == 1 else WHITE), anchor="m")
-            if lt > 3.6: mb.draw_text(d2, W // 2, 780, "ಪ್ರಮುಖ ಸುದ್ದಿಗಳು, ಒಂದೇ ಕಡೆ", 56, fill=(225, 230, 240), anchor="m")
+                    outlined(x, 600, wd, sz, GOLD if j == 1 else WHITE)
+            if lt > 3.6: outlined(W // 2, 780, "ಪ್ರಮುಖ ಸುದ್ದಿಗಳು, ಒಂದೇ ಕಡೆ", 56, (245, 247, 252))
             L.alpha_composite(WMS, (W - WMS.width - 60, 50))
         else:
-            fr.alpha_composite(shade)
             a = mb.ease((lt - 0.4) / 0.5); w = mb.text_w(txt, 64) + 80; x0, y0 = 120, 880
             if a > 0:
                 mb.rrect(d2, (x0 - 30, y0 - 78, x0 - 30 + w * a, y0 + 28), 14, RED + (230,))
