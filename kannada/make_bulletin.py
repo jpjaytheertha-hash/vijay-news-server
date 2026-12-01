@@ -605,7 +605,12 @@ def main(cfg_path, out_mp4):
     for k in range(2): draw_text(td, k * tw, 46, tick_txt, 36, fill=NAVY)
 
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
-    chrome.alpha_composite(BUG, (60, 50))   # VNN corner bug (same corner and footprint as the old logo)
+    # VNN corner bug (same corner and footprint as the old logo). Since 1 Dec 2026 (Vijay) it is animated and drawn per
+    # frame by BUG_AT(t): KANNADA -> 3D roll -> ಕನ್ನಡ -> waving Kannada flag (brand_roll.py). VN_STATIC_BUG=1 = old still bug.
+    # It floats as a 3D slab (like the studio-intro logo), so BUG_AT images carry a margin: BUG_XY places them.
+    if os.environ.get("VN_STATIC_BUG") == "1": BUG_AT = lambda t_: BUG; BUG_XY = (60, 50)
+    else:
+        import brand_roll; BUG_AT = lambda t_: brand_roll.bug_at(62, t_); BUG_XY = (60 - brand_roll.pad(62), 50 - brand_roll.pad(62))
     # Vijay, 28 Nov 00:57: a fixed date went stale after midnight (screen said Friday 27 on Saturday 28).
     # The live date + time is drawn by the stream (GO_LIVE clock box); this corner shows a badge instead.
     # (28 Nov 01:14, Vijay) the corner stays clear: "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" is in the stream's bottom strip (branding/strip_label.png)
@@ -617,7 +622,7 @@ def main(cfg_path, out_mp4):
     def base(t, with_chrome=True, ticker=True):
         off = int((t * 18) % 600); fr = bg.crop((off, 0, off + W, H)).convert("RGBA")
         if with_chrome:
-            fr.alpha_composite(chrome)
+            fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
             if ticker:
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
         return fr
@@ -951,7 +956,7 @@ def main(cfg_path, out_mp4):
                 fr = base(t, with_chrome=False); v_ = RB[data].at(lt)
                 if v_ is not None:
                     fr = v_.convert("RGBA")   # Vijay, 1 Dec 08:33 "small glitch … another slide comes and disappears": straight cut, no fade from empty navy
-                fr.alpha_composite(ROLL_DIM); fr.alpha_composite(chrome)
+                fr.alpha_composite(ROLL_DIM); fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
                 o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
@@ -974,7 +979,7 @@ def main(cfg_path, out_mp4):
             if lt >= ln - 0.5 and data in brolls and FULLB:   # Vijay, 1 Dec 08:33: no empty navy "slide" between the red card and the story
                 _b0 = brolls[data].at(0)
                 if _b0 is not None:
-                    fr = _b0.convert("RGBA"); fr.alpha_composite(GRAD); fr.alpha_composite(chrome)
+                    fr = _b0.convert("RGBA"); fr.alpha_composite(GRAD); fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
                     o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             if lt < 0.45: x = -W - 600 + (W + 600) * ease(lt / 0.45)
@@ -1009,7 +1014,7 @@ def main(cfg_path, out_mp4):
                 if bim is not None:
                     fr = bim.convert("RGBA")   # full picture from frame 1 (the red card's wipe already revealed it)
                 if not _txt: fr.alpha_composite(GRAD)
-                fr.alpha_composite(chrome)
+                fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
@@ -1071,7 +1076,7 @@ def main(cfg_path, out_mp4):
         elif kind == "spclip":   # special: the real clip full screen with its own sound, headline strip + credit
             if data not in SPR: SPR[data] = BRoll(stories[data]["special_clip"], ln, (W, H))
             fr = SPR[data].at(lt).convert("RGBA")
-            fr.alpha_composite(BUG, (60, 50))
+            fr.alpha_composite(BUG_AT(t), BUG_XY)
             fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, 52))
             a = ease(min(1, lt / 0.5)) * (1 if lt < ln - 0.6 else max(0, (ln - lt) / 0.6))
             if a > 0:
