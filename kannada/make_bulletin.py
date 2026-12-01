@@ -1190,6 +1190,9 @@ def add_opener(out_mp4, work):
         if cut > 0:
             body = out_mp4 + ".cut.mp4"
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(cut), "-i", out_mp4, "-c", "copy", "-movflags", "+faststart", body], check=True)
+        sg = os.path.join(HERE, "studio", "studio_greet.mp4")   # greeting matched to the studio intro (studio_brand.py make_greet)
+        if os.path.exists(sg) and os.path.exists(os.path.join(HERE, "studio", "studio_intro.mp4")) and os.path.getmtime(sg) >= os.path.getmtime(op):
+            oe = sg; print("opener: studio-matched greeting", flush=True)
         parts = [oe, body]
         # Vijay, 1 Dec 2026: Canva studio films with the same anchor – studio intro before the greeting,
         # studio outro after the last story, before the "A VIJAY MELPAL PRODUCTION" card (studio_brand.py)

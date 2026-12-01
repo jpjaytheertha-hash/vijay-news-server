@@ -80,7 +80,7 @@ def encode(out, frame_iter, audio):
                            "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-profile:v", "high",
                            "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k",
                            "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
-                           "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+                           "-af", "loudnorm=I=-14:TP=-1.2:LRA=9,apad", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     n = 0
     for fr in frame_iter: ff.stdin.write(fr.convert("RGB").tobytes()); n += 1
     ff.stdin.close(); ff.wait(); os.remove(wav); print("wrote", out, n / FPS, "s", flush=True)
@@ -157,5 +157,41 @@ def make_outro():
     n = int(1.2 * SR); au[-n:] *= np.linspace(1, 0.0, n)[:, None]
     encode(out, gen(), au)
 
+# Vijay, 1 Dec 2026 10:56: "sync mismatch between the first video and the 'ನಮಸ್ಕಾರ VNN…' – match them and sync them well".
+# The greeting (opener/opener.mp4, Puck lip-synced) is re-made here so it continues the studio intro seamlessly:
+#  - same corner bug (top-left) and "AI ನಿರೂಪಕ" (top-right) as the intro – no more swapping sides at the cut;
+#  - reframed (x1.06, centred on the face) so the anchor sits where he is in the intro's last frame;
+#  - 0.5 s dissolve from the intro's last frame; the silent lead-in trimmed (voice starts ~0.5 s in instead of ~1 s);
+#  - picture and sound trimmed by the same amount, so the lip-sync of the greeting is unchanged.
+G_TRIM, G_FADE, G_SCALE, G_FACE_X = 0.44, 0.5, 1.06, 956   # face centre in the intro's last frame (full-res px)
+def make_greet():
+    src = os.path.join(HERE, "opener", "opener.mp4"); intro = os.path.join(SD, "studio_intro.mp4"); out = os.path.join(SD, "studio_greet.mp4")
+    if not (os.path.exists(src) and os.path.exists(intro)): return
+    last = subprocess.run(["ffmpeg", "-v", "error", "-sseof", "-0.2", "-i", intro, "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                          capture_output=True).stdout
+    last = Image.fromarray(np.frombuffer(last[-W * H * 3:], np.uint8).reshape(H, W, 3)).convert("RGBA")
+    sw, sh = int(W * G_SCALE) // 2 * 2, int(H * G_SCALE) // 2 * 2
+    cx = min(max(0, int(950 * G_SCALE - G_FACE_X)), sw - W)       # greeting face centre ~950 px
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{G_TRIM}", "-i", src, "-vf",
+                          f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},scale={sw}:{sh}:flags=lanczos,crop={W}:{H}:{cx}:0",
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    def gen():
+        fi = 0
+        while True:
+            b = p.stdout.read(W * H * 3)
+            if len(b) < W * H * 3: break
+            fr = Image.fromarray(np.frombuffer(b, np.uint8).reshape(H, W, 3)).convert("RGBA"); lt = fi / FPS
+            if lt < G_FADE: fr = Image.blend(last, fr, ease(lt / G_FADE))
+            fr.alpha_composite(BUG, BUG_XY); fr.alpha_composite(AI_TAG)
+            yield fr; fi += 1
+    wav = out[:-4] + "_src.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{G_TRIM}", "-i", src, "-vn", "-ar", str(SR), "-ac", "2", wav], check=True)
+    au = load(wav); os.remove(wav)
+    au = np.stack([au, au], 1) if au.ndim == 1 else au
+    n = int(0.25 * SR); au[:n] *= np.linspace(0.3, 1, n)[:, None]
+    encode(out, gen(), au)
+
 if __name__ == "__main__":
-    make_intro(); make_outro()
+    import sys
+    if "greet" not in sys.argv[1:]: make_intro(); make_outro()
+    make_greet()
