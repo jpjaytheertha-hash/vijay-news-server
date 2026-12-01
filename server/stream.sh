@@ -215,6 +215,11 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH" != "$CUR" ]; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
+  elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
+    # Vijay, 1 Dec: YouTube stays on the BACKUP ingest after any blip of the primary (the Mac with the clock strip, e.g.
+    # when it switches to a new edition) and never moves back by itself. Every 15 min the backup reconnects (~3 s):
+    # if the Mac is sending, YouTube returns to it (strip back); if not, the backup carries on after a short blip.
+    echo "$(date '+%F %H:%M') backup: periodic reconnect so YouTube can return to the primary"; stop_stream; sleep 1; start_stream
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
     echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 1; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
