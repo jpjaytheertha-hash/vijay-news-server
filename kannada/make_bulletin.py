@@ -610,7 +610,16 @@ def main(cfg_path, out_mp4):
     # It floats as a 3D slab (like the studio-intro logo), so BUG_AT images carry a margin: BUG_XY places them.
     if os.environ.get("VN_STATIC_BUG") == "1": BUG_AT = lambda t_: BUG; BUG_XY = (60, 50)
     else:
-        import brand_roll; BUG_AT = lambda t_: brand_roll.bug_at(62, t_); BUG_XY = (60 - brand_roll.pad(62), 50 - brand_roll.pad(62))
+        try:   # a logo problem must never stop a bulletin: fall back to the still bug
+            import brand_roll; brand_roll.bug_at(62, 0.0); brand_roll.bug_at(62, 11.5)
+            def BUG_AT(t_):
+                try: return brand_roll.bug_at(62, t_)
+                except Exception: return BUG_STILL
+            BUG_XY = (60 - brand_roll.pad(62), 50 - brand_roll.pad(62))
+            BUG_STILL = Image.new("RGBA", BUG_AT(0.0).size); BUG_STILL.alpha_composite(BUG, (brand_roll.pad(62), brand_roll.pad(62)))
+        except Exception as e:
+            print("animated bug unavailable, using the still bug:", repr(e))
+            BUG_AT = lambda t_: BUG; BUG_XY = (60, 50)
     # Vijay, 28 Nov 00:57: a fixed date went stale after midnight (screen said Friday 27 on Saturday 28).
     # The live date + time is drawn by the stream (GO_LIVE clock box); this corner shows a badge instead.
     # (28 Nov 01:14, Vijay) the corner stays clear: "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್" is in the stream's bottom strip (branding/strip_label.png)

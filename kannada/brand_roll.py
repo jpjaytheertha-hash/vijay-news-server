@@ -237,8 +237,22 @@ def _flat(h, t):
 
 
 # ---------------------------------------------------------------- floating 3D slab (same look as the studio-intro 3D block)
-import cv2
 GOLD_RIM = (245, 183, 10)
+def _warp(img, quad, size):
+    """Map img (its corners UL, UR, LR, LL) onto quad in a transparent canvas of size (PIL only, no OpenCV)."""
+    w, h = img.size; src = [(0, 0), (w, 0), (w, h), (0, h)]
+    A, b = [], []
+    for (x, y), (u, v) in zip(quad, src):                    # solve output (x, y) -> input (u, v)
+        A.append([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.append(u)
+        A.append([0, 0, 0, x, y, 1, -v * x, -v * y]); b.append(v)
+    co = np.linalg.solve(np.array(A, float), np.array(b, float))
+    rgba = img.convert("RGBA")
+    out = rgba.transform(size, Image.PERSPECTIVE, tuple(co), Image.BILINEAR, fillcolor=(0, 0, 0, 0))
+    mask = Image.new("L", size); ImageDraw.Draw(mask).polygon([tuple(p) for p in quad], fill=255)
+    out.putalpha(Image.fromarray(np.minimum(np.asarray(out.getchannel("A")), np.asarray(mask))))
+    return out
+
+
 def pad(h):
     """Margin around the floating bug: bug_at(h, t) is (W + 2*pad) x (H + 2*pad); place it at (x - pad, y - pad)."""
     return int(round(h * 0.45))
@@ -290,8 +304,7 @@ def bug_at(h, t):
         d.polygon(poly, fill=col + (255,)); d.line(poly + [poly[0]], fill=GOLD_RIM + (170,), width=rim_w)
     # the face (the rolling bug) mapped onto the front of the slab
     src = np.float32([[0, 0], [W, 0], [W, H], [0, H]])
-    M = cv2.getPerspectiveTransform(src, np.float32(front))
-    face = cv2.warpPerspective(np.asarray(flat), M, (cw, ch), flags=cv2.INTER_LINEAR, borderValue=(0, 0, 0, 0)).astype(np.float32)
+    face = np.asarray(_warp(flat, front, (cw, ch))).astype(np.float32)
     # face lighting follows the sway a little, plus the studio-style light sweep once per cycle
     face[..., :3] *= 1.0 + 0.04 * math.sin(yaw * 3)
     c = t % CYCLE
