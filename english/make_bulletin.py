@@ -746,6 +746,12 @@ def main(cfg_path, out_mp4):
         ay = np.maximum(np.clip(1 - ys / 0.20, 0, 1) * 150, np.clip((ys - 0.72) / 0.28, 0, 1) * 170)
         a = np.clip(np.maximum(ax[None, :], ay[:, None]), 0, 225).astype(np.uint8)
         GRAD = Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(a, "L")])
+        # Vijay, 1 Dec 11:26: "slight dark shadow at the left hand side of the screen sometime" – the left darkening is
+        # only needed behind the big headline panel; after it (captions mode) only top/bottom shading stays.
+        a_tb = np.clip(np.repeat(ay[:, None], W, 1), 0, 225).astype(np.uint8)
+        GRAD_TB = Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(a_tb, "L")])
+        GRAD_FADE = [Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(
+            np.maximum(a_tb, (a.astype(np.float32) * k / 10)).astype(np.uint8), "L")]) for k in range(11)]
     FXS = {}
     # story static panels
     panels = []
@@ -1054,7 +1060,11 @@ def main(cfg_path, out_mp4):
                 if bim is not None:
                     v = bim.convert("RGBA"); al = min(1, lt / 0.5)
                     fr = v if al >= 1 else Image.blend(fr, v, al)
-                fr.alpha_composite(GRAD); fr.alpha_composite(chrome)
+                if os.environ.get("VN_CAPTIONS", "1") == "1":
+                    _gl = 1 - min(1, max(0, lt - HEAD_HOLD) / 0.5)
+                    fr.alpha_composite(GRAD_FADE[int(round(_gl * 10))])
+                else: fr.alpha_composite(GRAD)
+                fr.alpha_composite(chrome)
                 o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
