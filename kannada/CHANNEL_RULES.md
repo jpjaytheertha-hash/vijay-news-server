@@ -123,6 +123,7 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - Doubled ತ್ತ ದ್ದ ತ್ಥ ದ್ಧ (ಸುದ್ದಿ, ಹತ್ತು, ‑ುತ್ತಿದೆ, ‑ದ್ದಾರೆ): a little longer but soft, never "TT/DD".
 - **Final vowels are never dropped** (Vijay, 28 Nov 08:14: "instead saying Bharata it says Bharat and shasana it says shasan"): ಭಾರತ = Bhaaratha, ಶಾಸನ = shaasana, ಕಾರಣ = kaarana – never the Hindi-style cut. Every Puck recording carries this instruction (`tts.letter_notes()`), with the anchor-tone line. The Microsoft backup voice cuts final vowels and sounds robotic; that is why it is only allowed for the morning bulletin until the 13:40 Puck re-render, and a second Google account key (typed by Vijay) removes even that.
 - ನೂರು (hundred) = 'noo-ru' with a clear Kannada ರ – never 'ನೂಲು' (Vijay, 1 Dec 17:28: "nuru rupayi … as nulu rupayi"); same r in ಇನ್ನೂರು, ಮುನ್ನೂರು, ಐನೂರು, ನೂರಾರು and ರೂಪಾಯಿ (`tts` pronunciation hint).
+- The joined form ನೂರ (before another number) is also 'noo-ra', never 'noo-la' (Vijay, 1 Dec 21:19: 840 heard as 'yentunula nalavattu'). Write 600/700/800/900 as two words: ಆರು ನೂರ / ಏಳು ನೂರ / ಎಂಟು ನೂರ / ಒಂಬತ್ತು ನೂರ (`tts.normalize` splits ಎಂಟುನೂರ etc. automatically).
 - ಮತ್ತು is SPOKEN as ಹಾಗೂ (screen keeps ಮತ್ತು; ಮತ್ತೆ unchanged) – `SAY_INSTEAD`.
 - ಆದಾಯ, ಆದರೆ, ಸುದ್ದಿ, ಪಂದ್ಯ, ದೇಶ: soft dh, no stress.
 - Final / semi-final / quarter-final: ಫ಼ೈನಲ್ / ಸೆಮಿಫ಼ೈನಲ್ (Indian "fai-nal", semi-final ONE word); Microsoft voice gets English letters.
