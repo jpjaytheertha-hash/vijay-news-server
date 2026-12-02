@@ -1,0 +1,36 @@
+# Story thumbnails for the ON-AIR edition (Vijay, 2 Dec 19:10: "Thumbnails are not done properly for reels and shorts").
+# Builds kannada/thumbs.py from bulletin.json at the commit named in kannada-live/status.txt and publishes
+# thumb916_NN.jpg (Short thumbnail / reel cover), thumb169_NN.jpg (video thumbnail) + thumbs.json to release kannada-live.
+# Runs after every promote; can also be run by hand.
+name: Kannada story thumbnails
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Kannada promote to live"]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  thumbs:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Build thumbnails for the on-air commit
+        run: |
+          set -e
+          gh release download kannada-live -p status.txt -O /tmp/status.txt
+          C=$(grep -m1 '^commit:' /tmp/status.txt | awk '{print $2}'); echo "on-air commit: $C"
+          git show "$C:kannada/bulletin.json" > kannada/bulletin_onair.json
+          pip install -q pillow
+          sudo apt-get -qq install -y ffmpeg > /dev/null
+          cd kannada && python3 thumbs.py bulletin_onair.json thumbs
+          cd thumbs && for f in t916_*.jpg; do mv "$f" "thumb916_${f#t916_}"; done; for f in t169_*.jpg; do mv "$f" "thumb169_${f#t169_}"; done
+          sed -e 's/"t916_/"thumb916_/g' -e 's/"t169_/"thumb169_/g' index.json > thumbs.json
+          for a in $(gh release view kannada-live --json assets -q '.assets[].name' | grep -E '^thumb(916|169)_'); do [ -f "$a" ] || gh release delete-asset kannada-live "$a" -y; done
+          gh release upload kannada-live thumb916_*.jpg thumb169_*.jpg thumbs.json --clobber
+          echo "### Thumbnails for $C: $(ls thumb916_*.jpg | wc -l) stories" >> $GITHUB_STEP_SUMMARY
