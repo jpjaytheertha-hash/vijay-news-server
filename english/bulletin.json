@@ -140,6 +140,73 @@
   {
    "tag": "NATIONAL",
    "section": "National News",
+   "place": "Lucknow, Uttar Pradesh",
+   "headline": "Census 2027 door-to-door count begins in four states",
+   "headline_spoken": "House-to-house counting for Census twenty twenty-seven has begun in four states.",
+   "stat": "40",
+   "stat_label": "Questions for every household",
+   "icon": "calendar",
+   "facts": [
+    "Enumerators visit homes in Goa, Punjab, UP, Uttarakhand",
+    "Answers go into a mobile app in India's first digital Census",
+    "Other states count from late January to end-February"
+   ],
+   "sources_checked": "PIB India (X) post 2127985927171825950, 2 Dec ; PIB release PRID 2337054 (Phase II schedule) ; Siasat https://www.siasat.com/census-2027-door-to-door-count-begins-in-four-states-3591456/ ; Telangana Today ; Directorate of Census Operations Maharashtra (X) 2127987817569808451",
+   "body": "House-to-house counting for the main phase of India's Census is now under way in four states. Enumerators are visiting homes in Goa, Punjab, Uttar Pradesh and the non-snow-bound areas of Uttarakhand, after an online self-enumeration window closed there. Each household answers forty questions, recorded on a mobile app, in the first Census done with digital tools. Families who filled the form online only need to share their eleven-digit Self-Enumeration ID. The count here runs for about five weeks, and the rest of the country follows from late January. Officials urge people to check the enumerator's identity card and never share an OTP or bank details.",
+   "image_query": "indian village houses street",
+   "image_queries": [
+    "indian village houses street",
+    "indian woman using mobile phone"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "House-to-house counting for the main",
+     "image": "https://pbs.twimg.com/media/HYge6UubkAAg6k0?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Enumerators are visiting homes in",
+     "query": "indian village houses street people",
+     "need": [
+      "village",
+      "india"
+     ]
+    },
+    {
+     "line": "Each household answers forty questions",
+     "query": "indian woman using mobile phone home",
+     "need": [
+      "phone",
+      "woman"
+     ]
+    },
+    {
+     "line": "Families who filled the form",
+     "image": "https://pbs.twimg.com/media/HYge6UubkAAg6k0?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The count here runs for",
+     "query": "indian city residential houses aerial",
+     "need": [
+      "houses",
+      "india"
+     ]
+    },
+    {
+     "line": "Officials urge people to check",
+     "image": "https://pbs.twimg.com/media/HYghkMabwAAiQBw?format=jpg&name=large",
+     "credit": "Census 2027 Maharashtra (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
    "place": "New Delhi, Delhi",
    "headline": "Missile scientist Jagannath Nayak named DRDO chief",
    "headline_spoken": "Scientist Jagannath Nayak has been appointed the new chief of the Defence Research and Development Organisation.",
@@ -1259,6 +1326,75 @@
      "image": "https://pbs.twimg.com/media/HYby_SWbEAA4swm?format=jpg&name=large",
      "credit": "Office of the Principal Scientific Adviser (X)",
      "textimg": true
+    }
+   ]
+  },
+  {
+   "tag": "SCIENCE",
+   "section": "International News",
+   "place": "Oxford, England, United Kingdom",
+   "headline": "AI tool that flags heart attack risk approved for NHS",
+   "headline_spoken": "An artificial intelligence tool that can warn of a heart attack years ahead has been approved for Britain's health service.",
+   "stat": "10 yr",
+   "stat_label": "How far ahead it can warn",
+   "icon": "globe",
+   "facts": [
+    "CaRi-Heart reads routine heart CT scans for hidden risk",
+    "It spots inflammation in fat around the heart's arteries",
+    "It is now open to chest-pain patients across England"
+   ],
+   "sources_checked": "The Independent (2 Dec) ; Evening Standard (2 Dec) ; Western Morning News https://westernmorning.news/2026/12/02/nhs-approves-ai-tool-that-predicts-heart-attacks-a-decade-in-advance/ ; Caristo Diagnostics (X @CaristoHeart, official website caristo.com)",
+   "body": "Patients in England with chest pain can now get an artificial intelligence check that may warn of a heart attack up to ten years ahead. The tool, called CaRi-Heart, has been approved for use in the National Health Service. It studies routine heart CT scans and looks for hidden inflammation in the fat around the heart's arteries. Doctors then get a personal risk score and can start or raise medicines such as statins. Oxford researchers estimate it could prevent thousands of heart attacks and deaths every year. The tool took fifteen years to build at the University of Oxford, and it shows students how AI can find warning signs the human eye misses.",
+   "image_query": "doctor hospital ct scanner patient",
+   "image_queries": [
+    "doctor hospital ct scanner patient",
+    "doctor looking heart scan monitor"
+   ],
+   "place_query": "Oxford university city",
+   "shots": [
+    {
+     "line": "Patients in England with chest",
+     "image": "https://www.caristo.com/wp-content/uploads/2024/10/59.png",
+     "credit": "Caristo Diagnostics (official website) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "The tool, called CaRi-Heart, has",
+     "image": "https://www.caristo.com/wp-content/uploads/2024/10/59.png",
+     "credit": "Caristo Diagnostics (official website) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "It studies routine heart CT",
+     "query": "ct scanner hospital patient scan",
+     "need": [
+      "scanner",
+      "hospital"
+     ]
+    },
+    {
+     "line": "Doctors then get a personal",
+     "query": "doctor talking patient hospital heart",
+     "need": [
+      "doctor",
+      "patient"
+     ]
+    },
+    {
+     "line": "Oxford researchers estimate it could",
+     "query": "oxford university college buildings england",
+     "need": [
+      "oxford",
+      "university"
+     ]
+    },
+    {
+     "line": "The tool took fifteen years",
+     "query": "medical researchers laboratory computer screen",
+     "need": [
+      "laboratory",
+      "research"
+     ]
     }
    ]
   },
