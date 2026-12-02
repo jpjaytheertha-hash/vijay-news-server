@@ -43,7 +43,7 @@ jobs:
             [ -e "$f" ] || continue
             n=$(jq -r '.feature.slot // empty' "$f"); [ -n "$n" ] || { echo "::warning::$f has no feature.slot"; continue; }
             [ "$(jq -r '.feature.active // true' "$f")" = "false" ] && { echo "slot $n inactive"; continue; }
-            st=$(md5sum "$f" | cut -c1-12)
+            st=$(jq -S -c 'del(.youtube)' "$f" | md5sum | cut -c1-12)   # YouTube packaging edits never re-render
             old=$(gh release download "$REL" -p "feature${n}_stamp.txt" -O - 2>/dev/null || true)
             if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render slot $n ($f)"; else echo "slot $n unchanged"; fi
           done
@@ -190,6 +190,6 @@ jobs:
         if: steps.qc.outputs.pass == '1'
         run: |
           F="${{ matrix.feature }}"; F="${F#english/}"
-          md5sum "$F" | cut -c1-12 > "feature${N}_stamp.txt"
-          gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" --clobber
+          jq -S -c 'del(.youtube)' "$F" | md5sum | cut -c1-12 > "feature${N}_stamp.txt"
+          gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" $(ls "feature${N}_chapters.txt" 2>/dev/null) --clobber
           echo "published feature$N.mp4 ($(du -h feature$N.mp4 | cut -f1))" >> $GITHUB_STEP_SUMMARY

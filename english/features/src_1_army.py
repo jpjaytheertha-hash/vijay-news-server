@@ -245,4 +245,4 @@ CH = [
 if __name__ == "__main__":
     feature(1, "army_new_shape", "The Army's new shape: battle groups, Bhairav, drones and VIJAY", "VNN Special",
             "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain how India's Army is changing its shape, how these decisions were made, and what they mean for you.",
-            CH, MEDIA)
+            CH, MEDIA, youtube={'title': 'Indian Army Restructuring Explained: Battle Groups, Bhairav, Drones | VNN Special', 'hook': 'THE NEW INDIAN ARMY', 'hook2': 'BATTLE GROUPS • DRONES • BHAIRAV', 'first': "How and why the Indian Army is changing: Integrated Battle Groups on the China front, Rudra brigades, Bhairav commando battalions, drone platoons in every battalion, General Dhiraj Seth's VIJAY roadmap and the new Agniveer pathway.", 'tags': ['Indian Army', 'Integrated Battle Groups', 'IBG', 'Bhairav battalion', 'Rudra brigade', 'Army drones', 'Ashni platoon', 'General Dhiraj Seth', 'VIJAY roadmap', 'Agniveer', 'Agnipath', 'Indian Army reforms 2026', 'defence news India'], 'hashtags': ['#IndianArmy', '#VNNSpecial', '#VNN'], 'playlist': 'VNN Specials'})

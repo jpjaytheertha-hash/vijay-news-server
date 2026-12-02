@@ -634,6 +634,9 @@ def main(cfg_path, out_mp4):
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
         tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
     tl.append(("close", t, dur(voices["outro"]) + 6.5, None)); t_voice["outro"] = t + 0.4; t += tl[-1][2]
+    # VNN Specials: YouTube chapters (Vijay, 2 Dec 20:09: "optimise each video for organic searches") – one chapter per
+    # story card, times shifted later by the presenter opener (add_opener writes opener_shift.txt)
+    _chapters = [(st_, cfg["stories"][d_]["headline"]) for k_, st_, ln_, d_ in tl if k_ == "sting"]
     CLOSE = tl[-1]
     sig_p = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "signature.wav")
     sig_m = load(sig_p) if os.path.exists(sig_p) else None
@@ -1264,6 +1267,13 @@ def main(cfg_path, out_mp4):
     ff.stdin.close(); ff.wait()
     if WISH_ONLY: print("done", out_mp4, f"{total:.1f}s wish card", flush=True); return
     add_opener(out_mp4, work)
+    if os.environ.get("VN_FEATURE") == "1" and _chapters:
+        try: sh_ = float(open(os.path.join(work, "opener_shift.txt")).read())
+        except Exception: sh_ = 0.0
+        fm = lambda x: f"{int(x) // 3600}:{int(x) % 3600 // 60:02d}:{int(x) % 60:02d}" if x >= 3600 else f"{int(x) // 60}:{int(x) % 60:02d}"
+        lines = ["0:00 Introduction and headlines"] + [f"{fm(st_ + sh_)} {h_}" for st_, h_ in _chapters]
+        open(os.path.splitext(out_mp4)[0] + "_chapters.txt", "w").write("\n".join(lines) + "\n")
+        print("YouTube chapters:", len(lines), flush=True)
     if os.environ.get("VN_SHORTS", "1") == "0":   # VNN Specials: no Shorts from the feature render
         print("done", out_mp4, f"{total:.1f}s", "voice:", engine); return
     try:   # vertical YouTube Short of the top stories (uploaded by the scheduled task)
@@ -1374,6 +1384,10 @@ def add_opener(out_mp4, work):
         for p in tmp:
             if os.path.exists(p): os.remove(p)
         print("presenter clips added:", ", ".join(os.path.basename(p) for p in (op, cl) if p), flush=True)
+        if op:   # how far the body moved: opener in front, minus the cut at the start of the body
+            od_ = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", oe],
+                                       capture_output=True, text=True).stdout.strip() or 0)
+            open(os.path.join(work, "opener_shift.txt"), "w").write(f"{od_ - cut:.2f}")
     except Exception as e:
         print("presenter clips skipped:", e, flush=True)
 

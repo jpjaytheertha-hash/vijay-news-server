@@ -45,7 +45,7 @@ def _shot(sentence, spec, media):
     return sh
 
 
-def feature(slot, name, title, section, intro, chapters, media, out=None):
+def feature(slot, name, title, section, intro, chapters, media, out=None, youtube=None):
     stories = []
     for c in chapters:
         assert len(c["sentences"]) <= 10, ("max 10 shots per chapter (VN_MAX_SHOTS)", c["headline"])
@@ -68,6 +68,9 @@ def feature(slot, name, title, section, intro, chapters, media, out=None):
                      "made": "2 Dec 2026", "facts_as_of": "2 Dec 2026"},
          "channel": "VNN English", "channel_en": "VNN", "byline": "A Vijay Melpal Production", "date_en": "",
          "intro": intro,
+         # YouTube packaging (Vijay, 2 Dec 20:09, CHANNEL_RULES 4f): search-first title, short thumbnail hook (not the
+         # title), keyword-rich first lines, tags, playlist. Chapters come from the render (featureN_chapters.txt).
+         "youtube": youtube or {},
          "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
          "stories": stories}
     p = out or os.path.join(HERE, f"{slot}_{name}.json")

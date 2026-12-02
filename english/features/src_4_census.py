@@ -189,4 +189,4 @@ CH = [
 if __name__ == "__main__":
     feature(4, "census_2027", "Census 2027: India's first digital census", "VNN Special",
             "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain Census twenty twenty-seven, India's first digital census, how it was planned, what you will be asked, and why your answers matter.",
-            CH, MEDIA)
+            CH, MEDIA, youtube={'title': 'Census 2027 Explained: Dates, Questions, Caste Count & Self-Enumeration | VNN Special', 'hook': 'CENSUS 2027: YOUR GUIDE', 'hook2': 'DATES • QUESTIONS • SELF-ENUMERATION', 'first': "Everything about Census 2027, India's first digital census: Phase 2 dates (UP, Punjab, Goa, Uttarakhand now; rest of India 25 Jan – 28 Feb 2027), the 40 questions, caste enumeration, how to self-enumerate online, and how your data is protected.", 'tags': ['Census 2027', 'Census 2027 dates', 'self enumeration census', 'caste census', 'digital census India', 'census questions', 'population enumeration', 'census India', 'Census 2027 phase 2', 'house listing'], 'hashtags': ['#Census2027', '#CensusIndia', '#VNNSpecial'], 'playlist': 'VNN Specials'})

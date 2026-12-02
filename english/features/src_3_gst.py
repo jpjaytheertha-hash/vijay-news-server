@@ -237,4 +237,4 @@ CH = [
 if __name__ == "__main__":
     feature(3, "gst_two_point_zero", "GST 2.0: the two-slab reform and what it saved you", "VNN Special",
             "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain GST two point zero, the tax reform that cut rates on hundreds of everyday items, how it was made, and what it means for your household budget.",
-            CH, MEDIA)
+            CH, MEDIA, youtube={'title': 'GST 2.0 Explained: What Got Cheaper and How Much You Save | VNN Special', 'hook': 'GST 2.0: WHAT GOT CHEAPER', 'hook2': '5% • 18% • NIL', 'first': 'GST 2.0 explained: the two-slab GST (5% and 18%) from 22 September 2025, tax-free milk, paneer, rotis, insurance and life-saving medicines, cheaper cars, ACs, tractors and cement, and how GST collections have grown since.', 'tags': ['GST 2.0', 'GST rate cut', 'new GST rates', 'GST slabs 5 18', 'GST on health insurance', 'GST on cars', 'NextGenGST', 'GST Council', 'GST collections', 'Nirmala Sitharaman GST'], 'hashtags': ['#GST', '#GST2', '#VNNSpecial'], 'playlist': 'VNN Specials'})

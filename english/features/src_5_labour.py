@@ -222,4 +222,4 @@ CH = [
 if __name__ == "__main__":
     feature(5, "labour_codes", "Four Labour Codes: what changed for India's workers", "VNN Special",
             "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain India's four Labour Codes, how they were made, and what they change for workers, women, gig workers and employers.",
-            CH, MEDIA)
+            CH, MEDIA, youtube={'title': 'New Labour Codes Explained: Your Rights at Work, Wages & Gig Workers | VNN Special', 'hook': 'NEW LABOUR CODES', 'hook2': 'WAGES • GIG WORKERS • WOMEN', 'first': "India's four new Labour Codes explained: minimum wage for every worker, appointment letters, gratuity after one year, free health check-ups, women's night shifts, social security for gig and platform workers, and what changes for employers.", 'tags': ['Labour Codes', 'new labour codes', 'labour codes 2025', 'minimum wage India', 'gratuity one year', 'gig workers social security', 'Code on Wages', 'Industrial Relations Code', 'labour law India', 'fixed term employment'], 'hashtags': ['#LabourCodes', '#WorkersRights', '#VNNSpecial'], 'playlist': 'VNN Specials'})

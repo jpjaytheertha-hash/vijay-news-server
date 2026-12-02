@@ -236,4 +236,4 @@ CH = [
 if __name__ == "__main__":
     feature(2, "rbi_your_emi", "Your EMI and the RBI: how the repo rate is decided", "VNN Special",
             "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain how the Reserve Bank of India decides interest rates, why it cut them and then raised them, and what it all means for your money.",
-            CH, MEDIA)
+            CH, MEDIA, youtube={'title': 'RBI Repo Rate Explained: Why Your EMI Went Down, Then Up | VNN Special', 'hook': 'YOUR EMI & THE RBI', 'hook2': 'REPO RATE 5.50%', 'first': 'What the RBI repo rate is, who decides it, why the Reserve Bank cut rates in 2025 and raised them to 5.50% in October 2026, and what it means for your home loan EMI, fixed deposits and savings.', 'tags': ['RBI', 'repo rate', 'RBI policy', 'home loan EMI', 'RBI repo rate 2026', 'Monetary Policy Committee', 'Sanjay Malhotra', 'inflation India', 'fixed deposit rates', 'RBI rate hike', 'EMI calculator'], 'hashtags': ['#RBI', '#RepoRate', '#VNNSpecial'], 'playlist': 'VNN Specials'})
