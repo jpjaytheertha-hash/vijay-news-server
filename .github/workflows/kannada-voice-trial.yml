@@ -30,13 +30,15 @@ jobs:
       - name: IndicF5 (clone of our Puck voice) + edge
         continue-on-error: true
         run: python3 voice_trial.py indicf5 edge
-      - name: Indic Parler-TTS
+      - name: Indic Parler-TTS + Meta MMS (separate env)
         continue-on-error: true
         run: |
-          cp trial/report.txt trial/report_a.txt || true
-          python3 -m venv /tmp/pv && /tmp/pv/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu && /tmp/pv/bin/pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile
-          /tmp/pv/bin/python voice_trial.py parler
-          cat trial/report_a.txt trial/report.txt > trial/report_all.txt || true
+          python3 -m venv /tmp/pv
+          /tmp/pv/bin/python -m pip install -q --upgrade pip
+          /tmp/pv/bin/python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/pv/bin/python -m pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile numpy
+          /tmp/pv/bin/python -c "import torch; print('torch', torch.__version__)"
+          /tmp/pv/bin/python voice_trial.py parler mms
       - name: Publish samples
         if: always()
         run: |

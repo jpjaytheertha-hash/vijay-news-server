@@ -9,7 +9,7 @@ refs = json.load(open("voice/ref/refs.json"))
 rep = []
 def log(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); rep.append(s)
-which = sys.argv[1:] or ["indicf5", "parler", "edge"]
+which = sys.argv[1:] or ["indicf5", "parler", "edge", "mms"]
 
 if "indicf5" in which:
     try:
@@ -56,4 +56,14 @@ if "edge" in which:
             log("edge", v, "ok")
         except Exception as e:
             log("edge", v, "FAILED", repr(e)[:200])
-open("trial/report.txt", "w").write("\n".join(rep) + "\n")
+if "mms" in which:
+    try:
+        t0 = time.time()
+        import torch, soundfile as sf
+        from transformers import VitsModel, AutoTokenizer
+        m = VitsModel.from_pretrained("facebook/mms-tts-kan"); tk = AutoTokenizer.from_pretrained("facebook/mms-tts-kan")
+        with torch.no_grad(): w = m(**tk(TEXT, return_tensors="pt")).waveform[0].numpy()
+        sf.write("trial/mms_kan.wav", w, m.config.sampling_rate); log("mms ok", round(time.time()-t0), "s")
+    except Exception as e:
+        log("mms FAILED:", repr(e)[:300])
+open(f"trial/report_{'_'.join(which)}.txt", "w").write("\n".join(rep) + "\n")
