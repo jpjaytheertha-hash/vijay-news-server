@@ -76,11 +76,12 @@ refresh() {
   ingest_flag
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4)
   A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4)
-  # Vijay, 2 Dec 2026: "30 mins story … as a back up … one in every 2 hours" – VNN Special explainers feature1..9.mp4
+  # Vijay, 2 Dec 2026: "30 mins story … as a back up … one in every 2 hours" – VNN Special explainers feature1..14.mp4
+  # (20:16: "play these specials every 2 hours once, each on a rotation basis. create 1 per day")
   # (english/features/, workflow english-features.yml). Each is ~1.7 GB, so at most ONE new one is downloaded per
   # refresh (the loop must not stall for long); a feature taken off the release is taken off air.
   FT=(); FDL=0; local n_ fx_
-  for n_ in 1 2 3 4 5 6 7 8 9; do
+  for n_ in $(seq 1 14); do
     fx_=$(jq -r --arg n "feature$n_.mp4" '.assets[] | select(.name==$n) | .id' release.json 2>/dev/null)
     [ -z "$fx_" ] || [ "$fx_" = null ] && continue
     if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
@@ -214,7 +215,7 @@ start_stream() {
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 feature[1-9]_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
@@ -225,7 +226,7 @@ SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/
 B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1); WC=$(ls -t wish_*.mp4 2>/dev/null | head -1); CV=$(ls -t civic_*.mp4 2>/dev/null | head -1)
 A1=$(ls -t aipromo1_*.mp4 2>/dev/null | head -1); A2=$(ls -t aipromo2_*.mp4 2>/dev/null | head -1); A3=$(ls -t aipromo3_*.mp4 2>/dev/null | head -1)
 EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1)
-FT=(); for n_ in 1 2 3 4 5 6 7 8 9; do f_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$f_" ] && FT+=("$f_"); done
+FT=(); for n_ in $(seq 1 14); do f_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$f_" ] && FT+=("$f_"); done
 T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do

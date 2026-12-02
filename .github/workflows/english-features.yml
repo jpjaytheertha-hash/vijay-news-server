@@ -127,7 +127,7 @@ jobs:
       VN_BODY_GROUP: '1'
       VN_GEMINI_SLEEP: '2'
       VN_VOICE: en-IN-NeerjaExpressiveNeural
-      VN_VBITRATE: '7500'        # ~31 min → ~1.75 GB, under GitHub's 2 GB release-file limit
+      VN_VBITRATE: '6000'        # ~30 min → ~1.35 GB (14 Specials kept on the stream server's disk)
       VN_MAX_SHOTS: '10'         # chapters are longer than news stories: one shot per sentence, up to 10
       VN_FEATURE: '1'
       VN_SARVAM_PACE: '0.95'
