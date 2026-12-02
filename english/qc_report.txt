@@ -1,0 +1,18 @@
+Vijay News English – QC HOLD (not published)
+
+FAIL  bulletin.mp4 missing or tiny
+WARN  20 stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)
+WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+WARN  story 2: LIMIT no official picture/video – MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals.
+WARN  story 4: LIMIT no official picture/video – No official photo released with the announcement; Beijing visuals as representative.
+WARN  story 5: LIMIT no official picture/video – ICC had posted no photo of today's opening when written; court and city visuals as representative.
+WARN  story 7: LIMIT no official picture/video – BSE/NSE posted no opening-bell pictures; market graphics used.
+WARN  story 8: LIMIT no official picture/video – BPCL's X account posted no picture of the board decision (exchange filing only); stock refinery and coast visuals.
+WARN  story 9: LIMIT no official picture/video – Checked @RBI on X for 22–29 Nov: posts were on MSMEs and damaged notes, none on this draft; stock banking/phone shots us
+WARN  story 16: LIMIT no official picture/video – Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals.
+WARN  story 20: LIMIT no official picture/video – Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals.
+ok    text: English only, no banned phrases
+ok    no spoken date
+ok    20 stories, each with 2+ sources
+ok    mix: BREAKING 1, NATIONAL 2, INTERNATIONAL 3, BUSINESS 3, SPORTS 4, CINEMA 1, TECH 3, EDUCATION 1, SCIENCE 2
+ok    shot plan present for every story
