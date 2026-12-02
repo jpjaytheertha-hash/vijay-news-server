@@ -27,7 +27,7 @@ jobs:
           C=$(grep -m1 '^commit:' /tmp/status.txt | awk '{print $2}'); echo "on-air commit: $C"
           git show "$C:kannada/bulletin.json" > kannada/bulletin_onair.json
           pip install -q pillow
-          sudo apt-get -qq install -y ffmpeg > /dev/null
+          which ffmpeg || { sudo apt-get update -qq && sudo apt-get -qq install -y ffmpeg > /dev/null; }
           cd kannada && python3 thumbs.py bulletin_onair.json thumbs
           cd thumbs && for f in t916_*.jpg; do mv "$f" "thumb916_${f#t916_}"; done; for f in t169_*.jpg; do mv "$f" "thumb169_${f#t169_}"; done
           sed -e 's/"t916_/"thumb916_/g' -e 's/"t169_/"thumb169_/g' index.json > thumbs.json
