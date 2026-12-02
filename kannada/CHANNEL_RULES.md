@@ -80,6 +80,18 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - **Stock only for lines with no person/event to show**, and it must plainly match the line's topic AND place (Indian stories look Indian: rupees, Indian streets and people – never dollars, foreign flags or foreign cities).
 - **Whole-bulletin pass before every push:** list every story's shots next to its sentences and check them all together (2a). Count stories with an official shot; any story without one is fixed (or gets `no_official`) BEFORE the render.
 
+### 2g. Official Instagram and X handles – news leads and credited visuals (Vijay, 2 Dec 2026 07:57)
+Check these every edition, together with the X list in TASK_PROMPT step 2. Treat each post as a LEAD: the story still needs 2 reliable sources. Official video and photos from them may be used as shots, credited "ಚಿತ್ರ ಕೃಪೆ: <account> (ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್)" or "(ಎಕ್ಸ್)". Use an account only if it has the verified badge and the matching name. Read only: never follow, like, comment or sign in.
+- **National:** Instagram @narendramodi (the PM's own reels, often first with big announcements; e.g. 1 Dec "Proud day for India and India's Nari Shakti" on the Lok Sabha vote); X @narendramodi, @PMOIndia.
+- **Bengaluru civic** (Greater Bengaluru Authority, which replaced BBMP with five City Corporations):
+  - Instagram @gba_office (Greater Bengaluru Authority) and @bscc.gba (Bengaluru South City Corporation, Commissioner K. N. Ramesh);
+  - X @GBAChiefComm (GBA Chief Commissioner, Administrator of the 5 City Corporations), @comm_blr_south (South City Corporation commissioner) and @GBA_office.
+- **Bengaluru police:**
+  - Instagram @blrcitypolice, @bengalurutrafficpolice and @cpsouthblr;
+  - traffic divisions and stations: @dcptrafficeast, @acp.whitefield.trf and @halairporttraffic (e.g. footpath-clearance drives).
+- Civic and police posts are good for the "ಬೆಂಗಳೂರು" slot and for the civic-sense / viral-people story. Routine ward visits go in only with real public impact: closures, drives, fines, new services, safety advisories.
+- **Not sources:** news channels' pages (e.g. tv9_kannada_official), fan, devotional or "AI content" pages, ads.
+
 ### 2a. Shot checklist (before generating and again at QC; any "no" → replace or drop)
 1. Why does it exist? (the word/fact it shows) 2. Relevant? (subject, sport, person, brand) 3. Right place? (city/state/country; Indian people, rupees, Indian shops/roads for Indian stories; no dollars, foreign flags or streets) 4. Accurate? (numbers checked in 2 sources; old photo labelled "ಕಡತ ಚಿತ್ರ") 5. Legal? (approved source, correct credit) 6. Clean? (no logos, TV graphics, tickers, garbled text; no identifiable real person in AI; nothing graphic/misleading) 7. Labelled right? ("AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ", "ಸಾಂಕೇತಿಕ ದೃಶ್ಯ • Pixabay", "ಚಿತ್ರ ಕೃಪೆ: <source>", "ಚಿತ್ರ ಕೃಪೆ: ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್"; each credited shot its own credit).
 
