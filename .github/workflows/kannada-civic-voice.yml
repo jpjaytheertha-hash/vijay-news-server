@@ -11,6 +11,18 @@ on:
         description: "scenes to re-record: empty = those the on-air check flags (+ s15), 'all', or e.g. s01,s15"
         required: false
         default: ''
+      key:
+        description: "Gemini key: kn (GEMINI_KEY) or en (GEMINI_EN_KEY, free tier – Vijay 2 Dec 09:05 'try for free')"
+        required: false
+        default: 'kn'
+      baseline_only:
+        description: "true = only check the on-air audio (text model), record nothing"
+        required: false
+        default: 'false'
+      max_takes:
+        description: "max Puck takes per scene"
+        required: false
+        default: '4'
 permissions:
   contents: write
 jobs:
@@ -29,11 +41,14 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip > /dev/null && pip install -q numpy scipy requests
       - name: Check on air, record, check takes (Puck only)
         env:
-          GEMINI: ${{ secrets.GEMINI_KEY }}
+          GEMINI: ${{ inputs.key == 'en' && secrets.GEMINI_EN_KEY || secrets.GEMINI_KEY }}
           IN_ONLY: ${{ inputs.only }}
+          BASE_ONLY: ${{ inputs.baseline_only }}
+          MAX_TAKES: ${{ inputs.max_takes }}
         run: |
           umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
           python3 civic_baseline.py | tee baseline.log
+          if [ "$BASE_ONLY" = "true" ]; then mkdir -p civic_vo; cp civic_baseline.json civic_vo/; cd civic_vo && zip -q ../civic_voice_check.zip *.json && cd .. && gh release upload kannada-voice civic_voice_check.zip --clobber; exit 0; fi
           if [ "$IN_ONLY" = "all" ]; then ONLY=""
           elif [ -n "$IN_ONLY" ]; then ONLY="$IN_ONLY"
           else ONLY="$(tail -1 baseline.log)"; case ",$ONLY," in *,s15,*) ;; *) ONLY="${ONLY:+$ONLY,}s15";; esac; fi

@@ -45,7 +45,7 @@ if __name__ == "__main__":
     os.makedirs("civic_vo", exist_ok=True); report = {}
     for k, text in items:
         best = None
-        for take in range(1, 5):
+        for take in range(1, int(os.environ.get('MAX_TAKES') or 4) + 1):
             raw = record(text)
             issues, model = check(raw, text, key)
             n = 99 if issues is None else len(issues)
