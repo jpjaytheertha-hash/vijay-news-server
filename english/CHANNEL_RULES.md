@@ -129,6 +129,40 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 - Never ask viewers to subscribe; never "see you again"; say "fully AI-produced", never "India's first AI channel".
 - Shorts: one story each; upload only to @VijayNewsEnglish.
 
+## 4c. EVERY story and EVERY promo in every format – STRICT (Vijay, 1 Dec 2026)
+- Vijay, 1 Dec 08:08: "you didn't post news about Indian scientists and their research news which we telecasted? Do not miss any news, post each piece as a reel, shorts, and horizontal regular video on YouTube as well. Add this a strict rule." (The 30 Nov SCIENCE story "Three Indian scientists win Tata Transformation Prize" was on air but never posted.)
+- Vijay, 1 Dec 08:12: "Also the civic sense and other promo as a separate video in all formats reels, shorts and regular video on yt".
+- **Every story that goes ON AIR** (every story of every QC-passed edition – national, world, business, sport, cinema, tech, education/science, people) is published as ONE-STORY pieces in ALL formats:
+  1. a horizontal YouTube video (1920x1080, with a custom thumbnail),
+  2. a YouTube Short (1080x1920 in the VNN vertical design of 4d, voiced or music-only, with a cover),
+  3. a reel on the Facebook Page VNN English AND on Instagram @vnnenglish (the same 4d vertical file, with a cover).
+  No "only trending / only important" filter any more – trending only decides the ORDER. Education and science stories are never skipped.
+- **Every promo** on the stream (Civic Sense `civic.mp4`, the channel promos `promo.mp4` / `promo2.mp4`, the AI promo(s) `aipromo*.mp4`, the newsroom walkthrough, the Earthen Hues wish promo `ehpromo.mp4`) is published once as a horizontal YouTube video, a YouTube Short and a Facebook + Instagram reel – and again whenever that promo is re-made (new file). Promos stay promos: never mixed with news. Old-brand promos (pre-VNN) are not posted.
+- **Nothing is dropped.** A QC problem is fixed (re-cut, swap the picture, rebuild the piece from the story's official shots) – not a reason to skip a story. If YouTube's daily upload limit or API quota stops uploads, the pieces stay QUEUED and go up in the next runs. Every skip, queue or hold is logged and told to Vijay.
+- Who does it: the hourly task "VNN ENGLISH – hourly: EVERY story + every promo as YouTube video + Short" (:01 every hour) makes and uploads the YouTube pieces and hands every Short / vertical promo to `social/reels/`; the hourly task "VNN ENGLISH – EVERY story as FB + IG reel, news cards & videos" (:33 every hour) posts them as reels and cross-checks that every on-air story of the last ~48 h has a reel.
+- All other rules still apply to every piece: one story per file, VNN brand, no outlet names, official pictures, shot checklist 2a, brand BGM 2c, "fully AI-produced", AI label on reels.
+
+## 4d. VNN vertical design for EVERY vertical post – STRICT (Vijay, 1 Dec 2026 14:14; adaptive crop 2 Dec 2026)
+- Vijay, 1 Dec 14:14: "while posting on instagram, crop the video vertical so that full video is seen well on mobile devices. note the same crop and design must be suitable for verticle posting on any platform from now".
+- Vijay, 2 Dec 21:13: "the vertical cropping on reals is making some images go out of screen, check that and make necessary changes going forward." → vertical.py v3 ADAPTIVE CROP (below).
+- **One vertical design for every platform** (YouTube Shorts, Instagram reels, Facebook reels, X native video, any future vertical post): built by `english/vertical.py`. 1080x1920, 25 fps:
+  - 0–200 px: navy band with the VNN bug (`brand.bug`), centred.
+  - 200–470 px: red section chip + place, then the headline (Inter 800, up to 3 lines, sized to fit – never touching the picture); all text centred inside x 120–960 (safe area: Instagram on tall phones trims ~10 % off each side).
+  - 480–1290 px: the PICTURE WINDOW, 1080x810 – the story's own picture taken from the 16:9 bulletin with the bulletin's caption band and ticker cut away.
+    - **Adaptive crop per scene (v3, 2 Dec)**: in 3 frames of every scene the subject is measured – faces (frontal AND profile, OpenCV), or without faces the picture's own detail (a photo shown over the bulletin's blurred fill, a poster, a wide shot). A photo shown on its own over the blurred fill is ALWAYS kept whole. The crop is the narrowest one (minimum 4:3, filling the window) whose centre 78 % (= x 120–960 of the window, what every phone shows) holds the whole subject; when the subject is wider than 4:3 the crop widens up to the full frame and is shown at full window width, centred over a blurred, darkened copy of itself. Nothing important is cut off – a tight subject stays big, a wide subject is shown whole.
+    - The bulletin's own tags on the picture (VNN logo, section/place chip, credit tag) are painted out (ffmpeg delogo) only in scenes where NO face is near them; where a face is near, the tag stays visible (a face is never smudged).
+    - For the first 4.3 s of a story (when the bulletin shows its own big headline over the picture) a clean frame of the same story is shown instead, cropped the same way.
+  - 1296 px: the credit of the shot on screen ("Photo: BSF (X)", "Representative visual" for stock).
+  - 1345–1455 px: ONE large caption line at a time – the words being spoken (word timestamps from faster-whisper; rule "one caption at a time").
+  - 1470–1920 px: kept clear for the apps' own buttons and captions (only a small "● LIVE 24x7" line).
+  - Opening: the 1080x1920 cover for 1.0 s (1.5 s for music-only). End: the official "A VIJAY MELPAL PRODUCTION" card (last 7.5 s of bulletin.mp4) scaled to 1080 wide, centred on navy.
+- **Check before posting:** `python3 vertical.py probe <cut>.mp4 --start … --end …` prints the crop plan per scene (crop width, x, faces/detail/photo, tags painted out); LOOK at one frame of every scene: every face whole and inside x 120–960, no person or object of the line cut at the window's edge.
+- **Promos and graphics** (text across the whole frame): `vertical.py fit` – the same top band and headline, the WHOLE 16:9 frame scaled to 1080 wide inside the picture window over a blurred fill, nothing cut.
+- **Never again** the old style (the whole 16:9 frame shrunk into the middle of a blurred copy) for news – it looked tiny on phones. Old-style files (e.g. release `short_1..4.mp4` from `shorts.py`, reels made before 1 Dec 14:30) are rebuilt with `vertical.py` before posting. Verticals made with v1/v2 (fixed 4:3 crop) are not re-posted, but every new one uses v3.
+- **Instagram:** always the "Original" aspect (full 9:16) in the crop step – never 1:1 or 4:5 – so the whole design shows; check the preview and the posted reel.
+- Covers for Shorts/reels follow the same zones (text in the upper part, picture in the middle, bottom 420 px free).
+- Still to do: `shorts.py` (release short_1..4) switched to this design.
+
 ## 4e. VNN Specials – 30-minute one-theme explainers, one every ~2 hours (Vijay, 2 Dec 2026)
 - Vijay, 2 Dec 10:10: "create some 30 minutes stories as a back up – how the central government or the army or the RBI recent news, how it is made, how citizens to see, what benefits, what strategy – one theme in one story … keep these as a back up and play, one in every 2 hours." 10:24: "Use high quality videos from official sources … high quality images too. These stories need to be supporting the government decision and interest people. Make reels, videos, posts on social media, YouTube etc later."
 - Files: `english/features/<slot>_<name>.json` (bulletin format + `"feature": {"slot": N}`), built from `english/features/src_<slot>_<name>.py` with `_lib.py` (one shot per sentence; `film(...)` chapters play an official video full screen WITH ITS OWN SOUND). Edit the `src_*.py`, run it, commit both.

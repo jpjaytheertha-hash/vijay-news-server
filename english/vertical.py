@@ -1,0 +1,428 @@
+"""VNN English – vertical (9:16) layout for Shorts, Reels and every vertical post. (copy of project doc claude/vertical.py)
+
+v3 (2 Dec 2026, Vijay: "the vertical cropping on reels is making some images go out of screen, check that and make
+necessary changes going forward"): ADAPTIVE crop per scene. The picture window no longer always cuts a fixed 4:3
+slice (~60 % of the bulletin frame). For every scene the important part is measured (faces, or – without faces – the
+picture's own detail: a photo shown over the bulletin's blurred fill, a poster, a wide shot) and the crop is just wide
+enough that this part sits inside the centre 840 px of the 1080 px window (Instagram on tall phones trims ~10 % off
+EACH side). Tight subject → tight 4:3 crop that fills the window; wide subject → wider crop, up to the whole frame,
+shown at full width over a blurred copy of itself. Nothing important is ever cut off.
+v2 (1 Dec 21:xx): all text inside x 120–960, centred. v1 (1 Dec 14:14): the VNN vertical layout.
+
+  python3 vertical.py story IN.mp4 OUT.mp4 --index N [--start S --end E] [--words words.json] [--endcard E.mp4] [--cover C.jpg]
+  python3 vertical.py fit   IN.mp4 OUT.mp4 --title "…" [--chip PROMO]
+  python3 vertical.py probe IN.mp4 [--start S --end E]      (prints the per-scene crop plan only)
+"""
+import argparse, ast, json, os, re, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import brand
+
+W, H = 1080, 1920
+WIN_Y, WIN_W, WIN_H = 480, 1080, 810
+CRED_Y, CAP_Y, CAP_H = 1298, 1345, 110
+NAVY, NAVY2, RED, GOLD, WHITE, GREY = (16, 36, 82), (10, 22, 52), (225, 29, 46), (245, 183, 10), (255, 255, 255), (200, 208, 224)
+SRC_Y0, SRC_H = 0, 860                       # picture area of the 1920x1080 bulletin frame (caption band + ticker below)
+SRC_W = int(SRC_H * WIN_W / WIN_H)           # 1147 = tightest crop (fills the 4:3 window)
+SRC_XMIN, SRC_XMAX = 0, 1920
+LEFT_CLEAR = 505                             # bulletin's VNN logo + place chip live at x < 505 (top-left)
+# Vijay 1 Dec 21:xx: Instagram on tall (20:9) phones fills the screen height and cuts ~10% off EACH side.
+# Everything that must be read stays inside x SAFE..W-SAFE; the picture's IMPORTANT part too (v3).
+SAFE = 120
+KEEP = (W - 2 * SAFE) / W
+# the bulletin's own tags on top of the picture (source px): VNN logo, section/place chip, picture credit.
+# v3: when a crop brings them into view they are painted out (ffmpeg delogo) – ONLY if no face is near them.
+TAG_BOXES = [(44, 36, 332, 92), (74, 208, 452, 72), (1290, 136, 584, 68)]                    # 0.78 – share of the window width that every phone shows
+DELOGO = os.environ.get("VNN_DELOGO", "null")
+HEADLINE_SECS = 4.3
+SECTION = {"BREAKING": "BREAKING", "NATIONAL": "INDIA", "INTERNATIONAL": "WORLD", "BUSINESS": "BUSINESS",
+           "SPORTS": "SPORTS", "CINEMA": "CINEMA", "TECH": "TECH", "EDUCATION": "EDUCATION", "SCIENCE": "SCIENCE",
+           "VIRAL": "PEOPLE", "PEOPLE": "PEOPLE"}
+
+
+def F(name, size):
+    return ImageFont.truetype(os.path.join(HERE, "fonts", name), size)
+
+
+def run(cmd):
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode:
+        raise SystemExit(r.stderr[-3000:])
+    return r.stdout
+
+
+def duration(p):
+    return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p]).strip())
+
+
+def as_list(v):
+    if isinstance(v, list): return v
+    try: return ast.literal_eval(v)
+    except Exception: return []
+
+
+def wrap(d, text, font, maxw):
+    out, cur = [], ""
+    for w in text.split():
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=font) <= maxw: cur = t
+        else:
+            if cur: out.append(cur)
+            cur = w
+    if cur: out.append(cur)
+    return out
+
+
+def background():
+    y = np.linspace(0, 1, H)[:, None]; x = np.linspace(0, 1, W)[None, :]
+    m = (y * .75 + x * .25)[..., None]
+    arr = np.array(NAVY, np.float32) * (1 - m) + np.array(NAVY2, np.float32) * m
+    im = Image.fromarray(np.repeat(arr, W, 1) if arr.shape[1] == 1 else arr.astype(np.uint8)).convert("RGBA")
+    st = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(st)
+    for k in range(-H, W, 90):
+        d.polygon([(k, H), (k + 40, H), (k + 40 + H, 0), (k + H, 0)], fill=(255, 255, 255, 8))
+    im.alpha_composite(st)
+    return im
+
+
+def template(headline, chip, place, out_png):
+    im = background(); d = ImageDraw.Draw(im)
+    bug = brand.bug(64); im.alpha_composite(bug, ((W - bug.width) // 2, 96))
+    y = 206
+    if chip:
+        fc = F("inter-latin-800-normal.ttf", 30); cw = d.textlength(chip, font=fc)
+        fp = F("inter-latin-600-normal.ttf", 28); pl = place.upper() if place else ""
+        while pl and cw + 58 + d.textlength(pl, font=fp) > W - 2 * SAFE: pl = pl.rsplit(",", 1)[0] if "," in pl else ""
+        tot = cw + 36 + (22 + d.textlength(pl, font=fp) if pl else 0); x0 = int((W - tot) // 2)
+        d.rounded_rectangle((x0, y, x0 + cw + 36, y + 50), 10, fill=RED); d.text((x0 + 18, y + 25), chip, font=fc, fill=WHITE, anchor="lm")
+        if pl:
+            d.text((x0 + cw + 58, y + 25), pl, font=fp, fill=GOLD, anchor="lm")
+    top, bottom = 272, WIN_Y - 22
+    for size in range(68, 35, -2):
+        fh = F("inter-latin-800-normal.ttf", size); ls = wrap(d, headline, fh, W - 2 * SAFE)
+        lh = int(size * 1.14)
+        if len(ls) <= 3 and len(ls) * lh <= bottom - top: break
+    ls = ls[:3]
+    ty = top + (bottom - top - len(ls) * lh) // 2
+    for l in ls:
+        d.text((W // 2, ty), l, font=fh, fill=WHITE, anchor="ma"); ty += lh
+    d.rectangle((0, WIN_Y - 8, W, WIN_Y - 3), fill=GOLD)
+    d.rectangle((0, WIN_Y + WIN_H + 2, W, WIN_Y + WIN_H + 6), fill=RED)
+    fl = F("inter-latin-600-normal.ttf", 26)
+    lt = "LIVE 24x7  •  youtube.com/@VNNenglish"; lw = d.textlength(lt, font=fl); lx = int((W - lw - 28) // 2)
+    d.ellipse((lx, 1486, lx + 16, 1502), fill=RED)
+    d.text((lx + 28, 1494), lt, font=fl, fill=GREY, anchor="lm")
+    hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
+    im.putalpha(hole)
+    im.save(out_png)
+
+
+def text_png(text, out_png, kind):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if kind == "cap":
+        for size in range(54, 29, -2):
+            f = F("inter-latin-800-normal.ttf", size)
+            if d.textlength(text, font=f) <= W - 2 * SAFE - 88: break
+        tw = d.textlength(text, font=f); x0 = int((W - tw - 48) // 2)
+        d.rounded_rectangle((x0, CAP_Y, x0 + tw + 48, CAP_Y + CAP_H - 20), 14, fill=(8, 16, 40, 235))
+        d.rectangle((x0, CAP_Y, x0 + 8, CAP_Y + CAP_H - 20), fill=RED)
+        d.text((x0 + 28, CAP_Y + (CAP_H - 20) // 2), text, font=f, fill=WHITE, anchor="lm")
+    else:
+        f = F("inter-latin-600-normal.ttf", 24)
+        while d.textlength(text, font=f) > W - 2 * SAFE and f.size > 18: f = F("inter-latin-600-normal.ttf", f.size - 1)
+        d.text((W - SAFE, CRED_Y + 14), text, font=f, fill=GREY, anchor="rm")
+    im.save(out_png)
+
+
+def caption_lines(body, words, t0, t1):
+    sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", body) if s.strip()]
+    lines = []
+    for s in sents:
+        toks, cur = s.split(), []
+        for t in toks:
+            if len(" ".join(cur + [t])) > 30 and cur:
+                lines.append(" ".join(cur)); cur = [t]
+            else: cur.append(t)
+        if cur:
+            tail = " ".join(cur)
+            if lines and len(tail) < 14 and len(lines[-1]) + 1 + len(tail) <= 36 and not re.search(r"[.!?]$", lines[-1]):
+                lines[-1] += " " + tail
+            else: lines.append(tail)
+    if words:
+        ws = [(a, b, re.sub(r"[^a-z0-9]", "", w.lower())) for a, b, w in words if a >= t0 - 0.2 and b <= t1 + 0.2]
+        out, i = [], 0
+        for ln in lines:
+            n = len(ln.split())
+            if i >= len(ws): break
+            a = ws[i][0]; j = min(len(ws) - 1, i + n - 1); b = ws[j][1]
+            out.append((a, b, ln)); i = j + 1
+        return out
+    total = sum(len(l) for l in lines) or 1; span = t1 - t0; t = t0; out = []
+    for l in lines:
+        dt = span * len(l) / total; out.append((t, t + dt, l)); t += dt
+    return [x for x in out if x[0] < t1]
+
+
+def scene_cuts(src, t0, t1):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(t0), "-to", str(t1), "-i", src, "-vf",
+                        "scale=480:-1,select='gt(scene,0.28)',showinfo", "-an", "-f", "null", "-"], capture_output=True, text=True)
+    ts = [float(m) for m in re.findall(r"pts_time:([0-9.]+)", r.stderr)]
+    cuts = [0.0] + [t for t in ts if t > 0.4] + [t1 - t0]
+    return sorted(set(round(c, 2) for c in cuts))
+
+
+_CAS = {}
+
+
+def _cascade(cv2, name="haarcascade_frontalface_default.xml"):
+    """OpenCV Haar cascade: OpenCV's own copy, else a cached download from OpenCV's GitHub, else None."""
+    if name in _CAS: return _CAS[name]
+    cands = [os.path.join(getattr(getattr(cv2, "data", None), "haarcascades", "") or "", name),
+             os.path.expanduser(f"~/.cache/vnn/{name}")]
+    if not any(os.path.exists(c) for c in cands):
+        try:
+            os.makedirs(os.path.dirname(cands[1]), exist_ok=True)
+            subprocess.run(["curl", "-sSfL", "-o", cands[1],
+                            f"https://raw.githubusercontent.com/opencv/opencv/4.x/data/haarcascades/{name}"], timeout=60)
+        except Exception: pass
+    for c in cands:
+        if os.path.exists(c):
+            cc = cv2.CascadeClassifier(c)
+            if not cc.empty(): _CAS[name] = cc; return cc
+    _CAS[name] = None; return None
+
+
+def detect_faces(g):
+    """Frontal + profile (both directions) faces in a grey image."""
+    import cv2
+    out = []
+    fr = _cascade(cv2)
+    if fr is not None: out += [tuple(f) for f in fr.detectMultiScale(g, 1.1, 5, minSize=(30, 30))]
+    pr = _cascade(cv2, "haarcascade_profileface.xml")
+    if pr is not None:
+        out += [tuple(f) for f in pr.detectMultiScale(g, 1.1, 6, minSize=(36, 36))]
+        gw = g.shape[1]
+        out += [(gw - x - w, y, w, h) for (x, y, w, h) in pr.detectMultiScale(cv2.flip(g, 1), 1.1, 6, minSize=(36, 36))]
+    return [tuple(int(v) for v in f) for f in out]
+
+
+def _frame(src, t):
+    import cv2
+    tmp = tempfile.mktemp(suffix=".png")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", src, "-frames:v", "1", tmp])
+    img = cv2.imread(tmp)
+    try: os.remove(tmp)
+    except OSError: pass
+    return img
+
+
+_LAST_FACES = []
+
+
+def _near(box, faces, pad=60):
+    bx, by, bw, bh = box
+    return any(x < bx + bw + pad and x + w > bx - pad and y < by + bh + pad and y + h > by - pad for (x, y, w, h) in faces)
+
+
+def subject_span(imgs):
+    """(left, right, kind) of the part of the bulletin frame that must stay visible, over several frames of a scene.
+    Faces (frontal + profile, + half a face width each side) if any; else the picture's own detail (edge columns) – a
+    photo shown over the bulletin's blurred fill, a poster or a wide shot. A photo shown on its own over the blurred
+    fill is always kept WHOLE. The bulletin's overlays (logo/chip top-left, credit top-right) are ignored."""
+    import cv2
+    if not isinstance(imgs, (list, tuple)): imgs = [imgs]
+    allf, dls, drs = [], [], []
+    for img in imgs:
+        g = cv2.cvtColor(img[SRC_Y0:SRC_Y0 + SRC_H], cv2.COLOR_BGR2GRAY)
+        allf += detect_faces(g)
+        e = cv2.Canny(cv2.GaussianBlur(g[280:], (3, 3), 0), 60, 140).astype(float).sum(0)
+        e = np.convolve(e, np.ones(41) / 41, "same")
+        on = np.where(e > 0.18 * np.percentile(e, 95))[0] if e.max() > 0 else np.array([], int)
+        if len(on): dls.append(int(on[0])); drs.append(int(on[-1]))
+    _LAST_FACES[:] = allf
+    faces = [f for f in allf if not (f[0] < LEFT_CLEAR and f[1] < 280)]           # never the logo area
+    dl, dr = (min(dls), max(drs)) if dls else (0, 1920)
+    if faces:
+        l = min(x - 0.5 * w for (x, y, w, h) in faces); r = max(x + 1.5 * w for (x, y, w, h) in faces)
+        l, r = max(0, int(l)), min(1920, int(r))
+        if dr - dl <= 1500:              # a photo shown on its own over the bulletin's blurred fill: keep it WHOLE
+            return min(l, dl), max(r, dr), "photo+faces"
+        return l, r, "faces"             # full-frame video: follow the faces
+    if not dls: return 0, 1920, "flat"
+    return dl, dr, "detail"
+
+
+def plan(img):
+    """Crop (cw, x) for one scene: the narrowest crop ≥ SRC_W whose centre 78 % holds the subject span.
+    img = one frame or a list of frames of the scene."""
+    l, r, kind = subject_span(img)
+    need = (r - l) / KEEP + 40
+    cw = int(min(1920, max(SRC_W, need)))
+    cx = (l + r) / 2
+    x = int(round(min(max(cx - cw / 2, 0), 1920 - cw)))
+    if cw == SRC_W and kind.endswith("faces") and x < LEFT_CLEAR and l >= LEFT_CLEAR + 20 and r <= LEFT_CLEAR + SRC_W - 20:
+        x = LEFT_CLEAR                                                             # keep the bulletin's tags out
+    elif cw < 1920 and not kind.endswith("faces"):
+        x = max(x, min(LEFT_CLEAR, 1920 - cw)) if l >= LEFT_CLEAR else x
+    masks = [b for b in TAG_BOXES if b[0] < x + cw and b[0] + b[2] > x and not _near(b, _LAST_FACES)]
+    return cw, x, kind, (l, r), masks
+
+
+def window_filter(cw, x, masks=()):
+    """16:9 bulletin → 1080x810 picture window: soften the bulletin's tags in `masks` (no face near them), crop cw x 860
+    at x; if wider than 4:3, show it at full window width centred over a blurred, darkened copy of itself (never cut)."""
+    pre = DELOGO
+    if masks:   # rebuild the tag area from the surrounding picture (ffmpeg delogo) – only where no face is near (plan())
+        pre = ",".join([DELOGO] + [f"delogo=x={bx}:y={by}:w={bw}:h={bh}" for (bx, by, bw, bh) in masks])
+    if cw <= SRC_W + 2:
+        return f"{pre},crop={SRC_W}:{SRC_H}:{x}:{SRC_Y0},scale={WIN_W}:{WIN_H},setsar=1"
+    return (f"{pre},crop={cw}:{SRC_H}:{x}:{SRC_Y0},split[a][b];"
+            f"[a]scale={WIN_W}:{WIN_H}:force_original_aspect_ratio=increase,crop={WIN_W}:{WIN_H},boxblur=22:2,eq=brightness=-0.22[bg];"
+            f"[b]scale={WIN_W}:-2[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1")
+
+
+def picture_track(src, t0, cuts, plans, out):
+    """Render the 1080x810 window video scene by scene (each scene its own crop) and join them."""
+    tdir = os.path.dirname(out); parts = []
+    for i, ((a, b), (cw, x, _, _, masks)) in enumerate(zip(zip(cuts[:-1], cuts[1:]), plans)):
+        n = max(1, int(round((b - a) * 25)))
+        p = os.path.join(tdir, f"win{i:02d}.mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0 + a:.3f}", "-i", src, "-frames:v", str(n), "-an",
+             "-filter_complex", f"[0:v]fps=25,{window_filter(cw, x, masks)}[o]", "-map", "[o]",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", p])
+        if not os.path.exists(p) or os.path.getsize(p) < 1000:
+            raise SystemExit(f"picture window scene {i} failed")
+        parts.append(p)
+    lst = os.path.join(tdir, "win.txt")
+    open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
+
+
+def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, pic=None, still=None):
+    tdir = os.path.dirname(tmpl)
+    if mode == "story":
+        inputs = ["-i", pic, "-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
+        fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]",
+              "[v0][2:v]overlay=0:0:shortest=1[v1]"]
+        amap, last, n = "1:a?", "v1", 3
+    else:
+        inputs = ["-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
+        fc = [f"[0:v]split[a][b];[a]scale={WIN_W}:{WIN_H}:force_original_aspect_ratio=increase,crop={WIN_W}:{WIN_H},boxblur=20:2,eq=brightness=-0.18[bg];"
+              f"[b]scale={WIN_W}:-2[fg];[bg][fg]overlay=0:(H-h)/2[pic]",
+              f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][pic]overlay=0:{WIN_Y}:shortest=1[v0]",
+              "[v0][1:v]overlay=0:0:shortest=1[v1]"]
+        amap, last, n = "0:a?", "v1", 2
+    if still:
+        inputs += ["-loop", "1", "-i", still]
+        fc.append(f"[{last}][{n}:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[v{n}]"); last = f"v{n}"; n += 1
+    for (a, b, png) in caps + creds:
+        inputs += ["-i", png]
+        fc.append(f"[{last}][{n}:v]overlay=0:0:enable='between(t,{a:.2f},{b - 0.04:.2f})'[v{n}]"); last = f"v{n}"; n += 1
+    body = os.path.join(tdir, "body.mp4")
+    run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", f"[{last}]", "-map", amap,
+         "-r", "25", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{t1 - t0:.3f}", body])
+    parts = []
+    if cover:
+        cv = os.path.join(tdir, "cover.mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", "1.0", "-i", cover, "-f", "lavfi", "-t", "1.0", "-i", "anullsrc=r=44100:cl=stereo",
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:color=0x0a1634,setsar=1,fps=25",
+             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", "-shortest", cv]); parts.append(cv)
+    parts.append(body)
+    if endcard:
+        ec = os.path.join(tdir, "end.mp4")
+        run(["ffmpeg", "-v", "error", "-y", "-i", endcard, "-vf",
+             f"scale={W}:-2,pad={W}:{H}:0:(oh-ih)/2:color=0x0a1634,setsar=1,fps=25", "-c:v", "libx264", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-ar", "44100", "-ac", "2", ec]); parts.append(ec)
+    if len(parts) == 1:
+        os.replace(body, out); return
+    lst = os.path.join(tdir, "parts.txt")
+    open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "libx264", "-preset", "medium",
+         "-crf", "21", "-maxrate", "2600k", "-bufsize", "5200k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
+         "-ar", "44100", "-movflags", "+faststart", out])
+
+
+def scene_plans(src, t0, t1):
+    cuts = scene_cuts(src, t0, t1)
+    plans = []
+    for c0, c1 in zip(cuts[:-1], cuts[1:]):
+        d = c1 - c0
+        ts = [c0 + d / 2] if d < 0.8 else [c0 + 0.15 * d, c0 + 0.5 * d, c0 + 0.85 * d]
+        imgs = [i for i in (_frame(src, t0 + t) for t in ts) if i is not None]
+        plans.append(plan(imgs) if imgs else (1920, 0, "none", (0, 1920), []))
+    return cuts, plans
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("mode", choices=["story", "fit", "probe"]); ap.add_argument("src"); ap.add_argument("out", nargs="?")
+    ap.add_argument("--index", type=int); ap.add_argument("--start", type=float, default=0); ap.add_argument("--end", type=float)
+    ap.add_argument("--words"); ap.add_argument("--endcard"); ap.add_argument("--cover")
+    ap.add_argument("--title", default=""); ap.add_argument("--chip", default="PROMO"); ap.add_argument("--place", default="")
+    ap.add_argument("--bulletin", default=os.path.join(HERE, "bulletin.json"))
+    a = ap.parse_args()
+    t0 = a.start; t1 = a.end or duration(a.src)
+    if a.mode == "probe":
+        cuts, plans = scene_plans(a.src, t0, t1)
+        for (c0, c1), p in zip(zip(cuts[:-1], cuts[1:]), plans):
+            print(f"{c0:6.2f}-{c1:6.2f}s  crop {p[0]:4d} px @ x {p[1]:4d}  ({p[2]}, subject {p[3][0]}-{p[3][1]}, soften {len(p[4])} tag(s))")
+        return
+    tdir = tempfile.mkdtemp(prefix="vert_")
+    tmpl = os.path.join(tdir, "tmpl.png")
+    caps, creds, pic, still = [], [], None, None
+    if a.mode == "story":
+        s = json.load(open(a.bulletin))["stories"][a.index]
+        chip = SECTION.get(str(s.get("tag", "")).upper(), str(s.get("tag", "")).upper())
+        template(s["headline"], chip, s.get("place", ""), tmpl)
+        words = [(x[0] - t0, x[1] - t0, x[2]) for x in json.load(open(a.words))] if a.words else None
+        lines = caption_lines(s.get("body", ""), words, 0, t1 - t0)
+        for i, (st, en, txt) in enumerate(lines):
+            p = os.path.join(tdir, f"cap{i}.png"); text_png(txt, p, "cap"); caps.append((st, min(en, t1 - t0), p))
+        shots = [x for x in as_list(s.get("shots")) if isinstance(x, dict)]
+        # find each shot's line in the JOINED caption text; stock shots get "Representative visual".
+        marks, joined, starts = [], "", []
+        for st, en, txt in lines:
+            starts.append((len(joined), st)); joined += txt.lower() + " "
+        norm = lambda s: re.sub(r"\s+", " ", s.lower()).strip()
+        pos0 = 0
+        for sh in shots:
+            key = norm(" ".join((sh.get("line") or "").split()[:4]))
+            p = joined.find(key, pos0) if key else -1
+            if p < 0 and key: p = joined.find(key)
+            if p < 0: continue
+            pos0 = p
+            st = [t for c, t in starts if c <= p][-1]
+            cr = sh.get("credit") or ("" if sh.get("image") else "Representative visual")
+            marks.append((st, cr))
+        marks.sort(key=lambda m: m[0])
+        for i, (st, cr) in enumerate(marks):
+            en = marks[i + 1][0] if i + 1 < len(marks) else t1 - t0
+            if cr:
+                lab = cr if cr.startswith("Representative") else ("Video: " if "video" in cr.lower() else "Photo: ") + cr.replace("Photo: ", "").replace("Video: ", "")
+                p = os.path.join(tdir, f"cred{i}.png"); text_png(lab, p, "cred"); creds.append((st, en, p))
+        if os.environ.get("VNN_CREDITS"):
+            creds = []
+            for i, (st, en, lab) in enumerate(json.load(open(os.environ["VNN_CREDITS"]))):
+                p = os.path.join(tdir, f"credx{i}.png"); text_png(lab, p, "cred"); creds.append((st, min(en, t1 - t0), p))
+        cuts, plans = scene_plans(a.src, t0, t1)
+        for (c0, c1), p in zip(zip(cuts[:-1], cuts[1:]), plans):
+            print(f"scene {c0:6.2f}-{c1:6.2f}s crop {p[0]} @ {p[1]} ({p[2]} {p[3]})")
+        pic = os.path.join(tdir, "pic.mp4"); picture_track(a.src, t0, cuts, plans, pic)
+        if t1 - t0 > HEADLINE_SECS + 1:          # clean frame instead of the bulletin's own headline overlay
+            ts = t0 + HEADLINE_SECS + 0.2; img = _frame(a.src, ts)
+            cw, x, _, _, masks = plan(img) if img is not None else (1920, 0, "", (0, 0), [])
+            still = os.path.join(tdir, "still.png")
+            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ts:.3f}", "-i", a.src, "-frames:v", "1",
+                 "-filter_complex", f"[0:v]{window_filter(cw, x, masks)}[o]", "-map", "[o]", still])
+    else:
+        template(a.title, a.chip, a.place, tmpl)
+    build(a.src, a.out, tmpl, caps, creds, t0, t1, a.mode, a.endcard, a.cover, pic, still)
+    print("OK", a.out, round(duration(a.out), 2), "s")
+
+
+if __name__ == "__main__":
+    main()
