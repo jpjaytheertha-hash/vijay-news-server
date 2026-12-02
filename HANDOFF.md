@@ -133,3 +133,8 @@ USP: unique, quality news, not just politics. Facts from 2+ reliable sources, or
 - Only "Always Free-eligible" resources (VM.Standard.A1.Flex 2 OCPU / 12 GB). Never upgrade to Pay As You Go.
 - Weekly scheduled task "Oracle Cloud ₹0 billing watch" (trig_018dFuycJkkmXni5HqEUWgha, Mondays 20:17 IST) checks Gmail for Oracle charges/budget alerts and pushes an alert.
 - After the instance exists: create an Oracle Budget (Billing → Budgets) of ₹1 with an email alert at 1% actual spend.
+
+## 2 Dec 2026 07:20 IST – hourly breaking desk
+- kannada/bulletin.json: new story 1 "ಖ್ಯಾತ ಹೂಡಿಕೆದಾರ ವಾರನ್ ಬಫೆಟ್ ನಿಧನ" (section ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್) – Berkshire release 1 Dec 6:01 PM ET + ABC + IBTimes; pictures Bill Gates X (file) ×2, Tim Cook X (today), 3 VNN cards (pictures/vn_buffett_*.jpg). Lok Sabha delimitation story is now story 2.
+- kannada/breaking_vote.py: picks the story that has "breaking_votes" instead of stories[0] (so a new story 1 is never overwritten). Backup kannada/build/breaking_vote.py.bak_20261202.
+- Voice: the 22:10 UTC morning render got Google TTS HTTP 402 "prepayment credits are depleted" (billing, not the daily quota) → Sarvam; held in kannada-qc, not promoted.

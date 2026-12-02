@@ -12,7 +12,7 @@ card("vn_delimit_result.jpg", "ಲೋಕಸಭೆ ಮತದಾನ ಫಲಿತ�
      [(str(ayes), "ಪರ", GOLD), (str(noes), "ವಿರುದ್ಧ", WHITE), (str(need), "ಅಗತ್ಯ (2/3)", WHITE)], None,
      "ಸಂವಿಧಾನ (132ನೇ ತಿದ್ದುಪಡಿ) ಮಸೂದೆ • " + ("ಪರಿಗಣನೆಗೆ ಒಪ್ಪಿಗೆ – ಅಂತಿಮ ಮತ ಎಣಿಕೆ ಬಾಕಿ" if consider else ("ಅಂಗೀಕಾರ" if passed else "ಅಂಗೀಕಾರ ವಿಫಲ")))
 
-p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bulletin.json"); d = json.load(open(p)); s = d["stories"][0]
+p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bulletin.json"); d = json.load(open(p)); s = next((x for x in d["stories"] if x.get("breaking_votes")), d["stories"][0])   # 2 Dec: the vote story, not blindly story 1
 if consider:
     s["headline"] = f"ಪುನರ್ವಿಂಗಡಣೆ ಮಸೂದೆ: ಮೊದಲ ಮತದಾನದಲ್ಲಿ {ayes}–{noes}"
     s["headline_spoken"] = "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಹಾಗೂ ಮಹಿಳಾ ಮೀಸಲಾತಿಗೆ ಸಂಬಂಧಿಸಿದ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆಯನ್ನು ಪರಿಗಣನೆಗೆ ತೆಗೆದುಕೊಳ್ಳಲು ಲೋಕಸಭೆ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ."
