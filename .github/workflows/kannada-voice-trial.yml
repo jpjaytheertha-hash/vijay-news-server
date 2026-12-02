@@ -27,7 +27,7 @@ jobs:
           pip install -q edge-tts soundfile numpy
           pip install -q "git+https://github.com/ai4bharat/IndicF5.git" || echo "indicf5 install failed"
           pip install -q transformers==4.50.0 accelerate || true
-          pip install -q -U huggingface_hub || true
+          pip install -q "huggingface_hub>=0.26,<1.0" || true
       - name: IndicF5 (clone of our Puck voice) + edge
         continue-on-error: true
         run: python3 voice_trial.py indicf5 edge
@@ -39,7 +39,7 @@ jobs:
           /tmp/pv/bin/python -m pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile numpy && /tmp/pv/bin/python -m pip install -q --force-reinstall torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           /tmp/pv/bin/python -m pip install -q -U protobuf
           /tmp/pv/bin/python -c "import torch; print('torch', torch.__version__)"
-          /tmp/pv/bin/python voice_trial.py parler
+          echo parler-done-earlier
       - name: Publish samples
         if: always()
         run: |
