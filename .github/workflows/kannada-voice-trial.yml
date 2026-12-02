@@ -35,10 +35,9 @@ jobs:
         run: |
           python3 -m venv /tmp/pv
           /tmp/pv/bin/python -m pip install -q --upgrade pip
-          /tmp/pv/bin/python -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          /tmp/pv/bin/python -m pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile numpy
+          /tmp/pv/bin/python -m pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile numpy && /tmp/pv/bin/python -m pip install -q --force-reinstall torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           /tmp/pv/bin/python -c "import torch; print('torch', torch.__version__)"
-          /tmp/pv/bin/python voice_trial.py parler mms
+          /tmp/pv/bin/python voice_trial.py parler
       - name: Publish samples
         if: always()
         run: |
