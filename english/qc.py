@@ -190,6 +190,40 @@ for i, s in enumerate(stories, 1):
         hit = [q for q in qs.get(i, []) if any(f in q for f in FOREIGN)]
         if hit: F(f"story {i} (Indian) used a foreign place clip: {hit}")
 
+# ---------- freshness (Vijay, 2 Dec 2026 20:05: "2-3 days running same news is not good, important ones 2 days is fine
+# but there should be new news"). A story's age = the first archived edition (english/archive/) that had the same story
+# (headline word overlap >= 0.5). Older than 2 days -> FAIL. Fewer than 40% of stories first aired today -> WARN.
+import glob, datetime as _dt
+_STOP = set("the a an of in on at to for and with from as by is are was be its after over into new says said says say".split())
+def _tok(h): return {w for w in re.findall(r"[a-z0-9]+", h.lower()) if len(w) > 2 and w not in _STOP}
+if not FEATURE and stories:
+    _arch = sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(cfg_p)), "archive", "bulletin_2*.json")))
+    _seen = []   # (yyyymmdd, tokens)
+    for _f in _arch:
+        _m = re.search(r"_(\d{8})", os.path.basename(_f))
+        if not _m: continue
+        try: _st = json.load(open(_f)).get("stories", [])
+        except Exception: continue
+        _seen += [(_m.group(1), _tok(x.get("headline", ""))) for x in _st]
+    _today = (_dt.datetime.utcnow() + _dt.timedelta(hours=5, minutes=30)).date()
+    _new_today, _old = 0, []
+    for i, s in enumerate(stories, 1):
+        t = _tok(s.get("headline", "")); first = same = None
+        for d, at in _seen:
+            if not (t and at): continue
+            ov = len(t & at) / min(len(t), len(at))
+            if ov >= 0.5: first = d if first is None or d < first else first
+            if ov >= 0.8: same = d if same is None or d < same else same
+        age = (_today - _dt.datetime.strptime(first, "%Y%m%d").date()).days if first else 0
+        sage = (_today - _dt.datetime.strptime(same, "%Y%m%d").date()).days if same else 0
+        if age == 0: _new_today += 1
+        if sage > 2: _old.append(f"story {i} same headline since {same} ({sage} days): {s.get('headline','')[:60]}")
+        elif age > 2: Wn(f"story {i} topic running since {first} ({age} days) – keep only if today's development is real and new: {s.get('headline','')[:60]}")
+    for o in _old: F("stale story (older than 2 days – drop it or rewrite it around a real new development): " + o)
+    _share = _new_today / len(stories)
+    if _share < 0.4: Wn(f"only {_new_today}/{len(stories)} stories are new today ({_share:.0%}) – add fresh news")
+    else: OK(f"freshness: {_new_today}/{len(stories)} stories new today, none older than 2 days" if not _old else f"freshness: {_new_today}/{len(stories)} new today")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]
