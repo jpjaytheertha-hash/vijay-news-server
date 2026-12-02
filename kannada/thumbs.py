@@ -35,7 +35,12 @@ def as_image(p):
     if p.endswith(".mp4"):
         jpg = p[:-4] + "_thumbframe.jpg"
         if not os.path.exists(jpg):
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1.5", "-i", p, "-frames:v", "1", jpg])
+            try:
+                dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                           capture_output=True, text=True).stdout.strip() or 3)
+            except ValueError:
+                dur = 3
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "%.2f" % (dur * 0.4), "-i", p, "-frames:v", "1", jpg])
         p = jpg
     try:
         return Image.open(p).convert("RGB")

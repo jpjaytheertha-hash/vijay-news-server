@@ -1,0 +1,49 @@
+# One-off / on demand: thumbnails for EVERY story of every edition since 28 Nov (to fix old Shorts + reels).
+# Release kannada-thumbs: th916_<md5(headline)[:10]>.jpg, th169_<...>.jpg, archive.json [{headline, key}]
+name: Kannada story thumbnails – archive
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Build
+        run: |
+          set -e
+          pip install -q pillow
+          which ffmpeg || { sudo apt-get update -qq && sudo apt-get -qq install -y ffmpeg > /dev/null; }
+          cd kannada
+          python3 - <<'PY'
+          import json, subprocess, hashlib
+          revs = subprocess.run(["git", "log", "--since=2026-11-28", "--format=%H", "--", "bulletin.json"], capture_output=True, text=True).stdout.split()
+          seen = {}
+          for r in revs:                      # newest first: keep the newest version of each headline
+              try: b = json.loads(subprocess.run(["git", "show", r + ":kannada/bulletin.json"], capture_output=True, text=True).stdout)
+              except Exception: continue
+              for s in (b.get("stories", b) if isinstance(b, dict) else b):
+                  h = (s.get("headline") or "").strip()
+                  if h and h not in seen: seen[h] = s
+          stories = list(seen.values())
+          json.dump({"stories": stories}, open("bulletin_archive.json", "w"), ensure_ascii=False)
+          json.dump([{"headline": s["headline"], "key": hashlib.md5(s["headline"].strip().encode()).hexdigest()[:10]} for s in stories],
+                    open("archive_keys.json", "w"), ensure_ascii=False, indent=0)
+          print(len(revs), "revisions,", len(stories), "unique stories")
+          PY
+          python3 thumbs.py bulletin_archive.json thumbs_a
+          python3 - <<'PY'
+          import json, os
+          keys = json.load(open("archive_keys.json")); os.makedirs("up", exist_ok=True)
+          for i, k in enumerate(keys, 1):
+              os.replace("thumbs_a/t916_%02d.jpg" % i, "up/th916_%s.jpg" % k["key"])
+              os.replace("thumbs_a/t169_%02d.jpg" % i, "up/th169_%s.jpg" % k["key"])
+          json.dump(keys, open("up/archive.json", "w"), ensure_ascii=False, indent=0)
+          PY
+          gh release view kannada-thumbs > /dev/null 2>&1 || gh release create kannada-thumbs --title "VNN Kannada – story thumbnails" --notes "Thumbnails for Shorts/reels (not on air)." --latest=false
+          cd up && ls | xargs -n 50 gh release upload kannada-thumbs --clobber
