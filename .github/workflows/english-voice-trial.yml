@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [edge, kokoro, f5, parler]
+        engine: ${{ fromJson(github.event_name == 'workflow_dispatch' && '["f5"]' || '["edge", "kokoro", "f5", "parler"]') }}
     env:
       GH_TOKEN: ${{ github.token }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
@@ -31,7 +31,7 @@ jobs:
           case "${{ matrix.engine }}" in
             edge)   pip install -q edge-tts ;;
             kokoro) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile numpy ;;
-            f5)     pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q f5-tts ;;
+            f5)     pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu ;;
             parler) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile && pip install -q -U protobuf ;;
           esac
       - name: Kore reference (for F5 cloning)
