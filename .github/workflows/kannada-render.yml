@@ -196,6 +196,7 @@ jobs:
       - name: Render bulletin
         run: |
           [ -s bulletin.json ] || { echo "no kannada/bulletin.json yet"; exit 0; }
+          touch .render_start   # only Shorts made by THIS render are published (2 Dec: an old short_5 slipped through)
           for try in 1 2; do   # one more full attempt if a free service hiccups
             python3 make_bulletin.py bulletin.json bulletin.mp4 2>&1 | grep -v '^frame' | tee render.log
             [ -s bulletin.mp4 ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
@@ -204,7 +205,9 @@ jobs:
       - name: Publish bulletin + Shorts
         run: |
           [ -s bulletin.mp4 ] || exit 0
-          n=0; for f in $(ls -t shorts/short_*.mp4 2>/dev/null | head -5 | sort); do n=$((n+1)); cp "$f" "short_$n.mp4"; done
+          n=0; for f in $(find shorts -name 'short_*.mp4' -newer .render_start 2>/dev/null | sort | head -5); do n=$((n+1)); cp "$f" "short_$n.mp4"; done
+          echo "shorts this render: $n"
+          for k in $(seq $((n+1)) 5); do gh release delete-asset "$QC_REL" "short_$k.mp4" -y 2>/dev/null || true; done
           { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|F5 clip MISSING|visual for story|shots for story|official media|pixabay|opener|Voice|voice|-> )" render.log; } > status.txt
           # Vijay, 29 Nov 17:13: "do not take it live without QC" – the new bulletin goes to the QC release
           # "kannada-qc" only. It reaches the live stream (release kannada-live) only when the

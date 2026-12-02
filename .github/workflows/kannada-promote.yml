@@ -33,4 +33,6 @@ jobs:
           test -s bulletin.mp4
           { cat status.txt; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s status.txt
           gh release upload kannada-live bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          # drop live Shorts that this render did not make (2 Dec: a stale short_5 with the old handle stayed live)
+          for a in $(gh release view kannada-live --json assets -q '.assets[].name' | grep '^short_'); do [ -f "$a" ] || gh release delete-asset kannada-live "$a" -y; done
           echo "### On air: $(head -1 status.txt)" >> $GITHUB_STEP_SUMMARY
