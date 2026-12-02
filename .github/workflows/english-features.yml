@@ -18,9 +18,9 @@ on:
         type: string
         default: ''
       voice:
-        description: 'puck (Google Kore, backup Sarvam Ritu, then Neerja) – same as the bulletin'
+        description: 'f5 = FREE Kore clone (Vijay 2 Dec 20:06, default; backup Microsoft Neerja, never paid) · puck = Google Kore → Sarvam → Neerja'
         type: string
-        default: 'puck'
+        default: 'f5'
 concurrency:
   group: english-features-${{ github.ref_name }}
   cancel-in-progress: false
@@ -48,9 +48,65 @@ jobs:
             if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render slot $n ($f)"; else echo "slot $n unchanged"; fi
           done
           echo "list=[${L%,}]" >> $GITHUB_OUTPUT
-  render:
+  # FREE Kore-clone voice (features/f5_voice.py): plan which clips are not voiced yet, voice them in parallel chunks,
+  # keep them on release english-f5-voice (made once, reused by every later render of an unchanged sentence).
+  voiceplan:
     needs: plan
-    if: needs.plan.outputs.list != '[]'
+    if: needs.plan.outputs.list != '[]' && (inputs.voice || 'f5') == 'f5'
+    runs-on: ubuntu-24.04
+    outputs:
+      chunks: ${{ steps.v.outputs.chunks }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VN_OUTRO: "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network."
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: english/requirements.txt }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
+      - id: v
+        run: |
+          gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN Specials – free Kore-clone voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features.yml"
+          gh release view english-f5-voice --json assets -q '.assets[].name' > have.txt
+          FS=$(echo '${{ needs.plan.outputs.list }}' | jq -r '.[]' | sed 's#^english/##' | tr '\n' ' ')
+          C=$(python3 features/f5_voice.py plan have.txt 12 $FS)
+          echo "chunks=$C" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: f5-manifest, path: english/f5_manifest.json }
+  voice:
+    needs: voiceplan
+    if: needs.voiceplan.outputs.chunks != '[]' && needs.voiceplan.outputs.chunks != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 12   # leave GitHub runners free for the news bulletin and Kannada renders
+      matrix:
+        chunk: ${{ fromJson(needs.voiceplan.outputs.chunks) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: f5-manifest, path: english }
+      - name: Install F5-TTS (CPU; torch 2.8 without torchcodec – tested in english-voice-trial)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice chunk ${{ matrix.chunk }}
+        run: |
+          gh release download english-voice-samples -p google_Kore.mp3 -D /tmp/ref --clobber
+          python3 features/f5_voice.py voice ${{ matrix.chunk }} /tmp/ref/google_Kore.mp3 f5out
+      - name: Keep the clips
+        if: always()
+        run: ls f5out/*.wav >/dev/null 2>&1 && gh release upload english-f5-voice f5out/*.wav --clobber || echo "no clips"
+  render:
+    needs: [plan, voiceplan, voice]
+    if: always() && needs.plan.outputs.list != '[]' && needs.plan.result == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
@@ -63,7 +119,7 @@ jobs:
         working-directory: english
     env:
       TZ: Asia/Kolkata
-      VN_TTS: ${{ inputs.voice || 'puck' }}
+      VN_TTS: ${{ (inputs.voice || 'f5') == 'f5' && 'edge' || inputs.voice }}   # f5: pre-voiced clips; if any is missing, free Neerja – never a paid voice
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu
       VN_MIN_PUCK_STORIES: '999'
@@ -109,6 +165,11 @@ jobs:
           [ -n "$GEMINI_EN" ] && printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
           [ -n "$SARVAM" ] && printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key
           true
+      - name: Free Kore-clone clips
+        if: (inputs.voice || 'f5') == 'f5'
+        run: |
+          mkdir -p features/prevoiced && gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing || true
+          echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV; ls features/prevoiced | wc -l
       - name: Render
         run: |
           F="${{ matrix.feature }}"; F="${F#english/}"; N=$(jq -r '.feature.slot' "$F"); echo "N=$N" >> $GITHUB_ENV

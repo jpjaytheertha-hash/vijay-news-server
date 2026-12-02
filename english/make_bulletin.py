@@ -493,6 +493,21 @@ def main(cfg_path, out_mp4):
     clips = {}
     batched = False
     has_clip = any(os.path.exists(os.path.join(adir, k + e)) for k, _ in texts for e in (".mp4", ".mov", ".webm"))
+    # VNN Specials (Vijay, 2 Dec 2026 20:06: "F – Kore clone", free): every clip already voiced by features/f5_voice.py
+    # (F5-TTS clone of Kore) as <md5(text)[:12]>.wav in VN_PREVOICED – used only if ALL clips are there (one voice per film).
+    pv = os.environ.get("VN_PREVOICED")
+    if pv and not has_clip:
+        import hashlib as _hp, tts as _tp
+        _pvsrc = {k: os.path.join(pv, _hp.md5(t.strip().encode()).hexdigest()[:12] + ".wav") for k, t in texts if t and t.strip()}
+        miss = [k for k, p_ in _pvsrc.items() if not os.path.exists(p_)]
+        if not miss:
+            for k, t in texts:
+                if k in _pvsrc: _tp._post(_pvsrc[k], os.path.join(work, k + ".wav"))
+                else: _tp.write_clip(np.zeros(int(24000 * 0.6), dtype=np.int16), work, k)
+            batched = True; engine = "f5-kore-clone"
+            print(f"Voice: free Kore clone (F5-TTS), {len(_pvsrc)} pre-voiced clips", flush=True)
+        else:
+            print(f"-> Kore-clone voice incomplete ({len(miss)} of {len(_pvsrc)} clips missing: {miss[:5]}) – usual voices", flush=True)
     if not has_clip and os.environ.get("VN_TTS", "auto") == "sarvam":
         # Vijay, 29 Nov 09:50: Sarvam Bulbul for a human voice. All-or-nothing: if any clip fails (no key, no credit,
         # service down) the WHOLE bulletin is read by the backup voice – never two voices in one bulletin.
