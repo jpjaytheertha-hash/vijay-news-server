@@ -1,0 +1,50 @@
+# FREE English voice trial (Vijay, 2 Dec 2026 13:15: "Try anything free" – Google AI Studio credit used up).
+# Each engine runs in its own job; samples + reports go to release 'english-voice-trial'.
+name: English – free voice trial
+on:
+  push:
+    branches: [main]
+    paths: ['english/voice_trial_en.py', '.github/workflows/english-voice-trial.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [edge, kokoro, f5, parler]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg espeak-ng > /dev/null
+          python -m pip install -q --upgrade pip
+          case "${{ matrix.engine }}" in
+            edge)   pip install -q edge-tts ;;
+            kokoro) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "kokoro>=0.9.4" soundfile numpy ;;
+            f5)     pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q f5-tts ;;
+            parler) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile && pip install -q -U protobuf ;;
+          esac
+      - name: Kore reference (for F5 cloning)
+        if: matrix.engine == 'f5'
+        run: |
+          gh release download english-voice-samples -p google_Kore.mp3 -p sample_text.txt -D /tmp/ref
+      - name: Run
+        continue-on-error: true
+        run: |
+          if [ "${{ matrix.engine }}" = f5 ]; then python3 voice_trial_en.py f5 /tmp/ref/google_Kore.mp3 /tmp/ref/sample_text.txt
+          else python3 voice_trial_en.py ${{ matrix.engine }}; fi
+      - name: Publish samples
+        if: always()
+        run: |
+          gh release view english-voice-trial >/dev/null 2>&1 || gh release create english-voice-trial --title "VNN English – free voice trial" --notes "Free voices reading the same paragraph (2 Dec 2026)"
+          ls -la trial 2>/dev/null; [ -d trial ] && gh release upload english-voice-trial trial/* --clobber || true
