@@ -378,64 +378,6 @@
   {
    "tag": "NATIONAL",
    "section": "National News",
-   "place": "Kohima, Nagaland",
-   "headline": "President Murmu opens 27th Hornbill Festival in Nagaland",
-   "headline_spoken": "President Droupadi Murmu has opened the twenty-seventh Hornbill Festival in Nagaland.",
-   "stat": "10",
-   "stat_label": "Days of the Hornbill Festival",
-   "icon": "calendar",
-   "facts": [
-    "The festival is held at Naga Heritage Village, Kisama",
-    "It runs until 10 December with 300-plus events",
-    "Opening day is also Nagaland's Statehood Day"
-   ],
-   "body": "President Droupadi Murmu has opened the twenty-seventh Hornbill Festival in Nagaland. The ten-day celebration is held at the Naga Heritage Village in Kisama, near Kohima. It showcases the dance, food, crafts and traditions of the state's major tribes. Several countries and one partner state from the Northeast are taking part. The opening also fell on Nagaland's Statehood Day. The President arrived in Dimapur earlier and was received by Governor Nand Kishore Yadav and Chief Minister Neiphiu Rio.",
-   "sources_checked": "Nagaland Tribune https://nagalandtribune.in/president-murmu-to-grace-27th-hornbill-festival-inauguration-on-december-1-kohima/ ; DD News https://ddnews.gov.in/en/nagaland-gears-up-for-27th-edition-of-iconic-hornbill-festival/ ; Nation Press (IANS) https://www.nationpress.com/national/murmu-in-nagaland-to-open-hornbill-festival ; Eastern Mirror https://www.easternmirrornagaland.com/president-droupadi-murmu-to-inaugurate-hornbill-festival-on-december-1 ; Sansad TV (X) 2127812456080900395 (inaugural ceremony, 1 Dec)",
-   "image_query": "nagaland hills village kohima",
-   "image_queries": [
-    "nagaland hills village kohima",
-    "nagaland hills village kohima"
-   ],
-   "place_query": "Kohima Nagaland",
-   "shots": [
-    {
-     "line": "President Droupadi Murmu has opened",
-     "image": "https://pbs.twimg.com/media/HYXKRFpaIAAPQrt?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "query": "nagaland hills village kohima",
-     "need": [
-      "hills",
-      "village"
-     ],
-     "line": "The ten-day celebration is held"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HYNPmpRa4AAEa9T?format=jpg&name=large",
-     "credit": "President of India (X) • File photo",
-     "line": "It showcases the dance, food,"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HYNPlU2b0AA5XTA?format=jpg&name=large",
-     "credit": "President of India (X) • File photo",
-     "line": "Several countries and one partner"
-    },
-    {
-     "line": "The opening also fell on",
-     "image": "https://pbs.twimg.com/media/HYXKSRLbwAANGN6?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "The President arrived in Dimapur",
-     "image": "https://pbs.twimg.com/media/HYXKRFpaIAAPQrt?format=jpg&name=large",
-     "credit": "President of India (X)"
-    }
-   ]
-  },
-  {
-   "tag": "NATIONAL",
-   "section": "National News",
    "place": "New Delhi, Delhi",
    "headline": "Using ChatGPT in exams is cheating, says Delhi High Court",
    "headline_spoken": "The Delhi High Court has ruled that using ChatGPT or other AI tools to answer exam questions is cheating.",
@@ -558,6 +500,77 @@
      "credit": "UNDP India (X)",
      "start": 3,
      "textimg": true
+    }
+   ]
+  },
+  {
+   "tag": "NATIONAL",
+   "section": "National News",
+   "place": "New Delhi, Delhi",
+   "headline": "SC panel rejects 100-metre rule for Aravalli hills",
+   "headline_spoken": "A committee appointed by the Supreme Court has rejected a proposed rule that would protect only Aravalli hills taller than one hundred metres.",
+   "stat": "5.6%",
+   "stat_label": "of Aravallis meet 100-metre rule",
+   "icon": "pin",
+   "facts": [
+    "Panel: 100-metre height test is too narrow",
+    "Only about 5.6% of the range meets that height",
+    "It wants no-go zones and satellite-tracked mines"
+   ],
+   "body": "The Aravalli hills, among the oldest mountain ranges on Earth, may soon get wider protection. A high-powered committee appointed by the Supreme Court has rejected a proposed rule that would count only hills taller than one hundred metres as part of the range. The panel found that only about five point six percent of the Aravalli landscape meets that height, leaving most smaller hills open to mining. It wants the whole range mapped with drones and laser surveys, with clear no-go zones for mining. It also wants every legal mine and its trucks tracked by satellite and GPS. The Supreme Court will now examine the report.",
+   "sources_checked": "The Tribune https://www.tribuneindia.com/news/india/sc-appointed-panel-rejects-100-metre-aravalli-height-criterion-calls-for-stricter-mining-curbs (HPC rejects 100 m height + 500 m distance test, LiDAR/drone mapping, no-go zones, GIS/satellite/geo-fencing, digital transport tracking) ; AIR News https://www.airnews.in/articles/517ed7665e-supreme-court-panel-rejects-100-metre-aravalli-rule-flags-5-6-coverage (5.6% meets the threshold; SC to hear on Wednesday) ; Down To Earth (94.4% of 14,992 mapped landforms would lose protection) ; Indian Express live updates 2 Dec ; The Hans India (7 Sep hearing set 2 Dec)",
+   "no_official": "Supreme Court of India has no X account (its official file video comes from institutions.json); Environment Ministry (@moefcc) and minister Bhupender Yadav (@byadavbjp) posted nothing on the committee report – the ministry's own Aravalli posters (file) used; Rajasthan and Haryana government handles: nothing on the report",
+   "image_query": "rocky hills dry forest rajasthan",
+   "image_queries": [
+    "rocky hills dry forest rajasthan",
+    "stone quarry mining india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Aravalli hills, among the",
+     "image": "https://pbs.twimg.com/media/HLKyVyra8AAorX1?format=jpg&name=large",
+     "credit": "Environment Ministry (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "A high-powered committee appointed by",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme",
+      "court"
+     ]
+    },
+    {
+     "line": "The panel found that only",
+     "image": "https://pbs.twimg.com/media/HK_9e-SbUAAdogO?format=jpg&name=large",
+     "credit": "Environment Ministry (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "It wants the whole range",
+     "query": "drone flying over green hills survey",
+     "need": [
+      "drone",
+      "hills"
+     ]
+    },
+    {
+     "line": "It also wants every legal",
+     "query": "stone quarry mining trucks india",
+     "need": [
+      "quarry",
+      "mining",
+      "truck"
+     ]
+    },
+    {
+     "line": "The Supreme Court will now",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme",
+      "court"
+     ]
     }
    ]
   },
@@ -814,195 +827,6 @@
    ]
   },
   {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "The Hague, Netherlands",
-   "headline": "Duterte's crimes against humanity trial opens at ICC",
-   "headline_spoken": "Former Philippine President Rodrigo Duterte's trial for crimes against humanity has opened at the International Criminal Court.",
-   "stat": "100",
-   "stat_label": "Witnesses the prosecution plans",
-   "icon": "globe",
-   "facts": [
-    "Duterte pleaded not guilty to all three charges",
-    "Charges cover killings in his 'war on drugs'",
-    "More than 500 victims are represented at trial"
-   ],
-   "sources_checked": "International Criminal Court press release https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court ; ICC (X) @IntlCrimCourt ; ThePrint (Reuters) https://theprint.in/world/ex-philippine-leader-duterte-led-slaughter-of-civilians-prosecutors-say-at-icc-trial-opening-2/3113812/ ; Manila Times ; The Standard HK",
-   "body": "Former Philippine President Rodrigo Duterte has gone on trial at the International Criminal Court in The Hague. He faces three counts of murder and attempted murder as crimes against humanity, linked to his so-called war on drugs, first as mayor of Davao City and then as president. Duterte pleaded not guilty to all the charges. Deputy Prosecutor Nazhat Shameem Khan told the judges that no one is above the law, and that the victims, including women and children, were denied any due process. Lawyers for more than five hundred victims will speak next, and the prosecution plans to call about one hundred witnesses.",
-   "image_query": "international court hague building",
-   "image_queries": [
-    "international court hague building",
-    "manila city philippines street"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Former Philippine President Rodrigo Duterte has",
-     "image": "https://pbs.twimg.com/media/HYW03EHXoAAfumS?format=jpg&name=large",
-     "credit": "International Criminal Court (X)",
-     "textimg": true
-    },
-    {
-     "line": "He faces three counts of murder",
-     "query": "manila city philippines street traffic",
-     "need": [
-      "manila",
-      "philippines"
-     ]
-    },
-    {
-     "line": "Duterte pleaded not guilty to",
-     "image": "https://pbs.twimg.com/media/HYZGz_JX0AAMLK5?format=jpg&name=large",
-     "credit": "International Criminal Court (X)",
-     "textimg": true
-    },
-    {
-     "line": "Deputy Prosecutor Nazhat Shameem Khan",
-     "image": "https://pbs.twimg.com/media/HYX49KYWkAExdoq?format=png&name=large",
-     "credit": "International Criminal Court (X)"
-    },
-    {
-     "line": "Lawyers for more than five",
-     "image": "https://pbs.twimg.com/media/HYY5x-KWwAA1CmD?format=jpg&name=large",
-     "credit": "International Criminal Court (X)"
-    }
-   ]
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "Narva, Estonia",
-   "headline": "Estonia shuts road border with Russia over sabotage fears",
-   "headline_spoken": "Estonia has closed its road border with Russia for at least six months, blaming Moscow for a sabotage plot.",
-   "stat": "6 mo",
-   "stat_label": "Minimum border closure period",
-   "icon": "globe",
-   "facts": [
-    "All five road crossings to Russia are now shut",
-    "Closure will last for at least six months",
-    "About 200 people crossed in the final hours"
-   ],
-   "body": "Estonia has shut its land border crossings with Russia, citing national security after a foiled sabotage plot against a drone factory. The closure took effect this week, and the government says all five road crossings will stay shut for at least six months. Prime Minister Kristen Michal said the move would make attacks harder to carry out, while Interior Minister Igor Taro blamed hostile actions by Russia. Around two hundred people rushed across at the Narva crossing in the final hours, according to border crossing chief Antti Eensalu. Moscow denies involvement and says people on both sides will suffer.",
-   "sources_checked": "ABC News Australia https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528 ; RTE https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/ ; France 24 https://www.france24.com/en/europe/20261130-estonia-border-russia-alleged-sabotage-plot",
-   "image_query": "border checkpoint barrier road crossing",
-   "image_queries": [
-    "border checkpoint barrier road crossing",
-    "narva castle river estonia russia"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "query": "border checkpoint barrier road crossing",
-     "need": [
-      "border",
-      "checkpoint"
-     ],
-     "line": "Estonia has shut its land"
-    },
-    {
-     "query": "narva castle river estonia russia",
-     "need": [
-      "narva",
-      "estonia"
-     ],
-     "line": "The closure took effect this"
-    },
-    {
-     "query": "tallinn old town estonia city",
-     "need": [
-      "tallinn",
-      "estonia"
-     ],
-     "line": "Prime Minister Kristen Michal said"
-    },
-    {
-     "query": "people walking border crossing bridge",
-     "need": [
-      "border",
-      "bridge"
-     ],
-     "line": "Around two hundred people rushed"
-    },
-    {
-     "query": "moscow kremlin red square russia",
-     "need": [
-      "moscow",
-      "kremlin"
-     ],
-     "line": "Moscow denies involvement and says"
-    }
-   ],
-   "no_official": "Estonian government, PM Kristen Michal and police posted no pictures of the border closure on X."
-  },
-  {
-   "tag": "INTERNATIONAL",
-   "section": "International News",
-   "place": "Washington, United States",
-   "headline": "Schumer re-elected Senate Democrat leader, beats Van Hollen",
-   "headline_spoken": "Chuck Schumer has been re-elected leader of the Democrats in the United States Senate, defeating challenger Chris Van Hollen.",
-   "stat": "10 yrs",
-   "stat_label": "Schumer's time as party leader",
-   "icon": "globe",
-   "facts": [
-    "Schumer wins secret ballot of Senate Democrats",
-    "Van Hollen ran on a call for change in the party",
-    "Schumer set to be the next Senate Majority Leader"
-   ],
-   "body": "Chuck Schumer will stay on as leader of the Democrats in the United States Senate. Senate Democrats chose him over Maryland Senator Chris Van Hollen in a closed-door secret ballot. The vote count was not made public. Van Hollen, backed by progressive groups, had argued that the party needed a new face after Schumer's decade at the top. After the vote, Van Hollen said his race was never about one person, but about the public's call for change. Schumer is now set to become Senate Majority Leader when the new Congress meets, after the Democrats won the Senate in the midterm elections.",
-   "sources_checked": "PBS NewsHour (AP) https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen ; CNBC https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html ; ABC News https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604 ; Spectrum News ; Chris Van Hollen (X) 2127801915966636460 ; Senate Democrats (X) 2127800938861625483 (live broadcast only)",
-   "image_query": "us capitol building washington dome",
-   "image_queries": [
-    "us capitol building washington dome",
-    "us capitol building senate washington"
-   ],
-   "place_query": "Washington capitol",
-   "shots": [
-    {
-     "image": "https://pbs.twimg.com/media/HYJ-_GxWkAA-Ptn?format=jpg&name=large",
-     "credit": "Chuck Schumer (X) • File photo",
-     "line": "Chuck Schumer will stay on"
-    },
-    {
-     "query": "us capitol building washington dome",
-     "need": [
-      "capitol",
-      "washington"
-     ],
-     "line": "Senate Democrats chose him over"
-    },
-    {
-     "query": "us capitol building evening washington",
-     "need": [
-      "capitol",
-      "washington"
-     ],
-     "line": "The vote count was not"
-    },
-    {
-     "query": "washington dc capitol street flags",
-     "need": [
-      "washington",
-      "capitol"
-     ],
-     "line": "Van Hollen, backed by progressive"
-    },
-    {
-     "query": "us capitol dome american flag",
-     "need": [
-      "capitol",
-      "flag"
-     ],
-     "line": "After the vote, Van Hollen"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HYJ-_GxWkAA-Ptn?format=jpg&name=large",
-     "credit": "Chuck Schumer (X) • File photo",
-     "line": "Schumer is now set to"
-    }
-   ],
-   "no_official": "Checked Chuck Schumer, SenSchumer, ChrisVanHollen and SenateDems (X): Schumer's own photo used; Van Hollen posted only text statements and documents (no photo of him); Senate Democrats' post-vote remarks were a live broadcast with no downloadable video; the vote itself was closed-door."
-  },
-  {
    "tag": "BUSINESS",
    "section": "Business News",
    "place": "Mumbai, Maharashtra",
@@ -1141,77 +965,6 @@
    ]
   },
   {
-   "tag": "BUSINESS",
-   "section": "Business News",
-   "place": "New Delhi, India",
-   "headline": "India-US trade deal at an advanced stage, says MEA",
-   "headline_spoken": "India says its trade agreement with the United States is now at an advanced stage, as talks continue in New Delhi.",
-   "stat": "25%",
-   "stat_label": "Proposed US tariff on Indian goods",
-   "icon": "globe",
-   "facts": [
-    "A US trade team is holding talks in New Delhi this week",
-    "The US has proposed tariffs of up to 25% on Indian goods",
-    "The rate could fall to 17% if a trade deal is signed"
-   ],
-   "sources_checked": "News On AIR https://newsonair.gov.in/mea-says-india-us-bilateral-trade-agreement-at-advanced-stage/ ; The Tribune (ANI) https://www.tribuneindia.com/news/bilateral-agreement/india-us-bilateral-trade-agreement-reaches-advanced-stage-as-talks-continue-in-delhi-mea ; The Hans India https://www.thehansindia.com/news/cities/new-delhi/india-us-trade-agreement-at-advanced-stage-talks-ongoing-mea-1147506 ; MEAIndia (X) briefing 2127689569139323128",
-   "no_official": "MEAIndia (X) posted today's briefing only as a live-stream replay (no downloadable clip); CommerceGoI and PiyushGoyal (X) checked – no trade-talk picture today, so file video/photo of Piyush Goyal used",
-   "body": "India and the United States are close to a trade agreement, the government says. External Affairs Ministry spokesperson Randhir Jaiswal said the deal is at an advanced stage and both sides want a balanced agreement. An Assistant United States Trade Representative is in New Delhi, and talks are expected to continue over the next two to three days. Commerce Minister Piyush Goyal said last week that the deal was close to being finalised. The talks matter because Washington has proposed tariffs of up to twenty five percent on Indian goods. That rate could come down to seventeen percent if the two countries sign the agreement.",
-   "image_query": "indian port shipping containers cranes",
-   "image_queries": [
-    "indian port shipping containers cranes",
-    "container ship cargo port india"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "India and the United States",
-     "image": "https://video.twimg.com/amplify_video/2123438097870606337/vid/avc1/1920x1080/z8KwKJ7Fvw4Pmbwo.mp4",
-     "credit": "Piyush Goyal (X) • File video",
-     "textimg": true,
-     "start": 2,
-     "dur": 8
-    },
-    {
-     "line": "External Affairs Ministry spokesperson Randhir",
-     "query": "indian port shipping containers cranes",
-     "need": [
-      "container",
-      "port"
-     ]
-    },
-    {
-     "line": "An Assistant United States Trade",
-     "image": "https://pbs.twimg.com/media/HYYiPI8bIAE6Uxn?format=jpg&name=large",
-     "credit": "Piyush Goyal (X) • File photo"
-    },
-    {
-     "line": "Commerce Minister Piyush Goyal said",
-     "image": "https://video.twimg.com/amplify_video/2123438097870606337/vid/avc1/1920x1080/z8KwKJ7Fvw4Pmbwo.mp4",
-     "credit": "Piyush Goyal (X) • File video",
-     "textimg": true,
-     "start": 30,
-     "dur": 8
-    },
-    {
-     "line": "The talks matter because Washington",
-     "query": "container ship cargo port loading",
-     "need": [
-      "container",
-      "ship"
-     ]
-    },
-    {
-     "line": "That rate could come down",
-     "query": "indian factory export goods workers",
-     "need": [
-      "factory",
-      "workers"
-     ]
-    }
-   ]
-  },
-  {
    "icon": "pin",
    "breaking_votes": null,
    "no_official": null,
@@ -1273,6 +1026,67 @@
      "image": "https://pbs.twimg.com/media/HYh1gbObAAAujPK?format=jpg&name=large",
      "credit": "BLR Airport (X)",
      "textimg": true
+    }
+   ]
+  },
+  {
+   "tag": "SPORTS",
+   "section": "Sports News",
+   "place": "Nagpur, Maharashtra",
+   "headline": "Abhishek Sharma's 38-ball ton powers Punjab to 326",
+   "headline_spoken": "Abhishek Sharma hit a thirty-eight ball hundred as Punjab piled up three hundred and twenty-six and beat Mumbai by seventy runs.",
+   "stat": "140",
+   "stat_label": "Abhishek's runs off 52 balls",
+   "icon": "pin",
+   "facts": [
+    "Abhishek hits 140 off 52 with 11 sixes, 12 fours",
+    "Punjab post 326 for 7 against Mumbai in Nagpur",
+    "Mumbai all out for 256, lose by 70 runs"
+   ],
+   "body": "Abhishek Sharma has lit up the Syed Mushtaq Ali Trophy with a hundred in just thirty-eight balls in Nagpur. The Punjab opener hit one hundred and forty off fifty-two balls against Mumbai, with eleven sixes and twelve fours. It was his twelfth hundred in T20 cricket, and it lifted Punjab to three hundred and twenty-six for seven. Abhishek then struck with the ball too, bowling Shreyas Iyer and removing captain Suryakumar Yadav. Sarfaraz Khan hit sixty-five off just nineteen balls, but Mumbai were all out for two hundred and fifty-six. The seventy-run defeat ends Mumbai's hopes of reaching the final.",
+   "sources_checked": "BCCI Domestic (X) 2128139090541551709 (Punjab won by 70 runs), 2128137833663897925 (Mumbai 256/10), 2128123425877381558 (140 off 52, 12x4 11x6, 12th T20 hundred), 2128112946224197927 (Shreyas b Abhishek), 2128115184346759215 (Surya c Ramandeep b Abhishek) ; IANS via Cricketnmore https://www.cricketnmore.com/cricket-news/smat-2026-abhisheks-52-ball-140-helps-punjab-post-326-defeat-mumbai-by-70-runs-209331 (326/7, Sarfaraz 65 off 19, Mumbai out of final race) ; India.com (140 off 52, 100 in 38 balls, VCA Stadium Nagpur) ; Crex records ; The Hawk",
+   "image_query": "cricket batsman hitting six",
+   "image_queries": [
+    "cricket batsman hitting six",
+    "cricket fans cheering stadium"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Abhishek Sharma has lit up",
+     "image": "https://video.twimg.com/amplify_video/2128123081801777152/vid/avc1/1920x1080/wDtNevxDwH7-HFps.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 106.5
+    },
+    {
+     "line": "The Punjab opener hit one",
+     "image": "https://video.twimg.com/amplify_video/2128123081801777152/vid/avc1/1920x1080/wDtNevxDwH7-HFps.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 4.0
+    },
+    {
+     "line": "It was his twelfth hundred",
+     "image": "https://video.twimg.com/amplify_video/2128148845582540800/vid/avc1/1920x1080/L_ijgCWgFERIS_4u.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 0.0
+    },
+    {
+     "line": "Abhishek then struck with the",
+     "image": "https://video.twimg.com/amplify_video/2128133662998966272/vid/avc1/1920x1080/UJkuoQHk1bv9Lvil.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 19.0
+    },
+    {
+     "line": "Sarfaraz Khan hit sixty-five off",
+     "image": "https://video.twimg.com/amplify_video/2128149698477539329/vid/avc1/1920x1080/iJ_PjRF3JVYzrIBT.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 0.0
+    },
+    {
+     "line": "The seventy-run defeat ends Mumbai's",
+     "image": "https://video.twimg.com/amplify_video/2128123081801777152/vid/avc1/1920x1080/wDtNevxDwH7-HFps.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 117.0
     }
    ]
   },
@@ -1395,61 +1209,59 @@
   {
    "tag": "CINEMA",
    "section": "Cinema News",
-   "place": "New York, USA",
-   "headline": "The Invite wins best feature at Gotham Awards",
-   "headline_spoken": "Olivia Wilde's The Invite wins Best Feature as Hollywood's awards season opens at the Gotham Awards.",
-   "stat": "36th",
-   "stat_label": "Gotham Awards, winners named 30 Nov",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Ramayana nears 1,900 crore, tops Indian films outside China",
+   "headline_spoken": "Ramayana is closing in on one thousand nine hundred crore rupees worldwide, the biggest total for an Indian film without a release in China.",
+   "stat": "₹1,866cr",
+   "stat_label": "worldwide gross in 27 days",
    "icon": "globe",
    "facts": [
-    "The Invite wins Best Feature; Penélope Cruz wins Supporting Performance",
-    "Ties in four categories, including Best Director",
-    "Possible Love wins Original Screenplay and shares International Feature"
+    "Ramayana earns about Rs 1,866 crore worldwide",
+    "Top Indian grosser among films not released in China",
+    "India net crosses Rs 1,045 crore in four weeks"
    ],
-   "body": "A24's The Invite has won Best Feature at the thirty sixth Gotham Film Awards in New York, the first big night of Hollywood's awards season. The film is directed by Olivia Wilde, who also stars alongside Seth Rogen, Penélope Cruz and Edward Norton. Cruz won Best Supporting Performance, though she was filming in Spain, so Zoe Saldaña accepted the award for her. Juries could not split four races, so there were ties, including for Best Director, where Andrey Zvyagintsev and Jane Schoenbrun shared the prize. Lee Chang-dong's Netflix drama Possible Love won Best Original Screenplay and shared Best International Feature with Ben'Imana. The Gothams are often seen as an early signal for the Oscars.",
-   "sources_checked": "Deadline (https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/); AwardsWatch (https://awardswatch.com/36th-gotham-awards-ties-and-dual-wins-abound-as-the-invite-and-possible-love-lead-winners-list/); Screen via Yahoo (https://uk.movies.yahoo.com/invite-wins-best-feature-2026-034100589.html); TheWrap via NewsLantern (directors tie); The Gotham nominee page (https://thegothamawards.org/awards/film)",
-   "image_query": "red carpet awards ceremony cameras",
+   "body": "Ramayana keeps climbing the box office charts. Nitesh Tiwari's film, starring Ranbir Kapoor, Yash and Sai Pallavi, has earned about one thousand eight hundred and sixty-six crore rupees worldwide in twenty-seven days. That makes it the biggest Indian film ever among those not released in China. In India alone it has collected more than one thousand and forty-five crore rupees net. Overseas markets have added over six hundred crore rupees, and the film is now heading for the one thousand nine hundred crore mark.",
+   "sources_checked": "Sacnilk https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_28 (WW 1,865.75 cr after day 27, India net 1,045.25 cr) ; Business Today https://www.businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-27-ranbir-kapoor-yash-starrer-nears-rs1900-crore-worldwide-570656-2026-12-02 (WW 1,865.75 cr, overseas 618 cr, highest-grossing Indian film worldwide without China release) ; Zee Business (crosses 1,865 cr) ; X entertainment trend 2 Dec",
+   "image_query": "indian cinema hall audience watching",
    "image_queries": [
-    "red carpet awards ceremony cameras",
-    "film award trophy stage ceremony"
+    "indian cinema hall audience watching",
+    "film reel projector"
    ],
-   "place_query": "New York city skyline",
+   "place_query": "",
    "shots": [
     {
-     "line": "A24's The Invite has won",
-     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-6882-5201.jpg",
-     "credit": "The Gotham Film & Media Institute • The Invite"
+     "line": "Ramayana keeps climbing the box",
+     "image": "https://video.twimg.com/amplify_video/2118662716974145536/vid/avc1/1280x720/VsIqHdejIoXBgnqj.mp4",
+     "credit": "DNEG, the film's producer (X) • File video",
+     "start": 2.0
     },
     {
-     "line": "The film is directed by",
-     "image": "https://thegothamawards.org/media/awards/the-gotham-film-awards-white.png",
-     "credit": "The Gotham Film & Media Institute"
+     "line": "Nitesh Tiwari's film, starring Ranbir",
+     "image": "https://pbs.twimg.com/media/Gu6kvr3WMAExmGe.jpg?name=large",
+     "credit": "Yash (X) • Film poster",
+     "textimg": true
     },
     {
-     "line": "Cruz won Best Supporting Performance",
-     "query": "award ceremony audience applause stage",
+     "line": "That makes it the biggest",
+     "image": "https://video.twimg.com/amplify_video/2118242252007092224/vid/avc1/1280x720/dk13Eb9IZMDhvHTC.mp4",
+     "credit": "DNEG, the film's producer (X) • File video",
+     "start": 5.0
+    },
+    {
+     "line": "In India alone it has",
+     "query": "indian cinema hall audience watching",
      "need": [
-      "award",
-      "stage"
+      "cinema",
+      "audience"
      ]
     },
     {
-     "line": "Juries could not split four",
-     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-6835-5225.jpg",
-     "credit": "The Gotham Film & Media Institute • Minotaur"
-    },
-    {
-     "line": "Lee Chang-dong's Netflix drama Possible",
-     "image": "https://operations.thegotham.org/assets/?image=film-still/prd/2026-8053-5164.jpg",
-     "credit": "The Gotham Film & Media Institute • Possible Love"
-    },
-    {
-     "line": "The Gothams are often seen",
-     "image": "https://s3.us-east-1.amazonaws.com/frontend.thegotham.org/ny-skyline.webp",
-     "credit": "The Gotham Film & Media Institute"
+     "line": "Overseas markets have added over",
+     "image": "https://video.twimg.com/amplify_video/2118338608834985985/vid/avc1/1280x720/bv69lBq3p28rwtXy.mp4",
+     "credit": "DNEG, the film's producer (X) • File video",
+     "start": 2.0
     }
-   ],
-   "no_official": "The Gotham's own winner stills used; no ceremony photo of Penélope Cruz's award (she was absent) on an official account."
+   ]
   },
   {
    "tag": "TECH",
@@ -1583,124 +1395,6 @@
    ],
    "no_official": null,
    "breaking_votes": null
-  },
-  {
-   "tag": "TECH",
-   "section": "Tech News",
-   "place": "Mumbai, India",
-   "headline": "Instagram brings Reels to Indian TV screens",
-   "headline_spoken": "Meta is bringing Instagram to television screens in India, letting families watch Reels on the big screen.",
-   "stat": "5",
-   "stat_label": "accounts allowed per TV",
-   "icon": "globe",
-   "facts": [
-    "App works on Apple TV, Fire TV and Google TV devices",
-    "Users can cast Reels from phones over the same Wi-Fi",
-    "Up to five Instagram accounts can be added per TV"
-   ],
-   "body": "Meta is taking Instagram to the living room in India. At its House of Instagram creator event in Mumbai, the company announced that Instagram for TV will roll out across the country in the coming days. The app will work on Apple TV, Amazon Fire TV and Google TV devices, with Reels and Stories playing in widescreen. Viewers can browse Reels sorted into interest based channels, control playback with a remote, or cast videos from their phone over the same Wi-Fi network. Up to five accounts can be added on one television, so family members can switch profiles. The company says the app is built for watching short videos together as a family.",
-   "sources_checked": "SMEStreet (https://smestreet.in/technology/meta-instagram-for-tv-launch-india-12852374); Social Samosa (https://www.socialsamosa.com/news-2/instagram-for-tv-launch-india-coming-days-12853463); afaqs (https://www.afaqs.com/news/digital/instagram-for-tv-to-launch-in-india-bringing-reels-to-the-big-screen-12848317); Futurum (https://futurumgroup.com/insights/meta-brings-instagram-to-indias-living-room-via-ctv/)",
-   "image_query": "family watching television living room",
-   "image_queries": [
-    "family watching television living room",
-    "mumbai city skyline marine drive"
-   ],
-   "place_query": "Mumbai Marine Drive",
-   "shots": [
-    {
-     "image": "https://about.fb.com/wp-content/uploads/2025/12/03_IGTV.jpg",
-     "credit": "Meta Newsroom (official website) • File photo",
-     "line": "Meta is taking Instagram to"
-    },
-    {
-     "query": "mumbai city skyline marine drive",
-     "need": [
-      "mumbai",
-      "city"
-     ],
-     "line": "At its House of Instagram"
-    },
-    {
-     "query": "person scrolling short videos smartphone",
-     "need": [
-      "smartphone",
-      "videos"
-     ],
-     "line": "The app will work on"
-    },
-    {
-     "image": "https://about.fb.com/wp-content/uploads/2025/12/02_IGTV.jpg",
-     "credit": "Meta Newsroom (official website) • File photo",
-     "line": "Viewers can browse Reels sorted"
-    },
-    {
-     "image": "https://about.fb.com/wp-content/uploads/2025/12/01_IGTV.jpg",
-     "credit": "Meta Newsroom (official website) • File photo",
-     "line": "Up to five accounts can"
-    },
-    {
-     "query": "family watching television living room",
-     "need": [
-      "family",
-      "television"
-     ],
-     "line": "The company says the app"
-    }
-   ],
-   "no_official": "Meta newsroom app screens used; no pictures of the House of Instagram event posted by Instagram/Meta."
-  },
-  {
-   "tag": "TECH",
-   "section": "Tech News",
-   "place": "Bengaluru, India",
-   "headline": "Bengaluru rocket startup Astrobase raises 75 million dollars",
-   "headline_spoken": "Bengaluru space startup Astrobase has raised seventy-five million dollars to build reusable rockets.",
-   "stat": "$75M",
-   "stat_label": "Series A funding raised",
-   "icon": "globe",
-   "facts": [
-    "Peak XV Partners led the Series A funding round",
-    "Everest engine runs on methane and liquid oxygen",
-    "First orbital launch is targeted for early 2029"
-   ],
-   "body": "Bengaluru space startup Astrobase Space Technologies has raised seventy-five million dollars to build reusable rockets. The Series A round was led by Peak XV Partners, with a unit of the Abu Dhabi Investment Authority, Stargazer Fund and All In Capital also joining. The company was founded in twenty twenty-four by CoinDCX co-founder Neeraj Khandelwal and former Indian Space Research Organisation propulsion scientist Devakumar Thammisetty. The money will fund its Everest engine, which burns methane and liquid oxygen, along with its first flight vehicle and new testing and manufacturing sites. Astrobase is aiming for its first orbital launch in early twenty twenty-nine.",
-   "sources_checked": "TICE News https://www.tice.news/tice-dispatch/indian-startup-news-astrobase-rocket-fintech-ai-12854421 ; Daily Pioneer https://dailypioneer.com/technology/astrobase-800-crore-andhra-pradesh-testing-site-500-crore-karnataka-facility ; Tech Startups https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/",
-   "image_query": "rocket engine test fire flame",
-   "image_queries": [
-    "rocket engine test fire flame",
-    "startup founders meeting office investors"
-   ],
-   "place_query": "Bangalore city skyline",
-   "shots": [
-    {
-     "image": "https://video.twimg.com/amplify_video/2085655056125448192/vid/avc1/1920x1080/sexl3MYCTNwstb8C.mp4",
-     "start": 0,
-     "credit": "Astrobase (X) • File video",
-     "line": "Bengaluru space startup Astrobase Space"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HJU46zTaoAAaWQn?format=jpg&name=large",
-     "credit": "Astrobase (X) • File photo",
-     "line": "The Series A round was"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HKmNsBTawAA2D17?format=jpg&name=large",
-     "credit": "Astrobase (X) • File photo",
-     "line": "The company was founded in"
-    },
-    {
-     "image": "https://video.twimg.com/amplify_video/2117487206285918208/vid/avc1/1920x1080/jwuBnNqKUZJYDdct.mp4",
-     "start": 0,
-     "credit": "Astrobase (X) • File video",
-     "line": "The money will fund its"
-    },
-    {
-     "image": "https://video.twimg.com/amplify_video/2085655056125448192/vid/avc1/1920x1080/sexl3MYCTNwstb8C.mp4",
-     "start": 18,
-     "credit": "Astrobase (X) • File video",
-     "line": "Astrobase is aiming for its"
-    }
-   ]
   },
   {
    "tag": "SCIENCE",
