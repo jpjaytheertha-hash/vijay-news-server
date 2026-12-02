@@ -80,6 +80,13 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 - **Stock only for lines with no person/event to show**, and it must plainly match the line's topic AND place (Indian stories look Indian: rupees, Indian streets and people – never dollars, foreign flags or foreign cities).
 - **Whole-bulletin pass before every push:** list every story's shots next to its sentences and check them all together (2a). Count stories with an official shot; any story without one is fixed (or gets `no_official`) BEFORE the render.
 
+### 2h. Channel name and link QC (Vijay, 2 Dec 2026 09:36: "the youtube link of our channel changed, but you still mentioning the old ones? why didn't you do QC?")
+- The only name is **VNN Kannada** (Kannada: ವಿಎನ್‌ಎನ್ ಕನ್ನಡ), and the only link is **youtube.com/@VNNKannada** (live: youtube.com/@VNNKannada/live).
+- "Vijay News Network" is allowed only as the tagline under the VNN logo. "Vijay News Kannada is now VNN Kannada" and "A Vijay Melpal Production" are also allowed.
+- Never use "Vijay News Kannada", "ವಿಜಯ್ ನ್ಯೂಸ್", "#VijayNewsKannada", "@VijayNewsKannada", or a "vijay news" tag, anywhere: on-screen text, voice, titles, descriptions, hashtags, tags, live-stream titles, Shorts, cards or promos.
+- **QC before every upload, promote or broadcast edit:** check the title, description, hashtags and tags for these. Once a week, scan every public item on the channel (videos, Shorts and past streams; the watch-page title, description and keywords), and fix any hit in Studio straight away.
+- 2 Dec: 17 older items (10 past live streams and 7 pre-rename uploads) were corrected in Studio, along with the live stream's tags.
+
 ### 2g. Official Instagram and X handles – news leads and credited visuals (Vijay, 2 Dec 2026 07:57)
 Check these every edition, together with the X list in TASK_PROMPT step 2. Treat each post as a LEAD: the story still needs 2 reliable sources. Official video and photos from them may be used as shots, credited "ಚಿತ್ರ ಕೃಪೆ: <account> (ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್)" or "(ಎಕ್ಸ್)". Use an account only if it has the verified badge and the matching name. Read only: never follow, like, comment or sign in.
 - **National:** Instagram @narendramodi (the PM's own reels, often first with big announcements; e.g. 1 Dec "Proud day for India and India's Nari Shakti" on the Lok Sabha vote); X @narendramodi, @PMOIndia.
