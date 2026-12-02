@@ -41,12 +41,13 @@ Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude
 5. In doubt, a VNN number/name card is better than a wrong picture.
 
 ## 0a. NOTHING goes on air without QC (Vijay, 29 Nov 2026 17:13 – STRICT)
-- **Voice check before every promote** (Vijay, 1 Dec 12:30 "the kannada audio reader has changed … roll back the old reader"): the render log must say `voice: gemini` (Puck). A render that fell back to Sarvam (Chaitra) or Microsoft is NEVER promoted without Vijay's OK – re-render in Puck after the quota reset (13:30 IST) instead. Cause on 1 Dec: no voice cache in the run + Puck quota used up → silent Sarvam fallback, promoted by mistake 12:07.
+- **Voice (Vijay, 2 Dec 2026 11:02: "Edge kn-IN-GaganNeural – this is good"):** the channel reader is now **Microsoft Gagan** (`kn-IN-GaganNeural`, edge-tts, rate +0%, pitch +0Hz). It is free, unlimited and does not use Google (the Gemini prepaid credit ran out on 1 Dec; Vijay said "go free" and "don't depend on Google"). The render log must say `voice: edge`. Never Sarvam, and never Puck mixed in, without Vijay's OK. A Puck clone (IndicF5) may come later, but only after Vijay approves a sample.
+- Old rule (until 2 Dec): **Voice check before every promote** (Vijay, 1 Dec 12:30 "the kannada audio reader has changed … roll back the old reader"): the render log must say `voice: gemini` (Puck). A render that fell back to Sarvam (Chaitra) or Microsoft is NEVER promoted without Vijay's OK – re-render in Puck after the quota reset (13:30 IST) instead. Cause on 1 Dec: no voice cache in the run + Puck quota used up → silent Sarvam fallback, promoted by mistake 12:07.
 "Think and write, do not take it live without QC." Every render lands in release `kannada-qc` (not on air). Only after the intro/outro words (greeting matches the edition, no stale time-of-day words such as "ಬೆಳಗಿನ ಸುದ್ದಿ" – at 5 PM the morning intro was still saying it) and the frames of every story have been checked is it promoted with the "Kannada promote to live" workflow. Then check the live frame (new edition + LIVE | date | time strip). The intro sentence never names a time of day; only the greeting changes (ಶುಭೋದಯ → ನಮಸ್ಕಾರ at 11:00; ಶುಭ ಸಂಜೆ in the evening edition).
 
 ## 1. QC before publishing
 - A render is held off air until `build/qc/<video>.ok` exists. `qc_sheet.py` makes `build/qc/<video>.jpg` (one row per story, every shot, start point, source).
-- The reviewer runs the shot checklist (2a) on every frame and checks the voice (`render.log`: "voice: gemini" = human Puck).
+- The reviewer runs the shot checklist (2a) on every frame and checks the voice (`render.log`: "voice: edge" = Gagan, the channel reader since 2 Dec).
 - All good → `touch build/qc/<video>.ok`. Something wrong → fix `bulletin.json` (query, `need`, graphic/AI picture/real photo, or drop the shot); that re-renders and is QC'd again. At most 2 fix rounds.
 - Auto-approval when the clips equal the last approved render.
 - Robotic (Microsoft) voice is never AUTO-published (`.msvoice` hold); decide by section 3.

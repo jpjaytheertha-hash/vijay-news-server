@@ -30,7 +30,12 @@ jobs:
         working-directory: kannada
     env:
       TZ: Asia/Kolkata
-      VN_TTS: auto
+      # Vijay, 2 Dec 2026 11:02: the channel reader is Microsoft "Gagan" (kn-IN-GaganNeural) – free, unlimited, no Google
+      # (Gemini prepaid credit ran out; Vijay: "go free", "don't depend on Google"). Same settings as the approved sample.
+      VN_TTS: edge
+      VN_VOICE: kn-IN-GaganNeural
+      VN_RATE: "+0%"
+      VN_PITCH: "+0Hz"
       GH_TOKEN: ${{ github.token }}
       # Any branch other than main renders into the test release vnn-test-kannada – never kannada-qc / kannada-live.
       REL: ${{ github.ref == 'refs/heads/main' && 'kannada-live' || 'vnn-test-kannada' }}
