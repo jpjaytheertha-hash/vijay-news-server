@@ -58,6 +58,7 @@ def pick_photo(s, cdir):
         p = fetch(sh["image"], cdir)
         im = as_image(p) if p else None
         if im and min(im.size) >= 200:
+            im.info["card"] = bool(sh.get("textimg") or os.path.basename(sh["image"]).startswith("vn_"))
             return im, sh.get("credit") or ""
     return None, ""
 
@@ -100,6 +101,11 @@ def logo(h):
 
 
 def cover(im, w, h):
+    if im.info.get("card"):   # text / number cards: show the whole card (no cut-off words) on a blurred copy
+        bg = ImageOps.fit(im, (w, h), Image.LANCZOS).filter(ImageFilter.GaussianBlur(30))
+        bg = Image.blend(bg, Image.new("RGB", (w, h), NAVY), 0.5)
+        fg = ImageOps.contain(im, (w, h), Image.LANCZOS)
+        bg.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2)); return bg
     return ImageOps.fit(im, (w, h), Image.LANCZOS, centering=(0.5, 0.4))
 
 
@@ -114,6 +120,16 @@ def t916(s, photo, credit, out):
     sec = s.get("section") or ""
     if sec: g.text(d, W - 48, 64, sec, 46, GOLD, "r")
     py, ph = 190, 860
+    if not photo:   # no picture: the headline is the picture
+        y = 420
+        tag = " • ".join(t for t in (s.get("tag"), s.get("place")) if t)
+        if tag:
+            tw_ = g.tw(d, tag, 48) + 56
+            d.rounded_rectangle((48, y, 48 + tw_, y + 84), 16, fill=RED); g.text(d, 76, y + 10, tag, 48, WHITE); y += 140
+        headline_block(d, 48, y, s.get("headline", ""), W - 96, 6, (140, 128, 116, 104, 96))
+        d.rectangle((0, H - 130, W, H), fill=(8, 16, 36))
+        g.text(d, W / 2, H - 112, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್ • @VNNKannada", 42, WHITE, "m")
+        bg.save(out, quality=92); return
     if photo:
         bg.paste(cover(photo, W - 64, ph), (32, py))
         d.rectangle((32, py, W - 33, py + ph - 1), outline=GOLD, width=4)
