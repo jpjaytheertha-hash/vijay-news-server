@@ -1,12 +1,14 @@
-# Records the civic sense promo narration (kannada/voice/civic_promo.json, 15 scenes) in the Puck voice only,
-# one Gemini request per scene (15 requests; 5-scene requests could not be split safely), and publishes civic_voice.zip (one wav per scene) to "kannada-voice".
-# Vijay, 29 Nov 09:24: "add puck voice. No more robot voice". Never falls back to another voice.
+# Civic promo narration (kannada/voice/civic_promo.json, 15 scenes), Puck only, with a pronunciation check:
+# 1. baseline: Gemini listens to the ON-AIR civic_promo.mp4 scene by scene and lists mispronounced words;
+# 2. those scenes (or the `only` list, or `all`) are recorded again in Puck and each take is checked (max 4 takes);
+# 3. civic_voice.zip (wavs + check.json + baseline) → release "kannada-voice".
+# Vijay 29 Nov 09:24 "Puck voice, no more robot voice"; 2 Dec 08:52 "ತಿಳಿಯಿರಿ said as ತಿಳಿಯರಿ – correct those, check".
 name: Kannada civic promo voice
 on:
   workflow_dispatch:
     inputs:
       only:
-        description: 'comma-separated scene ids to re-record (e.g. s01,s15); empty = all'
+        description: "scenes to re-record: empty = those the on-air check flags (+ s15), 'all', or e.g. s01,s15"
         required: false
         default: ''
 permissions:
@@ -25,22 +27,19 @@ jobs:
         with:
           python-version: '3.12'
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip > /dev/null && pip install -q numpy scipy requests
-      - name: Record (Puck only)
+      - name: Check on air, record, check takes (Puck only)
         env:
           GEMINI: ${{ secrets.GEMINI_KEY }}
-          ONLY: ${{ inputs.only }}
+          IN_ONLY: ${{ inputs.only }}
         run: |
           umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
-          mkdir -p civic_vo
-          python3 - <<'PY'
-          import json, os, tts
-          items = [tuple(x) for x in json.load(open('voice/civic_promo.json'))]
-          only = [x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()]
-          if only: items = [x for x in items if x[0] in only]
-          k = [i for i, _ in items]
-          print(tts.synth_batch(items, 'civic_vo', groups=[[x] for x in k]))
-          PY
-          cd civic_vo && for f in s*.wav; do case "$f" in *.g24.wav) ;; *) echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)";; esac; done
-          zip -q ../civic_voice.zip $(ls s*.wav | grep -v g24)
-          cd .. && gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "Puck narration clips"
+          python3 civic_baseline.py | tee baseline.log
+          if [ "$IN_ONLY" = "all" ]; then ONLY=""
+          elif [ -n "$IN_ONLY" ]; then ONLY="$IN_ONLY"
+          else ONLY="$(tail -1 baseline.log)"; case ",$ONLY," in *,s15,*) ;; *) ONLY="${ONLY:+$ONLY,}s15";; esac; fi
+          echo "re-recording: ${ONLY:-all}"
+          ONLY="$ONLY" python3 civic_tts.py
+          cp civic_baseline.json civic_vo/
+          cd civic_vo && zip -q ../civic_voice.zip *.wav *.json && cd ..
+          gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "Puck narration clips"
           gh release upload kannada-voice civic_voice.zip --clobber
