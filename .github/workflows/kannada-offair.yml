@@ -1,0 +1,32 @@
+# Take the Kannada NEWS SLOT off air without stopping the stream (Vijay, 2 Dec: "Take it off" – no Sarvam-voice edition).
+# Replaces bulletin.mp4 in kannada-live with a copy of the approved civic promo + an OFF-AIR status.txt.
+# The stream keeps running (promos, civic, AI promos). Undo = the normal kannada-promote.yml with a Puck (voice: gemini) render.
+name: Kannada – news slot off air
+on:
+  push:
+    branches: [main]
+    paths: ['kannada/offair_request.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kannada-promote
+  cancel-in-progress: false
+jobs:
+  offair:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swap bulletin.mp4 for the civic promo
+        run: |
+          set -e
+          mkdir w && cd w
+          gh release download kannada-live -p civic.mp4
+          mv civic.mp4 bulletin.mp4
+          { echo "rendered: (none – news slot OFF AIR)"; echo "commit: $GITHUB_SHA"; echo "done bulletin.mp4 civic-promo placeholder voice: none"
+            echo "OFF AIR $(TZ=Asia/Kolkata date '+%F %H:%M IST'): $(head -c 400 ../kannada/offair_request.txt)"; } > status.txt
+          gh release upload kannada-live bulletin.mp4 status.txt --clobber
+          gh release view kannada-live --json assets -q '.assets[]|select(.name=="bulletin.mp4" or .name=="status.txt")|.name+" "+(.size|tostring)+" "+.updatedAt'
