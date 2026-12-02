@@ -1,0 +1,44 @@
+# Free, non-Google Kannada voice trial (Vijay 2 Dec 10:06). Samples go to release 'voice-trial'.
+name: Kannada – free voice trial
+on:
+  push:
+    branches: [main]
+    paths: ['kannada/voice_trial.py', '.github/workflows/kannada-voice-trial.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    defaults: { run: { working-directory: kannada } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q edge-tts soundfile numpy
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git" || echo "indicf5 install failed"
+          pip install -q transformers==4.50.0 accelerate || true
+      - name: IndicF5 (clone of our Puck voice) + edge
+        continue-on-error: true
+        run: python3 voice_trial.py indicf5 edge
+      - name: Indic Parler-TTS
+        continue-on-error: true
+        run: |
+          cp trial/report.txt trial/report_a.txt || true
+          python3 -m venv /tmp/pv && /tmp/pv/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu && /tmp/pv/bin/pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile
+          /tmp/pv/bin/python voice_trial.py parler
+          cat trial/report_a.txt trial/report.txt > trial/report_all.txt || true
+      - name: Publish samples
+        if: always()
+        run: |
+          gh release view voice-trial >/dev/null 2>&1 || gh release create voice-trial --title "Kannada free voice trial" --notes "samples"
+          ls -la trial; gh release upload voice-trial trial/* --clobber
