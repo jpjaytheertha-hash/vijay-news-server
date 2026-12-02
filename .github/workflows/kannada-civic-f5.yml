@@ -1,0 +1,122 @@
+# Civic promo narration in the FREE Puck clone (AI4Bharat IndicF5, ref voice/ref/puck_ref2.wav – the channel
+# reader since Vijay 2 Dec 13:18 "Ref2 is good"). Vijay 2 Dec 08:52 "ತಿಳಿಯಿರಿ said as ತಿಳಿಯರಿ – correct, check";
+# 09:05 "try for free". One runner per scene, then a free MMS speech-recognition check of every clip.
+# Output: release kannada-voice / civic_f5.zip (s01..s15.wav + check_asr.json).
+name: Kannada civic promo voice (free Puck clone)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "scenes, e.g. s08,s15 (empty = all)"
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    defaults:
+      run:
+        working-directory: kannada
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          items = json.load(open('voice/civic_promo.json'))
+          only = [x.strip() for x in os.environ.get('ONLY', '').split(',') if x.strip()]
+          if only: items = [x for x in items if x[0] in only]
+          os.makedirs('civic_chunks', exist_ok=True)
+          for k, t in items: json.dump([[k, t]], open(f'civic_chunks/{k}.json', 'w'), ensure_ascii=False)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('matrix=' + json.dumps([k for k, _ in items]) + '\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: civic-chunks
+          path: kannada/civic_chunks
+          retention-days: 2
+  voice:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        scene: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: kannada/requirements-f5.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-indicf5-v1
+      - uses: actions/download-artifact@v4
+        with:
+          name: civic-chunks
+          path: kannada/civic_chunks
+      - name: Install IndicF5
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice ${{ matrix.scene }}
+        run: |
+          python3 - <<'PY'
+          import json, os, numpy as np, soundfile as sf, tts
+          from transformers import AutoModel
+          k, t = json.load(open('civic_chunks/${{ matrix.scene }}.json'))[0]
+          refs = json.load(open('voice/ref/refs.json')); REF = 'puck_ref2.wav'
+          m = AutoModel.from_pretrained('ai4bharat/IndicF5', trust_remote_code=True, token=os.environ.get('HF_TOKEN') or None)
+          a = np.asarray(m(tts.normalize(t), ref_audio_path='voice/ref/' + REF, ref_text=refs[REF]), dtype=np.float32)
+          a = a / max(1e-6, float(np.abs(a).max())) * 0.9
+          os.makedirs('civic_f5', exist_ok=True); sf.write(f'civic_f5/{k}.wav', a, 24000); print(k, round(len(a) / 24000, 1), 's')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: civic-f5-${{ matrix.scene }}
+          path: kannada/civic_f5
+          retention-days: 2
+  check:
+    needs: voice
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: civic-f5-*
+          path: kannada/civic_f5
+          merge-multiple: true
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq zip > /dev/null
+          pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers==4.50.0 soundfile numpy scipy
+          ls civic_f5
+          python3 civic_asr.py civic_f5 || echo "ASR check failed"
+          cd civic_f5 && zip -q ../civic_f5.zip * && cd ..
+          gh release upload kannada-voice civic_f5.zip --clobber
