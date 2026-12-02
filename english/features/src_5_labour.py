@@ -72,7 +72,7 @@ CH = [
    ("Every employer must now give every worker a written appointment letter.", "atma2"),
    ("It must state the job, the wages and the social security the worker is entitled to.", ("atma2", 10)),
    ("This simple paper protects workers in disputes, and helps them get loans or rent a home.", "q:young indian employee office documents|employee,documents"),
-   ("Fixed-term employees, hired for a set period, must get the same pay and benefits as permanent staff doing the same work.", "q:indian office workers team|office,team"),
+   ("Fixed-term employees, hired for a set period, must get the same pay and benefits as permanent staff doing the same work.", "fair_hd"),
    ("They also become eligible for gratuity after completing one year of service, instead of five.", "fair"),
    ("When a worker resigns or is let go, the final settlement must generally be completed within two working days.", "q:handshake office farewell|handshake,office"),
    ("Overtime must be with the worker's consent and paid at least double the normal rate.", ("atma2", 25)),
