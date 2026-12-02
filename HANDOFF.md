@@ -146,3 +146,6 @@ USP: unique, quality news, not just politics. Facts from 2+ reliable sources, or
 
 ## 2 Dec 2026 13:10 IST – hourly breaking desk
 - X check 12:00–13:10 IST: nothing new to air. Rajya Sabha delimitation debate continues; reports put the vote on Thu 3 Dec (BJD 5 MPs announced support; NDA-side counts ~175 vs 163 needed – unconfirmed, NOT for air). breaking_vote_rs.py still ready. Belagavi session opening (story 3) and Buffett (story 1) already on air; Michael Caine still not aired.
+
+## 2 Dec 2026 22:55 IST – Kannada marketing agent (new, no change to bulletins)
+- Added `kannada/marketing/` (vnn_marketing_agent.py, README) and `.github/workflows/kannada-marketing.yml` (every 6 h). Reads YouTube via the existing upload login; safe metadata fixes + max 5 AI retitles/run of underperformers, logged in state.json. Needs secrets YT_CLIENT_JSON + YT_REFRESH_TOKEN; skips cleanly without them. Off: disable the workflow.

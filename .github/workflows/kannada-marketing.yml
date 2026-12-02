@@ -1,0 +1,41 @@
+# VNN Kannada - marketing agent (kannada/marketing/vnn_marketing_agent.py)
+# Every 6 h: rules check + safe metadata fixes + max 5 AI retitles of underperformers (one Gemini text call).
+# gemini-2.5-flash text quota is separate from the Puck TTS quota, so bulletins are not affected.
+name: Kannada - marketing agent
+on:
+  schedule:
+    - cron: "17 1,7,13,19 * * *"   # 06:47, 12:47, 18:47, 00:47 IST
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto (fix+retitle) | report (read only)"
+        default: auto
+permissions:
+  contents: write
+concurrency: { group: kannada-marketing, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run agent
+        env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_KEY }}
+        run: |
+          if [ -z "$YT_CLIENT_JSON" ] || [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "::warning::YT_CLIENT_JSON / YT_REFRESH_TOKEN secrets missing - add them once (see kannada/marketing/README.md)"; exit 0
+          fi
+          ARGS="--ai --apply-safe"
+          [ "${{ github.event.inputs.mode }}" = "report" ] && ARGS=""
+          python3 kannada/marketing/vnn_marketing_agent.py $ARGS --out mkt_out
+          cat mkt_out/report.md >> "$GITHUB_STEP_SUMMARY"
+          cp mkt_out/report.md kannada/marketing/last_report.md
+      - name: Save state (retitle log for revert)
+        run: |
+          git config user.name "vnn-marketing-bot"; git config user.email "actions@users.noreply.github.com"
+          git add kannada/marketing/state.json kannada/marketing/last_report.md 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "marketing: run $(date -u +%FT%H%MZ) [skip ci]" && git pull --rebase -q && git push -q)
