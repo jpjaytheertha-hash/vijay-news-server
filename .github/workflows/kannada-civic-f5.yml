@@ -10,6 +10,10 @@ on:
         description: "scenes, e.g. s08,s15 (empty = all)"
         required: false
         default: ''
+      tag:
+        description: "output zip name suffix (civic_f5<tag>.zip)"
+        required: false
+        default: ''
 permissions:
   contents: write
 jobs:
@@ -118,5 +122,15 @@ jobs:
           pip install -q transformers==4.50.0 soundfile numpy scipy
           ls civic_f5
           python3 civic_asr.py civic_f5 || echo "ASR check failed"
-          cd civic_f5 && zip -q ../civic_f5.zip * && cd ..
-          gh release upload kannada-voice civic_f5.zip --clobber
+          # calibration: the same check on the ON-AIR promo (Puck), scene by scene
+          sudo apt-get install -y -qq ffmpeg > /dev/null; mkdir -p civic_onair
+          python3 - <<'PY'
+          import subprocess
+          S = [0, 13.63, 19.53, 27.13, 33.0, 43.53, 49.87, 59.73, 70.63, 79.5, 88.0, 104.7, 116.87, 131.73, 143.8, 156.97]
+          for i in range(15):
+              subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(S[i]), '-to', str(S[i + 1]), '-i', 'civic_promo.mp4', '-vn', '-ac', '1', f'civic_onair/s{i + 1:02d}.wav'], check=True)
+          PY
+          echo "=== ON AIR (Puck) ==="; python3 civic_asr.py civic_onair || true
+          cp civic_onair/check_asr.json civic_f5/check_asr_onair.json || true
+          cd civic_f5 && zip -q ../civic_f5${{ inputs.tag }}.zip * && cd ..
+          gh release upload kannada-voice civic_f5${{ inputs.tag }}.zip --clobber

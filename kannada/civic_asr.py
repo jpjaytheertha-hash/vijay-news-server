@@ -6,7 +6,9 @@ import scipy.signal as ss
 proc = AutoProcessor.from_pretrained("facebook/mms-1b-all", target_lang="kan")
 model = Wav2Vec2ForCTC.from_pretrained("facebook/mms-1b-all", target_lang="kan", ignore_mismatched_sizes=True)
 out = {}
+import os
 for k, text in json.load(open("voice/civic_promo.json")):
+    if not os.path.exists(f"{sys.argv[1]}/{k}.wav"): continue
     a, sr = sf.read(f"{sys.argv[1]}/{k}.wav", dtype="float32")
     if a.ndim > 1: a = a.mean(1)
     a = ss.resample_poly(a, 16000, sr).astype("float32")
