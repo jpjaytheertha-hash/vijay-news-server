@@ -143,3 +143,6 @@ USP: unique, quality news, not just politics. Facts from 2+ reliable sources, or
 - X check 11:00–12:15 IST: Rajya Sabha debate on the 132nd Amendment (delimitation + women's reservation) is underway, PM in the House; vote expected today or 3 Dec (govt needs ~163 of 244 present). PENDING – not aired yet (no result).
 - New kannada/breaking_vote_rs.py `<ayes> <noes> <1|0> <sansad_tv_rs_video_url> [credit]`: rewrites the vote story (the one with "breaking_votes") for the Rajya Sabha result, moves it to story 1, VNN card pictures/vn_delimit_rs_result.jpg, keeps Lok Sabha footage only on the Lok Sabha line (rule 2f), needs an ORIGINAL Rajya Sabha video (rule 0b). Dry-run tested on a copy; bulletin.json unchanged.
 - Michael Caine (d. 1 Dec, 93) trending – confirmed (NPR, CBC, Global News, Deadline); not aired: outside the breaking criteria for Karnataka/India viewers and no official original pictures found yet. Candidate for the evening edition's cinema slot.
+
+## 2 Dec 2026 13:10 IST – hourly breaking desk
+- X check 12:00–13:10 IST: nothing new to air. Rajya Sabha delimitation debate continues; reports put the vote on Thu 3 Dec (BJD 5 MPs announced support; NDA-side counts ~175 vs 163 needed – unconfirmed, NOT for air). breaking_vote_rs.py still ready. Belagavi session opening (story 3) and Buffett (story 1) already on air; Michael Caine still not aired.
