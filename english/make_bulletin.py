@@ -560,6 +560,28 @@ def main(cfg_path, out_mp4):
         elif not batched:
             engine = synth(txt, p, "edge" if os.environ.get("VN_TTS", "auto") == "gemini" else os.environ.get("VN_TTS", "auto"))
         voices[k] = load(p)
+    # VNN Specials (Vijay, 2 Dec 2026: "use high quality videos from official sources"): a chapter with "film"
+    # {"image": <official mp4 URL>, "start", "dur", "credit"} plays that official video full screen WITH ITS OWN SOUND
+    # (no voice-over, no music bed, no captions). If the film cannot be downloaded, the chapter's short body is read
+    # by the bulletin voice over the same shot plan instead – the render never fails because of a film.
+    for i, s in enumerate(cfg["stories"]):
+        f_ = s.get("film")
+        if not f_: continue
+        try:
+            import hashlib as _hf
+            bdir = os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "broll"); os.makedirs(bdir, exist_ok=True)
+            src_ = os.path.join(bdir, "shot_" + _hf.md5(f_["image"].split("?")[0].encode()).hexdigest()[:12] + ".mp4")
+            if not os.path.exists(src_):
+                subprocess.run(["curl", "-sSfL", "-m", "300", "-A", "Mozilla/5.0", "-o", src_ + ".part", f_["image"]], check=True)
+                os.replace(src_ + ".part", src_)
+            fw = os.path.join(work, f"film{i}.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(f_.get('start') or 0):.2f}", "-i", src_, "-vn"]
+                           + (["-t", f"{float(f_['dur']):.2f}"] if f_.get("dur") else [])
+                           + ["-af", "loudnorm=I=-20:TP=-2:LRA=11", "-ar", str(SR), "-ac", "1", fw], check=True)
+            voices[f"s{i}"] = load(fw); s["_film_ok"] = True
+            print(f"film for chapter {i + 1}: {os.path.basename(src_)} {len(voices[f's{i}']) / SR:.1f}s with its own sound", flush=True)
+        except Exception as e:
+            print(f"film for chapter {i + 1} failed – voice-over used instead:", str(e)[:150], flush=True)
     HAS_A = len(clips) > 0
     # Vijay, 29 Nov: "before a new news segment starts add a slide saying 'wishing Vijay News all the best by Lake Botanica
     # Villa Plots by Earthenhues estates' – add audio also to this card" (a friend's good wishes, not a paid ad).
@@ -627,7 +649,7 @@ def main(cfg_path, out_mp4):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
             put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
-        if kind in ("list", "story", "roll", "sting"):
+        if kind in ("list", "story", "roll", "sting") and not (kind == "story" and cfg["stories"][d].get("_film_ok")):
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
             put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
@@ -701,7 +723,7 @@ def main(cfg_path, out_mp4):
                 import hashlib as _h; sp_, st_, kd_, cr_ = [], [], [], []
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
-                for sh in s["shots"][:6]:
+                for sh in s["shots"][:int(os.environ.get("VN_MAX_SHOTS", "6"))]:   # VNN Specials: longer chapters, more shots
                     sh = institution_shot(s.get("body", ""), sh)   # named institution -> its official visual (30 Nov)
                     p_ = None; kind_ = "pixabay"
                     img = (sh or {}).get("image")
@@ -1137,7 +1159,7 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD:
                     ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 222))
-                for c0, c1, g in ([] if s.get("breaking_votes") else caption_plan(s, ln)):   # vote panel takes the caption's place
+                for c0, c1, g in ([] if s.get("breaking_votes") or s.get("_film_ok") else caption_plan(s, ln)):   # vote panel takes the caption's place
                     if c0 <= lt < c1 and lt >= HEAD_HOLD - 0.2:
                         ca = min(1, (lt - max(c0, HEAD_HOLD - 0.2)) / 0.18, (c1 - lt) / 0.12)
                         cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 958 - cl.height))
@@ -1227,6 +1249,8 @@ def main(cfg_path, out_mp4):
     ff.stdin.close(); ff.wait()
     if WISH_ONLY: print("done", out_mp4, f"{total:.1f}s wish card", flush=True); return
     add_opener(out_mp4, work)
+    if os.environ.get("VN_SHORTS", "1") == "0":   # VNN Specials: no Shorts from the feature render
+        print("done", out_mp4, f"{total:.1f}s", "voice:", engine); return
     try:   # vertical YouTube Short of the top stories (uploaded by the scheduled task)
         # Vijay, 26 Nov: each Short = ONE news story (its full spoken report), then the usual end card + production card.
         import shorts, time as _tm

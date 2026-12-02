@@ -76,6 +76,17 @@ refresh() {
   ingest_flag
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4)
   A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4)
+  # Vijay, 2 Dec 2026: "30 mins story … as a back up … one in every 2 hours" – VNN Special explainers feature1..9.mp4
+  # (english/features/, workflow english-features.yml). Each is ~1.7 GB, so at most ONE new one is downloaded per
+  # refresh (the loop must not stall for long); a feature taken off the release is taken off air.
+  FT=(); FDL=0; local n_ fx_
+  for n_ in 1 2 3 4 5 6 7 8 9; do
+    fx_=$(jq -r --arg n "feature$n_.mp4" '.assets[] | select(.name==$n) | .id' release.json 2>/dev/null)
+    [ -z "$fx_" ] || [ "$fx_" = null ] && continue
+    if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
+    elif [ $FDL -eq 0 ]; then FDL=1; fx_=$(fetch "feature$n_.mp4"); [ -n "$fx_" ] && FT+=("$fx_")
+    else fx_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$fx_" ] && FT+=("$fx_"); fi
+  done
   # Vijay, 29 Nov: the date must change at midnight. The midnight edition (rendered ~23:35 with TOMORROW's date)
   # is downloaded early but held until that date begins, then switched in at once (checked every ~20 s).
   HELD=""; HOLD_UNTIL=""
@@ -106,6 +117,22 @@ start_stream() {
   local now cvoff=0 cvmid=0 cvset=0 cvlast cvnext cvslot d; now=$(date +%s)
   local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
+  # VNN Specials (Vijay, 2 Dec 2026: "one in every 2 hours"): one feature after every FE news slots (FE=3: 3 slots ≈ 88 min + the 30-min feature ≈ every 2 h),
+  # taking turns 1→2→3…; the turn and the time of the last one survive playlist restarts (feature_sched → feature_aired
+  # + feature_idx), so a restart neither repeats a feature early nor skips the 2-hour gap.
+  local FE=${VN_FEATURE_EVERY:-3} fnum=${#FT[@]} fi_=0 flast=0 foff=0 fslot fq
+  if [ "$fnum" -gt 0 ]; then
+    if [ -s "$DIR/feature_sched" ]; then   # the latest feature that was due before this restart counts as aired
+      fq=$(awk -v n="$now" '$1<=n' "$DIR/feature_sched" | sort -n | tail -1)
+      [ -n "$fq" ] && { echo "${fq%% *}" > "$DIR/feature_aired"; echo $(( ${fq##* } + 1 )) > "$DIR/feature_idx"; }
+    fi
+    rm -f "$DIR/feature_sched"
+    flast=$(cat "$DIR/feature_aired" 2>/dev/null); flast=${flast:-0}
+    fi_=$(cat "$DIR/feature_idx" 2>/dev/null); fi_=${fi_:-0}
+    fslot=$(( db + dp + dp2 + $(vdur "$EH" || echo 0) + 60 )); [ "$fslot" -gt 300 ] || fslot=1680
+    local fdur; fdur=$(vdur "${FT[0]}"); fdur=${fdur:-1800}   # start-to-start gap = FE slots + one feature ≈ 2 h
+    for foff in $(seq 1 "$FE"); do [ $(( now - flast + foff * fslot )) -ge $(( FE * fslot + fdur - 600 )) ] && break; done
+  fi
   db=$(vdur "$B"); db=${db:-0}; dp=$(vdur "$P"); dp=${dp:-0}; dp2=$(vdur "$P2"); dp2=${dp2:-0}
   PB="$P"; PA="${P2:-$P}"                      # promo before / promo after (the same promo when there is only one)
   [ -z "$PB" ] && PB="$P2"
@@ -144,6 +171,10 @@ start_stream() {
         # every news slot (~every 27 min), taking turns 1→2→3. (Once per 2-slot block never aired: the playlist restarts
         # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
         if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
+        if [ "$fnum" -gt 0 ] && [ $(( (ns - foff) % FE )) -eq 0 ] && [ "$ns" -ge "$foff" ]; then
+          a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
+          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a")))
+        fi
         k=$((k + 1))
         if [ -n "$CV" ]; then [ $((ns % CE)) -eq 0 ] && break     # with civic.mp4 a block = CE news slots
         else [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break; fi
@@ -159,11 +190,13 @@ start_stream() {
     if [ $blk -lt 16 ] && [ $cyc -gt 0 ]; then
       [ ${#AIS[@]} -gt 0 ] && [ $((sl % ${#AIS[@]})) -ne 0 ] && continue
       [ -n "$CV" ] && [ $((ns % CE)) -ne 0 ] && continue
+      # with features: the playlist holds at least one, and ends where the wrap keeps the FE-slot gap (ns a multiple of FE)
+      [ "$fnum" -gt 0 ] && { [ "$ns" -lt "$foff" ] || [ $((ns % FE)) -ne 0 ]; } && continue
     fi
     break
   done
-  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH"; : > "$PROG"
-  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH (cycle ~$((tot/60)) min, $blk blocks)"
+  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|${FT[*]}"; : > "$PROG"
+  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
     # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
     # Needs a server that can re-encode 1080p25 (Oracle Always Free Ampere A1) – enabled by that file.
@@ -181,7 +214,7 @@ start_stream() {
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 feature[1-9]_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
@@ -192,6 +225,7 @@ SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/
 B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1); WC=$(ls -t wish_*.mp4 2>/dev/null | head -1); CV=$(ls -t civic_*.mp4 2>/dev/null | head -1)
 A1=$(ls -t aipromo1_*.mp4 2>/dev/null | head -1); A2=$(ls -t aipromo2_*.mp4 2>/dev/null | head -1); A3=$(ls -t aipromo3_*.mp4 2>/dev/null | head -1)
 EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1)
+FT=(); for n_ in 1 2 3 4 5 6 7 8 9; do f_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$f_" ] && FT+=("$f_"); done
 T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do
@@ -213,7 +247,7 @@ while true; do
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
-  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH" != "$CUR" ]; then
+  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|${FT[*]}" != "$CUR" ]; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
     # Vijay, 1 Dec: YouTube stays on the BACKUP ingest after any blip of the primary (the Mac with the clock strip, e.g.

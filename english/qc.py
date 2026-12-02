@@ -16,6 +16,10 @@ def Wn(m): warns.append(m)
 def OK(m): oks.append(m)
 
 cfg = json.load(open(cfg_p)); stories = cfg.get("stories", [])
+# VNN Specials (Vijay, 2 Dec 2026: 30-minute one-theme explainers, english/features/): one theme, chapters instead of a
+# news mix – the mix rules (NATIONAL/INTERNATIONAL, ~26 stories, education story) do not apply; every other rule does.
+FEATURE = bool(cfg.get("feature")) or os.environ.get("VN_FEATURE") == "1"
+MAXSH = int(os.environ.get("VN_MAX_SHOTS", "6"))
 log = open(log_p, encoding="utf-8", errors="ignore").read() if os.path.exists(log_p) else ""
 
 # ---------- 1. the video file
@@ -30,7 +34,7 @@ else:
     if dur < 60: F(f"duration {dur:.0f} s – too short")
     # 29 Nov: a crashed render left a 3-min file (headlines only) that was published – every story needs ~30 s
     elif dur < 25 * len(stories): F(f"duration {dur:.0f} s for {len(stories)} stories – render incomplete (crash?)")
-    elif not 25 * 60 <= dur <= 30 * 60: Wn(f"length {dur / 60:.1f} min – rule is 25-30 min (about 26 stories)")
+    elif not 25 * 60 <= dur <= (33 if FEATURE else 30) * 60: Wn(f"length {dur / 60:.1f} min – rule is 25-30 min" + ("" if FEATURE else " (about 26 stories)"))
     else: OK(f"length {dur / 60:.1f} min")
     if not vs.startswith("1920,1080,25/1"): F(f"video format {vs} – must be 1920x1080 25 fps (the stream joins files without re-encoding)")
     else: OK("1920x1080 25 fps")
@@ -92,10 +96,11 @@ else: OK(f"{len(stories)} stories, each with 2+ sources")
 mix = {}
 for s in stories: mix[s.get("tag", "?")] = mix.get(s.get("tag", "?"), 0) + 1
 OK("mix: " + ", ".join(f"{k} {v}" for k, v in mix.items()))
-if len(stories) < 26: Wn(f"{len(stories)} stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)")
-if not any(k in mix for k in ("EDUCATION", "SCIENCE")):
+if FEATURE: OK(f"VNN Special: {len(stories)} chapters on one theme – news-mix rules not applied")
+elif len(stories) < 26: Wn(f"{len(stories)} stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)")
+if not FEATURE and not any(k in mix for k in ("EDUCATION", "SCIENCE")):
     Wn("no EDUCATION / SCIENCE story – rule is 1-2 per bulletin (students)")
-for k in ("NATIONAL", "INTERNATIONAL"):
+for k in (() if FEATURE else ("NATIONAL", "INTERNATIONAL")):
     if mix.get(k, 0) == 0: F(f"no {k} story")
 noclip = [i for i in range(1, len(stories) + 1) if not re.search(rf"^visual for story {i} :", log, re.M)]
 if noclip: Wn(f"stories with no clip/photo found (graphic used): {noclip}")
@@ -105,12 +110,12 @@ elif log: OK("every story has a clip or photo")
 for i, s in enumerate(stories, 1):
     nsent = len([x for x in re.split(r"(?<=[.!?])\s+", s.get("body", "").strip()) if x])
     plan = len(s.get("shots", []))
-    if plan < min(nsent, 6): F(f"story {i}: {plan} planned shots for {nsent} sentences (one shot per line)")
+    if plan < min(nsent, MAXSH): F(f"story {i}: {plan} planned shots for {nsent} sentences (one shot per line)")
     m = re.search(rf"^shots for story {i} : (.*)$", log, re.M)
     if log and plan:
         got = len(m.group(1).split(", ")) if m else 0
         if got == 0 and plan: F(f"story {i}: NO picture at all – 0 of {plan} planned shots found (stock fetch failed?)")
-        elif got < min(plan, 6): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, 6)} planned shots found")
+        elif got < min(plan, MAXSH): Wn(f"story {i}: SHOT MISSING – {got} of {min(plan, MAXSH)} planned shots found")
         if m and "(official)" not in m.group(1) and any("image" in (sh or {}) for sh in s.get("shots", [])):
             F(f"story {i}: the official picture/video could not be downloaded – real visual missing")
 if stories and all(len(s.get("shots", [])) >= 1 for s in stories): OK("shot plan present for every story")

@@ -1,0 +1,134 @@
+# VNN English – "VNN Special" 30-minute explainers (Vijay, 2 Dec 2026: "30 mins story … how the central government
+# or the army or the RBI recent news, how it is made, how citizens to see, what benefits, what strategy … one theme in
+# one story … keep these as a back up and play, one in every 2 hours").
+# Input : english/features/*.json – bulletin format, "feature": {"slot": N, "title": …}, chapters as stories.
+# Output: release english-live → featureN.mp4 (+ featureN_stamp.txt, featureN_qc_report.txt, featureN_qc_sheet.jpg).
+# The Oracle stream server (server/stream.sh) plays one feature after every 3 news slots (≈ every 2 h), taking turns.
+# A feature re-renders only when its own JSON changes (or "force" is set), so the daily bulletin work never
+# re-renders all of them. QC (qc.py, feature mode) must PASS, otherwise the old file stays on air.
+name: English VNN Specials render
+on:
+  push:
+    branches: [main]
+    paths: ['english/features/*.json']
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-render these slots even if unchanged (e.g. "1 3", or "all")'
+        type: string
+        default: ''
+      voice:
+        description: 'puck (Google Kore, backup Sarvam Ritu, then Neerja) – same as the bulletin'
+        type: string
+        default: 'puck'
+concurrency:
+  group: english-features-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      list: ${{ steps.p.outputs.list }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REL: ${{ github.ref == 'refs/heads/main' && 'english-live' || 'vnn-test-english' }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          FORCE="${{ inputs.force }}"; L=""
+          for f in english/features/*.json; do
+            [ -e "$f" ] || continue
+            n=$(jq -r '.feature.slot // empty' "$f"); [ -n "$n" ] || { echo "::warning::$f has no feature.slot"; continue; }
+            [ "$(jq -r '.feature.active // true' "$f")" = "false" ] && { echo "slot $n inactive"; continue; }
+            st=$(md5sum "$f" | cut -c1-12)
+            old=$(gh release download "$REL" -p "feature${n}_stamp.txt" -O - 2>/dev/null || true)
+            if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render slot $n ($f)"; else echo "slot $n unchanged"; fi
+          done
+          echo "list=[${L%,}]" >> $GITHUB_OUTPUT
+  render:
+    needs: plan
+    if: needs.plan.outputs.list != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        feature: ${{ fromJson(needs.plan.outputs.list) }}
+    defaults:
+      run:
+        working-directory: english
+    env:
+      TZ: Asia/Kolkata
+      VN_TTS: ${{ inputs.voice || 'puck' }}
+      VN_SARVAM_MODEL: bulbul:v3
+      VN_SARVAM_VOICE: ritu
+      VN_MIN_PUCK_STORIES: '999'
+      VN_GEMINI_VOICE: Kore      # same voice as the bulletin (CHANNELS_MAP)
+      VN_BODY_GROUP: '1'
+      VN_GEMINI_SLEEP: '2'
+      VN_VOICE: en-IN-NeerjaExpressiveNeural
+      VN_VBITRATE: '7500'        # ~31 min → ~1.75 GB, under GitHub's 2 GB release-file limit
+      VN_MAX_SHOTS: '10'         # chapters are longer than news stories: one shot per sentence, up to 10
+      VN_FEATURE: '1'
+      VN_SARVAM_PACE: '0.95'
+      # documentary narration: same Kore voice and accent rules as the bulletin (tts.py VOICE_BRIEF), a little slower
+      VN_GEMINI_STYLE: >-
+        Read the following English text exactly as written, as a warm, confident Indian woman presenting a documentary
+        special on a national English news channel: a natural, educated, neutral Indian English accent (never American,
+        British, sing-song or robotic); an unhurried, measured documentary pace with natural pauses between sentences
+        and a slight emphasis on key facts and numbers. Indian names, places and words (crore, lakh, rupees, Lok Sabha)
+        pronounced the way Indians say them. 'Vee-en-en' is the channel name VNN: say the three letters smoothly in one
+        breath. Text:
+      VN_SHORTS: '0'
+      VN_WISH_IN_BULLETIN: '0'
+      VN_OUTRO: "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network."
+      GH_TOKEN: ${{ github.token }}
+      REL: ${{ github.ref == 'refs/heads/main' && 'english-live' || 'vnn-test-english' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 jq > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: english/requirements.txt
+      - run: pip install -q -r requirements.txt
+      - name: Keys (from repository secrets – never stored in the code)
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
+        run: |
+          umask 077
+          [ -n "$PIXABAY" ] && printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key
+          [ -n "$GEMINI_EN" ] && printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+          [ -n "$SARVAM" ] && printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key
+          true
+      - name: Render
+        run: |
+          F="${{ matrix.feature }}"; F="${F#english/}"; N=$(jq -r '.feature.slot' "$F"); echo "N=$N" >> $GITHUB_ENV
+          for try in 1 2; do
+            set -o pipefail; python3 make_bulletin.py "$F" "feature$N.mp4" 2>&1 | grep -v '^frame' | tee render.log
+            [ -s "feature$N.mp4" ] && break; echo "attempt $try failed – retrying in 60 s"; sleep 60
+          done
+          test -s "feature$N.mp4"
+      - name: QC (feature mode)
+        id: qc
+        run: |
+          F="${{ matrix.feature }}"; F="${F#english/}"
+          if python3 qc.py "$F" "feature$N.mp4" render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
+          cp qc_report.txt "feature${N}_qc_report.txt"; [ -f qc_sheet.jpg ] && cp qc_sheet.jpg "feature${N}_qc_sheet.jpg"
+          echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY
+          gh release upload "$REL" "feature${N}_qc_report.txt" $(ls "feature${N}_qc_sheet.jpg" 2>/dev/null) --clobber
+      - name: Publish
+        if: steps.qc.outputs.pass == '1'
+        run: |
+          F="${{ matrix.feature }}"; F="${F#english/}"
+          md5sum "$F" | cut -c1-12 > "feature${N}_stamp.txt"
+          gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" --clobber
+          echo "published feature$N.mp4 ($(du -h feature$N.mp4 | cut -f1))" >> $GITHUB_STEP_SUMMARY
