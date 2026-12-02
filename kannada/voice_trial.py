@@ -6,6 +6,9 @@ TEXT = ("ಬೆಂಗಳೂರಿನ ಹತ್ತು ದಿನಗಳ ನಗರ �
         "ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಗಳು ಆಯೋಜಿಸುವ ಎಲ್ಲಾ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಪ್ರವೇಶ ಉಚಿತ. "
         "ಲೋಕಸಭೆಯಲ್ಲಿ ಮಸೂದೆಯ ಪರವಾಗಿ ಮುನ್ನೂರ ಅರವತ್ತಮೂರು, ವಿರುದ್ಧವಾಗಿ ನೂರ ಅರವತ್ತಾರು ಮತಗಳು ಬಿದ್ದವು.")
 refs = json.load(open("voice/ref/refs.json"))
+if os.environ.get("VT_STORY"):   # a full news story (Vijay 2 Dec 12:01: judge on a real reading)
+    _b = json.load(open("bulletin.json"))["stories"]
+    TEXT = next((s_["body"] for s_ in _b if s_.get("headline","").find(os.environ["VT_STORY"]) >= 0), TEXT)
 rep = []
 def log(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); rep.append(s)

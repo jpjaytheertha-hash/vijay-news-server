@@ -23,14 +23,16 @@ jobs:
       - name: Install
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q edge-tts soundfile numpy
           pip install -q "git+https://github.com/ai4bharat/IndicF5.git" || echo "indicf5 install failed"
           pip install -q transformers==4.50.0 accelerate || true
           pip install -q "huggingface_hub>=0.26,<1.0" "datasets<3.3" || true
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu || true
       - name: IndicF5 (clone of our Puck voice) + edge
         continue-on-error: true
-        run: python3 voice_trial.py indicf5 edge
+        env: { VT_STORY: "ಜಾತ್ರೆ" }
+        run: python3 voice_trial.py indicf5
       - name: Indic Parler-TTS + Meta MMS (separate env)
         continue-on-error: true
         run: |
