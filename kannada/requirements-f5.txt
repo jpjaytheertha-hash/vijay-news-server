@@ -1,0 +1,8 @@
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.50.0
+accelerate
+huggingface_hub>=0.26,<1.0
+datasets<3.3
+soundfile
+numpy

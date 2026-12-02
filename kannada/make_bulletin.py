@@ -506,6 +506,8 @@ def main(cfg_path, out_mp4):
     if os.path.exists(os.path.join(HERE, "opener", "SILENT")) and os.path.exists(os.path.join(HERE, "opener", "opener.mp4")):
         _g = re.match(r"^\s*(ನಮಸ್ಕಾರ|ಶುಭೋದಯ|ಶುಭ ಸಂಜೆ)", cfg.get("intro", ""))
         texts.append(("greet", f"{_g.group(1) if _g else 'ನಮಸ್ಕಾರ'}, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ."))
+    if os.environ.get("VN_DUMP_TEXTS"):   # Vijay 2 Dec 13:18: the Puck-clone (IndicF5) voice is made in parallel first
+        json.dump(texts, open(os.environ["VN_DUMP_TEXTS"], "w"), ensure_ascii=False, indent=0); print("texts dumped:", len(texts)); sys.exit(0)
     voices, engine = {}, None
     adir = os.environ.get("VN_ANCHOR", os.path.join(os.path.dirname(os.path.abspath(cfg_path)), "anchor"))
     clips = {}
