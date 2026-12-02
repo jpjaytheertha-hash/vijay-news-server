@@ -525,7 +525,7 @@ def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
         import hashlib
         src = os.path.join(os.environ.get("VN_F5_DIR", "f5_voice"), hashlib.md5(text.encode()).hexdigest()[:16] + ".wav")
         if os.path.exists(src):
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ar", "24000", "-ac", "1", wav], check=True); return "f5"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ar", "44100", "-ac", "1", wav], check=True); return "f5"   # renderer SR = 44100 (24000 played 1.8x fast)
         print("F5 clip MISSING – Gagan for this clip:", text[:60], flush=True)
         _edge(text, wav); return "f5+edge"
     if engine == "gemini" and os.path.exists(GEMINI_KEYFILE):  # single clips: opt-in only (free tier ~10 requests/day)
