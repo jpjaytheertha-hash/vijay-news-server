@@ -1,7 +1,7 @@
 # Bigg Boss Kannada 13 voice-over in the FREE Puck clone (IndicF5, ref puck_ref2.wav) - Vijay 3 Dec 2026:
 # "use kannada audio for posting on kannada channel" (= our Kannada voice-over, never show audio).
 # Input: lines = JSON [["key","Kannada text"], ...]. One runner per line. Output: orphan branch "bb-voice"
-# (force-pushed) with <tag>/<key>.wav at 44.1 kHz mono + durations.txt - the cloud session fetches it with git.
+# (force-pushed) with <tag>/<key>.wav at 44.1 kHz mono (resampled in Python – apt-get hung on runners 3 Dec) + a file list - the cloud session fetches it with git.
 # No push trigger: started by hand (Run workflow). Never touches main, bulletin, releases or the stream.
 name: Kannada Bigg Boss voice (free Puck clone)
 on:
@@ -43,7 +43,7 @@ jobs:
   voice:
     needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       max-parallel: 12
@@ -71,7 +71,6 @@ jobs:
           path: kannada/bb_chunks
       - name: Install IndicF5
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
           pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
@@ -86,10 +85,10 @@ jobs:
           m = AutoModel.from_pretrained('ai4bharat/IndicF5', trust_remote_code=True, token=os.environ.get('HF_TOKEN') or None)
           a = np.asarray(m(tts.f5_text(t), ref_audio_path='voice/ref/' + REF, ref_text=refs[REF]), dtype=np.float32)
           a = a / max(1e-6, float(np.abs(a).max())) * 0.9
-          os.makedirs('bb_f5', exist_ok=True); sf.write(f'bb_f5/{k}_24k.wav', a, 24000)
+          import torch, torchaudio
+          a = torchaudio.functional.resample(torch.from_numpy(a).unsqueeze(0), 24000, 44100).squeeze(0).numpy()
+          os.makedirs('bb_f5', exist_ok=True); sf.write(f'bb_f5/{k}.wav', a, 44100, subtype='PCM_16')
           PY
-          ffmpeg -loglevel error -y -i bb_f5/${{ matrix.line }}_24k.wav -ar 44100 -ac 1 bb_f5/${{ matrix.line }}.wav
-          rm bb_f5/${{ matrix.line }}_24k.wav
       - uses: actions/upload-artifact@v4
         with:
           name: bb-f5-${{ matrix.line }}
@@ -109,9 +108,8 @@ jobs:
         env:
           TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1 || true
           cd out
-          for f in ${{ inputs.tag }}/*.wav; do echo "$(basename $f) $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done > ${{ inputs.tag }}/durations.txt
+          ls -la ${{ inputs.tag }} > ${{ inputs.tag }}/durations.txt
           cat ${{ inputs.tag }}/durations.txt
           git init -q -b bb-voice . && git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
           git add . && git commit -qm "Bigg Boss voice ${{ inputs.tag }}"
