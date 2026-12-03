@@ -2,7 +2,7 @@
  "feature": {
   "slot": 6,
   "name": "navy_day",
-  "title": "Navy Day 2026: the Navy that guards India's oil, trade and people",
+  "title": "33 ships through a war zone: inside India's Navy on Navy Day 2026",
   "series": "VNN Special",
   "active": true,
   "made": "3 Dec 2026",
@@ -12,7 +12,7 @@
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
  "date_en": "",
- "intro": "Hello and welcome to VNN English. This is a VNN Special. On the eve of Navy Day, we explain how the Indian Navy is guarding India's oil and trade in a time of war, building its own warships, and what it all means for you.",
+ "intro": "Thirty-three ships. More than sixteen thousand crore rupees of oil and cargo. All brought safely past a war zone by the Indian Navy. In this VNN Special: the pirates who surrendered after forty hours, the aircraft carrier India built itself, and the plan for a Navy of two hundred and thirty ships.",
  "youtube": {
   "title": "Indian Navy Explained: 20 Warships Guard India's Oil | Navy Day 2026 | VNN Special",
   "hook": "20 WARSHIPS ON GUARD",
@@ -48,48 +48,96 @@
   {
    "tag": "NAVY",
    "section": "VNN Special",
-   "place": "Arabian Sea",
-   "headline": "Twenty warships guarding India's oil",
-   "headline_spoken": "Right now, twenty Indian warships are standing guard in the Arabian Sea. Here is why.",
-   "stat": "20",
-   "stat_label": "warships in the western Arabian Sea",
+   "place": "Strait of Hormuz",
+   "headline": "The war zone at India's fuel door",
+   "headline_spoken": "Act one. The war zone at India's fuel door.",
+   "stat": "33",
+   "stat_label": "ships brought through Hormuz",
    "facts": [
-    "Operation Urja Suraksha since March 2026",
-    "33 ships brought through Hormuz",
-    "Cargo and oil worth over ₹16,000 crore"
+    "20 warships on guard",
+    "Operation Urja Suraksha",
+    "Over ₹16,000 crore cargo"
    ],
-   "body": "As conflict continues in West Asia, twenty Indian warships are standing guard in the western Arabian Sea. Their job is simple to say and hard to do: keep the oil and cooking gas that India needs moving safely to our ports. Since the conflict began, the Navy has helped thirty-three ships pass safely through the Strait of Hormuz. Together, they carried cargo and oil worth more than sixteen thousand crore rupees. That is fuel for our vehicles, gas for our kitchens and raw material for our factories. The Navy Chief, Admiral Krishna Swaminathan, shared these numbers in New Delhi on the second of December, ahead of Navy Day. Navy Day falls on the fourth of December, and this year its theme is Surakshit Sagar, Samriddh Bharat, which means safe seas, prosperous India. In this VNN Special, we tell the story of how India built a Navy that guards its trade, builds its own warships, and reaches out to friends across the oceans.",
+   "body": "Picture a tanker full of cooking gas, stuck at the mouth of a war zone. Its crew is Indian, its cargo is for Indian kitchens, and missiles are flying in the region. That was the situation near the Strait of Hormuz in early twenty twenty-six, when conflict flared in West Asia. This narrow passage carries a large share of the oil and gas India buys from the Gulf. In March, the Navy launched Operation Urja Suraksha, which means energy security. Indian warships met ships carrying crude oil, cooking gas and natural gas at sea, and stayed close to them all the way. So far, thirty-three ships have come through safely. Together, they carried cargo and oil worth more than sixteen thousand crore rupees. Today, twenty Indian warships are standing guard in the western Arabian Sea. Navy Chief Admiral Krishna Swaminathan shared these numbers on the second of December, ahead of Navy Day. He said the Navy is ready twenty-four hours a day, seven days a week. For you, it meant gas and fuel kept reaching India, even with a conflict next door. But Hormuz was not the Navy's first test at sea. A few years earlier, it took on pirates, two thousand six hundred kilometres from home.",
    "sources_checked": "DD India 2 Dec 2026 (20 warships western Arabian Sea, Op Urja Suraksha since March 2026, 33 vessels through Hormuz, over Rs 16,000 crore), Open magazine 2 Dec 2026, The Hans India 2 Dec 2026, Navy Chief Adm Krishna Swaminathan, Navy Day press conference New Delhi 2 Dec 2026 – DD India 2 Dec 2026, Open magazine 2 Dec 2026, Business Standard 2 Dec 2026, India Defence Wire 2 Dec 2026",
    "shots": [
     {
-     "line": "As conflict continues in West",
+     "line": "Picture a tanker full of",
+     "query": "lpg gas carrier ship sea",
+     "need": [
+      "lpg",
+      "carrier"
+     ]
+    },
+    {
+     "line": "Its crew is Indian, its",
+     "query": "oil tanker sailing ocean aerial",
+     "need": [
+      "tanker",
+      "ocean"
+     ]
+    },
+    {
+     "line": "That was the situation near",
+     "query": "strait of hormuz ships aerial",
+     "need": [
+      "ships",
+      "sea"
+     ]
+    },
+    {
+     "line": "This narrow passage carries a",
+     "query": "oil tanker port terminal",
+     "need": [
+      "tanker",
+      "terminal"
+     ]
+    },
+    {
+     "line": "In March, the Navy launched",
+     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 90
+    },
+    {
+     "line": "Indian warships met ships carrying",
      "image": "https://pbs.twimg.com/media/HMOH79XaQAA0qS1?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "Their job is simple to",
-     "query": "oil tanker ship at sea",
+     "line": "So far, thirty-three ships have",
+     "query": "warship escorting cargo ship",
      "need": [
-      "tanker",
+      "warship",
       "ship"
      ]
     },
     {
-     "line": "Since the conflict began, the",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 30
-    },
-    {
      "line": "Together, they carried cargo and",
-     "query": "lpg gas tanker ship port",
+     "query": "container ship port cranes india",
      "need": [
-      "lpg",
-      "tanker"
+      "container",
+      "port"
      ]
     },
     {
-     "line": "That is fuel for our",
+     "line": "Today, twenty Indian warships are",
+     "image": "https://pbs.twimg.com/media/HLKQdcVa0AAQAMA?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "Navy Chief Admiral Krishna Swaminathan",
+     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "He said the Navy is",
+     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 20
+    },
+    {
+     "line": "For you, it meant gas",
      "query": "indian woman cooking gas stove kitchen",
      "need": [
       "kitchen",
@@ -97,21 +145,15 @@
      ]
     },
     {
-     "line": "The Navy Chief, Admiral Krishna",
-     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
-     "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "Navy Day falls on the",
-     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
-     "credit": "Indian Navy Media (X) • File video",
-     "start": 2
-    },
-    {
-     "line": "In this VNN Special, we",
-     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
-     "credit": "Indian Navy Media (X) • File video",
+     "line": "But Hormuz was not the",
+     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
+     "credit": "Indian Navy (X) • File video",
      "start": 30
+    },
+    {
+     "line": "A few years earlier, it",
+     "image": "https://pbs.twimg.com/media/GIwzja6WYAABp65?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
     }
    ]
   },
@@ -126,7 +168,7 @@
    "section": "VNN Special",
    "place": "Indian Ocean",
    "headline": "Official film: Surakshit Sagar, Samriddh Bharat",
-   "headline_spoken": "First, the Indian Navy's own film for Navy Day twenty twenty-six.",
+   "headline_spoken": "The Indian Navy's film for Navy Day: Surakshit Sagar, Samriddh Bharat, safe seas, prosperous India.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -135,7 +177,7 @@
     "Source credited on screen"
    ],
    "body": "This official Navy Day film carries the theme safe seas, prosperous India.",
-   "sources_checked": "Indian Navy (X) 29 Nov 2026, DD India 2 Dec 2026 (Navy Day 2026 theme)",
+   "sources_checked": "Indian Navy Media (X) 29 Nov 2026, DD India 2 Dec 2026 (Navy Day 2026 theme)",
    "shots": [
     {
      "line": "This official Navy Day film",
@@ -149,257 +191,78 @@
   {
    "tag": "NAVY",
    "section": "VNN Special",
-   "place": "Karachi, 1971",
-   "headline": "Why the fourth of December?",
-   "headline_spoken": "Why do we celebrate Navy Day on the fourth of December? The answer goes back to nineteen seventy-one.",
-   "stat": "1971",
-   "stat_label": "Operation Trident",
+   "place": "Arabian Sea",
+   "headline": "Forty hours: the pirates who gave up",
+   "headline_spoken": "Act two. Forty hours: the pirates who gave up.",
+   "stat": "35",
+   "stat_label": "pirates surrendered",
    "facts": [
-    "Missile boats struck Karachi harbour",
-    "Night of 4 December 1971",
-    "A turning point at sea"
+    "Ship hijacked by Somali pirates",
+    "INS Kolkata led",
+    "17 crew rescued"
    ],
-   "body": "In December nineteen seventy-one, India and Pakistan were at war. On the night of the fourth of December, small Indian missile boats sailed towards Karachi, Pakistan's main port. The operation was called Operation Trident. The boats fired their missiles, sank Pakistani ships and set fuel tanks in Karachi harbour on fire, without losing a single Indian sailor. It was a daring strike that changed the course of the war at sea, and it showed what a bold, well-planned Navy could do. The missile boats were new to the Navy, and their crews had trained hard for exactly such a night. Every year since, the fourth of December has been celebrated as Navy Day, to honour that courage and the sailors who serve today. Prime Minister Narendra Modi greets the Navy on this day every year, calling it synonymous with courage and determination.",
-   "sources_checked": "Indian Navy official history – Operation Trident, 4 Dec 1971, PIB Navy Day releases (Navy Day commemorates Operation Trident)",
+   "body": "In twenty twenty-three, Somali pirates hijacked a cargo ship called Ruen. They planned to use it as a mother ship, to attack other vessels far out at sea. In March twenty twenty-four, the Indian Navy found it. The destroyer INS Kolkata, built in India, moved in, with drones and aircraft watching from above. Then marine commandos were dropped into the sea from an Air Force transport plane, far from any land. For about forty hours, the pressure did not stop. Then all thirty-five pirates surrendered. Seventeen crew members walked free, unharmed. Ruen was one mission among many. Since attacks on ships began in the Red Sea in October twenty twenty-three, more than forty-nine Indian warships have been deployed there. They have helped four hundred and ninety-two merchant ships pass safely. In the Gulf of Aden, Indian warships have escorted nearly three thousand nine hundred merchant ships since two thousand and eight. Just last month, a forward-deployed Indian warship helped free a hijacked fishing vessel named Azini. To understand why India's Navy fights like this, we have to go back to one night in nineteen seventy-one.",
+   "sources_checked": "Indian Navy (X) 16-17 Mar 2024 (ex-MV Ruen, INS Kolkata, 35 pirates surrendered, 17 crew rescued), PIB / Ministry of Defence 17 Mar 2024, DD India 2 Dec 2026 (49+ warships, 492 vessels, 213 lakh tonnes; Gulf of Aden 169 warships, ~3,900 vessels; FV Azini 2 Nov 2026), Business Standard 2 Dec 2026, Open magazine 2 Dec 2026",
    "shots": [
     {
-     "line": "In December nineteen seventy-one, India",
-     "query": "old warship black and white sea",
-     "need": [
-      "warship",
-      "sea"
-     ]
+     "line": "In twenty twenty-three, Somali pirates",
+     "image": "https://pbs.twimg.com/media/GIwzja6WYAABp65?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "On the night of the",
-     "query": "naval missile boat night sea",
-     "need": [
-      "boat",
-      "night"
-     ]
+     "line": "They planned to use it",
+     "image": "https://video.twimg.com/ext_tw_video/1768845436708691968/pu/vid/avc1/848x480/vhGaYHvSfaDzchiC.mp4",
+     "credit": "Indian Navy (X) • File video"
     },
     {
-     "line": "The operation was called Operation",
-     "query": "navy ship missile launch sea",
-     "need": [
-      "missile",
-      "ship"
-     ]
+     "line": "In March twenty twenty-four, the",
+     "image": "https://video.twimg.com/ext_tw_video/1769349710509191168/pu/vid/avc1/1066x720/8JIacy8LZ3ASsDel.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 2
     },
     {
-     "line": "The boats fired their missiles,",
-     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
-     "credit": "Indian Navy Media (X) • File video",
-     "start": 20
+     "line": "The destroyer INS Kolkata, built",
+     "image": "https://video.twimg.com/ext_tw_video/1769349710509191168/pu/vid/avc1/1066x720/8JIacy8LZ3ASsDel.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 8
     },
     {
-     "line": "It was a daring strike",
-     "query": "sea waves dark night ocean",
-     "need": [
-      "night",
-      "ocean"
-     ]
+     "line": "Then marine commandos were dropped",
+     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 42
     },
     {
-     "line": "The missile boats were new",
-     "query": "navy sailors on deck ship",
-     "need": [
-      "sailors",
-      "deck"
-     ]
-    },
-    {
-     "line": "Every year since, the fourth",
-     "image": "https://video.twimg.com/amplify_video/1996406542825107458/vid/avc1/1920x1080/mfTGoEM9VGN5_rI1.mp4",
-     "credit": "Narendra Modi (X) • File video"
-    },
-    {
-     "line": "Prime Minister Narendra Modi greets",
-     "image": "https://video.twimg.com/amplify_video/1996406542825107458/vid/avc1/1920x1080/mfTGoEM9VGN5_rI1.mp4",
-     "credit": "Narendra Modi (X) • File video",
-     "start": 30
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Why the sea matters to every Indian",
-   "headline_spoken": "But why should a family in a village far from the coast care about the Navy? Because the sea feeds our economy.",
-   "stat": "95%",
-   "stat_label": "of India's trade by volume moves by sea",
-   "facts": [
-    "About 70% by value",
-    "Most oil and gas comes by ship",
-    "Ports, fishing, jobs on the coast"
-   ],
-   "body": "About ninety-five percent of India's trade by volume, and about seventy percent by value, moves by sea. Most of the crude oil and gas that India imports also arrives on ships. The phone in your hand, the fertiliser in the farmer's field and the medicine in your cupboard may all have crossed an ocean. If a sea route is blocked, prices can rise and factories can slow down far away from the sea. India also has a long coastline, more than a thousand islands, and lakhs of fishing families who depend on the sea. India's ports are getting bigger and busier, and more Indian ships are being built to carry our own trade. So the Navy's work far out at sea protects jobs and prices at home. That is why this year's Navy Day theme links safe seas to a prosperous India.",
-   "sources_checked": "Ministry of Ports, Shipping and Waterways (about 95% of India's trade by volume, about 70% by value moves by sea), PIB Maritime India releases, DD India 2 Dec 2026 (20 warships western Arabian Sea, Op Urja Suraksha since March 2026, 33 vessels through Hormuz, over Rs 16,000 crore), Open magazine 2 Dec 2026, The Hans India 2 Dec 2026",
-   "shots": [
-    {
-     "line": "About ninety-five percent of India's",
-     "query": "container ship port cranes india",
-     "need": [
-      "container",
-      "port"
-     ]
-    },
-    {
-     "line": "Most of the crude oil",
-     "query": "oil tanker port terminal",
-     "need": [
-      "tanker",
-      "terminal"
-     ]
-    },
-    {
-     "line": "The phone in your hand,",
-     "query": "shipping containers stacked port",
-     "need": [
-      "containers",
-      "port"
-     ]
-    },
-    {
-     "line": "If a sea route is",
-     "query": "busy indian market shoppers",
-     "need": [
-      "market",
-      "shoppers"
-     ]
-    },
-    {
-     "line": "India also has a long",
-     "query": "indian fishermen boats coast",
-     "need": [
-      "fishermen",
-      "boats"
-     ]
-    },
-    {
-     "line": "India's ports are getting bigger",
-     "query": "indian port cranes container ship",
-     "need": [
-      "port",
-      "cranes"
-     ]
-    },
-    {
-     "line": "So the Navy's work far",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
+     "line": "For about forty hours, the",
+     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 60
     },
     {
-     "line": "That is why this year's",
-     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
-     "credit": "Indian Navy Media (X) • File video",
-     "start": 10
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Strait of Hormuz",
-   "headline": "Operation Urja Suraksha: the energy shield",
-   "headline_spoken": "Now, the story behind those twenty warships: Operation Urja Suraksha, which means energy security.",
-   "stat": "33",
-   "stat_label": "ships helped through Hormuz",
-   "facts": [
-    "Launched March 2026",
-    "Crude oil, LPG and LNG carriers",
-    "Indian-bound ships guided to safety"
-   ],
-   "body": "When the West Asia conflict flared up in early twenty twenty-six, many ships carrying fuel for India were stuck near the Strait of Hormuz. This narrow sea passage is the gateway for a large share of the oil and gas India buys from the Gulf. In March twenty twenty-six, the Navy launched Operation Urja Suraksha. Indian warships guided ships carrying crude oil, liquefied petroleum gas and liquefied natural gas that were heading for India. They met these ships at sea and stayed close to them on their way home. Thirty-three such ships have come through so far. The Navy Chief said the Navy is ready twenty-four hours a day, seven days a week, to keep the seas safe. For ordinary families, it helped cooking gas and fuel keep coming in, even with a conflict in the region.",
-   "sources_checked": "DD India 2 Dec 2026 (20 warships western Arabian Sea, Op Urja Suraksha since March 2026, 33 vessels through Hormuz, over Rs 16,000 crore), Open magazine 2 Dec 2026, The Hans India 2 Dec 2026",
-   "shots": [
-    {
-     "line": "When the West Asia conflict",
-     "query": "strait of hormuz ships aerial",
-     "need": [
-      "ships",
-      "sea"
-     ]
-    },
-    {
-     "line": "This narrow sea passage is",
-     "query": "oil tanker sailing ocean aerial",
-     "need": [
-      "tanker",
-      "ocean"
-     ]
-    },
-    {
-     "line": "In March twenty twenty-six, the",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
+     "line": "Then all thirty-five pirates surrendered.",
+     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
      "credit": "Indian Navy (X) • File video",
-     "start": 90
+     "start": 98
     },
     {
-     "line": "Indian warships guided ships carrying",
-     "image": "https://pbs.twimg.com/media/HMOH79XaQAA0qS1?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
+     "line": "Seventeen crew members walked free,",
+     "image": "https://video.twimg.com/ext_tw_video/1769349710509191168/pu/vid/avc1/1066x720/8JIacy8LZ3ASsDel.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 14
     },
     {
-     "line": "They met these ships at",
-     "query": "warship escorting cargo ship",
+     "line": "Ruen was one mission among",
+     "query": "navy patrol ship ocean",
      "need": [
-      "warship",
+      "patrol",
       "ship"
      ]
     },
     {
-     "line": "Thirty-three such ships have come",
-     "query": "lpg carrier ship sea",
-     "need": [
-      "carrier",
-      "ship"
-     ]
-    },
-    {
-     "line": "The Navy Chief said the",
-     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
-     "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "For ordinary families, it helped",
-     "query": "indian family kitchen cooking",
-     "need": [
-      "family",
-      "kitchen"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Red Sea & Gulf of Aden",
-   "headline": "Guarding the world's busiest sea lanes",
-   "headline_spoken": "The Hormuz mission is not the first time the Navy has stood between trade and danger.",
-   "stat": "492",
-   "stat_label": "merchant ships kept safe in the Red Sea",
-   "facts": [
-    "49+ warships deployed since Oct 2023",
-    "About 213 lakh tonnes of cargo and oil",
-    "Anti-piracy patrols since 2008"
-   ],
-   "body": "When attacks on ships began in the Red Sea in October twenty twenty-three, the Indian Navy moved in. Since then, more than forty-nine Indian warships have been deployed in the region. They have helped four hundred and ninety-two merchant ships pass safely, carrying about two hundred and thirteen lakh tonnes of cargo and oil. Further south, in the Gulf of Aden, the Navy has kept up anti-piracy patrols without a break since two thousand and eight. One hundred and sixty-nine Indian warships have taken part, escorting nearly three thousand nine hundred merchant ships. Just last month, on the second of November, a forward-deployed Indian warship helped secure the release of a hijacked fishing vessel named Azini. Over the past year, about one hundred Indian naval ships went out on mission-based deployments across the Indian Ocean. India is now seen as a first responder in its own waters.",
-   "sources_checked": "DD India 2 Dec 2026 (49+ warships, 492 vessels, 213 lakh tonnes; Gulf of Aden 169 warships, ~3,900 vessels; FV Azini 2 Nov 2026), Business Standard 2 Dec 2026, Open magazine 2 Dec 2026",
-   "shots": [
-    {
-     "line": "When attacks on ships began",
+     "line": "Since attacks on ships began",
      "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 5
-    },
-    {
-     "line": "Since then, more than forty-nine",
-     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 30
     },
     {
      "line": "They have helped four hundred",
@@ -410,87 +273,20 @@
      ]
     },
     {
-     "line": "Further south, in the Gulf",
-     "query": "navy patrol ship ocean",
-     "need": [
-      "patrol",
-      "ship"
-     ]
+     "line": "In the Gulf of Aden,",
+     "image": "https://pbs.twimg.com/media/HXAFF9tbUAAl6e8?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "One hundred and sixty-nine Indian",
+     "line": "Just last month, a forward-deployed",
      "image": "https://pbs.twimg.com/media/HLKQdcVa0AAQAMA?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "Just last month, on the",
-     "query": "fishing vessel sea",
-     "need": [
-      "fishing",
-      "vessel"
-     ]
-    },
-    {
-     "line": "Over the past year, about",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 120
-    },
-    {
-     "line": "India is now seen as",
-     "image": "https://pbs.twimg.com/media/HXAFF9tbUAAl6e8?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Arabian Sea",
-   "headline": "The Ruen rescue: forty hours that stunned pirates",
-   "headline_spoken": "One rescue shows what this Navy can do. It is the story of the ship Ruen.",
-   "stat": "35",
-   "stat_label": "pirates surrendered",
-   "facts": [
-    "Ship hijacked by Somali pirates",
-    "INS Kolkata led the operation",
-    "17 crew members freed"
-   ],
-   "body": "In twenty twenty-three, Somali pirates hijacked a cargo ship called Ruen and later tried to use it to attack other ships. In March twenty twenty-four, the Indian Navy intercepted it about two thousand six hundred kilometres from India's coast. The destroyer INS Kolkata, built in India, led the operation, supported by other ships, drones and aircraft. Marine commandos were dropped into the sea from an Air Force transport plane far from land. After about forty hours of pressure, all thirty-five pirates surrendered. Seventeen crew members were rescued unharmed.",
-   "sources_checked": "Indian Navy (X) 16-17 Mar 2024 (ex-MV Ruen, INS Kolkata, 35 pirates surrendered, 17 crew rescued), PIB / Ministry of Defence 17 Mar 2024",
-   "shots": [
-    {
-     "line": "In twenty twenty-three, Somali pirates",
-     "image": "https://pbs.twimg.com/media/GIwzja6WYAABp65?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "In March twenty twenty-four, the",
-     "image": "https://video.twimg.com/ext_tw_video/1768845436708691968/pu/vid/avc1/848x480/vhGaYHvSfaDzchiC.mp4",
-     "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "The destroyer INS Kolkata, built",
-     "image": "https://video.twimg.com/ext_tw_video/1769349710509191168/pu/vid/avc1/1066x720/8JIacy8LZ3ASsDel.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 2
-    },
-    {
-     "line": "Marine commandos were dropped into",
-     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 42
-    },
-    {
-     "line": "After about forty hours of",
-     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 98
-    },
-    {
-     "line": "Seventeen crew members were rescued",
-     "image": "https://video.twimg.com/ext_tw_video/1769349710509191168/pu/vid/avc1/1066x720/8JIacy8LZ3ASsDel.mp4",
-     "credit": "Indian Navy (X) • File video"
+     "line": "To understand why India's Navy",
+     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
+     "credit": "Indian Navy Media (X) • File video",
+     "start": 20
     }
    ]
   },
@@ -499,13 +295,13 @@
     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
     "credit": "Indian Navy (X) • File video",
     "start": 0,
-    "dur": 90
+    "dur": 75
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
    "place": "Arabian Sea",
    "headline": "Official film: the Navy against piracy",
-   "headline_spoken": "Here is the Indian Navy's own film on its operations against piracy and attacks at sea.",
+   "headline_spoken": "Watch the Indian Navy's own film on its operations against piracy.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -521,7 +317,77 @@
      "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 0,
-     "dur": 90
+     "dur": 75
+    }
+   ]
+  },
+  {
+   "tag": "NAVY",
+   "section": "VNN Special",
+   "place": "Karachi, 1971",
+   "headline": "The night of Trident: why the fourth of December",
+   "headline_spoken": "Act three. The night of Trident: why the fourth of December.",
+   "stat": "1971",
+   "stat_label": "Operation Trident",
+   "facts": [
+    "Missile boats struck Karachi",
+    "Night of 4 December",
+    "Now celebrated as Navy Day"
+   ],
+   "body": "It is the fourth of December, nineteen seventy-one, and India and Pakistan are at war. Small Indian missile boats slip through the dark towards Karachi, Pakistan's main port. They fire their missiles. Pakistani ships sink, and fuel tanks in Karachi harbour burn through the night. Not a single Indian sailor is lost. That raid was called Operation Trident, and that is why India celebrates Navy Day on the fourth of December. Prime Minister Narendra Modi greets the Navy on this day every year, calling it synonymous with courage and determination. Fifty-five years later, the Navy's biggest weapon was built in India itself.",
+   "sources_checked": "Indian Navy official history – Operation Trident, 4 Dec 1971, PIB Navy Day releases (Navy Day commemorates Operation Trident)",
+   "shots": [
+    {
+     "line": "It is the fourth of",
+     "query": "sea waves dark night ocean",
+     "need": [
+      "night",
+      "ocean"
+     ]
+    },
+    {
+     "line": "Small Indian missile boats slip",
+     "query": "navy ship at sea night lights",
+     "need": [
+      "navy",
+      "night"
+     ]
+    },
+    {
+     "line": "They fire their missiles.",
+     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
+     "credit": "Indian Navy Media (X) • File video",
+     "start": 16
+    },
+    {
+     "line": "Pakistani ships sink, and fuel",
+     "query": "fire flames night smoke",
+     "need": [
+      "fire",
+      "smoke"
+     ]
+    },
+    {
+     "line": "Not a single Indian sailor",
+     "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
+     "credit": "Indian Navy Media (X) • File video",
+     "start": 25
+    },
+    {
+     "line": "That raid was called Operation",
+     "image": "https://video.twimg.com/amplify_video/1996406542825107458/vid/avc1/1920x1080/mfTGoEM9VGN5_rI1.mp4",
+     "credit": "Narendra Modi (X) • File video",
+     "start": 5
+    },
+    {
+     "line": "Prime Minister Narendra Modi greets",
+     "image": "https://pbs.twimg.com/media/G3sxXX3WUAAUGVB?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Fifty-five years later, the Navy's",
+     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
     }
    ]
   },
@@ -529,17 +395,17 @@
    "tag": "NAVY",
    "section": "VNN Special",
    "place": "Kochi, Kerala",
-   "headline": "INS Vikrant: the carrier India built",
-   "headline_spoken": "Now, the jewel of the fleet: INS Vikrant, the first aircraft carrier designed and built in India.",
-   "stat": "2022",
-   "stat_label": "INS Vikrant commissioned",
+   "headline": "The carrier India built itself",
+   "headline_spoken": "Act four. The carrier India built itself.",
+   "stat": "2",
+   "stat_label": "aircraft carriers today",
    "facts": [
-    "Built by Cochin Shipyard",
-    "Largest warship built in India",
-    "New naval ensign the same day"
+    "INS Vikrant, built at Kochi",
+    "26 Rafale Marine jets",
+    "Third carrier: 'not dropped'"
    ],
-   "body": "For decades, India bought its aircraft carriers from other countries. Then Indian designers and Cochin Shipyard took up the challenge of building one at home. On the second of September twenty twenty-two, Prime Minister Narendra Modi commissioned INS Vikrant at Kochi. It is the largest warship ever built in India, with hundreds of Indian companies supplying its parts. On the same day, the Navy got a new ensign, with a design inspired by the seal of Chhatrapati Shivaji Maharaj, the great Maratha builder of a navy. With INS Vikramaditya, India now operates two aircraft carriers. In October twenty twenty-five, Prime Minister Modi spent Diwali with sailors on board INS Vikrant, watching fighters take off from its deck. He called the carrier India's pride and a testimony to the hard work and talent of twenty-first century India.",
-   "sources_checked": "PIB 2 Sep 2022 (INS Vikrant commissioned by PM at Kochi, built by Cochin Shipyard, new naval ensign), Narendra Modi (X) 2 Sep 2022, 20 Oct 2025 (Diwali on INS Vikrant, largest warship built in India), ThePrint 2 Dec 2026 (two carriers)",
+   "body": "For decades, India bought its aircraft carriers from other countries. Then Indian designers and Cochin Shipyard set out to build one at home. On the second of September twenty twenty-two, Prime Minister Narendra Modi commissioned INS Vikrant at Kochi. It is the largest warship ever built in India. On the same day, the Navy got a new ensign, inspired by the seal of Chhatrapati Shivaji Maharaj. In October twenty twenty-five, Prime Minister Modi spent Diwali on board, watching fighters roar off its deck. Now picture a new French-built jet landing on that deck for the very first time. That happened on the twenty-ninth of October this year, when a Rafale Marine landed on INS Vikrant on its first attempt. India has ordered twenty-six of these jets, and the Defence Ministry says all will arrive by twenty thirty. Twenty-four new MH-60R helicopters, which hunt submarines and rescue people, have joined too. And the Navy Chief wants one more carrier. In his words: we have not dropped it, we will pursue it. Three carriers mean one can always be ready on each coast.",
+   "sources_checked": "PIB 2 Sep 2022 (INS Vikrant commissioned by PM at Kochi, built by Cochin Shipyard, new naval ensign), Narendra Modi (X) 2 Sep 2022, 20 Oct 2025 (Diwali on INS Vikrant, largest warship built in India), ThePrint 2 Dec 2026 (two carriers), India Defence Wire 2 Dec 2026 (Rafale M IGA 28 Apr 2025, 26 jets, deliveries by 2030; MH-60R 24 ordered 2020; INAS 334 Mar 2024, INAS 335 Dec 2025), Indian Navy (X) 30 Oct 2026 (first Rafale M landing on Vikrant 29 Oct), PIB 28 Apr 2025, ThePrint 2 Dec 2026 (third carrier)",
    "shots": [
     {
      "line": "For decades, India bought its",
@@ -572,18 +438,44 @@
      "start": 60
     },
     {
-     "line": "With INS Vikramaditya, India now",
-     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
      "line": "In October twenty twenty-five, Prime",
      "image": "https://pbs.twimg.com/media/G3r8QeFXkAAV-A6?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo"
     },
     {
-     "line": "He called the carrier India's",
-     "image": "https://pbs.twimg.com/media/G3r_IRsW4AEQdtN?format=jpg&name=large",
+     "line": "Now picture a new French-built",
+     "image": "https://pbs.twimg.com/media/HV3vXe1bYAAHzNG?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "That happened on the twenty-ninth",
+     "image": "https://video.twimg.com/amplify_video/2116110497858883584/vid/avc1/1920x1080/OIUuc1y7q-kidtpy.mp4",
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "India has ordered twenty-six of",
+     "image": "https://pbs.twimg.com/media/HV3vb9zaEAA5aYw?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "Twenty-four new MH-60R helicopters, which",
+     "image": "https://pbs.twimg.com/media/G8YWh0ubkAAmDdh?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "And the Navy Chief wants",
+     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "In his words: we have",
+     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 20
+    },
+    {
+     "line": "Three carriers mean one can",
+     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo"
     }
    ]
@@ -593,13 +485,13 @@
     "image": "https://video.twimg.com/amplify_video/1980160894744080384/vid/avc1/1920x1080/aNKuFKzNUld-2qU2.mp4",
     "credit": "Narendra Modi (X) • File video",
     "start": 0,
-    "dur": 90
+    "dur": 60
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
    "place": "Off the coast of Goa",
    "headline": "Official film: Diwali on INS Vikrant",
-   "headline_spoken": "Here are the highlights from that day on INS Vikrant, shared by the Prime Minister.",
+   "headline_spoken": "Here are highlights from that Diwali on INS Vikrant, shared by the Prime Minister.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -615,68 +507,7 @@
      "image": "https://video.twimg.com/amplify_video/1980160894744080384/vid/avc1/1920x1080/aNKuFKzNUld-2qU2.mp4",
      "credit": "Narendra Modi (X) • File video",
      "start": 0,
-     "dur": 90
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "INS Vikrant",
-   "headline": "Rafale Marine and new wings at sea",
-   "headline_spoken": "A carrier is only as strong as the aircraft on its deck. That is where the Rafale Marine comes in.",
-   "stat": "26",
-   "stat_label": "Rafale Marine jets ordered",
-   "facts": [
-    "Deal signed April 2025",
-    "Deliveries to be completed by 2030",
-    "First landing on Vikrant: 29 Oct 2026"
-   ],
-   "body": "In April twenty twenty-five, India and France signed an agreement for twenty-six Rafale Marine fighter jets for the Navy. Twenty-two are single-seat fighters and four are twin-seat trainers, and the Defence Ministry says all will be delivered by twenty thirty. On the twenty-ninth of October this year, a Rafale Marine landed on INS Vikrant for the first time, on its very first attempt. The trials mark a big step towards a full fighter wing on India's home-built carrier. The Navy has also brought in twenty-four modern MH-60R helicopters, which hunt submarines and rescue people at sea. The second squadron of these helicopters was commissioned in Goa in December twenty twenty-five. And the Navy Chief says the plan for a third aircraft carrier is very much alive. In his words, we have not dropped it, we will pursue it, because three carriers allow India to keep one ready on each coast.",
-   "sources_checked": "India Defence Wire 2 Dec 2026 (Rafale M IGA 28 Apr 2025, 26 jets, deliveries by 2030; MH-60R 24 ordered 2020; INAS 334 Mar 2024, INAS 335 Dec 2025), Indian Navy (X) 30 Oct 2026 (first Rafale M landing on Vikrant 29 Oct), PIB 28 Apr 2025, ThePrint 2 Dec 2026 (third carrier)",
-   "shots": [
-    {
-     "line": "In April twenty twenty-five, India",
-     "image": "https://pbs.twimg.com/media/HV3vb9zaEAA5aYw?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "Twenty-two are single-seat fighters and",
-     "query": "fighter jet aircraft carrier deck",
-     "need": [
-      "fighter",
-      "carrier"
-     ]
-    },
-    {
-     "line": "On the twenty-ninth of October",
-     "image": "https://video.twimg.com/amplify_video/2116110497858883584/vid/avc1/1920x1080/OIUuc1y7q-kidtpy.mp4",
-     "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "The trials mark a big",
-     "image": "https://pbs.twimg.com/media/HV3vXe1bYAAHzNG?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "The Navy has also brought",
-     "image": "https://pbs.twimg.com/media/G8YWh0ubkAAmDdh?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "The second squadron of these",
-     "image": "https://pbs.twimg.com/media/G8YWh0ubkAAmDdh?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "And the Navy Chief says",
-     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
-     "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "In his words, we have",
-     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "dur": 60
     }
    ]
   },
@@ -684,49 +515,66 @@
    "tag": "NAVY",
    "section": "VNN Special",
    "place": "Indian shipyards",
-   "headline": "A builder's Navy: warships made in India",
-   "headline_spoken": "The biggest change of the last ten years? India's warships are now being built in Indian shipyards.",
+   "headline": "Three warships in one day",
+   "headline_spoken": "Act five. Three warships in one day.",
    "stat": "46",
-   "stat_label": "ships being built in Indian shipyards",
+   "stat_label": "ships being built in India",
    "facts": [
-    "11 warships commissioned since last Navy Day",
-    "Goal: fully self-reliant by 2047",
+    "11 warships commissioned this year",
+    "Goal: self-reliant by 2047",
     "Budget about ₹1.09 lakh crore"
    ],
-   "body": "Since the last Navy Day, the Navy has commissioned eleven new warships. They include three advanced stealth frigates of the Nilgiri class, four ships that hunt submarines in shallow water, and the Navy's first multi-purpose vessel. Four more ships were delivered just last month and will join the fleet soon. Today, forty-six ships and platforms are being built in Indian shipyards, from Mumbai and Goa to Kolkata and Kochi. This year alone, new offshore patrol vessels were launched at Goa Shipyard and at Garden Reach in Kolkata. Each launch means work for thousands of engineers, welders and small suppliers across the country. The Navy's net budget this year is about one point zero nine lakh crore rupees. The Navy has set itself a goal: to be fully self-reliant by twenty forty-seven, in step with the vision of a developed India.",
-   "sources_checked": "DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026",
+   "body": "Here is a question: how many warships can India commission in a single day? On the fifteenth of January twenty twenty-five, the answer was three. Prime Minister Narendra Modi commissioned a destroyer, a frigate and a submarine together in Mumbai: INS Surat, INS Nilgiri and INS Vaghsheer. It was the first time all three kinds were commissioned on the same day. Since the last Navy Day alone, eleven more warships have joined the fleet. They include three stealth frigates, four craft that hunt submarines in shallow water, and the Navy's first multi-purpose vessel. Four more were delivered last month. Right now, forty-six ships and platforms are being built in Indian shipyards, from Mumbai and Goa to Kolkata and Kochi. Each launch means work for thousands of engineers, welders and small suppliers. The Navy's net budget this year is about one point zero nine lakh crore rupees. Its goal is to be fully self-reliant by twenty forty-seven. But ships are only half the story, because a Navy must also be ready to stop a war before it starts.",
+   "sources_checked": "DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026, PMO India (X) 15 Jan 2025, PIB 15 Jan 2025 (INS Surat, Nilgiri, Vaghsheer commissioned in Mumbai), PMO India (X) 27 Aug 2025 (Udaygiri and Himgiri)",
    "shots": [
     {
-     "line": "Since the last Navy Day,",
+     "line": "Here is a question: how",
      "image": "https://pbs.twimg.com/media/G8SwBORa4AMkO0R?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "They include three advanced stealth",
+     "line": "On the fifteenth of January",
+     "image": "https://video.twimg.com/amplify_video/2068184451478335488/vid/avc1/1920x1080/GFmpPlJ2TBQ08Flh.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 5
+    },
+    {
+     "line": "Prime Minister Narendra Modi commissioned",
+     "image": "https://pbs.twimg.com/media/G3r_IRsW4AEQdtN?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "It was the first time",
+     "image": "https://video.twimg.com/amplify_video/2068184451478335488/vid/avc1/1920x1080/GFmpPlJ2TBQ08Flh.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 15
+    },
+    {
+     "line": "Since the last Navy Day",
+     "image": "https://video.twimg.com/ext_tw_video/2027614973200109569/pu/vid/avc1/848x478/j47DNIdfkhQOve-z.mp4",
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "They include three stealth frigates,",
      "image": "https://video.twimg.com/amplify_video/2109995067947761664/vid/avc1/3840x2160/D12hQoS773rM3TUS.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 5
     },
     {
-     "line": "Four more ships were delivered",
-     "image": "https://video.twimg.com/ext_tw_video/2027614973200109569/pu/vid/avc1/848x478/j47DNIdfkhQOve-z.mp4",
-     "credit": "Indian Navy (X) • File video"
+     "line": "Four more were delivered last",
+     "image": "https://video.twimg.com/amplify_video/2108558095102476289/vid/avc1/1920x1080/PoU11HhzyUDlfZwx.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 10
     },
     {
-     "line": "Today, forty-six ships and platforms",
+     "line": "Right now, forty-six ships and",
      "image": "https://pbs.twimg.com/media/HVphAW-agAAInT5?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "This year alone, new offshore",
+     "line": "Each launch means work for",
      "image": "https://pbs.twimg.com/media/HURtQqOa4AAdzvQ?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "Each launch means work for",
-     "image": "https://video.twimg.com/amplify_video/2087178924665241600/vid/avc1/1920x1080/f8w6pT71GqbOtCvT.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 5
     },
     {
      "line": "The Navy's net budget this",
@@ -737,94 +585,16 @@
      ]
     },
     {
-     "line": "The Navy has set itself",
+     "line": "Its goal is to be",
      "image": "https://video.twimg.com/amplify_video/2126546191496482816/vid/avc1/1920x1080/itzNSk9yC38cQbvV.mp4",
      "credit": "President of India (X) • File video",
      "start": 10
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Mumbai, Maharashtra",
-   "headline": "Three warships in one day",
-   "headline_spoken": "One day in Mumbai showed how far Indian shipbuilding has come.",
-   "stat": "3",
-   "stat_label": "frontline warships commissioned together",
-   "facts": [
-    "Destroyer, frigate and submarine",
-    "15 January 2025, Mumbai",
-    "Twin frigates followed in August 2025"
-   ],
-   "body": "On the fifteenth of January twenty twenty-five, Prime Minister Narendra Modi commissioned three frontline combat vessels together in Mumbai. They were the destroyer INS Surat, the stealth frigate INS Nilgiri and the submarine INS Vaghsheer. It was the first time a destroyer, a frigate and a submarine were commissioned on the same day. In August that year, two more Indian-built frigates, INS Udaygiri and INS Himgiri, were commissioned together. Ships of this class are built with modern stealth shapes that make them harder to detect on radar. This year, more sisters of the Nilgiri class have joined, and the sixth, Mahendragiri, has told its story in the Navy's own film.",
-   "sources_checked": "PMO India (X) 15 Jan 2025, PIB 15 Jan 2025 (INS Surat, Nilgiri, Vaghsheer commissioned in Mumbai), PMO India (X) 27 Aug 2025 (Udaygiri and Himgiri)",
-   "shots": [
-    {
-     "line": "On the fifteenth of January",
-     "image": "https://pbs.twimg.com/media/GhUAiLiW0AAq9KR?format=jpg&name=large",
-     "credit": "PMO India (X) • File photo"
     },
     {
-     "line": "They were the destroyer INS",
-     "image": "https://video.twimg.com/amplify_video/2068184451478335488/vid/avc1/1920x1080/GFmpPlJ2TBQ08Flh.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 5
-    },
-    {
-     "line": "It was the first time",
-     "image": "https://video.twimg.com/amplify_video/2068184451478335488/vid/avc1/1920x1080/GFmpPlJ2TBQ08Flh.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 15
-    },
-    {
-     "line": "In August that year, two",
-     "image": "https://video.twimg.com/amplify_video/2075778714345037824/vid/avc1/1920x1080/S3MZsytKCA6wSv6C.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 20
-    },
-    {
-     "line": "Ships of this class are",
+     "line": "But ships are only half",
      "image": "https://video.twimg.com/amplify_video/2075778714345037824/vid/avc1/1920x1080/S3MZsytKCA6wSv6C.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 50
-    },
-    {
-     "line": "This year, more sisters of",
-     "image": "https://video.twimg.com/amplify_video/2075778714345037824/vid/avc1/1920x1080/S3MZsytKCA6wSv6C.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 80
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2075778714345037824/vid/avc1/1920x1080/S3MZsytKCA6wSv6C.mp4",
-    "credit": "Indian Navy (X) • File video",
-    "start": 0,
-    "dur": 80
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "Mumbai, Maharashtra",
-   "headline": "Official film: the journey of a warship",
-   "headline_spoken": "Watch the journey of the frigate Mahendragiri, from design to the sea.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official film shows how the frigate Mahendragiri was built in India.",
-   "sources_checked": "Indian Navy (X) 11 Jul 2026, DD India 2 Dec 2026 (three Project 17A frigates commissioned in the past year)",
-   "shots": [
-    {
-     "line": "This official film shows how",
-     "image": "https://video.twimg.com/amplify_video/2075778714345037824/vid/avc1/1920x1080/S3MZsytKCA6wSv6C.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 0,
-     "dur": 80
     }
    ]
   },
@@ -832,22 +602,28 @@
    "tag": "NAVY",
    "section": "VNN Special",
    "place": "Arabian Sea",
-   "headline": "Ready when it matters, and growing to 230 ships",
-   "headline_spoken": "A strong Navy stops trouble before it starts. It was seen in May twenty twenty-five, and the fleet is now set to grow.",
+   "headline": "Ready, not reckless",
+   "headline_spoken": "Act six. Ready, not reckless.",
    "stat": "230",
-   "stat_label": "ships planned, with about 500 aircraft",
+   "stat_label": "ships planned, with 500 aircraft",
    "facts": [
-    "Today: 154 ships, about 269 aircraft",
-    "Carrier group forward in Op Sindoor",
-    "Two submarine projects at an advanced stage"
+    "Today: 154 ships",
+    "About 269 aircraft",
+    "More submarines planned"
    ],
-   "body": "During Operation Sindoor in May twenty twenty-five, India's carrier battle group moved forward into the Arabian Sea. Officials said at the time that the Navy's posture kept Pakistan's naval units close to their own harbours. The Navy was ready to act if needed, and its presence alone sent a clear message. Asked about China, the Navy Chief said China has not posed a naval threat to India so far, but we are ready, and we will continue to be ready. He said India builds its strength to meet any threat, not to target any single country. Today, the Navy has one hundred and fifty-four ships and about two hundred and sixty-nine aircraft. Its long-term plan is a Navy of two hundred and thirty ships with about five hundred aircraft. Two new submarine projects are at an advanced stage, and the Navy wants two or three submarine production lines in Indian shipyards, including for boats of Indian design. India's strategic submarine programme is moving ahead too, with each boat to be commissioned only after full trials. A bigger fleet means more ships ready at any time, across both the Arabian Sea and the Bay of Bengal.",
+   "body": "May twenty twenty-five: Operation Sindoor. India's carrier battle group moves forward into the Arabian Sea. Officials said at the time that this posture kept Pakistan's naval units close to their own harbours. Its presence alone sent a clear message. What about China? The Navy Chief said China has not posed a naval threat to India so far, but we are ready, and we will continue to be ready. Today the Navy has one hundred and fifty-four ships and about two hundred and sixty-nine aircraft. The plan is a Navy of two hundred and thirty ships and about five hundred aircraft. Two new submarine projects are at an advanced stage, and the Navy wants two or three submarine production lines at home. It also wants India to build submarines to its own design. Ships and submarines matter, but the people who sail them matter most.",
    "sources_checked": "Ministry of Defence / DGMO joint briefing 11 May 2025 (Vice Adm A N Pramod: carrier battle group forward deployed, Pakistan's naval units kept in defensive posture near harbours), PIB 11 May 2025, DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026, Navy Chief Adm Krishna Swaminathan, Navy Day press conference New Delhi 2 Dec 2026 – DD India 2 Dec 2026, Open magazine 2 Dec 2026, Business Standard 2 Dec 2026, India Defence Wire 2 Dec 2026",
    "shots": [
     {
-     "line": "During Operation Sindoor in May",
+     "line": "May twenty twenty-five: Operation Sindoor.",
      "image": "https://video.twimg.com/amplify_video/1980168487147352064/vid/avc1/1920x1080/Zk2AQUJhkJGYyk0d.mp4",
      "credit": "Narendra Modi (X) • File video"
+    },
+    {
+     "line": "India's carrier battle group moves",
+     "image": "https://video.twimg.com/amplify_video/1980168487147352064/vid/avc1/1920x1080/Zk2AQUJhkJGYyk0d.mp4",
+     "credit": "Narendra Modi (X) • File video",
+     "start": 5
     },
     {
      "line": "Officials said at the time",
@@ -855,29 +631,31 @@
      "credit": "Narendra Modi (X) • File photo"
     },
     {
-     "line": "The Navy was ready to",
+     "line": "Its presence alone sent a",
      "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 150
     },
     {
-     "line": "Asked about China, the Navy",
+     "line": "What about China?",
+     "query": "navy ship radar sea",
+     "need": [
+      "radar",
+      "ship"
+     ]
+    },
+    {
+     "line": "The Navy Chief said China",
      "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
      "credit": "Indian Navy (X) • File video"
     },
     {
-     "line": "He said India builds its",
-     "image": "https://video.twimg.com/amplify_video/2121586070601252864/vid/avc1/1920x1080/1gxYpXwW4_mZimlq.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 20
-    },
-    {
-     "line": "Today, the Navy has one",
+     "line": "Today the Navy has one",
      "image": "https://video.twimg.com/amplify_video/2121200551405010945/vid/avc1/910x480/Zs8dJQKEaP2A3p0K.mp4",
      "credit": "Indian Navy (X) • File video"
     },
     {
-     "line": "Its long-term plan is a",
+     "line": "The plan is a Navy",
      "image": "https://video.twimg.com/amplify_video/2121200551405010945/vid/avc1/910x480/Zs8dJQKEaP2A3p0K.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 15
@@ -891,158 +669,49 @@
      ]
     },
     {
-     "line": "India's strategic submarine programme is",
-     "query": "submarine underwater ocean",
+     "line": "It also wants India to",
+     "query": "shipyard dry dock vessel construction",
      "need": [
-      "submarine",
-      "ocean"
+      "shipyard",
+      "dock"
      ]
     },
     {
-     "line": "A bigger fleet means more",
-     "image": "https://video.twimg.com/amplify_video/2121200551405010945/vid/avc1/910x480/Zs8dJQKEaP2A3p0K.mp4",
+     "line": "Ships and submarines matter, but",
+     "image": "https://video.twimg.com/amplify_video/2126677333948129281/vid/avc1/1920x1080/2biATDtMCJf2QVZt.mp4",
      "credit": "Indian Navy (X) • File video",
-     "start": 30
+     "start": 10
     }
    ]
   },
   {
    "tag": "NAVY",
    "section": "VNN Special",
-   "place": "Indian Ocean",
-   "headline": "A friend in need across the ocean",
-   "headline_spoken": "The Navy is not only about strength. It is often the first to help when there is trouble at sea.",
-   "stat": "FIRST",
-   "stat_label": "responder in the Indian Ocean",
-   "facts": [
-    "Fires fought, crews rescued",
-    "Friends trained and supported",
-    "MAHASAGAR vision"
-   ],
-   "body": "In June twenty twenty-five, a tanker caught fire in the North Arabian Sea, and an Indian warship's crew boarded it to fight the blaze and save the ship. In June this year, the frigate INS Trikand raced to help a merchant ship that sent a distress call about a likely pirate attack. In July, the Navy went to the aid of a bulk carrier sailing from Aden, with an Indian among its twenty-one crew, after it sent an alert about an attempted attack. India's vision for the region, announced by Prime Minister Narendra Modi in Mauritius in March twenty twenty-five, is called MAHASAGAR. It stands for mutual and holistic advancement for security and growth across regions. The Navy also exercises with friendly navies, like Japan, the United States and Australia in Exercise Malabar this November. When neighbours face cyclones, earthquakes or emergencies, Indian ships often arrive first with food, water and medical help.",
-   "sources_checked": "Indian Navy (X) 2 Jul 2025 (MT Yi Cheng 6 firefighting, North Arabian Sea, 29 Jun 2025), Indian Navy (X) 19 Jun 2026 (INS Trikand, MV Fareeda 5), PIB / MEA Mar 2025 (MAHASAGAR, PM in Mauritius), Indian Navy (X) 13 Nov 2026 (MALABAR 2026)",
-   "shots": [
-    {
-     "line": "In June twenty twenty-five, a",
-     "image": "https://pbs.twimg.com/media/Gu1P-rQXsAAejGE?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "In June this year, the",
-     "image": "https://pbs.twimg.com/media/HLKQdcVa0AAQAMA?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "In July, the Navy went",
-     "image": "https://pbs.twimg.com/media/HMOH79XaQAA0qS1?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "India's vision for the region,",
-     "image": "https://pbs.twimg.com/media/G3sxXX3WUAAUGVB?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "It stands for mutual and",
-     "query": "indian ocean island coastline aerial",
-     "need": [
-      "island",
-      "ocean"
-     ]
-    },
-    {
-     "line": "The Navy also exercises with",
-     "image": "https://pbs.twimg.com/media/HXAFF9tbUAAl6e8?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "When neighbours face cyclones, earthquakes",
-     "query": "navy sailors relief supplies boxes",
-     "need": [
-      "relief",
-      "supplies"
-     ]
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
-    "credit": "Indian Navy (X) • File video",
-    "start": 0,
-    "dur": 90
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "Indian Ocean",
-   "headline": "Official film: the Indian Navy across the oceans",
-   "headline_spoken": "Here is a short report from the Indian Navy on its ships across the world's oceans.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official Indian Navy report shows its ships across the oceans.",
-   "sources_checked": "Indian Navy (X) 12 Nov 2026, DD India 2 Dec 2026 (about 100 ships on mission deployments in a year)",
-   "shots": [
-    {
-     "line": "This official Indian Navy report",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 0,
-     "dur": 90
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Goa",
-   "headline": "Nari Shakti at sea",
-   "headline_spoken": "Some of the Navy's proudest moments now belong to its women.",
+   "place": "Goa & Ezhimala",
+   "headline": "Faces of the new Navy",
+   "headline_spoken": "Act seven. Faces of the new Navy.",
    "stat": "77",
-   "stat_label": "women officers serving on warships",
+   "stat_label": "women officers on warships",
    "facts": [
-    "One woman officer in command of a ship",
+    "One commands a ship",
     "2,384 women Agniveers",
-    "All branches open except submarines"
+    "3,358 trainees in one batch"
    ],
-   "body": "Today, every branch of the Navy is open to women, except submarines, and the Navy hopes to open those too in future. Seventy-seven women officers are serving on warships, and one of them commands a ship. Two thousand three hundred and eighty-four women serve as Agniveers. Two officers, Lieutenant Commander Dilna K and Lieutenant Commander Roopa A, sailed around the world on the small sailing boat INSV Tarini. Their eight-month voyage took them across three oceans and through some of the roughest waters on the planet. They faced giant waves, freezing winds and long weeks with no land in sight, and they handled every repair themselves. They returned to Goa in May twenty twenty-five to a hero's welcome. Prime Minister Narendra Modi spoke to them on Mann Ki Baat and praised their courage. Their journey is now inspiring young girls across India to look at the sea as a career.",
-   "sources_checked": "DD India 2 Dec 2026 (77 women officers on warships, one in command; 2,384 women Agniveers; all branches open except submarines), Open magazine 2 Dec 2026, Indian Navy (X) Navika Sagar Parikrama II 2024-25, PIB 29 May 2025 (INSV Tarini returns to Goa)",
+   "body": "Picture a small sailing boat in the Southern Ocean, giant waves all around, and only two people on board. Those two were naval officers, Lieutenant Commander Dilna K and Lieutenant Commander Roopa A. For eight months, on INSV Tarini, they sailed around the world and fixed every problem themselves. They returned to Goa in May twenty twenty-five to a hero's welcome. Prime Minister Narendra Modi spoke to them on Mann Ki Baat and praised their courage. Today, every branch of the Navy is open to women, except submarines. Seventy-seven women officers serve on warships, and one commands a ship. Two thousand three hundred and eighty-four women serve as Agniveers. Last month, three thousand three hundred and fifty-eight trainees passed out at INS Chilka in Odisha, the largest Agniveer batch the Navy has trained. On the twenty-eighth of November, President Droupadi Murmu reviewed the passing out parade at the Indian Naval Academy in Ezhimala. Four hundred and twenty-seven cadets took their final steps there, the Antim Pag. So what does all of this mean for you?",
+   "sources_checked": "DD India 2 Dec 2026 (77 women officers on warships, one in command; 2,384 women Agniveers; all branches open except submarines), Open magazine 2 Dec 2026, Indian Navy (X) Navika Sagar Parikrama II 2024-25, PIB 29 May 2025 (INSV Tarini returns to Goa), DD India 2 Dec 2026 (3,358 trainees passed out at INS Chilka, largest Agniveer batch), Indian Navy (X) 28 Nov 2026 (President reviews INA Passing Out Parade, 427 trainees), Open magazine 2 Dec 2026",
    "shots": [
     {
-     "line": "Today, every branch of the",
-     "image": "https://pbs.twimg.com/media/GXgDJdBa0AAscIP?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "Seventy-seven women officers are serving",
-     "query": "indian navy woman officer uniform",
-     "need": [
-      "navy",
-      "woman"
-     ]
-    },
-    {
-     "line": "Two thousand three hundred and",
-     "image": "https://video.twimg.com/amplify_video/2119753910625947648/vid/avc1/1920x1080/8eEM-57lGSc-Lmz3.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 20
-    },
-    {
-     "line": "Two officers, Lieutenant Commander Dilna",
-     "image": "https://pbs.twimg.com/media/GXgDJdBa0AAscIP?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "Their eight-month voyage took them",
+     "line": "Picture a small sailing boat",
      "image": "https://video.twimg.com/ext_tw_video/1887418687688478720/pu/vid/avc1/1920x1080/fNLyeRJzVztDxp7S.mp4",
      "credit": "Indian Navy (X) • File video"
     },
     {
-     "line": "They faced giant waves, freezing",
+     "line": "Those two were naval officers,",
+     "image": "https://pbs.twimg.com/media/GXgDJdBa0AAscIP?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "For eight months, on INSV",
      "image": "https://video.twimg.com/ext_tw_video/1887418687688478720/pu/vid/avc1/1920x1080/fNLyeRJzVztDxp7S.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 20
@@ -1058,39 +727,29 @@
      "credit": "Narendra Modi (X) • File photo"
     },
     {
-     "line": "Their journey is now inspiring",
+     "line": "Today, every branch of the",
      "image": "https://video.twimg.com/ext_tw_video/1835220248615964672/pu/vid/avc1/1280x720/ji_pmSq7VNftUj4W.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 5
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "Ezhimala & Odisha",
-   "headline": "The young sailors of a new India",
-   "headline_spoken": "Every ship needs people. Here is the next generation of India's sailors.",
-   "stat": "3,358",
-   "stat_label": "trainees passed out at INS Chilka",
-   "facts": [
-    "Largest Agniveer batch so far",
-    "427 trainees at the Naval Academy",
-    "President reviewed the parade"
-   ],
-   "body": "Last month, three thousand three hundred and fifty-eight trainees passed out at INS Chilka in Odisha. The Navy says it is the largest batch of Agniveers it has ever trained. On the twenty-eighth of November, President Droupadi Murmu reviewed the passing out parade at the Indian Naval Academy in Ezhimala, Kerala. Four hundred and twenty-seven trainees took their final steps there, the Antim Pag, as they began their journey as officers. These young men and women come from small towns and big cities across India. After training, they serve on ships, submarines, aircraft and shore bases, learning skills from engineering to electronics. For many families, a son or daughter in Navy whites is a matter of great pride. At the parade, the new officers were reminded that the uniform they wear carries the trust and expectations of the nation.",
-   "sources_checked": "DD India 2 Dec 2026 (3,358 trainees passed out at INS Chilka, largest Agniveer batch), Indian Navy (X) 28 Nov 2026 (President reviews INA Passing Out Parade, 427 trainees), Open magazine 2 Dec 2026",
-   "shots": [
+    },
+    {
+     "line": "Seventy-seven women officers serve on",
+     "query": "indian navy woman officer uniform",
+     "need": [
+      "navy",
+      "woman"
+     ]
+    },
+    {
+     "line": "Two thousand three hundred and",
+     "image": "https://video.twimg.com/ext_tw_video/1835220248615964672/pu/vid/avc1/1280x720/ji_pmSq7VNftUj4W.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 20
+    },
     {
      "line": "Last month, three thousand three",
      "image": "https://video.twimg.com/amplify_video/2119753910625947648/vid/avc1/1920x1080/8eEM-57lGSc-Lmz3.mp4",
      "credit": "Indian Navy (X) • File video"
-    },
-    {
-     "line": "The Navy says it is",
-     "image": "https://video.twimg.com/amplify_video/2119753910625947648/vid/avc1/1920x1080/8eEM-57lGSc-Lmz3.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 30
     },
     {
      "line": "On the twenty-eighth of November,",
@@ -1098,94 +757,15 @@
      "credit": "President of India (X) • File video"
     },
     {
-     "line": "Four hundred and twenty-seven trainees",
+     "line": "Four hundred and twenty-seven cadets",
      "image": "https://video.twimg.com/amplify_video/2126677333948129281/vid/avc1/1920x1080/2biATDtMCJf2QVZt.mp4",
      "credit": "Indian Navy (X) • File video"
     },
     {
-     "line": "These young men and women",
-     "image": "https://video.twimg.com/amplify_video/2126677333948129281/vid/avc1/1920x1080/2biATDtMCJf2QVZt.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 30
-    },
-    {
-     "line": "After training, they serve on",
-     "image": "https://video.twimg.com/amplify_video/2119753910625947648/vid/avc1/1920x1080/8eEM-57lGSc-Lmz3.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 45
-    },
-    {
-     "line": "For many families, a son",
+     "line": "So what does all of",
      "image": "https://video.twimg.com/amplify_video/2126677333948129281/vid/avc1/1920x1080/2biATDtMCJf2QVZt.mp4",
      "credit": "Indian Navy (X) • File video",
      "start": 60
-    },
-    {
-     "line": "At the parade, the new",
-     "image": "https://video.twimg.com/amplify_video/2126644965254270976/vid/avc1/1920x1080/cBlTDHMHiGRJF7Wn.mp4",
-     "credit": "President of India (X) • File video",
-     "start": 60
-    }
-   ]
-  },
-  {
-   "tag": "NAVY",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "The challenges ahead",
-   "headline_spoken": "Of course, the road ahead has real challenges, and the Navy is open about them.",
-   "stat": "2047",
-   "stat_label": "target year for full self-reliance",
-   "facts": [
-    "Build ships faster",
-    "More submarines",
-    "Third carrier decision"
-   ],
-   "body": "Growing from one hundred and fifty-four ships to two hundred and thirty will need shipyards to build faster and deliver on time. New submarines take many years to design and build, so the decisions taken today will shape the Navy of the twenty-thirties. The third aircraft carrier still needs a final go-ahead and funding. Modern warships also need Indian-made engines, sensors and weapons, and the Navy is working with start-ups and industry on new technology. Foreign navies are present in the Indian Ocean in larger numbers than before, so watching the seas never stops. The Navy's answer is to keep building in India, keep training its people, and keep working with friendly navies. If the plan holds, the India of twenty forty-seven will have a Navy that is built, armed and run by Indians.",
-   "sources_checked": "Navy Chief Adm Krishna Swaminathan, Navy Day press conference New Delhi 2 Dec 2026 – DD India 2 Dec 2026, Open magazine 2 Dec 2026, Business Standard 2 Dec 2026, India Defence Wire 2 Dec 2026, DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026",
-   "shots": [
-    {
-     "line": "Growing from one hundred and",
-     "query": "shipyard cranes ship construction",
-     "need": [
-      "shipyard",
-      "cranes"
-     ]
-    },
-    {
-     "line": "New submarines take many years",
-     "query": "submarine at sea surface",
-     "need": [
-      "submarine",
-      "sea"
-     ]
-    },
-    {
-     "line": "The third aircraft carrier still",
-     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "Modern warships also need Indian-made",
-     "image": "https://video.twimg.com/amplify_video/2126546191496482816/vid/avc1/1920x1080/itzNSk9yC38cQbvV.mp4",
-     "credit": "President of India (X) • File video",
-     "start": 5
-    },
-    {
-     "line": "Foreign navies are present in",
-     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 180
-    },
-    {
-     "line": "The Navy's answer is to",
-     "image": "https://pbs.twimg.com/media/HUMay0obYAEyC3D?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
-    },
-    {
-     "line": "If the plan holds, the",
-     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
     }
    ]
   },
@@ -1194,13 +774,13 @@
     "image": "https://video.twimg.com/amplify_video/2126981578836590592/vid/avc1/1920x1080/fGIyrpfvw6-9dRp9.mp4",
     "credit": "Southern Naval Command (X) • File video",
     "start": 0,
-    "dur": 49
+    "dur": 40
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
    "place": "Kochi, Kerala",
    "headline": "Official film: Navy Day 2026 is here",
-   "headline_spoken": "Navy Day celebrations include a spectacular operational demonstration. Here is a preview from the Southern Naval Command.",
+   "headline_spoken": "A preview of this year's Navy Day operational demonstration, from the Southern Naval Command.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -1216,7 +796,7 @@
      "image": "https://video.twimg.com/amplify_video/2126981578836590592/vid/avc1/1920x1080/fGIyrpfvw6-9dRp9.mp4",
      "credit": "Southern Naval Command (X) • File video",
      "start": 0,
-     "dur": 49
+     "dur": 40
     }
    ]
   },
@@ -1224,62 +804,87 @@
    "tag": "NAVY",
    "section": "VNN Special",
    "place": "India",
-   "headline": "Recap: what it means for you",
-   "headline_spoken": "Let us recap, and see what all this means for you.",
-   "stat": "RECAP",
-   "stat_label": "Navy Day, 4 December",
+   "headline": "What it means for you",
+   "headline_spoken": "Act eight. What it means for you, and what to watch.",
+   "stat": "95%",
+   "stat_label": "of India's trade by volume goes by sea",
    "facts": [
     "Fuel and gas kept moving",
-    "Ships made in India",
-    "Careers for young Indians"
+    "Jobs in Indian shipyards",
+    "Careers for men and women"
    ],
-   "body": "Twenty Indian warships are guarding the western Arabian Sea, and thirty-three fuel and cargo ships have been brought safely through Hormuz. In the Red Sea and the Gulf of Aden, the Navy has kept thousands of merchant ships safe from attacks and pirates. INS Vikrant, the carrier built in India, now has Rafale Marine jets landing on its deck. Forty-six ships are being built in Indian shipyards, creating jobs across the country. For you, it means the fuel, gas and goods you depend on keep reaching India, even when wars break out far away. For young Indians, the Navy is a career open to both men and women, as Agniveers and as officers. This Navy Day, as the theme says, safe seas mean a prosperous India. Thank you for watching this VNN Special on the Indian Navy.",
-   "sources_checked": "DD India 2 Dec 2026 (20 warships western Arabian Sea, Op Urja Suraksha since March 2026, 33 vessels through Hormuz, over Rs 16,000 crore), Open magazine 2 Dec 2026, The Hans India 2 Dec 2026, DD India 2 Dec 2026 (49+ warships, 492 vessels, 213 lakh tonnes; Gulf of Aden 169 warships, ~3,900 vessels; FV Azini 2 Nov 2026), Business Standard 2 Dec 2026, Open magazine 2 Dec 2026, DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026, DD India 2 Dec 2026 (77 women officers on warships, one in command; 2,384 women Agniveers; all branches open except submarines), Open magazine 2 Dec 2026, Indian Navy (X) Navika Sagar Parikrama II 2024-25, PIB 29 May 2025 (INSV Tarini returns to Goa)",
+   "body": "About ninety-five percent of India's trade by volume moves by sea. The phone in your hand and the medicine in your cupboard may have crossed an ocean. When the Navy keeps sea lanes open, it protects the prices you pay and the jobs in our factories. Every warship built at home means work in Indian shipyards and small firms. And for young Indians, the Navy is a career open to both men and women. There are real challenges too. Growing to two hundred and thirty ships means shipyards must build faster and deliver on time. New submarines take years, and the third carrier still needs a final go-ahead and funding. Watch for the submarine decisions, the next ships to be commissioned, and the Rafale Marine deliveries. Thirty-three ships came home safely through a war zone this year. That is what this year's Navy Day theme means: safe seas, prosperous India.",
+   "sources_checked": "Ministry of Ports, Shipping and Waterways (about 95% of India's trade by volume, about 70% by value moves by sea), PIB Maritime India releases, DD India 2 Dec 2026 (20 warships western Arabian Sea, Op Urja Suraksha since March 2026, 33 vessels through Hormuz, over Rs 16,000 crore), Open magazine 2 Dec 2026, The Hans India 2 Dec 2026, DD India 2 Dec 2026 (11 commissioned, 46 under construction, 154 ships, 269 aircraft, 230/500 plan, self-reliant by 2047), Open magazine 2 Dec 2026, India Defence Wire 2 Dec 2026, Indian Navy (X) NGOPV launches 31 Mar, 11 Aug, 10 Oct, 27 Oct 2026, Navy Chief Adm Krishna Swaminathan, Navy Day press conference New Delhi 2 Dec 2026 – DD India 2 Dec 2026, Open magazine 2 Dec 2026, Business Standard 2 Dec 2026, India Defence Wire 2 Dec 2026",
    "shots": [
     {
-     "line": "Twenty Indian warships are guarding",
-     "image": "https://pbs.twimg.com/media/HMOH79XaQAA0qS1?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
+     "line": "About ninety-five percent of India's",
+     "query": "container ship port cranes",
+     "need": [
+      "container",
+      "cranes"
+     ]
     },
     {
-     "line": "In the Red Sea and",
-     "image": "https://video.twimg.com/ext_tw_video/1771522220302401536/pu/vid/avc1/1280x720/mUCHtkqAH3jqBWSb.mp4",
-     "credit": "Indian Navy (X) • File video",
-     "start": 80
+     "line": "The phone in your hand",
+     "query": "shipping containers stacked port",
+     "need": [
+      "containers",
+      "port"
+     ]
     },
     {
-     "line": "INS Vikrant, the carrier built",
-     "image": "https://pbs.twimg.com/media/HV3vXe1bYAAHzNG?format=jpg&name=large",
-     "credit": "Indian Navy (X) • File photo"
+     "line": "When the Navy keeps sea",
+     "query": "busy indian market shoppers",
+     "need": [
+      "market",
+      "shoppers"
+     ]
     },
     {
-     "line": "Forty-six ships are being built",
+     "line": "Every warship built at home",
      "image": "https://pbs.twimg.com/media/HEvoCDBbcAAXKXu?format=jpg&name=large",
      "credit": "Indian Navy (X) • File photo"
     },
     {
-     "line": "For you, it means the",
-     "query": "indian family dinner home",
+     "line": "And for young Indians, the",
+     "image": "https://video.twimg.com/amplify_video/2119753910625947648/vid/avc1/1920x1080/8eEM-57lGSc-Lmz3.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 45
+    },
+    {
+     "line": "There are real challenges too.",
+     "image": "https://video.twimg.com/amplify_video/2120896671337095169/vid/avc1/1920x1080/UaZn9NEPNzEFVtK7.mp4",
+     "credit": "Indian Navy (X) • File video",
+     "start": 180
+    },
+    {
+     "line": "Growing to two hundred and",
+     "query": "shipyard cranes ship construction",
      "need": [
-      "family",
-      "home"
+      "shipyard",
+      "cranes"
      ]
     },
     {
-     "line": "For young Indians, the Navy",
-     "image": "https://video.twimg.com/amplify_video/2126677333948129281/vid/avc1/1920x1080/2biATDtMCJf2QVZt.mp4",
-     "credit": "Indian Navy (X) • File video"
+     "line": "New submarines take years, and",
+     "image": "https://pbs.twimg.com/media/G3sxYvXXEAA1SEz?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
     },
     {
-     "line": "This Navy Day, as the",
+     "line": "Watch for the submarine decisions,",
+     "image": "https://pbs.twimg.com/media/HV3vXe1bYAAHzNG?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "Thirty-three ships came home safely",
+     "image": "https://pbs.twimg.com/media/HMOH79XaQAA0qS1?format=jpg&name=large",
+     "credit": "Indian Navy (X) • File photo"
+    },
+    {
+     "line": "That is what this year's",
      "image": "https://video.twimg.com/amplify_video/2126904749597548544/vid/avc1/2560x1440/Wic8TmyaSHkjEeaB.mp4",
      "credit": "Indian Navy Media (X) • File video",
      "start": 35
-    },
-    {
-     "line": "Thank you for watching this",
-     "image": "https://video.twimg.com/amplify_video/2126981578836590592/vid/avc1/1920x1080/fGIyrpfvw6-9dRp9.mp4",
-     "credit": "Southern Naval Command (X) • File video"
     }
    ]
   }
