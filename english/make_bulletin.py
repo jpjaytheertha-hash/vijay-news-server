@@ -485,6 +485,7 @@ def main(cfg_path, out_mp4):
     A = lambda n: load(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), n))
     intro_m, sting_m, bed_m, outro_m = A("intro.wav"), A("sting.wav"), A("bed.wav"), A("outro.wav")
     # VNN sound family (30 Nov 2026): BREAKING stories get the urgent breaking.wav on their story card (same length/hit)
+    _wn = int(0.3 * SR); roll_m = sting_m[:_wn] * np.linspace(1, 0, _wn)[:, None] ** 2 if sting_m.ndim == 2 else sting_m[:_wn] * np.linspace(1, 0, _wn) ** 2
     breaking_m = A("breaking.wav") if os.path.exists(os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "breaking.wav")) else sting_m
     _isbrk = lambda s_: "BREAKING" in (str(s_.get("tag", "")) + str(s_.get("section", ""))).upper() or "ಬ್ರೇಕಿಂಗ್" in (str(s_.get("tag", "")) + str(s_.get("section", "")))
     texts = [("intro", spoken_intro(cfg["intro"]))] + [(f"h{i}", s.get("headline_spoken") or spoken_headline(s["headline"])) for i, s in enumerate(cfg["stories"])] + [(f"s{i}", s["body"]) for i, s in enumerate(cfg["stories"])] + [("outro", cfg["outro"])]
@@ -624,8 +625,12 @@ def main(cfg_path, out_mp4):
     tl, t = [], 0.0
     tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
-    for i, s in enumerate(cfg["stories"]):
-        tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
+    # Vijay, 3 Dec 2026: "so many pointers, approx 20 pointers one by one makes user bored … only few top points …
+    # waiting for the detailed news is so long people lose interest" – the headline roll reads only the TOP few stories
+    # (BREAKING first, as ordered in bulletin.json), then the detailed news starts. VN_ROLL_MAX=0 → all (old behaviour).
+    ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "4")) or len(cfg["stories"])
+    for i, s in enumerate(cfg["stories"][:ROLL_MAX]):
+        tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "1.4")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     segkey = lambda x: re.sub(r"\s*news$", "", (x or "").strip().lower())   # "National" == "National News"
     for i, s in enumerate(cfg["stories"]):
         if WISH and os.environ.get("VN_WISH_IN_BULLETIN") == "1" and (i == 0 or segkey(cfg["stories"][i - 1].get("section")) != segkey(s.get("section"))):
@@ -661,7 +666,11 @@ def main(cfg_path, out_mp4):
     if not WISH_ONLY: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
         if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
-        if kind == "roll": put(sting_m, st - 0.62, 0.55)
+        # Vijay, 3 Dec 2026: "audio glitch, in the beginning of the pointer there is something sounding like 'cool'" – the
+        # full sting's tom + brass stab landed 0.15 s before each headline voice and read as a spoken "cool". The headline
+        # roll now gets only the start of the sting's whoosh (first 0.3 s, before the toms, faded out), ending as the card
+        # slides in – nothing musical sits under the first word.
+        if kind == "roll": put(roll_m, st - 0.3, 0.5)
         if kind == "wish":
             put(sting_m, st - 0.6, 0.55)
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
@@ -1091,7 +1100,7 @@ def main(cfg_path, out_mp4):
             a = ease(lt / 0.5)
             draw_text(d, 120 - (1 - a) * 80, 270, "Top Stories Right Now", 64, fill=GOLD)
             d.rectangle((120, 300, 120 + 300 * a, 306), fill=RED)
-            NL_ = min(10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
+            NL_ = min(int(os.environ.get("VN_ROLL_MAX", "4")) or 10, 10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
             for j, s in enumerate(stories[:NL_]):
                 b = ease((lt - 0.6 - j * per * 0.6) / 0.4)
                 if b <= 0: continue
