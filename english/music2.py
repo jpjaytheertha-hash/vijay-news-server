@@ -132,7 +132,9 @@ def bed():
         for k in range(16):
             m = OST[k % 8] + sh - 12; place(buf, lp(string_stab([m], S16 * .8), 1400), o + k * S16, .25)
             place(buf, hat(), o + k * S16, .05 if k % 2 else .03)
-        for k in (0, 10): place(buf, kick(.4), o + k * S16, .35)
+        # Vijay, 3 Dec 17:39: "the sound 'kul' is repeatedly appearing" – the pitch-falling kick twice a bar was the
+        # loudest thing in the bed, thumping under every sentence. No kick in the bed (rng still advanced).
+        for k in (0, 10): kick(.4)
         place(buf, pad([c - 12 for c in CH[(b // 2) % 4]], 4 * B, 900), o, .22)
     tail = verb(buf, .2)
     return st(tail)
