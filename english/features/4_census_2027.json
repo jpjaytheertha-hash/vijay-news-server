@@ -205,7 +205,7 @@
     "image": "https://video.twimg.com/amplify_video/2038517383430860800/vid/avc1/1920x1080/z9y_DPm8GC3-U2wa.mp4",
     "credit": "PIB India (X) • File video",
     "start": 0,
-    "dur": 150
+    "dur": 240
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
@@ -227,7 +227,7 @@
      "image": "https://video.twimg.com/amplify_video/2038517383430860800/vid/avc1/1920x1080/z9y_DPm8GC3-U2wa.mp4",
      "credit": "PIB India (X) • File video",
      "start": 0,
-     "dur": 150
+     "dur": 240
     }
    ]
   },
@@ -339,7 +339,23 @@
      "credit": "Narendra Modi (X) • File photo"
     },
     {
-     "line": "Is the roof strong? Is",
+     "line": "Is the roof strong?",
+     "query": "indian rural house water tap",
+     "need": [
+      "house",
+      "water"
+     ]
+    },
+    {
+     "line": "Is there drinking water, a",
+     "query": "indian rural house water tap",
+     "need": [
+      "house",
+      "water"
+     ]
+    },
+    {
+     "line": "What fuel do you cook",
      "query": "indian rural house water tap",
      "need": [
       "house",
@@ -348,6 +364,14 @@
     },
     {
      "line": "Do you own a phone,",
+     "query": "rice wheat grains bowls",
+     "need": [
+      "rice",
+      "wheat"
+     ]
+    },
+    {
+     "line": "Even: what is the main",
      "query": "rice wheat grains bowls",
      "need": [
       "rice",
@@ -425,7 +449,13 @@
      "textimg": true
     },
     {
-     "line": "Why them? Their assembly terms",
+     "line": "Why them?",
+     "image": "https://pbs.twimg.com/media/HV5F2QZbkAAti3o?format=jpg&name=large",
+     "credit": "Census India 2027 (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Their assembly terms end by",
      "image": "https://pbs.twimg.com/media/HV5F2QZbkAAti3o?format=jpg&name=large",
      "credit": "Census India 2027 (X) • File photo",
      "textimg": true
@@ -469,7 +499,15 @@
      "textimg": true
     },
     {
-     "line": "Travelling then? You can still",
+     "line": "Travelling then?",
+     "query": "indian family travelling train",
+     "need": [
+      "travel",
+      "train"
+     ]
+    },
+    {
+     "line": "You can still be counted",
      "query": "indian family travelling train",
      "need": [
       "travel",
@@ -538,6 +576,11 @@
    "shots": [
     {
      "line": "Is my census data safe?",
+     "image": "https://video.twimg.com/amplify_video/2038517383430860800/vid/avc1/1920x1080/z9y_DPm8GC3-U2wa.mp4",
+     "credit": "PIB India (X) • File video"
+    },
+    {
+     "line": "Under the Census Act, your",
      "image": "https://video.twimg.com/amplify_video/2038517383430860800/vid/avc1/1920x1080/z9y_DPm8GC3-U2wa.mp4",
      "credit": "PIB India (X) • File video"
     },

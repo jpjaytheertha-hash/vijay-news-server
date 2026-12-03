@@ -235,7 +235,13 @@
      ]
     },
     {
-     "line": "Speed is one weapon. Surprise",
+     "line": "Speed is one weapon.",
+     "image": "https://video.twimg.com/amplify_video/2126661756818956288/vid/avc1/1920x1080/nrdDqEHGXvnp9Z-7.mp4",
+     "credit": "Indian Army ADGPI (X) • File video",
+     "start": 20
+    },
+    {
+     "line": "Surprise is another.",
      "image": "https://video.twimg.com/amplify_video/2126661756818956288/vid/avc1/1920x1080/nrdDqEHGXvnp9Z-7.mp4",
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 20
@@ -377,7 +383,7 @@
     "image": "https://video.twimg.com/amplify_video/2022988553366724608/vid/avc1/848x478/70K3FwzOsb77Qenh.mp4",
     "credit": "Indian Army ADGPI (X) • File video",
     "start": 0,
-    "dur": 120
+    "dur": 200
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
@@ -392,14 +398,14 @@
     "Source credited on screen"
    ],
    "body": "This is the Army's official film introducing the Bhairav battalions.",
-   "sources_checked": "Indian Army ADGPI (X) 15 Feb 2026 #ShadowsAndSteel #Bhairav film (Amitabh Bachchan voice)",
+   "sources_checked": "Indian Army ADGPI (X) 15 Feb 2026 #ShadowsAndSteel #Bhairav film (Amitabh Bachchan voice), MoD Annual Report 2025-26 via UNI 15 Sep 2026 (Ashni platoons, 819 drones, 15 Bhairav battalions, 159 of 175 ammunition variants), Indian Army ADGPI (X), ThePrint 13 Jan 2026 (Shaktibaan, Divyastra, Ashni)",
    "shots": [
     {
      "line": "This is the Army's official",
      "image": "https://video.twimg.com/amplify_video/2022988553366724608/vid/avc1/848x478/70K3FwzOsb77Qenh.mp4",
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 0,
-     "dur": 120
+     "dur": 200
     }
    ]
   },
@@ -428,7 +434,15 @@
      ]
     },
     {
-     "line": "Not a missile. A small",
+     "line": "Not a missile.",
+     "query": "fpv drone racing fast",
+     "need": [
+      "fpv",
+      "drone"
+     ]
+    },
+    {
+     "line": "A small drone.",
      "query": "fpv drone racing fast",
      "need": [
       "fpv",
@@ -777,7 +791,7 @@
     "Source credited on screen"
    ],
    "body": "This official video shows Exercise Suryakiran with the Nepal Army.",
-   "sources_checked": "Indian Army ADGPI (X) Exercise Suryakiran 2026 (20th edition)",
+   "sources_checked": "Indian Army ADGPI (X) Exercise Suryakiran 2026 (20th edition), Indian Army ADGPI (X): Yudh Abhyas 2026 (22nd edition, India-US, 15 Sep 2026), Nomadic Elephant 2026 (18th, India-Mongolia, 21 Sep 2026), Suryakiran 2026 (20th, India-Nepal), Harimau Shakti 2026 (India-Malaysia), Mitra Shakti 2026 (12th, India-Sri Lanka, ended 28 Nov 2026), Asianet Newsable (COAS Army Day address: Operation Brahma, Operation Sagar Bandhu)",
    "shots": [
     {
      "line": "This official video shows Exercise",

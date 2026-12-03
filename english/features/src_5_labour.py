@@ -115,6 +115,8 @@ CH = [
    ("The bet is that simpler rules mean more formal hiring, and more factories choosing India.", "q:shipping containers port india|containers,port"),
    ("But a law is only as good as its use.", ("impl", 20)),
  ]),
+ film("India", "Official video: fairness, security, growth", "The Labour Ministry's short film on fairness, security and growth.", "fair", 0, 51,
+      "This official video explains fairness, security and growth under the Labour Codes.", "Ministry of Labour & Employment (X) ; " + S_BASE),
  ch("LABOUR", "India", "Your checklist, and what is still pending", "Act seven. Your checklist, and what is still pending.",
     "✔", "know your rights", ["Ask for your letter", "Check PF and ESI deposits", "Gig workers: register"], S_BASE + " ; " + S_RULES, [
    ("Because labour is shared by the Centre and the states, full benefits depend on every state notifying its rules.", "impl"),
@@ -129,6 +131,8 @@ CH = [
    ("Twenty-nine old laws, replaced by four.", "atma1"),
    ("And the delivery rider who once did not exist in law now has a place in it.", ("gig", 25)),
  ]),
+ film("India", "Official video: a reform for Aatmanirbhar Bharat", "We end with the Labour Ministry's film on the Codes and a self-reliant India.", "atma2", 0, 50,
+      "This official video explains the Labour Codes and a self-reliant India.", "Ministry of Labour & Employment (X) ; " + S_BASE),
 ]
 
 if __name__ == "__main__":

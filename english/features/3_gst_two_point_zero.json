@@ -162,7 +162,13 @@
    "sources_checked": "PIB / News On AIR 4 Sep 2025 (56th GST Council: two slabs 5% and 18%, 40% special rate, insurance exempt, 33 drugs nil, UHT milk/paneer/breads nil), Business Standard 3-4 Sep 2025, LiveLaw 4 Sep 2025, Argus Partners via Mondaq 5 Sep 2025 (small cars and motorcycles up to 350cc 28→18), India Briefing / IndBiz.gov.in 4 Sep 2025, CBIC (X) 4 Sep 2025 ('historic Diwali gift'), PMO India (X) 13 Sep 2025",
    "shots": [
     {
-     "line": "Independence Day, twenty twenty-five. From",
+     "line": "Independence Day, twenty twenty-five.",
+     "image": "https://pbs.twimg.com/media/G0s5ATibcAIVOiU?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "From the Red Fort, Prime",
      "image": "https://pbs.twimg.com/media/G0s5ATibcAIVOiU?format=jpg&name=large",
      "credit": "PMO India (X) • File photo",
      "textimg": true
@@ -253,6 +259,12 @@
    "shots": [
     {
      "line": "Pick up a packet of",
+     "image": "https://pbs.twimg.com/media/Gz78pVJXIAARYRh?format=jpg&name=large",
+     "credit": "CBIC (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Tax on them now: zero.",
      "image": "https://pbs.twimg.com/media/Gz78pVJXIAARYRh?format=jpg&name=large",
      "credit": "CBIC (X) • File photo",
      "textimg": true
@@ -414,7 +426,7 @@
     "image": "https://video.twimg.com/amplify_video/1971476905011396608/vid/avc1/3840x2160/ulelxIl9_642jWAc.mp4",
     "credit": "CBIC (X) • File video",
     "start": 0,
-    "dur": 150
+    "dur": 240
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
@@ -436,7 +448,7 @@
      "image": "https://video.twimg.com/amplify_video/1971476905011396608/vid/avc1/3840x2160/ulelxIl9_642jWAc.mp4",
      "credit": "CBIC (X) • File video",
      "start": 0,
-     "dur": 150
+     "dur": 240
     }
    ]
   },
@@ -491,7 +503,15 @@
      "textimg": true
     },
     {
-     "line": "Building a house? Cement also",
+     "line": "Building a house?",
+     "query": "house construction brick india",
+     "need": [
+      "house",
+      "construction"
+     ]
+    },
+    {
+     "line": "Cement also fell from twenty-eight",
      "query": "house construction brick india",
      "need": [
       "house",
@@ -507,7 +527,15 @@
      ]
     },
     {
-     "line": "Planning a trip? Hotel rooms",
+     "line": "Planning a trip?",
+     "query": "indian hotel room interior",
+     "need": [
+      "hotel",
+      "room"
+     ]
+    },
+    {
+     "line": "Hotel rooms up to seven",
      "query": "indian hotel room interior",
      "need": [
       "hotel",
@@ -637,7 +665,7 @@
     "image": "https://video.twimg.com/amplify_video/2118659156005867520/vid/avc1/1920x1080/zgkKB7or1b6rl0Q3.mp4",
     "credit": "CBIC (X) • File video",
     "start": 0,
-    "dur": 90
+    "dur": 136
    },
    "tag": "OFFICIAL FILM",
    "section": "VNN Special",
@@ -659,7 +687,7 @@
      "image": "https://video.twimg.com/amplify_video/2118659156005867520/vid/avc1/1920x1080/zgkKB7or1b6rl0Q3.mp4",
      "credit": "CBIC (X) • File video",
      "start": 0,
-     "dur": 90
+     "dur": 136
     }
    ]
   },

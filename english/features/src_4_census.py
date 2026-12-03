@@ -58,7 +58,7 @@ CH = [
    ("The government says the data will be collected in a transparent and scientific way.", "pib_cards1"),
    ("Here is how the Press Information Bureau explains the whole exercise.", ("pib_explainer", 5)),
  ]),
- film("New Delhi, Delhi", "Official video: Census 2027 explained", "An official briefing on Census twenty twenty-seven, from the Press Information Bureau.", "pib_explainer", 0, 150,
+ film("New Delhi, Delhi", "Official video: Census 2027 explained", "An official briefing on Census twenty twenty-seven, from the Press Information Bureau.", "pib_explainer", 0, 240,
       "This official video explains how Census twenty twenty-seven is being conducted.", "PIB India (X) 30 Mar 2026 ; " + S_BASE),
  ch("CENSUS", "India", "A census on your phone", "Act three. A census on your phone.",
     "16", "languages on the portal", ["Enumerators use an app", "Fill in your own details", "Every house geo-tagged"], S_P1 + " ; PIB (X) 9 Dec 2025 (technological innovations)", [

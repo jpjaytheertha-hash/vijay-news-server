@@ -85,7 +85,7 @@ CH = [
    ("Its final film was voiced by Amitabh Bachchan.", ("bhairav_long", 120)),
    ("Watch a part of it now.", ("bhairav_long", 180)),
  ]),
- film("India", "Official film: Bhairav, the shadow warriors", "The Army's own film on the Bhairav battalions, voiced by Amitabh Bachchan.", "bhairav_long", 0, 120, "This is the Army's official film introducing the Bhairav battalions.", "Indian Army ADGPI (X) 15 Feb 2026 #ShadowsAndSteel #Bhairav film (Amitabh Bachchan voice)"),
+ film("India", "Official film: Bhairav, the shadow warriors", "The Army's own film on the Bhairav battalions, voiced by Amitabh Bachchan.", "bhairav_long", 0, 200, "This is the Army's official film introducing the Bhairav battalions.", "Indian Army ADGPI (X) 15 Feb 2026 #ShadowsAndSteel #Bhairav film (Amitabh Bachchan voice) ; " + S_MOD),
  ch("ARMY", "Bengaluru, Karnataka", "A drone in every battalion", "Act four. A drone in every battalion.",
     "819", "drones made in-house", ["Ashni platoon in every battalion", "91% of ammunition types Indian", "Spares 3D-printed in Bengaluru"], S_MOD + " ; Indian Army ADGPI (X) 11 Apr 2026 (515 Army Base Workshop)", [
    ("Here is a question: what is the most powerful new weapon of the last five years?", "q:military drone flying sky|drone,military"),
@@ -143,7 +143,7 @@ CH = [
    ("And when disaster strikes, the same soldiers become rescuers, as in Operation Brahma after the Myanmar earthquake.", "q:disaster relief rescue team rubble|rescue,disaster"),
    ("Here is the Army's own video from Suryakiran with the Nepal Army.", "surya"),
  ]),
- film("Nepal", "Official video: Exercise Suryakiran", "Official video from Exercise Suryakiran with the Nepal Army.", "surya", 0, 37, "This official video shows Exercise Suryakiran with the Nepal Army.", "Indian Army ADGPI (X) Exercise Suryakiran 2026 (20th edition)"),
+ film("Nepal", "Official video: Exercise Suryakiran", "Official video from Exercise Suryakiran with the Nepal Army.", "surya", 0, 37, "This official video shows Exercise Suryakiran with the Nepal Army.", "Indian Army ADGPI (X) Exercise Suryakiran 2026 (20th edition) ; " + S_EX),
  ch("ARMY", "India", "What it means for you", "Act eight. What it means for you, and what to watch.",
     "2029", "full rollout planned", ["Faster border defence", "Orders for Indian firms", "Questions still open"], S_IBG + " ; " + S_MOD + " ; ThePrint opinion 29 Jul 2026 ; Business Standard 'Why 2026 matters' (theatre commands)", [
    ("First, security.", ("surya", 30)),

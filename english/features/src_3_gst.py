@@ -93,7 +93,7 @@ CH = [
    ("For a family with an elderly parent, the yearly saving can be large.", "q:glucometer blood sugar test|glucometer,test"),
    ("Here is how the tax department itself explained the reform, in its official film.", ("film", 10)),
  ]),
- film("India", "Official film: GST two point zero", "The official film on GST two point zero, from the Central Board of Indirect Taxes and Customs.", "film", 0, 150,
+ film("India", "Official film: GST two point zero", "The official film on GST two point zero, from the Central Board of Indirect Taxes and Customs.", "film", 0, 240,
       "This is the official film on GST two point zero from the Central Board of Indirect Taxes and Customs.", "CBIC (X) 26 Sep 2025 #NextGenGST film ; " + S_56),
  ch("GST", "India", "28 to 18: the dream car and the cooler home", "Act five. Twenty-eight to eighteen: the dream car and the cooler home.",
     "28% → 18%", "cars, bikes, ACs, TVs, cement", ["Small cars, bikes ≤350cc", "ACs, TVs, dishwashers", "Cement for your house"], S_56 + " ; TaxGuru 56th Council guide (EVs stay at 5%) ; Bankbazaar GST Council summary (hotel tariffs)", [
@@ -123,7 +123,7 @@ CH = [
    ("So here is the big question everyone asked.", "q:indian rupee coins notes savings|rupee,savings"),
    ("If taxes fell on hundreds of items, did the government lose money?", "fm_essentials"),
  ]),
- film("India", "Official video: taking the reform to every trader", "First, a look at the tax department's outreach to traders across the country.", "outreach", 0, 90,
+ film("India", "Official video: taking the reform to every trader", "First, a look at the tax department's outreach to traders across the country.", "outreach", 0, 136,
       "This official video shows the tax department's nationwide outreach to traders.", "CBIC (X) 6 Nov 2026 outreach video ; " + S_PIB26),
  ch("GST", "India", "The big gamble: did the government lose money?", "Act seven. The big gamble: did the government lose money?",
     "+27%", "GST, Nov 2026 vs Nov 2025", ["₹2.17 lakh crore in a month", "₹22.27 lakh crore in 2025-26", "Cut on about 375 items"], S_COLL + " ; " + S_PIB26 + " ; " + S_REV, [

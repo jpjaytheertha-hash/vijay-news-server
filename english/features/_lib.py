@@ -11,12 +11,17 @@ carries its own shot (rule 2: one shot per line):
 The renderer (make_bulletin.py) turns each chapter into one "story" card + full-screen pictures + one caption line.
 Numbers are written as words (the bulletin voice reads them as written). Never a news outlet's name (rule 4).
 """
+import re
+
 import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def ch(tag, place, headline, spoken, stat, stat_label, facts, sources, sentences):
+    # Specials v2 lines can hold two short sentences ("Not a missile. A small drone."); QC wants one shot per
+    # sentence, so each sentence gets its own shot (same picture spec, the renderer picks the next clip/photo).
+    sentences = [(x, sp) for s_, sp in sentences for x in re.split(r"(?<=[.!?])\s+", s_.strip()) if x]
     return dict(tag=tag, place=place, headline=headline, spoken=spoken, stat=stat, stat_label=stat_label,
                 facts=facts, sources=sources, sentences=sentences)
 

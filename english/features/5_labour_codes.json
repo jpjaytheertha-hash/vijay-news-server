@@ -224,7 +224,15 @@
      ]
     },
     {
-     "line": "No unauthorised cuts. Overtime only",
+     "line": "No unauthorised cuts.",
+     "query": "factory worker night shift india",
+     "need": [
+      "factory",
+      "night"
+     ]
+    },
+    {
+     "line": "Overtime only with your consent,",
      "query": "factory worker night shift india",
      "need": [
       "factory",
@@ -728,6 +736,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
+    "credit": "Ministry of Labour & Employment (X) • File video",
+    "start": 0,
+    "dur": 51
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Official video: fairness, security, growth",
+   "headline_spoken": "The Labour Ministry's short film on fairness, security and growth.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video explains fairness, security and growth under the Labour Codes.",
+   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
+   "shots": [
+    {
+     "line": "This official video explains fairness,",
+     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0,
+     "dur": 51
+    }
+   ]
+  },
+  {
    "tag": "LABOUR",
    "section": "VNN Special",
    "place": "India",
@@ -786,7 +826,7 @@
      ]
     },
     {
-     "line": "Above forty? Ask about your",
+     "line": "Above forty?",
      "query": "doctor checking patient india clinic",
      "need": [
       "doctor",
@@ -794,13 +834,35 @@
      ]
     },
     {
-     "line": "Work through an app? Register",
+     "line": "Ask about your free annual",
+     "query": "doctor checking patient india clinic",
+     "need": [
+      "doctor",
+      "patient"
+     ]
+    },
+    {
+     "line": "Work through an app?",
      "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "Have a complaint? Use your",
+     "line": "Register on the government's portal",
+     "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Have a complaint?",
+     "query": "customer care helpline phone call",
+     "need": [
+      "helpline",
+      "phone"
+     ]
+    },
+    {
+     "line": "Use your grievance committee or",
      "query": "customer care helpline phone call",
      "need": [
       "helpline",
@@ -819,6 +881,38 @@
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
      "start": 25
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+    "credit": "Ministry of Labour & Employment (X) • File video",
+    "start": 0,
+    "dur": 50
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Official video: a reform for Aatmanirbhar Bharat",
+   "headline_spoken": "We end with the Labour Ministry's film on the Codes and a self-reliant India.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video explains the Labour Codes and a self-reliant India.",
+   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
+   "shots": [
+    {
+     "line": "This official video explains the",
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0,
+     "dur": 50
     }
    ]
   }
