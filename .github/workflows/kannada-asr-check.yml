@@ -7,7 +7,7 @@ jobs:
     env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
     steps:
       - run: |
-          pip install -q faster-whisper
+          pip install -q faster-whisper "av<14"
           gh release download voice-trial -p 'fix*.wav' -D w
           python3 - <<'PY'
           from faster_whisper import WhisperModel
