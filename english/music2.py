@@ -116,7 +116,9 @@ def intro():
 def sting():
     d = 2.6; buf = np.zeros(int(d * SR))
     place(buf, whoosh(.65), 0, .9)
-    for i, m in enumerate([52, 48, 45]): place(buf, tom(m), .65 - 3 * S16 + i * S16, .6)
+    # Vijay, 3 Dec 2026: "'Kul' kind of sound in between" – the 3 falling-pitch toms before the hit sounded like a spoken
+    # 'kool' after the anchor's last word at every story change. No tom fill; rng still advanced so everything else is identical.
+    for i, m in enumerate([52, 48, 45]): tom(m)
     place(buf, impact(1.9), .65, 1.0)
     place(buf, brass([60, 63, 67, 72], .9), .65, .6)
     place(buf, string_stab([72, 84], .2), .65, .4); place(buf, string_stab([75, 87], .2), .65 + S16 * 2, .35)
