@@ -48,7 +48,7 @@ def _shot(sentence, spec, media):
 def feature(slot, name, title, section, intro, chapters, media, out=None, youtube=None):
     stories = []
     for c in chapters:
-        assert len(c["sentences"]) <= 10, ("max 10 shots per chapter (VN_MAX_SHOTS)", c["headline"])
+        assert len(c["sentences"]) <= 14, ("max 14 shots per act (VN_MAX_SHOTS)", c["headline"])
         body = " ".join(s for s, _ in c["sentences"])
         shots = [_shot(s, sp, media) for s, sp in c["sentences"]]
         for sh in shots:   # the renderer finds each shot's start by its line text – it must be unique and present

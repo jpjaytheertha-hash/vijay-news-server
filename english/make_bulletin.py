@@ -1098,7 +1098,7 @@ def main(cfg_path, out_mp4):
         elif kind == "list":
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.5)
-            draw_text(d, 120 - (1 - a) * 80, 270, "Top Stories Right Now", 64, fill=GOLD)
+            draw_text(d, 120 - (1 - a) * 80, 270, "Coming Up in This Special" if os.environ.get("VN_FEATURE") == "1" else "Top Stories Right Now", 64, fill=GOLD)
             d.rectangle((120, 300, 120 + 300 * a, 306), fill=RED)
             NL_ = min(int(os.environ.get("VN_ROLL_MAX", "4")) or 10, 10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
             for j, s in enumerate(stories[:NL_]):
@@ -1280,7 +1280,7 @@ def main(cfg_path, out_mp4):
         try: sh_ = float(open(os.path.join(work, "opener_shift.txt")).read())
         except Exception: sh_ = 0.0
         fm = lambda x: f"{int(x) // 3600}:{int(x) % 3600 // 60:02d}:{int(x) % 60:02d}" if x >= 3600 else f"{int(x) // 60}:{int(x) % 60:02d}"
-        lines = ["0:00 Introduction and headlines"] + [f"{fm(st_ + sh_)} {h_}" for st_, h_ in _chapters]
+        lines = ["0:00 " + ("What this Special reveals" if os.environ.get("VN_COLD_OPEN") == "1" else "Introduction and headlines")] + [f"{fm(st_ + sh_)} {h_}" for st_, h_ in _chapters]
         open(os.path.splitext(out_mp4)[0] + "_chapters.txt", "w").write("\n".join(lines) + "\n")
         print("YouTube chapters:", len(lines), flush=True)
     if os.environ.get("VN_SHORTS", "1") == "0":   # VNN Specials: no Shorts from the feature render
@@ -1321,8 +1321,12 @@ def add_opener(out_mp4, work):
     opener/BRANDED) is used as it is; an unbranded clip gets the small "AI Presenter" label."""
     od = os.path.join(HERE, "opener")
     op = next((os.path.join(od, n) for n in ("opener.mp4", "opener.mov") if os.path.exists(os.path.join(od, n))), None)
+    # Vijay, 3 Dec 2026 14:16 (Specials "lengthy and boring"): a VNN Special opens cold – no presenter greeting; the
+    # title animation is cut to its last seconds (VN_OPEN_CUT) and the spoken hook starts at once.
+    cold = os.environ.get("VN_COLD_OPEN") == "1"
+    if cold: op = None
     cl = next((os.path.join(od, n) for n in ("closer.mp4", "closer.mov") if os.path.exists(os.path.join(od, n))), None)
-    if not op and not cl: return
+    if not op and not cl and not cold: return
     branded = os.path.exists(os.path.join(od, "BRANDED"))
 
     def enc(src, dst, limit=None):
@@ -1352,7 +1356,7 @@ def add_opener(out_mp4, work):
         if op:
             oe = os.path.join(work, "opener_enc.mp4"); enc(op, oe, None if branded else 12); parts.append(oe)
         # Vijay, 26 Nov: after the presenter's greeting, skip the first 6 s of the 10 s title animation (no long gap)
-        cut = float(os.environ.get("VN_OPEN_CUT", "6.0")) if op else 0.0
+        cut = float(os.environ.get("VN_OPEN_CUT", "6.0")) if (op or cold) else 0.0
         total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_mp4],
                                      capture_output=True, text=True).stdout.strip())
         sig = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "signature.wav")
@@ -1397,6 +1401,8 @@ def add_opener(out_mp4, work):
             od_ = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", oe],
                                        capture_output=True, text=True).stdout.strip() or 0)
             open(os.path.join(work, "opener_shift.txt"), "w").write(f"{od_ - cut:.2f}")
+        elif cut > 0:
+            open(os.path.join(work, "opener_shift.txt"), "w").write(f"{-cut:.2f}")
     except Exception as e:
         print("presenter clips skipped:", e, flush=True)
 

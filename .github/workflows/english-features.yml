@@ -128,8 +128,13 @@ jobs:
       VN_GEMINI_SLEEP: '2'
       VN_VOICE: en-IN-NeerjaExpressiveNeural
       VN_VBITRATE: '6000'        # ~30 min → ~1.35 GB (14 Specials kept on the stream server's disk)
-      VN_MAX_SHOTS: '10'         # chapters are longer than news stories: one shot per sentence, up to 10
+      VN_MAX_SHOTS: '14'         # one shot per sentence, up to 14 per act (Specials v2: fewer, richer acts)
       VN_FEATURE: '1'
+      # Specials v2 (Vijay, 3 Dec 2026 14:16 "very lengthy and boring … study other channels … make it a massive
+      # success"; length 15-18 min chosen): cold open – no presenter greeting, title animation cut, the spoken hook
+      # starts at once – and only 3 "coming up" teasers instead of reading every chapter title.
+      VN_COLD_OPEN: '1'
+      VN_ROLL_MAX: '3'
       VN_SARVAM_PACE: '0.95'
       # documentary narration: same Kore voice and accent rules as the bulletin (tts.py VOICE_BRIEF), a little slower
       VN_GEMINI_STYLE: >-
