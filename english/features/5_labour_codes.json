@@ -2,7 +2,7 @@
  "feature": {
   "slot": 5,
   "name": "labour_codes",
-  "title": "Four Labour Codes: what changed for India's workers",
+  "title": "Two days, one letter, a safety net: the new Labour Codes",
   "series": "VNN Special",
   "active": true,
   "made": "2 Dec 2026",
@@ -12,7 +12,7 @@
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
  "date_en": "",
- "intro": "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain India's four Labour Codes, how they were made, and what they change for workers, women, gig workers and employers.",
+ "intro": "Two working days. That is how fast your final dues should now be settled when you leave a job. Not months. Days. It is one of dozens of changes in India's four new Labour Codes. In this VNN Special: the delivery rider's new safety net, the free health check-up after forty, and the one letter every worker must now get on day one.",
  "youtube": {
   "title": "New Labour Codes Explained: Your Rights at Work, Wages & Gig Workers | VNN Special",
   "hook": "NEW LABOUR CODES",
@@ -42,78 +42,34 @@
   {
    "tag": "LABOUR",
    "section": "VNN Special",
-   "place": "New Delhi, Delhi",
-   "headline": "Four Labour Codes: a new deal for India's workers",
-   "headline_spoken": "In this VNN Special: India's four Labour Codes, and what they change for workers and employers.",
+   "place": "India",
+   "headline": "Twenty-nine laws and a delivery rider",
+   "headline_spoken": "Act one. Twenty-nine laws and a delivery rider.",
    "stat": "29 → 4",
-   "stat_label": "labour laws merged into four Codes",
+   "stat_label": "laws merged into four Codes",
    "facts": [
-    "In force since 21 Nov 2025",
-    "Central rules notified 8 May 2026",
-    "Social security for gig workers"
+    "In force 21 Nov 2025",
+    "Central rules May 2026",
+    "Old wage law: ~30% covered"
    ],
-   "body": "Every working Indian, from a factory worker to a delivery rider to a software engineer, is touched by labour law. For decades, those rules were spread across twenty-nine separate central laws, some written before Independence. On the twenty-first of November, twenty twenty-five, the government brought four new Labour Codes into force, replacing all of them. The Codes promise minimum wages for all, appointment letters, free health check-ups and social security even for gig workers. In May twenty twenty-six, the central rules under all four Codes were notified, putting them fully into operation at the central level. In this special, we explain what changed, how the reform was made, and what it means for you at work.",
+   "body": "Picture a delivery rider, racing through traffic with your dinner. Until recently, as far as India's labour laws were concerned, he did not exist. Those laws were spread across twenty-nine separate central acts, some older than Independence. The minimum wage law covered only listed jobs, about thirty percent of workers. Most workers had no written contract and no social security at all. Employers, meanwhile, juggled piles of registers, returns and licences under different laws. A national labour commission had recommended merging the laws back in twenty oh two. Parliament finally passed four Codes, on wages, industrial relations, social security, and safety and working conditions. They came into force on the twenty-first of November, twenty twenty-five, and the central rules followed in May twenty twenty-six. States are notifying their own rules, and several already have. Here is the Labour Ministry's own short video on the change.",
    "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules)",
    "shots": [
     {
-     "line": "Every working Indian, from a",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
+     "line": "Picture a delivery rider, racing",
+     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "For decades, those rules were",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
+     "line": "Until recently, as far as",
+     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
      "start": 10
     },
     {
-     "line": "On the twenty-first of November,",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "The Codes promise minimum wages",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "In May twenty twenty-six, the",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 15
-    },
-    {
-     "line": "In this special, we explain",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 5
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Why the old laws had to change",
-   "headline_spoken": "Why did India need new labour laws? Because the old system was complex, patchy and outdated.",
-   "stat": "~30%",
-   "stat_label": "workers covered by old minimum wage law",
-   "facts": [
-    "29 central laws, many old",
-    "Many registers and licences",
-    "Most workers informal"
-   ],
-   "body": "India's old labour laws were written over many decades, and some date back to the colonial period. Employers had to keep many registers, file many returns and get many licences under different laws. At the same time, most workers were outside the formal system, with no written contract and no social security. The old minimum wage law applied only to listed jobs, covering about thirty percent of workers. New kinds of work, such as delivery riders and app-based drivers, were not recognised at all. A national labour commission had recommended merging the laws as far back as twenty oh two. The four Codes were the answer: fewer, simpler laws that cover far more workers.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "India's old labour laws were",
+     "line": "Those laws were spread across",
      "query": "old factory workers vintage india",
      "need": [
       "factory",
@@ -121,117 +77,59 @@
      ]
     },
     {
-     "line": "Employers had to keep many",
-     "query": "files documents office stack",
-     "need": [
-      "files",
-      "documents"
-     ]
-    },
-    {
-     "line": "At the same time, most",
-     "query": "indian construction workers site",
-     "need": [
-      "construction",
-      "workers"
-     ]
-    },
-    {
-     "line": "The old minimum wage law",
+     "line": "The minimum wage law covered",
      "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "New kinds of work, such",
-     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
+     "line": "Most workers had no written",
+     "query": "indian daily wage workers street",
+     "need": [
+      "workers",
+      "street"
+     ]
+    },
+    {
+     "line": "Employers, meanwhile, juggled piles of",
+     "query": "indian businessman office documents",
+     "need": [
+      "business",
+      "documents"
+     ]
     },
     {
      "line": "A national labour commission had",
-     "query": "government office meeting hall",
-     "need": [
-      "meeting",
-      "government"
-     ]
-    },
-    {
-     "line": "The four Codes were the",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 15
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "New Delhi, Delhi",
-   "headline": "How the Codes were made",
-   "headline_spoken": "How did the Codes come about? It took more than five years, from Parliament to the shop floor.",
-   "stat": "2019–2026",
-   "stat_label": "from law to rules",
-   "facts": [
-    "Parliament passed Codes in 2019-2020",
-    "In force 21 November 2025",
-    "Rules notified 8 May 2026"
-   ],
-   "body": "Parliament passed the Code on Wages in twenty nineteen, and the other three Codes in twenty twenty. The four are the Code on Wages, the Industrial Relations Code, the Code on Social Security, and the Code on Occupational Safety, Health and Working Conditions. Because labour is a shared subject, both the Centre and the states had to prepare rules, and consultations with employers and unions took time. On the twenty-first of November, twenty twenty-five, the government brought all four Codes into force. Draft central rules were published for public comment at the end of December twenty twenty-five. On the eighth of May, twenty twenty-six, the final central rules under all four Codes were notified. States are notifying their own rules, and several, including Gujarat and most north-eastern states, have done so.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules)",
-   "shots": [
-    {
-     "line": "Parliament passed the Code on",
-     "query": "indian parliament building new delhi",
-     "need": [
-      "parliament",
-      "building"
-     ]
+     "start": 10
     },
     {
-     "line": "The four are the Code",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 5
-    },
-    {
-     "line": "Because labour is a shared",
-     "query": "conference meeting officials discussion",
-     "need": [
-      "meeting",
-      "officials"
-     ]
-    },
-    {
-     "line": "On the twenty-first of November,",
+     "line": "Parliament finally passed four Codes,",
      "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "Draft central rules were published",
-     "query": "public notice documents reading",
-     "need": [
-      "documents",
-      "reading"
-     ]
-    },
-    {
-     "line": "On the eighth of May,",
+     "line": "They came into force on",
      "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 25
+     "start": 15
     },
     {
      "line": "States are notifying their own",
-     "query": "indian state secretariat building",
-     "need": [
-      "secretariat",
-      "building"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Here is the Labour Ministry's",
+     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0
     }
    ]
   },
@@ -246,7 +144,7 @@
    "section": "VNN Special",
    "place": "India",
    "headline": "Official video: the Labour Codes are here",
-   "headline_spoken": "Here is the Labour Ministry's own video on the four Labour Codes.",
+   "headline_spoken": "The Labour Ministry's video on the four Labour Codes.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -254,11 +152,11 @@
     "Shown with its original sound",
     "Source credited on screen"
    ],
-   "body": "This is the Labour Ministry's official video on the four Labour Codes.",
+   "body": "This official video introduces the four Labour Codes.",
    "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
    "shots": [
     {
-     "line": "This is the Labour Ministry's",
+     "line": "This official video introduces the",
      "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
@@ -271,20 +169,41 @@
    "tag": "LABOUR",
    "section": "VNN Special",
    "place": "India",
-   "headline": "A minimum wage for every worker",
-   "headline_spoken": "The first big promise: a minimum wage for every worker, paid on time.",
+   "headline": "Day one: a letter and a fair wage",
+   "headline_spoken": "Act two. Day one: a letter and a fair wage.",
    "stat": "100%",
-   "stat_label": "workers now covered by minimum wage",
+   "stat_label": "workers with a minimum wage right",
    "facts": [
-    "National floor wage",
-    "Wages on time",
-    "Equal pay for equal work"
+    "Written appointment letter",
+    "Floor wage across India",
+    "Pay on time, no illegal cuts"
    ],
-   "body": "Under the Code on Wages, every worker in every sector is now entitled to a minimum wage. The Centre sets a national floor wage, and no state can fix its minimum wage below that floor. Wages must be paid on time: daily workers at the end of the shift, weekly workers before the weekly holiday, and monthly workers within days of the month's end. Employers cannot make unauthorised cuts from wages. Men and women must get equal pay for equal work. Workers can claim unpaid dues for up to three years. For millions of informal workers, this is the first time a minimum wage is a legal right everywhere.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), PIB backgrounder 4 Dec 2025 (time limits for wage payment)",
+   "body": "Here is your first new right, and it is just one sheet of paper. Every employer must now give every worker a written appointment letter, with the job, the pay and the benefits. That paper protects you in a dispute, and helps you get a loan or rent a home. Second, every worker in every sector now has a legal right to a minimum wage. The Centre sets a national floor wage, and no state can go below it. Third, pay must come on time: daily workers at the end of the shift, monthly workers within days of the month's end. No unauthorised cuts. Overtime only with your consent, and at least double the normal rate. Leave a job, and your final settlement should generally be done within two working days. Fixed-term staff now earn gratuity after one year, not five, and get the same pay as permanent staff. For millions of informal workers, it is the first time a minimum wage is a legal right everywhere. Watch the Ministry's own video on it.",
+   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
    "shots": [
     {
-     "line": "Under the Code on Wages,",
+     "line": "Here is your first new",
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Every employer must now give",
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 10
+    },
+    {
+     "line": "That paper protects you in",
+     "query": "indian worker reading letter",
+     "need": [
+      "letter",
+      "worker"
+     ]
+    },
+    {
+     "line": "Second, every worker in every",
      "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
@@ -294,110 +213,52 @@
      "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 10
+     "start": 15
     },
     {
-     "line": "Wages must be paid on",
-     "query": "indian worker receiving salary cash",
+     "line": "Third, pay must come on",
+     "query": "indian rupee notes salary hand",
      "need": [
-      "salary",
+      "rupee",
+      "salary"
+     ]
+    },
+    {
+     "line": "No unauthorised cuts. Overtime only",
+     "query": "factory worker night shift india",
+     "need": [
+      "factory",
+      "night"
+     ]
+    },
+    {
+     "line": "Leave a job, and your",
+     "query": "indian office worker leaving desk",
+     "need": [
+      "office",
       "worker"
      ]
     },
     {
-     "line": "Employers cannot make unauthorised cuts",
-     "query": "indian factory workers shift",
-     "need": [
-      "factory",
-      "workers"
-     ]
-    },
-    {
-     "line": "Men and women must get",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
+     "line": "Fixed-term staff now earn gratuity",
+     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
-    },
-    {
-     "line": "Workers can claim unpaid dues",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 25
     },
     {
      "line": "For millions of informal workers,",
-     "query": "indian daily wage labourers",
+     "query": "indian daily wage workers street",
      "need": [
-      "labourers",
-      "work"
+      "workers",
+      "street"
      ]
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Appointment letters and fair contracts",
-   "headline_spoken": "The second promise: every worker gets an appointment letter.",
-   "stat": "LETTER",
-   "stat_label": "compulsory for every worker",
-   "facts": [
-    "Job, pay and benefits in writing",
-    "Fixed-term workers get equal benefits",
-    "Gratuity after one year"
-   ],
-   "body": "Every employer must now give every worker a written appointment letter. It must state the job, the wages and the social security the worker is entitled to. This simple paper protects workers in disputes, and helps them get loans or rent a home. Fixed-term employees, hired for a set period, must get the same pay and benefits as permanent staff doing the same work. They also become eligible for gratuity after completing one year of service, instead of five. When a worker resigns or is let go, the final settlement must generally be completed within two working days. Overtime must be with the worker's consent and paid at least double the normal rate.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules)",
-   "shots": [
-    {
-     "line": "Every employer must now give",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
     },
     {
-     "line": "It must state the job,",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "line": "Watch the Ministry's own video",
+     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 10
-    },
-    {
-     "line": "This simple paper protects workers",
-     "query": "young indian employee office documents",
-     "need": [
-      "employee",
-      "documents"
-     ]
-    },
-    {
-     "line": "Fixed-term employees, hired for a",
-     "image": "https://video.twimg.com/amplify_video/2034157186956595201/vid/avc1/1280x720/UfJCFefkGNB1kHOr.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "They also become eligible for",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "When a worker resigns or",
-     "query": "handshake office farewell",
-     "need": [
-      "handshake",
-      "office"
-     ]
-    },
-    {
-     "line": "Overtime must be with the",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 25
+     "start": 0
     }
    ]
   },
@@ -412,7 +273,7 @@
    "section": "VNN Special",
    "place": "India",
    "headline": "Official video: timely wages and benefits",
-   "headline_spoken": "Next, the Labour Ministry's video on timely minimum wages and benefits.",
+   "headline_spoken": "The Labour Ministry's video on timely minimum wages and benefits.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -420,7 +281,7 @@
     "Shown with its original sound",
     "Source credited on screen"
    ],
-   "body": "This official video explains timely minimum wages under the Labour Codes.",
+   "body": "This official video explains timely minimum wages and benefits.",
    "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
    "shots": [
     {
@@ -437,586 +298,82 @@
    "tag": "LABOUR",
    "section": "VNN Special",
    "place": "India",
-   "headline": "Gig and platform workers recognised",
-   "headline_spoken": "A first for India: gig and platform workers are now recognised in law.",
+   "headline": "The delivery rider's new safety net",
+   "headline_spoken": "Act three. The delivery rider's new safety net.",
    "stat": "1–2%",
-   "stat_label": "of aggregator turnover for gig workers' welfare",
+   "stat_label": "of app turnover to a fund",
    "facts": [
-    "Gig, platform, aggregator defined",
-    "Capped at 5% of payouts",
-    "Portable Aadhaar-linked account"
+    "Gig work defined in law",
+    "Aadhaar-linked account",
+    "Health, accident, old age"
    ],
-   "body": "Delivery riders, app-based drivers and freelancers on platforms were never covered by labour law before. The Code on Social Security defines gig work, platform work and aggregators for the first time. Aggregators, the companies that run these apps, must contribute one to two percent of their annual turnover to a social security fund. That contribution is capped at five percent of what they pay to gig and platform workers. Workers get an Aadhaar-linked universal account number, so their benefits move with them across jobs and states. The fund can support health cover, accident insurance and old-age protection. For lakhs of young people who earn through apps, this is an important safety net.",
+   "body": "Back to our delivery rider. For the first time, Indian law defines gig work, platform work and the aggregators that run the apps. Those companies must now put one to two percent of their annual turnover into a social security fund. That is capped at five percent of what they pay their gig and platform workers. The rider gets an Aadhaar-linked universal account number, so his benefits follow him from one app to another, and one state to another. The fund can pay for health cover, accident insurance and old-age protection. To claim it, gig workers need to register on the government's portal. For lakhs of young Indians who earn through apps, that is a real safety net. Here is how the Ministry explains it.",
    "sources_checked": "PIB / labour.gov.in pib2192463 (gig, platform, aggregators defined; aggregators 1-2% of turnover capped at 5% of payouts; Aadhaar-linked UAN), Business Standard 21 Nov 2025, The Statesman 21 Nov 2025",
    "shots": [
     {
-     "line": "Delivery riders, app-based drivers and",
+     "line": "Back to our delivery rider.",
      "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "The Code on Social Security",
-     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 10
-    },
-    {
-     "line": "Aggregators, the companies that run",
+     "line": "For the first time, Indian",
      "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "That contribution is capped at",
+     "line": "Those companies must now put",
      "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
      "start": 15
     },
     {
-     "line": "Workers get an Aadhaar-linked universal",
-     "query": "delivery rider scooter india city",
+     "line": "That is capped at five",
+     "query": "food delivery rider scooter city",
      "need": [
       "delivery",
       "rider"
      ]
     },
     {
-     "line": "The fund can support health",
-     "query": "indian app driver car city",
+     "line": "The rider gets an Aadhaar-linked",
+     "query": "app driver car phone india",
      "need": [
       "driver",
-      "app"
+      "phone"
      ]
     },
     {
-     "line": "For lakhs of young people",
+     "line": "The fund can pay for",
+     "query": "indian hospital patient bed care",
+     "need": [
+      "hospital",
+      "patient"
+     ]
+    },
+    {
+     "line": "To claim it, gig workers",
+     "query": "young man phone registration app",
+     "need": [
+      "phone",
+      "registration"
+     ]
+    },
+    {
+     "line": "For lakhs of young Indians",
      "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 30
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Social security for forty crore workers",
-   "headline_spoken": "Social security is now meant to reach far more workers than ever before.",
-   "stat": "40 CR",
-   "stat_label": "workers to be covered",
-   "facts": [
-    "ESIC across the country",
-    "Contract and migrant workers",
-    "Family includes parents-in-law"
-   ],
-   "body": "The government says the Codes extend social security to about forty crore workers. Health cover through the Employees' State Insurance Corporation is being extended to every district, including hazardous units. Contract workers get health and social security benefits from the principal employer. Migrant workers can carry their benefits from one state to another. The definition of family for benefits now includes parents-in-law, which helps women workers. Small and medium enterprises, which employ most of India's workers, are also brought into the social security net. Wider social security means fewer families pushed into debt by an accident or illness.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), PIB / labour.gov.in pib2192463 (gig, platform, aggregators defined; aggregators 1-2% of turnover capped at 5% of payouts; Aadhaar-linked UAN), Business Standard 21 Nov 2025, The Statesman 21 Nov 2025",
-   "shots": [
-    {
-     "line": "The government says the Codes",
-     "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
+     "start": 20
     },
     {
-     "line": "Health cover through the Employees'",
-     "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
+     "line": "Here is how the Ministry",
+     "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 8
-    },
-    {
-     "line": "Contract workers get health and",
-     "query": "indian contract workers factory gate",
-     "need": [
-      "workers",
-      "factory"
-     ]
-    },
-    {
-     "line": "Migrant workers can carry their",
-     "query": "migrant workers railway station india",
-     "need": [
-      "migrant",
-      "railway"
-     ]
-    },
-    {
-     "line": "The definition of family for",
-     "query": "indian joint family elders",
-     "need": [
-      "family",
-      "elders"
-     ]
-    },
-    {
-     "line": "Small and medium enterprises, which",
-     "query": "small workshop workers india",
-     "need": [
-      "workshop",
-      "workers"
-     ]
-    },
-    {
-     "line": "Wider social security means fewer",
-     "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 15
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 51
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: fairness, security, growth",
-   "headline_spoken": "Here is another short film from the Labour Ministry on fairness, security and growth.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video explains fairness and security for workers under the Labour Codes.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video explains fairness",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 51
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Construction workers: rights that travel with them",
-   "headline_spoken": "Construction workers, among India's most vulnerable, gain several new protections.",
-   "stat": "BOCW",
-   "stat_label": "building and construction workers",
-   "facts": [
-    "Minimum and floor wages",
-    "Benefits portable across states",
-    "Free annual health check-ups"
-   ],
-   "body": "Crores of Indians work on building sites, often moving from state to state as projects change. Under the Codes, they too are guaranteed the minimum wage and timely payment. Their welfare benefits become portable, so a worker who moves from Bihar to Maharashtra does not lose them. They are entitled to free annual health check-ups and safety equipment at sites. Gender discrimination on sites is prohibited, which protects the many women who work in construction. Formal appointment letters give them proof of work, which helps them claim benefits. Welfare boards funded by a cess on construction continue to support housing, education and health for these workers' families.",
-   "sources_checked": "PIB backgrounder 4 Dec 2025 'Labour Codes Transform BOCW Welfare Architecture', PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "Crores of Indians work on",
-     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Under the Codes, they too",
-     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 10
-    },
-    {
-     "line": "Their welfare benefits become portable,",
-     "query": "construction workers building site india",
-     "need": [
-      "construction",
-      "workers"
-     ]
-    },
-    {
-     "line": "They are entitled to free",
-     "query": "construction worker safety helmet harness",
-     "need": [
-      "helmet",
-      "safety"
-     ]
-    },
-    {
-     "line": "Gender discrimination on sites is",
-     "query": "indian women construction workers carrying",
-     "need": [
-      "women",
-      "construction"
-     ]
-    },
-    {
-     "line": "Formal appointment letters give them",
-     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 25
-    },
-    {
-     "line": "Welfare boards funded by a",
-     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 40
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 50
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: stronger rights for construction workers",
-   "headline_spoken": "Here is the Labour Ministry's video on stronger rights for building and construction workers.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video explains stronger rights for construction workers under the Labour Codes.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video explains stronger",
-     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 50
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Safer workplaces and free health check-ups",
-   "headline_spoken": "The safety Code aims to make every workplace healthier and safer.",
-   "stat": "40+",
-   "stat_label": "age for free annual health check-up",
-   "facts": [
-    "Free yearly check-up",
-    "National safety standards",
-    "8-12 hours a day, 48 a week"
-   ],
-   "body": "Employers must provide a free annual health check-up to workers above forty years of age. Hazardous industries, mines, plantations and construction sites face stricter safety rules. A national board sets common safety and health standards across the country. Working hours are limited to forty-eight a week, with daily hours between eight and twelve depending on the work pattern. Every worker is entitled to paid leave, and the rules on earning it have been made simpler. A single registration, a single licence and a single return replace many forms for employers. Healthier workers are more productive, so this benefits employers too.",
-   "sources_checked": "Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees), PIB / labour.gov.in pib2192463 (gig, platform, aggregators defined; aggregators 1-2% of turnover capped at 5% of payouts; Aadhaar-linked UAN), Business Standard 21 Nov 2025, The Statesman 21 Nov 2025",
-   "shots": [
-    {
-     "line": "Employers must provide a free",
-     "query": "indian doctor health checkup worker",
-     "need": [
-      "doctor",
-      "checkup"
-     ]
-    },
-    {
-     "line": "Hazardous industries, mines, plantations and",
-     "query": "indian construction site safety helmets",
-     "need": [
-      "construction",
-      "helmets"
-     ]
-    },
-    {
-     "line": "A national board sets common",
-     "query": "factory safety equipment workers",
-     "need": [
-      "safety",
-      "factory"
-     ]
-    },
-    {
-     "line": "Working hours are limited to",
-     "query": "factory clock shift workers",
-     "need": [
-      "shift",
-      "workers"
-     ]
-    },
-    {
-     "line": "Every worker is entitled to",
-     "query": "indian family holiday travel",
-     "need": [
-      "family",
-      "holiday"
-     ]
-    },
-    {
-     "line": "A single registration, a single",
-     "query": "laptop online form office",
-     "need": [
-      "online",
-      "form"
-     ]
-    },
-    {
-     "line": "Healthier workers are more productive,",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 25
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Equal rights for women at work",
-   "headline_spoken": "For women, the Codes open more jobs with more protection.",
-   "stat": "ALL",
-   "stat_label": "sectors open to women, with safeguards",
-   "facts": [
-    "Night shifts with consent",
-    "Equal pay mandated",
-    "Women in grievance committees"
-   ],
-   "body": "Women can now work in all types of establishments, including mines and heavy industry. They can work night shifts, but only with their consent and with safety arrangements by the employer. Gender discrimination in hiring, pay and conditions is prohibited. Equal pay for equal work is a legal requirement. Grievance committees at workplaces must include women members. Maternity benefits continue, and the rules clarify how they apply. More women at work is one of the biggest ways to grow India's economy.",
-   "sources_checked": "Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
-   "shots": [
-    {
-     "line": "Women can now work in",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "They can work night shifts,",
-     "query": "indian women workers office night",
-     "need": [
-      "women",
-      "office"
-     ]
-    },
-    {
-     "line": "Gender discrimination in hiring, pay",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 15
-    },
-    {
-     "line": "Equal pay for equal work",
-     "query": "indian women engineers factory",
-     "need": [
-      "women",
-      "engineers"
-     ]
-    },
-    {
-     "line": "Grievance committees at workplaces must",
-     "query": "women meeting committee office india",
-     "need": [
-      "women",
-      "meeting"
-     ]
-    },
-    {
-     "line": "Maternity benefits continue, and the",
-     "query": "indian mother baby hospital",
-     "need": [
-      "mother",
-      "baby"
-     ]
-    },
-    {
-     "line": "More women at work is",
-     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 30
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/1994404843331719168/vid/avc1/1280x720/UtWC7vm33oHZGp5c.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 49
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: a boost for India's IT workers",
-   "headline_spoken": "Here is the Labour Ministry's video on what the Codes mean for the IT sector.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video explains what the Labour Codes mean for IT employees.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video explains what",
-     "image": "https://video.twimg.com/amplify_video/1994404843331719168/vid/avc1/1280x720/UtWC7vm33oHZGp5c.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 49
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 64
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: equality at work, equality in pay",
-   "headline_spoken": "The Labour Ministry's video on equal pay for equal work.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video explains equal pay for women under the Labour Codes.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video explains equal",
-     "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 64
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2045071748778065920/vid/avc1/1280x720/ubW0zSFy89rL89VG.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 47
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: equal opportunities for women",
-   "headline_spoken": "And another short film on equal opportunities for women at work.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video explains equal opportunities for women at work.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video explains equal",
-     "image": "https://video.twimg.com/amplify_video/2045071748778065920/vid/avc1/1280x720/ubW0zSFy89rL89VG.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 47
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Settling disputes faster, retraining workers",
-   "headline_spoken": "The Industrial Relations Code also sets out faster ways to settle disputes, and helps workers who lose their jobs to retrain.",
-   "stat": "15 DAYS",
-   "stat_label": "wages to reskilling fund per retrenched worker",
-   "facts": [
-    "Grievance committees in units with 20+ workers",
-    "Negotiating union recognised",
-    "Reskilling fund for retrenched workers"
-   ],
-   "body": "Every establishment with twenty or more workers must have a grievance redressal committee, where workers and management sit together. Small complaints can be settled there quickly, without going to court. Where there are several trade unions, a union with the support of a majority of workers is recognised as the negotiating union, so talks have a clear partner. Industrial tribunals now have two members, a judicial member and an administrative member, to decide cases faster. If a worker is retrenched, the employer must contribute fifteen days' wages to a worker re-skilling fund. That money is credited to the worker, to help them learn new skills and find new work. Clear rules on notice before strikes and lockouts aim to settle problems through talks first. Fewer disputes mean steadier wages for workers and steadier production for factories.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), Industrial Relations Code 2020 (Ch. II grievance redressal committee, s.14 negotiating union, s.83 worker re-skilling fund), PIB backgrounder 21 Nov 2025",
-   "shots": [
-    {
-     "line": "Every establishment with twenty or",
-     "query": "indian factory workers meeting manager",
-     "need": [
-      "workers",
-      "meeting"
-     ]
-    },
-    {
-     "line": "Small complaints can be settled",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Where there are several trade",
-     "query": "workers union meeting hall india",
-     "need": [
-      "union",
-      "workers"
-     ]
-    },
-    {
-     "line": "Industrial tribunals now have two",
-     "query": "indian court building justice",
-     "need": [
-      "court",
-      "justice"
-     ]
-    },
-    {
-     "line": "If a worker is retrenched,",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 45
-    },
-    {
-     "line": "That money is credited to",
-     "query": "indian youth skill training workshop",
-     "need": [
-      "skill",
-      "training"
-     ]
-    },
-    {
-     "line": "Clear rules on notice before",
-     "query": "handshake agreement office india",
-     "need": [
-      "handshake",
-      "agreement"
-     ]
-    },
-    {
-     "line": "Fewer disputes mean steadier wages",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 35
+     "start": 0
     }
    ]
   },
@@ -1031,7 +388,7 @@
    "section": "VNN Special",
    "place": "India",
    "headline": "Official video: social security for gig and platform workers",
-   "headline_spoken": "Here is the Labour Ministry's video on social security for gig and platform workers.",
+   "headline_spoken": "The Labour Ministry's video on social security for gig and platform workers.",
    "stat": "FILM",
    "stat_label": "official video",
    "facts": [
@@ -1056,471 +413,412 @@
    "tag": "LABOUR",
    "section": "VNN Special",
    "place": "India",
-   "headline": "What changes for employers",
-   "headline_spoken": "For employers, the Codes promise less paperwork and clearer rules.",
-   "stat": "1",
-   "stat_label": "registration, licence and return",
+   "headline": "Forty crore covered: health after forty",
+   "headline_spoken": "Act four. Forty crore covered: health after forty.",
+   "stat": "40 CR",
+   "stat_label": "workers in social security",
    "facts": [
-    "Simpler compliance",
-    "Fixed-term hiring allowed",
-    "Inspector-cum-facilitator"
+    "Free check-up above 40",
+    "Benefits move with migrants",
+    "Building workers protected"
    ],
-   "body": "Employers now deal with one registration, one licence and one return instead of many. A uniform definition of wages applies across the Codes, which makes calculating provident fund, gratuity and bonus more consistent. Fixed-term hiring is allowed across sectors, giving companies flexibility for projects and seasons. Inspectors now also act as facilitators, guiding businesses on how to comply. Under the Industrial Relations Code, firms with up to three hundred workers can make staffing decisions without prior government permission, up from one hundred earlier. The government says these changes will encourage companies to hire more workers formally, instead of avoiding the rules. Easier rules also help India attract new factories as global companies look for alternatives.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules), Mondaq/DSK Legal 14 May 2026",
+   "body": "The government says the Codes bring about forty crore workers into social security. If you are above forty, your employer must now give you a free health check-up every year. ESIC health cover is being extended to every district, including hazardous units. Contract workers get health and social security from the main employer. Migrant workers can carry their benefits from one state to another. Think of a mason who moves from Bihar to Maharashtra for a new project. He no longer loses his welfare benefits, he gets the minimum wage, safety gear at the site, and a free annual check-up. Family now includes parents-in-law for benefits, which helps women workers. Mines, plantations and building sites face stricter safety rules, and work is capped at forty-eight hours a week. The Ministry's video on building workers says it best.",
+   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
    "shots": [
     {
-     "line": "Employers now deal with one",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "A uniform definition of wages",
-     "query": "accountant calculating payroll laptop",
-     "need": [
-      "payroll",
-      "accountant"
-     ]
-    },
-    {
-     "line": "Fixed-term hiring is allowed across",
-     "query": "indian factory production line",
-     "need": [
-      "factory",
-      "production"
-     ]
-    },
-    {
-     "line": "Inspectors now also act as",
-     "query": "inspector visiting factory clipboard",
-     "need": [
-      "inspector",
-      "factory"
-     ]
-    },
-    {
-     "line": "Under the Industrial Relations Code,",
-     "query": "indian company office building",
-     "need": [
-      "company",
-      "office"
-     ]
-    },
-    {
-     "line": "The government says these changes",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 35
-    },
-    {
-     "line": "Easier rules also help India",
-     "query": "new factory construction india",
-     "need": [
-      "factory",
-      "construction"
-     ]
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "For young workers starting out",
-   "headline_spoken": "For young Indians taking their first job, the Codes bring a clear set of rights.",
-   "stat": "1st JOB",
-   "stat_label": "rights from day one",
-   "facts": [
-    "Appointment letter",
-    "Minimum wage and paid leave",
-    "Social security from the start"
-   ],
-   "body": "Millions of young Indians join the workforce every year. Under the Codes, every one of them must get an appointment letter from the first day. They are guaranteed the minimum wage and must be paid on time. Employers must pay wages during leave, and young workers earn paid annual leave like everyone else. Provident fund and health insurance can start from the first job, building savings early. For apprentices, interns and trainees in factories and offices, clear written terms reduce the risk of exploitation. Formal records from the start also help young workers get bank loans and plan their careers.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), Business Today 21 Nov 2025 (youth workers: appointment letters, minimum wage, paid leave)",
-   "shots": [
-    {
-     "line": "Millions of young Indians join",
-     "query": "young indian graduates job interview",
-     "need": [
-      "graduates",
-      "job"
-     ]
-    },
-    {
-     "line": "Under the Codes, every one",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "They are guaranteed the minimum",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Employers must pay wages during",
-     "query": "young office workers india laptop",
-     "need": [
-      "office",
-      "young"
-     ]
-    },
-    {
-     "line": "Provident fund and health insurance",
-     "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "For apprentices, interns and trainees",
-     "query": "apprentice training factory machine",
-     "need": [
-      "apprentice",
-      "training"
-     ]
-    },
-    {
-     "line": "Formal records from the start",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 20
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 50
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: Labour Codes for a self-reliant India",
-   "headline_spoken": "Here is the Labour Ministry's film on the Labour Codes and a self-reliant India.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video presents the Labour Codes for a self-reliant India.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video presents the",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 50
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "The strategy: more jobs, more formal jobs",
-   "headline_spoken": "What is the bigger strategy behind the Labour Codes?",
-   "stat": "FORMAL",
-   "stat_label": "jobs with rights and records",
-   "facts": [
-    "Ease of doing business",
-    "Protection for workers",
-    "Make in India and exports"
-   ],
-   "body": "The government describes the Codes as a balance between workers' welfare and the ease of doing business. For workers, the aim is a minimum floor of rights everywhere: wages, letters, safety and social security. For employers, the aim is simpler rules that make it easier to grow and hire. Together, the goal is to move millions of workers from informal to formal jobs. Formal jobs bring regular salaries, bank records, pensions and access to loans. They also support Make in India, by making Indian factories more competitive. The Labour Ministry calls it a step towards an Aatmanirbhar, or self-reliant, India.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "The government describes the Codes",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "For workers, the aim is",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "For employers, the aim is",
-     "query": "indian startup office young team",
-     "need": [
-      "startup",
-      "team"
-     ]
-    },
-    {
-     "line": "Together, the goal is to",
-     "query": "indian workers id card factory",
-     "need": [
-      "workers",
-      "factory"
-     ]
-    },
-    {
-     "line": "Formal jobs bring regular salaries,",
-     "query": "indian bank account opening customer",
-     "need": [
-      "bank",
-      "account"
-     ]
-    },
-    {
-     "line": "They also support Make in",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 40
-    },
-    {
-     "line": "The Labour Ministry calls it",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 40
-    }
-   ]
-  },
-  {
-   "film": {
-    "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-    "credit": "Ministry of Labour & Employment (X) • File video",
-    "start": 0,
-    "dur": 50
-   },
-   "tag": "OFFICIAL FILM",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Official video: a reform for Aatmanirbhar Bharat",
-   "headline_spoken": "One more official film from the Labour Ministry.",
-   "stat": "FILM",
-   "stat_label": "official video",
-   "facts": [
-    "Official video",
-    "Shown with its original sound",
-    "Source credited on screen"
-   ],
-   "body": "This official video presents the Labour Codes and Aatmanirbhar Bharat.",
-   "sources_checked": "Ministry of Labour & Employment (X), PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed)",
-   "shots": [
-    {
-     "line": "This official video presents the",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 0,
-     "dur": 50
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "The road ahead",
-   "headline_spoken": "What comes next for the Labour Codes, and what remains to be done?",
-   "stat": "STATES",
-   "stat_label": "rules still being notified",
-   "facts": [
-    "States' rules in progress",
-    "Awareness among workers",
-    "Registration of gig workers"
-   ],
-   "body": "Because labour is shared between the Centre and the states, full benefits depend on every state notifying its rules. Many states have done so, and others are finishing the process. Trade unions have raised concerns about some provisions, and the government has said it will continue talking to all sides. Awareness is key: workers need to know their rights to claim them. Gig workers need to register on the government's portal to get benefits. Employers need to update contracts, payroll and policies to match the new rules. If the Codes work as planned, India's workforce will be safer, better paid and better protected.",
-   "sources_checked": "KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules), The Wire 22 Nov 2025 (unions' and opposition reactions)",
-   "shots": [
-    {
-     "line": "Because labour is shared between",
-     "query": "indian state assembly building",
-     "need": [
-      "assembly",
-      "building"
-     ]
-    },
-    {
-     "line": "Many states have done so,",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Trade unions have raised concerns",
-     "query": "workers meeting discussion hall india",
-     "need": [
-      "workers",
-      "meeting"
-     ]
-    },
-    {
-     "line": "Awareness is key: workers need",
-     "query": "indian workers reading notice board",
-     "need": [
-      "workers",
-      "notice"
-     ]
-    },
-    {
-     "line": "Gig workers need to register",
-     "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Employers need to update contracts,",
-     "query": "hr manager office documents laptop",
-     "need": [
-      "office",
-      "documents"
-     ]
-    },
-    {
-     "line": "If the Codes work as",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 40
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Recap: the Labour Codes in one minute",
-   "headline_spoken": "Here is a one-minute recap of the four Labour Codes.",
-   "stat": "RECAP",
-   "stat_label": "key points",
-   "facts": [
-    "29 laws → 4 Codes",
-    "Minimum wage, letters, health check-ups",
-    "Gig workers covered"
-   ],
-   "body": "Let us recap. Four Labour Codes replaced twenty-nine old laws from the twenty-first of November, twenty twenty-five, and the central rules were notified in May twenty twenty-six. Every worker is now entitled to a minimum wage, paid on time, and to a written appointment letter. Workers above forty get a free annual health check-up, and fixed-term staff earn gratuity after one year. Women can work in all sectors and night shifts with consent and safety, with equal pay guaranteed. Gig and platform workers are recognised in law, with app companies contributing to their social security. Employers get one registration, one licence and one return. The goal is simple: more jobs, more formal jobs, and better protection for every worker.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), PIB / labour.gov.in pib2192463 (gig, platform, aggregators defined; aggregators 1-2% of turnover capped at 5% of payouts; Aadhaar-linked UAN), Business Standard 21 Nov 2025, The Statesman 21 Nov 2025, Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
-   "shots": [
-    {
-     "line": "Let us recap.",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Four Labour Codes replaced twenty-nine",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 20
-    },
-    {
-     "line": "Every worker is now entitled",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Workers above forty get a",
-     "image": "https://video.twimg.com/amplify_video/2034157186956595201/vid/avc1/1280x720/UfJCFefkGNB1kHOr.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Women can work in all",
-     "image": "https://video.twimg.com/amplify_video/1996555582225211392/vid/avc1/1280x720/g6u3oCGDvUnCmvOk.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Gig and platform workers are",
-     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Employers get one registration, one",
-     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "The goal is simple: more",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true,
-     "start": 30
-    }
-   ]
-  },
-  {
-   "tag": "LABOUR",
-   "section": "VNN Special",
-   "place": "India",
-   "headline": "Your rights at work: a checklist",
-   "headline_spoken": "Finally, here is a quick checklist of your rights at work under the new Codes.",
-   "stat": "✔",
-   "stat_label": "know your rights",
-   "facts": [
-    "Appointment letter",
-    "Minimum wage on time",
-    "Social security registration"
-   ],
-   "body": "Ask for a written appointment letter with your job, pay and benefits. Check that your wage is not below the minimum wage for your state and job. Make sure your provident fund and health insurance contributions are deposited. If you are above forty, ask about your free annual health check-up. If you work through an app, register on the government's portal for gig and platform workers. If you have a complaint, use your workplace grievance committee or the labour department helpline. For accurate updates, follow the official handles of the Ministry of Labour and Employment.",
-   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), PIB / labour.gov.in pib2192463 (gig, platform, aggregators defined; aggregators 1-2% of turnover capped at 5% of payouts; Aadhaar-linked UAN), Business Standard 21 Nov 2025, The Statesman 21 Nov 2025, Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
-   "shots": [
-    {
-     "line": "Ask for a written appointment",
-     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Check that your wage is",
-     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
-     "credit": "Ministry of Labour & Employment (X) • File video",
-     "textimg": true
-    },
-    {
-     "line": "Make sure your provident fund",
+     "line": "The government says the Codes",
      "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
      "line": "If you are above forty,",
-     "query": "indian worker doctor clinic",
+     "query": "doctor checking patient india clinic",
      "need": [
       "doctor",
-      "worker"
+      "patient"
      ]
     },
     {
-     "line": "If you work through an",
-     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
+     "line": "ESIC health cover is being",
+     "image": "https://video.twimg.com/amplify_video/2008873898889433088/vid/avc1/720x1280/5_unW0nwG7hkVf6H.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 10
+    },
+    {
+     "line": "Contract workers get health and",
+     "query": "indian contract workers factory",
+     "need": [
+      "workers",
+      "factory"
+     ]
+    },
+    {
+     "line": "Migrant workers can carry their",
+     "query": "indian railway station passengers luggage",
+     "need": [
+      "railway",
+      "passengers"
+     ]
+    },
+    {
+     "line": "Think of a mason who",
+     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true
     },
     {
-     "line": "If you have a complaint,",
-     "query": "helpline call centre phone",
+     "line": "He no longer loses his",
+     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 15
+    },
+    {
+     "line": "Family now includes parents-in-law for",
+     "query": "indian joint family portrait",
+     "need": [
+      "family",
+      "portrait"
+     ]
+    },
+    {
+     "line": "Mines, plantations and building sites",
+     "query": "construction site workers helmets india",
+     "need": [
+      "construction",
+      "helmets"
+     ]
+    },
+    {
+     "line": "The Ministry's video on building",
+     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
+    "credit": "Ministry of Labour & Employment (X) • File video",
+    "start": 0,
+    "dur": 50
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Official video: stronger rights for construction workers",
+   "headline_spoken": "The Labour Ministry's video on building and construction workers.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video explains stronger rights for construction workers.",
+   "sources_checked": "Ministry of Labour & Employment (X), Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
+   "shots": [
+    {
+     "line": "This official video explains stronger",
+     "image": "https://video.twimg.com/amplify_video/1996935260811284484/vid/avc1/1280x720/OV5xrjtBPPNnqJuz.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0,
+     "dur": 50
+    }
+   ]
+  },
+  {
+   "tag": "LABOUR",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Women: night shifts, mines and equal pay",
+   "headline_spoken": "Act five. Women: night shifts, mines and equal pay.",
+   "stat": "EQUAL",
+   "stat_label": "pay for equal work",
+   "facts": [
+    "All sectors open",
+    "Night shifts with consent",
+    "Women on grievance panels"
+   ],
+   "body": "For decades, women were kept out of some jobs by law, for their own protection, it was said. Now women can work in every kind of establishment, including mines and heavy industry. They can work night shifts, but only with their consent, and with safety and transport arranged by the employer. Discrimination in hiring, pay and conditions is banned, and equal pay for equal work is the law. Workplace grievance committees must include women. Maternity benefits continue, with clearer rules. Economists say getting more women into paid work is one of the biggest ways to grow India's economy. Here is the Ministry's film on equal pay.",
+   "sources_checked": "Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
+   "shots": [
+    {
+     "line": "For decades, women were kept",
+     "image": "https://video.twimg.com/amplify_video/2030141928407506944/vid/avc1/720x1280/p57AmIlgIyAubtgs.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Now women can work in",
+     "image": "https://video.twimg.com/amplify_video/2045071748778065920/vid/avc1/1280x720/ubW0zSFy89rL89VG.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "They can work night shifts,",
+     "query": "indian women workers factory night",
+     "need": [
+      "women",
+      "factory"
+     ]
+    },
+    {
+     "line": "Discrimination in hiring, pay and",
+     "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Workplace grievance committees must include",
+     "image": "https://video.twimg.com/amplify_video/1996555582225211392/vid/avc1/1280x720/g6u3oCGDvUnCmvOk.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Maternity benefits continue, with clearer",
+     "query": "indian working mother office",
+     "need": [
+      "mother",
+      "office"
+     ]
+    },
+    {
+     "line": "Economists say getting more women",
+     "image": "https://video.twimg.com/amplify_video/2034157186956595201/vid/avc1/1280x720/UfJCFefkGNB1kHOr.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Here is the Ministry's film",
+     "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
+    "credit": "Ministry of Labour & Employment (X) • File video",
+    "start": 0,
+    "dur": 64
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Official video: equality at work, equality in pay",
+   "headline_spoken": "The Labour Ministry's video on equal pay for equal work.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video explains equal pay for equal work.",
+   "sources_checked": "Ministry of Labour & Employment (X), Tribune 21 Nov 2025 (women night shifts with consent and safeguards; equal pay; free health check-ups above 40), PIB backgrounder 4 Dec 2025 (BOCW; wage payment time limits), Business Today 21 Nov 2025 (women in grievance committees)",
+   "shots": [
+    {
+     "line": "This official video explains equal",
+     "image": "https://video.twimg.com/amplify_video/2030221605251805184/vid/avc1/1280x720/MusIyu1HqZiUNd1V.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 0,
+     "dur": 64
+    }
+   ]
+  },
+  {
+   "tag": "LABOUR",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "One licence, not dozens: the employer's side",
+   "headline_spoken": "Act six. One licence, not dozens: the employer's side.",
+   "stat": "1 + 1 + 1",
+   "stat_label": "registration, licence, return",
+   "facts": [
+    "Fixed-term hiring allowed",
+    "300-worker threshold",
+    "Re-skilling fund"
+   ],
+   "body": "Now flip the table, and sit in the owner's chair. Instead of many registers, licences and returns, there is now one registration, one licence and one return. One definition of wages makes provident fund, gratuity and bonus easier to calculate. Fixed-term hiring is allowed across sectors, for projects and seasons. Firms with up to three hundred workers can make staffing decisions without prior government permission, up from one hundred. If a worker is retrenched, the employer pays fifteen days' wages into a re-skilling fund for that worker. Workplaces with twenty or more workers need a grievance committee, so small problems are solved without court. Inspectors now also act as facilitators, guiding firms on how to comply. The bet is that simpler rules mean more formal hiring, and more factories choosing India. But a law is only as good as its use.",
+   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules)",
+   "shots": [
+    {
+     "line": "Now flip the table, and",
+     "query": "indian small factory owner office",
+     "need": [
+      "factory",
+      "owner"
+     ]
+    },
+    {
+     "line": "Instead of many registers, licences",
+     "query": "indian businessman office documents",
+     "need": [
+      "business",
+      "documents"
+     ]
+    },
+    {
+     "line": "One definition of wages makes",
+     "query": "calculator accounts small business",
+     "need": [
+      "accounts",
+      "calculator"
+     ]
+    },
+    {
+     "line": "Fixed-term hiring is allowed across",
+     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Firms with up to three",
+     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 15
+    },
+    {
+     "line": "If a worker is retrenched,",
+     "query": "indian workers training skill centre",
+     "need": [
+      "training",
+      "workers"
+     ]
+    },
+    {
+     "line": "Workplaces with twenty or more",
+     "query": "office meeting discussion india",
+     "need": [
+      "meeting",
+      "office"
+     ]
+    },
+    {
+     "line": "Inspectors now also act as",
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "The bet is that simpler",
+     "query": "shipping containers port india",
+     "need": [
+      "containers",
+      "port"
+     ]
+    },
+    {
+     "line": "But a law is only",
+     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true,
+     "start": 20
+    }
+   ]
+  },
+  {
+   "tag": "LABOUR",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "Your checklist, and what is still pending",
+   "headline_spoken": "Act seven. Your checklist, and what is still pending.",
+   "stat": "✔",
+   "stat_label": "know your rights",
+   "facts": [
+    "Ask for your letter",
+    "Check PF and ESI deposits",
+    "Gig workers: register"
+   ],
+   "body": "Because labour is shared by the Centre and the states, full benefits depend on every state notifying its rules. Trade unions have raised concerns about some provisions, and the government says talks will continue with all sides. Meanwhile, here is your checklist. Ask for a written appointment letter with your job, pay and benefits. Check your wage is not below the minimum for your state and job. Check that your provident fund and health insurance money is actually deposited. Above forty? Ask about your free annual health check-up. Work through an app? Register on the government's portal for gig and platform workers. Have a complaint? Use your grievance committee or the labour department helpline. Twenty-nine old laws, replaced by four. And the delivery rider who once did not exist in law now has a place in it.",
+   "sources_checked": "PIB backgrounder 21 Nov 2025 (29 laws into four Codes; Minimum Wages Act covered ~30% of workers; floor wage), Business Standard 21 Nov 2025 (codes in force from 21 Nov), YourStory 21 Nov 2025 (social security for 40 crore workers, appointment letters), Lakshmikumaran & Sridharan update (29 laws; 2002 Second National Commission on Labour; 2019-2020 passed), KPMG flash alert 2026-127 (central rules for all four Codes notified 8 May 2026), Lakshmikumaran & Sridharan (central rules in force, states notify separately), Khaitan & Co ERGO May 2026 (FTE gratuity after one year), IFLR (states' rules gradual; final settlement in two working days), News On AIR 1 Jan 2026 (draft rules)",
+   "shots": [
+    {
+     "line": "Because labour is shared by",
+     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Trade unions have raised concerns",
+     "query": "indian workers meeting union hall",
+     "need": [
+      "meeting",
+      "workers"
+     ]
+    },
+    {
+     "line": "Meanwhile, here is your checklist.",
+     "image": "https://video.twimg.com/amplify_video/2008412839485337606/vid/avc1/1280x720/UpjB-eAAS_6c3Fwe.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Ask for a written appointment",
+     "query": "indian worker reading letter",
+     "need": [
+      "letter",
+      "worker"
+     ]
+    },
+    {
+     "line": "Check your wage is not",
+     "image": "https://video.twimg.com/amplify_video/2044276527014260737/vid/avc1/1280x720/pPmhFOlaEHifTmP7.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Check that your provident fund",
+     "query": "indian man phone banking app",
+     "need": [
+      "phone",
+      "banking"
+     ]
+    },
+    {
+     "line": "Above forty? Ask about your",
+     "query": "doctor checking patient india clinic",
+     "need": [
+      "doctor",
+      "patient"
+     ]
+    },
+    {
+     "line": "Work through an app? Register",
+     "image": "https://video.twimg.com/amplify_video/2045100369861300225/vid/avc1/720x1280/enLm29DduVjj_Asc.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "Have a complaint? Use your",
+     "query": "customer care helpline phone call",
      "need": [
       "helpline",
       "phone"
      ]
     },
     {
-     "line": "For accurate updates, follow the",
-     "image": "https://video.twimg.com/amplify_video/2005868182255591424/vid/avc1/1280x720/i-7oHvNqUUDaZrz-.mp4",
+     "line": "Twenty-nine old laws, replaced by",
+     "image": "https://video.twimg.com/amplify_video/2021845896154185728/vid/avc1/1280x720/OD0DSX2875G6glZ5.mp4",
+     "credit": "Ministry of Labour & Employment (X) • File video",
+     "textimg": true
+    },
+    {
+     "line": "And the delivery rider who",
+     "image": "https://video.twimg.com/amplify_video/2046067983429361664/vid/avc1/720x1280/L6KS50r65OVCfwBQ.mp4",
      "credit": "Ministry of Labour & Employment (X) • File video",
      "textimg": true,
-     "start": 40
+     "start": 25
     }
    ]
   }
