@@ -127,7 +127,7 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
             big = brand.mark(300); fr.alpha_composite(big, (390, 640))
             mb.draw_text(d, 540, 1080, "English News  •  LIVE 24x7", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
             mb.draw_text(d, 540, 1180, "India & the World  •  Accurate. Verified. Fast.", 40, fill=mb.GOLD, anchor="m")
-            if brand.rebrand_note_active():
+            if False and brand.rebrand_note_active():   # Vijay, 3 Dec 09:16: no "Vijay News is now VNN" on Shorts/reels/social posts
                 _rn = brand.logo_text(brand.REBRAND_NOTE, 40); _rn.putalpha(_rn.getchannel('A').point(lambda v: int(v * a))); fr.alpha_composite(_rn, (540 - _rn.width // 2, 1245))   # VNN, first 4 weeks
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
