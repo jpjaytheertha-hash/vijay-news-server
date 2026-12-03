@@ -10,6 +10,19 @@ if os.environ.get("VT_STORY"):   # a full news story (Vijay 2 Dec 12:01: judge o
     _b = json.load(open("bulletin.json"))["stories"]
     TEXT = next((s_["body"] for s_ in _b if s_.get("headline","").find(os.environ["VT_STORY"]) >= 0), TEXT)
 rep = []
+if os.environ.get("VT_FIX"):   # Vijay 3 Dec 10:20: Nifty / footpath – old text vs fixed F5 text, same Puck-clone voice
+    import tts, numpy as np, soundfile as sf
+    from transformers import AutoModel
+    m = AutoModel.from_pretrained("ai4bharat/IndicF5", trust_remote_code=True, token=os.environ.get("HF_TOKEN") or None)
+    S = ["ಮುಂಬೈ ಷೇರುಪೇಟೆಯಲ್ಲಿ ಸೆನ್ಸೆಕ್ಸ್ ಹಾಗೂ ನಿಫ್ಟಿ ಸೂಚ್ಯಂಕಗಳು ಇಂದು ಏರಿಕೆ ಕಂಡವು. ನಿಫ್ಟಿಯ ಐಟಿ ಷೇರುಗಳು ಮುನ್ನಡೆ ಸಾಧಿಸಿದವು.",
+         "ಬೆಂಗಳೂರಿನ ಫುಟ್‌ಪಾತ್ ಒತ್ತುವರಿ ತೆರವು ಕಾರ್ಯಾಚರಣೆ ಮುಂದುವರಿದಿದೆ. ಪಾದಚಾರಿಗಳಿಗೆ ಫುಟ್‌ಪಾತ್ ಮುಕ್ತವಾಗಿರಬೇಕು ಎಂದು ಆಯುಕ್ತರು ಹೇಳಿದರು.",
+         "ಹೊಸ ಫೋನ್ ಬಿಡುಗಡೆ; ಭಾರತ ತಂಡ ಟ್ರೋಫಿ ಗೆದ್ದಿತು; ಕ್ವಾರ್ಟರ್ ಫೈನಲ್ ಪಂದ್ಯ ನಾಳೆ."]
+    for i, t in enumerate(S, 1):
+        for tag, txt in (("old", tts.normalize(t)), ("new", tts.f5_text(t))):
+            a = np.asarray(m(txt, ref_audio_path="voice/ref/puck_ref2.wav", ref_text=refs["puck_ref2.wav"]), dtype=np.float32)
+            a = a / max(1e-6, float(np.abs(a).max())) * 0.9
+            sf.write(f"trial/fix{i}_{tag}.wav", a, 24000); print("fix", i, tag, txt, flush=True)
+    sys.exit(0)
 def log(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); rep.append(s)
 which = sys.argv[1:] or ["indicf5", "parler", "edge", "mms"]

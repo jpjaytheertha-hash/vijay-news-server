@@ -12,7 +12,8 @@ REF = os.environ.get("VN_F5_REF", "puck_ref2.wav")
 
 
 def key(text):
-    return hashlib.md5(text.encode()).hexdigest()[:16]
+    import tts
+    return tts.f5_key(text)   # same name tts.synth(engine="f5") looks up
 
 
 def plan(texts_path, outdir, n_jobs):
@@ -45,7 +46,7 @@ def gen(chunk_path, outdir):
         out = os.path.join(outdir, key(t) + ".wav")
         if os.path.exists(out):
             continue
-        a = model(tts.normalize(t), ref_audio_path="voice/ref/" + REF, ref_text=refs[REF])
+        a = model(tts.f5_text(t), ref_audio_path="voice/ref/" + REF, ref_text=refs[REF])
         a = np.asarray(a, dtype=np.float32)
         if a.dtype != np.int16:
             a = a / max(1e-6, float(np.abs(a).max())) * 0.9

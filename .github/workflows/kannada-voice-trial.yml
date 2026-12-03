@@ -31,7 +31,7 @@ jobs:
           pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu || true
       - name: IndicF5 (clone of our Puck voice) + edge
         continue-on-error: true
-        env: { VT_STORY: "ಜಾತ್ರೆ" }
+        env: { VT_STORY: "ಜಾತ್ರೆ", VT_FIX: "1" }
         run: python3 voice_trial.py indicf5
       - name: Indic Parler-TTS + Meta MMS (separate env)
         continue-on-error: true
