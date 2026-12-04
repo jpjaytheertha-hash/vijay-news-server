@@ -628,7 +628,9 @@ def main(cfg_path, out_mp4):
     # Vijay, 3 Dec 2026: "so many pointers, approx 20 pointers one by one makes user bored … only few top points …
     # waiting for the detailed news is so long people lose interest" – the headline roll reads only the TOP few stories
     # (BREAKING first, as ordered in bulletin.json), then the detailed news starts. VN_ROLL_MAX=0 → all (old behaviour).
-    ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "4")) or len(cfg["stories"])
+    # Vijay, 4 Dec 2026 14:47: "headline shows only 4 points, it should show minimum 6-8 important trending stories … the short
+    # points I mentioned were for special stories, not the regular news bulletin" → regular bulletin default 8; Specials keep 3 (english-features.yml).
+    ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "8")) or len(cfg["stories"])
     for i, s in enumerate(cfg["stories"][:ROLL_MAX]):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "1.4")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     segkey = lambda x: re.sub(r"\s*news$", "", (x or "").strip().lower())   # "National" == "National News"
@@ -1100,7 +1102,7 @@ def main(cfg_path, out_mp4):
             a = ease(lt / 0.5)
             draw_text(d, 120 - (1 - a) * 80, 270, "Coming Up in This Special" if os.environ.get("VN_FEATURE") == "1" else "Top Stories Right Now", 64, fill=GOLD)
             d.rectangle((120, 300, 120 + 300 * a, 306), fill=RED)
-            NL_ = min(int(os.environ.get("VN_ROLL_MAX", "4")) or 10, 10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
+            NL_ = min(int(os.environ.get("VN_ROLL_MAX", "8")) or 10, 10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
             for j, s in enumerate(stories[:NL_]):
                 b = ease((lt - 0.6 - j * per * 0.6) / 0.4)
                 if b <= 0: continue
