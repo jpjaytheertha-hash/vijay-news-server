@@ -20,6 +20,7 @@ NAME_EN = "VNN English"                 # on-screen / text name
 NAME = "VNN English"
 FULL_EN = "VNN – Vijay News Network"
 FULL = "Vijay News Network"
+WEBSITE = "https://www.vnn.media/"        # Vijay, 4 Dec 2026 18:09: website goes on every platform
 REBRAND_NOTE = "Vijay News is now VNN"           # shown for the first 4 weeks (end slate, descriptions)
 REBRAND_NOTE_EN = "Vijay News is now VNN"
 REBRAND_NOTE_UNTIL = "2026-12-28"        # 4 weeks from the 30 Nov 2026 rebrand; after this date the note disappears
