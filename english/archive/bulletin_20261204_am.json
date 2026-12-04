@@ -7,6 +7,74 @@
  "date_en": "Friday, 4 December 2026",
  "stories": [
   {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Mumbai, Maharashtra",
+   "headline": "RBI hikes repo rate by half a point to 6 per cent",
+   "headline_spoken": "The Reserve Bank of India has raised its key interest rate by half a percentage point, to six per cent.",
+   "stat": "6.00%",
+   "stat_label": "New repo rate, up 0.50",
+   "icon": "pin",
+   "facts": [
+    "All six members voted for the 0.50 point hike",
+    "Repo rate rises to 6 per cent from 5.5 per cent",
+    "Home, car and business loans may cost more"
+   ],
+   "sources_checked": "business-standard.com 4 Dec (unanimous 50 bps hike to 6.0% from 5.5%, calibrated tightening, SDF 5.75%, MSF/bank rate 6.25%); forbesindia.com live 4 Dec (first 50-bp increase since Sept 2022, retains stance); upstox.com live 4 Dec (Governor: repo raised by 50 bps to 6%); Reserve Bank of India (X) 4 Dec Monetary Policy Statement video",
+   "body": "The Reserve Bank of India has raised its main lending rate by a bigger-than-expected half a percentage point. Governor Sanjay Malhotra said all six members of the Monetary Policy Committee voted to take the repo rate up from five and a half per cent to six per cent. It is the second rate rise in a row, and the first half-point increase since September twenty twenty-two, as retail inflation stays above the Reserve Bank's comfort zone. The committee kept its stance of calibrated tightening, signalling that it is ready to act again if prices do not cool. The rate at which banks park money with the central bank also rises, to five point seven five per cent. Loans for homes, cars and businesses could now become costlier, while fixed deposit rates may go up.",
+   "image_query": "reserve bank of india building mumbai",
+   "image_queries": [
+    "reserve bank of india building mumbai",
+    "indian rupee notes counting"
+   ],
+   "place_query": "Mumbai Marine Drive",
+   "shots": [
+    {
+     "line": "The Reserve Bank of India has",
+     "query": "reserve bank of india building mumbai",
+     "need": [
+      "reserve",
+      "bank"
+     ]
+    },
+    {
+     "line": "Governor Sanjay Malhotra said all",
+     "image": "https://rbi.org.in/scripts/images/SanjayMalhotra11122024.jpg",
+     "credit": "Reserve Bank of India (official website) • File photo"
+    },
+    {
+     "line": "It is the second rate",
+     "query": "indian vegetable market shoppers prices",
+     "need": [
+      "market",
+      "vegetables"
+     ]
+    },
+    {
+     "line": "The committee kept its stance",
+     "image": "https://pbs.twimg.com/media/HYkmKONakAAtMcr?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "The rate at which banks",
+     "query": "indian rupee notes counting bank",
+     "need": [
+      "rupee",
+      "notes"
+     ]
+    },
+    {
+     "line": "Loans for homes, cars and",
+     "query": "indian family new home loan",
+     "need": [
+      "home",
+      "family"
+     ]
+    }
+   ]
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Kochi, Kerala",
@@ -36,8 +104,8 @@
     },
     {
      "line": "Prime Minister Narendra Modi greeted",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
-     "credit": "Mann Ki Baat, PMO (X) • File photo"
+     "image": "https://pbs.twimg.com/media/HYmOaj2bgAAIVO-?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo"
     },
     {
      "line": "Defence Minister Rajnath Singh called",
@@ -96,11 +164,8 @@
     },
     {
      "line": "Their mother is a female",
-     "query": "female cheetah resting grass",
-     "need": [
-      "cheetah",
-      "female"
-     ]
+     "image": "https://pbs.twimg.com/media/HYqQD0YaQAA2t1h?format=jpg&name=large",
+     "credit": "Bhupender Yadav (X)"
     },
     {
      "line": "Union Environment Minister Bhupender Yadav",
@@ -109,19 +174,13 @@
     },
     {
      "line": "With these births, India's cheetah",
-     "query": "cheetah walking dry grassland",
-     "need": [
-      "cheetah",
-      "walking"
-     ]
+     "image": "https://pbs.twimg.com/media/HYqQD0YaQAA2t1h?format=jpg&name=large",
+     "credit": "Bhupender Yadav (X)"
     },
     {
      "line": "Project Cheetah began at Kuno",
-     "query": "cheetah running grassland",
-     "need": [
-      "cheetah",
-      "running"
-     ]
+     "image": "https://pbs.twimg.com/media/HYqQD0YaQAA2t1h?format=jpg&name=large",
+     "credit": "Bhupender Yadav (X)"
     }
    ]
   },
@@ -150,8 +209,8 @@
    "shots": [
     {
      "line": "Prime Minister Narendra Modi arrives in",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
-     "credit": "Mann Ki Baat, PMO (X) • File photo"
+     "image": "https://pbs.twimg.com/media/HYmOaj2bgAAIVO-?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo"
     },
     {
      "line": "Thousands of women are expected",
@@ -171,8 +230,8 @@
     },
     {
      "line": "On Saturday and Sunday he",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2126913317486874624/img/Ssvckfxx6moIuF69.jpg",
-     "credit": "Mann Ki Baat, PMO (X) • File photo"
+     "image": "https://pbs.twimg.com/media/HYmOaj2bgAAIVO-?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo"
     },
     {
      "line": "Counter-terrorism, cyber crime, drugs and",
@@ -546,10 +605,10 @@
     },
     {
      "line": "Rohit Bhagat will become Executive",
-     "query": "business office meeting india",
+     "query": "indian executives boardroom meeting bengaluru",
      "need": [
-      "office",
-      "business"
+      "meeting",
+      "indian"
      ]
     },
     {
@@ -562,7 +621,7 @@
     },
     {
      "line": "He has also held senior",
-     "query": "corporate office building glass",
+     "query": "bengaluru tech park office buildings",
      "need": [
       "office",
       "building"
@@ -578,10 +637,10 @@
     },
     {
      "line": "Until then, chief product and",
-     "query": "bangalore city skyline",
+     "query": "indian office team laptops discussion",
      "need": [
-      "city",
-      "bangalore"
+      "office",
+      "laptop"
      ]
     }
    ]
