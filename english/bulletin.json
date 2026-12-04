@@ -612,6 +612,79 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
+   "place": "Sarov, Russia",
+   "headline": "Fire at Russia's top nuclear weapons centre kills five",
+   "headline_spoken": "Five workers have been killed in a fire at Russia's main nuclear weapons research centre in Sarov.",
+   "stat": "5",
+   "stat_label": "Workers killed in the Sarov fire",
+   "icon": "globe",
+   "facts": [
+    "Five employees die in a fire at the Sarov nuclear centre",
+    "Blaze hit a site with no nuclear material, officials say",
+    "Radiation levels normal, no threat to public, says Russia"
+   ],
+   "sources_checked": "https://www.ksat.com/news/world/2026/12/04/an-emergency-at-russias-main-nuclear-research-center-leaves-5-dead/ (AP) ; https://www.aa.com.tr/en/world/5-employees-killed-in-incident-with-serious-consequences-at-russian-nuclear-center-in-sarov/4147617 ; Bloomberg 4 Dec ; Meduza 4 Dec ; X trending India 'Sarov'",
+   "body": "Five workers have been killed in a fire at Russia's main nuclear weapons research centre, in the closed city of Sarov. Russia's emergencies ministry said the blaze broke out at an industrial site that does not handle nuclear material, and it was quickly put out. Officials said radiation levels stayed normal, and there was no threat to people or the environment. A commission is now at the site to find the cause. The Kremlin said the government would help the families of the victims. The centre, set up in 1946, is run by the state nuclear company Rosatom and is the heart of Russia's nuclear weapons research.",
+   "image_query": "firefighters fire truck winter",
+   "image_queries": [
+    "firefighters fire truck winter",
+    "moscow kremlin wall"
+   ],
+   "place_query": "Moscow kremlin",
+   "no_official": "Fresh visuals: none – checked Rosatom (@rosatom, @rosatom_en), Russian MFA (@mfa_russia), Kremlin (@KremlinRussia_E), Government of Russia (@GovernmentRF), MChS (@mchs_official) on X since 3 Dec: no photo or video of the Sarov fire; a Rosatom file photo from Sarov is used for the Rosatom line.",
+   "shots": [
+    {
+     "line": "Five workers have been killed",
+     "query": "firefighters fire truck snow winter",
+     "need": [
+      "firefighters",
+      "fire"
+     ]
+    },
+    {
+     "line": "Russia's emergencies ministry said",
+     "query": "firefighters extinguishing industrial fire smoke",
+     "need": [
+      "firefighters",
+      "fire",
+      "smoke"
+     ]
+    },
+    {
+     "line": "Officials said radiation levels",
+     "query": "radiation dosimeter geiger counter measurement",
+     "need": [
+      "radiation",
+      "dosimeter"
+     ]
+    },
+    {
+     "line": "A commission is now at",
+     "query": "industrial plant snow winter russia",
+     "need": [
+      "industrial",
+      "plant",
+      "snow"
+     ]
+    },
+    {
+     "line": "The Kremlin said the government",
+     "query": "moscow kremlin wall towers",
+     "need": [
+      "kremlin",
+      "moscow"
+     ]
+    },
+    {
+     "line": "The centre, set up in",
+     "image": "https://pbs.twimg.com/media/E-M8WHaXIAUfo3K?format=jpg&name=large",
+     "credit": "Rosatom (X) • File photo"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
    "place": "New York, United States",
    "headline": "UN warns ship attacks could spark new conflicts",
    "headline_spoken": "The United Nations warns that attacks on merchant ships could spark new conflicts.",
@@ -1593,6 +1666,67 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
+   "place": "Nagpur, Maharashtra",
+   "headline": "Andhra to meet Baroda in Mushtaq Ali Trophy final",
+   "headline_spoken": "Andhra and Baroda will meet in the final of the Syed Mushtaq Ali Trophy.",
+   "stat": "51*",
+   "stat_label": "Jitesh Sharma off 17 balls",
+   "icon": "pin",
+   "facts": [
+    "Baroda beat Vidarbha by seven wickets to reach the final",
+    "Andhra chase 204 against Punjab to reach a first final",
+    "Jitesh Sharma hits seven sixes in a 17-ball 51 not out"
+   ],
+   "sources_checked": "BCCI Domestic (X) posts 4 Dec ; https://www.thehansindia.com/sports/smat-2026-hebbar-rasheed-fifties-power-andhra-into-maiden-final-beat-punjab-by-five-wickets-1148403 ; https://www.nationpress.com/sports/jiteshs-17-ball-51-sends-baroda-into-smat-final ; ESPNcricinfo live blog 'Andhra to meet Baroda in final'",
+   "body": "Andhra and Baroda will meet in the final of the Syed Mushtaq Ali Trophy, India's national T20 championship, in Nagpur on Sunday. Baroda got there first, beating Vidarbha by seven wickets with thirty-two balls to spare. Wicketkeeper Jitesh Sharma smashed fifty-one not out off seventeen balls, with seven sixes, and finished the chase with three sixes in a row. Andhra then chased down two hundred and four against Punjab, winning by five wickets with five balls left. Ashwin Hebbar came in at seventy for four and hit sixty-six off twenty-eight balls, while opener Shaik Rasheed made an unbeaten fifty. It is Andhra's first final in a senior men's domestic tournament.",
+   "image_query": "t20 cricket match india",
+   "image_queries": [
+    "t20 cricket match india",
+    "cricket team celebration"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Andhra and Baroda will meet",
+     "image": "https://video.twimg.com/amplify_video/2128779334139940865/vid/avc1/1920x1080/jHWvxwDP4TCz9lYi.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 40
+    },
+    {
+     "line": "Baroda got there first, beating",
+     "image": "https://video.twimg.com/amplify_video/2128779334139940865/vid/avc1/1920x1080/jHWvxwDP4TCz9lYi.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 13
+    },
+    {
+     "line": "Wicketkeeper Jitesh Sharma smashed",
+     "image": "https://video.twimg.com/amplify_video/2128779334139940865/vid/avc1/1920x1080/jHWvxwDP4TCz9lYi.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 0
+    },
+    {
+     "line": "Andhra then chased down two",
+     "image": "https://video.twimg.com/amplify_video/2128792520008372224/vid/avc1/1920x1080/AI4DRlXkflKbtDfF.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 24
+    },
+    {
+     "line": "Ashwin Hebbar came in at",
+     "image": "https://video.twimg.com/amplify_video/2128792520008372224/vid/avc1/1920x1080/AI4DRlXkflKbtDfF.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 0
+    },
+    {
+     "line": "It is Andhra's first final",
+     "image": "https://video.twimg.com/amplify_video/2128792520008372224/vid/avc1/1920x1080/AI4DRlXkflKbtDfF.mp4",
+     "credit": "BCCI Domestic (X)",
+     "start": 61
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
    "place": "Varanasi, Uttar Pradesh",
    "headline": "First ball bowled at Varanasi's new cricket stadium",
    "headline_spoken": "Cricket begins at Varanasi's new international stadium, with its first match under way.",
@@ -1956,6 +2090,68 @@
       "cinema",
       "hall"
      ]
+    }
+   ]
+  },
+  {
+   "section": "Science News",
+   "tag": "SCIENCE",
+   "place": "Bengaluru, Karnataka",
+   "headline": "NavIC back at full strength as NVS-03 goes live",
+   "headline_spoken": "India's own satellite navigation system, NavIC, is back at full strength after ISRO's new NVS-03 satellite went into service.",
+   "stat": "4",
+   "stat_label": "NavIC satellites working again",
+   "icon": "globe",
+   "facts": [
+    "ISRO puts the NVS-03 navigation satellite into service",
+    "NavIC again has four working satellites for full service",
+    "NVS-03 carries an atomic clock built in India"
+   ],
+   "sources_checked": "Dr Jitendra Singh (X) 4 Dec post 2128697379545379023 ; https://www.nationpress.com/sciencetech/navic-back-to-full-strength-with-nvs-03 ; ISRO (X) GSLV-F18/NVS-03 posts 29-31 Oct ; https://www.theweek.in/wire-updates/national/2026/10/31/isro-s-gslv-rocket-successfully-places-nvs-03-satellite-into-designated-orbit-navic-constellation-restored.amp.html",
+   "body": "India's own satellite navigation system, NavIC, is back at full strength. The Indian Space Research Organisation has finished all tests on its new NVS-03 satellite and put it into service, so NavIC again has four working satellites. NVS-03 was launched on a GSLV rocket from Sriharikota at the end of October. It carries an atomic clock made in India, because navigation depends on keeping time to a billionth of a second. NavIC covers India and about fifteen hundred kilometres beyond its borders, helping phones, ships, planes and the armed forces find their position without foreign systems. The science ministry called it a step towards self-reliance in critical technology.",
+   "image_query": "satellite navigation phone map",
+   "image_queries": [
+    "satellite navigation phone map",
+    "indian smartphone map navigation"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's own satellite navigation system",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "The Indian Space Research Organisation",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 49
+    },
+    {
+     "line": "NVS-03 was launched on",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 8
+    },
+    {
+     "line": "It carries an atomic clock",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "NavIC covers India and about",
+     "query": "indian man smartphone map navigation",
+     "need": [
+      "smartphone",
+      "map",
+      "navigation"
+     ]
+    },
+    {
+     "line": "The science ministry called it",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 12
     }
    ]
   },
