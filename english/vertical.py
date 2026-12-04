@@ -117,7 +117,25 @@ def template(headline, chip, place, out_png):
     d.text((lx + 28, 1494), lt, font=fl, fill=GREY, anchor="lm")
     hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
     im.putalpha(hole)
+    im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
     im.save(out_png)
+
+
+def ai_tag():
+    """Permanent on-picture AI label (Vijay, 4 Dec 2026 – IT Rules 2026 on synthetically generated information:
+    AI audio/video must carry a PROMINENT label in the visual itself; the bulletin's own 'AI voice' footer is cut
+    away with the ticker, so every vertical carries this tag on the picture for its whole length)."""
+    fb = F("inter-latin-800-normal.ttf", 26); ft = F("inter-latin-800-normal.ttf", 24)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    txt = "AI-GENERATED VOICE"
+    aw = int(tmp.textlength("AI", font=fb)) + 24; tw = int(tmp.textlength(txt, font=ft))
+    w, h = aw + tw + 30, 46
+    t = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(t)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), 10, fill=(8, 16, 40, 225))
+    d.rounded_rectangle((0, 0, aw, h - 1), 10, fill=RED); d.rectangle((aw - 10, 0, aw, h - 1), fill=RED)
+    d.text((aw // 2, h // 2), "AI", font=fb, fill=WHITE, anchor="mm")
+    d.text((aw + 15, h // 2), txt, font=ft, fill=WHITE, anchor="lm")
+    return t
 
 
 def text_png(text, out_png, kind):
