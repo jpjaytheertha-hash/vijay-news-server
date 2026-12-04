@@ -319,8 +319,11 @@
     },
     {
      "line": "Dense fog is forecast in parts",
-     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
-     "credit": "India Meteorological Department (X) • File video"
+     "query": "dense fog road india winter",
+     "need": [
+      "fog",
+      "road"
+     ]
     },
     {
      "line": "In the south, Tamil Nadu and",
@@ -332,11 +335,8 @@
     },
     {
      "line": "The department says a fresh, intense",
-     "query": "dense fog road india winter",
-     "need": [
-      "fog",
-      "road"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
+     "credit": "India Meteorological Department (X) • File video"
     }
    ],
    "image_query": "snow covered mountains kashmir valley",
@@ -762,43 +762,28 @@
    "shots": [
     {
      "line": "Financial services firm InCred Holdings has",
-     "query": "bombay stock exchange building mumbai",
-     "need": [
-      "stock exchange",
-      "mumbai"
-     ]
+     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
+     "credit": "BSE India (X) • File photo"
     },
     {
      "line": "The issue, worth about one thousand",
-     "query": "indian investor phone stock trading app",
-     "need": [
-      "stock",
-      "phone"
-     ]
+     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
+     "credit": "BSE India (X) • File photo"
     },
     {
      "line": "It combines fresh shares worth seven",
-     "query": "bombay stock exchange building mumbai",
-     "need": [
-      "stock exchange",
-      "mumbai"
-     ]
+     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
+     "credit": "BSE India (X) • File photo"
     },
     {
      "line": "The company has cut the fresh",
-     "query": "indian investor phone stock trading app",
-     "need": [
-      "stock",
-      "phone"
-     ]
+     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
+     "credit": "BSE India (X) • File photo"
     },
     {
      "line": "Its lending arm offers personal, student",
-     "query": "bombay stock exchange building mumbai",
-     "need": [
-      "stock exchange",
-      "mumbai"
-     ]
+     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
+     "credit": "BSE India (X) • File photo"
     },
     {
      "line": "The shares are expected to list",
