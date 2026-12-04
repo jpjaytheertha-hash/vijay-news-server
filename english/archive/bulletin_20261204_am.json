@@ -146,6 +146,71 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "Captain Amarinder Singh rejoins Congress after five years",
+   "headline_spoken": "Former Punjab Chief Minister Captain Amarinder Singh returns to the Congress, five years after he left it.",
+   "stat": "5",
+   "stat_label": "Years away from the Congress",
+   "icon": "pin",
+   "facts": [
+    "Amarinder Singh was Punjab Chief Minister twice",
+    "He quit the Congress in November 2021 and later joined BJP",
+    "Punjab votes for a new Assembly early next year"
+   ],
+   "sources_checked": "https://scroll.in/latest/1097529/punjab-amarinder-singh-rejoins-congress-after-five-years ; https://www.india.com/news/india/amarinder-singh-returns-to-congress-after-five-years-punjab-assembly-elections-10janpath-join-congress-updates-8550344/ ; deccanherald.com 4 Dec ('Good to be back home'); kalingatv.com 4 Dec; Capt. Amarinder Singh (X) checked – no post today",
+   "body": "Former Punjab Chief Minister Captain Amarinder Singh has rejoined the Congress, five years after he walked out of the party. He met the party leadership in Delhi this morning and said it was good to be back home. Singh quit the Congress in November twenty twenty-one, formed his own party, and merged it with the Bharatiya Janata Party the following year. His return comes ahead of the Punjab Assembly elections, expected early next year. Singh said he will not contest the polls himself, and blamed the state government for failing to tackle drug addiction. Asked whether he could lead Punjab again, he said that was for the party to decide.",
+   "image_query": "punjab golden temple amritsar",
+   "image_queries": [
+    "punjab golden temple amritsar",
+    "indian politicians press conference"
+   ],
+   "place_query": "India Gate Delhi",
+   "shots": [
+    {
+     "line": "Former Punjab Chief Minister Captain",
+     "image": "https://pbs.twimg.com/media/HOJjqLQb0AAGDQg?format=jpg&name=large",
+     "credit": "Capt. Amarinder Singh (X) • File photo",
+     "textimg": false
+    },
+    {
+     "line": "He met the party leadership",
+     "query": "indian politicians press conference microphones",
+     "need": [
+      "press",
+      "conference"
+     ]
+    },
+    {
+     "line": "Singh quit the Congress in",
+     "image": "https://pbs.twimg.com/media/HKIWV2taMAMnDrP?format=jpg&name=large",
+     "credit": "Capt. Amarinder Singh (X) • File photo",
+     "textimg": false
+    },
+    {
+     "line": "His return comes ahead of",
+     "query": "golden temple amritsar punjab",
+     "need": [
+      "golden",
+      "temple"
+     ]
+    },
+    {
+     "line": "Singh said he will not",
+     "image": "https://pbs.twimg.com/media/HOJjqLQb0AAGDQg?format=jpg&name=large",
+     "credit": "Capt. Amarinder Singh (X) • File photo",
+     "textimg": false
+    },
+    {
+     "line": "Asked whether he could lead",
+     "image": "https://pbs.twimg.com/media/HOJjqLQb0AAGDQg?format=jpg&name=large",
+     "credit": "Capt. Amarinder Singh (X) • File photo",
+     "textimg": false
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Kochi, Kerala",
    "headline": "Navy marks its day after combat show in Kochi",
    "headline_spoken": "India celebrates Navy Day today, after a dazzling show of naval strength in Kochi last evening.",
@@ -410,6 +475,69 @@
    "image_queries": [
     "cheetah cubs with mother",
     "cheetah in grassland"
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Jaipur, Rajasthan",
+   "headline": "More women MPs will strengthen democracy, says PM Modi",
+   "headline_spoken": "Prime Minister Narendra Modi says more women in Parliament and the assemblies will make India's democracy stronger.",
+   "stat": "650+",
+   "stat_label": "Ancient idols brought back",
+   "icon": "pin",
+   "facts": [
+    "PM Modi spoke by video at Lokmanthan in Jaipur",
+    "Lokmanthan is a three-day festival of folk traditions",
+    "Rajya Sabha cleared the women's quota bills a day ago"
+   ],
+   "sources_checked": "PIB India (X) video of the PM's message, 4 Dec ; https://openthemagazine.com/politics/more-women-in-parliament-will-make-indias-democracy-more-robust-says-pm-modi ; https://businessupturn.com/nation/modi-modern-institutions-alone-wont-build-viksit-bharat-societys-own-strengths-must-be-harnessed/ ; aninews.in 4 Dec",
+   "body": "Prime Minister Narendra Modi says more women in Parliament and state assemblies will make India's democracy stronger. He was speaking by video at the opening of Lokmanthan, a three-day festival of folk traditions in Jaipur. His remarks come a day after the Rajya Sabha cleared the bills to speed up thirty-three per cent reservation for women in the Lok Sabha and state assemblies. Mr Modi said modern institutions alone will not build a developed India, and society's own strengths must be used too. He said more than six hundred and fifty ancient idols and statues have been brought back from abroad. He also praised a mission digitising lakhs of old manuscripts.",
+   "image_query": "jaipur folk dance rajasthan",
+   "image_queries": [
+    "jaipur folk dance rajasthan",
+    "rajasthani folk musicians"
+   ],
+   "place_query": "Hawa Mahal Jaipur",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi says",
+     "image": "https://video.twimg.com/amplify_video/2128723030432169985/vid/avc1/1280x720/IkcmfZ1Jj8zHmGdN.mp4",
+     "credit": "PIB India (X)",
+     "start": 20
+    },
+    {
+     "line": "He was speaking by video",
+     "image": "https://video.twimg.com/amplify_video/2128723030432169985/vid/avc1/1280x720/IkcmfZ1Jj8zHmGdN.mp4",
+     "credit": "PIB India (X)",
+     "start": 90
+    },
+    {
+     "line": "His remarks come a day",
+     "query": "rajya sabha parliament india",
+     "need": [
+      "parliament",
+      "india"
+     ]
+    },
+    {
+     "line": "Mr Modi said modern institutions",
+     "image": "https://video.twimg.com/amplify_video/2128723030432169985/vid/avc1/1280x720/IkcmfZ1Jj8zHmGdN.mp4",
+     "credit": "PIB India (X)",
+     "start": 240
+    },
+    {
+     "line": "He said more than six",
+     "image": "https://video.twimg.com/amplify_video/2128723030432169985/vid/avc1/1280x720/IkcmfZ1Jj8zHmGdN.mp4",
+     "credit": "PIB India (X)",
+     "start": 450
+    },
+    {
+     "line": "He also praised a mission",
+     "image": "https://video.twimg.com/amplify_video/2128723030432169985/vid/avc1/1280x720/IkcmfZ1Jj8zHmGdN.mp4",
+     "credit": "PIB India (X)",
+     "start": 700
+    }
    ]
   },
   {
@@ -1459,6 +1587,67 @@
       "server",
       "cyber"
      ]
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Varanasi, Uttar Pradesh",
+   "headline": "First ball bowled at Varanasi's new cricket stadium",
+   "headline_spoken": "Cricket begins at Varanasi's new international stadium, with its first match under way.",
+   "stat": "₹450cr",
+   "stat_label": "Approximate cost of the stadium",
+   "icon": "pin",
+   "facts": [
+    "Ganjari stadium can seat about 30,000 fans",
+    "Its floodlight towers are shaped like trishuls",
+    "First match: UP vs Puducherry in Cooch Behar Trophy"
+   ],
+   "sources_checked": "UPCA (X) posts 2-4 Dec ; https://www.businesstoday.in/sports/story/kashi-meets-cricket-damru-inspired-rs450-crore-stadium-is-ready-for-first-ball-today-570909-2026-12-03 ; https://www.uniindia.com/sports/sports-cricket-varanasi-ganjari-intnl-stadium/262220 ; newsminimalist.com 4 Dec (day-one scores: Puducherry 113, UP 69/3)",
+   "body": "Cricket has begun at Varanasi's new international stadium, designed around the city's links with Lord Shiva. The first match at the Ganjari stadium is an Under-19 Cooch Behar Trophy game between Uttar Pradesh and Puducherry. The stadium near Rajatalab cost about four hundred and fifty crore rupees and can seat around thirty thousand fans. Its floodlight towers are shaped like trishuls, and the media centre is built like a damru. On the opening day, Uttar Pradesh bowled Puducherry out for one hundred and thirteen, with Ayaan Akram and Aryan Tyagi taking four wickets each. The hosts ended the day on sixty-nine for three, as the venue is tested for bigger matches.",
+   "image_query": "varanasi cricket stadium",
+   "image_queries": [
+    "varanasi cricket stadium",
+    "under 19 cricket match india"
+   ],
+   "place_query": "Varanasi ghats Ganga",
+   "shots": [
+    {
+     "line": "Cricket has begun at Varanasi's",
+     "image": "https://video.twimg.com/amplify_video/2128537805739667456/vid/avc1/720x1280/87OEDtYXpkXGzyMC.mp4",
+     "credit": "UPCA (X)",
+     "start": 1
+    },
+    {
+     "line": "The first match at the",
+     "image": "https://pbs.twimg.com/media/HYeQFITbYAAQUvH?format=jpg&name=large",
+     "credit": "UPCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "The stadium near Rajatalab cost",
+     "image": "https://video.twimg.com/amplify_video/2128537805739667456/vid/avc1/720x1280/87OEDtYXpkXGzyMC.mp4",
+     "credit": "UPCA (X)",
+     "start": 19
+    },
+    {
+     "line": "Its floodlight towers are shaped",
+     "image": "https://video.twimg.com/amplify_video/2128537805739667456/vid/avc1/720x1280/87OEDtYXpkXGzyMC.mp4",
+     "credit": "UPCA (X)",
+     "start": 10
+    },
+    {
+     "line": "On the opening day, Uttar",
+     "image": "https://pbs.twimg.com/media/HYeQGAMasAAkXkT?format=jpg&name=large",
+     "credit": "UPCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "The hosts ended the day",
+     "image": "https://video.twimg.com/amplify_video/2128537805739667456/vid/avc1/720x1280/87OEDtYXpkXGzyMC.mp4",
+     "credit": "UPCA (X)",
+     "start": 22
     }
    ]
   },
