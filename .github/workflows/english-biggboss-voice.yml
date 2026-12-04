@@ -1,0 +1,77 @@
+# VNN English – Bigg Boss 20 (Hindi) voice-over in the regular Google "Puck" voice (Vijay, 4 Dec 2026:
+# "for biggboss posts, use regular puck voice, male also fine"). English key ONLY (GEMINI_EN_KEY, rulebook §3 –
+# never the Kannada key). If Google gives no audio (quota/credit), that line is read by the free Microsoft
+# male Indian-English voice (en-IN-PrabhatNeural) and engines.txt says so.
+# Input: lines = JSON [["key","English text"], ...]. Output: orphan branch "bb-voice-en" (force-pushed) with
+# <tag>/<key>.wav (44.1 kHz mono) + <tag>/engines.txt – the cloud session fetches it with git.
+# No push trigger: started by hand / by the BB scheduled task (Run workflow). Never touches main, bulletin,
+# releases or the stream.
+name: English Bigg Boss voice (Puck)
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'folder name, e.g. 20261204_0943'
+        required: true
+      lines:
+        description: 'JSON [["key","text"],...]'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: english-biggboss
+  cancel-in-progress: false
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: english
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy edge-tts
+      - name: Voice (Puck, English key)
+        env:
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          LINES: ${{ inputs.lines }}
+          TAG: ${{ inputs.tag }}
+          VN_GEMINI_VOICE: Puck
+          VN_VOICE: en-IN-PrabhatNeural
+          VN_RATE: "+5%"
+          VN_GEMINI_STYLE: >-
+            Read the following English text exactly as written, as a warm, lively Indian English entertainment-news
+            presenter: natural educated Indian English accent, clear and friendly, normal conversational pace, natural
+            pauses, slight emphasis on names. Hindi names (Bigg Boss, Gullu, Kanika, Mahhi, dadaji) said the way Indians
+            say them. 'Vee-en-en' is the channel name VNN: say the three letters smoothly in one breath. Text:
+        run: |
+          umask 077
+          if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
+          umask 022
+          mkdir -p "../out/$TAG"
+          python3 - <<'PY'
+          import json, os, tts
+          tag = os.environ["TAG"]; out = f"../out/{tag}"; log = []
+          for k, t in json.loads(os.environ["LINES"]):
+              wav = f"{out}/{k}.wav"
+              try:
+                  eng = tts.synth(t, wav, engine="gemini") if os.path.exists(tts.GEMINI_KEYFILE) else None
+              except Exception as e:
+                  print(f"{k}: Google Puck failed: {str(e)[:200]}", flush=True); eng = None
+              if not eng:
+                  eng = tts.synth(t, wav, engine="edge") + ":PrabhatNeural"
+              log.append(f"{k} {eng}"); print(k, eng, flush=True)
+          open(f"{out}/engines.txt", "w").write("\n".join(log) + "\n")
+          PY
+          rm -f ../out/$TAG/*.pcm.wav ../out/$TAG/*.mp3
+          cat ../out/$TAG/engines.txt
+      - name: Push to branch bb-voice-en
+        env:
+          TOKEN: ${{ github.token }}
+        working-directory: out
+        run: |
+          git init -q -b bb-voice-en . && git config user.name "github-actions" && git config user.email "github-actions@users.noreply.github.com"
+          git add . && git commit -qm "English Bigg Boss voice ${{ inputs.tag }}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" HEAD:refs/heads/bb-voice-en
