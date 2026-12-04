@@ -1,5 +1,6 @@
-"""VNN Special 2 – Your EMI and the RBI: how the repo rate is decided and what it means for you. Facts as of 2 Dec 2026
-(Oct 2026 decision; the 2-4 Dec 2026 meeting's result is NOT in this film – update chapter 6/14 after it is announced)."""
+"""VNN Special 2 – Your EMI and the RBI: how the repo rate is decided and what it means for you. Facts as of 4 Dec 2026
+(refreshed by the daily Specials task after the 2-4 Dec 2026 MPC: repo +50 bps to 6.00%, SDF 5.75, MSF/Bank Rate 6.25, unanimous,
+calibrated tightening kept, FY27 GDP 7.5%, CPI 5.3%). Still v1 structure – v2 rewrite pending."""
 from _lib import ch, feature, film
 
 X = "https://pbs.twimg.com/media/{}?format=jpg&name=large"
@@ -15,22 +16,24 @@ MEDIA = {
     "teaser": {"image": X.format("HT163P0aAAAk4z5"), "credit": "Reserve Bank of India (X) • File photo", "textimg": True},
     "mule1": {"image": X.format("HUFZhlUa0AEx1W7"), "credit": "Reserve Bank of India (X) • File photo", "textimg": True},
     "mule2": {"image": X.format("HUFZkRWaoAAvacg"), "credit": "Reserve Bank of India (X) • File photo", "textimg": True},
+    "dec26": {"image": X.format("HYkmKONakAAtMcr"), "credit": "Reserve Bank of India (X) • File photo"},   # 4 Dec 2026 policy announcement
     "modi_gdp": {"image": X.format("HYXQPyGakAAmomN"), "credit": "Narendra Modi (X) • File photo"},
 }
 
 S_OCT = "RBI Bulletin – Resolution of the MPC, Oct 5-7 2026 (repo 5.50, SDF 5.25, MSF 5.75, calibrated tightening, CPI Aug 4.8%, FY27 CPI 5.2%, GDP Q1 7.8%, FY27 7.1%, 'rate cuts off the table') ; BankBazaar RBI policy page (Oct 7 2026 hike to 5.50%, next meeting Dec 2-4) ; RBI (X) 7 Oct 2026"
 S_2025 = "RBI press release 5 Dec 2025 (58th MPC: repo cut 25 bps to 5.25%, unanimous, neutral) ; Business Today / Outlook Business 5 Dec 2025 ; Business Standard 5 Dec 2025 (after pauses in Aug and Oct) ; RBI (X) highlights videos 6 Jun 2025, 5 Dec 2025"
 S_2026 = "RBI Governor's statement 6 Feb 2026 (repo unchanged, neutral) ; RBI Bulletin MPC Aug 3-5 2026 (unchanged 5.25%, SDF 5.00, MSF 5.50) ; News On AIR 5 Aug 2026 ; Moneylife 5 Aug 2026 (West Asia conflict, crude prices) ; RBI MPC Apr 2026 minutes ; RBI June 2026 policy statement"
+S_DEC = "RBI (X) 4 Dec 2026 'Summing up the Monetary Policy announcement' (repo +50 bps to 6.00%, MSF & Bank Rate 6.25%, SDF 5.75%, GDP 2026-27 7.5%, CPI 2026-27 5.3%) ; RBI Monetary Policy Statement / Resolution of the MPC 2-4 Dec 2026 ; Business Standard 4 Dec 2026 (unanimous 50 bps hike, calibrated tightening) ; Forbes India 4 Dec 2026 (first 50 bp increase since Sept 2022)"
 S_MPC = "RBI Act 1934 s.45ZB (MPC) ; RBI MPC minutes (six members: Governor Sanjay Malhotra, Poonam Gupta, Indranil Bhattacharyya; external Nagesh Kumar, Saugata Bhattacharya, Ram Singh) ; RBI Bulletin Oct 2026"
 S_GDP = "MoSPI / PIB 28 Nov 2026 (Q2 GDP 7.9%) ; Narendra Modi (X) ; RBI MPC Oct 2026 (Q1 7.8%)"
 
 CH = [
  ch("RBI", "Mumbai, Maharashtra", "Your EMI and the RBI", "In this VNN Special: how the Reserve Bank decides interest rates, and what that means for your EMI and your savings.",
-    "5.50%", "repo rate (Oct 2026)", ["Repo rate guides loan and deposit rates", "Six-member committee decides", "Goal: low inflation with strong growth"], S_OCT + " ; " + S_MPC, [
+    "6.00%", "repo rate (Dec 2026)", ["Repo rate guides loan and deposit rates", "Six-member committee decides", "Goal: low inflation with strong growth"], S_DEC + " ; " + S_OCT + " ; " + S_MPC, [
    ("Every two months, millions of Indians wait for one announcement from Mumbai.", "teaser"),
    ("It comes from the Reserve Bank of India, the country's central bank, and it decides the repo rate.", "oct26"),
    ("That one number shapes the interest on your home loan, your car loan and even your fixed deposit.", "q:indian family new house keys|house,family"),
-   ("Over the last two years, the Reserve Bank first cut this rate sharply to support growth, and then raised it in October twenty twenty-six to keep prices in check.", ("oct26", 20)),
+   ("Over the last two years, the Reserve Bank first cut this rate sharply to support growth, and then raised it in October and again in December twenty twenty-six to keep prices in check.", ("oct26", 20)),
    ("Both moves were part of the same job: keeping inflation low while helping the economy grow.", "mpr"),
    ("In this special, we explain how the decision is made, what happened, and what it means for your money.", ("feb26", 5)),
    ("We also explain the Reserve Bank's other work to protect your savings, from tracking fraud to returning forgotten deposits.", "dea"),
@@ -142,25 +145,36 @@ CH = [
    ("Acting early usually means smaller steps are needed later.", ("oct26", 70)),
  ]),
  film("Mumbai, Maharashtra", "Official video: the October policy in brief", "Here is the Reserve Bank's own short explainer of the October twenty twenty-six decision.", "oct26", 0, 93, "This official video from the Reserve Bank explains the October twenty twenty-six policy decision.", "Reserve Bank of India (X) 7 Oct 2026 ; " + S_OCT),
+ ch("RBI", "Mumbai, Maharashtra", "December twenty twenty-six: a bigger step", "Then, in December, the Reserve Bank took a bigger step. Here is what changed.",
+    "+0.50%", "repo hike to 6.00%", ["Repo rate now 6%", "All six members agreed", "Second hike in a row"], S_DEC, [
+   ("At the next meeting, the committee raised the repo rate by half a percentage point, from five and a half to six percent.", "dec26"),
+   ("All six members voted for the increase.", "teaser"),
+   ("It was the second rise in a row, and the first half-point increase since September twenty twenty-two.", ("oct26", 25)),
+   ("The rate at which banks park money with the Reserve Bank went up to five point seven five percent.", "mpr"),
+   ("The emergency borrowing rate for banks, and the bank rate, went up to six point two five percent.", "q:indian bank building branch exterior|bank,building"),
+   ("The committee kept its stance of calibrated tightening, which means it is ready to act again if prices do not cool.", ("oct26", 45)),
+   ("It now expects retail inflation to average five point three percent this financial year.", "q:indian vegetable market shoppers prices|vegetables,market"),
+   ("And it raised its growth forecast for the year to seven point five percent.", "modi_gdp"),
+ ]),
  ch("RBI", "India", "Strong growth through it all", "Through these ups and downs, India's economy kept growing fast.",
-    "7.9%", "GDP growth, Jul–Sep 2026", ["Q1 2026-27: 7.8%", "Q2 2026-27: 7.9%", "RBI projects 7.1% for the year"], S_GDP + " ; " + S_OCT, [
+    "7.9%", "GDP growth, Jul–Sep 2026", ["Q1 2026-27: 7.8%", "Q2 2026-27: 7.9%", "RBI projects 7.1% for the year"], S_GDP + " ; " + S_OCT + " ; " + S_DEC, [
    ("Growth is the other half of the Reserve Bank's balance.", "q:indian highway construction infrastructure|construction,highway"),
    ("In April to June twenty twenty-six, the economy grew seven point eight percent.", "q:indian factory assembly line|factory,assembly"),
    ("In July to September, growth rose to seven point nine percent, beating most estimates.", "q:mumbai skyline business city|mumbai,skyline"),
    ("Prime Minister Narendra Modi called the figures momentous and said reforms would continue.", "modi_gdp"),
    ("Factories and construction led the way, while household spending also grew steadily.", "q:indian construction workers building site|construction,workers"),
-   ("In October, the Reserve Bank projected growth of seven point one percent for the full year.", "mpr"),
+   ("In October, the Reserve Bank projected growth of seven point one percent for the full year, and in December it raised that to seven point five percent.", "mpr"),
    ("Strong growth gives the central bank room to fight inflation without hurting jobs too much.", ("oct26", 80)),
    ("That combination, fast growth with prices under watch, is what the policy aims to protect.", "q:indian port containers cargo ship|port,containers"),
  ]),
  ch("RBI", "India", "What it means for you now", "What does the current policy mean for your money? Here is a simple guide.",
-    "EMI / FD", "check both", ["Floating EMIs may rise slightly", "Deposit rates may improve", "Fixed-rate loans not affected"], S_OCT + " ; VNN calculation (₹30 lakh, 20 yrs, 7.75% → 8%: about ₹465 more)", [
-   ("If you have a floating-rate loan linked to the repo rate, a quarter-point hike can raise your instalment slightly at the next reset.", "q:indian couple loan documents|loan,documents"),
-   ("On our example loan of thirty lakh rupees for twenty years, that is roughly four hundred and sixty-five rupees more a month.", "q:calculator home budget planning|calculator,budget"),
+    "EMI / FD", "check both", ["Floating EMIs may rise slightly", "Deposit rates may improve", "Fixed-rate loans not affected"], S_OCT + " ; " + S_DEC + " ; VNN calculation (₹30 lakh, 20 yrs: 7.75% → 8% about ₹465 more; 8% → 8.5% about ₹942 more)", [
+   ("If you have a floating-rate loan linked to the repo rate, the two hikes, three-quarters of a point in all, can raise your instalment at the next reset.", "q:indian couple loan documents|loan,documents"),
+   ("On our example loan of thirty lakh rupees for twenty years, the October hike added roughly four hundred and sixty-five rupees a month, and the December hike about nine hundred and forty more.", "q:calculator home budget planning|calculator,budget"),
    ("Some banks may increase the loan period instead of the instalment, so check your bank statement.", "q:bank statement phone app india|bank,phone"),
    ("If you are a saver, fixed deposit rates may rise, which helps pensioners and families who depend on interest income.", "q:senior citizens indian couple|senior,couple"),
    ("Fixed-rate loans are not affected until they reset.", "q:office documents files desk|documents,files"),
-   ("Most importantly, the hike is meant to keep prices of food, fuel and daily needs from rising too fast.", "q:indian grocery store shelves|grocery,shelves"),
+   ("Most importantly, the hikes are meant to keep prices of food, fuel and daily needs from rising too fast.", "q:indian grocery store shelves|grocery,shelves"),
    ("For a family budget, stable prices often matter more than a small change in the instalment.", "q:indian family dinner home|family,dinner"),
    ("Before taking a new loan, compare the benchmark, the spread and the reset dates offered by different banks.", ("oct26", 85)),
  ]),
@@ -210,12 +224,12 @@ CH = [
  ]),
  film("Mumbai, Maharashtra", "Official video: India's digital money journey", "And a short film from the Reserve Bank on India's digital financial journey.", "digital", 0, 57, "This official video is about India's digital financial journey.", "Reserve Bank of India (X) 11 Sep 2026 ; Reserve Bank of India (X)"),
  ch("RBI", "India", "Recap: your money and the RBI", "Here is a quick recap of everything we covered.",
-    "RECAP", "key points", ["Repo rate now 5.50%", "Cuts in 2025, hike in Oct 2026", "Protect yourself from fraud"], S_OCT + " ; " + S_2025 + " ; " + S_2026, [
+    "RECAP", "key points", ["Repo rate now 6%", "Cuts in 2025, hikes Oct & Dec 2026", "Protect yourself from fraud"], S_DEC + " ; " + S_OCT + " ; " + S_2025 + " ; " + S_2026, [
    ("Let us recap the key points.", "teaser"),
    ("The repo rate is the rate at which banks borrow from the Reserve Bank, and it guides the interest on your loans and deposits.", ("oct26", 12)),
    ("It is set by a six-member Monetary Policy Committee that meets every two months, with a target of four percent inflation.", "mpr"),
    ("In twenty twenty-five, the committee cut the rate by one and a quarter points, from six and a half to five point two five percent, bringing big relief to borrowers.", "dec25"),
-   ("In October twenty twenty-six, with inflation rising because of a weak monsoon and costly energy, it raised the rate by a quarter point, to five and a half percent.", ("oct26", 50)),
+   ("In October twenty twenty-six, with inflation rising because of a weak monsoon and costly energy, it raised the rate by a quarter point, and in December by another half point, to six percent.", ("oct26", 50)),
    ("Growth has stayed strong, at close to eight percent in recent quarters.", "modi_gdp"),
    ("Check your loan reset dates, compare deposit rates, and protect your account from fraud.", "mule1"),
    ("A careful central bank helps keep both prices and jobs steady for every Indian family.", ("feb26", 50)),
@@ -234,6 +248,9 @@ CH = [
 ]
 
 if __name__ == "__main__":
-    feature(2, "rbi_your_emi", "Your EMI and the RBI: how the repo rate is decided", "VNN Special",
-            "Hello and welcome to VNN English. This is a VNN Special. In the next thirty minutes, we explain how the Reserve Bank of India decides interest rates, why it cut them and then raised them, and what it all means for your money.",
-            CH, MEDIA, youtube={'title': 'RBI Repo Rate Explained: Why Your EMI Went Down, Then Up | VNN Special', 'hook': 'YOUR EMI & THE RBI', 'hook2': 'REPO RATE 5.50%', 'first': 'What the RBI repo rate is, who decides it, why the Reserve Bank cut rates in 2025 and raised them to 5.50% in October 2026, and what it means for your home loan EMI, fixed deposits and savings.', 'tags': ['RBI', 'repo rate', 'RBI policy', 'home loan EMI', 'RBI repo rate 2026', 'Monetary Policy Committee', 'Sanjay Malhotra', 'inflation India', 'fixed deposit rates', 'RBI rate hike', 'EMI calculator'], 'hashtags': ['#RBI', '#RepoRate', '#VNNSpecial'], 'playlist': 'VNN Specials'})
+    import json
+    d = feature(2, "rbi_your_emi", "Your EMI and the RBI: how the repo rate is decided", "VNN Special",
+            "Six percent. That is the Reserve Bank's repo rate now, after its biggest single hike in four years. In this VNN Special: who really decides your EMI, why rates fell and then rose again, and what it means for your loan and your savings.",
+            CH, MEDIA, youtube={'title': 'RBI Repo Rate Hike to 6% Explained: Why Your EMI Is Going Up | VNN Special', 'hook': 'YOUR EMI GOES UP', 'hook2': 'REPO RATE 6%', 'first': 'Why the RBI raised the repo rate by 50 bps to 6% on 4 Dec 2026 after a hike in October, who decides it, and what it means for your home loan EMI, fixed deposits and savings – RBI policy explained.', 'tags': ['RBI', 'repo rate', 'RBI policy', 'home loan EMI', 'RBI repo rate 2026', 'Monetary Policy Committee', 'Sanjay Malhotra', 'inflation India', 'fixed deposit rates', 'RBI rate hike', 'EMI calculator', 'repo rate 6%', 'RBI policy December 2026'], 'hashtags': ['#RBI', '#RepoRate', '#VNNSpecial'], 'playlist': 'VNN Specials'})
+    d["feature"].update(made="2 Dec 2026", facts_as_of="4 Dec 2026")
+    json.dump(d, open(__file__.replace("src_2_rbi.py", "2_rbi_your_emi.json"), "w"), ensure_ascii=False, indent=1)
