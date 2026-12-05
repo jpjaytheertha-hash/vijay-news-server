@@ -182,6 +182,7 @@ def metadata(day, ed):
         lines += [f"• {s.get('tag', '')}: {s.get('headline', '')}" for s in stories]
         lines.append("")
     lines += ["24x7 ಲೈವ್: https://www.youtube.com/@VNNKannada/live",
+              "ವೆಬ್‌ಸೈಟ್: https://www.vnn.media/ | ಇಮೇಲ್: editor@vnn.media",
               "ಕನ್ನಡದ 100% AI ನ್ಯೂಸ್ ಚಾನೆಲ್ – AI voice and AI illustrative pictures (labelled \"AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ\"); "
               "facts checked with 2+ reliable sources.",
               "A Vijay Melpal Production.", ""]
