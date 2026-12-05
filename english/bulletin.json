@@ -9,65 +9,114 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
-   "place": "Gulf of Oman, near the Strait of Hormuz",
-   "headline": "US F-16 goes down near Hormuz, pilot rescued",
-   "headline_spoken": "A US Air Force F-16 fighter jet has gone down near the Strait of Hormuz, and its pilot has been rescued.",
-   "stat": "F-16",
-   "stat_label": "US fighter jet lost near Oman",
+   "place": "Greenbelt, Maryland, United States",
+   "headline": "John Bolton sentenced to six months in prison",
+   "headline_spoken": "Former US national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information.",
+   "stat": "6 months",
+   "stat_label": "prison term for John Bolton",
    "icon": "globe",
    "facts": [
-    "The F-16 pilot ejected near the coast of Oman",
-    "US Central Command says the pilot is in good condition",
-    "Cause of the crash is still under investigation"
+    "Pleaded guilty to unlawfully keeping defence secrets",
+    "Prosecutors had sought five years in prison",
+    "Agreed to pay 2.25 million dollars under plea deal"
    ],
-   "sources_checked": "US CENTCOM (X) post 2129056897227743381 ; Air & Space Forces Magazine (https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/) ; CBS News (https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/) ; TRT World (https://www.trtworld.com/article/1b7e31eff08e) ; X trending India: F-16 (44.9K posts)",
-   "body": "A United States Air Force F-16 fighter jet has gone down near the Strait of Hormuz, close to the coast of Oman. The pilot ejected and was rescued, helped by an American drone boat. US Central Command says the pilot is in good condition, and the exact cause is under investigation. It is not yet clear whether the jet was hit by Iranian fire or suffered a technical fault. The incident comes a day after American forces destroyed an Iranian sea drone that was trying to lay mines in the strait. A partial ceasefire has held since April, but this waterway, vital for India's oil imports, remains tense.",
+   "sources_checked": "US Justice Department National Security Division (X) post on sentencing + justice.gov press release ; CBS News (https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/) ; ABC News (https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253) ; Spokesman-Review/AP (https://www.spokesman.com/stories/2026/dec/04/john-bolton-gets-six-month-prison-sentence-for-cla/) ; X trending: Bolton (105K posts, 5 Dec 16:52 IST)",
+   "body": "Former United States national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information. A federal judge in Maryland handed down the term after Mr Bolton pleaded guilty earlier this year to unlawfully keeping defence information. Prosecutors said he sent diary-like notes containing secret material to his wife and daughter through personal email accounts, one of which was later hacked by a group linked to Iran. Prosecutors had asked for five years in prison, while his lawyers sought probation. Mr Bolton told the court he was sorry and admitted that he broke the law. He served in President Donald Trump's first term and later became one of his sharpest critics, and he will stay free until he reports to prison early next year.",
    "shots": [
     {
-     "line": "A United States Air Force F-16",
-     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
-     "credit": "U.S. Air Force (X) • File video"
+     "line": "Former United States national security adviser",
+     "image": "https://pbs.twimg.com/profile_images/710587003813957632/_JR9ALxD_400x400.jpg",
+     "credit": "John Bolton (X) • File photo"
     },
     {
-     "line": "The pilot ejected and was rescued",
-     "image": "https://video.twimg.com/amplify_video/1489668580161503244/vid/768x720/rslgsm-UqVSUZw2d.mp4?tag=14",
-     "credit": "U.S. Air Force (X) • File video"
+     "line": "A federal judge in Maryland",
+     "card": {
+      "label": "Sentenced",
+      "title": "John Bolton",
+      "sub": "Former US National Security Adviser",
+      "facts": [
+       [
+        "6",
+        "months in prison"
+       ],
+       [
+        "1",
+        "count, guilty plea"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "US Central Command says the pilot",
-     "image": "https://pbs.twimg.com/media/HYUh-lqXwAAHqj4?format=jpg&name=large",
-     "credit": "US CENTCOM (X) • File photo"
+     "line": "Prosecutors said he sent diary-like",
+     "card": {
+      "label": "The case",
+      "title": "Secret notes sent on personal email",
+      "sub": "One account later hacked by a group linked to Iran",
+      "facts": [
+       [
+        "2",
+        "family members sent notes"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "It is not yet clear whether",
-     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
-     "credit": "U.S. Air Force (X) • File video",
-     "start": 6
+     "line": "Prosecutors had asked for five",
+     "card": {
+      "label": "The sentence",
+      "title": "Prison, not probation",
+      "sub": "Prosecutors sought far more",
+      "facts": [
+       [
+        "5 years",
+        "sought by prosecutors"
+       ],
+       [
+        "6 months",
+        "given by the judge"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "The incident comes a day after",
-     "image": "https://video.twimg.com/amplify_video/2128912777322393600/vid/avc1/1920x1080/_Grai1Kp6RXL6o3f.mp4",
-     "credit": "US CENTCOM (X)"
+     "line": "Mr Bolton told the court",
+     "image": "https://pbs.twimg.com/profile_images/710587003813957632/_JR9ALxD_400x400.jpg",
+     "credit": "John Bolton (X) • File photo"
     },
     {
-     "line": "A partial ceasefire has held since",
-     "query": "oil tanker ship sea strait",
-     "need": [
-      "tanker",
-      "ship"
-     ]
+     "line": "He served in President Donald",
+     "card": {
+      "label": "What next",
+      "title": "Free until he reports to prison",
+      "sub": "Also to pay 2.25 million dollars under his plea deal",
+      "facts": [
+       [
+        "6",
+        "months"
+       ],
+       [
+        "$2.25 mn",
+        "plea deal payment"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "image_query": "fighter jet takeoff runway",
+   "no_official": "US Justice Department, National Security Division and US Attorney Maryland X posts checked: their videos are rebroadcast TV feeds with another channel's logo, so not used; Bolton's own X videos are TV interview clips. Bolton's own profile photo used as file photo; VNN cards for the rest.",
+   "image_query": "",
    "image_queries": [
-    "fighter jet takeoff runway",
-    "oil tanker ship sea strait"
+    "",
+    ""
    ],
    "place_query": ""
   },
   {
-   "section": "Breaking News",
-   "tag": "BREAKING",
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Anjar, Kutch, Gujarat",
    "headline": "PM Modi hails Welspun's new Kutch unit, 5,000 jobs",
    "headline_spoken": "Prime Minister Narendra Modi says Welspun's new home textile unit in Kutch will create more than five thousand jobs.",
@@ -150,8 +199,8 @@
    "place_query": ""
   },
   {
-   "section": "Breaking News",
-   "tag": "BREAKING",
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Tirupati, Andhra Pradesh",
    "headline": "PM Modi prays at Tirumala, joins police chiefs' meet",
    "headline_spoken": "Prime Minister Narendra Modi prays at Tirumala and joins the nation's top police chiefs in Tirupati.",
@@ -828,6 +877,65 @@
    "image_queries": [
     "vande bharat train india",
     "indian railway sleeper coach berths"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Gulf of Oman, near the Strait of Hormuz",
+   "headline": "US F-16 goes down near Hormuz, pilot rescued",
+   "headline_spoken": "A US Air Force F-16 fighter jet has gone down near the Strait of Hormuz, and its pilot has been rescued.",
+   "stat": "F-16",
+   "stat_label": "US fighter jet lost near Oman",
+   "icon": "globe",
+   "facts": [
+    "The F-16 pilot ejected near the coast of Oman",
+    "US Central Command says the pilot is in good condition",
+    "Cause of the crash is still under investigation"
+   ],
+   "sources_checked": "US CENTCOM (X) post 2129056897227743381 ; Air & Space Forces Magazine (https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/) ; CBS News (https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/) ; TRT World (https://www.trtworld.com/article/1b7e31eff08e) ; X trending India: F-16 (44.9K posts)",
+   "body": "A United States Air Force F-16 fighter jet has gone down near the Strait of Hormuz, close to the coast of Oman. The pilot ejected and was rescued, helped by an American drone boat. US Central Command says the pilot is in good condition, and the exact cause is under investigation. It is not yet clear whether the jet was hit by Iranian fire or suffered a technical fault. The incident comes a day after American forces destroyed an Iranian sea drone that was trying to lay mines in the strait. A partial ceasefire has held since April, but this waterway, vital for India's oil imports, remains tense.",
+   "shots": [
+    {
+     "line": "A United States Air Force F-16",
+     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
+     "credit": "U.S. Air Force (X) • File video"
+    },
+    {
+     "line": "The pilot ejected and was rescued",
+     "image": "https://video.twimg.com/amplify_video/1489668580161503244/vid/768x720/rslgsm-UqVSUZw2d.mp4?tag=14",
+     "credit": "U.S. Air Force (X) • File video"
+    },
+    {
+     "line": "US Central Command says the pilot",
+     "image": "https://pbs.twimg.com/media/HYUh-lqXwAAHqj4?format=jpg&name=large",
+     "credit": "US CENTCOM (X) • File photo"
+    },
+    {
+     "line": "It is not yet clear whether",
+     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
+     "credit": "U.S. Air Force (X) • File video",
+     "start": 6
+    },
+    {
+     "line": "The incident comes a day after",
+     "image": "https://video.twimg.com/amplify_video/2128912777322393600/vid/avc1/1920x1080/_Grai1Kp6RXL6o3f.mp4",
+     "credit": "US CENTCOM (X)"
+    },
+    {
+     "line": "A partial ceasefire has held since",
+     "query": "oil tanker ship sea strait",
+     "need": [
+      "tanker",
+      "ship"
+     ]
+    }
+   ],
+   "image_query": "fighter jet takeoff runway",
+   "image_queries": [
+    "fighter jet takeoff runway",
+    "oil tanker ship sea strait"
    ],
    "place_query": ""
   },
