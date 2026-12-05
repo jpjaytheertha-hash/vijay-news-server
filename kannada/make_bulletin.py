@@ -815,6 +815,7 @@ def main(cfg_path, out_mp4):
                         brolls[i] = BRoll(bp, ln, (W, H) if FULLB else None)
                     print("visual for story", i + 1, ":", ", ".join(os.path.basename(x) for x in ([bp] + more[:3] if s.get("_shots") else [bp] + (more[:2] if more and ln >= 12 else []))), flush=True)
                 except Exception as e: print("visual skipped for story", i + 1, ":", e, flush=True)
+    LBL_Y = H - 124   # picture/video credit + "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" labels: bottom-right, just above the ticker (Vijay, 5 Dec 2026 17:19; was top-right)
     SPR = {}; _SPL = {}; RB = {}
     ROLL_DIM = Image.new("RGBA", (W, H), (6, 12, 30, 105))   # darken the headline background video a little
     def sp_label(i, txt=None):   # "ವಿಡಿಯೋ ಕೃಪೆ: …" label for real footage (never the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label); txt = per-shot credit
@@ -1129,11 +1130,11 @@ def main(cfg_path, out_mp4):
                 elif _kd:   # shot plan: label each clip by its own source
                     if _kd == "official":
                         _sc = stories[data].get("_shot_credits") or []; _lb = sp_label(data, _sc[_seg] if _seg < len(_sc) else None)
-                        fr.alpha_composite(_lb, (W - 90 - _lb.width, 150))
-                    else: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 90 - (300 if _kd == "pixabay" else 250), 150))
+                        fr.alpha_composite(_lb, (W - 60 - _lb.width, LBL_Y - _lb.height))
+                    else: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 60 - (300 if _kd == "pixabay" else 250), LBL_Y - 40))
                 elif stories[data].get("special_clip") or (stories[data].get("_official") and _seg < OFFN.get(data, 1)):
-                    fr.alpha_composite(sp_label(data), (W - 90 - sp_label(data).width, 150))
-                else: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (W - 90 - (300 if BSRC.get(data) == "pixabay" else 250), 150))
+                    fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, LBL_Y - sp_label(data).height))
+                else: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (W - 60 - (300 if BSRC.get(data) == "pixabay" else 250), LBL_Y - 40))
             elif data in brolls:
                 bim = brolls[data].at(lt)
                 if bim is not None:
@@ -1157,7 +1158,7 @@ def main(cfg_path, out_mp4):
             if data not in SPR: SPR[data] = BRoll(stories[data]["special_clip"], ln, (W, H))
             fr = SPR[data].at(lt).convert("RGBA")
             fr.alpha_composite(BUG_AT(t), BUG_XY)
-            fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, 52))
+            fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, H - 218 - sp_label(data).height))   # above the headline strip
             a = ease(min(1, lt / 0.5)) * (1 if lt < ln - 0.6 else max(0, (ln - lt) / 0.6))
             if a > 0:
                 lt3 = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lt3); s_ = stories[data]

@@ -1216,7 +1216,7 @@ def main(cfg_path, out_mp4):
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
-                    fr.alpha_composite(credit_label(_ct), (W - 90 - credit_label(_ct).width, 150))
+                    fr.alpha_composite(credit_label(_ct), (W - 60 - credit_label(_ct).width, H - 124 - credit_label(_ct).height))   # bottom-right above the ticker (Vijay, 5 Dec 2026)
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
                 else: _lb = PLABEL if BSRC.get(data) == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
             elif data in brolls:
