@@ -276,7 +276,7 @@ while true; do
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
     echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 1; start_stream
   elif [ -n "$YT_CH" ] && [ -n "$PID" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt "$YT_GRACE" ] && [ $(( $(date +%s) - YT_LAST )) -ge 55 ] && { YT_LAST=$(date +%s); if yt_offline; then YT_BAD=$((YT_BAD+1)); else YT_BAD=0; fi; [ "$YT_BAD" -ge 3 ]; }; then
-    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-45}; start_stream
+    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   fi

@@ -5,20 +5,20 @@ Written 5 Dec 2026 after the English stream sat dead for ~5 h (YouTube ended the
 ## Protection layers (all free)
 1. **systemd** `vijaynews-stream@<ch>` – Restart=always, RestartSec=15: restarts if ffmpeg/script dies.
 2. **stream.sh progress watchdog** – restarts ffmpeg if progress.txt stalls.
-3. **stream.sh YouTube watchdog** (new) – every ≥55 s after 15 min of uptime it asks YouTube if the channel is LIVE. 3 consecutive "OFFLINE" -> logs `WATCHDOG`, stops, **waits 45 s** (a 1 s gap leaves YouTube stuck on "Preparing stream"), starts. Unclear answers count as fine.
+3. **stream.sh YouTube watchdog** (new) – every ≥55 s after 15 min of uptime it asks YouTube if the channel is LIVE. 3 consecutive "OFFLINE" -> logs `WATCHDOG`, stops, **waits 90 s** (a 1 s or 45 s gap can leave YouTube stuck on "Preparing stream"; 90 s worked on 5 Dec), starts. Unclear answers count as fine.
 4. **stream-monitor workflow** (new, GitHub Actions, off-server) – every 15 min checks both channels; offline twice -> opens issue "LIVE STREAM OFFLINE: <ch>" (GitHub emails Vijay), closes it when live again. If the server itself dies, this is the layer that still tells us.
 5. **Server self-update** – stream.sh pulls origin/main (fetch+reset fallback). So a bad commit to server/ reaches the live server within ~30 min.
 
 ## Rules for changing anything that touches the stream
 - Never edit `server/stream.sh`, the systemd unit or playlist logic without `bash -n` and a dry read of the diff; remember it auto-deploys to the live server.
 - One channel at a time; never touch the other channel's service/key. Kannada files are not edited from English work.
-- Restart only with a gap: `stop; sleep 45; start`. Never quick stop/start.
+- Restart only with a gap: `stop; sleep 90; start`. Never quick stop/start.
 - Do not restart in the middle of a bulletin switch unless the stream is actually down.
 - Check after any change: `systemctl is-active`, `tail ~/vn-stream/<ch>/stream.log`, and the public check below.
 
 ## Credentials (never in git, chat, logs or captions)
 - Stream keys live only on the server: `~/.vijaynews_<ch>_streamkey` (+ X/Facebook side keys). Only Vijay pastes/rotates them. Claude never reads, prints or changes them.
-- Rotating a YouTube key = stream down until the server file is updated: do it only at a quiet hour, update the file, then restart with the 45 s gap.
+- Rotating a YouTube key = stream down until the server file is updated: do it only at a quiet hour, update the file, then restart with the 90 s gap.
 - Oracle sign-in, SSH key `~/.ssh/vn_micro`, Google/YouTube/Facebook/X/Instagram logins: Vijay only. Oracle stays Always-Free, ₹0 (never Pay As You Go).
 - Keep a second owner/recovery method on the YouTube, Google and Oracle accounts (Vijay to set up; check quarterly).
 - Facebook/X side keys expire or get revoked: the tee uses `onfail=abort` only for the YouTube leg, so a dead side leg must not stop YouTube.
@@ -30,7 +30,7 @@ Written 5 Dec 2026 after the English stream sat dead for ~5 h (YouTube ended the
 
 ## If it is down
 1. Open issue says offline? Check server service + progress (above).
-2. Service active, progress moving, YouTube offline -> watchdog should handle within ~15 min. Faster: `sudo systemctl stop vijaynews-stream@<ch>; sleep 45; sudo systemctl start vijaynews-stream@<ch>`.
+2. Service active, progress moving, YouTube offline -> watchdog should handle within ~15 min. Faster: `sudo systemctl stop vijaynews-stream@<ch>; sleep 90; sudo systemctl start vijaynews-stream@<ch>`.
 3. Studio stuck on "Preparing stream" after a healthy reconnect -> repeat step 2 once; do not delete broadcasts.
 4. Service not active -> `journalctl -u vijaynews-stream@<ch> -n 50`; fix cause, then start.
 5. Server unreachable/Oracle locked -> Vijay signs in to Oracle; nothing else needed from him.
