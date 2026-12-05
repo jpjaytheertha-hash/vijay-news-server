@@ -9,6 +9,65 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Gulf of Oman, near the Strait of Hormuz",
+   "headline": "US F-16 goes down near Hormuz, pilot rescued",
+   "headline_spoken": "A US Air Force F-16 fighter jet has gone down near the Strait of Hormuz, and its pilot has been rescued.",
+   "stat": "F-16",
+   "stat_label": "US fighter jet lost near Oman",
+   "icon": "globe",
+   "facts": [
+    "The F-16 pilot ejected near the coast of Oman",
+    "US Central Command says the pilot is in good condition",
+    "Cause of the crash is still under investigation"
+   ],
+   "sources_checked": "US CENTCOM (X) post 2129056897227743381 ; Air & Space Forces Magazine (https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/) ; CBS News (https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/) ; TRT World (https://www.trtworld.com/article/1b7e31eff08e) ; X trending India: F-16 (44.9K posts)",
+   "body": "A United States Air Force F-16 fighter jet has gone down near the Strait of Hormuz, close to the coast of Oman. The pilot ejected and was rescued, helped by an American drone boat. US Central Command says the pilot is in good condition, and the exact cause is under investigation. It is not yet clear whether the jet was hit by Iranian fire or suffered a technical fault. The incident comes a day after American forces destroyed an Iranian sea drone that was trying to lay mines in the strait. A partial ceasefire has held since April, but this waterway, vital for India's oil imports, remains tense.",
+   "shots": [
+    {
+     "line": "A United States Air Force F-16",
+     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
+     "credit": "U.S. Air Force (X) • File video"
+    },
+    {
+     "line": "The pilot ejected and was rescued",
+     "image": "https://video.twimg.com/amplify_video/1489668580161503244/vid/768x720/rslgsm-UqVSUZw2d.mp4?tag=14",
+     "credit": "U.S. Air Force (X) • File video"
+    },
+    {
+     "line": "US Central Command says the pilot",
+     "image": "https://pbs.twimg.com/media/HYUh-lqXwAAHqj4?format=jpg&name=large",
+     "credit": "US CENTCOM (X) • File photo"
+    },
+    {
+     "line": "It is not yet clear whether",
+     "image": "https://video.twimg.com/amplify_video/1307456949638889472/vid/1280x720/MZQn1IfrSUu7mpPf.mp4?tag=13",
+     "credit": "U.S. Air Force (X) • File video",
+     "start": 6
+    },
+    {
+     "line": "The incident comes a day after",
+     "image": "https://video.twimg.com/amplify_video/2128912777322393600/vid/avc1/1920x1080/_Grai1Kp6RXL6o3f.mp4",
+     "credit": "US CENTCOM (X)"
+    },
+    {
+     "line": "A partial ceasefire has held since",
+     "query": "oil tanker ship sea strait",
+     "need": [
+      "tanker",
+      "ship"
+     ]
+    }
+   ],
+   "image_query": "fighter jet takeoff runway",
+   "image_queries": [
+    "fighter jet takeoff runway",
+    "oil tanker ship sea strait"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
    "place": "Tirupati, Andhra Pradesh",
    "headline": "PM Modi prays at Tirumala, joins police chiefs' meet",
    "headline_spoken": "Prime Minister Narendra Modi prays at Tirumala and joins the nation's top police chiefs in Tirupati.",
@@ -471,6 +530,69 @@
    "image_queries": [
     "jerusalem city skyline israel",
     "jerusalem city skyline israel"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Simi Valley, California, USA",
+   "headline": "Trump says US is running Venezuela and its oil",
+   "headline_spoken": "President Donald Trump says the United States is now running Venezuela, and claims its oil belongs to America.",
+   "stat": "$1.5tn",
+   "stat_label": "defence budget Trump wants",
+   "icon": "globe",
+   "facts": [
+    "Trump claims 65 billion barrels of Venezuela's oil",
+    "He seeks a 1.5 trillion dollar US defence budget",
+    "First sitting president at the Reagan defence forum"
+   ],
+   "sources_checked": "Anadolu Agency (https://aa.com.tr/en/americas/trump-says-us-running-venezuela-claims-65b-barrels-of-oil-belong-to-america/4148533) ; The Nation (https://www.nation.com.pk/05-Dec-2026/trump-says-us-running-venezuela-claims-65b-barrels-oil-belong-america) ; TRT World (https://www.trtworld.com/article/1b7e31eff08e) ; Rapid Response 47 and Reagan Institute (X) speech videos ; X trending: Reagan, Venezuela",
+   "body": "US President Donald Trump says America is now running Venezuela, and that sixty-five billion barrels of its oil belong to the United States. He spoke at the Reagan National Defense Forum in California, the first sitting president to address the gathering. Mr Trump asked Congress for a defence budget of one point five trillion dollars, the largest ever in dollar terms. He also defended his decision to strike Iran, and said America must win the race for super intelligence against China. Venezuela's former leader Nicolas Maduro was captured by US forces in January and faces drug charges in America. Mr Trump also predicted that Cuba would soon be free.",
+   "shots": [
+    {
+     "line": "US President Donald Trump says America",
+     "image": "https://video.twimg.com/amplify_video/2129017782226259968/vid/avc1/1280x720/CtGUf6NS1Hmb01NG.mp4",
+     "credit": "Rapid Response 47 (X)"
+    },
+    {
+     "line": "He spoke at the Reagan National",
+     "image": "https://video.twimg.com/amplify_video/2129014210030100480/vid/avc1/3840x2160/pLOQD760r-rrXOJG.mp4",
+     "credit": "Reagan Institute (X)"
+    },
+    {
+     "line": "Mr Trump asked Congress for a",
+     "image": "https://video.twimg.com/amplify_video/2129017782226259968/vid/avc1/1280x720/CtGUf6NS1Hmb01NG.mp4",
+     "credit": "Rapid Response 47 (X)",
+     "start": 20
+    },
+    {
+     "line": "He also defended his decision to",
+     "image": "https://video.twimg.com/amplify_video/2129017782226259968/vid/avc1/1280x720/CtGUf6NS1Hmb01NG.mp4",
+     "credit": "Rapid Response 47 (X)",
+     "start": 40
+    },
+    {
+     "line": "Venezuela's former leader Nicolas Maduro",
+     "query": "caracas venezuela city skyline",
+     "need": [
+      "caracas",
+      "venezuela"
+     ]
+    },
+    {
+     "line": "Mr Trump also predicted that Cuba",
+     "query": "havana cuba old street",
+     "need": [
+      "havana",
+      "cuba"
+     ]
+    }
+   ],
+   "image_query": "caracas venezuela city skyline",
+   "image_queries": [
+    "caracas venezuela city skyline",
+    "havana cuba old street"
    ],
    "place_query": ""
   },
