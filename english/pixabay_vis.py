@@ -195,6 +195,7 @@ def place_conflict(tags, context):
 
 CONFLICT = [("airsoft", "asg", "paintball", "gunshow", "cosplay", "reenactment"), ("food", "cuisine", "dish", "meal", "recipe", "vegetable", "cabbage", "cooking"), ("weed", "cannabis", "marijuana", "thc", "cbd", "hemp"), ("trump", "biden", "republican", "democrat", "warren"),
     ("stadium", "bleachers", "soccer", "football", "arena"), ("storm", "clouds", "cloudy", "thunderstorm"),
+    ("shuttle", "apollo", "saturn", "challenger", "columbia"), ("windmill", "turbine", "wind power", "wind farm", "wind energy"),   # 5 Dec QC: a Space Shuttle liftoff on a Falcon 9 line, wind turbines on a shadow-fleet line
     ("christmas", "halloween", "easter", "santa"), ("wedding", "bride", "groom"), ("great wall",),
     ("dog", "cat", "monkey", "macaque", "puppy", "kitten"), ("toy", "lego", "miniature"), ("covid", "coronavirus", "pandemic")]
 
