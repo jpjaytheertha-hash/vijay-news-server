@@ -96,8 +96,11 @@ refresh() {
   # (english/features/, workflow english-features.yml). Each is ~1.7 GB, so at most ONE new one is downloaded per
   # refresh (the loop must not stall for long); a feature taken off the release is taken off air.
   FT=(); FDL=0; local n_ fx_
+  local FMIN; FMIN=$(curl -fsS --http1.1 -m 15 "https://raw.githubusercontent.com/$REPO/main/server/feature_min_date.txt?t=$(date +%s)" 2>/dev/null | head -1 | tr -d '\r '); [ -n "$FMIN" ] || FMIN=0
   for n_ in $(seq 1 14); do
-    fx_=$(jq -r --arg n "feature$n_.mp4" '.assets[] | select(.name==$n) | .id' release.json 2>/dev/null)
+    # Vijay, 5 Dec 15:46 "yes" (Specials showed 03-12 in the strip): a feature older than server/feature_min_date.txt is
+    # kept OFF AIR until its re-render (newer asset) replaces it; the release itself is not touched.
+    fx_=$(jq -r --arg n "feature$n_.mp4" --arg m "$FMIN" '.assets[] | select(.name==$n and .updated_at >= $m) | .id' release.json 2>/dev/null)
     [ -z "$fx_" ] || [ "$fx_" = null ] && continue
     if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
     elif [ $FDL -eq 0 ]; then FDL=1; fx_=$(fetch "feature$n_.mp4"); [ -n "$fx_" ] && FT+=("$fx_")
