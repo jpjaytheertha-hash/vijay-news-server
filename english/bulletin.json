@@ -257,6 +257,146 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "Winter session dates notified, Congress objects",
+   "headline_spoken": "The government has formally notified Parliament's winter session from the twenty-first to the thirtieth of December, and the Congress has objected to the dates.",
+   "stat": "10",
+   "stat_label": "days, 21 to 30 December",
+   "icon": "calendar",
+   "facts": [
+    "President approves summoning both Houses",
+    "Session keeps the Christmas holiday free",
+    "Congress counts only seven working days"
+   ],
+   "sources_checked": "Ministry of Parliamentary Affairs (X) 5 Dec poster; deccanchronicle.com 'Parliament Winter Session from Dec 21 to Dec 30' (5 Dec); thestatesman.com 'Winter Session 2026: December 21-30 dates, Congress objections explained'; english.publictv.in",
+   "body": "The Ministry of Parliamentary Affairs has formally notified Parliament's winter session, from the twenty-first to the thirtieth of December. President Droupadi Murmu has approved the summoning of both Houses. Parliamentary Affairs Minister Kiren Rijiju said the dates were set keeping the Christmas holiday in mind. The Congress objected, saying the session has only about seven working days and includes Christmas Eve. Its general secretary K C Venugopal also accused the government of avoiding a debate on prices and jobs. The session follows a four-day special sitting this week that passed the delimitation and women's reservation changes.",
+   "shots": [
+    {
+     "line": "The Ministry of Parliamentary Affairs",
+     "image": "https://pbs.twimg.com/media/HYxYr9vaIAAT7F-?format=jpg&name=large",
+     "credit": "Ministry of Parliamentary Affairs (X)",
+     "textimg": true
+    },
+    {
+     "line": "President Droupadi Murmu has approved",
+     "image": "https://pbs.twimg.com/media/HYrjJkYbcAA7-LO?format=jpg&name=large",
+     "credit": "President of India (X) • File photo"
+    },
+    {
+     "line": "Parliamentary Affairs Minister Kiren Rijiju",
+     "image": "https://pbs.twimg.com/media/HYtZLZwa8AA03Hc?format=jpg&name=large",
+     "credit": "Kiren Rijiju (X) • File photo"
+    },
+    {
+     "line": "The Congress objected",
+     "card": {
+      "label": "Opposition view",
+      "title": "Congress objects to dates",
+      "sub": "Says the session is too short and includes Christmas Eve",
+      "facts": [
+       [
+        "7",
+        "working days, says Congress"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its general secretary K C Venugopal",
+     "image": "https://pbs.twimg.com/media/HYm7GSqbAAAG880?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    },
+    {
+     "line": "The session follows a four-day",
+     "image": "https://pbs.twimg.com/media/HYmzydDbQAAkZrW?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    }
+   ],
+   "visual_check": "5 Dec 22:30 editor pass: Parliamentary Affairs Ministry's own session poster (looked at: Parliament with dates, textimg); President's and Rijiju's own photos (checked 4 Dec) on the lines naming them; Sansad TV file photos of the Houses for the Congress and special-sitting lines; VNN card for the objection. No stock.",
+   "image_query": "indian parliament building new delhi",
+   "image_queries": [
+    "indian parliament building new delhi",
+    "indian parliament house exterior"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Vidisha, Madhya Pradesh",
+   "headline": "Centre to train one lakh soil health entrepreneurs",
+   "headline_spoken": "Union Agriculture Minister Shivraj Singh Chouhan has launched a drive to train one lakh soil health entrepreneurs for India's farmers.",
+   "stat": "1 lakh",
+   "stat_label": "soil health entrepreneurs planned",
+   "icon": "pin",
+   "facts": [
+    "First batch of 1,000 starts in four MP districts",
+    "One entrepreneur for about 100 to 150 farmers",
+    "41% of soil samples short of sulphur, 37% of zinc"
+   ],
+   "sources_checked": "PIB India (X) 5 Dec photos + Ministry of Agriculture (X) videos; Shivraj Singh Chouhan (X) videos; devdiscourse.com (ANI) 'launches initiative to develop one lakh soil health entrepreneurs'; ddindia.co.in 'first batch of 1,000 soil health entrepreneurs'; nationpress.com",
+   "body": "Union Agriculture Minister Shivraj Singh Chouhan has launched a plan to train one lakh soil health entrepreneurs across India. He announced it in Vidisha, Madhya Pradesh, on World Soil Day. The first one thousand will start work in Vidisha, Raisen, Sehore and Dewas districts. Each will get training and soil testing kits, test farmers' fields, prepare soil health cards and advise on the right amount of fertiliser. Mr Chouhan said tests on over two lakh samples found forty-one percent of soils short of sulphur and thirty-seven percent short of zinc. He urged farmers to test their soil regularly and stop using fertiliser blindly.",
+   "shots": [
+    {
+     "line": "Union Agriculture Minister Shivraj Singh Chouhan has launched",
+     "image": "https://video.twimg.com/amplify_video/2129163543023120385/vid/avc1/1920x1080/wlWDsSggpNnk0T78.mp4",
+     "credit": "Shivraj Singh Chouhan (X)",
+     "start": 5
+    },
+    {
+     "line": "He announced it in Vidisha",
+     "image": "https://pbs.twimg.com/media/HYyFw4iaIAAqFMs?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The first one thousand will",
+     "image": "https://video.twimg.com/amplify_video/2129163543023120385/vid/avc1/1920x1080/wlWDsSggpNnk0T78.mp4",
+     "credit": "Shivraj Singh Chouhan (X)",
+     "start": 30
+    },
+    {
+     "line": "Each will get training and",
+     "image": "https://video.twimg.com/amplify_video/2129219767626297344/vid/avc1/1920x1080/aO21ozPi359a3n4M.mp4",
+     "credit": "Ministry of Agriculture (X)",
+     "start": 55
+    },
+    {
+     "line": "Mr Chouhan said tests on",
+     "card": {
+      "label": "Soil tests",
+      "title": "What India's fields are missing",
+      "sub": "Over two lakh soil samples tested",
+      "facts": [
+       [
+        "41%",
+        "short of sulphur"
+       ],
+       [
+        "37%",
+        "short of zinc"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He urged farmers to test",
+     "image": "https://pbs.twimg.com/media/HYyFxS_bsAAPRVB?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ],
+   "visual_check": "5 Dec 22:30 editor pass: Chouhan's own launch video (frames at 5 s and 30 s: minister speaking on the World Soil Day stage, 1,00,000 banner) on the minister and launch lines; PIB launch-release and crowd photos (looked at); Agriculture Ministry video at 55 s shows a farmer spraying a paddy field for the fertiliser-advice line; VNN card for the soil figures. No stock.",
+   "image_query": "indian farmer soil testing field",
+   "image_queries": [
+    "indian farmer soil testing field",
+    "indian farmers paddy field"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "headline": "DRI seized drugs worth 2,976 crore rupees in 2025-26",
    "headline_spoken": "India's revenue intelligence agency seized drugs worth nearly three thousand crore rupees last year.",
@@ -312,93 +452,6 @@
    "image_queries": [
     "indian customs officers seized drugs",
     "indian customs officers seized drugs"
-   ],
-   "place_query": ""
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Vandalur, Chennai, Tamil Nadu",
-   "headline": "Tiger escapes rescue centre at Chennai's Vandalur zoo",
-   "headline_spoken": "A tiger with a history of attacking people has escaped from a rescue centre at the Vandalur zoo near Chennai.",
-   "stat": "10",
-   "stat_label": "drones in the search",
-   "icon": "pin",
-   "facts": [
-    "Tiger escapes Vandalur zoo's rescue centre",
-    "Brought from Gudalur in the Nilgiris district",
-    "Ten thermal drones join forest and police teams"
-   ],
-   "sources_checked": "DT Next (https://www.dtnext.in/news/chennai/dangerous-tiger-escapes-from-vandalur-zoo-near-chennai) ; The Federal (https://thefederal.com/category/states/south/tamil-nadu/man-eating-tiger-escapes-from-vandalur-zoo-in-chennai-search-operation-launched-265069) ; The Chenab Times (https://thechenabtimes.com/2026/12/05/tamil-nadu-man-eater-tiger-escapes-chennai-zoo-search-operations-underway/) ; X trending India 'Man-Eater Tiger Escapes Rescue Centre Near Chennai Zoo'",
-   "body": "A tiger with a history of attacking people has escaped from the rescue and rehabilitation centre at the Arignar Anna Zoological Park in Vandalur, near Chennai. The animal was brought from Gudalur in the Nilgiris district, where it is believed to have killed two people. Forest staff, zoo teams and police are searching for it, backed by about ten drones with thermal cameras. Residents of Vandalur, Kolapakkam, Kelambakkam and nearby areas must stay alert and avoid going out at dawn or late in the evening. Officials want people to report any sighting at once, and are checking camera footage to find out how the tiger got out. As we go on air, the search is still on.",
-   "shots": [
-    {
-     "line": "A tiger with a history of",
-     "card": {
-      "label": "Alert",
-      "title": "Tiger escapes Vandalur rescue centre",
-      "sub": "Arignar Anna Zoological Park, near Chennai"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The animal was brought from Gudalur",
-     "card": {
-      "label": "Alert",
-      "title": "Brought from Gudalur, Nilgiris",
-      "sub": "Kept at the zoo's rescue and rehabilitation centre"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Forest staff, zoo teams and police",
-     "card": {
-      "label": "Search on",
-      "title": "Forest, zoo and police teams",
-      "sub": "Thermal-camera drones scan forest and homes",
-      "facts": [
-       [
-        "10",
-        "drones"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Residents of Vandalur, Kolapakkam, Kelambakkam",
-     "card": {
-      "label": "Advisory",
-      "title": "Stay alert",
-      "sub": "Vandalur • Kolapakkam • Kelambakkam – avoid going out early morning and late evening"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Officials want people to report",
-     "card": {
-      "label": "Advisory",
-      "title": "Report any sighting at once",
-      "sub": "Officials checking camera footage on how the tiger got out"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "As we go on air, the",
-     "card": {
-      "label": "Search on",
-      "title": "Tiger still being tracked",
-      "sub": "Vandalur, near Chennai"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "Checked on X: supriyasahuias (Tamil Nadu Environment & Forests secretary), TNForestDept, aazpvandalur, TNDIPRNEWS, CMOTamilnadu, mkstalin – no post on the escape (only older tiger videos); Vandalur zoo posted no picture of this tiger. Story told with VNN information cards (no stock tiger – it would look like the escaped animal).",
-   "visual_check": "5 Dec editor pass: six VNN information cards from the story's own facts; no stock – a random tiger clip would be passed off as this animal.",
-   "image_query": "forest guards search team india",
-   "image_queries": [
-    "forest guards search team india",
-    "drone flying over forest india"
    ],
    "place_query": ""
   },
@@ -1357,6 +1410,111 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
+   "place": "Gurugram, Haryana",
+   "headline": "SpiceJet halts all scheduled flights until 10 December",
+   "headline_spoken": "SpiceJet has stopped all its scheduled passenger flights until the tenth of December as its cash crunch deepens.",
+   "stat": "6 days",
+   "stat_label": "no scheduled SpiceJet flights",
+   "icon": "calendar",
+   "facts": [
+    "Scheduled flights paused from 5 to 10 December",
+    "Airline plans to restart on 11 December",
+    "Charter flights to continue during the pause"
+   ],
+   "sources_checked": "aviationa2z.com 'SpiceJet suspends scheduled flights amid cash crunch' (5 Dec); bwtravel.com 'SpiceJet suspends flight operations till December 10'; nationpress.com 'SpiceJet suspends scheduled flights Dec 5-10, to resume Dec 11'; SpiceJet (X) checked",
+   "body": "Crisis-hit SpiceJet has stopped all its scheduled passenger flights until the tenth of December. The airline says it asked the government for permission to pause, so that it can regroup and prepare a more reliable schedule. It plans to restart on the eleventh of December with a smaller timetable, while charter flights continue. SpiceJet blames the West Asia crisis, which it says has more than doubled its jet fuel costs. Most of its planes are grounded, and the aviation regulator had already cut its schedule to twenty flights a day. The airline says it is talking to investors and is here to stay.",
+   "shots": [
+    {
+     "line": "Crisis-hit SpiceJet has stopped",
+     "card": {
+      "label": "Airline crisis",
+      "title": "SpiceJet pauses scheduled flights",
+      "sub": "No scheduled passenger flights until 10 December",
+      "facts": [
+       [
+        "5-10",
+        "December"
+       ],
+       [
+        "11",
+        "Dec, planned restart"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The airline says it asked",
+     "image": "https://pbs.twimg.com/media/HVZTrCwb0AAhMAA?format=jpg&name=large",
+     "credit": "SpiceJet (X) • File photo"
+    },
+    {
+     "line": "It plans to restart on",
+     "card": {
+      "label": "What passengers should know",
+      "title": "Restart planned on 11 December",
+      "sub": "Smaller timetable; charter flights continue",
+      "facts": [
+       [
+        "11",
+        "Dec restart"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "SpiceJet blames the West Asia",
+     "card": {
+      "label": "Why",
+      "title": "Jet fuel costs more than doubled",
+      "sub": "Airline blames the West Asia crisis",
+      "facts": [
+       [
+        "2x+",
+        "fuel cost, says SpiceJet"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Most of its planes are",
+     "card": {
+      "label": "Regulator",
+      "title": "Schedule cut to 20 flights a day",
+      "sub": "Most of the fleet grounded",
+      "facts": [
+       [
+        "66",
+        "daily flights approved earlier"
+       ],
+       [
+        "20",
+        "after the cut"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The airline says it is",
+     "image": "https://pbs.twimg.com/media/HVZTrCwb0AAhMAA?format=jpg&name=large",
+     "credit": "SpiceJet (X) • File photo"
+    }
+   ],
+   "no_official": "SpiceJet (X) checked 3-5 Dec: only customer replies, no photo or video of the pause; DGCA and Civil Aviation Ministry (X) posted nothing on it. SpiceJet's own aircraft photo (Oct 2026, wing over clouds, looked at) used as file photo; VNN cards for the facts.",
+   "visual_check": "5 Dec 22:30 editor pass: SpiceJet's own wing photo (SpiceJet livery visible) on the airline lines; four VNN cards with figures from the body. No stock.",
+   "image_query": "indian airport aircraft parked apron",
+   "image_queries": [
+    "indian airport aircraft parked apron",
+    "passengers indian airport terminal"
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
    "place": "Washington, United States",
    "headline": "US economy sheds 6,000 jobs, Wall Street slides",
    "headline_spoken": "The American economy unexpectedly lost six thousand jobs in November, and Wall Street slid.",
@@ -2143,80 +2301,6 @@
    "image_queries": [
     "bitcoin cryptocurrency coin price chart",
     "trader screen falling price chart"
-   ],
-   "place_query": ""
-  },
-  {
-   "section": "Science News",
-   "tag": "SCIENCE",
-   "place": "Cape Canaveral, USA",
-   "headline": "Canada's Chorus radar satellites reach orbit on Falcon 9",
-   "headline_spoken": "Canada's Chorus radar satellites, which can watch ships through cloud and darkness, have been launched into orbit from Florida.",
-   "stat": "5",
-   "stat_label": "satellites on one rocket",
-   "icon": "globe",
-   "facts": [
-    "Radar sees Earth through cloud and darkness",
-    "Wide-view satellite spots ships 15 metres long",
-    "Commercial operations are due to begin in 2027"
-   ],
-   "sources_checked": "Spaceflight Now (https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/) ; Space.com (https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video) ; Space Coast Daily (https://spacecoastdaily.com/2026/12/spacex-set-for-mda-space-mda-chorus-mission-rocket-launch-from-cape-canaveral-on-friday-december-4/)",
-   "body": "A SpaceX Falcon Nine rocket has carried Canada's new Chorus radar satellites into orbit from Cape Canaveral in Florida. Radar satellites bounce microwave signals off the ground, so they can see through clouds and at night. One Chorus satellite scans wide areas up to seven hundred kilometres across and can spot ships about fifteen metres long. A second satellite then zooms in to see details smaller than one metre. Operator MDA Space says both satellites have made first contact. The rocket's booster flew for the fifteenth time and landed back near the launch pad.",
-   "shots": [
-    {
-     "line": "A SpaceX Falcon Nine rocket has",
-     "query": "falcon rocket launch night florida",
-     "need": [
-      "rocket",
-      "launch"
-     ]
-    },
-    {
-     "line": "Radar satellites bounce microwave signals off",
-     "query": "satellite orbit earth space",
-     "need": [
-      "satellite",
-      "earth"
-     ]
-    },
-    {
-     "line": "One Chorus satellite scans wide areas",
-     "query": "falcon rocket launch night florida",
-     "need": [
-      "rocket",
-      "launch"
-     ]
-    },
-    {
-     "line": "A second satellite then zooms in",
-     "query": "satellite orbit earth space",
-     "need": [
-      "satellite",
-      "earth"
-     ]
-    },
-    {
-     "line": "Operator MDA Space says both satellites",
-     "query": "falcon rocket launch night florida",
-     "need": [
-      "rocket",
-      "launch"
-     ]
-    },
-    {
-     "line": "The rocket's booster flew for the",
-     "query": "satellite orbit earth space",
-     "need": [
-      "satellite",
-      "earth"
-     ]
-    }
-   ],
-   "no_official": "Searched for SpaceX and MDA Space posts with Chorus launch photos – no direct official image file found; launch pictures in VNN's official files are of other missions",
-   "image_query": "falcon rocket launch night florida",
-   "image_queries": [
-    "falcon rocket launch night florida",
-    "satellite orbit earth space"
    ],
    "place_query": ""
   },
