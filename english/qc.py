@@ -224,6 +224,61 @@ if not FEATURE and stories:
     if _share < 0.4: Wn(f"only {_new_today}/{len(stories)} stories are new today ({_share:.0%}) – add fresh news")
     else: OK(f"freshness: {_new_today}/{len(stories)} stories new today, none older than 2 days" if not _old else f"freshness: {_new_today}/{len(stories)} new today")
 
+
+# ---------- 4. VISUAL RELEVANCE (Vijay, 5 Dec 2026 11:24: "today's live news some bulletin points like UPSC exams, a political
+# leader's death news has irrelevant images and video. Please have a proper QC in place. It is a reputation question.")
+# The old gate only asked "does every line have a shot?". It never asked "does this picture BELONG to the line?". Today's
+# edition passed with Ganga/Prayagraj scenery on a civil-services exam story, Kolkata street traffic on an obituary and a
+# Ladakh monastery on a Tirupati line. These checks are code, not goodwill (rulebook 2g).
+import datetime as _dt
+try:
+    import pixabay_vis as _pv
+    _PLACES = set(_pv.PLACES_WORLD) | set(_pv.INDIAN_PLACES)
+except Exception:
+    _pv = None; _PLACES = set()
+SCENERY = {"city", "skyline", "street", "streets", "traffic", "river", "bridge", "temple", "hills", "hill", "mountains", "mountain", "beach",
+           "sea", "ocean", "aerial", "view", "landscape", "sunset", "sunrise", "night", "road", "market", "crowd", "building", "buildings",
+           "tower", "harbour", "port", "palace", "fort", "sangam", "old", "town", "village", "lake", "valley", "monument", "landmark", "station", "airport"}
+SENSITIVE = re.compile(r"\b(dies|died|death|dead|dying|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*|killed|kills|murder\w*|"
+                       r"stabbed|shot dead|rape\w*|suicide|lynch\w*|stampede|massacre|drown\w*|burnt alive|body found)\b", re.I)
+def _qwords(q): return [w for w in re.findall(r"[a-z]+", (q or "").lower()) if len(w) > 2]
+def place_only(q, place):
+    pw = set(re.findall(r"[a-z]+", (place or "").lower())) | _PLACES
+    return bool(_qwords(q)) and all(w in pw or w in SCENERY for w in _qwords(q))
+vis_bad = 0
+for i, s in enumerate(stories, 1):
+    shots = [sh for sh in s.get("shots", []) if sh]
+    stock = [sh for sh in shots if sh.get("query") and not sh.get("image") and not sh.get("card")]
+    if not stock: continue
+    sens = SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2]))
+    po = [sh for sh in stock if place_only(sh["query"], s.get("place", ""))]
+    if sens:
+        F(f"story {i}: SENSITIVE story ('{sens.group(0)}') with {len(stock)} stock shot(s) – a death/crime/disaster story never shows stock scenery or look-alike clips. "
+          f"Use the person's/event's own official photo or video, else a VNN information card (shot {{\"card\": {{...}}, \"credit\": \"VNN Graphics\"}}): " + "; ".join(sh.get("line", "")[:28] for sh in stock)); vis_bad += 1
+    elif len(po) == len(shots) and len(shots) >= 1:
+        F(f"story {i}: EVERY shot is place scenery ('{po[0]['query']}') – the picture does not show what the story is about. Use official visuals, a topic stock scene (what is happening, not where) or a VNN information card"); vis_bad += 1
+    elif len(po) >= 2:
+        Wn(f"story {i}: {len(po)} place-scenery stock shots ('{po[0]['query']}') – one establishing shot at most; show what the line is about (person, action, document) or a VNN card")
+    qd = {sh["query"] for sh in stock}
+    if len(stock) >= 4 and len(qd) <= 2:
+        Wn(f"story {i}: {len(stock)} stock shots alternate between only {len(qd)} searches – repetitive; plan a different scene for each line")
+    if not s.get("visual_check"):
+        # WARN for the first days so the running edition tasks can adapt; FAIL from 8 Dec 2026 (rulebook 2g)
+        (F if _dt.date.today().isoformat() >= "2026-12-08" else Wn)(f"story {i}: no visual_check – one line per stock shot: what it shows and why it fits the line")
+# the chosen stock CLIP must show the place the search names (the render log prints each clip's tags)
+if log and _pv:
+    wrong = []; story_places = set()
+    for s in stories: story_places |= set(re.findall(r"[a-z]+", (s.get("place", "") or "").lower()))
+    for m in re.finditer(r"pixabay (?:video|photo) for '([^']+)': \S+ \[tags: ([^\]]*)\]", log):
+        q, tg = m.group(1).lower(), m.group(2).lower()
+        for p_ in sorted((_PLACES | story_places) - {"india", "indian", "pradesh", "state", "city"}):
+            if len(p_) > 3 and re.search(r"(?<![a-z])" + re.escape(p_) + r"(?![a-z])", q):
+                ok_ = [p_] + _pv.PLACE_ALIAS.get(p_, "").split()
+                if not any(re.search(r"(?<![a-z])" + re.escape(a_) + r"(?![a-z])", tg) for a_ in ok_ if a_): wrong.append(f"'{q}' -> clip tagged [{tg[:60]}]")
+                break
+    if wrong: F("stock clip does not show the searched place: " + " | ".join(wrong[:5]))
+if not vis_bad: OK("visual relevance: no stock on sensitive stories, no all-scenery story")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]

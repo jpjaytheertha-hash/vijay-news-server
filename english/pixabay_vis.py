@@ -211,6 +211,13 @@ def context_score(q, tags, context="", need=None, place=""):
     for grp in CONFLICT:
         if any(_has(c, t) for c in grp) and not any(c in ctx_all for c in grp): return -1
     if place_conflict(t, ctx_all): return -1
+    # 5 Dec 2026 (QC upgrade): a search that NAMES a place ("tirupati temple hills") only accepts a clip whose tags carry
+    # that place – "temple" + "hills" alone gave a Ladakh monastery for Tirupati
+    import re as _re2
+    for p_ in PLACES_WORLD + _words(place):
+        if p_ in ("india", "indian") or not _re2.search(r"(?<![a-z])" + _re2.escape(p_) + r"(?![a-z])", (q or "").lower()): continue
+        ok_ = [p_] + PLACE_ALIAS.get(p_, "").split()
+        if not any(_re2.search(r"(?<![a-z])" + _re2.escape(a_) + r"(?![a-z])", t) for a_ in ok_ if a_): return -1
     qw = list(dict.fromkeys(w for w in _words(q) if w not in GENERIC_CTX))   # generic words never count as a match
     hit_q = [w for w in qw if _has(w, t)]
     if qw and len(hit_q) < min(2, len(qw)): return -1

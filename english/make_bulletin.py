@@ -780,6 +780,15 @@ def main(cfg_path, out_mp4):
                                                + (["-t", f"{du_:.2f}"] if du_ else []) + (["-vf", f"setpts={sl_:g}*PTS"] if sl_ != 1 else []) + [
                                                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
                             if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
+                    elif sh.get("card"):
+                        # 5 Dec 2026 (QC upgrade): no real picture for this line -> our own information card (cards.py),
+                        # credited "VNN Graphics" – never place scenery or a stock clip that only shares a word
+                        try:
+                            import cards as _cards
+                            dest = os.path.join(cdir, "broll", "card_" + _h.md5(json.dumps(sh["card"], sort_keys=True).encode()).hexdigest()[:12] + ".png")
+                            if not os.path.exists(dest): _cards.make_card(sh["card"], dest)
+                            p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "VNN Graphics"
+                        except Exception as e: print("card skipped:", e, flush=True)
                     elif sh.get("query"):
                         # geography: a line that names a foreign place may show that place even inside an Indian story
                         s["place_query_active"] = any(f_ in sh["query"].lower() for f_ in _px.FOREIGN_TAGS)
@@ -787,7 +796,7 @@ def main(cfg_path, out_mp4):
                         except Exception as e: print("shot skipped:", e, flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
-                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append((("Video: " if ".mp4" in (sh.get("image") or "").split("?")[0] else "Photo: ") + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
+                        sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append((sh["credit"] if sh["credit"].startswith("VNN") else ("Video: " if ".mp4" in (sh.get("image") or "").split("?")[0] else "Photo: ") + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
                         if kind_ == "official" and not s.get("credit"): s["credit"] = "Photo: " + sh["credit"]
                 s.pop("place_query_active", None)
                 if sp_:

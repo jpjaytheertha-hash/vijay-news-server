@@ -89,19 +89,13 @@
     },
     {
      "line": "Andhra Pradesh Chief Minister N Chandrababu",
-     "query": "tirupati temple hills andhra pradesh",
-     "need": [
-      "temple",
-      "hills"
-     ]
+     "image": "https://pbs.twimg.com/media/HYsp3SzaAAAO4Y0?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
     },
     {
      "line": "Priests gave him Vedic blessings, and",
-     "query": "tirupati temple hills andhra pradesh",
-     "need": [
-      "temple",
-      "hills"
-     ]
+     "image": "https://pbs.twimg.com/media/HYspgVHbIAAgv4d?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
     },
     {
      "line": "Mr Modi later shared a then-and-now",
@@ -124,7 +118,8 @@
     "tirupati temple hills andhra pradesh",
     "tirupati temple hills andhra pradesh"
    ],
-   "place_query": ""
+   "place_query": "",
+   "visual_check": "5 Dec editor pass: the two 'tirupati temple hills' stock shots (a Ladakh monastery came up) replaced with the PM's own official photos – the three leaders (Naidu, Pawan Kalyan with Modi) and the PM at the shrine."
   },
   {
    "section": "National News",
@@ -206,51 +201,77 @@
    "shots": [
     {
      "line": "The Allahabad High Court has refused",
-     "query": "prayagraj ganga river sangam",
-     "need": [
-      "prayagraj",
-      "river"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "High Court refuses to stop the exam",
+      "sub": "Allahabad High Court • Uttar Pradesh Provincial Civil Service preliminary exam"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The exam will be held on",
-     "query": "prayagraj city uttar pradesh",
-     "need": [
-      "prayagraj",
-      "india"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "Exam on Sunday, 6 December",
+      "sub": "Two shifts across all 75 districts",
+      "facts": [
+       [
+        "2",
+        "shifts"
+       ],
+       [
+        "75",
+        "districts"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Nearly eight lakh seventy-nine thousand candidates",
-     "query": "prayagraj ganga river sangam",
-     "need": [
-      "prayagraj",
-      "river"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "Nearly 8.79 lakh candidates",
+      "sub": "Expected at the exam centres",
+      "facts": [
+       [
+        "8.79 lakh",
+        "candidates"
+       ],
+       [
+        "1,978",
+        "centres"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Justice Manish Kumar Nigam said there",
-     "query": "prayagraj city uttar pradesh",
-     "need": [
-      "prayagraj",
-      "india"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "No reason to halt the exam",
+      "sub": "Justice Manish Kumar Nigam, Allahabad High Court"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "But the state Public Service Commission",
-     "query": "prayagraj ganga river sangam",
-     "need": [
-      "prayagraj",
-      "river"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "Results wait for the court",
+      "sub": "The Commission cannot declare results until pending appeals over reservation rules are decided"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Aspirants had protested for four days",
-     "query": "prayagraj city uttar pradesh",
-     "need": [
-      "prayagraj",
-      "india"
-     ]
+     "card": {
+      "label": "UP PCS prelims",
+      "title": "Aspirants protested for four days",
+      "sub": "Prayagraj • they sought a postponement"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "no_official": "Searched for Uttar Pradesh Public Service Commission and Allahabad High Court posts for photos of the exam or hearing – none published; earlier VNN official files have no UPPSC picture",
@@ -259,7 +280,8 @@
     "prayagraj ganga river sangam",
     "prayagraj city uttar pradesh"
    ],
-   "place_query": "Prayagraj sangam"
+   "place_query": "Prayagraj sangam",
+   "visual_check": "5 Dec editor pass: Prayagraj Ganga/city stock removed (scenery, not the exam); six VNN information cards carry exactly what each line says (court, date/shifts, candidates/centres, judge, results, protest). No official exam/hearing picture was published."
   },
   {
    "section": "National News",
@@ -280,51 +302,79 @@
    "shots": [
     {
      "line": "Former West Bengal minister Madan Mitra",
-     "query": "kolkata howrah bridge river",
-     "need": [
-      "kolkata",
-      "bridge"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Madan Mitra",
+      "sub": "Former West Bengal minister • died in Kolkata at 72",
+      "facts": [
+       [
+        "72",
+        "years"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Doctors said he suffered a massive",
-     "query": "kolkata city street traffic",
-     "need": [
-      "kolkata",
-      "street"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Madan Mitra",
+      "sub": "Massive heart attack on Friday morning, a day after his birthday"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "He was the Member of the",
-     "query": "kolkata howrah bridge river",
-     "need": [
-      "kolkata",
-      "bridge"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Madan Mitra",
+      "sub": "Member of the Legislative Assembly from Kamarhati",
+      "facts": [
+       [
+        "Kamarhati",
+        "Assembly seat"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Mitra once held the sports and",
-     "query": "kolkata city street traffic",
-     "need": [
-      "kolkata",
-      "street"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Minister in Mamata Banerjee's cabinet",
+      "sub": "Sports and transport portfolios",
+      "facts": [
+       [
+        "Sports",
+        "portfolio"
+       ],
+       [
+        "Transport",
+        "portfolio"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Chief Minister Suvendu Adhikari and leaders",
-     "query": "kolkata howrah bridge river",
-     "need": [
-      "kolkata",
-      "bridge"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Last respects at the Assembly",
+      "sub": "Chief Minister Suvendu Adhikari and leaders from across parties"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Many recalled him as a colourful",
-     "query": "kolkata city street traffic",
-     "need": [
-      "kolkata",
-      "street"
-     ]
+     "card": {
+      "label": "Obituary",
+      "title": "Remembered across party lines",
+      "sub": "A colourful figure who kept friendships beyond his own party"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "no_official": "Searched for West Bengal government and Chief Minister's office posts and the West Bengal Legislative Assembly website for a photo of Madan Mitra – none found; no official file photo of him in VNN's official files",
@@ -333,7 +383,8 @@
     "kolkata howrah bridge river",
     "kolkata city street traffic"
    ],
-   "place_query": "Kolkata howrah bridge"
+   "place_query": "Kolkata howrah bridge",
+   "visual_check": "5 Dec editor pass: Kolkata bridge/street stock removed – a death story never shows look-alike scenery; six VNN information cards (name, cause, seat, portfolios, tributes). No official photo of him was found."
   },
   {
    "section": "National News",
