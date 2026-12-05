@@ -292,6 +292,10 @@ try:
         _ist = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=5, minutes=30))).date()
         _ok = {_ist.strftime("%d-%m-%Y"), (_ist + _dt.timedelta(days=1)).strftime("%d-%m-%Y")}
         if not _m or _m.group(0) not in _ok: F("date strip: '%s' is not today's or tomorrow's IST date" % _ss)
+        else:
+            _wd = _dt.datetime.strptime(_m.group(0), "%d-%m-%Y").strftime("%A").upper()
+            if _wd not in _ss.upper(): F("date strip: '%s' has no/wrong day name (should be %s)" % (_ss, _wd))
+    if "vnn.media" not in _ss.lower(): F("date strip: website vnn.media missing from '%s'" % _ss)
 except FileNotFoundError:
     Wn("date strip: strip_stamp.txt missing – the date on the strip was not checked")
 

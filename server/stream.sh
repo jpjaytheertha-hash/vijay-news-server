@@ -221,7 +221,7 @@ start_stream() {
     # Needs a server that can re-encode 1080p25 (Oracle Always Free Ampere A1) – enabled by that file.
     local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
     local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
-    VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  INDIA & WORLD NEWS 24x7':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
+    VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
     TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
       -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
       -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &

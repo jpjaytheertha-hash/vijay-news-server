@@ -726,9 +726,13 @@ def main(cfg_path, out_mp4):
     if os.environ.get("VN_STAMP", "1") == "1":
         import datetime as _d2
         now_ = _d2.datetime.now(_d2.timezone(_d2.timedelta(hours=5, minutes=30)))
-        stamp_ = (os.environ.get("VN_STAMP_DATE") or now_.strftime("%d-%m-%Y")) + "  |  INDIA & WORLD NEWS 24x7"   # midnight edition passes tomorrow's date
-        if os.environ.get("VN_FEATURE") == "1":   # Vijay, 5 Dec 15:43 "date still 3 December": a Special replays for days, so it carries NO date
-            stamp_ = "VNN SPECIAL  |  INDIA & WORLD NEWS 24x7"
+        _ds = os.environ.get("VN_STAMP_DATE") or now_.strftime("%d-%m-%Y")   # midnight edition passes tomorrow's date
+        try: _day = _d2.datetime.strptime(_ds, "%d-%m-%Y").strftime("%A").upper()
+        except Exception: _day = now_.strftime("%A").upper()
+        # Vijay, 5 Dec 18:01: date, DAY and website on the strip (the live clock on the Oracle A1 server adds the ticking time)
+        stamp_ = _ds + "  |  " + _day + "  |  " + brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/")
+        if os.environ.get("VN_FEATURE") == "1":   # Vijay, 5 Dec 15:43 "date still 3 December": a Special replays for days, so it carries NO date or day
+            stamp_ = "VNN SPECIAL  |  " + brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/")
         try: open("strip_stamp.txt", "w").write(stamp_)   # read by qc.py section 5 (date QC)
         except Exception: pass
         lw = text_w("LIVE", 22) + 30; sw_ = text_w(stamp_, 22) + 28
