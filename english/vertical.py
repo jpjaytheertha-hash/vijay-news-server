@@ -1,5 +1,11 @@
 """VNN English – vertical (9:16) layout for Shorts, Reels and every vertical post. (copy of project doc claude/vertical.py)
 
+v4 (5 Dec 2026, Vijay: "the horizontal video is cropped as vertical so it is still horizontal only but made to look like
+vertical – make this change across tasks and platforms"): the news picture is now a TALL PORTRAIT window (1080x1180, taller
+than wide) instead of the old landscape 1080x810 strip. Every scene is cropped around its subject (faces / detail) to a
+portrait slice of the 16:9 frame (tightest 787 px wide of 1920, widest MAXCW=900 px) and fills the window – no more wide
+picture floating over blur. Caption + credit sit ON the bottom of the picture; the bottom 270 px stay clear for app buttons.
+`fit` (promos/graphics whose text spans the whole frame) keeps the old 1080x810 layout – cropping would cut their text.
 v3 (2 Dec 2026, Vijay: "the vertical cropping on reels is making some images go out of screen, check that and make
 necessary changes going forward"): ADAPTIVE crop per scene. The picture window no longer always cuts a fixed 4:3
 slice (~60 % of the bulletin frame). For every scene the important part is measured (faces, or – without faces – the
@@ -22,8 +28,12 @@ sys.path.insert(0, HERE)
 import brand
 
 W, H = 1080, 1920
-WIN_Y, WIN_W, WIN_H = 480, 1080, 810
-CRED_Y, CAP_Y, CAP_H = 1298, 1345, 110
+WIN_Y, WIN_W, WIN_H = 470, 1080, 1180          # v4 story layout: tall portrait picture window (y 470–1650)
+CRED_Y, CAP_Y, CAP_H = 1446, 1500, 110         # credit + caption sit on the bottom of the picture
+FOOT_Y = 1712
+LAYOUTS = {"story": (470, 1180, 1446, 1500, 1712),   # WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y
+           "fit":   (480, 810, 1298, 1345, 1494)}    # promos / graphics: whole 16:9 frame, nothing cut
+MAXCW = int(os.environ.get("VNN_MAXCW", "900"))   # widest crop of the 1920 px frame (keeps the picture portrait)
 NAVY, NAVY2, RED, GOLD, WHITE, GREY = (16, 36, 82), (10, 22, 52), (225, 29, 46), (245, 183, 10), (255, 255, 255), (200, 208, 224)
 SRC_Y0, SRC_H = 0, 860                       # picture area of the 1920x1080 bulletin frame (caption band + ticker below)
 SRC_W = int(SRC_H * WIN_W / WIN_H)           # 1147 = tightest crop (fills the 4:3 window)
@@ -35,7 +45,7 @@ SAFE = 120
 KEEP = (W - 2 * SAFE) / W
 # the bulletin's own tags on top of the picture (source px): VNN logo, section/place chip, picture credit.
 # v3: when a crop brings them into view they are painted out (ffmpeg delogo) – ONLY if no face is near them.
-TAG_BOXES = [(44, 36, 332, 92), (74, 208, 452, 72), (1290, 136, 584, 68)]                    # 0.78 – share of the window width that every phone shows
+TAG_BOXES = [(44, 36, 332, 92), (86, 218, 760, 50), (1290, 136, 584, 68)]   # v4: chip box widened – long place names ("Gulf of Oman, near the Strait of Hormuz") ran past 452 px                    # 0.78 – share of the window width that every phone shows
 DELOGO = os.environ.get("VNN_DELOGO", "null")
 HEADLINE_SECS = 4.3
 SECTION = {"BREAKING": "BREAKING", "NATIONAL": "INDIA", "INTERNATIONAL": "WORLD", "BUSINESS": "BUSINESS",
@@ -113,8 +123,8 @@ def template(headline, chip, place, out_png):
     d.rectangle((0, WIN_Y + WIN_H + 2, W, WIN_Y + WIN_H + 6), fill=RED)
     fl = F("inter-latin-600-normal.ttf", 26)
     lt = "LIVE 24x7  •  youtube.com/@VNNenglish"; lw = d.textlength(lt, font=fl); lx = int((W - lw - 28) // 2)
-    d.ellipse((lx, 1486, lx + 16, 1502), fill=RED)
-    d.text((lx + 28, 1494), lt, font=fl, fill=GREY, anchor="lm")
+    d.ellipse((lx, FOOT_Y - 8, lx + 16, FOOT_Y + 8), fill=RED)
+    d.text((lx + 28, FOOT_Y), lt, font=fl, fill=GREY, anchor="lm")
     hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
     im.putalpha(hole)
     im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
@@ -252,7 +262,7 @@ def subject_span(imgs):
     fill is always kept WHOLE. The bulletin's overlays (logo/chip top-left, credit top-right) are ignored."""
     import cv2
     if not isinstance(imgs, (list, tuple)): imgs = [imgs]
-    allf, dls, drs = [], [], []
+    allf, dls, drs, esum = [], [], [], np.zeros(1920)
     for img in imgs:
         g = cv2.cvtColor(img[SRC_Y0:SRC_Y0 + SRC_H], cv2.COLOR_BGR2GRAY)
         allf += detect_faces(g)
@@ -260,6 +270,7 @@ def subject_span(imgs):
         e = np.convolve(e, np.ones(41) / 41, "same")
         on = np.where(e > 0.18 * np.percentile(e, 95))[0] if e.max() > 0 else np.array([], int)
         if len(on): dls.append(int(on[0])); drs.append(int(on[-1]))
+        if len(e) == 1920: esum += e
     _LAST_FACES[:] = allf
     faces = [f for f in allf if not (f[0] < LEFT_CLEAR and f[1] < 280)]           # never the logo area
     dl, dr = (min(dls), max(drs)) if dls else (0, 1920)
@@ -270,6 +281,11 @@ def subject_span(imgs):
             return min(l, dl), max(r, dr), "photo+faces"
         return l, r, "faces"             # full-frame video: follow the faces
     if not dls: return 0, 1920, "flat"
+    if dr - dl > MAXCW * KEEP - 40 and esum.sum() > 0:
+        # v4: the detail is spread over the whole frame but the portrait crop is narrower than it – follow the
+        # picture's centre of detail (the person / object that carries the shot) instead of the middle of the frame
+        cs = np.cumsum(esum); cx = int(np.searchsorted(cs, cs[-1] / 2))
+        return max(dl, cx - 250), min(dr, cx + 250), "detail"
     return dl, dr, "detail"
 
 
@@ -278,8 +294,12 @@ def plan(img):
     img = one frame or a list of frames of the scene."""
     l, r, kind = subject_span(img)
     need = (r - l) / KEEP + 40
-    cw = int(min(1920, max(SRC_W, need)))
+    cw = int(min(MAXCW, max(SRC_W, need)))
     cx = (l + r) / 2
+    if need > MAXCW:      # v4: subject wider than the portrait cap -> centre on the faces (else the middle of the subject)
+        fl = [f for f in _LAST_FACES if not (f[0] < LEFT_CLEAR and f[1] < 280)]
+        if fl:
+            cx = (min(x - 0.5 * w for (x, y, w, h) in fl) + max(x + 1.5 * w for (x, y, w, h) in fl)) / 2
     x = int(round(min(max(cx - cw / 2, 0), 1920 - cw)))
     if cw == SRC_W and kind.endswith("faces") and x < LEFT_CLEAR and l >= LEFT_CLEAR + 20 and r <= LEFT_CLEAR + SRC_W - 20:
         x = LEFT_CLEAR                                                             # keep the bulletin's tags out
@@ -383,6 +403,9 @@ def main():
     ap.add_argument("--title", default=""); ap.add_argument("--chip", default="PROMO"); ap.add_argument("--place", default="")
     ap.add_argument("--bulletin", default=os.path.join(HERE, "bulletin.json"))
     a = ap.parse_args()
+    global WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y, SRC_W
+    WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y = LAYOUTS["fit" if a.mode == "fit" else "story"]
+    SRC_W = int(SRC_H * WIN_W / WIN_H)
     t0 = a.start; t1 = a.end or duration(a.src)
     if a.mode == "probe":
         cuts, plans = scene_plans(a.src, t0, t1)
@@ -395,6 +418,10 @@ def main():
     if a.mode == "story":
         s = json.load(open(a.bulletin))["stories"][a.index]
         chip = SECTION.get(str(s.get("tag", "")).upper(), str(s.get("tag", "")).upper())
+        # v4: the bulletin's own chip (section + place) is exactly 46 px tall at y 222–268; its width follows the text –
+        # box it tightly so the delogo never smears the picture (a pilot's helmet sits right under it)
+        cw_ = 40 + 14 * len(str(s.get("tag", ""))) + (13 * len(str(s.get("place", ""))) + 30 if s.get("place") else 0)
+        TAG_BOXES[1] = (86, 218, min(1500, cw_ + 14), 50)
         template(s["headline"], chip, s.get("place", ""), tmpl)
         words = [(x[0] - t0, x[1] - t0, x[2]) for x in json.load(open(a.words))] if a.words else None
         lines = caption_lines(s.get("body", ""), words, 0, t1 - t0)
