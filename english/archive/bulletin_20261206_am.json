@@ -175,8 +175,12 @@
     },
     {
      "line": "In New Delhi, national leaders pay",
-     "image": "https://pbs.twimg.com/media/HYs1LekaYAAkFKo?format=jpg&name=large",
-     "credit": "Lok Sabha Secretariat (X) • File photo"
+     "credit": "VNN Graphics",
+     "card": {
+      "label": "PRERNA STHAL",
+      "title": "Floral tributes",
+      "sub": "Parliament House complex, New Delhi"
+     }
     },
     {
      "line": "Dr Ambedkar remains an enduring symbol",
@@ -197,7 +201,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "no_official": "Today's observance at Chaitya Bhoomi and Prerna Sthal begins after this edition was made, so no official photos of it exist yet; the only library pictures (Lok Sabha Secretariat) show an unrelated press note, so VNN cards are used"
   },
   {
    "section": "National News",
@@ -297,8 +302,12 @@
     },
     {
      "line": "Ally Congress in Bihar has already",
-     "image": "https://pbs.twimg.com/media/HYs1LekaYAAkFKo?format=jpg&name=large",
-     "credit": "Lok Sabha Secretariat (X) • File photo"
+     "credit": "VNN Graphics",
+     "card": {
+      "label": "BIHAR",
+      "title": "Congress reviews alliance",
+      "sub": "RJD split over delimitation vote"
+     }
     }
    ]
   },
@@ -630,8 +639,12 @@
     },
     {
      "line": "The India Meteorological Department expects the",
-     "image": "https://video.twimg.com/amplify_video/2126592138532294656/vid/avc1/720x1280/3Z2oyExntVGP_ilF.mp4",
-     "credit": "India Meteorological Department (X) • File video"
+     "credit": "VNN Graphics",
+     "card": {
+      "label": "IMD FORECAST",
+      "title": "Cold, foggy morning",
+      "sub": "North India: mist and shallow fog"
+     }
     },
     {
      "line": "Light rain is possible over western",
@@ -681,7 +694,8 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "'Mist and shallow fog are likel' -> stock 'delhi fog morning traffic india gate' (needs Delhi, fog): the scene the line describes, no named person; re-checked on the QC sheet ; 'In the south, rain is set' -> stock 'chennai rain street tamil nadu' (needs Chennai, rain): the scene the line describes, no named person; re-checked on the QC sheet"
+   "visual_check": "'Mist and shallow fog are likel' -> stock 'delhi fog morning traffic india gate' (needs Delhi, fog): the scene the line describes, no named person; re-checked on the QC sheet ; 'In the south, rain is set' -> stock 'chennai rain street tamil nadu' (needs Chennai, rain): the scene the line describes, no named person; re-checked on the QC sheet",
+   "no_official": "IMD (X) file video in our library shows an older 28 November warning card, so it was removed; today's IMD forecast is shown as VNN cards"
   },
   {
    "section": "National News",
@@ -1209,87 +1223,6 @@
    ]
   },
   {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "icon": "globe",
-   "place": "Washington DC, United States",
-   "headline": "Trump names UN envoy Mike Waltz as press secretary",
-   "headline_spoken": "President Donald Trump has named his United Nations ambassador Mike Waltz as the new White House press secretary.",
-   "stat": "3rd",
-   "stat_label": "press secretary in second term",
-   "facts": [
-    "Mike Waltz is now US ambassador to the UN",
-    "He is expected to start in the new year",
-    "A new UN envoy will be named at a later stage"
-   ],
-   "sources_checked": "Al Jazeera (https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary) ; CBS News (https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/) ; UPI and The Hill headlines",
-   "body": "President Donald Trump has named his ambassador to the United Nations, Mike Waltz, as the new White House press secretary. Mr Waltz is expected to take up the job in the new year. He will be the third person in the role during Mr Trump's second term. The post has been empty since Karoline Leavitt resigned, and her successor left soon after taking over. Mr Trump says Mr Waltz is highly respected and has done a fantastic job in every role. A new envoy to the United Nations will be named later.",
-   "image_query": "white house washington",
-   "image_queries": [
-    "white house washington",
-    "white house briefing room"
-   ],
-   "place_query": "White House",
-   "shots": [
-    {
-     "line": "President Donald Trump has named his",
-     "card": {
-      "label": "White House",
-      "title": "New press secretary",
-      "sub": "Mike Waltz, US ambassador to the UN"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Mr Waltz is expected to take",
-     "card": {
-      "label": "Start",
-      "title": "Takes over in the new year",
-      "sub": "White House briefing room"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He will be the third person",
-     "card": {
-      "label": "Trump's 2nd term",
-      "title": "Third press secretary",
-      "sub": "Post vacant after two exits",
-      "facts": [
-       [
-        "3rd",
-        "press secretary"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The post has been empty since",
-     "card": {
-      "label": "Vacancy",
-      "title": "Post left empty",
-      "sub": "After Karoline Leavitt resigned"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Mr Trump says Mr Waltz is",
-     "card": {
-      "label": "Donald Trump",
-      "title": "'Highly respected'",
-      "sub": "Trump praises Mike Waltz"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A new envoy to the United",
-     "image": "https://pbs.twimg.com/media/HYoDcnOWAAAKY5g?format=jpg&name=large",
-     "credit": "United Nations (X) • File photo"
-    }
-   ]
-  },
-  {
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
@@ -1745,8 +1678,12 @@
     },
     {
      "line": "Baroda, led by Krunal Pandya, are",
-     "image": "https://pbs.twimg.com/media/HYsreGhbYAA_vye?format=jpg&name=large",
-     "credit": "BCCI (X) • File photo"
+     "credit": "VNN Graphics",
+     "card": {
+      "label": "FINAL",
+      "title": "Baroda vs Andhra",
+      "sub": "Syed Mushtaq Ali Trophy, Nagpur"
+     }
     },
     {
      "line": "Andhra, captained by Ricky Bhui, are",
