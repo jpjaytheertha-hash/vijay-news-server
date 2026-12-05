@@ -279,6 +279,22 @@ if log and _pv:
     if wrong: F("stock clip does not show the searched place: " + " | ".join(wrong[:5]))
 if not vis_bad: OK("visual relevance: no stock on sensitive stories, no all-scenery story")
 
+# ---------- 5. DATE STRIP (Vijay, 5 Dec 2026 15:43: "date still shows 3 December" – Specials replayed with their render date)
+# The strip date is burned into the video, so: a bulletin must carry today's (IST) date or tomorrow's (midnight edition);
+# a Special replays for days and must carry NO date at all.
+try:
+    _ss = open("strip_stamp.txt").read().strip()
+    _is_feat = os.path.basename(mp4).startswith("feature")
+    _m = re.search(r"\d{2}-\d{2}-\d{4}", _ss)
+    if _is_feat:
+        if _m: F("date strip: a VNN Special must carry no date, but the strip says '%s'" % _ss)
+    else:
+        _ist = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=5, minutes=30))).date()
+        _ok = {_ist.strftime("%d-%m-%Y"), (_ist + _dt.timedelta(days=1)).strftime("%d-%m-%Y")}
+        if not _m or _m.group(0) not in _ok: F("date strip: '%s' is not today's or tomorrow's IST date" % _ss)
+except FileNotFoundError:
+    Wn("date strip: strip_stamp.txt missing – the date on the strip was not checked")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]
