@@ -221,3 +221,5 @@ Every render is checked before it is published. A **FAIL holds the render** (it 
 ## 5. Safety
 - No passwords, stream keys, API keys or payments by Claude – Vijay types them. Oracle Cloud stays ₹0 (never Pay As You Go).
 - Keep the same live URL: never leave the feed down; the server restarts the stream by itself (`server/stream.sh`). Share youtube.com/@VijayNewsEnglish/live.
+
+- **Live-stream watchdog (Vijay, 5 Dec 2026 10:23 "live stream is affected … permanent solution"):** `server/stream.sh` (runs on the Oracle micro for both channels) now asks YouTube's public /live page once a minute whether the channel is live; offline 3 checks in a row, 15 minutes after the last (re)start → it reconnects ffmpeg itself and logs "WATCHDOG" in ~/vn-stream/<ch>/stream.log. Unclear answers count as "fine" (never restarts a healthy stream). Also fixed the script's self-update (`git pull --ff-only` failed with "Cannot fast-forward to multiple branches", so changes to stream.sh never reached the server). Env VN_YT_GRACE (default 900 s).

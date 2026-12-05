@@ -54,6 +54,21 @@ set_out() {
 set_out
 FB_MAX=27600
 PROG="$DIR/progress.txt"; PID=""; CUR=""
+# Vijay, 5 Dec 2026 10:23 "live stream is affected, check and put a permanent solution": ffmpeg can keep running (progress file
+# moving, service "active") while YouTube has ENDED the broadcast – the stall check above cannot see that, so the stream stayed
+# off air for hours (4 Dec ~10:32, 5 Dec morning). WATCHDOG: once a minute ask YouTube's public /live page whether the channel is
+# live. Offline 3 checks in a row (after a 15-minute grace for YouTube to start a new broadcast) → reconnect. Anything unclear
+# (page error, no data) counts as "fine", so the watchdog never restarts a healthy stream. Backs off: at most one reconnect
+# per grace period, and a log line each time (grep "WATCHDOG" ~/vn-stream/<ch>/stream.log).
+case "$CH" in english) YT_CH=UCxjASXuE7XMOMKaCPmML0Cw ;; kannada) YT_CH=UCU6Jmy4g_BcI4o7QvPehLdg ;; esac
+YT_BAD=0; YT_LAST=0; YT_GRACE=${VN_YT_GRACE:-900}
+yt_offline() {   # returns 0 only when YouTube clearly says the channel's /live is offline
+  local h; h=$(curl -fsSL -m 25 -A "Mozilla/5.0" -H "Accept-Language: en" -b "CONSENT=YES+1; SOCS=CAI" "https://www.youtube.com/channel/$YT_CH/live" 2>/dev/null | head -c 3000000) || return 1
+  [ -n "$h" ] || return 1
+  case "$h" in *'"isLiveNow":true'*|*'"isLive":true'*) return 1 ;; esac
+  case "$h" in *LIVE_STREAM_OFFLINE*|*'"isLiveNow":false'*) return 0 ;; esac
+  return 1
+}
 
 # fetch(): download a release asset if its id changed → file <name>_<id>.mp4 ; prints the local file name
 fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
@@ -235,7 +250,7 @@ while true; do
   # Self-update (Vijay, 29 Nov: no Oracle sign-in needed for changes): every ~30 min pull the repo; if this
   # script changed, exit – systemd restarts it within 3 s and it goes live again at once with the local files.
   if [ "${U:-0}" -ge 10 ]; then U=0
-    if git -C "$HOME/vijay-news-server" pull -q --ff-only 2>/dev/null && ! cmp -s "$0" "$SELF_COPY"; then
+    if { git -C "$HOME/vijay-news-server" pull -q --ff-only origin main 2>/dev/null || { git -C "$HOME/vijay-news-server" fetch -q origin main 2>/dev/null && git -C "$HOME/vijay-news-server" reset -q --hard origin/main 2>/dev/null; }; } && ! cmp -s "$0" "$SELF_COPY"; then
       echo "$(date '+%F %H:%M') stream.sh updated – reloading"; stop_stream; exit 0; fi
   fi
   T=$((T-1))
@@ -257,6 +272,8 @@ while true; do
     echo "$(date '+%F %H:%M') backup: periodic reconnect so YouTube can return to the primary"; stop_stream; sleep 1; start_stream
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
     echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 1; start_stream
+  elif [ -n "$YT_CH" ] && [ -n "$PID" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt "$YT_GRACE" ] && [ $(( $(date +%s) - YT_LAST )) -ge 55 ] && { YT_LAST=$(date +%s); if yt_offline; then YT_BAD=$((YT_BAD+1)); else YT_BAD=0; fi; [ "$YT_BAD" -ge 3 ]; }; then
+    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep 3; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   fi
