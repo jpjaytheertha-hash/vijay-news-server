@@ -727,6 +727,8 @@ def main(cfg_path, out_mp4):
         import datetime as _d2
         now_ = _d2.datetime.now(_d2.timezone(_d2.timedelta(hours=5, minutes=30)))
         stamp_ = (os.environ.get("VN_STAMP_DATE") or now_.strftime("%d-%m-%Y")) + "  |  INDIA & WORLD NEWS 24x7"   # midnight edition passes tomorrow's date
+        if os.environ.get("VN_FEATURE") == "1":   # Vijay, 5 Dec 15:43 "date still 3 December": a Special replays for days, so it carries NO date
+            stamp_ = "VNN SPECIAL  |  INDIA & WORLD NEWS 24x7"
         lw = text_w("LIVE", 22) + 30; sw_ = text_w(stamp_, 22) + 28
         cd.rectangle((24, H - 40, 24 + lw, H - 10), fill=(225, 29, 46)); draw_text(cd, 24 + lw // 2, H - 17, "LIVE", 22, anchor="m")
         cd.rectangle((24 + lw, H - 40, 24 + lw + sw_, H - 10), fill=(11, 26, 58)); draw_text(cd, 24 + lw + 14, H - 17, stamp_, 22, bold=True)
