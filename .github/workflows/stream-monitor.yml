@@ -1,0 +1,39 @@
+# Independent live-stream monitor (runs outside the Oracle server, free).
+# Every 15 min: is each YouTube channel really LIVE to the public?
+# If definitely offline twice (2 min apart) -> open/refresh a GitHub issue (GitHub emails the owner).
+# When live again -> the issue is closed automatically. It never touches keys or the server.
+name: stream-monitor
+on:
+  schedule: [{cron: "7,22,37,52 * * * *"}]
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check both channels
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          probe() { # prints live | offline | unknown
+            local h; h=$(curl -fsSL -m 25 -A "Mozilla/5.0" -H "Accept-Language: en" -b "CONSENT=YES+1; SOCS=CAI" "https://www.youtube.com/channel/$1/live" 2>/dev/null | head -c 3000000) || { echo unknown; return; }
+            case "$h" in *'"isLiveNow":true'*|*'"isLive":true'*) echo live; return;; esac
+            case "$h" in *LIVE_STREAM_OFFLINE*|*'"isLiveNow":false'*) echo offline; return;; esac
+            echo unknown
+          }
+          for pair in english:UCxjASXuE7XMOMKaCPmML0Cw kannada:UCU6Jmy4g_BcI4o7QvPehLdg; do
+            ch=${pair%%:*}; id=${pair##*:}; title="LIVE STREAM OFFLINE: $ch"
+            s=$(probe "$id"); echo "$ch: $s"
+            if [ "$s" = offline ]; then sleep 120; s=$(probe "$id"); echo "$ch (recheck): $s"; fi
+            num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title -q ".[] | select(.title==\"$title\") | .number" | head -1)
+            if [ "$s" = offline ]; then
+              body="$(date -u '+%F %H:%M UTC'): YouTube shows the $ch channel OFFLINE (checked twice). The server watchdog normally reconnects on its own within ~15 min; if this stays open, follow english/STREAM_RUNBOOK.md."
+              if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+            elif [ "$s" = live ] && [ -n "$num" ]; then
+              gh issue close "$num" --comment "Back LIVE at $(date -u '+%F %H:%M UTC')."
+            fi
+          done
