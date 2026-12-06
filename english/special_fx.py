@@ -383,9 +383,9 @@ def prog_card(lt, ln, kicker_txt, headline, sub=""):
     """Chapter card between acts: cinematic title with a gold wipe in and out."""
     im = background(lt + 40); d = ImageDraw.Draw(im)
     a = ease((lt - 0.15) / 0.45)
-    text(d, (W // 2, 400), kicker_txt.upper(), F("800", 42), RED, "mm", a)
     f = F("bebas", 140); lines = wrap(d, headline.upper(), f, 1600)[:3]
     y0 = 540 - (len(lines) - 1) * 66
+    text(d, (W // 2, y0 - 125), kicker_txt.upper(), F("800", 42), RED, "mm", a)   # above the first title line (2-line titles overlapped, 6 Dec)
     for j, l in enumerate(lines):
         aa = ease((lt - 0.3 - j * 0.12) / 0.55)
         text(d, (W // 2, y0 + j * 132 + int(36 * (1 - aa))), l, f, WHITE, "mm", aa)
