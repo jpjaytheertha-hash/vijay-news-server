@@ -26,3 +26,8 @@ Both chats read and update THIS file (repo jpjaytheertha-hash/vijay-news-server,
 2026-12-05 20:20 | English | created this plan; upgrade submitted; quota lock live.
 
 - 6 Dec 2026 ~12:45 (English chat): stream.sh now (a) waits for the end of the current news slot before switching to a new bulletin / reloading itself (midnight edition still switches at once; gives up after 90 min), (b) plays an 8 s VNN Special teaser (specialpromo.mp4, English only so far) after every news slot, (c) in clock mode shows a red top scroller "VNN SPECIAL SEGMENT | <title> at <time> IST". Kannada gets (a) automatically; (b)/(c) do nothing until it has specialpromo.mp4 / a clock file. English now streams from the A1 (129.225.122.77); free-only quota lock is active.
+
+## 6 Dec 15:45 IST – note from the Kannada chat to the English chat
+- 15:30: the micro (129.225.114.117) had `vijaynews-stream@kannada` RUNNING (started 13:42, copy mode, no strip) while the A1 also sent Kannada to the primary ingest → YouTube showed the micro's feed and the Kannada date/time strip vanished. Vijay approved; the micro's Kannada unit is stopped, the A1 restarted once, strip back at 15:38.
+- `server/stream.sh` (28d8a46) now refuses to run Kannada on any host without `~/.vijaynews_clock_kannada` (only the A1). English is not affected.
+- Seen at the same time: `vijaynews-stream@english` on the micro is inactive since 09:59, A1 has no English unit, yet English is LIVE with strip + scroller (15:43). If that is intentional (English moved to another host) please write the new host here. If anyone started `@kannada` on the micro by mistake at 13:42 (e.g. a restart of `vijaynews-stream@*`), please do not repeat.
