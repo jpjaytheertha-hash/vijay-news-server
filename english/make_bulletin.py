@@ -715,15 +715,37 @@ def main(cfg_path, out_mp4):
 
     chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
     chrome.alpha_composite(BUG, (60, 50))   # VNN corner bug (same corner and footprint as the old logo)
+    # Vijay, 6 Dec 2026: "these specials should be played as a separate programme, not with the regular bulletin" +
+    # "visuals … world class … text, banners … should become USPs" – a VNN Special has its OWN programme look:
+    # no HEADLINES ticker, no LIVE news strip, a gold SPECIAL tag on the bug and a slim cinematic programme band
+    # with the Special's title. (VN_SPECIAL_LOOK=0 → the old bulletin look.)
+    SPEC = os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1"
+    SPEC_TITLE = (cfg.get("feature") or {}).get("title", "")
+    if SPEC:
+        import special_fx as _sfx
+        chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
+        chrome.alpha_composite(BUG, (60, 50))
+        _sw = int(_sfx.F("800", 26).getlength("SPECIAL")) + 34; _bx = 60 + BUG.width + 12
+        cd.rectangle((_bx, 50 + BUG.height // 2 - 22, _bx + _sw, 50 + BUG.height // 2 + 22), fill=GOLD)
+        cd.text((_bx + _sw // 2, 50 + BUG.height // 2 + 1), "SPECIAL", font=_sfx.F("800", 26), fill=(10, 16, 36), anchor="mm")
+        _g = np.zeros((H, W), np.uint8); _g[H - 150:, :] = (np.linspace(0, 1, 150) ** 1.6 * 200).astype(np.uint8)[:, None]
+        chrome.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(_g, "L")]))
+        _pw = int(_sfx.F("800", 24).getlength("VNN SPECIAL")) + 36
+        cd.rectangle((60, H - 62, 60 + _pw, H - 24), fill=RED); cd.text((60 + _pw // 2, H - 43), "VNN SPECIAL", font=_sfx.F("800", 24), fill=WHITE, anchor="mm")
+        cd.rectangle((60 + _pw, H - 62, 60 + _pw + 4, H - 24), fill=GOLD)
+        cd.text((60 + _pw + 24, H - 43), SPEC_TITLE.upper()[:90], font=_sfx.F("600", 24), fill=(235, 238, 246), anchor="lm")
+        cd.text((W - 60, H - 43), "Fully AI-produced • AI voice • official visuals credited", font=_sfx.F("600", 22), fill=(205, 212, 230), anchor="rm")   # rule 4g: AI label always visible
+        open("strip_stamp.txt", "w").write("VNN SPECIAL  |  " + brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/"))
     # Kannada rulebook 2d: never bake a fixed date into the top-right corner (it stays clear); the "UPDATED" stamp shows the time
-    cd.rectangle((0, H - 110, W, H - 46), fill=WHITE); cd.rectangle((0, H - 46, W, H), fill=NAVY)
-    cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "HEADLINES", 34, anchor="m")
-    cd.rectangle((0, H - 112, W, H - 108), fill=GOLD)
-    draw_text(cd, W - 60, H - 14, ("Fully AI-produced news channel • AI presenter & voice" if HAS_A else "Fully AI-produced news channel • AI voice • Illustrative graphics"), 22, fill=GREY, bold=False, anchor="r")
+    if not SPEC:
+        cd.rectangle((0, H - 110, W, H - 46), fill=WHITE); cd.rectangle((0, H - 46, W, H), fill=NAVY)
+        cd.rectangle((0, H - 110, 290, H - 46), fill=RED); draw_text(cd, 145, H - 64, "HEADLINES", 34, anchor="m")
+        cd.rectangle((0, H - 112, W, H - 108), fill=GOLD)
+    if not SPEC: draw_text(cd, W - 60, H - 14, ("Fully AI-produced news channel • AI presenter & voice" if HAS_A else "Fully AI-produced news channel • AI voice • Illustrative graphics"), 22, fill=GREY, bold=False, anchor="r")
     # Vijay, 28 Nov 18:49: "change it to LIVE as we did in kannada channel" – red LIVE | date | channel line, like the
     # Kannada strip. The cloud stream copies the video without re-drawing it, so a clock time would freeze at the
     # render time; the strip shows the date (IST) instead of a frozen time.
-    if os.environ.get("VN_STAMP", "1") == "1":
+    if os.environ.get("VN_STAMP", "1") == "1" and not SPEC:
         import datetime as _d2
         now_ = _d2.datetime.now(_d2.timezone(_d2.timedelta(hours=5, minutes=30)))
         _ds = os.environ.get("VN_STAMP_DATE") or now_.strftime("%d-%m-%Y")   # midnight edition passes tomorrow's date
@@ -743,7 +765,7 @@ def main(cfg_path, out_mp4):
         off = int((t * 18) % 600); fr = bg.crop((off, 0, off + W, H)).convert("RGBA")
         if with_chrome:
             fr.alpha_composite(chrome)
-            if ticker:
+            if ticker and not SPEC:
                 o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
         return fr
 
@@ -788,6 +810,14 @@ def main(cfg_path, out_mp4):
                                                + (["-t", f"{du_:.2f}"] if du_ else []) + (["-vf", f"setpts={sl_:g}*PTS"] if sl_ != 1 else []) + [
                                                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
                             if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
+                    elif sh.get("fx"):
+                        # Vijay, 6 Dec 2026 ("graphics … world class"): animated VNN data graphic (special_fx.py) for this line
+                        try:
+                            import special_fx as _sfx2
+                            dest = os.path.join(cdir, "broll", "fx_" + _h.md5(json.dumps(sh["fx"], sort_keys=True).encode()).hexdigest()[:12] + ".mp4")
+                            if not os.path.exists(dest): _sfx2.render(sh["fx"], dest)
+                            p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "VNN Graphics"
+                        except Exception as e: print("fx skipped:", e, flush=True)
                     elif sh.get("card"):
                         # 5 Dec 2026 (QC upgrade): no real picture for this line -> our own information card (cards.py),
                         # credited "VNN Graphics" – never place scenery or a stock clip that only shares a word
@@ -863,9 +893,9 @@ def main(cfg_path, out_mp4):
     def _lab_pos(im): return (W - 34 - im.width, H - 110 - 6 - im.height)
     if not HAS_A: pass
     else: BSRC = {}
-    if brolls:
+    if brolls and not SPEC:
         cd.rectangle((W - 1000, H - 40, W, H), fill=NAVY)
-        draw_text(cd, W - 60, H - 14, "Fully AI-produced news channel • AI voice • Representative visuals", 22, fill=GREY, bold=False, anchor="r")
+        if not SPEC: draw_text(cd, W - 60, H - 14, "Fully AI-produced news channel • AI voice • Representative visuals", 22, fill=GREY, bold=False, anchor="r")
 
     # full-screen video stories: darken left side / top / bottom so the text stays readable
     GRAD = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -894,7 +924,7 @@ def main(cfg_path, out_mp4):
             hl = wrap(s["headline"], 60, 1020)
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 340 + j * 82, ln, 60)
             ys = 340 + (len(hl[:2]) - 1) * 82 + 150
-            p.alpha_composite(icon(s["icon"], 96), (x, ys - 96))
+            p.alpha_composite(icon(s.get("icon", "pin"), 96), (x, ys - 96))
             sw = font("beb", 130).getlength(s["stat"])
             d.text((x + 120, ys), s["stat"], font=font("beb", 130), fill=GOLD, anchor="ls")
             for j, ln in enumerate(wrap(s["stat_label"], 34, 1000 - sw - 150)[:2]): draw_text(d, x + 150 + sw, ys - 50 + j * 44, ln, 34)
@@ -920,7 +950,7 @@ def main(cfg_path, out_mp4):
             d.text((405, 720), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
             for j, ln in enumerate(wrap(s["stat_label"], 34, 580)[:2]): draw_text(d, 405, 776 + j * 44, ln, 34, anchor="m")
         else:
-          p.alpha_composite(icon(s["icon"], 150), (330, 250))
+          p.alpha_composite(icon(s.get("icon", "pin"), 150), (330, 250))
           sz = 260 if len(s["stat"]) <= 3 else (200 if len(s["stat"]) <= 5 else 150)
           d.text((405, 590), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
           for j, ln in enumerate(wrap(s["stat_label"], 40, 560)): draw_text(d, 405, 660 + j * 54, ln, 40, anchor="m")
@@ -1004,6 +1034,19 @@ def main(cfg_path, out_mp4):
         # chip – the panel uses this very image at the same spot (90, 222).
         return tag_chip_img(s)
     HEAD_HOLD = float(os.environ.get("VN_HEAD_HOLD", "3.8"))
+    def _sk(s_):   # Special: (kicker, title) of a chapter – "Act two. The fear in the South." -> ("Act two", "The fear in the South")
+        hs_ = (s_.get("headline_spoken") or "").strip()
+        m_ = re.match(r"^(Act [a-z]+)\.\s*(.+?)\.?$", hs_, re.I)
+        if m_: return m_.group(1), s_["headline"] if s_.get("headline") else m_.group(2)
+        if s_.get("film"): return ("In their own words" if s_.get("speaker") else "Official film"), re.sub(r"^Official film:\s*", "", s_["headline"])
+        return (s_.get("tag") or "VNN Special").title(), s_["headline"]
+    _ALC = {}
+    def _act_lab(s_):
+        k_ = id(s_)
+        if k_ not in _ALC:
+            kk, hh = _sk(s_); _ALC[k_] = _sfx.act_label(kk, hh if len(hh) < 60 else hh[:57] + "…")
+        return _ALC[k_]
+    _sfx_tagw = (int(_sfx.F("800", 26).getlength("SPECIAL")) + 34) if SPEC else 0
 
     strap = Image.new("RGBA", (760, 84), (0, 0, 0, 0)); sd_ = ImageDraw.Draw(strap)
     an = cfg.get("anchor_name", "AI Anchor"); aw = int(text_w(an, 34)) + 50
@@ -1078,7 +1121,10 @@ def main(cfg_path, out_mp4):
         while seg_i < len(tl) - 1 and t >= tl[seg_i][1] + tl[seg_i][2]: seg_i += 1
         kind, st, ln, data = tl[seg_i]; lt = t - st
 
-        if kind == "open":
+        if kind == "open" and SPEC:
+            fr = _sfx.prog_open(lt, SPEC_TITLE, HIT2, OPEN_LEN)
+
+        elif kind == "open":
             fr = base(t, with_chrome=False); d = ImageDraw.Draw(fr)
             # streaks
             for k in range(14):
@@ -1114,6 +1160,10 @@ def main(cfg_path, out_mp4):
                 fr.alpha_composite(txt)
             if lt > OPEN_LEN - .4: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (lt - OPEN_LEN + .4) / 0.4))))
 
+        elif kind == "list" and SPEC:
+            fr = _sfx.prog_list(lt, [x["headline"] for x in stories if not x.get("film")][:int(os.environ.get("VN_ROLL_MAX", "3")) or 3], SPEC_TITLE)
+            fr.alpha_composite(chrome)
+
         elif kind == "list":
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.5)
@@ -1142,11 +1192,25 @@ def main(cfg_path, out_mp4):
             # Vijay, 27 Nov: "when showing bulletin headlines also we can show their relevant videos in the background"
             rv = roll_video(data, lt) if FULLB and os.environ.get("VN_ROLL_VIDEO", "1") == "1" else None
             if rv is not None:
-                fr = rv.convert("RGBA"); fr.alpha_composite(ROLL_DIM); fr.alpha_composite(chrome)
-                o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
+                fr = rv.convert("RGBA"); fr.alpha_composite(ROLL_DIM)
+                if not SPEC:
+                    fr.alpha_composite(chrome); o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             a = back(lt / 0.3)
+            if SPEC:   # "Coming up": a cinematic lower third over the chapter's own picture
+                if rv is None: fr = _sfx.background(t)
+                fr.alpha_composite(chrome)
+                _a = _sfx.ease(lt / 0.4); _sd = ImageDraw.Draw(p)
+                fr.alpha_composite(Image.new("RGBA", (W, H), (3, 7, 20, 120)))
+                _sd.rectangle((0, 560, int(1500 * _a), 860), fill=(4, 9, 26, 238)); _sd.rectangle((0, 560, int(1500 * _a), 566), fill=GOLD)
+                _sfx.kicker(_sd, f"Coming up  {data + 1:02d}", lt, 120, 600)
+                for j, l in enumerate(_sfx.wrap(_sd, _sk(s)[1].upper(), _sfx.F("bebas", 104), 1300)[:2]):
+                    _sfx.text(_sd, (120 + int(60 * (1 - _a)), 720 + j * 100), l, _sfx.F("bebas", 104), WHITE, "lm", _a)
+                fr.alpha_composite(p)
+                k = max([math.exp(-(t - h) * 9) for h in HITS if 0 <= t - h < 0.5] + [0])
+                if k > 0.02: fr = punch(fr, k, fi)
+                ff.stdin.write(fr.convert("RGB").tobytes()); continue
             draw_text(d, 120, 250, "HEADLINES", 52, fill=GOLD)
             x0 = int(-W + (W + 0) * min(1, a))
             d.rectangle((x0, 430, x0 + W, 690), fill=RED)
@@ -1157,6 +1221,9 @@ def main(cfg_path, out_mp4):
             for j, l in enumerate(hl[:2]): draw_text(d, x0 + 300, 545 + j * 84 - (40 if len(hl) > 1 else 0), l, 66)
             draw_text(d, x0 + 300, 760, s["tag"] + " • " + s["place"], 34, fill=GREY)
             fr.alpha_composite(p)
+
+        elif kind == "sting" and SPEC:
+            _k, _h = _sk(stories[data]); fr = _sfx.prog_card(lt, ln, _k, _h, stories[data].get("place", ""))
 
         elif kind == "sting":
             fr = base(t); s = stories[data]
@@ -1194,11 +1261,24 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(GRAD_FADE[int(round(_gl * 10))])
                 else: fr.alpha_composite(GRAD)
                 fr.alpha_composite(chrome)
-                o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
+                if not SPEC: o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
-            if CAPS:
+            if CAPS and SPEC:
+                _al = _act_lab(s); fr.alpha_composite(_al, (60 + BUG.width + 14 + _sfx_tagw, 50 + BUG.height // 2 - 23))
+                for c0, c1, g in ([] if s.get("_film_ok") else caption_plan(s, ln)):
+                    if c0 <= lt < c1:
+                        ca = min(1, (lt - c0) / 0.18, (c1 - lt) / 0.12)
+                        cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, H - 96 - cl.height))
+                        break
+                _spk = s.get("speaker")
+                if s.get("_film_ok") and _spk:
+                    for _t0 in (0.8, max(9.0, ln - 9.0)):   # at the start, and again near the end of a long clip
+                        if _t0 <= lt < _t0 + 7.0:
+                            _sa = min((lt - _t0) / 0.45, (_t0 + 7.0 - lt) / 0.45)
+                            fr.alpha_composite(_sfx.speaker_strap(_spk.get("name", ""), _spk.get("role", ""), min(1, _sa)), (60, H - 240)); break
+            elif CAPS:
                 if lt < HEAD_HOLD + 0.5:   # headline panel at the start, fading out
                     al = min(1, lt / 0.2) * (1 - max(0, lt - HEAD_HOLD) / 0.5)
                     q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
@@ -1214,7 +1294,7 @@ def main(cfg_path, out_mp4):
                 q = p.copy(); al = min(1, lt / 0.2); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                 fr.alpha_composite(q, (int((1 - a) * 260), 0))
             else: fr.alpha_composite(p)
-            nf = len(s["facts"]); gap = max(1.2, (ln - 2.0) / nf)
+            nf = max(1, len(s["facts"])); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
             shown = 0 if CAPS else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
@@ -1222,7 +1302,7 @@ def main(cfg_path, out_mp4):
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
-                    fr.alpha_composite(credit_label(_ct), (W - 60 - credit_label(_ct).width, H - 124 - credit_label(_ct).height))   # bottom-right above the ticker (Vijay, 5 Dec 2026)
+                    fr.alpha_composite(credit_label(_ct), (W - 60 - credit_label(_ct).width, 50 if SPEC else H - 124 - credit_label(_ct).height))   # bottom-right above the ticker (Vijay, 5 Dec 2026)
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
                 else: _lb = PLABEL if BSRC.get(data) == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
             elif data in brolls:
@@ -1259,7 +1339,7 @@ def main(cfg_path, out_mp4):
             sc = 1.35 - 0.35 * back(h0 / 0.35)
             big = Image.new("RGBA", (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(big)
             big.alpha_composite(WM_BIG, (W // 2 - WM_BIG.width // 2, 300))
-            if h0 > 0.35: draw_text(bd, W // 2, 740, "LIVE 24x7", 96, fill=GOLD, anchor="m")
+            if h0 > 0.35: draw_text(bd, W // 2, 740, "VNN SPECIAL" if SPEC else "LIVE 24x7", 96, fill=GOLD, anchor="m")
             if h0 > 0.7:
                 bd.rectangle((W // 2 - 520, 790, W // 2 + 520, 796), fill=RED)
             if sc != 1:
@@ -1279,12 +1359,13 @@ def main(cfg_path, out_mp4):
             if brand.rebrand_note_active(os.environ.get("VN_STAMP_DATE_ISO")):   # first 4 weeks after the rebrand (Vijay, 30 Nov 2026)
                 _rn = brand.logo_text(brand.REBRAND_NOTE, 44); _rn.putalpha(_rn.getchannel("A").point(lambda v: int(v * a))); fr2.alpha_composite(_rn, (W // 2 - _rn.width // 2, 560 - 28))   # VNN as the logo
             draw_text(d2, W // 2, 735, "Thank you for watching", 52, fill=GOLD + (int(255 * a),), anchor="m")
-            b = ease((lt - 1.0) / 0.5); bw = text_w("LIVE 24x7", 44) + 160
+            _lv = "VNN SPECIAL" if SPEC else "LIVE 24x7"
+            b = ease((lt - 1.0) / 0.5); bw = text_w(_lv, 44) + 160
             pulse = 1 + 0.03 * math.sin(lt * 5)
             bx0, by0 = W // 2 - bw * pulse / 2, 785
             rrect(d2, (bx0, by0, bx0 + bw * pulse, by0 + 92 * pulse), 46, RED + (int(255 * b),))
-            draw_text(d2, W // 2 + 20, by0 + 62 * pulse, "LIVE 24x7", 44, fill=(255, 255, 255, int(255 * b)), anchor="m")
-            dx = W // 2 + 20 - text_w("LIVE 24x7", 44) // 2 - 34; dy = by0 + 46 * pulse
+            draw_text(d2, W // 2 + 20, by0 + 62 * pulse, _lv, 44, fill=(255, 255, 255, int(255 * b)), anchor="m")
+            dx = W // 2 + 20 - text_w(_lv, 44) // 2 - 34; dy = by0 + 46 * pulse
             d2.ellipse((dx - 10, dy - 10, dx + 10, dy + 10), fill=(255, 255, 255, int(255 * b)))
             fr.alpha_composite(fr2)
 
@@ -1345,6 +1426,7 @@ def add_opener(out_mp4, work):
     cold = os.environ.get("VN_COLD_OPEN") == "1"
     if cold: op = None
     cl = next((os.path.join(od, n) for n in ("closer.mp4", "closer.mov") if os.path.exists(os.path.join(od, n))), None)
+    if os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1": cl = None   # a Special is its own programme: no news presenter sign-off
     if not op and not cl and not cold: return
     branded = os.path.exists(os.path.join(od, "BRANDED"))
 
