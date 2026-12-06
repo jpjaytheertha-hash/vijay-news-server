@@ -1,0 +1,182 @@
+# VNN Kannada – "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ" long story episodes (Vijay, 2 Dec 2026: one story at a time, detailed, depth study).
+# Input : kannada/features/*.json (bulletin format + "feature": {"slot": N, ...}; chapters = stories). "active": false = not rendered.
+# Output: release kannada-live → featureN.mp4 (+ featureN_stamp.txt, featureN_chapters.txt) ONLY after the duration QC passes.
+# server/stream.sh plays one feature after every 3 news slots (≈ every 2 h). Other branches render into vnn-test-kannada.
+# A feature re-renders only when its JSON (without "youtube") changes, or when "force" lists its slot / "all".
+name: Kannada VNN Specials render
+on:
+  push:
+    branches: [main]
+    paths: ['kannada/features/*.json']
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-render these slots even if unchanged (e.g. "6", or "all")'
+        type: string
+        default: ''
+concurrency:
+  group: kannada-features-${{ github.ref_name }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      list: ${{ steps.p.outputs.list }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REL: ${{ github.ref == 'refs/heads/main' && 'kannada-live' || 'vnn-test-kannada' }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          FORCE="${{ inputs.force }}"; L=""
+          for f in kannada/features/*.json; do
+            [ -e "$f" ] || continue
+            n=$(jq -r '.feature.slot // empty' "$f"); [ -n "$n" ] || { echo "::warning::$f has no feature.slot"; continue; }
+            [ "$(jq -r '.feature.active // true' "$f")" = "false" ] && { echo "slot $n inactive"; continue; }
+            st=$(jq -S -c 'del(.feature.youtube)|del(.feature.status)' "$f" | md5sum | cut -c1-12)
+            old=$(gh release download "$REL" -p "feature${n}_stamp.txt" -O - 2>/dev/null || true)
+            if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render slot $n ($f)"; else echo "slot $n unchanged"; fi
+          done
+          echo "list=[${L%,}]" >> $GITHUB_OUTPUT
+  voice_plan:
+    needs: plan
+    if: needs.plan.outputs.list != '[]'
+    runs-on: ubuntu-24.04
+    defaults: { run: { working-directory: kannada } }
+    outputs:
+      matrix: ${{ steps.pl.outputs.matrix }}
+      count: ${{ steps.pl.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: kannada/requirements.txt }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null; pip install -q -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with: { path: kannada/f5_voice, key: 'kn-f5-${{ github.run_id }}', restore-keys: 'kn-f5-' }
+      - id: pl
+        run: |
+          mkdir -p f5_voice; echo "[]" > all.json
+          for f in $(echo '${{ needs.plan.outputs.list }}' | jq -r '.[]' | sed 's#^kannada/##'); do
+            VN_FEATURE=1 VN_COLD_OPEN=1 VN_DUMP_TEXTS=t.json python3 make_bulletin.py "$f" /tmp/none.mp4 > /dev/null 2>&1 || true
+            python3 -c "import json;a=json.load(open('all.json'));a+=json.load(open('t.json'));json.dump(a,open('all.json','w'),ensure_ascii=False)"
+          done
+          python3 f5_voice.py plan all.json f5_voice 20 > plan.json; cat plan.json
+          echo "matrix=$(python3 -c 'import json;print(json.dumps(json.load(open("plan.json"))["chunk"]))')" >> $GITHUB_OUTPUT
+          echo "count=$(python3 -c 'import json;print(json.load(open("plan.json"))["count"])')" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: f5-chunks, path: kannada/f5_chunks, retention-days: 2 }
+  voice:
+    needs: voice_plan
+    if: needs.voice_plan.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: ${{ fromJSON(needs.voice_plan.outputs.matrix) }}
+    defaults: { run: { working-directory: kannada } }
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10', cache: pip, cache-dependency-path: kannada/requirements-f5.txt }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-indicf5-v1 }
+      - uses: actions/download-artifact@v4
+        with: { name: f5-chunks, path: kannada/f5_chunks }
+      - name: Install IndicF5
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice chunk ${{ matrix.chunk }}
+        run: python3 f5_voice.py gen f5_chunks/chunk_${{ matrix.chunk }}.json f5_voice
+      - uses: actions/upload-artifact@v4
+        with: { name: 'f5-voice-${{ matrix.chunk }}', path: kannada/f5_voice, retention-days: 2 }
+  render:
+    needs: [plan, voice_plan, voice]
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.voice_plan.result == 'success' && needs.plan.outputs.list != '[]' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        feature: ${{ fromJson(needs.plan.outputs.list) }}
+    defaults: { run: { working-directory: kannada } }
+    env:
+      TZ: Asia/Kolkata
+      VN_TTS: f5
+      VN_F5_DIR: f5_voice
+      VN_VOICE: kn-IN-GaganNeural
+      VN_RATE: "+0%"
+      VN_PITCH: "+0Hz"
+      VN_FEATURE: '1'
+      VN_COLD_OPEN: '1'
+      VN_ROLL_MAX: '3'
+      VN_MAX_SHOTS: '14'
+      VN_SHORTS: '0'
+      VN_VBITRATE: '6000'
+      GH_TOKEN: ${{ github.token }}
+      REL: ${{ github.ref == 'refs/heads/main' && 'kannada-live' || 'vnn-test-kannada' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 jq > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: kannada/requirements.txt }
+      - run: pip install -q -r requirements.txt && python3 -c "from PIL import features; assert features.check('raqm'), 'no raqm'"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            kannada/build
+            kannada/broll
+          key: kn-cache-${{ github.run_id }}
+          restore-keys: kn-cache-
+      - uses: actions/cache@v4
+        with: { path: kannada/f5_voice, key: 'kn-f5-${{ github.run_id }}', restore-keys: 'kn-f5-' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'f5-voice-*', path: kannada/f5_voice, merge-multiple: true }
+        continue-on-error: true
+      - name: Keys (from repository secrets)
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI: ${{ secrets.GEMINI_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
+        run: |
+          umask 077
+          [ -n "$SARVAM" ] && printf %s "$SARVAM" > ~/.vijaynews_sarvam_key
+          [ -n "$PIXABAY" ] && printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key
+          [ -n "$GEMINI" ] && printf %s "$GEMINI" > ~/.vijaynews_gemini_key
+          true
+      - name: Render
+        run: |
+          F="${{ matrix.feature }}"; F="${F#kannada/}"; N=$(jq -r '.feature.slot' "$F"); echo "N=$N" >> $GITHUB_ENV
+          for try in 1 2; do
+            set -o pipefail; python3 make_bulletin.py "$F" "feature$N.mp4" 2>&1 | grep -v '^frame' | tee render.log
+            [ -s "feature$N.mp4" ] && break; echo "attempt $try failed – retrying in 60 s"; sleep 60
+          done
+          test -s "feature$N.mp4"
+      - name: QC (length 15–32 min, voice fallbacks logged)
+        id: qc
+        run: |
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "feature$N.mp4" | cut -d. -f1)
+          FB=$(grep -ci "fall.*gagan\|fallback" render.log || true)
+          echo "duration ${D}s; voice fallback lines: $FB" | tee "feature${N}_qc_report.txt"
+          if [ "$D" -ge 900 ] && [ "$D" -le 1920 ]; then echo "pass=1" >> $GITHUB_OUTPUT; echo "PASS" >> "feature${N}_qc_report.txt"; else echo "pass=0" >> $GITHUB_OUTPUT; echo "FAIL length" >> "feature${N}_qc_report.txt"; fi
+          echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; cat "feature${N}_qc_report.txt" >> $GITHUB_STEP_SUMMARY
+          gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Kannada bulletin, Specials" --latest=false
+          gh release upload "$REL" "feature${N}_qc_report.txt" --clobber
+      - name: Publish
+        if: steps.qc.outputs.pass == '1'
+        run: |
+          F="${{ matrix.feature }}"; F="${F#kannada/}"
+          jq -S -c 'del(.feature.youtube)|del(.feature.status)' "$F" | md5sum | cut -c1-12 > "feature${N}_stamp.txt"
+          gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" $(ls "feature${N}_chapters.txt" 2>/dev/null) --clobber
+          echo "published feature$N.mp4 ($(du -h feature$N.mp4 | cut -f1))" >> $GITHUB_STEP_SUMMARY

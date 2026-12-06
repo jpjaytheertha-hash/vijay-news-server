@@ -600,7 +600,8 @@ def main(cfg_path, out_mp4):
     tl, t = [], 0.0; SPAUD = {}
     tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
-    for i, s in enumerate(cfg["stories"]):
+    ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "99")) or len(cfg["stories"])   # Specials: only the top few chapter titles
+    for i, s in enumerate(cfg["stories"][:ROLL_MAX]):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     for i, s in enumerate(cfg["stories"]):
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
@@ -711,7 +712,7 @@ def main(cfg_path, out_mp4):
                 import hashlib as _h; sp_, st_, kd_ = [], [], []
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
-                for sh in s["shots"][:6]:
+                for sh in s["shots"][:int(os.environ.get("VN_MAX_SHOTS", "6"))]:
                     p_ = None; kind_ = "pixabay"
                     img = (sh or {}).get("image")
                     if img:
@@ -992,9 +993,9 @@ def main(cfg_path, out_mp4):
         elif kind == "list":
             fr = base(t); d = ImageDraw.Draw(fr)
             a = ease(lt / 0.5)
-            draw_text(d, 120 - (1 - a) * 80, 270, "ಈ ಹೊತ್ತಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು", 64, fill=GOLD)
+            draw_text(d, 120 - (1 - a) * 80, 270, "ಈ ವಿಶೇಷದಲ್ಲಿ ಮುಂದೆ" if os.environ.get("VN_FEATURE") == "1" else "ಈ ಹೊತ್ತಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು", 64, fill=GOLD)
             d.rectangle((120, 300, 120 + 300 * a, 306), fill=RED)
-            NL_ = min(10, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
+            NL_ = min(10, int(os.environ.get("VN_ROLL_MAX", "99")), len(stories)); per = max(0.5, (ln - 1.5) / NL_)
             for j, s in enumerate(stories[:NL_]):
                 b = ease((lt - 0.6 - j * per * 0.6) / 0.4)
                 if b <= 0: continue
@@ -1213,7 +1214,17 @@ def main(cfg_path, out_mp4):
         ff.stdin.write(fr.convert("RGB").tobytes())
         if fi % 250 == 0: print(f"frame {fi}/{nframes}", flush=True)
     ff.stdin.close(); ff.wait()
-    add_opener(out_mp4, work)
+    if os.environ.get("VN_COLD_OPEN") != "1": add_opener(out_mp4, work)   # Specials open cold: no presenter greeting
+    if os.environ.get("VN_FEATURE") == "1":
+        try: sh_ = float(open(os.path.join(work, "opener_shift.txt")).read())
+        except Exception: sh_ = 0.0
+        fm = lambda x: f"{int(x) // 3600}:{int(x) % 3600 // 60:02d}:{int(x) % 60:02d}" if x >= 3600 else f"{int(x) // 60}:{int(x) % 60:02d}"
+        ch_ = [(st_, cfg["stories"][d_].get("headline", "")) for k_, st_, ln_, d_ in tl if k_ == "sting"]
+        lines = ["0:00 ಈ ವಿಶೇಷದಲ್ಲಿ"] + [f"{fm(st_ + sh_)} {h_}" for st_, h_ in ch_]
+        open(os.path.splitext(out_mp4)[0] + "_chapters.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+        print("YouTube chapters:", len(lines), flush=True)
+    if os.environ.get("VN_SHORTS", "1") == "0":
+        print("done", out_mp4, f"{total:.1f}s"); return
     try:   # vertical YouTube Short of the top stories (uploaded by the scheduled task)
         # Vijay, 26 Nov: each Short = ONE news story (its full spoken report), then the usual end card + production card.
         import shorts, time as _tm
