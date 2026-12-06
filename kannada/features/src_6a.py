@@ -1,5 +1,5 @@
 # chapters 1-10 of slot 6 (Theatre Commands). tuple: (tag, place, headline, headline_spoken, stat, stat_label, [facts], body, [(line_start, card)])
-P = "pictures/vn_tc6_"
+P = "../pictures/vn_tc6_"
 A = [
 ("ಮುಖ್ಯ ಪ್ರಶ್ನೆ", "ನವದೆಹಲಿ", "ಹದಿನೇಳು ಕಮಾಂಡ್‌ಗಳು, ಮೂರು ರಂಗಗಳು",
  "ಹದಿನೇಳು ಪ್ರತ್ಯೇಕ ಕಮಾಂಡ್‌ಗಳು. ಅವುಗಳನ್ನು ಮೂರು ದೊಡ್ಡ ರಂಗಗಳಾಗಿ ಜೋಡಿಸುವ ಯೋಜನೆ. ಸ್ವಾತಂತ್ರ್ಯದ ನಂತರ ಭಾರತದ ಸೇನಾಪಡೆಗಳಲ್ಲಿ ಅತಿದೊಡ್ಡ ಬದಲಾವಣೆ.",
