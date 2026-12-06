@@ -9,82 +9,166 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
-   "icon": "globe",
-   "place": "Fort Hood, Texas, United States",
-   "headline": "US Army executes Fort Hood gunman by firing squad",
-   "headline_spoken": "The US Army has executed Fort Hood gunman Nidal Hasan by firing squad, the first such military execution in decades.",
-   "stat": "13",
-   "stat_label": "killed in 2009 Fort Hood attack",
+   "icon": "pin",
+   "place": "Leh, Ladakh",
+   "headline": "Congress sweeps Leh hill council, wins 20 of 22",
+   "headline_spoken": "The Congress has swept the Leh hill council in Ladakh, winning twenty of the twenty-two seats.",
+   "stat": "20/22",
+   "stat_label": "Leh council seats for Congress",
    "facts": [
-    "Executed by firing squad at Fort Hood, Texas",
-    "55 victims and family members were witnesses",
-    "President Trump approved the sentence this year"
+    "Congress wins 20 of 22 seats in the Leh hill council",
+    "Voting in Ladakh's councils saw 71.85% turnout",
+    "Eight hill councils went to the polls together"
    ],
-   "sources_checked": "US Army press release (https://www.army.mil/article/297291) ; Al Jazeera (https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad) ; CNBC/The Hill/CBS headlines on execution",
-   "body": "The United States Army has executed former Army Major Nidal Hasan by firing squad at Fort Hood in Texas. He was pronounced dead in the early afternoon, local time. Hasan killed 13 people and wounded more than 30 in a shooting at the base in 2009. The Army says the firing squad was made up of volunteer soldiers, and 55 victims and family members were among the witnesses. It is the first military execution by firing squad in decades. President Donald Trump approved the death sentence two months ago.",
-   "image_query": "",
-   "image_queries": [],
+   "sources_checked": "Dainik Jagran English/ANI (counting concluded in Leh, Congress 20 of 22, BJP 2, turnout 71.85%) https://english.dainikjagranmpcg.com/politics/congress-records-major-victory-in-leh-hill-council-elections/article-49245 ; The Week/PTI 6 Dec 15:41 IST (first polls to all eight councils, counting from 8:30 am after snowfall, Congress ahead overall, independents lead declared Kargil seats) https://www.theweek.in/news/india/2026/12/06/congress-secures-lead-in-ladakhs-first-council-polls-major-setback-for-bjp.html ; Sunday Guardian live (turnout 71.85%). Overall all-council tally NOT aired (sources differ, counting continuing). Lt Governor of Ladakh (X) polling-day and 5 Dec snowfall photos. X trending: 'Ladakh' 6.7K posts.",
+   "body": "The Congress has swept the Leh hill council in Ladakh, winning twenty of the twenty-two seats. The Bharatiya Janata Party won the other two, as counting ended in Leh this afternoon. This was the first time all eight hill councils of Ladakh voted together, including six new councils created this year. Counting began in the morning at district headquarters, after overnight snowfall. Turnout in the polls was seventy-one point eight five percent. In Kargil, independents have won the most seats declared so far, and counting is still going on in some councils.",
+   "image_query": "ladakh voters polling station",
+   "image_queries": [
+    "ladakh voters polling station",
+    "leh town snow mountains"
+   ],
    "place_query": "",
    "shots": [
     {
-     "line": "The United States Army has executed",
+     "line": "The Congress has swept the Leh",
      "card": {
-      "label": "United States",
-      "title": "Fort Hood gunman executed",
-      "sub": "Carried out by firing squad"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He was pronounced dead in the",
-     "card": {
-      "label": "Fort Hood",
-      "title": "Execution carried out",
-      "sub": "Texas, United States"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Hasan killed 13 people and wounded",
-     "card": {
-      "label": "2009 attack",
-      "title": "Fort Hood shooting",
-      "sub": "Army processing centre targeted",
+      "label": "LAHDC LEH",
+      "title": "Congress wins 20 of 22",
+      "sub": "Leh hill council, Ladakh",
       "facts": [
        [
-        "13",
-        "killed"
+        "20",
+        "Congress"
        ],
        [
-        "32",
-        "wounded"
+        "2",
+        "BJP"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The Army says the firing squad",
-     "image": "https://api.army.mil/e2/c/images/2026/01/09/6ace56af/size0-full.jpg",
-     "credit": "U.S. Army (official website) • File photo"
+     "line": "The Bharatiya Janata Party won the",
+     "image": "https://pbs.twimg.com/media/HYs1VUYa0AA8YW5?format=jpg&name=large",
+     "credit": "Lt Governor of Ladakh (X) • File photo"
     },
     {
-     "line": "It is the first military execution",
+     "line": "This was the first time all",
      "card": {
-      "label": "First in decades",
-      "title": "Military firing squad",
-      "sub": "Rare military execution"
+      "label": "LADAKH",
+      "title": "Eight hill councils",
+      "sub": "Six new councils voted for the first time",
+      "facts": [
+       [
+        "8",
+        "councils"
+       ],
+       [
+        "6",
+        "new"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "President Donald Trump approved the death",
+     "line": "Counting began in the morning at",
+     "image": "https://pbs.twimg.com/media/HYxeu_oboAAmngd?format=jpg&name=large",
+     "credit": "Lt Governor of Ladakh (X) • File photo"
+    },
+    {
+     "line": "Turnout in the polls was seventy-one",
+     "image": "https://pbs.twimg.com/media/HYs1VUWaQAAMKzP?format=jpg&name=large",
+     "credit": "Lt Governor of Ladakh (X) • File photo"
+    },
+    {
+     "line": "In Kargil, independents have won the",
+     "image": "https://pbs.twimg.com/media/HYs1VUgbQAAUnYV?format=jpg&name=large",
+     "credit": "Lt Governor of Ladakh (X) • File photo"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Madurai, Tamil Nadu",
+   "headline": "PM Modi to pray at Thirupparankundram temple",
+   "headline_spoken": "Prime Minister Narendra Modi visits the Thirupparankundram Murugan temple in Madurai this evening.",
+   "stat": "6,000",
+   "stat_label": "police on duty in Madurai",
+   "facts": [
+    "PM Modi visits Thirupparankundram Murugan temple",
+    "He will offer a lamp prayer facing the hilltop pillar",
+    "Over 6,000 police deployed for the Madurai visit"
+   ],
+   "sources_checked": "The Hans India/IANS (schedule: Poorna Kumbha welcome, prayer to Murugan and Deivanai, deeparadhana facing hilltop lamp pillar from platform at entrance, roadshow, women's wing felicitation for 33% quota law, 20,000 seats, 6,000+ police from 14 districts, second visit this year after 1 March, lamp lit 28 Nov) https://www.thehansindia.com/news/cities/chennai/pm-modi-to-visit-thirupparankundram-murugan-temple-today-address-womens-gathering-in-madurai-1148901 ; ThePrint/PTI (temple visit and roadshow today) https://theprint.in/india/pm-modi-to-visit-thirupparankundram-temple-take-out-road-show/3118927/ ; BozokMedia (will not climb the hillock, prayers inside temple). Narendra Modi (X) 6 Dec 08:30 IST 'Looking forward to the divine experience of being there'; 1 March 2026 visit photos. X trending #1 #ModiWorshipsDeepathoon. Replaces the Sitharaman Deepam-row story (overtaken).",
+   "body": "Prime Minister Narendra Modi visits the Thirupparankundram Murugan temple in Madurai this evening. He arrives from Tirupati and will be welcomed with a traditional Poorna Kumbham at the temple. He will offer a lamp prayer facing the stone lamp pillar on the hilltop, where the Karthigai Deepam was lit last week after a long legal fight. A roadshow follows, and women's groups will felicitate him for the law reserving a third of legislature seats for women. More than six thousand police personnel from fourteen districts are on duty. It is his second visit to the temple this year.",
+   "image_query": "madurai temple tower",
+   "image_queries": [
+    "madurai temple tower",
+    "tamil nadu temple devotees"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi visits the",
+     "image": "https://pbs.twimg.com/media/HCU9pLsa8AAEfT9?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "He arrives from Tirupati and will",
+     "image": "https://pbs.twimg.com/media/HCU9rDiaIAA4Az7?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "He will offer a lamp prayer",
+     "image": "https://pbs.twimg.com/media/HCU9ptybMAAl-oM?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "A roadshow follows, and women's groups",
      "card": {
-      "label": "Approved",
-      "title": "Death sentence",
-      "sub": "Approved by President Donald Trump"
+      "label": "MADURAI",
+      "title": "Roadshow and women's meet",
+      "sub": "Felicitation for the women's quota law",
+      "facts": [
+       [
+        "33%",
+        "seats for women"
+       ],
+       [
+        "20,000",
+        "seats at venue"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than six thousand police personnel",
+     "card": {
+      "label": "SECURITY",
+      "title": "Madurai on high alert",
+      "sub": "Police from 14 districts",
+      "facts": [
+       [
+        "6,000+",
+        "police"
+       ],
+       [
+        "14",
+        "districts"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is his second visit to",
+     "image": "https://pbs.twimg.com/media/HCU9qZJaEAA-Bni?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
     }
    ]
   },
@@ -356,18 +440,18 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Tirupati, Andhra Pradesh",
-   "headline": "Police chiefs' conference ends today in Tirupati",
-   "headline_spoken": "The national conference of police chiefs ends today in Tirupati.",
-   "stat": "61st",
-   "stat_label": "All-India DGP-IGP conference",
+   "headline": "PM Modi calls for 10-year police roadmap",
+   "headline_spoken": "Prime Minister Narendra Modi has asked every state to draw up a ten-year plan to modernise its police.",
+   "stat": "10",
+   "stat_label": "year roadmap for each state",
    "icon": "pin",
    "facts": [
-    "61st DGP-IGP conference held at IISER Tirupati",
-    "About 250 top police officers attend the meet",
-    "Agenda: J&K militancy, cybercrime, narcotics"
+    "PM asks every state for a 10-year policing plan",
+    "Police told to trace digital payments and refund victims",
+    "61st police chiefs' meet ends at IISER Tirupati"
    ],
-   "sources_checked": "Outlook/PTI (61st conference, IISER Tirupati, Dec 4-6, PM and Shah) https://www.outlookindia.com/national/dgps-igps-conference-to-be-held-in-tirupati-from-dec-4-to-6-pm-modi-amit-shah-to-attend ; Indian Masterminds (about 250 officers, NSA Doval, IB/RAW chiefs, agenda) https://indianmasterminds.com/news/pm-modi-dgp-igp-conference-tirupati-december-4-2026-255080/ ; Deccan Chronicle https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/pm-to-open-national-police-meet-security-tightened-across-tirupati-2010506 . New fact vs prev edition: concluding day today.",
-   "body": "The 61st All-India Conference of police chiefs ends today in Tirupati, Andhra Pradesh. About 250 top police and security officers have met at IISER Tirupati over three days. Prime Minister Narendra Modi joined the meet, which Home Minister Amit Shah inaugurated, with National Security Adviser Ajit Doval taking part. The agenda covers militancy in Jammu and Kashmir, border security, cybercrime, narcotics and digital fraud. The chiefs of the Intelligence Bureau, RAW and the central armed police forces are attending. The meet sets the direction for policing strategy for the coming year.",
+   "sources_checked": "Narendra Modi (X) 6 Dec 15:17 IST post with 4 conference photos (highlights of his remarks); Assam Tribune/PTI 'Build force Viksit Bharat needs': PM calls for 10-yr roadmap (conference concluded Sunday; digital payments, victims' money, inter-state, documents fraud, drugs, crowd management, tourist police) https://assamtribune.com/national/build-force-viksit-bharat-needs-pm-calls-for-10-yr-roadmap-to-modernise-police-1623663 ; Nation Press https://www.nationpress.com/national/pm-modi-calls-for-10-year-police-plans ; Indian Masterminds (about 250 officers, IISER Tirupati) https://indianmasterminds.com/news/pm-modi-dgp-igp-conference-tirupati-december-4-2026-255080/ . Updated from 'ends today' to the PM's concluding address.",
+   "body": "Prime Minister Narendra Modi has asked every state to draw up a ten-year plan to modernise its police. He spoke as the three-day conference of the country's top police officers ended in Tirupati, Andhra Pradesh. He said catching fraudsters is only half the job, and returning victims' money must be a priority. Police should train officers to trace digital payments, and work together across state lines. He called for firm action against drug traffickers and better crowd safety at stations, airports and big events. About two hundred and fifty senior officers took part in the meet.",
    "image_query": "indian police officers conference",
    "image_queries": [
     "indian police officers conference",
@@ -376,76 +460,48 @@
    "place_query": "Tirupati",
    "shots": [
     {
-     "line": "The 61st All-India Conference of police",
+     "line": "Prime Minister Narendra Modi has asked",
+     "image": "https://pbs.twimg.com/media/HY2MNHbbIAA_qVr?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "He spoke as the three-day conference",
+     "image": "https://pbs.twimg.com/media/HY2MP8wa4AA1A_G?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "He said catching fraudsters is only",
      "card": {
-      "label": "DGP-IGP MEET",
-      "title": "Police chiefs' conference",
-      "sub": "Tirupati, Andhra Pradesh",
+      "label": "PM'S MESSAGE",
+      "title": "Return victims' money",
+      "sub": "Catching fraudsters is only half the job",
       "facts": [
        [
-        "61st",
-        "edition"
-       ],
-       [
-        "3",
-        "days"
+        "10",
+        "year roadmap"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "About 250 top police and security",
+     "line": "Police should train officers to trace",
+     "image": "https://pbs.twimg.com/media/HY2MOniacAA-e_p?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "He called for firm action against",
      "card": {
-      "label": "TIRUPATI",
-      "title": "IISER campus hosts the meet",
-      "sub": "Top police and security brass",
-      "facts": [
-       [
-        "250",
-        "officers"
-       ],
-       [
-        "3",
-        "days"
-       ]
-      ]
+      "label": "PRIORITIES",
+      "title": "Drugs, crowds, fraud",
+      "sub": "Firm action on traffickers, safer big events"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Prime Minister Narendra Modi joined the",
-     "image": "https://www.pmindia.gov.in/wp-content/uploads/2025/11/Prime-Minister-chairs-DGP-IGP-Conference-in-Raipur.jpg",
-     "credit": "PMO (official website) • File photo"
-    },
-    {
-     "line": "The agenda covers militancy in Jammu",
-     "image": "https://pbs.twimg.com/media/HYtNeDGbwAIaYCq?format=jpg&name=large",
-     "credit": "PIB Home Affairs (X) • File photo"
-    },
-    {
-     "line": "The chiefs of the Intelligence Bureau,",
-     "card": {
-      "label": "ON THE TABLE",
-      "title": "Internal security agenda",
-      "sub": "Militancy, borders, cybercrime, narcotics",
-      "facts": [
-       [
-        "250",
-        "officers"
-       ],
-       [
-        "61st",
-        "conference"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The meet sets the direction for",
-     "image": "https://pbs.twimg.com/media/HYtZ6sxbAAEBtRA?format=jpg&name=large",
-     "credit": "Amit Shah (X) • File photo"
+     "line": "About two hundred and fifty senior",
+     "image": "https://pbs.twimg.com/media/HY2ML1paIAAeQTL?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     }
    ]
   },
@@ -649,105 +705,6 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "Chennai, Tamil Nadu",
-   "headline": "Sitharaman slams Tamil Nadu govt over Deepam row",
-   "headline_spoken": "Finance Minister Nirmala Sitharaman has attacked the Tamil Nadu government over the Thiruparankundram Deepam row.",
-   "stat": "SC",
-   "stat_label": "Contempt notices to officials",
-   "icon": "pin",
-   "facts": [
-    "Sitharaman says district collectors disobeyed SC",
-    "Deepam lit on hill pillar after SC contempt notices",
-    "TVK government denies defying the court"
-   ],
-   "sources_checked": "News18 ''Supreme Court Was Right, Collectors Disobeyed'' (~11h) and Moneycontrol (~12h) via Google News https://news.google.com/publications/CAAqBwgKMPTKvQswgebUAw ; Hans India/IANS (lamp lit at Deepathoon, SC contempt notices to Chief Secretary, DGP, HR&CE; retired HC judges, CRPF) https://www.thehansindia.com/news/cities/new-delhi/moment-of-spiritual-significance-divine-joy-hm-shah-rajnath-singh-on-lighting-of-sacred-lamp-at-tirupparankundram-deepathoon-1146679 ; Siasat/PTI (TVK govt position) https://www.siasat.com/karthigai-deepam-lit-where-it-was-supposed-to-be-lit-tvk-govt-3585928/",
-   "body": "Finance Minister Nirmala Sitharaman has attacked the Tamil Nadu government over the Thiruparankundram Deepam row. She said the Supreme Court was right and district collectors had disobeyed its order. The dispute is over lighting the Karthigai Deepam on a stone pillar atop the hill near Madurai. The lamp was finally lit there last week, a day after the Supreme Court issued contempt notices to top state officials. Retired High Court judges supervised the ceremony under central police protection. The ruling TVK government has denied defying the court.",
-   "image_query": "thiruparankundram hill madurai",
-   "image_queries": [
-    "thiruparankundram hill madurai",
-    "madurai temple tamil nadu"
-   ],
-   "place_query": "Thiruparankundram Madurai",
-   "shots": [
-    {
-     "line": "Finance Minister Nirmala Sitharaman has attacked",
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image004_20261204142751_da516d.jpg",
-     "credit": "PIB / Ministry of Finance (official website) • File photo"
-    },
-    {
-     "line": "She said the Supreme Court was",
-     "card": {
-      "label": "DEEPAM ROW",
-      "title": "'Collectors disobeyed'",
-      "sub": "Nirmala Sitharaman on Supreme Court order",
-      "facts": [
-       [
-        "SC",
-        "order on Deepam"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The dispute is over lighting the",
-     "card": {
-      "label": "DEEPAM ROW",
-      "title": "Thiruparankundram",
-      "sub": "Madurai, Tamil Nadu"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The lamp was finally lit there",
-     "card": {
-      "label": "SUPREME COURT",
-      "title": "Contempt notices",
-      "sub": "Chief Secretary, DGP, HR&CE officials",
-      "facts": [
-       [
-        "1",
-        "day before lighting"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Retired High Court judges supervised the",
-     "card": {
-      "label": "CEREMONY",
-      "title": "Lamp lit under supervision",
-      "sub": "Retired HC judges, central police",
-      "facts": [
-       [
-        "CRPF",
-        "on guard"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The ruling TVK government has denied",
-     "card": {
-      "label": "TAMIL NADU",
-      "title": "State's response",
-      "sub": "TVK government denies defiance",
-      "facts": [
-       [
-        "TVK",
-        "ruling party"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "headline": "Starlink says it meets all India security conditions",
    "headline_spoken": "Starlink says it has met all of India's security conditions for satellite internet.",
@@ -847,97 +804,6 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "New Delhi, Delhi",
-   "headline": "Foggy start for Delhi, rain for the south",
-   "headline_spoken": "Delhi wakes up to mist and fog, while rain continues in the south.",
-   "stat": "11-13",
-   "stat_label": "Delhi minimum, degrees Celsius",
-   "icon": "thermo",
-   "facts": [
-    "Mist and shallow fog likely across Delhi",
-    "Rain likely over Tamil Nadu and Kerala",
-    "Showers for Assam and Meghalaya from today"
-   ],
-   "sources_checked": "IMD press release (forecast covering today: Delhi mist/shallow fog, moderate fog at a few places, min 11-13 C; West UP rain 5-6; Assam/Meghalaya rain 6-9; TN/Puducherry/Kerala rain 3-9; J&K/Ladakh rain 6-9) https://internal.imd.gov.in/press_release/20261203_pr_5546.pdf ; Down To Earth daily weather tracker https://www.downtoearth.org.in/climate-change/daily-weather-tracker-dense-fog-across-northern-india-low-pressure-system-brings-heavy-rain-alert-in-south . NOTE: latest (5 Dec) IMD bulletin not reachable; avoided snow angle used in prev edition.",
-   "body": "Mist and shallow fog are likely across Delhi this morning, with moderate fog in a few places. The India Meteorological Department expects the capital's minimum temperature between 11 and 13 degrees Celsius. Light rain is possible over western Uttar Pradesh today. Assam and Meghalaya could see scattered showers over the next few days. In the south, rain is set to continue over Tamil Nadu, Puducherry and Kerala this week. Light rain is also likely in Jammu and Kashmir and Ladakh.",
-   "image_query": "delhi fog morning",
-   "image_queries": [
-    "delhi fog morning",
-    "chennai rain street"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "Mist and shallow fog are likely",
-     "query": "delhi fog morning traffic india gate",
-     "need": [
-      "Delhi",
-      "fog"
-     ]
-    },
-    {
-     "line": "The India Meteorological Department expects the",
-     "credit": "VNN Graphics",
-     "card": {
-      "label": "IMD FORECAST",
-      "title": "Cold, foggy morning",
-      "sub": "North India: mist and shallow fog"
-     }
-    },
-    {
-     "line": "Light rain is possible over western",
-     "card": {
-      "label": "WEATHER",
-      "title": "Western Uttar Pradesh",
-      "sub": "Light rain possible today",
-      "facts": [
-       [
-        "11-13",
-        "Delhi min, deg C"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Assam and Meghalaya could see scattered",
-     "card": {
-      "label": "NORTH-EAST",
-      "title": "Assam and Meghalaya",
-      "sub": "Scattered rain likely"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "In the south, rain is set",
-     "query": "chennai rain street tamil nadu",
-     "need": [
-      "Chennai",
-      "rain"
-     ]
-    },
-    {
-     "line": "Light rain is also likely in",
-     "card": {
-      "label": "HIMALAYAS",
-      "title": "J&K and Ladakh",
-      "sub": "Light rain likely",
-      "facts": [
-       [
-        "11-13",
-        "Delhi min, deg C"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "'Mist and shallow fog are likel' -> stock 'delhi fog morning traffic india gate' (needs Delhi, fog): the scene the line describes, no named person; re-checked on the QC sheet ; 'In the south, rain is set' -> stock 'chennai rain street tamil nadu' (needs Chennai, rain): the scene the line describes, no named person; re-checked on the QC sheet",
-   "no_official": "IMD (X) file video in our library shows an older 28 November warning card, so it was removed; today's IMD forecast is shown as VNN cards"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "place": "Mathura, Uttar Pradesh",
    "headline": "Congress shifts UP campaign launch to Mathura",
    "headline_spoken": "The Congress has moved the launch of its Uttar Pradesh campaign from Saharanpur to Mathura.",
@@ -1029,6 +895,165 @@
         "UP polls"
        ]
       ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "globe",
+   "place": "New Delhi",
+   "headline": "Vande Bharat sleeper trains run 112% full",
+   "headline_spoken": "India's Vande Bharat sleeper trains are running more than full, with occupancy of one hundred and twelve percent.",
+   "stat": "112%",
+   "stat_label": "occupancy, six sleeper services",
+   "facts": [
+    "Six Vande Bharat sleeper services run on three routes",
+    "Over 6.31 lakh passengers travelled by 30 November",
+    "Mumbai-Bengaluru sleeper logged 122% in its first month"
+   ],
+   "sources_checked": "Assam Tribune/PTI 5 Dec (Railway Ministry: six services, three routes, 6,31,078 net passengers 22 Jan-30 Nov, combined 112%, Banaras-Delhi 101% from 31 Oct, Mumbai-Bengaluru 122% from 1 Nov, fares 60-95% higher) https://assamtribune.com/assam/howrah-guwahati-vande-bharat-sleeper-clocks-112-occupancy-in-first-10-months-1623615 ; Particle news summary (same figures; above-100% due to overlapping segment bookings of the same berth, 16 coaches) https://particle.news/story/vande-bharat-sleeper-trains-post-112-occupancy-and-carry-631-lakh-passengers ; Ministry of Railways (X) Vande Bharat Sleeper video 3 Jan 2026 and Howrah-Guwahati posters 1 Jan 2026. X News tab: trending now.",
+   "body": "India's Vande Bharat sleeper trains are running more than full, with occupancy of one hundred and twelve percent. The Railway Ministry says six sleeper services on three routes carried more than six lakh thirty-one thousand passengers by the end of November. The first service, between Howrah and Guwahati, began in January this year. The Mumbai to Bengaluru sleeper was the most popular, at one hundred and twenty-two percent in its first month. The ministry says occupancy goes above one hundred percent because the same berth is booked again for different parts of a journey. Fares are higher than on older trains on the same routes.",
+   "image_query": "indian railway sleeper train",
+   "image_queries": [
+    "indian railway sleeper train",
+    "railway station platform india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's Vande Bharat sleeper trains are",
+     "image": "https://video.twimg.com/amplify_video/2007313435017859073/vid/avc1/1920x1080/Y1Yb7G1XldY4iNKe.mp4",
+     "start": 10,
+     "dur": 3,
+     "credit": "Ministry of Railways (X) • File video"
+    },
+    {
+     "line": "The Railway Ministry says six sleeper",
+     "image": "https://video.twimg.com/amplify_video/2007313435017859073/vid/avc1/1920x1080/Y1Yb7G1XldY4iNKe.mp4",
+     "start": 12.5,
+     "dur": 4,
+     "credit": "Ministry of Railways (X) • File video"
+    },
+    {
+     "line": "The first service, between Howrah and",
+     "image": "https://pbs.twimg.com/media/G9lGulGaMAUMl9Q?format=jpg&name=large",
+     "credit": "Ministry of Railways (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "The Mumbai to Bengaluru sleeper was",
+     "card": {
+      "label": "MOST POPULAR",
+      "title": "Mumbai to Bengaluru",
+      "sub": "First month of service",
+      "facts": [
+       [
+        "122%",
+        "occupancy"
+       ],
+       [
+        "6",
+        "sleeper services"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The ministry says occupancy goes above",
+     "image": "https://video.twimg.com/amplify_video/2007313435017859073/vid/avc1/1920x1080/Y1Yb7G1XldY4iNKe.mp4",
+     "start": 18,
+     "dur": 5,
+     "credit": "Ministry of Railways (X) • File video"
+    },
+    {
+     "line": "Fares are higher than on older",
+     "image": "https://pbs.twimg.com/media/G9lGulDaMAAJ6Iu?format=jpg&name=large",
+     "credit": "Ministry of Railways (X) • File photo",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "place": "Fort Hood, Texas, United States",
+   "headline": "US Army executes Fort Hood gunman by firing squad",
+   "headline_spoken": "The US Army has executed Fort Hood gunman Nidal Hasan by firing squad, the first such military execution in decades.",
+   "stat": "13",
+   "stat_label": "killed in 2009 Fort Hood attack",
+   "facts": [
+    "Executed by firing squad at Fort Hood, Texas",
+    "55 victims and family members were witnesses",
+    "President Trump approved the sentence this year"
+   ],
+   "sources_checked": "US Army press release (https://www.army.mil/article/297291) ; Al Jazeera (https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad) ; CNBC/The Hill/CBS headlines on execution",
+   "body": "The United States Army has executed former Army Major Nidal Hasan by firing squad at Fort Hood in Texas. He was pronounced dead in the early afternoon, local time. Hasan killed 13 people and wounded more than 30 in a shooting at the base in 2009. The Army says the firing squad was made up of volunteer soldiers, and 55 victims and family members were among the witnesses. It is the first military execution by firing squad in decades. President Donald Trump approved the death sentence two months ago.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The United States Army has executed",
+     "card": {
+      "label": "United States",
+      "title": "Fort Hood gunman executed",
+      "sub": "Carried out by firing squad"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He was pronounced dead in the",
+     "card": {
+      "label": "Fort Hood",
+      "title": "Execution carried out",
+      "sub": "Texas, United States"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hasan killed 13 people and wounded",
+     "card": {
+      "label": "2009 attack",
+      "title": "Fort Hood shooting",
+      "sub": "Army processing centre targeted",
+      "facts": [
+       [
+        "13",
+        "killed"
+       ],
+       [
+        "32",
+        "wounded"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Army says the firing squad",
+     "image": "https://api.army.mil/e2/c/images/2026/01/09/6ace56af/size0-full.jpg",
+     "credit": "U.S. Army (official website) • File photo"
+    },
+    {
+     "line": "It is the first military execution",
+     "card": {
+      "label": "First in decades",
+      "title": "Military firing squad",
+      "sub": "Rare military execution"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President Donald Trump approved the death",
+     "card": {
+      "label": "Approved",
+      "title": "Death sentence",
+      "sub": "Approved by President Donald Trump"
      },
      "credit": "VNN Graphics"
     }
@@ -2054,7 +2079,7 @@
     "Andhra are playing their first ever final"
    ],
    "sources_checked": "Outlook India https://www.outlookindia.com/sports/cricket/syed-mushtaq-ali-trophy-2026-27-baroda-andhra-finalists ; Nation Press (IANS) https://www.nationpress.com/sports/baroda-vs-andhra-smat-final-preview ; BCCI https://www.bcci.tv/matches/7cdad038-ac38-42db-ae15-101133a3b50e/baroda-vs-andhra ; BCCI Domestic (X) captains' preview video 2129484992946303270 (6 Dec)",
-   "body": "Baroda and Andhra clash in the Syed Mushtaq Ali Trophy final in Nagpur today. Both teams won all three of their Super League matches to reach the title clash. Baroda, led by Krunal Pandya, are chasing a third title and their first since the 2013-14 season. Andhra, captained by Ricky Bhui, are playing their first ever final. Wicketkeeper Jitesh Sharma powered Baroda's last win with an unbeaten 51 off just 17 balls. The match at the Vidarbha Cricket Association Stadium starts at 4:30 in the evening.",
+   "body": "Baroda and Andhra clash in the Syed Mushtaq Ali Trophy final in Nagpur today. Both teams won all three of their Super League matches to reach the title clash. Baroda, led by Krunal Pandya, are chasing a third title and their first since the 2013-14 season. Andhra, captained by Ricky Bhui, are playing their first ever final. Wicketkeeper Jitesh Sharma powered Baroda's last win with an unbeaten 51 off just 17 balls. The final at the Vidarbha Cricket Association Stadium began at 4:30 in the evening.",
    "shots": [
     {
      "line": "Baroda and Andhra clash in the",
@@ -2090,7 +2115,7 @@
      "credit": "BCCI Domestic (X) • File video"
     },
     {
-     "line": "The match at the Vidarbha Cricket",
+     "line": "The final at the Vidarbha Cricket",
      "card": {
       "label": "SMAT FINAL",
       "title": "Baroda vs Andhra",
@@ -2285,93 +2310,6 @@
      "line": "The two sides now play a",
      "image": "https://pbs.twimg.com/media/HYynaIkbMAAqgCR?format=jpg&name=large",
      "credit": "BCCI Women (X)"
-    }
-   ]
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "place": "Hangzhou, China",
-   "headline": "Sindhu, Lakshya draw tough groups at World Tour Finals",
-   "headline_spoken": "P V Sindhu and Lakshya Sen have been handed tough groups at badminton's season-ending World Tour Finals in China.",
-   "stat": "2",
-   "stat_label": "Indian singles qualifiers",
-   "icon": "globe",
-   "facts": [
-    "World Tour Finals run in Hangzhou from 9 to 13 December",
-    "Sindhu faces Yamaguchi and Chen Yu Fei in Group A",
-    "Lakshya meets Antonsen, Kunlavut and Lanier in Group B"
-   ],
-   "sources_checked": "Badminton Association of India (X) https://x.com/BAI_Media/status/2129260496331346334 ; The Tribune (PTI) https://www.tribuneindia.com/news/akane-yamaguchi/bwf-world-tour-finals-sindhu-faces-yamaguchi-chen-yufei-lakshya-drawn-against-kunlavut ; Sportscape https://www.sportscapemagazine.com/blog/bwf-world-tour-finals-2026-draw-pv-sindhu-lakshya-sen ; RevSportz https://revsportz.in/lakshya-sen-and-sindhu-draw-tough-groups-at-bwf-world-tour-finals-2026/",
-   "body": "P V Sindhu and Lakshya Sen have been handed tough groups at badminton's season-ending World Tour Finals. Only the top eight players of the year qualify for the event in Hangzhou, China, from the ninth to the thirteenth of December. Sindhu will face Japan's Akane Yamaguchi, China's Chen Yu Fei and Thailand's Pornpawee Chochuwong. Lakshya Sen is up against Denmark's Anders Antonsen, Thailand's Kunlavut Vitidsarn and world champion Alex Lanier of France. The top two from each group reach the semi-finals. The two are India's only singles qualifiers this year.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "P V Sindhu and Lakshya Sen have",
-     "image": "https://pbs.twimg.com/media/HYynIBuakAA2xXV?format=jpg&name=large",
-     "credit": "Badminton Association of India (X)",
-     "textimg": true
-    },
-    {
-     "line": "Only the top eight players of",
-     "card": {
-      "label": "WORLD TOUR FINALS",
-      "title": "Hangzhou, China",
-      "sub": "Season-ending finale, 9 to 13 December",
-      "facts": [
-       [
-        "8",
-        "players per event"
-       ],
-       [
-        "5",
-        "days"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Sindhu will face Japan's Akane Yamaguchi,",
-     "image": "https://pbs.twimg.com/media/HYynIBuakAA2xXV?format=jpg&name=large",
-     "credit": "Badminton Association of India (X)",
-     "textimg": true
-    },
-    {
-     "line": "Lakshya Sen is up against Denmark's",
-     "card": {
-      "label": "GROUP B",
-      "title": "Lakshya Sen's group",
-      "sub": "Antonsen, Kunlavut, Lanier",
-      "facts": [
-       [
-        "3",
-        "group matches"
-       ],
-       [
-        "2",
-        "reach semis"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The top two from each group",
-     "card": {
-      "label": "FORMAT",
-      "title": "Top two reach semi-finals",
-      "sub": "Round-robin group stage"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The two are India's only singles",
-     "image": "https://pbs.twimg.com/media/HYynIBuakAA2xXV?format=jpg&name=large",
-     "credit": "Badminton Association of India (X)",
-     "textimg": true
     }
    ]
   },
