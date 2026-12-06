@@ -94,17 +94,17 @@
    "tag": "NATIONAL",
    "icon": "pin",
    "place": "Madurai, Tamil Nadu",
-   "headline": "PM Modi to pray at Thirupparankundram temple",
-   "headline_spoken": "Prime Minister Narendra Modi visits the Thirupparankundram Murugan temple in Madurai this evening.",
-   "stat": "6,000",
-   "stat_label": "police on duty in Madurai",
+   "headline": "PM Modi offers aerial prayers at Thirupparankundram",
+   "headline_spoken": "Prime Minister Narendra Modi has offered prayers at Thirupparankundram in Madurai, first from the air and then at the Murugan temple.",
+   "stat": "3",
+   "stat_label": "rounds of the hill by helicopter",
    "facts": [
-    "PM Modi visits Thirupparankundram Murugan temple",
-    "He will offer a lamp prayer facing the hilltop pillar",
-    "Over 6,000 police deployed for the Madurai visit"
+    "PM's helicopter circles Thirupparankundram hill",
+    "Petals showered on the hilltop lamp pillar",
+    "PM prays at the Murugan temple after a roadshow"
    ],
-   "sources_checked": "The Hans India/IANS (schedule: Poorna Kumbha welcome, prayer to Murugan and Deivanai, deeparadhana facing hilltop lamp pillar from platform at entrance, roadshow, women's wing felicitation for 33% quota law, 20,000 seats, 6,000+ police from 14 districts, second visit this year after 1 March, lamp lit 28 Nov) https://www.thehansindia.com/news/cities/chennai/pm-modi-to-visit-thirupparankundram-murugan-temple-today-address-womens-gathering-in-madurai-1148901 ; ThePrint/PTI (temple visit and roadshow today) https://theprint.in/india/pm-modi-to-visit-thirupparankundram-temple-take-out-road-show/3118927/ ; BozokMedia (will not climb the hillock, prayers inside temple). Narendra Modi (X) 6 Dec 08:30 IST 'Looking forward to the divine experience of being there'; 1 March 2026 visit photos. X trending #1 #ModiWorshipsDeepathoon. Replaces the Sitharaman Deepam-row story (overtaken).",
-   "body": "Prime Minister Narendra Modi visits the Thirupparankundram Murugan temple in Madurai this evening. He arrives from Tirupati and will be welcomed with a traditional Poorna Kumbham at the temple. He will offer a lamp prayer facing the stone lamp pillar on the hilltop, where the Karthigai Deepam was lit last week after a long legal fight. A roadshow follows, and women's groups will felicitate him for the law reserving a third of legislature seats for women. More than six thousand police personnel from fourteen districts are on duty. It is his second visit to the temple this year.",
+   "sources_checked": "Narendra Modi (X) 6 Dec 17:30 IST post with 4 photos (aerial darshan of the Deepathoon, petals) and 18:56 IST post (same, plus Sainik School cadets' Sungudi turban and shawl, 2 photos) ; The Hans India/IANS 'PM Modi offers aerial prayers at Thiruparankundram Deepathoon, visits Murugan temple' (helicopter circled hill three times, petals, roadshow, prayers at Arulmigu Subramania Swamy temple) https://www.thehansindia.com/news/national/pm-modi-offers-aerial-prayers-at-thiruparankundram-deepathoon-visits-murugan-temple-amid-tight-security-1148994 ; Deccan Chronicle live https://www.deccanchronicle.com/southern-states/tamil-nadu/pm-modi-thirupparankundram-temple-visit-live-updates-2011351 ; Telangana Today 'Modi offers aerial prayers at Deepathoon'. Updated from the 'will pray this evening' preview.",
+   "body": "Prime Minister Narendra Modi has offered prayers at Thirupparankundram in Madurai, first from the air and then at the Murugan temple. His helicopter circled the hill three times, and flower petals were showered on the stone lamp pillar at the top. The Karthigai Deepam was lit on that pillar last week after a long legal fight. He then drove to the temple through crowds lining the road and prayed to Lord Murugan. Mr Modi called it a divine experience and said the devotion of the Tamil people inspires the whole nation. Earlier, girl cadets of a Sainik School welcomed him at the airport with a turban and shawl in Madurai's Sungudi style.",
    "image_query": "madurai temple tower",
    "image_queries": [
     "madurai temple tower",
@@ -113,62 +113,38 @@
    "place_query": "",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi visits the",
-     "image": "https://pbs.twimg.com/media/HCU9pLsa8AAEfT9?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "line": "Prime Minister Narendra Modi has offered",
+     "image": "https://pbs.twimg.com/media/HY2quGJbcAAF06u?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "He arrives from Tirupati and will",
-     "image": "https://pbs.twimg.com/media/HCU9rDiaIAA4Az7?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "line": "His helicopter circled the hill three",
+     "image": "https://pbs.twimg.com/media/HY2qvlta4AAVCvW?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "He will offer a lamp prayer",
-     "image": "https://pbs.twimg.com/media/HCU9ptybMAAl-oM?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "line": "The Karthigai Deepam was lit on",
+     "image": "https://pbs.twimg.com/media/HY2qwSAaYAEiq6V?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "A roadshow follows, and women's groups",
+     "line": "He then drove to the temple",
+     "image": "https://pbs.twimg.com/media/HY2qu0Ga0AED4wB?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Mr Modi called it a divine",
      "card": {
-      "label": "MADURAI",
-      "title": "Roadshow and women's meet",
-      "sub": "Felicitation for the women's quota law",
-      "facts": [
-       [
-        "33%",
-        "seats for women"
-       ],
-       [
-        "20,000",
-        "seats at venue"
-       ]
-      ]
+      "label": "PM MODI",
+      "title": "'A divine experience'",
+      "sub": "The devotion of the Tamil people inspires the whole nation"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "More than six thousand police personnel",
-     "card": {
-      "label": "SECURITY",
-      "title": "Madurai on high alert",
-      "sub": "Police from 14 districts",
-      "facts": [
-       [
-        "6,000+",
-        "police"
-       ],
-       [
-        "14",
-        "districts"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "It is his second visit to",
-     "image": "https://pbs.twimg.com/media/HCU9qZJaEAA-Bni?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "line": "Earlier, girl cadets of a Sainik",
+     "image": "https://pbs.twimg.com/media/HY2-ZtEaAAESzVB?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     }
    ]
   },
@@ -594,6 +570,88 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Vandalur, Chennai, Tamil Nadu",
+   "headline": "Escaped tiger tracked inside Chennai rescue centre",
+   "headline_spoken": "A tiger that escaped from a rescue centre near Chennai's Vandalur zoo has been tracked down inside the same campus.",
+   "stat": "2 km²",
+   "stat_label": "search zone for the tiger",
+   "facts": [
+    "Tiger spotted inside Vandalur rescue centre campus",
+    "12-year-old male was caught in the Nilgiris",
+    "Thermal drones narrow search to about 2 sq km"
+   ],
+   "sources_checked": "Tamil Nadu DIPR (X) 5 Dec press release 'Intensive search operations underway to locate the missing tiger at Vandalur Rescue Centre' + public alert poster ; The News Minute 6 Dec (T37, 12-yr male, caught Sept in Gudalur, escaped early Saturday, spotted inside same campus, thermal drones, ~50 personnel) https://www.thenewsminute.com/tamil-nadu/chennai-tiger-that-escaped-from-vandalur-rescue-centre-spotted-within-same-campus ; National Herald/PTI 6 Dec (two fatal attacks in August, latch failure suspected, 2 sq km zone, injured leg, Chief Wildlife Warden K Rajkumar) https://www.nationalheraldindia.com/national/vandalur-zoo-tiger-unlikely-to-have-strayed-beyond-2-sq-km-zone-chief-wildlife-warden ; ANI (capture expected today). Minister's name differs between reports – not named on air.",
+   "body": "A tiger that escaped from a rescue centre near Chennai's Vandalur zoo has been tracked down inside the same campus. The twelve-year-old male was caught in the Nilgiris in September after two deadly attacks on people. It went missing from its enclosure at the zoo's rescue and rehabilitation centre early on Saturday, and a faulty latch is suspected. Thermal drones and tracking teams have narrowed the search to an area of about two square kilometres. Forest officials say the animal has an injured leg, so the capture team is moving with care. People nearby have been asked not to panic and to trust only official updates.",
+   "image_query": "tiger walking forest india",
+   "image_queries": [
+    "tiger walking forest india",
+    "forest guards drone search"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A tiger that escaped from a",
+     "image": "https://pbs.twimg.com/media/HYyHm6YagAETGHn?format=jpg&name=large",
+     "credit": "Tamil Nadu DIPR (X)",
+     "textimg": true
+    },
+    {
+     "line": "The twelve-year-old male was caught",
+     "card": {
+      "label": "VANDALUR",
+      "title": "Tiger T37",
+      "sub": "Caught in the Nilgiris in September",
+      "facts": [
+       [
+        "12",
+        "years old"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It went missing from its enclosure",
+     "image": "https://pbs.twimg.com/media/HYxOTuPbwAAlhg0?format=jpg&name=large",
+     "credit": "Tamil Nadu DIPR (X)",
+     "textimg": true
+    },
+    {
+     "line": "Thermal drones and tracking teams have",
+     "card": {
+      "label": "SEARCH",
+      "title": "Thermal drones on the trail",
+      "sub": "Search narrowed to about two square kilometres",
+      "facts": [
+       [
+        "2",
+        "sq km zone"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Forest officials say the animal has",
+     "query": "tiger walking in forest india",
+     "need": [
+      "tiger",
+      "forest"
+     ]
+    },
+    {
+     "line": "People nearby have been asked not",
+     "image": "https://pbs.twimg.com/media/HYyHnX2b0AAYenp?format=jpg&name=large",
+     "credit": "Tamil Nadu DIPR (X)",
+     "textimg": true
+    }
+   ],
+   "visual_check": "Line 5 stock: a tiger walking in forest – the line is about the tiger's injured leg and careful capture; a real tiger in Indian forest fits, no people or place claimed."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi",
    "headline": "Ayushman Bharat crosses 50 crore health cards",
    "headline_spoken": "India's free health cover scheme, Ayushman Bharat, has crossed fifty crore health cards.",
@@ -804,105 +862,6 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "Mathura, Uttar Pradesh",
-   "headline": "Congress shifts UP campaign launch to Mathura",
-   "headline_spoken": "The Congress has moved the launch of its Uttar Pradesh campaign from Saharanpur to Mathura.",
-   "stat": "2027",
-   "stat_label": "Uttar Pradesh assembly polls",
-   "icon": "pin",
-   "facts": [
-    "Congress UP campaign launch moved to Mathura",
-    "Planned Saharanpur rally has been postponed",
-    "Seat-sharing talks with SP still unsettled"
-   ],
-   "sources_checked": "The New Indian Express (~6h) and Telegraph India (~4h) 'Rahul Gandhi postpones Saharanpur rally, Congress UP campaign launch moved to Mathura on December 11'; NDTV 'Congress plans Mathura rally ahead of Akhilesh Yadav's Ayodhya trip' (~9h) - via Google News https://news.google.com/publications/CAAqBwgKMLSgpAwwxpizBA ; Outlook background on SP seat-sharing talks https://www.outlookindia.com/elections/up-elections-2027-congress-sp-seat-sharing-deal-rahul-gandhi-saharanpur-rally",
-   "body": "The Congress has moved the launch of its Uttar Pradesh election campaign from Saharanpur to Mathura. Rahul Gandhi will now address the opening rally in Mathura later this week. The rally planned in Saharanpur has been postponed. The party is gearing up for the state assembly election due in 2027. Its seat-sharing talks with the Samajwadi Party are still not settled. The Mathura rally comes ahead of Samajwadi Party chief Akhilesh Yadav's planned visit to Ayodhya.",
-   "image_query": "mathura city uttar pradesh",
-   "image_queries": [
-    "mathura city uttar pradesh",
-    "political rally india crowd"
-   ],
-   "place_query": "Mathura",
-   "shots": [
-    {
-     "line": "The Congress has moved the launch",
-     "image": "https://video.twimg.com/amplify_video/2128065237555552256/vid/avc1/1902x1080/ffMn88aPhJY18i95.mp4",
-     "credit": "Mallikarjun Kharge (X) • File video"
-    },
-    {
-     "line": "Rahul Gandhi will now address the",
-     "card": {
-      "label": "UP CAMPAIGN",
-      "title": "Rahul Gandhi to Mathura",
-      "sub": "Congress poll campaign launch",
-      "facts": [
-       [
-        "2027",
-        "UP polls"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The rally planned in Saharanpur has",
-     "card": {
-      "label": "CHANGE OF PLAN",
-      "title": "Saharanpur rally postponed",
-      "sub": "Launch shifts to Mathura",
-      "facts": [
-       [
-        "1",
-        "opening rally"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The party is gearing up for",
-     "card": {
-      "label": "UP CAMPAIGN",
-      "title": "Congress in Mathura",
-      "sub": "Campaign launch moved"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Its seat-sharing talks with the Samajwadi",
-     "card": {
-      "label": "ALLIANCE",
-      "title": "Talks with SP",
-      "sub": "Seat-sharing not yet settled",
-      "facts": [
-       [
-        "2027",
-        "assembly polls"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Mathura rally comes ahead of",
-     "card": {
-      "label": "AYODHYA",
-      "title": "Akhilesh Yadav's visit",
-      "sub": "Samajwadi Party chief",
-      "facts": [
-       [
-        "2027",
-        "UP polls"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "icon": "globe",
    "place": "New Delhi",
    "headline": "Vande Bharat sleeper trains run 112% full",
@@ -981,81 +940,80 @@
    "section": "International News",
    "tag": "INTERNATIONAL",
    "icon": "globe",
-   "place": "Fort Hood, Texas, United States",
-   "headline": "US Army executes Fort Hood gunman by firing squad",
-   "headline_spoken": "The US Army has executed Fort Hood gunman Nidal Hasan by firing squad, the first such military execution in decades.",
-   "stat": "13",
-   "stat_label": "killed in 2009 Fort Hood attack",
+   "place": "Gaza City, Gaza",
+   "headline": "Israel says it killed head of Hamas military wing",
+   "headline_spoken": "Israel says it has killed the head of Hamas's armed wing in an air strike on Gaza City.",
+   "stat": "5th",
+   "stat_label": "Hamas military chief killed",
    "facts": [
-    "Executed by firing squad at Fort Hood, Texas",
-    "55 victims and family members were witnesses",
-    "President Trump approved the sentence this year"
+    "Israel names him as Nafez Sabih, killed in Gaza City",
+    "He is the fifth chief of the wing killed since 2023",
+    "At least four people died in the overnight strike"
    ],
-   "sources_checked": "US Army press release (https://www.army.mil/article/297291) ; Al Jazeera (https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad) ; CNBC/The Hill/CBS headlines on execution",
-   "body": "The United States Army has executed former Army Major Nidal Hasan by firing squad at Fort Hood in Texas. He was pronounced dead in the early afternoon, local time. Hasan killed 13 people and wounded more than 30 in a shooting at the base in 2009. The Army says the firing squad was made up of volunteer soldiers, and 55 victims and family members were among the witnesses. It is the first military execution by firing squad in decades. President Donald Trump approved the death sentence two months ago.",
+   "sources_checked": "IDF (X) 6 Dec 13:24 IST post + graphic ; Israeli PM (X) joint statement of Netanyahu and Katz 6 Dec ; Israel Katz (X) ; Al Jazeera https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack ; Times of Israel (overnight strike on a flat in a high-rise, at least 4 killed, Hamas official Bassem Naim confirmed, ceasefire Oct 2025, accused of obstructing disarmament) https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/ ; France 24 live. Sensitive (deaths): no stock, official visuals + VNN cards only. No strike video posted by IDF/IsraeliPM/Israel_katz/idfonline (checked filter:videos).",
+   "body": "Israel says it has killed the head of Hamas's armed wing in an overnight air strike on Gaza City. The military named him as Nafez Sabih, the fifth chief of the wing to be killed since the war began in October 2023. Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said in a joint statement that no Hamas leader would be safe. Hospital officials in Gaza said at least four people died when the strike hit a flat in a tall residential block. A senior Hamas official confirmed his death. Israel says the armed wing was rebuilding its strength and blocking disarmament under last year's ceasefire.",
    "image_query": "",
-   "image_queries": [],
+   "image_queries": [
+    "",
+    ""
+   ],
    "place_query": "",
    "shots": [
     {
-     "line": "The United States Army has executed",
-     "card": {
-      "label": "United States",
-      "title": "Fort Hood gunman executed",
-      "sub": "Carried out by firing squad"
-     },
-     "credit": "VNN Graphics"
+     "line": "Israel says it has killed the",
+     "image": "https://pbs.twimg.com/media/HY1y6TUWoAAjzMk?format=jpg&name=large",
+     "credit": "IDF (X)",
+     "textimg": true
     },
     {
-     "line": "He was pronounced dead in the",
+     "line": "The military named him as Nafez",
      "card": {
-      "label": "Fort Hood",
-      "title": "Execution carried out",
-      "sub": "Texas, United States"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Hasan killed 13 people and wounded",
-     "card": {
-      "label": "2009 attack",
-      "title": "Fort Hood shooting",
-      "sub": "Army processing centre targeted",
+      "label": "GAZA",
+      "title": "Fifth chief killed",
+      "sub": "Heads of Hamas's armed wing killed since October 2023",
       "facts": [
        [
-        "13",
-        "killed"
-       ],
-       [
-        "32",
-        "wounded"
+        "5",
+        "chiefs"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The Army says the firing squad",
-     "image": "https://api.army.mil/e2/c/images/2026/01/09/6ace56af/size0-full.jpg",
-     "credit": "U.S. Army (official website) • File photo"
+     "line": "Prime Minister Benjamin Netanyahu and Defence",
+     "image": "https://video.twimg.com/amplify_video/2127839716036726784/vid/avc1/1024x576/lDUGOj9x9vGfMhS9.mp4",
+     "credit": "Benjamin Netanyahu (X) • File video"
     },
     {
-     "line": "It is the first military execution",
+     "line": "Hospital officials in Gaza said at",
      "card": {
-      "label": "First in decades",
-      "title": "Military firing squad",
-      "sub": "Rare military execution"
+      "label": "GAZA CITY",
+      "title": "At least four killed",
+      "sub": "Strike hit a flat in a tall residential block",
+      "facts": [
+       [
+        "4",
+        "killed"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "President Donald Trump approved the death",
+     "line": "A senior Hamas official confirmed his",
      "card": {
-      "label": "Approved",
-      "title": "Death sentence",
-      "sub": "Approved by President Donald Trump"
+      "label": "HAMAS",
+      "title": "Death confirmed",
+      "sub": "A senior Hamas official confirmed it"
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel says the armed wing was",
+     "image": "https://pbs.twimg.com/media/HY1y6TUWoAAjzMk?format=jpg&name=large",
+     "credit": "IDF (X)",
+     "textimg": true
     }
    ]
   },
@@ -1380,93 +1338,6 @@
         "for majority"
        ]
       ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "icon": "globe",
-   "place": "Chagai, Balochistan, Pakistan",
-   "headline": "Pakistan mine siege ends, eight hostages dead",
-   "headline_spoken": "Pakistan says the hostage siege at the Reko Diq mine is over, with eight hostages killed, and India has rejected Pakistan's claim of Indian involvement.",
-   "stat": "8",
-   "stat_label": "hostages killed at Reko Diq",
-   "facts": [
-    "One Australian and two South Africans among dead",
-    "Pakistan PM says all the attackers were killed",
-    "India rejects Pakistan's charge as baseless"
-   ],
-   "sources_checked": "Tribune India/ANI (https://www.tribuneindia.com/news/balochistan-liberation-front/pakistan-says-all-militants-involved-in-reko-diq-mine-attack-have-been-killed-8-hostages-dead) ; Al Jazeera (https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine , https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet) ; Daily Pioneer 'All assailants are dead in mining camp attack: Pak'",
-   "body": "Pakistan says the hostage siege at the Reko Diq mining project in Balochistan province is over. Prime Minister Shehbaz Sharif says all the attackers have been killed. Eight hostages died, including one Australian and two South African citizens, and a soldier was also killed. A Baloch separatist group had claimed the attack on the copper and gold mine camp in Chagai district. Pakistani officials blamed what they called Indian proxies. Indian government sources rejected the charge as baseless propaganda, saying Pakistan is trying to hide its own failures.",
-   "no_official": "No official photo found: Barrick statement pages carry logos only; Pakistan govt statements text-only. Follows earlier breaking-story precedent of VNN cards only.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Pakistan says the hostage siege at",
-     "card": {
-      "label": "Pakistan",
-      "title": "Reko Diq siege over",
-      "sub": "Balochistan province"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Prime Minister Shehbaz Sharif says all",
-     "card": {
-      "label": "Pakistan",
-      "title": "All attackers killed",
-      "sub": "Says Prime Minister Shehbaz Sharif"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Eight hostages died, including one Australian",
-     "card": {
-      "label": "Reko Diq",
-      "title": "Hostages killed",
-      "sub": "Foreigners among the dead",
-      "facts": [
-       [
-        "8",
-        "hostages"
-       ],
-       [
-        "3",
-        "foreigners"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A Baloch separatist group had claimed",
-     "card": {
-      "label": "Chagai",
-      "title": "Copper and gold mine camp",
-      "sub": "Separatist group claimed the attack"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Pakistani officials blamed what they called",
-     "card": {
-      "label": "Pakistan",
-      "title": "Blames 'Indian proxies'",
-      "sub": "Pakistani officials' charge"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Indian government sources rejected the charge",
-     "card": {
-      "label": "India",
-      "title": "Charge rejected",
-      "sub": "'Baseless propaganda', say government sources"
      },
      "credit": "VNN Graphics"
     }
@@ -1971,11 +1842,84 @@
    "place_query": "Federal Reserve Washington"
   },
   {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "pin",
+   "place": "New Delhi",
+   "headline": "Sitharaman urges firms to share profits with workers",
+   "headline_spoken": "Finance Minister Nirmala Sitharaman has asked companies with rising profits to pay their workers better.",
+   "stat": "6%",
+   "stat_label": "retail inflation, says FM",
+   "facts": [
+    "FM says firms should share gains through better pay",
+    "She backs the PM's call for salary hikes and jobs",
+    "Government wants inflation back within the target"
+   ],
+   "sources_checked": "Nirmala Sitharaman Office (X) 5 Dec 17:51 IST full interview post ; Outlook Money 6 Dec https://www.outlookmoney.com/news/sitharaman-backs-pm-modis-call-for-higher-wages-urges-india-inc-to-share-profits ; Pragativadi 'Better wages: Sitharaman backs PM Modi's call' https://pragativadi.com/better-wages-nirmala-sitharaman-backs-pm-modis-call-urges-companies-to-share-profits-with-workers-instead-of-only-dividends/ ; The Quint (inflation not comfortable at 6%). Interview footage belongs to a news channel – not used; FM's own 4 Dec DRI event photos (file).",
+   "body": "Finance Minister Nirmala Sitharaman has asked companies with rising profits to pay their workers better. She said firms share gains with shareholders through dividends, and something should go to their own staff as well. She backed Prime Minister Narendra Modi, who recently urged industry to focus on salary hikes and new jobs. Higher wages, she said, would lift spending and demand across the economy. The minister also said the government is not comfortable with retail inflation at six percent and wants it back within the target band. She added that this financial year looks positive for growth.",
+   "image_query": "indian factory workers assembly line",
+   "image_queries": [
+    "indian factory workers assembly line",
+    "indian office workers desks"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Finance Minister Nirmala Sitharaman has asked",
+     "image": "https://pbs.twimg.com/media/HYrKmnfboAAoSMM?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo"
+    },
+    {
+     "line": "She said firms share gains with",
+     "card": {
+      "label": "WAGES",
+      "title": "Share profits with workers",
+      "sub": "Not only dividends for shareholders"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "She backed Prime Minister Narendra Modi,",
+     "image": "https://pbs.twimg.com/media/HY2MNHbbIAA_qVr?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Higher wages, she said, would lift",
+     "query": "indian factory workers assembly line",
+     "need": [
+      "factory",
+      "workers"
+     ]
+    },
+    {
+     "line": "The minister also said the government",
+     "card": {
+      "label": "INFLATION",
+      "title": "Retail inflation at 6%",
+      "sub": "Government wants it back within the target band",
+      "facts": [
+       [
+        "6%",
+        "retail inflation"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "She added that this financial year",
+     "image": "https://pbs.twimg.com/media/HYrzIEwaYAAu9Lz?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo"
+    }
+   ],
+   "visual_check": "Line 4 stock: Indian factory workers on an assembly line – the line is about higher wages lifting spending; workers at work plainly fit, India look required."
+  },
+  {
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Geneva, Switzerland",
-   "headline": "Gukesh needs wins as game 10 of title match begins today",
-   "headline_spoken": "Gukesh Dommaraju takes the white pieces in game 10 of the World Chess Championship today.",
+   "headline": "Gukesh needs wins as game 10 of title match under way",
+   "headline_spoken": "Gukesh Dommaraju has the white pieces in game 10 of the World Chess Championship, which is under way in Geneva.",
    "stat": "3.5",
    "stat_label": "Gukesh's points so far",
    "icon": "calendar",
@@ -1984,11 +1928,11 @@
     "Gukesh has the white pieces in game 10",
     "Only five games remain in the title match"
    ],
-   "sources_checked": "FIDE https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/ ; Deccan Herald (PTI) https://www.deccanherald.com/sports/other-sports/gukesh-survives-sindarov-scare-in-wild-time-scramble-battle-as-world-championship-game-ends-in-a-draw-4242719",
-   "body": "Defending world champion Gukesh Dommaraju returns to the board today for game 10 of the World Chess Championship. The Indian trails Javokhir Sindarov of Uzbekistan by 5.5 points to 3.5. Gukesh will have the white pieces after a rest day in Geneva. With only five games left, he needs wins to keep his title hopes alive. Game nine ended in a draw after a wild, see-saw battle. The game begins at 7:30 in the evening, India time.",
+   "sources_checked": "FIDE https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/ ; Deccan Herald (PTI) https://www.deccanherald.com/sports/other-sports/gukesh-survives-sindarov-scare-in-wild-time-scramble-battle-as-world-championship-game-ends-in-a-draw-4242719 ; FIDE (X) 6 Dec 17:30 IST 'Game 10 begins at 15:00 Geneva time' – in progress at 19:45 IST, reported as 'at the time of this report'.",
+   "body": "Defending world champion Gukesh Dommaraju is back at the board for game 10 of the World Chess Championship. The Indian trails Javokhir Sindarov of Uzbekistan by 5.5 points to 3.5. Gukesh will have the white pieces after a rest day in Geneva. With only five games left, he needs wins to keep his title hopes alive. Game nine ended in a draw after a wild, see-saw battle. The game began at 7:30 in the evening, India time, and was still being played at the time of this report.",
    "shots": [
     {
-     "line": "Defending world champion Gukesh Dommaraju returns",
+     "line": "Defending world champion Gukesh Dommaraju is",
      "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D09-First-Move.jpg",
      "credit": "FIDE (official website) • File photo"
     },
@@ -2041,10 +1985,10 @@
      "credit": "FIDE (official website) • File photo"
     },
     {
-     "line": "The game begins at 7:30 in",
+     "line": "The game began at 7:30 in",
      "card": {
       "label": "GAME 10",
-      "title": "Today in Geneva",
+      "title": "Under way in Geneva",
       "sub": "Gukesh plays White",
       "facts": [
        [
@@ -2068,70 +2012,80 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Nagpur, Maharashtra",
-   "headline": "Baroda face Andhra in Mushtaq Ali Trophy final today",
-   "headline_spoken": "Baroda take on first-time finalists Andhra in the Syed Mushtaq Ali Trophy final in Nagpur today.",
-   "stat": "3-0",
-   "stat_label": "Both sides' Super League record",
-   "icon": "calendar",
+   "headline": "Baroda beat Andhra to win Mushtaq Ali Trophy",
+   "headline_spoken": "Baroda have won the Syed Mushtaq Ali Trophy, beating Andhra by seven wickets in the final in Nagpur.",
+   "stat": "7 wkts",
+   "stat_label": "Baroda's winning margin",
+   "icon": "pin",
    "facts": [
-    "Final at VCA Stadium, Jamtha, from 4:30 pm",
-    "Baroda chase a third title, first since 2013-14",
-    "Andhra are playing their first ever final"
+    "Baroda chase 151 with 18 balls to spare",
+    "Rasikh Salam hits an unbeaten 65 in the final",
+    "Safvan Patel takes 3 for 22 as Andhra make 150"
    ],
-   "sources_checked": "Outlook India https://www.outlookindia.com/sports/cricket/syed-mushtaq-ali-trophy-2026-27-baroda-andhra-finalists ; Nation Press (IANS) https://www.nationpress.com/sports/baroda-vs-andhra-smat-final-preview ; BCCI https://www.bcci.tv/matches/7cdad038-ac38-42db-ae15-101133a3b50e/baroda-vs-andhra ; BCCI Domestic (X) captains' preview video 2129484992946303270 (6 Dec)",
-   "body": "Baroda and Andhra clash in the Syed Mushtaq Ali Trophy final in Nagpur today. Both teams won all three of their Super League matches to reach the title clash. Baroda, led by Krunal Pandya, are chasing a third title and their first since the 2013-14 season. Andhra, captained by Ricky Bhui, are playing their first ever final. Wicketkeeper Jitesh Sharma powered Baroda's last win with an unbeaten 51 off just 17 balls. The final at the Vidarbha Cricket Association Stadium began at 4:30 in the evening.",
+   "sources_checked": "Outlook India https://www.outlookindia.com/sports/cricket/syed-mushtaq-ali-trophy-2026-27-baroda-andhra-finalists ; Nation Press (IANS) https://www.nationpress.com/sports/baroda-vs-andhra-smat-final-preview ; BCCI https://www.bcci.tv/matches/7cdad038-ac38-42db-ae15-101133a3b50e/baroda-vs-andhra ; BCCI Domestic (X) captains' preview video 2129484992946303270 (6 Dec) ; RESULT: BCCI Domestic (X) 6 Dec 19:54 IST 'Baroda 154/3 in 16.6 overs', 18:21 'Andhra 150/10 in 20 overs', Safvan Patel 3/22 video ; ESPNcricinfo live page 'Baroda won by 7 wickets (with 18 balls remaining)', Rasikh Salam 65*, Krunal Pandya 19* https://www.cricinfo.com/series/syed-mushtaq-ali-trophy-2026-27-1546522/baroda-vs-andhra-final-1546799/live-cricket-score . Updated from the 'final today' preview.",
+   "body": "Baroda have won the Syed Mushtaq Ali Trophy, beating first-time finalists Andhra by seven wickets in the final in Nagpur. Safvan Patel took three wickets for twenty-two runs as Andhra were bowled out for 150. Rasikh Salam then hit an unbeaten 65 to steer the chase home with three overs to spare. Captain Krunal Pandya stayed with him to the end. It is Baroda's third title in India's domestic T20 competition, and their first since the 2013-14 season. Andhra, led by Ricky Bhui, had won every Super League match on their way to the final.",
    "shots": [
     {
-     "line": "Baroda and Andhra clash in the",
-     "image": "https://video.twimg.com/amplify_video/2129484730529992704/vid/avc1/1920x1080/kcw67UcY-MrhdFil.mp4",
-     "start": 2,
-     "dur": 4.5,
+     "line": "Baroda have won the Syed Mushtaq",
+     "image": "https://video.twimg.com/amplify_video/2129557633514528769/vid/avc1/1920x1080/gwRiQv_57v6E19Up.mp4",
+     "start": 78,
+     "dur": 5,
      "credit": "BCCI Domestic (X)"
     },
     {
-     "line": "Both teams won all three of",
-     "image": "https://video.twimg.com/amplify_video/2129484730529992704/vid/avc1/1920x1080/kcw67UcY-MrhdFil.mp4",
-     "start": 25.5,
-     "dur": 4,
+     "line": "Safvan Patel took three wickets for",
+     "image": "https://video.twimg.com/amplify_video/2129557633514528769/vid/avc1/1920x1080/gwRiQv_57v6E19Up.mp4",
+     "start": 104,
+     "dur": 7,
      "credit": "BCCI Domestic (X)"
     },
     {
-     "line": "Baroda, led by Krunal Pandya, are",
+     "line": "Rasikh Salam then hit an unbeaten",
+     "card": {
+      "label": "SMAT FINAL",
+      "title": "Rasikh Salam 65 not out",
+      "sub": "Baroda chase 151 with 18 balls to spare",
+      "facts": [
+       [
+        "154/3",
+        "Baroda"
+       ],
+       [
+        "150",
+        "Andhra"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Captain Krunal Pandya stayed with him",
      "image": "https://video.twimg.com/amplify_video/2129484730529992704/vid/avc1/1920x1080/kcw67UcY-MrhdFil.mp4",
      "start": 8.5,
      "dur": 5,
      "credit": "BCCI Domestic (X)"
     },
     {
-     "line": "Andhra, captained by Ricky Bhui, are",
-     "image": "https://video.twimg.com/amplify_video/2129484730529992704/vid/avc1/1920x1080/kcw67UcY-MrhdFil.mp4",
-     "start": 29.5,
-     "dur": 5,
-     "credit": "BCCI Domestic (X)"
-    },
-    {
-     "line": "Wicketkeeper Jitesh Sharma powered Baroda's last",
-     "image": "https://video.twimg.com/amplify_video/2128792520008372224/vid/avc1/1920x1080/AI4DRlXkflKbtDfF.mp4",
-     "credit": "BCCI Domestic (X) • File video"
-    },
-    {
-     "line": "The final at the Vidarbha Cricket",
+     "line": "It is Baroda's third title in",
      "card": {
-      "label": "SMAT FINAL",
-      "title": "Baroda vs Andhra",
-      "sub": "VCA Stadium, Jamtha, Nagpur",
+      "label": "CHAMPIONS",
+      "title": "Baroda's third title",
+      "sub": "First since the 2013-14 season",
       "facts": [
        [
-        "4:30 PM",
-        "start time"
-       ],
-       [
-        "51*",
-        "Jitesh off 17 balls"
+        "3",
+        "titles"
        ]
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Andhra, led by Ricky Bhui, had",
+     "image": "https://video.twimg.com/amplify_video/2129484730529992704/vid/avc1/1920x1080/kcw67UcY-MrhdFil.mp4",
+     "start": 29.5,
+     "dur": 5,
+     "credit": "BCCI Domestic (X)"
     }
    ],
    "image_query": "",
