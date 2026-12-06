@@ -102,7 +102,7 @@
     "Lakhs expected at Chaitya Bhoomi in Dadar",
     "Floral tributes at Prerna Sthal, Parliament"
    ],
-   "sources_checked": "Annual observance; Free Press Journal (BMC arrangements, 8,000+ staff, Chaitya Bhoomi) https://www.freepressjournal.in/mumbai/mumbai-news-over-8000-bmc-staff-deployed-for-mahaparinirvan-diwas-arrangements-at-dadar ; Lokmat Times (Dadar/Shivaji Park traffic curbs) https://www.lokmattimes.com/mumbai/mahaparinirvan-diwas-major-traffic-restrictions-in-dadar-shivaji-park-from-dec-5-7-a525 ; FPJ/ANI (Prerna Sthal tributes by President, PM) https://www.freepressjournal.in/amp/india/pm-modi-leads-tributes-on-70th-mahaparinirvan-diwas-as-nation-honours-dr-ambedkars-enduring-constitutional-legacy ; PIB MSJE release on Parliament lawn observance https://pib.gov.in/PressReleasePage.aspx?PRID=1982618. NOTE: no 2026-specific report yet at 03:40 IST - body written as recurring scheduled observance; update with tributes after 8 AM.",
+   "sources_checked": "Annual observance; Free Press Journal (BMC arrangements, 8,000+ staff, Chaitya Bhoomi) https://www.freepressjournal.in/mumbai/mumbai-news-over-8000-bmc-staff-deployed-for-mahaparinirvan-diwas-arrangements-at-dadar ; Lokmat Times (Dadar/Shivaji Park traffic curbs) https://www.lokmattimes.com/mumbai/mahaparinirvan-diwas-major-traffic-restrictions-in-dadar-shivaji-park-from-dec-5-7-a525 ; FPJ/ANI (Prerna Sthal tributes by President, PM) https://www.freepressjournal.in/amp/india/pm-modi-leads-tributes-on-70th-mahaparinirvan-diwas-as-nation-honours-dr-ambedkars-enduring-constitutional-legacy ; PIB MSJE release on Parliament lawn observance https://pib.gov.in/PressReleasePage.aspx?PRID=1982618. NOTE: no 2026-specific report yet at 03:40 IST - body written as recurring scheduled observance; update with tributes after 8 AM. ; Narendra Modi (X) tribute post 2129387858360463768 ; Om Birla (X) video 2129380304024490369",
    "body": "India is observing Mahaparinirvan Diwas today, the death anniversary of Dr B R Ambedkar. It marks 70 years since the architect of the Constitution died in Delhi in 1956. Lakhs of followers are expected at Chaitya Bhoomi in Mumbai's Dadar, where he was cremated. Mumbai traditionally puts thousands of civic staff and police on duty around Dadar and Shivaji Park. In New Delhi, national leaders pay floral tributes at his statue at Prerna Sthal in the Parliament House complex. Dr Ambedkar remains an enduring symbol of social justice and equality.",
    "image_query": "ambedkar statue tribute",
    "image_queries": [
@@ -132,22 +132,10 @@
     },
     {
      "line": "It marks 70 years since the",
-     "card": {
-      "label": "TRIBUTE",
-      "title": "70 years on",
-      "sub": "Dr B R Ambedkar, 1891-1956",
-      "facts": [
-       [
-        "1956",
-        "death"
-       ],
-       [
-        "70",
-        "years"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "image": "https://video.twimg.com/amplify_video/2129273676021506048/vid/avc1/1920x1080/9aCNDl5I7nuDB1Yw.mp4",
+     "start": 22,
+     "dur": 5,
+     "credit": "Om Birla (X) • File video"
     },
     {
      "line": "Lakhs of followers are expected at",
@@ -175,34 +163,20 @@
     },
     {
      "line": "In New Delhi, national leaders pay",
-     "credit": "VNN Graphics",
-     "card": {
-      "label": "PRERNA STHAL",
-      "title": "Floral tributes",
-      "sub": "Parliament House complex, New Delhi"
-     }
+     "image": "https://video.twimg.com/amplify_video/2129273676021506048/vid/avc1/1920x1080/9aCNDl5I7nuDB1Yw.mp4",
+     "start": 80,
+     "dur": 4.5,
+     "credit": "Om Birla (X) • File video"
     },
     {
      "line": "Dr Ambedkar remains an enduring symbol",
-     "card": {
-      "label": "LEGACY",
-      "title": "Social justice and equality",
-      "sub": "Mahaparinirvan Diwas",
-      "facts": [
-       [
-        "Lakhs",
-        "at Chaitya Bhoomi"
-       ],
-       [
-        "70",
-        "years"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "image": "https://video.twimg.com/amplify_video/2129273676021506048/vid/avc1/1920x1080/9aCNDl5I7nuDB1Yw.mp4",
+     "start": 74,
+     "dur": 4,
+     "credit": "Om Birla (X) • File video"
     }
    ],
-   "no_official": "Today's observance at Chaitya Bhoomi and Prerna Sthal begins after this edition was made, so no official photos of it exist yet; the only library pictures (Lok Sabha Secretariat) show an unrelated press note, so VNN cards are used"
+   "visual_check": "Om Birla (X) tribute video, frames checked: 22-27 s archival black-and-white footage of Dr Ambedkar addressing a crowd (line on 70 years since his death); 80-84.5 s leaders' floral tribute at the Ambedkar portrait (file, line on national leaders' tributes); 74-78 s garlanded Ambedkar statue and archival photo (legacy line). Hindi-text segments avoided."
   },
   {
    "section": "National News",
@@ -314,6 +288,85 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "icon": "calendar",
+   "headline": "States line up to ratify women's quota amendment",
+   "headline_spoken": "States are lining up to ratify the constitutional amendment on women's reservation.",
+   "stat": "14",
+   "stat_label": "of 28 states must ratify",
+   "facts": [
+    "Amendment needs approval of 14 of 28 states",
+    "Assam, Manipur and Bihar assemblies meet tomorrow",
+    "Bill reserves a third of seats for women"
+   ],
+   "sources_checked": "The Hindu 'Special sessions of Manipur, Goa and Sikkim Assemblies called to ratify Constitution (132nd Amendment) Bill' ; Times of India 'States scramble to be first to ratify delimitation-women quota bill' ; NENow https://nenow.in/north-east-news/manipur/manipur-assembly-to-hold-dec-7-special-session-to-ratify-constitution-132nd-amendment-bill.html ; Sentinel Assam (Assam cabinet, Dec 7 resolution) ; Himanta Biswa Sarma (X) cabinet card. Session dates: Assam/Manipur/Bihar Dec 7, Chhattisgarh Dec 9, Gujarat Dec 10, Goa/Sikkim Dec 11.",
+   "body": "States are lining up to ratify the constitutional amendment on women's reservation and a bigger Parliament. Parliament passed the Constitution 132nd Amendment Bill this week, and it now needs the approval of at least 14 of the country's 28 state assemblies. Assam, Manipur and Bihar will hold special sittings tomorrow to ratify it. Chhattisgarh, Gujarat, Goa and Sikkim have set sittings over the next few days. The amendment reserves a third of the seats in the Lok Sabha and state assemblies for women, and raises the number of seats by half. Once enough states approve it, the bill goes to the President for assent.",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "indian state assembly building"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "States are lining up to ratify",
+     "card": {
+      "label": "WOMEN'S QUOTA",
+      "title": "States line up to ratify",
+      "sub": "Constitution 132nd Amendment Bill",
+      "facts": [
+       [
+        "14",
+        "states needed"
+       ],
+       [
+        "28",
+        "states"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Parliament passed the Constitution 132nd",
+     "image": "https://video.twimg.com/ext_tw_video/1662725039593259008/pu/vid/1270x720/3kwVbaV8qKfQShzn.mp4",
+     "start": 0,
+     "dur": 3,
+     "slow": 2.5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "line": "Assam, Manipur and Bihar will hold",
+     "image": "https://pbs.twimg.com/media/HYyUWClaQAAoMt5?format=jpg&name=large",
+     "credit": "Himanta Biswa Sarma (X)",
+     "textimg": true
+    },
+    {
+     "line": "Chhattisgarh, Gujarat, Goa and Sikkim",
+     "card": {
+      "label": "SPECIAL SITTINGS",
+      "title": "More states next few days",
+      "sub": "Chhattisgarh, Gujarat, Goa and Sikkim"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The amendment reserves a third of",
+     "image": "https://pbs.twimg.com/media/HYWYz9naoAAooTM?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    },
+    {
+     "line": "Once enough states approve it, the",
+     "image": "https://video.twimg.com/amplify_video/2053412502189543424/vid/avc1/1920x1080/5hUZKyX8WeZJLiYp.mp4",
+     "start": 2,
+     "dur": 6,
+     "credit": "President of India (X) • File video"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Tirupati, Andhra Pradesh",
    "headline": "Police chiefs' conference ends today in Tirupati",
    "headline_spoken": "The national conference of police chiefs ends today in Tirupati.",
@@ -405,6 +458,92 @@
      "line": "The meet sets the direction for",
      "image": "https://pbs.twimg.com/media/HYtZ6sxbAAEBtRA?format=jpg&name=large",
      "credit": "Amit Shah (X) • File photo"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Guwahati, Assam",
+   "icon": "pin",
+   "headline": "Assam to pay 1,526 crore rupees to flood-hit families",
+   "headline_spoken": "Assam will pay about fifteen hundred crore rupees to flood-hit families, and has cleared a law to protect its embankments.",
+   "stat": "55,939",
+   "stat_label": "flood-hit families to get aid",
+   "facts": [
+    "About ₹1,526 crore for 55,939 flood-hit families",
+    "Money to be credited later this month",
+    "New bill bans building near embankments"
+   ],
+   "sources_checked": "Sentinel Assam https://www.sentinelassam.com/topheadlines/assam-cabinet-greenlights-delimitation-bill-ratification-and-major-development-initiatives (Rs 1,526.26 cr to 55,939 families on Dec 21-22; zoning bill) ; NDTV 'Rs 1,500 Crore For 50,000 Affected Families, Assam Clears Flood Control Bill' (protected/regulated zones, DCs enforce) ; Deccan Herald 'Assam Cabinet okays placing of constitutional amendment Bill' ; Assam CM's Office (X) video + Himanta Biswa Sarma (X) cabinet cards.",
+   "body": "Nearly fifty six thousand flood-hit families in Assam will get fresh financial help this month. The state cabinet says about 1,526 crore rupees will be paid to 55,939 families, from funds released by the Centre for this year's flood relief. Chief Minister Himanta Biswa Sarma says the money will be credited to the families later this month. The cabinet has also cleared the Assam Flood Plain Zoning Bill for the state Assembly. It marks protected zones near embankments where no houses or buildings can come up, and regulated zones where work needs permission. District Commissioners will get powers to act against illegal construction and digging that weakens the embankments.",
+   "image_query": "assam flood embankment river",
+   "image_queries": [
+    "assam flood embankment river",
+    "brahmaputra river assam"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Nearly fifty six thousand flood-hit families",
+     "card": {
+      "label": "ASSAM FLOODS",
+      "title": "Relief for flood-hit families",
+      "sub": "Fresh financial help this month",
+      "facts": [
+       [
+        "55,939",
+        "families"
+       ],
+       [
+        "₹1,526 cr",
+        "aid"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state cabinet says about 1,526",
+     "card": {
+      "label": "FLOOD RELIEF",
+      "title": "1,526 crore rupees",
+      "sub": "From the Centre's flood relief funds",
+      "facts": [
+       [
+        "55,939",
+        "families"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Minister Himanta Biswa Sarma says",
+     "image": "https://video.twimg.com/amplify_video/2129244819629445121/vid/avc1/1920x1080/8bAlpJ0v70iHVlno.mp4",
+     "start": 3,
+     "credit": "Assam CM's Office (X)"
+    },
+    {
+     "line": "The cabinet has also cleared the",
+     "image": "https://pbs.twimg.com/media/HYyUWt1bMAA9Nwz?format=jpg&name=large",
+     "credit": "Himanta Biswa Sarma (X)",
+     "textimg": true
+    },
+    {
+     "line": "It marks protected zones near embankments",
+     "image": "https://video.twimg.com/amplify_video/2129244819629445121/vid/avc1/1920x1080/8bAlpJ0v70iHVlno.mp4",
+     "start": 55,
+     "credit": "Assam CM's Office (X)"
+    },
+    {
+     "line": "District Commissioners will get powers to",
+     "card": {
+      "label": "FLOOD PLAIN ZONING",
+      "title": "Powers for District Commissioners",
+      "sub": "Action against illegal construction and digging"
+     },
+     "credit": "VNN Graphics"
     }
    ]
   },
@@ -791,6 +930,95 @@
         "UP polls"
        ]
       ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Fujairah, United Arab Emirates",
+   "icon": "globe",
+   "headline": "Indian tanker hit off UAE coast, all 33 crew safe",
+   "headline_spoken": "An Indian-flagged oil tanker has been hit off the coast of the UAE, and all 33 Indian crew members are safe.",
+   "stat": "33",
+   "stat_label": "Indian seafarers safe",
+   "facts": [
+    "Tanker Desh Viraat hit off Fujairah anchorage",
+    "All 33 Indian crew members safe, none injured",
+    "Government in touch with ship's managers"
+   ],
+   "sources_checked": "Sarbananda Sonowal (X) post 2129127464513540108 ; Outlook India https://www.outlookindia.com/international/indian-oil-tanker-mt-desh-viraat-projectile-attack-uae-fujairah-33-seafarers-safe ; Onmanorama https://www.onmanorama.com/news/world/2026/12/05/33-indian-seafarers-safe-after-tanker-targeted-in-projectile-attack-off-uae-coast.html ; The Hindu 'Indian tanker carrying 33 seafarers targeted in projectile attack off UAE, all crew safe'. Earlier: MT Leader (Dec 1, 10 Indians) and MT Glasgow (Dec 2, 2 Indians), all safe.",
+   "no_official": "No photo/video of the tanker: checked shipmin_india, sarbanandsonwal, DGShipping, MEAIndia, IndianEmbassyUAE (X) – Sonowal's post is text only. Minister shown from his own X photo; VNN cards for the rest.",
+   "body": "An Indian-flagged crude oil tanker has been targeted in an attack off the coast of the United Arab Emirates. The tanker, Desh Viraat, was at anchor off Fujairah when it was hit by an unknown projectile. All 33 Indian seafarers on board are safe, with no injuries, says Shipping Minister Sarbananda Sonowal. He says the government is closely monitoring the situation and is in touch with the ship's management company. Two other tankers with Indian crew were hit near the Strait of Hormuz earlier this week, and all the Indian sailors on those ships escaped unhurt. The attacks come as shipping in the Gulf region remains badly disrupted.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "An Indian-flagged crude oil tanker has",
+     "card": {
+      "label": "GULF OF OMAN",
+      "title": "Indian tanker attacked",
+      "sub": "Off Fujairah, United Arab Emirates"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The tanker, Desh Viraat, was at",
+     "card": {
+      "label": "MT DESH VIRAAT",
+      "title": "Hit by unknown projectile",
+      "sub": "At anchor off Fujairah"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "All 33 Indian seafarers on board",
+     "image": "https://pbs.twimg.com/media/HYyLjrVbgAAkRHh?format=jpg&name=large",
+     "credit": "Sarbananda Sonowal (X) • File photo"
+    },
+    {
+     "line": "He says the government is closely",
+     "card": {
+      "label": "CREW SAFE",
+      "title": "All 33 seafarers safe",
+      "sub": "Government in touch with ship's managers",
+      "facts": [
+       [
+        "33",
+        "crew safe"
+       ],
+       [
+        "0",
+        "injured"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Two other tankers with Indian crew",
+     "card": {
+      "label": "STRAIT OF HORMUZ",
+      "title": "Earlier attacks this week",
+      "sub": "Indian sailors on board reported safe",
+      "facts": [
+       [
+        "2",
+        "tankers"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The attacks come as shipping in",
+     "card": {
+      "label": "GULF REGION",
+      "title": "Shipping badly disrupted",
+      "sub": "Gulf of Oman and Strait of Hormuz"
      },
      "credit": "VNN Graphics"
     }
