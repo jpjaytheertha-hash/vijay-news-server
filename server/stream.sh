@@ -151,6 +151,42 @@ boundary_wait() {   # 0 = switch/reload now; 1 = not yet (sets NAP)
   return 1
 }
 FTCUR=(); declare -A FDUR=()
+# Vijay, 6 Dec 2026 ~13:30: "like on the kannada channel there is a dedicated 8PM slot, please do that way here also" (he
+# chose "8 PM + repeats"): the NEWEST VNN Special premieres every day at 8 PM IST as its own programme; the other Specials
+# keep repeating every ~FE news slots. ~100 min before 8 PM the playlist is rebuilt at a news-slot end (the boundary where
+# server/prime_fill.py can fill the time to 8 PM best: whole news slots, one older Special, a few promos) so the premiere
+# starts at 8 PM (±~1 min). English only (VN_PRIME_HOUR, empty = off; Kannada keeps its own schedule).
+case "$CH" in english) PRIME_H=${VN_PRIME_HOUR-20} ;; *) PRIME_H=${VN_PRIME_HOUR-} ;; esac
+PRIME_LEAD=${VN_PRIME_LEAD:-6000}; PRIME_DONE=""; PRIME_SKIP=0
+prime_t8() { [ -n "$PRIME_H" ] && TZ=Asia/Kolkata date -d "$(TZ=Asia/Kolkata date +%F) $PRIME_H:00" +%s 2>/dev/null; }
+newest_feature() {   # the Special with the newest release asset (highest asset id in its file name)
+  local f id best="" bid=0
+  for f in "$@"; do id=${f##*_}; id=${id%.mp4}; [[ "$id" =~ ^[0-9]+$ ]] || continue; [ "$id" -gt "$bid" ] && { bid=$id; best=$f; }; done
+  echo "$best"
+}
+feature_title() {   # $1 = featureN_<id>.mp4 → title from english/features/N_*.json
+  local slot=${1#feature}; slot=${slot%%_*}
+  jq -r '.feature.title // empty' "$HOME"/vijay-news-server/english/features/${slot}_*.json 2>/dev/null | head -1
+}
+prime_args() {   # $1 = premiere file; prints: <news slot s> <specials> <promos> for prime_fill.py
+  local f sp="" pr="" a nsl
+  nsl=$(( $(vdur "$P" || echo 0) + $(vdur "$B" || echo 0) + $(vdur "${P2:-$P}" || echo 0) + $(vdur "$EH" || echo 0) + $(vdur "$SP" || echo 0) ))
+  for f in "${FT[@]}"; do [ "$f" = "$1" ] && continue; sp+="$f=$(vdur "$f"),"; done
+  for a in "$A1" "$A2" "$A3" "$EH" "$CV" "$SP"; do [ -n "$a" ] && pr+="$a=$(vdur "$a"),"; done
+  echo "$nsl 3 ${sp:-none=0} ${pr:-none=0}"   # news slot length, max news slots, specials, promos
+}
+prime_due() {   # 0 = we are in the window before 8 PM and the playlist does not yet lead into the premiere
+  [ -n "$PRIME_H" ] && [ ${#FT[@]} -gt 0 ] || return 1
+  local now t8; now=$(date +%s); t8=$(prime_t8); [ -n "$t8" ] || return 1
+  [ "$PRIME_DONE" != "$t8" ] && [ "$now" -ge $(( t8 - PRIME_LEAD )) ] && [ "$now" -le $(( t8 - 900 )) ] && [ "$now" -ge "$PRIME_SKIP" ]
+}
+prime_ok_now() {   # at a slot end: rebuild here if the time to 8 PM can be filled well (else wait for the next slot end)
+  local now t8 pf left; now=$(date +%s); t8=$(prime_t8); pf=$(newest_feature "${FT[@]}")
+  left=$(python3 "$HOME/vijay-news-server/server/prime_fill.py" $(( t8 - now )) $(prime_args "$pf") 2>/dev/null | awk '$1=="LEFT"{print $2}')
+  left=${left#-}; [ -n "$left" ] || left=9999
+  if [ "$left" -le 75 ] || [ $(( t8 - now )) -lt 2700 ]; then return 0; fi
+  PRIME_SKIP=$(( now + 240 )); echo "$(date '+%F %H:%M') 8 PM Special: this slot end fills to 8 PM with ${left}s off – waiting for the next one"; return 1
+}
 # Vijay, 6 Dec 12:26 "play the scroller saying special segment 'xyz' news at TIME": a red scroller along the top of the
 # English stream (clock mode only) – the next VNN Special's title and time (IST) from feature_sched, "NOW ON" while one airs.
 # Refreshed every loop (~20 s) in scroller.txt, which ffmpeg's drawtext re-reads on every frame (reload=1).
@@ -170,14 +206,28 @@ scroller_update() {
     done < <(awk -v n="$now" -v L="$L" '{t=$1; while(t+L<=n) t+=L; if(t<=n){print "P",t,$2; print "F",t+L,$2} else print "F",t,$2}' "$DIR/feature_sched")
   fi
   if [ -n "$oa" ]; then idx=$oidx; kind=now; elif [ -n "$ne" ]; then idx=$nidx; kind=next; else kind=none; fi
-  if [ "$kind" != none ]; then
-    f="${FTCUR[$(( idx % fnum_ ))]}"; slot=${f#feature}; slot=${slot%%_*}
-    title=$(jq -r '.feature.title // empty' "$HOME"/vijay-news-server/english/features/${slot}_*.json 2>/dev/null | head -1)
-    [ -n "$title" ] || title="a detailed analysis"
+  # Vijay, 6 Dec ~13:30: "the special segment news scroll … can run once in 5 mins for 1 min and until the programme time,
+  # and next 2 hours before the programme": text only in the 2 hours before a Special starts (1 minute in every 5 – the
+  # drawtext enable expression), nothing while a Special is on air (the programme has its own band). The 8 PM premiere
+  # is announced first in the 2 hours before 8 PM.
+  local t8 pf ptitle; t8=$(prime_t8); txt=""
+  if [ "$CH" != english ]; then   # other channels: unchanged (the scroller text as before 6 Dec 13:30)
+    if [ "$kind" != none ]; then
+      f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="a detailed analysis"
+      tm=$(TZ=Asia/Kolkata date -d "@$ne" +"%-I:%M %p" 2>/dev/null)
+      if [ "$kind" = now ]; then txt="NOW ON VNN SPECIAL   |   \"$title\"   |   One story, detailed analysis and your views   |   www.vnn.media"
+      else txt="VNN SPECIAL SEGMENT   |   \"$title\"   at $tm IST   |   One story, detailed analysis and views   |   www.vnn.media"; fi
+    else txt="VNN SPECIAL   |   One story, detailed analysis and views, on VNN English   |   www.vnn.media"; fi
+  elif [ "$kind" = now ]; then txt=""
+  elif [ -n "$t8" ] && [ "$now" -lt "$t8" ] && [ $(( t8 - now )) -le 7200 ] && [ "$fnum_" -gt 0 ]; then
+    pf=$(newest_feature "${FTCUR[@]}"); ptitle=$(feature_title "$pf"); [ -n "$ptitle" ] || ptitle="a detailed analysis"
+    txt="TONIGHT AT $(TZ=Asia/Kolkata date -d "@$t8" +"%-I %p")   |   VNN SPECIAL   |   \"$ptitle\"   |   One story, all the facts, the people who matter   |   www.vnn.media"
+  elif [ "$kind" = next ] && [ $(( ne - now )) -le 7200 ]; then
+    f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="a detailed analysis"
     tm=$(TZ=Asia/Kolkata date -d "@$ne" +"%-I:%M %p" 2>/dev/null)
-    if [ "$kind" = now ]; then txt="NOW ON VNN SPECIAL   |   \"$title\"   |   One story, detailed analysis and your views   |   www.vnn.media"
-    else txt="VNN SPECIAL SEGMENT   |   \"$title\"   at $tm IST   |   One story, detailed analysis and views   |   www.vnn.media"; fi
-  else txt="VNN SPECIAL   |   One story, detailed analysis and views, on VNN English   |   www.vnn.media"; fi
+    txt="VNN SPECIAL   |   \"$title\"   at $tm IST   |   One story, all the facts   |   www.vnn.media"
+  fi
+  [ -n "$txt" ] || { : > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"; return 0; }
   printf '%s      ' "$txt" > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"
 }
 start_stream() {
@@ -229,6 +279,28 @@ start_stream() {
       d=$(( k * cvslot + m * (db + dp) )); cvoff=$k; cvmid=$m
       [ $(( now - cvlast + d )) -ge $(( CE * cvslot - 300 )) ] && break 2
     done; done
+  fi
+  # 8 PM premiere lead-in (see prime_t8 above): fill the time to 8 PM, then the newest Special, then the usual loop
+  local t8_ pf_ l_ it_ nm_ pidx_ pnews_ j_
+  t8_=$(prime_t8)
+  if [ -n "$t8_" ] && [ "$fnum" -gt 0 ] && [ -n "$B" ] && [ $(( t8_ - now )) -gt 120 ] && [ $(( t8_ - now )) -le "$PRIME_LEAD" ]; then
+    pf_=$(newest_feature "${FT[@]}"); l_=""
+    [ -n "$pf_" ] && l_=$(python3 "$HOME/vijay-news-server/server/prime_fill.py" $(( t8_ - now )) $(prime_args "$pf_") 2>/dev/null)
+    if [ -n "$pf_" ] && printf '%s\n' "$l_" | grep -q '^LEFT'; then   # no plan (python3 missing…) → no lead-in, normal loop
+      while read -r it_ nm_; do
+        case "$it_" in
+          NEWS) for j_ in "$PB" "$B" "$PA" "$EH" "$SP"; do [ -n "$j_" ] && { printf "file '%s'\n" "$DIR/$j_" >> playlist.txt; tot=$((tot + $(vdur "$j_"))); }; done
+                wc -l < playlist.txt >> "$DIR/slot_ends" ;;   # (not counted in ns: the loop's civic/Special/promo spacing stays as before)
+          SPECIAL|PROMO) [ -s "$DIR/$nm_" ] && { printf "file '%s'\n" "$DIR/$nm_" >> playlist.txt; tot=$((tot + $(vdur "$nm_"))); } ;;
+        esac
+      done < <(printf '%s\n' "$l_" | grep -v '^LEFT')
+      for j_ in "${!FT[@]}"; do [ "${FT[$j_]}" = "$pf_" ] && pidx_=$j_; done
+      echo "$(( now + tot )) ${pidx_:-0}" >> "$DIR/feature_sched"
+      printf "file '%s'\n" "$DIR/$pf_" >> playlist.txt; tot=$((tot + $(vdur "$pf_"))); wc -l < playlist.txt >> "$DIR/slot_ends"
+      echo "$t8_" > "$DIR/feature_aired"; flast=$t8_; PRIME_DONE=$t8_
+      for foff in $(seq 1 "$FE"); do [ $(( now + tot - flast + foff * fslot )) -ge $(( FE * fslot + fdur - 600 )) ] && break; done
+      echo "$(date '+%F %H:%M') 8 PM VNN Special: $pf_ ($(feature_title "$pf_")) starts at $(TZ=Asia/Kolkata date -d "@$(( now + tot - $(vdur "$pf_") ))" +%H:%M:%S) IST after $(( $(wc -l < playlist.txt) - 1 )) lead-in items"
+    fi
   fi
   while :; do
     cyc=0; k=0
@@ -290,7 +362,9 @@ start_stream() {
     local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
     local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
-    VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|10:x=w-mod(t*140\,w+tw):y=6"
+    VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|10:"
+    if [ "$CH" = english ]; then VF+="x=w-mod(mod(t\,300)*140\,w+tw):y=6:enable='lt(mod(t\,300)\,60)'"   # 1 minute in every 5 (Vijay, 6 Dec)
+    else VF+="x=w-mod(t*140\,w+tw):y=6"; fi
     TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
       -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
       -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
@@ -337,6 +411,8 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|$SP|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
+  elif prime_due && boundary_wait && prime_ok_now; then
+    echo "$(date '+%F %H:%M') 8 PM VNN Special – rebuilding the playlist so the premiere starts at 8 PM"; stop_stream; sleep 1; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
     # Vijay, 1 Dec: YouTube stays on the BACKUP ingest after any blip of the primary (the Mac with the clock strip, e.g.
     # when it switches to a new edition) and never moves back by itself. Every 15 min the backup reconnects (~3 s):
