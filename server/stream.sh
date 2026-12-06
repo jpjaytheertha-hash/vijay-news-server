@@ -16,6 +16,12 @@ DIR="$HOME/vn-stream/$CH"; mkdir -p "$DIR"; cd "$DIR" || exit 1
 exec >> stream.log 2>&1
 API="https://api.github.com/repos/$REPO/releases/tags/$CH-live"
 [ -s "$KEYFILE" ] || { echo "$(date '+%F %H:%M') no stream key for $CH – run: bash ~/vijay-news-server/server/stream_keys.sh $CH"; sleep 300; exit 1; }
+# Vijay, 6 Dec 15:30 "time stamp and day date disappears": the micro server (no clock marker) started a Kannada encoder that sent
+# the same primary ingest as the A1 – YouTube showed the copy feed with no strip. Kannada may only be sent by a host that draws
+# the LIVE | date | time strip (marker ~/.vijaynews_clock_kannada = the A1). Any other host refuses to start.
+if [ "$CH" = kannada ] && [ ! -f "$HOME/.vijaynews_clock_kannada" ]; then
+  echo "$(date '+%F %H:%M') REFUSED: this host has no clock strip marker – only the A1 may send the Kannada stream"; sleep 3600; exit 1
+fi
 URL_A="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
 URL_B="rtmp://b.rtmp.youtube.com/live2?backup=1/$(cat "$KEYFILE")"
 URL="$URL_A"; ING=primary; ING_WANT=primary; ING_AT=0
