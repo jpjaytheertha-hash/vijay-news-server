@@ -252,11 +252,8 @@
    "place_query": "",
    "shots": [
     {
-     "query": "supreme court of india building",
-     "need": [
-      "supreme",
-      "court"
-     ],
+     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo",
      "line": "A five-judge Constitution bench of the"
     },
     {
@@ -287,15 +284,11 @@
      "line": "In 2023, the court ruled that"
     },
     {
-     "query": "parliament of india building new delhi",
-     "need": [
-      "parliament",
-      "india"
-     ],
+     "image": "https://pbs.twimg.com/media/HYDQBqUaIAAb92F?format=jpg&name=large",
+     "credit": "Lok Sabha Secretariat (X) • File photo",
      "line": "Parliament then passed the new law"
     }
-   ],
-   "visual_check": "Shot 1 names the Supreme Court and shot 5 names Parliament: the renderer swaps both for the official institution clips (institutions.json)."
+   ]
   },
   {
    "section": "National News",
@@ -411,11 +404,18 @@
    "place_query": "",
    "shots": [
     {
-     "query": "dry cracked farmland india farmer",
-     "need": [
-      "dry",
-      "farmland"
-     ],
+     "card": {
+      "label": "MAHARASHTRA",
+      "title": "Drought spreads",
+      "sub": "Six more talukas added to the list",
+      "facts": [
+       [
+        "316",
+        "talukas"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics",
      "line": "Maharashtra has declared six more talukas"
     },
     {
@@ -457,11 +457,22 @@
      "line": "Water storage in the state's dams"
     },
     {
-     "query": "indian farmer working in field crops",
-     "need": [
-      "farmer",
-      "field"
-     ],
+     "card": {
+      "label": "FARM LOAN WAIVER",
+      "title": "Will continue",
+      "sub": "Over 20 lakh farmers helped",
+      "facts": [
+       [
+        "20 L+",
+        "farmers"
+       ],
+       [
+        "18,500 cr",
+        "rupees"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics",
      "line": "Fadnavis said the farm loan waiver"
     },
     {
@@ -474,8 +485,7 @@
      "line": "He urged the opposition to cooperate"
     }
    ],
-   "no_official": "Checked Dev_Fadnavis, CMOMaharashtra, MahaDGIPR (X) as indexed and the Maharashtra DGIPR site via web search: no photo of this decision found; VNN cards + farm stock.",
-   "visual_check": "Shot 1: dry cracked farmland – line is about drought-hit talukas. Shot 4: Indian farmer in a field – line is about farmers helped by the loan waiver. Confirm on QC sheet."
+   "no_official": "Checked Dev_Fadnavis, CMOMaharashtra, MahaDGIPR (X) as indexed and the Maharashtra DGIPR site via web search: no photo of this decision found; VNN cards + farm stock."
   },
   {
    "section": "National News",
@@ -1119,16 +1129,21 @@
    "place_query": "",
    "shots": [
     {
-     "image": "https://pbs.twimg.com/media/HYc4AaIa8AADASi?format=jpg&name=large",
-     "credit": "NSE India (X) • File photo",
+     "card": {
+      "label": "IPO OPENS TODAY",
+      "title": "Gujarat Victory Forgings",
+      "sub": "Subscription runs till the ninth"
+     },
+     "credit": "VNN Graphics",
      "line": "The primary market gets busy this"
     },
     {
-     "query": "copper wire coils factory production",
-     "need": [
-      "copper",
-      "factory"
-     ],
+     "card": {
+      "label": "THE BUSINESS",
+      "title": "Scrap to copper",
+      "sub": "Copper cathodes, tubes and rods"
+     },
+     "credit": "VNN Graphics",
      "line": "The company, which recycles metal scrap"
     },
     {
@@ -1165,8 +1180,7 @@
      "line": "Investors must bid for at least"
     }
    ],
-   "no_official": "Gujarat Victory Forgings has no verified X handle with IPO pictures (checked via web search; NSE India and BSE India handles used for exchange visuals).",
-   "visual_check": "Shot 2: copper wire coils in a factory – line describes the company turning scrap into copper tubes and rods. Confirm on QC sheet."
+   "no_official": "Gujarat Victory Forgings has no verified X handle with IPO pictures (checked via web search; NSE India and BSE India handles used for exchange visuals)."
   },
   {
    "section": "Business News",
@@ -1192,11 +1206,12 @@
    "place_query": "",
    "shots": [
     {
-     "query": "tractor gears machine parts factory",
-     "need": [
-      "gears",
-      "machine"
-     ],
+     "card": {
+      "label": "MILESTONE GEARS",
+      "title": "Biggest IPO of the week",
+      "sub": "Gears, shafts and axles for tractors and EVs"
+     },
+     "credit": "VNN Graphics",
      "line": "The biggest share sale of the"
     },
     {
@@ -1238,8 +1253,7 @@
      "line": "Members of the promoter family are"
     }
    ],
-   "no_official": "Milestone Gears has no verified X handle with IPO pictures (checked via web search); BSE India file photo used.",
-   "visual_check": "Shot 1: metal gears in a factory – line says the company makes gears, shafts and axles. Confirm on QC sheet."
+   "no_official": "Milestone Gears has no verified X handle with IPO pictures (checked via web search); BSE India file photo used."
   },
   {
    "section": "Business News",
@@ -1786,11 +1800,12 @@
      "line": "Soket AI, a startup backed by"
     },
     {
-     "query": "programmer coding laptop computer screen",
-     "need": [
-      "programmer",
-      "computer"
-     ],
+     "card": {
+      "label": "OPEN WEIGHTS",
+      "title": "Free to download",
+      "sub": "Run it on your own computer, adapt it for Indian languages"
+     },
+     "credit": "VNN Graphics",
      "line": "Open weights mean developers, colleges and"
     },
     {
@@ -1812,7 +1827,7 @@
     }
    ],
    "no_official": "Checked Soket AI's website and the IndiaAI Mission (OfficialINDIAai) handle via web search: no release pictures indexed; VNN cards + computer stock.",
-   "visual_check": "Shot 3: a programmer coding on a laptop – line is about developers downloading and running the model. Shot 5: students using computers – line is about students experimenting with the model. Confirm on QC sheet."
+   "visual_check": "Shot 5: students using computers – line is about students experimenting with the model. Confirm on QC sheet."
   },
   {
    "section": "Tech News",
