@@ -26,17 +26,19 @@ def ch(tag, place, headline, spoken, stat, stat_label, facts, sources, sentences
                 facts=facts, sources=sources, sentences=sentences)
 
 
-def film(place, headline, spoken, key, start, dur, fallback, sources, tag="OFFICIAL FILM", facts=None):
+def film(place, headline, spoken, key, start, dur, fallback, sources, tag="OFFICIAL FILM", facts=None, speaker=None):
     """An official video played full screen with its own sound (make_bulletin.py "film"). fallback = one sentence read
     by the bulletin voice only if the film cannot be downloaded at render time."""
     return dict(tag=tag, place=place, headline=headline, spoken=spoken, stat="FILM", stat_label="official video",
                 facts=facts or ["Official video", "Shown with its original sound", "Source credited on screen"],
-                sources=sources, sentences=[(fallback, (key, start))], film=(key, start, dur))
+                sources=sources, sentences=[(fallback, (key, start))], film=(key, start, dur), speaker=speaker)
 
 
 def _shot(sentence, spec, media):
     words = sentence.split()
     line = " ".join(words[:5])
+    if isinstance(spec, dict) and "fx" in spec:   # animated VNN data graphic (english/special_fx.py), 6 Dec 2026
+        return {"line": line, "fx": spec["fx"], "credit": "VNN Graphics"}
     if isinstance(spec, str) and spec.startswith("q:"):
         q, _, need = spec[2:].partition("|")
         return {"line": line, "query": q.strip(), "need": [n.strip() for n in need.split(",") if n.strip()]}
@@ -64,6 +66,7 @@ def feature(slot, name, title, section, intro, chapters, media, out=None, youtub
             k_, s_, d_ = c["film"]; m_ = media[k_]
             st_extra["film"] = {"image": m_["image"], "credit": m_["credit"], "start": s_, "dur": d_}
             shots = [dict(shots[0], start=s_, dur=d_)]
+            if c.get("speaker"): st_extra["speaker"] = c["speaker"]   # name strap on the person speaking (special look)
         stories.append({**st_extra,
             "tag": c["tag"], "section": section, "place": c["place"], "headline": c["headline"],
             "headline_spoken": c["spoken"], "stat": c["stat"], "stat_label": c["stat_label"], "facts": c["facts"],
