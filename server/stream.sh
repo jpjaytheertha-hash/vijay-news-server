@@ -170,9 +170,19 @@ newest_feature() {   # the Special with the newest release asset (highest asset 
   for f in "$@"; do id=${f##*_}; id=${id%.mp4}; [[ "$id" =~ ^[0-9]+$ ]] || continue; [ "$id" -gt "$bid" ] && { bid=$id; best=$f; }; done
   echo "$best"
 }
-feature_title() {   # $1 = featureN_<id>.mp4 → title from english/features/N_*.json
+feature_title() {   # $1 = featureN_<id>.mp4 → title from <channel>/features/N_*.json (Kannada channel: the Kannada title)
   local slot=${1#feature}; slot=${slot%%_*}
-  jq -r '.feature.title // empty' "$HOME"/vijay-news-server/english/features/${slot}_*.json 2>/dev/null | head -1
+  if [ "$CH" = kannada ]; then
+    jq -r '.feature.title_kn // empty' "$HOME"/vijay-news-server/kannada/features/${slot}_*.json 2>/dev/null | grep -v '^$' | head -1
+  else
+    jq -r '.feature.title // empty' "$HOME"/vijay-news-server/english/features/${slot}_*.json 2>/dev/null | head -1
+  fi
+}
+kn_daypart() {   # $1 = epoch → Kannada time of day + clock, e.g. "ರಾತ್ರಿ 8:00"
+  local h m w; h=$(TZ=Asia/Kolkata date -d "@$1" +%-H); m=$(TZ=Asia/Kolkata date -d "@$1" +%M)
+  if [ "$h" -lt 4 ]; then w="ರಾತ್ರಿ"; elif [ "$h" -lt 12 ]; then w="ಬೆಳಿಗ್ಗೆ"; elif [ "$h" -lt 16 ]; then w="ಮಧ್ಯಾಹ್ನ"; elif [ "$h" -lt 19 ]; then w="ಸಂಜೆ"; else w="ರಾತ್ರಿ"; fi
+  [ "$h" -gt 12 ] && h=$((h - 12)); [ "$h" -eq 0 ] && h=12
+  echo "$w $h:$m"
 }
 prime_args() {   # $1 = premiere file; prints: <news slot s> <specials> <promos> for prime_fill.py
   local f sp="" pr="" a nsl
@@ -217,13 +227,18 @@ scroller_update() {
   # drawtext enable expression), nothing while a Special is on air (the programme has its own band). The 8 PM premiere
   # is announced first in the 2 hours before 8 PM.
   local t8 pf ptitle; t8=$(prime_t8); txt=""
-  if [ "$CH" != english ]; then   # other channels: unchanged (the scroller text as before 6 Dec 13:30)
-    if [ "$kind" != none ]; then
-      f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="a detailed analysis"
-      tm=$(TZ=Asia/Kolkata date -d "@$ne" +"%-I:%M %p" 2>/dev/null)
-      if [ "$kind" = now ]; then txt="NOW ON VNN SPECIAL   |   \"$title\"   |   One story, detailed analysis and your views   |   www.vnn.media"
-      else txt="VNN SPECIAL SEGMENT   |   \"$title\"   at $tm IST   |   One story, detailed analysis and views   |   www.vnn.media"; fi
-    else txt="VNN SPECIAL   |   One story, detailed analysis and views, on VNN English   |   www.vnn.media"; fi
+  # Vijay, 6 Dec 16:22 (Kannada channel): "the scroller on the top is in English text. Also it should run only 1 hour prior
+  # to the next program." Kannada channel: Kannada text, drawn as a PNG by server/scroller_png.py (ffmpeg's drawtext cannot
+  # shape Kannada) and overlaid by start_stream, only in the 60 minutes before the channel's own next Special; nothing
+  # while a Special is on air or when none is scheduled. The window is fixed when the encoder starts (KS_*), so it is
+  # worked out from the playlist cycle: every KS_L seconds a Special starts KS_NE-in-stream-time.
+  if [ "$CH" != english ]; then
+    KS_TXT=""; KS_NE=""; KS_L=$L
+    if [ "$kind" != none ] && [ -n "$ne" ] && [ "$L" -gt 3700 ]; then
+      f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="ವಿಶೇಷ ವಿಶ್ಲೇಷಣೆ"
+      KS_TXT="ವಿಎನ್‌ಎನ್ ವಿಶೇಷ   |   “$title”   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಒಂದೇ ವಿಷಯ, ಸಂಪೂರ್ಣ ವಿವರ   |   www.vnn.media      "; KS_NE=$ne
+    fi
+    : > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"; return 0
   elif [ "$kind" = now ]; then txt=""
   elif [ -n "$t8" ] && [ "$now" -lt "$t8" ] && [ $(( t8 - now )) -le 7200 ] && [ "$fnum_" -gt 0 ]; then
     pf=$(newest_feature "${FTCUR[@]}"); ptitle=$(feature_title "$pf"); [ -n "$ptitle" ] || ptitle="a detailed analysis"
@@ -368,12 +383,33 @@ start_stream() {
     local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
     local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
-    VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|10:"
-    if [ "$CH" = english ]; then VF+="x=w-mod(mod(t\,300)*140\,w+tw):y=6:enable='lt(mod(t\,300)\,60)'"   # 1 minute in every 5 (Vijay, 6 Dec)
-    else VF+="x=w-mod(t*140\,w+tw):y=6"; fi
-    TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
-      -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
-      -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
+    # Smooth scroll (6 Dec QC): x from the frame number = a constant 6 px every frame (x from time moved 6,6,4,6 px = judder
+    # that looks blurry); 1 minute in every 5 = 1500 of every 7500 frames; expansion=none so a "%" in a title cannot break it.
+    local SC_X="x=W-mod(mod(n\\,7500)*6\\,W+w):y=6"
+    if [ "$CH" = kannada ]; then
+      # Kannada: the scroller is a PNG overlay (Kannada text drawn by server/scroller_png.py; drawtext cannot shape Kannada),
+      # visible only in the 60 minutes before the next Kannada Special (window computed from the playlist cycle KS_L and the
+      # next Special's start KS_NE), 1 minute in every 5. No Special scheduled, or any problem making the PNG → no scroller.
+      local SCPNG="$DIR/scroller_kn.png" SCE
+      if [ -n "$KS_TXT" ] && [ -n "$KS_NE" ] && python3 "$HOME/vijay-news-server/server/scroller_png.py" "$SCPNG" "$KS_TXT" >/dev/null 2>&1 && [ -s "$SCPNG" ]; then
+        SCE=$(( 3600 + KS_L - ( (KS_NE - $(date +%s)) % KS_L ) ))   # window: stream time t with (t+SCE) mod KS_L < 3600
+        echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 60 min before it (every $KS_L s)"
+        TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -loop 1 -framerate 25 -i "$SCPNG" \
+          -filter_complex "[0:v]${VF}[b];[b][1:v]overlay=${SC_X}:enable='lt(mod(n\\,7500)\\,1500)*lt(mod(t+${SCE}\\,${KS_L})\\,3600)':eof_action=repeat:format=auto[o]" \
+          -map "[o]" -map 0:a:0? -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+          -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
+      else
+        TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
+          -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+          -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
+      fi
+    else
+      VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:expansion=none:fontsize=26:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|12:"
+      VF+="x=w-mod(mod(n\\,7500)*6\\,w+tw):y=6:enable='lt(mod(n\\,7500)\\,1500)'"
+      TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
+        -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+        -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
+    fi
   else
   ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy \
     -progress "$PROG" -stats_period 5 "${OUT[@]}" &
