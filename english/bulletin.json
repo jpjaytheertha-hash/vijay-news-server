@@ -229,107 +229,87 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "Patna, Bihar",
-   "headline": "RJD split over delimitation vote deepens",
-   "headline_spoken": "The rift inside the Rashtriya Janata Dal over the delimitation vote is deepening.",
-   "stat": "3",
-   "stat_label": "RJD MPs who backed the bills",
+   "place": "New Delhi",
+   "headline": "INDIA bloc keeps RJD, NCP(SP) out of strategy talks",
+   "headline_spoken": "The opposition INDIA bloc is planning its Parliament strategy without the RJD and the NCP Sharadchandra Pawar.",
+   "stat": "10",
+   "stat_label": "RJD and NCP(SP) MPs who backed bill",
    "icon": "pin",
    "facts": [
-    "Three of four RJD Lok Sabha MPs backed the bills",
-    "Sudhakar Singh says the party plans expulsions",
-    "Rohini Acharya says Lalu Prasad will not act"
+    "INDIA bloc plans Winter Session moves without two allies",
+    "Seven of eight NCP(SP) Lok Sabha MPs backed the bill",
+    "Three of four RJD Lok Sabha MPs also voted for it"
    ],
-   "sources_checked": "Telegraph India 'RJD to expel all three MPs who backed delimitation bills, says Sudhakar Singh' (~10h); The Hindu 'Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya' (~13h); Indian Express 'Tejashwi may quit as RJD working president' - all via Google News https://news.google.com/publications/CAAqLQgKIidDQklTRndnTWFoTUtFWFJsYkdWbmNtRndhSE4wWVhJdVkyOXRLQUFQAQ ; ThePrint background (Misa Bharti, Abhay Kushwaha, Surendra Prasad Yadav; Bihar Congress review demand) https://theprint.in/india/rjd-faces-cong-ire-after-mps-back-delimitation-bills-in-lok-sabha/3117139/ ; Business Today https://www.businesstoday.in/india/story/lalu-miffed-with-tejashwi-over-rjd-mps-delimitation-cross-voting-prashant-kishor-alleges-deal-with-bjp-570935-2026-12-03",
-   "body": "The fallout from the delimitation vote is deepening inside the Rashtriya Janata Dal. Three of the party's four Lok Sabha MPs backed the bills, defying the party line. RJD MP Sudhakar Singh says the party plans to expel all three. But Rohini Acharya says her father, party chief Lalu Prasad, will not act against any MP. There is also talk that Tejashwi Yadav may step down as the party's working president. Ally Congress in Bihar has already demanded a review of the alliance.",
-   "image_query": "lok sabha parliament india",
-   "image_queries": [
-    "lok sabha parliament india",
-    "patna bihar politics"
-   ],
-   "place_query": "Patna",
+   "sources_checked": "India.com 'INDIA bloc leaves RJD, NCP(SP) out of Winter Session huddle after delimitation vote' https://www.india.com/news/india/india-bloc-leaves-rjd-ncpsp-out-of-winter-session-huddle-after-delimitation-vote-8550893/ ; Oneindia 'INDIA Bloc Rift Deepens: RJD, NCP(SP) Kept Out Of Winter Session Strategy Talks' https://www.oneindia.com/india/india-bloc-rift-deepens-rjd-ncp-sp-kept-out-of-winter-session-strategy-talks-over-delimitation-bi-8281009.html ; Daily Jagran (Derek O'Brien, FCRA) ; HT Evening Brief 6 Dec",
+   "body": "The opposition INDIA bloc is now planning its Parliament strategy without two of its own partners. Trinamool Congress MP Derek O'Brien says the Rashtriya Janata Dal and the Nationalist Congress Party, Sharadchandra Pawar, have been kept out of the Winter Session talks. Seven of eight NCP Sharadchandra Pawar MPs and three of four RJD MPs backed the delimitation-linked constitution amendment in the Lok Sabha. Congress leader Rahul Gandhi says both parties will have to explain their stand. The short Winter Session of Parliament begins later this month. The government plans to pass changes to the foreign contribution law in it.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
    "shots": [
     {
-     "line": "The fallout from the delimitation vote",
+     "line": "The opposition INDIA bloc is now",
      "image": "https://video.twimg.com/amplify_video/2127647981386268672/vid/avc1/1920x1080/OaE7kPAqc0ybxs-n.mp4",
      "credit": "Lok Sabha (X) • File video"
     },
     {
-     "line": "Three of the party's four Lok",
+     "line": "Trinamool Congress MP Derek O'Brien says",
+     "card": {
+      "label": "INDIA BLOC",
+      "title": "Two allies left out",
+      "sub": "Says TMC MP Derek O'Brien",
+      "facts": [
+       [
+        "2",
+        "parties kept out"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Seven of eight NCP Sharadchandra Pawar",
      "card": {
       "label": "DELIMITATION VOTE",
-      "title": "RJD MPs cross over",
-      "sub": "Misa Bharti, Abhay Kushwaha, Surendra Prasad Yadav",
+      "title": "Who crossed over",
+      "sub": "Lok Sabha vote on the amendment",
       "facts": [
        [
-        "3",
-        "of 4 RJD MPs"
+        "7 of 8",
+        "NCP(SP) MPs"
        ],
        [
-        "4",
-        "RJD Lok Sabha MPs"
+        "3 of 4",
+        "RJD MPs"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "RJD MP Sudhakar Singh says the",
+     "line": "Congress leader Rahul Gandhi says both",
      "card": {
-      "label": "RJD",
-      "title": "Expulsion plan",
-      "sub": "Says MP Sudhakar Singh",
-      "facts": [
-       [
-        "3",
-        "MPs facing action"
-       ]
-      ]
+      "label": "CONGRESS",
+      "title": "'Explain your stand'",
+      "sub": "Rahul Gandhi to RJD and NCP(SP)"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "But Rohini Acharya says her father,",
-     "card": {
-      "label": "FAMILY RIFT",
-      "title": "No action, says Rohini",
-      "sub": "Lalu Prasad's daughter",
-      "facts": [
-       [
-        "3",
-        "MPs"
-       ],
-       [
-        "0",
-        "action, she says"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "line": "The short Winter Session of Parliament",
+     "image": "https://video.twimg.com/ext_tw_video/1662725039593259008/pu/vid/1270x720/3kwVbaV8qKfQShzn.mp4",
+     "start": 0,
+     "dur": 3,
+     "slow": 2.5,
+     "credit": "Ministry of I&B (X) • File video"
     },
     {
-     "line": "There is also talk that Tejashwi",
+     "line": "The government plans to pass changes",
      "card": {
-      "label": "LEADERSHIP",
-      "title": "Tejashwi under pressure",
-      "sub": "RJD working president",
-      "facts": [
-       [
-        "3",
-        "MPs crossed over"
-       ]
-      ]
+      "label": "WINTER SESSION",
+      "title": "FCRA changes on agenda",
+      "sub": "Foreign Contribution (Regulation) Act"
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "Ally Congress in Bihar has already",
-     "credit": "VNN Graphics",
-     "card": {
-      "label": "BIHAR",
-      "title": "Congress reviews alliance",
-      "sub": "RJD split over delimitation vote"
-     }
     }
    ]
   },
@@ -2096,110 +2076,85 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
-   "place": "Pune, Maharashtra",
-   "headline": "Inter Kashi hold leaders Mohun Bagan to late 2-2 draw",
-   "headline_spoken": "Bottom side Inter Kashi held league leaders Mohun Bagan Super Giant to a 2-2 draw in the Indian Super League.",
-   "stat": "19",
-   "stat_label": "Mohun Bagan points, top",
+   "place": "Guwahati, Assam",
+   "headline": "Isharani Baruah beats Tanvi to win Guwahati Masters",
+   "headline_spoken": "Isharani Baruah has beaten top seed Tanvi Sharma to win the Guwahati Masters badminton title.",
+   "stat": "35",
+   "stat_label": "minutes for the final",
    "icon": "pin",
    "facts": [
-    "Jitendra Singh equalised in stoppage time",
-    "Mohun Bagan's six-match winning run ends",
-    "FC Goa beat Mumbai City 2-0 to move fourth"
+    "Isharani beats Tanvi Sharma 21-15, 21-12 in the final",
+    "It is Isharani's first BWF Super 100 singles title",
+    "Rounak Chouhan loses men's final to Arnaud Merkle"
    ],
-   "sources_checked": "Indian Super League (official) https://www.indiansuperleague.com/news/kashi-take-points-off-mohun-bagan-sg-in-thrilling-finish-at-balewadi and https://www.indiansuperleague.com/news/fc-goa-punish-wasteful-mumbai-city-fc-with-two-late-goals ; ESPN https://www.espn.in/football/story/_/id/50683459/ ; Nation Press (IANS) https://www.nationpress.com/sports/jitendras-late-strike-stuns-mohun-bagan-sg",
-   "body": "Inter Kashi snatched a late 2-2 draw against league leaders Mohun Bagan Super Giant in the Indian Super League. Jamie Maclaren and Liston Colaco scored for Mohun Bagan in Pune. Jitendra Singh equalised in stoppage time to end Mohun Bagan's run of six straight wins. Mohun Bagan still stay top with 19 points from eight matches. In Goa, FC Goa beat Mumbai City 2-0 with two late goals. The win lifts Goa to fourth, while Mumbai City are still without a win this season.",
-   "shots": [
-    {
-     "line": "Inter Kashi snatched a late 2-2",
-     "image": "https://www.indiansuperleague.com/static-assets/waf-images/de/77/b7/16-9/ZDMJjpUIZF.jpg",
-     "credit": "Indian Super League (official website)"
-    },
-    {
-     "line": "Jamie Maclaren and Liston Colaco scored",
-     "card": {
-      "label": "ISL",
-      "title": "Inter Kashi 2-2 Mohun Bagan",
-      "sub": "Balewadi, Pune",
-      "facts": [
-       [
-        "35'",
-        "Maclaren"
-       ],
-       [
-        "69'",
-        "Colaco"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Jitendra Singh equalised in stoppage time",
-     "card": {
-      "label": "LATE DRAMA",
-      "title": "Winning run ends",
-      "sub": "Stoppage-time equaliser",
-      "facts": [
-       [
-        "6",
-        "straight wins ended"
-       ],
-       [
-        "90+2'",
-        "Jitendra Singh"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Mohun Bagan still stay top with",
-     "card": {
-      "label": "ISL TABLE",
-      "title": "Mohun Bagan on top",
-      "sub": "After eight matches",
-      "facts": [
-       [
-        "19",
-        "points"
-       ],
-       [
-        "8",
-        "matches"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "In Goa, FC Goa beat Mumbai",
-     "image": "https://www.indiansuperleague.com/static-assets/waf-images/b3/8d/ff/16-9/XPFgbvKIBQ.jpg",
-     "credit": "Indian Super League (official website)"
-    },
-    {
-     "line": "The win lifts Goa to fourth,",
-     "card": {
-      "label": "ISL",
-      "title": "FC Goa 2-0 Mumbai City",
-      "sub": "Fatorda, Goa",
-      "facts": [
-       [
-        "11",
-        "Goa points, 4th"
-       ],
-       [
-        "2",
-        "Mumbai City points"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
+   "sources_checked": "SAI Media (X) https://x.com/Media_SAI/status/2129594209946763588 ; The Tribune (ANI) 'Isharani Baruah defeats Tanvi Sharma in straight games to win Guwahati Masters women's singles title' https://www.tribuneindia.com/news/sports/isharani-baruah-defeats-tanvi-sharma-in-straight-games-to-win-guwahati-masters-womens-singles-title ; IANS 'Isharani Baruah beats Tanvi Sharma to win Guwahati Masters' https://ianslive.in/isharani-baruah-beats-tanvi-sharma-to-win-guwahati-masters--20261206190820",
+   "body": "Isharani Baruah is the new Guwahati Masters champion after an all-Indian women's final. The fourth seed beat top seed Tanvi Sharma twenty-one fifteen, twenty-one twelve, in just 35 minutes. It is Isharani's first Super 100 title, in her third final at this level. Teenager Tanvi, who won the Taipei Open earlier this year, finished runner-up in Guwahati for the second year in a row. In the men's final, India's Rounak Chouhan lost to Arnaud Merkle of France in straight games. Super 100 events join the badminton World Tour from next season.",
    "image_query": "",
    "image_queries": [],
-   "place_query": ""
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Isharani Baruah is the new Guwahati",
+     "image": "https://pbs.twimg.com/media/HY3UhX4asAAZA3S?format=jpg&name=large",
+     "credit": "SAI Media (X)",
+     "textimg": true
+    },
+    {
+     "line": "The fourth seed beat top seed",
+     "card": {
+      "label": "WOMEN'S FINAL",
+      "title": "Isharani beats Tanvi",
+      "sub": "Guwahati Masters, 35 minutes",
+      "facts": [
+       [
+        "21-15",
+        "game one"
+       ],
+       [
+        "21-12",
+        "game two"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is Isharani's first Super 100",
+     "image": "https://pbs.twimg.com/media/G_1i1CZaUAA-X_Z?format=jpg&name=large",
+     "credit": "BAI Media (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Teenager Tanvi, who won the Taipei",
+     "image": "https://pbs.twimg.com/media/HYyyWndaQAAAPH8?format=jpg&name=large",
+     "credit": "BAI Media (X)"
+    },
+    {
+     "line": "In the men's final, India's Rounak",
+     "card": {
+      "label": "MEN'S FINAL",
+      "title": "Merkle beats Rounak",
+      "sub": "Arnaud Merkle (France) v Rounak Chouhan (India)",
+      "facts": [
+       [
+        "21-13",
+        "game one"
+       ],
+       [
+        "21-19",
+        "game two"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Super 100 events join the badminton",
+     "image": "https://pbs.twimg.com/media/HY3UiUUaYAIXHy2?format=jpg&name=large",
+     "credit": "SAI Media (X)",
+     "textimg": true
+    }
+   ]
   },
   {
    "section": "Sports News",
@@ -2695,99 +2650,6 @@
    "section": "Tech News",
    "tag": "TECH",
    "place": "Bengaluru, Karnataka",
-   "headline": "Startup funding rebounds, space firm Astrobase leads",
-   "headline_spoken": "Indian startups raised more than 200 million dollars this week, led by space firm Astrobase.",
-   "stat": "$200M+",
-   "stat_label": "Raised by Indian startups",
-   "icon": "pin",
-   "facts": [
-    "Indian startups raised over 200 million dollars",
-    "Astrobase led the week with a 75 million round",
-    "Delhi-NCR and Bengaluru saw most of the deals"
-   ],
-   "sources_checked": "Inc42 https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/ ($219M, 18 deals) ; Entrackr https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-30-dec-05-12868261 ($208.81M, 17 deals) ; TechCrunch on Astrobase https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-   "body": "Indian startups saw funding bounce back this week. Young companies raised more than 200 million dollars in the past week, a clear rise over the week before. Space startup Astrobase, which is building reusable rockets, led the list with 75 million dollars. Agritech firm FarMart followed with 35 million dollars. Artificial intelligence was among the busiest sectors, with fresh money for Soket AI and Ripik.ai. Delhi-NCR and Bengaluru together accounted for most of the deals.",
-   "shots": [
-    {
-     "line": "Indian startups saw funding bounce back",
-     "card": {
-      "label": "Startup Funding",
-      "title": "Funding bounces back",
-      "sub": "Indian startups, past week",
-      "facts": [
-       [
-        "$200M+",
-        "Raised"
-       ],
-       [
-        "$75M",
-        "Biggest round"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Young companies raised more than 200",
-     "query": "indian startup team office bengaluru",
-     "need": [
-      "office",
-      "team"
-     ]
-    },
-    {
-     "line": "Space startup Astrobase, which is building",
-     "image": "https://video.twimg.com/amplify_video/2085655056125448192/vid/avc1/1920x1080/sexl3MYCTNwstb8C.mp4",
-     "credit": "Astrobase (X) • File video"
-    },
-    {
-     "line": "Agritech firm FarMart followed with 35",
-     "query": "indian farmers grain market mandi",
-     "need": [
-      "farmers",
-      "grain"
-     ]
-    },
-    {
-     "line": "Artificial intelligence was among the busiest",
-     "card": {
-      "label": "Top Rounds",
-      "title": "Who raised the most",
-      "sub": "Biggest deals of the week",
-      "facts": [
-       [
-        "$75M",
-        "Astrobase"
-       ],
-       [
-        "$35M",
-        "FarMart"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Delhi-NCR and Bengaluru together accounted for",
-     "query": "bengaluru tech park office buildings",
-     "need": [
-      "bengaluru",
-      "office"
-     ]
-    }
-   ],
-   "image_query": "indian startup office team",
-   "image_queries": [
-    "indian startup office team",
-    "bengaluru tech park"
-   ],
-   "place_query": "",
-   "visual_check": "'Young companies raised more th' -> stock 'indian startup team office bengaluru' (needs office, team): the scene the line describes, no named person; re-checked on the QC sheet ; 'Agritech firm FarMart followed' -> stock 'indian farmers grain market mandi' (needs farmers, grain): the scene the line describes, no named person; re-checked on the QC sheet ; 'Delhi-NCR and Bengaluru togeth' -> stock 'bengaluru tech park office buildings' (needs bengaluru, office): the scene the line describes, no named person; re-checked on the QC sheet"
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
-   "place": "Bengaluru, Karnataka",
    "headline": "NavIC back to full strength as NVS-03 goes live",
    "headline_spoken": "ISRO's NVS-03 satellite is now working, restoring India's own navigation system NavIC.",
    "stat": "4",
@@ -3037,6 +2899,78 @@
     "night sky telescope"
    ],
    "place_query": ""
+  },
+  {
+   "section": "National News",
+   "tag": "SCIENCE",
+   "place": "Jammu, Jammu and Kashmir",
+   "headline": "India's first advanced microwave radiometer opens in Jammu",
+   "headline_spoken": "India's first advanced microwave radiometer, a new tool for weather forecasts, has opened in Jammu.",
+   "stat": "25",
+   "stat_label": "radiometers planned, Mission Mausam",
+   "icon": "thermo",
+   "facts": [
+    "Jitendra Singh opens radiometer at IMD office in Jammu",
+    "It tracks heat and moisture in the air in near real time",
+    "A new solar radiation station also opens at the site"
+   ],
+   "sources_checked": "Dr Jitendra Singh (X) posts 6 Dec https://x.com/DrJitendraSingh/status/2129585447550775786 ; The Tribune 'Union Minister inaugurates India's 1st advanced microwave radiometer in Jammu' https://www.tribuneindia.com/news/j-k/union-minister-inaugurates-indias-1st-advanced-microwave-radiometer-in-jammu/ ; Daily Excelsior 'Dr Jitendra Inaugurates Microwave Radiometer & Solar Radiation Observatory' ; X Today's News trending",
+   "body": "India now has its first advanced microwave radiometer, a machine that reads the sky above Jammu around the clock. Union Science Minister Jitendra Singh has opened it at the weather office in Jammu, along with a new solar radiation station. The radiometer measures temperature and moisture at different heights in the air, almost in real time. That helps forecasters warn earlier about thunderstorms, heavy rain, fog and heatwaves, especially in the mountains. It is the first of twenty-five such systems planned under Mission Mausam. The solar station measures sunlight and ultraviolet rays, data that helps solar power plants and farmers.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India now has its first advanced",
+     "image": "https://video.twimg.com/amplify_video/2129585200908910592/vid/avc1/1280x720/k7sN3L8Ocxe8CARo.mp4",
+     "start": 14,
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "Union Science Minister Jitendra Singh has",
+     "image": "https://pbs.twimg.com/media/HY3bEaNbQAA9jLx?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "The radiometer measures temperature and moisture",
+     "image": "https://video.twimg.com/amplify_video/2129585200908910592/vid/avc1/1280x720/k7sN3L8Ocxe8CARo.mp4",
+     "start": 44,
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "That helps forecasters warn earlier about",
+     "card": {
+      "label": "WEATHER WARNINGS",
+      "title": "Earlier alerts",
+      "sub": "Thunderstorms, heavy rain, fog, heatwaves"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the first of twenty-five",
+     "card": {
+      "label": "MISSION MAUSAM",
+      "title": "25 radiometers planned",
+      "sub": "Jammu is the first",
+      "facts": [
+       [
+        "25",
+        "radiometers"
+       ],
+       [
+        "1st",
+        "in Jammu"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The solar station measures sunlight and",
+     "image": "https://pbs.twimg.com/media/HY3bEaSa4AAmRl1?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
+    }
+   ]
   },
   {
    "section": "People",
