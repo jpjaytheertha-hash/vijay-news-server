@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', '.github/workflows/english-aipromo-publish.yml', 'english/promo_clips/earthenhues/ehpromo.mp4']
+    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', '.github/workflows/english-aipromo-publish.yml', 'english/promo_clips/earthenhues/ehpromo.mp4', 'english/promo_clips/special/specialpromo.mp4']
 permissions:
   contents: write
 concurrency:
@@ -38,3 +38,8 @@ jobs:
           s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 ehpromo.mp4 | tr '\n' ' ')
           echo "ehpromo.mp4: $s"
           case "$s" in *"1920,1080,25/1"*"44100"*) gh release upload english-live ehpromo.mp4 --clobber;; *) echo "::error::ehpromo.mp4 does not match the stream format"; exit 1;; esac
+          # Vijay, 6 Dec 2026 12:26: the 8 s VNN Special teaser after every news slot (english/special_teaser.py; stream.sh).
+          cd ../special
+          s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 specialpromo.mp4 | tr '\n' ' ')
+          echo "specialpromo.mp4: $s"
+          case "$s" in *"1920,1080,25/1"*"44100"*) gh release upload english-live specialpromo.mp4 --clobber;; *) echo "::error::specialpromo.mp4 does not match the stream format"; exit 1;; esac

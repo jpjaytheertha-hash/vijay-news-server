@@ -90,7 +90,7 @@ refresh() {
   curl -fsS --http1.1 --retry 3 -m 30 -H "Accept: application/vnd.github+json" "$API" -o release.json.new && mv release.json.new release.json
   ingest_flag
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4)
-  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4)
+  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4); SP=$(fetch specialpromo.mp4)
   # Vijay, 2 Dec 2026: "30 mins story … as a back up … one in every 2 hours" – VNN Special explainers feature1..14.mp4
   # (20:16: "play these specials every 2 hours once, each on a rotation basis. create 1 per day")
   # (english/features/, workflow english-features.yml). Each is ~1.7 GB, so at most ONE new one is downloaded per
@@ -118,12 +118,75 @@ refresh() {
   fi
 }
 vdur() { [ -n "$1" ] && ffprobe -v error -show_entries format=duration -of csv=p=0 "$1" 2>/dev/null | cut -d. -f1; }
+# Vijay, 6 Dec 2026 12:25 "do not disturb the stream, wait until the entire one slot gets over and then patch the new bulletin":
+# a new video / updated stream.sh no longer cuts the stream mid-slot. slot_bounds_calc writes the end time (seconds from the
+# playlist start, exact ffprobe durations) of every news slot; boundary_wait waits for the next one (progress file out_time_us
+# modulo the loop length) and then lets the switch happen. Gives up after VN_SWITCH_MAX_WAIT (default 90 min); the midnight
+# edition (FORCE_SWITCH) still goes on air at once so the date changes at midnight.
+PEND_SINCE=""; FORCE_SWITCH=""; NAP=20; RELOAD=""
+slot_bounds_calc() {
+  local -A D=(); local ln=0 acc=0 f pth ends; ends=" $(tr '\n' ' ' < "$DIR/slot_ends" 2>/dev/null) "
+  : > "$DIR/slot_bounds"
+  while IFS= read -r pth; do
+    ln=$((ln+1)); f=${pth#file \'}; f=${f%\'}
+    [ -n "${D[$f]}" ] || D[$f]=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f" 2>/dev/null || echo 0)
+    acc=$(awk -v a="$acc" -v b="${D[$f]:-0}" 'BEGIN{printf "%.3f", a+b}')
+    case "$ends" in *" $ln "*) echo "$acc" >> "$DIR/slot_bounds" ;; esac
+  done < playlist.txt
+  echo "$acc" >> "$DIR/slot_bounds"; echo "$acc" > "$DIR/loop_len"
+}
+boundary_wait() {   # 0 = switch/reload now; 1 = not yet (sets NAP)
+  NAP=20
+  [ -n "$FORCE_SWITCH" ] && return 0
+  if [ -z "$PEND_SINCE" ]; then PEND_SINCE=$(date +%s); echo "$(date '+%F %H:%M') change pending – waiting for the current news slot to finish before switching"; fi
+  [ $(( $(date +%s) - PEND_SINCE )) -gt ${VN_SWITCH_MAX_WAIT:-5400} ] && { echo "$(date '+%F %H:%M') waited too long for a slot end – switching now"; return 0; }
+  [ -s "$DIR/slot_bounds" ] && [ -s "$DIR/loop_len" ] && [ -f "$PROG" ] || return 0
+  local t r
+  t=$(grep -a '^out_time_us=' "$PROG" | tail -1 | cut -d= -f2)
+  case "$t" in ''|*[!0-9]*) return 0 ;; esac
+  r=$(awk -v t="$t" -v L="$(cat "$DIR/loop_len")" 'BEGIN{p=t/1e6; if(L>0){p=p-int(p/L)*L}; best=L-p; while((getline b < ARGV[1])>0){ if(b-p>1 && b-p<best) best=b-p }; printf "%d", best+0.999}' "$DIR/slot_bounds")
+  [ -n "$r" ] || return 0
+  if [ "$r" -le 25 ]; then echo "$(date '+%F %H:%M') slot ends in ${r}s – switching then"; sleep "$r"; return 0; fi
+  if [ "$r" -gt 45 ]; then NAP=20; else NAP=$(( r - 24 )); fi
+  return 1
+}
+FTCUR=(); declare -A FDUR=()
+# Vijay, 6 Dec 12:26 "play the scroller saying special segment 'xyz' news at TIME": a red scroller along the top of the
+# English stream (clock mode only) – the next VNN Special's title and time (IST) from feature_sched, "NOW ON" while one airs.
+# Refreshed every loop (~20 s) in scroller.txt, which ffmpeg's drawtext re-reads on every frame (reload=1).
+scroller_update() {
+  [ -f "$HOME/.vijaynews_clock_$CH" ] || return 0
+  local now L e idx f slot title tm txt kind t ni=0 ne="" nidx="" oa="" oidx="" d fnum_=${#FTCUR[@]}
+  now=$(date +%s); L=$(cat "$DIR/loop_len" 2>/dev/null); L=${L%.*}; L=${L:-0}
+  if [ -s "$DIR/feature_sched" ] && [ "$fnum_" -gt 0 ] && [ "$L" -gt 60 ]; then
+    while read -r kind t idx; do
+      f="${FTCUR[$(( idx % fnum_ ))]}"
+      if [ "$kind" = P ]; then
+        [ -n "${FDUR[$f]}" ] || FDUR[$f]=$(vdur "$f"); d=${FDUR[$f]:-1800}
+        [ $(( now - t )) -lt "$d" ] && { oa=$t; oidx=$idx; }
+      else
+        if [ -z "$ne" ] || [ "$t" -lt "$ne" ]; then ne=$t; nidx=$idx; fi
+      fi
+    done < <(awk -v n="$now" -v L="$L" '{t=$1; while(t+L<=n) t+=L; if(t<=n){print "P",t,$2; print "F",t+L,$2} else print "F",t,$2}' "$DIR/feature_sched")
+  fi
+  if [ -n "$oa" ]; then idx=$oidx; kind=now; elif [ -n "$ne" ]; then idx=$nidx; kind=next; else kind=none; fi
+  if [ "$kind" != none ]; then
+    f="${FTCUR[$(( idx % fnum_ ))]}"; slot=${f#feature}; slot=${slot%%_*}
+    title=$(jq -r '.feature.title // empty' "$HOME"/vijay-news-server/english/features/${slot}_*.json 2>/dev/null | head -1)
+    [ -n "$title" ] || title="a detailed analysis"
+    tm=$(TZ=Asia/Kolkata date -d "@$ne" +"%-I:%M %p" 2>/dev/null)
+    if [ "$kind" = now ]; then txt="NOW ON VNN SPECIAL   |   \"$title\"   |   One story, detailed analysis and your views   |   www.vnn.media"
+    else txt="VNN SPECIAL SEGMENT   |   \"$title\"   at $tm IST   |   One story, detailed analysis and views   |   www.vnn.media"; fi
+  else txt="VNN SPECIAL   |   One story, detailed analysis and views, on VNN English   |   www.vnn.media"; fi
+  printf '%s      ' "$txt" > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"
+}
 start_stream() {
+  PEND_SINCE=""; FORCE_SWITCH=""
   # Playlist = one ~30-minute cycle, looped. Every news slot is wrapped in channel promos
   # (Vijay, 29 Nov 07:41: "add promos of the channel before and after each new news slot"):
   #   promo → bulletin (AI presenter opener … closer) → promo 2, repeated until ~30 min,
   # then the Earthen Hues wish card ONCE (Vijay, 29 Nov 07:15: "it should appear once in 30 min").
-  : > playlist.txt
+  : > playlist.txt; : > "$DIR/slot_ends"
   # Vijay, 29 Nov 06:15: civic sense promo (civic.mp4) "after every news segment gets over", once every CE news slots
   # (a slot ≈ 27-30 min). English: CE=2 → about once an hour (Vijay 18:22 "make it 1 hour cycle"); Kannada: CE=4 →
   # about every 2 hours. The playlist holds a multiple of CE slots, so the spacing stays even where it loops.
@@ -190,10 +253,14 @@ start_stream() {
         # every news slot (~every 27 min), taking turns 1→2→3. (Once per 2-slot block never aired: the playlist restarts
         # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
         if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
+        # Vijay, 6 Dec 12:26 "special segment ad … every 30 mins once": the 8 s VNN Special teaser after EVERY news slot
+        # (specialpromo.mp4 on the release; the scroller says which Special and when). Nothing published → nothing changes.
+        [ -n "$SP" ] && { printf "file '%s'\n" "$DIR/$SP" >> playlist.txt; cyc=$((cyc + $(vdur "$SP"))); }
         if [ "$fnum" -gt 0 ] && [ $(( (ns - foff) % FE )) -eq 0 ] && [ "$ns" -ge "$foff" ]; then
           a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
           printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a")))
         fi
+        wc -l < playlist.txt >> "$DIR/slot_ends"     # a news slot (incl. its promos / Special) ends here
         k=$((k + 1))
         if [ -n "$CV" ]; then [ $((ns % CE)) -eq 0 ] && break     # with civic.mp4 a block = CE news slots
         else [ $cyc -ge 1680 ] || [ $k -ge 12 ] && break; fi
@@ -214,7 +281,8 @@ start_stream() {
     fi
     break
   done
-  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|${FT[*]}"; : > "$PROG"
+  slot_bounds_calc; FTCUR=("${FT[@]}"); scroller_update
+  CUR="$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|$SP|${FT[*]}"; : > "$PROG"
   echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
     # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
@@ -222,6 +290,7 @@ start_stream() {
     local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
     local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
+    VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|10:x=w-mod(t*140\,w+tw):y=6"
     TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
       -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
       -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
@@ -233,7 +302,7 @@ start_stream() {
 }
 stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
@@ -243,19 +312,19 @@ SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/
 # then look for new ones while streaming.
 B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1); WC=$(ls -t wish_*.mp4 2>/dev/null | head -1); CV=$(ls -t civic_*.mp4 2>/dev/null | head -1)
 A1=$(ls -t aipromo1_*.mp4 2>/dev/null | head -1); A2=$(ls -t aipromo2_*.mp4 2>/dev/null | head -1); A3=$(ls -t aipromo3_*.mp4 2>/dev/null | head -1)
-EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1)
+EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1); SP=$(ls -t specialpromo_*.mp4 2>/dev/null | head -1)
 FT=(); for n_ in $(seq 1 14); do f_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$f_" ] && FT+=("$f_"); done
 T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
 while true; do
-  if [ -n "$HOLD_UNTIL" ] && [[ ! "$(date +%F)" < "$HOLD_UNTIL" ]]; then echo "$(date '+%F %H:%M') new date $HOLD_UNTIL – midnight edition on air"; T=0; fi
+  if [ -n "$HOLD_UNTIL" ] && [[ ! "$(date +%F)" < "$HOLD_UNTIL" ]]; then echo "$(date '+%F %H:%M') new date $HOLD_UNTIL – midnight edition on air"; T=0; FORCE_SWITCH=1; fi
   if [ $T -le 0 ]; then refresh; T=9; U=$((U+1)); fi     # check GitHub every ~3 minutes (well inside the free API limit)
   # Self-update (Vijay, 29 Nov: no Oracle sign-in needed for changes): every ~30 min pull the repo; if this
   # script changed, exit – systemd restarts it within 3 s and it goes live again at once with the local files.
   if [ "${U:-0}" -ge 10 ]; then U=0
-    if { git -C "$HOME/vijay-news-server" pull -q --ff-only origin main 2>/dev/null || { git -C "$HOME/vijay-news-server" fetch -q origin main 2>/dev/null && git -C "$HOME/vijay-news-server" reset -q --hard origin/main 2>/dev/null; }; } && ! cmp -s "$0" "$SELF_COPY"; then
-      echo "$(date '+%F %H:%M') stream.sh updated – reloading"; stop_stream; exit 0; fi
+    if { git -C "$HOME/vijay-news-server" pull -q --ff-only origin main 2>/dev/null || { git -C "$HOME/vijay-news-server" fetch -q origin main 2>/dev/null && git -C "$HOME/vijay-news-server" reset -q --hard origin/main 2>/dev/null; }; } && ! cmp -s "$0" "$SELF_COPY"; then RELOAD=1; fi
   fi
+  if [ -n "$RELOAD" ] && boundary_wait; then echo "$(date '+%F %H:%M') stream.sh updated – reloading"; stop_stream; exit 0; fi
   T=$((T-1))
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)
   if [ -z "$B" ] && [ -z "$P" ]; then echo "$(date '+%F %H:%M') waiting for the first video from GitHub…"; sleep 60; T=0; continue; fi
@@ -266,7 +335,7 @@ while true; do
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
-  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|${FT[*]}" != "$CUR" ]; then
+  elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|$SP|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
     # Vijay, 1 Dec: YouTube stays on the BACKUP ingest after any blip of the primary (the Mac with the clock strip, e.g.
@@ -280,5 +349,5 @@ while true; do
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   fi
-  sleep 20
+  scroller_update; sleep ${NAP:-20}; NAP=20
 done

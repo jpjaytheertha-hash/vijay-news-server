@@ -24,3 +24,5 @@ Both chats read and update THIS file (repo jpjaytheertha-hash/vijay-news-server,
 
 ## Log (newest first, one line each: date time | chat | what)
 2026-12-05 20:20 | English | created this plan; upgrade submitted; quota lock live.
+
+- 6 Dec 2026 ~12:45 (English chat): stream.sh now (a) waits for the end of the current news slot before switching to a new bulletin / reloading itself (midnight edition still switches at once; gives up after 90 min), (b) plays an 8 s VNN Special teaser (specialpromo.mp4, English only so far) after every news slot, (c) in clock mode shows a red top scroller "VNN SPECIAL SEGMENT | <title> at <time> IST". Kannada gets (a) automatically; (b)/(c) do nothing until it has specialpromo.mp4 / a clock file. English now streams from the A1 (129.225.122.77); free-only quota lock is active.
