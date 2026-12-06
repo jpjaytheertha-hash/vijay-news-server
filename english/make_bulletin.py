@@ -468,6 +468,41 @@ def spoken_headline(h):
     h = _re.sub(r"\s*[;:|]\s*", ", ", h.strip()).rstrip(" ,")
     return h if h.endswith((".", "!", "?")) else h + "."
 
+def f5_lead_cut(x, sr):
+    """Vijay, 6 Dec 2026 14:08 ("'kul' word is again coming … embarrassing"): the F5 Kore clone was given a reference
+    cut mid-word ("… The biggest pol-") and leaks a short stray syllable ("kul"/"good") at the start of many clips,
+    then ~0.3 s of silence, then the real sentence. Returns the seconds to cut: a burst ≤ ~0.42 s at the very start,
+    followed by ≥ ~0.2 s of silence and then speech (a real first word runs straight into the next one).
+    Checked on 14 clips of Special 9 with speech recognition: all 7 stray syllables found, no real word cut."""
+    if x.ndim > 1: x = x.mean(1)
+    x = x.astype(np.float32); w = int(sr * 0.01); n = len(x) // w
+    if n < 80: return 0.0
+    e = np.sqrt((x[:n * w].reshape(n, w) ** 2).mean(1)); m = float(np.percentile(e, 99)) or 1.0
+    on = e > 0.08 * m; idx = np.where(on)[0]
+    if not len(idx) or idx[0] > 45: return 0.0
+    s0 = idx[0]; j = s0
+    while j < n and on[j:j + 6].any(): j += 1
+    if j - s0 > 42: return 0.0
+    k = j
+    while k < n and not on[k]: k += 1
+    if k - j < 18 or k >= n - 30: return 0.0
+    return max(0.0, (k - 6) * 0.01)
+
+def f5_clean(path, announce=False):
+    """remove the stray leading syllable (see f5_lead_cut); announcer clips get a punchier, slightly louder sound."""
+    try:
+        sr_, x_ = wavfile.read(path); c_ = f5_lead_cut(x_, sr_)
+        if c_ > 0: print(f"F5 lead artefact cut: {os.path.basename(path)} {c_:.2f}s", flush=True)
+        af = ["acompressor=threshold=-22dB:ratio=4:attack=3:release=80:makeup=2", "equalizer=f=3000:t=q:w=1.2:g=3",
+              "equalizer=f=140:t=q:w=1:g=2", "alimiter=limit=0.95"] if announce else []
+        if c_ > 0 or af:
+            tmp = path + ".tmp.wav"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{c_:.3f}", "-i", path] + (["-af", ",".join(af)] if af else [])
+                           + [tmp], check=True)
+            os.replace(tmp, path)
+    except Exception as e_:
+        print("F5 clean skipped:", os.path.basename(path), str(e_)[:120], flush=True)
+
 def main(cfg_path, out_mp4):
     cfg = json.load(open(cfg_path))
     # Vijay, 25 Nov 2026: "never ask for subscribe" – drop any subscribe / bell request from the spoken outro
@@ -500,13 +535,23 @@ def main(cfg_path, out_mp4):
     if pv and not has_clip:
         import hashlib as _hp, tts as _tp
         _pvsrc = {k: os.path.join(pv, _hp.md5(t.strip().encode()).hexdigest()[:12] + ".wav") for k, t in texts if t and t.strip()}
+        # Vijay, 6 Dec 2026: "the sub pointers in the special news segments should be read as announcements, a bit louder …
+        # like some channels do it" + "the audio can be male also, like the one we have on kannada channel" (chose: male
+        # announcer for the act titles / Coming-up lines, narration stays in the Kore voice): chapter headings use the
+        # male announcer clip (features/f5_voice.py, Puck clone, key md5("anncr1|"+text)) when it exists.
+        _ANN = set()
+        if os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_ANNOUNCER", "1") == "1":
+            for k, t in texts:
+                if k.startswith("h") and t and t.strip():
+                    a_ = os.path.join(pv, _hp.md5(("anncr1|" + t.strip()).encode()).hexdigest()[:12] + ".wav")
+                    if os.path.exists(a_): _pvsrc[k] = a_; _ANN.add(k)
         miss = [k for k, p_ in _pvsrc.items() if not os.path.exists(p_)]
         if not miss:
             for k, t in texts:
-                if k in _pvsrc: _tp._post(_pvsrc[k], os.path.join(work, k + ".wav"))
+                if k in _pvsrc: _tp._post(_pvsrc[k], os.path.join(work, k + ".wav")); f5_clean(os.path.join(work, k + ".wav"), k in _ANN)
                 else: _tp.write_clip(np.zeros(int(24000 * 0.6), dtype=np.int16), work, k)
             batched = True; engine = "f5-kore-clone"
-            print(f"Voice: free Kore clone (F5-TTS), {len(_pvsrc)} pre-voiced clips", flush=True)
+            print(f"Voice: free Kore clone (F5-TTS), {len(_pvsrc)} pre-voiced clips; male announcer for {len(_ANN)} headings", flush=True)
         else:
             print(f"-> Kore-clone voice incomplete ({len(miss)} of {len(_pvsrc)} clips missing: {miss[:5]}) – usual voices", flush=True)
     if not has_clip and os.environ.get("VN_TTS", "auto") == "sarvam":
@@ -621,6 +666,10 @@ def main(cfg_path, out_mp4):
         return readers[k].at(lt)
     dur = lambda x: len(x) / SR
 
+    # VNN Specials (Vijay, 6 Dec 2026: "sub pointers … should be read as announcements, a bit louder"): every act card
+    # SPEAKS its heading ("Act two. The fear in the South.") in the male announcer voice, louder than the narration.
+    SPEC_AUD = os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1" and os.environ.get("VN_ANNOUNCE_CARDS", "1") == "1"
+    ANN_AT, ANN_GAIN = 0.75, float(os.environ.get("VN_ANN_GAIN", "1.35"))
     # timeline: (kind, start, length, data)
     tl, t = [], 0.0
     tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
@@ -638,7 +687,9 @@ def main(cfg_path, out_mp4):
         if WISH and os.environ.get("VN_WISH_IN_BULLETIN") == "1" and (i == 0 or segkey(cfg["stories"][i - 1].get("section")) != segkey(s.get("section"))):
             WL = (dur(wish_v) if wish_v is not None else 3.5) + 1.6
             tl.append(("wish", t, WL, i)); t_voice[f"wish{i}"] = t + 0.6; t += WL
-        STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
+        STING = float(os.environ.get("VN_STING", "3.7"))
+        if SPEC_AUD: STING = max(STING, ANN_AT + dur(voices[f"h{i}"]) + 0.9)   # the act card waits for its spoken announcement
+        tl.append(("sting", t, STING, i)); t += STING
         tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
     tl.append(("close", t, dur(voices["outro"]) + 6.5, None)); t_voice["outro"] = t + 0.4; t += tl[-1][2]
     # VNN Specials: YouTube chapters (Vijay, 2 Dec 20:09: "optimise each video for organic searches") – one chapter per
@@ -668,6 +719,8 @@ def main(cfg_path, out_mp4):
     if not WISH_ONLY: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
         if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
+        if kind == "sting" and SPEC_AUD and not os.environ.get("VN_NOVOICE"):
+            put(voices[f"h{d}"], st + ANN_AT, float(os.environ.get("VN_VOICE_GAIN", "1.3")) * ANN_GAIN)
         # Vijay, 3 Dec 2026: "audio glitch, in the beginning of the pointer there is something sounding like 'cool'" – the
         # full sting's tom + brass stab landed 0.15 s before each headline voice and read as a spoken "cool". The headline
         # roll now gets only the start of the sting's whoosh (first 0.3 s, before the toms, faded out), ending as the card
@@ -692,7 +745,7 @@ def main(cfg_path, out_mp4):
         if k.startswith("wish"):
             if wish_v is not None: put(wish_v, st, float(os.environ.get("VN_VOICE_GAIN", "1.3")))
             del t_voice[k]
-    for k, st in t_voice.items(): put(voices[k], st, 0.0 if os.environ.get("VN_NOVOICE") else float(os.environ.get("VN_VOICE_GAIN", "1.3")))   # Vijay, 27 Nov: "keep announcements slightly high"
+    for k, st in t_voice.items(): put(voices[k], st, 0.0 if os.environ.get("VN_NOVOICE") else float(os.environ.get("VN_VOICE_GAIN", "1.3")) * (ANN_GAIN if SPEC_AUD and k.startswith("h") else 1.0))   # Vijay, 27 Nov: "keep announcements slightly high"
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     _end_fade(mix, total, SR)
     wavfile.write(os.path.join(work, "mix.wav"), SR, (mix * 32767).astype(np.int16))
