@@ -30,6 +30,20 @@ SPOKEN.append((r"(?i)" + _VERB_BEFORE + r"\blive\b", "lyve"))
 # Vijay, 30 Nov 18:13: "Vee En En" still came out as "VN … N" (gap before the last N) – now written as ONE
 # hyphenated word so the three letters run together evenly, and the voice brief says so too.
 SPOKEN.append((r"\bVNN\b", "Vee-en-en"))
+# Vijay, 7 Dec 2026 22:34: "english audio, the narration needs a proper optimization … sound like a real human … india
+# accent". Respellings for names and words the voices (Microsoft, Google, F5 clone) said wrongly in the 7 Dec bulletin
+# (speech-check of the render: "Gadi Isankot", "Nippah", "Riko Dick", "India Buy Nail", "J.P. Nada", "woman's reservation").
+# Screen text never changes – only what is spoken. Add every new mispronounced name here the same day it is reported.
+PRON = [
+    (r"\bEisenkot\b", "Eyzenkot"), (r"\bGadi\b", "Gaadi"), (r"\bNipah\b", "Neepah"), (r"\bNipha\b", "Neepah"),
+    (r"\bReko Diq\b", "Reko Dik"), (r"\bBiennale\b", "Bienaalay"), (r"\bNadda\b", "Naddaa"),
+    (r"\bPurana Qila\b", "Puraana Kila"), (r"\bGukesh\b", "Gookesh"), (r"\bSindarov\b", "Sindaarov"),
+    (r"\bBolsonaro\b", "Bolsonaaro"), (r"\bZelensky\b", "Zelenskee"),
+    (r"\bUPI\b", "U P I"), (r"\bGST\b", "G S T"), (r"\bRBI\b", "R B I"), (r"\bSEBI\b", "Sebi"),
+    (r"\bNIA\b", "N I A"), (r"\bCBI\b", "C B I"), (r"\bAI\b", "A I"), (r"\bIT\b(?= stocks| sector| firms| majors)", "I T"),
+]
+SPOKEN.extend(PRON)
+
 SAY_INSTEAD = {}
 
 def normalize(text, spell=True):

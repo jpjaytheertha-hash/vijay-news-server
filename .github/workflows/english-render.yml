@@ -27,7 +27,64 @@ concurrency:
 permissions:
   contents: write
 jobs:
+  # Vijay, 7 Dec 2026 22:34: "make the english channel audio sound like real human voice … india accent" (free route):
+  # the whole bulletin is voiced by the F5-TTS clone of the English Puck (same method as the Kannada channel and the
+  # Specials), clip per sentence, kept on release english-f5-voice (a story already voiced is never voiced again).
+  # If any clip is missing the render falls back to the old voices – the bulletin is never held up.
+  voiceplan:
+    runs-on: ubuntu-24.04
+    outputs:
+      chunks: ${{ steps.v.outputs.chunks }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: english/requirements.txt }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
+      - id: v
+        run: |
+          if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'puck' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
+          gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
+          gh release view english-f5-voice --json assets -q '.assets[].name' > have.txt
+          C=$(python3 features/f5_voice.py plan have.txt 16 bulletin.json)
+          echo "chunks=$C" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: f5-manifest, path: english/f5_manifest.json, if-no-files-found: ignore }
+  voice:
+    needs: voiceplan
+    if: needs.voiceplan.outputs.chunks != '[]' && needs.voiceplan.outputs.chunks != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        chunk: ${{ fromJson(needs.voiceplan.outputs.chunks) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: f5-manifest, path: english }
+      - name: Install F5-TTS (CPU; torch 2.8 without torchcodec)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice chunk ${{ matrix.chunk }}
+        run: |
+          gh release download english-voice-samples -p google_Kore.mp3 -D /tmp/ref --clobber
+          python3 features/f5_voice.py voice ${{ matrix.chunk }} /tmp/ref/google_Kore.mp3 f5out
+      - name: Keep the clips
+        if: always()
+        run: ls f5out/*.wav >/dev/null 2>&1 && gh release upload english-f5-voice f5out/*.wav --clobber || echo "no clips"
   render:
+    needs: [voiceplan, voice]
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     defaults:
@@ -119,6 +176,16 @@ jobs:
             VN_WISH_ONLY=1 VN_SHORTS=0 python3 make_bulletin.py bulletin.json wish.mp4 2>&1 | grep -v '^frame' | tail -3
             if [ -s wish.mp4 ]; then echo "$STAMP" > wish_stamp.txt; gh release upload "$REL" wish.mp4 wish_stamp.txt --clobber; fi
           else echo "wish card unchanged"; fi
+      - name: Free human voice clips (F5 clone of the English Puck) – used only when ALL are there
+        run: |
+          [ -s bulletin.json ] || exit 0
+          if [ "${{ inputs.voice || 'puck' }}" = "puck" ]; then
+            mkdir -p features/prevoiced
+            python3 features/f5_voice.py need bulletin.json > need.txt
+            gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing || true
+            echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
+            echo "clips wanted: $(sort -u need.txt | wc -l), present: $(ls features/prevoiced | wc -l)"
+          fi
       - name: Render bulletin
         run: |
           [ -s bulletin.json ] || { echo "no english/bulletin.json yet"; exit 0; }
