@@ -491,7 +491,10 @@ def f5_lead_cut(x, sr):
 def f5_clean(path, announce=False):
     """remove the stray leading syllable (see f5_lead_cut); announcer clips get a punchier, slightly louder sound."""
     try:
-        sr_, x_ = wavfile.read(path); c_ = f5_lead_cut(x_, sr_)
+        import specials_voice as _svc
+        # paced Puck narration (7 Dec 2026) starts on purpose with short lines ("Act one.") + a fixed pause – the Kore
+        # stray-syllable cut would remove them, so it runs only for the Kore clone
+        sr_, x_ = wavfile.read(path); c_ = f5_lead_cut(x_, sr_) if _svc.NARRATOR == "kore" else 0.0
         if c_ > 0: print(f"F5 lead artefact cut: {os.path.basename(path)} {c_:.2f}s", flush=True)
         af = ["acompressor=threshold=-22dB:ratio=4:attack=3:release=80:makeup=2", "equalizer=f=3000:t=q:w=1.2:g=3",
               "equalizer=f=140:t=q:w=1:g=2", "alimiter=limit=0.95"] if announce else []
@@ -533,8 +536,9 @@ def main(cfg_path, out_mp4):
     # (F5-TTS clone of Kore) as <md5(text)[:12]>.wav in VN_PREVOICED – used only if ALL clips are there (one voice per film).
     pv = os.environ.get("VN_PREVOICED")
     if pv and not has_clip:
-        import hashlib as _hp, tts as _tp
-        _pvsrc = {k: os.path.join(pv, _hp.md5(t.strip().encode()).hexdigest()[:12] + ".wav") for k, t in texts if t and t.strip()}
+        import hashlib as _hp, tts as _tp, specials_voice as _sv
+        # narrator (Vijay, 7 Dec 2026: Indian-English male – the Kannada channel's Puck voice): specials_voice.NARRATOR
+        _pvsrc = {k: os.path.join(pv, _sv.nkey(t) + ".wav") for k, t in texts if t and t.strip()}
         # Vijay, 6 Dec 2026: "the sub pointers in the special news segments should be read as announcements, a bit louder …
         # like some channels do it" + "the audio can be male also, like the one we have on kannada channel" (chose: male
         # announcer for the act titles / Coming-up lines, narration stays in the Kore voice): chapter headings use the
@@ -543,17 +547,19 @@ def main(cfg_path, out_mp4):
         if os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_ANNOUNCER", "1") == "1":
             for k, t in texts:
                 if k.startswith("h") and t and t.strip():
-                    a_ = os.path.join(pv, _hp.md5(("anncr1|" + t.strip()).encode()).hexdigest()[:12] + ".wav")
+                    a_ = os.path.join(pv, _hp.md5((_sv.ANN_PREFIX + t.strip()).encode()).hexdigest()[:12] + ".wav")
                     if os.path.exists(a_): _pvsrc[k] = a_; _ANN.add(k)
         miss = [k for k, p_ in _pvsrc.items() if not os.path.exists(p_)]
         if not miss:
             for k, t in texts:
                 if k in _pvsrc: _tp._post(_pvsrc[k], os.path.join(work, k + ".wav")); f5_clean(os.path.join(work, k + ".wav"), k in _ANN)
                 else: _tp.write_clip(np.zeros(int(24000 * 0.6), dtype=np.int16), work, k)
-            batched = True; engine = "f5-kore-clone"
-            print(f"Voice: free Kore clone (F5-TTS), {len(_pvsrc)} pre-voiced clips; male announcer for {len(_ANN)} headings", flush=True)
+            batched = True; engine = "f5-kore-clone" if _sv.NARRATOR == "kore" else "f5-" + _sv.NARRATOR
+            print(f"Voice: free {_sv.LABEL} (F5-TTS), {len(_pvsrc)} pre-voiced clips; male announcer for {len(_ANN)} headings", flush=True)
         else:
-            print(f"-> Kore-clone voice incomplete ({len(miss)} of {len(_pvsrc)} clips missing: {miss[:5]}) – usual voices", flush=True)
+            print(f"-> {_sv.LABEL} voice incomplete ({len(miss)} of {len(_pvsrc)} clips missing: {miss[:5]}) – usual voices", flush=True)
+            if os.environ.get("VN_FEATURE") == "1":   # one free Microsoft voice for the whole Special, male if the narrator is male
+                os.environ["VN_VOICE"] = _sv.EDGE_FALLBACK; print("-> fallback voice:", _sv.EDGE_FALLBACK, flush=True)
     if not has_clip and os.environ.get("VN_TTS", "auto") == "sarvam":
         # Vijay, 29 Nov 09:50: Sarvam Bulbul for a human voice. All-or-nothing: if any clip fails (no key, no credit,
         # service down) the WHOLE bulletin is read by the backup voice – never two voices in one bulletin.
