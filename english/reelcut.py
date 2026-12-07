@@ -117,7 +117,7 @@ def card_lines(fr, bg):
         if y1 - y0 < 0.012 * h: continue
         rm = mask[y0:y1]
         rh = y1 - y0
-        words = [(a, b, y0, y1) for (a, b) in groups(rm.any(0), max(10, int(0.33 * rh))) if b - a >= 0.01 * w]
+        words = [(a, b, y0, y1) for (a, b) in groups(rm.any(0), max(8, int(0.19 * rh))) if b - a >= 0.01 * w]
         if words: rows.append(words)
     return rows
 
