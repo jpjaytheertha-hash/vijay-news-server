@@ -260,9 +260,17 @@ def caption_layer(line, a):
 # stable, per news topic 1-2 such sub header text … place it where the current script appearing") ---
 HL_SIZE, HL_W = 50, 1500
 _hll = {}
+def is_data_story(s):
+    """Vijay, 7 Dec 20:56: the boxed number and the fact/highlight lines belong ONLY to stories where numbers or analytical
+    facts are the point (votes, prices, scores, budgets, rates, polls …). Everything else shows just the picture/video
+    (+ headline and tag chip). Set by the editor in bulletin.json: "data_story": true. VN_STATS_ALL=1 brings back the
+    old behaviour (every story)."""
+    if os.environ.get("VN_STATS_ALL") == "1": return True
+    return bool(s.get("data_story")) or bool(s.get("breaking_votes"))
 def highlight_plan(s, ln):
     """[(start, end, line)]: 1–2 stable summary lines per story (s["highlights"], else the first 2 facts),
     the story time after the headline split evenly between them."""
+    if not is_data_story(s): return []
     hls = [h.strip() for h in (s.get("highlights") or s.get("facts") or [])[:2] if h and h.strip()]
     if not hls: return []
     t0, t1 = HEAD_HOLD, max(HEAD_HOLD + 1.0, ln - 0.3); d_ = (t1 - t0) / len(hls)
@@ -872,11 +880,12 @@ def main(cfg_path, out_mp4):
             rrect(d, (x, 222, x + tagw + 44, 282), 12, RED); draw_text(d, x + 22, 266, s["tag"], 32)
             draw_text(d, x + tagw + 70, 266, "• " + s["place"], 32, fill=GOLD)
             # small stat chip, top left (above the tag)
-            sw_ = stat_w(s["stat"], 50); lab = wrap(s["stat_label"], 26, 560)[:1]
-            cw = int(sw_ + 40 + (text_w(lab[0], 26) + 30 if lab else 0))
-            rrect(d, (x, 146, x + cw, 206), 12, (8, 14, 34, 215)); d.rectangle((x, 146, x + 6, 206), fill=GOLD)
-            stat_draw(d, x + 22, 196, s["stat"], 50, GOLD)
-            if lab: draw_text(d, x + 22 + sw_ + 18, 188, lab[0], 26)
+            if is_data_story(s):
+                sw_ = stat_w(s["stat"], 50); lab = wrap(s["stat_label"], 26, 560)[:1]
+                cw = int(sw_ + 40 + (text_w(lab[0], 26) + 30 if lab else 0))
+                rrect(d, (x, 146, x + cw, 206), 12, (8, 14, 34, 215)); d.rectangle((x, 146, x + 6, 206), fill=GOLD)
+                stat_draw(d, x + 22, 196, s["stat"], 50, GOLD)
+                if lab: draw_text(d, x + 22 + sw_ + 18, 188, lab[0], 26)
             hl = wrap(s["headline"], 80, 1560)
             for j, ln in enumerate(hl[:2]): rrect(d, (x - 20, 312 + j * 104, x + text_w(ln, 80) + 30, 400 + j * 104), 14, (6, 12, 30, 150))
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 382 + j * 104, ln, 80)
@@ -1123,7 +1132,7 @@ def main(cfg_path, out_mp4):
             elif not _txt: fr.alpha_composite(p)
             nf = len(s["facts"]); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
-            shown = 0 if CAPS else sum(1 for v in t_in if v > 0)
+            shown = 0 if (CAPS or not is_data_story(s)) else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
