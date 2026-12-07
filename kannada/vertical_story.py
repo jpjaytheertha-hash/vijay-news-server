@@ -133,7 +133,6 @@ def render(bulletin, story_no, audio, out, images_dir="vertical_imgs", music=Non
 
     shots = []
     for sh in story.get("shots") or []:
-        if ".mp4" in str((sh or {}).get("image") or "").split("?")[0]: continue      # video shots play as the original-sound intro (below)
         f = fetch_image(sh, images_dir)
         if not f: continue
         is_card = os.path.basename(f).startswith("vn_")
@@ -211,66 +210,7 @@ def render(bulletin, story_no, audio, out, images_dir="vertical_imgs", music=Non
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".part.mp4", out); os.remove(wpath)
-    try: _prepend_original_clip(story, out, images_dir)
-    except Exception as e: print("original clip intro skipped:", e, flush=True)
     return out
-
-
-ORIG_S = 4.0
-FPS = 25
-
-
-def _prepend_original_clip(story, out, images_dir):
-    """Vijay, 7 Dec 2026 13:09 (rule 0c): an ORIGINAL source video plays 3-5 s with its OWN sound first, then the narration.
-    Here: the clip is cover-cropped natively to 1080x1920 (never an inset 16:9 box) with its credit, then the story video follows."""
-    import hashlib
-    cands = []
-    if story.get("orig_clip"): cands.append(story["orig_clip"])
-    for sh in story.get("shots") or []:
-        u = (sh or {}).get("image") or ""
-        if sh and sh.get("credit") and ".mp4" in u.split("?")[0]: cands.append(u)
-    for m in story.get("official_media") or []:
-        u = (m or {}).get("url") or ""
-        if m and u and (m.get("type") == "video" or ".mp4" in u.split("?")[0]): cands.append(u)
-    os.makedirs(images_dir, exist_ok=True)
-    src = None
-    for u in cands:
-        if u.startswith("https://"):
-            d = os.path.join(images_dir, "orig_" + hashlib.md5(u.split("?")[0].encode()).hexdigest()[:12] + ".mp4")
-            if not os.path.exists(d):
-                r = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", d + ".part", u])
-                if r.returncode != 0 or not os.path.exists(d + ".part") or os.path.getsize(d + ".part") < 5000: continue
-                os.replace(d + ".part", d)
-        else:
-            d = u if os.path.isabs(u) else os.path.join(images_dir, u)
-            if not os.path.exists(d): continue
-        pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", d], capture_output=True, text=True)
-        if "audio" in pr.stdout: src = d; break
-    if not src: return
-    credit = "ವಿಡಿಯೋ ಕೃಪೆ: " + str(next((sh.get("credit") for sh in story.get("shots") or [] if sh and sh.get("credit") and ".mp4" in str(sh.get("image") or "").split("?")[0]),
-                                          ((story.get("official_media") or [{}])[0].get("credit") or "ಅಧಿಕೃತ ಮೂಲ")))
-    # credit + logo as a transparent 1080x1920 overlay (text in the lower third, inside the safe zone)
-    ov = Image.new("RGBA", (SW, SH), (0, 0, 0, 0))
-    d_ = ImageDraw.Draw(ov); tw = int(mb_text_w(credit, 36)) + 40
-    d_.rounded_rectangle((60, 1300, 60 + tw, 1360), 14, fill=(0, 0, 0, 170)); mb_draw_text(d_, 60 + tw // 2, 1344, credit, 36, anchor="m")
-    mb_draw_text(d_, 60, 1690, "@VNNKannada", 36, fill=_mb().GOLD)
-    ovp = out + ".ov.png"; ov.save(ovp)
-    intro = out + ".intro.mp4"; tmp = out + ".cat.mp4"
-    vf = (f"[0:v]scale=-2:{SH},crop={SW}:{SH},fps={FPS},setsar=1[a];[a][1:v]overlay=0:0,format=yuv420p[v];"
-          f"[0:a]atrim=0:{ORIG_S},asetpts=N/SR/TB,aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=0.25,afade=t=out:st={ORIG_S-0.25}:d=0.25[ia]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-t", str(ORIG_S), "-i", src, "-i", ovp, "-filter_complex", vf, "-map", "[v]", "-map", "[ia]",
-                    "-t", str(ORIG_S), "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", intro], check=True)
-    fc = (f"[0:v]setsar=1[v0];[1:v]fps={FPS},setsar=1[v1];[0:a]aformat=sample_rates=44100:channel_layouts=stereo[a0];[1:a]aformat=sample_rates=44100:channel_layouts=stereo[a1];"
-          "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", intro, "-i", out, "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp], check=True)
-    os.replace(tmp, out)
-    for f in (intro, ovp): os.remove(f)
-    print("original clip", ORIG_S, "s with its own sound prepended:", os.path.basename(src), flush=True)
-
-
-def mb_text_w(t, sz): return _mb().text_w(t, sz)
-def mb_draw_text(d, x, y, t, sz, **k): return _mb().draw_text(d, x, y, t, sz, **k)
 
 
 if __name__ == "__main__":
