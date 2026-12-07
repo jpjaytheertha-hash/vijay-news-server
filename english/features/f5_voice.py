@@ -8,16 +8,18 @@ holding all of them (otherwise it falls back to its usual voices).
   python3 f5_voice.py plan  <have.txt> <chunks> feature.json…   → prints a JSON matrix of chunk ids, writes f5_manifest.json
   python3 f5_voice.py voice <chunk> <ref.mp3> <outdir>             → voices that chunk of f5_manifest.json
 """
-import hashlib, json, os, sys
+import hashlib, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
+import specials_voice as SV   # who narrates (Vijay, 7 Dec 2026: Indian-English male, the Kannada channel's Puck voice)
 
 
 def key(text, voice="kore"):
     # narration (Kore clone): md5(text) as before; announcer (male Puck clone, 6 Dec 2026): md5("anncr1|" + text)
+    # ("kore" = the narration voice, whoever narrates – specials_voice.NARRATOR decides the clip names)
     t = text.strip()
-    return hashlib.md5((t if voice == "kore" else "anncr1|" + t).encode()).hexdigest()[:12]
+    return SV.nkey(t) if voice == "kore" else hashlib.md5(((SV.ANN_PREFIX) + t).encode()).hexdigest()[:12]
 
 
 # Vijay, 6 Dec 2026 14:08: "'kul' word is again coming". Cause: the Kore reference was cut at 11 s, in the middle of
@@ -44,6 +46,50 @@ def texts_of(cfg_path):
     t += [(outro, "kore")]
     return [(x, v) for x, v in t if x and x.strip()]
 
+
+
+# Paced reading (Vijay, 7 Dec 2026: "F is good. but fix the punctuations and pauses etc."). F5 reads a long paragraph in
+# one breath and its own pauses wander, so the narrator voice speaks one sentence (or clause after ":" / ";") at a time,
+# every piece is trimmed of its own silence, and the pieces are joined with fixed pauses: a clear stop after a full
+# stop / question / exclamation, a shorter one after a colon or semicolon. Commas are left to the voice itself.
+PAUSE_STOP, PAUSE_CLAUSE, LEAD, TAIL = 0.42, 0.24, 0.08, 0.15
+
+
+def pieces(text):
+    out = []
+    for seg in re.split(r"(?<=[.!?;:])\s+", text.strip()):   # a stop needs a space after it: 4,875.2 stays whole
+        seg = seg.strip()
+        if not seg: continue
+        gap = PAUSE_CLAUSE if seg[-1] in ";:" else PAUSE_STOP
+        if seg[-1] in ";:": seg = seg[:-1].rstrip() + ","   # read the clause to a natural comma, then the fixed pause
+        if out and not re.search(r"[A-Za-z]{2}", seg):          # stray fragment without a word → join the previous piece
+            out[-1] = (out[-1][0] + " " + seg, gap); continue
+        out.append((seg, gap))
+    return out
+
+
+def _trim(x, sr, keep=0.03, thr=0.012):
+    import numpy as np
+    a = np.abs(x); idx = np.where(a > thr * max(1e-6, float(a.max())) * 8)[0]
+    if not len(idx): return x
+    k = int(keep * sr)
+    return x[max(0, idx[0] - k): min(len(x), idx[-1] + k)]
+
+
+def speak_paced(tts, rf, rt, sp, text, out_path):
+    import numpy as np, soundfile as sf
+    sr = 24000; parts = [np.zeros(int(LEAD * sr), np.float32)]
+    segs = pieces(text) or [(text, PAUSE_STOP)]
+    for n, (seg, gap) in enumerate(segs):
+        tmp = out_path + f".p{n}.wav"
+        tts.infer(ref_file=rf, ref_text=rt, gen_text=seg, file_wave=tmp, remove_silence=False, speed=sp, nfe_step=32, seed=7)
+        x, r = sf.read(tmp, dtype="float32"); os.remove(tmp)
+        if x.ndim > 1: x = x.mean(axis=1)
+        if r != sr:
+            x = np.interp(np.linspace(0, len(x), int(len(x) * sr / r), endpoint=False), np.arange(len(x)), x).astype(np.float32)
+        parts.append(_trim(x, sr))
+        parts.append(np.zeros(int((gap if n < len(segs) - 1 else TAIL) * sr), np.float32))
+    sf.write(out_path, np.concatenate(parts), sr, subtype="PCM_16")
 
 if sys.argv[1] == "plan":
     have = set(open(sys.argv[2]).read().split()) if os.path.exists(sys.argv[2]) else set()
@@ -75,17 +121,25 @@ elif sys.argv[1] == "voice":
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", ANN_REF, "-ac", "1", "-ar", "24000", aref], check=True)
     tts = F5TTS(model="F5TTS_v1_Base", device="cpu")
     REFS = {"kore": (ref, KORE_REF_TEXT, 0.95), "anncr": (aref, ANN_REF_TEXT, 0.9)}
-    print("reference:", KORE_REF_TEXT, "| announcer:", ANN_REF_TEXT, flush=True)
+    if SV.NARRATOR != "kore":   # narration in the chosen male Indian-English voice (Kannada channel's Puck, read-only ref)
+        nsrc, ntext, nsp = SV.REFS[SV.NARRATOR]; nref = os.path.join(out, "_nref.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", nsrc, "-ac", "1", "-ar", "24000", nref], check=True)
+        REFS["kore"] = (nref, ntext, nsp)
+    print("narrator:", SV.NARRATOR, "|", REFS["kore"][1], "| announcer:", ANN_REF_TEXT, flush=True)
     t0 = time.time()
     for item in chunk:
         k, t = item[0], item[1]; v = item[2] if len(item) > 2 else "kore"
         rf, rt, sp = REFS.get(v, REFS["kore"])
         t1 = time.time(); p = os.path.join(out, k + ".wav")
         try:
-            tts.infer(ref_file=rf, ref_text=rt, gen_text=normalize(t), file_wave=p, remove_silence=False,
-                      speed=sp, nfe_step=32, seed=7)
+            if SV.NARRATOR == "kore":
+                tts.infer(ref_file=rf, ref_text=rt, gen_text=normalize(t), file_wave=p, remove_silence=False,
+                          speed=sp, nfe_step=32, seed=7)
+            else:   # Vijay, 7 Dec 2026: "F is good. but fix the punctuations and pauses" – one sentence at a time
+                speak_paced(tts, rf, rt, sp, normalize(t), p)
             print(f"{k}: {len(t)} chars in {time.time() - t1:.0f}s", flush=True)
         except Exception as e:
             print(f"{k}: FAILED {str(e)[:200]}", flush=True)
     os.remove(ref); os.remove(aref)
+    if os.path.exists(os.path.join(out, "_nref.wav")): os.remove(os.path.join(out, "_nref.wav"))
     print(f"chunk done in {time.time() - t0:.0f}s", flush=True)
