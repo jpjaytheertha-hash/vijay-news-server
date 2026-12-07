@@ -13,13 +13,9 @@
    "place": "Jerusalem, Israel",
    "headline": "Eisenkot forms government, Netanyahu era near its end",
    "headline_spoken": "Gadi Eisenkot says he has formed Israel's next government, putting Benjamin Netanyahu's long rule on the brink.",
-   "stat": "47",
-   "stat_label": "Seats in Eisenkot's own bloc",
-   "facts": [
-    "Eisenkot told President Herzog just before deadline",
-    "A confidence vote in the Knesset must follow soon",
-    "Bloc needs outside Arab party support to reach 61"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel ; TIME https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu ; JPost https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
    "body": "Israel is on the verge of a change of leadership. Former army chief Gadi Eisenkot has told President Isaac Herzog that he has formed a government, just hours before his mandate ran out. His own bloc holds forty-seven of the hundred and twenty seats, so he will lean on outside support from Arab-led parties to win a confidence vote within a week. Eisenkot calls it an emergency government and says his hand stays extended to every party willing to join. Finance Minister Bezalel Smotrich accused him of relying on Israel's enemies. If the vote passes, Benjamin Netanyahu will be out of office.",
    "image_query": "israel knesset building jerusalem",
@@ -68,7 +64,8 @@
      "credit": "Benjamin Netanyahu (X) • File video",
      "line": "If the vote passes, Benjamin Netanyahu"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -77,13 +74,9 @@
    "place": "Hyderabad, Telangana",
    "headline": "Centre steps up help as Telangana fights Nipah alert",
    "headline_spoken": "Union Health Minister J P Nadda has reviewed the Nipah virus situation in Telangana and promised the state full central support.",
-   "stat": "BSL-3",
-   "stat_label": "Mobile lab near Hyderabad",
-   "facts": [
-    "Nadda reviews Nipah cases in Telangana",
-    "Mobile BSL-3 lab from Pune set up near Hyderabad",
-    "Jagtial residents told to avoid raw palm sap"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "PIB (Ministry of Health) https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346644 ; Telangana Today https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team ; The Logical Indian https://thelogicalindian.com/telangana-nipah-virus-136426/ ; IANS https://ianslive.in/telangana-sounds-nipah-alert-centre-and-state-step-up-surveillance--20261207093045",
    "body": "The Centre has stepped up its support to Telangana after Nipah virus cases were confirmed in the state. Union Health Minister J P Nadda reviewed the situation with senior officials today and directed them to give the state every technical and logistical help it needs. A national outbreak response team has been working in Telangana since the second of December. A mobile high-security laboratory from the National Institute of Virology in Pune has been set up near Hyderabad, so samples can be tested faster. Early reports link the infection to palm toddy, and people in Jagtial district have been told not to drink raw palm sap.",
    "image_query": "",
@@ -122,7 +115,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -131,13 +125,9 @@
    "place": "Patna, Bihar",
    "headline": "Five states ratify women's quota amendment",
    "headline_spoken": "Five state assemblies have now ratified the women's reservation amendment, with Andhra Pradesh the latest to approve it.",
-   "stat": "14",
-   "stat_label": "States needed to ratify",
-   "facts": [
-    "Andhra Pradesh becomes fifth state to ratify",
-    "Bihar, Assam, MP and Manipur ratified earlier",
-    "Amendment needs 14 of 28 states to ratify"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Daily Jagran https://www.thedailyjagran.com/india/news/delimitation-bill-ratified-in-state-assemblies-bihar-mp-assam-andhra-maharashtra-women-quota-act-10338948 ; NewsBytes https://www.newsbytesapp.com/news/politics/assam-bihar-lead-in-ratifying-delimitation-bill/story ; Deccan Chronicle https://deccanchronicle.com/nation/assam-assembly-ratifies-132nd-constitutional-amendment-delimitation-2011589 ; earlier: Outlook, Northeast Now ; The News Minute https://www.thenewsminute.com/andhra-pradesh/andhra-assembly-ratifies-delimitation-womens-reservation-bills-ysrcp-boycotts-special-session ; Hans India https://www.thehansindia.com/news/cities/amaravati/andhra-pradesh-legislative-council-ratifies-womens-reservation-delimitation-bills-1149291 ; Nation Press (Delhi 11 Dec) https://www.nationpress.com/all/delhi-to-ratify-womens-quota-bill-on-dec-11",
    "body": "The push for one-third reservation for women in Parliament and the state assemblies is gathering pace in the states. Andhra Pradesh has become the fifth state to ratify the Constitution's one hundred and thirty-second amendment, with both its Assembly and Council approving it. Parliament cleared the amendment last week with a two-thirds majority in both Houses. Bihar, Assam, Madhya Pradesh and Manipur approved it earlier, and Maharashtra has begun debating its resolution. At least fourteen of India's twenty-eight states must ratify it before it goes to the President. The opposition YSR Congress boycotted the Andhra session, and Delhi plans to vote on the eleventh.",
    "image_query": "indian parliament building new delhi",
@@ -214,7 +204,8 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Parliament line: stock query is swapped by institutions.json for the official Parliament/Rajya Sabha footage (MIB / Sansad TV) – the line is about Parliament clearing the amendment."
+   "visual_check": "Parliament line: stock query is swapped by institutions.json for the official Parliament/Rajya Sabha footage (MIB / Sansad TV) – the line is about Parliament clearing the amendment.",
+   "data_card": false
   },
   {
    "section": "National News",
@@ -223,13 +214,9 @@
    "place": "New Delhi, Delhi",
    "headline": "India rejects Pakistan claim over Reko Diq mine attack",
    "headline_spoken": "India has firmly rejected Pakistan's attempt to blame it for the deadly attack on the Reko Diq mine in Balochistan.",
-   "stat": "9",
-   "stat_label": "Killed in Reko Diq mine attack",
-   "facts": [
-    "MEA calls Pakistan's allegations baseless",
-    "Ishaq Dar blamed India without any evidence",
-    "Pakistan says 9 died, including 3 foreigners"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "ThePrint/PTI https://theprint.in/india/india-categorically-rejects-paks-attempts-to-link-attack-on-mine-project-to-so-called-indian-proxies/3119352/ ; ANI https://aninews.in/news/world/asia/india-rejects-pakistan8217s-allegations-over-reko-diq-attack-says-high-time-islamabad-stopped-blaming-others-for-internal-failures20261206220800/ ; India.com https://www.india.com/news/india/india-rejects-pakistan-allegations-over-reko-diq-mine-attack-balochistan-calls-it-poorly-orchestrated-gimmicks-8550947/ ; MEA India (X) statement 6 Dec https://x.com/MEAIndia/status/2129598039841226889",
    "body": "India has firmly rejected Pakistan's attempt to blame it for the deadly attack on the Reko Diq copper and gold mine in Balochistan. The Ministry of External Affairs called the allegations baseless and described them as poorly orchestrated gimmicks. Pakistan's Foreign Minister Ishaq Dar and Interior Minister Mohsin Naqvi had linked the assault to what they called Indian proxies, without offering any evidence. Pakistani officials say at least nine people, including three foreigners, died when gunmen stormed the mine and took hostages. The ministry said it was high time Islamabad stopped blaming others for its own internal failures.",
    "image_query": "indian foreign ministry building",
@@ -291,7 +278,8 @@
      "credit": "VNN Graphics",
      "line": "The ministry said it was high"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -300,13 +288,9 @@
    "place": "New Delhi, Delhi",
    "headline": "India tells Pakistan to look at its own minority record",
    "headline_spoken": "India has rejected Pakistan's remarks on minorities in India, and told Islamabad to look at its own record.",
-   "stat": "4",
-   "stat_label": "Minority groups MEA named",
-   "facts": [
-    "MEA calls Pakistan's remarks motivated",
-    "India cites persecution of minorities in Pakistan",
-    "Constitution guarantees equal rights, says MEA"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "MEA statement image 7 Dec (MEA India, X) ; News On AIR https://newsonair.gov.in/mea-rejects-pakistans-remarks-on-minorities-in-india-cites-its-own-record-of-persecution-of-minorities/ ; IANS https://ianslive.in/introspect-on-your-own-abysmal-record-india-rejects-pakistans-remarks-on-minorities--20261207145811 ; Daily Jagran https://www.thedailyjagran.com/india/news/india-hits-back-at-pakistan-over-remarks-on-minorities-asks-to-focus-on-its-abysmal-record-of-persecution-10338956",
    "body": "India has firmly rejected Pakistan's remarks on minorities in India, calling them unwarranted and motivated. In a statement, the Ministry of External Affairs said the matter was entirely internal to India. It said Pakistan's own record, including the persecution of Hindus, Sikhs, Christians and Ahmadis, is well documented. The ministry pointed to forced conversions, forced marriages of minority girls and attacks on places of worship in Pakistan. India, it said, is a pluralistic democracy where the Constitution guarantees equal rights and religious freedom to all. New Delhi advised Pakistan to introspect and protect its own minority communities.",
    "image_query": "",
@@ -367,7 +351,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -376,13 +361,9 @@
    "place": "New Delhi, Delhi",
    "headline": "PM Modi opens India Biennale at Purana Qila",
    "headline_spoken": "Prime Minister Narendra Modi has formally opened the India Biennale at Purana Qila in Delhi.",
-   "stat": "108",
-   "stat_label": "Days of art across Delhi",
-   "facts": [
-    "PM toured the Purana Qila galleries first",
-    "Biennale spans 22 venues across Delhi",
-    "Over 200 artists from 10 countries take part"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "PIB https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346191 ; The News Mill https://thenewsmill.com/2026/12/pm-modi-inaugurates-india-biennale-2026-at-purana-qila-new-delhi/ ; Free Press Journal https://www.freepressjournal.in/india/pm-modi-visits-india-biennale-galleries-at-purana-qila-interacts-with-participants-ahead-of-inauguration-video ; Pratidin Time https://www.pratidintime.com/national/pm-modi-india-biennale-2026-madurai-temple-visit-12874546",
    "body": "Prime Minister Narendra Modi formally opened the India Biennale at Purana Qila in New Delhi this evening. Before the ceremony, he walked through the exhibition galleries at the old fort and spoke with several of the artists and participants. The one hundred and eight day festival of art, architecture and design is spread across twenty-two venues in the capital, including the Red Fort, Qutub Minar and Humayun's Tomb. More than two hundred artists from ten countries are taking part, with over one hundred and ten exhibitions and more than one hundred and forty-five performances and talks. The festival runs until the twenty-first of March.",
    "image_query": "purana qila delhi fort",
@@ -444,7 +425,8 @@
      "credit": "VNN Graphics",
      "line": "The festival runs until the twenty-first"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -453,13 +435,9 @@
    "place": "Hyderabad, Telangana",
    "headline": "Telangana summit opens with 10 lakh crore rupee goal",
    "headline_spoken": "Telangana has opened its global investment summit near Hyderabad, aiming for investment plans worth ten lakh crore rupees.",
-   "stat": "10L cr",
-   "stat_label": "Investment goal, rupees",
-   "facts": [
-    "Rajnath Singh opens Invest Telangana summit",
-    "Gandhi Sarovar project to cost about 1,087 crore",
-    "State unveils new policies and 51 industrial parks"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Telangana CMO (X) posts 6 Dec ; News On AIR https://newsonair.gov.in/defence-minister-rajnath-singh-telangana-cm-revanth-reddy-lay-foundation-stone-for-gandhi-sarovar-project/ ; The News Mill https://thenewsmill.com/2026/12/rajnath-singh-says-peace-and-defence-are-inseparable-for-new-india/ ; NDTV via Kiosk https://kiosknews.app/article/d6cccf68f45eea9a ; rajnathsingh.in speech",
    "body": "Telangana has opened its three-day global investment summit at Bharat Future City, on the edge of Hyderabad. The state is aiming for investment plans worth about ten lakh crore rupees, with sessions on artificial intelligence, semiconductors, aerospace and green energy. Union Defence Minister Rajnath Singh opened the summit and said that for a new India, peace and defence are not separate matters. Chief Minister Revanth Reddy is unveiling new investment policies and launching fifty-one industrial parks. Global companies, including OpenAI, Google, Microsoft and Airbus, have sent delegates. Earlier, Rajnath Singh laid the foundation stone of the Gandhi Sarovar project on the Musi river, estimated at about one thousand and eighty-seven crore rupees.",
    "image_query": "hyderabad convention centre summit",
@@ -512,7 +490,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -521,13 +500,9 @@
    "place": "Hyderabad, Telangana",
    "headline": "Rajnath opens DRDO missile start-up village in Hyderabad",
    "headline_spoken": "Defence Minister Rajnath Singh has opened a start-up village for missile technology at the Defence Research and Development Organisation in Hyderabad.",
-   "stat": "19",
-   "stat_label": "Start-ups get missile projects",
-   "facts": [
-    "SRIJAN start-up village opens at DRDO complex",
-    "19 start-ups win missile technology projects",
-    "67 technology transfers handed to 21+ industries"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "PIB (Ministry of Defence) https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346487 ; Indian Masterminds https://indianmasterminds.com/news/drdo-srijan-missile-technology-startup-village-hyderabad-256216/ ; CIOL https://www.ciol.com/governance/drdo-srijan-missile-technology-startup-village-hyderabad-12873455 ; rajnathsingh.in press release",
    "body": "India's missile programme is opening its doors to young companies. Defence Minister Rajnath Singh opened SRIJAN, a missile technology start-up village, at the Defence Research and Development Organisation's Abdul Kalam Missile Complex in Hyderabad. Nineteen start-ups were given projects in new and critical missile technologies. Sixty-seven technology transfer agreements were also handed over to more than twenty-one Indian companies. The minister opened two new wind tunnels, including the country's first high-dynamic-pressure tunnel for testing missile control surfaces. He said the organisation has become a cornerstone of India's self-reliant defence industry.",
    "image_query": "",
@@ -581,7 +556,8 @@
      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PIC5_20261207131946_98837a.jpg",
      "credit": "PIB (official website)"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -590,13 +566,9 @@
    "place": "Tirupati, Andhra Pradesh",
    "headline": "PM asks every state for a 10-year modern policing plan",
    "headline_spoken": "Prime Minister Narendra Modi has asked every state to prepare a ten-year plan for modern policing.",
-   "stat": "10",
-   "stat_label": "Year roadmap for each state",
-   "facts": [
-    "Every state to draw up a 10-year policing roadmap",
-    "PM flags AI voice and face cloning in frauds",
-    "Drugs named the next big national priority"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Narendra Modi (X) post 2129512931536884026 ; Amit Shah (X) post 2129584006245368289 ; NationPress/IANS https://www.nationpress.com/national/modi-seeks-10-year-policing-roadmap-from-states ; The Pioneer https://dailypioneer.com/page1/pm-pushes-10-year-vision-for-modern-policing ; News On AIR national list 6 Dec 21:14",
    "body": "Prime Minister Narendra Modi has asked every state to draw up a ten-year roadmap for modern policing. He was speaking as the three-day conference of the country's top police officers ended in Tirupati, Andhra Pradesh. The Prime Minister warned that criminals now use artificial intelligence to clone voices and faces, and said getting stolen money back to victims must matter as much as arrests. He called drugs the next big national priority and wants tough action on traffickers. Union Home Minister Amit Shah attended the meet with police chiefs from every state. More than fifteen states already have tourist police, and the Prime Minister wants that across the country.",
    "image_query": "indian police officers conference",
@@ -655,7 +627,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -664,13 +637,9 @@
    "place": "New Delhi, Delhi",
    "headline": "Supreme Court bench to hear CEC selection law challenge",
    "headline_spoken": "A five-judge Supreme Court bench will hear challenges to the law that dropped the Chief Justice from the panel that picks the Chief Election Commissioner.",
-   "stat": "5",
-   "stat_label": "Judges on Constitution bench",
-   "facts": [
-    "Challenge is to the 2023 election commissioners law",
-    "The law removed the CJI from the selection panel",
-    "Justice M M Sundresh heads the five-judge bench"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Kashmir Reader/PTI https://kashmirreader.com/2026/12/06/sc-to-hear-plea-against-exclusion-of-cji-from-panel-that-selects-chief-election-commissioner/ ; News USA Today https://news-usa.today/sc-to-hear-challenge-to-cec-appointment-law-on-dec-8-mamata-banerjee-seeks-to-intervene/ ; sci.gov.in cause list",
    "body": "A five-judge Constitution bench of the Supreme Court will begin hearing challenges tomorrow to the law that removed the Chief Justice of India from the panel that selects the Chief Election Commissioner. The bench is headed by Justice M M Sundresh. A two-judge bench had earlier split on whether to send the case to a larger bench, so Chief Justice Surya Kant set up this one. In 2023, the court ruled that the Chief Justice should sit on the selection committee with the Prime Minister and the Leader of the Opposition. Parliament then passed the new law, and the Centre is defending it.",
    "image_query": "supreme court of india building",
@@ -717,7 +686,8 @@
      "credit": "Lok Sabha Secretariat (X) • File photo",
      "line": "Parliament then passed the new law"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -726,13 +696,9 @@
    "place": "Prayagraj, Uttar Pradesh",
    "headline": "High Court revives UP civil services exam results for now",
    "headline_spoken": "The Allahabad High Court has put on hold rulings that had cancelled three Uttar Pradesh public service exam results.",
-   "stat": "3",
-   "stat_label": "Exam results back in force",
-   "facts": [
-    "PCS 2024 final, PCS 2025 and APO prelims revived",
-    "Earlier rulings had cancelled the results",
-    "Day-to-day hearing starts on December 15"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "News On AIR https://newsonair.gov.in/allahabad-hc-stays-orders-quashing-pcs-2024-pcs-2025-and-apo-2025-results/ ; LiveLaw https://www.livelaw.in/top-stories/allahabad-hc-stays-uppsc-exam-results-orders-561468 ; Bar and Bench https://www.barandbench.com/news/allahabad-high-court-stays-judgments-quashing-pcs-2024-final-result-pcs-2025-apo-2025-prelims",
    "body": "Thousands of civil services aspirants in Uttar Pradesh got relief today. A division bench of the Allahabad High Court stayed three single-judge rulings that had cancelled results of the state's public service commission exams. The rulings had set aside the final result of the PCS 2024 exam, and the preliminary results of PCS 2025 and the assistant prosecution officer exam. The single judge had questioned how meritorious reserved-category candidates were adjusted against general seats, and ordered fresh merit lists. The commission cannot declare further results for now. The court will hear the case day by day from the fifteenth of this month.",
    "image_query": "",
@@ -798,7 +764,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -807,13 +774,9 @@
    "place": "Guwahati, Assam",
    "headline": "Guwahati gets Northeast's first easy global transfer",
    "headline_spoken": "Guwahati has become the first airport in the Northeast where travellers can clear immigration and customs before flying abroad through Delhi.",
-   "stat": "14",
-   "stat_label": "Global destinations via Delhi",
-   "facts": [
-    "Easy Connect launched by K Rammohan Naidu",
-    "Immigration and customs done at Guwahati itself",
-    "Guwahati airport traffic up to about 66 lakh"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "ThePrint/PTI https://theprint.in/india/guwahati-becomes-northeasts-first-airport-to-offer-simplified-international-flight-connections/3119300/ ; ANI https://aninews.in/news/national/general-news/civil-aviation-ministry-launches-hub-amp-spoke-international-flight-operations-from-guwahati20261206211318/",
    "body": "Guwahati has become the first airport in the Northeast to offer seamless international connections through Delhi. Civil Aviation Minister K Rammohan Naidu launched the Easy Connect service with Assam Chief Minister Himanta Biswa Sarma. Passengers can now complete immigration, customs and baggage check-in at Guwahati itself, and get boarding passes for their entire journey. Naidu said travellers can reach fourteen international destinations within four hours of landing in Delhi. Sarma said passenger traffic at Guwahati airport has grown from about seventeen lakh in 2014 to around sixty-six lakh now.",
    "image_query": "airport terminal passengers check in counter",
@@ -888,7 +851,8 @@
     }
    ],
    "no_official": "Checked civilaviation.gov.in and PIB Civil Aviation releases via web search (MoCA_GoI, RamMNK, himantabiswa X handles as indexed): no photo of this launch found; VNN cards + airport stock.",
-   "visual_check": "Shot 1: airport check-in counter with passengers – line is about passengers checking in at the airport. Shot 3: passport control desk – line names immigration and customs. To be confirmed on the QC sheet."
+   "visual_check": "Shot 1: airport check-in counter with passengers – line is about passengers checking in at the airport. Shot 3: passport control desk – line names immigration and customs. To be confirmed on the QC sheet.",
+   "data_card": false
   },
   {
    "section": "National News",
@@ -897,13 +861,9 @@
    "place": "Mumbai, Maharashtra",
    "headline": "Maharashtra drought-hit talukas rise to 316",
    "headline_spoken": "Maharashtra has declared six more talukas drought-hit, taking the total to three hundred and sixteen.",
-   "stat": "316",
-   "stat_label": "Talukas declared drought-hit",
-   "facts": [
-    "Six new talukas added, including Kagal and Pen",
-    "Dam storage near 60%, against 90% last year",
-    "Marathwada storage lowest in the state at 32%"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "ThePrint/PTI https://theprint.in/india/drought-hit-talukas-rise-to-316-in-maharashtra-farm-loan-waiver-scheme-to-continue-fadnavis/3119238/ ; NationPress https://www.nationpress.com/national/maharashtra-drought-list-hits-316-talukas ; The Hawk https://www.thehawk.in/news/states-and-uts/maharashtra/maharashtra-declares-six-more-talukas-drought-hit-ahead-of-winter-session-cm-fadnavis-responds-to-oppn",
    "body": "Maharashtra has declared six more talukas drought-hit, taking the total to three hundred and sixteen. Chief Minister Devendra Fadnavis said the new additions are Kagal, Kankavli, Karjat, Pen, Tala and Mahad. Water storage in the state's dams is at about sixty percent, compared with ninety percent at this time last year, and Marathwada is worst hit at thirty-two percent. Fadnavis said the farm loan waiver scheme has helped over twenty lakh farmers, at a cost of about eighteen thousand five hundred crore rupees, and will continue. He urged the opposition to cooperate, saying drought does not belong to the ruling party alone.",
    "image_query": "dry cracked farmland india farmer",
@@ -995,7 +955,8 @@
      "line": "He urged the opposition to cooperate"
     }
    ],
-   "no_official": "Checked Dev_Fadnavis, CMOMaharashtra, MahaDGIPR (X) as indexed and the Maharashtra DGIPR site via web search: no photo of this decision found; VNN cards + farm stock."
+   "no_official": "Checked Dev_Fadnavis, CMOMaharashtra, MahaDGIPR (X) as indexed and the Maharashtra DGIPR site via web search: no photo of this decision found; VNN cards + farm stock.",
+   "data_card": false
   },
   {
    "section": "National News",
@@ -1004,13 +965,9 @@
    "place": "Mumbai, Maharashtra",
    "headline": "Goyal says first India-US trade pact tranche is near",
    "headline_spoken": "Commerce Minister Piyush Goyal says India and the United States will soon finalise the first tranche of their trade deal.",
-   "stat": "3",
-   "stat_label": "Days of talks in New Delhi",
-   "facts": [
-    "US team led by Brendan Lynch held talks in Delhi",
-    "Ministry calls the talks positive and forward-looking",
-    "Goyal says dairy not opened in India-Canada deal"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "ThePrint/PTI https://theprint.in/economy/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-goyal/3119159/ ; Deccan Herald https://www.deccanherald.com/business/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact-4239458",
    "body": "Commerce Minister Piyush Goyal says India and the United States will soon finalise a good first tranche of their bilateral trade agreement. Speaking in Mumbai, Goyal said talks are continuing after chief negotiators met for three days in New Delhi with a team led by Brendan Lynch. The commerce ministry has called those talks positive and forward-looking. On a separate trade deal with Canada, Goyal said India has not opened up its dairy sector. Indian farmers and dairy cooperatives have long asked for that protection.",
    "image_query": "cargo containers port india",
@@ -1059,7 +1016,8 @@
      "credit": "VNN Graphics",
      "line": "Indian farmers and dairy cooperatives have"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "National News",
@@ -1068,13 +1026,9 @@
    "place": "Bhubaneswar, Odisha",
    "headline": "Odisha arrests 581 in crackdown after hooch deaths",
    "headline_spoken": "Odisha has arrested five hundred and eighty-one people in a statewide crackdown on illicit liquor after the Balasore hooch tragedy.",
-   "stat": "581",
-   "stat_label": "Arrested in liquor crackdown",
-   "facts": [
-    "Hooch toll in Balasore district has reached 41",
-    "Liquor worth 6.98 crore rupees seized so far",
-    "1,391 cases registered in statewide raids"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "ThePrint/PTI https://theprint.in/india/odisha-hooch-tragedy-over-580-arrested-illicit-liquor-worth-rs-6-98-crore-seized/3119394/ ; ThePrint/PTI toll and probe https://theprint.in/india/odisha-hooch-tragedy-toll-rises-to-32-cm-majhi-orders-cid-crime-branch-probe/3118179/ ; Deccan Chronicle https://www.deccanchronicle.com/amp/nation/congress-demands-excise-ministers-resignation-over-balasore-hooch-tragedy-2010869",
    "body": "Odisha has arrested five hundred and eighty-one people in a statewide crackdown on illicit liquor after the hooch tragedy in Balasore district claimed forty-one lives. Excise Minister Prithiviraj Harichandan directed district collectors and police chiefs to carry out raids across the state. Officials said illicit liquor worth six point nine eight crore rupees has been seized, along with twenty-two vehicles. So far, one thousand three hundred and ninety-one cases have been registered. Chief Minister Mohan Charan Majhi has ordered a Crime Branch investigation into the deaths.",
    "image_query": "odisha police",
@@ -1142,7 +1096,8 @@
      "start": 3,
      "line": "Chief Minister Mohan Charan Majhi has"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "International News",
@@ -1151,13 +1106,9 @@
    "place": "Riyadh, Saudi Arabia",
    "headline": "Houthi drone hits Riyadh's landmark Faisaliah Tower",
    "headline_spoken": "A Houthi drone has hit Riyadh's Faisaliah Tower, one of Saudi Arabia's best-known landmarks, with no one hurt.",
-   "stat": "250m",
-   "stat_label": "Height of Faisaliah Tower",
-   "facts": [
-    "Drone exploded against the tower's east facade",
-    "Coalition says early checks found no injuries",
-    "Houthis had threatened the tower a day earlier"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower ; ThePrint wire https://theprint.in/world/drone-strikes-riyadhs-faisaliah-tower-no-injuries-reported/3119362/",
    "body": "Yemen's Houthi rebels have struck the heart of the Saudi capital. A drone flew low over Riyadh and exploded against the Faisaliah Tower, a two hundred and fifty metre landmark of offices, a mall and homes. Saudi-led coalition spokesman Turki al-Maliki says early checks show nobody was hurt. Houthi spokesman Yahya Saree claimed the attack as a reply to Saudi threats against Sanaa. Gulf Cooperation Council chief Jasem AlBudaiwi has called it an act of terrorism. The strike matters for India too, as Riyadh is home to a very large Indian community.",
    "image_query": "riyadh city skyline towers saudi",
@@ -1222,7 +1173,8 @@
     }
    ],
    "no_official": "Checked Saudi Civil Defence (SaudiDCD), Saudi Press Agency spa.gov.sa, GCC Secretariat gcc-sg.org and Indian Embassy Riyadh via web search: no official photo of this strike found; VNN cards + one Riyadh skyline shot.",
-   "visual_check": "Shot 2: Riyadh skyline with towers – establishing the city where the tower stands (only scenery shot). Confirm the clip is Riyadh on the QC sheet."
+   "visual_check": "Shot 2: Riyadh skyline with towers – establishing the city where the tower stands (only scenery shot). Confirm the clip is Riyadh on the QC sheet.",
+   "data_card": false
   },
   {
    "section": "International News",
@@ -1231,13 +1183,9 @@
    "place": "Brasilia, Brazil",
    "headline": "Brazil court backs law that may cut Bolsonaro's term",
    "headline_spoken": "Brazil's Supreme Court has backed a law that could shorten former president Jair Bolsonaro's prison sentence for plotting a coup.",
-   "stat": "27 yrs",
-   "stat_label": "Bolsonaro's coup sentence",
-   "facts": [
-    "Six of ten justices voted to uphold the law",
-    "Justice Flavio Dino cast the deciding vote",
-    "Any cuts to be decided case by case"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence ; ABC News Nepal https://abcnews.com.np/brazil-supreme-court-upholds-law-that-could-reduce-bolsonaros-coup-sentence/ ; Archyde https://www.archyde.com/brazil-supreme-court-forms-majority-to-uphold-dosimetria-law-could-reduce-january-8-sentences/",
    "body": "Brazil's Supreme Court has formed a majority to uphold a law that could reduce prison terms for crimes against democracy. Six of the ten justices backed the measure, with Justice Flavio Dino casting the deciding vote while warning that the law has flaws. Former president Jair Bolsonaro, seventy-one, is serving a twenty-seven year sentence for plotting a coup, under house arrest because of poor health. Justice Alexandre de Moraes says any cuts will be decided case by case. The law was passed by Brazil's Congress, vetoed by President Luiz Inacio Lula da Silva, and later partly restored by lawmakers.",
    "image_query": "brasilia brazil",
@@ -1303,7 +1251,8 @@
      "line": "The law was passed by Brazil's"
     }
    ],
-   "no_official": "Checked Brazil Supreme Court (STF_oficial, portal.stf.jus.br), Agencia Brasil and Planalto via web search: no usable official photo of this vote found; VNN information cards used."
+   "no_official": "Checked Brazil Supreme Court (STF_oficial, portal.stf.jus.br), Agencia Brasil and Planalto via web search: no usable official photo of this vote found; VNN information cards used.",
+   "data_card": false
   },
   {
    "section": "International News",
@@ -1384,7 +1333,8 @@
      "line": "Voters are frustrated by rising food"
     }
    ],
-   "no_official": "Checked Gambia State House (StateHouseGMB, statehouse.gm), the Independent Electoral Commission iec.gm and ECOWAS via web search: no usable official photo found; VNN information cards used."
+   "no_official": "Checked Gambia State House (StateHouseGMB, statehouse.gm), the Independent Electoral Commission iec.gm and ECOWAS via web search: no usable official photo found; VNN information cards used.",
+   "data_card": true
   },
   {
    "section": "International News",
@@ -1393,13 +1343,9 @@
    "place": "Kyiv, Ukraine",
    "headline": "Zelensky warns Russia is planning blackout strikes",
    "headline_spoken": "Ukraine's President Volodymyr Zelensky warns Russia is preparing new strikes to plunge the country into a blackout.",
-   "stat": "40",
-   "stat_label": "Injured in Zaporizhzhia region",
-   "facts": [
-    "Five killed and 40 injured in Zaporizhzhia region",
-    "Over 700 strikes on 57 settlements in a day",
-    "Zelensky appeals again for air defence"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Euronews https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine ; LB.ua https://en.lb.ua/news/2026/12/06/53146_russia_preparing_fresh_strikes.html",
    "body": "Ukraine's President Volodymyr Zelensky warns that Russia is preparing a new wave of strikes to cripple power and transport networks and cause a nationwide blackout. In the southeastern Zaporizhzhia region, five people have been killed and forty injured in a single day. Regional official Ivan Fedorov says Russian forces launched more than seven hundred strikes on fifty-seven settlements. Four children were among those hurt when apartment blocks were hit overnight. Zelensky called the attacks brutal and appealed again for more air defence interceptors.",
    "image_query": "kyiv ukraine",
@@ -1456,7 +1402,8 @@
      "credit": "Volodymyr Zelenskyy (X) • File photo",
      "line": "Zelensky called the attacks brutal and"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "International News",
@@ -1538,7 +1485,8 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "No stock. Shot 4: UN OCHA photo of aid workers registering people beside a relief van in Ukraine – line is about aid reaching 95 million people; only adults shown."
+   "visual_check": "No stock. Shot 4: UN OCHA photo of aid workers registering people beside a relief van in Ukraine – line is about aid reaching 95 million people; only adults shown.",
+   "data_card": true
   },
   {
    "section": "Business News",
@@ -1626,7 +1574,8 @@
      "credit": "VNN Graphics"
     }
    ],
-   "no_official": "Exchange visual: BSE India (X) file photo; checked NSE India and BSE India websites for closing-day pictures this afternoon – none; figures on VNN cards."
+   "no_official": "Exchange visual: BSE India (X) file photo; checked NSE India and BSE India websites for closing-day pictures this afternoon – none; figures on VNN cards.",
+   "data_card": true
   },
   {
    "section": "Business News",
@@ -1699,7 +1648,8 @@
      "line": "Members of the promoter family are"
     }
    ],
-   "no_official": "Milestone Gears has no verified X handle with IPO pictures (checked via web search); BSE India file photo used."
+   "no_official": "Milestone Gears has no verified X handle with IPO pictures (checked via web search); BSE India file photo used.",
+   "data_card": true
   },
   {
    "section": "Business News",
@@ -1778,7 +1728,8 @@
     }
    ],
    "no_official": "Checked ICE Futures (ICE_Markets), CME Group and US EIA (EIAgov) via web search: price data only, no event pictures; VNN cards + oil industry stock.",
-   "visual_check": "Shot 1: oil refinery tanks – line is about the crude oil market. Shot 3: oil storage tanks – line is about stockpiles rising. Shot 5: oil tanker at sea – line is about supply from the Gulf. Confirm on QC sheet."
+   "visual_check": "Shot 1: oil refinery tanks – line is about the crude oil market. Shot 3: oil storage tanks – line is about stockpiles rising. Shot 5: oil tanker at sea – line is about supply from the Gulf. Confirm on QC sheet.",
+   "data_card": true
   },
   {
    "section": "Sports News",
@@ -1883,7 +1834,8 @@
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "data_card": true
   },
   {
    "section": "Sports News",
@@ -1936,7 +1888,8 @@
      "image": "https://pbs.twimg.com/media/HY48m6SWgAAs2lG?format=jpg&name=large",
      "credit": "FIDE (X)"
     }
-   ]
+   ],
+   "data_card": true
   },
   {
    "section": "Sports News",
@@ -1993,7 +1946,8 @@
      "image": "https://pbs.twimg.com/media/HY4I4VCX0AABhsz?format=jpg&name=large",
      "credit": "Arsenal (X)"
     }
-   ]
+   ],
+   "data_card": true
   },
   {
    "section": "Sports News",
@@ -2090,7 +2044,8 @@
      "line": "The Blasters now have eleven points"
     }
    ],
-   "no_official": "Checked indiansuperleague.com, keralablastersfc.in and the AIFF site via web search: no match report pictures for this game were indexed; VNN score cards used (no stock on sports)."
+   "no_official": "Checked indiansuperleague.com, keralablastersfc.in and the AIFF site via web search: no match report pictures for this game were indexed; VNN score cards used (no stock on sports).",
+   "data_card": true
   },
   {
    "section": "Cinema News",
@@ -2183,7 +2138,8 @@
      "line": "Early figures are estimates, and final"
     }
    ],
-   "no_official": "Checked Maddock Films (MaddockFilms), Salman Khan Films (SKFilmsOfficial) and the stars' X/Instagram handles via web search: no official collection posters for the weekend indexed; VNN cards used."
+   "no_official": "Checked Maddock Films (MaddockFilms), Salman Khan Films (SKFilmsOfficial) and the stars' X/Instagram handles via web search: no official collection posters for the weekend indexed; VNN cards used.",
+   "data_card": true
   },
   {
    "section": "Cinema News",
@@ -2192,13 +2148,9 @@
    "place": "Los Angeles, United States",
    "headline": "Nolan's The Odyssey leads Golden Globe nominations",
    "headline_spoken": "Christopher Nolan's The Odyssey leads the Golden Globe nominations with nine nods.",
-   "stat": "9",
-   "stat_label": "Nominations for The Odyssey",
-   "facts": [
-    "The Odyssey leads with nine Golden Globe nods",
-    "Spanish film La Bola Negra follows with seven",
-    "Beef leads the television list with five"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Reuters via Yahoo https://www.yahoo.com/entertainment/movies/articles/nolans-odyssey-leads-golden-globe-134012312.html ; AwardsDaily https://www.awardsdaily.com/2026/12/07/golden-globe-nominations-announcing-live/ ; Washington Times https://www.washingtontimes.com/news/2026/dec/7/christopher-nolans-odyssey-leads-golden-globes-nominations-nine-nods/ ; goldenglobes.com (official site, checked in Chrome)",
    "body": "Christopher Nolan's epic The Odyssey has taken an early lead in the awards race. The film earned nine Golden Globe nominations, the most of any title, including best drama, best director and best actor for Matt Damon. The Spanish-language film La Bola Negra follows with seven nominations, level with the comedy The Invite. On television, the limited series Beef leads with five nominations, ahead of East of Eden with four. The winners will be announced at the eighty-fourth Golden Globe Awards on the tenth of January.",
    "image_query": "",
@@ -2262,7 +2214,8 @@
      "credit": "VNN Graphics",
      "line": "The winners will be announced at"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "Tech News",
@@ -2271,13 +2224,9 @@
    "place": "Bengaluru, Karnataka",
    "headline": "Soket AI opens up its 26-billion-parameter EKA-1 model",
    "headline_spoken": "Indian startup Soket AI has released its EKA-1 language model openly, so anyone can download and build on it.",
-   "stat": "26B",
-   "stat_label": "Parameters in EKA-1",
-   "facts": [
-    "EKA-1 is built under the IndiaAI Mission",
-    "Soket AI raised 27 million dollars in seed money",
-    "Open weights let developers run and adapt it"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "YourStory https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission ; CXOToday https://cxotoday.com/media-coverage/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai/ ; CXO Digital Pulse https://www.cxodigitalpulse.com/?p=65576",
    "body": "India's push to build its own artificial intelligence has a new milestone. Soket AI, a startup backed by the government's IndiaAI Mission, has released the open weights of EKA-1, a language model with twenty-six billion parameters. Open weights mean developers, colleges and companies can download the model, run it on their own computers and adapt it for Indian languages and tasks. The company has also raised about twenty-seven million dollars in seed funding to build bigger models. For students, it is a chance to experiment with a home-grown AI model for free.",
    "image_query": "programmer coding laptop computer screen",
@@ -2339,7 +2288,8 @@
     }
    ],
    "no_official": "Checked Soket AI's website and the IndiaAI Mission (OfficialINDIAai) handle via web search: no release pictures indexed; VNN cards + computer stock.",
-   "visual_check": "Shot 5: students using computers – line is about students experimenting with the model. Confirm on QC sheet."
+   "visual_check": "Shot 5: students using computers – line is about students experimenting with the model. Confirm on QC sheet.",
+   "data_card": false
   },
   {
    "section": "Tech News",
@@ -2348,13 +2298,9 @@
    "place": "Las Vegas, United States",
    "headline": "Uber riders in Las Vegas get driverless Motional cars",
    "headline_spoken": "Uber passengers in Las Vegas can now be picked up by fully driverless robotaxis from Hyundai-backed Motional.",
-   "stat": "1M+",
-   "stat_label": "Driverless test miles in Vegas",
-   "facts": [
-    "Riders opt in through the Uber app settings",
-    "The cars are Hyundai Ioniq 5 electric vehicles",
-    "No safety driver sits in the car any more"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "TechCrunch https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/ ; Electrek https://electrek.co/2026/12/02/motional-driverless-robotaxi-uber-las-vegas/ ; Hyundai newsroom https://www.hyundai.com/worldwide/en/newsroom/detail/0000001315",
    "body": "Self-driving taxis are spreading in the United States. Motional, a robotaxi company majority owned by Hyundai, has removed safety drivers from its cars on Uber in Las Vegas. Riders who opt in through the app may now be picked up by an empty Hyundai Ioniq 5, at no extra cost. Motional says it has driven more than one million autonomous miles in the city. Uber's president said the move lets more people experience the technology first hand.",
    "image_query": "las vegas strip street cars night",
@@ -2411,7 +2357,8 @@
      "line": "Uber's president said the move lets"
     }
    ],
-   "visual_check": "Shot 5: Las Vegas street with cars – line is about riders in Las Vegas trying the robotaxis (one establishing shot). Shot 2 is Hyundai's own release picture of the robotaxi. Confirm on QC sheet."
+   "visual_check": "Shot 5: Las Vegas street with cars – line is about riders in Las Vegas trying the robotaxis (one establishing shot). Shot 2 is Hyundai's own release picture of the robotaxi. Confirm on QC sheet.",
+   "data_card": false
   },
   {
    "section": "Tech News",
@@ -2488,7 +2435,8 @@
     }
    ],
    "no_official": "Checked waymo.com/blog and the Waymo X handle via web search: no picture tied to the share-sale talks; VNN cards + one street shot.",
-   "visual_check": "Shot 5: cars on a city street – line is about Waymo's paid rides across American cities. Confirm on QC sheet; replace with card if it shows anything unrelated."
+   "visual_check": "Shot 5: cars on a city street – line is about Waymo's paid rides across American cities. Confirm on QC sheet; replace with card if it shows anything unrelated.",
+   "data_card": true
   },
   {
    "section": "Tech News",
@@ -2497,13 +2445,9 @@
    "place": "New Delhi, Delhi",
    "headline": "3,000 crore rupees released to pull industry into research",
    "headline_spoken": "The government has released three thousand crore rupees from its research fund to bring more companies into science and innovation.",
-   "stat": "6000m",
-   "stat_label": "Crewed sea dive target by 2028",
-   "facts": [
-    "2,000 crore rupees released through TDB",
-    "1,000 crore rupees made available via BIRAC",
-    "India aims for a 6,000-metre crewed dive by 2028"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "PIB (Ministry of Science & Technology) https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346647 ; The Tribune https://www.tribuneindia.com/news/india/india-steps-up-deep-tech-push-targets-6000-metre-sea-dive-by-2028 ; Nation Press https://www.nationpress.com/all/indian-rupee3000-crore-rdi-push-to-draw-industry-into-randd ; ANI https://www.aninews.in/news/business/post-quantum-cryptography-needs-collaborative-effort-beyond-government-jitendra-singh20261207161039/",
    "body": "India wants its companies to spend more on research, and the first big cheques are now out. Science Minister Jitendra Singh said two thousand crore rupees has been rolled out through the Technology Development Board, and another one thousand crore rupees through the biotechnology industry council. The money comes from the one lakh crore rupee Research, Development and Innovation Fund. He said India now leads in fields like artificial intelligence and quantum technology, instead of arriving late. India also plans to send people six thousand metres under the sea by twenty twenty-eight. For students, it means more research jobs in deep technology.",
    "image_query": "",
@@ -2557,7 +2501,8 @@
      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image004_20261207172543_09b674.jpg",
      "credit": "Ministry of Science & Technology via PIB (official website)"
     }
-   ]
+   ],
+   "data_card": false
   },
   {
    "section": "Education & Science",
@@ -2566,13 +2511,9 @@
    "place": "New Delhi, Delhi",
    "headline": "Over seven lakh students register for JEE Main session one",
    "headline_spoken": "More than seven lakh students have completed registration for the first session of the JEE Main engineering entrance exam.",
-   "stat": "7.04L",
-   "stat_label": "Students fully registered",
-   "facts": [
-    "Session one of JEE Main is held early next year",
-    "A second session follows in the first week of April",
-    "IIT Delhi will conduct JEE Advanced"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Careers360 https://news.careers360.com/jee-main-2027-registration-live-updates-session-1-form-last-date-jeemain-nta-nic-in-login-link-fees-eligibility-documents-news ; CareerIndia https://www.careerindia.com/news/jee-main-2027-over-4-lakh-candidates-complete-session-1-registration-068489.html ; jeemain.nta.nic.in",
    "body": "Engineering aspirants, the countdown has begun. The National Testing Agency says about seven lakh four thousand candidates have completed registration and fee payment for the first session of JEE Main. The computer-based exam will be held over several days early next year. A second session follows later, so students can try twice and keep their better score. Top scorers then qualify for JEE Advanced, the gateway to the IITs, which IIT Delhi will conduct. Students should watch the official website for city slip and admit card notices.",
    "image_query": "indian students studying books exam preparation",
@@ -2642,7 +2583,8 @@
     }
    ],
    "no_official": "Checked jeemain.nta.nic.in, nta.ac.in and the NTA (NTA_Exams) handle via web search: notices are text only, no pictures; VNN cards + student stock.",
-   "visual_check": "Shot 1: Indian students studying – line addresses engineering aspirants. Shot 3: students at computers in an exam hall – line says the exam is computer-based. Confirm on QC sheet."
+   "visual_check": "Shot 1: Indian students studying – line addresses engineering aspirants. Shot 3: students at computers in an exam hall – line says the exam is computer-based. Confirm on QC sheet.",
+   "data_card": false
   },
   {
    "section": "Education & Science",
@@ -2651,13 +2593,9 @@
    "place": "Sriharikota, Andhra Pradesh",
    "headline": "ISRO readies PSLV comeback after two failures",
    "headline_spoken": "ISRO is preparing to fly its workhorse PSLV rocket again early next year, after two failed missions.",
-   "stat": "64",
-   "stat_label": "PSLV launches since 1993",
-   "facts": [
-    "PSLV had problems in its upper stages twice",
-    "ISRO has carried out a third-stage ground test",
-    "L&T and HAL are building five PSLVs"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "sources_checked": "Business Today https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01 ; NewsBytes https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story",
    "body": "India's most trusted rocket is getting ready to fly again. ISRO plans to launch its Polar Satellite Launch Vehicle, or PSLV, early next year. The rocket failed on its last two flights because of problems in its upper stages. To fix this, engineers have carried out a ground test of the third stage and are running more checks. Since 1993 the PSLV has flown sixty-four times with only four failures, which is why scientists call it the workhorse. A successful flight matters because private companies L and T and HAL are building five more PSLVs, the first step in handing the rocket to Indian industry.",
    "image_query": "isro pslv rocket launch sriharikota",
@@ -2737,7 +2675,8 @@
      "line": "A successful flight matters because private"
     }
    ],
-   "visual_check": "Shot 2: the sentence names ISRO/PSLV, so the renderer swaps in ISRO's official PSLV liftoff clip from institutions.json."
+   "visual_check": "Shot 2: the sentence names ISRO/PSLV, so the renderer swaps in ISRO's official PSLV liftoff clip from institutions.json.",
+   "data_card": false
   }
  ]
 }

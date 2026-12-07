@@ -1026,6 +1026,8 @@ def main(cfg_path, out_mp4):
         GRAD_FADE = [Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(
             np.maximum(a_tb, (a.astype(np.float32) * k / 10)).astype(np.uint8), "L")]) for k in range(11)]
     FXS = {}
+    # Vijay, 7 Dec 21:42: the boxed number + fact lines only for stories that are really about numbers / analysis ("data_card": true).
+    _card = lambda s: bool(s.get("data_card")) and bool(str(s.get("stat", "")).strip())
     # story static panels
     panels = []
     FX = 90 if HAS_A else 800
@@ -1039,9 +1041,10 @@ def main(cfg_path, out_mp4):
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 340 + j * 82, ln, 60)
             ys = 340 + (len(hl[:2]) - 1) * 82 + 150
             p.alpha_composite(icon(s.get("icon", "pin"), 96), (x, ys - 96))
-            sw = font("beb", 130).getlength(s["stat"])
-            d.text((x + 120, ys), s["stat"], font=font("beb", 130), fill=GOLD, anchor="ls")
-            for j, ln in enumerate(wrap(s["stat_label"], 34, 1000 - sw - 150)[:2]): draw_text(d, x + 150 + sw, ys - 50 + j * 44, ln, 34)
+            if _card(s):
+                sw = font("beb", 130).getlength(s["stat"])
+                d.text((x + 120, ys), s["stat"], font=font("beb", 130), fill=GOLD, anchor="ls")
+                for j, ln in enumerate(wrap(s["stat_label"], 34, 1000 - sw - 150)[:2]): draw_text(d, x + 150 + sw, ys - 50 + j * 44, ln, 34)
             draw_text(d, x, 948, f"Story {i+1} / {len(stories)}", 24, fill=GREY, bold=False)
             panels.append((p, ys - 4)); continue
         if i in brolls and FULLB:
@@ -1050,19 +1053,23 @@ def main(cfg_path, out_mp4):
             p.alpha_composite(tag_chip_img(s), (x, 222))
             hl = wrap(s["headline"], 64, 1150)
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 372 + j * 88, ln, 64)
-            # stat in a small box, bottom right
-            sf = 96 if len(s["stat"]) <= 6 else 72; sw_ = font("beb", sf).getlength(s["stat"])
-            lab = wrap(s["stat_label"], 28, 380)[:2]; bw_ = int(max(sw_, max([text_w(l, 28) for l in lab] or [0])) + 70)
-            bx0 = W - 90 - bw_; rrect(d, (bx0, 680, W - 90, 900), 22, (8, 14, 34, 190)); d.rectangle((bx0, 680, W - 90, 688), fill=GOLD)
-            d.text((bx0 + bw_ / 2, 800), s["stat"], font=font("beb", sf), fill=GOLD, anchor="ms")
-            for j, l in enumerate(lab): draw_text(d, bx0 + bw_ / 2, 845 + j * 36, l, 28, anchor="m")
+            # stat in a small box, bottom right – only for data stories (Vijay, 7 Dec: not on every story)
+            if _card(s):
+                sf = 96 if len(s["stat"]) <= 6 else 72; sw_ = font("beb", sf).getlength(s["stat"])
+                lab = wrap(s["stat_label"], 28, 380)[:2]; bw_ = int(max(sw_, max([text_w(l, 28) for l in lab] or [0])) + 70)
+                bx0 = W - 90 - bw_; rrect(d, (bx0, 680, W - 90, 900), 22, (8, 14, 34, 190)); d.rectangle((bx0, 680, W - 90, 688), fill=GOLD)
+                d.text((bx0 + bw_ / 2, 800), s["stat"], font=font("beb", sf), fill=GOLD, anchor="ms")
+                for j, l in enumerate(lab): draw_text(d, bx0 + bw_ / 2, 845 + j * 36, l, 28, anchor="m")
             draw_text(d, x, 940, f"Story {i+1} / {len(stories)}", 24, fill=(225, 225, 225), bold=False)
             panels.append((p, 372 + len(hl[:2]) * 88 - 40)); continue
         rrect(d, (90, 200, 720, 900), 36, (255, 255, 255, 18)); rrect(d, (90, 200, 720, 212), 6, RED)
         if i in brolls:
-            sz = 150 if len(s["stat"]) <= 5 else 110
-            d.text((405, 720), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
-            for j, ln in enumerate(wrap(s["stat_label"], 34, 580)[:2]): draw_text(d, 405, 776 + j * 44, ln, 34, anchor="m")
+            if _card(s):
+                sz = 150 if len(s["stat"]) <= 5 else 110
+                d.text((405, 720), s["stat"], font=font("beb", sz), fill=GOLD, anchor="ms")
+                for j, ln in enumerate(wrap(s["stat_label"], 34, 580)[:2]): draw_text(d, 405, 776 + j * 44, ln, 34, anchor="m")
+        elif not _card(s):
+          p.alpha_composite(icon(s.get("icon", "pin"), 220), (185, 330))
         else:
           p.alpha_composite(icon(s.get("icon", "pin"), 150), (330, 250))
           sz = 260 if len(s["stat"]) <= 3 else (200 if len(s["stat"]) <= 5 else 150)
@@ -1412,7 +1419,7 @@ def main(cfg_path, out_mp4):
             else: fr.alpha_composite(p)
             nf = max(1, len(s["facts"])); gap = max(1.2, (ln - 2.0) / nf)
             t_in = [(lt - (0.9 + j * gap)) / 0.5 for j in range(nf)]
-            shown = 0 if CAPS else sum(1 for v in t_in if v > 0)
+            shown = 0 if (CAPS or not _card(s)) else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None

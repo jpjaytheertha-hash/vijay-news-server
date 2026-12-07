@@ -132,13 +132,13 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
             else:
                 ov2 = Image.new("RGBA", (SW, SH), (0, 0, 0, 0)); ImageDraw.Draw(ov2).rounded_rectangle((60 + x, 380, 1020 + x, 980), 34, fill=(255, 255, 255, 18))
                 fr.alpha_composite(ov2); d = ImageDraw.Draw(fr)
-                d.text((540 + x, 760), s.get("stat", ""), font=mb.font("beb", 260), fill=mb.GOLD, anchor="ms")
+                if s.get("data_card"): d.text((540 + x, 760), s.get("stat", ""), font=mb.font("beb", 260), fill=mb.GOLD, anchor="ms")   # data stories only (Vijay 7 Dec)
             tw = mb.text_w(s["tag"], 40) + 50
             d.rounded_rectangle((60 + x, 1030, 60 + x + tw, 1100), 14, fill=mb.RED); mb.draw_text(d, 85 + x, 1080, s["tag"], 40)
             mb.draw_text(d, 90 + x + tw, 1080, "• " + s.get("place", ""), 38, fill=mb.GOLD)
             for j, l in enumerate(mb.wrap(s["headline"], 74, 960)[:3]): mb.draw_text(d, 60 + x, 1210 + j * 100, l, 74)
             hl_n = len(mb.wrap(s["headline"], 74, 960)[:3])
-            if len(sel) == 1 and s.get("facts"):   # one-story Short: the story's key points, one after another
+            if len(sel) == 1 and s.get("facts") and s.get("data_card"):   # one-story Short: the story's key points, one after another
                 fs = s["facts"]; fk = min(len(fs) - 1, int(lt / max(0.1, ln / len(fs)))); fa = mb.ease((lt - fk * ln / len(fs)) / 0.4)
                 y0 = 1210 + hl_n * 100 + 20
                 lines = mb.wrap(fs[fk], 46, 900)[:2]
@@ -147,7 +147,7 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
                 od2.rectangle((60, y0, 68, y0 + 40 + 62 * len(lines)), fill=mb.GOLD + (int(255 * fa),))
                 for j, l in enumerate(lines): mb.draw_text(od2, 95, y0 + 70 + j * 62, l, 46, fill=(255, 255, 255, int(255 * fa)))
                 fr.alpha_composite(ovl); d = ImageDraw.Draw(fr)
-            elif i in pics and s.get("stat"):
+            elif i in pics and s.get("stat") and s.get("data_card"):
                 d.text((60 + x, 1590), s["stat"], font=mb.font("beb", 110), fill=mb.GOLD, anchor="ls")
                 sw_ = mb.font("beb", 110).getlength(s["stat"])
                 for j, l in enumerate(mb.wrap(s.get("stat_label", ""), 34, 900 - sw_)[:2]): mb.draw_text(d, 90 + x + sw_, 1545 + j * 42, l, 34, fill=mb.GREY)

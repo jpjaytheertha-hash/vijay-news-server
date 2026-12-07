@@ -57,6 +57,16 @@ else:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-vf", _live + f"fps=1/20,scale=384:-1,tile=6x{(n + 5) // 6}",
                     "-frames:v", "1", "-q:v", "4", "qc_sheet.jpg"])
 
+# ---------- 1b. data cards (Vijay, 7 Dec 2026: boxed number + facts only for data/analysis stories)
+_dc = [s for s in stories if s.get("data_card")]
+for _i, _s in enumerate(stories, 1):
+    if _s.get("data_card") and (not str(_s.get("stat", "")).strip() or len(_s.get("facts") or []) < 3):
+        F(f"story {_i}: data_card is true but stat / 3 facts are missing")
+    if not _s.get("data_card") and (_s.get("stat") or _s.get("facts")):
+        Wn(f"story {_i}: stat/facts present but data_card is false – they will not be shown")
+if stories and len(_dc) > 0.4 * len(stories):
+    Wn(f"data cards on {len(_dc)} of {len(stories)} stories – the box + facts are for number/analysis stories only (about a quarter)")
+
 # ---------- 2. text rules (everything said or shown)
 def texts():
     yield "intro", cfg.get("intro", ""); yield "outro", cfg.get("outro", "")
