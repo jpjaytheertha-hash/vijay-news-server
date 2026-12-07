@@ -21,6 +21,7 @@ def font(name, size):
 
 def thumb(path):
     p = path if os.path.isabs(path) else os.path.join(HERE, "broll", path)
+    if not os.path.exists(p): p = os.path.join(HERE, "features", "broll", os.path.basename(path))   # VNN Specials (feature renders)
     if not os.path.exists(p): p = os.path.join(HERE, "specials", os.path.basename(path))
     if not os.path.exists(p): return None
     if p.lower().endswith((".mp4", ".mov", ".webm")):
