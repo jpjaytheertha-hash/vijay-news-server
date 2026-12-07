@@ -396,6 +396,80 @@
    "section": "National News",
    "tag": "NATIONAL",
    "icon": "pin",
+   "place": "Tirupati, Andhra Pradesh",
+   "headline": "PM asks every state for a 10-year modern policing plan",
+   "headline_spoken": "Prime Minister Narendra Modi has asked every state to prepare a ten-year plan for modern policing.",
+   "stat": "10",
+   "stat_label": "Year roadmap for each state",
+   "facts": [
+    "Every state to draw up a 10-year policing roadmap",
+    "PM flags AI voice and face cloning in frauds",
+    "Drugs named the next big national priority"
+   ],
+   "sources_checked": "Narendra Modi (X) post 2129512931536884026 ; Amit Shah (X) post 2129584006245368289 ; NationPress/IANS https://www.nationpress.com/national/modi-seeks-10-year-policing-roadmap-from-states ; The Pioneer https://dailypioneer.com/page1/pm-pushes-10-year-vision-for-modern-policing ; News On AIR national list 6 Dec 21:14",
+   "body": "Prime Minister Narendra Modi has asked every state to draw up a ten-year roadmap for modern policing. He was speaking as the three-day conference of the country's top police officers ended in Tirupati, Andhra Pradesh. The Prime Minister warned that criminals now use artificial intelligence to clone voices and faces, and said getting stolen money back to victims must matter as much as arrests. He called drugs the next big national priority and wants tough action on traffickers. Union Home Minister Amit Shah attended the meet with police chiefs from every state. More than fifteen states already have tourist police, and the Prime Minister wants that across the country.",
+   "image_query": "indian police officers conference",
+   "image_queries": [
+    "indian police officers conference",
+    "indian police patrol city"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has asked",
+     "image": "https://pbs.twimg.com/media/HY2MNHbbIAA_qVr?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "He was speaking as the three-day",
+     "image": "https://pbs.twimg.com/media/HY2ML1paIAAeQTL?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "The Prime Minister warned that criminals",
+     "image": "https://pbs.twimg.com/media/HY2MOniacAA-e_p?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "He called drugs the next",
+     "card": {
+      "label": "POLICE CHIEFS' MEET",
+      "title": "Next priority: drugs",
+      "sub": "Tough action on traffickers, protect young people"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Home Minister Amit Shah attended",
+     "image": "https://pbs.twimg.com/media/HY3NXOQb0AAqN_t?format=jpg&name=large",
+     "credit": "Amit Shah (X)",
+     "textimg": true
+    },
+    {
+     "line": "More than fifteen states already",
+     "card": {
+      "label": "TOURIST POLICE",
+      "title": "15+ states have it",
+      "sub": "PM wants tourist police across the country",
+      "facts": [
+       [
+        "10",
+        "year roadmap"
+       ],
+       [
+        "15+",
+        "states"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
    "place": "New Delhi, Delhi",
    "headline": "Supreme Court bench to hear CEC selection law challenge",
    "headline_spoken": "A five-judge Supreme Court bench will hear challenges to the law that dropped the Chief Justice from the panel that picks the Chief Election Commissioner.",
@@ -1497,6 +1571,111 @@
    ],
    "no_official": "Checked ICE Futures (ICE_Markets), CME Group and US EIA (EIAgov) via web search: price data only, no event pictures; VNN cards + oil industry stock.",
    "visual_check": "Shot 1: oil refinery tanks – line is about the crude oil market. Shot 3: oil storage tanks – line is about stockpiles rising. Shot 5: oil tanker at sea – line is about supply from the Gulf. Confirm on QC sheet."
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "globe",
+   "place": "Polokwane, South Africa",
+   "headline": "India win all 30 senior golds at Commonwealth wrestling",
+   "headline_spoken": "India have won all thirty senior gold medals at the Commonwealth Wrestling Championships in South Africa.",
+   "stat": "30/30",
+   "stat_label": "Senior gold medals for India",
+   "facts": [
+    "India sweep all 30 senior golds in Polokwane",
+    "India finish with 59 medals: 30 gold, 27 silver",
+    "CISF's Sunny Kumar wins 63 kg Greco-Roman gold"
+   ],
+   "sources_checked": "News On AIR https://newsonair.gov.in/india-win-all-30-senior-gold-medals-at-2026-commonwealth-wrestling-championships-in-south-africa/ ; ANI https://www.aninews.in/news/sports/others/commonwealth-wrestling-championships-2026-sunil-kumar-nitesh-siwach-among-champions-in-indias-greco-roman-gold-sweep20261206173334/ ; NKTV https://www.nktv.in/indias-historic-achievement-in-commonwealth-wrestling-30-gold-medals-india-tops-the-championships-with-59-medals-in-south-africa/ ; CISF (X) post 2129566897423466537",
+   "body": "Indian wrestlers have swept every senior gold medal at the Commonwealth Wrestling Championships in Polokwane, South Africa. India won all thirty golds on offer, ten each in Greco-Roman, men's freestyle and women's freestyle. The team finished with fifty-nine medals, including twenty-seven silvers and two bronzes. Sunny Kumar of the Central Industrial Security Force took gold in the sixty-three kilo Greco-Roman class. Asian Games champion Aman Sehrawat won the sixty-one kilo freestyle final fifteen-four against Australia's Georgii Okorokov. Sujeet Kalkal, Deepak Punia and Rajat Ruhal also won titles, while India's women took the top two places in every weight.",
+   "image_query": "wrestling match mat",
+   "image_queries": [
+    "wrestling match mat",
+    "wrestling medal podium"
+   ],
+   "place_query": "",
+   "no_official": "Match photos/videos of the finals: checked Media_SAI, Mansukh Mandaviya, YAS Ministry, United World Wrestling (@wrestling), adgpi, RailMinIndia, CRPF, BSF, ITBP, narendramodi on X since 4 Dec – only CISF's podium photo was posted; other lines on VNN cards.",
+   "shots": [
+    {
+     "line": "Indian wrestlers have swept every",
+     "card": {
+      "label": "COMMONWEALTH WRESTLING",
+      "title": "30 of 30 golds",
+      "sub": "India sweep every senior final in Polokwane, South Africa"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India won all thirty golds",
+     "card": {
+      "label": "GOLD BY STYLE",
+      "title": "Clean sweep",
+      "sub": "All three styles",
+      "facts": [
+       [
+        "10",
+        "Greco-Roman"
+       ],
+       [
+        "10",
+        "men's freestyle"
+       ],
+       [
+        "10",
+        "women's freestyle"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The team finished with fifty-nine",
+     "card": {
+      "label": "INDIA'S MEDALS",
+      "title": "59 medals",
+      "sub": "Senior championships",
+      "facts": [
+       [
+        "30",
+        "gold"
+       ],
+       [
+        "27",
+        "silver"
+       ],
+       [
+        "2",
+        "bronze"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Sunny Kumar of the Central",
+     "image": "https://pbs.twimg.com/media/HY29yoVaMAADQ5I?format=jpg&name=large",
+     "credit": "CISF (X)",
+     "textimg": true
+    },
+    {
+     "line": "Asian Games champion Aman Sehrawat",
+     "card": {
+      "label": "MEN'S 61 KG FINAL",
+      "title": "Aman Sehrawat wins 15-4",
+      "sub": "Beat Australia's Georgii Okorokov"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Sujeet Kalkal, Deepak Punia and",
+     "card": {
+      "label": "MORE CHAMPIONS",
+      "title": "Kalkal, Punia, Ruhal",
+      "sub": "Indian women took the top two places in every weight"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
   },
   {
    "section": "Sports News",
