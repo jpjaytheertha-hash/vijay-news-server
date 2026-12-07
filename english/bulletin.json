@@ -74,6 +74,102 @@
    "section": "National News",
    "tag": "NATIONAL",
    "icon": "pin",
+   "place": "Patna, Bihar",
+   "headline": "Four states take up women's quota amendment today",
+   "headline_spoken": "Four state assemblies take up the women's reservation amendment today, as ratification moves to the states.",
+   "stat": "14",
+   "stat_label": "States needed to ratify",
+   "facts": [
+    "Bihar, Assam, Manipur and Andhra sit today",
+    "Amendment needs 14 of 28 states to ratify",
+    "Gujarat, Sikkim, Goa to vote later this week"
+   ],
+   "sources_checked": "Outlook https://www.outlookindia.com/national/seven-nda-ruled-states-call-special-assembly-sessions-to-ratify-womens-reservation-bill ; Northeast Now https://nenow.in/national/manipur-assam-among-states-holding-special-sessions-to-ratify-womens-reservation-bill.html ; The News Mill https://thenewsmill.com/2026/12/bihar-schedules-special-session-to-approve-womens-quota-bill/ ; Pragativadi https://pragativadi.com/bihar-manipur-join-assam-and-andhra-pradesh-to-hold-special-assembly-sessions-on-dec-7-to-ratify-132nd-constitution-amendment-bill/",
+   "body": "The push for one-third reservation for women in Parliament and the state assemblies moves to the states today. Bihar, Assam, Manipur and Andhra Pradesh are holding special sittings to ratify the Constitution's one hundred and thirty-second amendment. Parliament cleared the amendment last week with a two-thirds majority in both Houses, and every state legislature has been asked to approve it. At least fourteen of India's twenty-eight states must ratify it before it can go to the President. Gujarat, Chhattisgarh, Sikkim and Goa have called sittings later this week. The opposition Congress has questioned the ruling party's claim of credit for the reform.",
+   "image_query": "indian parliament building new delhi",
+   "image_queries": [
+    "indian parliament building new delhi",
+    "indian women voters queue"
+   ],
+   "place_query": "",
+   "no_official": "Checked samrat4bjp (Bihar CM; only a party-made rally clip, not used), himantabiswa, ncbn, sansad_tv, PIB_India, MPA_India, KirenRijiju (X) since 4 Dec: no ratification-session pictures yet (sittings begin today); Parliament official footage from institutions library + VNN cards.",
+   "shots": [
+    {
+     "line": "The push for one-third reservation",
+     "card": {
+      "label": "WOMEN'S RESERVATION",
+      "title": "33% seats for women",
+      "sub": "Ratification moves to the state assemblies"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bihar, Assam, Manipur and Andhra Pradesh",
+     "card": {
+      "label": "SPECIAL SITTINGS TODAY",
+      "title": "Bihar • Assam • Manipur • Andhra Pradesh",
+      "sub": "Ratifying the 132nd Constitution amendment",
+      "facts": [
+       [
+        "4",
+        "states today"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Parliament cleared the amendment last week",
+     "query": "indian parliament building new delhi",
+     "need": [
+      "parliament",
+      "india"
+     ]
+    },
+    {
+     "line": "At least fourteen of India's",
+     "card": {
+      "label": "WHAT IS NEEDED",
+      "title": "14 of 28 states",
+      "sub": "Then the amendment goes to the President",
+      "facts": [
+       [
+        "14",
+        "states"
+       ],
+       [
+        "28",
+        "in all"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Gujarat, Chhattisgarh, Sikkim and Goa",
+     "card": {
+      "label": "LATER THIS WEEK",
+      "title": "Gujarat • Chhattisgarh • Sikkim • Goa",
+      "sub": "More assemblies have called sittings"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The opposition Congress has questioned",
+     "card": {
+      "label": "OPPOSITION",
+      "title": "Congress questions credit claim",
+      "sub": "Debate over the women's quota push"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Parliament line: stock query is swapped by institutions.json for the official Parliament/Rajya Sabha footage (MIB / Sansad TV) – the line is about Parliament clearing the amendment."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
    "place": "New Delhi, Delhi",
    "headline": "India rejects Pakistan claim over Reko Diq mine attack",
    "headline_spoken": "India has firmly rejected Pakistan's attempt to blame it for the deadly attack on the Reko Diq mine in Balochistan.",
@@ -84,7 +180,7 @@
     "Ishaq Dar blamed India without any evidence",
     "Pakistan says 9 died, including 3 foreigners"
    ],
-   "sources_checked": "ThePrint/PTI https://theprint.in/india/india-categorically-rejects-paks-attempts-to-link-attack-on-mine-project-to-so-called-indian-proxies/3119352/ ; ANI https://aninews.in/news/world/asia/india-rejects-pakistan8217s-allegations-over-reko-diq-attack-says-high-time-islamabad-stopped-blaming-others-for-internal-failures20261206220800/ ; India.com https://www.india.com/news/india/india-rejects-pakistan-allegations-over-reko-diq-mine-attack-balochistan-calls-it-poorly-orchestrated-gimmicks-8550947/",
+   "sources_checked": "ThePrint/PTI https://theprint.in/india/india-categorically-rejects-paks-attempts-to-link-attack-on-mine-project-to-so-called-indian-proxies/3119352/ ; ANI https://aninews.in/news/world/asia/india-rejects-pakistan8217s-allegations-over-reko-diq-attack-says-high-time-islamabad-stopped-blaming-others-for-internal-failures20261206220800/ ; India.com https://www.india.com/news/india/india-rejects-pakistan-allegations-over-reko-diq-mine-attack-balochistan-calls-it-poorly-orchestrated-gimmicks-8550947/ ; MEA India (X) statement 6 Dec https://x.com/MEAIndia/status/2129598039841226889",
    "body": "India has firmly rejected Pakistan's attempt to blame it for the deadly attack on the Reko Diq copper and gold mine in Balochistan. The Ministry of External Affairs called the allegations baseless and described them as poorly orchestrated gimmicks. Pakistan's Foreign Minister Ishaq Dar and Interior Minister Mohsin Naqvi had linked the assault to what they called Indian proxies, without offering any evidence. Pakistani officials say at least nine people, including three foreigners, died when gunmen stormed the mine and took hostages. The ministry said it was high time Islamabad stopped blaming others for its own internal failures.",
    "image_query": "indian foreign ministry building",
    "image_queries": [
@@ -103,13 +199,10 @@
      "line": "India has firmly rejected Pakistan's attempt"
     },
     {
-     "card": {
-      "label": "MINISTRY OF EXTERNAL AFFAIRS",
-      "title": "'Baseless allegations'",
-      "sub": "'Poorly orchestrated gimmicks'"
-     },
-     "credit": "VNN Graphics",
-     "line": "The Ministry of External Affairs called"
+     "line": "The Ministry of External Affairs called",
+     "image": "https://pbs.twimg.com/media/HY3aH_iawAAjsbf?format=jpg&name=large",
+     "credit": "MEA India (X)",
+     "textimg": true
     },
     {
      "card": {
@@ -148,8 +241,7 @@
      "credit": "VNN Graphics",
      "line": "The ministry said it was high"
     }
-   ],
-   "no_official": "Checked mea.gov.in press releases and MEA spokesperson statements via web search, and the MEA India (X) handle as indexed: no photo or video of this statement was published; VNN information cards used."
+   ]
   },
   {
    "section": "National News",
@@ -225,6 +317,78 @@
      },
      "credit": "VNN Graphics",
      "line": "The Culture Ministry said a student"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Hyderabad, Telangana",
+   "headline": "Telangana opens global investment summit today",
+   "headline_spoken": "Telangana opens its three-day global investment summit today at Bharat Future City near Hyderabad.",
+   "stat": "51",
+   "stat_label": "Industrial parks to be launched",
+   "facts": [
+    "Rajnath Singh is chief guest at the opening",
+    "Telangana to unveil 13 new investment policies",
+    "Last year's summit drew Rs 5.75 lakh crore plans"
+   ],
+   "sources_checked": "Telangana CMO (X) posts 6 Dec (2129521677214376225, 2129518083220078875, 2129602799260541222) ; The Hans India https://www.thehansindia.com/news/cities/hyderabad/stage-set-for-invest-telangana-global-summit-1149099 ; Siasat https://www.siasat.com/from-openai-to-nvidia-telangana-bets-big-on-global-investments-at-summit-3594940/ ; NationPress/IANS https://www.nationpress.com/national/telangana-summit-to-unveil-13-policies",
+   "body": "Telangana opens its global investment summit today at Bharat Future City, on the edge of Hyderabad. The three-day Invest Telangana Global Summit has more than a hundred sessions on artificial intelligence, semiconductors, aerospace, electric vehicles and green energy. Union Defence Minister Rajnath Singh is the chief guest at the opening. Chief Minister Revanth Reddy will unveil thirteen new investment policies and launch fifty-one industrial parks. Global companies, including OpenAI, Google, Microsoft and Airbus, are sending delegates, along with the World Bank and the Asian Development Bank. Last year's edition drew investment proposals worth about five point seven five lakh crore rupees, and the state hopes to beat that.",
+   "image_query": "hyderabad convention centre summit",
+   "image_queries": [
+    "hyderabad convention centre summit",
+    "indian business delegates conference"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Telangana opens its global investment summit",
+     "image": "https://video.twimg.com/amplify_video/2129521463720054784/vid/avc1/1920x1080/lNxcPigYGpO788Ta.mp4",
+     "start": 8,
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "The three-day Invest Telangana Global Summit",
+     "image": "https://pbs.twimg.com/media/HY3JCi4bIAAKzIc?format=jpg&name=large",
+     "credit": "Telangana CMO (X)",
+     "textimg": true
+    },
+    {
+     "line": "Union Defence Minister Rajnath Singh is",
+     "image": "https://video.twimg.com/amplify_video/2129489535679819776/vid/avc1/1920x1080/QwTCl8AELwiq-uC6.mp4",
+     "start": 5,
+     "credit": "Rajnath Singh (X) • File video"
+    },
+    {
+     "line": "Chief Minister Revanth Reddy will unveil",
+     "image": "https://pbs.twimg.com/media/HY3eKRWaoAAjm9K?format=jpg&name=large",
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "Global companies, including OpenAI, Google",
+     "image": "https://pbs.twimg.com/media/HY2RJEqbsAAFPsH?format=jpg&name=large",
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "Last year's edition drew investment proposals",
+     "card": {
+      "label": "INVEST TELANGANA SUMMIT",
+      "title": "Last year: ₹5.75 lakh crore",
+      "sub": "Investment proposals at the 2025 edition",
+      "facts": [
+       [
+        "13",
+        "new policies"
+       ],
+       [
+        "51",
+        "industrial parks"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ]
   },
@@ -1348,7 +1512,7 @@
     "Sindarov needs 1.5 more points for the title",
     "Game eleven starts at 7.30 pm IST today"
    ],
-   "sources_checked": "Khanlist https://khanlist.com/story/sindarov-denies-gukesh-win-in-game-10-leads-world-5fdc3935 ; Daily Prabhat/ANI https://www.dailyprabhat.com/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw/ ; Deccan Chronicle https://www.deccanchronicle.com/amp/sports/gukesh-presses-but-sindarov-holds-his-nerve-to-force-draw-2010283 ; FIDE game 9 report https://www.fide.com/?p=52312",
+   "sources_checked": "Khanlist https://khanlist.com/story/sindarov-denies-gukesh-win-in-game-10-leads-world-5fdc3935 ; Daily Prabhat/ANI https://www.dailyprabhat.com/world-chess-championship-gukesh-misses-winning-chance-game-10-ends-in-draw/ ; Deccan Chronicle https://www.deccanchronicle.com/amp/sports/gukesh-presses-but-sindarov-holds-his-nerve-to-force-draw-2010283 ; FIDE game 9 report https://www.fide.com/?p=52312 ; FIDE (X) game 10 posts 6 Dec (2129706329279246734, 2129651675270971820, 2129642523454767137)",
    "body": "Defending world champion D Gukesh let a golden chance slip in the World Chess Championship in Geneva. Playing with the white pieces in game ten, Gukesh sacrificed a rook and built a strong attack, but missed the key move at a critical moment, and the game was drawn after forty-three moves. Gukesh said he felt he should have been completely winning. Javokhir Sindarov of Uzbekistan still leads six points to four, with four classical games left, and needs just one and a half more points to take the crown. Game eleven begins at half past seven this evening, India time, with Sindarov on white.",
    "image_query": "chess",
    "image_queries": [
@@ -1358,43 +1522,32 @@
    "place_query": "",
    "shots": [
     {
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D08-DG01.jpg",
-     "credit": "FIDE (official website) • File photo",
-     "line": "Defending world champion D Gukesh let"
+     "line": "Defending world champion D Gukesh let",
+     "image": "https://pbs.twimg.com/media/HY48m6PX0AAaBNp?format=jpg&name=large",
+     "credit": "FIDE (X)"
     },
     {
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D09-First-Move.jpg",
-     "credit": "FIDE (official website) • File photo",
-     "line": "Playing with the white pieces in"
+     "line": "Playing with the white pieces in",
+     "image": "https://video.twimg.com/ext_tw_video/2129651601723752448/pu/vid/avc1/720x1280/c5KVkGwAc7t39Ael.mp4",
+     "start": 1,
+     "credit": "FIDE (X)"
     },
     {
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D09-Postmortem.jpg",
-     "credit": "FIDE (official website) • File photo",
-     "line": "Gukesh said he felt he should"
+     "line": "Gukesh said he felt he should",
+     "image": "https://video.twimg.com/ext_tw_video/2129647467788468224/pu/vid/avc1/1280x720/7_zS9xqk_LmnnKa5.mp4",
+     "start": 28,
+     "credit": "FIDE (X)"
     },
     {
-     "card": {
-      "label": "WORLD CHAMPIONSHIP",
-      "title": "Sindarov leads",
-      "sub": "After 10 of 14 classical games",
-      "facts": [
-       [
-        "6",
-        "Sindarov"
-       ],
-       [
-        "4",
-        "Gukesh"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics",
-     "line": "Javokhir Sindarov of Uzbekistan still leads"
+     "line": "Javokhir Sindarov of Uzbekistan still leads",
+     "image": "https://pbs.twimg.com/media/HY4CltiWQAAbDIy?format=jpg&name=large",
+     "credit": "FIDE (X)",
+     "textimg": true
     },
     {
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D09-Handshake.jpg",
-     "credit": "FIDE (official website) • File photo",
-     "line": "Game eleven begins at half past"
+     "line": "Game eleven begins at half past",
+     "image": "https://pbs.twimg.com/media/HY48m6SWgAAs2lG?format=jpg&name=large",
+     "credit": "FIDE (X)"
     }
    ]
   },
@@ -1412,7 +1565,7 @@
     "Gabriel headed in a Declan Rice free-kick",
     "Arsenal lead the table by four points on 31"
    ],
-   "sources_checked": "Sky Sports https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583 ; ESPN https://www.espn.com/soccer/report/_/gameId/401879209",
+   "sources_checked": "Sky Sports https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583 ; ESPN https://www.espn.com/soccer/report/_/gameId/401879209 ; Arsenal (X) and SpursOfficial (X) match posts 6 Dec (2129642324477292963, 2129637842204934179, 2129697547962794398)",
    "body": "Premier League leaders Arsenal were held to a draw in the north London derby, but still moved four points clear at the top. Mohammed Kudus gave Tottenham the lead in the thirty-seventh minute with an acrobatic finish. With around a quarter of an hour left, defender Gabriel headed home a Declan Rice free-kick to make it one-all. Tottenham almost snatched it late on, when Pedro Porro hit the post and then the crossbar. Arsenal are now on thirty-one points, four ahead of Manchester City, while Tottenham are tenth.",
    "image_query": "football",
    "image_queries": [
@@ -1422,43 +1575,22 @@
    "place_query": "",
    "shots": [
     {
-     "card": {
-      "label": "PREMIER LEAGUE",
-      "title": "Tottenham 1-1 Arsenal",
-      "sub": "North London derby"
-     },
-     "credit": "VNN Graphics",
-     "line": "Premier League leaders Arsenal were held"
+     "line": "Premier League leaders Arsenal were held",
+     "image": "https://pbs.twimg.com/media/HY4B_m4WUAAwWpM?format=jpg&name=large",
+     "credit": "Arsenal (X)",
+     "textimg": true
     },
     {
-     "card": {
-      "label": "37 MINUTES",
-      "title": "Kudus scores",
-      "sub": "Acrobatic finish puts Tottenham ahead",
-      "facts": [
-       [
-        "1-0",
-        "Spurs"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics",
-     "line": "Mohammed Kudus gave Tottenham the lead"
+     "line": "Mohammed Kudus gave Tottenham the lead",
+     "image": "https://video.twimg.com/amplify_video/2129697426558599168/vid/avc1/1080x1920/9bNlL_p8b6elsou_.mp4?tag=16",
+     "start": 30,
+     "credit": "Tottenham Hotspur (X)"
     },
     {
-     "card": {
-      "label": "EQUALISER",
-      "title": "Gabriel header",
-      "sub": "From a Declan Rice free-kick",
-      "facts": [
-       [
-        "1-1",
-        "final"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics",
-     "line": "With around a quarter of an"
+     "line": "With around a quarter of an",
+     "image": "https://pbs.twimg.com/media/HY3-T1PWwAEV61H?format=jpg&name=large",
+     "credit": "Arsenal (X)",
+     "textimg": true
     },
     {
      "card": {
@@ -1470,26 +1602,11 @@
      "line": "Tottenham almost snatched it late on"
     },
     {
-     "card": {
-      "label": "TABLE",
-      "title": "Arsenal four clear",
-      "sub": "Points at the top",
-      "facts": [
-       [
-        "31",
-        "Arsenal"
-       ],
-       [
-        "27",
-        "Man City"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics",
-     "line": "Arsenal are now on thirty-one points"
+     "line": "Arsenal are now on thirty-one points",
+     "image": "https://pbs.twimg.com/media/HY4I4VCX0AABhsz?format=jpg&name=large",
+     "credit": "Arsenal (X)"
     }
-   ],
-   "no_official": "Checked premierleague.com, arsenal.com and tottenhamhotspur.com match pages via web search for this match: no match photo/video URL could be taken for this edition; VNN score cards used (no stock on sports)."
+   ]
   },
   {
    "section": "Sports News",
