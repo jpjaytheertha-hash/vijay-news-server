@@ -598,6 +598,38 @@ def main(cfg_path, out_mp4):
 
     # timeline: (kind, start, length, data)
     tl, t = [], 0.0; SPAUD = {}
+    # Vijay, 7 Dec 2026 13:09: "whenever you are using original video from the source, let the video also play for 3-5 seconds
+    # with its own original audio and then the narration continue." -> every story that has an OFFICIAL video (an https .mp4 shot
+    # with a credit, an official_media video, or "orig_clip": path/url) first plays that clip full screen for ORIG_S (3-5 s)
+    # with its own sound (kind "origclip"), then the story card + narration. VN_ORIG_CLIP=0 switches it off.
+    ORIG_ON = os.environ.get("VN_ORIG_CLIP", "1") == "1" and not os.environ.get("VN_NOVOICE")
+    ORIG_S = max(3.0, min(5.0, float(os.environ.get("VN_ORIG_S", "4.0"))))
+    def _orig_clip(i, s_):
+        import hashlib as _h
+        cands = []
+        if s_.get("orig_clip"): cands.append(s_["orig_clip"])
+        for sh_ in (s_.get("shots") or []):
+            u_ = (sh_ or {}).get("image") or ""
+            if sh_ and sh_.get("credit") and ".mp4" in u_.split("?")[0]: cands.append(u_)
+        for m_ in (s_.get("official_media") or []):
+            u_ = (m_ or {}).get("url") or ""
+            if m_ and (m_.get("type") == "video" or ".mp4" in u_.split("?")[0]) and u_: cands.append(u_)
+        cd_ = os.path.dirname(os.path.abspath(cfg_path)); os.makedirs(os.path.join(cd_, "broll"), exist_ok=True)
+        for u_ in cands:
+            if u_.startswith("https://"):
+                dest = os.path.join(cd_, "broll", "orig_" + _h.md5(u_.split("?")[0].encode()).hexdigest()[:12] + ".mp4")
+                if not os.path.exists(dest):
+                    r_ = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", dest + ".part", u_])
+                    if r_.returncode == 0 and os.path.exists(dest + ".part") and os.path.getsize(dest + ".part") > 5000: os.replace(dest + ".part", dest)
+                    else: continue
+            else:
+                dest = u_ if os.path.isabs(u_) else os.path.join(cd_, u_)
+                if not os.path.exists(dest): continue
+            # needs a real audio track, else the "original audio" part would be silent
+            pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", dest], capture_output=True, text=True)
+            if "audio" not in pr.stdout: print("orig clip has no audio, skipped:", os.path.basename(dest), flush=True); continue
+            return dest
+        return None
     tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
     ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "99")) or len(cfg["stories"])   # Specials: only the top few chapter titles
@@ -605,6 +637,15 @@ def main(cfg_path, out_mp4):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     for i, s in enumerate(cfg["stories"]):
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
+        if ORIG_ON and not s.get("special_clip"):
+            try: oc_ = _orig_clip(i, s)
+            except Exception as e: oc_ = None; print("orig clip skipped for story", i + 1, ":", e, flush=True)
+            if oc_:
+                _ow = os.path.join(work, f"orig{i}.wav")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-t", str(ORIG_S), "-i", oc_, "-vn", "-ar", str(SR), "-ac", "2", _ow], check=True)
+                s["_orig_clip"] = oc_; SPAUD[("o", i)] = load(_ow)
+                tl.append(("origclip", t, min(ORIG_S, max(3.0, len(SPAUD[("o", i)]) / SR)), i)); t += tl[-1][2]
+                print("original clip", ORIG_S, "s with own audio, story", i + 1, ":", os.path.basename(oc_), flush=True)
         tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
         if s.get("special_clip"):
             _wav = os.path.join(work, f"spclip{i}.wav")
@@ -642,6 +683,9 @@ def main(cfg_path, out_mp4):
     put(outro_m, CLOSE[1] + CLOSE[2] - 7.0 + CLOSE_SHIFT, 0.9)
     for kind, st, ln, d in tl:
         if kind == "credit": put(sig_m, st, 1.0)
+        if kind == "origclip":   # source video's own sound for 3-5 s, faded in/out
+            a_ = SPAUD[("o", d)][:int(ln * SR)].copy(); n_ = len(a_); f_ = np.minimum(1, np.minimum(np.arange(n_), n_ - np.arange(n_)) / (0.25 * SR))[:, None]
+            put(a_ * f_, st, 1.0)
         if kind == "spclip":   # the clip's own sound (singing), gently faded in/out
             a_ = SPAUD[d].copy(); n_ = len(a_); f_ = np.minimum(1, np.minimum(np.arange(n_), n_ - np.arange(n_)) / (0.3 * SR))[:, None]
             put(a_ * f_, st, 1.0)
@@ -1155,9 +1199,10 @@ def main(cfg_path, out_mp4):
                 if data in FXS: d.rectangle((0, H - 116, int(W * min(1, lt / ln)), H - 112), fill=GOLD)
                 else: d.rectangle((90, 912, 90 + 630 * min(1, lt / ln), 918), fill=GOLD)
 
-        elif kind == "spclip":   # special: the real clip full screen with its own sound, headline strip + credit
-            if data not in SPR: SPR[data] = BRoll(stories[data]["special_clip"], ln, (W, H))
-            fr = SPR[data].at(lt).convert("RGBA")
+        elif kind in ("spclip", "origclip"):   # real clip full screen with its own sound, headline strip + credit
+            _k = (kind, data)
+            if _k not in SPR: SPR[_k] = BRoll(stories[data]["special_clip"] if kind == "spclip" else stories[data]["_orig_clip"], ln, (W, H))
+            fr = SPR[_k].at(lt).convert("RGBA")
             fr.alpha_composite(BUG_AT(t), BUG_XY)
             fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, H - 218 - sp_label(data).height))   # above the headline strip
             a = ease(min(1, lt / 0.5)) * (1 if lt < ln - 0.6 else max(0, (ln - lt) / 0.6))
