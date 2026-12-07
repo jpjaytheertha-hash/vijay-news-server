@@ -1,6 +1,11 @@
 """Vijay News – vertical YouTube Short (1080x1920, ~30 s) from a rendered bulletin.
 Called at the end of make_bulletin.main(); re-uses the bulletin's voice clips and AI pictures.
-Picks the top state story + the sports, cinema and first tech story. Output: shorts/short_<timestamp>.mp4"""
+Picks the top state story + the sports, cinema and first tech story. Output: shorts/short_<timestamp>.mp4
+v2 (7 Dec 2026, Vijay: "on instagram reels and youtube shorts the video should be cropped vertical, currently it is showing
+horizontal … a full vertical video occupying the entire vertical space"): every story picture now FILLS the whole 1080x1920
+frame (9:16 crop of the picture around its faces/subject, slow push-in + drift) – no more landscape window floating on a
+dark panel. Headline, chips and key points sit on a bottom scrim over the picture; the bottom 270 px keep only the
+\"Full news\" button + handle. A picture too narrow/low-res for a 9:16 crop falls back to the old window."""
 import os, subprocess, time, math
 import numpy as np
 from PIL import Image, ImageDraw
@@ -17,6 +22,29 @@ def pick(stories):
         if len(idx) >= 4: break
         if i not in idx: idx.append(i)
     return idx[:4]
+
+def _focus_x(im):
+    """x (0..1) of the picture's subject: centre of detected faces, else the middle. Never raises."""
+    try:
+        import vertical as V, numpy as _np
+        import cv2
+        g = cv2.cvtColor(_np.array(im.resize((640, int(640 * im.height / im.width)))), cv2.COLOR_RGB2GRAY)
+        fs = V.detect_faces(g)
+        if len(fs):
+            a = sum(w * h for x, y, w, h in fs); cx = sum((x + w / 2) * w * h for x, y, w, h in fs) / a
+            return max(0.0, min(1.0, cx / g.shape[1]))
+    except Exception:
+        pass
+    return 0.5
+
+def full_bleed(im, fx, u, sw=SW, sh=SH):
+    """9:16 window of the picture filling the whole Short: push-in (u 0..1) + a small drift around the subject."""
+    iw, ih = im.size; ar = sw / sh
+    cw, ch = (int(ih * ar), ih) if iw / ih >= ar else (iw, int(iw / ar))
+    z = 1 - 0.10 * u; cw, ch = int(cw * z), int(ch * z)
+    cx = fx * iw + (u - 0.5) * 0.05 * iw
+    x0 = int(max(0, min(iw - cw, cx - cw / 2))); y0 = int(max(0, min(ih - ch, (ih - ch) * 0.35)))
+    return im.crop((x0, y0, x0 + cw, y0 + ch)).resize((sw, sh), Image.BILINEAR)
 
 def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=None):
     import make_bulletin as mb, brand
@@ -63,12 +91,22 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
     d.text((540, 1830), "@VijayNewsEnglish", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
     mb.draw_text(d, 540, 1885, "Fully AI-produced news • AI voice • Representative visuals", 28, fill=mb.GREY, anchor="m", bold=False)
 
-    pics = {}
+    pics, focus = {}, {}
     for i in sel:
         p = stories[i].get("broll_still") or stories[i].get("broll")
         if p and os.path.exists(p) and not p.lower().endswith((".mp4", ".mov", ".webm")):
-            im = Image.open(p).convert("RGB"); sc = max(960 * 1.2 / im.width, 600 * 1.2 / im.height)
-            pics[i] = im.resize((int(im.width * sc) + 2, int(im.height * sc) + 2), Image.LANCZOS)
+            im = Image.open(p).convert("RGB")
+            if im.width > 2200: im = im.resize((2200, int(im.height * 2200 / im.width)), Image.LANCZOS)
+            pics[i] = im; focus[i] = _focus_x(im)
+    # full-bleed layers: bottom scrim for the text, plus the fixed furniture (logo, button, handle) drawn over the picture
+    sc_a = np.clip((np.linspace(0, 1, SH) - 0.36) / 0.27, 0, 1) ** 1.2 * 235 + np.clip((0.14 - np.linspace(0, 1, SH)) / 0.14, 0, 1) * 120
+    SCRIM = Image.fromarray(np.dstack([np.zeros((SH, SW, 3), np.uint8), sc_a[:, None].repeat(SW, 1).astype(np.uint8)]), "RGBA")
+    FG = Image.new("RGBA", (SW, SH), (0, 0, 0, 0)); fd = ImageDraw.Draw(FG)
+    FG.alpha_composite(lg, (60, 110))
+    fd.rounded_rectangle((60, 1660, 1020, 1770), 55, fill=mb.RED)
+    mb.draw_text(fd, 540, 1735, "Full news 24x7 on our LIVE stream", 48, anchor="m")
+    fd.text((540, 1830), "@VijayNewsEnglish", font=mb.font("latr", 40), fill=mb.GREY, anchor="ms")
+    mb.draw_text(fd, 540, 1885, "Fully AI-produced news • AI voice • Representative visuals", 28, fill=mb.GREY, anchor="m", bold=False)
     mask = Image.new("L", (960, 600), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, 959, 599), 34, fill=255)
 
     out_dir = os.path.join(here, "shorts"); os.makedirs(out_dir, exist_ok=True)
@@ -86,12 +124,11 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
         elif cur:
             i, st, ln = cur; lt = tt - st; s = stories[i]; a = mb.ease(lt / 0.4); x = int((1 - a) * 200)
             if i in pics:
-                im = pics[i]; u = min(1, lt / ln); iw, ih = im.size
-                cw = int(iw - (iw - 960) * u * 0.8); ch = int(cw * 600 / 960)
-                crop = im.crop(((iw - cw) // 2, (ih - ch) // 2, (iw - cw) // 2 + cw, (ih - ch) // 2 + ch)).resize((960, 600), Image.BILINEAR)
-                fr.paste(crop, (60 + x, 380), mask)
-                d.rounded_rectangle((80 + x, 920, 330 + x, 960), 10, fill=(0, 0, 0, 160))
-                mb.draw_text(d, 205 + x, 950, "Representative visual", 24, anchor="m", bold=False)
+                u = min(1, lt / ln)
+                fr = full_bleed(pics[i], focus.get(i, 0.5), u).convert("RGBA")      # the picture fills the whole vertical frame
+                fr.alpha_composite(SCRIM); fr.alpha_composite(FG); d = ImageDraw.Draw(fr)
+                d.rounded_rectangle((60 + x, 262, 310 + x, 302), 10, fill=(0, 0, 0, 170))
+                mb.draw_text(d, 185 + x, 292, "Representative visual", 24, anchor="m", bold=False)
             else:
                 ov2 = Image.new("RGBA", (SW, SH), (0, 0, 0, 0)); ImageDraw.Draw(ov2).rounded_rectangle((60 + x, 380, 1020 + x, 980), 34, fill=(255, 255, 255, 18))
                 fr.alpha_composite(ov2); d = ImageDraw.Draw(fr)

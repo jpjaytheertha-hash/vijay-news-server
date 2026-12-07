@@ -1,5 +1,12 @@
 """VNN English – vertical (9:16) layout for Shorts, Reels and every vertical post. (copy of project doc claude/vertical.py)
 
+v5 (7 Dec 2026 13:09, Vijay: "on instagram reels and youtube shorts the video should be cropped vertical, currently it is showing
+horizontal … a full vertical length video occupying the entire vertical space"): the news picture now FILLS THE WHOLE
+1080x1920 FRAME (full bleed). Bug, section chip + place and the headline sit on a top scrim over the picture; the
+credit and the caption sit on a bottom scrim; the bottom 270 px stay clear of anything important. Every scene is
+cropped to a 9:16 slice around its subject (faces / detail; tightest 484 px of the 860 px picture height); a subject too
+wide for that is cropped at most MAXCW=640 px wide and shown at full width over its own blurred copy (blur only fills
+the top/bottom bands the text sits on) – never a wide landscape picture floating mid-screen. `fit` is unchanged.
 v4 (5 Dec 2026, Vijay: "the horizontal video is cropped as vertical so it is still horizontal only but made to look like
 vertical – make this change across tasks and platforms"): the news picture is now a TALL PORTRAIT window (1080x1180, taller
 than wide) instead of the old landscape 1080x810 strip. Every scene is cropped around its subject (faces / detail) to a
@@ -31,9 +38,9 @@ W, H = 1080, 1920
 WIN_Y, WIN_W, WIN_H = 470, 1080, 1180          # v4 story layout: tall portrait picture window (y 470–1650)
 CRED_Y, CAP_Y, CAP_H = 1446, 1500, 110         # credit + caption sit on the bottom of the picture
 FOOT_Y = 1712
-LAYOUTS = {"story": (470, 1180, 1446, 1500, 1712),   # WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y
+LAYOUTS = {"story": (0, 1920, 1446, 1500, 1712),     # v5 FULL BLEED: WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y (v4 was 470, 1180)
            "fit":   (480, 810, 1298, 1345, 1494)}    # promos / graphics: whole 16:9 frame, nothing cut
-MAXCW = int(os.environ.get("VNN_MAXCW", "900"))   # widest crop of the 1920 px frame (keeps the picture portrait)
+MAXCW = int(os.environ.get("VNN_MAXCW", "640"))   # widest crop of the 1920 px frame (keeps the picture portrait)
 NAVY, NAVY2, RED, GOLD, WHITE, GREY = (16, 36, 82), (10, 22, 52), (225, 29, 46), (245, 183, 10), (255, 255, 255), (200, 208, 224)
 SRC_Y0, SRC_H = 0, 860                       # picture area of the 1920x1080 bulletin frame (caption band + ticker below)
 SRC_W = int(SRC_H * WIN_W / WIN_H)           # 1147 = tightest crop (fills the 4:3 window)
@@ -98,8 +105,18 @@ def background():
     return im
 
 
+def _scrims():
+    """v5: transparent overlay with a dark top scrim (bug / chip / headline) and bottom scrim (credit / caption / footer)."""
+    y = np.arange(H, dtype=np.float32)
+    a = np.clip((700 - y) / 700, 0, 1) ** 1.25 * 222 + np.clip((y - 1300) / 620, 0, 1) ** 1.2 * 232
+    arr = np.zeros((H, W, 4), np.uint8); arr[..., 3] = np.repeat(a[:, None], W, 1).astype(np.uint8)
+    arr[..., :3] = (4, 10, 28)
+    return Image.fromarray(arr, "RGBA")
+
+
 def template(headline, chip, place, out_png):
-    im = background(); d = ImageDraw.Draw(im)
+    full = WIN_H >= 1800
+    im = _scrims() if full else background(); d = ImageDraw.Draw(im)
     bug = brand.bug(64); im.alpha_composite(bug, ((W - bug.width) // 2, 96))
     y = 206
     if chip:
@@ -110,7 +127,7 @@ def template(headline, chip, place, out_png):
         d.rounded_rectangle((x0, y, x0 + cw + 36, y + 50), 10, fill=RED); d.text((x0 + 18, y + 25), chip, font=fc, fill=WHITE, anchor="lm")
         if pl:
             d.text((x0 + cw + 58, y + 25), pl, font=fp, fill=GOLD, anchor="lm")
-    top, bottom = 272, WIN_Y - 22
+    top, bottom = (272, 640) if full else (272, WIN_Y - 22)
     for size in range(68, 35, -2):
         fh = F("inter-latin-800-normal.ttf", size); ls = wrap(d, headline, fh, W - 2 * SAFE)
         lh = int(size * 1.14)
@@ -119,15 +136,19 @@ def template(headline, chip, place, out_png):
     ty = top + (bottom - top - len(ls) * lh) // 2
     for l in ls:
         d.text((W // 2, ty), l, font=fh, fill=WHITE, anchor="ma"); ty += lh
-    d.rectangle((0, WIN_Y - 8, W, WIN_Y - 3), fill=GOLD)
-    d.rectangle((0, WIN_Y + WIN_H + 2, W, WIN_Y + WIN_H + 6), fill=RED)
+    if not full:
+        d.rectangle((0, WIN_Y - 8, W, WIN_Y - 3), fill=GOLD)
+        d.rectangle((0, WIN_Y + WIN_H + 2, W, WIN_Y + WIN_H + 6), fill=RED)
     fl = F("inter-latin-600-normal.ttf", 26)
     lt = "LIVE 24x7  •  youtube.com/@VNNenglish"; lw = d.textlength(lt, font=fl); lx = int((W - lw - 28) // 2)
     d.ellipse((lx, FOOT_Y - 8, lx + 16, FOOT_Y + 8), fill=RED)
     d.text((lx + 28, FOOT_Y), lt, font=fl, fill=GREY, anchor="lm")
-    hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
-    im.putalpha(hole)
-    im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
+    if full:
+        im.alpha_composite(ai_tag(), (SAFE, 24))
+    else:
+        hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
+        im.putalpha(hole)
+        im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
     im.save(out_png)
 
 

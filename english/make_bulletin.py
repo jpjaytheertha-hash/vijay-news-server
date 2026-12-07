@@ -670,6 +670,45 @@ def main(cfg_path, out_mp4):
     # SPEAKS its heading ("Act two. The fear in the South.") in the male announcer voice, louder than the narration.
     SPEC_AUD = os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1" and os.environ.get("VN_ANNOUNCE_CARDS", "1") == "1"
     ANN_AT, ANN_GAIN = 0.75, float(os.environ.get("VN_ANN_GAIN", "1.35"))
+    # Vijay, 7 Dec 2026 13:09: "whenever you are using original video from the source, let the video also play for 3-5 seconds
+    # with its own original audio and then the narration continue. make it a rule." – RULE 2m (CHANNEL_RULES.md): when a story's
+    # first picture is an official video (credited, with sound), it plays 3–5 s (VN_LEAD_SECS, default 4) WITH ITS OWN SOUND first
+    # (no voice-over, no music bed, no captions), then the narration starts and the pictures carry on. s["_lead"] = seconds,
+    # s["_lead_audio"] = the clip's own audio. A clip with no audible sound, a slowed clip, or one shorter than 3 s gets no lead.
+    # Nothing here can fail the render.
+    if os.environ.get("VN_LEAD", "1") == "1" and not HAS_A and os.environ.get("VN_WISH_ONLY") != "1":
+        import hashlib as _hl
+        for i, s in enumerate(cfg["stories"]):
+            try:
+                if s.get("film") or s.get("broll") or not s.get("shots"): continue
+                sh = institution_shot(s.get("body", ""), s["shots"][0]); img = (sh or {}).get("image") or ""
+                cr = (sh or {}).get("credit") or ""
+                if not img.startswith("https://") or ".mp4" not in img.split("?")[0] or not cr or cr.startswith("VNN"): continue
+                if float(sh.get("slow") or 1) != 1: continue
+                cdir_ = os.path.dirname(os.path.abspath(cfg_path)); os.makedirs(os.path.join(cdir_, "broll"), exist_ok=True)
+                dest = os.path.join(cdir_, "broll", "shot_" + _hl.md5((img if "?image=" in img else img.split("?")[0]).encode()).hexdigest()[:12] + ".mp4")
+                if not os.path.exists(dest):
+                    r = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", dest + ".part", img])
+                    if r.returncode == 0 and os.path.exists(dest + ".part") and os.path.getsize(dest + ".part") > 5000: os.replace(dest + ".part", dest)
+                if not os.path.exists(dest): continue
+                pr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", dest], capture_output=True, text=True)
+                if "audio" not in pr.stdout: continue
+                ss_ = float(sh.get("start") or 0)
+                pd = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dest], capture_output=True, text=True)
+                avail = float(pd.stdout.strip() or 0) - ss_
+                if sh.get("dur"): avail = min(avail, float(sh["dur"]))
+                lead = min(5.0, max(3.0, float(os.environ.get("VN_LEAD_SECS", "4"))), avail - 0.2)
+                if lead < 3.0: continue
+                lw = os.path.join(work, f"lead{i}.wav")
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", dest, "-vn", "-t", f"{lead:.2f}",
+                                "-af", f"afade=t=in:d=0.12,afade=t=out:st={lead - 0.35:.2f}:d=0.35", "-ar", str(SR), "-ac", "1", lw], check=True)
+                vd = subprocess.run(["ffmpeg", "-i", lw, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+                mv = re.search(r"mean_volume:\s*(-?[\d.]+) dB", vd)
+                if not mv or float(mv.group(1)) < -45: print(f"lead for story {i + 1}: clip is silent – no lead", flush=True); continue
+                s["_lead"] = round(lead, 2); s["_lead_audio"] = load(lw)
+                print(f"lead for story {i + 1}: {lead:.1f}s of the official video with its own sound, then the narration", flush=True)
+            except Exception as e:
+                print(f"lead for story {i + 1} skipped:", str(e)[:150], flush=True)
     # timeline: (kind, start, length, data)
     tl, t = [], 0.0
     tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
@@ -690,7 +729,8 @@ def main(cfg_path, out_mp4):
         STING = float(os.environ.get("VN_STING", "3.7"))
         if SPEC_AUD: STING = max(STING, ANN_AT + dur(voices[f"h{i}"]) + 0.9)   # the act card waits for its spoken announcement
         tl.append(("sting", t, STING, i)); t += STING
-        tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
+        _ld = cfg["stories"][i].get("_lead", 0.0)   # RULE 2m: the official video's own sound plays first
+        tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0 + _ld, i)); t_voice[f"s{i}"] = t + 0.35 + _ld; t += tl[-1][2]
     tl.append(("close", t, dur(voices["outro"]) + 6.5, None)); t_voice["outro"] = t + 0.4; t += tl[-1][2]
     # VNN Specials: YouTube chapters (Vijay, 2 Dec 20:09: "optimise each video for organic searches") – one chapter per
     # story card, times shifted later by the presenter opener (add_opener writes opener_shift.txt)
@@ -732,9 +772,12 @@ def main(cfg_path, out_mp4):
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
             put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
         if kind in ("list", "story", "roll", "sting") and not (kind == "story" and cfg["stories"][d].get("_film_ok")):
-            n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
+            _ld = cfg["stories"][d].get("_lead", 0.0) if kind == "story" else 0.0   # no bed under the official video's own sound
+            n = int((ln - _ld) * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
             fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
-            put(reps * fade, st, float(os.environ.get("VN_BED", "0.18")))
+            put(reps * fade, st + _ld, float(os.environ.get("VN_BED", "0.18")))
+        if kind == "story" and cfg["stories"][d].get("_lead_audio") is not None:
+            put(cfg["stories"][d]["_lead_audio"], st + 0.1, float(os.environ.get("VN_LEAD_GAIN", "1.0")))
     # the outro (7.5 s) ends exactly where the end card's signature starts – it used to run 0.5 s into it (overlap)
     put(outro_m, CLOSE[1] + CLOSE[2] - len(outro_m) / SR, 0.9)
     for kind, st, ln, d in tl:
@@ -1320,9 +1363,10 @@ def main(cfg_path, out_mp4):
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
             if CAPS and SPEC:
                 _al = _act_lab(s); fr.alpha_composite(_al, (60 + BUG.width + 14 + _sfx_tagw, 50 + BUG.height // 2 - 23))
-                for c0, c1, g in ([] if s.get("_film_ok") else caption_plan(s, ln)):
-                    if c0 <= lt < c1:
-                        ca = min(1, (lt - c0) / 0.18, (c1 - lt) / 0.12)
+                _ld = s.get("_lead", 0.0); ltc = lt - _ld
+                for c0, c1, g in ([] if s.get("_film_ok") else caption_plan(s, ln - _ld)):
+                    if c0 <= ltc < c1:
+                        ca = min(1, (ltc - c0) / 0.18, (c1 - ltc) / 0.12)
                         cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, H - 96 - cl.height))
                         break
                 _spk = s.get("speaker")
@@ -1338,9 +1382,10 @@ def main(cfg_path, out_mp4):
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD:
                     ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 222))
-                for c0, c1, g in ([] if s.get("breaking_votes") or s.get("_film_ok") else caption_plan(s, ln)):   # vote panel takes the caption's place
-                    if c0 <= lt < c1 and lt >= HEAD_HOLD - 0.2:
-                        ca = min(1, (lt - max(c0, HEAD_HOLD - 0.2)) / 0.18, (c1 - lt) / 0.12)
+                _ld = s.get("_lead", 0.0); ltc = lt - _ld
+                for c0, c1, g in ([] if s.get("breaking_votes") or s.get("_film_ok") else caption_plan(s, ln - _ld)):   # vote panel takes the caption's place
+                    if c0 <= ltc < c1 and lt >= HEAD_HOLD - 0.2 and ltc >= 0:
+                        ca = min(1, (lt - max(c0 + _ld, HEAD_HOLD - 0.2)) / 0.18, (c1 - ltc) / 0.12)
                         cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 958 - cl.height))
                         break
             elif lt < 0.45:
