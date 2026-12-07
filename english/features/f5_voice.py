@@ -61,7 +61,7 @@ def texts_of(cfg_path):
 # one breath and its own pauses wander, so the narrator voice speaks one sentence (or clause after ":" / ";") at a time,
 # every piece is trimmed of its own silence, and the pieces are joined with fixed pauses: a clear stop after a full
 # stop / question / exclamation, a shorter one after a colon or semicolon. Commas are left to the voice itself.
-PAUSE_STOP, PAUSE_CLAUSE, LEAD, TAIL = 0.42, 0.24, 0.08, 0.15
+PAUSE_STOP, PAUSE_CLAUSE, PAUSE_COMMA, LEAD, TAIL = 0.42, 0.24, 0.14, 0.08, 0.15
 
 
 def pieces(text):
@@ -71,6 +71,15 @@ def pieces(text):
         if not seg: continue
         gap = PAUSE_CLAUSE if seg[-1] in ";:" else PAUSE_STOP
         if seg[-1] in ";:": seg = seg[:-1].rstrip() + ","   # read the clause to a natural comma, then the fixed pause
+        if len(seg) > 95 and "," in seg:   # Vijay, 7 Dec 22:49 "mindful of the punctuations": a long sentence is read in comma
+            parts_, cur = [], ""            # groups (each >= 40 chars) with a short real pause at every comma, as a human reader breathes
+            for w in re.split(r"(?<=,)\s+", seg):
+                cur = (cur + " " + w).strip()
+                if len(cur) >= 40 and cur.endswith(","): parts_.append(cur); cur = ""
+            if cur: parts_.append(cur if not parts_ or len(cur) >= 25 else parts_.pop() + " " + cur)
+            if len(parts_) > 1:
+                for q in parts_[:-1]: out.append((q, PAUSE_COMMA))
+                out.append((parts_[-1], gap)); continue
         if out and not re.search(r"[A-Za-z]{2}", seg):          # stray fragment without a word → join the previous piece
             out[-1] = (out[-1][0] + " " + seg, gap); continue
         out.append((seg, gap))
