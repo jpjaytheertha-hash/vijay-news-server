@@ -48,7 +48,13 @@ else:
     else: OK(f"audio level {m.group(1)} dB")
     # contact sheet for a human look: one frame every 20 s
     n = max(1, int(dur // 20))
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-vf", f"fps=1/20,scale=384:-1,tile=6x{(n + 5) // 6}",
+    # 7 Dec 2026: the live stream (server/stream.sh) draws LIVE | date | time | site over the bottom of every video – the
+    # sheet shows it too (same font, size and place), so a clash with anything in the video is visible here.
+    _fo = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "inter-latin-800-normal.ttf")
+    _live = (f"drawtext=fontfile={_fo}:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
+             f"drawtext=fontfile={_fo}:text='07-12-2026  |  Monday  |  08.00 PM IST  |  www.vnn.media':fontsize=22:fontcolor=white:"
+             "box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33,")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-vf", _live + f"fps=1/20,scale=384:-1,tile=6x{(n + 5) // 6}",
                     "-frames:v", "1", "-q:v", "4", "qc_sheet.jpg"])
 
 # ---------- 2. text rules (everything said or shown)
@@ -97,6 +103,19 @@ mix = {}
 for s in stories: mix[s.get("tag", "?")] = mix.get(s.get("tag", "?"), 0) + 1
 OK("mix: " + ", ".join(f"{k} {v}" for k, v in mix.items()))
 if FEATURE: OK(f"VNN Special: {len(stories)} chapters on one theme – news-mix rules not applied")
+# Measured layout (Vijay, 7 Dec 2026: "many individual slides, texts, are overlapping and jumbled. Do a proper check for
+# each element and measure the output"): every data graphic is drawn and every text/shape box measured
+# (fx_layout_check.py), and the top row (act label vs. credit) is measured; any overlap or text outside the safe area FAILS.
+if FEATURE and os.environ.get("VN_SPECIAL_LOOK", "1") == "1":
+    try:
+        import fx_layout_check as _lc
+        _li, _ng = [], 0
+        for _h, _ln, _sp in _lc.specs_of(cfg_p):
+            _ng += 1; _li += [f"'{_ln[:35]}' ({_sp['type']}): {x}" for x in _lc.check(_sp)]
+        _li += _lc.chrome_issues(cfg_p)
+        if _li: F(f"layout: {len(_li)} overlaps/out-of-frame – " + " ; ".join(_li[:6]))
+        else: OK(f"layout measured: {_ng} graphics + top row – no overlaps, all inside the safe area")
+    except Exception as _e: Wn(f"layout check could not run: {str(_e)[:120]}")
 elif len(stories) < 26: Wn(f"{len(stories)} stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)")
 if not FEATURE and not any(k in mix for k in ("EDUCATION", "SCIENCE")):
     Wn("no EDUCATION / SCIENCE story – rule is 1-2 per bulletin (students)")

@@ -110,12 +110,18 @@ def fmt(v, dec=0):
     return f"{int(round(v)):,}"
 
 
+def fit(d, s, kind, size, maxw, minsize=20):
+    """the largest font (≤ size) in which s is at most maxw px wide"""
+    while size > minsize and d.textlength(s, font=F(kind, size)) > maxw: size -= 2
+    return F(kind, size)
+
+
 def kicker(d, s, t, x=150, y=318):
     a = ease((t - 0.1) / 0.5)
     if a <= 0: return
     f = F("800", 30); w = d.textlength(s.upper(), font=f)
     d.rectangle((x, y, x + int((w + 40) * a), y + 46), fill=RED + (255,))
-    if a > 0.6: text(d, (x + 20, y + 23), s.upper(), f, WHITE, "lm", ease((a - 0.6) / 0.4))
+    if a > 0.97: text(d, (x + 20, y + 23), s.upper(), f, WHITE, "lm", 1.0)   # text only once its red box is fully open (7 Dec)
 
 
 # ---------- graphic types ----------
@@ -126,42 +132,59 @@ def fr_number(sp, t):
     u = ease((t - 0.3) / 2.2); v = v0 + (v1 - v0) * u
     s = f"{sp.get('prefix', '')}{fmt(v, dec)}{sp.get('suffix', '')}"
     sc = back_out((t - 0.2) / 0.7)
-    f = F("bebas", int(330 * max(0.2, sc)))
+    _fin = f"{sp.get('prefix', '')}{fmt(v1, dec)}{sp.get('suffix', '')}"
+    _fs = fit(d, _fin, "bebas", 330, W - 260).size   # measured: the finished number fits the frame
+    f = F("bebas", int(_fs * max(0.2, sc)))
     text(d, (W // 2, 590), s, f, GOLD, "mm", min(1, t / 0.3))
     if u >= 0.999:   # settle flash
         k = max(0, 1 - (t - 2.5) / 0.6)
         if k > 0: text(d, (W // 2, 590), s, f, (255, 255, 255), "mm", 0.35 * k)
     a = ease((t - 0.9) / 0.6)
-    text(d, (W // 2, 790), sp.get("label", "").upper(), F("800", 54), WHITE, "mm", a)
-    if sp.get("sub"): text(d, (W // 2, 850), sp["sub"], F("400", 38), GREY, "mm", ease((t - 1.3) / 0.6))
+    text(d, (W // 2, 790), sp.get("label", "").upper(), fit(d, sp.get("label", "").upper(), "800", 54, W - 300), WHITE, "mm", a)
+    if sp.get("sub"): text(d, (W // 2, 850), sp["sub"], fit(d, sp["sub"], "400", 38, W - 300), GREY, "mm", ease((t - 1.3) / 0.6))
     lw = int(560 * ease((t - 0.7) / 0.8)); d.rectangle((W // 2 - lw, 744, W // 2 + lw, 748), fill=GOLD + (255,))
     return im
 
 
 def fr_versus(sp, t):
+    # Measured layout (7 Dec 2026, Vijay: "texts are overlapping … measure the output"): the two values are sized so that
+    # [left value] gap [arrow 244 px] gap [right value] fits in 1640 px, centred – the arrow never touches either value.
     im = background(t); d = ImageDraw.Draw(im)
-    if sp.get("title"): text(d, (W // 2, 360), sp["title"].upper(), F("800", 50), WHITE, "mm", ease(t / 0.5))
-    for k, (side, cx, col) in enumerate(((sp["left"], 560, GREY), (sp["right"], 1360, GOLD))):
+    if sp.get("title"): text(d, (W // 2, 360), sp["title"].upper(), fit(d, sp["title"].upper(), "800", 50, W - 300), WHITE, "mm", ease(t / 0.5))
+    AW, GAP = 244, 56
+    vl, vr = str(sp["left"][0]), str(sp["right"][0])
+    fs = 300
+    while fs > 120:
+        f = F("bebas", fs); wl, wr = d.textlength(vl, font=f), d.textlength(vr, font=f)
+        if wl + wr + AW + 2 * GAP <= 1640 and max(wl, wr) <= 760: break
+        fs -= 10
+    f = F("bebas", fs); wl, wr = d.textlength(vl, font=f), d.textlength(vr, font=f)
+    ax0 = W // 2 - AW // 2; ax1 = ax0 + AW
+    cxl, cxr = int(ax0 - GAP - wl / 2), int(ax1 + GAP + wr / 2)
+    # labels under the values: each fits its own half
+    for k, (side, cx, col, half) in enumerate(((sp["left"], cxl, GREY, ax0 - 80), (sp["right"], cxr, GOLD, W - 80 - ax1))):
         tt = t - 0.4 - k * 0.9
         a = ease(tt / 0.6); dy = int(60 * (1 - a))
         try:
             num = float(str(side[0]).replace(",", "")); val = fmt(num * ease(tt / 1.4)) if k == 1 else side[0]
+            if k == 1 and "," not in str(side[0]) and ease(tt / 1.4) >= 0.999: val = side[0]
         except ValueError: val = side[0]
-        text(d, (cx, 600 + dy), str(val), F("bebas", 300), col, "mm", a)
-        text(d, (cx, 790 + dy), side[1].upper(), F("800", 40), WHITE if k else GREY, "mm", a)
+        text(d, (cx, 600 + dy), str(val), f, col, "mm", a)
+        lab = side[1].upper(); lf = fit(d, lab, "800", 40, min(2 * min(cx - 70, W - 70 - cx), half + 40))
+        text(d, (cx, 790 + dy), lab, lf, WHITE if k else GREY, "mm", a)
     aa = ease((t - 1.0) / 0.5)
     if aa > 0:   # arrow
-        x0, x1 = 860, 860 + int(200 * aa)
+        x0, x1 = ax0, ax0 + int((AW - 44) * aa)
         d.rectangle((x0, 590, x1, 602), fill=RED + (255,))
         if aa > 0.95: d.polygon([(x1, 566), (x1 + 44, 596), (x1, 626)], fill=RED + (255,))
-    if sp.get("note"): text(d, (W // 2, 870), sp["note"], F("400", 34), GREY, "mm", ease((t - 2.2) / 0.6))
+    if sp.get("note"): text(d, (W // 2, 870), sp["note"], fit(d, sp["note"], "400", 34, W - 300), GREY, "mm", ease((t - 2.2) / 0.6))
     return im
 
 
 def fr_bars(sp, t):
     im = background(t); d = ImageDraw.Draw(im)
     rows = sp["rows"][:8]; n = len(rows)
-    text(d, (150, 340), sp.get("title", "").upper(), F("800", 46), WHITE, "lm", ease(t / 0.5))
+    text(d, (150, 340), sp.get("title", "").upper(), fit(d, sp.get("title", "").upper(), "800", 46, 1000 if sp.get("legend", True) else W - 300), WHITE, "lm", ease(t / 0.5))
     if sp.get("legend", True):
         lx = 1180; a = ease((t - 0.3) / 0.5)
         d.rectangle((lx, 328, lx + 26, 354), fill=DIM + (int(255 * a),)); text(d, (lx + 38, 341), sp.get("before_label", "TODAY"), F("600", 28), GREY, "lm", a)
@@ -171,7 +194,7 @@ def fr_bars(sp, t):
     for i, (name, b, a_) in enumerate(rows):
         y = top + i * rh + rh / 2; tt = t - 0.35 - i * 0.12
         al = ease(tt / 0.4)
-        text(d, (x0 - 24, y), name, F("600", int(min(36, rh * 0.5))), WHITE, "rm", al)
+        text(d, (x0 - 24, y), name, fit(d, name, "600", int(min(36, rh * 0.5)), x0 - 24 - 90), WHITE, "rm", al)
         wb = b * sc * ease(tt / 0.7); wa = (b + (a_ - b) * ease((tt - 0.8) / 1.1)) * sc
         if wa > 0: d.rounded_rectangle((x0, y - bh / 2, x0 + max(wa, 2), y + bh / 2), 6, fill=GOLD + (int(255 * al),))
         if wb > 0: d.rounded_rectangle((x0, y - bh / 2, x0 + max(wb, 2), y + bh / 2), 6, fill=DIM + (int(255 * al),))
@@ -179,7 +202,7 @@ def fr_bars(sp, t):
         if tt > 0.3:
             lab = f"{fmt(b)}  ›  {fmt(cur)}" if tt > 0.8 else fmt(b * ease(tt / 0.7))
             text(d, (x0 + max(wa, wb) + 18, y), lab, F("800", int(min(34, rh * 0.48))), GOLD2 if tt > 0.8 else GREY, "lm", al)
-    if sp.get("note"): text(d, (150, 868), sp["note"], F("400", 30), GREY, "lm", ease((t - 2.4) / 0.6))
+    if sp.get("note"): text(d, (150, 868), sp["note"], fit(d, sp["note"], "400", 30, W - 300), GREY, "lm", ease((t - 2.4) / 0.6))
     return im
 
 
@@ -261,8 +284,10 @@ def fr_timeline(sp, t):
         up = i % 2 == 0; yy = y - 70 if up else y + 70
         text(d, (x, yy), when.upper(), F("bebas", 58), GOLD2 if i != act else RED, "mb" if up else "mt", a)
         f = F("600", 30); ls = wrap(d, what, f, step * 0.95 if n > 3 else 420)
+        # measured (7 Dec 2026): a label centred on the first/last dot may not leave the frame – shift it inwards
+        lw_ = max([d.textlength(l, font=f) for l in ls[:3]] + [0]); xl = min(max(x, 80 + lw_ / 2), W - 80 - lw_ / 2)
         for j, l in enumerate(ls[:3]):
-            text(d, (x, (yy - 66 - (len(ls[:3]) - 1 - j) * 38) if up else (yy + 70 + j * 38)), l, f, WHITE, "mb" if up else "mt", a)
+            text(d, (xl, (yy - 66 - (len(ls[:3]) - 1 - j) * 38) if up else (yy + 70 + j * 38)), l, f, WHITE, "mb" if up else "mt", a)
     return im
 
 
@@ -281,17 +306,32 @@ def fr_title(sp, t):
 TYPES = {"number": fr_number, "versus": fr_versus, "bars": fr_bars, "ring": fr_ring, "quote": fr_quote, "timeline": fr_timeline, "title": fr_title}
 
 
+# Vijay, 7 Dec 2026 ("the text lines … banner or the slides inside the story are also overlapping. Why didn't you do a QC?"):
+# in a Special the spoken-line caption sits above the programme band (bottom of caption at H-128), and the graphics' own
+# bottom lines (sub-labels at y 850, notes at y 868–885) ran under it. Every graphic is now drawn LIFT px higher, so its
+# lowest text ends at ~y 785 – clear of a two-line caption (top ≥ ~800) – and its top (kicker ~y 218) stays clear of the
+# bug / act label (y 50–96). The rows freed at the bottom get the plain background (under the chrome's dark gradient).
+LIFT = 100
+
+
+def frame(spec, t):
+    im = TYPES[spec["type"]](spec, t)
+    if not LIFT: return im
+    out = background(t)
+    out.paste(im.crop((0, LIFT, W, H)), (0, 0))
+    return out
+
+
 def render(spec, out_mp4, seconds=None, fps=FPS, scale=1.0):
     """Render one graphic to MP4. The animation runs ~2–4 s, then the finished graphic holds with live background
     motion, so the clip covers a long line without looping."""
     seconds = float(seconds or spec.get("seconds", 14))
-    fn = TYPES[spec["type"]]
     ow, oh = int(W * scale) // 2 * 2, int(H * scale) // 2 * 2
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{oh}", "-r", str(fps),
                           "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", out_mp4 + ".part.mp4"],
                          stdin=subprocess.PIPE)
     for i in range(int(seconds * fps)):
-        fr = fn(spec, i / fps).convert("RGB")
+        fr = frame(spec, i / fps).convert("RGB")
         if scale != 1.0: fr = fr.resize((ow, oh), Image.BILINEAR)
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
@@ -300,7 +340,7 @@ def render(spec, out_mp4, seconds=None, fps=FPS, scale=1.0):
 
 
 def still(spec, t, out_png):
-    TYPES[spec["type"]](spec, t).convert("RGB").save(out_png); return out_png
+    frame(spec, t).convert("RGB").save(out_png); return out_png
 
 
 if __name__ == "__main__" and sys.argv[1] == "demo":
@@ -316,7 +356,7 @@ if __name__ == "__main__" and sys.argv[1] == "demo":
     ]
     sheet = Image.new("RGB", (W // 2 * 2, H // 2 * 4), (0, 0, 0))
     for k, sp in enumerate(demos):
-        im = TYPES[sp["type"]](sp, 6.0).convert("RGB"); im.save(os.path.join(out, f"{k}_{sp['type']}.png"))
+        im = frame(sp, 6.0).convert("RGB"); im.save(os.path.join(out, f"{k}_{sp['type']}.png"))
         sheet.paste(im.resize((W // 2, H // 2)), ((k % 2) * W // 2, (k // 2) * H // 2))
     sheet.save(os.path.join(out, "sheet.jpg"), quality=85)
     if len(sys.argv) > 3: render(demos[int(sys.argv[3])], os.path.join(out, "clip.mp4"), seconds=5)

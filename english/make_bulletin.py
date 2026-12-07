@@ -830,13 +830,25 @@ def main(cfg_path, out_mp4):
         _sw = int(_sfx.F("800", 26).getlength("SPECIAL")) + 34; _bx = 60 + BUG.width + 12
         cd.rectangle((_bx, 50 + BUG.height // 2 - 22, _bx + _sw, 50 + BUG.height // 2 + 22), fill=GOLD)
         cd.text((_bx + _sw // 2, 50 + BUG.height // 2 + 1), "SPECIAL", font=_sfx.F("800", 26), fill=(10, 16, 36), anchor="mm")
-        _g = np.zeros((H, W), np.uint8); _g[H - 150:, :] = (np.linspace(0, 1, 150) ** 1.6 * 200).astype(np.uint8)[:, None]
+        # Vijay, 7 Dec 2026: "the special segment news text appearing at the bottom of the screen is overlapping the other
+        # scroll bar text. Fix it properly" – the live stream (server/stream.sh) draws its LIVE | date | time IST | www.vnn.media
+        # strip over the bottom 47 px (x 16–750) of EVERY video. Like the news bulletin, a Special now keeps that row for it:
+        # a navy base row (H-50..H) with the AI label on the right (rule 4g) and a baked "VNN SPECIAL | site" strip on the left
+        # (seen off-stream, e.g. YouTube; covered exactly by the live strip on air); the programme band sits ABOVE it.
+        SB = 50   # height of the reserved bottom row
+        _g = np.zeros((H, W), np.uint8); _g[H - 210:, :] = (np.linspace(0, 1, 210) ** 1.6 * 205).astype(np.uint8)[:, None]
         chrome.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(_g, "L")]))
+        cd.rectangle((0, H - SB, W, H), fill=NAVY); cd.rectangle((0, H - SB - 2, W, H - SB), fill=GOLD)
+        _site = brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/")
+        _lw = text_w("LIVE", 22) + 30; _st = "VNN SPECIAL  |  " + _site; _sw2 = text_w(_st, 22) + 28
+        cd.rectangle((24, H - 40, 24 + _lw, H - 10), fill=(225, 29, 46)); draw_text(cd, 24 + _lw // 2, H - 17, "LIVE", 22, anchor="m")
+        cd.rectangle((24 + _lw, H - 40, 24 + _lw + _sw2, H - 10), fill=(11, 26, 58)); draw_text(cd, 24 + _lw + 14, H - 17, _st, 22, bold=True)
+        cd.text((W - 60, H - SB // 2), "Fully AI-produced • AI voice • official visuals credited", font=_sfx.F("600", 22), fill=(205, 212, 230), anchor="rm")   # rule 4g: AI label always visible
+        _by = H - SB - 42   # programme band centre, above the reserved row
         _pw = int(_sfx.F("800", 24).getlength("VNN SPECIAL")) + 36
-        cd.rectangle((60, H - 62, 60 + _pw, H - 24), fill=RED); cd.text((60 + _pw // 2, H - 43), "VNN SPECIAL", font=_sfx.F("800", 24), fill=WHITE, anchor="mm")
-        cd.rectangle((60 + _pw, H - 62, 60 + _pw + 4, H - 24), fill=GOLD)
-        cd.text((60 + _pw + 24, H - 43), SPEC_TITLE.upper()[:90], font=_sfx.F("600", 24), fill=(235, 238, 246), anchor="lm")
-        cd.text((W - 60, H - 43), "Fully AI-produced • AI voice • official visuals credited", font=_sfx.F("600", 22), fill=(205, 212, 230), anchor="rm")   # rule 4g: AI label always visible
+        cd.rectangle((60, _by - 19, 60 + _pw, _by + 19), fill=RED); cd.text((60 + _pw // 2, _by), "VNN SPECIAL", font=_sfx.F("800", 24), fill=WHITE, anchor="mm")
+        cd.rectangle((60 + _pw, _by - 19, 60 + _pw + 4, _by + 19), fill=GOLD)
+        cd.text((60 + _pw + 24, _by), SPEC_TITLE.upper()[:90], font=_sfx.F("600", 24), fill=(235, 238, 246), anchor="lm")
         open("strip_stamp.txt", "w").write("VNN SPECIAL  |  " + brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/"))
     # Kannada rulebook 2d: never bake a fixed date into the top-right corner (it stays clear); the "UPDATED" stamp shows the time
     if not SPEC:
@@ -916,7 +928,7 @@ def main(cfg_path, out_mp4):
                         # Vijay, 6 Dec 2026 ("graphics … world class"): animated VNN data graphic (special_fx.py) for this line
                         try:
                             import special_fx as _sfx2
-                            dest = os.path.join(cdir, "broll", "fx_" + _h.md5(json.dumps(sh["fx"], sort_keys=True).encode()).hexdigest()[:12] + ".mp4")
+                            dest = os.path.join(cdir, "broll", "fx" + _h.md5(open(_sfx2.__file__, "rb").read()).hexdigest()[:6] + "_" + _h.md5(json.dumps(sh["fx"], sort_keys=True).encode()).hexdigest()[:12] + ".mp4")
                             if not os.path.exists(dest): _sfx2.render(sh["fx"], dest)
                             p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "VNN Graphics"
                         except Exception as e: print("fx skipped:", e, flush=True)
@@ -1373,14 +1385,14 @@ def main(cfg_path, out_mp4):
                 for c0, c1, g in ([] if s.get("_film_ok") else caption_plan(s, ln - _ld)):
                     if c0 <= ltc < c1:
                         ca = min(1, (ltc - c0) / 0.18, (c1 - ltc) / 0.12)
-                        cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, H - 96 - cl.height))
+                        cl = caption_layer(g, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, H - 128 - cl.height))   # above the band (7 Dec)
                         break
                 _spk = s.get("speaker")
                 if s.get("_film_ok") and _spk:
                     for _t0 in (0.8, max(9.0, ln - 9.0)):   # at the start, and again near the end of a long clip
                         if _t0 <= lt < _t0 + 7.0:
                             _sa = min((lt - _t0) / 0.45, (_t0 + 7.0 - lt) / 0.45)
-                            fr.alpha_composite(_sfx.speaker_strap(_spk.get("name", ""), _spk.get("role", ""), min(1, _sa)), (60, H - 240)); break
+                            fr.alpha_composite(_sfx.speaker_strap(_spk.get("name", ""), _spk.get("role", ""), min(1, _sa)), (60, H - 276)); break   # above the band and the reserved live-strip row (7 Dec)
             elif CAPS:
                 if lt < HEAD_HOLD + 0.5:   # headline panel at the start, fading out
                     al = min(1, lt / 0.2) * (1 - max(0, lt - HEAD_HOLD) / 0.5)
@@ -1406,7 +1418,11 @@ def main(cfg_path, out_mp4):
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
-                    fr.alpha_composite(credit_label(_ct), (W - 60 - credit_label(_ct).width, 50 if SPEC else H - 124 - credit_label(_ct).height))   # bottom-right above the ticker (Vijay, 5 Dec 2026)
+                    _cl_ = credit_label(_ct); _cy_ = H - 124 - _cl_.height   # bottom-right above the ticker (Vijay, 5 Dec 2026)
+                    if SPEC:   # top-right; drops to a second line when it would meet the act label (measured, 7 Dec 2026)
+                        _alr = 60 + BUG.width + 14 + _sfx_tagw + _act_lab(stories[data]).width
+                        _cy_ = 50 if _alr + 16 <= W - 60 - _cl_.width else 50 + 46 + 14
+                    fr.alpha_composite(_cl_, (W - 60 - _cl_.width, _cy_))
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
                 else: _lb = PLABEL if BSRC.get(data) == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
             elif data in brolls:
@@ -1425,7 +1441,8 @@ def main(cfg_path, out_mp4):
             if HAS_A and f"s{data}" in clips: add_anchor(fr, f"s{data}", t)
             else:
                 d = ImageDraw.Draw(fr)
-                if data in FXS: d.rectangle((0, H - 116, int(W * min(1, lt / ln)), H - 112), fill=GOLD)
+                if data in FXS and SPEC: d.rectangle((0, H - 52, int(W * min(1, lt / ln)), H - 50), fill=WHITE)   # act progress on the band's divider (7 Dec: it crossed the caption)
+                elif data in FXS: d.rectangle((0, H - 116, int(W * min(1, lt / ln)), H - 112), fill=GOLD)
                 else: d.rectangle((90, 912, 90 + 630 * min(1, lt / ln), 918), fill=GOLD)
 
         elif kind == "credit":
