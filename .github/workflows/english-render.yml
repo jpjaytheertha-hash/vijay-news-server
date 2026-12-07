@@ -26,6 +26,10 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+# Vijay, 7 Dec 2026 22:48: "pronunciation needs to be Indian … option 1" – the news bulletin is narrated by the Puck clone made from the
+# Kannada channel's Puck recording #2 (Indian phonetics). Specials keep their own narrator (specials_voice default).
+env:
+  VN_NARRATOR: puck_kn2
 jobs:
   # Vijay, 7 Dec 2026 22:34: "make the english channel audio sound like real human voice … india accent" (free route):
   # the whole bulletin is voiced by the F5-TTS clone of the English Puck (same method as the Kannada channel and the
