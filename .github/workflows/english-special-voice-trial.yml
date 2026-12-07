@@ -1,0 +1,43 @@
+# VNN Specials narrator voice trial (Vijay, 7 Dec 2026: Indian-English narrator, ideally the Kannada channel's male voice).
+# Samples go to release 'english-voice-trial' as special_*.mp3. Changes nothing on air (english/features/special_voice_trial.py).
+name: English – Specials narrator voice trial
+on:
+  push:
+    branches: [main]
+    paths: ['english/features/special_voice_trial.py', '.github/workflows/english-special-voice-trial.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [f5, edge, parler]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          python -m pip install -q --upgrade pip
+          case "${{ matrix.engine }}" in
+            edge)   pip install -q edge-tts ;;
+            f5)     pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu ;;
+            parler) pip install -q "git+https://github.com/huggingface/parler-tts.git" soundfile && pip install -q -U protobuf && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu ;;
+          esac
+      - name: Run
+        continue-on-error: true
+        run: python3 features/special_voice_trial.py ${{ matrix.engine }}
+      - name: Publish samples
+        if: always()
+        run: |
+          gh release view english-voice-trial >/dev/null 2>&1 || gh release create english-voice-trial --title "VNN English – free voice trial" --notes "Free voices reading the same paragraph"
+          ls -la trial_special 2>/dev/null; [ -d trial_special ] && gh release upload english-voice-trial trial_special/* --clobber || true
