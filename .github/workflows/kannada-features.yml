@@ -163,16 +163,16 @@ jobs:
             [ -s "feature$N.mp4" ] && break; echo "attempt $try failed – retrying in 60 s"; sleep 60
           done
           test -s "feature$N.mp4"
-      - name: QC (length 15–32 min, voice fallbacks logged)
+      - name: QC (rule 0b shot table + length 20–30 min + voice + QC sheet – same process as english qc.py)
         id: qc
         run: |
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "feature$N.mp4" | cut -d. -f1)
-          FB=$(grep -ci "fall.*gagan\|fallback" render.log || true)
-          echo "duration ${D}s; voice fallback lines: $FB" | tee "feature${N}_qc_report.txt"
-          if [ "$D" -ge 900 ] && [ "$D" -le 1920 ]; then echo "pass=1" >> $GITHUB_OUTPUT; echo "PASS" >> "feature${N}_qc_report.txt"; else echo "pass=0" >> $GITHUB_OUTPUT; echo "FAIL length" >> "feature${N}_qc_report.txt"; fi
-          echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; cat "feature${N}_qc_report.txt" >> $GITHUB_STEP_SUMMARY
+          F="${{ matrix.feature }}"; F="${F#kannada/}"
+          if python3 features/qc_feature.py "$F" "feature$N.mp4" render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
+          cp qc_report.txt "feature${N}_qc_report.txt"
+          python3 qc_sheet.py render.log "feature${N}_qc_sheet.jpg" || true
+          echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY
           gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Kannada bulletin, Specials" --latest=false
-          gh release upload "$REL" "feature${N}_qc_report.txt" --clobber
+          gh release upload "$REL" "feature${N}_qc_report.txt" $(ls "feature${N}_qc_sheet.jpg" 2>/dev/null) --clobber
       - name: Publish
         if: steps.qc.outputs.pass == '1'
         run: |

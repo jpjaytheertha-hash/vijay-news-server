@@ -802,6 +802,25 @@ def main(cfg_path, out_mp4):
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
                             if os.path.exists(q_): p_ = q_
                         kind_ = "official" if sh.get("credit") else "ai"
+                        # VNN Specials (same as english/make_bulletin.py, 7 Dec 2026): "start" skips the head of an official
+                        # video, "dur" keeps only that many seconds, "slow" plays it slower (short official clip covers the line)
+                        if p_ and p_.endswith(".mp4") and (float(sh.get("start") or 0) > 0 or sh.get("dur") or sh.get("slow")):
+                            ss_ = float(sh.get("start") or 0); du_ = float(sh.get("dur") or 0); sl_ = float(sh.get("slow") or 1)
+                            cut_ = p_[:-4] + f"_ss{ss_:g}_d{du_:g}_x{sl_:g}.mp4"
+                            if not os.path.exists(cut_):
+                                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", p_, "-an"]
+                                               + (["-t", f"{du_:.2f}"] if du_ else []) + (["-vf", f"setpts={sl_:g}*PTS"] if sl_ != 1 else []) + [
+                                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
+                            if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
+                    elif sh.get("fx"):
+                        # VNN Specials: animated VNN data graphic (kannada/special_fx.py, Kannada port of english/special_fx.py)
+                        try:
+                            import special_fx as _sfx2, json as _js
+                            dest = os.path.join(cdir, "broll", "fx_" + _h.md5(_js.dumps(sh["fx"], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12] + ".mp4")
+                            if not os.path.exists(dest): _sfx2.render(sh["fx"], dest)
+                            p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್"
+                            TEXTIMG.add(os.path.basename(dest))
+                        except Exception as e: print("fx skipped:", e, flush=True)
                     elif sh.get("query") and (sh.get("place") or any(w_ in sh["query"].lower() for w_ in ("skyline", "palace", "vidhana", "india gate", "landmark", "tower", "big ben", "marine drive", "charminar", "temple", "fort", "beach", "city"))):
                         # place / landmark shot: the place's own name must be in the clip's tags (same search as place clips)
                         try:
