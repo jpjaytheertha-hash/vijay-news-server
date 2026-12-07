@@ -208,3 +208,6 @@ Every Short/Reel (YouTube, Facebook, Instagram) is a TRULY vertical composition:
 ## 3b. Puck-clone (IndicF5) pronunciation (Vijay, 3 Dec 2026 10:20: "Nifty is pronounced as nifatty … footpath is said wrong as fatpath")
 - IndicF5 reads Kannada script only: no nukta (ಫ಼) and no English letters in its text – tts.f5_text() strips/keeps them out (Edge/Gemini still get them). Words it still gets wrong go in tts.F5_WORDS as a Kannada respelling; bump F5_TEXT_VERSION so only the changed clips are voiced again.
 - Checked by ear-proxy: Whisper large-v3 heard "ನಿಫಟ್ಟಿ / ಫಟ್ಪಾತ್" before and "ನಿಫ್ಟಿ / ಫುಟ್ಪಾತ್" after (workflow "Kannada – ASR pronunciation check").
+
+## ವಿಎನ್‌ಎನ್ ವಿಶೇಷ source files (7 Dec 2026)
+Same system as English: edit `kannada/features/src_<slot>_<name>.py` (uses `_lib.py`, one shot per chunk, `todo:` shots keep the slot `active=false`), run it with `python3 src_..py` from `kannada/features`, commit both the `.py` and the generated `<slot>_<name>.json`. `kannada-features.yml` renders only active slots whose JSON changed.
