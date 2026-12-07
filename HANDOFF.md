@@ -149,3 +149,6 @@ USP: unique, quality news, not just politics. Facts from 2+ reliable sources, or
 
 ## 2 Dec 2026 22:55 IST – Kannada marketing agent (new, no change to bulletins)
 - Added `kannada/marketing/` (vnn_marketing_agent.py, README) and `.github/workflows/kannada-marketing.yml` (every 6 h). Reads YouTube via the existing upload login; safe metadata fixes + max 5 AI retitles/run of underperformers, logged in state.json. Needs secrets YT_CLIENT_JSON + YT_REFRESH_TOKEN; skips cleanly without them. Off: disable the workflow.
+
+## 7 Dec 2026 08:05 IST – Shorts/Reels truly vertical (kannada/shorts.py)
+- Vijay 5+7 Dec: 9:16 files were the 16:9 picture in a 960x600 box. `make_short` now fills 1080x1920 with each story shot (cover crop on the face, push-in, up to 6 shots timed to the story), posters/press notes whole on a blurred fill with no overlay, no title card, text in x 60-900 / y 1140-1650, 16:9 vn_* number cards skipped (native number tile instead), production card recomposed full-width for 9:16. Backup: git show HEAD~1:kannada/shorts.py.
