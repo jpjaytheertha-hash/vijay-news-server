@@ -34,6 +34,7 @@ MAXCW_FRAC = 640 / 1920        # widest crop of the source width (vertical.py v5
 SAFE = 120                     # phones trim ~10 % off each side: nothing readable outside x 120..960
 KEEP = (W - 2 * SAFE) / W
 HERE = os.path.dirname(os.path.abspath(__file__))
+TRIM = 0.20                    # bottom share of a bulletin frame = caption band + ticker + LIVE strip: never part of a card's text (--trim-bottom 0 for an already-trimmed source)
 
 
 def run(cmd):
@@ -91,8 +92,8 @@ def dominant(fr):
 
 
 def is_card(frames):
-    s = [dominant(f)[1] for f in frames]
-    return min(s) >= 0.60
+    s = [dominant(f[:int(len(f) * (1 - TRIM))])[1] for f in frames]
+    return min(s) >= 0.78                      # flat colour + sparse text; a photo on a dark fill has far less flat area
 
 
 def groups(flags, gap):
@@ -112,6 +113,7 @@ def card_lines(fr, bg):
     h, w, _ = fr.shape
     mask = np.abs(fr.astype(int) - bg).sum(2) > 90
     m = int(0.02 * h); mask[:m] = 0; mask[-m:] = 0; mask[:, :m] = 0; mask[:, -m:] = 0
+    mask[int(h * (1 - TRIM)):] = 0
     rows = []
     for (y0, y1) in groups(mask.any(1), max(3, int(0.012 * h))):
         if y1 - y0 < 0.012 * h: continue
@@ -192,7 +194,11 @@ def faces_in(gray):
     out = []
     for name, ms in (("haarcascade_frontalface_default.xml", 5), ("haarcascade_profileface.xml", 6)):
         if name not in _CAS:
-            c = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, name)); _CAS[name] = None if c.empty() else c
+            _CAS[name] = None
+            for pth in (os.path.join(getattr(getattr(cv2, "data", None), "haarcascades", "") or "", name), os.path.expanduser(f"~/.cache/vnn/{name}")):
+                if os.path.exists(pth):
+                    c = cv2.CascadeClassifier(pth)
+                    if not c.empty(): _CAS[name] = c; break
         c = _CAS[name]
         if c is None: continue
         out += [tuple(int(v) for v in f) for f in c.detectMultiScale(gray, 1.1, ms, minSize=(30, 30))]
@@ -324,8 +330,13 @@ def audit_frame(arr):
     top = [y for y in range(int(.10 * h), int(.46 * h)) if edge[y]]
     bot = [y for y in range(int(.54 * h), int(.90 * h)) if edge[y]]
     probs = []
-    if top and bot and (bot[-1] - top[0]) / h < 0.80:
-        probs.append(f"a full-width band edge at y≈{top[0] * 4} and y≈{bot[-1] * 4}: the picture is a slab with strips above/below")
+    m = sd.mean(1)
+    if top and bot:
+        yt = max(top, key=lambda y: full[y] * abs(m[y])); yb = max(bot, key=lambda y: full[y] * abs(m[y]))
+        # a slab's edges are ruler-straight: at least one spans (almost) the whole width and both are clear steps;
+        # scrims, caption bars and the edges of objects in a real picture are neither that straight nor that long
+        if max(full[yt], full[yb]) >= 0.9 and min(abs(m[yt]), abs(m[yb])) > 6 and max(abs(m[yt]), abs(m[yb])) > 15 and (yb - yt) / h > 0.2:
+            probs.append(f"a full-width band edge at y≈{yt * 4} and y≈{yb * 4}: the picture is a slab with strips above/below")
     if np.abs(g[:int(.05 * h)] - g[:int(.05 * h)].mean()).max() < 2 and g[:int(.05 * h)].mean() < 14 and g[-int(.05 * h):].mean() < 14 and g[int(.4 * h):int(.6 * h)].std() > 25:
         probs.append("black bars top and bottom")
     return probs
@@ -347,10 +358,12 @@ def audit(path):
 
 
 def main():
+    global TRIM
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["cut", "probe", "audit"]); ap.add_argument("src"); ap.add_argument("out", nargs="?")
-    ap.add_argument("--start", type=float, default=0); ap.add_argument("--end", type=float); ap.add_argument("--ai-tag", action="store_true")
+    ap.add_argument("--trim-bottom", type=float, default=TRIM); ap.add_argument("--start", type=float, default=0); ap.add_argument("--end", type=float); ap.add_argument("--ai-tag", action="store_true")
     a = ap.parse_args()
+    TRIM = a.trim_bottom
     if a.mode == "audit": sys.exit(audit(a.src))
     t1 = a.end or duration(a.src)
     if a.mode == "probe":

@@ -40,7 +40,7 @@ CRED_Y, CAP_Y, CAP_H = 1446, 1500, 110         # credit + caption sit on the bot
 FOOT_Y = 1712
 LAYOUTS = {"story": (0, 1920, 1446, 1500, 1712),     # v5 FULL BLEED: WIN_Y, WIN_H, CRED_Y, CAP_Y, FOOT_Y (v4 was 470, 1180)
            "fit":   (480, 810, 1298, 1345, 1494)}    # promos / graphics: whole 16:9 frame, nothing cut
-MAXCW = int(os.environ.get("VNN_MAXCW", "640"))   # widest crop of the 1920 px frame (keeps the picture portrait)
+MAXCW = int(os.environ.get("VNN_MAXCW", "484"))   # v5.1 (Vijay 7 Dec 22:20): 484 = the 9:16 slice itself – NEVER a wider crop shown over blurred bands   # widest crop of the 1920 px frame (keeps the picture portrait)
 NAVY, NAVY2, RED, GOLD, WHITE, GREY = (16, 36, 82), (10, 22, 52), (225, 29, 46), (245, 183, 10), (255, 255, 255), (200, 208, 224)
 SRC_Y0, SRC_H = 0, 860                       # picture area of the 1920x1080 bulletin frame (caption band + ticker below)
 SRC_W = int(SRC_H * WIN_W / WIN_H)           # 1147 = tightest crop (fills the 4:3 window)
@@ -54,7 +54,7 @@ KEEP = (W - 2 * SAFE) / W
 # v3: when a crop brings them into view they are painted out (ffmpeg delogo) – ONLY if no face is near them.
 TAG_BOXES = [(44, 36, 332, 92), (86, 218, 760, 50), (1290, 136, 584, 68)]   # v4: chip box widened – long place names ("Gulf of Oman, near the Strait of Hormuz") ran past 452 px                    # 0.78 – share of the window width that every phone shows
 DELOGO = os.environ.get("VNN_DELOGO", "null")
-HEADLINE_SECS = 4.3
+HEADLINE_SECS = float(os.environ.get("VNN_HEADLINE_SECS", "4.3"))
 SECTION = {"BREAKING": "BREAKING", "NATIONAL": "INDIA", "INTERNATIONAL": "WORLD", "BUSINESS": "BUSINESS",
            "SPORTS": "SPORTS", "CINEMA": "CINEMA", "TECH": "TECH", "EDUCATION": "EDUCATION", "SCIENCE": "SCIENCE",
            "VIRAL": "PEOPLE", "PEOPLE": "PEOPLE"}
@@ -310,35 +310,55 @@ def subject_span(imgs):
     return dl, dr, "detail"
 
 
+def top_band(img):
+    """v5.2: a photo shown over the bulletin's dark fill leaves a flat dark band above it (source rows 0..y0) – cropping it into
+    a full-bleed frame would put a bar across the top. Returns y0 (0 if the picture starts at the top). Measured on the centre
+    columns only (the bulletin's logo/chip sit at x<505, the credit at x>1290)."""
+    frames = img if isinstance(img, (list, tuple)) else [img]
+    ys = []
+    for fr in frames:
+        g = np.array(Image.fromarray(fr[SRC_Y0:SRC_Y0 + SRC_H, 560:1280, ::-1]).convert("L")).astype(np.float32)
+        dx = np.abs(np.diff(g, axis=1)).mean(1)               # the blurred fill has almost no horizontal detail (≈0.2), a photo has >1.5
+        sharp = np.convolve(dx, np.ones(5) / 5, "same") > 1.0
+        y0 = 0
+        while y0 < len(sharp) - 5 and not sharp[y0 + 2]: y0 += 1
+        ys.append(y0 if 30 <= y0 <= 320 else 0)
+    return int(np.median(ys)) + (6 if np.median(ys) else 0)
+
+
 def plan(img):
     """Crop (cw, x) for one scene: the narrowest crop ≥ SRC_W whose centre 78 % holds the subject span.
     img = one frame or a list of frames of the scene."""
     l, r, kind = subject_span(img)
+    y0 = top_band(img) if WIN_H >= 1800 else 0
+    src_w = int((SRC_H - y0) * WIN_W / WIN_H)
     need = (r - l) / KEEP + 40
-    cw = int(min(MAXCW, max(SRC_W, need)))
+    cw = int(min(max(MAXCW, src_w), max(src_w, need)))
     cx = (l + r) / 2
     if need > MAXCW:      # v4: subject wider than the portrait cap -> centre on the faces (else the middle of the subject)
         fl = [f for f in _LAST_FACES if not (f[0] < LEFT_CLEAR and f[1] < 280)]
         if fl:
             cx = (min(x - 0.5 * w for (x, y, w, h) in fl) + max(x + 1.5 * w for (x, y, w, h) in fl)) / 2
     x = int(round(min(max(cx - cw / 2, 0), 1920 - cw)))
-    if cw == SRC_W and kind.endswith("faces") and x < LEFT_CLEAR and l >= LEFT_CLEAR + 20 and r <= LEFT_CLEAR + SRC_W - 20:
+    if cw == src_w and kind.endswith("faces") and x < LEFT_CLEAR and l >= LEFT_CLEAR + 20 and r <= LEFT_CLEAR + SRC_W - 20:
         x = LEFT_CLEAR                                                             # keep the bulletin's tags out
     elif cw < 1920 and not kind.endswith("faces"):
         x = max(x, min(LEFT_CLEAR, 1920 - cw)) if l >= LEFT_CLEAR else x
     masks = [b for b in TAG_BOXES if b[0] < x + cw and b[0] + b[2] > x and not _near(b, _LAST_FACES)]
-    return cw, x, kind, (l, r), masks
+    return cw, x, kind, (l, r), masks, y0
 
 
-def window_filter(cw, x, masks=()):
+def window_filter(cw, x, masks=(), y0=0):
     """16:9 bulletin → 1080x810 picture window: soften the bulletin's tags in `masks` (no face near them), crop cw x 860
     at x; if wider than 4:3, show it at full window width centred over a blurred, darkened copy of itself (never cut)."""
     pre = DELOGO
     if masks:   # rebuild the tag area from the surrounding picture (ffmpeg delogo) – only where no face is near (plan())
         pre = ",".join([DELOGO] + [f"delogo=x={bx}:y={by}:w={bw}:h={bh}" for (bx, by, bw, bh) in masks])
-    if cw <= SRC_W + 2:
-        return f"{pre},crop={SRC_W}:{SRC_H}:{x}:{SRC_Y0},scale={WIN_W}:{WIN_H},setsar=1"
-    return (f"{pre},crop={cw}:{SRC_H}:{x}:{SRC_Y0},split[a][b];"
+    sh = SRC_H - y0
+    sw = int(sh * WIN_W / WIN_H)
+    if cw <= sw + 2:
+        return f"{pre},crop={sw}:{sh}:{x}:{SRC_Y0 + y0},scale={WIN_W}:{WIN_H},setsar=1"
+    return (f"{pre},crop={cw}:{sh}:{x}:{SRC_Y0 + y0},split[a][b];"
             f"[a]scale={WIN_W}:{WIN_H}:force_original_aspect_ratio=increase,crop={WIN_W}:{WIN_H},boxblur=22:2,eq=brightness=-0.22[bg];"
             f"[b]scale={WIN_W}:-2[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1")
 
@@ -346,11 +366,11 @@ def window_filter(cw, x, masks=()):
 def picture_track(src, t0, cuts, plans, out):
     """Render the 1080x810 window video scene by scene (each scene its own crop) and join them."""
     tdir = os.path.dirname(out); parts = []
-    for i, ((a, b), (cw, x, _, _, masks)) in enumerate(zip(zip(cuts[:-1], cuts[1:]), plans)):
+    for i, ((a, b), (cw, x, _, _, masks, y0)) in enumerate(zip(zip(cuts[:-1], cuts[1:]), plans)):
         n = max(1, int(round((b - a) * 25)))
         p = os.path.join(tdir, f"win{i:02d}.mp4")
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0 + a:.3f}", "-i", src, "-frames:v", str(n), "-an",
-             "-filter_complex", f"[0:v]fps=25,{window_filter(cw, x, masks)}[o]", "-map", "[o]",
+             "-filter_complex", f"[0:v]fps=25,{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", p])
         if not os.path.exists(p) or os.path.getsize(p) < 1000:
             raise SystemExit(f"picture window scene {i} failed")
@@ -364,9 +384,15 @@ def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, p
     tdir = os.path.dirname(tmpl)
     if mode == "story":
         inputs = ["-i", pic, "-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
-        fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]",
-              "[v0][2:v]overlay=0:0:shortest=1[v1]"]
-        amap, last, n = "1:a?", "v1", 3
+        if still and WIN_H >= 1800:      # v5.1: full bleed – the clean opening frame goes UNDER the text template (it used to cover it)
+            fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v00]",
+                  f"[v00][3:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[v0]",
+                  "[v0][2:v]overlay=0:0:shortest=1[v1]"]
+            inputs += ["-loop", "1", "-i", still]; still = None
+        else:
+            fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]",
+                  "[v0][2:v]overlay=0:0:shortest=1[v1]"]
+        amap, last, n = "1:a?", "v1", 4 if WIN_H >= 1800 and len(inputs) > 6 else 3
     else:
         inputs = ["-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
         fc = [f"[0:v]split[a][b];[a]scale={WIN_W}:{WIN_H}:force_original_aspect_ratio=increase,crop={WIN_W}:{WIN_H},boxblur=20:2,eq=brightness=-0.18[bg];"
@@ -412,7 +438,7 @@ def scene_plans(src, t0, t1):
         d = c1 - c0
         ts = [c0 + d / 2] if d < 0.8 else [c0 + 0.15 * d, c0 + 0.5 * d, c0 + 0.85 * d]
         imgs = [i for i in (_frame(src, t0 + t) for t in ts) if i is not None]
-        plans.append(plan(imgs) if imgs else (1920, 0, "none", (0, 1920), []))
+        plans.append(plan(imgs) if imgs else (1920, 0, "none", (0, 1920), [], 0))
     return cuts, plans
 
 
@@ -480,10 +506,10 @@ def main():
         pic = os.path.join(tdir, "pic.mp4"); picture_track(a.src, t0, cuts, plans, pic)
         if t1 - t0 > HEADLINE_SECS + 1:          # clean frame instead of the bulletin's own headline overlay
             ts = t0 + HEADLINE_SECS + 0.2; img = _frame(a.src, ts)
-            cw, x, _, _, masks = plan(img) if img is not None else (1920, 0, "", (0, 0), [])
+            cw, x, _, _, masks, y0 = plan(img) if img is not None else (1920, 0, "", (0, 0), [], 0)
             still = os.path.join(tdir, "still.png")
             run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ts:.3f}", "-i", a.src, "-frames:v", "1",
-                 "-filter_complex", f"[0:v]{window_filter(cw, x, masks)}[o]", "-map", "[o]", still])
+                 "-filter_complex", f"[0:v]{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]", still])
     else:
         template(a.title, a.chip, a.place, tmpl)
     build(a.src, a.out, tmpl, caps, creds, t0, t1, a.mode, a.endcard, a.cover, pic, still)
