@@ -64,9 +64,28 @@ def texts_of(cfg_path):
 PAUSE_STOP, PAUSE_CLAUSE, PAUSE_COMMA, LEAD, TAIL = 0.42, 0.24, 0.14, 0.08, 0.15
 
 
+# Vijay, 7 Dec 2026 22:50: "take care of the punctuations, sentence reading" – a full stop inside an abbreviation (Mr., Dr., No.,
+# U.S., a.m., St.) is not the end of a sentence; quotes / brackets / dashes / ellipses are turned into the pause a reader makes.
+_ABBR = r"(?:Mr|Mrs|Ms|Dr|Prof|St|Mt|No|Nos|Jr|Sr|Gen|Col|Capt|Lt|Sen|Rep|Gov|Hon|vs|etc|approx|Rs|Inc|Ltd|Co)\."
+def _clean_punct(s):
+    s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u2018", "'").replace("\u2019", "'")
+    s = re.sub(r"\s*[\u2013\u2014]\s*|\s+-\s+", ", ", s)                      # dash = a short pause
+    s = re.sub(r"\s*\(([^)]{1,80})\)\s*", r", \1, ", s)                        # (aside) = commas
+    s = re.sub(r'(?<![A-Za-z])"|"(?![A-Za-z])', "", s)                             # quote marks are not spoken
+    s = re.sub(r"\.{2,}|\u2026", ",", s)                                          # ellipsis = a pause
+    s = re.sub(r",\s*,", ",", s); s = re.sub(r"\s+([,.!?;:])", r"\1", s)
+    s = re.sub(r",\s*([.!?])", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip(" ,")
+
+
 def pieces(text):
     out = []
-    for seg in re.split(r"(?<=[.!?;:])\s+", text.strip()):   # a stop needs a space after it: 4,875.2 stays whole
+    text = _clean_punct(text)
+    text = re.sub(r"\b(" + _ABBR[:-2] + r")\.(?=\s)", lambda m: m.group(1) + "\u2024", text)   # hide the dot from the splitter
+    text = re.sub(r"\b([ap])\.m\.(?=\s[a-z])", lambda m: m.group(1) + "\u2024m\u2024", text)                  # 9 a.m. today
+    text = re.sub(r"\b((?:[A-Z]\.){2,})(?=\s[a-z])", lambda m: m.group(1).replace(".", "\u2024"), text)    # U.S. army
+    for seg in re.split(r"(?<=[.!?;:])\s+", text.strip()):
+        seg = seg.replace("\u2024", ".")   # a stop needs a space after it: 4,875.2 stays whole
         seg = seg.strip()
         if not seg: continue
         gap = PAUSE_CLAUSE if seg[-1] in ";:" else PAUSE_STOP
