@@ -105,18 +105,19 @@ def background():
     return im
 
 
-def _scrims():
+def _scrims(low=False):
     """v5: transparent overlay with a dark top scrim (bug / chip / headline) and bottom scrim (credit / caption / footer)."""
     y = np.arange(H, dtype=np.float32)
-    a = np.clip((700 - y) / 700, 0, 1) ** 1.25 * 222 + np.clip((y - 1300) / 620, 0, 1) ** 1.2 * 232
+    ext = 330 if low else 700          # headline moved down (low): the top scrim only has to carry the bug + chip, so faces up there stay clear
+    a = np.clip((ext - y) / ext, 0, 1) ** 1.25 * 222 + np.clip((y - (1020 if low else 1300)) / (900 if low else 620), 0, 1) ** 1.2 * 232
     arr = np.zeros((H, W, 4), np.uint8); arr[..., 3] = np.repeat(a[:, None], W, 1).astype(np.uint8)
     arr[..., :3] = (4, 10, 28)
     return Image.fromarray(arr, "RGBA")
 
 
-def template(headline, chip, place, out_png):
+def template(headline, chip, place, out_png, low=False):
     full = WIN_H >= 1800
-    im = _scrims() if full else background(); d = ImageDraw.Draw(im)
+    im = _scrims(low) if full else background(); d = ImageDraw.Draw(im)
     bug = brand.bug(64); im.alpha_composite(bug, ((W - bug.width) // 2, 96))
     y = 206
     if chip:
@@ -127,7 +128,7 @@ def template(headline, chip, place, out_png):
         d.rounded_rectangle((x0, y, x0 + cw + 36, y + 50), 10, fill=RED); d.text((x0 + 18, y + 25), chip, font=fc, fill=WHITE, anchor="lm")
         if pl:
             d.text((x0 + cw + 58, y + 25), pl, font=fp, fill=GOLD, anchor="lm")
-    top, bottom = (272, 640) if full else (272, WIN_Y - 22)
+    top, bottom = ((1090, 1420) if low else (272, 640)) if full else (272, WIN_Y - 22)
     for size in range(68, 35, -2):
         fh = F("inter-latin-800-normal.ttf", size); ls = wrap(d, headline, fh, W - 2 * SAFE)
         lh = int(size * 1.14)
@@ -348,6 +349,41 @@ def plan(img):
     return cw, x, kind, (l, r), masks, y0
 
 
+ZONE_PLAN = []                                 # per scene: "top" (headline under the logo, the default) or "low" (headline above the caption)
+TEXT_ZONES = {"top": (120, 250, 960, 640), "low": (120, 1090, 960, 1420)}      # x0, y0, x1, y1 of the headline block in the 1080x1920 frame
+
+
+def choose_zone(p, imgs):
+    """v5.3 (Vijay, 7 Dec 22:29: 'the text should not block the face or the important part of the video object'): where the
+    headline goes in THIS scene. Faces (padded) and, for pictures without faces, the picture's own detail are measured in the
+    final 9:16 frame; the headline sits in whichever zone (under the logo / above the caption) covers less of them."""
+    cw, x, kind, span, masks, y0 = p
+    s = H / float(SRC_H - y0)
+    costs = {}
+    gray = None
+    if imgs:
+        import cv2
+        gimg = cv2.cvtColor(imgs[len(imgs) // 2][SRC_Y0 + y0:SRC_Y0 + SRC_H], cv2.COLOR_BGR2GRAY).astype(np.float32)
+        gimg = gimg[:, x:x + cw]
+        e = np.abs(np.diff(gimg, axis=0, prepend=gimg[:1])) + np.abs(np.diff(gimg, axis=1, prepend=gimg[:, :1]))
+        rows = np.repeat(e.mean(1), 1)                              # detail energy per source row
+        gray = rows / max(1e-6, rows.sum())
+    for name, (zx0, zy0, zx1, zy1) in TEXT_ZONES.items():
+        area = float((zx1 - zx0) * (zy1 - zy0)); cost = 0.0
+        for (fx, fy, fw, fh) in _LAST_FACES:
+            if fx + fw < x or fx > x + cw: continue
+            if fx < LEFT_CLEAR and fy < 280: continue                 # the bulletin's own logo corner, not a person
+            ox0, ox1 = (fx - x) * W / cw - 30, (fx + fw - x) * W / cw + 30
+            oy0, oy1 = (fy - y0) * s - 30, (fy + fh - y0) * s + 30
+            ix = max(0.0, min(ox1, zx1) - max(ox0, zx0)); iy = max(0.0, min(oy1, zy1) - max(oy0, zy0))
+            cost += 100.0 * ix * iy / area
+        if gray is not None:
+            r0, r1 = int(zy0 / s), int(min(zy1 / s, len(gray)))
+            cost += 20.0 * float(gray[max(0, r0):max(0, r1)].sum())
+        costs[name] = cost
+    return "low" if costs["low"] + 2.0 < costs["top"] else "top"
+
+
 def window_filter(cw, x, masks=(), y0=0):
     """16:9 bulletin → 1080x810 picture window: soften the bulletin's tags in `masks` (no face near them), crop cw x 860
     at x; if wider than 4:3, show it at full window width centred over a blurred, darkened copy of itself (never cut)."""
@@ -380,19 +416,29 @@ def picture_track(src, t0, cuts, plans, out):
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", out])
 
 
-def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, pic=None, still=None):
+def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, pic=None, still=None, tmpl_low=None, zones=None):
     tdir = os.path.dirname(tmpl)
     if mode == "story":
         inputs = ["-i", pic, "-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
-        if still and WIN_H >= 1800:      # v5.1: full bleed – the clean opening frame goes UNDER the text template (it used to cover it)
-            fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v00]",
-                  f"[v00][3:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[v0]",
-                  "[v0][2:v]overlay=0:0:shortest=1[v1]"]
-            inputs += ["-loop", "1", "-i", still]; still = None
+        full = WIN_H >= 1800
+        if full:       # v5.1/5.3: clean opening frame UNDER the text; the headline template per scene: top, or low where a face / the subject is
+            n = 3
+            inputs += ["-loop", "1", "-i", tmpl_low or tmpl]; low_in = n; n += 1
+            fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]"]
+            last = "v0"
+            if still:
+                inputs += ["-loop", "1", "-i", still]
+                fc.append(f"[{last}][{n}:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[vs]"); last = "vs"; n += 1; still = None
+            zs = zones or []
+            low_expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for (a, b), z in zs if z == "low") or "0"
+            top_expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for (a, b), z in zs if z != "low") or ("1" if not zs else "0")
+            fc.append(f"[{last}][2:v]overlay=0:0:enable='{top_expr}':shortest=1[vt]")
+            fc.append(f"[vt][{low_in}:v]overlay=0:0:enable='{low_expr}':shortest=1[v1]")
+            amap, last = "1:a?", "v1"
         else:
             fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]",
                   "[v0][2:v]overlay=0:0:shortest=1[v1]"]
-        amap, last, n = "1:a?", "v1", 4 if WIN_H >= 1800 and len(inputs) > 6 else 3
+            amap, last, n = "1:a?", "v1", 3
     else:
         inputs = ["-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
         fc = [f"[0:v]split[a][b];[a]scale={WIN_W}:{WIN_H}:force_original_aspect_ratio=increase,crop={WIN_W}:{WIN_H},boxblur=20:2,eq=brightness=-0.18[bg];"
@@ -433,12 +479,14 @@ def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, p
 
 def scene_plans(src, t0, t1):
     cuts = scene_cuts(src, t0, t1)
-    plans = []
+    plans = []; ZONE_PLAN[:] = []
     for c0, c1 in zip(cuts[:-1], cuts[1:]):
         d = c1 - c0
         ts = [c0 + d / 2] if d < 0.8 else [c0 + 0.15 * d, c0 + 0.5 * d, c0 + 0.85 * d]
         imgs = [i for i in (_frame(src, t0 + t) for t in ts) if i is not None]
-        plans.append(plan(imgs) if imgs else (1920, 0, "none", (0, 1920), [], 0))
+        pl = plan(imgs) if imgs else (1920, 0, "none", (0, 1920), [], 0)
+        plans.append(pl)
+        ZONE_PLAN.append(choose_zone(pl, imgs) if (imgs and WIN_H >= 1800) else "top")
     return cuts, plans
 
 
@@ -462,6 +510,7 @@ def main():
     tdir = tempfile.mkdtemp(prefix="vert_")
     tmpl = os.path.join(tdir, "tmpl.png")
     caps, creds, pic, still = [], [], None, None
+    tmpl_low, zones = None, None
     if a.mode == "story":
         s = json.load(open(a.bulletin))["stories"][a.index]
         chip = SECTION.get(str(s.get("tag", "")).upper(), str(s.get("tag", "")).upper())
@@ -501,8 +550,11 @@ def main():
             for i, (st, en, lab) in enumerate(json.load(open(os.environ["VNN_CREDITS"]))):
                 p = os.path.join(tdir, f"credx{i}.png"); text_png(lab, p, "cred"); creds.append((st, min(en, t1 - t0), p))
         cuts, plans = scene_plans(a.src, t0, t1)
-        for (c0, c1), p in zip(zip(cuts[:-1], cuts[1:]), plans):
-            print(f"scene {c0:6.2f}-{c1:6.2f}s crop {p[0]} @ {p[1]} ({p[2]} {p[3]})")
+        for (c0, c1), p, z in zip(zip(cuts[:-1], cuts[1:]), plans, ZONE_PLAN):
+            print(f"scene {c0:6.2f}-{c1:6.2f}s crop {p[0]} @ {p[1]} ({p[2]} {p[3]})  headline: {z}")
+        zones = list(zip(zip(cuts[:-1], cuts[1:]), ZONE_PLAN))
+        if any(z == "low" for _, z in zones):
+            tmpl_low = os.path.join(tdir, "tmpl_low.png"); template(s["headline"], chip, s.get("place", ""), tmpl_low, low=True)
         pic = os.path.join(tdir, "pic.mp4"); picture_track(a.src, t0, cuts, plans, pic)
         if t1 - t0 > HEADLINE_SECS + 1:          # clean frame instead of the bulletin's own headline overlay
             ts = t0 + HEADLINE_SECS + 0.2; img = _frame(a.src, ts)
@@ -512,7 +564,7 @@ def main():
                  "-filter_complex", f"[0:v]{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]", still])
     else:
         template(a.title, a.chip, a.place, tmpl)
-    build(a.src, a.out, tmpl, caps, creds, t0, t1, a.mode, a.endcard, a.cover, pic, still)
+    build(a.src, a.out, tmpl, caps, creds, t0, t1, a.mode, a.endcard, a.cover, pic, still, tmpl_low, zones)
     print("OK", a.out, round(duration(a.out), 2), "s")
 
 
