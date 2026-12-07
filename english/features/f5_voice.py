@@ -38,6 +38,15 @@ def texts_of(cfg_path):
     """The exact (key, text) list make_bulletin.py speaks for a feature (keep in step with make_bulletin.main)."""
     import make_bulletin as mb
     cfg = json.load(open(cfg_path))
+    if not cfg.get("feature"):   # the news bulletin (Vijay, 7 Dec 2026): same texts and same rewrites as make_bulletin.main
+        o = re.sub(r"[^.]*(subscribe|bell icon|hit the bell)[^.]*\.", " ", cfg.get("outro", ""), flags=re.I)
+        outro = os.environ.get("VN_OUTRO", "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.")
+        intro = re.sub(r"welcome to Vijay News( English)?", "welcome to VNN English", cfg.get("intro", ""), flags=re.I)
+        intro = re.sub(r"Vijay News( English)?", "VNN English", intro, flags=re.I)
+        t = [(mb.spoken_intro(intro), "kore")]
+        t += [(s.get("headline_spoken") or mb.spoken_headline(s["headline"]), "kore") for s in cfg["stories"]]   # headings: the narrator (no announcer in the news)
+        t += [(s["body"], "kore") for s in cfg["stories"]] + [(outro, "kore")]
+        return [(x, v) for x, v in t if x and x.strip()]
     outro = os.environ.get("VN_OUTRO", cfg.get("outro", ""))
     t = [(mb.spoken_intro(cfg["intro"]), "kore")]
     hv = "anncr" if os.environ.get("VN_ANNOUNCER", "1") == "1" else "kore"
@@ -107,6 +116,9 @@ if sys.argv[1] == "plan":
     json.dump(chunks, open("f5_manifest.json", "w"), ensure_ascii=False)
     print(json.dumps(list(range(len(chunks)))))
     sys.stderr.write(f"{len(todo)} clips to voice ({sum(len(t) for _, (t, v) in todo)} chars) in {len(chunks)} chunks\n")
+
+elif sys.argv[1] == "need":   # clip file names one config needs (the news bulletin render downloads only these)
+    for _t, _v in texts_of(sys.argv[2]): print(key(_t, _v) + ".wav")
 
 elif sys.argv[1] == "voice":
     import subprocess, time
