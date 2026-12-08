@@ -169,6 +169,12 @@ jobs:
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "feature$N.mp4" | cut -d. -f1)
           FB=$(grep -ci "fall.*gagan\|fallback" render.log || true)
           echo "duration ${D}s; voice fallback lines: $FB" | tee "feature${N}_qc_report.txt"
+          # Vijay, 8 Dec: "images totally irrelevant (hockey, sports, generic) for the Iran/Hormuz war – do not embarrass me".
+          # STRICT PICTURE GATE: every shot must be its own official/approved picture. A missing file makes the renderer fall
+          # back to random stock – that must never air. Any SHOT MISSING / stock fallback line = FAIL, nothing is published.
+          BADPIC=$(grep -c "SHOT MISSING\|pixabay video for\|pixabay photo for" render.log || true)
+          echo "picture gate: missing/stock fallback lines: $BADPIC" | tee -a "feature${N}_qc_report.txt"
+          if [ "$BADPIC" -gt 0 ]; then D=0; echo "FAIL pictures (missing or stock fallback)" >> "feature${N}_qc_report.txt"; fi
           if [ "$D" -ge 900 ] && [ "$D" -le 1920 ]; then echo "pass=1" >> $GITHUB_OUTPUT; echo "PASS" >> "feature${N}_qc_report.txt"; else echo "pass=0" >> $GITHUB_OUTPUT; echo "FAIL length" >> "feature${N}_qc_report.txt"; fi
           echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; cat "feature${N}_qc_report.txt" >> $GITHUB_STEP_SUMMARY
           gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Kannada bulletin, Specials" --latest=false
