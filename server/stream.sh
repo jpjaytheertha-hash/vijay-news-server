@@ -108,6 +108,18 @@ refresh() {
     # kept OFF AIR until its re-render (newer asset) replaces it; the release itself is not touched.
     fx_=$(jq -r --arg n "feature$n_.mp4" --arg m "$FMIN" '.assets[] | select(.name==$n and .updated_at >= $m) | .id' release.json 2>/dev/null)
     [ -z "$fx_" ] || [ "$fx_" = null ] && continue
+    # Vijay, 8 Dec 2026: "play these on round rotation mode, as these are good and must show it to all watchers. keep this
+    # active for 1 to 2 weeks" – English only: a Special stays in the round rotation for VN_FEATURE_DAYS (14) days from its
+    # "made" date (english/features/N_*.json; a facts refresh keeps the date), or until "active": false; then it goes off air
+    # by itself and the daily task reuses the slot. Kannada stream unchanged.
+    if [ "$CH" = english ]; then
+      local fj_ fm_ fa_; fj_=$(ls "$HOME"/vijay-news-server/english/features/${n_}_*.json 2>/dev/null | head -1)
+      if [ -n "$fj_" ]; then
+        fa_=$(jq -r 'if .feature.active == false then "false" else "true" end' "$fj_" 2>/dev/null); fm_=$(jq -r '.feature.made // empty' "$fj_" 2>/dev/null)
+        [ "$fa_" = false ] && continue
+        fm_=$(date -d "$fm_" +%s 2>/dev/null) && [ $(( $(date +%s) - fm_ )) -gt $(( ${VN_FEATURE_DAYS:-14} * 86400 + 86400 )) ] && continue
+      fi
+    fi
     if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
     elif [ $FDL -eq 0 ]; then FDL=1; fx_=$(fetch "feature$n_.mp4"); [ -n "$fx_" ] && FT+=("$fx_")
     else fx_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$fx_" ] && FT+=("$fx_"); fi
