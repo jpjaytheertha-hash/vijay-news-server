@@ -266,6 +266,43 @@ def apply_safe(rows, ai):
     return done
 
 
+# ---------- playlist filing (8 Dec: most category playlists were empty) ----------
+# title keyword -> substring of the playlist title; a video can go to several playlists
+PL_RULES = [("ಅಂತರರಾಷ್ಟ್ರೀಯ", "World News"), ("ವಿಶ್ವ", "World News"), ("ಸಿನಿಮಾ", "Cinema"),
+            ("ಕ್ರೀಡೆ", "Sports"), ("ತಂತ್ರಜ್ಞಾನ", "Tech"), ("ವಾಣಿಜ್ಯ", "Business"),
+            ("ಬಿಗ್ ಬಾಸ್", "Bigg Boss"), ("BBK", "Bigg Boss"), ("ಬೆಂಗಳೂರು", "ಬೆಂಗಳೂರು ಸುದ್ದಿ"),
+            ("ರಾಜ್ಯ ಸುದ್ದಿ", "ಕರ್ನಾಟಕ ಸುದ್ದಿ"), ("ವಿಶೇಷ", "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ"), ("ದಿನದ 10", "ದಿನದ 10")]
+PL_MAX_INSERTS = 25  # 50 quota units each
+
+
+def file_playlists(rows):
+    pls = yt("playlists", part="snippet", mine="true", maxResults=50).get("items", [])
+    have, added = {}, []
+    for r in rows:
+        if r["kind"] == "live":
+            continue
+        targets = {p["id"] for kw, sub in PL_RULES if kw in r["title"]
+                   for p in pls if sub in p["snippet"]["title"]}
+        if r["kind"] == "short":
+            targets |= {p["id"] for p in pls if p["snippet"]["title"].strip().lower() == "shorts"}
+        for pid in targets:
+            if len(added) >= PL_MAX_INSERTS:
+                return added
+            if pid not in have:
+                have[pid] = {i["contentDetails"]["videoId"] for i in
+                             yt("playlistItems", part="contentDetails", playlistId=pid, maxResults=50).get("items", [])}
+            if r["id"] in have[pid]:
+                continue
+            try:
+                yt("playlistItems", "POST", {"snippet": {"playlistId": pid, "resourceId":
+                                             {"kind": "youtube#video", "videoId": r["id"]}}}, part="snippet")
+                have[pid].add(r["id"])
+                added.append(f"{r['id']}->{pid}")
+            except Exception as e:
+                print("playlist add failed", r["id"], pid, e, file=sys.stderr)
+    return added
+
+
 # ---------- report ----------
 def main():
     ap = argparse.ArgumentParser()
@@ -284,6 +321,7 @@ def main():
     fixable = [r for r in rows if r["safe"]]
     ai = ai_titles(under) if a.ai and os.environ.get("GEMINI_API_KEY") else {}
     applied = apply_safe(rows, ai) if a.apply_safe else []
+    filed = file_playlists(rows) if a.apply_safe else []
 
     L = [f"# VNN Kannada - marketing check {dt.datetime.now():%d %b %Y %H:%M}",
          f"Subscribers {chstats.get('subscriberCount')} | views {chstats.get('viewCount')} | "
@@ -307,6 +345,7 @@ def main():
     for r in rows:
         if r["issues"]:
             L.append(f"- {r['title'][:60]} - " + "; ".join(r["issues"]))
+    L.append(f"\n## 6. Playlist filing: {len(filed)} added")
     open(f"{a.out}/report.md", "w").write("\n".join(L) + "\n")
     json.dump(dict(winners=[r["id"] for r in winners], under=[r["id"] for r in under], ai_titles=ai,
                    trend_gaps=tgaps, safe_fixes={r["id"]: r["safe"] for r in fixable}, applied=applied),

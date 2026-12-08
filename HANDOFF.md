@@ -152,3 +152,5 @@ USP: unique, quality news, not just politics. Facts from 2+ reliable sources, or
 
 ## 7 Dec 2026 08:05 IST – Shorts/Reels truly vertical (kannada/shorts.py)
 - Vijay 5+7 Dec: 9:16 files were the 16:9 picture in a 960x600 box. `make_short` now fills 1080x1920 with each story shot (cover crop on the face, push-in, up to 6 shots timed to the story), posters/press notes whole on a blurred fill with no overlay, no title card, text in x 60-900 / y 1140-1650, 16:9 vn_* number cards skipped (native number tile instead), production card recomposed full-width for 9:16. Backup: git show HEAD~1:kannada/shorts.py.
+
+- 2026-12-08 marketing agent: added file_playlists() to kannada/marketing/vnn_marketing_agent.py – auto-files uploads into category playlists (World/Cinema/Sports/Tech/Business/BBK13/Bengaluru/Karnataka/Shorts) by title keyword, max 25 inserts/run, only with --apply-safe. Most category playlists were empty. Still needs YT_CLIENT_JSON / YT_REFRESH_TOKEN secrets.
