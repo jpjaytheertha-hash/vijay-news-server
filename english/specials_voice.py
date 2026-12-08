@@ -13,7 +13,7 @@ change of narrator re-voices every Special once (free, in parallel) and never mi
 If any clip is missing at render time the whole Special falls back to ONE free Microsoft voice: Indian-English male
 Prabhat for a male narrator (Neerja only for Kore) – never a paid voice.
 """
-import hashlib, os
+import hashlib, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -37,7 +37,16 @@ LABEL = {"kore": "Kore clone", "puck_kn2": "Puck clone (Kannada channel voice, I
          "puck_kn1": "Puck clone (Kannada channel voice, Indian English)", "puck_en": "Puck clone (English)"}.get(NARRATOR, NARRATOR)
 
 
+# 8 Dec 2026 09:13 (Vijay): "Mahagathbandhan" lost its G and T, "Karnataka" lost its last 'a' – both respelled in tts.PRON.
+# Clips already voiced with the old reading must not be reused, so their file key carries a "pron2" salt.
+PRON_RE = re.compile(r"karnataka|maha[- ]?gath?[- ]?bandhan", re.I)
+
+
+def salt(text):
+    return text + "|pron2" if PRON_RE.search(text) else text
+
+
 def nkey(text):
     """File key of a narration clip for the current narrator."""
-    t = text.strip()
+    t = salt(text.strip())
     return hashlib.md5((t if NARRATOR == "kore" else f"nar_{NARRATOR}|{t}").encode()).hexdigest()[:12]

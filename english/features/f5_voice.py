@@ -19,7 +19,7 @@ def key(text, voice="kore"):
     # narration (Kore clone): md5(text) as before; announcer (male Puck clone, 6 Dec 2026): md5("anncr1|" + text)
     # ("kore" = the narration voice, whoever narrates – specials_voice.NARRATOR decides the clip names)
     t = text.strip()
-    return SV.nkey(t) if voice == "kore" else hashlib.md5(((SV.ANN_PREFIX) + t).encode()).hexdigest()[:12]
+    return SV.nkey(t) if voice == "kore" else hashlib.md5(((SV.ANN_PREFIX) + SV.salt(t)).encode()).hexdigest()[:12]
 
 
 # Vijay, 6 Dec 2026 14:08: "'kul' word is again coming". Cause: the Kore reference was cut at 11 s, in the middle of

@@ -39,6 +39,9 @@ PRON = [
     (r"\bReko Diq\b", "Reko Dik"), (r"\bBiennale\b", "Bienaalay"), (r"\bNadda\b", "Naddaa"),
     (r"\bPurana Qila\b", "Puraana Kila"), (r"\bGukesh\b", "Gookesh"), (r"\bSindarov\b", "Sindaarov"),
     (r"\bBolsonaro\b", "Bolsonaaro"), (r"\bZelensky\b", "Zelenskee"),
+    # Vijay, 8 Dec 2026 09:13: "maha gatbandhan" came out with the G and T silent; "Karnataka" lost its last 'a' (said "Karnatak").
+    (r"(?i)\bMaha[- ]?gath?[- ]?bandhan\b", "Mahaa Gat Bandhan"), (r"\bKarnataka\b", "Karnaataakaa"),
+    (r"\bKarnataka's\b", "Karnaataakaa's"),
     (r"\bUPI\b", "U P I"), (r"\bGST\b", "G S T"), (r"\bRBI\b", "R B I"), (r"\bSEBI\b", "Sebi"),
     (r"\bNIA\b", "N I A"), (r"\bCBI\b", "C B I"), (r"\bAI\b", "A I"), (r"\bIT\b(?= stocks| sector| firms| majors)", "I T"),
 ]
