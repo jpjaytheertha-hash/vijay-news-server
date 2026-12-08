@@ -998,11 +998,31 @@ def main(cfg_path, out_mp4):
                                 pth2_, kd2_ = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True)
                                 if pth2_: bg_ = _px.still_from_video(pth2_) if pth2_.lower().endswith(".mp4") else pth2_
                             except Exception as e: print("card backdrop stock skipped:", e, flush=True)
-                        art_ = icon(s.get("icon", "pin"), 520) if bg_ is None else None
+                        # Vijay, 8 Dec 2026 12:54: still plain slides on the live stream -> no real picture found = an AI
+                        # illustrative picture (ai_vis.py, up to 3 per story, cycled over its cards), labelled as such;
+                        # the navy icon backdrop is only the last resort if the AI service is unreachable.
+                        ai_ = {}
+                        if bg_ is None and os.environ.get("VN_AI_VIS", "1") == "1":
+                            try:
+                                import ai_vis as _ai
+                                sens_ = bool(_cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])))
+                                uniq_ = []
+                                for ix_, spec_ in cardpos_:
+                                    if len(uniq_) < 3: uniq_.append(spec_)
+                                prs_ = [_ai.prompt(s.get("headline", "") if not sens_ else (s.get("place") or s.get("tag") or "news") + " wide establishing shot, calm, no people",
+                                                    "" if sens_ else (u_.get("title", "") + ". " + u_.get("sub", "")), s.get("place", "")) for u_ in uniq_]
+                                outs_ = _ai.many(prs_, os.path.join(cdir, "broll"))
+                                good_ = [o_ for o_ in outs_ if o_]
+                                for n_, (ix_, spec_) in enumerate(cardpos_):
+                                    if good_: ai_[ix_] = good_[n_ % len(good_)]
+                            except Exception as e: print("ai picture skipped:", e, flush=True)
+                        art_ = icon(s.get("icon", "pin"), 520) if (bg_ is None and not ai_) else None
                         for ix_, spec_ in cardpos_:
-                            dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bg_)).encode()).hexdigest()[:12] + ".png")
-                            if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bg_, art=art_)
+                            bgi_ = ai_.get(ix_, bg_)
+                            dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
+                            if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
                             sp_[ix_] = dest
+                            if ix_ in ai_: kd_[ix_] = "ai"
                     except Exception as e: print("card over picture skipped:", e, flush=True)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
