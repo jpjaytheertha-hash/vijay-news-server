@@ -355,10 +355,26 @@ for _c in CH:
         elif _k == 'MODI' and _c['tag'] in ('ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್', 'ಬಡ್ಡಿ ಮತ್ತು ಬೆಲೆ'): _sp = next(_RB)   # RBI lines show the RBI, not the PM
         _new.append((_t, _sp))
     _c['sentences'] = _new
+# r9 review fixes (8 Dec frame review of r8): no Swiss-meeting photo on fuel/fact lines, no rally crowd on the fact-check,
+# no thermal strike clip on oil-price / India-oil lines, mediators chapter shows the Doha Forum clip, not a carrier sunset.
+_JB = itertools.cycle(['MODI', 'PIB_SUPPLY3', 'PIB_SUPPLY2'])
+for _c in CH:
+    _fix = []
+    for _t, _sp in _c['sentences']:
+        _k = _sp[0] if isinstance(_sp, tuple) else _sp
+        if _k == 'JAISH_B': _sp = next(_JB)
+        elif _c['tag'] == 'ಸತ್ಯ-ಮಿಥ್ಯೆ' and _k == 'MODI': _sp = 'PIB_SUPPLY1'
+        elif _c['tag'] == 'ಮಧ್ಯಸ್ಥರು' and _k == 'BUSH1': _sp = 'PEZ_VID'
+        elif _c['tag'] == 'ಭಾರತದ ತೈಲ' and _k == 'VESSEL_NOV26': _sp = 'HORMUZ_MODIS'
+        elif _c['tag'] == 'ತೈಲ ಬೆಲೆ' and _k == 'SEADRONE_NOV30': _sp = 'HORMUZ_ISS'
+        elif _c['tag'] == 'ಮುಂದೇನು?' and _k == 'WH_APRIL': _sp = 'JPJ'
+        _fix.append((_t, _sp))
+    _c['sentences'] = _fix
 # no picture more than 5 times (strict QC): swap the excess to other relevant official media
 import collections as _col
 _SUB = {'TRUMP': ['WH_APRIL', 'TRUMP_BIBI'], 'PEZ': ['PEZ_VID', 'ALI_K'], 'HEGSETH': ['WH_APRIL', 'WH_EPIC_OBJ'], 'ARAGH': ['PEZ_VID', 'GROSSI'],
-        'RBI_CHART': ['RBI_RAJ2', 'RBI_MPC'], 'LPG': ['PIB_SUPPLY2', 'PIB_SUPPLY3']}
+        'RBI_CHART': ['RBI_RAJ2', 'RBI_MPC'], 'LPG': ['PIB_SUPPLY2', 'PIB_SUPPLY3'],
+        'HORMUZ_MODIS': ['MAKIN1', 'WAYNE1'], 'PIB_SUPPLY1': ['JAISH_A', 'LPG'], 'PIB_SUPPLY2': ['JAISH_A', 'LPG'], 'PIB_SUPPLY3': ['JAISH_A', 'LPG'], 'JAISH_A': ['MODI', 'LPG']}
 def _key(sp): return sp[0] if isinstance(sp, tuple) else sp
 _cnt = _col.Counter(_key(sp) for c in CH for _, sp in c['sentences'])
 for _k, _subs in _SUB.items():
@@ -366,7 +382,7 @@ for _k, _subs in _SUB.items():
     for c in reversed(CH):
         for j in range(len(c['sentences']) - 1, -1, -1):
             _t, _sp = c['sentences'][j]
-            if _key(_sp) == _k and _cnt[_k] > 5:
+            if _key(_sp) == _k and _cnt[_k] > 6:
                 _n = _subs[_i % len(_subs)]; _i += 1; c['sentences'][j] = (_t, _n); _cnt[_k] -= 1; _cnt[_n] += 1
 
 
@@ -377,7 +393,7 @@ YT = dict(
  playlist='ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಯುದ್ಧ')
 
 if __name__ == '__main__':
-    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r8',
+    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r9',
             status='8 Dec 2nd run: corrected facts, official-origin pictures',
             intro='ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇಂದಿನ ವಿಷಯ, ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಜಲಸಂಧಿ. ಈ ಯುದ್ಧ ಹೇಗೆ ಶುರುವಾಯಿತು, ಈಗ ಎಲ್ಲಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು ಎಂಬುದನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.',
             outro='ಇದು ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')

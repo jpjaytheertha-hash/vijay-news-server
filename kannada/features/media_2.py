@@ -23,7 +23,7 @@ MEDIA.update({
  'SEADRONE_DEC3': x('SEADRONE_DEC3','mp4', "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 3, ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ಇರಾನಿ ಡ್ರೋನ್ ದೋಣಿ"),
  'SEADRONE_NOV30': x('SEADRONE_NOV30','mp4', "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 30, ನೆಲಬಾಂಬ್ ಹಾಕುವ ದೋಣಿ"),
  'VESSEL_NOV26': x('VESSEL_NOV26','mp4', "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 26, ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನ"),
- 'PEZ_VID': x('PEZ_VID','mp4', "ಅಧ್ಯಕ್ಷ ಪೆಜೆಶ್ಕಿಯಾನ್ (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6"),
+ 'PEZ_VID': x('PEZ_VID','mp4', "ಅಧ್ಯಕ್ಷ ಪೆಜೆಶ್ಕಿಯಾನ್ ಅವರ ಎಕ್ಸ್ ಪೋಸ್ಟ್ • ಡೋಹಾ ವೇದಿಕೆಯಲ್ಲಿ ವಿಶ್ವಸಂಸ್ಥೆ ಮುಖ್ಯಸ್ಥ"),
  'RBI_MPC': x('RBI_MPC','mp4', "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 4 ನೀತಿ ಪ್ರಕಟಣೆ"),
  'BUSH1': x('BUSH1','jpg',CC_P), 'BUSH2': x('BUSH2','jpg',CC_P), 'BUSH_MAINT': x('BUSH_MAINT','jpg',CC_P),
  'MAKIN1': x('MAKIN1','jpg',CC_P), 'MAKIN2': x('MAKIN2','jpg',CC_P), 'JPJ': x('JPJ','jpg',CC_P), 'COOK': x('COOK','jpg',CC_P),
