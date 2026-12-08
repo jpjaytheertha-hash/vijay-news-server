@@ -287,6 +287,72 @@ def highlight_layer(line, a):
     if a < 1:
         im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     return im
+# --- DATA STRIP (Vijay, 8 Dec 2026 07:02, screenshot of a full-screen navy card "ಕಂಪನಿ ಏನು ತಯಾರಿಸುತ್ತದೆ?" with 3 boxes:
+# "this boxed text appears for each and every news point, the same format. Avoid this immediately. You can show any numbers or
+# analytical views but not occupy the entire screen. Let the background image or the video of the news play at the background and
+# at the bottom of the screen put these numbers in blocks.") ---
+# story["strips"] = [{"line": "<first words of the sentence it belongs to>", "title": "<short heading>",
+#                     "items": [["226", "ಬರಪೀಡಿತ ತಾಲ್ಲೂಕುಗಳು", "gold|white|red"], ...]}]   (1–5 blocks; ONLY real numbers / analysis)
+# The strip is shown while that sentence is read, over the story's real picture/video, bottom of the screen. Never a full-screen card.
+STRIP_COL = {"gold": GOLD, "white": WHITE, "red": (255, 92, 104)}
+STRIP_BOTTOM, STRIP_MIN = 900, 2.6      # blocks end at y 900: the credit label (y 912-956) and the ticker (y 970+) stay clear
+def _has_kn(t): return any(is_kn(c) for c in t)
+def _big_w(t, size): return text_w(t, size) if _has_kn(t) else stat_w(t, size)   # Kannada in the number: Inter digits + Kannada on ONE baseline, same size
+def _big_draw(d, x, y, t, size, fill):
+    if _has_kn(t): draw_text(d, x, y, t, size, fill=fill, anchor="m")
+    else: stat_draw(d, x, y, t, size, fill, anchor="ms")
+def compile_strips(s):
+    """[(start_frac, end_frac, title, items)] – the sentence that starts with item["line"] (sentence end = next '.', '!' or '?' after a word of 3+ letters)"""
+    body = s.get("body", "").replace("\n", " "); n = max(1, len(body)); out = []
+    for k, x in enumerate([x for x in (s.get("strips") or []) if x and x.get("items")]):
+        pos = body.find((x.get("line") or "").strip()[:25]) if x.get("line") else -1
+        t0 = pos / n if pos >= 0 else min(0.9, 0.2 + 0.25 * k)
+        m = re.search(r"\S{3,}[.!?](\s|$)", body[pos:]) if pos >= 0 else None
+        t1 = (pos + m.end()) / n if m else min(1.0, t0 + 0.18)
+        out.append((t0, t1, x.get("title", ""), [list(i) for i in x["items"][:5]]))
+    for k in range(len(out) - 1):   # never overlap the next strip
+        if out[k][1] > out[k + 1][0]: out[k] = (out[k][0], out[k + 1][0]) + out[k][2:]
+    return out
+def active_strip(s, lt, ln):
+    """(title, items, alpha, rise_px) of the strip to show at story time lt, else None"""
+    for t0, t1, title, items in s.get("_strips", []):
+        a0 = max(t0 * ln, HEAD_HOLD + 0.3); a1 = min(max(t1 * ln, a0 + STRIP_MIN), ln - 0.4)
+        if a0 <= lt < a1:
+            a = ease(min(1, (lt - a0) / 0.4)) * min(1, (a1 - lt) / 0.3)
+            return title, items, a, int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
+    return None
+_stc = {}
+def strip_layer(title, items):
+    """small RGBA: heading tab on top, number blocks below (opaque enough to read over any picture)"""
+    key = json.dumps([title, items], ensure_ascii=False)
+    if key in _stc: return _stc[key]
+    GAP, PAD, BH, MAXW = 22, 36, 172, W - 180
+    bs, ls = 78, 30
+    while True:
+        ws = [int(min(max(_big_w(i[0], bs), text_w(i[1], ls) if len(i) > 1 else 0) + 2 * PAD, 560)) for i in items]
+        ws = [max(w_, 230) for w_ in ws]
+        if sum(ws) + GAP * (len(ws) - 1) <= MAXW or bs <= 46: break
+        bs -= 6; ls = max(24, ls - 1)
+    TH = 54 if title else 0; Wd = sum(ws) + GAP * (len(ws) - 1); Hd = TH + (12 if title else 0) + BH + 8
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if title:
+        tw_ = int(min(Wd, text_w(title, 34) + 70))
+        d.rounded_rectangle((0, 0, tw_, TH), 14, fill=(4, 10, 28, 232)); d.rectangle((0, 0, 9, TH), fill=GOLD)
+        draw_text(d, 34, 40, title, 34)
+    x = 0; y0 = TH + (12 if title else 0)
+    for i, w_ in zip(items, ws):
+        big, lab = i[0], (i[1] if len(i) > 1 else ""); col = STRIP_COL.get((i[2] if len(i) > 2 else "white"), WHITE)
+        d.rounded_rectangle((x, y0, x + w_, y0 + BH), 22, fill=(6, 14, 40, 232)); d.rounded_rectangle((x, y0, x + w_, y0 + BH), 22, outline=col, width=4)
+        _big_draw(d, x + w_ / 2, y0 + 92, big, bs, col)
+        lines = wrap(lab, ls, w_ - PAD)[:2]; yb = y0 + (146 if len(lines) == 1 else 134)
+        for j, l in enumerate(lines): draw_text(d, x + w_ / 2, yb + j * 34, l, ls, fill=(235, 238, 245), anchor="m")
+        x += w_ + GAP
+    if len(_stc) > 60: _stc.clear()
+    _stc[key] = im; return im
+def strip_frame(fr, title, items, a, rise, x0=90):
+    im = strip_layer(title, items)
+    if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0, a))))
+    fr.alpha_composite(im, (x0, STRIP_BOTTOM - im.height + rise))
 # --- BREAKING vote story (Vijay, 1 Dec 18:46: "use any recent video of the Sansad and play, display the current voting
 # numbers on screen in big texts, also a floating 3D 'breaking news'") – bulletin.json story "breaking_votes":
 # {"for": 316, "against": 148, "need": 310, "status": "<one short Kannada line>"} ---
@@ -705,6 +771,7 @@ def main(cfg_path, out_mp4):
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
         return fr
 
+    for _s in stories: _s["_strips"] = compile_strips(_s)   # data strip (8 Dec): numbers as bottom blocks over the playing picture
     # per-story AI visuals: "broll" in bulletin.json = path to a short .mp4 or an image (relative to bulletin.json)
     brolls = {}; OFFN = {}
     FULLB = os.environ.get("VN_BROLL_FULL", "1") == "1"   # Vijay, 26 Nov: show the story video full screen
@@ -1103,6 +1170,7 @@ def main(cfg_path, out_mp4):
             else: fr = base(t)
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
+            _stp = active_strip(s, lt, ln) if (CAPS and not _txt) else None
             if CAPS:
                 # Vijay, 29 Nov 06:32: one text line at a time so the picture/video behind is seen in full –
                 # headline for the first seconds, then a small tag chip + ONE caption line (the words being read).
@@ -1113,6 +1181,7 @@ def main(cfg_path, out_mp4):
                 if lt > HEAD_HOLD and not _txt:
                     if lt > HEAD_HOLD + 0.5: fr.alpha_composite(tag_chip(s), (90, 160))   # after the headline has faded out
                     if s.get("breaking_votes"): pass   # the vote panel takes the caption's place
+                    elif _stp: pass   # a data strip is showing: it carries the numbers, no highlight line over it
                     elif os.environ.get("VN_CAP_MODE", "highlights") == "highlights":
                         # Vijay, 30 Nov 19:58: 1–2 stable highlight lines per story, not the running script
                         for c0, c1, line in highlight_plan(s, ln):
@@ -1151,6 +1220,7 @@ def main(cfg_path, out_mp4):
                     al = min(1, lt / 0.4); m = brolls[data].mask if al >= 1 else brolls[data].mask.point(lambda v: int(v * al))
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
+            if _stp: strip_frame(fr, _stp[0], _stp[1], _stp[2], _stp[3])
             if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
             if s.get("breaking_votes") and lt > HEAD_HOLD:
                 va = min(1, (lt - HEAD_HOLD) / 0.4); vp = vote_panel(s["breaking_votes"])

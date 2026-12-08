@@ -22,6 +22,8 @@ def text(d,x,top,t,s,fill=WHITE,anchor='l'):
     for x_,k in runs(t):
         f=fnt(k,s); d.text((x,base),x_,font=f,fill=fill,anchor='ls'); x+=d.textlength(x_,font=f)
 def card(name,title,items,src=None,sub=None):
+    # 8 Dec 2026 (Vijay): NEVER use this as a bulletin/live shot – full-screen boxed cards are banned there. Numbers go in story["strips"]
+    # (bottom blocks over the playing picture, make_bulletin.strip_layer). card() stays only for thumbnails and natively vertical Reels/Shorts.
     W,H=1920,1080; im=Image.new('RGB',(W,H),NAVY); d=ImageDraw.Draw(im)
     for x in range(0,W,60): d.line((x,0,x,H),fill=(16,30,62))
     for y in range(0,H,60): d.line((0,y,W,y),fill=(16,30,62))
