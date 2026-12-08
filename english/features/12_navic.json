@@ -1,0 +1,1267 @@
+{
+ "feature": {
+  "slot": 12,
+  "name": "navic",
+  "title": "India's own GPS is back: the NavIC story",
+  "series": "VNN Special",
+  "active": true,
+  "made": "8 Dec 2026",
+  "facts_as_of": "8 Dec 2026 (NVS-03 operational 3 Dec 2026, announced 4 Dec; four PNT satellites)",
+  "look": "special-v3"
+ },
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "",
+ "intro": "For two hundred and sixty-five days this year, India's own navigation satellites could not tell anyone where they were. Then one new satellite brought them back. In this VNN Special: the war that started it all, the clocks that stopped, and what India's own GPS means for you.",
+ "youtube": {
+  "title": "NavIC Explained: India's Own GPS Is Back – NVS-03, Kargil & the Clocks That Stopped | VNN Special",
+  "hook": "INDIA'S GPS IS BACK",
+  "hook2": "4 SATELLITES • 265 DAYS DARK",
+  "first": "NavIC explained: ISRO's NVS-03 satellite (GSLV-F18) was declared operational on 3 December 2026, restoring India's own GPS – NavIC – to four working satellites after 265 days without standalone positioning. Why it began after Kargil, why its atomic clocks failed, and what it means for you.",
+  "tags": [
+   "NavIC",
+   "NavIC explained",
+   "India own GPS",
+   "NVS-03",
+   "GSLV-F18",
+   "ISRO NavIC",
+   "IRNSS",
+   "NavIC vs GPS",
+   "NavIC atomic clock",
+   "ISRO news",
+   "V Narayanan ISRO",
+   "Kargil GPS",
+   "desi GPS",
+   "NavIC in mobile",
+   "Indian navigation satellite"
+  ],
+  "hashtags": [
+   "#NavIC",
+   "#ISRO",
+   "#VNNSpecial"
+  ],
+  "playlist": "VNN Specials",
+  "playlist2": "Education & Science",
+  "trend_signal": "YouTube search, this week, by views (8 Dec 2026): 'ISRO के NVS03 ने लॉन्च के 34 दिन बाद ये क्या किया' (Indilinks) 107K/2 d; 'ISRO का कमाल, शुरू हुआ India का देसी GPS! NVS-03' (Bharat Tak) 44K/3 d; Malayalam NVS-03/NavIC 31K/2 d; 'India's Biggest Rocket Ever NGLV' 161K/2 d"
+ },
+ "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "Nine minutes to midnight",
+   "headline_spoken": "Act one. Nine minutes to midnight.",
+   "stat": "4",
+   "stat_label": "satellites: NavIC is back",
+   "facts": [
+    "Launched 30 October",
+    "Operational 3 December",
+    "Offline since March"
+   ],
+   "body": "Thirtieth of October, Sriharikota, nine minutes before midnight, and a fifty-metre rocket stands lit up on its launch pad. Its name is GSLV-F18, and on its nose sits a satellite that India simply cannot afford to lose. At eleven fifty-one, four hundred and twenty tonnes of rocket thunder into the night sky. Flames light up the coast for miles as the rocket climbs over the Bay of Bengal. On board is NVS-03, a navigation satellite weighing about two thousand two hundred and fifty kilograms. It is the third of a new generation of satellites, built to rescue a system most Indians have never heard of. That system is NavIC, short for Navigation with Indian Constellation, India's own answer to the American GPS. And on the night of this launch, it was not working. For two hundred and sixty-five days, India's own satellites could not give anyone a position fix on their own. Three satellites were still sending signals, but you need four to know exactly where you are. Thirty-four days after this launch, after weeks of engine burns and tests, the new satellite finally went to work. On the third of December, ISRO declared NVS-03 operational, and India's own navigation service was back. Prime Minister Narendra Modi had called the launch an important step in strengthening NavIC, India's own satellite navigation system. This is how that night looked, from the launch pad to the moment the satellite broke free, in the space agency's own pictures.",
+   "sources_checked": "ISRO GSLV-F18/NVS-03 mission update 4 Dec 2026 via India Strategic 4 Dec 2026 (NVS-03 placed at 111.75 E, operationalised 3 Dec 2026, atomic clocks working satisfactorily, PNT service restored with four satellites; indigenous atomic clock with procured clocks; L1 added to L5 and S; coverage ~1,500 km beyond borders; Jitendra Singh welcomed it), CPG / TNIE 7 Dec 2026 (Narayanan: four satellites NVS-01, NVS-03 and two first-generation craft; 'at least eight' needed for smartphones), ISRO (X) 30 Oct 2026 (lift-off 23:51 IST, 'Mission Success!'), Narendra Modi (X) 31 Oct 2026, PIB / ISRO mission page via CPG 7 Dec 2026 (GSLV-F18, 20th GSLV flight, ~50 m, lift-off mass ~420 t, NVS-03 ~2,250 kg, GTO 170.3 x 38,080 km, four orbit manoeuvres totalling 6,164 s, GSO 35,765 x 36,196 km), India Strategic 4 Dec 2026 (launch 30 Oct 23:51; first manoeuvre 31 Oct; four by 4 Nov), The Week / PTI 31 Oct 2026 (Narayanan: satellite flown with three pyro valves open)",
+   "shots": [
+    {
+     "line": "Thirtieth of October, Sriharikota, nine",
+     "image": "https://pbs.twimg.com/media/HV5YvqkaoAAQ4Da?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "Its name is GSLV-F18, and",
+     "image": "https://video.twimg.com/amplify_video/2116238835558559744/vid/avc1/1918x1080/qMzv2efrRRKzoB8d.mp4",
+     "credit": "Dr Jitendra Singh (X) • ISRO launch video",
+     "start": 0
+    },
+    {
+     "line": "At eleven fifty-one, four hundred",
+     "fx": {
+      "type": "number",
+      "value": 420,
+      "suffix": " TONNES",
+      "label": "lift-off mass of GSLV-F18",
+      "sub": "about 50 metres tall • the 20th flight of the GSLV",
+      "kicker": "11:51 PM"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Flames light up the coast",
+     "image": "https://video.twimg.com/amplify_video/2116238835558559744/vid/avc1/1918x1080/qMzv2efrRRKzoB8d.mp4",
+     "credit": "Dr Jitendra Singh (X) • ISRO launch video",
+     "start": 24
+    },
+    {
+     "line": "On board is NVS-03, a",
+     "fx": {
+      "type": "number",
+      "value": 2250,
+      "suffix": " KG",
+      "label": "NVS-03 navigation satellite",
+      "sub": "third of the second-generation NavIC series"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the third of",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "That system is NavIC, short",
+     "fx": {
+      "type": "title",
+      "kicker": "NavIC",
+      "text": "India's own GPS"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And on the night of",
+     "fx": {
+      "type": "title",
+      "kicker": "The problem",
+      "text": "Offline since March"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For two hundred and sixty-five",
+     "fx": {
+      "type": "number",
+      "value": 265,
+      "suffix": " DAYS",
+      "label": "without standalone positioning",
+      "sub": "13 March to 3 December 2026",
+      "kicker": "Gone dark"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Three satellites were still sending",
+     "fx": {
+      "type": "versus",
+      "title": "NavIC, March to December 2026",
+      "left": [
+       "3",
+       "SATELLITES WORKING"
+      ],
+      "right": [
+       "4",
+       "NEEDED FOR A FIX"
+      ],
+      "note": "three can keep time • four are needed for a position"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Thirty-four days after this launch,",
+     "fx": {
+      "type": "timeline",
+      "title": "Thirty-four days to bring NavIC back",
+      "items": [
+       [
+        "30 Oct",
+        "Lift-off, 11:51 PM"
+       ],
+       [
+        "31 Oct",
+        "First engine burn"
+       ],
+       [
+        "4 Nov",
+        "Geosynchronous orbit"
+       ],
+       [
+        "3 Dec",
+        "NVS-03 operational"
+       ],
+       [
+        "4 Dec",
+        "ISRO announces it"
+       ]
+      ],
+      "active": 4
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "On the third of December,",
+     "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 9
+    },
+    {
+     "line": "Prime Minister Narendra Modi had",
+     "image": "https://pbs.twimg.com/media/F4dVLkJakAA5UcQ?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "This is how that night",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 9
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+    "credit": "ISRO (X) • File video",
+    "start": 0,
+    "dur": 57
+   },
+   "speaker": {
+    "name": "ISRO",
+    "role": "GSLV-F18 / NVS-03 • lift-off and onboard cameras, 30 October 2026"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "Lift-off to separation",
+   "headline_spoken": "ISRO's own film of the GSLV-F18 launch, from the pad to the release of NVS-03.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video shows the GSLV-F18 rocket lifting off and releasing the NVS-03 navigation satellite.",
+   "sources_checked": "PIB / ISRO mission page via CPG 7 Dec 2026 (GSLV-F18, 20th GSLV flight, ~50 m, lift-off mass ~420 t, NVS-03 ~2,250 kg, GTO 170.3 x 38,080 km, four orbit manoeuvres totalling 6,164 s, GSO 35,765 x 36,196 km), India Strategic 4 Dec 2026 (launch 30 Oct 23:51; first manoeuvre 31 Oct; four by 4 Nov), The Week / PTI 31 Oct 2026 (Narayanan: satellite flown with three pyro valves open)",
+   "shots": [
+    {
+     "line": "This official video shows the",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 0,
+     "dur": 57
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Kargil, Ladakh",
+   "headline": "The war that started it all",
+   "headline_spoken": "Act two. The war that started it all.",
+   "stat": "1999",
+   "stat_label": "Kargil: the lesson",
+   "facts": [
+    "Navigation can be denied",
+    "Approved in 2006",
+    "Named NAVIC in 2016"
+   ],
+   "body": "Go back twenty-seven years, to the summer of nineteen ninety-nine, and the icy heights of Kargil. Indian soldiers were fighting their way up bare, frozen ridges to push intruders off the mountains. In a war fought on mountain peaks, knowing your exact position can decide who lives and who wins. India asked for satellite navigation data over the Kargil sector, and, according to accounts of the war, the request was refused. By many accounts, Air Force pilots flew with ordinary commercial navigation sets fitted inside their cockpits. The lesson was simple: a country that borrows its navigation can have it switched off exactly when it matters most. In May two thousand and six, the government approved India's own regional navigation satellite system. The first budget was one thousand four hundred and twenty crore rupees, for seven satellites and the ground stations to run them. The first satellite flew in July twenty thirteen, and the seventh went up less than three years later. On the twenty-eighth of April, twenty sixteen, Prime Minister Narendra Modi gave the new system its name. We will determine our own paths, powered by our technology. He called it NAVIC, the word for a sailor, and dedicated it to India's fishermen, who for centuries found their way by the stars. Its signals cover all of India and about fifteen hundred kilometres beyond its borders, with an accuracy of a few metres. But deep inside each of those satellites, a tiny clock was quietly ticking towards trouble.",
+   "sources_checked": "Wikipedia 'NavIC' (refs: Kargil 1999 GPS request denied, pilots used commercial GPS; approved May 2006; Rs 1,420 crore; IRNSS-1A 1 Jul 2013 … 1G 28 Apr 2016; coverage 1,500 km; SPS 5–10 m over India), ThePrint 31 Oct 2026 ('NavIC programme originated in the aftermath of the Kargil War in 1999'), narendramodi.in 28 Apr 2016 (PM names the system NAVIC, dedicates it to fishermen; 'we will determine our own paths powered by our technology')",
+   "shots": [
+    {
+     "line": "Go back twenty-seven years, to",
+     "image": "https://pbs.twimg.com/media/Gwxp6HobkAAHTOO?format=jpg&name=large",
+     "credit": "Indian Army ADGPI (X) • File photo"
+    },
+    {
+     "line": "Indian soldiers were fighting their",
+     "image": "https://pbs.twimg.com/media/E7MkmQmVcAALVm5?format=jpg&name=large",
+     "credit": "Indian Air Force (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "In a war fought on",
+     "fx": {
+      "type": "title",
+      "kicker": "Kargil, 1999",
+      "text": "Position is everything"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India asked for satellite navigation",
+     "image": "https://pbs.twimg.com/media/FYj9UM2akAEdYnj?format=jpg&name=large",
+     "credit": "Indian Air Force (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "By many accounts, Air Force",
+     "image": "https://pbs.twimg.com/media/E7MkmQmVcAALVm5?format=jpg&name=large",
+     "credit": "Indian Air Force (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "The lesson was simple: a",
+     "fx": {
+      "type": "title",
+      "kicker": "The lesson",
+      "text": "Never borrow your map"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In May two thousand and",
+     "fx": {
+      "type": "timeline",
+      "title": "From Kargil to NavIC",
+      "items": [
+       [
+        "1999",
+        "Kargil war"
+       ],
+       [
+        "2006",
+        "Government approves"
+       ],
+       [
+        "2013",
+        "First satellite"
+       ],
+       [
+        "2016",
+        "Seventh satellite, named NavIC"
+       ],
+       [
+        "2026",
+        "Restored by NVS-03"
+       ]
+      ],
+      "active": 2
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The first budget was one",
+     "fx": {
+      "type": "number",
+      "value": 1420,
+      "suffix": " CR",
+      "label": "rupees: the first budget",
+      "sub": "approved in 2006 • 7 satellites + ground stations"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The first satellite flew in",
+     "fx": {
+      "type": "number",
+      "value": 7,
+      "suffix": " SATELLITES",
+      "label": "launched in under three years",
+      "sub": "IRNSS-1A, July 2013 to IRNSS-1G, April 2016"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "On the twenty-eighth of April,",
+     "image": "https://pbs.twimg.com/media/F4dVJ--a0AAqFN0?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "We will determine our own",
+     "fx": {
+      "type": "quote",
+      "text": "We will determine our own paths, powered by our technology.",
+      "name": "Narendra Modi",
+      "role": "Prime Minister • naming NavIC, 28 April 2016"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He called it NAVIC, the",
+     "image": "https://pbs.twimg.com/media/GgcL2VhWYAA-J4x?format=jpg&name=large",
+     "credit": "Department of Fisheries (X) • File photo"
+    },
+    {
+     "line": "Its signals cover all of",
+     "fx": {
+      "type": "number",
+      "value": 1500,
+      "suffix": " KM",
+      "label": "coverage beyond India's borders",
+      "sub": "plus the whole Indian landmass",
+      "kicker": "Footprint"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "But deep inside each of",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Bengaluru, Karnataka",
+   "headline": "The clocks that stopped",
+   "headline_spoken": "Act three. The clocks that stopped.",
+   "stat": "9 OF 21",
+   "stat_label": "atomic clocks down by 2018",
+   "facts": [
+    "Imported clocks failed",
+    "Satellites lost",
+    "Dark from March 2026"
+   ],
+   "body": "Every navigation satellite carries atomic clocks that measure time in billionths of a second. Your phone works out where you are by timing how long signals take to arrive from several satellites at once. A radio signal travels about thirty centimetres in a single billionth of a second. So a clock that slips by just one millionth of a second could put you three hundred metres off course. Each first-generation NavIC satellite carried three imported rubidium atomic clocks: one working, and two spares. Then the clocks began to fail, one after another. By early twenty seventeen, all three clocks on the very first satellite, IRNSS-1A, had stopped. A replacement was lost in August twenty seventeen, when the rocket's heat shield failed to separate. Another, IRNSS-1I, reached orbit in April twenty eighteen, but by then nine of the twenty-one clocks in orbit were down. Engineers began running just one clock at a time to stretch each satellite's life, and started building an Indian clock. In May twenty twenty-three, NVS-01, the first of a new generation, flew with an Indian-made rubidium clock on board. Then in January twenty twenty-five came the space agency's hundredth launch from Sriharikota, carrying NVS-02. The rocket did its job, but valves on the satellite refused to open, and it never reached its place in the sky. On the thirteenth of March this year, the last clock on IRNSS-1F stopped, and India's own positioning service went dark.",
+   "sources_checked": "Wikipedia 'NavIC' (three rubidium clocks per IRNSS satellite; IRNSS-1A's three clocks failed, Jan 2017; IRNSS-1H lost 31 Aug 2017, heat shield did not separate; IRNSS-1I 12 Apr 2018; 9 of 21 clocks offline May 2018; one clock run at a time; RTI Jul 2025 five satellites defunct; NVS-01 29 May 2023 with Indian clock; NVS-02 29 Jan 2025 failed to reach orbit; IRNSS-1F last clock 13 Mar 2026 -> three satellites), PIB via CPG 7 Dec 2026 (NVS-02: oxidiser valves did not open), Swarajya (X) 11 Apr 2026 / Netram Defence (X) 13 Mar 2026 (IRNSS-1F's last clock gave out 13 Mar 2026)",
+   "shots": [
+    {
+     "line": "Every navigation satellite carries atomic",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "Your phone works out where",
+     "fx": {
+      "type": "title",
+      "kicker": "How it works",
+      "text": "Position is timing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A radio signal travels about",
+     "fx": {
+      "type": "number",
+      "value": 30,
+      "suffix": " CM",
+      "label": "a signal travels in a billionth of a second",
+      "sub": "why a navigation clock must be perfect",
+      "kicker": "Speed of light"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "So a clock that slips",
+     "fx": {
+      "type": "number",
+      "value": 300,
+      "suffix": " METRES",
+      "label": "error from a one-millionth-second slip",
+      "sub": "a clock error becomes a distance error"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Each first-generation NavIC satellite carried",
+     "fx": {
+      "type": "number",
+      "value": 21,
+      "suffix": " CLOCKS",
+      "label": "on the seven first satellites",
+      "sub": "3 per satellite • 1 running, 2 spare",
+      "kicker": "Imported"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Then the clocks began to",
+     "fx": {
+      "type": "timeline",
+      "title": "How NavIC went dark",
+      "items": [
+       [
+        "2016-17",
+        "IRNSS-1A loses all 3 clocks"
+       ],
+       [
+        "2017",
+        "Replacement lost at launch"
+       ],
+       [
+        "2018",
+        "9 of 21 clocks down"
+       ],
+       [
+        "2025",
+        "NVS-02 stuck in wrong orbit"
+       ],
+       [
+        "Mar 2026",
+        "1F's last clock stops"
+       ]
+      ],
+      "active": 1
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "By early twenty seventeen, all",
+     "fx": {
+      "type": "versus",
+      "title": "IRNSS-1A, the first NavIC satellite",
+      "left": [
+       "3",
+       "CLOCKS ON BOARD"
+      ],
+      "right": [
+       "0",
+       "WORKING BY 2017"
+      ],
+      "note": "the satellite was kept for one-way messages"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A replacement was lost in",
+     "fx": {
+      "type": "title",
+      "kicker": "August 2017",
+      "text": "Replacement lost"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Another, IRNSS-1I, reached orbit in",
+     "fx": {
+      "type": "ring",
+      "value": 43,
+      "suffix": "%",
+      "label": "of NavIC's atomic clocks offline",
+      "sub": "9 of 21 • May 2018",
+      "kicker": "Failing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Engineers began running just one",
+     "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 102
+    },
+    {
+     "line": "In May twenty twenty-three, NVS-01,",
+     "fx": {
+      "type": "title",
+      "kicker": "May 2023 • NVS-01",
+      "text": "An Indian atomic clock"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Then in January twenty twenty-five",
+     "image": "https://pbs.twimg.com/media/GibJjCBaYAEhpk4?format=jpg&name=large",
+     "credit": "ISRO (X) • NVS-02 launch, file photo"
+    },
+    {
+     "line": "The rocket did its job,",
+     "image": "https://pbs.twimg.com/media/GibJjCIbwAAfK6j?format=jpg&name=large",
+     "credit": "ISRO (X) • NVS-02 launch, file photo"
+    },
+    {
+     "line": "On the thirteenth of March",
+     "fx": {
+      "type": "title",
+      "kicker": "13 March 2026",
+      "text": "The last clock stops"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "One shot to bring it back",
+   "headline_spoken": "Act four. One shot to bring it back.",
+   "stat": "6,164 s",
+   "stat_label": "of engine burns to reach orbit",
+   "facts": [
+    "Pyro valves flown open",
+    "Indian atomic clock",
+    "New L1 signal"
+   ],
+   "body": "ISRO now had one satellite ready, one rocket ready, and no room at all for another mistake. The engineers went straight back to the valves that had trapped NVS-02 in the wrong orbit. This time, chairman V Narayanan said, the satellite flew with three pyro valves already open, so they could not fail to fire in space. The rocket dropped NVS-03 into a long, looping orbit, from one hundred and seventy kilometres up to thirty-eight thousand. Then the satellite's own engine took over, firing four times for a total of more than six thousand seconds. By the fourth of November, it was circling about thirty-six thousand kilometres up, keeping pace with the turning Earth. It was parked in exactly the slot NVS-02 had been meant to fill. Then came a month of tests, checking every signal and every clock on board, one by one. This satellite is built to last longer: twelve years of design life, against ten for the first generation. It also carries a new signal called L1, the band most phones and watches already listen to. That makes NavIC far easier to build into the everyday devices in your pocket and on your wrist. On the third of December, the tests were over: the satellite was healthy and its atomic clocks were working. But the moment the whole country had waited for came thirty-four days earlier, high above the Earth. Here is mission control as the satellite separated from the rocket, followed by the chairman of ISRO.",
+   "sources_checked": "PIB / ISRO mission page via CPG 7 Dec 2026 (GSLV-F18, 20th GSLV flight, ~50 m, lift-off mass ~420 t, NVS-03 ~2,250 kg, GTO 170.3 x 38,080 km, four orbit manoeuvres totalling 6,164 s, GSO 35,765 x 36,196 km), India Strategic 4 Dec 2026 (launch 30 Oct 23:51; first manoeuvre 31 Oct; four by 4 Nov), The Week / PTI 31 Oct 2026 (Narayanan: satellite flown with three pyro valves open), ISRO GSLV-F18/NVS-03 mission update 4 Dec 2026 via India Strategic 4 Dec 2026 (NVS-03 placed at 111.75 E, operationalised 3 Dec 2026, atomic clocks working satisfactorily, PNT service restored with four satellites; indigenous atomic clock with procured clocks; L1 added to L5 and S; coverage ~1,500 km beyond borders; Jitendra Singh welcomed it), CPG / TNIE 7 Dec 2026 (Narayanan: four satellites NVS-01, NVS-03 and two first-generation craft; 'at least eight' needed for smartphones), ISRO (X) 30 Oct 2026 (lift-off 23:51 IST, 'Mission Success!'), Narendra Modi (X) 31 Oct 2026",
+   "shots": [
+    {
+     "line": "ISRO now had one satellite",
+     "image": "https://pbs.twimg.com/media/HVtejjvaoAATljZ?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "The engineers went straight back",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "This time, chairman V Narayanan",
+     "image": "https://video.twimg.com/amplify_video/2116253151275945984/vid/avc1/1280x720/d3vTMvI4rwx4d1mK.mp4",
+     "credit": "News Arena India (X) • ISRO press conference video",
+     "start": 6
+    },
+    {
+     "line": "The rocket dropped NVS-03 into",
+     "fx": {
+      "type": "versus",
+      "title": "The orbit GSLV-F18 delivered",
+      "left": [
+       "170",
+       "KM, LOWEST POINT"
+      ],
+      "right": [
+       "38,080",
+       "KM, HIGHEST POINT"
+      ],
+      "note": "a geosynchronous transfer orbit"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Then the satellite's own engine",
+     "fx": {
+      "type": "number",
+      "value": 6164,
+      "suffix": " SECONDS",
+      "label": "of engine burns to climb",
+      "sub": "4 orbit manoeuvres • 31 October to 4 November 2026",
+      "kicker": "Climbing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "By the fourth of November,",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 52
+    },
+    {
+     "line": "It was parked in exactly",
+     "fx": {
+      "type": "title",
+      "kicker": "Its place in the sky",
+      "text": "111.75 degrees East"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Then came a month of",
+     "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 12
+    },
+    {
+     "line": "This satellite is built to",
+     "fx": {
+      "type": "versus",
+      "title": "Design life",
+      "left": [
+       "10 YRS",
+       "FIRST GENERATION"
+      ],
+      "right": [
+       "12 YRS",
+       "NVS SERIES"
+      ],
+      "note": "and an Indian atomic clock beside the imported ones"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It also carries a new",
+     "fx": {
+      "type": "title",
+      "kicker": "New signal",
+      "text": "L1: built for phones"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That makes NavIC far easier",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "On the third of December,",
+     "fx": {
+      "type": "title",
+      "kicker": "3 December 2026",
+      "text": "NVS-03 operational"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "But the moment the whole",
+     "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 20
+    },
+    {
+     "line": "Here is mission control as",
+     "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 9
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+    "credit": "ANI (X) • ISRO video",
+    "start": 0,
+    "dur": 45
+   },
+   "speaker": {
+    "name": "ISRO Mission Control",
+    "role": "Satish Dhawan Space Centre, Sriharikota • 30 October 2026"
+   },
+   "tag": "THE MOMENT",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "The moment in mission control",
+   "headline_spoken": "ISRO mission control as NVS-03 separates from the rocket.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video shows ISRO mission control as the NVS-03 satellite separated from the rocket.",
+   "sources_checked": "PIB / ISRO mission page via CPG 7 Dec 2026 (GSLV-F18, 20th GSLV flight, ~50 m, lift-off mass ~420 t, NVS-03 ~2,250 kg, GTO 170.3 x 38,080 km, four orbit manoeuvres totalling 6,164 s, GSO 35,765 x 36,196 km), India Strategic 4 Dec 2026 (launch 30 Oct 23:51; first manoeuvre 31 Oct; four by 4 Nov), The Week / PTI 31 Oct 2026 (Narayanan: satellite flown with three pyro valves open)",
+   "shots": [
+    {
+     "line": "This official video shows ISRO",
+     "image": "https://video.twimg.com/amplify_video/2116239513941147648/vid/avc1/1024x576/dklSWfMzfr1IQ1Fu.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 0,
+     "dur": 45
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2116253151275945984/vid/avc1/1280x720/d3vTMvI4rwx4d1mK.mp4",
+    "credit": "News Arena India (X) • ISRO press conference video",
+    "start": 0,
+    "dur": 40
+   },
+   "speaker": {
+    "name": "V Narayanan",
+    "role": "Chairman, ISRO • post-launch press conference, 30 October 2026"
+   },
+   "tag": "IN THEIR OWN WORDS",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "The chairman, in his own words",
+   "headline_spoken": "ISRO Chairman V Narayanan on what NavIC means for India.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video shows ISRO Chairman V Narayanan speaking after the launch.",
+   "sources_checked": "ISRO GSLV-F18/NVS-03 mission update 4 Dec 2026 via India Strategic 4 Dec 2026 (NVS-03 placed at 111.75 E, operationalised 3 Dec 2026, atomic clocks working satisfactorily, PNT service restored with four satellites; indigenous atomic clock with procured clocks; L1 added to L5 and S; coverage ~1,500 km beyond borders; Jitendra Singh welcomed it), CPG / TNIE 7 Dec 2026 (Narayanan: four satellites NVS-01, NVS-03 and two first-generation craft; 'at least eight' needed for smartphones), ISRO (X) 30 Oct 2026 (lift-off 23:51 IST, 'Mission Success!'), Narendra Modi (X) 31 Oct 2026, PIB 4 Feb 2025 (Ministry of Fisheries, Lok Sabha: transponders on 1,00,000 fishing vessels, Rs 364 crore, free of cost, two-way emergency messages, alerts near maritime boundaries), DD India / IANS 30-31 Jul 2026 (one lakh fishing vessels to get ISRO-developed transponders), Wikipedia 'NavIC' (messaging service – cyclone warnings for fishermen; five satellites used for one-way messaging; AIS-140 NavIC trackers compulsory on commercial vehicles from 1 Apr 2019; NavIC chipsets since 2020; dual frequency), India Strategic 4 Dec 2026 (SPS for civilians, encrypted RS for authorised users; maritime, rail, road, timing uses), News Arena India (X) 30 Oct 2026 (Narayanan: trains, vehicles, shipping vessels)",
+   "shots": [
+    {
+     "line": "This official video shows ISRO",
+     "image": "https://video.twimg.com/amplify_video/2116253151275945984/vid/avc1/1280x720/d3vTMvI4rwx4d1mK.mp4",
+     "credit": "News Arena India (X) • ISRO press conference video",
+     "start": 0,
+     "dur": 40
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "Why four is the magic number",
+   "headline_spoken": "Act five. Why four is the magic number.",
+   "stat": "4 OF 12",
+   "stat_label": "satellites now give a position",
+   "facts": [
+    "Three distances, one clock",
+    "Open and coded services",
+    "No spare satellite"
+   ],
+   "body": "So why did one more satellite make such a difference? To find your position, a receiver needs three distances: one each for latitude, longitude and height. A fourth satellite is needed to correct the cheap, ordinary clock inside the receiver itself. That is why three working satellites meant NavIC could still keep time, but could not tell anyone where they were. Today the four are NVS-01 and NVS-03 from the new generation, plus two survivors of the first. Of the twelve navigation satellites India has launched, only those four give a position, while five others still send one-way messages. NavIC offers two services: an open one for everyone, and an encrypted one for the armed forces and other authorised users. Its open signal is designed to fix a position within about five to ten metres anywhere over India. Unlike GPS, it uses two frequencies, which lets a receiver measure and correct the delay caused by the atmosphere directly. Its signals also work alongside GPS and the European, Russian and Chinese systems, so one device can use them together. But four is the bare minimum, with no spare in orbit. If one more clock fails before the next launch, positioning could go dark all over again. Even so, getting back to four has already changed things at sea, on the roads and in the control rooms. So who actually uses India's own navigation system today, and for what?",
+   "sources_checked": "ISRO GSLV-F18/NVS-03 mission update 4 Dec 2026 via India Strategic 4 Dec 2026 (NVS-03 placed at 111.75 E, operationalised 3 Dec 2026, atomic clocks working satisfactorily, PNT service restored with four satellites; indigenous atomic clock with procured clocks; L1 added to L5 and S; coverage ~1,500 km beyond borders; Jitendra Singh welcomed it), CPG / TNIE 7 Dec 2026 (Narayanan: four satellites NVS-01, NVS-03 and two first-generation craft; 'at least eight' needed for smartphones), ISRO (X) 30 Oct 2026 (lift-off 23:51 IST, 'Mission Success!'), Narendra Modi (X) 31 Oct 2026, PIB 4 Feb 2025 (Ministry of Fisheries, Lok Sabha: transponders on 1,00,000 fishing vessels, Rs 364 crore, free of cost, two-way emergency messages, alerts near maritime boundaries), DD India / IANS 30-31 Jul 2026 (one lakh fishing vessels to get ISRO-developed transponders), Wikipedia 'NavIC' (messaging service – cyclone warnings for fishermen; five satellites used for one-way messaging; AIS-140 NavIC trackers compulsory on commercial vehicles from 1 Apr 2019; NavIC chipsets since 2020; dual frequency), India Strategic 4 Dec 2026 (SPS for civilians, encrypted RS for authorised users; maritime, rail, road, timing uses), News Arena India (X) 30 Oct 2026 (Narayanan: trains, vehicles, shipping vessels), Wikipedia 'NavIC' (three rubidium clocks per IRNSS satellite; IRNSS-1A's three clocks failed, Jan 2017; IRNSS-1H lost 31 Aug 2017, heat shield did not separate; IRNSS-1I 12 Apr 2018; 9 of 21 clocks offline May 2018; one clock run at a time; RTI Jul 2025 five satellites defunct; NVS-01 29 May 2023 with Indian clock; NVS-02 29 Jan 2025 failed to reach orbit; IRNSS-1F last clock 13 Mar 2026 -> three satellites), PIB via CPG 7 Dec 2026 (NVS-02: oxidiser valves did not open), Swarajya (X) 11 Apr 2026 / Netram Defence (X) 13 Mar 2026 (IRNSS-1F's last clock gave out 13 Mar 2026)",
+   "shots": [
+    {
+     "line": "So why did one more",
+     "fx": {
+      "type": "title",
+      "kicker": "The question",
+      "text": "Why four?"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "To find your position, a",
+     "fx": {
+      "type": "versus",
+      "title": "What a receiver needs",
+      "left": [
+       "3",
+       "DISTANCES"
+      ],
+      "right": [
+       "+1",
+       "CLOCK CHECK"
+      ],
+      "note": "latitude, longitude, height + the receiver's own clock error"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A fourth satellite is needed",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "That is why three working",
+     "fx": {
+      "type": "versus",
+      "title": "Three versus four",
+      "left": [
+       "3",
+       "TIME ONLY"
+      ],
+      "right": [
+       "4",
+       "POSITION + TIME"
+      ],
+      "note": "NavIC, March to December 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Today the four are NVS-01",
+     "fx": {
+      "type": "number",
+      "value": 4,
+      "suffix": " SATELLITES",
+      "label": "give NavIC positions again",
+      "sub": "2 new-generation + 2 first-generation",
+      "kicker": "Back in service"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Of the twelve navigation satellites",
+     "fx": {
+      "type": "versus",
+      "title": "India's navigation satellites",
+      "left": [
+       "12",
+       "LAUNCHED"
+      ],
+      "right": [
+       "4",
+       "GIVE A POSITION"
+      ],
+      "note": "5 more send one-way messages • 2 never reached their orbit"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "NavIC offers two services: an",
+     "fx": {
+      "type": "versus",
+      "title": "Two services",
+      "left": [
+       "OPEN",
+       "FOR EVERYONE"
+      ],
+      "right": [
+       "CODED",
+       "ARMED FORCES"
+      ],
+      "note": "Standard Positioning Service • Restricted Service"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its open signal is designed",
+     "fx": {
+      "type": "number",
+      "value": 10,
+      "prefix": "5-",
+      "suffix": " M",
+      "label": "designed accuracy over India",
+      "sub": "about 20 m over the Indian Ocean",
+      "kicker": "Accuracy"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Unlike GPS, it uses two",
+     "fx": {
+      "type": "title",
+      "kicker": "Two bands",
+      "text": "L5 plus S band"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its signals also work alongside",
+     "image": "https://pbs.twimg.com/media/HVvIDufbQAA0deW?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "But four is the bare",
+     "fx": {
+      "type": "title",
+      "kicker": "The catch",
+      "text": "No spare satellite"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "If one more clock fails",
+     "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 102
+    },
+    {
+     "line": "Even so, getting back to",
+     "image": "https://pbs.twimg.com/media/GgcL2VhXoAAXDYV?format=jpg&name=large",
+     "credit": "Department of Fisheries (X) • File photo"
+    },
+    {
+     "line": "So who actually uses India's",
+     "image": "https://pbs.twimg.com/media/GgcL2VhWYAA-J4x?format=jpg&name=large",
+     "credit": "Department of Fisheries (X) • File photo"
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Coastal India",
+   "headline": "From fishing boats to freight trucks",
+   "headline_spoken": "Act six. From fishing boats to freight trucks.",
+   "stat": "1 LAKH",
+   "stat_label": "fishing boats get transponders",
+   "facts": [
+    "Cyclone warnings at sea",
+    "Trackers in vehicles",
+    "Coded signal for forces"
+   ],
+   "body": "Picture a small fishing boat far off the coast, well beyond the reach of any mobile tower. NavIC's satellites carry a messaging service that can send warnings to a chosen stretch of sea, like news of an approaching cyclone. That service kept running through the clock failures, because five older satellites were turned into message carriers. The government is also fitting one lakh fishing boats with transponders built by ISRO, free of cost to the owners. They let fishermen send emergency messages from anywhere in India's waters, and warn them before they cross a maritime boundary. On land, commercial vehicles have had to carry tracking devices that read NavIC, under rules in force since April twenty nineteen. ISRO's chairman names trains, vehicles and ships among the things NavIC helps to track in real time. Power grids, telecom networks and banks also run on split-second timing, and NavIC can supply it from Indian satellites. Since twenty twenty, some smartphone chips sold in India have been able to read NavIC alongside GPS. For the armed forces, the coded signal means a navigation service no foreign government can switch off. Science minister Dr Jitendra Singh called the launch a commitment to sovereign, indigenous navigation. The Prime Minister's own words, back in twenty sixteen, were about fishermen who once found their way by the stars, and now by satellite. Behind every one of those signals is a team that spent years fighting failing clocks and stuck valves. This is what bringing NavIC back looked like inside mission control.",
+   "sources_checked": "PIB 4 Feb 2025 (Ministry of Fisheries, Lok Sabha: transponders on 1,00,000 fishing vessels, Rs 364 crore, free of cost, two-way emergency messages, alerts near maritime boundaries), DD India / IANS 30-31 Jul 2026 (one lakh fishing vessels to get ISRO-developed transponders), Wikipedia 'NavIC' (messaging service – cyclone warnings for fishermen; five satellites used for one-way messaging; AIS-140 NavIC trackers compulsory on commercial vehicles from 1 Apr 2019; NavIC chipsets since 2020; dual frequency), India Strategic 4 Dec 2026 (SPS for civilians, encrypted RS for authorised users; maritime, rail, road, timing uses), News Arena India (X) 30 Oct 2026 (Narayanan: trains, vehicles, shipping vessels), Wikipedia 'NavIC' (refs: Kargil 1999 GPS request denied, pilots used commercial GPS; approved May 2006; Rs 1,420 crore; IRNSS-1A 1 Jul 2013 … 1G 28 Apr 2016; coverage 1,500 km; SPS 5–10 m over India), ThePrint 31 Oct 2026 ('NavIC programme originated in the aftermath of the Kargil War in 1999'), narendramodi.in 28 Apr 2016 (PM names the system NAVIC, dedicates it to fishermen; 'we will determine our own paths powered by our technology')",
+   "shots": [
+    {
+     "line": "Picture a small fishing boat",
+     "image": "https://pbs.twimg.com/media/GgcL2VhXoAAXDYV?format=jpg&name=large",
+     "credit": "Department of Fisheries (X) • File photo"
+    },
+    {
+     "line": "NavIC's satellites carry a messaging",
+     "fx": {
+      "type": "title",
+      "kicker": "From the sky",
+      "text": "Cyclone warnings at sea"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That service kept running through",
+     "fx": {
+      "type": "number",
+      "value": 5,
+      "suffix": " SATELLITES",
+      "label": "now carry one-way messages",
+      "sub": "their navigation clocks have failed",
+      "kicker": "Second life"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government is also fitting",
+     "fx": {
+      "type": "number",
+      "value": 1,
+      "suffix": " LAKH",
+      "label": "fishing boats get transponders",
+      "sub": "free of cost • Rs 364 crore • PM Matsya Sampada Yojana",
+      "kicker": "At sea"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "They let fishermen send emergency",
+     "image": "https://pbs.twimg.com/media/GgcL2VhWYAA-J4x?format=jpg&name=large",
+     "credit": "Department of Fisheries (X) • File photo"
+    },
+    {
+     "line": "On land, commercial vehicles have",
+     "fx": {
+      "type": "title",
+      "kicker": "Since April 2019",
+      "text": "NavIC in trucks and buses"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "ISRO's chairman names trains, vehicles",
+     "image": "https://video.twimg.com/amplify_video/2116253151275945984/vid/avc1/1280x720/d3vTMvI4rwx4d1mK.mp4",
+     "credit": "News Arena India (X) • ISRO press conference video",
+     "start": 20
+    },
+    {
+     "line": "Power grids, telecom networks and",
+     "fx": {
+      "type": "title",
+      "kicker": "Timing",
+      "text": "Clocks for the grid"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Since twenty twenty, some smartphone",
+     "fx": {
+      "type": "title",
+      "kicker": "In your pocket",
+      "text": "NavIC-ready chips"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For the armed forces, the",
+     "image": "https://pbs.twimg.com/media/FYj9UM2akAEdYnj?format=jpg&name=large",
+     "credit": "Indian Air Force (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Science minister Dr Jitendra Singh",
+     "fx": {
+      "type": "quote",
+      "text": "… our unwavering commitment to strengthening sovereign indigenous navigation capabilities.",
+      "name": "Dr Jitendra Singh",
+      "role": "Minister of State, Department of Space • 30 October 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Prime Minister's own words,",
+     "image": "https://pbs.twimg.com/media/F4dVWBQbYAEDUx8?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Behind every one of those",
+     "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 6
+    },
+    {
+     "line": "This is what bringing NavIC",
+     "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 30
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+    "credit": "ANI (X) • ISRO video",
+    "start": 0,
+    "dur": 60
+   },
+   "speaker": {
+    "name": "ISRO scientists",
+    "role": "Mission control, Sriharikota • after NVS-03 reached orbit"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Sriharikota, Andhra Pradesh",
+   "headline": "The people who brought it back",
+   "headline_spoken": "ISRO's scientists celebrate as NVS-03 reaches orbit.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video shows ISRO scientists celebrating at Sriharikota after NVS-03 reached orbit.",
+   "sources_checked": "PIB / ISRO mission page via CPG 7 Dec 2026 (GSLV-F18, 20th GSLV flight, ~50 m, lift-off mass ~420 t, NVS-03 ~2,250 kg, GTO 170.3 x 38,080 km, four orbit manoeuvres totalling 6,164 s, GSO 35,765 x 36,196 km), India Strategic 4 Dec 2026 (launch 30 Oct 23:51; first manoeuvre 31 Oct; four by 4 Nov), The Week / PTI 31 Oct 2026 (Narayanan: satellite flown with three pyro valves open)",
+   "shots": [
+    {
+     "line": "This official video shows ISRO",
+     "image": "https://video.twimg.com/amplify_video/2116240203027480576/vid/avc1/1024x576/pNbqQmTZ2_RvpFv9.mp4",
+     "credit": "ANI (X) • ISRO video",
+     "start": 0,
+     "dur": 60
+    }
+   ]
+  },
+  {
+   "tag": "SPACE & SCIENCE",
+   "section": "VNN Special",
+   "place": "Bengaluru, Karnataka",
+   "headline": "The road to eight",
+   "headline_spoken": "Act seven. The road to eight.",
+   "stat": "8",
+   "stat_label": "satellites needed for phones",
+   "facts": [
+    "NVS-04, NVS-05 next",
+    "Seven for full service",
+    "Old satellites ageing"
+   ],
+   "body": "So what happens next, and when will NavIC really be in your pocket? To ensure uninterrupted services and highly accurate positioning, we need a constellation of seven satellites in orbit. For ordinary smartphone users, the chairman has said, at least eight are needed, and today there are four. Two more satellites, NVS-04 and NVS-05, are in the final stages of preparation, and approval for another is in process. The cryogenic engine for the rocket that will carry NVS-04 has already been picked. Time matters, because the older satellites are ageing, and one has already outlived its ten-year design life. The space agency wants future satellites to carry more clocks each, and in time, only Indian-made ones. It is fair to state the criticism too: the system has taken twenty years since approval, and four satellites leave no margin. The national auditor found that costs had risen from one thousand four hundred and twenty crore to two thousand two hundred and forty-six crore rupees by twenty seventeen. The answer from the government's side is more launches, with ISRO planning four working launch pads by twenty twenty-nine. Prime Minister Narendra Modi congratulated the scientists the morning after the launch. In his words, the mission marks an important step in strengthening NavIC, India's indigenous satellite navigation system. Twenty-seven years after Kargil, India once again has its own answer to the simplest question of all: where am I? For now, four satellites hold the line, and the next launch will decide how long they have to hold it alone.",
+   "sources_checked": "Telangana Today / IANS 30 Oct 2026 (Narayanan: 'to ensure uninterrupted services and highly accurate positioning, we need a constellation of seven satellites in orbit. Two more satellites are in the final stages of preparation, while approval for another satellite is in process'), CPG / TNIE 7 Dec 2026 ('at least eight' for smartphones), Wikipedia 'NavIC' (IRNSS-1B beyond its 10-year life; cryogenic engine for GSLV-F19/NVS-04 identified Nov 2026; CAG: Rs 2,246 crore as of Mar 2017; future satellites with five clocks; Indian clocks only from NVS-05 subject to performance), Hindustan Times (X) 25 Oct 2026 (four functional launch pads by 2029), Narendra Modi (X) 31 Oct 2026, ISRO GSLV-F18/NVS-03 mission update 4 Dec 2026 via India Strategic 4 Dec 2026 (NVS-03 placed at 111.75 E, operationalised 3 Dec 2026, atomic clocks working satisfactorily, PNT service restored with four satellites; indigenous atomic clock with procured clocks; L1 added to L5 and S; coverage ~1,500 km beyond borders; Jitendra Singh welcomed it), CPG / TNIE 7 Dec 2026 (Narayanan: four satellites NVS-01, NVS-03 and two first-generation craft; 'at least eight' needed for smartphones), ISRO (X) 30 Oct 2026 (lift-off 23:51 IST, 'Mission Success!'), Narendra Modi (X) 31 Oct 2026",
+   "shots": [
+    {
+     "line": "So what happens next, and",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "To ensure uninterrupted services and",
+     "fx": {
+      "type": "quote",
+      "text": "To ensure uninterrupted services and highly accurate positioning, we need a constellation of seven satellites in orbit.",
+      "name": "V Narayanan",
+      "role": "Chairman, ISRO • 30 October 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For ordinary smartphone users, the",
+     "fx": {
+      "type": "versus",
+      "title": "NavIC on your phone",
+      "left": [
+       "4",
+       "TODAY"
+      ],
+      "right": [
+       "8",
+       "FOR SMARTPHONES"
+      ],
+      "note": "V Narayanan, ISRO chairman"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Two more satellites, NVS-04 and",
+     "fx": {
+      "type": "timeline",
+      "title": "The road to a full NavIC",
+      "items": [
+       [
+        "Dec 2026",
+        "NVS-03 operational"
+       ],
+       [
+        "Next",
+        "NVS-04 on GSLV-F19"
+       ],
+       [
+        "Then",
+        "NVS-05"
+       ],
+       [
+        "Later",
+        "One more in approval"
+       ],
+       [
+        "Goal",
+        "7 to 8 satellites"
+       ]
+      ],
+      "active": 2
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The cryogenic engine for the",
+     "image": "https://pbs.twimg.com/media/HVvIDufbQAA0deW?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "Time matters, because the older",
+     "fx": {
+      "type": "title",
+      "kicker": "Race against time",
+      "text": "Ageing satellites"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The space agency wants future",
+     "image": "https://pbs.twimg.com/media/HVyujkhaUAA2_mT?format=jpg&name=large",
+     "credit": "ISRO (X) • File photo"
+    },
+    {
+     "line": "It is fair to state",
+     "fx": {
+      "type": "versus",
+      "title": "Twenty years",
+      "left": [
+       "2006",
+       "APPROVED"
+      ],
+      "right": [
+       "2026",
+       "BACK TO FOUR"
+      ],
+      "note": "critics point to delays and the lack of a spare"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The national auditor found that",
+     "fx": {
+      "type": "versus",
+      "title": "NavIC's cost",
+      "left": [
+       "1,420",
+       "FIRST BUDGET"
+      ],
+      "right": [
+       "2,246",
+       "CAG, MARCH 2017"
+      ],
+      "note": "crore rupees • extra satellites and launches"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The answer from the government's",
+     "fx": {
+      "type": "number",
+      "value": 4,
+      "suffix": " LAUNCH PADS",
+      "label": "planned by 2029",
+      "sub": "ISRO chairman V Narayanan, October 2026",
+      "kicker": "More launches"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prime Minister Narendra Modi congratulated",
+     "image": "https://pbs.twimg.com/media/F4dVLkJakAA5UcQ?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "In his words, the mission",
+     "fx": {
+      "type": "quote",
+      "text": "This mission marks an important step in strengthening NavIC, our indigenous satellite navigation system.",
+      "name": "Narendra Modi",
+      "role": "Prime Minister • 31 October 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Twenty-seven years after Kargil, India",
+     "image": "https://pbs.twimg.com/media/Gwxp6HobkAAHTOO?format=jpg&name=large",
+     "credit": "Indian Army ADGPI (X) • File photo"
+    },
+    {
+     "line": "For now, four satellites hold",
+     "image": "https://video.twimg.com/amplify_video/2116354850548224000/vid/avc1/848x478/me3sfb1ggQGg-sF2.mp4",
+     "credit": "ISRO (X) • File video",
+     "start": 54
+    }
+   ]
+  }
+ ]
+}
