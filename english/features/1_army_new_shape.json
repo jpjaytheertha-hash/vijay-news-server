@@ -94,10 +94,10 @@
     },
     {
      "line": "Then came Operation Sindoor in",
-     "query": "kashmir valley mountains pahalgam",
+     "query": "indian army soldiers mountain patrol",
      "need": [
-      "kashmir",
-      "mountains"
+      "army",
+      "mountain"
      ]
     },
     {
@@ -139,7 +139,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 20
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Ladakh snow mountains, Indian Army convoy and troops, review parade – fit; a red-rock coastal aerial under the 'review/annual report' lines looked like foreign scenery and the Pahalgam/Kashmir scenery query was replaced by soldiers on a mountain patrol."
   },
   {
    "tag": "ARMY",
@@ -248,7 +249,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 0
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Army training with dog squad, troops in formation, military truck, Nepal-India exercise band, Panagarh formation ceremony – Indian Army footage and matching lines; no foreign forces except the named joint exercise."
   },
   {
    "film": {
@@ -372,7 +374,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 180
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: 7.62 mm LMG graphic, night-vision hand, review parade, helicopter-borne marine at sea, jungle soldiers, war-memorial statue, unit hall – military and on topic; marine shot is a generic special-forces clip, credited as stock."
   },
   {
    "film": {
@@ -431,18 +434,18 @@
     },
     {
      "line": "Not a missile.",
-     "query": "fpv drone racing fast",
+     "query": "soldier flying drone controller",
      "need": [
-      "fpv",
-      "drone"
+      "drone",
+      "soldier"
      ]
     },
     {
      "line": "A small drone.",
-     "query": "fpv drone racing fast",
+     "query": "soldier flying drone controller",
      "need": [
-      "fpv",
-      "drone"
+      "drone",
+      "soldier"
      ]
     },
     {
@@ -518,7 +521,8 @@
      "image": "https://pbs.twimg.com/media/HMEDWn1XYAAizj7?format=jpg&name=large",
      "credit": "Indian Army ADGPI (X) • File photo"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: two generic aerials (forest, turquoise bay) sat under the drone-battalion lines – the fpv-racing query was replaced by a soldier flying a drone; artillery firing, drone factory visit, welding/3D-print lab and Army officers with a drone fit the lines."
   },
   {
    "tag": "ARMY",
@@ -607,7 +611,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 15
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: new Chief taking over, his roadmap board, innovation drone-parts visit, Indian Army helicopter on a desert road, plaque unveiling, officers at an exhibition, jungle fighter – Indian Army official visuals; fit."
   },
   {
    "tag": "ARMY",
@@ -639,10 +644,10 @@
     },
     {
      "line": "The rest would go back",
-     "query": "young indian man walking road",
+     "query": "young indian soldier recruit training",
      "need": [
-      "young",
-      "man"
+      "recruit",
+      "soldier"
      ]
     },
     {
@@ -693,7 +698,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 30
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Agniveer officers and recruits, review parade, joint-exercise troops, training ground; the 'young man walking road' query gave a smoke-field figure and was replaced by a recruit-training query."
   },
   {
    "tag": "ARMY",
@@ -765,7 +771,8 @@
      "image": "https://video.twimg.com/amplify_video/2125626657679745024/vid/avc1/1920x1080/eCY7SpldHh-4C1ww.mp4",
      "credit": "Indian Army ADGPI (X) • File video"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Indian and foreign troops training together (Sri Lanka Mitra Shakti, Nepal Surya Kiran, Malaysia Harimau Shakti) with official exercise graphics – fits 'training with the world'; no unrelated footage."
   },
   {
    "film": {
@@ -893,7 +900,8 @@
      "credit": "Indian Army ADGPI (X) • File video",
      "start": 40
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: drone-parts visit, TA lab scientist, a World War II-type tank in a field for 'other big armies made this change' (generic stock, no country claimed), Army emblem card, 48-hour crest – fits the closing act."
   }
  ]
 }

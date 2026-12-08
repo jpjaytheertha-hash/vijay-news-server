@@ -45,7 +45,7 @@ CH = [
    ("India's soldiers held the line.", ("harimau", 10)),
    ("But inside the Army, one problem was impossible to ignore.", ("harimau2", 8)),
    ("Its big formations, built over decades, took weeks to gather from different bases and get ready for battle.", "q:army convoy vehicles dusty road|convoy,army"),
-   ("Then came Operation Sindoor in May twenty twenty-five, after the terror attack at Pahalgam.", "q:kashmir valley mountains pahalgam|kashmir,mountains"),
+   ("Then came Operation Sindoor in May twenty twenty-five, after the terror attack at Pahalgam.", "q:indian army soldiers mountain patrol|army,mountain"),
    ("That conflict was fought with drones, air defence and electronic warfare, and it was over in days.", "q:military drone flying sky|drone,sky"),
    ("A review afterwards, described in the Defence Ministry's annual report, listed gaps in drones and counter-drone systems.", "rajnath"),
    ("The lesson was blunt.", "q:soldier using drone controller|drone,soldier"),
@@ -89,7 +89,7 @@ CH = [
  ch("ARMY", "Bengaluru, Karnataka", "A drone in every battalion", "Act four. A drone in every battalion.",
     "819", "drones made in-house", ["Ashni platoon in every battalion", "91% of ammunition types Indian", "Spares 3D-printed in Bengaluru"], S_MOD + " ; Indian Army ADGPI (X) 11 Apr 2026 (515 Army Base Workshop)", [
    ("Here is a question: what is the most powerful new weapon of the last five years?", "q:military drone flying sky|drone,military"),
-   ("Not a missile. A small drone.", "q:fpv drone racing fast|fpv,drone"),
+   ("Not a missile. A small drone.", "q:soldier flying drone controller|drone,soldier"),
    ("So every infantry battalion is now getting its own drone platoon, called an Ashni platoon.", "q:soldier launching small drone|drone,soldier"),
    ("The artillery has new Shaktibaan regiments and Divyastra batteries that use drones to find targets far away.", "q:artillery howitzer firing field|artillery,howitzer"),
    ("They carry counter-drone systems too, to bring enemy drones down.", "q:anti drone jammer gun soldier|drone,jammer"),
@@ -121,7 +121,7 @@ CH = [
     "4 + 2", "years: the new pathway", ["Cabinet, 4 November 2026", "Second tour of duty", "Then regular enrolment"], S_AGNI, [
    ("Think of a twenty-two-year-old Agniveer, a few weeks from the end of a four-year term.", ("mitra2", 10)),
    ("Under the original Agnipath plan, only one in four would stay on as regular soldiers.", ("surya", 10)),
-   ("The rest would go back to civilian life.", "q:young indian man walking road|young,man"),
+   ("The rest would go back to civilian life.", "q:young indian soldier recruit training|recruit,soldier"),
    ("On the fourth of November, twenty twenty-six, the Union Cabinet changed that.", "rajnath"),
    ("Agniveers not picked on merit will now be offered two more years, a second tour of duty.", ("harimau2", 12)),
    ("After that, every eligible Agniveer who wants it will be offered enrolment as a regular soldier, if they meet the standards.", ("mitra", 20)),

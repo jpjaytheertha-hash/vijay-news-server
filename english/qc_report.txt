@@ -15,12 +15,11 @@ WARN  story 11: stat/facts present but data_card is false – they will not be s
 WARN  story 12: stat/facts present but data_card is false – they will not be shown
 WARN  baked bottom row: no programme band found in 12 sampled frames – cannot measure
 WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
-WARN  story 8: thin stock search 'shipyard cranes ship construction dock' (need ['shipyard']) for line 'The Navy's net budget this' – describe the whole line: subject, action, place; 2+ need words
 WARN  date strip: strip_stamp.txt missing – the date on the strip was not checked
 ok    text: English only, no banned phrases
 ok    no spoken date
 ok    12 stories, each with 2+ sources
-ok    mix: NAVY 8, OFFICIAL FILM 4
+ok    mix: ECONOMY 8, OFFICIAL FILM 4
 ok    VNN Special: 12 chapters on one theme – news-mix rules not applied
 ok    layout measured: 0 graphics + top row – no overlaps, all inside the safe area
 ok    shot plan present for every story

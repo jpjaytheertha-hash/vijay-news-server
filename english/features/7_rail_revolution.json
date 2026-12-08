@@ -126,7 +126,8 @@
      "credit": "Ministry of Railways (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Indian couple reading a newspaper on a train, Bengaluru–Mumbai Vande Bharat sleeper graphics, PM flag-off, train interior – Indian and on the lines."
   },
   {
    "film": {
@@ -207,10 +208,10 @@
     },
     {
      "line": "The old Saraighat Express takes",
-     "query": "train crossing bridge river india",
+     "query": "vande bharat train india moving",
      "need": [
-      "train",
-      "bridge"
+      "vande",
+      "bharat"
      ]
     },
     {
@@ -246,7 +247,8 @@
      "image": "https://pbs.twimg.com/media/G-3I5YLXUAAV_pI?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official Vande Bharat sleeper graphics, PM Modi flag-off at Malda and with schoolchildren; one frame showed a foreign city skyline (Brisbane-type bridge) under 'the sleeper takes about fourteen' – the 'train crossing bridge river' query was replaced by a Vande Bharat query."
   },
   {
    "film": {
@@ -380,7 +382,8 @@
      "image": "https://video.twimg.com/ext_tw_video/1499649435248119810/pu/vid/640x352/exlIyd2Evbk0ud5m.mp4",
      "credit": "Ministry of Railways (X) • File video"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: tunnel and station atmosphere clips, a vintage black-and-white coach, official sleeper graphic – generic rail stock, no foreign country claimed; accepted."
   },
   {
    "tag": "RAILWAYS",
@@ -472,7 +475,8 @@
      "image": "https://pbs.twimg.com/media/GswgCjjXAAA43hk?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official Railways footage of the Minister in a loco cab testing Kavach, control panels – Indian and exactly on topic."
   },
   {
    "film": {
@@ -590,7 +594,8 @@
       "crowd"
      ]
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official Chenab bridge footage, PM with the flag and train, arch bridge, rail line in green hills – Indian; no foreign bridges."
   },
   {
    "film": {
@@ -662,10 +667,10 @@
     },
     {
      "line": "By the end of twenty",
-     "query": "long distance train india countryside",
+     "query": "indian railway passenger train platform india",
      "need": [
-      "train",
-      "countryside"
+      "indian",
+      "railway"
      ]
     },
     {
@@ -702,7 +707,8 @@
      "image": "https://video.twimg.com/amplify_video/2116862912321236993/vid/avc1/1080x1920/3c9w1LNAE1rcGUdc.mp4",
      "credit": "Ministry of Railways (X) • File video"
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: PM greeting passengers, a red European-looking train under 'thirty Amrit Bharat services' (the countryside query was replaced by an Indian railway platform query), escalator and track generic shots, a station-redevelopment graphic."
   },
   {
    "tag": "RAILWAYS",
@@ -791,7 +797,8 @@
      "credit": "NHSRCL (X) • File video",
      "start": 13
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Indian highway traffic with signboards, bullet-train viaduct drone footage, Mumbai–Ahmedabad corridor – Indian and on topic."
   },
   {
    "tag": "RAILWAYS",
@@ -881,7 +888,8 @@
      "credit": "Ministry of Railways (X) • File video",
      "start": 5
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: Amrit Bharat train aerial, loco-pilot cab, hands counting rupee notes, Vande Bharat front, bridge drone shots – fit."
   }
  ]
 }

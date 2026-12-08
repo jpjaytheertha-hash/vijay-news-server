@@ -143,7 +143,8 @@
      "credit": "PMO India (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: factory workers in a plant, Indian city aerial with roads, then official GST reform graphics – fit the 'truck, factory, state border' lines."
   },
   {
    "tag": "GST",
@@ -239,7 +240,8 @@
      "credit": "CBIC (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: PM and Finance Ministry GST reform graphics, Indian family shopping with a child in a store, night city skyline – fit."
   },
   {
    "tag": "GST",
@@ -339,7 +341,8 @@
      "credit": "CBIC (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official 0% GST kitchen graphics, Indian school children in uniform, a student studying – fit 'kitchen' and 'school items'."
   },
   {
    "tag": "GST",
@@ -419,7 +422,8 @@
      "credit": "CBIC (X) • File video",
      "start": 10
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official insurance graphics, a smiling pharmacist and a glucometer – fit insurance/medicines; no foreign branding."
   },
   {
    "film": {
@@ -504,18 +508,18 @@
     },
     {
      "line": "Building a house?",
-     "query": "house construction brick india",
+     "query": "construction workers building site india",
      "need": [
-      "house",
-      "construction"
+      "construction",
+      "workers"
      ]
     },
     {
      "line": "Cement also fell from twenty-eight",
-     "query": "house construction brick india",
+     "query": "construction workers building site india",
      "need": [
-      "house",
-      "construction"
+      "construction",
+      "workers"
      ]
     },
     {
@@ -562,7 +566,8 @@
      "credit": "CBIC (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official car/cement/appliance graphics, forklift in a warehouse, tractor in a field; the 'house construction' clip showed a derelict ruin and was replaced by a construction-site query."
   },
   {
    "tag": "GST",
@@ -658,7 +663,8 @@
      "credit": "Ministry of Finance (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official farm-equipment graphics, Indian woman irrigating a field, solar panels aerial, piggy bank with notes – fit tractors/solar/small shops."
   },
   {
    "film": {
@@ -791,7 +797,8 @@
      "credit": "CBIC (X) • File photo",
      "textimg": true
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: official GST graphics and a black-and-white mall escalator for the festival-season spending line – generic crowd shot, no wrong country claim."
   },
   {
    "tag": "GST",
@@ -879,7 +886,8 @@
      "credit": "CBIC (X) • File video",
      "start": 200
     }
-   ]
+   ],
+   "visual_check": "Checked 8 frames: rupee notes and coins, official reform graphics, a customer on the phone at home – generic 'customer' stock, fits 'how to check your bill'."
   }
  ]
 }

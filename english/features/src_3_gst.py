@@ -102,7 +102,7 @@ CH = [
    ("Prices dropped by thousands of rupees, and showrooms in many cities saw record crowds.", "card_cars"),
    ("Electric vehicles stayed at a low five percent.", "q:electric car charging station|electric,charging"),
    ("Air conditioners, televisions and dishwashers made the same jump down, from twenty-eight to eighteen.", "card_electronics"),
-   ("Building a house? Cement also fell from twenty-eight to eighteen percent, one of the biggest costs of any home.", "q:house construction brick india|house,construction"),
+   ("Building a house? Cement also fell from twenty-eight to eighteen percent, one of the biggest costs of any home.", "q:construction workers building site india|construction,workers"),
    ("It also makes roads and bridges cheaper for the government to build.", "q:indian highway construction workers|highway,construction"),
    ("Planning a trip? Hotel rooms up to seven thousand five hundred rupees a night now pay just five percent.", "q:indian hotel room interior|hotel,room"),
    ("But big cars and motorcycles above three hundred and fifty cc went the other way, to forty percent.", "card_bikes"),
