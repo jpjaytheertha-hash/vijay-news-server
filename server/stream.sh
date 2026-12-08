@@ -301,6 +301,18 @@ start_stream() {
       [ $(( now - cvlast + d )) -ge $(( CE * cvslot - 300 )) ] && break 2
     done; done
   fi
+  # Vijay, 8 Dec 2026 09:48: "the promos should be played once in 30 mins, not earlier than that – sometimes it looks very often
+  # and bores watchers". Old layout put up to five promo items around EVERY bulletin. Now ONE promo item per >=30 min (the
+  # promos take turns: channel promo, Earthen Hues, AI promos, promo 2, Special teaser). Time since the last promo survives
+  # restarts (promo_state: "<aired epoch> <next turn>"), so a restart never brings a promo early.
+  local ROT=() r_ pst_ pn_ pl_=0 pi_=0 ps=0 PROMO_GAP=${VN_PROMO_GAP:-1740} pset=0
+  for r_ in "$P" "$EH" "${AIS[@]}" "$P2" "$SP"; do [ -n "$r_" ] && [ -s "$DIR/$r_" ] && ROT+=("$r_"); done
+  if [ -s "$DIR/promo_state" ]; then read -r pl_ pi_ < "$DIR/promo_state"; fi
+  pl_=${pl_:-0}; pi_=${pi_:-0}
+  pn_=$(cat "$DIR/promo_next" 2>/dev/null)
+  if [ -n "$pn_" ] && [ "$pn_" -le "$now" ]; then pl_=$pn_; pi_=$((pi_ + 1)); echo "$pl_ $pi_" > "$DIR/promo_state"; fi   # it aired before this restart
+  rm -f "$DIR/promo_next"
+  ps=$(( now - pl_ )); [ "$ps" -gt 100000 ] && ps=100000
   # 8 PM premiere lead-in (see prime_t8 above): fill the time to 8 PM, then the newest Special, then the usual loop
   local t8_ pf_ l_ it_ nm_ pidx_ pnews_ j_
   t8_=$(prime_t8)
@@ -331,27 +343,21 @@ start_stream() {
           [ $cvset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/civic_next"; cvset=1; }
           printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV")))
         fi
-        [ -n "$PB" ] && { printf "file '%s'\n" "$DIR/$PB" >> playlist.txt; cyc=$((cyc + $( [ "$PB" = "$P" ] && echo $dp || echo $dp2 ))); }
-        printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db))
+        printf "file '%s'\n" "$DIR/$B" >> playlist.txt; cyc=$((cyc + db)); ps=$((ps + db))
         if [ -n "$CV" ] && [ $cvmid -eq 1 ] && [ $(( (ns + CE - cvoff) % CE )) -eq 0 ]; then
           [ $cvset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/civic_next"; cvset=1; }
           printf "file '%s'\n" "$DIR/$CV" >> playlist.txt; cyc=$((cyc + $(vdur "$CV")))
         fi
         ns=$((ns + 1))
-        [ -n "$PA" ] && { printf "file '%s'\n" "$DIR/$PA" >> playlist.txt; cyc=$((cyc + $( [ "$PA" = "$P2" ] && echo $dp2 || echo $dp ))); }
-        # Vijay, 29 Nov 11:44: "play the earthenhues promo every 30 minutes or after one news segment" –
-        # the 61 s English Earthen Hues / Lake Botanica promo (ehpromo.mp4) after EVERY news slot (~every 27 min).
-        [ -n "$EH" ] && { printf "file '%s'\n" "$DIR/$EH" >> playlist.txt; cyc=$((cyc + $(vdur "$EH"))); }
-        # Vijay, 29 Nov 10:09 / 11:16 "play live": the three "fully AI news channel" promos (aipromo1-3.mp4) – ONE after
-        # every news slot (~every 27 min), taking turns 1→2→3. (Once per 2-slot block never aired: the playlist restarts
-        # whenever a file changes, so the block end was rarely reached.) None published → nothing changes.
-        if [ ${#AIS[@]} -gt 0 ]; then a="${AIS[$(( sl % ${#AIS[@]} ))]}"; printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); sl=$((sl + 1)); fi
-        # Vijay, 6 Dec 12:26 "special segment ad … every 30 mins once": the 8 s VNN Special teaser after EVERY news slot
-        # (specialpromo.mp4 on the release; the scroller says which Special and when). Nothing published → nothing changes.
-        [ -n "$SP" ] && { printf "file '%s'\n" "$DIR/$SP" >> playlist.txt; cyc=$((cyc + $(vdur "$SP"))); }
+        # ONE promo item, only when >= PROMO_GAP s of programme have aired since the last one (see the note above)
+        if [ ${#ROT[@]} -gt 0 ] && [ "$ps" -ge "$PROMO_GAP" ]; then
+          a="${ROT[$(( pi_ % ${#ROT[@]} ))]}"
+          [ $pset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/promo_next"; pset=1; }
+          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); pi_=$((pi_ + 1)); ps=0
+        fi
         if [ "$fnum" -gt 0 ] && [ $(( (ns - foff) % FE )) -eq 0 ] && [ "$ns" -ge "$foff" ]; then
           a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
-          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a")))
+          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
         fi
         wc -l < playlist.txt >> "$DIR/slot_ends"     # a news slot (incl. its promos / Special) ends here
         k=$((k + 1))
