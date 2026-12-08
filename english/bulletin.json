@@ -104,7 +104,7 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "sources_checked": "MEA announcement via PTI – The Tribune https://www.tribuneindia.com/news/india/pm-modi-to-begin-4-nation-tour-on-thursday-mega-trade-deal-with-eu-likely-to-be-inked-on-december-16/ ; Free Press Journal (PTI) https://www.freepressjournal.in/india/pm-modi-to-begin-four-nation-tour-on-december-10-india-eu-mega-trade-deal-expected-to-be-signed-on-december-16 ; The Hindu morning digest 8 Dec (FTA in Brussels 16-17 Dec)",
+   "sources_checked": "MEA announcement via PTI – The Tribune https://www.tribuneindia.com/news/india/pm-modi-to-begin-4-nation-tour-on-thursday-mega-trade-deal-with-eu-likely-to-be-inked-on-december-16/ ; Free Press Journal (PTI) https://www.freepressjournal.in/india/pm-modi-to-begin-four-nation-tour-on-december-10-india-eu-mega-trade-deal-expected-to-be-signed-on-december-16 ; The Hindu morning digest 8 Dec (FTA in Brussels 16-17 Dec) ; PIB_India (X) 8 Dec announcement",
    "body": "Prime Minister Narendra Modi will set out on an eight-day, four-nation tour later this week, the Ministry of External Affairs has announced. He begins in the Czech Republic, the first visit there by an Indian Prime Minister. Then he goes to Canada for talks with Prime Minister Mark Carney in Ottawa. In Miami, he will attend the G20 Leaders' Summit and speak at three sessions. The tour ends in Brussels, with the leaders of the European Council and the European Commission. The long-awaited India and European Union free trade agreement is expected to be signed there on the sixteenth of December, linking markets of about two billion people.",
    "shots": [
     {
@@ -114,22 +114,9 @@
     },
     {
      "line": "He begins in the Czech Republic,",
-     "card": {
-      "label": "FOUR NATIONS, EIGHT DAYS",
-      "title": "Prague first",
-      "sub": "First visit by an Indian Prime Minister to the Czech Republic",
-      "facts": [
-       [
-        "4",
-        "nations"
-       ],
-       [
-        "8",
-        "days"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HY_rysnbMAAKGpk?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
      "line": "Then he goes to Canada for",
@@ -166,7 +153,7 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "No stock. Shots: PM Modi with António Costa and Ursula von der Leyen (PM's own X, June 2026, file), PM Modi with PM Mark Carney (PM's own X, June 2026, file) on the Canada part, India-EU delegation talks (PM's own X, file) on the Brussels line; VNN cards for the tour plan, G20 and the trade deal. MEA (X) checked since 7 Dec – only a text announcement, no visit graphic.",
+   "visual_check": "No stock. Shots: PM Modi with António Costa and Ursula von der Leyen (PM's own X, June 2026, file), PM Modi with PM Mark Carney (PM's own X, June 2026, file) on the Canada part, India-EU delegation talks (PM's own X, file) on the Brussels line; VNN cards for the tour plan, G20 and the trade deal. MEA (X) checked since 7 Dec – only a text announcement, no visit graphic. 13:21 update: the Czech line now shows PIB's official announcement card (X, 8 Dec, viewed: 'PM to visit Czech Republic, Canada, USA and Belgium 10-17 December 2026').",
    "image_query": "",
    "image_queries": [
     "",
@@ -867,6 +854,95 @@
    "section": "International News",
    "tag": "INTERNATIONAL",
    "icon": "globe",
+   "place": "Stockholm, Sweden",
+   "headline": "HAL, BEL, Mazagon Dock among world's top 100 arms makers",
+   "headline_spoken": "Three Indian defence companies are among the world's top one hundred arms makers, as global arms sales hit a record.",
+   "data_card": true,
+   "stat": "$766bn",
+   "stat_label": "Top 100 arms revenue, 2025",
+   "facts": [
+    "HAL ranks 48th with about 4 billion dollars",
+    "BEL is 62nd, growing fastest among Indian firms",
+    "Mazagon Dock Shipbuilders enters at number 96"
+   ],
+   "sources_checked": "SIPRI (X) @SIPRIorg posts 7 Dec ; Business Upturn https://businessupturn.com/nation/hal-bel-and-mazagon-dock-make-sipris-global-top-100-as-world-arms-revenue-hits-a-record-766-billion/ ; SSBCrack https://www.ssbcrack.com/2026/12/three-indian-defence-companies-feature-in-sipris-top-100-global-arms-producers-as-revenues-hit-record-766-billion.html ; The Reader / 10 Things global brief 8 Dec",
+   "body": "Three Indian defence companies are among the world's one hundred biggest arms makers, according to new figures from the Stockholm International Peace Research Institute. Together, the top one hundred firms earned a record 766 billion dollars from arms sales in 2025, up 7.7 per cent, as wars and rising tensions pushed up orders. Hindustan Aeronautics Limited is India's highest, at number 48, with about four billion dollars. Bharat Electronics is 62nd and grew fastest among the Indian firms, by 11 per cent, while Mazagon Dock Shipbuilders comes in at 96. American companies still take 46 per cent of the total, but European firms grew fastest, by 13 per cent.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Three Indian defence companies are",
+     "image": "https://video.twimg.com/amplify_video/2128793547092688897/vid/avc1/1920x1080/M7xhx70AAyTsV_iL.mp4",
+     "start": 3,
+     "dur": 8,
+     "credit": "HAL (X) • File video"
+    },
+    {
+     "line": "Together, the top one hundred",
+     "image": "https://pbs.twimg.com/media/HY69-anXcAAXD8j?format=png&name=large",
+     "credit": "SIPRI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Hindustan Aeronautics Limited is India's",
+     "image": "https://video.twimg.com/amplify_video/2128793547092688897/vid/avc1/1920x1080/M7xhx70AAyTsV_iL.mp4",
+     "start": 16,
+     "dur": 8,
+     "credit": "HAL (X) • File video"
+    },
+    {
+     "line": "Bharat Electronics is 62nd and",
+     "card": {
+      "label": "INDIA IN THE TOP 100",
+      "title": "HAL 48, BEL 62, MDL 96",
+      "sub": "Combined arms sales about 8 billion dollars",
+      "facts": [
+       [
+        "48",
+        "HAL"
+       ],
+       [
+        "62",
+        "BEL"
+       ],
+       [
+        "96",
+        "Mazagon Dock"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "American companies still take 46",
+     "card": {
+      "label": "WHO EARNS THE MOST",
+      "title": "US 46%, Europe growing fastest",
+      "sub": "European firms up 13 per cent in 2025",
+      "facts": [
+       [
+        "46%",
+        "US share"
+       ],
+       [
+        "13%",
+        "Europe growth"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. HAL's own UH-M helicopter video (X, 4 Dec, file): t3 helicopter on the apron with HAL title, t20 helicopter in flight – shown as HAL's product on the HAL lines. SIPRI's own 'largest arms companies in 2025' chart (X, 7 Dec, text image, viewed). VNN cards for India's ranks and the US/Europe split. BEL_CorpCom and MazagonDockLtd checked since 6 Dec: only CSR/visit photos and a vertical submariners video that did not render – not used."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
    "place": "Austin, USA",
    "headline": "Tesla and SpaceX call off mega merger talks",
    "headline_spoken": "Elon Musk's Tesla and SpaceX have called off talks on what would have been the biggest merger ever.",
@@ -1279,18 +1355,18 @@
    "tag": "BUSINESS",
    "icon": "calendar",
    "place": "Mumbai, Maharashtra",
-   "headline": "Sensex, Nifty flat in early trade as IT shares slip",
-   "headline_spoken": "Indian shares are little changed in early trade, as information technology stocks slip after a tech sell-off on Wall Street.",
+   "headline": "Sensex, Nifty climb by midday, Nifty back above 26,000",
+   "headline_spoken": "Indian shares climb by midday, with the Nifty back above the 26,000 mark.",
    "data_card": true,
-   "stat": "84,394",
-   "stat_label": "Sensex in early trade",
+   "stat": "84,863",
+   "stat_label": "Sensex at midday",
    "facts": [
-    "Sensex down 84 points at 84,394 in early trade",
-    "Nifty slips 34 points to 25,887",
-    "IT index leads losers; realty, PSU banks gain"
+    "Sensex up 385 points at 84,863 by midday",
+    "Nifty gains 113 points to 26,034",
+    "IT, realty, autos gain; BEL, Max Healthcare slip"
    ],
-   "sources_checked": "BusinessToday https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07 ; Kotak Neo https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/ ; Univest https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026 ; Vistap Global (US close) https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/ ; 24/7 Wall St (US close) https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr ; Yahoo Finance (US, Fed this week) https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html ; The Open Press (Nifty weekly expiry Tuesday, Fed Dec 8-9) https://theopenpress.in/article/stock-market-today-8-december-2026 ; Nation Press (09:34 IST) https://www.nationpress.com/business/sensex-nifty-flat-as-it-drags-early-trade ; KhanList (09:21 IST) https://khanlist.com/story/sensex-nifty-trade-flat-as-it-stocks-slide-realty-and-psu-7e93336c",
-   "body": "Indian shares were little changed in early trade today, after a sharp technology sell-off on Wall Street overnight. The Nasdaq fell about one and a half per cent, the S&P 500 lost about one per cent and the Dow slipped 0.7 per cent, as chip makers led the decline. Soon after the opening bell, the Sensex was down 84 points at 84,394 and the Nifty was 34 points lower at 25,887. Information technology shares gave back part of yesterday's rally, with Tech Mahindra, TCS, HCL Technologies and Infosys lower, while realty, public sector bank and auto stocks gained. Traders are also watching the weekly Nifty expiry today and the United States Federal Reserve rate decision due this week.",
+   "sources_checked": "The Reader (12:45 IST data) https://thereader.ai/news/market/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited-6b17b3369b9280974b639e03 ; Business Standard live blog 8 Dec (Sensex up 400 pts, Nifty above 26,000) https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html ; Kotak Neo opening https://www.kotakneo.com/news/market-news/stock-market-update-8-december-2026-sensex-down-by-over-100-pts-nifty-50-close-to-25900-at-the-opening-bell/",
+   "body": "Indian shares turned higher by midday after a flat start, helped by softer crude oil prices and a firmer rupee. By midday, the Sensex was up 385 points at 84,863, and the Nifty had gained 113 points to 26,034, back above the 26,000 mark. Information technology shares recovered, with Infosys and HCL Technologies among the top gainers, along with Titan and Bajaj Finserv. Consumer durables, realty and auto stocks also rose, while Bharat Electronics, Max Healthcare and Adani Enterprises were the biggest losers. Investors are now waiting for the United States Federal Reserve's rate decision later this week.",
    "image_query": "stock exchange trading screen",
    "image_queries": [
     "Bombay Stock Exchange building",
@@ -1299,51 +1375,23 @@
    "place_query": "Dalal Street Mumbai",
    "shots": [
     {
-     "line": "Indian shares were little changed in",
-     "image": "https://pbs.twimg.com/media/HYZnNolXsAA9nG2?format=jpg&name=large",
-     "credit": "NYSE (X) • File photo"
-    },
-    {
-     "line": "The Nasdaq fell about one and",
-     "card": {
-      "label": "WALL STREET OVERNIGHT",
-      "title": "US stocks slide",
-      "sub": "Chip makers led the decline",
-      "facts": [
-       [
-        "1.5%",
-        "Nasdaq down"
-       ],
-       [
-        "1%",
-        "S&P 500 down"
-       ],
-       [
-        "0.7%",
-        "Dow down"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Soon after the opening bell, the",
+     "line": "Indian shares turned higher by",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "Information technology shares gave back part",
+     "line": "By midday, the Sensex was",
      "card": {
-      "label": "EARLY TRADE",
-      "title": "IT shares slip",
-      "sub": "Tech Mahindra, TCS, HCL Technologies, Infosys lower",
+      "label": "MIDDAY",
+      "title": "Sensex 84,863, Nifty 26,034",
+      "sub": "Up 385 and 113 points",
       "facts": [
        [
-        "84,394",
+        "+385",
         "Sensex"
        ],
        [
-        "25,887",
+        "+113",
         "Nifty"
        ]
       ]
@@ -1351,12 +1399,129 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Traders are also watching the weekly",
+     "line": "Information technology shares recovered, with",
+     "card": {
+      "label": "TOP GAINERS",
+      "title": "Titan, HCL Tech, Infosys",
+      "sub": "Bajaj Finserv also up over 2 per cent",
+      "facts": [
+       [
+        "3.4%",
+        "Titan"
+       ],
+       [
+        "2.6%",
+        "Infosys"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Consumer durables, realty and auto",
      "image": "https://pbs.twimg.com/media/HYc4AaIa8AADASi?format=jpg&name=large",
      "credit": "NSE India (X) • File photo"
+    },
+    {
+     "line": "Investors are now waiting for",
+     "card": {
+      "label": "WATCH THIS WEEK",
+      "title": "US Federal Reserve decision",
+      "sub": "Rate decision due later this week"
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "No stock shots. Official file photos (NYSE, BSE India, NSE India on X) reused from earlier vetted bulletins."
+   "visual_check": "No stock. BSE India and NSE India official file photos (exchange buildings/trading, viewed in earlier editions); VNN cards for the midday numbers, gainers and the Fed decision."
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "pin",
+   "place": "Hyderabad, Telangana",
+   "headline": "Telangana summit draws 1.35 lakh crore rupees on day one",
+   "headline_spoken": "Telangana's global investment summit has drawn proposals worth about one point three five lakh crore rupees on its first day.",
+   "data_card": true,
+   "stat": "1.35L",
+   "stat_label": "lakh crore rupees on day one",
+   "facts": [
+    "Adani plans about 1 lakh crore rupees in data centres",
+    "MEIL and Olectra sign deals worth 27,100 crore rupees",
+    "HFCL proposes a 4,000 crore rupee aircraft parts plant"
+   ],
+   "sources_checked": "Telangana CMO (X) posts 7-8 Dec ; Deccan Chronicle https://www.deccanchronicle.com/southern-states/telangana/invest-telangana-summit-opens-with-135-lakh-crore-investment-pledges-on-day-1-2011828 ; ANI https://www.aninews.in/news/national/general-news/telangana-attracts-investment-proposals-worth-rs-135-lakh-crore-on-day-1-of-global-summit20261208012309/ ; Daily Pioneer https://dailypioneer.com/telangana/tg-bags-rs-135-crore-investments",
+   "body": "Telangana has drawn investment proposals worth about 1.35 lakh crore rupees on the first day of its three-day global investment summit at Bharat Future City, near Hyderabad. Chief Minister Revanth Reddy met industry leaders one after another through the day. The biggest plan comes from the Adani Group, which proposes about one lakh crore rupees for data centres over five years, run on renewable power. Megha Engineering and Olectra signed agreements worth 27,100 crore rupees for pumped storage power and electric vehicles, which could create about 19,000 jobs. HFCL proposed a 4,000 crore rupee plant to make aircraft parts. The summit continues today, with more meetings between the Chief Minister and investors.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Telangana has drawn investment proposals",
+     "image": "https://video.twimg.com/amplify_video/2129933589873819648/vid/avc1/1920x1080/rodzIoL3ts-Xt69r.mp4",
+     "start": 2,
+     "dur": 8,
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "Chief Minister Revanth Reddy met",
+     "image": "https://video.twimg.com/amplify_video/2129933589873819648/vid/avc1/1920x1080/rodzIoL3ts-Xt69r.mp4",
+     "start": 36,
+     "dur": 7,
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "The biggest plan comes from",
+     "card": {
+      "label": "BIGGEST PROPOSAL",
+      "title": "Adani Group data centres",
+      "sub": "About 1 lakh crore rupees over five years",
+      "facts": [
+       [
+        "1 lakh",
+        "crore rupees"
+       ],
+       [
+        "5",
+        "years"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Megha Engineering and Olectra signed",
+     "card": {
+      "label": "AGREEMENTS SIGNED",
+      "title": "MEIL and Olectra",
+      "sub": "Pumped storage power and electric vehicles",
+      "facts": [
+       [
+        "27,100",
+        "crore rupees"
+       ],
+       [
+        "19,000",
+        "jobs"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "HFCL proposed a 4,000 crore",
+     "image": "https://pbs.twimg.com/media/HY8mvXNasAAaOOZ?format=jpg&name=large",
+     "credit": "Telangana CMO (X)"
+    },
+    {
+     "line": "The summit continues today, with",
+     "image": "https://pbs.twimg.com/media/HY8m5ZjbYAAOZXz?format=jpg&name=large",
+     "credit": "Telangana CMO (X)"
+    }
+   ],
+   "visual_check": "No stock. Telangana CMO's own summit video (7 Dec), frames watched: t5 and t40 CM Revanth Reddy at the summit meeting table with Invest Telangana Global Summit backdrop; CMO photos (7 Dec) of the CM greeting company delegates in front of the summit backdrop on the HFCL and 'summit continues' lines (generic meeting pictures, delegates not named on air); VNN cards for the Adani and MEIL-Olectra figures. HFCL (X) not checked for a plant picture – no plant exists yet."
   },
   {
    "section": "Business News",
