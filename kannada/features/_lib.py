@@ -43,7 +43,7 @@ def _shot(text, spec, media):
     return sh
 
 
-def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="", out=None, active=None, status=""):
+def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="", out=None, active=None, status="", intro="", outro=""):
     stories = []
     for c in chapters:
         assert len(c["sentences"]) <= 14, ("max 14 shots per act (VN_MAX_SHOTS)", c["headline"])
@@ -65,7 +65,9 @@ def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="",
                         "stat_label": c["stat_label"], "facts": c["facts"], "highlights": c["facts"], "body": body,
                         "sources_checked": c["sources"], "shots": shots})
     todo = sum(1 for s in stories for sh in s["shots"] if "official_todo" in sh)
-    d = {"feature": {"slot": slot, "name": name, "title_kn": title_kn, "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ", "theme": theme,
+    d = {"channel": "ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ", "channel_en": "VNN", "byline": "A Vijaymelpal Production", "date_kn": "ವಿಶೇಷ ವರದಿ",
+         "intro": intro, "outro": outro,
+         "feature": {"slot": slot, "name": name, "title_kn": title_kn, "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ", "theme": theme,
                      "made": made, "facts_as_of": made, "active": (todo == 0) if active is None else (active and todo == 0),
                      "status": status, "youtube": youtube or {}},
          "stories": stories}
