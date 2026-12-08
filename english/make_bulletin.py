@@ -896,9 +896,10 @@ def main(cfg_path, out_mp4):
                 import hashlib as _h; sp_, st_, kd_, cr_ = [], [], [], []
                 body_ = s.get("body", ""); n_ = max(1, len(body_))
                 os.makedirs(os.path.join(cdir, "broll"), exist_ok=True)
+                cardpos_ = []   # (index in sp_, card spec): redrawn below as a lower-third OVER a picture (Vijay, 8 Dec 2026)
                 for sh in s["shots"][:int(os.environ.get("VN_MAX_SHOTS", "6"))]:   # VNN Specials: longer chapters, more shots
                     sh = institution_shot(s.get("body", ""), sh)   # named institution -> its official visual (30 Nov)
-                    p_ = None; kind_ = "pixabay"
+                    p_ = None; kind_ = "pixabay"; card_spec_ = None
                     img = (sh or {}).get("image")
                     if img:
                         if img.startswith("https://"):
@@ -939,7 +940,7 @@ def main(cfg_path, out_mp4):
                             import cards as _cards
                             dest = os.path.join(cdir, "broll", "card_" + _h.md5(json.dumps(sh["card"], sort_keys=True).encode()).hexdigest()[:12] + ".png")
                             if not os.path.exists(dest): _cards.make_card(sh["card"], dest)
-                            p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "VNN Graphics"
+                            p_ = dest; kind_ = "official"; sh = dict(sh); sh["credit"] = sh.get("credit") or "VNN Graphics"; card_spec_ = sh["card"]
                         except Exception as e: print("card skipped:", e, flush=True)
                     elif sh.get("query"):
                         # geography: a line that names a foreign place may show that place even inside an Indian story
@@ -948,9 +949,35 @@ def main(cfg_path, out_mp4):
                         except Exception as e: print("shot skipped:", e, flush=True)
                     if p_:
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
+                        if card_spec_: cardpos_.append((len(sp_), card_spec_))
                         sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_); cr_.append((sh["credit"] if sh["credit"].startswith("VNN") else ("Video: " if ".mp4" in (sh.get("image") or "").split("?")[0] else "Photo: ") + sh["credit"]) if kind_ == "official" and sh.get("credit") else None)
                         if kind_ == "official" and not s.get("credit"): s["credit"] = "Photo: " + sh["credit"]
                 s.pop("place_query_active", None)
+                if cardpos_ and sp_ and os.environ.get("VN_CARD_OVER_PICTURE", "1") == "1":
+                    # Vijay, 8 Dec 2026 08:09: "a lot of text slides … annoying … show these pointers at the bottom of the visuals".
+                    # Background = (1) a picture of the SAME story (official photo / still of its own clip); (2) for a story that is not
+                    # death/crime/disaster, a topic clip of the usual relevance-checked stock fetch; (3) our own backdrop with a big
+                    # faint topic icon. The words become a lower-third strap (cards.py).
+                    try:
+                        import cards as _cards2
+                        _ci = {c_[0] for c_ in cardpos_}; bg_ = None
+                        for k_, pth_ in enumerate(sp_):
+                            if k_ in _ci: continue
+                            if pth_.lower().endswith((".jpg", ".jpeg", ".png")): bg_ = pth_; break
+                            if pth_.lower().endswith(".mp4"):
+                                st2_ = _px.still_from_video(pth_)
+                                if st2_: bg_ = st2_; break
+                        if bg_ is None and not _cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])):
+                            try:
+                                pth2_, kd2_ = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True)
+                                if pth2_: bg_ = _px.still_from_video(pth2_) if pth2_.lower().endswith(".mp4") else pth2_
+                            except Exception as e: print("card backdrop stock skipped:", e, flush=True)
+                        art_ = icon(s.get("icon", "pin"), 520) if bg_ is None else None
+                        for ix_, spec_ in cardpos_:
+                            dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bg_)).encode()).hexdigest()[:12] + ".png")
+                            if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bg_, art=art_)
+                            sp_[ix_] = dest
+                    except Exception as e: print("card over picture skipped:", e, flush=True)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
                         if st_[j] is None: st_[j] = j / len(st_)
