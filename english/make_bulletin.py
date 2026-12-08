@@ -230,7 +230,11 @@ class MultiBRoll:
         n = len(paths); self.seg = self.len / n; self.subs = [None] * n; self.mask = None
         st = list(starts) if starts and len(starts) == n else [j / n for j in range(n)]
         st[0] = 0.0
-        for j in range(1, n): st[j] = min(max(st[j], st[j - 1] + 0.12), 1.0)   # every clip shows ≥12 % of the story
+        # every clip shows ≥12 % of a news story (≤ 6 shots). A VNN Special act has up to 14 shots: a 12 % floor pushed each
+        # picture later and later and the last 4-5 never appeared (8 Dec 2026, Special 12 sheet: the PM line over a graphic
+        # from five lines earlier) – there the floor is 1.5 s, so every picture starts on its own line.
+        gap = 0.12 if n <= 6 else min(0.12, 1.5 / self.len)
+        for j in range(1, n): st[j] = min(max(st[j], st[j - 1] + gap), 1.0)
         self.t0 = [x * self.len for x in st] + [self.len]
         self.kinds = list(kinds) if kinds and len(kinds) == n else None
     def index(self, lt):
