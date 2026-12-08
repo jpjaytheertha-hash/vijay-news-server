@@ -178,6 +178,83 @@
    "section": "National News",
    "tag": "NATIONAL",
    "icon": "pin",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Navy commissions second home-built diving support craft",
+   "headline_spoken": "The Indian Navy commissions DSC A21, its second diving support craft designed and built in India, in Mumbai.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Indian Navy (X) post 2130129016455909614, 8 Dec ; Ommcom News https://ommcomnews.com/india-news/indian-navy-to-commission-second-indigenous-diving-support-craft-in-mumbai-today/ ; The Open Press https://theopenpress.in/article/indian-navy-commissions-diving-support-craft-dsc-a21-mumbai-8-december ; DD India (delivery 20 Nov) https://ddindia.co.in/2026/11/indian-navy-receives-indigenously-built-diving-support-craft-dsc-a21-in-mumbai/",
+   "body": "The Indian Navy is commissioning DSC A21, its second diving support craft designed and built in India, in Mumbai today. The ceremony is being held by the Western Naval Command, in the presence of its chief, Vice Admiral Sanjay Vatsayan. The vessel has a twin-hull catamaran design and displaces about 380 tonnes, which gives its divers a steady and roomy deck. It carries modern diving equipment for underwater inspection, salvage and coastal missions along the western coast. A21 is the second of five such craft being built by Titagarh Naval Systems in Kolkata. The Navy calls it another step towards self-reliance in shipbuilding.",
+   "shots": [
+    {
+     "line": "The Indian Navy is commissioning DSC",
+     "image": "https://video.twimg.com/amplify_video/2130128961091047424/vid/avc1/848x478/h2FUg4pT7nLy8qPP.mp4",
+     "start": 0.5,
+     "dur": 9,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "The ceremony is being held by",
+     "image": "https://video.twimg.com/amplify_video/2130128961091047424/vid/avc1/848x478/h2FUg4pT7nLy8qPP.mp4",
+     "start": 28,
+     "dur": 7,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "The vessel has a twin-hull catamaran",
+     "image": "https://video.twimg.com/amplify_video/2130128961091047424/vid/avc1/848x478/h2FUg4pT7nLy8qPP.mp4",
+     "start": 46,
+     "dur": 8,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "It carries modern diving equipment for",
+     "image": "https://video.twimg.com/amplify_video/2130128961091047424/vid/avc1/848x478/h2FUg4pT7nLy8qPP.mp4",
+     "start": 34,
+     "dur": 8,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "A21 is the second of five",
+     "card": {
+      "label": "DIVING SUPPORT CRAFT",
+      "title": "Second of five",
+      "sub": "Built by Titagarh Naval Systems, Kolkata",
+      "facts": [
+       [
+        "5",
+        "craft ordered"
+       ],
+       [
+        "380",
+        "tonnes"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Navy calls it another step",
+     "image": "https://video.twimg.com/amplify_video/2130128961091047424/vid/avc1/848x478/h2FUg4pT7nLy8qPP.mp4",
+     "start": 12,
+     "dur": 6,
+     "credit": "Indian Navy (X)"
+    }
+   ],
+   "visual_check": "No stock. All picture lines use the Indian Navy's own 56-second DSC A21 video (8 Dec), frames watched: t0-9 bridge with the A21 cap and consoles, t28-35 crew lined up on deck, t46-54 the craft under way at sea, t34-42 divers in helmets on deck, t12-18 sailors handling ropes. Vice Admiral Vatsayan is named but no picture of him was posted yet; the line shows the commissioning crew instead (Indian Navy, IN_WNC, SpokespersonMoD checked).",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": ""
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
    "place": "Jagtial, Telangana",
    "headline": "Two Nipah deaths confirmed in Telangana, toddy sales halted",
    "headline_spoken": "Telangana has confirmed two deaths from the Nipah virus, and about three hundred and fifty people are being watched.",
@@ -1202,18 +1279,18 @@
    "tag": "BUSINESS",
    "icon": "calendar",
    "place": "Mumbai, Maharashtra",
-   "headline": "Wall Street tech slide tests Sensex after IT-led rally",
-   "headline_spoken": "A technology sell-off on Wall Street tests Indian shares today, after an IT-led rally lifted the Sensex 681 points.",
+   "headline": "Sensex, Nifty flat in early trade as IT shares slip",
+   "headline_spoken": "Indian shares are little changed in early trade, as information technology stocks slip after a tech sell-off on Wall Street.",
    "data_card": true,
-   "stat": "84,478",
-   "stat_label": "Sensex last close",
+   "stat": "84,394",
+   "stat_label": "Sensex in early trade",
    "facts": [
-    "Sensex closed 681 points higher at 84,478",
-    "Nifty ended 222 points up at 25,921",
-    "Nasdaq fell about 1.5 per cent overnight"
+    "Sensex down 84 points at 84,394 in early trade",
+    "Nifty slips 34 points to 25,887",
+    "IT index leads losers; realty, PSU banks gain"
    ],
-   "sources_checked": "BusinessToday https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07 ; Kotak Neo https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/ ; Univest https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026 ; Vistap Global (US close) https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/ ; 24/7 Wall St (US close) https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr ; Yahoo Finance (US, Fed this week) https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html ; The Open Press (Nifty weekly expiry Tuesday, Fed Dec 8-9) https://theopenpress.in/article/stock-market-today-8-december-2026",
-   "body": "Indian shares face a tougher start today after a sharp technology sell-off on Wall Street overnight. The Nasdaq fell about one and a half per cent, the S&P 500 lost about one per cent and the Dow slipped 0.7 per cent, as chip makers led the decline. That follows a strong last session at home, when the Sensex climbed 681 points to 84,478 and the Nifty rose 222 points to 25,921. Information technology shares powered those gains, led by Tech Mahindra, HCL Technologies, TCS and Infosys. Traders will also watch the weekly Nifty expiry today and the United States Federal Reserve rate decision due this week.",
+   "sources_checked": "BusinessToday https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07 ; Kotak Neo https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/ ; Univest https://univest.in/blogs/sensex-today-closes-681-points-higher-nifty-25921-first-day-revised-closing-auction-december-7-2026 ; Vistap Global (US close) https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/ ; 24/7 Wall St (US close) https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr ; Yahoo Finance (US, Fed this week) https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html ; The Open Press (Nifty weekly expiry Tuesday, Fed Dec 8-9) https://theopenpress.in/article/stock-market-today-8-december-2026 ; Nation Press (09:34 IST) https://www.nationpress.com/business/sensex-nifty-flat-as-it-drags-early-trade ; KhanList (09:21 IST) https://khanlist.com/story/sensex-nifty-trade-flat-as-it-stocks-slide-realty-and-psu-7e93336c",
+   "body": "Indian shares were little changed in early trade today, after a sharp technology sell-off on Wall Street overnight. The Nasdaq fell about one and a half per cent, the S&P 500 lost about one per cent and the Dow slipped 0.7 per cent, as chip makers led the decline. Soon after the opening bell, the Sensex was down 84 points at 84,394 and the Nifty was 34 points lower at 25,887. Information technology shares gave back part of yesterday's rally, with Tech Mahindra, TCS, HCL Technologies and Infosys lower, while realty, public sector bank and auto stocks gained. Traders are also watching the weekly Nifty expiry today and the United States Federal Reserve rate decision due this week.",
    "image_query": "stock exchange trading screen",
    "image_queries": [
     "Bombay Stock Exchange building",
@@ -1222,7 +1299,7 @@
    "place_query": "Dalal Street Mumbai",
    "shots": [
     {
-     "line": "Indian shares face a tougher start",
+     "line": "Indian shares were little changed in",
      "image": "https://pbs.twimg.com/media/HYZnNolXsAA9nG2?format=jpg&name=large",
      "credit": "NYSE (X) • File photo"
     },
@@ -1250,23 +1327,23 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "That follows a strong last session",
+     "line": "Soon after the opening bell, the",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "Information technology shares powered those gains",
+     "line": "Information technology shares gave back part",
      "card": {
-      "label": "TOP GAINERS",
-      "title": "IT shares lead",
-      "sub": "Tech Mahindra, HCL Technologies, TCS, Infosys",
+      "label": "EARLY TRADE",
+      "title": "IT shares slip",
+      "sub": "Tech Mahindra, TCS, HCL Technologies, Infosys lower",
       "facts": [
        [
-        "84,478",
+        "84,394",
         "Sensex"
        ],
        [
-        "25,921",
+        "25,887",
         "Nifty"
        ]
       ]
@@ -1274,12 +1351,72 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Traders will also watch the weekly",
+     "line": "Traders are also watching the weekly",
      "image": "https://pbs.twimg.com/media/HYc4AaIa8AADASi?format=jpg&name=large",
      "credit": "NSE India (X) • File photo"
     }
    ],
    "visual_check": "No stock shots. Official file photos (NYSE, BSE India, NSE India on X) reused from earlier vetted bulletins."
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "globe",
+   "place": "New Delhi, India",
+   "headline": "India and Canada reboot energy talks on oil and gas trade",
+   "headline_spoken": "India and Canada have restarted their ministers' energy dialogue, looking at more trade in crude oil, gas and cooking gas.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB India (X) post 2130163592901361719, 8 Dec ; The Public World https://thepublicworld.com/archives/122226 ; Millennium Post https://www.millenniumpost.in/nation/india-canada-hold-talks-to-enhance-trade-in-crude-oil-lng-and-lpg-686030 ; Nation Press https://www.nationpress.com/national/india-canada-reboot-energy-dialogue",
+   "body": "India and Canada have held the first meeting of their renewed ministerial energy dialogue, just days before Prime Minister Narendra Modi travels to Ottawa. Petroleum Minister Hardeep Singh Puri and Canada's energy minister, Timothy Hodgson, co-chaired the talks by video link. They discussed buying and selling more crude oil, liquefied natural gas, cooking gas and refined fuels, and investing in each other's oil and gas fields. Puri invited Canadian companies to join Samudra Manthan, India's national scheme to explore for oil and gas under the sea. Both sides also want to work together on critical minerals, green hydrogen and battery storage.",
+   "shots": [
+    {
+     "line": "India and Canada have held the",
+     "image": "https://pbs.twimg.com/media/HY_btRRaYAAP-K8?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Petroleum Minister Hardeep Singh Puri and",
+     "image": "https://pbs.twimg.com/media/HY_btRRaYAAP-K8?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "They discussed buying and selling more",
+     "card": {
+      "label": "INDIA - CANADA",
+      "title": "More energy trade",
+      "sub": "Crude oil, LNG, cooking gas and refined fuels"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Puri invited Canadian companies to join",
+     "card": {
+      "label": "SAMUDRA MANTHAN",
+      "title": "Offshore oil and gas hunt",
+      "sub": "India's national offshore exploration scheme"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Both sides also want to work",
+     "card": {
+      "label": "CLEAN ENERGY",
+      "title": "Next areas of work",
+      "sub": "Critical minerals, green hydrogen, battery storage"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. PIB photo (8 Dec) shows Hardeep Singh Puri chairing the India-Canada Ministerial Energy Dialogue under the meeting banner with officials – used on the opening line and on the line naming him; the rest are VNN cards with facts from the body. Checked HardeepSPuri, PetroleumMin, PIB_India (X) – no other picture of this meeting.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": ""
   },
   {
    "section": "Business News",
@@ -1684,122 +1821,73 @@
    "tag": "SPORTS",
    "icon": "pin",
    "place": "New Delhi, India",
-   "headline": "Manpreet Singh tops Hockey India League auction",
-   "headline_spoken": "Former India captain Manpreet Singh goes for 58 lakh rupees, the top price at the Hockey India League auction.",
-   "data_card": true,
-   "stat": "58L",
-   "stat_label": "lakh rupees for Manpreet Singh",
-   "facts": [
-    "Tamil Nadu Strikers signed Manpreet Singh",
-    "Tom Boon is the costliest overseas buy",
-    "Harmanpreet Singh retained for 78 lakh rupees"
+   "headline": "Khelo India conclave sets plan to grow sports academies",
+   "headline_spoken": "Sports Minister Mansukh Mandaviya chairs a national meeting today on building more and better Khelo India sports academies.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB India (X) post 2129543904458313748, 6 Dec ; IANS https://ianslive.in/sports-min-mandaviya-to-chair-khelo-india-national-conclave-for-sports-academies-on-dec-8--20261206172304 ; Daily Excelsior https://www.dailyexcelsior.com/khelo-india-national-conclave-on-dec-8 ; ANI https://www.aninews.in/news/sports/others/khelo-india-national-conclave-for-sports-academies-to-be-held-on-december-820261206170919/",
+   "body": "India's sports academies are meeting in New Delhi today to plan how to train the next generation of champions. Sports Minister Mansukh Mandaviya is chairing the first Khelo India National Conclave for Sports Academies. More than 200 people are taking part, from accredited academies, coaches and sports federations to state sports departments and corporate sponsors. The talks cover better coaching, sports science, nutrition and injury prevention, along with grading academies on the results their athletes deliver. New academies are also to get help with funding from the National Sports Development Fund and company social-responsibility money. For young athletes, that could mean more places to train close to home.",
+   "shots": [
+    {
+     "line": "India's sports academies are meeting in",
+     "image": "https://pbs.twimg.com/media/HY2oQ16bgAAL27A?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Sports Minister Mansukh Mandaviya is chairing",
+     "image": "https://pbs.twimg.com/media/HY8ug9CaMAAUB7l?format=jpg&name=large",
+     "credit": "Mansukh Mandaviya (X) • File photo"
+    },
+    {
+     "line": "More than 200 people are taking",
+     "card": {
+      "label": "KHELO INDIA CONCLAVE",
+      "title": "200+ stakeholders",
+      "sub": "Academies, coaches, federations, states, sponsors",
+      "facts": [
+       [
+        "200+",
+        "taking part"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The talks cover better coaching, sports",
+     "card": {
+      "label": "ON THE AGENDA",
+      "title": "Science behind champions",
+      "sub": "Coaching, sports science, nutrition, injury prevention"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "New academies are also to get",
+     "card": {
+      "label": "FUNDING",
+      "title": "Help for new academies",
+      "sub": "National Sports Development Fund and CSR support"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For young athletes, that could mean",
+     "image": "https://pbs.twimg.com/media/HY2oQ16bgAAL27A?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    }
    ],
-   "sources_checked": "The Tribune https://www.tribuneindia.com/news/sports/manpreet-singh-tops-hil-2027-auction-at-rs-58-lakh-tom-boon-costliest-overseas-mens-buy ; The News Mill https://thenewsmill.com/2026/12/tom-boon-leads-overseas-buys-as-hil-2027-auction-concludes/ ; India Sports Hub https://www.indiasportshub.com/articles/hero-hockey-india-league-2027-auction-franchises-invest-in-indian-midfield-strength-and-global-hockey-quality",
-   "body": "Former India captain Manpreet Singh is the costliest buy at the Hockey India League player auction in New Delhi. Tamil Nadu Strikers paid 58 lakh rupees for the veteran midfielder. Sukhjeet Singh and Abhishek Nain went for 56 lakh rupees each, to APL Pipers and Hyderabad Toofans. Belgium's Tom Boon was the most expensive overseas men's player at 50 lakh rupees, signed by JSW Soorma Hockey Club. In the women's auction, Dutch star Yibbi Jansen topped the list at 28 lakh rupees, also for Soorma. India captain Harmanpreet Singh was retained by Soorma for 78 lakh rupees, and the new season begins in January.",
+   "visual_check": "No stock. PIB's official Khelo India conclave poster (6 Dec, text poster, textimg) opens and closes; Mandaviya shown on his line with his own X photo (7 Dec, speaking at a podium – file photo); VNN cards for the numbers, agenda and funding. kheloindia, SportsMediaSAI, YASMinistry, mansukhmandviya checked at 10:45 IST – no conclave picture posted yet; his 7 Dec TOPS video was checked but its sports clips last only ~2 s each, so not used.",
    "image_query": "",
    "image_queries": [
     "",
     ""
    ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Former India captain Manpreet Singh is",
-     "card": {
-      "label": "HIL AUCTION",
-      "title": "Manpreet Singh tops the auction",
-      "sub": "Hockey India League player auction, New Delhi",
-      "facts": [
-       [
-        "58",
-        "lakh rupees"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Tamil Nadu Strikers paid 58 lakh",
-     "card": {
-      "label": "TOP BUY",
-      "title": "Manpreet Singh",
-      "sub": "Tamil Nadu Strikers, 58 lakh rupees",
-      "facts": [
-       [
-        "58",
-        "lakh rupees"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Sukhjeet Singh and Abhishek Nain went",
-     "card": {
-      "label": "BIG BUYS",
-      "title": "Sukhjeet and Abhishek Nain",
-      "sub": "56 lakh rupees each",
-      "facts": [
-       [
-        "56",
-        "Sukhjeet"
-       ],
-       [
-        "56",
-        "Abhishek"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Belgium's Tom Boon was the most",
-     "card": {
-      "label": "OVERSEAS",
-      "title": "Tom Boon",
-      "sub": "JSW Soorma Hockey Club, 50 lakh rupees",
-      "facts": [
-       [
-        "50",
-        "lakh rupees"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "In the women's auction, Dutch star",
-     "card": {
-      "label": "WOMEN'S AUCTION",
-      "title": "Yibbi Jansen",
-      "sub": "Soorma, 28 lakh rupees",
-      "facts": [
-       [
-        "28",
-        "lakh rupees"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "India captain Harmanpreet Singh was retained",
-     "card": {
-      "label": "RETAINED",
-      "title": "Harmanpreet Singh",
-      "sub": "Soorma, 78 lakh rupees. Season begins in January",
-      "facts": [
-       [
-        "78",
-        "lakh rupees"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "No stock; VNN cards only.",
-   "no_official": "Checked hockeyindia.org and hockeyindialeague.com: no auction photo published on either site."
+   "place_query": ""
   },
   {
    "section": "Cinema News",
