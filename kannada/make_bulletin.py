@@ -1206,7 +1206,7 @@ def main(cfg_path, out_mp4):
             shown = 0 if (CAPS or not is_data_story(s)) else sum(1 for v in t_in if v > 0)
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
-                _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
+                _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else (stories[data]["_shots"][2][0] if stories[data].get("_shots") else None)   # QC 8 Dec: a one-shot story (plain BRoll) lost its kind and a real/official picture got the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label
                 if _kd and _txt and os.path.basename(_bb.paths[_seg] if hasattr(_bb, "paths") else "").startswith("vn_"): pass   # our graphic carries its own credit
                 elif _kd:   # shot plan: label each clip by its own source
                     if _kd == "official":
