@@ -344,15 +344,17 @@ def breaking_badge(t):
         _b3d[key] = sh
     return _b3d[key]
 
+CHIP_X, CHIP_Y, CHIP_SZ = 60, 168, 22   # Vijay, 8 Dec 17:43: label under the logo a little higher, left edge level with the logo (x 60), text a bit smaller
+
 def tag_chip_img(s):
-    """Section + place label under the logo (26 px): one image for the headline panel and the chip after it."""
-    k = (s["tag"], s["place"])
+    """Section + place label under the logo (22 px): one image for the headline panel and the chip after it."""
+    k = (s["tag"], s["place"], CHIP_SZ)
     if k not in _TAGC:
-        tw_ = text_w(s["tag"], 26); pw_ = text_w("• " + s["place"], 26)
-        im = Image.new("RGBA", (int(tw_ + pw_ + 84), 46), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        d.rounded_rectangle((0, 0, im.width - 1, 45), 10, fill=(4, 10, 28, 170))
-        d.rounded_rectangle((0, 0, tw_ + 36, 45), 10, fill=RED); draw_text(d, 18, 33, s["tag"], 26)
-        draw_text(d, tw_ + 56, 33, "• " + s["place"], 26, fill=GOLD)
+        z = CHIP_SZ; hh = int(z * 1.77); tw_ = text_w(s["tag"], z); pw_ = text_w("• " + s["place"], z)
+        im = Image.new("RGBA", (int(tw_ + pw_ + 72), hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, im.width - 1, hh - 1), 9, fill=(4, 10, 28, 170))
+        d.rounded_rectangle((0, 0, tw_ + 30, hh - 1), 9, fill=RED); draw_text(d, 15, int(hh * 0.72), s["tag"], z)
+        draw_text(d, tw_ + 46, int(hh * 0.72), "• " + s["place"], z, fill=GOLD)
         _TAGC[k] = im
     return _TAGC[k]
 
@@ -1165,7 +1167,7 @@ def main(cfg_path, out_mp4):
         if i in brolls and FULLB:
             # Vijay, 30 Nov 18:44: section/place label smaller (26 px, box 222–268) and identical to the chip below.
             x = 90; tagw = text_w(s["tag"], 26); FXS[i] = (90, 1060)
-            p.alpha_composite(tag_chip_img(s), (x, 222))
+            p.alpha_composite(tag_chip_img(s), (CHIP_X, CHIP_Y))
             hl = wrap(s["headline"], 64, 1150)
             for j, ln in enumerate(hl[:2]): draw_text(d, x, 372 + j * 88, ln, 64)
             # stat in a small box, bottom right – only for data stories (Vijay, 7 Dec: not on every story)
@@ -1521,7 +1523,7 @@ def main(cfg_path, out_mp4):
                     q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
                 if lt > HEAD_HOLD:
-                    ch_ = tag_chip(s); fr.alpha_composite(ch_, (90, 222))
+                    ch_ = tag_chip(s); fr.alpha_composite(ch_, (CHIP_X, CHIP_Y))
                 _ld = s.get("_lead", 0.0); ltc = lt - _ld
                 for c0, c1, g in ([] if s.get("breaking_votes") or s.get("_film_ok") else caption_plan(s, ln - _ld)):   # vote panel takes the caption's place
                     if c0 <= ltc < c1 and lt >= HEAD_HOLD - 0.2 and ltc >= 0:
