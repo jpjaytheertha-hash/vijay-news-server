@@ -160,7 +160,7 @@ CH = [
    ("Four more were delivered last month.", ("mangrol", 10)),
    ("Right now, forty-six ships and platforms are being built in Indian shipyards, from Mumbai and Goa to Kolkata and Kochi.", "ngopv_gsl"),
    ("Each launch means work for thousands of engineers, welders and small suppliers.", "ngopv_grse"),
-   ("The Navy's net budget this year is about one point zero nine lakh crore rupees.", "q:shipyard workers welding steel india|shipyard,welding"),
+   ("The Navy's net budget this year is about one point zero nine lakh crore rupees.", "q:shipyard cranes ship construction dock|shipyard"),
    ("Its goal is to be fully self-reliant by twenty forty-seven.", ("indig", 10)),
    ("But ships are only half the story, because a Navy must also be ready to stop a war before it starts.", ("mahe", 50)),
  ]),

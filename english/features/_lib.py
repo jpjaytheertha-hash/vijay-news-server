@@ -81,6 +81,13 @@ def feature(slot, name, title, section, intro, chapters, media, out=None, youtub
          "youtube": youtube or {},
          "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
          "stories": stories}
+    # Vijay, 8 Dec 2026: QC rule 2g – every stock shot is LOOKED at and its visual_check written; the notes live in
+    # visual_checks.json (slot_name -> {story number: text}) so rebuilding a Special from its src file keeps them.
+    try:
+        _vc = json.load(open(os.path.join(HERE, "visual_checks.json"))).get(f"{slot}_{name}", {})
+        for _i, _s in enumerate(d["stories"], 1):
+            if str(_i) in _vc: _s["visual_check"] = _vc[str(_i)]
+    except FileNotFoundError: pass
     p = out or os.path.join(HERE, f"{slot}_{name}.json")
     json.dump(d, open(p, "w"), ensure_ascii=False, indent=1)
     words = sum(len(s["body"].split()) for s in stories) + sum(len(s["headline_spoken"].split()) for s in stories)

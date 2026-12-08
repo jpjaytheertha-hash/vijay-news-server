@@ -1,15 +1,6 @@
 VNN English – QC HOLD (not published)
 
-FAIL  baked bottom row: the VNN SPECIAL band runs into the live clock strip – 69s: band reaches y=1055 (limit 1028); 206s: band reaches y=1055 (limit 1028); 274s: band reaches y=1055 (limit 1028); 343s: band reaches y=1055 (limit 1028)
-FAIL  story 1: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 3: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 5: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 6: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 8: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 9: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 10: no visual_check – one line per stock shot: what it shows and why it fits the line
-FAIL  story 12: no visual_check – one line per stock shot: what it shows and why it fits the line
-WARN  bitrate 6208 kbps – keep ~8 Mbps (2 GB release limit) so the free Oracle server never looks idle
+FAIL  bulletin.mp4 missing or tiny
 WARN  story 1: stat/facts present but data_card is false – they will not be shown
 WARN  story 2: stat/facts present but data_card is false – they will not be shown
 WARN  story 3: stat/facts present but data_card is false – they will not be shown
@@ -22,12 +13,10 @@ WARN  story 9: stat/facts present but data_card is false – they will not be sh
 WARN  story 10: stat/facts present but data_card is false – they will not be shown
 WARN  story 11: stat/facts present but data_card is false – they will not be shown
 WARN  story 12: stat/facts present but data_card is false – they will not be shown
+WARN  baked bottom row: no programme band found in 12 sampled frames – cannot measure
 WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+WARN  story 8: thin stock search 'shipyard cranes ship construction dock' (need ['shipyard']) for line 'The Navy's net budget this' – describe the whole line: subject, action, place; 2+ need words
 WARN  date strip: strip_stamp.txt missing – the date on the strip was not checked
-ok    length 14.8 min
-ok    1920x1080 25 fps
-ok    bitrate 6208 kbps
-ok    audio level -17.3 dB
 ok    text: English only, no banned phrases
 ok    no spoken date
 ok    12 stories, each with 2+ sources
