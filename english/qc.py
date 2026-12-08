@@ -127,6 +127,30 @@ if FEATURE and os.environ.get("VN_SPECIAL_LOOK", "1") == "1":
         else: OK(f"layout measured: {_ng} graphics + top row – no overlaps, all inside the safe area")
     except Exception as _e: Wn(f"layout check could not run: {str(_e)[:120]}")
 elif len(stories) < 26: Wn(f"{len(stories)} stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)")
+# Vijay, 8 Dec 2026 07:10 ("When the special segment story plays the bottom texts are overlapping … I asked for a QC"): the
+# measured layout check above reads the DESIGN; this one reads the FINISHED VIDEO. The live stream draws its LIVE | date | time strip
+# over the bottom 47 px (x 16-750) of every frame, so in a Special nothing of the programme band (red VNN SPECIAL label) may reach
+# into that row, and the navy reserved row must really be baked in. Sampled frames are measured pixel by pixel; a miss FAILS.
+if FEATURE and os.environ.get("VN_SPECIAL_LOOK", "1") == "1":
+    try:
+        import numpy as _np
+        _dur = float(probe(["-show_entries", "format=duration", "-of", "csv=p=0"]) or 0)
+        _bad, _seen, _navy = [], 0, 0
+        for _k in range(1, 13):
+            _t = _dur * _k / 13.0
+            _raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{_t:.2f}", "-i", mp4, "-frames:v", "1", "-vf", "crop=520:260:100:820", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True).stdout
+            if len(_raw) != 520 * 260 * 3: continue
+            _a = _np.frombuffer(_raw, _np.uint8).reshape(260, 520, 3).astype(int)
+            _red = (_a[..., 0] > 190) & (_a[..., 1] < 70) & (_a[..., 2] < 90)
+            _rows = _np.where(_red[:, 20:150].sum(axis=1) >= 40)[0]      # the label block (x 120-250), not the LIVE box (x 24-104)
+            if len(_rows) < 10: continue
+            _seen += 1; _bottom = 820 + int(_rows.max())
+            if _bottom > 1080 - 50 - 2: _bad.append(f"{_t:.0f}s: band reaches y={_bottom} (limit {1080 - 52})")
+            _navy += int(_np.mean((_a[-40:, 300:500, 2] > _a[-40:, 300:500, 0] + 12)) > 0.5)
+        if _bad: F("baked bottom row: the VNN SPECIAL band runs into the live clock strip – " + "; ".join(_bad[:4]))
+        elif _seen == 0: Wn("baked bottom row: no programme band found in 12 sampled frames – cannot measure")
+        else: OK(f"baked bottom row measured on {_seen} frames – band clear of the live strip, navy row {'present' if _navy >= _seen * 0.6 else 'WEAK'}")
+    except Exception as _e: Wn(f"baked bottom-row check could not run: {str(_e)[:120]}")
 if not FEATURE and not any(k in mix for k in ("EDUCATION", "SCIENCE")):
     Wn("no EDUCATION / SCIENCE story – rule is 1-2 per bulletin (students)")
 for k in (() if FEATURE else ("NATIONAL", "INTERNATIONAL")):

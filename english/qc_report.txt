@@ -1,18 +1,39 @@
-Vijay News English – QC HOLD (not published)
+VNN English – QC HOLD (not published)
 
-FAIL  bulletin.mp4 missing or tiny
-WARN  20 stories – rule is about 26 (6 national, 6 international, 3 business, 3 sport, 2 cinema, 5 tech, 1 viral)
-WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
-WARN  story 2: LIMIT no official picture/video – MEA and Jal Shakti ministry posted nothing new on the treaty in the last 24 h; stock river visuals.
-WARN  story 4: LIMIT no official picture/video – No official photo released with the announcement; Beijing visuals as representative.
-WARN  story 5: LIMIT no official picture/video – ICC had posted no photo of today's opening when written; court and city visuals as representative.
-WARN  story 7: LIMIT no official picture/video – BSE/NSE posted no opening-bell pictures; market graphics used.
-WARN  story 8: LIMIT no official picture/video – BPCL's X account posted no picture of the board decision (exchange filing only); stock refinery and coast visuals.
-WARN  story 9: LIMIT no official picture/video – Checked @RBI on X for 22–29 Nov: posts were on MSMEs and damaged notes, none on this draft; stock banking/phone shots us
-WARN  story 16: LIMIT no official picture/video – Nvidia, Dell and Supermicro made no public post about the pause; stock chip, server and city visuals.
-WARN  story 20: LIMIT no official picture/video – Uganda Virus Research Institute and Ministry of Health posts had only text statements; stock science visuals.
+FAIL  baked bottom row: the VNN SPECIAL band runs into the live clock strip – 69s: band reaches y=1055 (limit 1028); 206s: band reaches y=1055 (limit 1028); 274s: band reaches y=1055 (limit 1028); 343s: band reaches y=1055 (limit 1028)
+FAIL  story 1: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 3: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 5: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 6: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 8: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 9: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 10: no visual_check – one line per stock shot: what it shows and why it fits the line
+FAIL  story 12: no visual_check – one line per stock shot: what it shows and why it fits the line
+WARN  bitrate 6208 kbps – keep ~8 Mbps (2 GB release limit) so the free Oracle server never looks idle
+WARN  story 1: stat/facts present but data_card is false – they will not be shown
+WARN  story 2: stat/facts present but data_card is false – they will not be shown
+WARN  story 3: stat/facts present but data_card is false – they will not be shown
+WARN  story 4: stat/facts present but data_card is false – they will not be shown
+WARN  story 5: stat/facts present but data_card is false – they will not be shown
+WARN  story 6: stat/facts present but data_card is false – they will not be shown
+WARN  story 7: stat/facts present but data_card is false – they will not be shown
+WARN  story 8: stat/facts present but data_card is false – they will not be shown
+WARN  story 9: stat/facts present but data_card is false – they will not be shown
+WARN  story 10: stat/facts present but data_card is false – they will not be shown
+WARN  story 11: stat/facts present but data_card is false – they will not be shown
+WARN  story 12: stat/facts present but data_card is false – they will not be shown
+WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+WARN  date strip: strip_stamp.txt missing – the date on the strip was not checked
+ok    length 14.8 min
+ok    1920x1080 25 fps
+ok    bitrate 6208 kbps
+ok    audio level -17.3 dB
 ok    text: English only, no banned phrases
 ok    no spoken date
-ok    20 stories, each with 2+ sources
-ok    mix: BREAKING 1, NATIONAL 2, INTERNATIONAL 3, BUSINESS 3, SPORTS 4, CINEMA 1, TECH 3, EDUCATION 1, SCIENCE 2
+ok    12 stories, each with 2+ sources
+ok    mix: NAVY 8, OFFICIAL FILM 4
+ok    VNN Special: 12 chapters on one theme – news-mix rules not applied
+ok    layout measured: 0 graphics + top row – no overlaps, all inside the safe area
 ok    shot plan present for every story
+ok    every story has a real official picture/video
+ok    visual relevance: no stock on sensitive stories, no all-scenery story
