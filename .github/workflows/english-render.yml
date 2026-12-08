@@ -212,8 +212,8 @@ jobs:
         run: |
           [ -s bulletin.mp4 ] || exit 0
           if python3 qc.py bulletin.json bulletin.mp4 render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
-          echo "### QC" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY
-          gh release upload "$REL" qc_report.txt $(ls qc_sheet.jpg 2>/dev/null) --clobber
+          echo "### QC" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY; [ -f story_audit.md ] && cat story_audit.md >> $GITHUB_STEP_SUMMARY
+          gh release upload "$REL" qc_report.txt $(ls qc_sheet.jpg story_audit.md 2>/dev/null) --clobber
       - name: Publish bulletin + Shorts
         if: steps.qc.outputs.pass == '1'
         run: |

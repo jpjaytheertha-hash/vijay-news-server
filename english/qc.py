@@ -352,6 +352,35 @@ try:
 except FileNotFoundError:
     Wn("date strip: strip_stamp.txt missing – the date on the strip was not checked")
 
+# ---------- per-story, per-line audit (Vijay, 8 Dec 2026 15:00: "QC for each point and each news bulletin: is the information correct,
+# is the image real, can an original video / image be found"). Writes story_audit.md; WARN lines list every gap.
+import collections as _co
+_vis = _co.defaultdict(dict)
+for _m in re.finditer(r"^(?:\S+\s)?LINEVIS (\d+) (\d+) (\S+)", log, re.M): _vis[int(_m.group(1))][int(_m.group(2))] = _m.group(3)
+_REAL = {"official", "story-picture", "pixabay", "commons"}
+_tot = _co.Counter(); _rows = ["| # | Story | Sources | Real pics | AI | Plain navy | Facts check |", "|---|---|---|---|---|---|---|"]
+for i, s in enumerate(stories, 1):
+    v = _vis.get(i, {}); c = _co.Counter(v.values()); _tot.update(c)
+    srcs = [x for x in re.findall(r"https?://([^/\s;]+)", s.get("sources_checked", ""))]; nsrc = len(set(re.sub(r"^www\.", "", x) for x in srcs))
+    body = (s.get("headline", "") + " " + s.get("body", "")).lower().replace(",", "")
+    bad = []
+    for sh in s.get("shots", []):
+        cd = (sh or {}).get("card") or {}
+        for txt in [cd.get("title", ""), cd.get("sub", "")] + [" ".join(map(str, f)) for f in cd.get("facts", [])]:
+            for n in re.findall(r"\d[\d.]*\d|\d", txt.replace(",", "")):
+                if len(n) >= 2 and n.lower() not in body: bad.append(n)
+    real = sum(c[k] for k in _REAL)
+    if i in _vis and not real: Wn(f"story {i}: AUDIT no real picture/video on any line (only AI / plain) – {s.get('headline','')[:50]}")
+    if c["navy"]: Wn(f"story {i}: AUDIT {c['navy']} line(s) on a plain navy backdrop – {s.get('headline','')[:50]}")
+    if nsrc < 2: Wn(f"story {i}: AUDIT fewer than 2 distinct source sites in sources_checked – {s.get('headline','')[:50]}")
+    if bad: Wn(f"story {i}: AUDIT card number(s) {sorted(set(bad))[:5]} not found in the script – check the facts")
+    _rows.append(f"| {i} | {s.get('headline','')[:48]} | {nsrc} | {real} | {c['ai']} | {c['navy']} | {'check ' + ','.join(sorted(set(bad))[:3]) if bad else 'ok'} |")
+if _vis:
+    _n = sum(_tot.values()) or 1
+    OK(f"AUDIT lines: {_tot['official']} official, {_tot['story-picture']} on the story's own picture, {_tot['pixabay']} Pixabay, {_tot['commons']} Commons, {_tot['ai']} AI, {_tot['navy']} plain navy of {_n}")
+    open("story_audit.md", "w").write("\n".join(["# Story audit", ""] + _rows) + "\n")
+else: Wn("AUDIT: no LINEVIS lines in the render log – per-line picture sources not audited")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]

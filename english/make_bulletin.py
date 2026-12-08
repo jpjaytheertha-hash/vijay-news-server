@@ -1058,6 +1058,7 @@ def main(cfg_path, out_mp4):
                             dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
                             if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
                             sp_[ix_] = dest
+                            print("LINEVIS", i + 1, ix_ + 1, ("pixabay" if ix_ in pxk_ else "commons" if ix_ in wcr_ else "ai" if ix_ in ai_ else "story-picture" if bg_ else "navy"), flush=True)
                             if ix_ in ai_:
                                 if ix_ in wcr_: kd_[ix_] = "official"; cr_[ix_] = "Photo: " + wcr_[ix_]
                                 else: kd_[ix_] = "pixabay" if ix_ in pxk_ else "ai"
@@ -1069,6 +1070,8 @@ def main(cfg_path, out_mp4):
                     if sp_[0].lower().endswith(".mp4"):
                         _st = _px.still_from_video(sp_[0])
                         if _st: s["broll_still"] = _st
+                    for k_, (a_, c_) in enumerate(zip(sp_, kd_)):
+                        if not os.path.basename(a_).startswith("cardv2_"): print("LINEVIS", i + 1, k_ + 1, {"official": "official", "pixabay": "pixabay", "ai": "ai"}.get(c_, c_), flush=True)
                     print("shots for story", i + 1, ":", ", ".join(f"{os.path.basename(a)}@{b:.2f}({c})" for a, b, c in zip(sp_, st_, kd_)), flush=True)
             # Vijay, 26 Nov: a short video clip per story (looped while it is read) – free Pixabay clip first
             if not s.get("broll") and os.environ.get("VN_PIXABAY", "1") == "1":
