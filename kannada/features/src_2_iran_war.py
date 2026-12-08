@@ -334,6 +334,7 @@ _RB = itertools.cycle(['RBI_RAJ1','RBI_MPC','RBI_RAJ2'])
 TAGPOOL = {
  'ಹಿನ್ನೆಲೆ': ['EPIC_WARNED','EPIC_24H','EPIC_B2','WH_EPIC_OBJ'],
  'ಹೋರ್ಮುಜ್ ಮುಚ್ಚಿತು': ['MINELAYERS_MAR10','NAVAL_TARGETS','SHIPS_SUNK','PRSM'],
+ 'ತೈಲ ಬೆಲೆ': ['HORMUZ_ISS','TANKER_DEC6','HORMUZ_MODIS','PIB_SUPPLY2','VESSEL_NOV26','PIB_SUPPLY3'],
  'ಕದನ ವಿರಾಮ': ['WH_APRIL'],
  'ಜೂನ್ ಒಪ್ಪಂದ': ['WH_APRIL','BLOCKADE_JUL'],
  'ದಿಗ್ಬಂಧನ ಎಂದರೇನು': ['VESSEL_NOV26','BLOCKADE_JUL','TANKER_DEC6'],
@@ -393,7 +394,7 @@ YT = dict(
  playlist='ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಯುದ್ಧ')
 
 if __name__ == '__main__':
-    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r9',
+    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r10',
             status='8 Dec 2nd run: corrected facts, official-origin pictures',
             intro='ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇಂದಿನ ವಿಷಯ, ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಜಲಸಂಧಿ. ಈ ಯುದ್ಧ ಹೇಗೆ ಶುರುವಾಯಿತು, ಈಗ ಎಲ್ಲಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು ಎಂಬುದನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.',
             outro='ಇದು ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')
