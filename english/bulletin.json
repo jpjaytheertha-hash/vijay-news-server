@@ -380,6 +380,78 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "icon": "globe",
+   "place": "New Delhi, India",
+   "headline": "Cabinet ratifies UN High Seas Treaty to protect ocean life",
+   "headline_spoken": "The Union Cabinet approves India's ratification of the United Nations High Seas Treaty, which protects marine life in the open ocean.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB India (X) post 2130242146817228937, 8 Dec 2026 (PIB release PRID 2346974) ; Perivis news digest 8 Dec 2026 https://blog.perivis.com/2026/12/08/cabinet-approves-indias-ratification-of-the-agreement-on-united-nations-convention-on-the-law-of-the-sea-on-the-conservation-and-sustainable-use-of-marine-biological-diversity-of-areas-beyond/ ; background: All India Radio News (India signed at UNGA, Sept 2024) https://www.newsonair.gov.in/india-signs-agreement-to-protect-marine-biodiversity-on-high-seas-at-unga/ ; DD News https://ddnews.gov.in/en/india-to-sign-ratify-high-seas-treaty-on-marine-conservation/",
+   "body": "India has taken a big step to protect life in the open ocean. The Union Cabinet has approved the ratification of the United Nations agreement on marine biodiversity beyond national borders, better known as the High Seas Treaty. The high seas lie outside any country's waters and cover nearly two thirds of the world's oceans. The treaty covers four areas: fair sharing of benefits from marine genetic resources, marine protected areas, environmental impact checks, and the transfer of marine technology to developing nations. The government says the move strengthens India's voice in global ocean governance. The Ministry of Earth Sciences will lead the work at home.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India has taken a big step",
+     "image": "https://video.twimg.com/amplify_video/2124395357832683520/vid/avc1/1080x1920/oXO07MuwAUe5jmsS.mp4",
+     "start": 7,
+     "dur": 5,
+     "credit": "Ministry of Earth Sciences (X) • File video"
+    },
+    {
+     "line": "The Union Cabinet has approved the",
+     "image": "https://pbs.twimg.com/media/HZAif89bUAA8Q4J?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The high seas lie outside any",
+     "image": "https://video.twimg.com/amplify_video/2124395357832683520/vid/avc1/1080x1920/oXO07MuwAUe5jmsS.mp4",
+     "start": 37,
+     "dur": 5,
+     "credit": "Ministry of Earth Sciences (X) • File video"
+    },
+    {
+     "line": "The treaty covers four areas:",
+     "card": {
+      "label": "HIGH SEAS TREATY",
+      "title": "Four key areas",
+      "sub": "Genetic resources, protected areas, impact checks, technology transfer",
+      "facts": [
+       [
+        "4",
+        "key areas"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government says the move",
+     "image": "https://video.twimg.com/amplify_video/2124395357832683520/vid/avc1/1080x1920/oXO07MuwAUe5jmsS.mp4",
+     "start": 68,
+     "dur": 5,
+     "credit": "Ministry of Earth Sciences (X) • File video"
+    },
+    {
+     "line": "The Ministry of Earth Sciences will",
+     "image": "https://video.twimg.com/amplify_video/2124395357832683520/vid/avc1/1080x1920/oXO07MuwAUe5jmsS.mp4",
+     "start": 30,
+     "dur": 5,
+     "credit": "Ministry of Earth Sciences (X) • File video"
+    }
+   ],
+   "visual_check": "No stock. PIB's own announcement card (8 Dec, looked at); Ministry of Earth Sciences' own PRITHVI video (X, 22 Nov, file, frames looked at): t7 open-sea waves, t37 boat at sea, t68 Indian fishermen hauling nets at the shore, t30 MoES ocean/weather monitoring room."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "icon": "pin",
    "place": "Patna, Bihar",
    "headline": "Congress walks out of Bihar alliance with RJD",
@@ -660,73 +732,6 @@
    "tag": "NATIONAL",
    "icon": "pin",
    "place": "New Delhi, India",
-   "headline": "Panel reviews UGC equity rules, court sets deadline",
-   "headline_spoken": "The Supreme Court wants a report within eight weeks from a new panel reviewing the UGC's equity rules.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "sources_checked": "The Tribune (PTI) https://www.tribuneindia.com/news/india/committee-constituted-for-reviewing-ugc-2026-regulations-centre-tells-supreme-court/ ; LawBeat https://lawbeat.in/top-stories/ugc-equity-regulations-2026-centre-tells-supreme-court-review-committee-formed-court-seeks-report-within-eight-weeks-1658500 ; Deccan Chronicle https://www.deccanchronicle.com/nation/education/centre-committee-review-ugc-2026-regulations-supreme-court-2011584",
-   "body": "The Centre has told the Supreme Court that a committee is now reviewing the University Grants Commission's 2026 rules on equity in higher education. The rules were put on hold by the court earlier this year after it found them vague and open to misuse. A bench led by Chief Justice Surya Kant said it would appreciate the committee's report within eight weeks. The court also suggested an online portal where students, teachers and others can send their suggestions. Solicitor General Tushar Mehta said such a portal would be set up on the commission's website.",
-   "image_query": "Supreme Court of India building",
-   "image_queries": [
-    "Supreme Court of India building",
-    "UGC equity regulations"
-   ],
-   "place_query": "New Delhi India",
-   "shots": [
-    {
-     "line": "The Centre has told the Supreme",
-     "query": "supreme court of india building",
-     "need": [
-      "supreme",
-      "court"
-     ]
-    },
-    {
-     "line": "The rules were put on hold",
-     "card": {
-      "label": "ON HOLD",
-      "title": "Rules stayed earlier this year",
-      "sub": "Court found them vague"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A bench led by Chief Justice",
-     "card": {
-      "label": "COURT'S ASK",
-      "title": "Report within eight weeks",
-      "sub": "Bench led by CJI Surya Kant"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The court also suggested an online",
-     "card": {
-      "label": "SUGGESTIONS",
-      "title": "Online portal proposed",
-      "sub": "Students, teachers and others"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Solicitor General Tushar Mehta said such",
-     "card": {
-      "label": "CENTRE",
-      "title": "Portal on UGC website",
-      "sub": "Solicitor General Tushar Mehta"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "Line 1 names the Supreme Court: the renderer swaps this stock search for the court's own official video from institutions.json (Ministry of I&B, file video); all other lines are VNN cards built from the body."
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "icon": "pin",
-   "place": "New Delhi, India",
    "headline": "New digital register for 40 lakh health workers",
    "headline_spoken": "Health Minister J P Nadda has launched Swasthya Sangam, a digital register for allied and healthcare professionals.",
    "data_card": false,
@@ -849,6 +854,70 @@
     ""
    ],
    "place_query": ""
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "place": "Helsinki, Finland",
+   "headline": "Zelensky asks partners' jets to shoot down Russian missiles",
+   "headline_spoken": "Ukraine's President Volodymyr Zelensky asks partner countries to use their own fighter jets to shoot down Russian missiles over western Ukraine.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Volodymyr Zelensky (X) posts 2130244095809315278 and 2130246133452570955, 8 Dec ; LB.ua 8 Dec https://en.lb.ua/news/2026/12/08/53426_zelensky_explains_why_partner.html ; AFP via Yahoo News (Helsinki civil defence summit, Finnish PM's office) https://sg.news.yahoo.com/zelenskyy-host-defence-summit-finland-061610496.html ; X News trending 'Zelenskyy Urges NATO Jets to Down Russian Missiles Over West Ukraine'",
+   "body": "Ukraine's President Volodymyr Zelensky has asked partner countries to use their own fighter jets to shoot down Russian missiles over western Ukraine. He says Ukrainian F-16 jets already stop about 80 per cent of Russian cruise missiles, but there are not enough planes or air-to-air missiles. Zelensky says partners' jets would only be defending the skies, before the missiles and drones reach Poland and other neighbours. He made the call as he arrived in Helsinki and met Finland's Prime Minister Petteri Orpo. The two leaders are hosting a civil defence summit to help build more bomb shelters in Ukraine.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ukraine's President Volodymyr Zelensky has",
+     "image": "https://video.twimg.com/amplify_video/2130242307672657920/vid/avc1/1920x1080/NvPuXsuHy9_izWe-.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "Volodymyr Zelensky (X)"
+    },
+    {
+     "line": "He says Ukrainian F-16 jets",
+     "card": {
+      "label": "AIR DEFENCE",
+      "title": "F-16s stop about 80% of cruise missiles",
+      "sub": "Zelensky: too few planes and air-to-air missiles",
+      "facts": [
+       [
+        "80%",
+        "cruise missiles downed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Zelensky says partners' jets would",
+     "image": "https://video.twimg.com/amplify_video/2130242307672657920/vid/avc1/1920x1080/NvPuXsuHy9_izWe-.mp4",
+     "start": 12,
+     "dur": 5,
+     "credit": "Volodymyr Zelensky (X)"
+    },
+    {
+     "line": "He made the call as",
+     "image": "https://pbs.twimg.com/media/HZAnixqXoAAdeyi?format=jpg&name=large",
+     "credit": "Volodymyr Zelensky (X)"
+    },
+    {
+     "line": "The two leaders are hosting",
+     "image": "https://video.twimg.com/amplify_video/2130242307672657920/vid/avc1/1920x1080/NvPuXsuHy9_izWe-.mp4",
+     "start": 7,
+     "dur": 6,
+     "credit": "Volodymyr Zelensky (X)"
+    }
+   ],
+   "visual_check": "No stock. Zelensky's own X video from Helsinki today (looked at frames: t0-5 Orpo greets Zelensky beside Ukrainian/Finnish/EU flags, t7 Orpo in the meeting room, t10-13 Zelensky speaking at the talks table, t16 delegations at the table) and his own photo of the Zelensky-Orpo handshake; VNN card for the 80 per cent figure from the story."
   },
   {
    "section": "International News",
@@ -1200,76 +1269,6 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
-   "icon": "globe",
-   "place": "Kuala Lumpur, Malaysia",
-   "headline": "Deep-sea hunt for flight MH370 resumes",
-   "headline_spoken": "The deep-sea search for the missing Malaysia Airlines flight MH370 has resumed in the Indian Ocean.",
-   "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes ; CP24 (AFP) https://www.cp24.com/news/world/2026/12/06/search-for-long-missing-flight-mh370-resumes-victims-families/ ; Washington Times https://www.washingtontimes.com/news/2026/dec/7/search-resumes-missing-malaysia-airlines-flight-mh370/",
-   "visual_check": "no stock; Ocean Infinity official photo shows Armada 86 06, a sister vessel of the same fleet, on the Ocean Infinity line; Malaysia transport ministry MH370 page image (Boeing 777, by filename) on the aircraft line",
-   "body": "The deep-sea search for Malaysia Airlines flight MH370, which vanished more than 12 years ago, has resumed in the southern Indian Ocean. The Boeing 777 disappeared from radar in 2014 on its way from Kuala Lumpur to Beijing, with 239 people on board, including passengers from India. Malaysia's transport ministry said the vessel Armada 86-05 is searching the area seen as most likely to hold the wreckage. Marine robotics firm Ocean Infinity will search on and off for a total of 60 days. Under a no find, no fee deal, it will be paid 70 million dollars only if the plane is found.",
-   "shots": [
-    {
-     "line": "The deep-sea search for Malaysia Airlines",
-     "card": {
-      "label": "MH370",
-      "title": "Search resumes",
-      "sub": "Southern Indian Ocean"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Boeing 777 disappeared from radar",
-     "image": "https://www.mot.gov.my/en/PublishingImages/Pages/Aviation/Reports/MH370/mh370-boeng777-200-er.jpg",
-     "credit": "Ministry of Transport Malaysia (official website)"
-    },
-    {
-     "line": "Malaysia's transport ministry said the vessel",
-     "card": {
-      "label": "SEARCH AREA",
-      "title": "Most likely wreck site",
-      "sub": "Vessel Armada 86-05"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Marine robotics firm Ocean Infinity will",
-     "image": "https://oceaninfinity.com/wp-content/uploads/2025/12/Armada-8606-scaled.jpg",
-     "credit": "Ocean Infinity (official website)"
-    },
-    {
-     "line": "Under a no find, no fee",
-     "card": {
-      "label": "NO FIND, NO FEE",
-      "title": "70 million dollars",
-      "sub": "Paid only if the plane is found",
-      "facts": [
-       [
-        "70M",
-        "dollars"
-       ],
-       [
-        "60",
-        "days"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": ""
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
    "icon": "pin",
    "place": "Bangkok, Thailand",
    "headline": "Thai PM Anutin faces no-confidence debate",
@@ -1355,18 +1354,18 @@
    "tag": "BUSINESS",
    "icon": "calendar",
    "place": "Mumbai, Maharashtra",
-   "headline": "Sensex, Nifty climb by midday, Nifty back above 26,000",
-   "headline_spoken": "Indian shares climb by midday, with the Nifty back above the 26,000 mark.",
+   "headline": "Sensex, Nifty end flat after giving up early gains",
+   "headline_spoken": "Indian shares end almost flat after giving up their early gains in afternoon selling.",
    "data_card": true,
-   "stat": "84,863",
-   "stat_label": "Sensex at midday",
+   "stat": "84,407",
+   "stat_label": "Sensex at close",
    "facts": [
-    "Sensex up 385 points at 84,863 by midday",
-    "Nifty gains 113 points to 26,034",
-    "IT, realty, autos gain; BEL, Max Healthcare slip"
+    "Sensex slips 71 points to close at 84,407",
+    "Nifty edges up 14 points to 25,935",
+    "HCL Tech, Titan gain; BEL, Axis Bank slip"
    ],
-   "sources_checked": "The Reader (12:45 IST data) https://thereader.ai/news/market/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited-6b17b3369b9280974b639e03 ; Business Standard live blog 8 Dec (Sensex up 400 pts, Nifty above 26,000) https://www.business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html ; Kotak Neo opening https://www.kotakneo.com/news/market-news/stock-market-update-8-december-2026-sensex-down-by-over-100-pts-nifty-50-close-to-25900-at-the-opening-bell/",
-   "body": "Indian shares turned higher by midday after a flat start, helped by softer crude oil prices and a firmer rupee. By midday, the Sensex was up 385 points at 84,863, and the Nifty had gained 113 points to 26,034, back above the 26,000 mark. Information technology shares recovered, with Infosys and HCL Technologies among the top gainers, along with Titan and Bajaj Finserv. Consumer durables, realty and auto stocks also rose, while Bharat Electronics, Max Healthcare and Adani Enterprises were the biggest losers. Investors are now waiting for the United States Federal Reserve's rate decision later this week.",
+   "sources_checked": "DSIJ closing bell 8 Dec 2026 https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-marginally-nifty-50-ends-flat-near-25900-after-200-point-intraday-retreat-60855 ; India TV Paisa closing report 8 Dec (flat close; Titan, HCL Tech, Tata Steel up; BEL, NTPC down) https://www.indiatv.in/paisa/market/stock-market-closes-flat-titan-hcl-tech-and-tata-steel-see-strong-gains-bel-and-ntpc-drag-the-market-down-2026-12-08-1258697 ; Kotak Neo opening https://www.kotakneo.com/news/market-news/stock-market-update-8-december-2026-sensex-down-by-over-100-pts-nifty-50-close-to-25900-at-the-opening-bell/",
+   "body": "Indian shares ended almost flat after a busy day, as afternoon selling wiped out strong morning gains. The Sensex slipped 71 points to close at 84,407, while the Nifty edged up 14 points to 25,935, after touching about 26,140 earlier in the day. HCL Technologies was the top gainer, up 2.8 per cent, with Titan and ICICI Bank also adding support. Bharat Electronics was the biggest loser, falling 2.8 per cent, along with Axis Bank and Reliance Industries. Realty and auto shares rose, while media and public sector bank shares fell. Investors are now waiting for the United States Federal Reserve's rate decision later this week.",
    "image_query": "stock exchange trading screen",
    "image_queries": [
     "Bombay Stock Exchange building",
@@ -1375,23 +1374,23 @@
    "place_query": "Dalal Street Mumbai",
    "shots": [
     {
-     "line": "Indian shares turned higher by",
+     "line": "Indian shares ended almost flat",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "By midday, the Sensex was",
+     "line": "The Sensex slipped 71 points",
      "card": {
-      "label": "MIDDAY",
-      "title": "Sensex 84,863, Nifty 26,034",
-      "sub": "Up 385 and 113 points",
+      "label": "CLOSING BELL",
+      "title": "Sensex 84,407, Nifty 25,935",
+      "sub": "Sensex down 71, Nifty up 14 points",
       "facts": [
        [
-        "+385",
+        "-71",
         "Sensex"
        ],
        [
-        "+113",
+        "+14",
         "Nifty"
        ]
       ]
@@ -1399,26 +1398,37 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Information technology shares recovered, with",
+     "line": "HCL Technologies was the top",
      "card": {
       "label": "TOP GAINERS",
-      "title": "Titan, HCL Tech, Infosys",
-      "sub": "Bajaj Finserv also up over 2 per cent",
+      "title": "HCL Tech, Titan, ICICI Bank",
+      "sub": "HCL Technologies up 2.8 per cent",
       "facts": [
        [
-        "3.4%",
-        "Titan"
-       ],
-       [
-        "2.6%",
-        "Infosys"
+        "2.8%",
+        "HCL Tech"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Consumer durables, realty and auto",
+     "line": "Bharat Electronics was the biggest",
+     "card": {
+      "label": "TOP LOSERS",
+      "title": "BEL, Axis Bank, Reliance",
+      "sub": "Bharat Electronics down 2.8 per cent",
+      "facts": [
+       [
+        "-2.8%",
+        "BEL"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Realty and auto shares rose,",
      "image": "https://pbs.twimg.com/media/HYc4AaIa8AADASi?format=jpg&name=large",
      "credit": "NSE India (X) • File photo"
     },
@@ -1432,7 +1442,7 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "No stock. BSE India and NSE India official file photos (exchange buildings/trading, viewed in earlier editions); VNN cards for the midday numbers, gainers and the Fed decision."
+   "visual_check": "No stock. BSE India and NSE India official file photos (exchange building/trading, viewed in earlier editions); VNN cards for the closing numbers, gainers, losers and the Fed decision."
   },
   {
    "section": "Business News",
@@ -1582,120 +1592,6 @@
     ""
    ],
    "place_query": ""
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "icon": "pin",
-   "place": "New Delhi, India",
-   "headline": "Seven coal mines sold on day one of 16th auction round",
-   "headline_spoken": "Seven coal mines have been auctioned on the first day of the sixteenth round of commercial coal mine auctions.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "sources_checked": "PSU Watch https://psuwatch.com/newsupdates/jindal-power-sccl-apmdc-win-coal-mines-on-day-one-of-16th-auction-round ; News Age https://www.newsage.in/seven-coal-mines-auctioned-commercial-mining-round/ ; UNI https://www.uniindia.com/business-economy/mining-telangana-singareni-07dc15/269391 ; (PIB PRID 2346758 not fetchable from this session - permission timed out)",
-   "body": "Seven coal mines went under the hammer on the first day of the sixteenth round of commercial coal mine auctions. Together they hold about 3,359 million tonnes of coal, with a combined peak capacity of 16.42 million tonnes a year. Jindal Power won Bandha North in Madhya Pradesh, while Singareni Collieries took Sravanapalli in Telangana. The Andhra Pradesh Mineral Development Corporation bagged Nuagaon Telisahi in Odisha, and the highest offer, 40.75 per cent of revenue, came for Baisi in Chhattisgarh. The Coal Ministry said the fully explored mines should earn about 2,246 crore rupees a year and create around 22,200 jobs. Eight more mines are lined up in this round.",
-   "image_query": "open cast coal mine India",
-   "image_queries": [
-    "coal mine aerial",
-    "coal mining India"
-   ],
-   "place_query": "coal mine India",
-   "shots": [
-    {
-     "line": "Seven coal mines went under the",
-     "card": {
-      "label": "COAL AUCTION",
-      "title": "Day one: 7 mines sold",
-      "sub": "Sixteenth round of commercial coal mine auctions",
-      "facts": [
-       [
-        "7",
-        "mines"
-       ],
-       [
-        "3,359",
-        "million tonnes"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Together they hold about 3,359 million",
-     "card": {
-      "label": "COAL AUCTION",
-      "title": "16.42 million tonnes a year",
-      "sub": "Combined peak capacity of the seven mines",
-      "facts": [
-       [
-        "3,359",
-        "million tonnes reserves"
-       ],
-       [
-        "16.42",
-        "MT a year"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Jindal Power won Bandha North in",
-     "image": "https://d2lptvt2jijg6f.cloudfront.net/document/127/1764246068_GarePalmaIV_1CoalMine11.jpg",
-     "credit": "Jindal Power (official website) • File photo"
-    },
-    {
-     "line": "The Andhra Pradesh Mineral Development Corporation",
-     "card": {
-      "label": "WINNING BIDS",
-      "title": "Top offer 40.75% of revenue",
-      "sub": "Baisi block, Chhattisgarh",
-      "facts": [
-       [
-        "40.75%",
-        "Baisi"
-       ],
-       [
-        "18.25%",
-        "Nuagaon Telisahi"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Coal Ministry said the fully",
-     "card": {
-      "label": "COAL MINISTRY",
-      "title": "2,246 crore rupees a year",
-      "sub": "Expected revenue from fully explored mines",
-      "facts": [
-       [
-        "2,246",
-        "crore rupees"
-       ],
-       [
-        "22,200",
-        "jobs"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Eight more mines are lined up",
-     "card": {
-      "label": "COAL AUCTION",
-      "title": "Eight more mines to go",
-      "sub": "Sixteenth round continues",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "No stock shots. Jindal Power photo is its official website picture of the Gare Palma IV/1 open-cast mine (alt text: aerial view of terraced open-pit mine) - a file photo of a coal mine, not Bandha North itself; could not view pixels from this session, please LOOK at it."
   },
   {
    "section": "Business News",
@@ -2660,6 +2556,83 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "icon": "pin",
+   "place": "New Delhi, India",
+   "headline": "1,769 crore rupees cleared to modernise ITIs in six states",
+   "headline_spoken": "Eight industry-led plans worth 1,769 crore rupees are cleared to modernise Industrial Training Institutes in six states.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB India (X) post 2130232369265430832, 8 Dec (PIB release PRID 2346954) ; Autocar Professional 8 Dec https://www.autocarpro.in/news/pm-setu-approves-rs-1769-crore-investment-for-iti-modernisation-across-six-states-136450 ; Indian Masterminds 8 Dec https://indianmasterminds.com/news/pm-setu-iti-modernisation-investment-six-states-256522/ ; BW Businessworld https://www.businessworld.in/article/pm-setu-investment-plans-cross-rs-5-400-cr-as-companies-back-iti-upgrades-637261",
+   "body": "Good news for students at Industrial Training Institutes. A national steering committee of the skill development ministry has cleared eight plans worth 1,769 crore rupees to modernise ITIs in six states, under the PM-SETU scheme. The plans cover clusters in Tamil Nadu, Maharashtra, Uttarakhand, West Bengal, Chhattisgarh and Jharkhand. Each cluster is led by industry, with companies such as Ashok Leyland, TVS Motor, Titan, SAIL and NMDC helping upgrade workshops and courses. Total plans approved under the scheme have now crossed 5,400 crore rupees. Skill Development Secretary Debashree Mukherjee says the aim is quality training linked to real jobs.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Good news for students at",
+     "image": "https://pbs.twimg.com/media/HZAazsZa8AAewZR?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "A national steering committee of",
+     "image": "https://pbs.twimg.com/media/HZAayr-a8AAdBWB?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The plans cover clusters in",
+     "card": {
+      "label": "PM-SETU",
+      "title": "8 ITI clusters in 6 states",
+      "sub": "Tamil Nadu, Maharashtra, Uttarakhand, West Bengal, Chhattisgarh, Jharkhand",
+      "facts": [
+       [
+        "1,769",
+        "crore rupees"
+       ],
+       [
+        "6",
+        "states"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Each cluster is led by",
+     "image": "https://pbs.twimg.com/media/HZAa05bbQAAqcaP?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Total plans approved under the",
+     "card": {
+      "label": "PM-SETU SO FAR",
+      "title": "Over 5,400 crore rupees",
+      "sub": "Industry-led plans to upgrade ITIs",
+      "facts": [
+       [
+        "5,400+",
+        "crore rupees"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Skill Development Secretary Debashree Mukherjee",
+     "image": "https://pbs.twimg.com/media/HZAayr-a8AAdBWB?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ],
+   "visual_check": "No stock. PIB's own photos of today's 7th PM-SETU National Steering Committee meeting in New Delhi (looked at: officials at the table; dais with the PM-SETU 8 December banner; full committee room, two angles); VNN cards for the states and the totals."
   },
   {
    "data_card": false,
