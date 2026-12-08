@@ -913,6 +913,11 @@ def main(cfg_path, out_mp4):
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
                             if os.path.exists(q_): p_ = q_
                         kind_ = "official" if sh.get("credit") else "ai"
+                        if p_ and p_.lower().endswith((".jpg", ".jpeg", ".png")) and os.environ.get("VN_BLUR_SENSITIVE", "1") == "1":
+                            try:   # Vijay, 8 Dec 2026: death / crime stories show the original photo with the face blurred
+                                import cards as _cb
+                                if _cb.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])): p_ = _cb.blur_faces(p_)
+                            except Exception as e: print("blur skipped:", e, flush=True)
                         # "start": seconds to skip at the head of an official video (studio logo / intro swirl), so the
                         # line opens on the real footage (Vijay, 29 Nov: Ramayana clips opened on DNEG's logo intro)
                         # "dur": keep only that many seconds (the part showing the place itself); "slow": play it slower
@@ -967,6 +972,7 @@ def main(cfg_path, out_mp4):
                             if pth_.lower().endswith(".mp4"):
                                 st2_ = _px.still_from_video(pth_)
                                 if st2_: bg_ = st2_; break
+                        if bg_ and _cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])): bg_ = _cards2.blur_faces(bg_)   # faces of death / crime stories are blurred
                         if bg_ is None and not _cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])):
                             try:
                                 pth2_, kd2_ = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True)
