@@ -35,7 +35,7 @@ jobs:
           for f in kannada/features/*.json; do
             [ -e "$f" ] || continue
             n=$(jq -r '.feature.slot // empty' "$f"); [ -n "$n" ] || { echo "::warning::$f has no feature.slot"; continue; }
-            [ "$(jq -r '.feature.active // true' "$f")" = "false" ] && { echo "slot $n inactive – pulling its files from the rotation"; for a in feature${n}.mp4 feature${n}_stamp.txt feature${n}_chapters.txt feature${n}_qc_report.txt; do gh release delete-asset "$REL" "$a" -y 2>/dev/null && echo "removed $a"; done; continue; }
+            [ "$(jq -r 'if .feature.active == false then "false" else "true" end' "$f")" = "false" ] && { echo "slot $n inactive – pulling its files from the rotation"; for a in feature${n}.mp4 feature${n}_stamp.txt feature${n}_chapters.txt feature${n}_qc_report.txt; do gh release delete-asset "$REL" "$a" -y 2>/dev/null && echo "removed $a"; done; continue; }
             st=$(jq -S -c 'del(.feature.youtube)|del(.feature.status)' "$f" | md5sum | cut -c1-12)
             old=$(gh release download "$REL" -p "feature${n}_stamp.txt" -O - 2>/dev/null || true)
             if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render slot $n ($f)"; else echo "slot $n unchanged"; fi
