@@ -13,14 +13,27 @@ WARN  story 9: stat/facts present but data_card is false – they will not be sh
 WARN  story 10: stat/facts present but data_card is false – they will not be shown
 WARN  story 11: stat/facts present but data_card is false – they will not be shown
 WARN  story 12: stat/facts present but data_card is false – they will not be shown
+WARN  story 13: stat/facts present but data_card is false – they will not be shown
+WARN  story 14: stat/facts present but data_card is false – they will not be shown
+WARN  story 15: stat/facts present but data_card is false – they will not be shown
+WARN  story 16: stat/facts present but data_card is false – they will not be shown
+WARN  story 17: stat/facts present but data_card is false – they will not be shown
+WARN  story 18: stat/facts present but data_card is false – they will not be shown
+WARN  story 19: stat/facts present but data_card is false – they will not be shown
+WARN  story 20: stat/facts present but data_card is false – they will not be shown
+WARN  story 21: stat/facts present but data_card is false – they will not be shown
+WARN  story 22: stat/facts present but data_card is false – they will not be shown
+WARN  story 23: stat/facts present but data_card is false – they will not be shown
+WARN  story 24: stat/facts present but data_card is false – they will not be shown
+WARN  story 25: stat/facts present but data_card is false – they will not be shown
 WARN  baked bottom row: no programme band found in 12 sampled frames – cannot measure
-WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+WARN  stories with no clip/photo found (graphic used): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
 WARN  date strip: strip_stamp.txt missing – the date on the strip was not checked
 ok    text: English only, no banned phrases
 ok    no spoken date
-ok    12 stories, each with 2+ sources
-ok    mix: ECONOMY 8, OFFICIAL FILM 4
-ok    VNN Special: 12 chapters on one theme – news-mix rules not applied
+ok    25 stories, each with 2+ sources
+ok    mix: RBI 19, OFFICIAL FILM 6
+ok    VNN Special: 25 chapters on one theme – news-mix rules not applied
 ok    layout measured: 0 graphics + top row – no overlaps, all inside the safe area
 ok    shot plan present for every story
 ok    every story has a real official picture/video
