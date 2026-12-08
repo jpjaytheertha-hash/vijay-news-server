@@ -333,7 +333,9 @@ def strip_layer(title, items):
         ws = [max(w_, 230) for w_ in ws]
         if sum(ws) + GAP * (len(ws) - 1) <= MAXW or bs <= 46: break
         bs -= 6; ls = max(24, ls - 1)
-    TH = 54 if title else 0; Wd = sum(ws) + GAP * (len(ws) - 1); Hd = TH + (12 if title else 0) + BH + 8
+    TH = 54 if title else 0; Wd = sum(ws) + GAP * (len(ws) - 1)
+    if title: Wd = max(Wd, int(text_w(title, 34)) + 70)   # QC 8 Dec: a heading wider than the blocks was cut off
+    Hd = TH + (12 if title else 0) + BH + 8
     im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     if title:
         tw_ = int(min(Wd, text_w(title, 34) + 70))
