@@ -201,6 +201,7 @@ class BRoll:
             fc = min(self.BW * 0.97 / im.width, self.BH * 0.97 / im.height)
             fg = im.resize((max(1, int(im.width * fc)), max(1, int(im.height * fc))), Image.LANCZOS)
             bg.paste(fg, ((self.BW - fg.width) // 2, (self.BH - fg.height) // 2)); self.img = bg
+            self.wide = im.width / im.height >= 1.3 and abs(im.width / im.height - self.BW / self.BH) < 0.45   # near-16:9 photo: safe to crop closer
     def _read(self):
         b = self.p.stdout.read(self.BW * self.BH * 3)
         if len(b) < self.BW * self.BH * 3: return False
@@ -210,8 +211,19 @@ class BRoll:
             want = int(max(0, lt) * FPS) + 1
             while self.n < want and self._read(): pass
             return self.last
+        iw, ih = self.img.size
+        # Vijay, 8 Dec 10:00: "the background image can be multiple when reading the news in detail … so that it looks good".
+        # A landscape photo that has to carry a long reading alone now changes its view every ~5 s (wide → close on the left →
+        # close on the right → centre …) instead of one slow 5 % zoom. Portrait posters / pictures with their own text stay whole.
+        if getattr(self, "wide", False) and self.len > 9:
+            nseg = max(2, int(self.len / 5.0)); seg = min(nseg - 1, int(max(0, lt) / (self.len / nseg)))
+            su = min(1, max(0, (lt - seg * self.len / nseg) / (self.len / nseg))); su = su * su * (3 - 2 * su)
+            zs = (1.0, 1.35, 1.35, 1.22)[seg % 4]; fx = (0.5, 0.3, 0.7, 0.5)[seg % 4]; fy = (0.5, 0.45, 0.45, 0.4)[seg % 4]
+            z = zs + 0.06 * su; cw = int(iw / z); ch = int(cw * self.BH / self.BW)
+            x0 = int((iw - cw) * fx); y0 = int((ih - ch) * fy)
+            return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
         u = min(1, max(0, lt / self.len)); u = u * u * (3 - 2 * u)
-        iw, ih = self.img.size; cw = int(iw / (1 + 0.05 * u)); ch = int(cw * self.BH / self.BW)
+        cw = int(iw / (1 + 0.05 * u)); ch = int(cw * self.BH / self.BW)
         x0 = (iw - cw) // 2; y0 = (ih - ch) // 2
         return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
     def close(self):
