@@ -95,6 +95,42 @@ def make_card(spec, out_png, bg=None, art=None):
     im.convert("RGB").save(out_png)
     return out_png
 
+def blur_faces(path, out=None):
+    """Vijay, 8 Dec 2026 08:19: "even if it is a crime or death, blur the original photo's face and show". Every face OpenCV finds in a
+    photo of a death / crime / disaster story is blurred (heavy, elliptical); photos without a face are returned unchanged.
+    Video clips are not touched here (still frames taken from them are)."""
+    try:
+        import cv2
+        out = out or (os.path.splitext(path)[0] + "_blur.jpg")
+        if os.path.exists(out): return out
+        img = cv2.imread(path)
+        if img is None: return path
+        g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY); g = cv2.equalizeHist(g); H0, W0 = g.shape
+        found = []; ms = (max(24, W0 // 40),) * 2
+        def _det(name, nb, flip=False):
+            cas = cv2.CascadeClassifier(os.path.join(cv2.data.haarcascades, name)); gg = cv2.flip(g, 1) if flip else g
+            return [((W0 - x - w) if flip else x, y, w, h) for (x, y, w, h) in cas.detectMultiScale(gg, 1.1, nb, minSize=ms)]
+        def _iou(a, b):
+            ax, ay, aw, ah = a; bx, by, bw, bh = b
+            iw = max(0, min(ax + aw, bx + bw) - max(ax, bx)); ih = max(0, min(ay + ah, by + bh) - max(ay, by)); i_ = iw * ih
+            return i_ / float(aw * ah + bw * bh - i_ + 1e-6)
+        # photos of a death / crime / disaster story: a false blur on a wall is harmless, a missed face is not -> permissive thresholds
+        found += _det("haarcascade_frontalface_default.xml", 4) + _det("haarcascade_frontalface_alt2.xml", 3)
+        for fl in (False, True): found += _det("haarcascade_profileface.xml", 5, fl)
+        if not found: return path
+        mask = np.zeros((H0, W0), np.uint8)
+        for (x, y, w, h) in found:
+            cx, cy = x + w // 2, y + h // 2
+            cv2.ellipse(mask, (cx, cy), (int(w * 0.72), int(h * 0.88)), 0, 0, 360, 255, -1)
+        k = max(31, (min(W0, H0) // 12) | 1)
+        blurred = cv2.GaussianBlur(img, (k, k), 0); blurred = cv2.GaussianBlur(blurred, (k, k), 0)
+        m = cv2.GaussianBlur(mask, (31, 31), 0)[..., None] / 255.0
+        res = (img * (1 - m) + blurred * m).astype(np.uint8)
+        cv2.imwrite(out, res, [cv2.IMWRITE_JPEG_QUALITY, 92])
+        return out
+    except Exception as e:
+        print("blur_faces skipped:", str(e)[:100], flush=True); return path
+
 
 if __name__ == "__main__":
     import json, sys
