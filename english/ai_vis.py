@@ -46,3 +46,34 @@ def make(p, outdir, seed=1):
 
 def many(prompts, outdir, workers=5):
     with cf.ThreadPoolExecutor(workers) as ex: return list(ex.map(lambda ps: make(ps[1], outdir, 1 + ps[0] * 13), enumerate(prompts)))
+
+
+# ---- Wikimedia Commons (keyless, free licences) – real photographs of named people / places / things ------------------
+_OK_LIC = re.compile(r"^(cc0|pd|public domain|cc[- ]by(?:[- ]sa)?[- ][0-9.]+|cc[- ]by(?:[- ]sa)?$)", re.I)
+
+def commons(query, outdir, must=()):
+    """-> (path, credit) of a real, freely licensed photo whose title/description contains one of `must`, else (None, None)."""
+    try:
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": query + " filetype:bitmap",
+                                    "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1920})
+        req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": "VNNEnglishBot/1.0 (news; jpjaytheertha@gmail.com)"})
+        d = json.load(urllib.request.urlopen(req, timeout=30))
+        pages = sorted((d.get("query", {}).get("pages", {})).values(), key=lambda p: p.get("index", 99))
+        for p in pages:
+            ii = (p.get("imageinfo") or [{}])[0]; em = ii.get("extmetadata") or {}
+            lic = (em.get("LicenseShortName", {}).get("value") or "").strip()
+            if ii.get("mime") != "image/jpeg" or ii.get("width", 0) < 1280 or ii.get("width", 0) < ii.get("height", 1) * 1.2: continue
+            if not _OK_LIC.match(lic.replace("CC BY", "cc-by")) and "public domain" not in lic.lower(): continue
+            txt = (p.get("title", "") + " " + re.sub("<[^>]+>", " ", (em.get("ImageDescription", {}).get("value") or ""))).lower()
+            if must and not any(re.search(r"(?<![a-z])" + re.escape(m.lower()) + r"(?![a-z])", txt) for m in must): continue
+            u = ii.get("thumburl") or ii.get("url")
+            dest = os.path.join(outdir, "wc_" + hashlib.md5(u.encode()).hexdigest()[:14] + ".jpg")
+            if not os.path.exists(dest):
+                data = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "VNNEnglishBot/1.0"}), timeout=60).read()
+                if len(data) < 30000: continue
+                open(dest, "wb").write(data)
+            art = re.sub(r"\s+", " ", re.sub("<[^>]+>", "", em.get("Artist", {}).get("value") or "")).strip()[:40] or "Wikimedia contributor"
+            print("commons photo:", p.get("title"), "|", lic, flush=True)
+            return dest, f"{art} / Wikimedia Commons"
+    except Exception as e: print("commons skipped:", str(e)[:90], flush=True)
+    return None, None

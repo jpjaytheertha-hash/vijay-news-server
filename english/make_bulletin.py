@@ -1019,18 +1019,37 @@ def main(cfg_path, out_mp4):
                                         pp_ = _px.still_from_video(pp_) if pp_.lower().endswith(".mp4") else pp_
                                         if pp_: got_[key_] = pp_; ai_[ix_] = pp_; pxk_.add(ix_)
                             except Exception as e: print("relaxed pixabay skipped:", e, flush=True)
+                        wcr_ = {}
+                        if bg_ is None and os.environ.get("VN_COMMONS", "1") == "1" and not _cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])):
+                            # real, freely licensed photos (Wikimedia Commons) for lines Pixabay could not cover; credited on screen
+                            try:
+                                import ai_vis as _aic
+                                _g = {"india", "indian", "news", "says", "with", "from", "that", "this", "after", "over", "plan", "plans", "deal", "talks"}
+                                ents_ = [w for w in re.findall(r"[A-Z][A-Za-z]{3,}", s.get("headline", "")) if w.lower() not in _g][:4] or [w for w in re.findall(r"[A-Za-z]{5,}", s.get("headline", "")) if w.lower() not in _g][:3]
+                                gotc_ = {}
+                                for ix_, spec_ in cardpos_:
+                                    if ix_ in pxk_ or not ents_: continue
+                                    if "c" in gotc_ and len(gotc_) >= 4: pass
+                                    key_ = spec_.get("title", "")
+                                    if key_ in gotc_: pth_, cr0_ = gotc_[key_]
+                                    elif len(gotc_) >= 2: continue
+                                    else:
+                                        pth_, cr0_ = _aic.commons(" ".join(ents_[:3]) + " " + " ".join(re.findall(r"[A-Za-z]{5,}", key_)[:2]), os.path.join(cdir, "broll"), must=ents_)
+                                        gotc_[key_] = (pth_, cr0_)
+                                    if pth_: ai_[ix_] = pth_; wcr_[ix_] = cr0_
+                            except Exception as e: print("commons pass skipped:", e, flush=True)
                         if bg_ is None and os.environ.get("VN_AI_VIS", "1") == "1":
                             try:
                                 import ai_vis as _ai
                                 sens_ = bool(_cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])))
                                 uniq_ = []
                                 for ix_, spec_ in cardpos_:
-                                    if len(uniq_) < 3 and ix_ not in pxk_: uniq_.append(spec_)
+                                    if len(uniq_) < 3 and ix_ not in pxk_ and ix_ not in wcr_: uniq_.append(spec_)
                                 prs_ = [_ai.prompt(s.get("headline", "") if not sens_ else (s.get("place") or s.get("tag") or "news") + " wide establishing shot, calm, no people",
                                                     "" if sens_ else (u_.get("title", "") + ". " + u_.get("sub", "")), s.get("place", "")) for u_ in uniq_]
                                 outs_ = _ai.many(prs_, os.path.join(cdir, "broll"))
                                 good_ = [o_ for o_ in outs_ if o_]
-                                for n_, (ix_, spec_) in enumerate([c_ for c_ in cardpos_ if c_[0] not in pxk_]):
+                                for n_, (ix_, spec_) in enumerate([c_ for c_ in cardpos_ if c_[0] not in pxk_ and c_[0] not in wcr_]):
                                     if good_: ai_[ix_] = good_[n_ % len(good_)]
                             except Exception as e: print("ai picture skipped:", e, flush=True)
                         art_ = icon(s.get("icon", "pin"), 520) if (bg_ is None and not ai_) else None
@@ -1039,7 +1058,9 @@ def main(cfg_path, out_mp4):
                             dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
                             if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
                             sp_[ix_] = dest
-                            if ix_ in ai_: kd_[ix_] = "pixabay" if ix_ in pxk_ else "ai"
+                            if ix_ in ai_:
+                                if ix_ in wcr_: kd_[ix_] = "official"; cr_[ix_] = "Photo: " + wcr_[ix_]
+                                else: kd_[ix_] = "pixabay" if ix_ in pxk_ else "ai"
                     except Exception as e: print("card over picture skipped:", e, flush=True)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
