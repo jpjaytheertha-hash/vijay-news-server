@@ -316,11 +316,26 @@ import itertools
 _OPS = itertools.cycle(['SEADRONE_DEC3','JPJ','TANKER_DEC6','BUSH1','VESSEL_NOV26','COOK','SEADRONE_NOV30','WAYNE1','MAKIN1','GROWLER','BUSH2','WAYNE2','MAKIN2','BUSH_MAINT'])
 _HZ = itertools.count()
 _RB = itertools.cycle(['RBI_RAJ1','RBI_MPC','RBI_RAJ2'])
+TAGPOOL = {
+ 'ಹಿನ್ನೆಲೆ': ['EPIC_WARNED','EPIC_24H','EPIC_B2','WH_EPIC_OBJ'],
+ 'ಹೋರ್ಮುಜ್ ಮುಚ್ಚಿತು': ['MINELAYERS_MAR10','NAVAL_TARGETS','SHIPS_SUNK','PRSM'],
+ 'ಕದನ ವಿರಾಮ': ['WH_APRIL'],
+ 'ಜೂನ್ ಒಪ್ಪಂದ': ['WH_APRIL','BLOCKADE_JUL'],
+ 'ದಿಗ್ಬಂಧನ ಎಂದರೇನು': ['VESSEL_NOV26','BLOCKADE_JUL','TANKER_DEC6'],
+ 'ದಿಗ್ಬಂಧನ ಹೇಗೆ ನಡೆಯುತ್ತದೆ': ['BLOCKADE_JUL','VESSEL_NOV26','TANKER_DEC6'],
+}
+FUEL = ('ಭಾರತದ ತೈಲ','ಬೆಲೆ ಹೇಗೆ?','ನಿಮ್ಮ ಜೇಬಿಗೆ','ಜಗತ್ತಿನ ಹೋಲಿಕೆ')
+_TP = {k: itertools.cycle(v) for k, v in TAGPOOL.items()}
+_FU = itertools.cycle(['PIB_SUPPLY1','LPG','PIB_SUPPLY2','PIB_SUPPLY3'])
 for _c in CH:
     _new = []
     for _t, _sp in _c['sentences']:
         _k = _sp[0] if isinstance(_sp, tuple) else _sp
-        if _k in ('NAVY_DDG', 'NAVY_MCM'): _sp = next(_OPS)
+        if _c['tag'] == 'ಹಿನ್ನೆಲೆ' and _k in ('TRUMP_BIBI', 'MOJ'): _sp = {'TRUMP_BIBI': 'EPIC_WARNED', 'MOJ': 'EPIC_24H'}[_k]
+        _pool = next((v for k, v in _TP.items() if _c['tag'].startswith(k)), None)
+        if _k in ('NAVY_DDG', 'NAVY_MCM', 'HORMUZ_ISS', 'HORMUZ_MODIS') and _pool: _sp = next(_pool)
+        elif _k in ('MODI', 'LPG') and _c['tag'] in FUEL: _sp = next(_FU)
+        elif _k in ('NAVY_DDG', 'NAVY_MCM'): _sp = next(_OPS)
         elif _k in ('HORMUZ_ISS', 'HORMUZ_MODIS') and next(_HZ) % 2: _sp = next(_OPS)
         elif _k == 'MODI' and _c['tag'] in ('ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್', 'ಬಡ್ಡಿ ಮತ್ತು ಬೆಲೆ'): _sp = next(_RB)   # RBI lines show the RBI, not the PM
         _new.append((_t, _sp))
@@ -334,7 +349,7 @@ YT = dict(
  playlist='ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಯುದ್ಧ')
 
 if __name__ == '__main__':
-    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r5',
+    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r6',
             status='8 Dec 2nd run: corrected facts, official-origin pictures',
             intro='ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇಂದಿನ ವಿಷಯ, ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಜಲಸಂಧಿ. ಈ ಯುದ್ಧ ಹೇಗೆ ಶುರುವಾಯಿತು, ಈಗ ಎಲ್ಲಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು ಎಂಬುದನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.',
             outro='ಇದು ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')

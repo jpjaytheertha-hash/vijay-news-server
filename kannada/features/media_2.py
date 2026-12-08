@@ -31,3 +31,19 @@ MEDIA.update({
  'RBI_RAJ1': x('RBI_RAJ1','jpg',"ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ"), 'RBI_RAJ2': x('RBI_RAJ2','jpg',"ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್)"),
  'FACTCHECK': x('FACTCHECK','jpg',"CENTCOM (ಎಕ್ಸ್)"),
 })
+
+MEDIA.update({
+ 'EPIC_WARNED': x('EPIC_WARNED','mp4',"CENTCOM (ಎಕ್ಸ್) • ಆಪರೇಷನ್ ಎಪಿಕ್ ಫ್ಯೂರಿ ಆರಂಭ"),
+ 'EPIC_24H': x('EPIC_24H','mp4',"CENTCOM (ಎಕ್ಸ್) • ಮೊದಲ 24 ಗಂಟೆಗಳು"),
+ 'EPIC_B2': x('EPIC_B2','mp4',"CENTCOM (ಎಕ್ಸ್) • ಬಿ-2 ಬಾಂಬರ್ ದಾಳಿ"),
+ 'WH_EPIC_OBJ': x('WH_EPIC_OBJ','mp4',"CENTCOM/ಶ್ವೇತಭವನ (ಎಕ್ಸ್) • ಎಪಿಕ್ ಫ್ಯೂರಿ ಗುರಿಗಳು"),
+ 'SHIPS_SUNK': x('SHIPS_SUNK','mp4',"CENTCOM (ಎಕ್ಸ್) • ಇರಾನ್ ನೌಕೆಗಳ ಮೇಲೆ ದಾಳಿ"),
+ 'PRSM': x('PRSM','mp4',"CENTCOM (ಎಕ್ಸ್) • ಪಿಆರ್‌ಎಸ್‌ಎಂ ಕ್ಷಿಪಣಿ"),
+ 'MINELAYERS_MAR10': x('MINELAYERS_MAR10','mp4',"CENTCOM (ಎಕ್ಸ್) • ಮಾರ್ಚ್ 10, ನೆಲಬಾಂಬ್ ಹಾಕುವ ನೌಕೆಗಳು"),
+ 'NAVAL_TARGETS': x('NAVAL_TARGETS','mp4',"CENTCOM (ಎಕ್ಸ್) • ಹಡಗು ಸಂಚಾರಕ್ಕೆ ಅಪಾಯ ತಂದ ನೌಕೆಗಳ ಮೇಲೆ ದಾಳಿ"),
+ 'BLOCKADE_JUL': x('BLOCKADE_JUL','mp4',"CENTCOM (ಎಕ್ಸ್) • ದಿಗ್ಬಂಧನ ಮತ್ತೆ ಶುರು (ಜುಲೈ)"),
+ 'WH_APRIL': x('WH_APRIL','mp4',"ಶ್ವೇತಭವನ (ಎಕ್ಸ್) • ಏಪ್ರಿಲ್ ಹೇಳಿಕೆ"),
+ 'PIB_SUPPLY1': x('PIB_SUPPLY1','mp4',"PIB ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಇಂಧನ ಪೂರೈಕೆ ಸ್ಥಿರ"),
+ 'PIB_SUPPLY2': x('PIB_SUPPLY2','mp4',"PIB ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಚ್ಚಾ ತೈಲ, ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್ ಪೂರೈಕೆ"),
+ 'PIB_SUPPLY3': x('PIB_SUPPLY3','mp4',"PIB ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಸ್ಥಿತಿ, ಇಂಧನ ಪೂರೈಕೆ"),
+})
