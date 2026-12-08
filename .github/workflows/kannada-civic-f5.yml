@@ -88,7 +88,7 @@ jobs:
           k, t = json.load(open('civic_chunks/${{ matrix.scene }}.json'))[0]
           refs = json.load(open('voice/ref/refs.json')); REF = 'puck_ref2.wav'
           m = AutoModel.from_pretrained('ai4bharat/IndicF5', trust_remote_code=True, token=os.environ.get('HF_TOKEN') or None)
-          a = np.asarray(m(tts.normalize(t), ref_audio_path='voice/ref/' + REF, ref_text=refs[REF]), dtype=np.float32)
+          a = np.asarray(m(tts.f5_text(t), ref_audio_path='voice/ref/' + REF, ref_text=refs[REF]), dtype=np.float32)
           a = a / max(1e-6, float(np.abs(a).max())) * 0.9
           os.makedirs('civic_f5', exist_ok=True); sf.write(f'civic_f5/{k}.wav', a, 24000); print(k, round(len(a) / 24000, 1), 's')
           PY
