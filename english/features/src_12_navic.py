@@ -177,7 +177,7 @@ CH = [
  ch("SPACE & SCIENCE", "New Delhi", "Why four is the magic number", "Act five. Why four is the magic number.",
     "4 OF 12", "satellites now give a position", ["Three distances, one clock", "Open and coded services", "No spare satellite"], S_NOW + " ; " + S_USE + " ; " + S_CLOCK, [
    ("So why did one more satellite make such a difference?", FX(type="title", kicker="The question", text="Why four?")),
-   ("To find your position, a receiver needs three distances: one each for latitude, longitude and height.", FX(type="versus", title="What a receiver needs", left=["3", "DISTANCES"], right=["+1", "CLOCK CHECK"], note="latitude, longitude, height + the receiver's own clock error")),
+   ("To find your position, a receiver needs three distances: one each for latitude, longitude and height.", FX(type="versus", title="What a receiver needs", left=["3", "DISTANCES"], right=["4TH", "FOR THE CLOCK"], note="latitude, longitude, height + a fourth satellite to fix the receiver's clock")),
    ("A fourth satellite is needed to correct the cheap, ordinary clock inside the receiver itself.", "nvs03"),
    ("That is why three working satellites meant NavIC could still keep time, but could not tell anyone where they were.", FX(type="versus", title="Three versus four", left=["3", "TIME ONLY"], right=["4", "POSITION + TIME"], note="NavIC, March to December 2026")),
    ("Today the four are NVS-01 and NVS-03 from the new generation, plus two survivors of the first.", FX(type="number", value=4, suffix=" SATELLITES", label="give NavIC positions again", sub="2 new-generation + 2 first-generation", kicker="Back in service")),

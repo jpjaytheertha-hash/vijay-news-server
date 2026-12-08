@@ -800,10 +800,10 @@
        "DISTANCES"
       ],
       "right": [
-       "+1",
-       "CLOCK CHECK"
+       "4TH",
+       "FOR THE CLOCK"
       ],
-      "note": "latitude, longitude, height + the receiver's own clock error"
+      "note": "latitude, longitude, height + a fourth satellite to fix the receiver's clock"
      },
      "credit": "VNN Graphics"
     },
