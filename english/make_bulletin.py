@@ -558,7 +558,14 @@ def main(cfg_path, out_mp4):
         miss = [k for k, p_ in _pvsrc.items() if not os.path.exists(p_)]
         if not miss:
             for k, t in texts:
-                if k in _pvsrc: _tp._post(_pvsrc[k], os.path.join(work, k + ".wav")); f5_clean(os.path.join(work, k + ".wav"), k in _ANN)
+                if k in _pvsrc:
+                    _tp._post(_pvsrc[k], os.path.join(work, k + ".wav")); f5_clean(os.path.join(work, k + ".wav"), k in _ANN)
+                    # Vijay, 8 Dec 2026 20:36: "the new audio is good but a bit fast – normal reading pace": the clips are slowed here
+                    # (pitch kept) so already-voiced clips need no new voicing. VN_PACE 0.92 = 8 % slower; 1 = off.
+                    _pc = float(os.environ.get("VN_PACE", "0.92"))
+                    if _pc < 0.999:
+                        _w = os.path.join(work, k + ".wav"); _w2 = _w + ".slow.wav"
+                        if subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", _w, "-filter:a", f"atempo={_pc}", _w2]).returncode == 0 and os.path.getsize(_w2) > 1000: os.replace(_w2, _w)
                 else: _tp.write_clip(np.zeros(int(24000 * 0.6), dtype=np.int16), work, k)
             batched = True; engine = "f5-kore-clone" if _sv.NARRATOR == "kore" else "f5-" + _sv.NARRATOR
             print(f"Voice: free {_sv.LABEL} (F5-TTS), {len(_pvsrc)} pre-voiced clips; male announcer for {len(_ANN)} headings", flush=True)
