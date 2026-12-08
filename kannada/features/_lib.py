@@ -58,6 +58,8 @@ def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="",
             extra["film"] = {"image": m_["image"], "credit": m_["credit"], "start": s_, "dur": d_}
             shots = [dict(shots[0], start=s_, dur=d_)]
             if c.get("speaker"): extra["speaker"] = c["speaker"]
+        if c.get("strips"):
+            extra["strips"] = [{"line": " ".join(c["sentences"][i][0].split()[:5]), "title": t, "items": [list(x) for x in its]} for i, t, its in c["strips"]]
         stories.append({**extra, "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ", "tag": c["tag"], "place": c["place"], "icon": c["icon"],
                         "headline": c["headline"], "headline_spoken": c["spoken"], "stat": c["stat"],
                         "stat_label": c["stat_label"], "facts": c["facts"], "highlights": c["facts"], "body": body,
