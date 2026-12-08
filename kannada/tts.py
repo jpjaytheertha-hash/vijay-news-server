@@ -49,7 +49,11 @@ def kn_number(n):
     for size, word, joined in ((10**7, "ಕೋಟಿ", "ಕೋಟಿ"), (10**5, "ಲಕ್ಷ", "ಲಕ್ಷದ"), (1000, "ಸಾವಿರ", "ಸಾವಿರದ")):
         if n >= size:
             q, r = divmod(n, size)
-            return (kn_number(q) + " " + (joined if r else word) + (" " + kn_number(r) if r else "")).strip()
+            # Vijay, 8 Dec: nifty 25,100 was voiced "ಸಾವಿರದ ... ನೂರು" with a gap, so the nooru sounded like a separate number;
+            # 100-199 after a thousand/lakh is run on as ONE word (ಸಾವಿರದನೂರು) so the voice does not pause before it
+            rest = kn_number(r) if r else ""
+            sep = "" if (r and 100 <= r < 200 and size < 10**7) else " "
+            return (kn_number(q) + " " + (joined if r else word) + (sep + rest if r else "")).strip()
 def _num_words(m):
     ip, dp, suf = m.group(1).replace(",", ""), m.group(2), m.group(3) or ""
     try: w = kn_number(int(ip))
