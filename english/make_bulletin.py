@@ -642,6 +642,20 @@ def main(cfg_path, out_mp4):
                 subprocess.run(["curl", "-sSfL", "-m", "300", "-A", "Mozilla/5.0", "-o", src_ + ".part", f_["image"]], check=True)
                 os.replace(src_ + ".part", src_)
             fw = os.path.join(work, f"film{i}.wav")
+            if f_.get("audio") == "replace":
+                # 8 Dec 2026: a copyright claim ("Unshakable March") hit an official film's own soundtrack. "audio": "replace" keeps
+                # the film's PICTURE but plays our own synthesised march bed (music_march.py) instead of the film's sound.
+                bed_ = os.path.join(HERE, "audio2", "march_bed.wav")
+                if not os.path.exists(bed_): subprocess.run([sys.executable, os.path.join(HERE, "music_march.py"), os.path.join(HERE, "audio2")], check=True)
+                if f_.get("dur"): dur_ = float(f_["dur"])
+                else: dur_ = max(1.0, float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src_],
+                                  capture_output=True, text=True).stdout.strip() or 20) - float(f_.get("start") or 0))
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", bed_, "-t", f"{dur_:.2f}",
+                                "-af", f"loudnorm=I=-22:TP=-2:LRA=11,afade=t=in:d=0.5,afade=t=out:st={max(0, dur_ - 1.0):.2f}:d=1.0",
+                                "-ar", str(SR), "-ac", "1", fw], check=True)
+                voices[f"s{i}"] = load(fw); s["_film_ok"] = True
+                print(f"film for chapter {i + 1}: picture kept, own sound replaced by the original VNN march bed", flush=True)
+                continue
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{float(f_.get('start') or 0):.2f}", "-i", src_, "-vn"]
                            + (["-t", f"{float(f_['dur']):.2f}"] if f_.get("dur") else [])
                            + ["-af", "loudnorm=I=-20:TP=-2:LRA=11", "-ar", str(SR), "-ac", "1", fw], check=True)
