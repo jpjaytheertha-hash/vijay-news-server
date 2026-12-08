@@ -1001,19 +1001,36 @@ def main(cfg_path, out_mp4):
                         # Vijay, 8 Dec 2026 12:54: still plain slides on the live stream -> no real picture found = an AI
                         # illustrative picture (ai_vis.py, up to 3 per story, cycled over its cards), labelled as such;
                         # the navy icon backdrop is only the last resort if the AI service is unreachable.
-                        ai_ = {}
+                        ai_ = {}; pxk_ = set()
+                        if bg_ is None and not _cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])):
+                            # Vijay, 8 Dec 12:56 "we have Pixabay and others": relaxed Pixabay pass for each distinct line (topic words of the
+                            # line, then of the headline) BEFORE any AI picture; still relevance-scored, stills of clips accepted
+                            try:
+                                _stop = {"the", "and", "for", "with", "from", "that", "this", "new", "after", "over", "into", "its", "are", "has", "will", "says", "say", "plan", "plans"}
+                                def _kw(txt, n): return " ".join([w for w in re.findall(r"[A-Za-z]{4,}", txt) if w.lower() not in _stop][:n])
+                                got_ = {}
+                                for ix_, spec_ in cardpos_:
+                                    key_ = spec_.get("title", "")
+                                    if key_ in got_: ai_[ix_] = got_[key_]; pxk_.add(ix_); continue
+                                    if len(got_) >= 3: break
+                                    ql_ = [q for q in (_kw(spec_.get("title", ""), 3), _kw(spec_.get("title", "") + " " + spec_.get("label", ""), 2), _kw(s.get("headline", ""), 3), _kw(s.get("headline", ""), 2)) if q]
+                                    pp_, kk_ = _px.fetch(s, _used, os.path.join(cdir, "broll"), want_video=True, photos=True, qlist=ql_, context=s.get("headline", "") + " " + spec_.get("title", ""))
+                                    if pp_:
+                                        pp_ = _px.still_from_video(pp_) if pp_.lower().endswith(".mp4") else pp_
+                                        if pp_: got_[key_] = pp_; ai_[ix_] = pp_; pxk_.add(ix_)
+                            except Exception as e: print("relaxed pixabay skipped:", e, flush=True)
                         if bg_ is None and os.environ.get("VN_AI_VIS", "1") == "1":
                             try:
                                 import ai_vis as _ai
                                 sens_ = bool(_cards2.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])))
                                 uniq_ = []
                                 for ix_, spec_ in cardpos_:
-                                    if len(uniq_) < 3: uniq_.append(spec_)
+                                    if len(uniq_) < 3 and ix_ not in pxk_: uniq_.append(spec_)
                                 prs_ = [_ai.prompt(s.get("headline", "") if not sens_ else (s.get("place") or s.get("tag") or "news") + " wide establishing shot, calm, no people",
                                                     "" if sens_ else (u_.get("title", "") + ". " + u_.get("sub", "")), s.get("place", "")) for u_ in uniq_]
                                 outs_ = _ai.many(prs_, os.path.join(cdir, "broll"))
                                 good_ = [o_ for o_ in outs_ if o_]
-                                for n_, (ix_, spec_) in enumerate(cardpos_):
+                                for n_, (ix_, spec_) in enumerate([c_ for c_ in cardpos_ if c_[0] not in pxk_]):
                                     if good_: ai_[ix_] = good_[n_ % len(good_)]
                             except Exception as e: print("ai picture skipped:", e, flush=True)
                         art_ = icon(s.get("icon", "pin"), 520) if (bg_ is None and not ai_) else None
@@ -1022,7 +1039,7 @@ def main(cfg_path, out_mp4):
                             dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
                             if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
                             sp_[ix_] = dest
-                            if ix_ in ai_: kd_[ix_] = "ai"
+                            if ix_ in ai_: kd_[ix_] = "pixabay" if ix_ in pxk_ else "ai"
                     except Exception as e: print("card over picture skipped:", e, flush=True)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
