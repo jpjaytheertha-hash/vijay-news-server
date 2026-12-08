@@ -814,6 +814,8 @@ def main(cfg_path, out_mp4):
                             if os.path.exists(dest): p_ = dest
                         else:
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
+                            if not os.path.exists(q_) and not os.path.isabs(img):
+                                q_ = os.path.join(os.path.dirname(os.path.abspath(__file__)), img)   # "pictures/..." lives in kannada/
                             if os.path.exists(q_): p_ = q_
                         kind_ = "official" if sh.get("credit") else "ai"
                     elif sh.get("query") and (sh.get("place") or any(w_ in sh["query"].lower() for w_ in ("skyline", "palace", "vidhana", "india gate", "landmark", "tower", "big ben", "marine drive", "charminar", "temple", "fort", "beach", "city"))):
