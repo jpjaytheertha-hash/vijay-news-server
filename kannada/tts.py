@@ -532,18 +532,28 @@ F5_WORDS = {"ಫುಟ್‌ಪಾತ್": "ಫುಟ್ ಪಾತ್", "ಫು�
 F5_TEXT_VERSION = 2   # bump when f5_text changes, so clips whose text changed are voiced again (others stay cached)
 
 
-def f5_text(text):
+_LIST = re.compile(rf"(?<![{KN}])([{KN}\u200c]{{2,14}}(?:, [{KN}\u200c]{{2,14}}){{3,}})(?![{KN}])")
+
+
+def _list_pauses(t):
+    """Vijay, 8 Dec 22:31: the opening 'ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ…' was voiced as one run-on word. IndicF5 drops commas and
+    periods (same clip length with either) but makes a ~0.2 s gap at '...', so a list of 4+ one-word items gets '...' between items."""
+    return _LIST.sub(lambda m: m.group(1).replace(", ", "... "), t)
+
+
+def f5_text(text, lists=True):
     t = normalize(text, latin=False).replace("\u0cbc", "")
     for k, v in F5_WORDS.items():
         t = t.replace(k, v)
-    return t
+    return _list_pauses(t) if lists else t
 
 
 def f5_key(text):
     """Clip file name. Text that the F5 fixes change gets a new name (old cached clip ignored); the rest keep theirs."""
     import hashlib
     old = normalize(text)
-    salt = "" if f5_text(text) == old else "|f5v%d" % F5_TEXT_VERSION
+    salt = "" if f5_text(text, lists=False) == old else "|f5v%d" % F5_TEXT_VERSION
+    if f5_text(text) != f5_text(text, lists=False): salt += "|lst1"   # list pauses (8 Dec): voiced again, other clips keep their names
     return hashlib.md5((text + salt).encode()).hexdigest()[:16]
 
 
