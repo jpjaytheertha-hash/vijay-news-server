@@ -115,7 +115,7 @@ OK("mix: " + ", ".join(f"{k} {v}" for k, v in mix.items()))
 if FEATURE: OK(f"VNN Special: {len(stories)} chapters on one theme – news-mix rules not applied")
 # Measured layout (Vijay, 7 Dec 2026: "many individual slides, texts, are overlapping and jumbled. Do a proper check for
 # each element and measure the output"): every data graphic is drawn and every text/shape box measured
-# (fx_layout_check.py), and the top row (act label vs. credit) is measured; any overlap or text outside the safe area FAILS.
+# (fx_layout_check.py), and the top row (bottom band: title + act; credit) is measured; any overlap or text outside the safe area FAILS.
 if FEATURE and os.environ.get("VN_SPECIAL_LOOK", "1") == "1":
     try:
         import fx_layout_check as _lc

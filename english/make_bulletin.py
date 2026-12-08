@@ -846,10 +846,9 @@ def main(cfg_path, out_mp4):
     if SPEC:
         import special_fx as _sfx
         chrome = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(chrome)
-        chrome.alpha_composite(BUG, (60, 50))
-        _sw = int(_sfx.F("800", 26).getlength("SPECIAL")) + 34; _bx = 60 + BUG.width + 12
-        cd.rectangle((_bx, 50 + BUG.height // 2 - 22, _bx + _sw, 50 + BUG.height // 2 + 22), fill=GOLD)
-        cd.text((_bx + _sw // 2, 50 + BUG.height // 2 + 1), "SPECIAL", font=_sfx.F("800", 26), fill=(10, 16, 36), anchor="mm")
+        # Vijay, 8 Dec 2026: "the label on the top left says 'VNN special…' should be removed and the bottom left label is fine,
+        # arrange or summarise both labels in one, that the bottom left label" – no bug / SPECIAL tag / act label top-left in a
+        # Special any more; the bottom-left programme band carries VNN SPECIAL | title | act (special_fx.band_act).
         # Vijay, 7 Dec 2026: "the special segment news text appearing at the bottom of the screen is overlapping the other
         # scroll bar text. Fix it properly" – the live stream (server/stream.sh) draws its LIVE | date | time IST | www.vnn.media
         # strip over the bottom 47 px (x 16–750) of EVERY video. Like the news bulletin, a Special now keeps that row for it:
@@ -868,7 +867,9 @@ def main(cfg_path, out_mp4):
         _pw = int(_sfx.F("800", 24).getlength("VNN SPECIAL")) + 36
         cd.rectangle((60, _by - 19, 60 + _pw, _by + 19), fill=RED); cd.text((60 + _pw // 2, _by), "VNN SPECIAL", font=_sfx.F("800", 24), fill=WHITE, anchor="mm")
         cd.rectangle((60 + _pw, _by - 19, 60 + _pw + 4, _by + 19), fill=GOLD)
-        cd.text((60 + _pw + 24, _by), SPEC_TITLE.upper()[:90], font=_sfx.F("600", 24), fill=(235, 238, 246), anchor="lm")
+        _ttl = SPEC_TITLE.upper()[:90]
+        cd.text((60 + _pw + 24, _by), _ttl, font=_sfx.F("600", 24), fill=(235, 238, 246), anchor="lm")
+        SPEC_ACT_X = int(60 + _pw + 24 + _sfx.F("600", 24).getlength(_ttl) + 22); SPEC_ACT_Y = _by - 19   # act segment after the title
         open("strip_stamp.txt", "w").write("VNN SPECIAL  |  " + brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/"))
     # Kannada rulebook 2d: never bake a fixed date into the top-right corner (it stays clear); the "UPDATED" stamp shows the time
     if not SPEC:
@@ -1279,7 +1280,7 @@ def main(cfg_path, out_mp4):
     def _act_lab(s_):
         k_ = id(s_)
         if k_ not in _ALC:
-            kk, hh = _sk(s_); _ALC[k_] = _sfx.act_label(kk, hh if len(hh) < 60 else hh[:57] + "…")
+            kk, hh = _sk(s_); _ALC[k_] = _sfx.band_act(kk, hh, W - 60 - SPEC_ACT_X)
         return _ALC[k_]
     _sfx_tagw = (int(_sfx.F("800", 26).getlength("SPECIAL")) + 34) if SPEC else 0
 
@@ -1501,7 +1502,7 @@ def main(cfg_path, out_mp4):
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
             if CAPS and SPEC:
-                _al = _act_lab(s); fr.alpha_composite(_al, (60 + BUG.width + 14 + _sfx_tagw, 50 + BUG.height // 2 - 23))
+                _al = _act_lab(s); fr.alpha_composite(_al, (SPEC_ACT_X, SPEC_ACT_Y))   # in the bottom-left band (8 Dec 2026)
                 _ld = s.get("_lead", 0.0); ltc = lt - _ld
                 for c0, c1, g in ([] if s.get("_film_ok") else caption_plan(s, ln - _ld)):
                     if c0 <= ltc < c1:
@@ -1540,9 +1541,7 @@ def main(cfg_path, out_mp4):
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
                     _cl_ = credit_label(_ct); _cy_ = H - 124 - _cl_.height   # bottom-right above the ticker (Vijay, 5 Dec 2026)
-                    if SPEC:   # top-right; drops to a second line when it would meet the act label (measured, 7 Dec 2026)
-                        _alr = 60 + BUG.width + 14 + _sfx_tagw + _act_lab(stories[data]).width
-                        _cy_ = 50 if _alr + 16 <= W - 60 - _cl_.width else 50 + 46 + 14
+                    if SPEC: _cy_ = 50   # top-right; the top-left is empty in a Special since 8 Dec 2026
                     fr.alpha_composite(_cl_, (W - 60 - _cl_.width, _cy_))
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
                 else: _lb = PLABEL if BSRC.get(data) == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))

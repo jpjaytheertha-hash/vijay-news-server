@@ -99,27 +99,24 @@ if __name__ == "__main__":
 
 
 def chrome_issues(path):
-    """Top row of a Special: bug + SPECIAL tag + act label (left) must not meet the photo/video credit (right)."""
-    import re, brand, make_bulletin as mb
+    """Bottom-left programme band of a Special (since 8 Dec 2026): VNN SPECIAL | title | act must stay inside the frame
+    (right edge <= W-60) on every chapter; the photo/video credit sits alone top-right and must fit inside the frame."""
+    import re, make_bulletin as mb
     d = json.load(open(path)); out = []
-    bug_w = brand.bug(62).width
-    tagw = int(S.F("800", 26).getlength("SPECIAL")) + 34
-    x_al = 60 + bug_w + 14 + tagw
+    title = ((d.get("feature") or {}).get("title", "")).upper()[:90]
+    pw = int(S.F("800", 24).getlength("VNN SPECIAL")) + 36
+    ax = int(60 + pw + 24 + S.F("600", 24).getlength(title) + 22)
+    if ax > S.W - 300: out.append(f"{os.path.basename(path)} | programme title too long for the band ({ax} px) – shorten the title")
     for st in d.get("stories", []):
         hs = (st.get("headline_spoken") or "").strip()
         m = re.match(r"^(Act [a-z]+)\.\s*(.+?)\.?$", hs, re.I)
         if m: kk, hh = m.group(1), st.get("headline") or m.group(2)
         elif st.get("film"): kk, hh = ("In their own words" if st.get("speaker") else "Official film"), re.sub(r"^Official film:\s*", "", st["headline"])
         else: kk, hh = (st.get("tag") or "VNN Special").title(), st["headline"]
-        al = S.act_label(kk, hh if len(hh) < 60 else hh[:57] + "…")
-        al_box = (x_al, 50 + 62 // 2 - 23, x_al + al.width, 50 + 62 // 2 - 23 + al.height)   # as make_bulletin places it
+        al = S.band_act(kk, hh, S.W - 60 - ax)
+        if ax + al.width > S.W - 60: out.append(f"{os.path.basename(path)} | band act '{kk} | {hh[:40]}' ends at {ax + al.width} > {S.W - 60}")
         creds = {sh.get("credit") or "VNN Graphics" for sh in st.get("shots", [])}
         if st.get("film"): creds.add(st["film"].get("credit", ""))
         for c in creds:
-            if not c: continue
-            cl = mb.credit_label(c)
-            y = 50 if al_box[2] + 16 <= S.W - 60 - cl.width else 50 + 46 + 14   # same rule as make_bulletin.py
-            cb = (S.W - 60 - cl.width, y, S.W - 60, y + cl.height)
-            if _ov(al_box, cb, 0) or cb[0] < 60:
-                out.append(f"{os.path.basename(path)} | act label '{kk} | {hh[:40]}' {al_box} meets credit '{c[:50]}' {cb}")
+            if c and mb.credit_label(c).width > S.W - 120: out.append(f"{os.path.basename(path)} | credit '{c[:50]}' wider than the frame")
     return out

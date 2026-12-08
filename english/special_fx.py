@@ -460,6 +460,22 @@ def speaker_strap(name, role, a):
     return out
 
 
+def band_act(kick, title, maxw):
+    """Vijay, 8 Dec 2026: "the label on the top left says 'VNN special…' should be removed … arrange or summarise both labels
+    in one, that the bottom left label" – the act now rides in the bottom-left programme band after the Special's title:
+    gold divider, gold KICKER, white act title (cut with … to fit maxw). Transparent, 38 px high, drawn at the band's row."""
+    f1, f2 = F("800", 24), F("600", 24)
+    k = kick.upper(); wk = int(f1.getlength(k)); t = title
+    while t and 30 + wk + 14 + f2.getlength(t) > maxw:
+        t = t[:-2].rstrip() + "…" if len(t) > 2 else ""
+    w = int(30 + wk + 14 + (f2.getlength(t) if t else 0)) + 2
+    im = Image.new("RGBA", (max(w, 1), 38), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, 4, 38), fill=GOLD + (255,))
+    d.text((24, 19), k, font=f1, fill=GOLD + (255,), anchor="lm")
+    if t: d.text((24 + wk + 14, 19), t, font=f2, fill=(235, 238, 246, 255), anchor="lm")
+    return im
+
+
 def act_label(kick, title):
     """Small persistent act label top-left (next to the bug), replaces the news section chip in a Special."""
     f1, f2 = F("800", 24), F("600", 26)
