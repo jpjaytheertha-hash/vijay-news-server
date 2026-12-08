@@ -155,6 +155,10 @@ jobs:
           [ -n "$PIXABAY" ] && printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key
           [ -n "$GEMINI" ] && printf %s "$GEMINI" > ~/.vijaynews_gemini_key
           true
+      - name: Pre-render STRICT QC (pictures, credits, repeats, outlets, length)
+        run: |
+          F="${{ matrix.feature }}"; F="${F#kannada/}"
+          python3 features/qc_pre.py "$F"
       - name: Render
         run: |
           F="${{ matrix.feature }}"; F="${F#kannada/}"; N=$(jq -r '.feature.slot' "$F"); echo "N=$N" >> $GITHUB_ENV
