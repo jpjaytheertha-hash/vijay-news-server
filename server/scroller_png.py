@@ -6,8 +6,8 @@ Usage: python3 server/scroller_png.py out.png "text"   (exit 1 on any problem: s
 import sys, os
 from PIL import Image, ImageDraw, ImageFont, features
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KN = ImageFont.truetype(f"{R}/fonts/NotoSansKannada-700.ttf", 30)
-LA = ImageFont.truetype(f"{R}/english/fonts/inter-latin-800-normal.ttf", 28)
+KN = ImageFont.truetype(f"{R}/fonts/NotoSansKannada-700.ttf", 27)
+LA = ImageFont.truetype(f"{R}/english/fonts/inter-latin-800-normal.ttf", 26)
 def is_kn(c): return "ಀ" <= c <= "೿" or c in "‌‍"
 def runs(t):
     out = []
@@ -18,13 +18,14 @@ def runs(t):
     return [(k, "".join(cs)) for k, cs in out]
 def main(out, text):
     if not features.check("raqm"): raise SystemExit("no raqm: Kannada would be mis-shaped")
-    rs = runs(text); PAD = 16; H = 58
+    rs = runs(text); PAD = 12; H = 46   # H = the English strip height (0-46 px), so it clears the logo below it
     ws = [ (KN if k else LA).getlength(t) for k, t in rs ]
     W = int(sum(ws)) + 2 * PAD
+    BASE = 32   # one shared baseline for Kannada + Latin runs (digits/time no longer sit lower than the Kannada letters)
     im = Image.new("RGBA", (W, H), (0xE1, 0x1D, 0x2E, 242)); d = ImageDraw.Draw(im); x = PAD
     for (k, t), w in zip(rs, ws):
         f = KN if k else LA
-        d.text((x, H // 2), t, font=f, fill=(255, 255, 255, 255), anchor="lm"); x += w
+        d.text((x, BASE), t, font=f, fill=(255, 255, 255, 255), anchor="ls"); x += w
     im.save(out)
 if __name__ == "__main__":
     try: main(sys.argv[1], sys.argv[2])

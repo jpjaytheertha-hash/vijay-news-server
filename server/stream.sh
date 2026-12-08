@@ -403,7 +403,7 @@ start_stream() {
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
     # Smooth scroll (6 Dec QC): x from the frame number = a constant 6 px every frame (x from time moved 6,6,4,6 px = judder
     # that looks blurry); 1 minute in every 5 = 1500 of every 7500 frames; expansion=none so a "%" in a title cannot break it.
-    local SC_X="x=W-mod(mod(n\\,7500)*6\\,W+w):y=6"
+    local SC_X="x=W-mod(mod(n\\,7500)*6\\,W+w):y=0"
     if [ "$CH" = kannada ]; then
       # Kannada: the scroller is a PNG overlay (Kannada text drawn by server/scroller_png.py; drawtext cannot shape Kannada),
       # visible only in the 60 minutes before the next Kannada Special (window computed from the playlist cycle KS_L and the
