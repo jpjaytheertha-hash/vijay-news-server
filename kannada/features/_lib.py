@@ -13,7 +13,35 @@ import json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def FX(**k): return {"fx": dict({"seconds": 30}, **k)}   # 30 s: the finished graphic holds for a long line, never loops back
+def FX(**k): return {"fx": dict({"seconds": 30}, **k)}
+
+
+# Vijay, 8 Dec 2026 07:02 (claude/data-strip-rule.md) + 8 Dec "Bottom blocks" for the Specials: NO full-screen number graphics.
+# An FX(...) spec becomes a bottom data strip (story["strips"], drawn by make_bulletin.py over the playing picture) and the
+# line keeps an ORIGINAL official picture (the chapter's nearest official shot). Labels/quotes/titles are not boxed.
+def _fmt(v, dec=0):
+    try: return f"{float(v):,.{dec}f}" if dec else f"{int(round(float(v))):,}"
+    except (TypeError, ValueError): return str(v)
+
+
+def fx_to_strip(fx):
+    if fx.get("nostrip"): return None   # steps/labels are not numbers (rule 3)
+    t = fx.get("type"); title = fx.get("kicker") or fx.get("title") or ""
+    if t == "number":
+        v = fx.get("show") or f"{fx.get('prefix', '')}{_fmt(fx['value'], int(fx.get('dec', 0)))}{fx.get('suffix', '')}".strip()
+        items = [[v, fx.get("label", ""), "gold"]]
+        if fx.get("from") not in (None, 0): items.insert(0, [_fmt(fx["from"]), "ಮೊದಲು", "white"])
+        return {"title": title or fx.get("sub", ""), "items": items}
+    if t == "versus":
+        return {"title": title, "items": [[fx["left"][0], fx["left"][1], "white"], [fx["right"][0], fx["right"][1], "gold"]]}
+    if t == "bars":
+        return {"title": title, "items": [[_fmt(r[2]), r[0], "gold" if r[2] != r[1] else "white"] for r in fx["rows"][:5]]}
+    if t == "ring":
+        return {"title": title, "items": [[f"{_fmt(fx['value'])}{fx.get('suffix', '%')}", fx.get("label", ""), "gold"]]}
+    if t == "timeline":
+        act = int(fx.get("active", 0)) - 1
+        return {"title": title, "items": [[w, x, "red" if i == act else "white"] for i, (w, x) in enumerate(fx["items"][:5])]}
+    return None   # title / quote cards: not numbers -> no box (rule 3)
 
 
 def _split(sentences):
@@ -63,6 +91,19 @@ def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="",
     for c in chapters:
         assert len(c["sentences"]) <= 14, ("max 14 shots per act (VN_MAX_SHOTS)", c["headline"])
         body = " ".join(s for s, _ in c["sentences"])
+        sents = c["sentences"]; strips = []
+        offs = [i for i, (_, sp) in enumerate(sents) if not (isinstance(sp, dict) and "fx" in sp)]
+        fixed = []
+        for i, (s_, sp) in enumerate(sents):
+            if isinstance(sp, dict) and "fx" in sp:
+                st = fx_to_strip(sp["fx"])
+                if st and len(strips) < 3: strips.append(dict(st, line=sp["fx"].get("at") or " ".join(s_.split()[:5])))
+                j = min(offs, key=lambda k: (abs(k - i), k)) if offs else None
+                sp = sents[j][1] if j is not None else sp
+                if isinstance(sp, str) and not sp.startswith(("todo:", "q:")) and sp in media and media[sp]["image"].endswith(".mp4"):
+                    sp = (sp, 12 + 9 * i)   # a later moment of the same official video
+            fixed.append((s_, sp))
+        c = dict(c, sentences=fixed)
         shots = [_shot(s, sp, media) for s, sp in c["sentences"]]
         for sh in shots:
             assert sh["line"] in body, sh["line"]
@@ -81,7 +122,7 @@ def feature(slot, name, title_kn, theme, chapters, media, youtube=None, made="",
         stories.append({**extra, "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ", "tag": c["tag"], "place": c["place"], "icon": c["icon"],
                         "headline": c["headline"], "headline_spoken": c["spoken"], "stat": c["stat"],
                         "stat_label": c["stat_label"], "facts": c["facts"], "highlights": c["facts"], "body": body,
-                        "sources_checked": c["sources"], "shots": shots})
+                        "sources_checked": c["sources"], "shots": shots, **({"strips": strips} if strips else {})})
     todo = sum(1 for s in stories for sh in s["shots"] if "official_todo" in sh)
     d = {"feature": {"slot": slot, "name": name, "title_kn": title_kn, "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ", "theme": theme,
                      "made": made, "facts_as_of": made, "active": (todo == 0) if active is None else (active and todo == 0),
