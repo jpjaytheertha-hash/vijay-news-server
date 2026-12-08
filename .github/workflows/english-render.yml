@@ -49,7 +49,7 @@ jobs:
         run: |
           if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'puck' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
           gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
-          gh release view english-f5-voice --json assets -q '.assets[].name' > have.txt
+          gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
           C=$(python3 features/f5_voice.py plan have.txt 16 bulletin.json)
           echo "chunks=$C" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
@@ -88,9 +88,9 @@ jobs:
             [ -f "$f" ] || { echo "no clips"; break; }
             n=$(basename "$f"); ok=0
             for t in 1 2 3; do
-              gh release upload english-f5-voice "$f" --clobber && { ok=1; break; }
+              gh release upload english-f5-voice-2 "$f" --clobber && { ok=1; break; }
               sleep 5
-              gh release view english-f5-voice --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
+              gh release view english-f5-voice-2 --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
             done
             [ $ok = 1 ] || echo "upload failed for $n"
           done
@@ -194,7 +194,7 @@ jobs:
           if [ "${{ inputs.voice || 'puck' }}" = "puck" ]; then
             mkdir -p features/prevoiced
             python3 features/f5_voice.py need bulletin.json > need.txt
-            gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing || true
+            { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
             echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
             echo "clips wanted: $(sort -u need.txt | wc -l), present: $(ls features/prevoiced | wc -l)"
           fi
@@ -213,7 +213,7 @@ jobs:
           [ -s bulletin.mp4 ] || exit 0
           if python3 qc.py bulletin.json bulletin.mp4 render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
           echo "### QC" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY; [ -f story_audit.md ] && cat story_audit.md >> $GITHUB_STEP_SUMMARY
-          gh release upload "$REL" qc_report.txt $(ls qc_sheet.jpg story_audit.md 2>/dev/null) --clobber
+          for t in 1 2 3; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; gh release upload "$REL" qc_report.txt $(ls qc_sheet.jpg story_audit.md 2>/dev/null) --clobber && break; sleep 20; done || true
       - name: Publish bulletin + Shorts
         if: steps.qc.outputs.pass == '1'
         run: |
@@ -221,5 +221,5 @@ jobs:
           n=0; for f in $(ls -t shorts/short_*.mp4 2>/dev/null | head -4 | sort); do n=$((n+1)); cp "$f" "short_$n.mp4"; done
           { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|visual for story|pixabay|Voice|-> )" render.log; } > status.txt
           if [ "${{ github.event_name }}" = "schedule" ]; then date -d tomorrow +%F > bulletin_date.txt; else date +%F > bulletin_date.txt; fi
-          gh release upload "$REL" bulletin.mp4 bulletin_date.txt status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          for t in 1 2 3 4; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; gh release upload "$REL" bulletin.mp4 bulletin_date.txt status.txt $(ls short_*.mp4 2>/dev/null) --clobber && break; echo "publish upload try $t failed"; sleep 30; [ $t = 4 ] && exit 1; done
           echo "### Rendered" >> $GITHUB_STEP_SUMMARY; cat status.txt >> $GITHUB_STEP_SUMMARY

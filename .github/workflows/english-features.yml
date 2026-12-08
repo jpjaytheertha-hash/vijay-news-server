@@ -68,7 +68,7 @@ jobs:
       - id: v
         run: |
           gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN Specials – free Kore-clone voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features.yml"
-          gh release view english-f5-voice --json assets -q '.assets[].name' > have.txt
+          gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
           FS=$(echo '${{ needs.plan.outputs.list }}' | jq -r '.[]' | sed 's#^english/##' | tr '\n' ' ')
           C=$(python3 features/f5_voice.py plan have.txt 12 $FS)
           echo "chunks=$C" >> $GITHUB_OUTPUT
@@ -108,9 +108,9 @@ jobs:
             [ -f "$f" ] || { echo "no clips"; break; }
             n=$(basename "$f"); ok=0
             for t in 1 2 3; do
-              gh release upload english-f5-voice "$f" --clobber && { ok=1; break; }
+              gh release upload english-f5-voice-2 "$f" --clobber && { ok=1; break; }
               sleep 5
-              gh release view english-f5-voice --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
+              gh release view english-f5-voice-2 --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
             done
             [ $ok = 1 ] || echo "upload failed for $n"
           done
@@ -183,7 +183,7 @@ jobs:
       - name: Free Kore-clone clips
         if: (inputs.voice || 'f5') == 'f5'
         run: |
-          mkdir -p features/prevoiced && gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing || true
+          mkdir -p features/prevoiced && { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
           echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV; ls features/prevoiced | wc -l
       - name: Render
         run: |
