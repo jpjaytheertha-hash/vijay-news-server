@@ -103,7 +103,17 @@ jobs:
           python3 features/f5_voice.py voice ${{ matrix.chunk }} /tmp/ref/google_Kore.mp3 f5out
       - name: Keep the clips
         if: always()
-        run: ls f5out/*.wav >/dev/null 2>&1 && gh release upload english-f5-voice f5out/*.wav --clobber || echo "no clips"
+        run: |
+          for f in f5out/*.wav; do
+            [ -f "$f" ] || { echo "no clips"; break; }
+            n=$(basename "$f"); ok=0
+            for t in 1 2 3; do
+              gh release upload english-f5-voice "$f" --clobber && { ok=1; break; }
+              sleep 5
+              gh release view english-f5-voice --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
+            done
+            [ $ok = 1 ] || echo "upload failed for $n"
+          done
   render:
     needs: [plan, voiceplan, voice]
     if: always() && needs.plan.outputs.list != '[]' && needs.plan.result == 'success'
