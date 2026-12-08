@@ -15,3 +15,19 @@ MEDIA = {
  'JAISH_B': m('JAISH_B', "ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ"), 'LPG': m('LPG', "ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ • ಕಡತ ಚಿತ್ರ (2016)"),
  'CM': m('CM', "ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ • ಕಡತ ಚಿತ್ರ (2014)"), 'RBI_CHART': m('RBI_CHART', "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ"),
 }
+
+def x(name, ext, credit): return {"image": f"pictures/x_{name}.{ext}", "credit": credit}
+CC_V, CC_P = "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ", "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+MEDIA.update({
+ 'TANKER_DEC6': x('TANKER_DEC6','mp4', "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6, ಟ್ಯಾಂಕರ್ ನಿಷ್ಕ್ರಿಯ"),
+ 'SEADRONE_DEC3': x('SEADRONE_DEC3','mp4', "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 3, ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ಇರಾನಿ ಡ್ರೋನ್ ದೋಣಿ"),
+ 'SEADRONE_NOV30': x('SEADRONE_NOV30','mp4', "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 30, ನೆಲಬಾಂಬ್ ಹಾಕುವ ದೋಣಿ"),
+ 'VESSEL_NOV26': x('VESSEL_NOV26','mp4', "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 26, ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನ"),
+ 'PEZ_VID': x('PEZ_VID','mp4', "ಅಧ್ಯಕ್ಷ ಪೆಜೆಶ್ಕಿಯಾನ್ (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6"),
+ 'RBI_MPC': x('RBI_MPC','mp4', "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 4 ನೀತಿ ಪ್ರಕಟಣೆ"),
+ 'BUSH1': x('BUSH1','jpg',CC_P), 'BUSH2': x('BUSH2','jpg',CC_P), 'BUSH_MAINT': x('BUSH_MAINT','jpg',CC_P),
+ 'MAKIN1': x('MAKIN1','jpg',CC_P), 'MAKIN2': x('MAKIN2','jpg',CC_P), 'JPJ': x('JPJ','jpg',CC_P), 'COOK': x('COOK','jpg',CC_P),
+ 'GROWLER': x('GROWLER','jpg',CC_P), 'WAYNE1': x('WAYNE1','jpg',CC_P), 'WAYNE2': x('WAYNE2','jpg',CC_P),
+ 'RBI_RAJ1': x('RBI_RAJ1','jpg',"ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ"), 'RBI_RAJ2': x('RBI_RAJ2','jpg',"ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್)"),
+ 'FACTCHECK': x('FACTCHECK','jpg',"CENTCOM (ಎಕ್ಸ್)"),
+})

@@ -311,6 +311,21 @@ M = {
 }
 DROP = {'ದಿಗ್ಬಂಧನ ಹೇಗೆ ನಡೆಯುತ್ತದೆ', 'ಒಪ್ಪಂದ ಕುಸಿಯಿತು', 'ಬ್ರೆಂಟ್ ಎಂದರೇನು', 'ವಿಮಾನ ನಷ್ಟ', 'ಅಮೆರಿಕದ ರಾಜಕೀಯ', 'ಭಾರತದ ತಂತ್ರ'}
 CH = [M.get(t, _by[t]) for t in ORDER if t not in DROP]
+# 8 Dec (Vijay): contextual footage from the official X posts (CENTCOM etc.), not repeated file photos.
+import itertools
+_OPS = itertools.cycle(['SEADRONE_DEC3','JPJ','TANKER_DEC6','BUSH1','VESSEL_NOV26','COOK','SEADRONE_NOV30','WAYNE1','MAKIN1','GROWLER','BUSH2','WAYNE2','MAKIN2','BUSH_MAINT'])
+_HZ = itertools.count()
+_RB = itertools.cycle(['RBI_RAJ1','RBI_MPC','RBI_RAJ2'])
+for _c in CH:
+    _new = []
+    for _t, _sp in _c['sentences']:
+        _k = _sp[0] if isinstance(_sp, tuple) else _sp
+        if _k in ('NAVY_DDG', 'NAVY_MCM'): _sp = next(_OPS)
+        elif _k in ('HORMUZ_ISS', 'HORMUZ_MODIS') and next(_HZ) % 2: _sp = next(_OPS)
+        elif _k == 'MODI' and _c['tag'] in ('ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್', 'ಬಡ್ಡಿ ಮತ್ತು ಬೆಲೆ'): _sp = next(_RB)   # RBI lines show the RBI, not the PM
+        _new.append((_t, _sp))
+    _c['sentences'] = _new
+
 
 YT = dict(
  title='ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಪೂರ್ಣ ಕಥೆ | Iran War & Strait of Hormuz Explained in Kannada | VNN Kannada',
@@ -319,7 +334,7 @@ YT = dict(
  playlist='ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಯುದ್ಧ')
 
 if __name__ == '__main__':
-    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r4', active=False,
+    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r5',
             status='8 Dec 2nd run: corrected facts, official-origin pictures',
             intro='ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇಂದಿನ ವಿಷಯ, ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಜಲಸಂಧಿ. ಈ ಯುದ್ಧ ಹೇಗೆ ಶುರುವಾಯಿತು, ಈಗ ಎಲ್ಲಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು ಎಂಬುದನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.',
             outro='ಇದು ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')

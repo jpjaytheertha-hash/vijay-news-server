@@ -11,9 +11,9 @@
   "title_kn": "ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?",
   "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
   "theme": "ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?",
-  "made": "2026-12-08 r4",
-  "facts_as_of": "2026-12-08 r4",
-  "active": false,
+  "made": "2026-12-08 r5",
+  "facts_as_of": "2026-12-08 r5",
+  "active": true,
   "status": "8 Dec 2nd run: corrected facts, official-origin pictures",
   "youtube": {
    "title": "ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಪೂರ್ಣ ಕಥೆ | Iran War & Strait of Hormuz Explained in Kannada | VNN Kannada",
@@ -84,13 +84,13 @@
     },
     {
      "line": "ಇದು ಯುದ್ಧದ ಹತ್ತನೇ ತಿಂಗಳು. ಹೋರ್ಮುಜ್",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_SEADRONE_DEC3.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 3, ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ಇರಾನಿ ಡ್ರೋನ್ ದೋಣಿ"
     },
     {
      "line": "ಡಿಸೆಂಬರ್ ಒಂದರಂದು ಕೇವಲ ಒಂದೇ ದಿನದಲ್ಲಿ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_JPJ.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರು ದಿನದ ನಂತರ ಡಿಸೆಂಬರ್ ನಾಲ್ಕರಂದು",
@@ -127,8 +127,8 @@
    "shots": [
     {
      "line": "ಮೊದಲ ಪ್ರಶ್ನೆ, ಈ ಯುದ್ಧ ಹೇಗೆ",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_TANKER_DEC6.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6, ಟ್ಯಾಂಕರ್ ನಿಷ್ಕ್ರಿಯ"
     },
     {
      "line": "ಮೂರನೇ ಪ್ರಶ್ನೆ, ಇಂದು ಅಮೆರಿಕ, ಇರಾನ್",
@@ -297,18 +297,18 @@
     },
     {
      "line": "ಯುದ್ಧಕ್ಕೆ ಮೊದಲು ಈ ದಾರಿಯಲ್ಲಿ ದಿನಕ್ಕೆ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_BUSH1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮಾರ್ಚ್ ಹತ್ತೊಂಬತ್ತರಂದು ಅಮೆರಿಕ ಹೋರ್ಮುಜ್ ಬಳಿ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_VESSEL_NOV26.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 26, ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನ"
     },
     {
      "line": "ಇದರಿಂದ ತೈಲ ಬೆಲೆ ಒಂದು ವಾರದೊಳಗೆ",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_COOK.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -362,18 +362,18 @@
     },
     {
      "line": "ಜಗತ್ತಿನ ತೈಲ ಬಳಕೆಯ ಸುಮಾರು ಐದನೇ",
-     "image": "pictures/iran_HORMUZ_ISS.jpg",
-     "credit": "NASA • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_SEADRONE_NOV30.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 30, ನೆಲಬಾಂಬ್ ಹಾಕುವ ದೋಣಿ"
     },
     {
      "line": "ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ, ಇಡೀ ಊರಿಗೆ ಒಂದೇ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_WAYNE1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಏಷ್ಯಾದ ದೇಶಗಳು ತಮ್ಮ ತೈಲದ ಸುಮಾರು",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_MAKIN1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ದಾರಿ ಕಿರಿದಾದ ಕಾರಣ ಇಲ್ಲಿ ಕೆಲವೇ",
@@ -465,13 +465,13 @@
     },
     {
      "line": "ದಿಗ್ಬಂಧನ ಎಂದರೆ ಯುದ್ಧನೌಕೆಗಳು ಇರಾನ್‌ನ ಬಂದರುಗಳಿಗೆ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_GROWLER.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ, ಒಂದು ಊರಿನ ಮುಖ್ಯ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_BUSH2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇರಾನ್‌ನ ತೈಲ ಮಾರಾಟವೇ ಅದರ ಆದಾಯದ",
@@ -480,8 +480,8 @@
     },
     {
      "line": "ಅಮೆರಿಕದ ಯುದ್ಧನೌಕೆಗಳು ಮತ್ತು ವಿಮಾನಗಳು ಇರಾನ್",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_WAYNE2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇರಾನ್ ಬಂದರಿಗೆ ಹೊರಟ ಹಡಗನ್ನು ತಡೆದು,",
@@ -490,13 +490,13 @@
     },
     {
      "line": "ಆ ಸೂಚನೆ ಮೀರಿದ ಹಡಗುಗಳ ಮೇಲೆ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_MAKIN2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇದರ ಪರಿಣಾಮ ಇರಾನ್‌ಗೆ ಮಾತ್ರ ಸೀಮಿತವಲ್ಲ.",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_BUSH_MAINT.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -540,8 +540,8 @@
     },
     {
      "line": "ಜೂನ್ ಹದಿನೆಂಟರಂದು ಅಮೆರಿಕದ ಕೇಂದ್ರ ಕಮಾಂಡ್",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_SEADRONE_DEC3.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 3, ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ಇರಾನಿ ಡ್ರೋನ್ ದೋಣಿ"
     },
     {
      "line": "ಆಗ ತೈಲ ಬೆಲೆ ಇಳಿಮುಖವಾಯಿತು. ಜಗತ್ತಿಗೆ",
@@ -555,13 +555,13 @@
     },
     {
      "line": "ಹೋರ್ಮುಜ್ ಮೇಲಿನ ನಿಯಂತ್ರಣದ ಪ್ರಶ್ನೆಯೇ ಈ",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_JPJ.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಜುಲೈ ಹದಿಮೂರರಂದು ಟ್ರಂಪ್ ನೌಕಾ ದಿಗ್ಬಂಧನ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_TANKER_DEC6.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6, ಟ್ಯಾಂಕರ್ ನಿಷ್ಕ್ರಿಯ"
     }
    ]
   },
@@ -684,18 +684,18 @@
     },
     {
      "line": "ಜೂನ್ ಮಧ್ಯದ ಒಪ್ಪಂದದ ನಂತರ ಬೆಲೆ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_BUSH1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನವೆಂಬರ್‌ನಲ್ಲಿ ಬೆಲೆ ಸುಮಾರು ಶೇಕಡಾ ಹದಿನೆಂಟರಷ್ಟು",
-     "image": "pictures/iran_HORMUZ_ISS.jpg",
-     "credit": "NASA • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_VESSEL_NOV26.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 26, ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನ"
     },
     {
      "line": "ಡಿಸೆಂಬರ್ ಎರಡರಂದು ಬ್ರೆಂಟ್ ಒಂದು ಕ್ಷಣ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_COOK.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಬ್ರೆಂಟ್ ಎಂದರೆ ಉತ್ತರ ಸಮುದ್ರದಲ್ಲಿ ಸಿಗುವ",
@@ -704,18 +704,18 @@
     },
     {
      "line": "ಒಂದು ಬ್ಯಾರೆಲ್ ಎಂದರೆ ಸುಮಾರು ನೂರ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_SEADRONE_NOV30.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 30, ನೆಲಬಾಂಬ್ ಹಾಕುವ ದೋಣಿ"
     },
     {
      "line": "ತೈಲ ಬೆಲೆ ಕೇವಲ ಕೊರತೆಯಿಂದ ಏರುವುದಿಲ್ಲ,",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_WAYNE1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಅದೇ ಕಾರಣಕ್ಕೆ ಕೊಲ್ಲಿಯ ತೈಲ ರಫ್ತು",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_MAKIN1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -748,8 +748,8 @@
    "shots": [
     {
      "line": "ಡಿಸೆಂಬರ್ ಒಂದರಂದು ಐದು ಟ್ಯಾಂಕರ್‌ಗಳು ಸಮುದ್ರದ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_GROWLER.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಅದೇ ವೇಳೆ ಒಂದು ಅನಿಲ ಟ್ಯಾಂಕರ್",
@@ -773,8 +773,8 @@
     },
     {
      "line": "ನವೆಂಬರ್ ಏಳರಂದು ಕೇವಲ ಐದು ಸರಕು",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_BUSH2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಅಮೆರಿಕದ ಎಫ್-ಹದಿನೈದು ಇ ಯುದ್ಧವಿಮಾನ",
@@ -783,13 +783,13 @@
     },
     {
      "line": "ಜೂನ್‌ನಲ್ಲಿ ಅಪಾಚೆ ಹೆಲಿಕಾಪ್ಟರ್ ಬಿದ್ದಾಗ ಅದರ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_WAYNE2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಡಿಸೆಂಬರ್ ನಾಲ್ಕರ ಎಫ್-ಹದಿನಾರು ಘಟನೆಯ ತನಿಖೆ",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_MAKIN2.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಟ್ರಂಪ್ ಕೂಡ ಏನಾಯಿತು ಎಂಬುದು ಖಚಿತವಿಲ್ಲ,",
@@ -838,8 +838,8 @@
     },
     {
      "line": "ಅಮೆರಿಕದ ಮೂರು ವಿಮಾನವಾಹಕ ನೌಕೆ ಗುಂಪುಗಳು",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_BUSH_MAINT.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಅಮೆರಿಕದಲ್ಲಿ ಈ ಯುದ್ಧಕ್ಕೆ ಜನಬೆಂಬಲ ಕಡಿಮೆ,",
@@ -956,8 +956,8 @@
     },
     {
      "line": "ಕೊಲ್ಲಿ ದೇಶಗಳ ಮೇಲೂ ಯುದ್ಧದ ಬಿಸಿ",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_SEADRONE_DEC3.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 3, ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ಇರಾನಿ ಡ್ರೋನ್ ದೋಣಿ"
     },
     {
      "line": "ಇಸ್ಲಾಮಾಬಾದ್ ಮಾತುಕತೆ ಮತ್ತು ಜೂನ್ ಒಪ್ಪಂದ,",
@@ -1284,8 +1284,8 @@
    "shots": [
     {
      "line": "ಯುದ್ಧ ಶುರುವಾದ ಮೇಲೆ ಕನಿಷ್ಠ ನೂರ",
-     "image": "pictures/iran_HORMUZ_ISS.jpg",
-     "credit": "NASA • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_JPJ.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮ್ಯಾನ್ಮಾರ್‌ನಲ್ಲಿ ಮೊದಲ ಮೂರು ತಿಂಗಳಲ್ಲಿ ಶೇಕಡಾ",
@@ -1353,8 +1353,8 @@
     },
     {
      "line": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಈ ವರ್ಷದ ಆರ್ಥಿಕ",
-     "image": "pictures/iran_MODI.jpg",
-     "credit": "ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_RBI_RAJ1.jpg",
+     "credit": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ"
     },
     {
      "line": "ಒಂದು ಮುಖ್ಯ ಅಂಶ, ಇಂಧನ ಹಣದುಬ್ಬರ",
@@ -1363,8 +1363,8 @@
     },
     {
      "line": "ಸಮಿತಿ ಇನ್ನೂ ಬಿಗಿ ನೀತಿಯ ನಿಲುವನ್ನೇ",
-     "image": "pictures/iran_MODI.jpg",
-     "credit": "ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_RBI_MPC.mp4",
+     "credit": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 4 ನೀತಿ ಪ್ರಕಟಣೆ"
     }
    ]
   },
@@ -1449,8 +1449,8 @@
     },
     {
      "line": "ಉದಾಹರಣೆಗೆ, ಮೂವತ್ತು ಲಕ್ಷ ರೂಪಾಯಿ ಮನೆ",
-     "image": "pictures/iran_MODI.jpg",
-     "credit": "ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_RBI_RAJ2.jpg",
+     "credit": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್)"
     }
    ]
   },
@@ -1481,8 +1481,8 @@
    "shots": [
     {
      "line": "ಡೀಸೆಲ್ ದುಬಾರಿಯಾದರೆ ಲಾರಿ ಸಾಗಣೆ ದುಬಾರಿ.",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_TANKER_DEC6.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಡಿಸೆಂಬರ್ 6, ಟ್ಯಾಂಕರ್ ನಿಷ್ಕ್ರಿಯ"
     },
     {
      "line": "ಬಡ್ಡಿ ದರ ಏರಿದರೆ ಮನೆ ಸಾಲ,",
@@ -1583,8 +1583,8 @@
     },
     {
      "line": "ಎರಡು, ಇಂದಿನಂತೆಯೇ ಉದ್ವಿಗ್ನ ಸ್ಥಗಿತ ಸ್ಥಿತಿ",
-     "image": "pictures/iran_NAVY_MCM.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ (2011)"
+     "image": "pictures/x_BUSH1.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರು, ದೊಡ್ಡ ದಾಳಿಗಳು ಮತ್ತೆ ಶುರುವಾಗಬಹುದು.",
@@ -1593,8 +1593,8 @@
     },
     {
      "line": "ಏನನ್ನು ಗಮನಿಸಬೇಕು? ಡಿಸೆಂಬರ್ ನಾಲ್ಕರ ಎಫ್-ಹದಿನಾರು",
-     "image": "pictures/iran_HORMUZ_MODIS.jpg",
-     "credit": "NASA MODIS • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_VESSEL_NOV26.mp4",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ನವೆಂಬರ್ 26, ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನ"
     },
     {
      "line": "ಯಾವ ದಾರಿ ಆಯ್ಕೆಯಾದರೂ ಭಾರತದ ಮೇಲೆ",
@@ -1638,8 +1638,8 @@
     },
     {
      "line": "ಮೂರು, ಜೂನ್ ಒಪ್ಪಂದ ಜುಲೈನಲ್ಲಿ ಕುಸಿಯಿತು,",
-     "image": "pictures/iran_NAVY_DDG.jpg",
-     "credit": "ಅಮೆರಿಕ ನೌಕಾಪಡೆ • ಕಡತ ಚಿತ್ರ"
+     "image": "pictures/x_COOK.jpg",
+     "credit": "CENTCOM (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕು, ಭಾರತ ಸಂಯಮ ಮತ್ತು ಮಾತುಕತೆಗೆ",
