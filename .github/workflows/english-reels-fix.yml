@@ -17,7 +17,13 @@ jobs:
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
           python -m pip install -q numpy scipy pillow opencv-python-headless
-      - run: python3 reels_fix.py
+      - name: Build
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+        run: |
+          if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
+          python3 reels_fix.py
       - if: always()
         run: |
           gh release view english-reel-fix >/dev/null 2>&1 || gh release create english-reel-fix --title "Rebuilt reels" --notes "Rebuilt reels, 9 Dec 2026" --latest=false
