@@ -190,6 +190,12 @@ Vijay shared a Narendra Modi Facebook reel (Thiruppugazh recital by Diya, 336K v
 - Each such story is also published as a Reel (Instagram/Facebook/YouTube Shorts) by the smart social posting task.
 - Credit the source handle on screen.
 
+## 4p. CLAUDE DOES THE CHECKS – NEVER ASK VIJAY TO LISTEN OR LOOK (Vijay, 10 Dec 00:36)
+"You must do these checks because you are an AI tool. I should not be telling it every time."
+- Every voice, wording, overlay, scroller or timing change is verified by Claude on the FINAL output (the real render or the live stream): speech-recognition check of the spoken lines (every word of lists such as the opening "ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶಗಳ ಸುದ್ದಿ" present and separated), frames at the intro, a story, the strip and the scroller, durations, and the live stream afterwards.
+- Claude reports only the verified result (what was checked, pass/fail). It never ends with "please listen / please check" and never leaves a check for Vijay; if a check cannot be done, Claude schedules it and does it itself.
+- After a fix goes out, Claude re-checks the next real edition/stream on its own, without being told.
+
 ## 5. Safety
 - No passwords, stream keys or payments by Claude. Never full-screen screenshots of Vijay's Mac. Oracle Cloud stays ₹0.
 
