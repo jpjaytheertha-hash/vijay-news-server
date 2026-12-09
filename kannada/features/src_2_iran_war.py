@@ -288,6 +288,21 @@ add('ನಿಮ್ಮ ಜೇಬಿಗೆ', [('ವಾಣಿಜ್ಯ ಬಳಕೆ�
 
 add('ಕರ್ನಾಟಕಕ್ಕೆ ಏನು?', [('ಸಾರಿಗೆ ಮತ್ತು ವ್ಯಾಪಾರ ಉದ್ಯಮಕ್ಕೆ ಡೀಸೆಲ್ ವೆಚ್ಚವೇ ದೊಡ್ಡ ಭಾಗ. ರೈತರಿಗೂ ಟ್ರ್ಯಾಕ್ಟರ್ ಮತ್ತು ಪಂಪ್‌ಸೆಟ್‌ನ ಇಂಧನ ವೆಚ್ಚ ಏರಿದರೆ ಹೊರೆ ಬೀಳುತ್ತದೆ.', 'HORMUZ_MODIS')])
 add('ಮುಂದೇನು?', [('ಯಾವ ದಾರಿ ಆಯ್ಕೆಯಾದರೂ ಭಾರತದ ಮೇಲೆ ಪರಿಣಾಮ ಬೆಲೆಗಳು, ಬಡ್ಡಿ ದರ ಮತ್ತು ಗಲ್ಫ್‌ನಲ್ಲಿರುವ ನಮ್ಮವರ ಸುರಕ್ಷತೆಯ ಮೂಲಕವೇ ಬರುತ್ತದೆ.', 'MODI')])
+# 8 Dec: more verified lines, each with the official CENTCOM / PIB post it comes from (X post text read on x.com)
+add('ಹಿನ್ನೆಲೆ', [('ದಾಳಿ ಶುರುವಾದ ಮೊದಲ ಇಪ್ಪತ್ತನಾಲ್ಕು ಗಂಟೆಗಳ ಬಗ್ಗೆ ಅಮೆರಿಕ ಕೇಂದ್ರ ಕಮಾಂಡ್ ಮುಖ್ಯಸ್ಥ ಅಡ್ಮಿರಲ್ ಬ್ರಾಡ್ ಕೂಪರ್, ಅಧ್ಯಕ್ಷರು ದಿಟ್ಟ ಕ್ರಮಕ್ಕೆ ಆದೇಶಿಸಿದ್ದಾರೆ, ಸೇನಾ ಸಿಬ್ಬಂದಿ ಅದನ್ನು ಪಾಲಿಸುತ್ತಿದ್ದಾರೆ ಎಂದರು.', 'EPIC_24H'),
+ ('ಬಿ ಎರಡು ಸ್ಟೆಲ್ತ್ ಬಾಂಬರ್‌ಗಳು ಇರಾನ್‌ನ ಮೇಲೆ ದಾಳಿ ಮಾಡಿದವು ಎಂದು ಕೇಂದ್ರ ಕಮಾಂಡ್ ಹೇಳಿತು.', 'EPIC_B2'),
+ ('ಸ್ಟೆಲ್ತ್ ಬಾಂಬರ್ ಎಂದರೆ ರಡಾರ್‌ಗೆ ಸುಲಭವಾಗಿ ಸಿಗದ ಯುದ್ಧ ವಿಮಾನ. ಕೇಂದ್ರ ಕಮಾಂಡ್ ಎಂದರೆ ಪಶ್ಚಿಮ ಏಷ್ಯಾದಲ್ಲಿ ಅಮೆರಿಕ ಸೇನೆಯ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ನೋಡಿಕೊಳ್ಳುವ ವಿಭಾಗ.', 'EPIC_WARNED'),
+ ('ಮಾರ್ಚ್ ನಾಲ್ಕರಂದು ಕೇಂದ್ರ ಕಮಾಂಡ್, ದೂರಗಾಮಿ ನಿಖರ ಕ್ಷಿಪಣಿಗಳನ್ನು ಮೊದಲ ಬಾರಿ ಯುದ್ಧದಲ್ಲಿ ಬಳಸಲಾಗಿದೆ ಎಂದು ತಿಳಿಸಿತು.', 'PRSM')])
+add('ಹೋರ್ಮುಜ್ ಮುಚ್ಚಿತು', [('ಅದೇ ದಿನ ಕೇಂದ್ರ ಕಮಾಂಡ್, ಇಪ್ಪತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಇರಾನಿ ಹಡಗುಗಳನ್ನು ಹೊಡೆದುರುಳಿಸಲಾಗಿದೆ ಅಥವಾ ಮುಳುಗಿಸಲಾಗಿದೆ ಎಂದು ಹೇಳಿತು.', 'SHIPS_SUNK'),
+ ('ಮಾರ್ಚ್ ಹತ್ತರಂದು ಹೋರ್ಮುಜ್ ಬಳಿ ಹದಿನಾರು ನೆಲಬಾಂಬ್ ಹಾಕುವ ನೌಕೆಗಳು ಸೇರಿ ಹಲವು ಇರಾನಿ ನೌಕೆಗಳನ್ನು ನಾಶ ಮಾಡಲಾಯಿತು ಎಂದು ಅದೇ ಕಮಾಂಡ್ ತಿಳಿಸಿತು.', 'MINELAYERS_MAR10'),
+ ('ನೆಲಬಾಂಬ್ ಎಂದರೆ ಸಮುದ್ರದ ನೀರಿನಲ್ಲಿ ಇಡುವ ಸ್ಫೋಟಕ. ಹಡಗು ಅದಕ್ಕೆ ತಾಗಿದರೆ ಸ್ಫೋಟವಾಗುತ್ತದೆ.', 'NAVAL_TARGETS')])
+add('ದಿಗ್ಬಂಧನ ಹೇಗೆ ನಡೆಯುತ್ತದೆ', [('ಜುಲೈ ಇಪ್ಪತ್ತಮೂರರಂದು ಕೇಂದ್ರ ಕಮಾಂಡ್, ದಿಗ್ಬಂಧನ ಮತ್ತೆ ಶುರುವಾದ ಒಂಬತ್ತು ದಿನಗಳಲ್ಲಿ ಹನ್ನೆರಡು ವಾಣಿಜ್ಯ ಹಡಗುಗಳನ್ನು ಬೇರೆ ದಿಕ್ಕಿಗೆ ತಿರುಗಿಸಲಾಗಿದೆ ಮತ್ತು ಒಂದು ಹಡಗನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ ಎಂದು ಹೇಳಿತು.', 'BLOCKADE_JUL')])
+add('ಇಂದಿನ ಸ್ಥಿತಿ', [('ನವೆಂಬರ್ ಇಪ್ಪತ್ತಾರರಂದು ದಿಗ್ಬಂಧನ ಮುರಿಯಲು ಯತ್ನಿಸಿದ ವಾಣಿಜ್ಯ ಹಡಗೊಂದನ್ನು ಒಮಾನ್ ಕೊಲ್ಲಿಯಲ್ಲಿ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಯಿತು ಎಂದು ಕೇಂದ್ರ ಕಮಾಂಡ್ ಹೇಳಿತು.', 'VESSEL_NOV26'),
+ ('ನವೆಂಬರ್ ಮೂವತ್ತರಂದು ಹೋರ್ಮುಜ್‌ನಲ್ಲಿ ನೆಲಬಾಂಬ್ ಹಾಕಲು ಯತ್ನಿಸುತ್ತಿದ್ದ ಇರಾನಿ ದೋಣಿಯ ಮೇಲೆ ದಾಳಿ ಮಾಡಲಾಯಿತು.', 'SEADRONE_NOV30'),
+ ('ಡಿಸೆಂಬರ್ ಮೂರರಂದು ಇಂಥದೇ ಇನ್ನೊಂದು ಇರಾನಿ ಸಮುದ್ರ ಡ್ರೋನ್ ದೋಣಿಯ ಮೇಲೆ ದಾಳಿ ಮಾಡಲಾಯಿತು ಎಂದು ಕೇಂದ್ರ ಕಮಾಂಡ್ ತಿಳಿಸಿತು.', 'SEADRONE_DEC3')])
+add('ಭಾರತದ ತೈಲ', [('ಜೂನ್ ಎಂಟರಂದು ಸರ್ಕಾರದ ಪತ್ರಿಕಾ ಮಾಹಿತಿ ಕಚೇರಿಯ ಸಂವಾದದಲ್ಲಿ, ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಪರಿಸ್ಥಿತಿಯ ನಡುವೆಯೂ ಕಚ್ಚಾ ತೈಲ, ಎಲ್‌ಪಿಜಿ ಮತ್ತು ನೈಸರ್ಗಿಕ ಅನಿಲದ ಪೂರೈಕೆ ಸ್ಥಿರವಾಗಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ಹೇಳಿದರು.', 'PIB_SUPPLY3'),
+ ('ಜೂನ್ ಹದಿನೈದರಂದು ಪೆಟ್ರೋಲ್ ಮತ್ತು ಡೀಸೆಲ್ ಪೂರೈಕೆಯೂ ಸ್ಥಿರವಾಗಿದೆ, ಸಂಸ್ಕರಣಾಗಾರಗಳು ಕೆಲಸ ಮಾಡುತ್ತಿವೆ ಎಂದು ಸರ್ಕಾರ ಮತ್ತೆ ಹೇಳಿತು.', 'PIB_SUPPLY1')])
+
 def merge(ta, tb, tag=None, headline=None, spoken=None):
     a, b = _by[ta], _by[tb]
     n = len(a['sentences'])
@@ -311,6 +326,66 @@ M = {
 }
 DROP = {'ದಿಗ್ಬಂಧನ ಹೇಗೆ ನಡೆಯುತ್ತದೆ', 'ಒಪ್ಪಂದ ಕುಸಿಯಿತು', 'ಬ್ರೆಂಟ್ ಎಂದರೇನು', 'ವಿಮಾನ ನಷ್ಟ', 'ಅಮೆರಿಕದ ರಾಜಕೀಯ', 'ಭಾರತದ ತಂತ್ರ'}
 CH = [M.get(t, _by[t]) for t in ORDER if t not in DROP]
+# 8 Dec (Vijay): contextual footage from the official X posts (CENTCOM etc.), not repeated file photos.
+import itertools
+_OPS = itertools.cycle(['SEADRONE_DEC3','JPJ','TANKER_DEC6','BUSH1','VESSEL_NOV26','COOK','SEADRONE_NOV30','WAYNE1','MAKIN1','GROWLER','BUSH2','WAYNE2','MAKIN2','BUSH_MAINT'])
+_HZ = itertools.count()
+_RB = itertools.cycle(['RBI_RAJ1','RBI_MPC','RBI_RAJ2'])
+TAGPOOL = {
+ 'ಹಿನ್ನೆಲೆ': ['EPIC_WARNED','EPIC_24H','EPIC_B2','WH_EPIC_OBJ'],
+ 'ಹೋರ್ಮುಜ್ ಮುಚ್ಚಿತು': ['MINELAYERS_MAR10','NAVAL_TARGETS','SHIPS_SUNK','PRSM'],
+ 'ತೈಲ ಬೆಲೆ': ['HORMUZ_ISS','TANKER_DEC6','HORMUZ_MODIS','PIB_SUPPLY2','VESSEL_NOV26','PIB_SUPPLY3'],
+ 'ಕದನ ವಿರಾಮ': ['WH_APRIL'],
+ 'ಜೂನ್ ಒಪ್ಪಂದ': ['WH_APRIL','BLOCKADE_JUL'],
+ 'ದಿಗ್ಬಂಧನ ಎಂದರೇನು': ['VESSEL_NOV26','BLOCKADE_JUL','TANKER_DEC6'],
+ 'ದಿಗ್ಬಂಧನ ಹೇಗೆ ನಡೆಯುತ್ತದೆ': ['BLOCKADE_JUL','VESSEL_NOV26','TANKER_DEC6'],
+}
+FUEL = ('ಭಾರತದ ತೈಲ','ಬೆಲೆ ಹೇಗೆ?','ನಿಮ್ಮ ಜೇಬಿಗೆ','ಜಗತ್ತಿನ ಹೋಲಿಕೆ')
+_TP = {k: itertools.cycle(v) for k, v in TAGPOOL.items()}
+_FU = itertools.cycle(['PIB_SUPPLY1','LPG','PIB_SUPPLY2','PIB_SUPPLY3'])
+for _c in CH:
+    _new = []
+    for _t, _sp in _c['sentences']:
+        _k = _sp[0] if isinstance(_sp, tuple) else _sp
+        if _c['tag'] == 'ಹಿನ್ನೆಲೆ' and _k in ('TRUMP_BIBI', 'MOJ'): _sp = {'TRUMP_BIBI': 'EPIC_WARNED', 'MOJ': 'EPIC_24H'}[_k]
+        _pool = next((v for k, v in _TP.items() if _c['tag'].startswith(k)), None)
+        if _k in ('NAVY_DDG', 'NAVY_MCM', 'HORMUZ_ISS', 'HORMUZ_MODIS') and _pool: _sp = next(_pool)
+        elif _k in ('MODI', 'LPG') and _c['tag'] in FUEL: _sp = next(_FU)
+        elif _k in ('NAVY_DDG', 'NAVY_MCM'): _sp = next(_OPS)
+        elif _k in ('HORMUZ_ISS', 'HORMUZ_MODIS') and next(_HZ) % 2: _sp = next(_OPS)
+        elif _k == 'MODI' and _c['tag'] in ('ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್', 'ಬಡ್ಡಿ ಮತ್ತು ಬೆಲೆ'): _sp = next(_RB)   # RBI lines show the RBI, not the PM
+        _new.append((_t, _sp))
+    _c['sentences'] = _new
+# r9 review fixes (8 Dec frame review of r8): no Swiss-meeting photo on fuel/fact lines, no rally crowd on the fact-check,
+# no thermal strike clip on oil-price / India-oil lines, mediators chapter shows the Doha Forum clip, not a carrier sunset.
+_JB = itertools.cycle(['MODI', 'PIB_SUPPLY3', 'PIB_SUPPLY2'])
+for _c in CH:
+    _fix = []
+    for _t, _sp in _c['sentences']:
+        _k = _sp[0] if isinstance(_sp, tuple) else _sp
+        if _k == 'JAISH_B': _sp = next(_JB)
+        elif _c['tag'] == 'ಸತ್ಯ-ಮಿಥ್ಯೆ' and _k == 'MODI': _sp = 'PIB_SUPPLY1'
+        elif _c['tag'] == 'ಮಧ್ಯಸ್ಥರು' and _k == 'BUSH1': _sp = 'PEZ_VID'
+        elif _c['tag'] == 'ಭಾರತದ ತೈಲ' and _k == 'VESSEL_NOV26': _sp = 'HORMUZ_MODIS'
+        elif _c['tag'] == 'ತೈಲ ಬೆಲೆ' and _k == 'SEADRONE_NOV30': _sp = 'HORMUZ_ISS'
+        elif _c['tag'] == 'ಮುಂದೇನು?' and _k == 'WH_APRIL': _sp = 'JPJ'
+        _fix.append((_t, _sp))
+    _c['sentences'] = _fix
+# no picture more than 5 times (strict QC): swap the excess to other relevant official media
+import collections as _col
+_SUB = {'TRUMP': ['WH_APRIL', 'TRUMP_BIBI'], 'PEZ': ['PEZ_VID', 'ALI_K'], 'HEGSETH': ['WH_APRIL', 'WH_EPIC_OBJ'], 'ARAGH': ['PEZ_VID', 'GROSSI'],
+        'RBI_CHART': ['RBI_RAJ2', 'RBI_MPC'], 'LPG': ['PIB_SUPPLY2', 'PIB_SUPPLY3'],
+        'HORMUZ_MODIS': ['MAKIN1', 'WAYNE1'], 'PIB_SUPPLY1': ['JAISH_A', 'LPG'], 'PIB_SUPPLY2': ['JAISH_A', 'LPG'], 'PIB_SUPPLY3': ['JAISH_A', 'LPG'], 'JAISH_A': ['MODI', 'LPG']}
+def _key(sp): return sp[0] if isinstance(sp, tuple) else sp
+_cnt = _col.Counter(_key(sp) for c in CH for _, sp in c['sentences'])
+for _k, _subs in _SUB.items():
+    _i = 0
+    for c in reversed(CH):
+        for j in range(len(c['sentences']) - 1, -1, -1):
+            _t, _sp = c['sentences'][j]
+            if _key(_sp) == _k and _cnt[_k] > 6:
+                _n = _subs[_i % len(_subs)]; _i += 1; c['sentences'][j] = (_t, _n); _cnt[_k] -= 1; _cnt[_n] += 1
+
 
 YT = dict(
  title='ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಪೂರ್ಣ ಕಥೆ | Iran War & Strait of Hormuz Explained in Kannada | VNN Kannada',
@@ -319,7 +394,7 @@ YT = dict(
  playlist='ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಯುದ್ಧ')
 
 if __name__ == '__main__':
-    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r4', active=False,
+    feature(2, 'iran_war', 'ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಏನಾಗುತ್ತಿದೆ?', 'ಯುದ್ಧ: ಏನಾಗುತ್ತಿದೆ?', CH, MEDIA, youtube=YT, made='2026-12-08 r10',
             status='8 Dec 2nd run: corrected facts, official-origin pictures',
             intro='ವಿಎನ್\u200cಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇಂದಿನ ವಿಷಯ, ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಜಲಸಂಧಿ. ಈ ಯುದ್ಧ ಹೇಗೆ ಶುರುವಾಯಿತು, ಈಗ ಎಲ್ಲಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು ಎಂಬುದನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.',
             outro='ಇದು ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್\u200cಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')

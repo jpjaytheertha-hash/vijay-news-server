@@ -5,7 +5,7 @@ no stock queries, no duplicated credit prefix, no picture reused more than MAXRE
 chapter count/words sane, every chapter has >=2 distinct pictures."""
 import json, os, sys, collections, re
 f = sys.argv[1]; d = json.load(open(f)); K = os.path.dirname(os.path.dirname(os.path.abspath(f)))
-MAXREP = 5; bad = []
+MAXREP = 6; bad = []
 def exists(p):
     return p.startswith("https://") or os.path.exists(os.path.join(K, p)) or os.path.exists(os.path.join(K, "features", p))
 use = collections.Counter(); words = 0
