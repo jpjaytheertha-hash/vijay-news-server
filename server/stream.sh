@@ -282,7 +282,7 @@ start_stream() {
   # (plays right after a restart) unless it aired less than ~CE slots ago; then it is pushed back by whole slots.
   # civic_next = when the civic in the current playlist is due; it counts as aired (civic_aired) only if no restart
   # came first. Without civic.mp4 nothing changes.
-  local CE; case "$CH" in english) CE=${VN_CIVIC_EVERY:-2} ;; *) CE=${VN_CIVIC_EVERY:-3} ;; esac   # Kannada: 3 slots ≈ every 85 min (Vijay 8 Dec 23:47 "once in 1 hour or 1.5 hrs"; was 4 ≈ 2 h)
+  local CE; case "$CH" in english) CE=${VN_CIVIC_EVERY:-2} ;; *) CE=${VN_CIVIC_EVERY:-5} ;; esac   # Kannada: 5 slots ≈ every 2h20 (Vijay 9 Dec 22:32 "not less than 2 hours frequency"; 4 slots ≈ 1h53 is under 2 h; was 3 ≈ 85 min)
   local now cvoff=0 cvmid=0 cvset=0 cvlast cvnext cvslot d; now=$(date +%s)
   local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
