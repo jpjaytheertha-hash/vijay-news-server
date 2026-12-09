@@ -145,12 +145,15 @@ def template(headline, chip, place, out_png, low=False):
     d.ellipse((lx, FOOT_Y - 8, lx + 16, FOOT_Y + 8), fill=RED)
     d.text((lx + 28, FOOT_Y), lt, font=fl, fill=GREY, anchor="lm")
     if full:
-        im.alpha_composite(ai_tag(), (SAFE, 24))
+        if not NO_AI: im.alpha_composite(ai_tag(), (SAFE, 24))
     else:
         hole = Image.new("L", (W, H), 255); ImageDraw.Draw(hole).rectangle((0, WIN_Y, W - 1, WIN_Y + WIN_H - 1), fill=0)
         im.putalpha(hole)
-        im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
+        if not NO_AI: im.alpha_composite(ai_tag(), (SAFE, WIN_Y + 18))
     im.save(out_png)
+
+
+NO_AI = False   # reel_pics --no-ai: source video with its own real audio (no AI voice) carries no 'AI-GENERATED VOICE' tag
 
 
 def ai_tag():

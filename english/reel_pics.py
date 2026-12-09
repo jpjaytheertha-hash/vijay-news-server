@@ -12,8 +12,9 @@ def run(c): subprocess.run(c, check=True)
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("story"); ap.add_argument("out")
     ap.add_argument("--pic", action="append", default=[]); ap.add_argument("--video"); ap.add_argument("--credit", default="")
-    ap.add_argument("--secs", type=float, default=24); ap.add_argument("--focus", type=float, default=0.5); ap.add_argument("--vstart", type=float, default=0)
+    ap.add_argument("--secs", type=float, default=24); ap.add_argument("--focus", type=float, default=0.5); ap.add_argument("--vstart", type=float, default=0); ap.add_argument("--no-ai", action="store_true")
     a = ap.parse_args(); s = json.load(open(a.story))
+    V.NO_AI = a.no_ai
     V.WIN_Y, V.WIN_H, V.CRED_Y, V.CAP_Y, V.FOOT_Y = V.LAYOUTS["story"]
     td = tempfile.mkdtemp(prefix="reelp_"); T = a.secs
     chip = V.SECTION.get(str(s.get("tag", "")).upper(), str(s.get("tag", "")).upper())
