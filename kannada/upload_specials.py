@@ -70,8 +70,47 @@ def resume(loc, size):
         if e.code == 308 and e.headers.get("Range"): return int(e.headers["Range"].split("-")[1]) + 1
     return 0
 
+def auth():
+    """One-time Google sign-in (opens the browser). Uses ~/.vijaynews_yt_client.json, or the client_secret_*.json found in ~/Downloads."""
+    import glob, shutil, socket, http.server, threading, secrets, hashlib, base64, webbrowser
+    if not os.path.exists(CLIENT):
+        found = sorted(glob.glob(os.path.expanduser("~/Downloads/client_secret_*.json")))
+        if not found: sys.exit("No Google client file: put client_secret_*.json in ~/Downloads")
+        shutil.copy(found[0], CLIENT); os.chmod(CLIENT, 0o600); print("Using", found[0])
+    c = json.load(open(CLIENT)); c = c.get("installed") or c.get("web") or c
+    s = socket.socket(); s.bind(("127.0.0.1", 0)); port = s.getsockname()[1]; s.close()
+    redirect = f"http://127.0.0.1:{port}"; got = {}
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query); got.update({k: v[0] for k, v in q.items()})
+            self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8"); self.end_headers()
+            self.wfile.write("<h2>Done - you can close this tab and go back to Terminal.</h2>".encode())
+        def log_message(self, *a): pass
+    srv = http.server.HTTPServer(("127.0.0.1", port), H)
+    verifier = secrets.token_urlsafe(64); challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({"client_id": c["client_id"], "redirect_uri": redirect, "response_type": "code",
+        "scope": "https://www.googleapis.com/auth/youtube", "access_type": "offline", "prompt": "consent", "code_challenge": challenge, "code_challenge_method": "S256"})
+    print("\nA browser window opens. Sign in, CHOOSE THE 'Vijay News' CHANNEL, and allow access.\n")
+    threading.Thread(target=srv.handle_request, daemon=True).start(); webbrowser.open(url)
+    for _ in range(600):
+        if "code" in got or "error" in got: break
+        time.sleep(1)
+    if "code" not in got: sys.exit("No answer from Google: " + str(got))
+    d = urllib.parse.urlencode({"client_id": c["client_id"], "client_secret": c.get("client_secret", ""), "code": got["code"], "redirect_uri": redirect,
+        "grant_type": "authorization_code", "code_verifier": verifier}).encode()
+    tok = json.loads(get("https://oauth2.googleapis.com/token", {"Content-Type": "application/x-www-form-urlencoded"}, d))
+    fd = os.open(TOKEN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f: json.dump({"refresh_token": tok["refresh_token"]}, f)
+    ch = jget("https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", access_token()).get("items", [])
+    print("Signed in to channel:", ch[0]["snippet"]["title"] if ch else "(none)", ch[0]["id"] if ch else "")
+    if not ch or ch[0]["id"] != CHANNEL_ID:
+        os.remove(TOKEN); sys.exit("That is NOT the VNN Kannada channel. Run 'python3 upload_specials.py auth' again and choose 'Vijay News'.")
+    print("OK - now run: python3 upload_specials.py")
+
 def main():
     args = sys.argv[1:]
+    if args and args[0] == "auth": return auth()
+    if not os.path.exists(TOKEN): sys.exit("Not signed in yet - first run:  python3 upload_specials.py auth")
     folder = args[0] if args and os.path.isdir(args[0]) else os.path.expanduser("~/Downloads/VNN_specials")
     slots = [a for a in args if a.isdigit()] or ["2", "3", "4", "6"]
     done = json.load(open(DONE)) if os.path.exists(DONE) else {}
