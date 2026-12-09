@@ -1,0 +1,30 @@
+name: English – accent trial 3 (Gemini Indian English)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          python -m pip install -q numpy scipy pillow
+          printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+      - name: Run
+        continue-on-error: true
+        run: python3 features/accent_trial3.py
+      - name: Publish samples
+        if: always()
+        run: |
+          cat trial_accent3/report3.txt || true
+          gh release view english-voice-trial >/dev/null 2>&1 || gh release create english-voice-trial --title "VNN English – voice trial" --notes "voice trial"
+          gh release upload english-voice-trial trial_accent3/* --clobber || true
