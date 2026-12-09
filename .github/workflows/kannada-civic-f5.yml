@@ -126,7 +126,7 @@ jobs:
           pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q transformers==4.50.0 soundfile numpy scipy
           ls civic_f5
-          python3 civic_asr.py civic_f5 || echo "ASR check failed"
+          SRC='${{ inputs.src }}' python3 civic_asr.py civic_f5 || echo "ASR check failed"
           # calibration: the same check on the ON-AIR promo (Puck), scene by scene
           sudo apt-get install -y -qq ffmpeg > /dev/null; mkdir -p civic_onair
           python3 - <<'PY'
@@ -135,7 +135,7 @@ jobs:
           for i in range(15):
               subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(S[i]), '-to', str(S[i + 1]), '-i', 'civic_promo.mp4', '-vn', '-ac', '1', f'civic_onair/s{i + 1:02d}.wav'], check=True)
           PY
-          echo "=== ON AIR (Puck) ==="; python3 civic_asr.py civic_onair || true
+          if [ -z '${{ inputs.src }}' ] || [ '${{ inputs.src }}' = 'voice/civic_promo.json' ]; then echo "=== ON AIR (Puck) ==="; python3 civic_asr.py civic_onair || true; fi
           cp civic_onair/check_asr.json civic_f5/check_asr_onair.json || true
           cd civic_f5 && zip -q ../civic_f5${{ inputs.tag }}.zip * && cd ..
           gh release upload kannada-voice civic_f5${{ inputs.tag }}.zip --clobber
