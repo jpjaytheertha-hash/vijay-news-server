@@ -17,7 +17,7 @@ import hashlib, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-NARRATOR = os.environ.get("VN_NARRATOR", "puck_kn2")   # Vijay, 7 Dec 2026 23:04: the Indian-accent Puck (Kannada ref 2) "can be used for all type of narration" (was puck_en)
+NARRATOR = os.environ.get("VN_NARRATOR", "kore")   # Vijay, 9 Dec 2026 21:20: Puck/Kannada-reference voice says hard T as "tha" and all trials failed; "go ahead with the female voice we had earlier" (Kore clone, free). Was puck_kn2 (7 Dec)
 # announcer (act titles / Coming up) clip names: "anncr1|" = one-breath F5 (6 Dec), "anncr2|" = paced reading (7 Dec)
 ANN_PREFIX = "anncr1|" if NARRATOR == "kore" else "anncr2|"
 
