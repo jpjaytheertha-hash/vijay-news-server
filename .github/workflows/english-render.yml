@@ -47,7 +47,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
       - id: v
         run: |
-          if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'puck' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'gemini' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
           gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
           gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
           C=$(python3 features/f5_voice.py plan have.txt 16 bulletin.json)
@@ -113,12 +113,13 @@ jobs:
       # (paid AI Studio), and only if that fails too by Microsoft Neerja – never two voices in one bulletin.
       # Vijay, 29 Nov 10:30: "try puck first" – Google Puck (paid AI Studio) reads the whole bulletin; if Google fails,
       # the WHOLE bulletin is read by Sarvam Ritu, then Microsoft Neerja.
-      VN_TTS: ${{ inputs.voice || 'puck' }}
+      VN_TTS: ${{ inputs.voice || 'gemini' }}
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
       VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
       VN_MIN_PUCK_STORIES: '999'
-      VN_GEMINI_VOICE: Kore   # Vijay, 29 Nov 10:36: "try something similar female, it must be sounding like real human" (Puck is male; the AI presenter is female)
+      VN_GEMINI_STYLE: "Read this as a neutral Indian English TV news anchor from Delhi would, like an All India Radio or NDTV English presenter. Indian English accent, not American, British or Australian. Use crisp, unaspirated retroflex T and D sounds (T as in ticket, never tha or th), pronounce Indian names and places the Indian way, calm steady normal reading pace, clear and authoritative. Say VNN as three letters V N N. Text:"
+      VN_GEMINI_VOICE: Fenrir   # Vijay, 9 Dec 21:33: Fenrir sample chosen (Indian news-anchor style, hard T). Was Kore   # Vijay, 29 Nov 10:36: "try something similar female, it must be sounding like real human" (Puck is male; the AI presenter is female)
       # Vijay, 29 Nov 10:26: "google ai studio is set, paid, utilise" – the Google backup voice (Kore) now reads each story
       # on its own (best, most natural – no 8-story batches cut apart at pauses) with no free-tier waits.
       VN_BODY_GROUP: '1'
@@ -191,7 +192,7 @@ jobs:
       - name: Free human voice clips (F5 clone of the English Puck) – used only when ALL are there
         run: |
           [ -s bulletin.json ] || exit 0
-          if [ "${{ inputs.voice || 'puck' }}" = "puck" ]; then
+          if [ "${{ inputs.voice || 'gemini' }}" = "puck" ]; then
             mkdir -p features/prevoiced
             python3 features/f5_voice.py need bulletin.json > need.txt
             { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
