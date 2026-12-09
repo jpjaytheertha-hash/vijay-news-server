@@ -101,7 +101,6 @@
    "headline": "PM Modi leaves for Prague on eight-day, four-nation tour",
    "headline_spoken": "Prime Minister Narendra Modi sets off today on an eight-day tour of the Czech Republic, Canada, the United States and Belgium.",
    "sources_checked": "News On AIR (9 Dec 22:22 IST) https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/ , News On AIR (9 Dec) https://newsonair.gov.in/pm-narendra-modi-to-make-first-ever-visit-by-an-indian-prime-minister-to-the-czech-republic/ , Deccan Herald (MEA statement, 7 Dec) https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321 , Hindustan Times (9 Dec, tour begins Dec 10) https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html",
-   "visual_check": "line 2: stock view of Prague, the city the Prime Minister visits first – place shot used once",
    "body": "Prime Minister Narendra Modi leaves for Prague today, the first stop of an eight-day tour of four countries. In the Czech capital he meets President Petr Pavel and Prime Minister Andrej Babis, in the first visit by an Indian Prime Minister to the Czech Republic. He then goes to Canada for his first bilateral visit there since 2015, with talks in Ottawa with Prime Minister Mark Carney. In Miami, he attends the twenty-first G20 Leaders' Summit and is set to address three of its sessions. The tour ends in Belgium on December 16 and 17, with a review of ties between India and the European Union.",
    "shots": [
     {
@@ -111,11 +110,12 @@
     },
     {
      "line": "In the Czech capital he meets",
-     "query": "prague old town square czech capital city",
-     "need": [
-      "prague",
-      "city"
-     ]
+     "card": {
+      "label": "FIRST STOP",
+      "title": "Prague, Czech Republic",
+      "sub": "President Petr Pavel and Prime Minister Andrej Babis, in the"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "He then goes to Canada for",
