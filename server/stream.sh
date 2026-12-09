@@ -251,6 +251,7 @@ scroller_update() {
     KS_TXT=""; KS_NE=""; KS_L=$L
     if [ "$kind" != none ] && [ -n "$ne" ] && [ "$L" -gt 3700 ]; then
       f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="ವಿಶೇಷ ವಿಶ್ಲೇಷಣೆ"
+      [ -n "${FDUR[$f]}" ] || FDUR[$f]=$(vdur "$f"); KS_DUR=${FDUR[$f]%.*}; KS_DUR=${KS_DUR:-1800}
       KS_TXT="ವಿಎನ್‌ಎನ್ ವಿಶೇಷ   |   “$title”   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಒಂದೇ ವಿಷಯ, ಸಂಪೂರ್ಣ ವಿವರ   |   www.vnn.media      "; KS_NE=$ne
     fi
     : > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"; return 0
@@ -419,7 +420,9 @@ start_stream() {
       # visible only in the 60 minutes before the next Kannada Special (window computed from the playlist cycle KS_L and the
       # next Special's start KS_NE), 1 minute in every 5. No Special scheduled, or any problem making the PNG → no scroller.
       local SCPNG="$DIR/scroller_kn.png" SCE
+      KS_END_ACT=""   # when the Special shown in the strip has finished: the strip then restarts (see the main loop)
       if [ -n "$KS_TXT" ] && [ -n "$KS_NE" ] && python3 "$HOME/vijay-news-server/server/scroller_png.py" "$SCPNG" "$KS_TXT" >/dev/null 2>&1 && [ -s "$SCPNG" ]; then
+        KS_END_ACT=$(( KS_NE + ${KS_DUR:-1800} + 60 ))
         SCE=$(( 3600 + KS_L - ( (KS_NE - $(date +%s)) % KS_L ) ))   # window: stream time t with (t+SCE) mod KS_L < 3600
         echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 60 min before it (every $KS_L s)"
         TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -loop 1 -framerate 25 -i "$SCPNG" \
@@ -484,6 +487,10 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|$SP|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 0.3; start_stream; cleanup_old
+  elif [ "$CH" = kannada ] && [ -n "$KS_END_ACT" ] && [ "$(date +%s)" -gt "$KS_END_ACT" ] && boundary_wait; then
+    # Vijay, 9 Dec 22:16: the Special was over but the top scroller still said "8:23 PM" – the strip's text and window are fixed
+    # when the encoder starts and repeat every playlist cycle. Once the Special it announces has finished, rebuild (new time).
+    echo "$(date '+%F %H:%M') Kannada Special finished – refreshing the top scroller time"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif prime_due && boundary_wait && prime_ok_now; then
     echo "$(date '+%F %H:%M') 8 PM VNN Special – rebuilding the playlist so the premiere starts at 8 PM"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
