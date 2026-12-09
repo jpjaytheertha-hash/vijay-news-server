@@ -438,7 +438,10 @@ start_stream() {
   fi
   PID=$!; STARTED=$(date +%s)
 }
-stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; sleep 2; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
+# Vijay, 9 Dec 2026 09:57 (frozen frame before the promo greeting at the 09:11 "new video – switching" restart): the old encoder
+# used to get a fixed 2 s + 1 s pause before the new one started (YouTube froze on the last frame for 4-5 s). Now stop waits only
+# until ffmpeg has really exited (polled every 0.1 s, kill -9 after 2 s) and the new encoder starts at once.
+stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; local i_=0; while [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ $i_ -lt 20 ]; do sleep 0.1; i_=$((i_+1)); done; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
   for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
@@ -467,23 +470,23 @@ while true; do
   # no bulletin yet → stream the promo alone (it is replaced by bulletin + promo as soon as a bulletin is published)
   if [ -z "$B" ] && [ -z "$P" ]; then echo "$(date '+%F %H:%M') waiting for the first video from GitHub…"; sleep 60; T=0; continue; fi
   if [ "$(ingest_now)" != "$ING" ] && [ -n "$PID" ]; then
-    ING=$(ingest_now); set_out; echo "$(date '+%F %H:%M') YouTube ingest → $ING"; stop_stream; sleep 1; start_stream
+    ING=$(ingest_now); set_out; echo "$(date '+%F %H:%M') YouTube ingest → $ING"; stop_stream; sleep 0.3; start_stream
   fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$A1|$A2|$A3|$EH|$SP|${FT[*]}" != "$CUR" ] && boundary_wait; then
-    echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 1; start_stream; cleanup_old
+    echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif prime_due && boundary_wait && prime_ok_now; then
-    echo "$(date '+%F %H:%M') 8 PM VNN Special – rebuilding the playlist so the premiere starts at 8 PM"; stop_stream; sleep 1; start_stream; cleanup_old
+    echo "$(date '+%F %H:%M') 8 PM VNN Special – rebuilding the playlist so the premiere starts at 8 PM"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
     # Vijay, 1 Dec: YouTube stays on the BACKUP ingest after any blip of the primary (the Mac with the clock strip, e.g.
     # when it switches to a new edition) and never moves back by itself. Every 15 min the backup reconnects (~3 s):
     # if the Mac is sending, YouTube returns to it (strip back); if not, the backup carries on after a short blip.
-    echo "$(date '+%F %H:%M') backup: periodic reconnect so YouTube can return to the primary"; stop_stream; sleep 1; start_stream
+    echo "$(date '+%F %H:%M') backup: periodic reconnect so YouTube can return to the primary"; stop_stream; sleep 0.3; start_stream
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
-    echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 1; start_stream
+    echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 0.3; start_stream
   elif [ -n "$YT_CH" ] && [ -n "$PID" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt "$YT_GRACE" ] && [ $(( $(date +%s) - YT_LAST )) -ge 55 ] && { YT_LAST=$(date +%s); if yt_offline; then YT_BAD=$((YT_BAD+1)); else YT_BAD=0; fi; [ "$YT_BAD" -ge 3 ]; }; then
     echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
