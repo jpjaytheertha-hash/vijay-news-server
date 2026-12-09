@@ -1,0 +1,2179 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Wednesday, 9 December 2026",
+ "intro": "Hello and welcome to VNN English. It is Wednesday, the ninth of December. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "icon": "thermo",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Thiruvananthapuram, Kerala",
+   "headline": "Cyclone Kaani forms, to turn severe by this evening",
+   "headline_spoken": "Cyclone Kaani has formed in the Indian Ocean and is set to become a severe cyclonic storm by this evening, with fishermen warned off south Tamil Nadu and Kerala.",
+   "body": "A deep depression over the equatorial Indian Ocean strengthened into Cyclonic Storm Kaani last evening, the India Meteorological Department said. It lay about 630 kilometres south-southeast of Kanniyakumari and 710 kilometres southeast of Thiruvananthapuram. The storm is expected to become a severe cyclonic storm by this evening and move west towards the Maldives. It may cross the Maldives on the evening of December 11, with winds of 110 to 120 kilometres per hour. No heavy rain is forecast for India, but squally winds will lash seas off south Tamil Nadu, south Kerala and Lakshadweep. Fishermen have been told not to venture into these waters till December 11.",
+   "sources_checked": "IMD National Bulletin No 9, 2200 IST 8 Dec 2026 https://mausam.imd.gov.in/backend/assets/cyclone_pdf/9__National_Bulletin_No_9-08Dec2026_1730IST.pdf ; Newswire.lk (Sri Lanka Met Dept, formed 5:30 pm 8 Dec) https://www.newswire.lk/2026/12/08/cyclone-kaani-forms-south-of-sri-lanka-latest-update/ ; Edition.mv (Maldives Met) https://edition.mv/news/56409 ; IMD X 2130210597560258971, 2130175605325091084",
+   "shots": [
+    {
+     "line": "A deep depression over the equatorial",
+     "image": "https://video.twimg.com/amplify_video/2130209429689872384/vid/avc1/1080x1080/6RFykNxDaleEwEMs.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "IMD (X)",
+     "textimg": true
+    },
+    {
+     "line": "It lay about 630 kilometres south-southeast",
+     "image": "https://pbs.twimg.com/media/HY_nabRaoAAtHlk?format=jpg&name=large",
+     "credit": "IMD (X)",
+     "textimg": true
+    },
+    {
+     "line": "The storm is expected to become",
+     "card": {
+      "label": "CYCLONE KAANI",
+      "title": "Severe storm by evening",
+      "sub": "Moving west towards the Maldives"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It may cross the Maldives on",
+     "card": {
+      "label": "TRACK",
+      "title": "Maldives crossing",
+      "sub": "Evening of December 11",
+      "facts": [
+       [
+        "120",
+        "km per hour, peak winds"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "No heavy rain is forecast for",
+     "card": {
+      "label": "INDIA",
+      "title": "No heavy rain warning",
+      "sub": "Squally winds off south Tamil Nadu, Kerala, Lakshadweep"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Fishermen have been told not to",
+     "card": {
+      "label": "WARNING",
+      "title": "Fishermen stay ashore",
+      "sub": "Till December 11"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Jagtial, Telangana",
+   "headline": "Nipah scare: six deaths in Telangana, two confirmed",
+   "headline_spoken": "Six people have died in Telangana amid a Nipah virus scare, and two of the deaths are confirmed as Nipah.",
+   "body": "Six people have died in Telangana's Jagtial and Karimnagar districts amid a Nipah virus scare, and two of those deaths are confirmed as Nipah. Results for the other four are awaited from the National Institute of Virology in Pune. Officials have traced 564 contacts, and 75 people are under watch in isolation centres. Drinking fresh palm sap, known locally as toddy, is the suspected source, as fruit bats carry the virus. The state has set up six committees and a testing lab at Gandhi Hospital in Secunderabad, and the Centre has sent a mobile high-security lab. Union Health Minister J P Nadda has reviewed the situation with officials.",
+   "sources_checked": "IANS via Morung Express 8 Dec https://www.morungexpress.com/nipah-virus-four-suspected-deaths-push-telangana-toll-to-six ; Nation Press 8 Dec https://www.nationpress.com/national/nipah-toll-hits-six-in-telangana ; Daijiworld 'Nipah scare in Telangana: Death toll rises to six, two confirmed cases' ; IPR Telangana (X) 2129963219850862839 (six committees order) ; MoHFW India (X) 2129910805068132558 (Nadda review)",
+   "shots": [
+    {
+     "line": "Six people have died in",
+     "card": {
+      "label": "NIPAH ALERT",
+      "title": "Six deaths in Telangana",
+      "sub": "Jagtial and Karimnagar districts",
+      "facts": [
+       [
+        "2",
+        "confirmed as Nipah"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Results for the other four",
+     "card": {
+      "label": "TESTING",
+      "title": "Four results awaited",
+      "sub": "National Institute of Virology, Pune"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Officials have traced 564 contacts",
+     "card": {
+      "label": "CONTACT TRACING",
+      "title": "564 contacts traced",
+      "sub": "75 under watch in isolation centres",
+      "facts": [
+       [
+        "564",
+        "contacts traced"
+       ],
+       [
+        "75",
+        "in isolation centres"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Drinking fresh palm sap, known",
+     "card": {
+      "label": "SUSPECTED SOURCE",
+      "title": "Fresh palm sap (toddy)",
+      "sub": "Fruit bats carry the Nipah virus"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state has set up",
+     "image": "https://pbs.twimg.com/media/HY8mPTMaAAEvj7R?format=jpg&name=large",
+     "credit": "IPR Telangana (X)",
+     "textimg": true
+    },
+    {
+     "line": "Union Health Minister J P Nadda",
+     "image": "https://pbs.twimg.com/media/HY72k2hbYAEwBN5?format=jpg&name=large",
+     "credit": "MoHFW India (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "calendar",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "New Delhi, India",
+   "headline": "Three more states vote today on women's quota amendment",
+   "headline_spoken": "Rajasthan, Meghalaya and Chhattisgarh vote today on the constitutional amendment for women's reservation, after Maharashtra became the sixth state to approve it.",
+   "body": "Rajasthan, Meghalaya and Chhattisgarh hold special Assembly sittings today to ratify the Constitution 132nd Amendment Bill. Maharashtra became the sixth state to approve it yesterday, passing the resolution by voice vote despite opposition from the Congress and the Shiv Sena faction led by Uddhav Thackeray. Assam, Andhra Pradesh, Bihar, Madhya Pradesh and Manipur had cleared it a day earlier. The amendment links one-third reservation for women in the Lok Sabha and state Assemblies to a fresh delimitation, raising the Lok Sabha ceiling to 850 seats. At least 14 of the 28 state legislatures must approve it before it can become law. Gujarat and Odisha take it up tomorrow.",
+   "sources_checked": "India TV News https://www.indiatvnews.com/maharashtra/maharashtra-assembly-ratifies-delimitation-linked-women-s-reservation-bill-becomes-sixth-state-to-back-it-2026-12-08-1061373 ; Free Press Journal https://www.freepressjournal.in/mumbai/maha-assembly-ratifies-132nd-constitutional-amendment-bill-cm-fadnavis-slams-congress-shiv-sena-ubt ; Deccan Herald (session schedule Rajasthan/Meghalaya 9 Dec, Gujarat/Odisha 10 Dec) https://www.deccanherald.com/india/nda-states-hold-special-session-to-ratify-delimitation-bills-4243521 ; Sentinel Assam (Meghalaya special session 9 Dec) https://www.sentinelassam.com/breakingnews/meghalaya-assembly-to-hold-special-session-on-9th-december-for-constitutional-amendment-ratification ; Indian Masterminds (Chhattisgarh 9 Dec) https://indianmasterminds.com/news/chhattisgarh-womens-reservation-bill-ratification-december-9-256079/ ; delimitation.in (850 seats, 14 of 28) https://delimitation.in/bills/132nd-amendment/",
+   "shots": [
+    {
+     "line": "Rajasthan, Meghalaya and Chhattisgarh hold special",
+     "card": {
+      "label": "WOMEN'S QUOTA",
+      "title": "States vote today",
+      "sub": "Rajasthan, Meghalaya, Chhattisgarh",
+      "facts": [
+       [
+        "3",
+        "states vote today"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Maharashtra became the sixth state to",
+     "card": {
+      "label": "MAHARASHTRA",
+      "title": "Sixth state approves",
+      "sub": "Passed by voice vote",
+      "facts": [
+       [
+        "6",
+        "states so far"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Assam, Andhra Pradesh, Bihar, Madhya Pradesh",
+     "card": {
+      "label": "RATIFIED",
+      "title": "Five states a day earlier",
+      "sub": "Assam, Andhra Pradesh, Bihar, Madhya Pradesh, Manipur"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The amendment links one-third reservation for",
+     "image": "https://pbs.twimg.com/media/HYDQCthaUAAriwm?format=jpg&name=large",
+     "credit": "Lok Sabha Secretariat (X) • File photo"
+    },
+    {
+     "line": "At least 14 of the 28",
+     "card": {
+      "label": "THRESHOLD",
+      "title": "14 of 28 states needed",
+      "sub": "Then it can become law",
+      "facts": [
+       [
+        "14",
+        "states needed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Gujarat and Odisha take it up",
+     "card": {
+      "label": "NEXT",
+      "title": "Gujarat and Odisha",
+      "sub": "Take it up tomorrow"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Ayodhya, Uttar Pradesh",
+   "headline": "Akhilesh prays at Ram temple as protests mar Ayodhya visit",
+   "headline_spoken": "Samajwadi Party chief Akhilesh Yadav prayed at the Ram temple in Ayodhya, as seers protested and his party alleged its vehicles were attacked.",
+   "body": "Samajwadi Party chief Akhilesh Yadav offered prayers at the Ram temple in Ayodhya yesterday, his first visit since the 2024 consecration. He and Mainpuri MP Dimple Yadav first prayed at Hanuman Garhi and placed the party's poll pledge before the deity. Groups of seers showed black flags and demanded an apology for the 1990 police firing on kar sevaks. Protesters broke through barricades, and Akhilesh Yadav alleged that BJP-backed men smashed vehicles of his party's Ayodhya candidate. BJP leaders called the visit an election move ahead of the 2027 Uttar Pradesh polls. The Ram temple trust's general secretary said the trust did not oppose the visit.",
+   "sources_checked": "The Week https://www.theweek.in/news/india/2026/12/08/akhilesh-yadav-offers-prayers-at-ram-temple-bjp-questions-his-intentions-seers-divided-on-the-visit.html ; Webindia123 (IANS) https://news.webindia123.com/news/Articles/India/20261209/4530187.html ; The Reader (clashes, vehicles) https://thereader.ai/news/politics/akhilesh-yadavs-ayodhya-visit-sparks-protests-clashes-sp-alleges-bjp-backed-attack-6b1822a8d718179b288416f5 ; Outlook live blog (Govind Dev Giri) ; X yadavakhilesh 2130253226557800784",
+   "shots": [
+    {
+     "line": "Samajwadi Party chief Akhilesh Yadav offered",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Shri_Akhilesh_Yadav.png/1280px-Shri_Akhilesh_Yadav.png",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "He and Mainpuri MP Dimple Yadav",
+     "card": {
+      "label": "AYODHYA",
+      "title": "Prayers at Hanuman Garhi",
+      "sub": "Then the Ram temple"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Groups of seers showed black flags",
+     "card": {
+      "label": "PROTEST",
+      "title": "Seers show black flags",
+      "sub": "Demand apology over 1990 firing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Protesters broke through barricades, and Akhilesh",
+     "image": "https://video.twimg.com/amplify_video/2130253072920363008/vid/avc1/832x384/oNeekg68rnctmY1b.mp4",
+     "start": 5,
+     "dur": 7,
+     "credit": "Akhilesh Yadav (X)"
+    },
+    {
+     "line": "BJP leaders called the visit an",
+     "card": {
+      "label": "BJP",
+      "title": "Calls it an election move",
+      "sub": "2027 Uttar Pradesh polls"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Ram temple trust's general secretary",
+     "card": {
+      "label": "TEMPLE TRUST",
+      "title": "No objection to visit",
+      "sub": "General secretary's view"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Moga, Punjab",
+   "headline": "Modi, Sukhbir Badal open alliance campaign in Punjab",
+   "headline_spoken": "Prime Minister Narendra Modi and Akali Dal chief Sukhbir Badal shared the stage in Moga to launch their alliance campaign for the Punjab election.",
+   "body": "Prime Minister Narendra Modi launched the National Democratic Alliance campaign for the 2027 Punjab Assembly election at a rally in Moga yesterday. It was the first joint show of strength by the BJP and the Shiromani Akali Dal since they revived their alliance last month after a six-year split. Sharing the stage with Akali Dal chief Sukhbir Singh Badal, Modi promised to end the drug menace. He accused the Congress and the Aam Aadmi Party of trying to block 33 percent reservation for women in the Lok Sabha and Assemblies. The rally marked the 99th birth anniversary of former Chief Minister Parkash Singh Badal.",
+   "sources_checked": "The Tribune live https://www.tribuneindia.com/bjp-sad-alliance/pms-moga-rally-live-modi-sukhbir-set-to-share-stage-at-first-joint-bjp-sad-rally-since-alliance-revival ; The Federal https://thefederal.com/category/states/north/punjab/pm-modi-addresses-first-joint-bjp-sad-rally-punjab-alliance-revival-265447 ; Open magazine https://openthemagazine.com/india/panja-broom-conspired-to-deny-punjabs-daughters-33-reservation-pm-modi-in-moga-rally ; Outlook live blog 8 Dec",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi launched the",
+     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/11/Homepage-PM-addressing-a-Shabad-Kirtan-programme-on-Guru-Nanak-Dev-Jis-Prakash-Purab-at-Lok-Niwas-in-Delhi.jpg",
+     "credit": "PMO India • File photo"
+    },
+    {
+     "line": "It was the first joint show",
+     "card": {
+      "label": "BJP + AKALI DAL",
+      "title": "First joint rally",
+      "sub": "Alliance revived after six years"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Sharing the stage with Akali Dal",
+     "card": {
+      "label": "PROMISE",
+      "title": "End the drug menace",
+      "sub": "Modi in Moga"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He accused the Congress and the",
+     "card": {
+      "label": "WOMEN'S QUOTA",
+      "title": "Congress, AAP targeted",
+      "sub": "33 percent reservation",
+      "facts": [
+       [
+        "33",
+        "percent seats for women"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The rally marked the 99th birth",
+     "card": {
+      "label": "TRIBUTE",
+      "title": "Parkash Singh Badal",
+      "sub": "99th birth anniversary"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "calendar",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "New Delhi, India",
+   "headline": "Supreme Court sets January 19 for election panel law case",
+   "headline_spoken": "The Supreme Court will begin hearing the challenge to the law on appointing election commissioners on January 19.",
+   "body": "A five-judge Constitution Bench of the Supreme Court will begin hearing challenges to the 2023 law on appointing the Chief Election Commissioner and Election Commissioners on January 19. The Bench, headed by Justice M M Sundresh, rejected pleas to recall the September order that sent the case to a larger Bench. The petitioners had argued that a judge on the earlier Bench should have disclosed a possible conflict of interest. The law replaced the Chief Justice of India on the selection panel with a Union Cabinet minister chosen by the Prime Minister. Petitioners say this weakens the Election Commission's independence. The Centre called the recall pleas embarrassing.",
+   "sources_checked": "The Federal https://thefederal.com/category/news/cec-appointment-row-sc-rejects-recall-pleas-hearing-january-19-265483 ; Deccan Herald https://www.deccanherald.com/india/delhi/supreme-court-posts-for-hearing-on-january-19-pleas-challenging-2023-law-on-cec-ec-appointments-4246406 ; Deccan Chronicle https://www.deccanchronicle.com/nation/sc-to-hear-pleas-against-ec-appointment-law-on-jan-19-2012055",
+   "shots": [
+    {
+     "line": "A five-judge Constitution Bench of the",
+     "image": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2023/10/SCI-banner.jpg",
+     "credit": "Supreme Court of India • File photo"
+    },
+    {
+     "line": "The Bench, headed by Justice M",
+     "card": {
+      "label": "SUPREME COURT",
+      "title": "Recall pleas rejected",
+      "sub": "Five-judge Bench"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The petitioners had argued that a",
+     "card": {
+      "label": "PETITIONERS",
+      "title": "Conflict of interest claim",
+      "sub": "Over the September referral"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The law replaced the Chief Justice",
+     "card": {
+      "label": "THE 2023 LAW",
+      "title": "Minister replaces CJI",
+      "sub": "On the selection panel",
+      "facts": [
+       [
+        "3",
+        "member panel"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Petitioners say this weakens the Election",
+     "card": {
+      "label": "CHALLENGE",
+      "title": "Independence at stake",
+      "sub": "Petitioners' argument"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Centre called the recall pleas",
+     "card": {
+      "label": "HEARING",
+      "title": "January 19",
+      "sub": "Constitution Bench"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "New York, USA",
+   "headline": "India joins core group on freedom of navigation at UN",
+   "headline_spoken": "India has joined the core group of a new United Nations platform to protect freedom of navigation amid attacks on merchant ships.",
+   "body": "India has joined the core group of a new United Nations platform to protect freedom of navigation, amid rising attacks on merchant ships. The Group of Friends for the Freedom of Navigation, led by Bahrain and Greece, has 24 founding core members, including Saudi Arabia, Japan, France and Singapore. India's Deputy Permanent Representative Yojna Patel joined other envoys at the launch in New York. The group will work on the safety of ships and seafarers and on protecting ports, undersea cables and pipelines. India supplies over 12 percent of the world's seafarers, and 20 Indian sailors have been killed in attacks on ships this year.",
+   "sources_checked": "Marine Insight https://www.marineinsight.com/india-joins-un-freedom-of-navigation-group/ ; The Tribune https://www.tribuneindia.com/news/freedom-of-navigation/india-joins-un-group-on-navigation-freedoms-as-core-member ; IANS https://ianslive.in/india-joins-un-group-on-navigation-freedoms-as-core-member--20261208053004 ; X GRUN_NY 2130014144849903922",
+   "shots": [
+    {
+     "line": "India has joined the core group",
+     "image": "https://video.twimg.com/amplify_video/2130013775809888256/vid/avc1/1206x676/lcxaCKsBhNFwmIrW.mp4",
+     "start": 2,
+     "dur": 6,
+     "credit": "Greece at the UN (X)"
+    },
+    {
+     "line": "The Group of Friends for the",
+     "image": "https://video.twimg.com/amplify_video/2130013775809888256/vid/avc1/1206x676/lcxaCKsBhNFwmIrW.mp4",
+     "start": 20,
+     "dur": 6,
+     "credit": "Greece at the UN (X)"
+    },
+    {
+     "line": "India's Deputy Permanent Representative Yojna Patel",
+     "card": {
+      "label": "INDIA AT UN",
+      "title": "Core member",
+      "sub": "Envoy Yojna Patel at launch"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The group will work on the",
+     "card": {
+      "label": "MANDATE",
+      "title": "Ships and seafarers",
+      "sub": "Ports, undersea cables, pipelines"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India supplies over 12 percent of",
+     "card": {
+      "label": "INDIA'S STAKE",
+      "title": "Seafarers at risk",
+      "sub": "This year",
+      "facts": [
+       [
+        "12",
+        "percent of world's seafarers"
+       ],
+       [
+        "20",
+        "Indian sailors killed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "place": "Strait of Hormuz",
+   "headline": "Gas tanker set ablaze off Oman, Iran claims mine hits",
+   "headline_spoken": "A gas tanker was set ablaze off Oman, and Iran says three more oil tankers hit naval mines in the Strait of Hormuz.",
+   "body": "Iran's armed forces say three more oil tankers hit naval mines in the Strait of Hormuz and caught fire. Iran said the ships ignored its warnings and used barred routes under American air cover. Iran gave no ship names, and its claims could not be independently verified. On Monday, the British maritime agency UKMTO said a gas tanker was set ablaze by a projectile near Khasab in Oman, with all crew safe. The United States Central Command says it has redirected 166 commercial ships since July while enforcing its blockade. Nearly a fifth of the world's oil normally passes through the strait, which matters for fuel prices in India.",
+   "sources_checked": "Xinhua 9 Dec https://english.news.cn/20261209/be40736c127b4e1b893ddba70bdf5f80/c.html (Iran army + IRGC navy statements, three more tankers) ; The Defense Post 8 Dec https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/ (UKMTO LNG tanker near Khasab, crew safe, claims unverified, CENTCOM 166 ships since July) ; Brigada News 'Iran says 3 oil tankers hit naval mines' ; UK_MTO (X) 2130224857434452018 ; CENTCOM (X) 2129665405647995047, 2130363430163128464",
+   "shots": [
+    {
+     "line": "Iran's armed forces say three",
+     "card": {
+      "label": "STRAIT OF HORMUZ",
+      "title": "Iran: three more tankers hit mines",
+      "sub": "Ships caught fire, Iran's armed forces say"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Iran said the ships ignored",
+     "image": "https://video.twimg.com/amplify_video/2130363131494875136/vid/avc1/1920x1080/wTYqkJfqQuxAcdlW.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "CENTCOM (X)"
+    },
+    {
+     "line": "Iran gave no ship names,",
+     "card": {
+      "label": "NOT VERIFIED",
+      "title": "No ship names given",
+      "sub": "Claims made by Iran's armed forces"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "On Monday, the British maritime",
+     "image": "https://pbs.twimg.com/media/HZAUAvJWcAA0GRa?format=png&name=large",
+     "credit": "UKMTO (X)",
+     "textimg": true
+    },
+    {
+     "line": "The United States Central Command",
+     "image": "https://video.twimg.com/amplify_video/2129665370176835584/vid/avc1/1920x1080/BEfBO_SW-MOXgHvt.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "CENTCOM (X) • File video"
+    },
+    {
+     "line": "Nearly a fifth of the",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "A fifth of world oil",
+      "sub": "Normally passes through the strait"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Magdeburg, Germany",
+   "headline": "Far right takes power in a German state for first time",
+   "headline_spoken": "For the first time since the Second World War, a far-right party is running a state government in Germany.",
+   "sources_checked": "BBC https://www.bbc.co.uk/news/articles/cj5y177legd0o ; The Guardian https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt ; NYT https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html ; Al Jazeera / France 24 / NPR / CBS feeds",
+   "body": "Germany's far-right Alternative for Germany party has taken charge of a state government for the first time since the Second World War. Lawmakers in the eastern state of Saxony-Anhalt elected the party's Ulrich Siegmund as premier with 44 votes, after he fell one vote short in the first round. At least five members from outside his party backed him in the secret ballot. Party leader Alice Weidel hailed a historic day, while some opponents turned their backs as he took the oath. Chancellor Friedrich Merz called it a profound turning point, but said German democracy remains strong. More than 1,500 protesters gathered outside the state parliament in Magdeburg.",
+   "shots": [
+    {
+     "line": "Germany's far-right Alternative for Germany party",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282026%29_AfD_Ulrich_Siegmund_160831044.jpg/1920px-%282026%29_AfD_Ulrich_Siegmund_160831044.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Lawmakers in the eastern state of",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2018-11-29_Plenarsaal_Landtag_Sachsen-Anhalt-1886.jpg/1920px-2018-11-29_Plenarsaal_Landtag_Sachsen-Anhalt-1886.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "At least five members from outside",
+     "card": {
+      "label": "SAXONY-ANHALT",
+      "title": "Secret ballot",
+      "sub": "Ulrich Siegmund elected premier",
+      "facts": [
+       [
+        "44",
+        "votes for Siegmund"
+       ],
+       [
+        "5",
+        "votes from outside his party"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Party leader Alice Weidel hailed a",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Alice_Weidel_at_CPAC_Hungary.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Chancellor Friedrich Merz called it a",
+     "card": {
+      "label": "GERMANY",
+      "title": "A profound turning point",
+      "sub": "Chancellor Friedrich Merz says German democracy remains strong"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than 1,500 protesters gathered outside",
+     "card": {
+      "label": "MAGDEBURG",
+      "title": "Protest outside parliament",
+      "sub": "More than 1,500 protesters gathered",
+      "facts": [
+       [
+        "1,500+",
+        "protesters"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Jerusalem, Israel",
+   "headline": "Ultra-Orthodox party set to back Eisenkot over Netanyahu",
+   "headline_spoken": "Israel's ultra-Orthodox United Torah Judaism party is set to back Gadi Eisenkot, leaving Benjamin Netanyahu closer to losing power.",
+   "sources_checked": "NYT https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html ; The Guardian https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel ; Al Jazeera https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster",
+   "body": "Israel's ultra-Orthodox United Torah Judaism party is set to back opposition leader Gadi Eisenkot, breaking its long alliance with Benjamin Netanyahu. Eisenkot confirmed his party is drafting a coalition deal with the group, whose 7 lawmakers could secure his majority. The talks centre on military service for religious students, a key demand of the party. Caretaker Prime Minister Netanyahu has asked supporters to join him today at a protest outside the Knesset, Israel's parliament. He called the new coalition a government of destruction and disaster. Eisenkot must win a confidence vote by December 14, and it could come as early as Thursday.",
+   "shots": [
+    {
+     "line": "Israel's ultra-Orthodox United Torah Judaism party",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/1920px-Gadi_Eisenkot_2.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Eisenkot confirmed his party is drafting",
+     "card": {
+      "label": "ISRAEL",
+      "title": "Coalition deal in the works",
+      "sub": "United Torah Judaism set to back Eisenkot",
+      "facts": [
+       [
+        "7",
+        "lawmakers"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The talks centre on military service",
+     "card": {
+      "label": "ISRAEL",
+      "title": "Key demand",
+      "sub": "Military service for religious students"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Caretaker Prime Minister Netanyahu has asked",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Benjamin_Netanyahu%2C_February_2023.jpg/1920px-Benjamin_Netanyahu%2C_February_2023.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "He called the new coalition a",
+     "card": {
+      "label": "NETANYAHU",
+      "title": "Government of destruction and disaster",
+      "sub": "Caretaker Prime Minister attacks new coalition"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eisenkot must win a confidence vote",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Knesset_Hall.JPG/1920px-Knesset_Hall.JPG",
+     "credit": "Wikimedia Commons • File photo"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Washington, United States",
+   "headline": "US may halt Ukraine aid, pull troops if government shuts",
+   "headline_spoken": "The Pentagon has drafted plans to halt help to Ukraine and pull troops out of Europe if the American government shuts down this weekend.",
+   "sources_checked": "BBC https://www.bbc.co.uk/news/articles/cmn503dlkgezo ; The Guardian https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia ; CBS / France 24 feeds (Hegseth memo, Zelensky in Finland)",
+   "body": "United States Defence Secretary Pete Hegseth has drafted an order to halt all support to Ukraine and start pulling troops out of Europe if the government shuts down. Federal funding runs out at midnight on Friday unless Congress agrees a spending bill. President Donald Trump has warned that a shutdown would force troops home and end foreign aid, including to Ukraine. Between 80,000 and 100,000 American military personnel are based in Europe. In Finland, President Volodymyr Zelensky urged Washington to stay, saying the troops show Russia it cannot seize more land. A deal before the deadline is still the most likely outcome.",
+   "shots": [
+    {
+     "line": "United States Defence Secretary Pete Hegseth",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Pete_Hegseth_Official_Portrait.jpg/1920px-Pete_Hegseth_Official_Portrait.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Federal funding runs out at midnight",
+     "card": {
+      "label": "UNITED STATES",
+      "title": "Shutdown deadline",
+      "sub": "Funding runs out at midnight on Friday unless Congress agrees a bill"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President Donald Trump has warned that",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Between 80,000 and 100,000 American military",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Pentagon_US_Department_of_Defense_building.jpg/1920px-The_Pentagon_US_Department_of_Defense_building.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "In Finland, President Volodymyr Zelensky urged",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_Year%27s_Eve_from_President_of_Ukraine_Volodymyr_Zelensky_%2831-12-2025%29_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "A deal before the deadline is",
+     "card": {
+      "label": "UNITED STATES",
+      "title": "Race against the deadline",
+      "sub": "A deal is still the most likely outcome"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Washington, United States",
+   "headline": "US charges executive over Nvidia chips sent to China",
+   "headline_spoken": "The United States has charged a Chinese executive with helping smuggle Nvidia's artificial intelligence chips to China.",
+   "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china ; The Guardian https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china ; BBC https://www.bbc.co.uk/news/articles/cm3wg2131z7yo ; NYT https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "body": "The United States Justice Department has charged a Chinese electronics executive with helping divert Nvidia's artificial intelligence chips to China. Prosecutors say Shuwei Shao used his companies as a front to hide server orders placed for the Singapore firm Megaspeed and Chinese buyers. The case also names an American and a Taiwanese citizen who were first charged in March. Officials say the accused broke export laws to pass sensitive American technology to its biggest rival. It is the first criminal case since a scandal broke over Megaspeed's former boss and her ties to Nvidia chief Jensen Huang. Shao and one other accused have not yet been arrested.",
+   "shots": [
+    {
+     "line": "The United States Justice Department has",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1920px-NVIDIA_Headquarters.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Prosecutors say Shuwei Shao used his",
+     "card": {
+      "label": "MEGASPEED CASE",
+      "title": "Charged: Shuwei Shao",
+      "sub": "Accused of hiding server orders for Megaspeed and Chinese buyers"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The case also names an American",
+     "card": {
+      "label": "MEGASPEED CASE",
+      "title": "Three accused",
+      "sub": "An American and a Taiwanese citizen were first charged in March",
+      "facts": [
+       [
+        "3",
+        "people charged"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Officials say the accused broke export",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nvidia_campus_aerial.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "It is the first criminal case",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jensen_Huang_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Shao and one other accused have",
+     "card": {
+      "label": "MEGASPEED CASE",
+      "title": "Still at large",
+      "sub": "Shao and one other accused not yet arrested"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Nairobi, Kenya",
+   "headline": "Kenya court strikes down 2.5 billion dollar US health deal",
+   "headline_spoken": "Kenya's High Court has thrown out a 2.5 billion dollar health deal with the United States over privacy of patients' data.",
+   "sources_checked": "BBC https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko ; NYT https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+   "body": "Kenya's High Court has declared a 2.5 billion dollar health funding deal with the United States unconstitutional. Kenya was the first country to join President Donald Trump's America First global health plan a year ago. Under the five-year pact, Washington pledged 1.6 billion dollars, while Kenya promised 850 million dollars more for its own health budget. Justice Patricia Nyaundi ruled that the government broke rules on public participation and data protection. Activists had warned that sensitive medical records of patients could be shared with American authorities. President William Ruto, who attended the signing, had promised Kenyans their data would be safe.",
+   "shots": [
+    {
+     "line": "Kenya's High Court has declared a",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/President_Ruto_Potrait_2022.jpg/1920px-President_Ruto_Potrait_2022.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Kenya was the first country to",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Under the five-year pact, Washington pledged",
+     "card": {
+      "label": "KENYA - US DEAL",
+      "title": "Five-year health pact",
+      "sub": "Ruled unconstitutional by Kenya's High Court",
+      "facts": [
+       [
+        "1.6 bn",
+        "dollars pledged by Washington"
+       ],
+       [
+        "850 m",
+        "dollars more from Kenya"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Justice Patricia Nyaundi ruled that the",
+     "card": {
+      "label": "HIGH COURT",
+      "title": "Justice Patricia Nyaundi",
+      "sub": "Rules on public participation and data protection broken"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Activists had warned that sensitive medical",
+     "card": {
+      "label": "KENYA",
+      "title": "Privacy fears",
+      "sub": "Sensitive medical records could be shared"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President William Ruto, who attended the",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/William_Ruto_2023.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "place": "Paris, France",
+   "headline": "French PM bypasses vote on budget, faces censure motion",
+   "headline_spoken": "France's Prime Minister has forced the social security budget through parliament without a vote, and now faces a no-confidence motion.",
+   "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision ; France 24 https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote",
+   "body": "French Prime Minister Sebastien Lecornu has used a special constitutional power to push next year's social security budget through parliament without a vote. The move opens the door to a no-confidence vote, and the Socialist Party has already filed one. The hard-left France Unbowed party says it will file another. But far-right leader Marine Le Pen, whose National Rally is the biggest party in the lower house, has signalled she may back the government. Lecornu kept pensions linked to inflation, a key demand of her party. He is expected to use the same power again for the rest of the budget before April's presidential election.",
+   "shots": [
+    {
+     "line": "French Prime Minister Sebastien Lecornu has",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Portrait_S%C3%A9bastien_Lecornu.jpg/1920px-Portrait_S%C3%A9bastien_Lecornu.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "The move opens the door to",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Assembl%C3%A9e_Nationale_-_H%C3%A9micycle.JPG/1920px-Assembl%C3%A9e_Nationale_-_H%C3%A9micycle.JPG",
+     "credit": "Wikimedia Commons • File photo",
+     "textimg": true
+    },
+    {
+     "line": "The hard-left France Unbowed party says",
+     "card": {
+      "label": "FRANCE",
+      "title": "No-confidence motions",
+      "sub": "Socialists file one, France Unbowed to follow"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "But far-right leader Marine Le Pen,",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marine_Le_Pen_VIVA_24_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Lecornu kept pensions linked to inflation,",
+     "card": {
+      "label": "FRANCE",
+      "title": "Pensions stay linked to inflation",
+      "sub": "A key demand of the National Rally"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He is expected to use the",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Portrait_S%C3%A9bastien_Lecornu.jpg/1920px-Portrait_S%C3%A9bastien_Lecornu.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "calendar",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Wall Street gains overnight as Fed rate call nears",
+   "headline_spoken": "Wall Street ended higher overnight, while the Sensex and Nifty closed mixed ahead of tonight's United States Federal Reserve decision.",
+   "data_card": true,
+   "stat": "84,407",
+   "stat_label": "Sensex close on Tuesday",
+   "facts": [
+    "Sensex fell 71 points to close at 84,407",
+    "Nifty rose 14 points to end the day at 25,935",
+    "US Fed rate decision is due just after midnight IST"
+   ],
+   "sources_checked": "Kotak Neo closing bell 8 Dec 2026 https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/ ; Trading Economics US and India index summaries (S&P 500 +0.5%, Dow +318, Sensex 84,407) https://tradingeconomics.com/united-states/stock-market https://tradingeconomics.com/india/stock-market ; New Indian Express 'Sensex drops 71 points, Nifty gains 14' https://www.newindianexpress.com/business/2026/Dec/08/indian-markets-close-mixed-on-tuesday-sensex-drops-71-points-nifty-gains-14 ; Reuters headline 'Wall Street indexes advance as tech rebounds, investors await Fed decision' and Invezz 'Dow closes 313 points higher' (8 Dec US close) ; Fed timing 12:30 am IST Thu 10 Dec and 25 bp hike expectation: Kotak Neo https://www.kotakneo.com/news/global-markets/usd-to-inr-today-rupee-gains-31-paise-to-close-at-92-72-after-rbi-rate-hike-ahead-of-us-fed-meeting/",
+   "body": "Wall Street closed higher overnight as technology shares bounced back ahead of the United States Federal Reserve's interest rate decision. The S and P 500 rose about half a percent, while the Dow Jones gained more than 300 points. Back home, the Sensex slipped 71 points yesterday to end at 84,407, while the Nifty edged up 14 points to 25,935. Lower crude oil prices and foreign fund buying limited the losses, with IT, realty and Titan shares among the gainers. The Fed announces its decision just after midnight Indian time tonight, and markets around the world are watching it closely.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Wall Street closed higher overnight as technology",
+     "card": {
+      "label": "WALL STREET",
+      "title": "US stocks close higher",
+      "sub": "Tech shares bounce back before Fed decision"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The S and P 500 rose",
+     "card": {
+      "label": "US MARKETS",
+      "title": "Dow up more than 300 points",
+      "sub": "S and P 500 up about half a percent",
+      "facts": [
+       [
+        "300+",
+        "Dow points gained"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Back home, the Sensex slipped 71",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Statue_of_Bull_in_front_of_BSE_Mumbai.jpg/1280px-Statue_of_Bull_in_front_of_BSE_Mumbai.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Lower crude oil prices and foreign",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Stock_Exchange_Mumbai.jpg/1280px-The_Stock_Exchange_Mumbai.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "The Fed announces its decision just",
+     "card": {
+      "label": "US FEDERAL RESERVE",
+      "title": "Rate decision tonight",
+      "sub": "Quarter-point hike expected"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "globe",
+   "place": "New Delhi, India",
+   "headline": "India-US trade deal in final stretch, says Goyal",
+   "headline_spoken": "Commerce Minister Piyush Goyal says the India-United States trade deal could be sealed in the coming days.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "New Indian Express (Goyal at Agenda Aaj Tak, 8 Dec) https://www.newindianexpress.com/business/2026/Dec/08/india-us-trade-deal-in-final-stages-to-be-concluded-in-coming-days-piyush-goyal ; New Indian Express (Misri media briefing, 8 Dec) https://www.newindianexpress.com/business/2026/Dec/08/india-us-make-further-progress-on-trade-deal-most-negotiations-completed-vikram-misri ; also carried 8 Dec by Business Standard, The Hindu, CNBC-TV18, Deccan Chronicle (Google News listing)",
+   "body": "India and the United States are close to sealing their trade deal, with Commerce Minister Piyush Goyal saying it could be concluded in the coming days. He said most key points are already settled and only the finer details remain. Foreign Secretary Vikram Misri said negotiators are working almost round the clock, and most of the talks are complete. Goyal stressed that what matters is not the tariff rate itself, but whether Indian goods face lower duties than rival exporters. He added that India needs American coking coal, advanced chips and aircraft, with IndiGo alone needing planes and engines worth 75 to 100 billion dollars.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India and the United States are",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Piyush_Goyal.jpg/960px-Piyush_Goyal.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "He said most key points are",
+     "card": {
+      "label": "INDIA-US TRADE DEAL",
+      "title": "Most key points settled",
+      "sub": "Finer details in final stage"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Foreign Secretary Vikram Misri said negotiators",
+     "card": {
+      "label": "FOREIGN SECRETARY",
+      "title": "Round-the-clock talks",
+      "sub": "Most of the negotiations complete"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Goyal stressed that what matters is",
+     "card": {
+      "label": "TARIFF EDGE",
+      "title": "Lower duties than rivals",
+      "sub": "What matters is the comparison, says Goyal"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He added that India needs American",
+     "card": {
+      "label": "WHAT INDIA NEEDS",
+      "title": "Coal, chips and aircraft",
+      "sub": "IndiGo alone needs planes and engines",
+      "facts": [
+       [
+        "75-100",
+        "billion dollars"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "pin",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Tata Steel sets 16,756 crore rupee APL Apollo offer",
+   "headline_spoken": "Tata Steel will open a 16,756 crore rupee open offer for an extra 26 percent of APL Apollo Tubes on January 15.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "The Hindu 8 Dec 22:20 IST (public announcement: open offer 15 Jan, 26%, 2,301.40/share, 16,755.66 crore) https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece ; Kotak Neo (Tata Steel scraps 28,000 crore asset sale but retains open offer; revised outflow about 26,440 crore) https://www.kotakneo.com/news/stocks/apl-apollo-tubes-share-price-rises-after-tata-steel-cancels-proposed-asset-sale-but-retains-open-offer/ https://www.kotakneo.com/news/stocks/tata-steel-share-price-near-52-week-low-as-ceo-outlines-funding-plans-for-revised-apl-apollo-acquisition/",
+   "body": "Tata Steel will open its offer to buy an extra 26 percent of APL Apollo Tubes on January 15, putting up about 16,756 crore rupees. The steelmaker has priced the offer at 2,301 rupees and 40 paise a share, around 47 percent above the stock's current market price. Market rules require such an offer to public shareholders once a buyer crosses 25 percent of voting rights. Tata Steel recently scrapped a separate 28,000 crore rupee asset transfer after concerns from shareholders, scaling the deal back. The full purchase, including shares bought from the promoters, will cost it about 26,000 crore rupees.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Tata Steel will open its offer",
+     "image": "https://media.aplapollo.com/home/p1s6_02.jpg",
+     "credit": "APL Apollo (official website) • File photo"
+    },
+    {
+     "line": "The steelmaker has priced the offer",
+     "card": {
+      "label": "OPEN OFFER",
+      "title": "2,301 rupees a share",
+      "sub": "About 47 percent above market price",
+      "facts": [
+       [
+        "26",
+        "percent stake"
+       ],
+       [
+        "47",
+        "percent premium"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Market rules require such an offer",
+     "card": {
+      "label": "TAKEOVER RULES",
+      "title": "25 percent trigger",
+      "sub": "Public shareholders get an exit offer"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Tata Steel recently scrapped a separate",
+     "card": {
+      "label": "DEAL SCALED BACK",
+      "title": "Asset transfer scrapped",
+      "sub": "28,000 crore rupee plan dropped"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The full purchase, including shares bought",
+     "card": {
+      "label": "TOTAL COST",
+      "title": "About 26,000 crore rupees",
+      "sub": "Offer opens on January 15",
+      "facts": [
+       [
+        "16,756",
+        "crore rupees, open offer"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "globe",
+   "place": "Geneva, Switzerland",
+   "headline": "Sindarov one draw from world title after Gukesh loss",
+   "headline_spoken": "Javokhir Sindarov beat D Gukesh in game 12 and now needs just one draw to become world chess champion.",
+   "data_card": true,
+   "stat": "7-5",
+   "stat_label": "Sindarov leads, 2 games left",
+   "facts": [
+    "Sindarov won game 12 with a queen sacrifice",
+    "Gukesh resigned after 33 moves in game 12",
+    "Game 13 is on Thursday, Gukesh plays black"
+   ],
+   "sources_checked": "FIDE official report 8 Dec 2026 https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/ (0-1, Petrov, 33 moves, match 7-5, rest day Wed, game 13 Thu 10 Dec 3 pm CET, Gukesh black) ; The Hindu 9 Dec https://www.thehindu.com/sport/birthday-bonanza-for-sindarov-as-gukesh-blunders/article71793075.ece (best-of-14, needs half a point, Gukesh must win both) ; Chess.com headline 'Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match'",
+   "body": "Defending world champion D Gukesh is on the brink of losing his crown after Javokhir Sindarov won game 12 of their title match in Geneva last night. The Uzbek challenger, playing on his 21st birthday, ended the game with a stunning queen sacrifice, and Gukesh resigned after 33 moves. Sindarov now leads 7 to 5 and needs just a draw from the last two games to become champion. Gukesh, who won game 11 a day earlier, must now win both remaining games to force a tiebreak. Today is a rest day, and game 13 begins tomorrow evening Indian time, with Gukesh playing black.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Defending world champion D Gukesh is",
+     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12.jpg",
+     "credit": "FIDE (fide.com)"
+    },
+    {
+     "line": "The Uzbek challenger, playing on his",
+     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12-Gukesh-Sindarov.jpg",
+     "credit": "FIDE (fide.com)"
+    },
+    {
+     "line": "Sindarov now leads 7 to 5",
+     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12-Sindarov.jpg",
+     "credit": "FIDE (fide.com)"
+    },
+    {
+     "line": "Gukesh, who won game 11 a",
+     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12-Presser.jpg",
+     "credit": "FIDE (fide.com)"
+    },
+    {
+     "line": "Today is a rest day, and",
+     "card": {
+      "label": "WORLD CHESS CHAMPIONSHIP",
+      "title": "Game 13 tomorrow",
+      "sub": "Rest day today, Gukesh plays black"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "globe",
+   "place": "Barcelona, Spain",
+   "headline": "Barcelona beat Manchester City to top Champions League",
+   "headline_spoken": "Barcelona beat Manchester City two-one at Camp Nou to go top of the Champions League table.",
+   "body": "Barcelona beat Manchester City two-one at Camp Nou last night to move to the top of the Champions League table. Fermin Lopez headed the home side in front in the 34th minute. Erling Haaland levelled for City in the 73rd minute, but Raphinha struck the winner five minutes later. Rodri, facing the club he played for over seven years, called it a special and emotional night. Dani Olmo was named player of the match. Barcelona have 15 points from six games, while City slipped to tenth, and Real Madrid can overtake the leaders if they beat Arsenal tonight.",
+   "sources_checked": "Al Jazeera 8 Dec https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city ; ESPN https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league (73' Haaland, 15 pts, City 10th, Real v Arsenal Wed) ; UEFA Champions League (X) result card 2130422812254843319 (Fermin 34', Raphinha 78', Haaland 73') ; FC Barcelona (X) posts",
+   "shots": [
+    {
+     "line": "Barcelona beat Manchester City two-one",
+     "image": "https://video.twimg.com/amplify_video/2130437426673831936/vid/avc1/1080x1920/O6Ln2xA4J8Ds0vlQ.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Fermin Lopez headed the home",
+     "image": "https://pbs.twimg.com/media/HZDNwGFWEAAGQ0k?format=jpg&name=large",
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Erling Haaland levelled for City",
+     "image": "https://pbs.twimg.com/media/HZDH8_EXQAA7p6b?format=jpg&name=large",
+     "credit": "UEFA Champions League (X)",
+     "textimg": true
+    },
+    {
+     "line": "Rodri, facing the club he",
+     "image": "https://pbs.twimg.com/media/HZDOZAxXcAEQH0D?format=jpg&name=large",
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Dani Olmo was named player",
+     "image": "https://video.twimg.com/amplify_video/2130426032498847745/vid/avc1/1080x1350/GiVVHVFvL_T4Jq_Z.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "UEFA Champions League (X)"
+    },
+    {
+     "line": "Barcelona have 15 points from",
+     "image": "https://pbs.twimg.com/media/HZDFPhqWQAAefav?format=jpg&name=large",
+     "credit": "FC Barcelona (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "calendar",
+   "place": "Gqeberha, South Africa",
+   "headline": "Mandhana leads India in one-off Test in South Africa",
+   "headline_spoken": "Smriti Mandhana captains India for the first time in a Test as the women's one-off Test against South Africa begins today in Gqeberha.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "CricTracker 4 Dec (Test at St George's Park 9-12 Dec 2026, DRS, venue's first women's Test since 1960) https://www.crictracker.com/cricket-news/drs-to-be-used-in-south-africa-women-vs-india-women-test-at-st-georges-park/ ; ICC 8 Dec 'Mandhana embraces historic Test challenge in South Africa' and Indian Express 8 Dec 'Smriti Mandhana's first as Test captain' ; BCCI videos 8 Dec on bcci.tv ('Captain Smriti Mandhana ready for Captaincy debut in whites'); TimesLIVE 24 Nov (eight uncapped players in SA Test squad) https://www.timeslive.co.za/sport/cricket/2026-11-24-eight-uncapped-players-included-proteas-womens-test-squad/ ; Yardbarker (India's first women's Test in SA in 24 years)",
+   "body": "India's women begin a one-off Test against South Africa today at St George's Park in Gqeberha, with Smriti Mandhana leading the side in whites for the first time. It is India's first women's Test in South Africa in 24 years, and the ground's first women's Test since 1960. Mandhana said the team's red-ball experience will help the players meet the challenge. South Africa have picked eight uncapped players for the four-day match, which will also use the Decision Review System. Play gets under way this afternoon Indian time.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's women begin a one-off Test",
+     "image": "https://video-images-cdn.staylive.tv/g4bbfmdep7/thumbnail.jpg",
+     "credit": "BCCI (bcci.tv)",
+     "textimg": true
+    },
+    {
+     "line": "It is India's first women's Test",
+     "image": "https://video-images-cdn.staylive.tv/eapulefmui/thumbnail.jpg",
+     "credit": "BCCI (bcci.tv)"
+    },
+    {
+     "line": "Mandhana said the team's red-ball experience",
+     "image": "https://video-images-cdn.staylive.tv/3pl89t3viw/thumbnail.jpg",
+     "credit": "BCCI (bcci.tv)"
+    },
+    {
+     "line": "South Africa have picked eight uncapped",
+     "image": "https://video-images-cdn.staylive.tv/77nzy38ljs/thumbnail.jpg",
+     "credit": "BCCI (bcci.tv)",
+     "textimg": true
+    },
+    {
+     "line": "Play gets under way this afternoon",
+     "card": {
+      "label": "SA v IND WOMEN",
+      "title": "One-off Test, Day 1 today",
+      "sub": "St George's Park, Gqeberha"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "calendar",
+   "place": "Cairo, Egypt",
+   "headline": "India's youth teams open Hockey5s World Cup today",
+   "headline_spoken": "India's men's and women's youth hockey teams begin their campaigns at the first Youth Hockey5s World Cup in Cairo today.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Hockey India official preview 8 Dec https://hockeyindia.org/news/preview-indian-mens-and-womens-youth-teams-set-for-inaugural-fih-youth-hockey5s-world-cup-2026-in-cairo (9-12 Dec, Zamalek SC, 12 teams each, women v Brazil 12:00 IST and Egypt 23:20 IST, men v Bangladesh 16:00 IST) ; DD India 8 Dec 'Indian Youth Teams Eye Strong Start at Inaugural Hockey5s World Cup' ; Rediff 8 Dec 'India's Young Hockey Stars Ready For FIH Youth World Cup Challenge'",
+   "body": "India's men's and women's youth teams begin their campaigns at the first Youth Hockey5s World Cup of the International Hockey Federation in Cairo today. The women, coached by former captain Rani Rampal, face Brazil at noon Indian time and hosts Egypt late tonight. The men, coached by Sardar Singh and led by Ketan Kushwaha, open against Bangladesh at 4 this afternoon. There are 12 teams in each event at the Zamalek Sporting Club, with the finals on December 12. The men qualified as Asian champions, while the women won silver at the Asian event in Muscat.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's men's and women's youth teams",
+     "image": "https://hockey-india.b-cdn.net/media/uploads/2026/12/Mens-Squad-1-e1796713587730.jpeg",
+     "credit": "Hockey India (hockeyindia.org)"
+    },
+    {
+     "line": "The women, coached by former captain",
+     "image": "https://hockey-india.b-cdn.net/media/uploads/2026/12/Womens-Squad.jpeg",
+     "credit": "Hockey India (hockeyindia.org)"
+    },
+    {
+     "line": "The men, coached by Sardar Singh",
+     "card": {
+      "label": "MEN, POOL B",
+      "title": "India v Bangladesh",
+      "sub": "4 pm today, then Switzerland and Chile"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "There are 12 teams in each",
+     "card": {
+      "label": "YOUTH HOCKEY5S WORLD CUP",
+      "title": "Cairo, until December 12",
+      "sub": "Zamalek Sporting Club",
+      "facts": [
+       [
+        "12",
+        "teams per event"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The men qualified as Asian champions,",
+     "image": "https://hockey-india.b-cdn.net/media/uploads/2026/12/Womens-Squad-2-768x1024.jpeg",
+     "credit": "Hockey India (hockeyindia.org)"
+    }
+   ]
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "icon": "calendar",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Avengers: Doomsday tops 130 crore in advance sales",
+   "headline_spoken": "Avengers: Doomsday has crossed 130 crore rupees in advance ticket sales in India, beating Ramayana's opening-day record.",
+   "data_card": true,
+   "stat": "130 Cr",
+   "stat_label": "advance sales in India, rupees",
+   "facts": [
+    "Opening-day advance sales cross 51 crore rupees",
+    "Ahead of Ramayana Part 1 opening-day advance",
+    "Opens in India on December 17, a day before US"
+   ],
+   "sources_checked": "The Hollywood Reporter India https://www.hollywoodreporterindia.com/features/insight/avengers-doomsday-crosses-130-crore-in-advance-bookings-in-india-surpasses-ramayana ; Sacnilk live tracker https://www.sacnilk.com/livetracker/Avengers_Doomsday_2026_Advance-Booking-Live ; ETV Bharat https://www.etvbharat.com/en/entertainment/avengers-doomsday-advance-booking-crosses-rs-100-crore-in-india-eyes-biggest-hollywood-opening-enn26120504889 ; X: MarvelStudios 2130134376835068311, 2124866927889989874",
+   "body": "Marvel's Avengers: Doomsday has crossed 130 crore rupees in advance ticket sales in India, more than a week before it opens. The figure covers bookings for its four-day opening weekend, including blocked seats. Opening-day sales alone have passed 51 crore rupees across more than 11,600 shows, already ahead of the advance figure set by Ramayana Part 1. About 71 percent of that comes from the English version, with the Delhi region leading the big cities. The film opens in India on December 17, a day before its American release, in English, Hindi, Tamil and Telugu.",
+   "image_query": "",
+   "image_queries": [
+    "Avengers Doomsday",
+    "Marvel Studios"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Marvel's Avengers: Doomsday has crossed 130",
+     "image": "https://video.twimg.com/amplify_video/2130124572586594304/vid/avc1/1920x1080/--HvlVSJkIaLuXM-.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "Marvel Studios (X)"
+    },
+    {
+     "line": "The figure covers bookings for its",
+     "image": "https://pbs.twimg.com/media/HX0FSntaQAAu4yZ?format=jpg&name=large",
+     "credit": "Marvel Studios (X)",
+     "textimg": true
+    },
+    {
+     "line": "Opening-day sales alone have passed 51",
+     "image": "https://video.twimg.com/amplify_video/2130124572586594304/vid/avc1/1920x1080/--HvlVSJkIaLuXM-.mp4",
+     "start": 18,
+     "dur": 6,
+     "credit": "Marvel Studios (X)"
+    },
+    {
+     "line": "About 71 percent of that comes",
+     "card": {
+      "label": "BOX OFFICE",
+      "title": "Advance sales in India",
+      "sub": "Avengers: Doomsday",
+      "facts": [
+       [
+        "130 Cr",
+        "opening weekend"
+       ],
+       [
+        "51 Cr",
+        "opening day"
+       ],
+       [
+        "71",
+        "percent in English"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The film opens in India on",
+     "image": "https://video.twimg.com/amplify_video/2130124572586594304/vid/avc1/1920x1080/--HvlVSJkIaLuXM-.mp4",
+     "start": 24,
+     "dur": 6,
+     "credit": "Marvel Studios (X)"
+    }
+   ]
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "icon": "calendar",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Eetha beats Maatrubhumi in Monday box office test",
+   "headline_spoken": "Shraddha Kapoor's Eetha has pulled ahead of Salman Khan's Maatrubhumi after a strong first Monday at the box office.",
+   "data_card": true,
+   "stat": "6 Cr",
+   "stat_label": "Eetha's first Monday, rupees",
+   "facts": [
+    "Eetha's four-day India total nears 35 crore",
+    "Maatrubhumi earned about 2.4 crore on Monday",
+    "Maharashtra brings nearly 60 percent of Eetha's take"
+   ],
+   "sources_checked": "Business Today https://businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-33-ranbir-kapoors-film-nears-rs2000-crore-worldwide-as-eetha-wins-monday-test-over-maatrubhumi-571766-2026-12-08 ; The Week https://www.theweek.in/news/entertainment/2026/12/06/eetha-vs-maatrubhumi-box-office-first-weekend.html ; Outlook https://www.outlookindia.com/art-entertainment/eetha-day-2-box-office-shraddha-kapoors-biopic-jumps-54-to-beat-maatrubhumi-crosses-15-crore-net",
+   "body": "Shraddha Kapoor's Eetha has passed its first Monday test at the box office, pulling ahead of Salman Khan's war drama Maatrubhumi. Trade figures show Eetha earned about 6 crore rupees on Monday, taking its four-day India total to nearly 35 crore rupees. Maatrubhumi managed around 2.4 crore rupees on the same day, for a total of about 24 crore rupees. Directed by Laxman Utekar, Eetha tells the story of Tamasha and Lavani artiste Vithabai Narayangaonkar. Nearly 60 percent of its earnings come from Maharashtra. Maatrubhumi is based on the 2020 Galwan Valley clash with Chinese troops.",
+   "image_query": "",
+   "image_queries": [
+    "Shraddha Kapoor",
+    "Salman Khan"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Shraddha Kapoor's Eetha has passed its",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg/1280px-Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Trade figures show Eetha earned about",
+     "card": {
+      "label": "BOX OFFICE",
+      "title": "Eetha's first Monday",
+      "sub": "India net, Monday",
+      "facts": [
+       [
+        "6 Cr",
+        "Monday"
+       ],
+       [
+        "35 Cr",
+        "four days"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Maatrubhumi managed around 2.4 crore rupees",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Directed by Laxman Utekar, Eetha tells",
+     "card": {
+      "label": "EETHA",
+      "title": "Vithabai Narayangaonkar",
+      "sub": "Tamasha and Lavani artiste"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Nearly 60 percent of its earnings",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg/1280px-Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Maatrubhumi is based on the 2020",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    }
+   ],
+   "no_official": "Checked Maddock Films (X: MaddockFilms) and Salman Khan Films for box-office posts on 8 Dec via search - no post with usable media found; used Wikimedia Commons file photos of the named stars plus cards."
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "globe",
+   "place": "Mountain View, United States",
+   "headline": "Google rolls out Nano Banana 3 image AI",
+   "headline_spoken": "Google has launched Nano Banana 3, its most precise AI image model yet, free for users in the Gemini app and Search.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Google official blog https://blog.google/products-and-platforms/products/search/nano-banana-3-search/ ; 9to5Google https://9to5google.com/2026/12/08/nano-banana-3-launch/ ; TechCrunch https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/ ; X: GoogleDeepMind 2130347348953845824, Google 2130348006130020494, NanoBanana 2130347878157889653, GeminiApp 2130354931924148633",
+   "body": "Google has released Nano Banana 3, the newest version of its popular artificial intelligence image model. The company calls it its most precise image tool yet, built for step-by-step editing instead of starting over. Users can now pick out a single object, split a picture into separate layers, change colours by exact code and make backgrounds transparent. Pictures can be upscaled to as much as 8K resolution. The model is rolling out free in the Gemini app and in Google Search for users aged 18 and above, with paid plans getting extra tools. The launch sharpens the race with OpenAI and other rivals in AI image creation.",
+   "image_query": "",
+   "image_queries": [
+    "Google Nano Banana 3",
+    "Gemini app image editing"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Google has released Nano Banana 3,",
+     "image": "https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "Google DeepMind (X)",
+     "textimg": true
+    },
+    {
+     "line": "The company calls it its most",
+     "image": "https://video.twimg.com/amplify_video/2130345928846462976/vid/avc1/1920x1080/DSBa5Fv89-2V6aVs.mp4",
+     "start": 14,
+     "dur": 6,
+     "credit": "Google (X)"
+    },
+    {
+     "line": "Users can now pick out a",
+     "image": "https://video.twimg.com/amplify_video/2130345910605393920/vid/avc1/1920x1080/G2E4DWtuTBvT7nWL.mp4",
+     "start": 21,
+     "dur": 7,
+     "credit": "Google DeepMind (X)",
+     "textimg": true
+    },
+    {
+     "line": "Pictures can be upscaled to as",
+     "image": "https://video.twimg.com/amplify_video/2130347692412776448/vid/avc1/1920x1080/PB4NEKerK3vJq8aB.mp4",
+     "start": 6,
+     "dur": 6,
+     "credit": "Nano Banana by Google (X)"
+    },
+    {
+     "line": "The model is rolling out free",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-1440x810.png",
+     "credit": "Google",
+     "textimg": true
+    },
+    {
+     "line": "The launch sharpens the race with",
+     "card": {
+      "label": "AI IMAGES",
+      "title": "Nano Banana 3",
+      "sub": "Free in Gemini and Google Search",
+      "facts": [
+       [
+        "8K",
+        "upscaling"
+       ],
+       [
+        "18+",
+        "users"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "pin",
+   "place": "Mumbai, Maharashtra",
+   "headline": "WhatsApp and SEBI launch Scam Alert for investors",
+   "headline_spoken": "WhatsApp has teamed up with market regulator SEBI to launch a Scam Alert that warns users about fraud messages from unknown numbers.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Business Standard https://www.business-standard.com/markets/news/sebi-meta-partner-to-flag-investment-fraud-on-whatsapp-via-scam-alert-126120800863_1.html ; ThePrint https://theprint.in/tech/sebi-meta-launch-whatsapp-scam-alert-how-it-will-flag-users-about-fraud-messages/3120946/ ; The Hans India https://www.thehansindia.com/tech/whatsapp-rolls-out-optional-scam-alert-feature-5-things-users-should-know-1149591",
+   "body": "WhatsApp has launched a new Scam Alert feature with the Securities and Exchange Board of India, the market regulator, to warn users about fraud messages. Once switched on, it flags suspicious chats from unknown numbers, pauses the conversation and shows where the sender is located. Users can then block, report or mark the chat as trusted. The check runs on the phone itself, so messages stay end-to-end encrypted. SEBI chairman Tuhin Kanta Pandey said the tool puts a warning between a fake message and an investor's money. The regulator has flagged about 2.5 lakh misleading social media posts for removal since June 2024.",
+   "image_query": "",
+   "image_queries": [
+    "WhatsApp scam alert",
+    "SEBI headquarters Mumbai"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "WhatsApp has launched a new Scam",
+     "card": {
+      "label": "SCAM ALERT",
+      "title": "WhatsApp teams up with SEBI",
+      "sub": "A new warning against fraud messages"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Once switched on, it flags suspicious",
+     "query": "indian person reading message on smartphone",
+     "need": [
+      "phone"
+     ]
+    },
+    {
+     "line": "Users can then block, report or",
+     "card": {
+      "label": "HOW IT WORKS",
+      "title": "Block, report or trust",
+      "sub": "Flags chats from unknown numbers"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The check runs on the phone",
+     "card": {
+      "label": "PRIVACY",
+      "title": "Check runs on the phone",
+      "sub": "Messages stay end-to-end encrypted"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "SEBI chairman Tuhin Kanta Pandey said",
+     "card": {
+      "label": "SEBI",
+      "title": "Tuhin Kanta Pandey",
+      "sub": "SEBI chairman"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The regulator has flagged about 2.5",
+     "card": {
+      "label": "INVESTOR SAFETY",
+      "title": "Misleading posts flagged",
+      "sub": "Since June 2024",
+      "facts": [
+       [
+        "2.5 lakh",
+        "posts flagged"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Line 2 stock: a person in India reading a message on a smartphone - fits a story about warnings on chat messages; generic, no brand claim.",
+   "no_official": "Checked SEBI's X account (SEBI_India) and WhatsApp's X account via search for a launch post from 8 Dec - none found; WhatsApp blog (blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick) could not be fetched through the web tool; Meta newsroom about.fb.com had no India launch image."
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "globe",
+   "place": "Tokyo, Japan",
+   "headline": "Japanese chip toolmakers to back India's first fab",
+   "headline_spoken": "Three Japanese equipment makers will support India's first semiconductor fab at Dholera, says IT Minister Ashwini Vaishnaw.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Business Today https://www.businesstoday.in/technology/story/boost-for-indias-semiconductor-mission-3-japanese-equipment-makers-to-support-tatas-dholera-fab-572018-2026-12-08 ; IANS via SocialNews.XYZ https://www.socialnews.xyz/2026/12/08/indias-1st-semiconductor-fab-gets-backing-from-global-equipment-makers-ashwini-vaishnaw/ ; Devdiscourse https://www.devdiscourse.com/article/business/4018196 ; X: AshwiniVaishnaw 2130198121514930451",
+   "body": "India's first big chip factory is getting support from three leading Japanese equipment makers. Electronics and IT Minister Ashwini Vaishnaw, on a visit to Japan, said HTL will set up a facility to support the Tata Electronics fab at Dholera in Gujarat. He said Screen Holdings will also back the plant and wants to train Indian students on its advanced machines, while Tokyo Electron is keen to play a bigger role. The Dholera fab is a 91,000 crore rupee project planned to make 50,000 wafers a month. Vaishnaw asked the companies to consider making critical equipment in India.",
+   "image_query": "",
+   "image_queries": [
+    "Ashwini Vaishnaw Japan",
+    "Tata Dholera fab"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's first big chip factory is",
+     "card": {
+      "label": "SEMICONDUCTORS",
+      "title": "Japan backs India's first fab",
+      "sub": "HTL, Screen Holdings, Tokyo Electron"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Electronics and IT Minister Ashwini Vaishnaw,",
+     "image": "https://pbs.twimg.com/media/HY_74T3bUAElr3W?format=jpg&name=large",
+     "credit": "Ashwini Vaishnaw (X)"
+    },
+    {
+     "line": "He said Screen Holdings will also",
+     "card": {
+      "label": "CHIP MISSION",
+      "title": "Training for Indian students",
+      "sub": "On advanced chip-making machines"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Dholera fab is a 91,000",
+     "card": {
+      "label": "DHOLERA, GUJARAT",
+      "title": "Tata Electronics fab",
+      "sub": "India's first big chip plant",
+      "facts": [
+       [
+        "91,000",
+        "crore rupees"
+       ],
+       [
+        "50,000",
+        "wafers a month"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Vaishnaw asked the companies to consider",
+     "image": "https://pbs.twimg.com/media/HY_74T3bUAElr3W?format=jpg&name=large",
+     "credit": "Ashwini Vaishnaw (X)"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "pin",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Mahindra launches XEV 9e Stiluxe from 22.75 lakh",
+   "headline_spoken": "Mahindra has relaunched its XEV 9e electric SUV as the Stiluxe series, priced from 22.75 lakh rupees.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Mahindra press release https://www.mahindra.com/news-room/press-release/en/mahindra-introduces-an-all-new-series-xev-9e-stiluxe ; Autocar India https://www.autocarindia.com/car-news/mahindra-xev-9e-stiluxe-launched-at-rs-2275-lakh-441526 ; MotorBeam https://www.motorbeam.com/mahindra-xev-9e-stiluxe-launched-price-features/ ; X: mahindraesuvs 2129106973077766597",
+   "body": "Mahindra has relaunched its XEV 9e electric coupe SUV as a new Stiluxe series, with prices starting at 22.75 lakh rupees. The top version costs 30.45 lakh rupees, ex-showroom. Buyers get a choice of a 70 or a 79 kilowatt-hour battery, with a real-world city range of about 450 to 500 kilometres. Both packs can charge from 20 to 80 percent in around 20 minutes. The car adds a voice assistant built with Google Gemini, and a new driver-assist feature arrives by software update in April 2027. Bookings are open now, with deliveries from January.",
+   "image_query": "",
+   "image_queries": [
+    "Mahindra XEV 9e Stiluxe",
+    "Mahindra electric SUV"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Mahindra has relaunched its XEV 9e",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "Mahindra Electric Origin SUVs (X) • Teaser"
+    },
+    {
+     "line": "The top version costs 30.45 lakh",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "credit": "Mahindra Electric Origin SUVs (X) • Teaser",
+     "start": 3,
+     "dur": 5
+    },
+    {
+     "line": "Buyers get a choice of a",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "start": 11,
+     "dur": 5,
+     "credit": "Mahindra Electric Origin SUVs (X) • Teaser"
+    },
+    {
+     "line": "Both packs can charge from 20",
+     "card": {
+      "label": "XEV 9e STILUXE",
+      "title": "Two battery choices",
+      "sub": "20 to 80 percent in about 20 minutes",
+      "facts": [
+       [
+        "70 / 79",
+        "kWh battery"
+       ],
+       [
+        "450-500",
+        "km city range"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The car adds a voice assistant",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "start": 15,
+     "dur": 5,
+     "credit": "Mahindra Electric Origin SUVs (X) • Teaser"
+    },
+    {
+     "line": "Bookings are open now, with deliveries",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "credit": "Mahindra Electric Origin SUVs (X) • Teaser",
+     "start": 20,
+     "dur": 5
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "icon": "calendar",
+   "place": "New Delhi, India",
+   "headline": "UGC-NET admit cards out, exams begin December 14",
+   "headline_spoken": "Hall tickets for the UGC-NET December exam are out, with tests starting on December 14.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "NTA public notice 08 Dec 2026 https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf (also listed on https://ugcnet.nta.nic.in/) ; Deccan Herald https://www.deccanherald.com/education/ugc-net-december-2026-admit-card-released-check-exam-dates-and-schedule-4246502 ; News On AIR https://www.newsonair.gov.in/nta-releases-admit-cards-for-ugc-net-december-2026-examination/",
+   "body": "Admit cards for the University Grants Commission National Eligibility Test, or UGC-NET, are now out. The National Testing Agency released hall tickets for all six exam days in one go. The computer-based test runs from December 14 to 18, and again on December 21, in two shifts a day. More than 10 lakh candidates registered for this round, the agency's figures show. The test decides who qualifies for Junior Research Fellowships, Assistant Professor posts and PhD admissions. Candidates must download the admit card with its undertaking, carry a printed copy, and call the toll-free helpline 1800 180 4747 if any detail is wrong.",
+   "image_query": "indian students exam hall",
+   "image_queries": [
+    "indian students computer exam",
+    "exam admit card india"
+   ],
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "Admit cards for the University Grants",
+     "card": {
+      "label": "UGC-NET",
+      "title": "Admit cards are out",
+      "sub": "National Eligibility Test, December round"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The National Testing Agency released hall",
+     "card": {
+      "label": "NATIONAL TESTING AGENCY",
+      "title": "Hall tickets for all six exam days",
+      "sub": "Download at ugcnet.nta.nic.in"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The computer-based test runs from December",
+     "card": {
+      "label": "EXAM DATES",
+      "title": "Computer-based test",
+      "sub": "Two shifts a day",
+      "facts": [
+       [
+        "14-18",
+        "December"
+       ],
+       [
+        "21",
+        "December"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than 10 lakh candidates registered",
+     "query": "indian students computer based exam hall",
+     "need": [
+      "exam",
+      "students"
+     ]
+    },
+    {
+     "line": "The test decides who qualifies for",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "JRF, Assistant Professor, PhD",
+      "sub": "UGC-NET decides eligibility"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Candidates must download the admit card",
+     "card": {
+      "label": "HELPLINE",
+      "title": "1800 180 4747",
+      "sub": "Carry a printed admit card with the undertaking"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Stock line 4: generic Indian students sitting a computer-based exam in a hall - matches a line about candidates registered for a computer-based national exam.",
+   "no_official": "Checked ugcnet.nta.nic.in and nta.ac.in (only the text public notice PDF of 8 Dec, no photo) and the NTA_Exams X account (no post with media on the admit cards). Story uses VNN cards plus one matching stock shot."
+  },
+  {
+   "section": "National News",
+   "tag": "SCIENCE",
+   "icon": "globe",
+   "place": "Bangaram Island, Lakshadweep",
+   "headline": "New violet coral species found off Lakshadweep",
+   "headline_spoken": "Indian scientists have named a new coral species found deep off Lakshadweep's Bangaram Island.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB release 'ZSI Scientists Discover New Coral Species in Lakshadweep' (pib.gov.in, 8 Dec 2026) ; IBG News https://ibgnews.com/2026/12/08/zsi-scientists-discover-new-coral-species-in-lakshadweep-expanding-indias-marine-biodiversity-record/ ; ETV Bharat https://www.etvbharat.com/bn/state/india-coral-diversity-gets-major-boost-with-discovery-of-new-species-in-lakshadweep-wbs26120802928 ; Times of India 8 Dec 'ZSI scientists discover new coral species at 35m depth off Lakshadweep island'",
+   "body": "Indian scientists have described a coral species that is new to science. Researchers from the Zoological Survey of India first saw it about 35 metres deep off Bangaram Island in Lakshadweep. Named Blastomussa angularis, the coral forms violet-to-blue colonies with bright green edges. It takes the known living species in its group from five to six worldwide, and India's count from two to three. The survey's director, Dhriti Banerjee, said such records give a baseline to protect reefs threatened by warming seas. For students, the lesson is simple: deeper, little-explored reefs may still hide new life, and naming it correctly is the first step to saving it.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "Bangaram Island Lakshadweep",
+   "shots": [
+    {
+     "line": "Indian scientists have described a coral",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Blastomussa_wellsi.JPG/1280px-Blastomussa_wellsi.JPG",
+     "credit": "Wikimedia Commons • File photo (related Blastomussa coral)"
+    },
+    {
+     "line": "Researchers from the Zoological Survey of",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Bangaram_Island%2C_Lakshadweep_20160325-_DSC1780.jpg/1280px-Bangaram_Island%2C_Lakshadweep_20160325-_DSC1780.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Named Blastomussa angularis, the coral forms",
+     "card": {
+      "label": "NEW SPECIES",
+      "title": "Blastomussa angularis",
+      "sub": "Violet-to-blue colonies, green edges",
+      "facts": [
+       [
+        "35",
+        "metres deep"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It takes the known living species",
+     "card": {
+      "label": "SPECIES COUNT",
+      "title": "A new name on the list",
+      "sub": "Living species in the coral group",
+      "facts": [
+       [
+        "6",
+        "worldwide, up from 5"
+       ],
+       [
+        "3",
+        "in India, up from 2"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The survey's director, Dhriti Banerjee, said",
+     "card": {
+      "label": "ZOOLOGICAL SURVEY OF INDIA",
+      "title": "A baseline to protect reefs",
+      "sub": "Director Dhriti Banerjee"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For students, the lesson is simple:",
+     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sea_off_Bangaram_island%2C_Lakshadweep.jpg/1280px-Sea_off_Bangaram_island%2C_Lakshadweep.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "VIRAL",
+   "icon": "pin",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Mumbai cop pulls senior citizen off tracks in time",
+   "headline_spoken": "A Mumbai railway police constable is being hailed for pulling a senior citizen off the tracks seconds before a train arrived.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "The Economic Times 8 Dec 'Man runs towards Mumbai local train in Dadar, cop pulls him off tracks seconds before it arrives' ; The Times of India 8 Dec 'Mumbai railway cop rescues senior citizen who jumped on to the tracks at crowded Dadar station' ; Free Press Journal 8 Dec 'I Was Not Scared, It Is Part Of Our Duty: Mumbai GRP Constable Prashant Akolkar' ; NewsX 7 Dec",
+   "body": "A railway police constable in Mumbai is being hailed as a hero after a split-second rescue. At a crowded Dadar station, a senior citizen ran onto the tracks as a local train approached. Constable Prashant Akolkar of the Government Railway Police rushed in and pulled him clear, seconds before the train arrived. The moment, caught on station cameras, has been shared widely online since yesterday. The constable says he was not scared, and that saving lives is simply part of his duty. Viewers online have praised his presence of mind and quick reflexes.",
+   "image_query": "mumbai local train platform",
+   "image_queries": [
+    "mumbai local train",
+    "dadar railway station"
+   ],
+   "place_query": "Dadar Mumbai",
+   "shots": [
+    {
+     "line": "A railway police constable in Mumbai",
+     "card": {
+      "label": "MUMBAI",
+      "title": "A split-second rescue",
+      "sub": "Government Railway Police constable hailed"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At a crowded Dadar station, a",
+     "query": "mumbai local train arriving crowded platform",
+     "need": [
+      "train",
+      "platform"
+     ]
+    },
+    {
+     "line": "Constable Prashant Akolkar of the Government",
+     "card": {
+      "label": "DADAR STATION",
+      "title": "Constable Prashant Akolkar",
+      "sub": "Pulled a senior citizen off the tracks"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The moment, caught on station cameras,",
+     "query": "mumbai suburban railway station cctv platform",
+     "need": [
+      "station",
+      "platform"
+     ]
+    },
+    {
+     "line": "The constable says he was not",
+     "card": {
+      "label": "IN HIS WORDS",
+      "title": "\"I was not scared\"",
+      "sub": "Saving lives is part of the duty"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Viewers online have praised his presence",
+     "card": {
+      "label": "VIRAL",
+      "title": "Presence of mind",
+      "sub": "Praise pours in online"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Stock line 2: a Mumbai suburban local train pulling into a crowded platform - matches the scene of a local train approaching a busy Dadar platform. Stock line 4: a Mumbai suburban station platform view - fits a line about the moment caught on station cameras.",
+   "no_official": "Searched for Mumbai GRP and Central Railway X posts carrying the rescue clip – none located. VNN cards plus two plainly matching Mumbai railway stock shots."
+  }
+ ]
+}

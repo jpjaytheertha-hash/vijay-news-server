@@ -85,6 +85,91 @@
    ]
   },
   {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Jagtial, Telangana",
+   "headline": "Nipah scare: six deaths in Telangana, two confirmed",
+   "headline_spoken": "Six people have died in Telangana amid a Nipah virus scare, and two of the deaths are confirmed as Nipah.",
+   "body": "Six people have died in Telangana's Jagtial and Karimnagar districts amid a Nipah virus scare, and two of those deaths are confirmed as Nipah. Results for the other four are awaited from the National Institute of Virology in Pune. Officials have traced 564 contacts, and 75 people are under watch in isolation centres. Drinking fresh palm sap, known locally as toddy, is the suspected source, as fruit bats carry the virus. The state has set up six committees and a testing lab at Gandhi Hospital in Secunderabad, and the Centre has sent a mobile high-security lab. Union Health Minister J P Nadda has reviewed the situation with officials.",
+   "sources_checked": "IANS via Morung Express 8 Dec https://www.morungexpress.com/nipah-virus-four-suspected-deaths-push-telangana-toll-to-six ; Nation Press 8 Dec https://www.nationpress.com/national/nipah-toll-hits-six-in-telangana ; Daijiworld 'Nipah scare in Telangana: Death toll rises to six, two confirmed cases' ; IPR Telangana (X) 2129963219850862839 (six committees order) ; MoHFW India (X) 2129910805068132558 (Nadda review)",
+   "shots": [
+    {
+     "line": "Six people have died in",
+     "card": {
+      "label": "NIPAH ALERT",
+      "title": "Six deaths in Telangana",
+      "sub": "Jagtial and Karimnagar districts",
+      "facts": [
+       [
+        "2",
+        "confirmed as Nipah"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Results for the other four",
+     "card": {
+      "label": "TESTING",
+      "title": "Four results awaited",
+      "sub": "National Institute of Virology, Pune"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Officials have traced 564 contacts",
+     "card": {
+      "label": "CONTACT TRACING",
+      "title": "564 contacts traced",
+      "sub": "75 under watch in isolation centres",
+      "facts": [
+       [
+        "564",
+        "contacts traced"
+       ],
+       [
+        "75",
+        "in isolation centres"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Drinking fresh palm sap, known",
+     "card": {
+      "label": "SUSPECTED SOURCE",
+      "title": "Fresh palm sap (toddy)",
+      "sub": "Fruit bats carry the Nipah virus"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state has set up",
+     "image": "https://pbs.twimg.com/media/HY8mPTMaAAEvj7R?format=jpg&name=large",
+     "credit": "IPR Telangana (X)",
+     "textimg": true
+    },
+    {
+     "line": "Union Health Minister J P Nadda",
+     "image": "https://pbs.twimg.com/media/HY72k2hbYAEwBN5?format=jpg&name=large",
+     "credit": "MoHFW India (X)"
+    }
+   ]
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "icon": "calendar",
@@ -459,6 +544,75 @@
         "Indian sailors killed"
        ]
       ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "icon": "globe",
+   "place": "Strait of Hormuz",
+   "headline": "Gas tanker set ablaze off Oman, Iran claims mine hits",
+   "headline_spoken": "A gas tanker was set ablaze off Oman, and Iran says three more oil tankers hit naval mines in the Strait of Hormuz.",
+   "body": "Iran's armed forces say three more oil tankers hit naval mines in the Strait of Hormuz and caught fire. Iran said the ships ignored its warnings and used barred routes under American air cover. Iran gave no ship names, and its claims could not be independently verified. On Monday, the British maritime agency UKMTO said a gas tanker was set ablaze by a projectile near Khasab in Oman, with all crew safe. The United States Central Command says it has redirected 166 commercial ships since July while enforcing its blockade. Nearly a fifth of the world's oil normally passes through the strait, which matters for fuel prices in India.",
+   "sources_checked": "Xinhua 9 Dec https://english.news.cn/20261209/be40736c127b4e1b893ddba70bdf5f80/c.html (Iran army + IRGC navy statements, three more tankers) ; The Defense Post 8 Dec https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/ (UKMTO LNG tanker near Khasab, crew safe, claims unverified, CENTCOM 166 ships since July) ; Brigada News 'Iran says 3 oil tankers hit naval mines' ; UK_MTO (X) 2130224857434452018 ; CENTCOM (X) 2129665405647995047, 2130363430163128464",
+   "shots": [
+    {
+     "line": "Iran's armed forces say three",
+     "card": {
+      "label": "STRAIT OF HORMUZ",
+      "title": "Iran: three more tankers hit mines",
+      "sub": "Ships caught fire, Iran's armed forces say"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Iran said the ships ignored",
+     "image": "https://video.twimg.com/amplify_video/2130363131494875136/vid/avc1/1920x1080/wTYqkJfqQuxAcdlW.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "CENTCOM (X)"
+    },
+    {
+     "line": "Iran gave no ship names,",
+     "card": {
+      "label": "NOT VERIFIED",
+      "title": "No ship names given",
+      "sub": "Claims made by Iran's armed forces"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "On Monday, the British maritime",
+     "image": "https://pbs.twimg.com/media/HZAUAvJWcAA0GRa?format=png&name=large",
+     "credit": "UKMTO (X)",
+     "textimg": true
+    },
+    {
+     "line": "The United States Central Command",
+     "image": "https://video.twimg.com/amplify_video/2129665370176835584/vid/avc1/1920x1080/BEfBO_SW-MOXgHvt.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "CENTCOM (X) • File video"
+    },
+    {
+     "line": "Nearly a fifth of the",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "A fifth of world oil",
+      "sub": "Normally passes through the strait"
      },
      "credit": "VNN Graphics"
     }
@@ -1148,6 +1302,64 @@
       "sub": "Rest day today, Gukesh plays black"
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "globe",
+   "place": "Barcelona, Spain",
+   "headline": "Barcelona beat Manchester City to top Champions League",
+   "headline_spoken": "Barcelona beat Manchester City two-one at Camp Nou to go top of the Champions League table.",
+   "body": "Barcelona beat Manchester City two-one at Camp Nou last night to move to the top of the Champions League table. Fermin Lopez headed the home side in front in the 34th minute. Erling Haaland levelled for City in the 73rd minute, but Raphinha struck the winner five minutes later. Rodri, facing the club he played for over seven years, called it a special and emotional night. Dani Olmo was named player of the match. Barcelona have 15 points from six games, while City slipped to tenth, and Real Madrid can overtake the leaders if they beat Arsenal tonight.",
+   "sources_checked": "Al Jazeera 8 Dec https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city ; ESPN https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league (73' Haaland, 15 pts, City 10th, Real v Arsenal Wed) ; UEFA Champions League (X) result card 2130422812254843319 (Fermin 34', Raphinha 78', Haaland 73') ; FC Barcelona (X) posts",
+   "shots": [
+    {
+     "line": "Barcelona beat Manchester City two-one",
+     "image": "https://video.twimg.com/amplify_video/2130437426673831936/vid/avc1/1080x1920/O6Ln2xA4J8Ds0vlQ.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Fermin Lopez headed the home",
+     "image": "https://pbs.twimg.com/media/HZDNwGFWEAAGQ0k?format=jpg&name=large",
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Erling Haaland levelled for City",
+     "image": "https://pbs.twimg.com/media/HZDH8_EXQAA7p6b?format=jpg&name=large",
+     "credit": "UEFA Champions League (X)",
+     "textimg": true
+    },
+    {
+     "line": "Rodri, facing the club he",
+     "image": "https://pbs.twimg.com/media/HZDOZAxXcAEQH0D?format=jpg&name=large",
+     "credit": "FC Barcelona (X)"
+    },
+    {
+     "line": "Dani Olmo was named player",
+     "image": "https://video.twimg.com/amplify_video/2130426032498847745/vid/avc1/1080x1350/GiVVHVFvL_T4Jq_Z.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "UEFA Champions League (X)"
+    },
+    {
+     "line": "Barcelona have 15 points from",
+     "image": "https://pbs.twimg.com/media/HZDFPhqWQAAefav?format=jpg&name=large",
+     "credit": "FC Barcelona (X)",
+     "textimg": true
     }
    ]
   },
