@@ -467,75 +467,6 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "icon": "pin",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "place": "Moga, Punjab",
-   "headline": "Modi, Sukhbir Badal open alliance campaign in Punjab",
-   "headline_spoken": "Prime Minister Narendra Modi and Akali Dal chief Sukhbir Badal shared the stage in Moga to launch their alliance campaign for the Punjab election.",
-   "body": "Prime Minister Narendra Modi launched the National Democratic Alliance campaign for the 2027 Punjab Assembly election at a rally in Moga yesterday. It was the first joint show of strength by the BJP and the Shiromani Akali Dal since they revived their alliance last month after a six-year split. Sharing the stage with Akali Dal chief Sukhbir Singh Badal, Modi promised to end the drug menace. He accused the Congress and the Aam Aadmi Party of trying to block 33 percent reservation for women in the Lok Sabha and Assemblies. The rally marked the 99th birth anniversary of former Chief Minister Parkash Singh Badal.",
-   "sources_checked": "The Tribune live https://www.tribuneindia.com/bjp-sad-alliance/pms-moga-rally-live-modi-sukhbir-set-to-share-stage-at-first-joint-bjp-sad-rally-since-alliance-revival ; The Federal https://thefederal.com/category/states/north/punjab/pm-modi-addresses-first-joint-bjp-sad-rally-punjab-alliance-revival-265447 ; Open magazine https://openthemagazine.com/india/panja-broom-conspired-to-deny-punjabs-daughters-33-reservation-pm-modi-in-moga-rally ; Outlook live blog 8 Dec",
-   "shots": [
-    {
-     "line": "Prime Minister Narendra Modi launched the",
-     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/11/Homepage-PM-addressing-a-Shabad-Kirtan-programme-on-Guru-Nanak-Dev-Jis-Prakash-Purab-at-Lok-Niwas-in-Delhi.jpg",
-     "credit": "PMO India • File photo"
-    },
-    {
-     "line": "It was the first joint show",
-     "card": {
-      "label": "BJP + AKALI DAL",
-      "title": "First joint rally",
-      "sub": "Alliance revived after six years"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Sharing the stage with Akali Dal",
-     "card": {
-      "label": "PROMISE",
-      "title": "End the drug menace",
-      "sub": "Modi in Moga"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He accused the Congress and the",
-     "card": {
-      "label": "WOMEN'S QUOTA",
-      "title": "Congress, AAP targeted",
-      "sub": "33 percent reservation",
-      "facts": [
-       [
-        "33",
-        "percent seats for women"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The rally marked the 99th birth",
-     "card": {
-      "label": "TRIBUTE",
-      "title": "Parkash Singh Badal",
-      "sub": "99th birth anniversary"
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "icon": "calendar",
    "data_card": false,
    "stat": "",
@@ -610,6 +541,126 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "New Delhi, India",
+   "headline": "Three Tamil Nadu temple idols return home from Australia",
+   "headline_spoken": "Three ancient idols from Tamil Nadu temples have come home from Australia.",
+   "body": "Three ancient temple treasures from Tamil Nadu are back in India after being returned by Australia. The Union Culture Ministry handed them over to the Archaeological Survey of India at its gallery of retrieved antiquities in Purana Qila, New Delhi, with Australia's High Commissioner Philip Green present. They are a metal trident with an image of Bhadrakali, a stone idol of Nandi, and a six-headed Karthikeya, all identified at the National Gallery of Australia in Canberra. The trident and the Nandi come from a temple in Thiruvarur district, and the Karthikeya from Thanjavur district. They will now go to the Tamil Nadu government, to be restored to their temples. India has brought back 862 antiquities so far, 207 of them this year.",
+   "sources_checked": "PIB release 9 Dec https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347608 'Three Indian Antiquities Repatriated from Australia, Handed Over to ASI' (Ministry of Culture, photos) ; The Tribune 9 Dec https://www.tribuneindia.com/news/world/three-indian-antiquities-repatriated-from-australia-handed-over-to-asi ; Siasat 9 Dec https://www.siasat.com/nandi-idol-two-other-antiquities-repatriated-from-australia-3597298/ (Nandi idol, two other antiquities) ; ThePrint/Business Today July 2026 (NGA return announced)",
+   "shots": [
+    {
+     "line": "Three ancient temple treasures from",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image005_20261209174851_daff7d.jpg",
+     "credit": "PIB, Ministry of Culture (pib.gov.in)"
+    },
+    {
+     "line": "The Union Culture Ministry handed",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261209174809_bf2a40.jpg",
+     "credit": "PIB, Ministry of Culture (pib.gov.in)",
+     "textimg": true
+    },
+    {
+     "line": "They are a metal trident",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261209174815_b3f75a.png",
+     "credit": "PIB, Ministry of Culture (pib.gov.in)"
+    },
+    {
+     "line": "The trident and the Nandi",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image004_20261209174836_5d78d4.png",
+     "credit": "PIB, Ministry of Culture (pib.gov.in)"
+    },
+    {
+     "line": "They will now go to",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261209174827_541b66.png",
+     "credit": "PIB, Ministry of Culture (pib.gov.in)"
+    },
+    {
+     "line": "India has brought back 862",
+     "card": {
+      "label": "ANTIQUITIES RETURNED",
+      "title": "862 brought back so far",
+      "sub": "207 of them this year"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock: Ministry of Culture handover photos from the PIB release (looked at: group with the Nandi idol at Purana Qila; officials and Australian envoy holding the trident; the three idols cut out on grey), card for the 862 figure."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "New Delhi, India",
+   "headline": "Child born of rape is also a victim, rules Supreme Court",
+   "headline_spoken": "The Supreme Court has ruled that a child born of rape is also a victim, with a right to compensation.",
+   "body": "The Supreme Court has ruled that a child born as a result of rape is also a victim of the crime, and is entitled to compensation of its own. A bench of Justices J B Pardiwala and K Vinod Chandran said the victim in such a crime is not only the woman. The court directed the Kerala State Legal Services Authority to pay the survivor's compensation within three months, and to fix a separate amount for the child. The child's money will be kept in a fixed deposit, with the mother as guardian. The convict has also been told to contribute five lakh rupees towards the child's welfare.",
+   "sources_checked": "Bar and Bench 8 Dec https://www.barandbench.com/news/litigation/child-born-out-of-rape-is-also-a-victim-entitled-to-compensation-supreme-court (order 3 Dec, Pardiwala and Vinod Chandran JJ) ; The Federal 9 Dec https://thefederal.com/category/news/sc-child-born-out-of-rape-also-victim-compensation-kerala-265603 ; DT Next 9 Dec",
+   "shots": [
+    {
+     "line": "The Supreme Court has ruled",
+     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
+     "start": 3,
+     "dur": 5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "line": "A bench of Justices J",
+     "image": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2023/10/SCI-banner.jpg",
+     "credit": "Supreme Court of India • File photo"
+    },
+    {
+     "line": "The court directed the Kerala",
+     "card": {
+      "label": "SUPREME COURT ORDER",
+      "title": "Compensation in 3 months",
+      "sub": "Kerala State Legal Services Authority"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The child's money will be",
+     "card": {
+      "label": "FOR THE CHILD",
+      "title": "Separate compensation",
+      "sub": "Fixed deposit, mother as guardian"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The convict has also been",
+     "card": {
+      "label": "CHILD'S WELFARE",
+      "title": "5 lakh rupees",
+      "sub": "To be paid by the convict"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Sensitive story: no stock, no people. Supreme Court building from the I&B file video and the court's own banner photo (both in use elsewhere, frames checked before), VNN cards with facts only from the body."
   },
   {
    "section": "National News",
@@ -1041,80 +1092,6 @@
     ""
    ],
    "place_query": "",
-   "place": "Nairobi, Kenya",
-   "headline": "Kenya court strikes down 2.5 billion dollar US health deal",
-   "headline_spoken": "Kenya's High Court has thrown out a 2.5 billion dollar health deal with the United States over privacy of patients' data.",
-   "sources_checked": "BBC https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko ; NYT https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-   "body": "Kenya's High Court has declared a 2.5 billion dollar health funding deal with the United States unconstitutional. Kenya was the first country to join President Donald Trump's America First global health plan a year ago. Under the five-year pact, Washington pledged 1.6 billion dollars, while Kenya promised 850 million dollars more for its own health budget. Justice Patricia Nyaundi ruled that the government broke rules on public participation and data protection. Activists had warned that sensitive medical records of patients could be shared with American authorities. President William Ruto, who attended the signing, had promised Kenyans their data would be safe.",
-   "shots": [
-    {
-     "line": "Kenya's High Court has declared a",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/President_Ruto_Potrait_2022.jpg/1920px-President_Ruto_Potrait_2022.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Kenya was the first country to",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Under the five-year pact, Washington pledged",
-     "card": {
-      "label": "KENYA - US DEAL",
-      "title": "Five-year health pact",
-      "sub": "Ruled unconstitutional by Kenya's High Court",
-      "facts": [
-       [
-        "1.6 bn",
-        "dollars pledged by Washington"
-       ],
-       [
-        "850 m",
-        "dollars more from Kenya"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Justice Patricia Nyaundi ruled that the",
-     "card": {
-      "label": "HIGH COURT",
-      "title": "Justice Patricia Nyaundi",
-      "sub": "Rules on public participation and data protection broken"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Activists had warned that sensitive medical",
-     "card": {
-      "label": "KENYA",
-      "title": "Privacy fears",
-      "sub": "Sensitive medical records could be shared"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "President William Ruto, who attended the",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/William_Ruto_2023.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    }
-   ]
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "icon": "globe",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
    "place": "Paris, France",
    "headline": "French PM bypasses vote on budget, faces censure motion",
    "headline_spoken": "France's Prime Minister has forced the social security budget through parliament without a vote, and now faces a no-confidence motion.",
@@ -1360,85 +1337,6 @@
        [
         "75-100",
         "billion dollars"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "icon": "pin",
-   "place": "Mumbai, Maharashtra",
-   "headline": "Tata Steel sets 16,756 crore rupee APL Apollo offer",
-   "headline_spoken": "Tata Steel will open a 16,756 crore rupee open offer for an extra 26 percent of APL Apollo Tubes on January 15.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "sources_checked": "The Hindu 8 Dec 22:20 IST (public announcement: open offer 15 Jan, 26%, 2,301.40/share, 16,755.66 crore) https://www.thehindu.com/business/tata-steel-to-launch-over-16000-crore-open-offer-for-apl-apollo-in-january/article71792846.ece ; Kotak Neo (Tata Steel scraps 28,000 crore asset sale but retains open offer; revised outflow about 26,440 crore) https://www.kotakneo.com/news/stocks/apl-apollo-tubes-share-price-rises-after-tata-steel-cancels-proposed-asset-sale-but-retains-open-offer/ https://www.kotakneo.com/news/stocks/tata-steel-share-price-near-52-week-low-as-ceo-outlines-funding-plans-for-revised-apl-apollo-acquisition/",
-   "body": "Tata Steel will open its offer to buy an extra 26 percent of APL Apollo Tubes on January 15, putting up about 16,756 crore rupees. The steelmaker has priced the offer at 2,301 rupees and 40 paise a share, around 47 percent above the stock's current market price. Market rules require such an offer to public shareholders once a buyer crosses 25 percent of voting rights. Tata Steel recently scrapped a separate 28,000 crore rupee asset transfer after concerns from shareholders, scaling the deal back. The full purchase, including shares bought from the promoters, will cost it about 26,000 crore rupees.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Tata Steel will open its offer",
-     "image": "https://media.aplapollo.com/home/p1s6_02.jpg",
-     "credit": "APL Apollo (official website) • File photo"
-    },
-    {
-     "line": "The steelmaker has priced the offer",
-     "card": {
-      "label": "OPEN OFFER",
-      "title": "2,301 rupees a share",
-      "sub": "About 47 percent above market price",
-      "facts": [
-       [
-        "26",
-        "percent stake"
-       ],
-       [
-        "47",
-        "percent premium"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Market rules require such an offer",
-     "card": {
-      "label": "TAKEOVER RULES",
-      "title": "25 percent trigger",
-      "sub": "Public shareholders get an exit offer"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Tata Steel recently scrapped a separate",
-     "card": {
-      "label": "DEAL SCALED BACK",
-      "title": "Asset transfer scrapped",
-      "sub": "28,000 crore rupee plan dropped"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The full purchase, including shares bought",
-     "card": {
-      "label": "TOTAL COST",
-      "title": "About 26,000 crore rupees",
-      "sub": "Offer opens on January 15",
-      "facts": [
-       [
-        "16,756",
-        "crore rupees, open offer"
        ]
       ]
      },
@@ -2206,6 +2104,68 @@
    ],
    "visual_check": "Stock line 4: generic Indian students sitting a computer-based exam in a hall - matches a line about candidates registered for a computer-based national exam.",
    "no_official": "Checked ugcnet.nta.nic.in and nta.ac.in (only the text public notice PDF of 8 Dec, no photo) and the NTA_Exams X account (no post with media on the admit cards). Story uses VNN cards plus one matching stock shot."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Science News",
+   "tag": "SCIENCE",
+   "icon": "pin",
+   "place": "Kutch, Gujarat",
+   "headline": "Ancient flower trapped in Gujarat amber is new to science",
+   "headline_spoken": "Scientists have found an extinct flower, new to science, trapped in ancient amber from Gujarat.",
+   "body": "Scientists have discovered an extinct flower preserved in amber, the fossilised resin of ancient trees, from the Umarsar lignite mines of Kutch in Gujarat. The fossil flower and fruit date back to the Middle Eocene period, tens of millions of years ago, and belong to a new genus and species named Umarsaria asahnii. A team led by Dr Hukam Singh at the Birbal Sahni Institute of Palaeosciences in Lucknow studied it with high-resolution X-ray micro-CT scans, which see inside the amber without breaking it. The flower is closely related to the mallow family, which includes cotton and hibiscus, but it fits no living group. The find helps explain how flowering plants evolved in India's ancient forests.",
+   "sources_checked": "PIB release 9 Dec https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347506 'Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering plants' (DST, BSIP Lucknow, figures) ; DD India 9 Dec https://ddindia.co.in/2026/12/ancient-flower-fossil-found-in-gujarat-amber-offers-new-insights-into-evolution-of-flowering-plants/",
+   "shots": [
+    {
+     "line": "Scientists have discovered an extinct",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261209163630_62d558.jpg",
+     "credit": "PIB, Department of Science and Technology (pib.gov.in)",
+     "textimg": true
+    },
+    {
+     "line": "The fossil flower and fruit",
+     "card": {
+      "label": "NEW TO SCIENCE",
+      "title": "Umarsaria asahnii",
+      "sub": "Middle Eocene amber, Kutch, Gujarat"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A team led by Dr",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261209163643_c18a23.jpg",
+     "credit": "PIB, Department of Science and Technology (pib.gov.in)",
+     "textimg": true
+    },
+    {
+     "line": "The flower is closely related",
+     "card": {
+      "label": "CLOSEST RELATIVES",
+      "title": "The mallow family",
+      "sub": "Cotton and hibiscus, but no living match"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The find helps explain how",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "How flowering plants evolved",
+      "sub": "Birbal Sahni Institute of Palaeosciences, Lucknow"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock: the institute's own fossil figures from the DST release (looked at: amber flower photo and micro-CT renders with panel letters, text image), VNN cards with facts only from the body."
   },
   {
    "section": "National News",
