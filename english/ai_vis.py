@@ -14,8 +14,10 @@ def prompt(headline, line_title="", place=""):
     h = re.sub(r"[^A-Za-z0-9 ,.\-']", " ", h)[:220]
     return f"{h}. {place} {STYLE}".replace("  ", " ")
 
+SIZE = (1280, 720)    # set to (1080, 1920) for vertical reels
+
 def _pollinations(p, dest, seed):
-    url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(p) + f"?width=1280&height=720&nologo=true&model=flux&seed={seed}"
+    url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(p) + f"?width={SIZE[0]}&height={SIZE[1]}&nologo=true&model=flux&seed={seed}"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 VNN"})
     with urllib.request.urlopen(req, timeout=70) as r: data = r.read()
     if len(data) < 15000 or data[:3] != b"\xff\xd8\xff" and data[:4] != b"\x89PNG": raise ValueError("not an image")
@@ -35,7 +37,7 @@ def _gemini(p, dest, seed):
 def make(p, outdir, seed=1):
     """-> path of a jpg/png or None. Cached by prompt."""
     os.makedirs(outdir, exist_ok=True)
-    dest = os.path.join(outdir, "ai_" + hashlib.md5(p.encode()).hexdigest()[:14] + ".jpg")
+    dest = os.path.join(outdir, "ai_" + hashlib.md5((p + str(SIZE)).encode()).hexdigest()[:14] + ".jpg")
     if os.path.exists(dest) and os.path.getsize(dest) > 15000: return dest
     for fn in (_pollinations, _pollinations, _gemini):
         try:
