@@ -1371,6 +1371,29 @@ def main(cfg_path, out_mp4):
                            "-r", str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"),
                            "-c:v", "libx264", "-preset", "veryfast", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0", *vrate(), "-pix_fmt", "yuv420p",
                            "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9", "-ar", "44100", "-ac", "2", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
+    # Vijay, 9 Dec 2026: "the special segments starts abruptly without a launch kind of openning of the story" – the Special's
+    # own official pictures (one per chapter, films first frame / photos) feed the launch montage and the promise-card backdrop.
+    LAUNCH, LIST_BG = [], None
+    if SPEC:
+        try:
+            import pixabay_vis as _pxl
+            _lp = []
+            for _i in range(len(stories)):
+                _b = brolls.get(_i)
+                if not _b or not getattr(_b, "paths", None): continue
+                _ks = getattr(_b, "kinds", None) or ["official"] * len(_b.paths)
+                for _pp, _kk in zip(_b.paths, _ks):
+                    if _kk != "official" or os.path.basename(_pp).startswith("fx"): continue   # real pictures only, never our own graphics
+                    _lp.append(_pp)
+            _lp = list(dict.fromkeys(_lp))   # every real picture once, in story order
+            # spread over the whole Special: every chapter's picture, then take 6 evenly
+            if len(_lp) > 6: _lp = [_lp[int(k * len(_lp) / 6)] for k in range(6)]
+            _lp = [p_ if p_.lower().endswith((".jpg", ".jpeg", ".png")) else _pxl.still_from_video(p_) for p_ in _lp]
+            LAUNCH = _sfx.launch_stills([p_ for p_ in _lp if p_], 6)
+            LIST_BG = _sfx.list_backdrop(LAUNCH[0]) if LAUNCH else None
+            print(f"launch open: {len(LAUNCH)} official pictures", flush=True)
+        except Exception as _e:
+            print("launch open skipped:", str(_e)[:150], flush=True)
     nframes = int(total * FPS)
     seg_i = 0
     for fi in range(nframes):
@@ -1379,7 +1402,7 @@ def main(cfg_path, out_mp4):
         kind, st, ln, data = tl[seg_i]; lt = t - st
 
         if kind == "open" and SPEC:
-            fr = _sfx.prog_open(lt, SPEC_TITLE, HIT2, OPEN_LEN)
+            fr = _sfx.prog_open(lt, SPEC_TITLE, HIT2, OPEN_LEN, LAUNCH)
 
         elif kind == "open":
             fr = base(t, with_chrome=False); d = ImageDraw.Draw(fr)
@@ -1418,7 +1441,7 @@ def main(cfg_path, out_mp4):
             if lt > OPEN_LEN - .4: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (lt - OPEN_LEN + .4) / 0.4))))
 
         elif kind == "list" and SPEC:
-            fr = _sfx.prog_list(lt, [x["headline"] for x in stories if not x.get("film")][:int(os.environ.get("VN_ROLL_MAX", "3")) or 3], SPEC_TITLE)
+            fr = _sfx.prog_list(lt, [x["headline"] for x in stories if not x.get("film")][:int(os.environ.get("VN_ROLL_MAX", "3")) or 3], SPEC_TITLE, LIST_BG)
             fr.alpha_composite(chrome)
 
         elif kind == "list":
@@ -1720,6 +1743,8 @@ def add_opener(out_mp4, work):
             oe = os.path.join(work, "opener_enc.mp4"); enc(op, oe, None if branded else 12); parts.append(oe)
         # Vijay, 26 Nov: after the presenter's greeting, skip the first 6 s of the 10 s title animation (no long gap)
         cut = float(os.environ.get("VN_OPEN_CUT", "6.0")) if (op or cold) else 0.0
+        # Vijay, 9 Dec 2026 ("starts abruptly without a launch"): a Special keeps its whole 10.2 s launch open
+        if cold and os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1": cut = float(os.environ.get("VN_SPECIAL_OPEN_CUT", "0"))
         total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out_mp4],
                                      capture_output=True, text=True).stdout.strip())
         sig = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"), "signature.wav")

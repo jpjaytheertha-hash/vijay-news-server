@@ -376,7 +376,91 @@ def _bug(h=70):
     return _BUGS[h]
 
 
-def prog_open(lt, title, hit=8.06, length=10.2):
+def _cover(im, w=W, h=H, z=1.0):
+    s = max(w / im.width, h / im.height) * z
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    return im
+
+
+def launch_stills(paths, n=6):
+    """Up to n official pictures of the Special, cover-fitted at 112 % (room for a slow push-in), darkened a little."""
+    out = []
+    for p in paths:
+        if len(out) >= n: break
+        try:
+            im = Image.open(p).convert("RGB")
+            if im.width < 400: continue
+            im = _cover(im, W, H, 1.12)
+            out.append(im)
+        except Exception:
+            continue
+    return out
+
+
+def prog_open(lt, title, hit=8.06, length=10.2, stills=None):
+    """Programme open – a LAUNCH (Vijay, 9 Dec 2026: "the special segments starts abruptly without a launch kind of openning
+    of the story and then start"). With the Special's own official pictures (stills) the full 10.2 s of the intro music
+    plays: dark open + light sweep, VNN bug flash on the first hit (1.2 s), a fast cinematic montage of the Special's
+    pictures (slow push-in, letterbox bars, flash cuts) with three kinetic lines, then the gold 'VNN SPECIAL' slam on the
+    final hit (8.06 s) and the title reveal over the footage. Without stills: the old short open."""
+    if not stills:
+        return _prog_open_plain(lt, title, hit, length)
+    im = Image.new("RGBA", (W, H), (4, 8, 20, 255)); d = ImageDraw.Draw(im)
+    HIT1 = 1.2
+    n = len(stills); m0, m1 = HIT1, length            # montage runs from the first hit to the end (behind the slam)
+    if lt >= m0:
+        seg = (m1 - m0) / n
+        k = min(n - 1, int((lt - m0) / seg)); u = (lt - m0 - k * seg) / seg
+        st = stills[k]; z = 1.0 + 0.08 * u               # slow push-in: crop shrinks from the 112 % still
+        cw, ch = int(st.width / (1.12 * z) * 1.0), int(st.height / (1.12 * z) * 1.0)
+        cw, ch = max(W, min(st.width, int(W * 1.12 / z))), max(H, min(st.height, int(H * 1.12 / z)))
+        x0 = (st.width - cw) // 2 + int((st.width - cw) * 0.15 * (1 if k % 2 else -1) * (u - 0.5))
+        y0 = (st.height - ch) // 2
+        fr = st.crop((max(0, x0), y0, max(0, x0) + cw, y0 + ch)).resize((W, H), Image.BILINEAR).convert("RGBA")
+        dim = 120 if lt < hit else 165
+        fr.alpha_composite(Image.new("RGBA", (W, H), (4, 8, 20, dim)))
+        im = fr; d = ImageDraw.Draw(im)
+        if u < 0.12:   # flash cut
+            im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(110 * (1 - u / 0.12)))))
+    # light sweep over the dark open, and streaks throughout
+    a0 = ease(lt / 0.6)
+    for kk in range(8):
+        y = 200 + kk * 90; x = (lt * (1500 + kk * 110) + kk * 300) % (W + 900) - 600
+        d.rectangle((x, y, x + 260 + 24 * kk, y + 2), fill=(255, 255, 255, int(45 * a0)))
+    # letterbox bars (cinema)
+    bh = int(96 * ease(lt / 0.8))
+    d.rectangle((0, 0, W, bh), fill=(0, 0, 0, 255)); d.rectangle((0, H - bh, W, H), fill=(0, 0, 0, 255))
+    # VNN bug on the first hit
+    if lt >= HIT1 - 0.05:
+        s_ = lt - HIT1; a = ease(s_ / 0.3) * (1 - ease((s_ - 1.6) / 0.4))
+        if a > 0:
+            b = _bug(96); bb = b.copy(); bb.putalpha(bb.getchannel("A").point(lambda v: int(v * a))); im.alpha_composite(bb, (W // 2 - b.width // 2, 470))
+            if s_ < 0.25: im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(160 * (1 - s_ / 0.25)))))
+    # kinetic lines during the montage (lower left, one at a time)
+    lines = ["ONE STORY", "ALL THE FACTS", "THE PEOPLE WHO MATTER"]
+    if HIT1 + 1.8 <= lt < hit - 0.15:
+        span = (hit - 0.15 - HIT1 - 1.8) / len(lines); q = int((lt - HIT1 - 1.8) / span); q = min(q, len(lines) - 1)
+        v = (lt - HIT1 - 1.8 - q * span) / span
+        al = ease(v / 0.2) * (1 - ease((v - 0.85) / 0.15))
+        f = F("bebas", 120); x = 150 + int(60 * (1 - ease(v / 0.25)))
+        text(d, (x + 4, H - 250 + 4), lines[q], f, (0, 0, 0), "lm", al * 0.6)
+        text(d, (x, H - 250), lines[q], f, GOLD if q == 1 else WHITE, "lm", al)
+        d.rectangle((150, H - 180, 150 + int(220 * ease(v / 0.3)), H - 174), fill=RED + (int(255 * al),))
+    # the slam on the final hit + title reveal
+    s_ = lt - hit
+    if s_ >= 0:
+        sc = 1.0 if s_ >= 0.25 else 1.6 - 0.6 * ease(s_ / 0.25)
+        f = F("bebas", int(230 * sc)); text(d, (W // 2, 470), "VNN SPECIAL", f, GOLD, "mm", min(1, s_ / 0.12))
+        if s_ < 0.3: im.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(170 * (1 - s_ / 0.3)))))
+        if s_ > 0.35:
+            c = ease((s_ - 0.35) / 0.6); lw = int(520 * c); d.rectangle((W // 2 - lw, 600, W // 2 + lw, 605), fill=RED + (255,))
+            for j, l in enumerate(wrap(d, title.upper(), F("800", 54), 1500)[:2]):
+                text(d, (W // 2, 670 + j * 68), l, F("800", 54), WHITE, "mm", c)
+    if lt > length - 0.3: im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * min(1, (lt - length + 0.3) / 0.3)))))
+    return im
+
+
+def _prog_open_plain(lt, title, hit=8.06, length=10.2):
     """Programme open. The first ~6 s are cut by the cold open (VN_OPEN_CUT), so the build starts at 5.6 s and the
     'VNN SPECIAL' slam lands on the intro music's final hit."""
     im = background(lt); d = ImageDraw.Draw(im)
@@ -402,9 +486,28 @@ def prog_open(lt, title, hit=8.06, length=10.2):
     return im
 
 
-def prog_list(lt, items, title=""):
-    """'In this VNN Special' – the three promises, under the spoken hook."""
-    im = background(lt + 20); d = ImageDraw.Draw(im)
+def list_backdrop(still):
+    """Blurred, darkened copy of one of the Special's pictures for the promise card (9 Dec 2026)."""
+    from PIL import ImageFilter
+    if still is None: return None
+    b = still.filter(ImageFilter.GaussianBlur(18)).convert("RGBA")
+    b.alpha_composite(Image.new("RGBA", b.size, (4, 10, 28, 135)))
+    g = Image.linear_gradient("L").rotate(90).resize(b.size)          # darker on the left where the text sits
+    b.alpha_composite(Image.merge("RGBA", [Image.new("L", b.size, 4), Image.new("L", b.size, 10), Image.new("L", b.size, 28), g.point(lambda v: int(v * 0.55))]))
+    return b
+
+
+def prog_list(lt, items, title="", backdrop=None):
+    """'In this VNN Special' – the three promises, under the spoken hook (over a moving blurred picture when given)."""
+    if backdrop is not None:
+        z = 1.0 + 0.04 * min(1, lt / 12); cw, ch = int(backdrop.width / (1.12 * z) * 1.12 / 1.12), 0
+        cw, ch = min(backdrop.width, int(W * 1.12 / z)), min(backdrop.height, int(H * 1.12 / z))
+        x0 = (backdrop.width - cw) // 2; y0 = (backdrop.height - ch) // 2
+        im = backdrop.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR)
+        if lt < 0.4: im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (1 - lt / 0.4)))))
+    else:
+        im = background(lt + 20)
+    d = ImageDraw.Draw(im)
     kicker(d, "In this VNN Special", lt, 150, 250)
     if title:
         for j, l in enumerate(wrap(d, title, F("bebas", 96), 1600)[:2]):
