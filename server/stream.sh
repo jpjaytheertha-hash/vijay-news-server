@@ -112,12 +112,15 @@ refresh() {
     # active for 1 to 2 weeks" – English only: a Special stays in the round rotation for VN_FEATURE_DAYS (14) days from its
     # "made" date (english/features/N_*.json; a facts refresh keeps the date), or until "active": false; then it goes off air
     # by itself and the daily task reuses the slot. Kannada stream unchanged.
-    if [ "$CH" = english ]; then
-      local fj_ fm_ fa_; fj_=$(ls "$HOME"/vijay-news-server/english/features/${n_}_*.json 2>/dev/null | head -1)
+    # Vijay, 9 Dec 2026 (Kannada, "same rule as the English channel … keep that for 1 week"): the Kannada stream follows
+    # the same rule with a 7-day window (VN_FEATURE_DAYS overrides; English keeps 14).
+    if [ "$CH" = english ] || [ "$CH" = kannada ]; then
+      local fj_ fm_ fa_ fd_; fd_=${VN_FEATURE_DAYS:-$([ "$CH" = english ] && echo 14 || echo 7)}
+      fj_=$(ls "$HOME"/vijay-news-server/$CH/features/${n_}_*.json 2>/dev/null | head -1)
       if [ -n "$fj_" ]; then
         fa_=$(jq -r 'if .feature.active == false then "false" else "true" end' "$fj_" 2>/dev/null); fm_=$(jq -r '.feature.made // empty' "$fj_" 2>/dev/null)
         [ "$fa_" = false ] && continue
-        fm_=$(date -d "$fm_" +%s 2>/dev/null) && [ $(( $(date +%s) - fm_ )) -gt $(( ${VN_FEATURE_DAYS:-14} * 86400 + 86400 )) ] && continue
+        fm_=$(date -d "${fm_%% *}" +%s 2>/dev/null) && [ $(( $(date +%s) - fm_ )) -gt $(( fd_ * 86400 + 86400 )) ] && continue
       fi
     fi
     if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
@@ -282,10 +285,11 @@ start_stream() {
   local now cvoff=0 cvmid=0 cvset=0 cvlast cvnext cvslot d; now=$(date +%s)
   local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
+  # Kannada (Vijay, 9 Dec 2026: "News and one special every 1 hour"): FE defaults to 1 = news slot, then one Special (~hourly).
   # VNN Specials (Vijay, 2 Dec 2026: "one in every 2 hours"): one feature after every FE news slots (FE=3: 3 slots ≈ 88 min + the 30-min feature ≈ every 2 h),
   # taking turns 1→2→3…; the turn and the time of the last one survive playlist restarts (feature_sched → feature_aired
   # + feature_idx), so a restart neither repeats a feature early nor skips the 2-hour gap.
-  local FE=${VN_FEATURE_EVERY:-3} fnum=${#FT[@]} fi_=0 flast=0 foff=0 fslot fq
+  local FE=${VN_FEATURE_EVERY:-$([ "$CH" = kannada ] && echo 1 || echo 3)} fnum=${#FT[@]} fi_=0 flast=0 foff=0 fslot fq
   if [ "$fnum" -gt 0 ]; then
     if [ -s "$DIR/feature_sched" ]; then   # the latest feature that was due before this restart counts as aired
       fq=$(awk -v n="$now" '$1<=n' "$DIR/feature_sched" | sort -n | tail -1)
