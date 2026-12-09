@@ -138,9 +138,6 @@
    "visual_check": "IMD (X) official media, looked at: cyclone graphic video; the 11:30 IST track map with cone of uncertainty and the forecast track with wind zones over the Maldives; VNN cards for movement, India impact and the fishermen warning."
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "icon": "pin",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -151,59 +148,93 @@
     ""
    ],
    "place_query": "",
-   "place": "New Delhi, India",
-   "headline": "Hafiz Saeed, Lakhvi named proclaimed offenders in 26/11 case",
-   "headline_spoken": "A special court in Delhi has declared Hafiz Saeed, Zaki-ur-Rehman Lakhvi and five others proclaimed offenders in the 26/11 Mumbai attacks case.",
-   "body": "A special National Investigation Agency court in Delhi has declared Lashkar-e-Taiba founder Hafiz Saeed and its operations commander Zaki-ur-Rehman Lakhvi proclaimed offenders in the 26/11 Mumbai attacks case. Special Judge Prashant Sharma also named five others, including Sajid Mir, Major Iqbal and Ilyas Kashmiri. The order came after non-bailable warrants against all seven could not be carried out. The investigation agency had sought help through letters rogatory and the Indian Embassy in Pakistan, but Pakistani authorities did not respond. The court has ordered the proclamation to be published in newspapers in both India and Pakistan. The attacks in November 2008 left 166 people dead in Mumbai.",
-   "sources_checked": "National Herald 9 Dec 09:11 https://www.nationalheraldindia.com/international/2611-nia-court-declares-hafiz-saeed-zaki-ur-rehman-lakhvi-5-others-proclaimed-offenders ; Madhyamam 9 Dec 09:32 https://madhyamamonline.com/india/mumbai-2611-case-delhi-court-declares-hafiz-saeed-lakhvi-and-five-others-absconders-1580155 ; The Statesman ; All India Radio News 9 Dec ; NIA_India (X) checked since 6 Dec – no post on the order",
-   "no_official": "NIA_India, HMOIndia, MumbaiPolice (X) checked since 6 Dec – no post on the court order; Maharashtra CMO (X) 26/11 memorial photos of 26 Nov used as file photos",
-   "visual_check": "No stock: VNN cards for the court-order lines (accused faces never shown); 26/11 memorial file photos from Maharashtra CMO (X), watched – Gateway of India/Taj tribute and martyrs' families at Mumbai Police HQ.",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "North East India",
+   "headline": "Cabinet clears 30,000 crore push for Northeast schemes",
+   "headline_spoken": "The Union Cabinet has cleared up to 30,000 crore rupees to continue development schemes for the eight Northeastern states for five years.",
+   "body": "The Union Cabinet has cleared up to 30,000 crore rupees to continue development schemes for the eight Northeastern states for five years. Minister Piyush Goyal announced the decision after the Cabinet meeting chaired by Prime Minister Narendra Modi. Three schemes for projects, roads and other infrastructure will be merged into a single scheme, called PM-DevINE 2.0. All the schemes will be fully funded by the Centre, so the states need not add matching money. The funds will cover Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim and Tripura, with the aim of faster growth, new jobs and stronger local livelihoods.",
+   "sources_checked": "PIB India (X) 9 Dec 2130607326633894204 (cards: 5 years, 30,000 cr, 8 states) and 2130615583008071712 (Goyal briefing video) ; PIB release PRID 2347422/2347426 ; Nation Press/IANS 9 Dec https://www.nationpress.com/national/cabinet-clears-indian-rupee30000-crore-for-northeast (20,000 cr initial incl 10,000 committed, 10,000 more in yr 3, 100% central) ; The Statesman 9 Dec 'Cabinet approves Rs 30,000 crore development push for Northeast, PM-DevINE 2.0' ; Zee Business '5 Big Decisions By Modi Cabinet … Rs 30,000-cr northeast package' ; https://www.thestatesman.com/india/cabinet-approves-rs-30000-crore-development-push-for-northeast-pm-devine-2-0-to-integrate-three-schemes-1503672555.html ; https://www.zeebiz.com/india/news-5-big-decisions-by-modi-cabinet-sagarmala-20-rs-30000-cr-northeast-package-more-406740 ; https://x.com/PIB_India/status/2130607326633894204",
    "shots": [
     {
-     "line": "A special National Investigation Agency court",
-     "card": {
-      "label": "26/11 MUMBAI ATTACKS CASE",
-      "title": "Proclaimed offenders",
-      "sub": "Special NIA court, Delhi"
-     },
-     "credit": "VNN Graphics"
+     "line": "The Union Cabinet has cleared",
+     "image": "https://pbs.twimg.com/media/HZFvb_Ca0AA9qK4?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
-     "line": "Special Judge Prashant Sharma also",
-     "card": {
-      "label": "SEVEN ACCUSED",
-      "title": "Hafiz Saeed, Lakhvi + five others",
-      "sub": "Including Sajid Mir, Major Iqbal, Ilyas Kashmiri"
-     },
-     "credit": "VNN Graphics"
+     "line": "Minister Piyush Goyal announced the",
+     "image": "https://video.twimg.com/amplify_video/2130611531364827136/vid/avc1/1920x1080/OgU4bxsvj4G2hxGY.mp4",
+     "start": 295,
+     "dur": 8,
+     "credit": "PIB India (X)"
     },
     {
-     "line": "The order came after non-bailable",
-     "card": {
-      "label": "WHY",
-      "title": "Warrants not carried out",
-      "sub": "Non-bailable warrants against all seven"
-     },
-     "credit": "VNN Graphics"
+     "line": "Three schemes for projects, roads",
+     "image": "https://pbs.twimg.com/media/HZFvc4xbsAAdURl?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
-     "line": "The investigation agency had sought",
-     "image": "https://pbs.twimg.com/media/HYCJoQBbAAAmVYX?format=jpg&name=large",
-     "credit": "Maharashtra CMO (X) • File photo"
+     "line": "All the schemes will be",
+     "image": "https://video.twimg.com/amplify_video/2130611531364827136/vid/avc1/1920x1080/OgU4bxsvj4G2hxGY.mp4",
+     "start": 120,
+     "dur": 7,
+     "credit": "PIB India (X)"
     },
     {
-     "line": "The court has ordered the",
-     "card": {
-      "label": "COURT ORDER",
-      "title": "Published in India and Pakistan",
-      "sub": "Proclamation in newspapers of both countries"
-     },
-     "credit": "VNN Graphics"
+     "line": "The funds will cover Arunachal",
+     "image": "https://pbs.twimg.com/media/HZFvdy9aIAERw5N?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "globe",
+   "place": "New Delhi, India",
+   "headline": "Jaishankar: remaking India and world order go together",
+   "headline_spoken": "External Affairs Minister S Jaishankar says the remaking of India and the remaking of the world order are two sides of the same coin.",
+   "body": "External Affairs Minister S Jaishankar says the remaking of India and the remaking of the world order are two sides of the same coin. He was speaking at the second Aravalli Summit at Jawaharlal Nehru University in New Delhi, on India and the changing world order. Jaishankar said India's value to the world has grown steadily since 2014, helped by its rise into the top five economies. He said the closed economic model of the first decades after independence held the country back. He also pointed to aid for neighbours, including a four billion dollar package for Sri Lanka, and a sea change in ties with the Gulf.",
+   "sources_checked": "S Jaishankar (X) 9 Dec posts 2130635503313834044, 2130635508653162496 (USD 4 bn Sri Lanka, 1.6 bn Nepal), 2130635536658481304 ; IANS 9 Dec https://ianslive.in/indias-relevance-and-value-to-world-steadily-increased-since-2014-eam-jaishankar--20261209173727 ; ANI 9 Dec 'Remaking India, world order are two sides of same coin' https://www.aninews.in/news/world/asia/remaking-india-world-order-are-two-sides-of-same-coin-eam-jaishankar-at-aravalli-summit20261209173820/ ; Punjab Kesari/IANS 'Sea change in our engagement with Gulf' ; X India 'Today's News' trend",
+   "shots": [
+    {
+     "line": "External Affairs Minister S Jaishankar says",
+     "image": "https://pbs.twimg.com/media/HZGJtfoaMAEukFc?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
     },
     {
-     "line": "The attacks in November 2008",
-     "image": "https://pbs.twimg.com/media/HYCPCoFakAA2CvR?format=jpg&name=large",
-     "credit": "Maharashtra CMO (X) • File photo"
+     "line": "He was speaking at the second",
+     "image": "https://pbs.twimg.com/media/HZGJtf2bEAA0EUP?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "Jaishankar said India's value to",
+     "image": "https://pbs.twimg.com/media/HZGJtf0bQAA5trm?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "He said the closed economic model",
+     "image": "https://pbs.twimg.com/media/HZGJtfoaMAEukFc?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
+    },
+    {
+     "line": "He also pointed to aid",
+     "image": "https://pbs.twimg.com/media/HZGJtgAbIAAylIN?format=jpg&name=large",
+     "credit": "Dr S Jaishankar (X)"
     }
    ]
   },
@@ -1725,79 +1756,70 @@
    ]
   },
   {
-   "section": "Cinema News",
-   "tag": "CINEMA",
-   "icon": "calendar",
-   "place": "Mumbai, Maharashtra",
-   "headline": "Eetha beats Maatrubhumi in Monday box office test",
-   "headline_spoken": "Shraddha Kapoor's Eetha has pulled ahead of Salman Khan's Maatrubhumi after a strong first Monday at the box office.",
-   "data_card": true,
-   "stat": "6 Cr",
-   "stat_label": "Eetha's first Monday, rupees",
-   "facts": [
-    "Eetha's four-day India total nears 35 crore",
-    "Maatrubhumi earned about 2.4 crore on Monday",
-    "Maharashtra brings nearly 60 percent of Eetha's take"
-   ],
-   "sources_checked": "Business Today https://businesstoday.in/trending/box-office/story/ramayana-box-office-collection-day-33-ranbir-kapoors-film-nears-rs2000-crore-worldwide-as-eetha-wins-monday-test-over-maatrubhumi-571766-2026-12-08 ; The Week https://www.theweek.in/news/entertainment/2026/12/06/eetha-vs-maatrubhumi-box-office-first-weekend.html ; Outlook https://www.outlookindia.com/art-entertainment/eetha-day-2-box-office-shraddha-kapoors-biopic-jumps-54-to-beat-maatrubhumi-crosses-15-crore-net",
-   "body": "Shraddha Kapoor's Eetha has passed its first Monday test at the box office, pulling ahead of Salman Khan's war drama Maatrubhumi. Trade figures show Eetha earned about 6 crore rupees on Monday, taking its four-day India total to nearly 35 crore rupees. Maatrubhumi managed around 2.4 crore rupees on the same day, for a total of about 24 crore rupees. Directed by Laxman Utekar, Eetha tells the story of Tamasha and Lavani artiste Vithabai Narayangaonkar. Nearly 60 percent of its earnings come from Maharashtra. Maatrubhumi is based on the 2020 Galwan Valley clash with Chinese troops.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "image_query": "",
    "image_queries": [
-    "Shraddha Kapoor",
-    "Salman Khan"
+    "",
+    ""
    ],
    "place_query": "",
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "icon": "pin",
+   "place": "Chandigarh and Ahmedabad",
+   "headline": "Film censor board to open offices in Chandigarh, Ahmedabad",
+   "headline_spoken": "The film certification board will open new regional offices in Chandigarh and Ahmedabad, its first expansion in thirty years.",
+   "body": "The Central Board of Film Certification will open two new regional offices, in Chandigarh and Ahmedabad. It is the board's first expansion in about thirty years, since the Guwahati office opened in 1996. The Information and Broadcasting Ministry says the move will bring film certification closer to regional filmmakers. The Chandigarh office will serve Punjab, Haryana and Chandigarh, and the Ahmedabad office will serve Gujarat, Dadra and Nagar Haveli, and Daman and Diu. Makers of Punjabi, Haryanvi and Gujarati films will no longer need to travel to New Delhi or Mumbai, saving time and money.",
+   "sources_checked": "PIB India (X) 9 Dec 2130631487209005227 (poster) ; PIB release 'Govt to Open Two New CBFC Offices at Chandigarh and Ahmedabad; First Expansion of its Network after 30 years' ; The Tribune 9 Dec https://www.tribuneindia.com/news/entertainment/central-board-of-film-certification-to-open-regional-offices-in-chandigarh-ahmedabad-after-30-year-gap (9 to 11 offices, Guwahati 4 Feb 1996, coverage areas) ; UNI 9 Dec https://www.uniindia.com/national/films-cbfc-regional-network/271712",
+   "no_official": "Only PIB India's poster found; checked MIB_India, CBFC_India, PIB_India, ashwinivaishnaw, DrLMurugan on X (9 Dec) - no photo or video of the offices; other lines VNN cards",
    "shots": [
     {
-     "line": "Shraddha Kapoor's Eetha has passed its",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg/1280px-Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg",
-     "credit": "Wikimedia Commons • File photo"
+     "line": "The Central Board of Film",
+     "image": "https://pbs.twimg.com/media/HZGF2lqaEAAiL9d?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
-     "line": "Trade figures show Eetha earned about",
+     "line": "It is the board's first",
      "card": {
-      "label": "BOX OFFICE",
-      "title": "Eetha's first Monday",
-      "sub": "India net, Monday",
-      "facts": [
-       [
-        "6 Cr",
-        "Monday"
-       ],
-       [
-        "35 Cr",
-        "four days"
-       ]
-      ]
+      "label": "FILM CERTIFICATION",
+      "title": "First expansion since 1996",
+      "sub": "Two new regional offices"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Maatrubhumi managed around 2.4 crore rupees",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Directed by Laxman Utekar, Eetha tells",
+     "line": "The Information and Broadcasting Ministry",
      "card": {
-      "label": "EETHA",
-      "title": "Vithabai Narayangaonkar",
-      "sub": "Tamasha and Lavani artiste"
+      "label": "WHY IT MATTERS",
+      "title": "Certification closer to filmmakers",
+      "sub": "Information and Broadcasting Ministry"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Nearly 60 percent of its earnings",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg/1280px-Shraddha_Kapoor_snapped_at_Shreya_Ghoshal%27s_Unstoppable_India_Tour_kickoff_concert_in_Bengaluru_%28cropped%29.jpg",
-     "credit": "Wikimedia Commons • File photo"
+     "line": "The Chandigarh office will serve",
+     "card": {
+      "label": "NEW OFFICES",
+      "title": "Chandigarh and Ahmedabad",
+      "sub": "Punjab, Haryana, Chandigarh | Gujarat, Dadra and Nagar Haveli, Daman and Diu"
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Maatrubhumi is based on the 2020",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Salman_Khan_in_2023_%281%29_%28cropped%29.jpg",
-     "credit": "Wikimedia Commons • File photo"
+     "line": "Makers of Punjabi, Haryanvi and",
+     "card": {
+      "label": "REGIONAL CINEMA",
+      "title": "Punjabi, Haryanvi, Gujarati films",
+      "sub": "No more trips to New Delhi or Mumbai"
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "no_official": "Checked Maddock Films (X: MaddockFilms) and Salman Khan Films for box-office posts on 8 Dec via search - no post with usable media found; used Wikimedia Commons file photos of the named stars plus cards."
+   "visual_check": "No stock: PIB poster on line 1 (text image, read), VNN cards for the other lines with facts only from the body."
   },
   {
    "section": "Tech News",
@@ -1875,88 +1897,6 @@
      "credit": "VNN Graphics"
     }
    ]
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
-   "icon": "pin",
-   "place": "Mumbai, Maharashtra",
-   "headline": "WhatsApp and SEBI launch Scam Alert for investors",
-   "headline_spoken": "WhatsApp has teamed up with market regulator SEBI to launch a Scam Alert that warns users about fraud messages from unknown numbers.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "sources_checked": "Business Standard https://www.business-standard.com/markets/news/sebi-meta-partner-to-flag-investment-fraud-on-whatsapp-via-scam-alert-126120800863_1.html ; ThePrint https://theprint.in/tech/sebi-meta-launch-whatsapp-scam-alert-how-it-will-flag-users-about-fraud-messages/3120946/ ; The Hans India https://www.thehansindia.com/tech/whatsapp-rolls-out-optional-scam-alert-feature-5-things-users-should-know-1149591",
-   "body": "WhatsApp has launched a new Scam Alert feature with the Securities and Exchange Board of India, the market regulator, to warn users about fraud messages. Once switched on, it flags suspicious chats from unknown numbers, pauses the conversation and shows where the sender is located. Users can then block, report or mark the chat as trusted. The check runs on the phone itself, so messages stay end-to-end encrypted. SEBI chairman Tuhin Kanta Pandey said the tool puts a warning between a fake message and an investor's money. The regulator has flagged about 2.5 lakh misleading social media posts for removal since June 2024.",
-   "image_query": "",
-   "image_queries": [
-    "WhatsApp scam alert",
-    "SEBI headquarters Mumbai"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "WhatsApp has launched a new Scam",
-     "card": {
-      "label": "SCAM ALERT",
-      "title": "WhatsApp teams up with SEBI",
-      "sub": "A new warning against fraud messages"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Once switched on, it flags suspicious",
-     "query": "indian person reading message on smartphone",
-     "need": [
-      "phone"
-     ]
-    },
-    {
-     "line": "Users can then block, report or",
-     "card": {
-      "label": "HOW IT WORKS",
-      "title": "Block, report or trust",
-      "sub": "Flags chats from unknown numbers"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The check runs on the phone",
-     "card": {
-      "label": "PRIVACY",
-      "title": "Check runs on the phone",
-      "sub": "Messages stay end-to-end encrypted"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "SEBI chairman Tuhin Kanta Pandey said",
-     "card": {
-      "label": "SEBI",
-      "title": "Tuhin Kanta Pandey",
-      "sub": "SEBI chairman"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The regulator has flagged about 2.5",
-     "card": {
-      "label": "INVESTOR SAFETY",
-      "title": "Misleading posts flagged",
-      "sub": "Since June 2024",
-      "facts": [
-       [
-        "2.5 lakh",
-        "posts flagged"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "Line 2 stock: a person in India reading a message on a smartphone - fits a story about warnings on chat messages; generic, no brand claim.",
-   "no_official": "Checked SEBI's X account (SEBI_India) and WhatsApp's X account via search for a launch post from 8 Dec - none found; WhatsApp blog (blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick) could not be fetched through the web tool; Meta newsroom about.fb.com had no India launch image."
   },
   {
    "section": "Tech News",
