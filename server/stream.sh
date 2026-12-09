@@ -290,6 +290,12 @@ start_stream() {
   # taking turns 1→2→3…; the turn and the time of the last one survive playlist restarts (feature_sched → feature_aired
   # + feature_idx), so a restart neither repeats a feature early nor skips the 2-hour gap.
   local FE=${VN_FEATURE_EVERY:-$([ "$CH" = kannada ] && echo 1 || echo 3)} fnum=${#FT[@]} fi_=0 flast=0 foff=0 fslot fq
+  # Vijay, 9 Dec 2026: "playing the same special every 30 minutes is not good … 3-4 specials in a day in a loop, can be done when we have more
+  # stories": while the Kannada stream has fewer than 4 Specials, space them out (1 Special -> every 4th news slot, 2-3 -> every 2nd) so the same
+  # one is not repeated within ~2 hours; with 4+ Specials it is news, Special, news, Special.
+  if [ "$CH" = kannada ] && [ -z "$VN_FEATURE_EVERY" ]; then
+    if [ "$fnum" -ge 4 ]; then FE=1; elif [ "$fnum" -ge 2 ]; then FE=2; else FE=4; fi
+  fi
   if [ "$fnum" -gt 0 ]; then
     if [ -s "$DIR/feature_sched" ]; then   # the latest feature that was due before this restart counts as aired
       fq=$(awk -v n="$now" '$1<=n' "$DIR/feature_sched" | sort -n | tail -1)
