@@ -200,11 +200,12 @@ jobs:
           if python3 qc.py "$F" "feature$N.mp4" render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
           cp qc_report.txt "feature${N}_qc_report.txt"; [ -f qc_sheet.jpg ] && cp qc_sheet.jpg "feature${N}_qc_sheet.jpg"
           echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY
-          gh release upload "$REL" "feature${N}_qc_report.txt" $(ls "feature${N}_qc_sheet.jpg" 2>/dev/null) --clobber
+          # 9 Dec 2026: "release not found" from gh now and then (5 renders lost on 8 Dec, 1 again on the re-run) – retry
+          for i in 1 2 3 4 5; do gh release upload "$REL" "feature${N}_qc_report.txt" $(ls "feature${N}_qc_sheet.jpg" 2>/dev/null) --clobber && break; echo "upload retry $i"; sleep $((20 * i)); [ $i = 5 ] && exit 1; done
       - name: Publish
         if: steps.qc.outputs.pass == '1'
         run: |
           F="${{ matrix.feature }}"; F="${F#english/}"
           jq -S -c 'del(.youtube)' "$F" | md5sum | cut -c1-12 > "feature${N}_stamp.txt"
-          gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" $(ls "feature${N}_chapters.txt" 2>/dev/null) --clobber
+          for i in 1 2 3 4 5; do gh release upload "$REL" "feature$N.mp4" "feature${N}_stamp.txt" $(ls "feature${N}_chapters.txt" 2>/dev/null) --clobber && break; echo "upload retry $i"; sleep $((20 * i)); [ $i = 5 ] && exit 1; done
           echo "published feature$N.mp4 ($(du -h feature$N.mp4 | cut -f1))" >> $GITHUB_STEP_SUMMARY
