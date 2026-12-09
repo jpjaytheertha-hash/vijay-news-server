@@ -183,6 +183,13 @@ Trigger: the 9 Dec morning edition had 11 of 17 stories identical to the previou
 3. **Coverage – science, research, education (new sections).** At least **3 stories per edition** from these, at least one of each scope: global (NASA/ESA/CERN/Nature/Science-level discoveries, space, medicine, climate), India (ISRO, DRDO, IISc, IITs, CSIR, ICMR, DST, PIB Ministry of Education/Science, UGC, NTA exams and results, scholarships) and **Karnataka** (state education department, KSEAB/SSLC/PUC, universities, IISc/ISRO Bengaluru, health and research news). Sections "ವಿಜ್ಞಾನ ಸುದ್ದಿ" (science, research, health) and "ಶಿಕ್ಷಣ ಸುದ್ದಿ" (education, exams, admissions). Same picture rules as every story (official originals: university/ISRO/NASA/ESA/PIB/ministry accounts, ≥2 per story, no stock for named things). Story mix per edition becomes about 26: 5 state, 4 national, 4 international, 3 sport, 2 cinema, 3 tech, **3 science/research/education**, 1 business, 1 viral, plus the Specials. Do not repeat the same science topic within 7 days unless there is a new result.
 4. The weekly "ವಾರದ 10 ಸುದ್ದಿ" and the hourly breaking desk follow the same rule (no re-airing of an unchanged story as "new").
 
+## 4o. OFFICIAL HANDLES AND SOCIAL VIDEOS – DO NOT MISS (Vijay, 9 Dec 22:10)
+Vijay shared a Narendra Modi Facebook reel (Thiruppugazh recital by Diya, 336K views) that was not in the news. Rule:
+- Every edition and the hourly breaking desk checks the official social handles (Facebook, X, Instagram, YouTube) of the PM, President, Union ministers, Karnataka CM/ministers, ISRO, PIB, major courts and sports bodies. A video or reel with real traction or a feel-good/national-pride angle becomes a story (use the video as the shot where the licence allows, else the picture + credit).
+- A link Vijay sends is a priority story for the next edition and a Reel/Short the same day.
+- Each such story is also published as a Reel (Instagram/Facebook/YouTube Shorts) by the smart social posting task.
+- Credit the source handle on screen.
+
 ## 5. Safety
 - No passwords, stream keys or payments by Claude. Never full-screen screenshots of Vijay's Mac. Oracle Cloud stays ₹0.
 
