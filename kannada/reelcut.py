@@ -342,6 +342,16 @@ def audit_frame(arr):
     return probs
 
 
+def plain_frame(arr):
+    """True when the picture area of a 9:16 frame is one flat colour / gradient (no photo, no footage) – the plain-blue reel
+    (Vijay, 9 Dec 2026 07:45: Facebook reel of the Google policy-head story had no picture of the person or the news)."""
+    g = np.array(Image.fromarray(arr).convert("RGB").resize((270, 480), Image.BILINEAR)).astype(np.float32)
+    band = g[int(.27 * 480):int(.68 * 480)].reshape(-1, 3)
+    med = np.median(band, axis=0)
+    near = (np.abs(band - med).max(axis=1) < 26).mean()      # share of pixels within a gradient's width of the middle colour
+    return near > 0.88
+
+
 def audit(path):
     if path.lower().endswith((".png", ".jpg", ".jpeg")):
         frames = [np.array(Image.open(path).convert("RGB"))]
@@ -353,6 +363,9 @@ def audit(path):
     for i, fr in enumerate(frames):
         pr = audit_frame(fr)
         if pr: bad += 1; print(f"frame {i + 1}: " + "; ".join(pr))
+    if not path.lower().endswith((".png", ".jpg", ".jpeg")):
+        pl = [i + 1 for i, fr in enumerate(frames[:-1]) if plain_frame(fr)]      # last sample may be the end card
+        if len(pl) >= 2: bad += 1; print(f"frames {pl}: plain colour background – no photo or footage of the person / the news; use the story's real pictures (or the bulletin's AI / stock picture), never post")
     print("AUDIT FAIL – re-cut with reelcut.py cut" if bad else f"AUDIT PASS ({len(frames)} frames full-bleed)")
     return 1 if bad else 0
 
