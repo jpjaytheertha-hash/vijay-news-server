@@ -196,6 +196,9 @@ Vijay shared a Narendra Modi Facebook reel (Thiruppugazh recital by Diya, 336K v
 - Claude reports only the verified result (what was checked, pass/fail). It never ends with "please listen / please check" and never leaves a check for Vijay; if a check cannot be done, Claude schedules it and does it itself.
 - After a fix goes out, Claude re-checks the next real edition/stream on its own, without being told.
 
+## 4q. ENGLISH AND KANNADA IN SEPARATE BROWSER TABS (Vijay, 10 Dec 01:00)
+"Always English and Kannada must work in 2 different tabs." Any browser work for VNN Kannada and VNN English (Studio, YouTube, Facebook, Instagram) uses its own tab per channel, opened by Claude, never one tab switched back and forth. The active channel is shared by the whole Chrome profile, so before acting in a tab Claude checks the channel name shown in that tab's Studio/page header and corrects it if it is the other one.
+
 ## 5. Safety
 - No passwords, stream keys or payments by Claude. Never full-screen screenshots of Vijay's Mac. Oracle Cloud stays ₹0.
 
