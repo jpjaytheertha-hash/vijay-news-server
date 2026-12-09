@@ -17,10 +17,11 @@ def key(text):
 
 
 def plan(texts_path, outdir, n_jobs):
+    import tts
     texts = [t for _, t in json.load(open(texts_path)) if t and t.strip()]
     seen, todo = set(), []
-    for t in texts:
-        k = key(t)
+    for t in [p for x in texts for p, _ in tts.f5_pieces(x)]:   # one sentence per take (9 Dec 2026: swallowed words)
+        k = tts.f5_piece_key(t)
         if k in seen or os.path.exists(os.path.join(outdir, k + ".wav")):
             continue
         seen.add(k); todo.append(t)
@@ -43,15 +44,15 @@ def gen(chunk_path, outdir):
     model = AutoModel.from_pretrained("ai4bharat/IndicF5", trust_remote_code=True, token=os.environ.get("HF_TOKEN") or None)
     os.makedirs(outdir, exist_ok=True)
     for t in json.load(open(chunk_path)):
-        out = os.path.join(outdir, key(t) + ".wav")
+        out = os.path.join(outdir, tts.f5_piece_key(t) + ".wav")
         if os.path.exists(out):
             continue
-        a = model(tts.f5_text(t), ref_audio_path="voice/ref/" + REF, ref_text=refs[REF])
+        a = model(t, ref_audio_path="voice/ref/" + REF, ref_text=refs[REF])
         a = np.asarray(a, dtype=np.float32)
         if a.dtype != np.int16:
             a = a / max(1e-6, float(np.abs(a).max())) * 0.9
         sf.write(out, a, 24000)
-        print("voiced", key(t), round(len(a) / 24000, 1), "s", flush=True)
+        print("voiced", tts.f5_piece_key(t), round(len(a) / 24000, 1), "s", flush=True)
 
 
 if __name__ == "__main__":

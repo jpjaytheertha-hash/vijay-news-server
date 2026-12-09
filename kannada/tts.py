@@ -557,7 +557,65 @@ def f5_key(text):
     return hashlib.md5((text + salt).encode()).hexdigest()[:16]
 
 
+# Vijay, 9 Dec 2026: "words squeezed, not fully completed and the next word added, a few words swallowed … '20 ra average'
+# read as '20 vaege'". IndicF5 fits a whole story paragraph into one fast take and slurs/drops words in long input.
+# Fix: voice ONE SENTENCE (at most ~110 characters) per take and join the takes with a short fixed pause.
+F5_PIECE_MAX = 110
+F5_GAP = 0.30       # s between sentences
+F5_GAP_COMMA = 0.14 # s between the halves of a long sentence
+
+
+def f5_pieces(text):
+    """The text for F5 as short takes: [(piece_text, gap_after_seconds), …]. Pieces are already normalised F5 text."""
+    t = f5_text(text)
+    out = []
+    for sent in re.split(r"(?<=[.?!])\s+", t):
+        sent = sent.strip()
+        if not sent: continue
+        parts = []
+        while len(sent) > F5_PIECE_MAX:
+            cut = max(sent.rfind(", ", 0, F5_PIECE_MAX), sent.rfind(" ", 0, F5_PIECE_MAX - 25) if sent.rfind(", ", 0, F5_PIECE_MAX) < 40 else -1)
+            if cut < 30: cut = sent.rfind(" ", 0, F5_PIECE_MAX)
+            if cut < 30: break
+            parts.append(sent[:cut + 1].strip()); sent = sent[cut + 1:].strip()
+        if sent: parts.append(sent)
+        for i, p in enumerate(parts):
+            out.append((p, F5_GAP if i == len(parts) - 1 else F5_GAP_COMMA))
+    return out
+
+
+def f5_piece_key(piece):
+    import hashlib
+    return hashlib.md5(("f5s1|" + piece).encode()).hexdigest()[:16]
+
+
+def _trim_quiet(a, sr=24000, pad=0.04, thr=0.012):
+    import numpy as np
+    idx = np.where(np.abs(a) > thr)[0]
+    if not len(idx): return a
+    p = int(pad * sr)
+    return a[max(0, idx[0] - p): idx[-1] + p]
+
+
+def f5_join(text, f5dir, wav):
+    """Join the sentence takes of `text` into wav (44.1 kHz mono). False when any take is missing. (ffmpeg + numpy only.)"""
+    import numpy as np
+    pcs = f5_pieces(text)
+    paths = [os.path.join(f5dir, f5_piece_key(p) + ".wav") for p, _ in pcs]
+    if not pcs or not all(os.path.exists(p) for p in paths): return False
+    sr, segs = 24000, []
+    for (p, gap), path in zip(pcs, paths):
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"],
+                             check=True, capture_output=True).stdout
+        segs.append(_trim_quiet(np.frombuffer(raw, dtype="<f4"), sr)); segs.append(np.zeros(int(gap * sr), dtype="<f4"))
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-ar", "44100", "-ac", "1", wav],
+                   input=np.concatenate(segs[:-1]).astype("<f4").tobytes(), check=True)
+    return True
+
+
 def synth(text, wav, engine=os.environ.get("VN_TTS", "auto")):
+    if engine == "f5" and f5_join(text, os.environ.get("VN_F5_DIR", "f5_voice"), wav):
+        return "f5"
     if engine == "f5":   # Vijay 2 Dec 13:18 "Ref2 is good": Puck clone (IndicF5), pre-made in parallel by f5_voice.py
         src = os.path.join(os.environ.get("VN_F5_DIR", "f5_voice"), f5_key(text) + ".wav")
         if os.path.exists(src):
