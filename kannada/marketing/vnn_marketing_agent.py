@@ -193,7 +193,7 @@ def score(vids):
                 elif r["vph"] > T["over_ratio"] * med:
                     r["flag"] = "WINNER"
             if r["views"] >= 100 and r["eng"] < T["eng_min"]:
-                r["issues"].append(f"engagement {r['eng']:.1%} (<{T['eng_min']:.0%}): pin a question comment")
+                r["issues"].append(f"engagement {r['eng']:.1%} (<{T['eng_min']:.0%}): end the description with one question")
     return rows
 
 
