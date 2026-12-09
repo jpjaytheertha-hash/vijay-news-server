@@ -545,6 +545,10 @@ def f5_text(text, lists=True):
     t = normalize(text, latin=False).replace("\u0cbc", "")
     for k, v in F5_WORDS.items():
         t = t.replace(k, v)
+    if lists:
+        # Vijay, 9 Dec 17:58: the opening list lost 'ದೇಶ' ("ರಾಜ್ಯ, ವಿದೇಶ…"). IndicF5 drops or glues a bare one-word item (tested with
+        # MMS speech recognition: a bare 'ದೇಶ' is read as nothing, 'ರಾಜ್ಯ ಸುದ್ದಿ… ದೇಶ ಸುದ್ದಿ… ವಿದೇಶ ಸುದ್ದಿ…' is read in full).
+        t = t.replace("ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ", "ರಾಜ್ಯ ಸುದ್ದಿ... ದೇಶ ಸುದ್ದಿ... ವಿದೇಶ ಸುದ್ದಿ... ").replace("ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ", "ಕ್ರೀಡೆ... ಸಿನಿಮಾ... ")
     return _list_pauses(t) if lists else t
 
 
@@ -553,7 +557,7 @@ def f5_key(text):
     import hashlib
     old = normalize(text)
     salt = "" if f5_text(text, lists=False) == old else "|f5v%d" % F5_TEXT_VERSION
-    if f5_text(text) != f5_text(text, lists=False): salt += "|lst1"   # list pauses (8 Dec): voiced again, other clips keep their names
+    if f5_text(text) != f5_text(text, lists=False): salt += "|lst2"   # list pauses (8 Dec): voiced again, other clips keep their names
     return hashlib.md5((text + salt).encode()).hexdigest()[:16]
 
 
@@ -570,7 +574,7 @@ def f5_pieces(text):
     """The text for F5 as short takes: [(piece_text, gap_after_seconds), …]. Pieces are already normalised F5 text."""
     t = f5_text(text)
     out = []
-    for sent in re.split(r"(?<=[.?!])\s+", t):
+    for sent in re.split(r"(?<=[.?!])(?<!\.\.)\s+", t):   # "..." is a pause inside a take, not a sentence end (9 Dec 17:58: one-word takes were dropped)
         sent = sent.strip()
         if not sent: continue
         parts = []
