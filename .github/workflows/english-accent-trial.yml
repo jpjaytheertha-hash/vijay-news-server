@@ -1,0 +1,29 @@
+name: English – accent trial (Indian English narrator)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  trial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Install
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          python -m pip install -q --upgrade pip edge-tts numpy scipy pillow
+          pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Run
+        continue-on-error: true
+        run: python3 features/accent_trial.py
+      - name: Publish samples
+        if: always()
+        run: |
+          gh release view english-voice-trial >/dev/null 2>&1 || gh release create english-voice-trial --title "VNN English – free voice trial" --notes "Free voices reading the same paragraph"
+          ls -la trial_accent; gh release upload english-voice-trial trial_accent/* --clobber || true
