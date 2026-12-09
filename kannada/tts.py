@@ -561,8 +561,9 @@ def f5_key(text):
 # read as '20 vaege'". IndicF5 fits a whole story paragraph into one fast take and slurs/drops words in long input.
 # Fix: voice ONE SENTENCE (at most ~110 characters) per take and join the takes with a short fixed pause.
 F5_PIECE_MAX = 110
-F5_GAP = 0.30       # s between sentences
-F5_GAP_COMMA = 0.14 # s between the halves of a long sentence
+F5_GAP = 0.45       # s between sentences (9 Dec 2026, Vijay: "give enough time to spell each word, no overlapping")
+F5_GAP_COMMA = 0.25 # s between the halves of a long sentence
+F5_TEMPO = float(os.environ.get("VN_F5_TEMPO", "0.90"))   # slow each take 10 % (pitch kept) so every word is fully spoken
 
 
 def f5_pieces(text):
@@ -608,7 +609,7 @@ def f5_join(text, f5dir, wav):
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"],
                              check=True, capture_output=True).stdout
         segs.append(_trim_quiet(np.frombuffer(raw, dtype="<f4"), sr)); segs.append(np.zeros(int(gap * sr), dtype="<f4"))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-ar", "44100", "-ac", "1", wav],
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={F5_TEMPO}", "-ar", "44100", "-ac", "1", wav],
                    input=np.concatenate(segs[:-1]).astype("<f4").tobytes(), check=True)
     return True
 
