@@ -942,6 +942,14 @@ def main(cfg_path, out_mp4):
                             if not os.path.exists(dest):
                                 r = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", dest + ".part", img])
                                 if r.returncode == 0 and os.path.exists(dest + ".part") and os.path.getsize(dest + ".part") > 5000: os.replace(dest + ".part", dest)
+                            # 9 Dec 2026: a site can answer a photo URL with a web page (rajnathsingh.in did) – a ".jpg" that is
+                            # not an image crashed the whole Special render. Every downloaded photo is opened once here; a file
+                            # that is not a picture is dropped and the line keeps the previous picture.
+                            if ext == ".jpg" and os.path.exists(dest):
+                                try:
+                                    with Image.open(dest) as _im: _im.verify()
+                                except Exception:
+                                    print("not an image, shot skipped:", img[:90], flush=True); os.remove(dest)
                             if os.path.exists(dest): p_ = dest
                         else:
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
