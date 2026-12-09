@@ -1502,14 +1502,14 @@
    "tag": "SPORTS",
    "icon": "calendar",
    "place": "Gqeberha, South Africa",
-   "headline": "Mandhana leads India in one-off Test in South Africa",
-   "headline_spoken": "Smriti Mandhana captains India for the first time in a Test as the women's one-off Test against South Africa begins today in Gqeberha.",
+   "headline": "South Africa bat first as Mandhana's India begin Test",
+   "headline_spoken": "South Africa have won the toss and chosen to bat in the women's one-off Test against India in Gqeberha, Smriti Mandhana's first Test as captain.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "sources_checked": "CricTracker 4 Dec (Test at St George's Park 9-12 Dec 2026, DRS, venue's first women's Test since 1960) https://www.crictracker.com/cricket-news/drs-to-be-used-in-south-africa-women-vs-india-women-test-at-st-georges-park/ ; ICC 8 Dec 'Mandhana embraces historic Test challenge in South Africa' and Indian Express 8 Dec 'Smriti Mandhana's first as Test captain' ; BCCI videos 8 Dec on bcci.tv ('Captain Smriti Mandhana ready for Captaincy debut in whites'); TimesLIVE 24 Nov (eight uncapped players in SA Test squad) https://www.timeslive.co.za/sport/cricket/2026-11-24-eight-uncapped-players-included-proteas-womens-test-squad/ ; Yardbarker (India's first women's Test in SA in 24 years)",
-   "body": "India's women begin a one-off Test against South Africa today at St George's Park in Gqeberha, with Smriti Mandhana leading the side in whites for the first time. It is India's first women's Test in South Africa in 24 years, and the ground's first women's Test since 1960. Mandhana said the team's red-ball experience will help the players meet the challenge. South Africa have picked eight uncapped players for the four-day match, which will also use the Decision Review System. Play gets under way this afternoon Indian time.",
+   "sources_checked": "CricTracker 4 Dec (Test at St George's Park 9-12 Dec 2026, DRS, venue's first women's Test since 1960) https://www.crictracker.com/cricket-news/drs-to-be-used-in-south-africa-women-vs-india-women-test-at-st-georges-park/ ; ICC 8 Dec 'Mandhana embraces historic Test challenge in South Africa' and Indian Express 8 Dec 'Smriti Mandhana's first as Test captain' ; BCCI videos 8 Dec on bcci.tv ('Captain Smriti Mandhana ready for Captaincy debut in whites'); TimesLIVE 24 Nov (eight uncapped players in SA Test squad) https://www.timeslive.co.za/sport/cricket/2026-11-24-eight-uncapped-players-included-proteas-womens-test-squad/ ; Yardbarker (India's first women's Test in SA in 24 years) ; BCCI Women (X) 9 Dec 13:06 IST toss post (South Africa bat first) and 13:11 IST India XI video (Jintimani Kalita debut) ; ESPNcricinfo live page 9 Dec (SA-W batting, Satghare opening the bowling)",
+   "body": "India's women are in action in a one-off Test against South Africa at St George's Park in Gqeberha, with Smriti Mandhana leading the side in whites for the first time. South Africa won the toss and chose to bat first. Jintimani Kalita makes her Test debut for India. It is India's first women's Test in South Africa in 24 years, and the ground's first women's Test since 1960. South Africa have picked eight uncapped players for the four-day match, which also uses the Decision Review System.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1518,10 +1518,23 @@
    "place_query": "",
    "shots": [
     {
-     "line": "India's women begin a one-off Test",
-     "image": "https://video-images-cdn.staylive.tv/g4bbfmdep7/thumbnail.jpg",
-     "credit": "BCCI (bcci.tv)",
-     "textimg": true
+     "line": "India's women are in action",
+     "image": "https://video.twimg.com/amplify_video/2130568363885899776/vid/avc1/1080x1920/yvvFVCDnS9e9wWMZ.mp4",
+     "start": 0,
+     "dur": 5,
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "South Africa won the toss",
+     "image": "https://pbs.twimg.com/media/HZFLjheacAA9xrr?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "Jintimani Kalita makes her Test",
+     "image": "https://video.twimg.com/amplify_video/2130568363885899776/vid/avc1/1080x1920/yvvFVCDnS9e9wWMZ.mp4",
+     "start": 24,
+     "dur": 4,
+     "credit": "BCCI Women (X)"
     },
     {
      "line": "It is India's first women's Test",
@@ -1529,24 +1542,9 @@
      "credit": "BCCI (bcci.tv)"
     },
     {
-     "line": "Mandhana said the team's red-ball experience",
-     "image": "https://video-images-cdn.staylive.tv/3pl89t3viw/thumbnail.jpg",
-     "credit": "BCCI (bcci.tv)"
-    },
-    {
      "line": "South Africa have picked eight uncapped",
-     "image": "https://video-images-cdn.staylive.tv/77nzy38ljs/thumbnail.jpg",
-     "credit": "BCCI (bcci.tv)",
-     "textimg": true
-    },
-    {
-     "line": "Play gets under way this afternoon",
-     "card": {
-      "label": "SA v IND WOMEN",
-      "title": "One-off Test, Day 1 today",
-      "sub": "St George's Park, Gqeberha"
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HZFLjhga8AEwrDm?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     }
    ]
   },
@@ -2067,6 +2065,83 @@
    ]
   },
   {
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "pin",
+   "place": "Hyderabad, Telangana",
+   "headline": "India's first rare earth magnet plant opens December 14",
+   "headline_spoken": "India will start making rare earth permanent magnets for the first time on December 14, at a new plant near Hyderabad.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "G Kishan Reddy (X) 8-9 Dec posts from the 18th CII Global Mining Summit, Kolkata ; The Tribune/ANI 8 Dec 'India's first rare earth permanent magnet manufacturing facility to open in Hyderabad on Dec 14: Coal Minister G Kishan Reddy' https://www.tribuneindia.com/news/business/indias-first-rare-earth-permanent-magnet-manufacturing-facility-to-open-in-hyderabad-on-dec-14-coal-minister-g-kishan-reddy ; The Hans India 8 Dec (Midwest Energy, Bolarum, Rs 250 crore, 500 tpa phase one, IREL oxides, sales from Jan 2027) https://www.thehansindia.com/business/india-to-launch-1st-rare-earth-permanent-magnet-plant-on-dec-14-g-kishan-reddy-1149542 ; Siasat, ETV Bharat 8 Dec",
+   "body": "India will start making rare earth permanent magnets for the first time on December 14, at a new plant near Hyderabad. Union Coal and Mines Minister G Kishan Reddy announced the date at a global mining summit in Kolkata. The plant at Bolarum, set up by Midwest Energy for about 250 crore rupees, uses technology developed in India and can make 500 tonnes a year in its first phase. These powerful magnets drive electric vehicle motors, wind turbines, electronics and defence equipment, and India has so far depended on imports. A 7,280 crore rupee central scheme aims to build 6,000 tonnes of yearly capacity. Reddy said cutting import dependence is a shared task for industry and government.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India will start making rare earth",
+     "image": "https://video.twimg.com/amplify_video/2130561530492305408/vid/avc1/1080x1920/ve_IaD-67BxqGD7w.mp4",
+     "start": 0,
+     "dur": 5,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Union Coal and Mines Minister G Kishan",
+     "image": "https://video.twimg.com/amplify_video/2130561530492305408/vid/avc1/1080x1920/ve_IaD-67BxqGD7w.mp4",
+     "start": 8,
+     "dur": 6,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "The plant at Bolarum, set up",
+     "card": {
+      "label": "INDIA'S FIRST MAGNET PLANT",
+      "title": "Bolarum, near Hyderabad",
+      "sub": "Production from December 14",
+      "facts": [
+       [
+        "250",
+        "crore rupees"
+       ],
+       [
+        "500",
+        "tonnes a year"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "These powerful magnets drive electric",
+     "card": {
+      "label": "RARE EARTH MAGNETS",
+      "title": "EV motors and wind turbines",
+      "sub": "Also electronics and defence equipment"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A 7,280 crore rupee central scheme",
+     "image": "https://pbs.twimg.com/media/HPm4-0NawAAGfam?format=jpg&name=large",
+     "credit": "PIB (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Reddy said cutting import dependence",
+     "image": "https://video.twimg.com/amplify_video/2130561530492305408/vid/avc1/1080x1920/ve_IaD-67BxqGD7w.mp4",
+     "start": 24,
+     "dur": 6,
+     "credit": "G Kishan Reddy (X)"
+    }
+   ]
+  },
+  {
    "section": "National News",
    "tag": "EDUCATION",
    "icon": "calendar",
@@ -2230,6 +2305,78 @@
      "line": "For students, the lesson is simple:",
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sea_off_Bangaram_island%2C_Lakshadweep.jpg/1280px-Sea_off_Bangaram_island%2C_Lakshadweep.jpg",
      "credit": "Wikimedia Commons • File photo"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "SCIENCE",
+   "icon": "pin",
+   "place": "Hyderabad, Telangana",
+   "headline": "Bharat Biotech to run huge trial of new TB vaccine",
+   "headline_spoken": "Bharat Biotech will test a new tuberculosis vaccine on more than 26,000 people across India, in one of the world's largest trials of its kind.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "Bharat Biotech (X) 8 Dec announcement ; Business Standard 8 Dec 'Bharat Biotech to begin Phase III TB vaccine trials in India in early 2027' (26,400+ participants, 30 sites, adolescents and adults, 2031 launch, PRIP + ICMR) https://business-standard.com/amp/companies/news/bharat-biotech-to-begin-phase-iii-tb-vaccine-trials-in-india-in-early-2027-126120801414_1.html ; ANI 8 Dec 'Bharat Biotech plans phase III trial of MTBVAC' https://www.aninews.in/news/national/general-news/bharat-biotech-plans-phase-iii-trial-of-mtbvac-a-new-gen-tb-vaccine20261208184605/ ; Deccan Herald 8 Dec (26,000 people) https://www.deccanherald.com/health/healthcare/bharat-biotech-to-trial-new-tb-vaccine-on-26000-people-across-india-4247035 ; ICMR (X) and MoHFW (X) 8 Dec – WHO-ICMR Global Stakeholder Summit on novel TB vaccines, New Delhi",
+   "body": "Hyderabad-based Bharat Biotech will begin one of the world's largest trials of a new tuberculosis vaccine early next year. The single-dose vaccine, MTBVAC, was developed by the Spanish firm Biofabri and will be made in India by Bharat Biotech. More than 26,000 teenagers and adults will take part at 30 sites across the country, with a target launch in 2031. Unlike the BCG shot given at birth, whose protection fades, it is meant to guard older people against lung TB. The trial is backed by a government scheme, with scientific support from the Indian Council of Medical Research. The plan came as New Delhi hosted a global summit with the World Health Organization on access to new TB vaccines.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Hyderabad-based Bharat Biotech will begin",
+     "image": "https://pbs.twimg.com/media/HZBAK_IacAAvhOh?format=jpg&name=large",
+     "credit": "Bharat Biotech (X)",
+     "textimg": true
+    },
+    {
+     "line": "The single-dose vaccine, MTBVAC, was",
+     "card": {
+      "label": "NEW TB VACCINE",
+      "title": "MTBVAC",
+      "sub": "Developed by Biofabri, made by Bharat Biotech"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than 26,000 teenagers and adults",
+     "card": {
+      "label": "PHASE THREE TRIAL",
+      "title": "Across India from early next year",
+      "sub": "Target launch 2031",
+      "facts": [
+       [
+        "26,000+",
+        "volunteers"
+       ],
+       [
+        "30",
+        "trial sites"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Unlike the BCG shot given at",
+     "image": "https://pbs.twimg.com/media/HY8bSz8aIAAFXkU?format=jpg&name=large",
+     "credit": "Ministry of Health (X)",
+     "textimg": true
+    },
+    {
+     "line": "The trial is backed by a",
+     "image": "https://pbs.twimg.com/media/HY_l9c7a4AApeyP?format=jpg&name=large",
+     "credit": "ICMR (X)"
+    },
+    {
+     "line": "The plan came as New Delhi",
+     "image": "https://pbs.twimg.com/media/HZBXWWzawAAcVTo?format=jpg&name=large",
+     "credit": "Ministry of Health (X)"
     }
    ]
   },
