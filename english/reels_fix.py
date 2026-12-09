@@ -15,10 +15,11 @@ def pixabay(q, i=0):
     if not key: return None
     try:
         u = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": key, "q": q, "orientation": "vertical", "image_type": "photo", "per_page": 8, "safesearch": "true", "min_height": 1400})
-        hits = json.load(urllib.request.urlopen(u, timeout=30)).get("hits", [])
+        UA = {"User-Agent": "Mozilla/5.0 (VNN reels)"}
+        hits = json.load(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30)).get("hits", [])
         if len(hits) <= i: return None
         dest = f"reels_work/px_{hits[i]['id']}.jpg"; os.makedirs("reels_work", exist_ok=True)
-        open(dest, "wb").write(urllib.request.urlopen(hits[i]["largeImageURL"], timeout=60).read()); print("pixabay", q, hits[i]["id"], flush=True); return dest
+        open(dest, "wb").write(urllib.request.urlopen(urllib.request.Request(hits[i]["largeImageURL"], headers=UA), timeout=60).read()); print("pixabay", q, hits[i]["id"], flush=True); return dest
     except Exception as e: print("pixabay failed", q, str(e)[:80], flush=True); return None
 PXQ = {"thukral": ["office building lobby", "boardroom meeting table"], "muse": ["smartphone artificial intelligence", "brussels belgium"],
        "auto": ["auto rickshaw india", "gold jewellery necklace"], "techm": ["software engineers office", "data network technology"]}
