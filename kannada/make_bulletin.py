@@ -1310,6 +1310,8 @@ def main(cfg_path, out_mp4):
         if fi % 250 == 0: print(f"frame {fi}/{nframes}", flush=True)
     ff.stdin.close(); ff.wait()
     if os.environ.get("VN_COLD_OPEN") != "1": add_opener(out_mp4, work)   # Specials open cold: no presenter greeting
+    elif os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_OPEN", "1") == "1":
+        add_special_open(out_mp4, work, cfg)   # Vijay, 9 Dec 2026: "the special segments start abruptly – a launch/opening for the story first"
     if os.environ.get("VN_FEATURE") == "1":
         try: sh_ = float(open(os.path.join(work, "opener_shift.txt")).read())
         except Exception: sh_ = 0.0
@@ -1351,6 +1353,72 @@ def main(cfg_path, out_mp4):
     print("done", out_mp4, f"{total:.1f}s", "voice:", engine)
 
 CREDIT_T = BIGCLOSE_T = None
+OPEN_SECS = 8.0
+def add_special_open(out_mp4, work, cfg):
+    """Programme opening for a Kannada Special (Vijay, 9 Dec 2026: "special segments start abruptly, add a launch / opening of the
+    story and then start"): 8 s title card with the channel sting – VNN lockup, red 'ವಿಎನ್‌ಎನ್ ವಿಶೇಷ' band slamming in, the story's title,
+    its theme line and the production credit – joined in front of the finished Special without re-encoding it.
+    The chapter list is shifted by OPEN_SECS (opener_shift.txt)."""
+    try:
+        f = cfg.get("feature", {}); title = f.get("title_kn") or cfg["stories"][0].get("headline", ""); theme = f.get("theme", "")
+        bg = make_bg().crop((0, 0, W, H)).convert("RGBA")
+        lock = brand.lockup(150); mk = None
+        n = int(OPEN_SECS * FPS)
+        enc = os.path.join(work, "special_open.mp4")
+        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                               "-i", os.path.join(HERE, "audio2", "signature.wav"), "-t", str(OPEN_SECS),
+                               "-af", f"afade=t=out:st={OPEN_SECS - 0.8}:d=0.8,aresample=44100,aformat=channel_layouts=stereo",
+                               "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
+                               "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                               "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", enc], stdin=subprocess.PIPE)
+        ease = lambda x: 1 - (1 - max(0.0, min(1.0, x))) ** 3
+        # title wrapped to two lines of at most ~1500 px
+        words, lines, cur = title.split(), [], ""
+        for w_ in words:
+            t_ = (cur + " " + w_).strip()
+            if text_w(t_, 78) > 1500 and cur: lines.append(cur); cur = w_
+            else: cur = t_
+        if cur: lines.append(cur)
+        for fi in range(n):
+            t = fi / FPS
+            fr = bg.copy()
+            a1 = ease(t / 0.9)                                           # lockup fades/slides in
+            lk = lock.copy(); lk.putalpha(lk.getchannel("A").point(lambda v: int(v * a1)))
+            fr.alpha_composite(lk, ((W - lk.width) // 2, int(150 - (1 - a1) * 30)))
+            d = ImageDraw.Draw(fr)
+            k2 = ease((t - 1.1) / 0.45)                                  # red band slams in from the left
+            if k2 > 0:
+                bw = int(1240 * k2); d.rectangle((0, 470, bw, 590), fill=RED)
+                if k2 > 0.55: draw_text(d, 130, 556, "ವಿಎನ್\u200cಎನ್ ವಿಶೇಷ", 84, fill=WHITE)
+                d.rectangle((0, 596, int(1240 * k2), 604), fill=GOLD)
+            k3 = ease((t - 2.4) / 0.7)                                   # the story's title rises in
+            if k3 > 0:
+                ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+                for i, ln in enumerate(lines[:2]):
+                    draw_text(od, 130, 720 + i * 100, ln, 78, fill=GOLD if i == 0 else WHITE)
+                ov.putalpha(ov.getchannel("A").point(lambda v: int(v * k3)))
+                fr.alpha_composite(ov, (0, int((1 - k3) * 40)))
+            k4 = ease((t - 4.2) / 0.7)
+            if k4 > 0:
+                ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+                draw_text(od, 130, 950, "ಒಂದು ಕಥೆ  •  ಎಲ್ಲಾ ಸತ್ಯಗಳು", 38, fill=GREY, bold=False)
+                draw_text(od, W - 130, 1010, cfg.get("byline", "A Vijaymelpal Production"), 30, fill=GREY, bold=False, anchor="r")
+                ov.putalpha(ov.getchannel("A").point(lambda v: int(v * k4)))
+                fr.alpha_composite(ov, (0, 0))
+            fade = min(1.0, max(0.0, (OPEN_SECS - t) / 0.7)) if t > OPEN_SECS - 0.7 else 1.0
+            if fade < 1.0: fr = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), fr, fade)
+            ff.stdin.write(fr.convert("RGB").tobytes())
+        ff.stdin.close(); ff.wait()
+        lst = os.path.join(work, "special_open_concat.txt"); joined = out_mp4 + ".join.mp4"
+        open(lst, "w").write(f"file '{os.path.abspath(enc)}'\nfile '{os.path.abspath(out_mp4)}'\n")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", joined], check=True)
+        os.replace(joined, out_mp4)
+        open(os.path.join(work, "opener_shift.txt"), "w").write(str(OPEN_SECS))
+        print("special opening added:", OPEN_SECS, "s", flush=True)
+    except Exception as e:
+        print("special opening skipped:", e, flush=True)
+
+
 def add_opener(out_mp4, work):
     """If opener/opener.mp4 exists (AI presenter: "ನಮಸ್ಕಾರ, ವಿಜಯ್ ನ್ಯೂಸ್‌ಗೆ ಸ್ವಾಗತ…"), put it in front of the bulletin.
     The clip is re-encoded to the bulletin's exact format, with an "AI ನಿರೂಪಕ" label, then joined without re-encoding the bulletin."""
