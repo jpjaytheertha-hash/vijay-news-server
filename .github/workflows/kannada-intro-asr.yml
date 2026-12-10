@@ -11,6 +11,7 @@ jobs:
       - run: |
           set -x; exec > >(tee w.log) 2>&1; mkdir -p w
           pip install -q --break-system-packages transformers soundfile scipy numpy torch --extra-index-url https://download.pytorch.org/whl/cpu || pip install -q transformers soundfile scipy numpy torch
+          sudo apt-get install -y -qq ffmpeg >/dev/null
           gh release download "${{ inputs.tag }}" -p bulletin.mp4 -D w
           ffmpeg -v error -y -i w/bulletin.mp4 -t 30 -ac 1 -ar 16000 w/intro.wav
           ffmpeg -hide_banner -i w/intro.wav -af silencedetect=n=-35dB:d=0.15 -f null - 2>&1 | grep silence_ > w/silence.txt || true
