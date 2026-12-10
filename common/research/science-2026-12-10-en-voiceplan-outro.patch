@@ -1,0 +1,12 @@
+diff --git a/.github/workflows/english-science.yml b/.github/workflows/english-science.yml
+index e1711a7..24015ce 100644
+--- a/.github/workflows/english-science.yml
++++ b/.github/workflows/english-science.yml
+@@ -55,6 +55,7 @@ jobs:
+       chunks: ${{ steps.v.outputs.chunks }}
+     env:
+       GH_TOKEN: ${{ github.token }}
++      VN_OUTRO: "That was National and International News from VNN. You're watching VNN, Vijay News Network."   # same outro as the render job, so the planned outro clip is the one the render asks for (10 Dec 2026: 1 of 48 clips missing -> whole part fell back to the Neerja voice)
+     defaults: { run: { working-directory: english } }
+     steps:
+       - uses: actions/checkout@v4
