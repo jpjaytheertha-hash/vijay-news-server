@@ -1,0 +1,32 @@
+# Check the spoken opening of the on-air Kannada bulletin (first 30 s) with Meta MMS speech recognition + silence gaps.
+name: Kannada – intro ASR of the live bulletin
+on: { workflow_dispatch: { inputs: { tag: { description: "release tag", default: "kannada-live" } } } }
+jobs:
+  asr:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - run: |
+          pip install -q transformers torch soundfile scipy numpy
+          gh release download "${{ inputs.tag }}" -p bulletin.mp4 -D w
+          ffmpeg -v error -y -i w/bulletin.mp4 -t 30 -ac 1 -ar 16000 w/intro.wav
+          ffmpeg -hide_banner -i w/intro.wav -af silencedetect=n=-35dB:d=0.15 -f null - 2>&1 | grep silence_ > w/silence.txt || true
+          python3 - <<'PY'
+          import torch, soundfile as sf
+          from transformers import Wav2Vec2ForCTC, AutoProcessor
+          p = AutoProcessor.from_pretrained("facebook/mms-1b-all", target_lang="kan")
+          m = Wav2Vec2ForCTC.from_pretrained("facebook/mms-1b-all", target_lang="kan", ignore_mismatched_sizes=True)
+          a, sr = sf.read("w/intro.wav", dtype="float32")
+          out = []
+          for i in range(0, 30, 6):
+              seg = a[i*sr:(i+8)*sr]
+              if len(seg) < sr: continue
+              with torch.no_grad():
+                  ids = m(**p(seg, sampling_rate=16000, return_tensors="pt")).logits.argmax(-1)[0]
+              out.append(f"{i}-{i+8}s: {p.decode(ids)}")
+          open("w/intro_asr.txt", "w").write("\n".join(out) + "\n\nSILENCE\n" + open("w/silence.txt").read())
+          print(open("w/intro_asr.txt").read())
+          PY
+          gh release upload kannada-voice w/intro_asr.txt --clobber
