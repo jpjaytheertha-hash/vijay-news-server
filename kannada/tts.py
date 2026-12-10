@@ -548,7 +548,8 @@ def f5_text(text, lists=True):
     if lists:
         # Vijay, 9 Dec 17:58: the opening list lost 'ದೇಶ' ("ರಾಜ್ಯ, ವಿದೇಶ…"). IndicF5 drops or glues a bare one-word item (tested with
         # MMS speech recognition: a bare 'ದೇಶ' is read as nothing, 'ರಾಜ್ಯ ಸುದ್ದಿ… ದೇಶ ಸುದ್ದಿ… ವಿದೇಶ ಸುದ್ದಿ…' is read in full).
-        t = t.replace("ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ", "ರಾಜ್ಯ... ದೇಶ... ವಿದೇಶಗಳ ಸುದ್ದಿ... ")   # Vijay 9 Dec 22:34: "rajya, desha, videshagala suddi" (ASR test k2: all three present).replace("ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ", "ಕ್ರೀಡೆ... ಸಿನಿಮಾ... ")
+        # Vijay 9 Dec 22:34: "rajya, desha, videshagala suddi". 10 Dec: a bare first 'ರಾಜ್ಯ' was dropped on air; the lead-in 'ಇಂದಿನ' keeps it (ASR test intro5 m2: all three heard).
+        t = t.replace("ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ", "ಇಂದಿನ ರಾಜ್ಯ... ದೇಶ... ವಿದೇಶಗಳ ಸುದ್ದಿ... ").replace("ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ", "ಕ್ರೀಡೆ... ಸಿನಿಮಾ... ")
     return _list_pauses(t) if lists else t
 
 
@@ -557,7 +558,7 @@ def f5_key(text):
     import hashlib
     old = normalize(text)
     salt = "" if f5_text(text, lists=False) == old else "|f5v%d" % F5_TEXT_VERSION
-    if f5_text(text) != f5_text(text, lists=False): salt += "|lst3"   # list pauses (8 Dec): voiced again, other clips keep their names
+    if f5_text(text) != f5_text(text, lists=False): salt += "|lst4"   # list pauses (8 Dec): voiced again, other clips keep their names
     return hashlib.md5((text + salt).encode()).hexdigest()[:16]
 
 
