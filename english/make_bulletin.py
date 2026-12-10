@@ -213,8 +213,10 @@ class BRoll:
             while self.n < want and self._read(): pass
             return self.last
         u = min(1, max(0, lt / self.len)); u = u * u * (3 - 2 * u)
-        iw, ih = self.img.size; cw = int(iw - (iw - self.BW * 1.0) * u * 0.85); ch = int(cw * self.BH / self.BW)
-        x0 = int((iw - cw) * (0.35 + 0.3 * u)); y0 = int((ih - ch) * 0.45)
+        # Vijay, 10 Dec 2026: "image going out of frames … when images get zoom in during news narration" – the whole picture stays on
+        # screen: it starts at the full picture and drifts in by 1.2 % only (was a 13 % zoom-in + pan that cut people off).
+        iw, ih = self.img.size; cw = int(iw * (1 - 0.012 * u)); ch = int(cw * self.BH / self.BW)
+        x0 = int((iw - cw) * 0.5); y0 = int((ih - ch) * 0.5)
         return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
     def close(self):
         if self.video and self.p.poll() is None: self.p.kill()
