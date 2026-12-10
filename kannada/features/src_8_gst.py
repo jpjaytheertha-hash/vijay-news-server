@@ -1,4 +1,4 @@
-"""VNN ವಿಶೇಷ 4 (GST 2.0 / ಮುಂದಿನ ಪೀಳಿಗೆಯ ಜಿಎಸ್‌ಟಿ): adapted from english/features/3_gst_two_point_zero.json (+ src_3_gst.py). Facts as of 9 Dec 2026.
+"""VNN ವಿಶೇಷ 8 (GST 2.0 / ಮುಂದಿನ ಪೀಳಿಗೆಯ ಜಿಎಸ್‌ಟಿ): adapted from english/features/3_gst_two_point_zero.json (+ src_3_gst.py). Facts as of 9 Dec 2026.
 Kannada narration written for the ear (not a word-by-word translation), extra explainer sentences added and checked against
 PIB / CBIC / GST Council outcomes (56th meeting, 3 Sep 2025; rates in force 22 Sep 2025), KMF price list (21 Sep 2025), Karnataka CM statements.
 Every shot = an official X picture/video of CBIC / Ministry of Finance / PMO (MEDIA keys in media_4.py); no stock."""
@@ -190,7 +190,7 @@ YT = dict(
  english_title='Zero tax on milk, rotis and insurance: GST 2.0 explained | GST 2.0 Explained in Kannada | VNN Kannada')
 
 if __name__ == '__main__':
-    feature(4, 'gst', 'ಹೊಸ ಜಿಎಸ್‌ಟಿ: ಹಾಲು, ರೊಟ್ಟಿ, ವಿಮೆ ಮೇಲೆ ತೆರಿಗೆ ಶೂನ್ಯ', 'ಜಿಎಸ್‌ಟಿ ಎರಡು ಪಾಯಿಂಟ್ ಸೊನ್ನೆ', CH, MEDIA, youtube=YT, made='2026-12-09 r1', active=True,
+    feature(8, 'gst', 'ಹೊಸ ಜಿಎಸ್‌ಟಿ: ಹಾಲು, ರೊಟ್ಟಿ, ವಿಮೆ ಮೇಲೆ ತೆರಿಗೆ ಶೂನ್ಯ', 'ಜಿಎಸ್‌ಟಿ ಎರಡು ಪಾಯಿಂಟ್ ಸೊನ್ನೆ', CH, MEDIA, youtube=YT, made='2026-12-09 r1', active=True,
             status='9 Dec: Kannada adaptation of English VNN Special 3, official CBIC / Finance Ministry / PMO pictures only',
             intro='ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಹಾಲು, ಪನೀರ್, ರೊಟ್ಟಿ, ಮಕ್ಕಳ ನೋಟ್‌ಬುಕ್ ಮತ್ತು ನಿಮ್ಮ ಆರೋಗ್ಯ ವಿಮೆ ಮೇಲೆ ಈಗ ಜಿಎಸ್‌ಟಿ ಶೂನ್ಯ. ಒಂದೇ ಸಭೆ ನಿಮ್ಮ ಶಾಪಿಂಗ್ ಚೀಲದ ಬೆಲೆಯನ್ನು ಬದಲಿಸಿತು. ಈ ವರದಿಯಲ್ಲಿ ಮೂರು ವಿಷಯ ನೋಡೋಣ: ಜಿಎಸ್‌ಟಿ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಯಾವುದು ಎಷ್ಟು ಅಗ್ಗವಾಯಿತು, ಮತ್ತು ಕರ್ನಾಟಕ ಹಾಗೂ ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವೇನು.',
             outro='ಇದು ಹೊಸ ಜಿಎಸ್‌ಟಿ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.')

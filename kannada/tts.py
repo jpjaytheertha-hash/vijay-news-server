@@ -541,8 +541,26 @@ def _list_pauses(t):
     return _LIST.sub(lambda m: m.group(1).replace(", ", "... "), t)
 
 
+_NUMW = "\u0c92\u0c82\u0ca6\u0cc1|\u0c8e\u0cb0\u0ca1\u0cc1|\u0cae\u0cc2\u0cb0\u0cc1|\u0ca8\u0cbe\u0cb2\u0ccd\u0c95\u0cc1|\u0c90\u0ca6\u0cc1|\u0c86\u0cb0\u0cc1|\u0c8f\u0cb3\u0cc1|\u0c8e\u0c82\u0c9f\u0cc1|\u0c92\u0c82\u0cac\u0ca4\u0ccd\u0ca4\u0cc1|\u0cb9\u0ca4\u0ccd\u0ca4\u0cc1"
+_ORDW = "\u0cae\u0cca\u0ca6\u0cb2\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8e\u0cb0\u0ca1\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0cae\u0cc2\u0cb0\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0ca8\u0cbe\u0cb2\u0ccd\u0c95\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c90\u0ca6\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c86\u0cb0\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8f\u0cb3\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8e\u0c82\u0c9f\u0ca8\u0cc6\u0caf\u0ca6\u0cc1"
+_MYTH_NO = re.compile(rf"(\u0cae\u0cbf\u0ca5\u0ccd\u0caf\u0cc6|\u0cae\u0cbf\u0ca5\u0ccd\u0caf|\u0cb8\u0ca4\u0ccd\u0caf)\s+({_NUMW})\s*[:,]?\s+")
+_MYTH_FACT = re.compile(r"(\u0cae\u0cbf\u0ca5\u0ccd\u0caf\u0cc6|\u0cae\u0cbf\u0ca5\u0ccd\u0caf|\u0cb8\u0ca4\u0ccd\u0caf)\s*[:\-\u2013]\s*")
+_POINTER = re.compile(rf"(?:^|(?<=[.?!] ))({_ORDW}|{_NUMW})\s*[,:]\s+")
+
+
+def _pointer_pauses(t):
+    """Vijay, 10 Dec 2026: 'Sathya' and 'Mithya' were run into the next word, and list pointers ('\u0c92\u0c82\u0ca6\u0cc1, \u0c8e\u0cb0\u0ca1\u0cc1, ...') were read
+    as part of the news text. IndicF5 drops commas, colons and periods but leaves a ~0.2 s gap at '...', so the label word,
+    its number and every sentence-start pointer get '...' after them (label, pause, number, pause, text)."""
+    t = _MYTH_NO.sub(lambda m: f"{m.group(1)}... {m.group(2)}... ", t)
+    t = _MYTH_FACT.sub(lambda m: f"{m.group(1)}... ", t)
+    t = _POINTER.sub(lambda m: f"{m.group(1)}... ", t)
+    return t
+
+
 def f5_text(text, lists=True):
     t = normalize(text, latin=False).replace("\u0cbc", "")
+    t = _pointer_pauses(t)
     for k, v in F5_WORDS.items():
         t = t.replace(k, v)
     if lists:
