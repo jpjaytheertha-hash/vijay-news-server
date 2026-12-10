@@ -86,7 +86,9 @@ fetch() {   # $1 = asset name (bulletin.mp4 | promo.mp4)
   f="${1%.mp4}_$id.mp4"
   if [ ! -s "$f" ]; then
     url=$(jq -r --arg n "$1" '.assets[] | select(.name==$n) | .browser_download_url' release.json)
-    if curl -fsSL --http1.1 --retry 5 --retry-all-errors --retry-delay 5 -m 1800 -o "$f.part" "$url" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$f.part" > /dev/null; then
+    # Vijay, 10 Dec 2026 20:23 ("the live buffers in between"): a 800-940 MB Special downloaded at full speed while the encoder runs can starve it
+    # (disk + CPU + network). Download at lowest CPU/disk priority and capped at ~6 MB/s so the encoder always wins.
+    if nice -n 19 ionice -c 3 curl -fsSL --http1.1 --limit-rate "${VN_DL_RATE:-6M}" --retry 5 --retry-all-errors --retry-delay 5 -m 3600 -o "$f.part" "$url" && ffprobe -v error -show_entries format=duration -of csv=p=0 "$f.part" > /dev/null; then
       mv "$f.part" "$f"; echo "$(date '+%F %H:%M') downloaded $f ($(du -h "$f" | cut -f1))" >&2
     else rm -f "$f.part"; ls -t "${1%.mp4}"_*.mp4 2>/dev/null | grep -v "$f" | head -1; return; fi
   fi
