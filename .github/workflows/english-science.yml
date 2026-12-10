@@ -1,0 +1,194 @@
+# VNN English – second programme "National and International News" (Vijay, 10 Dec 2026: 20-30 min daily bulletin of research, innovation,
+# science, technology, health, nature – no politics, no state/regular news – aired after every regular bulletin, both channels).
+# Same render as the regular bulletin (english-render.yml) with english/science.json -> science.mp4 on release english-live
+# (+ science_stamp.txt, science_date.txt). A QC failure holds it: the previous science.mp4 stays on air.
+name: English National and International (science) bulletin render
+on:
+  push:
+    branches: [main]
+    paths: ['english/science.json']
+  workflow_dispatch:
+    inputs:
+      promo:
+        description: 'Also re-make the promo video'
+        type: boolean
+        default: false
+      voice:
+        description: 'puck (Google voice VN_GEMINI_VOICE – Kore, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
+        type: string
+        default: 'puck'
+concurrency:
+  group: english-science-${{ github.ref_name }}   # a branch test render never holds up the live renders
+  cancel-in-progress: false
+permissions:
+  contents: write
+# Vijay, 7 Dec 2026 22:48: "pronunciation needs to be Indian … option 1" – the news bulletin is narrated by the Puck clone made from the
+# Kannada channel's Puck recording #2 (Indian phonetics). Specials keep their own narrator (specials_voice default).
+jobs:
+  # Vijay, 7 Dec 2026 22:34: "make the english channel audio sound like real human voice … india accent" (free route):
+  # the whole bulletin is voiced by the F5-TTS clone of the English Puck (same method as the Kannada channel and the
+  # Specials), clip per sentence, kept on release english-f5-voice (a story already voiced is never voiced again).
+  # If any clip is missing the render falls back to the old voices – the bulletin is never held up.
+  voiceplan:
+    runs-on: ubuntu-24.04
+    outputs:
+      chunks: ${{ steps.v.outputs.chunks }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: english/requirements.txt }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
+      - id: v
+        run: |
+          if [ ! -s science.json ] || [ "${{ inputs.voice || 'gemini' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
+          gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
+          gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
+          C=$(python3 features/f5_voice.py plan have.txt 16 science.json)
+          echo "chunks=$C" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: f5-manifest, path: english/f5_manifest.json, if-no-files-found: ignore }
+  voice:
+    needs: voiceplan
+    if: needs.voiceplan.outputs.chunks != '[]' && needs.voiceplan.outputs.chunks != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        chunk: ${{ fromJson(needs.voiceplan.outputs.chunks) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults: { run: { working-directory: english } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - uses: actions/download-artifact@v4
+        with: { name: f5-manifest, path: english }
+      - name: Install F5-TTS (CPU; torch 2.8 without torchcodec)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q f5-tts && pip uninstall -y -q torchcodec; pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice chunk ${{ matrix.chunk }}
+        run: |
+          gh release download english-voice-samples -p google_Kore.mp3 -D /tmp/ref --clobber
+          python3 features/f5_voice.py voice ${{ matrix.chunk }} /tmp/ref/google_Kore.mp3 f5out
+      - name: Keep the clips
+        if: always()
+        run: |
+          for f in f5out/*.wav; do
+            [ -f "$f" ] || { echo "no clips"; break; }
+            n=$(basename "$f"); ok=0
+            for t in 1 2 3; do
+              gh release upload english-f5-voice-2 "$f" --clobber && { ok=1; break; }
+              sleep 5
+              gh release view english-f5-voice-2 --json assets --jq ".assets[].name" 2>/dev/null | grep -qx "$n" && { ok=1; break; }
+            done
+            [ $ok = 1 ] || echo "upload failed for $n"
+          done
+  render:
+    needs: [voiceplan, voice]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: english
+    env:
+      TZ: Asia/Kolkata
+      # Vijay, 29 Nov 09:34: "go with free, later when quota gets free you can use" – the free Gemini quota is SHARED with the
+      # Kannada channel (same Google project), so English uses Neerja by default and the human female voice (Gemini Kore)
+      # only in a render started with voice=gemini after Kannada's daily Puck render; all-or-nothing (never a mixed bulletin).
+      # Vijay, 29 Nov 09:50: "audio on both channel is like robotic, I need human kind of a audio" -> "use sarvam".
+      # Vijay, 29 Nov 10:20: "go with ritu, also I am going paid for google AI studio, use that if required".
+      # Sarvam Ritu reads the whole bulletin; if Sarvam fails (key/credit/service) the WHOLE bulletin is read by Google Kore
+      # (paid AI Studio), and only if that fails too by Microsoft Neerja – never two voices in one bulletin.
+      # Vijay, 29 Nov 10:30: "try puck first" – Google Puck (paid AI Studio) reads the whole bulletin; if Google fails,
+      # the WHOLE bulletin is read by Sarvam Ritu, then Microsoft Neerja.
+      VN_TTS: ${{ inputs.voice || 'gemini' }}
+      VN_SARVAM_MODEL: bulbul:v3
+      VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
+      VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
+      VN_MIN_PUCK_STORIES: '999'
+      VN_GEMINI_STYLE: "Read this as a neutral Indian English TV news anchor from Delhi would, like an All India Radio or NDTV English presenter. Indian English accent, not American, British or Australian. Use crisp, unaspirated retroflex T and D sounds (T as in ticket, never tha or th), pronounce Indian names and places the Indian way, calm steady normal reading pace, clear and authoritative. Say VNN as three letters V N N. Text:"
+      VN_GEMINI_VOICE: Fenrir   # Vijay, 9 Dec 21:33: Fenrir sample chosen (Indian news-anchor style, hard T). Was Kore   # Vijay, 29 Nov 10:36: "try something similar female, it must be sounding like real human" (Puck is male; the AI presenter is female)
+      # Vijay, 29 Nov 10:26: "google ai studio is set, paid, utilise" – the Google backup voice (Kore) now reads each story
+      # on its own (best, most natural – no 8-story batches cut apart at pauses) with no free-tier waits.
+      VN_BODY_GROUP: '1'
+      VN_GEMINI_SLEEP: '2'
+      VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
+      VN_VBITRATE: '8000'   # 29 Nov: 12 Mbps made a 26-min bulletin 2.3 GB – over GitHub's 2 GB release limit, so it was not published. 8 Mbps: 30 min = 1.8 GB
+      VN_OUTRO: "That was National and International News from VNN. You're watching VNN, Vijay News Network."
+      GH_TOKEN: ${{ github.token }}
+      # Any branch other than main renders into the private test release vnn-test-english – never on air.
+      REL: ${{ github.ref == 'refs/heads/main' && 'english-live' || 'vnn-test-english' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: english/requirements.txt
+      - run: pip install -q -r requirements.txt && python3 -c "from PIL import features; assert features.check('raqm'), 'no raqm'"
+      - name: Restore voice + video-clip cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            english/build
+            english/broll
+          key: en-cache-${{ github.run_id }}
+          restore-keys: en-cache-
+      - name: Keys (from repository secrets – never stored in the code)
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
+        run: |
+          umask 077
+          if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
+          if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
+          if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; else echo "::warning::SARVAM_KEY secret missing – Microsoft backup voice"; fi
+          find broll -type f -mtime +3 -delete 2>/dev/null || true
+      - name: Release for the live files
+        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+      - name: Free human voice clips (F5 clone of the English Puck) – used only when ALL are there
+        run: |
+          [ -s science.json ] || exit 0
+          if [ "${{ inputs.voice || 'gemini' }}" = "puck" ]; then
+            mkdir -p features/prevoiced
+            python3 features/f5_voice.py need science.json > need.txt
+            { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
+            echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
+            echo "clips wanted: $(sort -u need.txt | wc -l), present: $(ls features/prevoiced | wc -l)"
+          fi
+      - name: Render bulletin
+        run: |
+          [ -s science.json ] || { echo "no english/science.json yet"; exit 0; }
+          for try in 1 2; do   # one more full attempt if a free service hiccups
+            if [ "${{ github.event_name }}" = "schedule" ]; then export VN_STAMP_DATE=$(date -d tomorrow +%d-%m-%Y); fi
+            set -o pipefail; python3 make_bulletin.py science.json science.mp4 2>&1 | grep -v '^frame' | tee render.log
+            [ -s science.mp4 ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
+          done
+          test -s science.mp4
+      - name: QC (CHANNEL_RULES.md section 1 – a failed check holds the render, the last good bulletin stays on air)
+        id: qc
+        run: |
+          [ -s science.mp4 ] || exit 0
+          if python3 qc.py science.json science.mp4 render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
+          echo "### QC" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY; [ -f story_audit.md ] && cat story_audit.md >> $GITHUB_STEP_SUMMARY
+          for t in 1 2 3; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; cp qc_report.txt science_qc_report.txt; gh release upload "$REL" science_qc_report.txt --clobber && break; sleep 20; done || true
+      - name: Publish
+        if: steps.qc.outputs.pass == '1'
+        run: |
+          [ -s science.mp4 ] || exit 0
+          { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|visual for story|pixabay|Voice|-> )" render.log; } > science_status.txt
+          date +%F > science_date.txt
+          jq -S -c . science.json | md5sum | cut -c1-12 > science_stamp.txt
+          for t in 1 2 3 4; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; gh release upload "$REL" science.mp4 science_date.txt science_stamp.txt science_status.txt --clobber && break; echo "publish upload try $t failed"; sleep 30; [ $t = 4 ] && exit 1; done
+          echo "### Rendered" >> $GITHUB_STEP_SUMMARY; cat science_status.txt >> $GITHUB_STEP_SUMMARY

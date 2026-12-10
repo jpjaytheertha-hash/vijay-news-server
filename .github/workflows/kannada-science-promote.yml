@@ -1,0 +1,31 @@
+# VNN Kannada – puts a QC-passed "National and International News" (science.mp4) on air (copy of kannada-promote.yml, same rules).
+name: Kannada science promote to live
+on:
+  workflow_dispatch:
+    inputs:
+      qc:
+        description: 'QC passed – what was checked (frames, intro words, voice, no politics/state news)'
+        required: true
+concurrency:
+  group: kannada-science-promote
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  promote:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Copy the QC-passed science bulletin to the live release
+        run: |
+          mkdir q && cd q
+          gh release download kannada-qc -p 'science.mp4' -p 'science_status.txt' -p 'science_stamp.txt'
+          if ! grep -qE "voice: (gemini|edge|f5)" science_status.txt && ! echo "${{ github.event.inputs.qc }}" | grep -q "ALLOW-BACKUP-VOICE"; then
+            echo "::error::Not the Puck voice - not promoted"; exit 1; fi
+          test -s science.mp4
+          { cat science_status.txt; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s science_status.txt
+          date +%F > science_date.txt
+          gh release upload kannada-live science.mp4 science_status.txt science_stamp.txt science_date.txt --clobber
+          echo "### On air: $(head -1 science_status.txt)" >> $GITHUB_STEP_SUMMARY

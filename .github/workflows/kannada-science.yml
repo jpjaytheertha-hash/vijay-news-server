@@ -1,0 +1,193 @@
+# VNN Kannada – second programme "National and International News" (ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ; Vijay, 10 Dec 2026): 20-30 min daily bulletin of
+# research, innovation, science, technology, health, nature – no politics, no state/regular news – aired after every regular bulletin.
+# Same render as kannada-render.yml with kannada/science.json -> science.mp4 on release kannada-qc (NOT on air). After the strict QC
+# the "Kannada science promote to live" workflow copies it to kannada-live.
+name: Kannada National and International (science) bulletin render
+on:
+  push:
+    branches: [main]
+    paths: ['kannada/science.json']
+  workflow_dispatch:
+    inputs:
+      promo:
+        description: 'Also re-make the promo video'
+        type: boolean
+        default: false
+concurrency:
+  group: kannada-science
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  # Vijay, 2 Dec 2026 13:18 "Ref2 is good": the reader is the free Puck clone (AI4Bharat IndicF5, our own Puck clip
+  # voice/ref/puck_ref2.wav). IndicF5 is ~17x slower than real time on a free CPU runner, so the clips are voiced
+  # in parallel (up to 20 jobs) before the render. Unchanged clips are reused from the cache (kn-f5-*).
+  voice_plan:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: kannada
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: kannada/requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null; pip install -q -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: kannada/f5_voice
+          key: kn-f5-${{ github.run_id }}
+          restore-keys: kn-f5-
+      - id: plan
+        run: |
+          mkdir -p f5_voice; ls f5_voice | wc -l
+          VN_DUMP_TEXTS=texts.json python3 make_bulletin.py science.json /tmp/none.mp4
+          python3 f5_voice.py plan texts.json f5_voice 20 > plan.json; cat plan.json
+          echo "matrix=$(python3 -c 'import json;print(json.dumps(json.load(open("plan.json"))["chunk"]))')" >> $GITHUB_OUTPUT
+          echo "count=$(python3 -c 'import json;print(json.load(open("plan.json"))["count"])')" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f5-chunks
+          path: kannada/f5_chunks
+          retention-days: 2
+  voice:
+    needs: voice_plan
+    if: needs.voice_plan.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        chunk: ${{ fromJSON(needs.voice_plan.outputs.matrix) }}
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: kannada/requirements-f5.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-indicf5-v1
+      - uses: actions/download-artifact@v4
+        with:
+          name: f5-chunks
+          path: kannada/f5_chunks
+      - name: Install IndicF5
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice chunk ${{ matrix.chunk }}
+        run: python3 f5_voice.py gen f5_chunks/chunk_${{ matrix.chunk }}.json f5_voice
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f5-voice-${{ matrix.chunk }}
+          path: kannada/f5_voice
+          retention-days: 2
+  render:
+    needs: [voice_plan, voice]
+    if: ${{ !cancelled() && needs.voice_plan.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    defaults:
+      run:
+        working-directory: kannada
+    env:
+      TZ: Asia/Kolkata
+      # Vijay, 2 Dec 2026 11:02: the channel reader is Microsoft "Gagan" (kn-IN-GaganNeural) – free, unlimited, no Google
+      # (Gemini prepaid credit ran out; Vijay: "go free", "don't depend on Google"). Same settings as the approved sample.
+      VN_TTS: f5            # Puck clone (Vijay 2 Dec 13:18); a clip that failed falls back to Gagan and is logged
+      VN_F5_DIR: f5_voice
+      VN_VOICE: kn-IN-GaganNeural
+      VN_RATE: "+0%"
+      VN_PITCH: "+0Hz"
+      GH_TOKEN: ${{ github.token }}
+      # Any branch other than main renders into the test release vnn-test-kannada – never kannada-qc / kannada-live.
+      REL: ${{ github.ref == 'refs/heads/main' && 'kannada-live' || 'vnn-test-kannada' }}
+      QC_REL: ${{ github.ref == 'refs/heads/main' && 'kannada-qc' || 'vnn-test-kannada' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 > /dev/null
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: kannada/requirements.txt
+      - run: pip install -q -r requirements.txt && python3 -c "from PIL import features; assert features.check('raqm'), 'no raqm'"
+      - name: Restore voice + video-clip cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            kannada/build
+            kannada/broll
+          key: kn-cache-${{ github.run_id }}
+          restore-keys: kn-cache-
+      - uses: actions/cache@v4
+        with:
+          path: kannada/f5_voice
+          key: kn-f5-${{ github.run_id }}
+          restore-keys: kn-f5-
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: f5-voice-*
+          path: kannada/f5_voice
+          merge-multiple: true
+        continue-on-error: true
+      - name: Keys (from repository secrets – never stored in the code)
+        env:
+          PIXABAY: ${{ secrets.PIXABAY_KEY }}
+          GEMINI: ${{ secrets.GEMINI_KEY }}
+          SARVAM: ${{ secrets.SARVAM_KEY }}
+        run: |
+          umask 077
+          if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_sarvam_key; else echo "::warning::SARVAM_KEY secret missing"; fi
+          if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
+          if [ -n "$GEMINI" ]; then printf %s "$GEMINI" > ~/.vijaynews_gemini_key; else echo "::warning::GEMINI_KEY secret missing – Microsoft Kannada voice instead of Puck"; fi
+          find broll -type f -mtime +3 -delete 2>/dev/null || true
+          # Mac-style picture paths (from older bulletins) → the committed kannada/pictures/ folder
+          python3 - <<'EOF'
+          import json
+          p = "science.json"; d = json.load(open(p)); n = 0
+          for s in d.get("stories", []):
+              for o in [s] + list(s.get("shots") or []):
+                  for k in ("broll", "image"):
+                      v = o.get(k)
+                      if isinstance(v, str) and v.startswith("/") and "/broll/" in v:
+                          o[k] = "pictures/" + v.rsplit("/", 1)[1]; n += 1
+          if n: json.dump(d, open(p, "w"), ensure_ascii=False, indent=1); print("picture paths fixed:", n)
+          EOF
+      - name: Release for the live files
+        run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Newest Kannada bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+      - name: Render bulletin
+        run: |
+          [ -s science.json ] || { echo "no kannada/science.json yet"; exit 0; }
+          touch .render_start   # only Shorts made by THIS render are published (2 Dec: an old short_5 slipped through)
+          for try in 1 2; do   # one more full attempt if a free service hiccups
+            python3 make_bulletin.py science.json science.mp4 2>&1 | grep -v '^frame' | tee render.log
+            [ -s science.mp4 ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
+          done
+          test -s science.mp4
+      - name: Publish to the QC release
+        run: |
+          [ -s science.mp4 ] || exit 0
+          { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|F5 clip MISSING|visual for story|shots for story|official media|pixabay|opener|Voice|voice|-> )" render.log; } > science_status.txt
+          jq -S -c . science.json | md5sum | cut -c1-12 > science_stamp.txt
+          gh release view "$QC_REL" > /dev/null 2>&1 || gh release create "$QC_REL" --title "VNN Kannada – waiting for QC" --notes "New render waiting for QC. NOT on air." --latest=false
+          gh release upload "$QC_REL" science.mp4 science_status.txt science_stamp.txt --clobber
+          echo "### Rendered – waiting for QC (release kannada-qc, NOT on air yet)" >> $GITHUB_STEP_SUMMARY; cat science_status.txt >> $GITHUB_STEP_SUMMARY

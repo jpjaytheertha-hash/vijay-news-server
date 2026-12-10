@@ -19,6 +19,7 @@ cfg = json.load(open(cfg_p)); stories = cfg.get("stories", [])
 # VNN Specials (Vijay, 2 Dec 2026: 30-minute one-theme explainers, english/features/): one theme, chapters instead of a
 # news mix – the mix rules (NATIONAL/INTERNATIONAL, ~26 stories, education story) do not apply; every other rule does.
 FEATURE = bool(cfg.get("feature")) or os.environ.get("VN_FEATURE") == "1"
+SEG = bool(cfg.get("segment"))   # 10 Dec 2026: "National and International News" (science.json): regular look, 20-30 min, own mix rules
 MAXSH = int(os.environ.get("VN_MAX_SHOTS", "6"))
 log = open(log_p, encoding="utf-8", errors="ignore").read() if os.path.exists(log_p) else ""
 
@@ -34,7 +35,7 @@ else:
     if dur < 60: F(f"duration {dur:.0f} s – too short")
     # 29 Nov: a crashed render left a 3-min file (headlines only) that was published – every story needs ~30 s
     elif dur < 25 * len(stories): F(f"duration {dur:.0f} s for {len(stories)} stories – render incomplete (crash?)")
-    elif not ((14 if FEATURE else 25) * 60 <= dur <= (20 if FEATURE else 30) * 60): Wn(f"length {dur / 60:.1f} min – rule is " + ("14-20 min (Specials v2)" if FEATURE else "25-30 min (about 26 stories)"))
+    elif not ((14 if FEATURE else 20 if SEG else 25) * 60 <= dur <= (20 if FEATURE else 30) * 60): Wn(f"length {dur / 60:.1f} min – rule is " + ("14-20 min (Specials v2)" if FEATURE else "20-30 min (National and International segment)" if SEG else "25-30 min (about 26 stories)"))
     else: OK(f"length {dur / 60:.1f} min")
     if not vs.startswith("1920,1080,25/1"): F(f"video format {vs} – must be 1920x1080 25 fps (the stream joins files without re-encoding)")
     else: OK("1920x1080 25 fps")
@@ -151,9 +152,9 @@ if FEATURE and os.environ.get("VN_SPECIAL_LOOK", "1") == "1":
         elif _seen == 0: Wn("baked bottom row: no programme band found in 12 sampled frames – cannot measure")
         else: OK(f"baked bottom row measured on {_seen} frames – band clear of the live strip, navy row {'present' if _navy >= _seen * 0.6 else 'WEAK'}")
     except Exception as _e: Wn(f"baked bottom-row check could not run: {str(_e)[:120]}")
-if not FEATURE and not any(k in mix for k in ("EDUCATION", "SCIENCE")):
+if not FEATURE and not SEG and not any(k in mix for k in ("EDUCATION", "SCIENCE")):
     Wn("no EDUCATION / SCIENCE story – rule is 1-2 per bulletin (students)")
-for k in (() if FEATURE else ("NATIONAL", "INTERNATIONAL")):
+for k in (() if FEATURE or SEG else ("NATIONAL", "INTERNATIONAL")):
     if mix.get(k, 0) == 0: F(f"no {k} story")
 noclip = [i for i in range(1, len(stories) + 1) if not re.search(rf"^visual for story {i} :", log, re.M)]
 if noclip: Wn(f"stories with no clip/photo found (graphic used): {noclip}")
