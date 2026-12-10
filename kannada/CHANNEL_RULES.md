@@ -295,3 +295,6 @@ Same system as English: edit `kannada/features/src_<slot>_<name>.py` (uses `_lib
 - Text for the Google voice has commas, colons, semicolons, dashes, quotes, brackets and "..." removed (tts.py gemini_plain); only sentence-end . ? ! stay.
 - If the Google voice cannot finish every clip, the whole bulletin is voiced by the F5 Puck clone (never a mix, no story dropped).
 - The Specials still use the F5 Puck clone (Google caps voice requests at ~100/day).
+
+### 4w. Headline strip: bottom, same timing on every story (Vijay, 10 Dec 2026 20:34)
+The strip that opens each story used to sit over the middle of the picture (covering faces) and vanished after 0.45 s whenever the first picture had its own text. Now: headline strip at the BOTTOM (above the ticker), fade in 0.2 s, held 3.0 s, fade out 0.5 s on EVERY story; the highlight line / data strip start after it (HEAD_HOLD + 0.5). Story counter "ಸುದ್ದಿ n / N" moved to the top left.

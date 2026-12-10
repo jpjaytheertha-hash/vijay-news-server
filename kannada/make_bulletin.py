@@ -419,7 +419,7 @@ def compile_strips(s):
 def active_strip(s, lt, ln):
     """(title, items, alpha, rise_px) of the strip to show at story time lt, else None"""
     for t0, t1, title, items in s.get("_strips", []):
-        a0 = max(t0 * ln, HEAD_HOLD + 0.3); a1 = min(max(t1 * ln, a0 + STRIP_MIN), ln - 0.4)
+        a0 = max(t0 * ln, HEAD_HOLD + 0.5); a1 = min(max(t1 * ln, a0 + STRIP_MIN), ln - 0.4)
         if a0 <= lt < a1:
             a = ease(min(1, (lt - a0) / 0.4)) * min(1, (a1 - lt) / 0.3)
             return title, items, a, int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
@@ -1106,10 +1106,15 @@ def main(cfg_path, out_mp4):
                 rrect(d, (x, 146, x + cw, 206), 12, (8, 14, 34, 215)); d.rectangle((x, 146, x + 6, 206), fill=GOLD)
                 stat_draw(d, x + 22, 196, s["stat"], 50, GOLD)
                 if lab: draw_text(d, x + 22 + sw_ + 18, 188, lab[0], 26)
-            hl = wrap(s["headline"], 80, 1560)
-            for j, ln in enumerate(hl[:2]): rrect(d, (x - 20, 312 + j * 104, x + text_w(ln, 80) + 30, 400 + j * 104), 14, (6, 12, 30, 150))
-            for j, ln in enumerate(hl[:2]): draw_text(d, x, 382 + j * 104, ln, 80)
-            draw_text(d, x, 940, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=(225, 225, 225), bold=False)   # no news sources on screen
+            # Vijay, 10 Dec 2026 20:34: the headline strip that opens each story sat over the middle of the picture and covered faces;
+            # it now sits at the BOTTOM (above the highlight line / ticker), and shows for the same fixed time on every story.
+            hl = wrap(s["headline"], 62, 1250); hl = hl[:2]
+            for j, ln in enumerate(hl):
+                yb = 936 - (len(hl) - 1 - j) * 86
+                rrect(d, (x - 20, yb - 70, x + text_w(ln, 62) + 30, yb + 18), 14, (6, 12, 30, 215))
+                d.rectangle((x - 20, yb - 70, x - 14, yb + 18), fill=GOLD)
+                draw_text(d, x, yb - 8, ln, 62)
+            draw_text(d, x, 196 if not is_data_story(s) else 134, f"ಸುದ್ದಿ {i+1} / {len(stories)}", 24, fill=(225, 225, 225), bold=False)   # story counter now at the top (bottom is the headline)
             panels.append((p, 382 + len(hl[:2]) * 104 - 50)); continue
         rrect(d, (90, 200, 720, 900), 36, (255, 255, 255, 18)); rrect(d, (90, 200, 720, 212), 6, RED)
         if i in brolls:
@@ -1329,7 +1334,7 @@ def main(cfg_path, out_mp4):
             if CAPS:
                 # Vijay, 29 Nov 06:32: one text line at a time so the picture/video behind is seen in full –
                 # headline for the first seconds, then a small tag chip + ONE caption line (the words being read).
-                if lt < HEAD_HOLD + 0.5 and not _txt:
+                if lt < HEAD_HOLD + 0.5:   # 10 Dec: same fixed 3.0 s + 0.5 s fade on EVERY story (a picture with its own text used to cut it after 0.45 s)
                     al = min(1, lt / 0.2) * (1 - max(0, lt - HEAD_HOLD) / 0.5)
                     q = p.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * al)))
                     fr.alpha_composite(q, (int((1 - a) * 260), 0))
@@ -1341,13 +1346,13 @@ def main(cfg_path, out_mp4):
                         # Vijay, 30 Nov 19:58: 1–2 stable highlight lines per story, not the running script
                         for c0, c1, line in highlight_plan(s, ln):
                             if c0 <= lt < c1:
-                                ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.3, (c1 - lt) / 0.25)
+                                ca = min(1, (lt - max(c0, HEAD_HOLD + 0.5)) / 0.3, (c1 - lt) / 0.25)
                                 cl = highlight_layer(line, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 952 - cl.height))
                                 break
                     else:
                       for c0, c1, line in caption_plan(s, ln):
                         if c0 <= lt < c1:
-                            ca = min(1, (lt - max(c0, HEAD_HOLD)) / 0.15, (c1 - lt) / 0.1)
+                            ca = min(1, (lt - max(c0, HEAD_HOLD + 0.5)) / 0.15, (c1 - lt) / 0.1)
                             cl = caption_layer(line, max(0, ca)); fr.alpha_composite(cl, ((W - cl.width) // 2, 952 - cl.height))
                             break
             elif lt < 0.45:
