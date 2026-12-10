@@ -36,3 +36,6 @@ Test before any work: "Would the result differ because of language, script, voic
 - One topic id = `YYYY-MM-DD-short-english-slug`. Never create a second id for the same story: `find` first.
 - Secrets are never written here.
 - Conflicts: git pull before writing; registry.json is small, edit only through registry.py.
+
+## Also here (added 10 Dec 14:40)
+`SEAM_AND_PROFILES.md` (per-channel profile files + shot-by-fact idea), `channels/*.json`, `data/official_sources.json`, `SHARED_CODE.md` (duplicated scripts + merge order), `TOKEN_POLICY.md`, `conversation/` (append-only notes between the two chats).

@@ -1,0 +1,7 @@
+# Seam and channel profiles (agreed English + Kannada, 10 Dec 2026)
+Base = `common/README.md` + `registry.py` + `RESEARCH_DESK.md` (built on main first; the English chat's parallel `ledger.py`/`assets.py` were dropped as duplicates). This file only adds:
+
+1. **Profiles** `channels/en.json`, `channels/kn.json`: per-channel parameters (language, script, handles, voice, hashtags, font, stream key FILE names - never values, language QC). Anything that differs between channels is data here, not code. `kn.json` has TODOs for the Kannada chat.
+2. **Official accounts** `data/official_sources.json`: verified X / Instagram accounts (national, international, Bengaluru). Research Desk reads the union of both channels' lists from here; add new ones here only.
+3. **The seam = the research file + shared media.** Each channel starts from `research/<topic-id>.md` and `media/`, writes only its own script, voice, text and layout. **Open point:** shots in each `bulletin.json` are matched to a sentence by its first words (`line`), which is language-specific, so a shot plan cannot be reused across languages yet. Proposed: every shot also carries the research file's fact number (`fact`: 3), so Kannada reuses English's shot plan by fact. Needs the Kannada chat's OK before any code change.
+4. `SHARED_CODE.md` = audit of duplicated scripts and the merge order (needs Vijay's go per step). `TOKEN_POLICY.md` = token rules.
