@@ -51,6 +51,16 @@ PRON = [
     (r"\bqubits?\b", "kyoo-bit"), (r"\bJAXA\b", "Jax-ah"), (r"\bESA\b", "E S A"), (r"\bITER\b", "Eater"),
     (r"\bGaganyaan\b", "Gagan-yaan"), (r"\bChandrayaan\b", "Chandra-yaan"), (r"\bAditya-L1\b", "Aditya L one"),
     (r"\bNIA\b", "N I A"), (r"\bCBI\b", "C B I"), (r"\bAI\b", "A I"), (r"\bIT\b(?= stocks| sector| firms| majors)", "I T"),
+    # science part 1, 10 Dec 2026: new names/terms (respelled so the voice says them right; screen text unchanged)
+    (r"\bBepiColombo\b", "Beppy Colombo"), (r"\bBlastomussa\b", "Blasto-moosa"), (r"\bKorthalsia\b", "Kor-thal-see-ah"),
+    (r"\brogersii\b", "ro-gers-ee-eye"), (r"\bangularis\b", "an-gyoo-lair-iss"), (r"\bDevasthal\b", "Dev-asthal"),
+    (r"\bDeisseroth\b", "Dyess-er-oth"), (r"\bHegemann\b", "Haygeh-man"), (r"\bHalzen\b", "Halt-sen"), (r"\bSoai\b", "So-eye"),
+    (r"\bcamptothecin\b", "camp-toe-thee-sin"), (r"\btrastuzumab\b", "tras-too-zoo-mab"), (r"\bpertuzumab\b", "per-too-zoo-mab"),
+    (r"\bgemcitabine\b", "gem-site-a-been"), (r"\bdaraxonrasib\b", "dara-zon-ray-sib"), (r"\bbombykol\b", "bomb-ih-kol"),
+    (r"\bgharials\b", "gur-yaals"), (r"\bgharial\b", "gur-yaal"), (r"\bChidiya Tapu\b", "Chiriya Taapoo"),
+    (r"\bLakshadweep\b", "Lakshaa-deep"), (r"\bRaichur\b", "Rye-choor"), (r"\bSimmhan\b", "Sim-han"),
+    (r"\bSargassum\b", "Sar-gas-um"), (r"\bMio\b", "Mee-oh"), (r"\bapoptosis\b", "ap-uh-toe-sis"),
+    (r"\bMacquarie\b", "Mac-quarry"), (r"\bYucatan\b", "Yoo-ka-tahn"), (r"\bAries\b", "Aries"),
 ]
 SPOKEN.extend(PRON)
 

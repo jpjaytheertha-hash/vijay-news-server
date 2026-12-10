@@ -1,0 +1,1866 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Thursday, 10 December 2026",
+ "segment": "national_international",
+ "segment_part": 1,
+ "segment_parts": 1,
+ "intro": "Hello and welcome to VNN English. This is National and International News, part one: today's research, innovation, science and technology from India and around the world.",
+ "outro": "That was National and International News from VNN. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "NASA, USA",
+   "headline": "Roman telescope shares its first seven images",
+   "headline_spoken": "NASA's Roman Space Telescope has released its first seven images.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Seven first images: six from the Wide Field Instrument, one coronagraph video",
+    "Milky Way centre mosaic: 28 fields, about 300 million stars",
+    "Full science operations expected by the start of January"
+   ],
+   "sources_checked": "NASA news release 7 Dec 2026 (primary, opened); NASA Roman image pages 10 Dec 2026; PetaPixel and PopSci coverage (search results) | facts_as_of 10 Dec 2026 IST",
+   "body": "NASA's Nancy Grace Roman Space Telescope has released its first seven pictures,. Six come from its Wide Field Instrument; the seventh is a video from a coronagraph, an instrument that blocks starlight, pointed at the star Beta Carinae, about one hundred and thirteen light-years away. The most striking is a mosaic of the Milky Way's centre, stitched from twenty-eight fields and holding around three hundred million stars. Other targets include the Carina Nebula, the Orion Nebula and a cluster of galaxies. The telescope launched at the end of August and should begin full science operations by the start of January. These are early images, not a research result; their job is to prove the camera can map huge patches of sky in fine detail.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "NASA's Nancy Grace Roman Space",
+     "image": "pictures/sci_roman7.jpg",
+     "credit": "NASA, STScI, Caltech/IPAC"
+    },
+    {
+     "line": "Six come from its Wide",
+     "image": "pictures/sci_roman_nasa_clip.mp4",
+     "credit": "NASA • File footage (Roman before launch)",
+     "start": 1
+    },
+    {
+     "line": "The most striking is a",
+     "image": "pictures/sci_romangc.jpg",
+     "credit": "NASA, STScI, Caltech/IPAC"
+    },
+    {
+     "line": "Other targets include the Carina",
+     "image": "pictures/sci_romanorion.jpg",
+     "credit": "NASA, STScI, Caltech/IPAC"
+    },
+    {
+     "line": "The telescope launched at the",
+     "image": "pictures/sci_roman_nasa_clip.mp4",
+     "credit": "NASA • File footage (Roman before launch)",
+     "start": 1
+    },
+    {
+     "line": "These are early images, not",
+     "image": "pictures/sci_roman7.jpg",
+     "credit": "NASA, STScI, Caltech/IPAC"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The most striking is a",
+     "title": "Milky Way centre mosaic",
+     "items": [
+      [
+       "28",
+       "fields",
+       "white"
+      ],
+      [
+       "300 million",
+       "stars",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Real NASA/STScI first-light images (collage, galactic centre crop, Orion crop) and NASA's own pre-launch video of Roman; the video is labelled File footage because it shows the telescope being encapsulated before launch, not the new images. No stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Bengaluru, India",
+   "headline": "IISc nanoparticle carries a cancer drug and kills tumour cells",
+   "headline_spoken": "Researchers at the Indian Institute of Science in Bengaluru have built a nanoparticle that carries a cancer drug and also helps kill tumour cells.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "IISc team made iron-based nano metal-organic frameworks",
+    "6.8 times higher drug loading than conventional carriers",
+    "Cell tests only: no animal or human data yet"
+   ],
+   "sources_checked": "IISc release 'A nanoparticle that can both carry and kill' (primary, opened; paper in Nanomedicine: NBM); ETV Bharat 3 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Researchers at the Indian Institute of Science in Bengaluru have built a tiny iron-based particle that both carries a cancer drug and helps kill the tumour cell. A team led by Samvidha Das and Professor Ashok Raichur made spherical metal-organic frameworks, think of them as nano-sized sponges with iron in their structure, using two surfactants. The particles held the drug camptothecin with six point eight times higher loading than conventional carriers, and released it in acidic, tumour-like conditions. Inside cancer cells they raised iron and oxidative stress, pushing the cells toward apoptosis, or self-destruction, while normal cells showed negligible iron build-up. The honest limit: this is cell-culture work only, with no animal or human data, and making non-toxic, uniform particles was the hardest step. Better-targeted chemotherapy could one day mean fewer side effects.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Researchers at the Indian Institute",
+     "image": "pictures/sci_iisctem.jpg",
+     "credit": "Samvidha Das / IISc"
+    },
+    {
+     "line": "A team led by Samvidha",
+     "image": "../common/media/own/sci-nanoparticle-drug-carrier_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The particles held the drug",
+     "image": "pictures/sci_iisctem.jpg",
+     "credit": "Samvidha Das / IISc"
+    },
+    {
+     "line": "Inside cancer cells they raised",
+     "image": "../common/media/own/sci-nanoparticle-drug-carrier_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The honest limit: this is",
+     "image": "pictures/sci_iisctem.jpg",
+     "credit": "Samvidha Das / IISc"
+    },
+    {
+     "line": "Better-targeted chemotherapy could one day",
+     "image": "../common/media/own/sci-nanoparticle-drug-carrier_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The particles held the drug",
+     "title": "Drug loading",
+     "items": [
+      [
+       "6.8x",
+       "higher loading than conventional carriers",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "IISc's own electron-microscope panel from the release (real nanoparticles, credited to the author) plus a VNN text-free animation labelled Illustration for the mechanism. Not the people photo. Reuse permission requested from IISc (desk note)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Austin, USA",
+   "headline": "Timed pulses help lithium-metal batteries last twice as long",
+   "headline_spoken": "Engineers in Texas found that timed electrical pulses can make lithium-metal batteries last more than twice as long.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Timed pulses reshape the lithium electrode and rebuild its protective layer",
+    "More than 2 times the cycling lifespan versus conventional charging",
+    "Lab coin cells only so far"
+   ],
+   "sources_checked": "UT Austin news release 3 Dec 2026 (primary; paper in Science Advances); Interesting Engineering 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Lithium-metal batteries can run about fifty per cent longer on a charge than today's lithium-ion cells, but they wear out faster. Engineers at the University of Texas at Austin, led by Guihua Yu, have found a charging trick that attacks that problem. Instead of a steady current, they send timed electrical pulses that reshape the lithium electrode and rebuild its protective surface layer, so the cell in effect heals itself while it charges. In lab coin cells, this more than doubled the cycling lifespan compared with conventional charging. Why does it matter? Lighter batteries with longer range depend on making lithium metal tough enough to last. The limit is scale: only small coin cells have been tested, and larger cells and the battery-management electronics still have to be proven.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Lithium-metal batteries can run about",
+     "image": "pictures/sci_utx.jpg",
+     "credit": "Guihua Yu / UT Austin"
+    },
+    {
+     "line": "Engineers at the University of",
+     "image": "../common/media/own/sci-lithium-metal-pulse-charging_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Instead of a steady current,",
+     "image": "pictures/sci_utx.jpg",
+     "credit": "Guihua Yu / UT Austin"
+    },
+    {
+     "line": "In lab coin cells, this",
+     "image": "../common/media/own/sci-lithium-metal-pulse-charging_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Why does it matter?",
+     "image": "pictures/sci_utx.jpg",
+     "credit": "Guihua Yu / UT Austin"
+    },
+    {
+     "line": "Lighter batteries with longer range",
+     "image": "../common/media/own/sci-lithium-metal-pulse-charging_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In lab coin cells, this",
+     "title": "Cycling lifespan",
+     "items": [
+      [
+       "2x+",
+       "charge cycles vs conventional charging",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "UT Austin's own photo of coin cells under test (credited to the lab) and a VNN text-free schematic labelled Illustration for the pulse idea. No stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Atlantic Ocean",
+   "headline": "Sinking Sargassum seaweed carries carbon to the deep Atlantic",
+   "headline_spoken": "A Dutch expedition found that sinking Sargassum seaweed delivers far more carbon to the deep Atlantic seafloor than expected.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "About 17 tonnes of Sargassum per square km on the deep seafloor",
+    "Over 4 times the highest earlier record",
+    "One expedition: burial time and effects on deep-sea life unknown"
+   ],
+   "sources_checked": "University of Amsterdam release 1 Dec 2026 (primary; PNAS 123(49) e2616353123); EurekAlert release 1153820 | facts_as_of 10 Dec 2026 IST",
+   "body": "A Dutch research expedition has found that drifting Sargassum seaweed delivers far more carbon to the deep Atlantic seafloor than anyone had measured. In twenty twenty-four, a Dutch research vessel found about seventeen tonnes of the weed per square kilometre on the seabed, over four times the highest earlier record. Sargassum appeared in every seafloor photograph, compared with roughly one in seven in an earlier study. The seaweed loses nearly half its carbon on the way down, yet what arrives adds about three hundred and eighty milligrams of carbon per square metre, more than three times the usual biomass carbon there. The result, in the journal of the United States National Academy of Sciences, matters for ocean carbon accounting. But it comes from one expedition, nobody knows how long the carbon stays buried, and it is not evidence that sinking Sargassum on purpose would work.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A Dutch research expedition has",
+     "image": "pictures/sci_uva.jpg",
+     "credit": "University of Amsterdam"
+    },
+    {
+     "line": "In twenty twenty-four, a Dutch",
+     "image": "../common/media/own/sci-sargassum-carbon-sinking_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Sargassum appeared in every seafloor",
+     "image": "pictures/sci_uva.jpg",
+     "credit": "University of Amsterdam"
+    },
+    {
+     "line": "The seaweed loses nearly half",
+     "image": "../common/media/own/sci-sargassum-carbon-sinking_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The result, in the journal",
+     "image": "pictures/sci_uva.jpg",
+     "credit": "University of Amsterdam"
+    },
+    {
+     "line": "But it comes from one",
+     "image": "../common/media/own/sci-sargassum-carbon-sinking_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In twenty twenty-four, a Dutch",
+     "title": "On the deep seafloor",
+     "items": [
+      [
+       "17 tonnes",
+       "Sargassum per sq km",
+       "gold"
+      ],
+      [
+       "4x+",
+       "earlier record",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Amsterdam's own aerial photo of Sargassum at sea (release header) and a VNN text-free sinking animation labelled Illustration. The photo shows surface weed, not the seafloor; the line it covers is about drifting weed. Photo credit not stated on the release page (credited to the university)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ROBOTICS",
+   "place": "Tokyo, Japan",
+   "headline": "Drone uses real moth antennae to sniff out a scent's direction",
+   "headline_spoken": "Researchers in Tokyo have fitted a drone with real moth antennae so it can tell which side a scent is coming from.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Two sensors made from excised silk-moth antennae detect bombykol",
+    "A microcontroller compares left and right signals, no outside computer",
+    "Indoor proof of concept, hovering about 1 metre from the source"
+   ],
+   "sources_checked": "IEEE Sensors Letters paper (primary, listed on IEEE Xplore, not opened); IEEE Spectrum 6 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Engineers at the University of Tokyo have given a drone a nose borrowed from a moth. They fitted it with two sensors that use antennae taken from silk moths, which detect bombykol, the sex pheromone these moths use to find each other. A small onboard microcontroller compares the signals from the left and right sensor to judge which side the scent is coming from, so the drone needs no outside computer to decide. In tests the drone hovered about one metre from the source. Why bother? Insect antennae are extraordinarily sensitive, and a robot with that kind of smell could one day help find gas leaks or people trapped after a disaster. The honest limit: so far this is indoors, with a strong odour, and the sensor's sensitivity, stability and lifetime, and the search method itself, all still need work.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Engineers at the University of",
+     "image": "pictures/sci_moth.jpg",
+     "credit": "LuffyNamiZoro / Wikimedia Commons CC0 • File photo (silk moth)"
+    },
+    {
+     "line": "They fitted it with two",
+     "image": "pictures/sci_moth2.jpg",
+     "credit": "Jancy Merlin / Wikimedia Commons CC BY-SA 4.0 • File photo (silk moth)"
+    },
+    {
+     "line": "A small onboard microcontroller compares",
+     "card": {
+      "label": "MOTH-ANTENNA SENSOR",
+      "title": "Two sensors, left and right",
+      "sub": "Silk-moth antennae detect the pheromone bombykol"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In tests the drone hovered",
+     "image": "pictures/sci_moth.jpg",
+     "credit": "LuffyNamiZoro / Wikimedia Commons CC0 • File photo (silk moth)"
+    },
+    {
+     "line": "Why bother?",
+     "image": "pictures/sci_moth2.jpg",
+     "credit": "Jancy Merlin / Wikimedia Commons CC BY-SA 4.0 • File photo (silk moth)"
+    },
+    {
+     "line": "Insect antennae are extraordinarily sensitive,",
+     "image": "pictures/sci_moth.jpg",
+     "credit": "LuffyNamiZoro / Wikimedia Commons CC0 • File photo (silk moth)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In tests the drone hovered",
+     "title": "The test",
+     "items": [
+      [
+       "2",
+       "antenna sensors",
+       "white"
+      ],
+      [
+       "~1 m",
+       "from the source",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No usable drone picture (the paper's figure licence is unclear), so a CC0 file photo of the silk moth (the animal whose antennae are used) plus two VNN text cards that only restate the facts. Labelled File photo."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Mercury",
+   "headline": "BepiColombo's two orbiters separate at Mercury",
+   "headline_spoken": "The two orbiters of the Bepi Colombo mission have separated at Mercury after an eight-year journey.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "The two orbiters separated autonomously after capture into Mercury orbit",
+    "A software fault shortened one burn to about 77 per cent; orbit is 75 hours, not 58",
+    "Science phase from April 2027; launched October 2018"
+   ],
+   "sources_checked": "ESA BepiColombo latest updates (primary, opened 10 Dec 2026 11:30 IST); DLR news 2026 (opened) | facts_as_of 10 Dec 2026 IST",
+   "body": "The two orbiters of the Bepi Colombo mission have separated at Mercury, almost eight years after launch. Europe's Mercury Planetary Orbiter and Japan's Mio parted on their own after the stack was captured into Mercury's orbit in late November by a weak stability capture, a first for any planetary orbit insertion, a gentle approach that uses gravity instead of one big braking burn. One engine burn ended early because of a software fault, reaching about seventy-seven per cent of the planned change in speed, so the orbit lasts seventy-five hours instead of fifty-eight; the European Space Agency says its orbiter's science orbit is unaffected. The sunshield separates a few days later and science begins in April. The craft has flown about ten billion kilometres, carries sixteen experiments, and is only the third mission ever to Mercury. Telemetry from the separation is still being reviewed.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The two orbiters of the",
+     "image": "pictures/sci_esasep.jpg",
+     "credit": "ESA • File artwork"
+    },
+    {
+     "line": "Europe's Mercury Planetary Orbiter and",
+     "image": "../common/media/own/sci-bepicolombo-orbiter-separation_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "One engine burn ended early",
+     "image": "pictures/sci_esasep.jpg",
+     "credit": "ESA • File artwork"
+    },
+    {
+     "line": "The sunshield separates a few",
+     "image": "../common/media/own/sci-bepicolombo-orbiter-separation_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The craft has flown about",
+     "image": "pictures/sci_esasep.jpg",
+     "credit": "ESA • File artwork"
+    },
+    {
+     "line": "Telemetry from the separation is",
+     "image": "../common/media/own/sci-bepicolombo-orbiter-separation_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "One engine burn ended early",
+     "title": "Orbit after the early burn",
+     "items": [
+      [
+       "75 hours",
+       "orbit, not 58",
+       "gold"
+      ],
+      [
+       "77%",
+       "of planned burn",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The craft has flown about",
+     "title": "The mission",
+     "items": [
+      [
+       "16",
+       "experiments",
+       "white"
+      ],
+      [
+       "10 billion km",
+       "travelled",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "ESA's own artwork of the two orbiters separating at Mercury (older ESA multimedia image, labelled File artwork, not a picture of today's event; none exists) plus a VNN text-free animation labelled Illustration. No stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Barcelona, Spain",
+   "headline": "RAS-blocking pill plus chemotherapy shrinks pancreatic tumours",
+   "headline_spoken": "A pill that blocks the R A S protein, combined with chemotherapy, has shrunk pancreatic tumours in an early trial.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Phase 1/2 trial: 61 patients, pill plus gemcitabine and nab-paclitaxel",
+    "Tumours shrank in 60.7 per cent, complete response in 8.2 per cent",
+    "No control group; a phase 3 trial will test real benefit"
+   ],
+   "sources_checked": "Memorial Sloan Kettering / EORTC-NCI-AACR release via EurekAlert 20 Nov 2026 (primary; trial NCT06445062); OncLive; News-Medical 20 Nov 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "A pill aimed at the R A S gene, mutated in most pancreatic cancers, has shown promising early results when added to chemotherapy. In a phase one-two trial of sixty-one patients with metastatic pancreatic cancer, daraxonrasib was taken with the chemotherapy drugs gemcitabine and nab-paclitaxel as first treatment. Tumours shrank in sixty point seven per cent of patients, and disappeared completely in eight point two per cent. The disease was kept under control in ninety point two per cent, and median progression-free survival was twelve point eight months. Only five per cent stopped the pill because of its side effects. Past chemotherapy alone shrank tumours in twenty-three to forty-two per cent. That comparison is the catch: there was no control group, this was a conference abstract rather than a peer-reviewed paper, and the drug's maker funded it. A larger phase three trial will test the real benefit.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A pill aimed at the",
+     "image": "../common/media/own/sci-ras-drug-schematic-illustration.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "In a phase one-two trial",
+     "card": {
+      "label": "PHASE 1/2 TRIAL",
+      "title": "61 patients, first treatment",
+      "sub": "Pill plus two chemotherapy drugs"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Tumours shrank in sixty point",
+     "image": "../common/media/own/sci-ras-drug-schematic-illustration.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The disease was kept under",
+     "card": {
+      "label": "EARLY, NOT PROVEN",
+      "title": "No control group",
+      "sub": "Conference abstract; phase 3 trial to come"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Only five per cent stopped",
+     "image": "../common/media/own/sci-ras-drug-schematic-illustration.png",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Tumours shrank in sixty point",
+     "title": "Response rate",
+     "items": [
+      [
+       "60.7%",
+       "tumours shrank",
+       "gold"
+      ],
+      [
+       "8.2%",
+       "complete response",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The disease was kept under",
+     "title": "Control of disease",
+     "items": [
+      [
+       "90.2%",
+       "disease controlled",
+       "white"
+      ],
+      [
+       "12.8 months",
+       "median progression-free",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No real photo exists (no trial image published). A Canva-made text-free drug schematic labelled Illustration plus two VNN text cards restating trial facts. No stock, no patient pictures."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Lakshadweep, India",
+   "headline": "Indian scientists describe a new coral from Lakshadweep",
+   "headline_spoken": "Scientists of the Zoological Survey of India have described a new coral species from the reefs of Lakshadweep.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "New stony coral Blastomussa angularis found at about 35 m near Bangaram Island",
+    "First record of the genus from Lakshadweep",
+    "Genus now has 6 living species; India's count rises from 2 to 3"
+   ],
+   "sources_checked": "Zoological Survey of India team paper in Journal of the Marine Biological Association of the UK (journal page not opened); IBG News 8 Dec 2026; Free Press Journal 10 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Indian scientists have described a new coral species from the reefs of Lakshadweep. Tamal Mondal and C Raghunathan of the Zoological Survey of India found Blastomussa angularis near Bangaram Island, at about thirty-five metres' depth, during scuba surveys between late twenty nineteen and early twenty twenty. It is a stony coral, and the first record of its genus from Lakshadweep. The genus now has six living species worldwide, and India's count rises from two to three; the other two live in the Andaman and Nicobar islands. They reported it in the Journal of the Marine Biological Association of the United Kingdom. Why it matters: even deeper Indian reefs still hide undescribed species, which gives conservationists a better baseline. The limit: this describes a species, it is not a study of how common or how threatened it is.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Indian scientists have described a",
+     "image": "../common/media/own/sci-coral-reef-illustration.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Tamal Mondal and C Raghunathan",
+     "image": "pictures/sci_coral.jpg",
+     "credit": "Bondolo / Wikimedia Commons CC BY-SA 3.0 • File photo (related species, same genus)"
+    },
+    {
+     "line": "It is a stony coral,",
+     "image": "../common/media/own/sci-coral-reef-illustration.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The genus now has six",
+     "card": {
+      "label": "INDIA'S COUNT",
+      "title": "3 Blastomussa species",
+      "sub": "Two others are from Andaman and Nicobar"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "They reported it in the",
+     "image": "pictures/sci_coral.jpg",
+     "credit": "Bondolo / Wikimedia Commons CC BY-SA 3.0 • File photo (related species, same genus)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The genus now has six",
+     "title": "Blastomussa corals",
+     "items": [
+      [
+       "6",
+       "living species worldwide",
+       "white"
+      ],
+      [
+       "3",
+       "now known in India",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the new species is released. A file photo of a related Blastomussa coral (same genus, credited and labelled as related species) and a Canva text-free reef illustration labelled Illustration. Not presented as the new species."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Stanford, USA",
+   "headline": "Niobium phosphide may beat copper in ultra-thin chip wires",
+   "headline_spoken": "A Stanford-led team reports that niobium phosphide may carry current better than copper in ultra-thin chip wires.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Niobium phosphide, a topological semimetal, may carry current better than copper at tiny sizes",
+    "Ribbons about 6 nm wide and 1.5 nm thick tested",
+    "Result depends on how current in a niobium base layer is accounted for"
+   ],
+   "sources_checked": "Nature paper 25 Nov 2026 (primary; page not opened); Stanford Daily research roundup 3 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Chip wiring is running into a size limit: copper wires conduct worse as they get thinner. A team led from Stanford University reports that niobium phosphide, a topological semimetal, may do better. Much of its current flows along the surfaces, so as the wire gets narrower, its conductivity actually rises. The researchers tested ribbons about six nanometres wide and one and a half nanometres thick, thousands of times thinner than a human hair. Published in the journal Nature, the work points to chip wiring that wastes less energy, which could cut the power computing uses. But an outside physicist at I B M has pointed out that the result depends on how current in a niobium base layer is counted, and other explanations still need testing. These are laboratory films, not factory-ready wires.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Chip wiring is running into",
+     "image": "pictures/sci_chip.jpg",
+     "credit": "FritzchensFritz / Wikimedia Commons CC0 • File photo (chip wiring)"
+    },
+    {
+     "line": "A team led from Stanford",
+     "card": {
+      "label": "TOPOLOGICAL SEMIMETAL",
+      "title": "Current flows along the surfaces",
+      "sub": "Narrower wire, higher conductivity"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Much of its current flows",
+     "image": "pictures/sci_chip.jpg",
+     "credit": "FritzchensFritz / Wikimedia Commons CC0 • File photo (chip wiring)"
+    },
+    {
+     "line": "The researchers tested ribbons about",
+     "card": {
+      "label": "TESTED SIZE",
+      "title": "About 6 nm wide, 1.5 nm thick",
+      "sub": "Lab films, not factory wires"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Published in the journal Nature,",
+     "image": "pictures/sci_chip.jpg",
+     "credit": "FritzchensFritz / Wikimedia Commons CC0 • File photo (chip wiring)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The researchers tested ribbons about",
+     "title": "Tested ribbons",
+     "items": [
+      [
+       "~6 nm",
+       "wide",
+       "gold"
+      ],
+      [
+       "1.5 nm",
+       "thick",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of this experiment is released. File photo of chip wiring (CC0 die image showing copper and aluminium interconnects, the subject the story is about) labelled File photo, plus two VNN text cards. Not presented as the team's sample."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "India",
+   "headline": "ICMR survey maps anaemia and vitamin gaps across India",
+   "headline_spoken": "A national survey by the Indian Council of Medical Research maps anaemia and vitamin gaps across India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "SAMPADA survey 2023-25: 2 lakh+ people, 183 districts, 35 States and UTs",
+    "About 56 per cent of women of reproductive age are anaemic",
+    "B12 deficiency commoner than iron deficiency but not the main driver"
+   ],
+   "sources_checked": "ICMR What's New page and SAMPADA anaemia report (primary; PDF not opened); All India Radio news 2026; MedBound Times 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "India now has its first nationwide anaemia survey based on blood drawn from veins. The Indian Council of Medical Research's Sampada survey, run from twenty twenty-three to twenty twenty-five, covered more than two lakh people in over eighty-one thousand households across one hundred and eighty-three districts in thirty-five states and union territories. About fifty-six per cent of non-pregnant women aged fifteen to forty-nine were anaemic, as were forty-six per cent of adolescent girls, forty-two per cent of children aged one to five, and roughly twenty-two per cent of men. Severe anaemia was under two per cent in most groups. A surprise: vitamin B twelve deficiency, found in about two-thirds of teenagers, is more common than iron deficiency, yet B twelve and folate are not the main direct drivers, the council says. It also cautions against comparing these numbers directly with the earlier national family health survey, because the age groups and the blood-testing method differ.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India now has its first",
+     "image": "../common/media/own/sci-india-anaemia-pictogram_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The Indian Council of Medical",
+     "image": "../common/media/own/sci-india-anaemia-pictogram_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "About fifty-six per cent of",
+     "image": "../common/media/own/sci-india-anaemia-pictogram_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Severe anaemia was under two",
+     "image": "../common/media/own/sci-india-anaemia-pictogram_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "A surprise: vitamin B twelve",
+     "image": "../common/media/own/sci-india-anaemia-pictogram_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "About fifty-six per cent of",
+     "title": "Anaemia, by group",
+     "items": [
+      [
+       "56%",
+       "women 15-49",
+       "gold"
+      ],
+      [
+       "46%",
+       "adolescent girls",
+       "white"
+      ],
+      [
+       "42%",
+       "children 1-5",
+       "white"
+      ],
+      [
+       "22%",
+       "men",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "VNN's own pictogram of the survey percentages (text-free, groups named by the strip, numbers from the ICMR page); no official ICMR picture or chart released for reuse. Numbers to be re-checked against the ICMR report (desk limit)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "India",
+   "headline": "Greenhouse gases now drive India's rising humid heat",
+   "headline_spoken": "A new study says greenhouse gases are now the main driver of the rising humid heat in India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Moist heat rose faster than dry heat over India, 1975 to 2014",
+    "Aerosols masked part of the rise; greenhouse gases increasingly drive it",
+    "More than 3 times as many humid-heatwave days by 2100 under high emissions"
+   ],
+   "sources_checked": "Communications Earth & Environment paper 8 Dec 2026 (primary, page not opened); University of Reading news 2026 (not opened); science digest 9 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "India's monsoon-season heat is getting more humid, and a new study says greenhouse gases are increasingly the reason. Researchers led by the University of Reading used groups of climate models to separate the effects of greenhouse gases from those of aerosols, the tiny particles from pollution, on heat and humidity over India. Between nineteen seventy-five and twenty fourteen, moist heat rose faster than dry heat across the country. Aerosols had masked part of that rise, but greenhouse gases are taking over as the main driver. Looking ahead, in most regions there could be more than three times as many humid-heatwave days by the year twenty-one hundred under high emissions than under low emissions. Humid heat is harder on the body because sweat evaporates poorly. The caution: these are model projections, not observations, from a paper in Communications Earth and Environment.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's monsoon-season heat is getting",
+     "card": {
+      "label": "MONSOON-SEASON HEAT",
+      "title": "Moist heat is rising faster than dry heat",
+      "sub": "India, 1975 to 2014"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Between nineteen seventy-five and twenty",
+     "card": {
+      "label": "LOOKING AHEAD",
+      "title": "3 times more humid-heatwave days",
+      "sub": "By 2100, high versus low emissions"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Aerosols had masked part of",
+     "card": {
+      "label": "MODEL PROJECTION",
+      "title": "Not an observation",
+      "sub": "University of Reading-led study"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Looking ahead, in most regions",
+     "title": "By 2100, most regions",
+     "items": [
+      [
+       "3x+",
+       "humid-heatwave days, high vs low emissions",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Deliberately no photo: a generic heat picture would risk showing the wrong place. Four VNN text cards that restate only the study's facts.",
+   "no_official": "No picture exists for this study: the only candidate (a Canva image) looked like an African savanna, not India, and no agency image of the study was released. VNN text cards (no pictures) are used instead of a wrong picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Los Angeles, USA",
+   "headline": "Imaging reveals a lithium-metal battery's layer thinning mid-discharge",
+   "headline_spoken": "Researchers in Los Angeles have watched the protective layer of a lithium-metal battery thin out while it discharges.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Electrified cryo-electron microscopy shows the protective layer thinning on discharge",
+    "A different electrolyte salt cut thinning and charge loss at rest",
+    "Five minutes of applied field sped up recovery of a discharged cell"
+   ],
+   "sources_checked": "UCLA Newsroom release (primary; paper in Science Advances, DOI 10.1126/sciadv.aee8783); Berkeley Lab news 7 Dec 2026 (related study, context only) | facts_as_of 10 Dec 2026 IST",
+   "body": "Why does a lithium-metal battery lose charge even while it sits idle? Researchers led by the University of California, Los Angeles, with the Korea Advanced Institute of Science and Technology, used electrified cryo-electron microscopy to freeze cells in the middle of discharge and look at them in fine detail. They saw the protective layer on the lithium get thinner as the battery discharges and thicken again on charging. Changing the salt in the electrolyte reduced that thinning and the charge lost while resting. And when they applied an electric field to a fully discharged cell, it recovered faster, with just five minutes of field. Such cells can store about double the energy of lithium-ion ones, so understanding hidden losses matters. The limits: the cells were small and frozen at set moments, the recovery gains were not quantified in the release, and there is no commercial timeline.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Why does a lithium-metal battery",
+     "image": "pictures/sci_ucla.jpg",
+     "credit": "Li Laboratory / UCLA"
+    },
+    {
+     "line": "Researchers led by the University",
+     "image": "../common/media/own/sci-lithium-metal-pulse-charging_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "They saw the protective layer",
+     "image": "pictures/sci_ucla.jpg",
+     "credit": "Li Laboratory / UCLA"
+    },
+    {
+     "line": "Changing the salt in the",
+     "image": "../common/media/own/sci-lithium-metal-pulse-charging_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "And when they applied an",
+     "image": "pictures/sci_ucla.jpg",
+     "credit": "Li Laboratory / UCLA"
+    }
+   ],
+   "strips": [
+    {
+     "line": "And when they applied an",
+     "title": "Applied field",
+     "items": [
+      [
+       "5 min",
+       "of electric field speeds recovery",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "UCLA's own diagram from the release (credited to the lab) and a VNN text-free schematic labelled Illustration. The diagram is a schematic, not a microscope image; the line says what the layer does. Reuse permission requested from UCLA (desk note)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Ganga basin, India",
+   "headline": "Gharial numbers recover in the Ganga basin, but habitat is thin",
+   "headline_spoken": "Gharial numbers are recovering in a few Ganga basin rivers, but most rivers cannot hold the species.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "3,037 gharials counted in 13 of 22 rivers surveyed, 2020 to 2023",
+    "Chambal 2,097; Ghaghra 463; Girwa 158",
+    "About 84 per cent of the river network rated very low suitability"
+   ],
+   "sources_checked": "Frontiers in Conservation Science paper, Sept 2026 (primary, DOI 10.3389/fcosc.2026.1920905); Mongabay India feature 30 Nov 2026 (hook, not opened) | facts_as_of 10 Dec 2026 IST",
+   "body": "The gharial, the fish-eating crocodilian with the long thin snout, is rebounding in a few Indian rivers, but most rivers cannot hold it. A Wildlife Institute of India survey from twenty twenty to twenty twenty-three covered seven thousand six hundred and eighty kilometres of twenty-two rivers and counted three thousand and thirty-seven gharials in thirteen of them. The Chambal alone held two thousand and ninety-seven, followed by the Ghaghra with four hundred and sixty-three and the Girwa with one hundred and fifty-eight. The Chambal population has grown about seven per cent a year since nineteen seventy-nine. Yet about eighty-four per cent of the river network was rated very low in suitability for the species. A recent report argues that genetic diversity matters as much as counting. Note that these are minimum, single-pass counts, and the habitat model has not been independently validated.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The gharial, the fish-eating crocodilian",
+     "image": "pictures/sci_gharial.jpg",
+     "credit": "Charles J. Sharp / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "A Wildlife Institute of India",
+     "image": "../common/media/own/sci-gharial-counts_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The Chambal alone held two",
+     "image": "pictures/sci_gharial2.jpg",
+     "credit": "Charles J. Sharp / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "The Chambal population has grown",
+     "image": "../common/media/own/sci-gharial-counts_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Yet about eighty-four per cent",
+     "image": "pictures/sci_gharial.jpg",
+     "credit": "Charles J. Sharp / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "A recent report argues that",
+     "image": "pictures/sci_gharial2.jpg",
+     "credit": "Charles J. Sharp / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A Wildlife Institute of India",
+     "title": "Gharials counted",
+     "items": [
+      [
+       "3,037",
+       "in 13 rivers",
+       "gold"
+      ],
+      [
+       "2,097",
+       "Chambal",
+       "white"
+      ],
+      [
+       "463",
+       "Ghaghra",
+       "white"
+      ],
+      [
+       "158",
+       "Girwa",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Species photos (the gharial itself, CC BY-SA credited, labelled File photo - not from this survey) and a VNN text-free bar animation labelled Illustration built from the paper's counts. No stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Oxford, UK",
+   "headline": "Blood pressure pills prevent more heart events than falls they cause",
+   "headline_spoken": "An Oxford modelling study finds blood pressure pills prevent more heart attacks and strokes than the serious falls they cause.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Records of 5.5 million people in England used to model benefit against harm",
+    "About 8 heart attacks or strokes prevented versus about 2 serious falls per 1,000 in 10 years",
+    "Modelling study, not a trial; not medical advice"
+   ],
+   "sources_checked": "Nature Communications paper (primary, DOI 10.1038/s41467-026-79283-1, link from release, not opened); Oxford University release via EurekAlert 20 Nov 2026; News-Medical 20 Nov 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Do blood pressure pills do more good than harm in older people? An Oxford University team modelled it, using anonymised records of five and a half million people in England, a new risk calculator and evidence from trials. Per thousand people treated for ten years, about eight heart attacks or strokes were prevented, against about two serious falls caused by the treatment. For frail men in their eighties, forty-seven events were prevented against nine serious falls, while fainting and kidney injury were more finely balanced. The aim is to help doctors personalise treatment. But this is a modelling study, not a new trial, the figures are estimates, and it does not cover people who have already had a heart attack or stroke. It is not medical advice: nobody should stop or start tablets on their own; talk to your doctor.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Do blood pressure pills do",
+     "image": "pictures/sci_bp.jpg",
+     "credit": "Confidence24 / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "An Oxford University team modelled",
+     "card": {
+      "label": "PER 1,000 TREATED FOR 10 YEARS",
+      "title": "About 8 heart events prevented",
+      "sub": "Versus about 2 serious falls caused"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Per thousand people treated for",
+     "image": "pictures/sci_bp.jpg",
+     "credit": "Confidence24 / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "For frail men in their",
+     "card": {
+      "label": "FRAIL MEN IN THEIR 80s",
+      "title": "47 events prevented, 9 serious falls",
+      "sub": "Fainting and kidney injury more finely balanced"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The aim is to help",
+     "image": "pictures/sci_bp.jpg",
+     "credit": "Confidence24 / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Per thousand people treated for",
+     "title": "Per 1,000 treated for 10 years",
+     "items": [
+      [
+       "~8",
+       "heart attacks or strokes prevented",
+       "gold"
+      ],
+      [
+       "~2",
+       "serious falls caused",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "For frail men in their",
+     "title": "Frail men in their 80s",
+     "items": [
+      [
+       "47",
+       "events prevented",
+       "gold"
+      ],
+      [
+       "9",
+       "serious falls",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No study picture exists. A CC-licensed file photo of a blood-pressure measurement (the subject of the story; the person is not connected to the study) labelled File photo, plus VNN text cards restating the numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ROBOTICS",
+   "place": "Bengaluru, India",
+   "headline": "IISc drone prototype estimates distances to guide visually impaired walkers",
+   "headline_spoken": "Researchers at the Indian Institute of Science have built a small drone that could one day warn visually impaired walkers of hazards.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "80 g nano drone with one camera flies about 1.5 m high, 2 to 4 m from the user",
+    "Distance error under 30 cm for the followed person, about 60 cm at most for vehicles",
+    "Proof of concept: campus tests only, battery 10 to 15 minutes"
+   ],
+   "sources_checked": "ACM Transactions on Cyber-Physical Systems paper (primary, DOI 10.1145/3828721); ETV Bharat 1 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "At the Indian Institute of Science in Bengaluru, researchers have built a drone that could one day warn visually impaired walkers of hazards beyond the reach of a white cane. Professor Yogesh Simmhan and student Suman Raj created Neo Arcade: one camera on an eighty-gram nano drone that flies about one and a half metres high, two to four metres from the user, with a Jetson Orin Nano computer on board. It estimates the distance to the walker it follows, and to cars and bicycles. For the followed person the error was under thirty centimetres, and about sixty centimetres at most for vehicles, while the single-camera baselines tested erred by roughly one point four to two metres. The limits: campus tests only, not with visually impaired users or in traffic, a battery of ten to fifteen minutes, and it cannot yet spot potholes, steps or cables.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "At the Indian Institute of",
+     "image": "../common/media/own/sci-drone-guides-walker_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "Professor Yogesh Simmhan and student",
+     "image": "../common/media/own/sci-drone-guides-walker_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "It estimates the distance to",
+     "image": "../common/media/own/sci-drone-guides-walker_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "For the followed person the",
+     "image": "../common/media/own/sci-drone-guides-walker_textfree.png",
+     "credit": "VNN Graphics • Illustration"
+    },
+    {
+     "line": "The limits: campus tests only,",
+     "image": "../common/media/own/sci-drone-guides-walker_textfree.mp4",
+     "credit": "VNN Graphics • Illustration"
+    }
+   ],
+   "strips": [
+    {
+     "line": "For the followed person the",
+     "title": "Distance error",
+     "items": [
+      [
+       "<30 cm",
+       "followed person",
+       "gold"
+      ],
+      [
+       "~60 cm",
+       "cars and bicycles (max)",
+       "white"
+      ],
+      [
+       "1.4-2 m",
+       "single-camera baselines",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "VNN's own text-free schematic animation labelled Illustration (no lab photo or video was released; permission request pending with IISc). Not presented as the real drone."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Nainital, India",
+   "headline": "India's Devasthal telescope to get a planet-hunting spectrograph",
+   "headline_spoken": "An Indian institute is building a planet-hunting spectrograph for the three point six metre Devasthal telescope.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Aries and Macquarie University are developing a high-resolution spectrograph",
+    "Targets: resolving power 80,000, stability better than 2 m/s, 400 to 900 nm",
+    "Installation targeted for 2027; specifications are goals"
+   ],
+   "sources_checked": "ARIES / Macquarie University project (primary page not yet found); Rozana Spokesman 9 Dec 2026 (opened) | facts_as_of 10 Dec 2026 IST",
+   "body": "India is adding a planet-hunting instrument to its three point six metre telescope. The Aryabhatta Research Institute of Observational Sciences, Aries, in Nainital is developing a high-resolution spectrograph for the Devasthal Optical Telescope in Uttarakhand, together with Macquarie University in Australia. It will look for exoplanets by catching the tiny wobble a planet causes in its star's light. The targets quoted are a resolving power of eighty thousand, a stability better than two metres per second in measuring that wobble, and coverage from four hundred to nine hundred nanometres. Installation is targeted for twenty twenty-seven. Why it matters: it would give India its own instrument for finding Earth-like planets with a domestic telescope. The limit: the instrument is still under development, and the specifications are goals quoted by an Aries engineer, not results.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India is adding a planet-hunting",
+     "image": "pictures/sci_devasthal.jpg",
+     "credit": "Ajay Talwar / Wikimedia Commons CC BY 4.0 • File photo (Devasthal telescope)"
+    },
+    {
+     "line": "The Aryabhatta Research Institute of",
+     "card": {
+      "label": "SPECTROGRAPH",
+      "title": "Catches a star's tiny wobble",
+      "sub": "Revealed by an orbiting planet"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It will look for exoplanets",
+     "image": "pictures/sci_devasthal.jpg",
+     "credit": "Ajay Talwar / Wikimedia Commons CC BY 4.0 • File photo (Devasthal telescope)"
+    },
+    {
+     "line": "The targets quoted are a",
+     "card": {
+      "label": "TARGET SPECIFICATIONS",
+      "title": "Better than 2 metres per second",
+      "sub": "Goals, not yet achieved"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Installation is targeted for twenty",
+     "image": "pictures/sci_devasthal.jpg",
+     "credit": "Ajay Talwar / Wikimedia Commons CC BY 4.0 • File photo (Devasthal telescope)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The targets quoted are a",
+     "title": "Targets",
+     "items": [
+      [
+       "80,000",
+       "resolving power",
+       "gold"
+      ],
+      [
+       "<2 m/s",
+       "stability",
+       "white"
+      ],
+      [
+       "400-900 nm",
+       "coverage",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CC BY file photo of the 3.6 m Devasthal Optical Telescope itself (the real instrument; the spectrograph is not built yet) labelled File photo, plus VNN text cards. Primary institute page not found: wording kept to the facts of the one opened report."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Chicago, USA",
+   "headline": "Spinal-fluid antibodies extend survival in a rare breast cancer spread",
+   "headline_spoken": "Doctors report longer survival when H E R two antibodies are injected into the spinal fluid of women whose breast cancer has spread to the brain lining.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "30 women with H E R 2 positive breast cancer spread to the brain lining got antibodies into the spinal fluid",
+    "Median survival 36.2 months versus about 4.4 months in historical patients",
+    "Single-arm trial of 30 patients: a randomised trial is needed"
+   ],
+   "sources_checked": "Lancet Oncology paper (primary, DOI 10.1016/S1470-2045(26)00559-0, link from release, not opened); Northwestern release via EurekAlert 1154612; News-Medical 4 Dec 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Doctors have reported longer survival in a rare, grave complication of breast cancer, where the disease spreads to the lining of the brain and spinal cord. In a phase two trial, thirty women with H E R two positive breast cancer first had radiotherapy, then the antibodies trastuzumab and pertuzumab injected straight into the spinal fluid through a small implanted reservoir. Median survival was thirty-six point two months, compared with about four point four months in historical patients, and about eight in ten were alive at one year. In five patients no cancer could be detected in the fluid afterwards, and no patient stopped treatment for side effects. This complication usually means survival of months. The limits are serious: only thirty patients, no control group, a comparison with older patients, and funding by the drugs' makers. A randomised trial is needed, and this is not medical advice.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Doctors have reported longer survival",
+     "card": {
+      "label": "THE TREATMENT",
+      "title": "Antibodies into the spinal fluid",
+      "sub": "After radiotherapy, via a small reservoir"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In a phase two trial,",
+     "card": {
+      "label": "SURVIVAL",
+      "title": "36.2 months median",
+      "sub": "About 4.4 months in historical patients"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Median survival was thirty-six point",
+     "card": {
+      "label": "THE LIMITS",
+      "title": "30 patients, no control group",
+      "sub": "A randomised trial is needed"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Median survival was thirty-six point",
+     "title": "Median survival",
+     "items": [
+      [
+       "36.2 months",
+       "this trial",
+       "gold"
+      ],
+      [
+       "4.4 months",
+       "historical patients",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Deliberately no photo: no trial image released, and a generic cancer picture would be wrong. Four VNN text cards, facts only.",
+   "no_official": "No picture of this trial exists; any patient, scan or hospital picture would be wrong or invasive. VNN text cards (no pictures) restate only the published facts."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Bahrain",
+   "headline": "Model suggests dugongs could double seagrass carbon uptake",
+   "headline_spoken": "A modelling study suggests that dugongs could more than double the carbon that seagrass meadows take up.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "A herd of 700 dugongs could more than double a meadow's carbon uptake",
+    "Grazed meadows store about 2.5 times more carbon in sediment",
+    "Model only: monitoring planned in Bahrain to test it"
+   ],
+   "sources_checked": "Frontiers in Marine Science vol 13, article 1816090, DOI 10.3389/fmars.2026.1816090 (primary); Mongabay 2026 coverage | facts_as_of 10 Dec 2026 IST",
+   "body": "Could protecting dugongs also protect the climate? A modelling study in Frontiers in Marine Science, by Oswald Schmitz of Yale University and a co-author, simulated seagrass meadows off Bahrain. A herd of seven hundred dugongs could more than double a meadow's carbon uptake, and grazed meadows store about two and a half times more carbon in their sediment. The proposed reasons are nutrients recycled through dung and urine, and grazing that spurs fresh shoots. India has dugongs too, in the Gulf of Mannar and Palk Bay, though this paper is not about India. The limit: this is a model, with no field measurements yet; monitoring is planned in Bahrain to test it. The dugong is listed as Vulnerable by the International Union for Conservation of Nature.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Could protecting dugongs also protect",
+     "image": "pictures/sci_dugong.jpg",
+     "credit": "Julien Willem / Wikimedia Commons CC BY-SA 3.0 • File photo"
+    },
+    {
+     "line": "A modelling study in Frontiers",
+     "image": "pictures/sci_dug2.jpg",
+     "credit": "Jerome Paillet, IFREMER / Wikimedia Commons CC BY 4.0 • File photo"
+    },
+    {
+     "line": "A herd of seven hundred",
+     "card": {
+      "label": "THE MODEL",
+      "title": "Seagrass meadows off Bahrain",
+      "sub": "Frontiers in Marine Science"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The proposed reasons are nutrients",
+     "image": "pictures/sci_dugong.jpg",
+     "credit": "Julien Willem / Wikimedia Commons CC BY-SA 3.0 • File photo"
+    },
+    {
+     "line": "India has dugongs too, in",
+     "image": "pictures/sci_dug2.jpg",
+     "credit": "Jerome Paillet, IFREMER / Wikimedia Commons CC BY 4.0 • File photo"
+    },
+    {
+     "line": "The limit: this is a",
+     "card": {
+      "label": "A MODEL, NOT A MEASUREMENT",
+      "title": "Field monitoring planned",
+      "sub": "To test the prediction"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A herd of seven hundred",
+     "title": "The model",
+     "items": [
+      [
+       "700",
+       "dugongs in the herd",
+       "white"
+      ],
+      [
+       "2.5x",
+       "carbon in grazed sediment",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CC BY-SA file photo of a dugong feeding on seagrass (the named animal in its habitat) labelled File photo, plus VNN text cards. Not a photo from the study."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Stanford, USA",
+   "headline": "Natural gut-brain peptide cuts appetite in animals without nausea signs",
+   "headline_spoken": "A Stanford-led team has found a natural peptide that cuts appetite in mice and minipigs without signs of nausea.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Screen of 100 peptides found B R P: up to 50 per cent less food intake in one hour",
+    "Obese mice lost about 3 g in 14 days; no nausea-like behaviour",
+    "Animals only: no human trial yet"
+   ],
+   "sources_checked": "Cell paper (primary, DOI 10.1016/j.cell.2026.11.004, link from release, not opened); Stanford Medicine release 2 Dec 2026 via EurekAlert 1154330 | facts_as_of 10 Dec 2026 IST",
+   "body": "A natural gut-brain peptide has cut appetite in animals without signs of nausea. A Stanford-led team screened one hundred peptides and found one, called B R P, that reduced food intake by up to fifty per cent in the following hour in lean mice and minipigs. Obese mice given it daily for fourteen days lost about three grams while untreated mice gained about three grams, and showed no taste aversion, a nausea-like behaviour. A computer tool also predicted two thousand six hundred and eighty-three such peptides from three hundred and seventy-three precursor proteins, a pool for future drug discovery. It hints at obesity drugs that may avoid the nausea of today's G L P one injections, if it ever works in people. The honest limits: animals only, no human trial, short-lived effects, an unknown receptor, and no head-to-head test against any existing drug.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A natural gut-brain peptide has",
+     "image": "pictures/sci_mouse.jpg",
+     "credit": "Rama / Wikimedia Commons CC BY-SA 2.0 FR • File photo (laboratory mouse)"
+    },
+    {
+     "line": "A Stanford-led team screened one",
+     "image": "pictures/sci_mouse2.jpg",
+     "credit": "Understanding Animal Research / Wikimedia Commons CC BY 2.0 • File photo (laboratory mice)"
+    },
+    {
+     "line": "Obese mice given it daily",
+     "card": {
+      "label": "THE SCREEN",
+      "title": "100 peptides tested",
+      "sub": "One, B R P, cut appetite"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A computer tool also predicted",
+     "image": "pictures/sci_mouse.jpg",
+     "credit": "Rama / Wikimedia Commons CC BY-SA 2.0 FR • File photo (laboratory mouse)"
+    },
+    {
+     "line": "It hints at obesity drugs",
+     "image": "pictures/sci_mouse2.jpg",
+     "credit": "Understanding Animal Research / Wikimedia Commons CC BY 2.0 • File photo (laboratory mice)"
+    },
+    {
+     "line": "The honest limits: animals only,",
+     "card": {
+      "label": "ANIMALS ONLY",
+      "title": "Mice and minipigs",
+      "sub": "No human trial yet"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A Stanford-led team screened one",
+     "title": "In lean mice and minipigs",
+     "items": [
+      [
+       "50%",
+       "less food intake in one hour (up to)",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Obese mice given it daily",
+     "title": "Obese mice, 14 days",
+     "items": [
+      [
+       "-3 g",
+       "treated",
+       "gold"
+      ],
+      [
+       "+3 g",
+       "untreated",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "File photo of a laboratory mouse (CC BY-SA, labelled File photo, species studied; not from the study) plus VNN text cards. No stock, no animal-distress pictures."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Andaman Islands, India",
+   "headline": "Genetic study of a threatened Andaman climbing palm guides conservation",
+   "headline_spoken": "A genetic study of a threatened climbing palm of the Andaman Islands shows which island populations to protect first.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "About 105 plants from 7 populations of Korthalsia rogersii, 7 genetic markers",
+    "Interview Island most distinct; Bakultala shows inbreeding; Chidiya Tapu has 13 private alleles",
+    "Small samples: 8 to 22 plants per site, neutral markers only"
+   ],
+   "sources_checked": "PeerJ 13:e20265 (primary, open access); Mongabay India feature 24 Nov 2026 (hook, not opened) | facts_as_of 10 Dec 2026 IST",
+   "body": "A rare climbing palm of the Andaman Islands is getting genetic attention. Researchers sampled about one hundred and five plants of Korthalsia rogersii from seven populations, using seven genetic markers, with lab work at the Kerala Forest Research Institute. The Interview Island population is the most distinct, one site, Bakultala, shows signs of inbreeding, and Chidiya Tapu holds the most private alleles, thirteen, meaning gene variants found nowhere else in the study. The authors suggest treating Interview Island separately in conservation and using Chidiya Tapu as a gene reservoir. Why it matters: genes can guide which island populations of a rare plant to protect first. The limits: small samples of eight to twenty-two plants per site, and neutral markers only. The paper appeared in the journal Peer J in twenty twenty-five and has resurfaced in new coverage.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A rare climbing palm of",
+     "image": "pictures/sci_palm.jpg",
+     "credit": "Steve Fitzgerald / Wikimedia Commons CC BY-SA 4.0 • File photo (related Korthalsia palm)"
+    },
+    {
+     "line": "Researchers sampled about one hundred",
+     "image": "pictures/sci_palm2.jpg",
+     "credit": "Steve Fitzgerald / Wikimedia Commons CC BY-SA 4.0 • File photo (related Korthalsia palm)"
+    },
+    {
+     "line": "The Interview Island population is",
+     "card": {
+      "label": "SEVEN POPULATIONS",
+      "title": "About 105 plants sampled",
+      "sub": "Seven genetic markers"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The authors suggest treating Interview",
+     "image": "pictures/sci_palm.jpg",
+     "credit": "Steve Fitzgerald / Wikimedia Commons CC BY-SA 4.0 • File photo (related Korthalsia palm)"
+    },
+    {
+     "line": "Why it matters: genes can",
+     "image": "pictures/sci_palm2.jpg",
+     "credit": "Steve Fitzgerald / Wikimedia Commons CC BY-SA 4.0 • File photo (related Korthalsia palm)"
+    },
+    {
+     "line": "The limits: small samples of",
+     "card": {
+      "label": "CONSERVATION ADVICE",
+      "title": "Interview Island treated separately",
+      "sub": "Chidiya Tapu as a gene reservoir"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers sampled about one hundred",
+     "title": "The sampling",
+     "items": [
+      [
+       "7",
+       "populations",
+       "white"
+      ],
+      [
+       "~105",
+       "plants",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CC BY-SA file photo of a climbing palm of the same genus (Korthalsia echinometra, a different species, labelled as related Korthalsia palm); no photo of Korthalsia rogersii found. Plus VNN text cards. Not presented as the studied species."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Yucatan, Mexico",
+   "headline": "Manta ray photo study shows gaps in Caribbean protected areas",
+   "headline_spoken": "A photo study of manta rays off Yucatan shows that protected areas leave gaps for these wide-ranging animals.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "237 Atlantic manta rays identified at four sites, only two protected",
+    "25 rays with human-caused injuries, 22 from fishing gear",
+    "Only 15 rays were re-sighted at the same site in a later season"
+   ],
+   "sources_checked": "Frontiers in Fish Science, DOI 10.3389/frish.2026.1970593, 30 Nov 2026 (primary); Frontiers release via EurekAlert 1153056 | facts_as_of 10 Dec 2026 IST",
+   "body": "Protected areas on paper may not protect animals that travel. A photo-identification study from twenty ten to twenty twenty-two off Yucatan, Mexico, identified two hundred and thirty-seven Atlantic manta rays at four sites, only two of which are protected. Forty-eight rays, about twenty per cent, carried injuries, and twenty-five, about ten and a half per cent, had human-caused injuries, mostly from fishing gear in twenty-two cases. Only fifteen rays were seen again at the same site in a later season, which suggests these animals range widely. The study appeared in Frontiers in Fish Science, and it asks whether protection that exists on paper shields rays once they leave marked areas. The limits: the surveys were seasonal and observational, photos only capture rays that survived, so injury rates may be underestimated, and nobody can say where the gear contact happened.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Protected areas on paper may",
+     "image": "pictures/sci_manta.jpg",
+     "credit": "Arturo de Frias Marques / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "A photo-identification study from twenty",
+     "image": "pictures/sci_manta2.jpg",
+     "credit": "Daniel Sasse / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "Forty-eight rays, about twenty per",
+     "card": {
+      "label": "PHOTO-ID STUDY, 2010 TO 2022",
+      "title": "237 rays at four sites",
+      "sub": "Only two sites are protected"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Only fifteen rays were seen",
+     "image": "pictures/sci_manta.jpg",
+     "credit": "Arturo de Frias Marques / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "The study appeared in Frontiers",
+     "image": "pictures/sci_manta2.jpg",
+     "credit": "Daniel Sasse / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "The limits: the surveys were",
+     "card": {
+      "label": "INJURIES",
+      "title": "25 rays with human-caused injuries",
+      "sub": "22 from fishing gear"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Forty-eight rays, about twenty per",
+     "title": "Injuries among 237 rays",
+     "items": [
+      [
+       "48",
+       "any injury (about 20%)",
+       "white"
+      ],
+      [
+       "25",
+       "human-caused (about 10.5%)",
+       "gold"
+      ],
+      [
+       "22",
+       "fishing gear",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CC BY-SA file photo of a manta ray (species; not from the study; the study's own photo shows an amputated lobe and was not used). Plus VNN text cards."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ACHIEVEMENT",
+   "place": "Stockholm, Sweden",
+   "headline": "Nobel ceremony honours the 2026 science laureates",
+   "headline_spoken": "The Nobel Prize award ceremony in Stockholm honours this year's science laureates.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "calendar",
+   "facts": [
+    "Ceremony in Stockholm Concert Hall on the anniversary of Alfred Nobel's death",
+    "Medicine: Deisseroth, Hegemann, Nagel; Physics: Halzen; Chemistry: Kagan, Soai",
+    "6 laureates across the three science prizes"
+   ],
+   "sources_checked": "NobelPrize.org press releases for Physiology or Medicine, Physics and Chemistry 2026 (primary, opened 10 Dec 2026); Nobel Prize award ceremony 2026 page | facts_as_of 10 Dec 2026 IST",
+   "body": "The Nobel Prize award ceremony takes place in Stockholm on the anniversary of Alfred Nobel's death. The twenty twenty-six science laureates: in medicine, Karl Deisseroth, Peter Hegemann and Georg Nagel, for their discoveries on light-gated ion channels and optogenetics, which lets researchers switch chosen brain cells on and off with light. In physics, Francis Halzen, for decisive contributions to the Ice Cube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin, tiny particles that come from cosmic sources. In chemistry, Henri Kagan and Kenso Soai, for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis, a way of making molecules of one particular handedness. That makes six laureates across the three science prizes. Each honours years of basic research, whose uses often came later.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Nobel Prize award ceremony",
+     "image": "pictures/sci_nobelhall.jpg",
+     "credit": "Jonas Bergsten / Wikimedia Commons • Public domain"
+    },
+    {
+     "line": "The twenty twenty-six science laureates:",
+     "card": {
+      "label": "MEDICINE",
+      "title": "Deisseroth, Hegemann, Nagel",
+      "sub": "Light-gated ion channels and optogenetics"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In physics, Francis Halzen, for",
+     "image": "pictures/sci_nobelhall.jpg",
+     "credit": "Jonas Bergsten / Wikimedia Commons • Public domain"
+    },
+    {
+     "line": "In chemistry, Henri Kagan and",
+     "card": {
+      "label": "PHYSICS",
+      "title": "Francis Halzen",
+      "sub": "IceCube Neutrino Observatory"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That makes six laureates across",
+     "card": {
+      "label": "CHEMISTRY",
+      "title": "Henri Kagan and Kenso Soai",
+      "sub": "Non-linear effects and autocatalysis"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Each honours years of basic",
+     "image": "pictures/sci_nobelhall.jpg",
+     "credit": "Jonas Bergsten / Wikimedia Commons • Public domain"
+    }
+   ],
+   "strips": [
+    {
+     "line": "That makes six laureates across",
+     "title": "Science laureates, 2026",
+     "items": [
+      [
+       "3",
+       "science prizes",
+       "white"
+      ],
+      [
+       "6",
+       "laureates",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "File photo of the Stockholm Concert Hall (the ceremony venue, public domain, labelled) plus text cards with names exactly as on nobelprize.org. Official laureate portraits are restricted by Nobel Prize Outreach, so none used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ACHIEVEMENT",
+   "place": "Mumbai, India",
+   "headline": "Three Indian scientists win the 2026 Tata Transformation Prize",
+   "headline_spoken": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "calendar",
+   "facts": [
+    "Rs 2 crore per winner, picked from 217 nominations from 19 states",
+    "Rao (IISc): plasma-activated water; Kulkarni (CSIR-NCL): solvent-free screw reactors; Jamora: hair-follicle stem cells for wounds",
+    "The prize honours work in progress"
+   ],
+   "sources_checked": "Tata Sons / New York Academy of Sciences prize announcement (primary page not opened); PTI via The Wire 2026; BioSpectrum India 2026 | facts_as_of 10 Dec 2026 IST",
+   "body": "Three Indian scientists have won the twenty twenty-six Tata Transformation Prize, worth two crore rupees each, chosen from two hundred and seventeen nominations from nineteen states by an international jury. The prize, run by Tata Sons and the New York Academy of Sciences, was presented at the Taj Mahal Palace in Mumbai. Lakshminarayana Rao of the Indian Institute of Science is developing plasma-activated water, in which electricity-driven plasma acts on air and water to make nitrogen that plants can absorb, as an alternative to nitrogen fertiliser. Amol Kulkarni of the National Chemical Laboratory builds solvent-free screw reactors for making drugs and agricultural chemicals, and some are already licensed. Colin Jamora of the Shiv Nadar Institution of Eminence works on hair-follicle stem cells to heal chronic wounds. The prize honours work in progress: Jamora's therapy has not yet been tested in diabetic patients.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Three Indian scientists have won",
+     "image": "pictures/sci_taj.jpg",
+     "credit": "Joe Ravi / Wikimedia Commons CC BY-SA 3.0 • File photo"
+    },
+    {
+     "line": "The prize, run by Tata",
+     "image": "pictures/sci_iiscbldg.jpg",
+     "credit": "Sayantan Mondal / Wikimedia Commons CC BY-SA 4.0 • File photo"
+    },
+    {
+     "line": "Lakshminarayana Rao of the Indian",
+     "card": {
+      "label": "INDIAN INSTITUTE OF SCIENCE",
+      "title": "Lakshminarayana Rao",
+      "sub": "Plasma-activated water for plants"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Amol Kulkarni of the National",
+     "card": {
+      "label": "NATIONAL CHEMICAL LABORATORY",
+      "title": "Amol Kulkarni",
+      "sub": "Solvent-free screw reactors"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Colin Jamora of the Shiv",
+     "card": {
+      "label": "SHIV NADAR INSTITUTION OF EMINENCE",
+      "title": "Colin Jamora",
+      "sub": "Stem cells to heal chronic wounds"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The prize honours work in",
+     "image": "pictures/sci_taj.jpg",
+     "credit": "Joe Ravi / Wikimedia Commons CC BY-SA 3.0 • File photo"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Three Indian scientists have won",
+     "title": "The prize",
+     "items": [
+      [
+       "Rs 2 crore",
+       "per winner",
+       "gold"
+      ],
+      [
+       "217",
+       "nominations, 19 states",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "File photos of the Taj Mahal Palace (the ceremony venue) and the IISc main building (Rao's institute), CC BY-SA, labelled File photo; no winners' portraits were released with a licence (and last year's EurekAlert prize photo, which shows 2025 winners, was deliberately not used). VNN text cards for the three winners."
+  }
+ ]
+}
