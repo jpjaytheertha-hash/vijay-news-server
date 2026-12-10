@@ -3,6 +3,15 @@
 One shared place so the two channels never repeat research, pictures, videos or posts.
 Lives in this repo (`common/`). Both channels' chats and scheduled tasks use the same files.
 
+## PRINCIPLE (Vijay, 10 Dec 2026 14:14) – read this first
+**Everything common to both channels is done ONCE, by ONE agent, and kept in ONE place. It splits ONLY at the customisation layer: language and script (Kannada vs English), plus the per-channel items in the table below.** No double research, no double downloads, no double analysis, no double fact-checking.
+
+Test before any work: "Would the result differ because of language, script, voice, brand or account?" **No → common** (research desk / `common/`). **Yes → channel-specific**, built on top of the common material.
+
+- Common (one copy): news selection and importance, facts and sources, numbers, dates, names and spellings in English, official pictures/videos/clips/maps (downloaded ONCE into `common/media/`, registered with `registry.py asset`; never re-download what `find` shows), Special topics and their structure/outline, Karnataka/India angle notes, posted log, trending/X reads, QC findings about a source picture (e.g. "face cut", "has text").
+- Split at customisation only: script/translation (Kannada or English wording), voice and pronunciation, on-screen text and headline, number-card text, titles/thumbnails/descriptions/hashtags in the language, scroller/strip language, subtitles, account/handle, stream, daily caps.
+- Rule of thumb: the Kannada and English channel tasks start from the SAME research file and the SAME media files; the only new work is writing the script in their own language and rendering with their own text, voice and layout.
+
 ## 3 steps, every time (costs no AI tokens)
 1. **Find:** `python3 common/registry.py find <keyword>` – is the topic/picture/video already done?
 2. **Claim:** `python3 common/registry.py claim <topic-id> <en|kn> <job>` – refused with "ALREADY …" if someone has it; then REUSE the listed file.
