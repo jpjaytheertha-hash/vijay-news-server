@@ -291,7 +291,7 @@ class BRoll:
         # Vijay, 8 Dec 10:00: "the background image can be multiple when reading the news in detail … so that it looks good".
         # A landscape photo that has to carry a long reading alone now changes its view every ~5 s (wide → close on the left →
         # close on the right → centre …) instead of one slow 5 % zoom. Portrait posters / pictures with their own text stay whole.
-        if getattr(self, "wide", False) and self.len > 9:
+        if False and getattr(self, "wide", False) and self.len > 9:   # Vijay, 10 Dec 12:46: no zoom/pan crops – nothing may go out of the frame
             nseg = max(2, int(self.len / 5.0)); seg = min(nseg - 1, int(max(0, lt) / (self.len / nseg)))
             su = min(1, max(0, (lt - seg * self.len / nseg) / (self.len / nseg))); su = su * su * (3 - 2 * su)
             zs = (1.0, 1.35, 1.35, 1.22)[seg % 4]; fx = (0.5, 0.3, 0.7, 0.5)[seg % 4]; fy = (0.5, 0.45, 0.45, 0.4)[seg % 4]
@@ -299,7 +299,7 @@ class BRoll:
             x0, y0, cw, ch = self._win(z, fx, fy)
             return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
         u = min(1, max(0, lt / self.len)); u = u * u * (3 - 2 * u)
-        x0, y0, cw, ch = self._win(1 + 0.05 * u, 0.5, 0.5)
+        x0, y0, cw, ch = self._win(1.0 + 0.012 * u, 0.5, 0.5)   # 1.2 % drift only (was 5 %): the whole picture stays on screen
         return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
     def _win(self, z, fx, fy):
         """crop window (x0, y0, cw, ch) of the still for zoom z around (fx, fy); a zoom that would cut a face is eased back (faces stay on screen)."""
