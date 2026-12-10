@@ -73,7 +73,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "stat": "7.5",
+   "stat_label": "ಸಿಂದರೋವ್ ಅಂಕ"
   },
   {
    "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -390,7 +392,9 @@
    "image_query": "",
    "image_queries": [],
    "place_query": "ಪ್ರಾಗ್",
-   "data_story": false
+   "data_story": false,
+   "stat": "4",
+   "stat_label": "ದೇಶಗಳ ಪ್ರವಾಸ"
   },
   {
    "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -441,7 +445,9 @@
    "image_query": "",
    "image_queries": [],
    "place_query": "ನವದೆಹಲಿ",
-   "data_story": false
+   "data_story": false,
+   "stat": "14",
+   "stat_label": "ನೇ ಮಾತುಕತೆ"
   },
   {
    "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -505,7 +511,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "stat": "15",
+   "stat_label": "ನೇ ಪ್ರಧಾನಿ"
   },
   {
    "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -584,7 +592,9 @@
    "image_query": "",
    "image_queries": [],
    "place_query": "ವಾಷಿಂಗ್ಟನ್",
-   "data_story": false
+   "data_story": false,
+   "stat": "4+",
+   "stat_label": "ವರ್ಷಗಳ ಯುದ್ಧ"
   },
   {
    "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
@@ -654,7 +664,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "stat": "122*",
+   "stat_label": "ಹರ್ಮನ್‌ಪ್ರೀತ್ ರನ್"
   },
   {
    "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
@@ -676,13 +688,6 @@
      "credit": "ಪಿಐಬಿ (pib.gov.in)",
      "textimg": true,
      "line": "ಎಂಟನೇ ಖೇಲೋ ಇಂಡಿಯಾ ಯುವ"
-    },
-    {
-     "query": "indian athletes running track stadium",
-     "need": [
-      "india"
-     ],
-     "line": "ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೆರಡರವರೆಗೆ ತೆಲಂಗಾಣದ ಆರು"
     }
    ],
    "image_query": "",
@@ -711,7 +716,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "stat": "5914",
+   "stat_label": "ಕ್ರೀಡಾಪಟುಗಳು"
   },
   {
    "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
@@ -860,7 +867,9 @@
    "image_query": "",
    "image_queries": [],
    "place_query": "ಕ್ಯಾನ್‌ಬೆರಾ",
-   "data_story": false
+   "data_story": false,
+   "stat": "16",
+   "stat_label": "ವರ್ಷದೊಳಗಿನವರಿಗೆ ನಿಷೇಧ"
   },
   {
    "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
@@ -1015,7 +1024,9 @@
       ]
      ]
     }
-   ]
+   ],
+   "stat": "−2.7%",
+   "stat_label": "ಡೌ ಜೋನ್ಸ್ ಕುಸಿತ"
   },
   {
    "section": "ವೈರಲ್ ಸುದ್ದಿ",
@@ -1047,7 +1058,9 @@
    "image_query": "",
    "image_queries": [],
    "place_query": "ವಿಯೆಂಟಿಯಾನ್, ಲಾವೋಸ್",
-   "data_story": false
+   "data_story": false,
+   "stat": "1",
+   "stat_label": "ಚಿನ್ನದ ಪದಕ"
   }
  ]
 }
