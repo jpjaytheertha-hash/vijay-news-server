@@ -8,6 +8,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.io import wavfile
 from tts import synth, synth_batch, GEMINI_KEYFILE, SARVAM_KEYFILE, sarvam_all
 import brand
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
+try: import infographic   # shared infographic layer (10 Dec 2026): logo + line/bars/ring over the playing picture
+except Exception as _e: infographic = None; print("infographic layer unavailable:", _e)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SR = 1920, 1080, 25, 44100
@@ -844,6 +848,8 @@ def main(cfg_path, out_mp4):
         draw_text(ImageDraw.Draw(im_), w_ // 2, int(size_ * 0.85), s_, size_, fill=fill_, anchor="m"); return im_
     WM_OPEN = _txtimg("LIVE 24x7", 64)
     stories = cfg["stories"]
+    IG_H = {"draw_text": draw_text, "text_w": text_w}
+    for _s in stories: _s["_infos"] = infographic.compile(_s) if infographic else []   # infographics (10 Dec 2026)
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
     TICK_PX = 5   # Vijay, 28 Nov: "the news strip … breaking n cuts" – exactly 5 px every frame (125 px/s), no 5/6 px judder
@@ -1597,6 +1603,8 @@ def main(cfg_path, out_mp4):
                     al = min(1, lt / 0.4); m = brolls[data].mask if al >= 1 else brolls[data].mask.point(lambda v: int(v * al))
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
+            _inf = infographic.active(s, lt, ln, HEAD_HOLD) if (infographic and CAPS) else None
+            if _inf: infographic.frame(fr, _inf[0], _inf[1], _inf[2], IG_H, os.getcwd())
             if shown: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
             if s.get("breaking_votes") and lt > HEAD_HOLD:   # big vote numbers for the rest of the story
                 va = min(1, (lt - HEAD_HOLD) / 0.4); vp = vote_panel(s["breaking_votes"])

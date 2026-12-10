@@ -20,6 +20,9 @@ Vijay, with a screenshot of a full-screen navy card "ಕಂಪನಿ ಏನು �
 6. **QC** (overlay-qc-rule): `python3 kannada/strip_qc.py` must PASS and the frames it saves must be looked at; after a render, look at a frame with a strip on (picture visible, blocks at the bottom, nothing covering the credit label/ticker, every Kannada character drawn).
 7. Number-card baseline rule (one baseline for Kannada + digits) still holds inside the strip blocks (draw_text/stat_draw).
 
+## INFOGRAPHICS FOR STATISTICAL NEWS (Vijay, 10 Dec 2026 18:38)
+Whenever a story is about a price, index, rate, percentage change, count or comparison (e.g. Infosys / HCL share price), keep the real video/picture playing and add  entries to the story: company logo (official file, else ticker badge) + a line that draws itself upward/downward + value + coloured change badge (or bars / ring). One per statistical sentence, max 3 per story, real data only with , . Spec and rules: common/README.md "INFOGRAPHICS", renderer common/infographic.py. Run 0 frames in /tmp/ig_qc, 0 invalid and look at the frames before pushing. The data strip is used only when no infographic fits.
+
 ## VNN BRAND (Vijay, 30 Nov 2026 – rebrand from "Vijay News"; this section wins over any older line below)
 - **Name:** the channel is **VNN Kannada** – on screen and in speech **ವಿಎನ್‌ಎನ್ ಕನ್ನಡ**; full form **VNN – Vijay News Network** / **ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್**. Never show or say "ವಿಜಯ್ ನ್ಯೂಸ್" / "Vijay News" as the channel name any more (only inside the full form "Vijay News Network", and in the transition line below).
 - **Small elements** (corner bug, ticker, lower thirds, chips): "VNN". **Intro and end slates:** "VNN – Vijay News Network" (`brand.full()`).

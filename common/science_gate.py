@@ -25,6 +25,9 @@ if "VNN" not in (d.get("outro", "")) and "ವಿಎನ್‌ಎನ್" not in d.
 POL = r"\b(election|poll|bjp|congress|aap|tmc|dmk|mla|mp\b|chief minister|opposition|rally|manifesto|assembly|lok sabha|rajya sabha|cabinet|coalition|vote)\b|ಚುನಾವಣೆ|ಬಿಜೆಪಿ|ಕಾಂಗ್ರೆಸ್|ವಿಧಾನಸಭೆ|ಮುಖ್ಯಮಂತ್ರಿ|ವಿರೋಧ ಪಕ್ಷ|ಸಂಸತ್ತು"
 STOCK = r"pixabay|pexels|unsplash|shutterstock|istock|stock|getty|alamy|freepik"
 OUTLET = r"ndtv|times of india|hindu|indian express|hindustan|bbc|cnn|reuters|ani\b|pti\b|ians|deccan|india today|news18|republic|zee|aaj tak|prajavani|vijay karnataka|tv9|ಪ್ರಜಾವಾಣಿ"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try: import infographic as _IG
+except Exception: _IG = None
 used = collections.Counter(); vids = 0; nums = 0; strips_n = 0; cards = 0; shots_n = 0; labels = collections.Counter()
 for i, s in enumerate(S, 1):
     p = f"S{i} '{(s.get('headline') or '')[:40]}'"
@@ -75,6 +78,9 @@ for i, s in enumerate(S, 1):
     if story_has_video: vids += 1
     if real == 0 and not s.get("no_official"): F(f"{p}: no real media and no no_official reason")
     if not KN and not s.get("visual_check"): W(f"{p}: visual_check (written per-story picture check) missing")
+    for _k, _x in enumerate(s.get("infographics") or []):
+        _r = _IG.valid(_x) if _IG else None
+        if _r: F(f"{p}: infographic {_k}: {_r}")
     hasnum = bool(re.search(r"\d", " ".join(map(str, s.get("facts") or [])) + " " + b)) and bool(re.search(r"\d", b))
     strips = s.get("strips") or []; strips_n += len(strips)
     if len(strips) > 3: F(f"{p}: > 3 strips")
@@ -86,7 +92,7 @@ for i, s in enumerate(S, 1):
         c = x.get("card") or {}
         if c and not KN and len(sh) and sum(1 for y in sh if y.get("card")) > len(sh) / 2: W(f"{p}: more than half of the shots are cards"); break
     if not KN and not strips and s.get("data_card") not in (True, "True", "true") and not s.get("stat") and re.search(r"\d", b): W(f"{p}: number story without a strip/data graphic")
-    if KN and re.search(r"\d", b) and not strips: W(f"{p}: number story without a bottom strip")
+    if KN and re.search(r"\d", b) and not strips and not s.get("infographics"): W(f"{p}: number story without a bottom strip")
     if re.search(r"ಸತ್ಯ|ಮಿಥ್ಯೆ", b) and not re.search(r"(ಸತ್ಯ|ಮಿಥ್ಯೆ)\s*[:\-]|ಒಂದು[,:]|ಎರಡು[,:]", b): W(f"{p}: pointer/ಸತ್ಯ-ಮಿಥ್ಯೆ not written 'pointer, text' (pause rule)")
 rep = [(k, v) for k, v in used.items() if v > 3]
 for k, v in rep: F(f"picture used {v}x (max 3): {k[-50:]}")

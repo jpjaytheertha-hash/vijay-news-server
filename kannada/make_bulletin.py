@@ -8,6 +8,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.io import wavfile
 from tts import synth, synth_batch, GEMINI_KEYFILE
 import brand
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
+try: import infographic   # shared infographic layer (10 Dec 2026): logo + line/bars/ring over the playing picture
+except Exception as _e: infographic = None; print("infographic layer unavailable:", _e)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, SR = 1920, 1080, 25, 44100
@@ -906,6 +910,8 @@ def main(cfg_path, out_mp4):
                 o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
         return fr
 
+    IG_H = {"draw_text": draw_text, "text_w": text_w, "stat_draw": stat_draw, "stat_w": stat_w}
+    for _s in stories: _s["_infos"] = infographic.compile(_s) if infographic else []   # infographics (10 Dec)
     for _s in stories: _s["_strips"] = compile_strips(_s)   # data strip (8 Dec): numbers as bottom blocks over the playing picture
     # per-story AI visuals: "broll" in bulletin.json = path to a short .mp4 or an image (relative to bulletin.json)
     brolls = {}; OFFN = {}
@@ -1318,6 +1324,8 @@ def main(cfg_path, out_mp4):
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
             _stp = active_strip(s, lt, ln) if (CAPS and not _txt) else None
+            _inf = infographic.active(s, lt, ln, HEAD_HOLD) if (infographic and CAPS and not _txt) else None
+            if _inf: _stp = None   # the infographic carries the numbers
             if CAPS:
                 # Vijay, 29 Nov 06:32: one text line at a time so the picture/video behind is seen in full –
                 # headline for the first seconds, then a small tag chip + ONE caption line (the words being read).
@@ -1368,6 +1376,7 @@ def main(cfg_path, out_mp4):
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
             if _stp: strip_frame(fr, _stp[0], _stp[1], _stp[2], _stp[3])
+            if _inf: infographic.frame(fr, _inf[0], _inf[1], _inf[2], IG_H, os.getcwd())
             if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
             if s.get("breaking_votes") and lt > HEAD_HOLD:
                 va = min(1, (lt - HEAD_HOLD) / 0.4); vp = vote_panel(s["breaking_votes"])
