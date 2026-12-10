@@ -626,6 +626,31 @@ def _trim_quiet(a, sr=24000, pad=0.04, thr=0.012):
     return a[max(0, idx[0] - p): idx[-1] + p]
 
 
+def strip_noise_bursts(a, sr=24000, tag=""):
+    """Vijay, 10 Dec 2026 (GST Special: "audio glitch, a short-circuit kind of noise"): IndicF5 sometimes puts a hard-edged block of
+    flat full-band noise (0.25-0.4 s, LOUDER than the speech) into a take. Such a block (spectral flatness > 0.5, level well above the
+    speech) is cut out and replaced by silence of the same length. Normal sibilants are shorter and quieter, so they are kept."""
+    import numpy as np
+    n = int(sr * 0.02); m = len(a) // n
+    if m < 20: return a
+    fr = a[: m * n].reshape(m, n)
+    rms = np.sqrt((fr ** 2).mean(1)); sp = np.abs(np.fft.rfft(fr * np.hanning(n), axis=1)) + 1e-9
+    flat = np.exp(np.log(sp).mean(1)) / sp.mean(1)
+    ref = max(0.12, 1.5 * float(np.percentile(rms, 90)))
+    bad = (flat > 0.5) & (rms > ref)
+    out = a.copy(); i = 0; hit = 0
+    while i < m:
+        if bad[i]:
+            j = i
+            while j + 1 < m and bad[j + 1]: j += 1
+            if (j - i + 1) * 0.02 >= 0.16:
+                out[max(0, i - 1) * n: min(m, j + 2) * n] = 0; hit += 1
+                print(f"F5 noise burst removed {tag} at {i * 0.02:.2f}s len {(j - i + 1) * 0.02:.2f}s", flush=True)
+            i = j + 1
+        else: i += 1
+    return out
+
+
 def f5_join(text, f5dir, wav):
     """Join the sentence takes of `text` into wav (44.1 kHz mono). False when any take is missing. (ffmpeg + numpy only.)"""
     import numpy as np
@@ -636,7 +661,7 @@ def f5_join(text, f5dir, wav):
     for (p, gap), path in zip(pcs, paths):
         raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"],
                              check=True, capture_output=True).stdout
-        segs.append(_trim_quiet(np.frombuffer(raw, dtype="<f4"), sr)); segs.append(np.zeros(int(gap * sr), dtype="<f4"))
+        segs.append(_trim_quiet(strip_noise_bursts(np.frombuffer(raw, dtype="<f4"), sr, os.path.basename(path)), sr)); segs.append(np.zeros(int(gap * sr), dtype="<f4"))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={F5_TEMPO}", "-ar", "44100", "-ac", "1", wav],
                    input=np.concatenate(segs[:-1]).astype("<f4").tobytes(), check=True)
     return True
