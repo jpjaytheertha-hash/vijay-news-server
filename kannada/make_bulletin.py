@@ -591,34 +591,24 @@ def build_credit():
     rs = np.random.default_rng(7); SPARK = rs.random((90, 4))
     _ip = os.path.join(HERE, "branding", "vijay_ai_icon.png")
     CR_ICON = Image.open(_ip).convert("RGBA").resize((240, 240), Image.LANCZOS) if os.path.exists(_ip) else None
+    # Vijay, 10 Dec 2026 21:19: "At the end just add the VNN logo and a small line saying Vijay Melpal production" -
+    # the big gold name card is gone; the end shows only the VNN logo and one small line (signature music unchanged).
+    import brand as _brand
+    _LOGO = _brand.full(330, dark=True)
+    _LINE = font("latr", 38); _TXT = "A Vijay Melpal Production"
+    _LW = int(_LINE.getlength(_TXT)) + 40
+    _lm = Image.new("RGBA", (_LW, 70), (0, 0, 0, 0)); ImageDraw.Draw(_lm).text((20, 8), _TXT, font=_LINE, fill=(225, 225, 225, 255))
+    CR_BG2 = Image.new("RGBA", (W, H), (8, 12, 26, 255))
     def credit_frame(lt, ln):
-        fr = CR_BG.copy(); d = ImageDraw.Draw(fr)
-        for (sx, sy, ss, sp) in SPARK:   # drifting gold dust
-            x = int(sx * W); y = int((sy * H - lt * (20 + 60 * sp)) % H); r = 1 + int(ss * 3)
-            a = int(120 + 120 * math.sin(lt * (2 + 4 * sp) + sx * 9))
-            d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 210, 110, max(0, a)))
-        hit = 1.0
-        a = ease((lt - 0.2) / 0.6)
+        fr = CR_BG2.copy()
+        a = ease((lt - 0.2) / 0.7)
         if a > 0:
-            q = CR_A.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(q, (W // 2 - q.width // 2, 250))
-            if CR_ICON is not None:   # Vijay, 27 Nov: his own photo (original colours) in a gold ring above "A"
-                q = CR_ICON.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * a))); fr.alpha_composite(q, (W // 2 - q.width // 2, 14))
-        if lt >= hit - 0.25:
-            sc = 1.0 + 0.25 * max(0, 1 - back((lt - hit + 0.25) / 0.45)); al = min(1, (lt - hit + 0.25) / 0.25)
-            nm = CR_NAME if sc == 1 else CR_NAME.resize((int(CR_NAME.width * sc), int(CR_NAME.height * sc)), Image.BILINEAR)
-            if al < 1: nm = nm.copy(); nm.putalpha(nm.getchannel("A").point(lambda v: int(v * al)))
-            fr.alpha_composite(nm, (W // 2 - nm.width // 2, 520 - nm.height // 2))
-            sh = (lt - hit - 0.6) / 1.4   # shine sweep across the name
-            if 0 < sh < 1:
-                band = Image.new("L", CR_NAME.size, 0); bdd = ImageDraw.Draw(band); bx = int(-200 + (CR_NAME.width + 400) * sh)
-                bdd.polygon([(bx, 0), (bx + 90, 0), (bx - 60, CR_NAME.height), (bx - 150, CR_NAME.height)], fill=200)
-                band = band.filter(ImageFilter.GaussianBlur(18))
-                shine = Image.new("RGBA", CR_NAME.size, (255, 250, 225, 0)); shine.putalpha(Image.fromarray(np.minimum(np.array(band), np.array(CR_MASK)).astype(np.uint8)))
-                fr.alpha_composite(shine, (W // 2 - CR_NAME.width // 2, 520 - CR_NAME.height // 2))
-        b = ease((lt - hit - 0.5) / 0.6)
+            q = _LOGO.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * a)))
+            fr.alpha_composite(q, (W // 2 - q.width // 2, 400 - q.height // 2 + 90))
+        b = ease((lt - 1.0) / 0.7)
         if b > 0:
-            lw = int(700 * b); d.rectangle((W // 2 - lw, 690, W // 2 + lw, 694), fill=(232, 178, 48, 255))
-            q = CR_PROD.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * b))); fr.alpha_composite(q, (W // 2 - q.width // 2, 715))
+            q = _lm.copy(); q.putalpha(q.getchannel("A").point(lambda v: int(v * b)))
+            fr.alpha_composite(q, (W // 2 - q.width // 2, 700))
         fade = (lt - (ln - 1.1)) / 1.1
         if fade > 0: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * min(1, fade)))))
         return fr

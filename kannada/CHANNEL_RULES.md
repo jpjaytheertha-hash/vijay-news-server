@@ -301,3 +301,6 @@ The strip that opens each story used to sit over the middle of the picture (cove
 
 ### 4x. Serial numbers keep their own pause (Vijay, 10 Dec 2026 21:05)
 A spoken serial number (ಒಂದು / ಎರಡು / ಒಂದನೆಯದು ... at the start of a sentence, followed by a comma, colon or dash) is given its own full stop for the Google voice, so it no longer sounds like one word with the next. Done in tts.gemini_plain.
+
+### 4y. End of every video: VNN logo + one small line (Vijay, 10 Dec 2026 21:19)
+The old gold "A VIJAY MELPAL PRODUCTION" name card is gone. The end of a bulletin / Special is now only the VNN KANNADA logo (VIJAY NEWS NETWORK) with one small line "A Vijay Melpal Production" under it, on a plain dark card (make_bulletin.build_credit), signature music unchanged.
