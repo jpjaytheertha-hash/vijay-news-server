@@ -98,9 +98,88 @@ def anaemia(im,d,t):
         ix,iy=gx+pw/2,230
         circ(d,ix,iy-30,26,fill=c); d.rounded_rectangle((ix-38,iy,ix+38,iy+70),22,fill=c)
 
+
+# 4. lithium-metal battery: protective layer cracks/thins; timed pulses heal it (schematic)
+def battery(im,d,t):
+    x0,x1,y0,y1=360,1560,280,800
+    d.rounded_rectangle((x0,y0,x1,y1),30,outline=(90,110,160),width=6,fill=(16,26,52))
+    d.rectangle((x0+10,y0+10,x0+60,y1-10),fill=(120,130,150)); d.rectangle((x1-60,y0+10,x1-10,y1-10),fill=(80,110,170))
+    heal=ease((t-0.45)/0.35)
+    thick=lerp(40,16,ease(t/0.4)) if t<0.45 else lerp(16,46,heal)
+    # protective layer on lithium surface
+    col=mix((230,120,90),(90,220,170),heal) if t>0.45 else (230,120,90)
+    d.rectangle((x0+60,y0+10,x0+60+thick,y1-10),fill=col)
+    import random; random.seed(3)
+    for k in range(26):
+        yy=y0+40+k*(y1-y0-80)/25
+        ph=(t*3+k*0.37)%1
+        xx=lerp(x1-80,x0+70+thick,ph)
+        circ(d,xx,yy,10,fill=(255,230,120))
+    # pulse indicator: bars at bottom, active after 0.45
+    for k in range(10):
+        on=(t>0.45) and ((int(t*40)+k)%3==0 or True) and (k<=int((t-0.45)/0.55*10))
+        d.rectangle((560+k*80,860,600+k*80,860+ (70 if k%2==0 else 40)) if on else (0,0,0,0),fill=(120,230,255))
+
+# 5. Sargassum mats sink and carry carbon to the deep seafloor
+def sarg(im,d,t):
+    for y in range(H):
+        c=mix((20,90,140),(6,14,36),y/H); d.line((0,y,W,y),fill=c)
+    d.rectangle((0,900,W,H),fill=(60,50,45))
+    import random; random.seed(7)
+    for k in range(14):
+        bx=140+k*130; sink=ease((t*1.2-(k%5)*0.08))
+        y=lerp(120,880,sink); sc=lerp(1.0,0.6,sink)
+        col=mix((150,130,40),(90,80,40),sink)
+        for j in range(7):
+            circ(d,bx+math.sin(j*1.7+k)*32*sc,y+math.cos(j*2.3)*18*sc,int(14*sc),fill=col)
+        if sink>0.9: 
+            for j in range(3): circ(d,bx+(j-1)*26,892,8,fill=(150,130,40))
+    # carbon bubbles dots drifting down
+    for k in range(40):
+        xx=100+k*45; yy=(150+ (t*600+k*61)%700)
+        circ(d,xx,yy,5,fill=(180,240,255))
+
+# 6. gharial counts (bar of icons): 3,037 total; Chambal 2,097; Ghaghra 463; Girwa 158; others 319
+def gharial(im,d,t):
+    vals=[2097,463,158,319]; cols=[(120,200,120),(240,200,100),(120,180,240),(200,140,220)]
+    base=880; maxh=650; bw=260; gap=110; x0=(W-(4*bw+3*gap))//2
+    f=ease(t/0.8)
+    for i,(v,c) in enumerate(zip(vals,cols)):
+        h=maxh*v/2097*f
+        x=x0+i*(bw+gap)
+        d.rounded_rectangle((x,base-h,x+bw,base),18,fill=c)
+        # gharial snout glyph on top
+        gx,gy=x+bw/2,base-h-40
+        d.rounded_rectangle((gx-60,gy-8,gx+70,gy+8),8,fill=c); circ(d,gx-40,gy-6,14,fill=c)
+    d.line((x0-40,base,x0+4*bw+3*gap+40,base),fill=(120,130,160),width=4)
+
+# 7. drone follows a walker and measures distances to a car and a cycle (schematic)
+def drone(im,d,t):
+    d.rectangle((0,760,W,H),fill=(30,36,52)); 
+    for k in range(0,W,160): d.rectangle((k+20,900,k+100,912),fill=(80,86,110))
+    wx=lerp(300,1100,t); 
+    dx=wx+170; dy=420+math.sin(t*14)*10
+    d.polygon([(dx,dy+12),(wx-60,820),(wx+60,820)],fill=(40,70,110))
+    # walker with cane
+    circ(d,wx,640,34,fill=(240,200,160)); d.rounded_rectangle((wx-34,680,wx+34,800),18,fill=(80,150,220)); d.line((wx+30,740,wx+120,830),fill=(240,240,240),width=6)
+    # drone ahead-above
+    dx=wx+170; dy=420+math.sin(t*14)*10
+    d.rounded_rectangle((dx-45,dy-12,dx+45,dy+12),10,fill=(220,220,230))
+    for sx in (-70,70): d.line((dx+sx-22,dy-22,dx+sx+22,dy-22),fill=(160,170,190),width=5); d.line((dx+sx,dy-22,dx,dy),fill=(160,170,190),width=4)
+    # car and cycle approaching
+    cx=lerp(1900,1450,ease(t)); d.rounded_rectangle((cx,700,cx+260,800),24,fill=(220,90,80)); circ(d,cx+60,810,26,fill=(20,20,24)); circ(d,cx+200,810,26,fill=(20,20,24))
+    bx=lerp(1600,1330,ease(t)); circ(d,bx,820,34,outline=(240,200,90),width=6); circ(d,bx+90,820,34,outline=(240,200,90),width=6)
+    # distance beams
+    for tx,ty,col in ((cx,720,(255,150,130)),(bx+45,790,(255,220,120))):
+        d.line((dx+40,dy+14,tx,ty),fill=col,width=3)
+
 if __name__=='__main__':
     os.makedirs(OUT,exist_ok=True)
     which=sys.argv[1:] or ['nano','bepi','anaemia']
     if 'nano' in which: render('sci-nanoparticle-drug-carrier_textfree.mp4',9,nano)
     if 'bepi' in which: render('sci-bepicolombo-orbiter-separation_textfree.mp4',9,bepi)
+    if 'battery' in which: render('sci-lithium-metal-pulse-charging_textfree.mp4',9,battery)
+    if 'sarg' in which: render('sci-sargassum-carbon-sinking_textfree.mp4',9,sarg)
+    if 'gharial' in which: render('sci-gharial-counts_textfree.mp4',8,gharial)
+    if 'drone' in which: render('sci-drone-guides-walker_textfree.mp4',9,drone)
     if 'anaemia' in which: render('sci-india-anaemia-pictogram_textfree.mp4',8,anaemia)
