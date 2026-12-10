@@ -43,6 +43,13 @@ PRON = [
     (r"(?i)\bMaha[- ]?gath?[- ]?bandhan\b", "Mahaa Gat Bandhan"), (r"\bKarnataka\b", "Karnaataakaa"),
     (r"\bKarnataka's\b", "Karnaataakaa's"),
     (r"\bUPI\b", "U P I"), (r"\bGST\b", "G S T"), (r"\bRBI\b", "R B I"), (r"\bSEBI\b", "Sebi"),
+    # National and International News (science) – spoken forms, 10 Dec 2026 (add every reported word here the same day)
+    (r"\bCRISPR\b", "Crisper"), (r"\bmRNA\b", "M R N A"), (r"\bDNA\b", "D N A"), (r"\bRNA\b", "R N A"),
+    (r"\bISRO\b", "Iz-ro"), (r"\bDRDO\b", "D R D O"), (r"\bIIT\b", "I I T"), (r"\bIISc\b", "I I S C"), (r"\bCSIR\b", "C S I R"),
+    (r"\bAIIMS\b", "A I I M S"), (r"\bICMR\b", "I C M R"), (r"\bCERN\b", "Sern"), (r"\bLIGO\b", "Lie-go"),
+    (r"\bJWST\b", "J W S T"), (r"\bGPUs?\b", "G P U"), (r"\bCPUs?\b", "C P U"), (r"\bLLMs?\b", "L L M"),
+    (r"\bqubits?\b", "kyoo-bit"), (r"\bJAXA\b", "Jax-ah"), (r"\bESA\b", "E S A"), (r"\bITER\b", "Eater"),
+    (r"\bGaganyaan\b", "Gagan-yaan"), (r"\bChandrayaan\b", "Chandra-yaan"), (r"\bAditya-L1\b", "Aditya L one"),
     (r"\bNIA\b", "N I A"), (r"\bCBI\b", "C B I"), (r"\bAI\b", "A I"), (r"\bIT\b(?= stocks| sector| firms| majors)", "I T"),
 ]
 SPOKEN.extend(PRON)

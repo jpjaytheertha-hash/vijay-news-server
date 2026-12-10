@@ -188,6 +188,10 @@ jobs:
           { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
           echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
           echo "clips present: $(ls features/prevoiced | wc -l)"
+      - name: Strict science gate (real media, credits, strips, sources, no politics, voice) - FAIL stops the render
+        run: |
+          F="${{ matrix.part }}"; F="${F#english/}"
+          python3 ../common/science_gate.py "$F" | tee gate.txt
       - name: Render part
         run: |
           F="${{ matrix.part }}"; F="${F#english/}"; N=$(basename "$F" | sed -E 's/science_([0-9]+)\.json/\1/'); echo "N=$N" >> $GITHUB_ENV

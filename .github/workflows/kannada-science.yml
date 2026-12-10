@@ -200,6 +200,10 @@ jobs:
           EOF
       - name: Release for the live files
         run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Newest Kannada bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
+      - name: Strict science gate (real media, credits, strips, sources, no politics, voice) - FAIL stops the render
+        run: |
+          F="${{ matrix.part }}"; F="${F#kannada/}"
+          python3 ../common/science_gate.py "$F" | tee gate.txt
       - name: Render part
         run: |
           F="${{ matrix.part }}"; F="${F#kannada/}"; N=$(basename "$F" | sed -E 's/science_([0-9]+)\.json/\1/'); echo "N=$N" >> $GITHUB_ENV
