@@ -328,13 +328,25 @@ start_stream() {
   # and bores watchers". Old layout put up to five promo items around EVERY bulletin. Now ONE promo item per >=30 min (the
   # promos take turns: channel promo, Earthen Hues, AI promos, promo 2, Special teaser). Time since the last promo survives
   # restarts (promo_state: "<aired epoch> <next turn>"), so a restart never brings a promo early.
+  # (Earthen Hues is not in this rotation – it has its own slot below)
   local ROT=() r_ pst_ pn_ pl_=0 pi_=0 ps=0 PROMO_GAP=${VN_PROMO_GAP:-1740} pset=0
-  for r_ in "$P" "$EH" "${AIS[@]}" "$P2" "$SP"; do [ -n "$r_" ] && [ -s "$DIR/$r_" ] && ROT+=("$r_"); done
+  for r_ in "$P" "${AIS[@]}" "$P2" "$SP"; do [ -n "$r_" ] && [ -s "$DIR/$r_" ] && ROT+=("$r_"); done
   if [ -s "$DIR/promo_state" ]; then read -r pl_ pi_ < "$DIR/promo_state"; fi
   pl_=${pl_:-0}; pi_=${pi_:-0}
   pn_=$(cat "$DIR/promo_next" 2>/dev/null)
   if [ -n "$pn_" ] && [ "$pn_" -le "$now" ]; then pl_=$pn_; pi_=$((pi_ + 1)); echo "$pl_ $pi_" > "$DIR/promo_state"; fi   # it aired before this restart
   rm -f "$DIR/promo_next"
+  # Vijay, 10 Dec 2026 12:26: "earthenhues promo - play the full promo only once in 2 hrs, in between just play the clip
+  # 'earthenhues estate wishes VNN all the best' only". Earthen Hues gets its own slot after a bulletin, >= EH_GAP s after the last
+  # one: the full promo (ehpromo.mp4) when >= EH_FULL s have passed since the last FULL one, otherwise the 8 s wish card
+  # (wish.mp4). State survives restarts (eh_state: "<last EH item epoch> <last full epoch>", eh_next: "<epoch> <full|wish>").
+  local EH_GAP=${VN_EH_GAP:-1740} EH_FULL=${VN_EH_FULL:-7200} ehl ehf ehk_ ehset=0 eht_
+  read -r ehl ehf < "$DIR/eh_state" 2>/dev/null; ehl=${ehl:-0}; ehf=${ehf:-0}
+  if [ -s "$DIR/eh_next" ]; then
+    read -r eht_ ehk_ < "$DIR/eh_next"
+    if [ -n "$eht_" ] && [ "$eht_" -le "$now" ]; then ehl=$eht_; [ "$ehk_" = full ] && ehf=$eht_; echo "$ehl $ehf" > "$DIR/eh_state"; fi   # it aired before this restart
+  fi
+  rm -f "$DIR/eh_next"
   ps=$(( now - pl_ )); [ "$ps" -gt 100000 ] && ps=100000
   # 8 PM premiere lead-in (see prime_t8 above): fill the time to 8 PM, then the newest Special, then the usual loop
   local t8_ pf_ l_ it_ nm_ pidx_ pnews_ j_
@@ -345,7 +357,7 @@ start_stream() {
     if [ -n "$pf_" ] && printf '%s\n' "$l_" | grep -q '^LEFT'; then   # no plan (python3 missing…) → no lead-in, normal loop
       while read -r it_ nm_; do
         case "$it_" in
-          NEWS) for j_ in "$PB" "$B" "$PA" "$EH" "$SP"; do [ -n "$j_" ] && { printf "file '%s'\n" "$DIR/$j_" >> playlist.txt; tot=$((tot + $(vdur "$j_"))); }; done
+          NEWS) for j_ in "$PB" "$B" "$PA" "${WC:-$EH}" "$SP"; do [ -n "$j_" ] && { printf "file '%s'\n" "$DIR/$j_" >> playlist.txt; tot=$((tot + $(vdur "$j_"))); }; done
                 wc -l < playlist.txt >> "$DIR/slot_ends" ;;   # (not counted in ns: the loop's civic/Special/promo spacing stays as before)
           SPECIAL|PROMO) [ -s "$DIR/$nm_" ] && { printf "file '%s'\n" "$DIR/$nm_" >> playlist.txt; tot=$((tot + $(vdur "$nm_"))); } ;;
         esac
@@ -377,6 +389,12 @@ start_stream() {
           a="${ROT[$(( pi_ % ${#ROT[@]} ))]}"
           [ $pset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/promo_next"; pset=1; }
           printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); pi_=$((pi_ + 1)); ps=0
+        fi
+        if [ -n "$EH$WC" ] && [ $(( now + tot + cyc - ehl )) -ge "$EH_GAP" ]; then   # Earthen Hues slot: full promo once per EH_FULL, else the wish card
+          eht_=$(( now + tot + cyc ))
+          if [ -n "$EH" ] && { [ -z "$WC" ] || [ $(( eht_ - ehf )) -ge "$EH_FULL" ]; }; then a="$EH"; ehk_=full; ehf=$eht_; else a="$WC"; ehk_=wish; fi
+          [ $ehset -eq 0 ] && { echo "$eht_ $ehk_" > "$DIR/eh_next"; ehset=1; }
+          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ehl=$eht_
         fi
         if [ "$fnum" -gt 0 ] && [ $(( (ns - foff) % FE )) -eq 0 ] && [ "$ns" -ge "$foff" ]; then
           a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
