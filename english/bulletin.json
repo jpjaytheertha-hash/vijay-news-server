@@ -648,11 +648,12 @@
    "shots": [
     {
      "line": "The United States Senate is",
-     "query": "United States Capitol building dome Washington",
-     "need": [
-      "capitol",
-      "washington"
-     ]
+     "card": {
+      "label": "US SENATE",
+      "title": "Stopgap vote before deadline",
+      "sub": "Funding runs out at midnight"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The bill, passed by the",
@@ -690,8 +691,7 @@
      },
      "credit": "VNN Graphics"
     }
-   ],
-   "visual_check": "Line 'The United States Senate is': stock of the US Capitol building in Washington (needs capitol + washington) – the Senate's own building, one establishing shot; vote figures on VNN cards. To be checked on the QC sheet."
+   ]
   },
   {
    "data_card": false,
