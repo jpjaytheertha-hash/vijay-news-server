@@ -2,7 +2,7 @@
 python3 make_bulletin.py bulletin.json out.mp4
 Needs: ffmpeg, Pillow (with raqm), numpy, scipy; music in ./audio (python3 music.py audio)
 """
-import json, os, sys, subprocess, math, re
+import json, os, sys, subprocess, math, re, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.io import wavfile
@@ -177,6 +177,79 @@ class Anchor:
         while self.n < want and self._read(): pass
         return self.last
 
+# ---------------------------------------------------------------- faces stay on screen (Vijay, 10 Dec 2026 12:42: "some videos and
+# images playing behind the news narration goes out of screen, the faces go out of screen, see and fix them")
+# A picture is never cropped through a face: face_box() finds the faces (OpenCV Haar, all of them → one box); a video that is not
+# close to 16:9 (portrait phone clips, 4:3, square) is shown WHOLE over a blurred fill of itself; a near-16:9 clip is cropped only
+# in a window that keeps the faces inside; a still's zoom/pan window is clamped so the faces stay in view.
+_FB = {}; _CASC = []
+def face_box(im):
+    """(x0, y0, x1, y1) 0..1 box around all faces in a PIL image, or None."""
+    try:
+        import cv2
+        if not _CASC:
+            for n in ("haarcascade_frontalface_default.xml", "haarcascade_frontalface_alt2.xml", "haarcascade_profileface.xml"):
+                c = cv2.CascadeClassifier(os.path.join(HERE, "haar", n))   # bundled (some OpenCV installs ship without cv2/data)
+                if not c.empty(): _CASC.append(c)
+        g = np.array(im.convert("L")); sc = 1.0
+        if g.shape[1] > 1280: sc = 1280 / g.shape[1]; g = cv2.resize(g, (1280, int(g.shape[0] * sc)))
+        g = cv2.equalizeHist(g); ms = max(22, g.shape[1] // 32); boxes = []
+        for c in _CASC:
+            for (x, y, w, h) in c.detectMultiScale(g, 1.1, 5, minSize=(ms, ms)): boxes.append((x, y, x + w, y + h))
+        if not boxes: return None
+        H_, W_ = g.shape
+        return (min(b[0] for b in boxes) / W_, min(b[1] for b in boxes) / H_, max(b[2] for b in boxes) / W_, max(b[3] for b in boxes) / H_)
+    except Exception:
+        return None
+def _union(bs):
+    bs = [b for b in bs if b]
+    return (min(b[0] for b in bs), min(b[1] for b in bs), max(b[2] for b in bs), max(b[3] for b in bs)) if bs else None
+def video_face_box(path, w, h, dur):
+    """faces over a clip: sampled frames at 8 / 30 / 55 / 80 % of its length, union of the boxes."""
+    if path in _FB: return _FB[path]
+    bs = []
+    for k, f in enumerate((0.08, 0.30, 0.55, 0.80)):
+        o = os.path.join(tempfile.gettempdir(), f"fb_{abs(hash(path))}_{k}.jpg")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{max(0.0, dur * f):.2f}", "-i", path, "-frames:v", "1", "-q:v", "3", o])
+        if os.path.exists(o):
+            try: bs.append(face_box(Image.open(o)))
+            except Exception: pass
+            os.remove(o)
+    _FB[path] = _union(bs); return _FB[path]
+def video_plan(path, BW, BH):
+    """ffmpeg -filter_complex that fits a clip into BW x BH without cutting faces (or most of the picture) off."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration",
+                            "-of", "csv=p=0:s=,", path], capture_output=True, text=True).stdout.split()
+        w, h = [int(x) for x in r[0].split(",")[:2]]
+        try: dur = float(r[1])
+        except Exception: dur = 4.0
+    except Exception:
+        w = h = 0; dur = 4.0
+    base = f"fps={FPS}"
+    contain = (f"[0:v]{base},split[a][b];[a]scale={BW // 8}:{BH // 8}:force_original_aspect_ratio=increase,crop={BW // 8}:{BH // 8},gblur=sigma=3,"
+               f"scale={BW}:{BH},eq=brightness=-0.12[bg];[b]scale={BW}:{BH}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[out]")
+    if w <= 0 or h <= 0: return f"[0:v]{base},scale={BW}:{BH}:force_original_aspect_ratio=increase,crop={BW}:{BH}[out]"
+    ar, tar = w / h, BW / BH
+    fb = video_face_box(path, w, h, dur)
+    if ar < tar * 0.9 or ar > tar * 1.15:     # portrait / square / 4:3 / ultra-wide: show the whole picture
+        return contain
+    sc = max(BW / w, BH / h); sw = int(math.ceil(w * sc / 2) * 2); sh = int(math.ceil(h * sc / 2) * 2)
+    if sw < BW: sw = BW
+    if sh < BH: sh = BH
+    # crop window along the axis that overflows; keep the faces inside it (else the whole picture)
+    if sw > BW:
+        lo, hi = (fb[0], fb[2]) if fb else (0.5, 0.5); span = (hi - lo) * sw; ctr = (lo + hi) / 2 * sw if fb else sw / 2
+        if span > BW * 0.92: return contain
+        x0 = int(min(max(ctr - BW / 2, 0), sw - BW)); y0 = 0
+        if fb and not (x0 <= lo * sw and hi * sw <= x0 + BW): return contain
+    else:
+        lo, hi = (fb[1], fb[3]) if fb else (0.3, 0.3); span = (hi - lo) * sh; ctr = (lo + hi) / 2 * sh if fb else sh * 0.42
+        if span > BH * 0.92: return contain
+        y0 = int(min(max(ctr - BH / 2, 0), sh - BH)); x0 = 0
+        if fb and not (y0 <= lo * sh and hi * sh <= y0 + BH): return contain
+    return f"[0:v]{base},scale={sw}:{sh},crop={BW}:{BH}:{x0}:{y0}[out]"
+
 class BRoll:
     """Short AI visual for one story, shown in the left panel: video (looped) or still image (slow zoom)."""
     BW, BH = 630, 354
@@ -186,8 +259,8 @@ class BRoll:
         self.video = path.lower().endswith((".mp4", ".mov", ".webm", ".m4v"))
         self.mask = Image.new("L", (self.BW, self.BH), 0); ImageDraw.Draw(self.mask).rounded_rectangle((0, 0, self.BW - 1, self.BH - 1), 28, fill=255)
         if self.video:
-            vf = f"fps={FPS},scale={self.BW}:{self.BH}:force_original_aspect_ratio=increase,crop={self.BW}:{self.BH}"
-            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", path, "-an", "-vf", vf,
+            fg_ = video_plan(path, self.BW, self.BH)     # faces stay on screen (10 Dec): whole picture or a face-safe window
+            self.p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", path, "-an", "-filter_complex", fg_, "-map", "[out]",
                                        "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
             self.n, self.last = 0, None; self._read()
         else:
@@ -201,6 +274,9 @@ class BRoll:
             fc = min(self.BW * 0.97 / im.width, self.BH * 0.97 / im.height)
             fg = im.resize((max(1, int(im.width * fc)), max(1, int(im.height * fc))), Image.LANCZOS)
             bg.paste(fg, ((self.BW - fg.width) // 2, (self.BH - fg.height) // 2)); self.img = bg
+            fb_ = face_box(im); ox_, oy_ = (self.BW - fg.width) // 2, (self.BH - fg.height) // 2   # faces in canvas coordinates (0..1)
+            self.fb = ((ox_ + fb_[0] * fg.width) / self.BW, (oy_ + fb_[1] * fg.height) / self.BH,
+                       (ox_ + fb_[2] * fg.width) / self.BW, (oy_ + fb_[3] * fg.height) / self.BH) if fb_ else None
             self.wide = im.width / im.height >= 1.3 and abs(im.width / im.height - self.BW / self.BH) < 0.45   # near-16:9 photo: safe to crop closer
     def _read(self):
         b = self.p.stdout.read(self.BW * self.BH * 3)
@@ -219,13 +295,24 @@ class BRoll:
             nseg = max(2, int(self.len / 5.0)); seg = min(nseg - 1, int(max(0, lt) / (self.len / nseg)))
             su = min(1, max(0, (lt - seg * self.len / nseg) / (self.len / nseg))); su = su * su * (3 - 2 * su)
             zs = (1.0, 1.35, 1.35, 1.22)[seg % 4]; fx = (0.5, 0.3, 0.7, 0.5)[seg % 4]; fy = (0.5, 0.45, 0.45, 0.4)[seg % 4]
-            z = zs + 0.06 * su; cw = int(iw / z); ch = int(cw * self.BH / self.BW)
-            x0 = int((iw - cw) * fx); y0 = int((ih - ch) * fy)
+            z = zs + 0.06 * su
+            x0, y0, cw, ch = self._win(z, fx, fy)
             return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
         u = min(1, max(0, lt / self.len)); u = u * u * (3 - 2 * u)
-        cw = int(iw / (1 + 0.05 * u)); ch = int(cw * self.BH / self.BW)
-        x0 = (iw - cw) // 2; y0 = (ih - ch) // 2
+        x0, y0, cw, ch = self._win(1 + 0.05 * u, 0.5, 0.5)
         return self.img.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.BW, self.BH), Image.BILINEAR)
+    def _win(self, z, fx, fy):
+        """crop window (x0, y0, cw, ch) of the still for zoom z around (fx, fy); a zoom that would cut a face is eased back (faces stay on screen)."""
+        iw, ih = self.img.size; fb = getattr(self, "fb", None)
+        while True:
+            cw = int(iw / z); ch = int(cw * self.BH / self.BW)
+            x0 = int((iw - cw) * fx); y0 = int((ih - ch) * fy)
+            if not fb or z <= 1.001: return x0, y0, cw, ch
+            bx0, by0, bx1, by1 = fb[0] * iw, fb[1] * ih, fb[2] * iw, fb[3] * ih
+            if bx1 - bx0 <= cw * 0.96 and by1 - by0 <= ch * 0.96:
+                lo, hi = max(0, bx1 - cw), min(iw - cw, bx0); lo2, hi2 = max(0, by1 - ch), min(ih - ch, by0)
+                if lo <= hi and lo2 <= hi2: return int(min(max(x0, lo), hi)), int(min(max(y0, lo2), hi2)), cw, ch
+            z = max(1.0, z - 0.06)
     def close(self):
         if self.video and self.p.poll() is None: self.p.kill()
 
