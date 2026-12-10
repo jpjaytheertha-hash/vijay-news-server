@@ -173,10 +173,11 @@ def render(bulletin, story_no, audio, out, images_dir="vertical_imgs", music=Non
         tt = fi / FPS
         if tt >= dur:                                   # end card (native vertical)
             lt = tt - dur; a = mb.ease(lt / 0.4)
-            fr = Image.new("RGBA", (SW, SH), (10, 20, 52, 255)); d = ImageDraw.Draw(fr)
-            fr.alpha_composite(brand.mark(300), (390, 640))
-            mb.draw_text(d, 540, 1080, "24x7 ಕನ್ನಡ ನ್ಯೂಸ್ ಲೈವ್", 72, fill=(255, 255, 255, int(255 * a)), anchor="m")
-            mb.draw_text(d, 540, 1180, "@VNNKannada", 48, fill=mb.GOLD, anchor="m")
+            # Vijay, 10 Dec 2026 21:23: end = only the VNN logo + one small line "A Vijay Melpal Production"
+            fr = Image.new("RGBA", (SW, SH), (8, 12, 26, 255)); d = ImageDraw.Draw(fr)
+            lg = brand.full(260, dark=True); lg.putalpha(lg.getchannel("A").point(lambda v: int(v * a)))
+            fr.alpha_composite(lg, (SW // 2 - lg.width // 2, 860 - lg.height // 2))
+            mb.draw_text(d, 540, 1040, "A Vijay Melpal Production", 34, fill=(225, 225, 225, int(255 * a)), anchor="m", bold=False)
             ff.stdin.write(fr.convert("RGB").tobytes()); continue
         k = max(j for j in range(len(shots)) if st[j] <= tt + 1e-6)
         s = shots[k]; nxt = st[k + 1] if k + 1 < len(shots) else dur

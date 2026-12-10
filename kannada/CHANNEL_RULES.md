@@ -304,3 +304,4 @@ A spoken serial number (ಒಂದು / ಎರಡು / ಒಂದನೆಯದು .
 
 ### 4y. End of every video: VNN logo + one small line (Vijay, 10 Dec 2026 21:19)
 The old gold "A VIJAY MELPAL PRODUCTION" name card is gone. The end of a bulletin / Special is now only the VNN KANNADA logo (VIJAY NEWS NETWORK) with one small line "A Vijay Melpal Production" under it, on a plain dark card (make_bulletin.build_credit), signature music unchanged.
+Applies to FUTURE videos only (bulletins, Specials, promos, Shorts/Reels via shorts.py and vertical_story.py - the vertical end card is the same logo + small line); nothing already published is redone.
