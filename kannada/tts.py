@@ -210,6 +210,11 @@ def edge_text(t):
 
 
 def normalize(text, spell=True, latin=True):
+    # Vijay, 10 Dec 2026 (13:10 bulletin): "it is reading AI as eye ... It should be said as A I." Latin AI / A.I. is ALWAYS spoken as the
+    # two letters ಎ ಐ (a Kannada suffix stays attached: "AIಯ" -> "ಎ ಐಯ"). Rule: claude/voice-ai-letters-rule.md
+    text = re.sub(r"(?<![A-Za-z])Open\s?AI(?![A-Za-z])", "ಓಪನ್ ಎ ಐ", text)
+    text = re.sub(r"(?<![A-Za-z])A\.\s?I\.?(?![A-Za-z])", "ಎ ಐ", text)
+    text = re.sub(r"(?<![A-Za-z])(?:AI|Ai)(?![A-Za-z])", "ಎ ಐ", text)
     for k, v in ENGLISH_WORDS:
         if not latin and not re.match(r"[\u0C80-\u0CFF]", v): continue   # F5 voice reads Kannada script only
         text = re.sub(k + "\u200c?", v + ("\u200c" if re.match(r"[\u0C80-\u0CFF]", v) else " "), text)   # Kannada keeps its suffix joined (ಫ಼ೈನಲ್‌ಗೆ)
