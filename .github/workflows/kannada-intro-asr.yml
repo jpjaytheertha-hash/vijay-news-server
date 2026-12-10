@@ -22,12 +22,12 @@ jobs:
           m = Wav2Vec2ForCTC.from_pretrained("facebook/mms-1b-all", target_lang="kan", ignore_mismatched_sizes=True)
           a, sr = sf.read("w/intro.wav", dtype="float32")
           out = []
-          for i in range(0, 30, 6):
-              seg = a[i*sr:(i+8)*sr]
+          for i in range(6, 26, 2):
+              seg = a[i*sr:(i+6)*sr]
               if len(seg) < sr: continue
               with torch.no_grad():
                   ids = m(**p(seg, sampling_rate=16000, return_tensors="pt")).logits.argmax(-1)[0]
-              out.append(f"{i}-{i+8}s: {p.decode(ids)}")
+              out.append(f"{i}-{i+6}s: {p.decode(ids)}")
           open("w/intro_asr.txt", "w").write("\n".join(out) + "\n\nSILENCE\n" + open("w/silence.txt").read())
           print(open("w/intro_asr.txt").read())
           PY
