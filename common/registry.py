@@ -8,6 +8,7 @@ No AI tokens needed. Data lives in common/registry.json.
   registry.py topic <id> "<title>"         -> create topic (id like 2026-12-10-rbi-repo)
   registry.py asset <id> <kind> <path> <source/licence> [note]   -> kind: image|video|audio|card|clip
   registry.py list [open|claimed|done]
+  registry.py gaps [job]                   -> done in one channel but not the other (default job: special)
 """
 import json, sys, time, pathlib
 F = pathlib.Path(__file__).with_name("registry.json")
@@ -17,8 +18,8 @@ def save(d):
     F.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True))
 def now(): return time.strftime("%Y-%m-%d %H:%M IST", time.gmtime(time.time()+19800))
 def main(a):
-    if len(a) < 2: print(__doc__); return
-    d, c = load(), a[1]
+    if not a or (len(a) < 2 and a[0] not in ("list", "gaps")): print(__doc__); return
+    d = load()
     T = d["topics"]
     if a[0] == "find":
         q = [w.lower() for w in a[1:]]
@@ -26,6 +27,13 @@ def main(a):
             blob = (k + " " + t.get("title", "") + " " + json.dumps(t.get("assets", []), ensure_ascii=False)).lower()
             if all(w in blob for w in q):
                 print(k, "|", t.get("title"), "|", {j: v.get("state") + "/" + v.get("by", "") for j, v in t.get("jobs", {}).items()}, "|", len(t.get("assets", [])), "assets")
+        return
+    if a[0] == "gaps":  # gaps <job>: done by one channel, not yet by the other
+        job = a[1] if len(a) > 1 else "special"
+        for k, t in sorted(T.items()):
+            j = t["jobs"]; e, n = j.get(job + ":en", {}).get("state"), j.get(job + ":kn", {}).get("state")
+            if e == "done" and n != "done": print("kn missing:", k, "|", t["title"])
+            if n == "done" and e != "done": print("en missing:", k, "|", t["title"])
         return
     if a[0] == "topic":
         T.setdefault(a[1], {"title": a[2], "created": now(), "jobs": {}, "assets": []}); save(d); print("ok"); return
