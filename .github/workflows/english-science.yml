@@ -1,22 +1,18 @@
 # VNN English – second programme "National and International News" (Vijay, 10 Dec 2026: 20-30 min daily bulletin of research, innovation,
 # science, technology, health, nature – no politics, no state/regular news – aired after every regular bulletin, both channels).
 # Same render as the regular bulletin (english-render.yml) with english/science.json -> science.mp4 on release english-live
-# (+ science_stamp.txt, science_date.txt). A QC failure holds it: the previous science.mp4 stays on air.
+# (parts science1..3.mp4 + science<N>_stamp.txt). A QC failure holds it: the previous science.mp4 stays on air.
 name: English National and International (science) bulletin render
 on:
   push:
     branches: [main]
-    paths: ['english/science.json']
+    paths: ['english/science_*.json']
   workflow_dispatch:
     inputs:
-      promo:
-        description: 'Also re-make the promo video'
-        type: boolean
-        default: false
-      voice:
-        description: 'puck (Google voice VN_GEMINI_VOICE – Kore, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
+      force:
+        description: 'Re-render these parts even if unchanged (e.g. "1 3", or "all")'
         type: string
-        default: 'puck'
+        default: ''
 concurrency:
   group: english-science-${{ github.ref_name }}   # a branch test render never holds up the live renders
   cancel-in-progress: false
@@ -25,11 +21,35 @@ permissions:
 # Vijay, 7 Dec 2026 22:48: "pronunciation needs to be Indian … option 1" – the news bulletin is narrated by the Puck clone made from the
 # Kannada channel's Puck recording #2 (Indian phonetics). Specials keep their own narrator (specials_voice default).
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      list: ${{ steps.p.outputs.list }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REL: ${{ github.ref == 'refs/heads/main' && 'english-live' || 'vnn-test-english' }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          FORCE="${{ inputs.force }}"; L=""
+          for f in english/science_[0-9]*.json; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" | sed -E 's/science_([0-9]+)\.json/\1/')
+            st=$(jq -S -c . "$f" | md5sum | cut -c1-12)
+            old=$(gh release download "$REL" -p "science${n}_stamp.txt" -O - 2>/dev/null || true)
+            if [ "$FORCE" = all ] || [[ " $FORCE " == *" $n "* ]] || [ "$st" != "$old" ]; then L="$L\"$f\","; echo "render part $n"; else echo "part $n unchanged"; fi
+          done
+          # parts that are no longer in the repo are taken off the release (so a stale part never airs)
+          if [ "${GITHUB_REF}" = refs/heads/main ]; then for k in 1 2 3 4; do [ -e "english/science_$k.json" ] || gh release delete-asset "$REL" "science$k.mp4" -y 2>/dev/null || true; done; fi
+          echo "list=[${L%,}]" >> $GITHUB_OUTPUT
   # Vijay, 7 Dec 2026 22:34: "make the english channel audio sound like real human voice … india accent" (free route):
   # the whole bulletin is voiced by the F5-TTS clone of the English Puck (same method as the Kannada channel and the
   # Specials), clip per sentence, kept on release english-f5-voice (a story already voiced is never voiced again).
   # If any clip is missing the render falls back to the old voices – the bulletin is never held up.
   voiceplan:
+    needs: plan
+    if: needs.plan.outputs.list != '[]'
     runs-on: ubuntu-24.04
     outputs:
       chunks: ${{ steps.v.outputs.chunks }}
@@ -43,10 +63,10 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
       - id: v
         run: |
-          if [ ! -s science.json ] || [ "${{ inputs.voice || 'gemini' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
           gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
           gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
-          C=$(python3 features/f5_voice.py plan have.txt 16 science.json)
+          FS=$(echo '${{ needs.plan.outputs.list }}' | jq -r '.[]' | sed 's#^english/##' | tr '\n' ' ')
+          C=$(python3 features/f5_voice.py plan have.txt 16 $FS)
           echo "chunks=$C" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with: { name: f5-manifest, path: english/f5_manifest.json, if-no-files-found: ignore }
@@ -91,10 +111,15 @@ jobs:
             [ $ok = 1 ] || echo "upload failed for $n"
           done
   render:
-    needs: [voiceplan, voice]
-    if: ${{ !cancelled() }}
+    needs: [plan, voiceplan, voice]
+    if: always() && needs.plan.outputs.list != '[]' && needs.plan.result == 'success'
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.list) }}
     defaults:
       run:
         working-directory: english
@@ -109,7 +134,7 @@ jobs:
       # (paid AI Studio), and only if that fails too by Microsoft Neerja – never two voices in one bulletin.
       # Vijay, 29 Nov 10:30: "try puck first" – Google Puck (paid AI Studio) reads the whole bulletin; if Google fails,
       # the WHOLE bulletin is read by Sarvam Ritu, then Microsoft Neerja.
-      VN_TTS: ${{ inputs.voice || 'gemini' }}
+      VN_TTS: edge   # free: pre-voiced F5 clones; a missing clip falls back to free Neerja - never a paid voice (Vijay: free route)
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
       VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
@@ -157,38 +182,33 @@ jobs:
           find broll -type f -mtime +3 -delete 2>/dev/null || true
       - name: Release for the live files
         run: gh release view "$REL" > /dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin, promo and Shorts. Replaced automatically by the render workflow." --latest=false
-      - name: Free human voice clips (F5 clone of the English Puck) – used only when ALL are there
+      - name: Free human voice clips (F5 clone of the English Puck)
         run: |
-          [ -s science.json ] || exit 0
-          if [ "${{ inputs.voice || 'gemini' }}" = "puck" ]; then
-            mkdir -p features/prevoiced
-            python3 features/f5_voice.py need science.json > need.txt
-            { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
-            echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
-            echo "clips wanted: $(sort -u need.txt | wc -l), present: $(ls features/prevoiced | wc -l)"
-          fi
-      - name: Render bulletin
+          mkdir -p features/prevoiced
+          { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
+          echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV
+          echo "clips present: $(ls features/prevoiced | wc -l)"
+      - name: Render part
         run: |
-          [ -s science.json ] || { echo "no english/science.json yet"; exit 0; }
-          for try in 1 2; do   # one more full attempt if a free service hiccups
-            if [ "${{ github.event_name }}" = "schedule" ]; then export VN_STAMP_DATE=$(date -d tomorrow +%d-%m-%Y); fi
-            set -o pipefail; python3 make_bulletin.py science.json science.mp4 2>&1 | grep -v '^frame' | tee render.log
-            [ -s science.mp4 ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
+          F="${{ matrix.part }}"; F="${F#english/}"; N=$(basename "$F" | sed -E 's/science_([0-9]+)\.json/\1/'); echo "N=$N" >> $GITHUB_ENV
+          for try in 1 2; do
+            set -o pipefail; python3 make_bulletin.py "$F" "science$N.mp4" 2>&1 | grep -v '^frame' | tee render.log
+            [ -s "science$N.mp4" ] && break; echo "render attempt $try failed – retrying in 60 s"; sleep 60
           done
-          test -s science.mp4
-      - name: QC (CHANNEL_RULES.md section 1 – a failed check holds the render, the last good bulletin stays on air)
+          test -s "science$N.mp4"
+      - name: QC (segment mode)
         id: qc
         run: |
-          [ -s science.mp4 ] || exit 0
-          if python3 qc.py science.json science.mp4 render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
-          echo "### QC" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY; [ -f story_audit.md ] && cat story_audit.md >> $GITHUB_STEP_SUMMARY
-          for t in 1 2 3; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; cp qc_report.txt science_qc_report.txt; gh release upload "$REL" science_qc_report.txt --clobber && break; sleep 20; done || true
+          F="${{ matrix.part }}"; F="${F#english/}"
+          if python3 qc.py "$F" "science$N.mp4" render.log; then echo "pass=1" >> $GITHUB_OUTPUT; else echo "pass=0" >> $GITHUB_OUTPUT; fi
+          cp qc_report.txt "science${N}_qc_report.txt"; [ -f qc_sheet.jpg ] && cp qc_sheet.jpg "science${N}_qc_sheet.jpg"
+          echo "### QC part $N" >> $GITHUB_STEP_SUMMARY; sed 's/^/    /' qc_report.txt >> $GITHUB_STEP_SUMMARY
+          for i in 1 2 3 4 5; do gh release upload "$REL" "science${N}_qc_report.txt" $(ls "science${N}_qc_sheet.jpg" 2>/dev/null) --clobber && break; sleep $((20 * i)); [ $i = 5 ] && exit 1; done
       - name: Publish
         if: steps.qc.outputs.pass == '1'
         run: |
-          [ -s science.mp4 ] || exit 0
-          { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|visual for story|pixabay|Voice|-> )" render.log; } > science_status.txt
-          date +%F > science_date.txt
-          jq -S -c . science.json | md5sum | cut -c1-12 > science_stamp.txt
-          for t in 1 2 3 4; do gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN English – $REL" --notes "Newest English bulletin" --latest=false; gh release upload "$REL" science.mp4 science_date.txt science_stamp.txt science_status.txt --clobber && break; echo "publish upload try $t failed"; sleep 30; [ $t = 4 ] && exit 1; done
-          echo "### Rendered" >> $GITHUB_STEP_SUMMARY; cat science_status.txt >> $GITHUB_STEP_SUMMARY
+          F="${{ matrix.part }}"; F="${F#english/}"
+          { echo "rendered: $(date '+%F %H:%M IST')"; echo "commit: $GITHUB_SHA"; grep -E "^(done|visual for story|pixabay|Voice|-> )" render.log; } > "science${N}_status.txt"
+          jq -S -c . "$F" | md5sum | cut -c1-12 > "science${N}_stamp.txt"
+          for i in 1 2 3 4 5; do gh release upload "$REL" "science$N.mp4" "science${N}_stamp.txt" "science${N}_status.txt" --clobber && break; echo "upload retry $i"; sleep $((20 * i)); [ $i = 5 ] && exit 1; done
+          echo "published science$N.mp4 ($(du -h science$N.mp4 | cut -f1))" >> $GITHUB_STEP_SUMMARY

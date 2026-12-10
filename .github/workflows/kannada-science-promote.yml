@@ -3,6 +3,10 @@ name: Kannada science promote to live
 on:
   workflow_dispatch:
     inputs:
+      parts:
+        description: 'Parts to promote, e.g. "1 2 3" (each must have passed QC)'
+        required: true
+        default: '1 2 3'
       qc:
         description: 'QC passed – what was checked (frames, intro words, voice, no politics/state news)'
         required: true
@@ -18,14 +22,17 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - name: Copy the QC-passed science bulletin to the live release
+      - name: Copy the QC-passed science parts to the live release
         run: |
           mkdir q && cd q
-          gh release download kannada-qc -p 'science.mp4' -p 'science_status.txt' -p 'science_stamp.txt'
-          if ! grep -qE "voice: (gemini|edge|f5)" science_status.txt && ! echo "${{ github.event.inputs.qc }}" | grep -q "ALLOW-BACKUP-VOICE"; then
-            echo "::error::Not the Puck voice - not promoted"; exit 1; fi
-          test -s science.mp4
-          { cat science_status.txt; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s science_status.txt
-          date +%F > science_date.txt
-          gh release upload kannada-live science.mp4 science_status.txt science_stamp.txt science_date.txt --clobber
-          echo "### On air: $(head -1 science_status.txt)" >> $GITHUB_STEP_SUMMARY
+          for N in ${{ github.event.inputs.parts }}; do
+            gh release download kannada-qc -p "science$N.mp4" -p "science${N}_status.txt" -p "science${N}_stamp.txt"
+            if ! grep -qE "voice: (gemini|edge|f5)" "science${N}_status.txt" && ! echo "${{ github.event.inputs.qc }}" | grep -q "ALLOW-BACKUP-VOICE"; then
+              echo "::error::Part $N: not the Puck voice - not promoted"; exit 1; fi
+            test -s "science$N.mp4"
+            { cat "science${N}_status.txt"; echo "QC passed: ${{ github.event.inputs.qc }}"; echo "promoted: $(TZ=Asia/Kolkata date '+%F %H:%M IST')"; } > s && mv s "science${N}_status.txt"
+            gh release upload kannada-live "science$N.mp4" "science${N}_status.txt" "science${N}_stamp.txt" --clobber
+            echo "### On air: part $N" >> $GITHUB_STEP_SUMMARY
+          done
+          # parts no longer produced are taken off air (so a stale part never airs)
+          for k in 1 2 3 4; do case " ${{ github.event.inputs.parts }} " in *" $k "*) ;; *) gh release delete-asset kannada-live "science$k.mp4" -y 2>/dev/null || true;; esac; done
