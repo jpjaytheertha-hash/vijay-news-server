@@ -255,6 +255,21 @@ def _edge(text, wav):
                     "-ar", "44100", "-ac", "1", wav], check=True)
 
 GEMINI_KEYFILE = os.path.expanduser("~/.vijaynews_gemini_key")
+GEMINI_PREPAID_KEYFILE = os.path.expanduser("~/.vijaynews_gemini_key_prepaid")   # Vijay, 10 Dec 2026: prepaid AI Studio key FIRST, current key after it runs dry
+_DEAD_KEYS = set()   # key index -> prepaid balance finished in this run (HTTP 402)
+
+
+def gemini_plain(t):
+    """Vijay, 10 Dec 2026 20:21 ("no punctuation at most of the places"): the Google voice gets the text with commas, colons,
+    semicolons, dashes, quotes and brackets removed - only the sentence-end full stop / ? / ! stay (they are the pauses between sentences)."""
+    t = re.sub(r"\.{2,}|…", " ", t)
+    t = re.sub(r"[,;:\u0964\u2013\u2014\"'\u201c\u201d\u2018\u2019()\[\]{}]", " ", t)
+    t = re.sub(r"\s+([.?!])", r"\1", t)
+    return re.sub(r"[ \t]{2,}", " ", t).strip()
+
+
+def _gn(t, **kw):
+    return gemini_plain(normalize(t, **kw))
 # Vijay, 25 Nov 2026: "the news read for Rahul Gandhi section voice is good. Try retaining that for all."
 # That clip was a single-story request on gemini-2.5-flash-preview-tts (Puck) -> make that the standard.
 GEMINI_MODEL = os.environ.get("VN_GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
@@ -276,13 +291,14 @@ def _gemini_pcm(prompt):
     # Vijay, 27 Nov: "make it almost real time human reading" – the Microsoft backup voice sounds robotic, so every
     # free Google key is tried (each Google project has its own free daily quota): ~/.vijaynews_gemini_key,
     # ~/.vijaynews_gemini_key2, ~/.vijaynews_gemini_key3 (Vijay types the keys himself).
-    keys = [k_ for k_ in (open(f).read().strip() for f in [GEMINI_KEYFILE] + [GEMINI_KEYFILE + str(n_) for n_ in (2, 3, 4)] if os.path.exists(f)) if k_]
+    keys = [k_ for k_ in (open(f).read().strip() for f in [GEMINI_PREPAID_KEYFILE, GEMINI_KEYFILE] + [GEMINI_KEYFILE + str(n_) for n_ in (2, 3, 4)] if os.path.exists(f)) if k_]
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
     for ki, key in enumerate(keys):
       for model in [m for m in GEMINI_MODELS if (ki, m) not in _SPENT]:
+          if ki in _DEAD_KEYS: break
           url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
           for attempt in range(4):
               req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
@@ -308,6 +324,10 @@ def _gemini_pcm(prompt):
                           time.sleep(65); continue   # per-minute limit: wait once
                       print(f"  quota used up on {model} (key {ki + 1}) – trying next", flush=True)
                       _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS HTTP 429 per day: {model}"); break
+                  if e.code == 402 or "prepayment" in msg.lower() or "credits are depleted" in msg.lower():
+                      _DEAD_KEYS.add(ki); last = RuntimeError(f"Google TTS HTTP 402: key {ki + 1} balance finished")
+                      print("PREPAID EXHAUSTED -> switched to current key" if ki == 0 and os.path.exists(GEMINI_PREPAID_KEYFILE) else f"key {ki + 1} balance finished - next key", flush=True)
+                      break
                   if e.code == 404:
                       _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS model not available: {model}"); break
                   raise RuntimeError(f"Google TTS HTTP {e.code}: {msg[:300]}")
@@ -324,7 +344,7 @@ def _write24(arr, path):
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(arr.astype("int16").tobytes())
 
 def _gemini(text, wav):
-    pcm = _gemini_pcm(GEMINI_STYLE + "\n" + normalize(text)).tobytes()
+    pcm = _gemini_pcm(GEMINI_STYLE + "\n" + _gn(text)).tobytes()
     import wave
     raw = wav[:-4] + ".pcm.wav"
     with wave.open(raw, "wb") as w:
@@ -396,11 +416,11 @@ def synth_batch(items, work, groups=None):
         groups = [head + tail] + [st[i:i + size] for i in range(0, len(st), size)]
     out = {}
     def cache_path(k):
-        h = hashlib.md5((GEMINI_VOICE + GEMINI_MODEL + normalize(text[k])).encode()).hexdigest()[:10]
+        h = hashlib.md5((GEMINI_VOICE + GEMINI_MODEL + _gn(text[k])).encode()).hexdigest()[:10]
         p_ = os.path.join(work, f"{k}.puck_{h}.npy")
         if not os.path.exists(p_):   # same text already recorded by another Puck model -> reuse it (saves requests)
             for m in GEMINI_MODELS:
-                for nt in (normalize(text[k]), normalize(text[k], spell=False)):
+                for nt in (_gn(text[k]), _gn(text[k], spell=False)):
                     h2 = hashlib.md5((GEMINI_VOICE + m + nt).encode()).hexdigest()[:10]
                     q = os.path.join(work, f"{k}.puck_{h2}.npy")
                     if os.path.exists(q): return q
@@ -412,11 +432,11 @@ def synth_batch(items, work, groups=None):
             if k not in todo: out[k] = np.load(cache_path(k))
         if not todo: return
         style = HEAD_STYLE if any(k.startswith("h") for k in todo) else BATCH_STYLE
-        _notes = letter_notes(" ".join(normalize(text[k]) for k in todo))
-        prompt = style + _notes + "\n\n" + "\n\n".join(f"{n+1}. {normalize(text[k])}" for n, k in enumerate(todo))
+        _notes = letter_notes(" ".join(_gn(text[k]) for k in todo))
+        prompt = style + _notes + "\n\n" + "\n\n".join(f"{n+1}. {_gn(text[k])}" for n, k in enumerate(todo))
         try:
-            a = _gemini_pcm(prompt) if len(todo) > 1 else _gemini_pcm((GEMINI_STYLE.rstrip()[:-5] if GEMINI_STYLE.rstrip().endswith("Text:") else GEMINI_STYLE) + letter_notes(normalize(text[todo[0]])) + " Text:\n" + normalize(text[todo[0]]))
-            parts = split_on_pauses(a, len(todo), [len(normalize(text[k])) for k in todo]) if len(todo) > 1 else [a]
+            a = _gemini_pcm(prompt) if len(todo) > 1 else _gemini_pcm((GEMINI_STYLE.rstrip()[:-5] if GEMINI_STYLE.rstrip().endswith("Text:") else GEMINI_STYLE) + letter_notes(_gn(text[todo[0]])) + " Text:\n" + _gn(text[todo[0]]))
+            parts = split_on_pauses(a, len(todo), [len(_gn(text[k])) for k in todo]) if len(todo) > 1 else [a]
             for k, part in zip(todo, parts):
                 np.save(cache_path(k), part); out[k] = part
             time.sleep(22)  # stay under the free per-minute limit
@@ -440,8 +460,8 @@ def puck_cached(items, work):
     got = {}
     for k, t in items:
         for m in [GEMINI_MODEL] + GEMINI_MODELS:
-            h = hashlib.md5((GEMINI_VOICE + m + normalize(t)).encode()).hexdigest()[:10]
-            for nt in (normalize(t), normalize(t, spell=False)):   # also reuse clips recorded before numbers were spelled out
+            h = hashlib.md5((GEMINI_VOICE + m + _gn(t)).encode()).hexdigest()[:10]
+            for nt in (_gn(t), _gn(t, spell=False)):   # also reuse clips recorded before numbers were spelled out
                 h = hashlib.md5((GEMINI_VOICE + m + nt).encode()).hexdigest()[:10]
                 q = os.path.join(work, f"{k}.puck_{h}.npy")
                 if os.path.exists(q): break

@@ -288,3 +288,10 @@ Same system as English: edit `kannada/features/src_<slot>_<name>.py` (uses `_lib
 - A Special chapter whose narration says "watch / here is X speaking" MUST play that video: `film` chapters play the official clip full-screen with its own sound (kannada/make_bulletin.py). The clip must really show what the narration says (checked frame by frame); if no such clip exists, the narration says what the picture shows, never more.
 - Official shot `start` / `dur` are honoured (studio logo skipped).
 - Popular news (e.g. IPL auction, big match, big film) is always added, even when it takes the edition above 20 stories. A QC drop never leaves the edition below 20 without backfilling from the English edition.
+
+### 4v. Voice: Google AI Studio (Gemini Puck) for the news bulletin, little punctuation (Vijay, 10 Dec 2026 20:21)
+"The Kannada pronunciation is pathetic, tone is good but not the pronunciation. Use Google AI Studio now. No punctuation at most of the places."
+- Bulletin voice = Google Gemini Puck. Keys: `GEMINI_KEY_PREPAID` first, `GEMINI_KEY` (current) after HTTP 402 (claude/google-ai-studio-audio-key-order-rule.md). Log line "PREPAID EXHAUSTED -> switched to current key".
+- Text for the Google voice has commas, colons, semicolons, dashes, quotes, brackets and "..." removed (tts.py gemini_plain); only sentence-end . ? ! stay.
+- If the Google voice cannot finish every clip, the whole bulletin is voiced by the F5 Puck clone (never a mix, no story dropped).
+- The Specials still use the F5 Puck clone (Google caps voice requests at ~100/day).

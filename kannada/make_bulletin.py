@@ -793,7 +793,7 @@ def main(cfg_path, out_mp4):
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-vn", "-ar", str(SR), "-ac", "1", p], check=True)
             clips[k] = clip; engine = "presenter clips"
         elif not batched:
-            engine = synth(txt, p, "edge" if os.environ.get("VN_TTS", "auto") == "gemini" else os.environ.get("VN_TTS", "auto"))
+            engine = synth(txt, p, os.environ.get("VN_TTS_FALLBACK", "edge") if os.environ.get("VN_TTS", "auto") == "gemini" else os.environ.get("VN_TTS", "auto"))   # 10 Dec: gemini -> F5 fallback
         voices[k] = load(p)
     try:   # Vijay, 27 Nov: never let the voice add an unrequested "Vijay News noduttiri" to a story/headline clip
         import tts as _tt

@@ -114,7 +114,12 @@ jobs:
       TZ: Asia/Kolkata
       # Vijay, 2 Dec 2026 11:02: the channel reader is Microsoft "Gagan" (kn-IN-GaganNeural) – free, unlimited, no Google
       # (Gemini prepaid credit ran out; Vijay: "go free", "don't depend on Google"). Same settings as the approved sample.
-      VN_TTS: f5            # Puck clone (Vijay 2 Dec 13:18); a clip that failed falls back to Gagan and is logged
+      # Vijay, 10 Dec 2026 20:21: "pronunciation is pathetic ... use Google AI Studio now, no punctuation at most places".
+      # Google Gemini Puck reads the whole bulletin (prepaid key first, current key after it); only if the Google voice cannot finish
+      # EVERY clip, the F5 Puck clone voices the whole bulletin (never a mix: VN_MIN_PUCK_STORIES is huge so no story is dropped).
+      VN_TTS: gemini
+      VN_TTS_FALLBACK: f5
+      VN_MIN_PUCK_STORIES: "999"
       VN_F5_DIR: f5_voice
       VN_VOICE: kn-IN-GaganNeural
       VN_RATE: "+0%"
@@ -156,11 +161,13 @@ jobs:
         env:
           PIXABAY: ${{ secrets.PIXABAY_KEY }}
           GEMINI: ${{ secrets.GEMINI_KEY }}
+          GEMINI_PREPAID: ${{ secrets.GEMINI_KEY_PREPAID }}
           SARVAM: ${{ secrets.SARVAM_KEY }}
         run: |
           umask 077
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_sarvam_key; else echo "::warning::SARVAM_KEY secret missing"; fi
           if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
+          if [ -n "$GEMINI_PREPAID" ]; then printf %s "$GEMINI_PREPAID" > ~/.vijaynews_gemini_key_prepaid; else echo "::warning::GEMINI_KEY_PREPAID secret missing - Google voice uses the current key only"; fi
           if [ -n "$GEMINI" ]; then printf %s "$GEMINI" > ~/.vijaynews_gemini_key; else echo "::warning::GEMINI_KEY secret missing – Microsoft Kannada voice instead of Puck"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true
           # Mac-style picture paths (from older bulletins) → the committed kannada/pictures/ folder
