@@ -1,5 +1,8 @@
 # VNN English (formerly Vijay News English) — Channel Rules (STRICT, ONE PACKAGE)
 
+> **COMMON REPOSITORY – NO DOUBLE WORK (Vijay, 10 Dec 2026, both channels; `common/README.md`, wins over any step below that would redo shared work):** BEFORE researching a story, fetching/making a picture, clip or card, building a Special, or posting, run `python3 common/registry.py find <keyword>` (English keyword, e.g. `rbi repo`). If the topic exists, REUSE its `common/research/<id>.md` and its assets; only write the channel's own script/voice/title/thumbnail text. Otherwise `topic` → `claim <id> <en|kn> <job>` (research and media are one shared job; it refuses with ALREADY if the other channel has it) → save facts to `common/research/<id>.md`, text-free pictures/clips to `common/media/` and `asset` them → `done <id> <en|kn> <job> <path>`. Append every post to `common/social/posted.csv`. `git pull --rebase` before writing; never edit registry.json by hand. Specials: the English Special is built first, Kannada translates it.
+
+
 Taken over from the Vijay News Kannada rulebook on 28 Nov 2026 (Vijay: "bring all the strict rules there in the kannada channel to this channel too and have a qc in place"; "get all the rule book from the project Vijay News Kannada and just change the script to english and audio to english. and news coverage should be national and international at india level and international level news").
 
 **Every rule here is STRICT and mandatory, and all of them apply together as ONE package.** No bulletin, promo, Short, card, reel, image or fix goes out if it breaks one, and no Claude session or scheduled task may skip or relax a rule. If a task prompt (`TASK_PROMPT.md`) and this file disagree, THIS FILE WINS. A rule changes only when Vijay asks.

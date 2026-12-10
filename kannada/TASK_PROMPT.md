@@ -1,5 +1,8 @@
 # VNN Kannada (formerly Vijay News Kannada) – edition task (morning 06:01 / evening 17:01 IST)
 
+> **COMMON REPOSITORY – NO DOUBLE WORK (Vijay, 10 Dec 2026, both channels; `common/README.md`, wins over any step below that would redo shared work):** BEFORE researching a story, fetching/making a picture, clip or card, building a Special, or posting, run `python3 common/registry.py find <keyword>` (English keyword, e.g. `rbi repo`). If the topic exists, REUSE its `common/research/<id>.md` and its assets; only write the channel's own script/voice/title/thumbnail text. Otherwise `topic` → `claim <id> <en|kn> <job>` (research and media are one shared job; it refuses with ALREADY if the other channel has it) → save facts to `common/research/<id>.md`, text-free pictures/clips to `common/media/` and `asset` them → `done <id> <en|kn> <job> <path>`. Append every post to `common/social/posted.csv`. `git pull --rebase` before writing; never edit registry.json by hand. Specials: the English Special is built first, Kannada translates it.
+
+
 Since 29 Nov 2026 the Kannada channel (@VNNKannada, owner Vijay) is rendered by GitHub Actions; the live stream (since 29 Nov 17:08 from the Mac's GO_LIVE_CLOUD.command with the clock, later the Oracle A1 server) plays the release `kannada-live`. Never write to the Mac, never wait for the Mac's live.log. **A new render goes to release `kannada-qc` and reaches air only via the "Kannada promote to live" workflow after QC (step 6).** Work unattended; ask no questions.
 
 ## 0. Rulebook first

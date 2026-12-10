@@ -1,5 +1,8 @@
 # VNN Kannada (formerly Vijay News Kannada) — Channel Rules (STRICT, ONE PACKAGE)
 
+> **COMMON REPOSITORY – NO DOUBLE WORK (Vijay, 10 Dec 2026, both channels; `common/README.md`, wins over any step below that would redo shared work):** BEFORE researching a story, fetching/making a picture, clip or card, building a Special, or posting, run `python3 common/registry.py find <keyword>` (English keyword, e.g. `rbi repo`). If the topic exists, REUSE its `common/research/<id>.md` and its assets; only write the channel's own script/voice/title/thumbnail text. Otherwise `topic` → `claim <id> <en|kn> <job>` (research and media are one shared job; it refuses with ALREADY if the other channel has it) → save facts to `common/research/<id>.md`, text-free pictures/clips to `common/media/` and `asset` them → `done <id> <en|kn> <job> <path>`. Append every post to `common/social/posted.csv`. `git pull --rebase` before writing; never edit registry.json by hand. Specials: the English Special is built first, Kannada translates it.
+
+
 Copy of the project rulebook (claude.ai project "Vijay News Kannada", doc claude/channel-rules.md). Kept in the Mac project folder so every scheduled bulletin, Short and fix can read it.
 
 **Every rule here is STRICT and mandatory, and all of them apply together as ONE package** (Vijay, 27 Nov 22:59: "make all suggestions I have given so far as strict rule"; 28 Nov 01:15: "consider all the suggestions given so far as one package rule and produce videos, images and news"). No bulletin, promo, Short, card, reel, image or fix goes out if it breaks one, and no Claude session or scheduled task may skip or relax a rule. If a task prompt and this file disagree, THIS FILE WINS. A rule changes only when Vijay asks.
