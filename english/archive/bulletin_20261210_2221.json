@@ -257,11 +257,12 @@
     },
     {
      "line": "He said such a service",
-     "query": "supreme court of india building",
-     "need": [
-      "supreme",
-      "court"
-     ]
+     "card": {
+      "label": "WHAT IT NEEDS",
+      "title": "Agreement of all states",
+      "sub": "Chief Justice's personal view"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The bench asked the Allahabad",
@@ -274,7 +275,7 @@
     }
    ],
    "no_official": "22:21 run: Supreme Court of India and CJI pictures on X could not be opened (x.com stopped at a Cloudflare bot check in Chrome); lines 1 and 5 are replaced by the Supreme Court's official institution footage (institutions.json), the rest are VNN cards.",
-   "visual_check": "Lines 1 and 5: 'supreme court' in the line -> make_bulletin.institution_shot swaps in the official Supreme Court building footage (MIB video / Sansad TV photo); no generic stock. Other lines: VNN cards with facts from the body only."
+   "visual_check": "Line 1: 'supreme court' -> official Supreme Court institution footage. Line 5 was a Pixabay match of Canada's Supreme Court in the 22:21 render - replaced with a VNN card. Other lines: VNN cards from the body."
   },
   {
    "data_card": false,
