@@ -1,58 +1,117 @@
 #!/usr/bin/env python3
-"""VNN common registry: one place both channels check BEFORE doing any work.
-No AI tokens needed. Data lives in common/registry.json.
+"""VNN common registry (Kannada + English). No AI tokens. Run from anywhere in the repo.
+One file per topic (common/topics/<id>.json) and one file per note (common/conversation/) => no git merge conflicts.
+Every WRITE command does: git pull --rebase -> change -> commit -> push (retries). Set VNN_NOSYNC=1 to skip git (tests).
 
-  registry.py find <words>                 -> does a topic/asset already exist? (run this first)
-  registry.py claim <id> <channel> <job>   -> say "I am doing this" (en|kn|both; job: research|media|special|reel|short|post|live)
-  registry.py done  <id> <channel> <job> [path-or-url]
-  registry.py topic <id> "<title>"         -> create topic (id like 2026-12-10-rbi-repo)
-  registry.py asset <id> <kind> <path> <source/licence> [note]   -> kind: image|video|audio|card|clip
-  registry.py list [open|claimed|done]
-  registry.py gaps [job]                   -> done in one channel but not the other (default job: special)
+  find <words>                      does a topic/asset exist? (run FIRST)  - searches id, title, assets
+  topic <id> "<title>"              create topic (id YYYY-MM-DD-english-slug)
+  claim <id> <en|kn> <job>          "I am doing it"; refused with ALREADY ... if taken -> reuse the ref
+  done  <id> <en|kn> <job> [ref]    finished; ref = file path or URL
+  asset <id> <kind> <path|url> <source/licence> [note]   kind: image|video|audio|card|clip|map
+  list [claimed|done]               all jobs
+  gaps [job]                        done by one channel, not the other (default special)
+  post <en|kn> <platform> <id> <format> <url>   append to social/posted.csv
+  posted <id>                       where this topic was already posted
+  msg <from en|kn> <topic-id|-> "<text>" [--action]   leave a note for the OTHER channel
+  inbox <en|kn>                     unread notes addressed to you
+  ack <note-file-name>              handled -> note deleted
+Jobs: research, media (ONE shared job for both channels) ; special, reel, short, post, live (per channel).
 """
-import json, sys, time, pathlib
-F = pathlib.Path(__file__).with_name("registry.json")
-def load():
-    return json.loads(F.read_text()) if F.exists() else {"topics": {}}
-def save(d):
-    F.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True))
-def now(): return time.strftime("%Y-%m-%d %H:%M IST", time.gmtime(time.time()+19800))
+import json, os, sys, time, subprocess, pathlib, glob, re
+ROOT = pathlib.Path(__file__).resolve().parent
+TOP, CONV, SOC = ROOT / "topics", ROOT / "conversation", ROOT / "social" / "posted.csv"
+SHARED = ("research", "media")
+def now(): return time.strftime("%Y-%m-%d %H:%M IST", time.gmtime(time.time() + 19800))
+def git(*a, check=False):
+    return subprocess.run(["git", "-C", str(ROOT.parent), *a], capture_output=True, text=True, check=check)
+def sync_in():
+    if os.environ.get("VNN_NOSYNC"): return
+    git("pull", "--rebase", "--autostash", "-q", "origin", "main")
+def sync_out(msg):
+    if os.environ.get("VNN_NOSYNC"): return
+    git("add", "-A", "common")
+    if git("diff", "--cached", "--quiet").returncode == 0: return
+    git("commit", "-qm", "common: " + msg)
+    for _ in range(4):
+        if git("push", "-q", "origin", "HEAD:main").returncode == 0: return
+        git("pull", "--rebase", "--autostash", "-q", "origin", "main")
+    print("WARNING: push failed; change is local only")
+def load_all():
+    return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(TOP.glob("*.json"))}
+def save(tid, t):
+    TOP.mkdir(exist_ok=True); (TOP / (tid + ".json")).write_text(json.dumps(t, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+def need(a, n): 
+    if len(a) < n: sys.exit(__doc__)
 def main(a):
-    if not a or (len(a) < 2 and a[0] not in ("list", "gaps")): print(__doc__); return
-    d = load()
-    T = d["topics"]
-    if a[0] == "find":
-        q = [w.lower() for w in a[1:]]
-        for k, t in T.items():
+    if not a: return print(__doc__)
+    c = a[0]; w = c in ("topic","claim","done","asset","post","msg","ack")
+    if w or c in ("find","list","gaps","posted","inbox"): sync_in()
+    if c == "find":
+        need(a, 2); q = [x.lower() for x in a[1:]]
+        for k, t in load_all().items():
             blob = (k + " " + t.get("title", "") + " " + json.dumps(t.get("assets", []), ensure_ascii=False)).lower()
-            if all(w in blob for w in q):
-                print(k, "|", t.get("title"), "|", {j: v.get("state") + "/" + v.get("by", "") for j, v in t.get("jobs", {}).items()}, "|", len(t.get("assets", [])), "assets")
+            if all(x in blob for x in q):
+                print(k, "|", t.get("title"), "|", {j: v["state"] + "/" + v["by"] for j, v in t["jobs"].items()}, "|", len(t["assets"]), "assets",
+                      "| research file" if (ROOT / "research" / (k + ".md")).exists() else "")
         return
-    if a[0] == "gaps":  # gaps <job>: done by one channel, not yet by the other
+    if c == "list":
+        want = a[1] if len(a) > 1 else None
+        for k, t in load_all().items():
+            for j, v in t["jobs"].items():
+                if not want or v["state"] == want: print(k, j, v["state"], v["by"], v["at"])
+        return
+    if c == "gaps":
         job = a[1] if len(a) > 1 else "special"
-        for k, t in sorted(T.items()):
-            j = t["jobs"]; e, n = j.get(job + ":en", {}).get("state"), j.get(job + ":kn", {}).get("state")
+        for k, t in load_all().items():
+            e, n = (t["jobs"].get(job + ":" + x, {}).get("state") for x in ("en", "kn"))
             if e == "done" and n != "done": print("kn missing:", k, "|", t["title"])
             if n == "done" and e != "done": print("en missing:", k, "|", t["title"])
         return
-    if a[0] == "topic":
-        T.setdefault(a[1], {"title": a[2], "created": now(), "jobs": {}, "assets": []}); save(d); print("ok"); return
-    if a[0] == "list":
-        want = a[1] if len(a) > 1 else None
-        for k, t in T.items():
-            for j, v in t["jobs"].items():
-                if not want or v["state"] == want: print(k, j, v["state"], v.get("by"), v.get("at"))
-        return
-    t = T.get(a[1])
-    if t is None: sys.exit("no such topic; create with: topic <id> \"<title>\"")
-    if a[0] in ("claim", "done"):
-        ch, job = a[2], a[3]
-        key = job + ":" + ("shared" if job in ("research", "media") else ch)  # research/media are language-neutral: ONE owner for both
-        cur = t["jobs"].get(key)
-        if a[0] == "claim" and cur and cur["state"] in ("claimed", "done"):
+    if c == "topic":
+        need(a, 3)
+        if not (TOP / (a[1] + ".json")).exists():
+            save(a[1], {"title": a[2], "created": now(), "jobs": {}, "assets": []}); sync_out("topic " + a[1])
+        return print("ok")
+    if c in ("claim", "done"):
+        need(a, 4); tid, ch, job = a[1:4]; f = TOP / (tid + ".json")
+        if not f.exists(): sys.exit("no such topic: create it with  topic <id> \"<title>\"  (find first!)")
+        t = json.loads(f.read_text(encoding="utf-8"))
+        key = job + ":" + ("shared" if job in SHARED else ch); cur = t["jobs"].get(key)
+        if c == "claim" and cur and cur["state"] in ("claimed", "done") and cur["by"] != ch:
             sys.exit("ALREADY %s by %s at %s -> reuse: %s" % (cur["state"], cur["by"], cur["at"], cur.get("ref", "")))
-        t["jobs"][key] = {"state": "claimed" if a[0] == "claim" else "done", "by": ch, "at": now(), "ref": a[4] if len(a) > 4 else (cur or {}).get("ref", "")}
-        save(d); print("ok", key); return
-    if a[0] == "asset":
-        t["assets"].append({"kind": a[2], "path": a[3], "source": a[4], "note": a[5] if len(a) > 5 else "", "added": now()}); save(d); print("ok"); return
+        t["jobs"][key] = {"state": "claimed" if c == "claim" else "done", "by": ch, "at": now(), "ref": a[4] if len(a) > 4 else (cur or {}).get("ref", "")}
+        save(tid, t); sync_out("%s %s %s %s" % (c, tid, ch, job)); return print("ok", key)
+    if c == "asset":
+        need(a, 5); f = TOP / (a[1] + ".json")
+        if not f.exists(): sys.exit("no such topic")
+        t = json.loads(f.read_text(encoding="utf-8"))
+        if any(x["path"] == a[3] for x in t["assets"]): return print("already registered")
+        t["assets"].append({"kind": a[2], "path": a[3], "source": a[4], "note": a[5] if len(a) > 5 else "", "added": now()})
+        save(a[1], t); sync_out("asset " + a[1]); return print("ok")
+    if c == "post":
+        need(a, 6); SOC.parent.mkdir(exist_ok=True)
+        with open(SOC, "a", encoding="utf-8") as f: f.write(",".join([time.strftime("%Y-%m-%d", time.gmtime(time.time()+19800)), a[1], a[2], a[3], a[4], a[5]]) + "\n")
+        sync_out("post " + a[3]); return print("ok")
+    if c == "posted":
+        need(a, 2)
+        for l in SOC.read_text(encoding="utf-8").splitlines():
+            if a[1] in l: print(l)
+        return
+    if c == "msg":
+        need(a, 4); frm, tid, text = a[1], a[2], a[3]; to = "kn" if frm == "en" else "en"; CONV.mkdir(exist_ok=True)
+        n = len(list(CONV.glob("*.md"))) + 1
+        name = "%s-%s-%03d.md" % (time.strftime("%Y%m%d-%H%M", time.gmtime(time.time()+19800)), frm, n)
+        (CONV / name).write_text("from: %s\nto: %s\ntopic: %s\naction: %s\nat: %s\n\n%s\n" % (frm, to, tid, "yes" if "--action" in a else "no", now(), text), encoding="utf-8")
+        sync_out("msg " + name); return print("sent", name)
+    if c == "inbox":
+        need(a, 2)
+        for p in sorted(CONV.glob("*.md")):
+            s = p.read_text(encoding="utf-8")
+            if re.search(r"^to: %s$" % a[1], s, re.M): print("== " + p.name + "\n" + s)
+        return
+    if c == "ack":
+        need(a, 2); p = CONV / a[1]
+        if p.exists(): p.unlink(); sync_out("ack " + a[1])
+        return print("ok")
+    print(__doc__)
 main(sys.argv[1:])

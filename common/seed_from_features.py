@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Seed common/registry.json from existing english/features + kannada/features (no AI). Safe to re-run."""
+"""Seed common/common/topics/ from existing english/features + kannada/features (no AI). Safe to re-run."""
 import json, glob, re, os, subprocess, sys
 R = os.path.join(os.path.dirname(__file__), "registry.py")
 KEYS = [("army","army-agnipath"),("agnipath","army-agnipath"),("rbi","rbi-repo-emi"),("gst","gst-2"),("census","census-2027"),
@@ -15,8 +15,8 @@ def date(made):
     if m: return "-".join(m.groups())
     m = re.search(r"(\d+) Dec", made or "")
     return "2026-12-%02d" % int(m.group(1)) if m else "2026-12-01"
-def run(*a): subprocess.run([sys.executable, R, *a], check=True, stdout=subprocess.DEVNULL)
-reg = json.load(open(os.path.join(os.path.dirname(__file__), "registry.json")))["topics"]
+def run(*a): subprocess.run([sys.executable, R, *a], check=True, stdout=subprocess.DEVNULL, env={**os.environ, "VNN_NOSYNC": "1"})
+reg = json.load(open(os.path.join(os.path.dirname(__file__), "common/topics/")))["topics"]
 for ch, folder in (("en","english"),("kn","kannada")):
     for f in sorted(glob.glob(f"{folder}/features/[0-9]*.json")):
         d = json.load(open(f, encoding="utf-8")); ft = d["feature"]

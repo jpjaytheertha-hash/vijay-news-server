@@ -26,6 +26,9 @@ Test before any work: "Would the result differ because of language, script, voic
 | Posted log `common/social/posted.csv` (date, channel, platform, topic-id, url) so the same story is not posted twice in a day on a platform | Daily caps per channel (posting-variety-rule) |
 | Live-stream bulletin story pool: one topic list, each channel picks its own order | Live stream encoder/server |
 
+## Inbox (only for things that are not a topic or an asset)
+`registry.py inbox <en|kn>` at the start of every run (cheap: usually empty). Leave a note for the other channel: `registry.py msg <en|kn> <topic-id|-> "<text>" [--action]`. After handling: `registry.py ack <file>` (deletes it). Keep notes to 1-3 lines; facts/media go into research files and `asset`, not notes. Check what was already posted: `registry.py posted <topic-id>`; log yours: `registry.py post <en|kn> <platform> <id> <format> <url>`.
+
 ## Job names (use exactly)
 `research` and `media` are ONE job for both channels (first to claim owns it; the other reuses). `special`, `reel`, `short`, `post`, `live` are per channel.
 
@@ -35,4 +38,4 @@ Test before any work: "Would the result differ because of language, script, voic
 - Facts older than 48 h: re-check before reuse; note `facts_as_of` in the research file.
 - One topic id = `YYYY-MM-DD-short-english-slug`. Never create a second id for the same story: `find` first.
 - Secrets are never written here.
-- Conflicts: git pull before writing; registry.json is small, edit only through registry.py.
+- Conflicts: git pull before writing; One file per topic in `common/topics/` and one per note in `common/conversation/`, so two chats never conflict; every registry.py write already does pull --rebase, commit and push.
