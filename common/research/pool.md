@@ -1,22 +1,19 @@
-# Shared news pool – Research Desk (written ONLY by the desk)
-run: 2026-12-10 ~17:00 IST | Chrome ok, X read ok (trending, PIB, PMO, ISRO, IISc, BepiColombo, NASARoman) | Grok ok (handle leads, each opened and verified on x.com) | MEA/RBI not read this run
-Trending India (X, 16:50 IST): mostly entertainment/politics noise (#LoveAndWarTrailer, Khan Sir road-crash, Manipur, Operation Sindoor, Zelenskyy, Moscow, The Hague). Only real-news items kept below. X news tab also shows "Trump says he saved Pakistan PM during Op Sindoor" (15K posts) – contested claim, not a lead without 2 reliable sources.
-Media rule: pbs.twimg.com/media/<id>?format=jpg&name=large ; owner account = credit.
+# Shared news pool – Research Desk run 2026-12-10 ~22:00 IST (Chrome/X ok read-only; Grok NOT used this run: thin run, time budget; WebSearch returned only stale results)
+Note: only leads with 2 sources are "verified"; others are X-trend LEADS to confirm before use.
 
-## LEADS (newest first)
-1. 2026-12-10-cabinet-sagarmala-2-northeast | India/economy | Cabinet clears Sagarmala 2.0 (Rs 8,872 cr, 2026-36) and Rs 30,000 cr Northeast plan | as_of 16:45 IST | imp 4 | Karnataka n | research/2026-12-10-cabinet-sagarmala-2-northeast.md (media listed there; PMOIndia 2130937287798358146 also posted the Sagarmala graphic HZKcKo2bgAEqQPP)
-2. 2026-12-10-women-test-sa-ind-day2 | sport | Women's Test day 2: Mandhana fifty, India reply to SA 276 | 16:45 | imp 3 | n | research file exists
-3. 2026-12-10-eci-manipur-poll-review | India/politics | ECI full bench reviews Manipur poll preparations | 16:45 | imp 3 | n | research file exists
-4. 2026-12-10-heritage-ppp-policy | India | Private firms invited to upgrade 500 monuments | 16:45 | imp 3 | n | research file exists
-5. 2026-12-10-cybercrime-i4c-38-locations | India/security | MHA I4C with state police acted at 38 locations in 8 states: 49 arrested, large seizure (Amit Shah, 2 h before 16:50 IST) | 16:50 | imp 3 | Karnataka unknown | sources: PIB_India post 2130978338785407303, AmitShah X 2130946813264032113 (official only; a 2nd independent outlet report is still NEEDED before air; do not confuse with Hyderabad Cybercrime Police's 49 arrests of Aug 2026) | media: none verified yet
-6. 2026-12-10-khelo-india-youth-games-telangana | sport/India | 8th Khelo India Youth Games open 11 Dec in Telangana (~8,000 participants; torch relay across 33 districts; Rs 203 cr state budget) | 17:00 | imp 3 | n | sources: newsonair.gov.in (2 Dec torch rally, 15 Nov logo), Telangana Today (15 Nov, 4 Dec) | media: PMOIndia 2130938900717916294 graphic https://pbs.twimg.com/media/HZJvf6DaAAE8snT?format=jpg&name=large (credit PMO India (X); Mandaviya article card, check text on it)
-7. 2026-12-10-bharatiya-bhasha-utsav | India/culture | Bharatiya Bhasha Utsav on 11 Dec, birth anniversary of Subramania Bharati (PIB 19 min before 16:50) | 16:50 | imp 2 | Karnataka y (language theme) | sources: PIB_India post 2130980524823052684, NCERT bhashautsav page | media: https://pbs.twimg.com/media/HZLDH9wbcAATggD?format=jpg&name=large (PIB India (X); poster, likely has text)
-8. 2026-12-10-acsir-iphd-industry | India/education | AcSIR industry-linked iPhD programme; 52% of its PhD scholars are women (PIB) | 16:50 | imp 2 | n | source: PIB_India 2130983459053281349 (+ PIB release needed) | media: https://pbs.twimg.com/media/HZLFn9paoAA1hec?format=jpg&name=large (PIB India (X), graphic)
-9. 2026-12-10-ipl-2027-auction-list | sport | IPL auction 16 Dec, Goa: 282 players, 66 slots | 13:40 | imp 3 | n | research file exists (in 2026-12-10-ipl-2027-auction-list.md)
-10. 2026-12-10-laljit-bhullar-jail-death | India/politics | Ex-Punjab minister Laljit Bhullar found dead in Amritsar jail | 13:40 | imp 3 | n | research file exists; no graphic/victim media
-11. 2026-12-10-sci-iisc-bathynellacean-tree | science/Karnataka | IISc builds global evolutionary tree of bathynellaceans (tiny eyeless crustaceans) using new Indian species (iiscbangalore, 3 h) | 16:50 | imp 3 | Karnataka y | source: IISc X post 2130938009126314055 (primary), 2nd source + paper DOI NEEDED | media (IISc Bangalore X, not yet viewed): HZKcj5WawAEwAiX, HZKcmeFbUAA8pIK, HZKcn4vbMAAmJ3i, HZKcotKbgAEk9wW (pbs.twimg.com/media/<id>?format=jpg&name=large)
-Science items: see common/research/science-2026-12-10.md (another task owns it). Desk added official media this run for #1 Roman, #2 BepiColombo, #3 IISc nanoparticle.
+## VERIFIED / SEMI-VERIFIED
+1. 2026-12-10-nasha-mukti-sankalp-diwas | India/social | First "Nasha Mukti Sankalp Diwas" observed 10 Dec; 10th of every month to be observed nationwide; Union Minister Dr Virendra Kumar led, MoS Ramdas Athawale present | facts_as_of 2026-12-10 21:50 IST | sources: PIB_India (X) + MSJEGOI (X) / pib.gov.in release (private) | importance 3 | Karnataka n | media: none picked yet (credit would be @MSJEGOI / @PIB_India)
+2. 2026-12-10-sci-nobel-ceremony-optogenetics | science | already in registry (science lane owns it) – do not duplicate.
 
-## SPECIAL QUEUE (registry gaps special)
-Kannada still has to translate from English: 2026-12-02-labour-codes, 2026-12-02-rbi-repo-emi, 2026-12-03-navy-day, 2026-12-04-rail-revolution, 2026-12-05-gdp-growth, 2026-12-06-brahmos-exports, 2026-12-06-delimitation, 2026-12-07-plastic-notes, 2026-12-09-pay-commission, 2026-12-10-india-canada.
-English still missing (Kannada-first items): 2026-12-08-iran-war-hormuz, 2026-12-10-sagarmala-2.
+## X LEADS (unverified, need 2nd source before use)
+- Tamil Nadu CM Vijay attends Nobel Peace Prize ceremony in Oslo (Tamil-rooted laureate); X News 113K posts, 1 day ago | imp 3 | Karnataka n
+- Red E5 bullet train testing in Japan for India's high-speed rail (X News, 1 day ago) | imp 3 | Karnataka n
+- Gujarat Police parade accused harasser in public procession (2 h ago) – skip, rights concern
+- Trending politics terms (no story text read): Prague, Capitol, Mike Johnson, Hague, Netanyahu, Navi Pillay, PM Modi
+- Sports: Harmanpreet Kaur, Smriti Mandhana, Richa Ghosh trending (women's cricket; reason not read)
+- Tech: "GPT-6.3 Astra" trending (3.5K posts, unconfirmed)
+- Entertainment/Bigg Boss trends (QAZI winner chatter) – check biggboss series files before use
+
+## SPECIAL QUEUE (registry gaps special, 10 Dec ~22:00)
+Kannada must translate from English: 2026-12-02-labour-codes, 2026-12-02-rbi-repo-emi, 2026-12-03-navy-day, 2026-12-04-rail-revolution, 2026-12-05-gdp-growth, 2026-12-06-brahmos-exports, 2026-12-06-delimitation, 2026-12-07-plastic-notes, 2026-12-09-pay-commission, 2026-12-10-india-canada
+English still missing (Kannada-first): 2026-12-08-iran-war-hormuz, 2026-12-10-sagarmala-2
