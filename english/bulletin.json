@@ -9,79 +9,73 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
-   "place": "Washington, United States",
-   "headline": "US Fed raises rates again, signals two more hikes",
-   "headline_spoken": "The US Federal Reserve has raised interest rates for the second time this year and signalled two more increases in 2027.",
-   "data_card": true,
-   "stat": "4.25%",
-   "stat_label": "Top of new US Fed rate range",
-   "facts": [
-    "Fed lifts rate range to 4 to 4.25 per cent",
-    "All twelve voting members backed the hike",
-    "Officials see two more increases in 2027"
-   ],
-   "icon": "globe",
-   "sources_checked": "Federal Reserve press release 9 Dec 2026 (12-0 vote, range 4-4.25%) https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm , Al Jazeera 9 Dec https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year , Yahoo Finance live (Warsh quotes, dot plot) https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html , Fortune https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/ , Kiplinger live",
-   "body": "The United States Federal Reserve has raised its key interest rate by a quarter of a percentage point. The new target range is four to four and a quarter per cent, its second increase this year. All twelve voting members of the rate-setting committee backed the move, and most officials now expect two more hikes next year. Fed Chair Kevin Warsh said bringing inflation down comes first, calling it one of the most unfair burdens on ordinary Americans. Higher American rates tend to pull foreign money away from markets like India and can weigh on the rupee. Indian investors will weigh that risk when trading opens this morning.",
-   "image_query": "federal reserve building washington",
+   "place": "Amritsar, Punjab",
+   "headline": "Former Punjab minister Laljit Bhullar found dead in jail",
+   "headline_spoken": "Former Punjab minister and sitting MLA Laljit Singh Bhullar has been found dead inside Amritsar Central Jail.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Deccan Herald 10 Dec 10:42 IST https://www.deccanherald.com/india/punjab/former-punjab-minister-laljit-singh-bhullar-found-dead-inside-amritsar-central-jail-4248825 , Asianet Newsable/ANI 10 Dec 12:00 IST (Police Commissioner, half-day mourning) https://newsable.asianetnews.com/india/aap-mla-laljit-singh-bhullar-found-dead-in-amritsar-central-jail-articleshow-8u0rr3a , The Statesman 10 Dec 13:08 (wife disputes account, BJP CBI demand, BNSS 196(2) magisterial inquiry) https://www.thestatesman.com/india/laljit-singh-bhullar-death-wife-accuses-bhagwant-mann-bjp-demands-cbi-probe-1503672820.html , Bhagwant Mann (X) condolence 10 Dec 11:18 IST , Commissionerate Police Amritsar (X) media briefing video 10 Dec 12:54 IST",
+   "body": "Former Punjab minister Laljit Singh Bhullar, the sitting MLA from Patti, has been found dead inside Amritsar Central Jail. Police said they were alerted early this morning, and a post-mortem examination will be held. Bhullar had been in judicial custody since March in an abetment case linked to the death of a state warehousing corporation official. The Punjab government has declared a half-day of mourning, and Chief Minister Bhagwant Mann said the party stands with the family. Opposition parties have called it a serious security lapse, and the BJP is demanding a CBI inquiry. Under the law, every death in judicial custody also needs a magisterial inquiry.",
+   "image_query": "",
    "image_queries": [
-    "federal reserve building washington",
-    "stock market screen india"
+    "",
+    ""
    ],
-   "place_query": "Washington DC",
+   "place_query": "",
    "shots": [
     {
-     "line": "The United States Federal Reserve",
-     "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
-     "credit": "Federal Reserve (official website)",
-     "textimg": true
+     "line": "Former Punjab minister Laljit Singh Bhullar,",
+     "image": "https://pbs.twimg.com/profile_images/1895399683524096000/uaUhcv1p.jpg",
+     "credit": "Laljit Bhullar (X) • File photo"
     },
     {
-     "line": "The new target range is",
+     "line": "Police said they were alerted",
+     "image": "https://video.twimg.com/amplify_video/2130926461553102848/vid/avc1/1920x1080/UKfdr9qoO_rkcvp4.mp4",
+     "credit": "Amritsar Police (X)",
+     "start": 1
+    },
+    {
+     "line": "Bhullar had been in judicial",
      "card": {
-      "label": "US FEDERAL RESERVE",
-      "title": "Rate range: 4% to 4.25%",
-      "sub": "Second increase this year"
+      "label": "AMRITSAR CENTRAL JAIL",
+      "title": "In judicial custody since March",
+      "sub": "Abetment case over a warehousing official's death"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "All twelve voting members of",
+     "line": "The Punjab government has declared",
      "card": {
-      "label": "FED VOTE",
-      "title": "12-0 for the hike",
-      "sub": "Two more hikes expected next year"
+      "label": "PUNJAB",
+      "title": "Half-day of mourning",
+      "sub": "Government offices closed for the afternoon"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Fed Chair Kevin Warsh said",
+     "line": "Opposition parties have called it",
      "card": {
-      "label": "KEVIN WARSH, FED CHAIR",
-      "title": "Inflation fight comes first",
-      "sub": "One of the most unfair burdens on ordinary Americans"
+      "label": "OPPOSITION",
+      "title": "Demand for an independent probe",
+      "sub": "BJP seeks a CBI inquiry"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Higher American rates tend to",
+     "line": "Under the law, every death",
      "card": {
-      "label": "WHAT IT MEANS FOR INDIA",
-      "title": "Foreign money, rupee in focus",
-      "sub": "Higher US rates can pull funds away from India"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Indian investors will weigh that",
-     "card": {
-      "label": "MARKETS",
-      "title": "Dalal Street opens after Fed hike",
-      "sub": "Investors weigh the risk this morning"
+      "label": "WHAT THE LAW SAYS",
+      "title": "Magisterial inquiry required",
+      "sub": "For every death in judicial custody"
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "no_official": "Punjab Police (X), Commissionerate Police Amritsar (X: media-briefing video used), CMO Punjab (X), Bhagwant Mann (X: text-only condolence) checked – no picture of the jail or the family; cards used on those lines",
+   "visual_check": "No stock shots: file portrait from his own X account (face blurred by the renderer on this sensitive story), Amritsar Police Commissioner briefing video watched (officer speaking to media outside, uniformed police), VNN cards for custody, mourning, opposition and law lines."
   },
   {
    "section": "National News",
@@ -98,15 +92,15 @@
    ],
    "place_query": "Prague",
    "place": "New Delhi, India",
-   "headline": "PM Modi leaves for Prague on eight-day, four-nation tour",
-   "headline_spoken": "Prime Minister Narendra Modi sets off today on an eight-day tour of the Czech Republic, Canada, the United States and Belgium.",
-   "sources_checked": "News On AIR (9 Dec 22:22 IST) https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/ , News On AIR (9 Dec) https://newsonair.gov.in/pm-narendra-modi-to-make-first-ever-visit-by-an-indian-prime-minister-to-the-czech-republic/ , Deccan Herald (MEA statement, 7 Dec) https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321 , Hindustan Times (9 Dec, tour begins Dec 10) https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html",
-   "body": "Prime Minister Narendra Modi leaves for Prague today, the first stop of an eight-day tour of four countries. In the Czech capital he meets President Petr Pavel and Prime Minister Andrej Babis, in the first visit by an Indian Prime Minister to the Czech Republic. He then goes to Canada for his first bilateral visit there since 2015, with talks in Ottawa with Prime Minister Mark Carney. In Miami, he attends the twenty-first G20 Leaders' Summit and is set to address three of its sessions. The tour ends in Belgium on December 16 and 17, with a review of ties between India and the European Union.",
+   "headline": "PM Modi departs for Prague on four-nation tour",
+   "headline_spoken": "Prime Minister Narendra Modi has left for Prague on an eight-day tour of the Czech Republic, Canada, the United States and Belgium.",
+   "sources_checked": "News On AIR (9 Dec 22:22 IST) https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/ , News On AIR (9 Dec) https://newsonair.gov.in/pm-narendra-modi-to-make-first-ever-visit-by-an-indian-prime-minister-to-the-czech-republic/ , Deccan Herald (MEA statement, 7 Dec) https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321 , Hindustan Times (9 Dec, tour begins Dec 10) https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html , MEA India (X) 10 Dec 07:43 IST departure post https://x.com/MEAIndia/status/2130848300769374636 , PIB India (X) PM departure statement 10 Dec",
+   "body": "Prime Minister Narendra Modi has left New Delhi for Prague, the first stop of an eight-day tour of four countries. In the Czech capital he meets President Petr Pavel and Prime Minister Andrej Babis, in the first visit by an Indian Prime Minister to the Czech Republic. He then goes to Canada for his first bilateral visit there since 2015, with talks in Ottawa with Prime Minister Mark Carney. In Miami, he attends the twenty-first G20 Leaders' Summit and is set to address three of its sessions. The tour ends in Belgium on December 16 and 17, with a review of ties between India and the European Union.",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi leaves for",
-     "image": "https://pbs.twimg.com/media/HLBAPgNbMAAl6Cn?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "line": "Prime Minister Narendra Modi has left",
+     "image": "https://pbs.twimg.com/media/HZJLO51b0AA9ytl?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
      "line": "In the Czech capital he meets",
@@ -864,6 +858,83 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
+   "place": "Washington, United States",
+   "headline": "US Fed raises rates again, signals two more hikes",
+   "headline_spoken": "The US Federal Reserve has raised interest rates for the second time this year and signalled two more increases in 2027.",
+   "data_card": true,
+   "stat": "4.25%",
+   "stat_label": "Top of new US Fed rate range",
+   "facts": [
+    "Fed lifts rate range to 4 to 4.25 per cent",
+    "All twelve voting members backed the hike",
+    "Officials see two more increases in 2027"
+   ],
+   "icon": "globe",
+   "sources_checked": "Federal Reserve press release 9 Dec 2026 (12-0 vote, range 4-4.25%) https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm , Al Jazeera 9 Dec https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year , Yahoo Finance live (Warsh quotes, dot plot) https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html , Fortune https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/ , Kiplinger live",
+   "body": "The United States Federal Reserve has raised its key interest rate by a quarter of a percentage point. The new target range is four to four and a quarter per cent, its second increase this year. All twelve voting members of the rate-setting committee backed the move, and most officials now expect two more hikes next year. Fed Chair Kevin Warsh said bringing inflation down comes first, calling it one of the most unfair burdens on ordinary Americans. Higher American rates tend to pull foreign money away from markets like India and can weigh on the rupee. Indian investors are weighing that risk in today's trading.",
+   "image_query": "federal reserve building washington",
+   "image_queries": [
+    "federal reserve building washington",
+    "stock market screen india"
+   ],
+   "place_query": "Washington DC",
+   "shots": [
+    {
+     "line": "The United States Federal Reserve",
+     "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+     "credit": "Federal Reserve (official website)",
+     "textimg": true
+    },
+    {
+     "line": "The new target range is",
+     "card": {
+      "label": "US FEDERAL RESERVE",
+      "title": "Rate range: 4% to 4.25%",
+      "sub": "Second increase this year"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "All twelve voting members of",
+     "card": {
+      "label": "FED VOTE",
+      "title": "12-0 for the hike",
+      "sub": "Two more hikes expected next year"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Fed Chair Kevin Warsh said",
+     "card": {
+      "label": "KEVIN WARSH, FED CHAIR",
+      "title": "Inflation fight comes first",
+      "sub": "One of the most unfair burdens on ordinary Americans"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Higher American rates tend to",
+     "card": {
+      "label": "WHAT IT MEANS FOR INDIA",
+      "title": "Foreign money, rupee in focus",
+      "sub": "Higher US rates can pull funds away from India"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Indian investors are weighing that",
+     "card": {
+      "label": "MARKETS",
+      "title": "Dalal Street opens after Fed hike",
+      "sub": "Investors weigh the risk this morning"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
    "place": "Bengaluru, Karnataka",
    "headline": "PhonePe posts first-ever profit ahead of its IPO",
    "headline_spoken": "Digital payments company PhonePe has made a profit for the first time, as it gets ready for its stock market debut.",
@@ -1229,6 +1300,82 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Goa, India",
+   "headline": "282 players in IPL auction list for 66 spots in Goa",
+   "headline_spoken": "Two hundred and eighty-two players will go under the hammer at the Indian Premier League auction in Goa, with only sixty-six places to fill.",
+   "data_card": true,
+   "stat": "282",
+   "stat_label": "Players in the IPL 2027 auction",
+   "facts": [
+    "Auction in Goa on December 16 for IPL 2027",
+    "208 Indian and 74 overseas players listed",
+    "Only 66 squad places, 25 of them for overseas"
+   ],
+   "icon": "calendar",
+   "sources_checked": "IPL (X) 3 Dec auction list announced (282 players, 66 slots, 25 overseas, 16 Dec, Goa) https://x.com/IPL/status/2128509320740618357 , IPL (X) 4 Dec list breakdown graphic, Outlook India 3 Dec (208 Indian/74 overseas, ITC Grand Goa, LSG 47.45 cr) https://www.outlookindia.com/sports/cricket/ipl-2027-auction-list-players-announced , ETV Bharat 4 Dec (LSG 47.45 cr largest, GT 8.75 cr smallest, 1,220 registered) https://www.etvbharat.com/en/sports/ipl-2027-mini-auction-full-players-list-and-their-base-prices-enn26120401571 , IPL (X) 10 Dec Cameron Green 25.20 cr record clip, IPL (X) 9 Dec Sooryavanshi youngest pick clip",
+   "body": "The ten Indian Premier League teams head to Goa on December 16 for the player auction for the 2027 season. From more than twelve hundred names, 282 players made the final list, 208 from India and 74 from overseas. Only 66 squad places are up for grabs, and 25 of them are kept for overseas players. Lucknow Super Giants arrive with the biggest purse, at forty-seven crore and forty-five lakh rupees, while Gujarat Titans have the smallest. At the last auction, Australian all-rounder Cameron Green went for twenty-five crore and twenty lakh rupees, a record for an overseas player. Two years ago, thirteen-year-old Vaibhav Sooryavanshi became the youngest player ever picked at an IPL auction.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The ten Indian Premier League",
+     "image": "https://video.twimg.com/amplify_video/2130887672914993152/vid/avc1/1920x1080/7ScU6Rhu3ov9jvtL.mp4",
+     "credit": "IPL (X) • File video",
+     "start": 0
+    },
+    {
+     "line": "From more than twelve hundred",
+     "image": "https://pbs.twimg.com/media/HYsvAtBaUAAfh6W?format=jpg&name=large",
+     "credit": "IPL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Only 66 squad places are",
+     "image": "https://pbs.twimg.com/media/HYsvChNaUAAJ1yQ?format=jpg&name=large",
+     "credit": "IPL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Lucknow Super Giants arrive with",
+     "card": {
+      "label": "IPL AUCTION PURSE",
+      "title": "Lucknow Super Giants: biggest purse",
+      "sub": "47.45 crore rupees",
+      "facts": [
+       [
+        "47.45",
+        "crore - LSG"
+       ],
+       [
+        "8.75",
+        "crore - GT"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At the last auction, Australian",
+     "image": "https://video.twimg.com/amplify_video/2130887672914993152/vid/avc1/1920x1080/7ScU6Rhu3ov9jvtL.mp4",
+     "credit": "IPL (X) • File video",
+     "start": 46
+    },
+    {
+     "line": "Two years ago, thirteen-year-old Vaibhav",
+     "image": "https://video.twimg.com/amplify_video/2130639121991491584/vid/avc1/1920x1080/_Ai2N6LSRTF9h_cw.mp4",
+     "credit": "IPL (X) • File video",
+     "start": 24
+    }
+   ],
+   "visual_check": "No stock: IPL's own auction video (2026 auction hall, auctioneer, team tables, Cameron Green sold to KKR for 25.20 cr), IPL list-breakdown and reserve-price graphics, IPL Sooryavanshi pick clip (RR table bidding), one VNN purse card."
   },
   {
    "section": "Cinema News",
