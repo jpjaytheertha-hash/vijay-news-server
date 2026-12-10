@@ -652,7 +652,7 @@ def strip_noise_bursts(a, sr=24000, tag=""):
     speech) is cut out and replaced by silence of the same length. Normal sibilants are shorter and quieter, so they are kept."""
     import numpy as np
     n = int(sr * 0.02); m = len(a) // n
-    if m < 20: return a
+    if m < 6: return a   # 10 Dec: was 20 - a short take that is mostly the burst slipped through (GST 1:10 and 16:20)
     fr = a[: m * n].reshape(m, n)
     rms = np.sqrt((fr ** 2).mean(1)); sp = np.abs(np.fft.rfft(fr * np.hanning(n), axis=1)) + 1e-9
     flat = np.exp(np.log(sp).mean(1)) / sp.mean(1)
