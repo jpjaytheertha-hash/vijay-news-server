@@ -262,6 +262,9 @@ _DEAD_KEYS = set()   # key index -> prepaid balance finished in this run (HTTP 4
 def gemini_plain(t):
     """Vijay, 10 Dec 2026 20:21 ("no punctuation at most of the places"): the Google voice gets the text with commas, colons,
     semicolons, dashes, quotes and brackets removed - only the sentence-end full stop / ? / ! stay (they are the pauses between sentences)."""
+    # Vijay, 10 Dec 21:05: a serial number ("ಒಂದು", "ಎರಡನೆಯದು" ...) must not run into the next word - it keeps its own full stop (pause)
+    _SER = "ಒಂದನೆಯದಾಗಿ|ಒಂದನೆಯದು|ಎರಡನೆಯದಾಗಿ|ಎರಡನೆಯದು|ಮೂರನೆಯದಾಗಿ|ಮೂರನೆಯದು|ನಾಲ್ಕನೆಯದು|ಐದನೆಯದು|ಮೊದಲನೆಯದಾಗಿ|ಮೊದಲನೆಯದು|ಒಂದು|ಎರಡು|ಮೂರು|ನಾಲ್ಕು|ಐದು|ಆರು|ಏಳು|ಎಂಟು|ಒಂಬತ್ತು|ಹತ್ತು"
+    t = re.sub(rf"(^|[.?!\n]\s*)({_SER})\s*[,:;)\-\u2013\u2014]+\s*(?=\S)", lambda m: f"{m.group(1)}{m.group(2)}. ", t)
     t = re.sub(r"\.{2,}|…", " ", t)
     t = re.sub(r"[,;:\u0964\u2013\u2014\"'\u201c\u201d\u2018\u2019()\[\]{}]", " ", t)
     t = re.sub(r"\s+([.?!])", r"\1", t)
