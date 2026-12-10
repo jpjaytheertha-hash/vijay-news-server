@@ -657,6 +657,40 @@ def main(cfg_path, out_mp4):
                 cfg["stories"].append(_y); print("special story added:", _x.get("id"), flush=True)
     except FileNotFoundError: pass
     except Exception as e: print("specials skipped:", e, flush=True)
+    # Vijay, 10 Dec 2026 12:57 (ISRO Special: "narration says here is ISRO president speaking … but the video is not played"):
+    # a VNN Special chapter with "film" {"image": official mp4, "start", "dur", "credit"} was read by the voice only (~11 s) and the
+    # official video never played. Now it uses the special-clip path: the anchor introduces it (its short body, clip silent behind), then the
+    # official video plays FULL SCREEN with its OWN SOUND for "dur" seconds from "start" (the studio-logo intro is skipped), credited.
+    # If the video cannot be fetched the chapter is read as before and the render does not fail.
+    for _i, _s in enumerate(cfg["stories"]):
+        _f = _s.get("film")
+        if not _f or _s.get("special_clip"): continue
+        try:
+            import hashlib as _hf
+            _cd = os.path.dirname(os.path.abspath(cfg_path)); _bd = os.path.join(_cd, "broll"); os.makedirs(_bd, exist_ok=True)
+            _img = _f["image"]
+            if _img.startswith("https://"):
+                _src = os.path.join(_bd, "shot_" + _hf.md5(_img.split("?")[0].encode()).hexdigest()[:12] + ".mp4")
+                if not os.path.exists(_src):
+                    subprocess.run(["curl", "-sSfL", "-m", "300", "-A", "Mozilla/5.0", "-o", _src + ".part", _img], check=True)
+                    os.replace(_src + ".part", _src)
+            else:
+                _src = _img if os.path.isabs(_img) else os.path.join(_cd, _img)
+                if not os.path.exists(_src): _src = os.path.join(HERE, _img)
+            _ss = float(_f.get("start") or 0); _du = float(_f.get("dur") or 0)
+            _cut = os.path.join(_bd, "film_" + _hf.md5(f"{_src}|{_ss}|{_du}".encode()).hexdigest()[:12] + ".mp4")
+            if not os.path.exists(_cut):
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{_ss:.2f}", "-i", _src] + (["-t", f"{_du:.2f}"] if _du else []) +
+                               ["-vf", f"fps={FPS}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                                "-af", "loudnorm=I=-20:TP=-2:LRA=11", "-c:a", "aac", "-ar", "44100", "-ac", "2", _cut + ".part.mp4"], check=True)
+                os.replace(_cut + ".part.mp4", _cut)
+            if subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", _cut],
+                              capture_output=True, text=True).stdout.strip() != "audio": raise RuntimeError("film has no audio track")
+            _s["special_clip"] = _cut; _s["broll"] = _cut
+            _s["credit"] = "ವಿಡಿಯೋ ಕೃಪೆ: " + re.sub(r"\s*•.*$", "", _f.get("credit", "")).strip()
+            print(f"film for chapter {_i + 1}: {os.path.basename(_src)} {_ss:g}s +{_du:g}s with its own sound", flush=True)
+        except Exception as e:
+            print(f"film for chapter {_i + 1} failed - narration only:", str(e)[:150], flush=True)
     # Vijay, 25 Nov 2026: "never ask for subscribe" – drop any subscribe / bell request from the spoken outro
     o = re.sub(r",?\s*(ಚಾನೆಲ್\s*)?ಸಬ್‌?ಸ್ಕ್ರೈಬ್ ಮಾಡಿ", "", cfg.get("outro", ""))          # "…ನೋಡುತ್ತಿರಿ, ಚಾನೆಲ್ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ." -> "…ನೋಡುತ್ತಿರಿ."
     o = re.sub(r"[^.]*(ಸಬ್‌?ಸ್ಕ್ರೈಬ್|ಬೆಲ್ ಐಕಾನ್)[^.]*\.", " ", o)                            # any other subscribe/bell sentence
@@ -899,6 +933,16 @@ def main(cfg_path, out_mp4):
                                 r = subprocess.run(["curl", "-sSfL", "-m", "90", "-A", "Mozilla/5.0", "-o", dest + ".part", img])
                                 if r.returncode == 0 and os.path.exists(dest + ".part") and os.path.getsize(dest + ".part") > 5000: os.replace(dest + ".part", dest)
                             if os.path.exists(dest): p_ = dest
+                            # "start": skip the studio logo / intro swirl at the head of an official video; "dur": keep only that many seconds
+                            # (Vijay, 10 Dec: the ISRO clips opened on the ISRO "Presents" logo). Ported from the English renderer.
+                            if p_ and p_.endswith(".mp4") and (float(sh.get("start") or 0) > 0 or sh.get("dur") or sh.get("slow")):
+                                ss_ = float(sh.get("start") or 0); du_ = float(sh.get("dur") or 0); sl_ = float(sh.get("slow") or 1)
+                                cut_ = p_[:-4] + f"_ss{ss_:g}_d{du_:g}_x{sl_:g}.mp4"
+                                if not os.path.exists(cut_):
+                                    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", p_, "-an"]
+                                                   + (["-t", f"{du_:.2f}"] if du_ else []) + (["-vf", f"setpts={sl_:g}*PTS"] if sl_ != 1 else []) + [
+                                                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cut_])
+                                if os.path.exists(cut_) and os.path.getsize(cut_) > 5000: p_ = cut_
                         else:
                             q_ = img if os.path.isabs(img) else os.path.join(cdir, img)
                             if not os.path.exists(q_) and not os.path.isabs(img):
