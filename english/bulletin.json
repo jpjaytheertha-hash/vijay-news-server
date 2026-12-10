@@ -9,6 +9,64 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "New Delhi, India",
+   "headline": "Women's quota amendment wins approval of 14 states",
+   "headline_spoken": "The constitutional amendment on delimitation and one-third reservation for women has won the approval of the fourteen states it needs.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "The Meghalayan Express / PTI, Kolkata 10 Dec ('reaches 14-state threshold'; 14 = Bihar, Assam, AP, MP, Manipur, Maharashtra, Arunachal, Meghalaya, Mizoram, Chhattisgarh + Odisha, West Bengal, Uttarakhand, Gujarat on Thursday; Kerala first to reject) https://themeghalayanexpress.com/132-constitution-amendment-bill-reaches-14-state-threshold-paves-way-for-presidential-assent/ , Udayavani 10 Dec (Uttarakhand, Gujarat, West Bengal ratify; Kerala rejects; LS seats up to 850; assent likely by 16 Dec) https://udayavani.com/national/13-down-one-to-go-womens-quota-bill-nears-presidential-assent-598183?lang=en , ETV Bharat (Arunachal, Meghalaya ratify) https://etvbharat.com/en/state/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment-enn26120903702 , ThePrint (Uttarakhand ratifies) https://theprint.in/india/uttarakhand-assembly-ratifies-132nd-constitution-amendment-bill/3123308 ; CMO Odisha (X) resolution post 10 Dec; common research via Kannada desk 22:10",
+   "body": "The constitutional amendment that ties the redrawing of seats to one-third reservation for women has now been ratified by fourteen state assemblies, the minimum it needs. Odisha, West Bengal, Uttarakhand and Gujarat approved it today, a day after Chhattisgarh. Kerala became the first state to reject it, with Chief Minister V D Satheesan saying it hurts the federal balance. Parliament passed the bill earlier this month with a two-thirds majority in both Houses. Once it is law, the Lok Sabha can grow from five hundred and forty-three seats to as many as eight hundred and fifty, with a third of them reserved for women. The bill now goes to President Droupadi Murmu for her assent.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "The constitutional amendment that ties",
+     "image": "https://pbs.twimg.com/media/HZKIIFNaMAAKAa2?format=jpg&name=large",
+     "credit": "CMO Odisha (X)"
+    },
+    {
+     "line": "Odisha, West Bengal, Uttarakhand and",
+     "image": "https://pbs.twimg.com/media/HZKIIEaboAA75Ar?format=jpg&name=large",
+     "credit": "CMO Odisha (X)"
+    },
+    {
+     "line": "Kerala became the first state",
+     "image": "https://pbs.twimg.com/media/HZKsQNtacAAtHlo?format=jpg&name=large",
+     "credit": "V D Satheesan (X)",
+     "textimg": true
+    },
+    {
+     "line": "Parliament passed the bill earlier",
+     "image": "https://pbs.twimg.com/media/HYWYz9naoAAooTM?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    },
+    {
+     "line": "Once it is law, the",
+     "card": {
+      "label": "WHAT CHANGES",
+      "title": "Lok Sabha: 543 to up to 850 seats",
+      "sub": "One-third of seats reserved for women"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bill now goes to",
+     "image": "https://pbs.twimg.com/media/HYrjJkYbcAA7-LO?format=jpg&name=large",
+     "credit": "President of India (X) • File photo"
+    }
+   ],
+   "visual_check": "No stock shots. Lines 1-2: CMO Odisha's own photos of CM Mohan Charan Majhi in the Odisha Assembly special session today (looked at). Line 3: Kerala CM V D Satheesan's own card on the Assembly rejecting the bill (text image). Line 4: Sansad TV Lok Sabha frame (file). Line 6: President Droupadi Murmu at Rashtrapati Bhavan, President of India (X) file photo."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Amritsar, Punjab",
    "headline": "Former Punjab minister Laljit Bhullar found dead in jail",
    "headline_spoken": "Former Punjab minister and sitting MLA Laljit Singh Bhullar has been found dead inside Amritsar Central Jail.",
@@ -91,23 +149,32 @@
     ""
    ],
    "place_query": "Prague",
-   "place": "New Delhi, India",
-   "headline": "PM Modi departs for Prague on four-nation tour",
-   "headline_spoken": "Prime Minister Narendra Modi has left for Prague on an eight-day tour of the Czech Republic, Canada, the United States and Belgium.",
-   "sources_checked": "News On AIR (9 Dec 22:22 IST) https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/ , News On AIR (9 Dec) https://newsonair.gov.in/pm-narendra-modi-to-make-first-ever-visit-by-an-indian-prime-minister-to-the-czech-republic/ , Deccan Herald (MEA statement, 7 Dec) https://www.deccanherald.com/india/pm-modi-to-visit-czech-republic-canada-us-and-belgium-from-december-10-17-4245321 , Hindustan Times (9 Dec, tour begins Dec 10) https://www.hindustantimes.com/india-news/deputy-nsa-pavan-kapoor-named-foreign-secretarydesignate-101796830534828.html , MEA India (X) 10 Dec 07:43 IST departure post https://x.com/MEAIndia/status/2130848300769374636 , PIB India (X) PM departure statement 10 Dec",
-   "body": "Prime Minister Narendra Modi has left New Delhi for Prague, the first stop of an eight-day tour of four countries. In the Czech capital he meets President Petr Pavel and Prime Minister Andrej Babis, in the first visit by an Indian Prime Minister to the Czech Republic. He then goes to Canada for his first bilateral visit there since 2015, with talks in Ottawa with Prime Minister Mark Carney. In Miami, he attends the twenty-first G20 Leaders' Summit and is set to address three of its sessions. The tour ends in Belgium on December 16 and 17, with a review of ties between India and the European Union.",
+   "place": "Prague, Czech Republic",
+   "headline": "PM Modi arrives in Prague, first stop of four-nation tour",
+   "headline_spoken": "Prime Minister Narendra Modi has arrived in Prague, the first stop of an eight-day tour of four countries.",
+   "sources_checked": "ANI 10 Dec 20:27 IST (PM Modi arrives in Czech Republic) https://www.aninews.in/news/world/europe/pm-modi-arrives-in-czech-republic-begins-four-nation-visit-trade-deals-strategic-cooperation-on-agenda20261210202720/ , Asianet Newsable 10 Dec (received by Dy PM/FM Petr Macinka, static guard of honour) https://newsable.asianetnews.com/world/pm-modi-arrives-in-prague-for-historic-visit-to-the-czech-republic-articleshow-tpputgy , The Hawk / IANS 10 Dec https://www.thehawk.in/news/international-relations/pm-modi-arrives-in-prague-begins-landmark-czech-republic-visit ; earlier: News On AIR 9 Dec tour schedule, MEA India (X) departure post 10 Dec",
+   "body": "Prime Minister Narendra Modi has arrived in Prague, the first stop of an eight-day tour of four countries. Czech Deputy Prime Minister and Foreign Minister Petr Macinka received him with a guard of honour. It is the first visit by an Indian Prime Minister to the Czech Republic, and he holds talks with President Petr Pavel and Prime Minister Andrej Babis. He then goes to Canada for talks in Ottawa with Prime Minister Mark Carney. In Miami, he attends the twenty-first G20 Leaders' Summit and is set to address three of its sessions. The tour ends in Belgium on December 16 and 17, for a review of India's ties with the European Union.",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi has left",
+     "line": "Prime Minister Narendra Modi has arrived",
      "image": "https://pbs.twimg.com/media/HZJLO51b0AA9ytl?format=jpg&name=large",
      "credit": "MEA India (X)"
     },
     {
-     "line": "In the Czech capital he meets",
+     "line": "Czech Deputy Prime Minister and",
      "card": {
-      "label": "FIRST STOP",
+      "label": "WELCOME IN PRAGUE",
+      "title": "Guard of honour at the airport",
+      "sub": "Received by Foreign Minister Petr Macinka"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the first visit",
+     "card": {
+      "label": "FIRST EVER VISIT",
       "title": "Prague, Czech Republic",
-      "sub": "Meets President Petr Pavel and PM Andrej Babis"
+      "sub": "Talks with President Petr Pavel and PM Andrej Babis"
      },
      "credit": "VNN Graphics"
     },
@@ -130,7 +197,84 @@
      "image": "https://pbs.twimg.com/media/HLBAOszbgAAMT5I?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo"
     }
-   ]
+   ],
+   "no_official": "22:21 run: X arrival posts of MEA India / PMO India / Narendra Modi could not be opened (x.com stopped at a Cloudflare bot check in Chrome); line 1 keeps today's MEA India (X) departure photo, arrival lines are VNN cards."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, India",
+   "headline": "Supreme Court says time has come for national judicial service",
+   "headline_spoken": "The Supreme Court has said it may be high time for an All India Judicial Service to pick judges through one national exam.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Daily Excelsior 10 Dec (CJI Surya Kant, Justices Joymalya Bagchi and V Mohana; UP Higher Judicial Service plea, 83 posts, 11 called for interview; UPSC-like body, separate interview board) https://www.dailyexcelsior.com/is-it-not-high-time-to-introduce-all-india-judicial-service-asks-sc/ , LiveLaw 10 Dec 'High Time To Have All India Judicial Service: CJI Surya Kant' https://www.livelaw.in/top-stories/high-time-to-have-all-india-judicial-service-cji-surya-kant-561940 , Bar and Bench 10 Dec https://www.barandbench.com/news/high-time-to-establish-all-india-judicial-service-supreme-court",
+   "body": "The Supreme Court has said it may be high time for India to have an All India Judicial Service, picking judges through one national exam. Chief Justice Surya Kant made the remark while hearing a plea on delays in recruiting judges for Uttar Pradesh's higher judicial service. The petitioners said eighty-three posts were advertised, but only eleven candidates were called for interview. The Chief Justice suggested that a body like the Union Public Service Commission could hold the exam, with a separate board for interviews. He said such a service would need the agreement of all states, in what he called his personal view. The bench asked the Allahabad High Court to look at the recruitment issue again.",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    ""
+   ],
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "The Supreme Court has said",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme",
+      "court"
+     ]
+    },
+    {
+     "line": "Chief Justice Surya Kant made",
+     "card": {
+      "label": "THE CASE",
+      "title": "UP higher judicial service recruitment",
+      "sub": "Bench led by Chief Justice Surya Kant"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The petitioners said eighty-three posts",
+     "card": {
+      "label": "THE PLEA",
+      "title": "83 posts, 11 called for interview",
+      "sub": "Petitioners cite recruitment delays"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Chief Justice suggested that",
+     "card": {
+      "label": "THE IDEA",
+      "title": "One national exam for judges",
+      "sub": "UPSC-like body, separate interview board"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He said such a service",
+     "query": "supreme court of india building",
+     "need": [
+      "supreme",
+      "court"
+     ]
+    },
+    {
+     "line": "The bench asked the Allahabad",
+     "card": {
+      "label": "NEXT STEP",
+      "title": "Allahabad High Court to review",
+      "sub": "Plea disposed of by the Supreme Court"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "22:21 run: Supreme Court of India and CJI pictures on X could not be opened (x.com stopped at a Cloudflare bot check in Chrome); lines 1 and 5 are replaced by the Supreme Court's official institution footage (institutions.json), the rest are VNN cards.",
+   "visual_check": "Lines 1 and 5: 'supreme court' in the line -> make_bulletin.institution_shot swaps in the official Supreme Court building footage (MIB video / Sansad TV photo); no generic stock. Other lines: VNN cards with facts from the body only."
   },
   {
    "data_card": false,
@@ -1518,19 +1662,19 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Gqeberha, South Africa",
-   "headline": "Mandhana hits 95 as India close in on South Africa's 276",
-   "headline_spoken": "Captain Smriti Mandhana hits ninety-five as India close in on South Africa's total in the women's Test.",
+   "headline": "Harmanpreet century puts India 112 ahead in women's Test",
+   "headline_spoken": "Harmanpreet Kaur's unbeaten century has put India one hundred and twelve runs ahead on day two of the women's Test in South Africa.",
    "data_card": true,
-   "stat": "263/5",
-   "stat_label": "India, trailing by 13",
+   "stat": "388/6",
+   "stat_label": "India lead by 112",
    "facts": [
-    "Smriti Mandhana falls for 95 in her first Test as captain",
-    "Harmanpreet Kaur unbeaten on 67 with Richa Ghosh",
-    "Caitlin Wyngaard takes three wickets for South Africa"
+    "Harmanpreet Kaur unbeaten on 122 at stumps on day two",
+    "Richa Ghosh makes 88 in a 160-run stand with Harmanpreet",
+    "Smriti Mandhana falls for 95 in her first Test as captain"
    ],
    "icon": "pin",
-   "sources_checked": "BCCI scorecard bcci.tv (live, 10 Dec 19:50 IST), Outlook India live blog 10 Dec (tea 219/5, Mandhana b Luus 95), ESPNcricinfo live scorecard | https://www.bcci.tv/matches/9d88cd92-4d2b-4901-bad2-884652a5f226/south-africa-women-vs-india-women https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest",
-   "body": "Captain Smriti Mandhana narrowly missed a century in her first Test as captain, falling for ninety-five on day two of the one-off women's Test in Gqeberha. She shared a century stand with Yastika Bhatia, who made forty-six, after opener Shafali Verma fell for seven. South Africa hit back with quick wickets, and Caitlin Wyngaard took three of them. Harmanpreet Kaur then steadied the innings with an unbeaten sixty-seven, with Richa Ghosh for company. India were two hundred and sixty-three for five, just thirteen runs behind, at the time of this report. On day one, Sayali Satghare's four wickets for fifty-two had bowled the hosts out for two hundred and seventy-six.",
+   "sources_checked": "NewsBytes day-2 report (388/6 at stumps, lead 112, Harmanpreet 122*, Richa Ghosh 88, 160-run sixth-wicket stand) https://www.newsbytesapp.com/news/sports/india-on-top-of-sa-women-day-2-report/story , CREX live score (IND-W 388-6 in 95 overs, Harmanpreet 122 off 190) https://crex.com/cricket-live-score/ind-w-vs-sa-w-only-test-india-women-tour-of-south-africa-2026-match-updates-146A , Outlook India day-2 highlights (Harmanpreet century, India in lead at stumps; Mandhana b Luus 95) https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest",
+   "body": "India took a firm grip on the one-off women's Test in Gqeberha, closing day two on three hundred and eighty-eight for six, a lead of one hundred and twelve. Captain Smriti Mandhana fell for ninety-five, just five short of a century in her first Test as captain. South Africa hit back after lunch, with debutant Caitlin Wyngaard taking quick wickets. Harmanpreet Kaur then added one hundred and sixty for the sixth wicket with Richa Ghosh, who made eighty-eight. Harmanpreet was unbeaten on one hundred and twenty-two at stumps. On day one, Sayali Satghare's four wickets had bowled the hosts out for two hundred and seventy-six.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1539,40 +1683,40 @@
    "place_query": "Gqeberha",
    "shots": [
     {
-     "line": "Captain Smriti Mandhana narrowly missed",
-     "image": "https://pbs.twimg.com/media/HZLByDkXAAALdPO?format=jpg&name=large",
-     "credit": "BCCI Women (X)"
-    },
-    {
-     "line": "She shared a century stand",
+     "line": "India took a firm grip",
      "image": "https://pbs.twimg.com/media/HZK3mpCWIAAFNGb?format=jpg&name=large",
      "credit": "BCCI Women (X)",
      "textimg": true
     },
     {
-     "line": "South Africa hit back with",
+     "line": "Captain Smriti Mandhana fell for",
+     "image": "https://pbs.twimg.com/media/HZLByDkXAAALdPO?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "South Africa hit back after",
      "card": {
       "label": "SOUTH AFRICA STRIKE BACK",
-      "title": "Caitlin Wyngaard: 3 wickets",
-      "sub": "Yastika, Jemimah and Deepti dismissed"
+      "title": "Caitlin Wyngaard: quick wickets",
+      "sub": "Yastika Bhatia and Jemimah Rodrigues out"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Harmanpreet Kaur then steadied the",
+     "line": "Harmanpreet Kaur then added one",
      "card": {
-      "label": "INDIA FIGHT BACK",
-      "title": "Harmanpreet Kaur 67 not out",
-      "sub": "Richa Ghosh 28 not out"
+      "label": "RECORD STAND",
+      "title": "160 for the sixth wicket",
+      "sub": "Harmanpreet Kaur and Richa Ghosh (88)"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "India were two hundred and",
+     "line": "Harmanpreet was unbeaten on",
      "card": {
-      "label": "WOMEN'S TEST, DAY TWO",
-      "title": "India 263/5, trail by 13",
-      "sub": "South Africa 276 all out"
+      "label": "STUMPS, DAY TWO",
+      "title": "India 388/6, lead by 112",
+      "sub": "Harmanpreet Kaur 122 not out"
      },
      "credit": "VNN Graphics"
     },
@@ -1583,75 +1727,7 @@
      "start": 4
     }
    ],
-   "no_official": "BCCI Women / BCCI day-two posts after tea could not be searched this run (X search needs the logged-in Chrome, which was offline); bcci.tv photo gallery has day-one pictures only. Lines 3-5 are VNN score cards."
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "place": "Geneva, Switzerland",
-   "headline": "Gukesh plays must-win game 13 in world title fight",
-   "headline_spoken": "World champion D Gukesh is playing a must-win thirteenth game in his title defence.",
-   "data_card": true,
-   "stat": "7-5",
-   "stat_label": "Sindarov leads after 12 games",
-   "facts": [
-    "A draw tonight makes Sindarov world champion",
-    "Game thirteen began at 7.30 pm Indian time",
-    "A Gukesh win sends the match to game 14"
-   ],
-   "icon": "calendar",
-   "sources_checked": "ChessBase India game 12 report (7-5, game 13 on 10 Dec, rest day 9 Dec, tiebreaks 12 Dec) https://chessbase.in/news/world-championship-2026-game-12-report , gukeshvssindarov.com game 13 preview (19:30 IST, Sindarov White, game 14 Fri 11 Dec) https://gukeshvssindarov.com/en/games/13/ , chesslivefeed (Game 13 10 Dec 14:00 UTC) , Wikipedia World Chess Championship 2026 , FIDE (fide.com) photos",
-   "body": "World champion D Gukesh is playing a must-win game tonight in his title defence in Geneva. Challenger Javokhir Sindarov of Uzbekistan leads seven to five after twelve games, with only two games left. A draw in game thirteen would be enough to make Sindarov the new world champion. Sindarov has the white pieces, and the game began at half past seven this evening, Indian time, and was still in progress at the time of this report. If Gukesh wins, the match goes to a final classical game on Friday. He would then need another win to level the score and force rapid tiebreaks on Saturday.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "Geneva",
-   "shots": [
-    {
-     "line": "World champion D Gukesh is",
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D10-Gukesh.jpg",
-     "credit": "FIDE (fide.com) • File photo"
-    },
-    {
-     "line": "Challenger Javokhir Sindarov of Uzbekistan",
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12-Sindarov.jpg",
-     "credit": "FIDE (fide.com) • File photo"
-    },
-    {
-     "line": "A draw in game thirteen",
-     "card": {
-      "label": "WORLD CHAMPIONSHIP",
-      "title": "A draw is enough for Sindarov",
-      "sub": "Game thirteen tonight"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Sindarov has the white pieces,",
-     "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D12-Gukesh-Sindarov.jpg",
-     "credit": "FIDE (fide.com) • File photo"
-    },
-    {
-     "line": "If Gukesh wins, the match",
-     "card": {
-      "label": "IF GUKESH WINS",
-      "title": "Match goes to game 14",
-      "sub": "Final classical game on Friday"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He would then need another",
-     "card": {
-      "label": "TIEBREAKS",
-      "title": "Saturday, if level at 7-7",
-      "sub": "Rapid games decide the title"
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
+   "no_official": "22:21 run: BCCI Women / BCCI (X) post-tea and stumps posts could not be opened (x.com stopped at a Cloudflare bot check in Chrome); official BCCI Women photos and video from earlier today kept on lines 1, 2 and 6; lines 3-5 are VNN score cards."
   },
   {
    "section": "Sports News",
