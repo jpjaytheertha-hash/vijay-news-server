@@ -259,3 +259,9 @@ Same system as English: edit `kannada/features/src_<slot>_<name>.py` (uses `_lib
 "earthenhues promo - play the full promo only once in 2 hrs, in between just play the clip 'earthenhues estate wishes VNN all the best' only."
 - `promo_ready.mp4` = channel promo (0–73.7 s) + full Earthen Hues promo (73.84 s–end). The "Kannada promo publish" workflow splits it into `promo.mp4` + `ehpromo.mp4` and publishes the 8 s wish card `kannada/wish_card.mp4` as `wish.mp4` (release kannada-live).
 - `server/stream.sh`: Earthen Hues has its own slot after a bulletin, at least 29 min after the last Earthen Hues item (`VN_EH_GAP`): the full `ehpromo.mp4` only when ≥ 2 h (`VN_EH_FULL` = 7200 s) have passed since the last FULL one, otherwise `wish.mp4`. State in `eh_state` / `eh_next` (survives restarts). It is no longer part of the channel-promo rotation.
+
+## 4s. CIVIC SENSE VIDEO IN 3 THEMED PIECES, ONE PER HOUR (Vijay, 10 Dec 12:28)
+"the civic sense video is too long, cut that into 3 pieces and play one at a time, themed topics. once in 1 hr."
+- `kannada/civic_promo.mp4` (132 s) is cut at a voice pause + scene change into `civic_part1.mp4` (0–62.3 s, parking and footpaths, 62 s), `civic_part2.mp4` (62.3–89.3 s, spitting, garbage, queues, 27 s), `civic_part3.mp4` (89.3 s–end, our conduct and national pride + pledge, 43 s). Each has a 0.4 s fade in/out.
+- The "Kannada civic promo publish" workflow publishes them as `civic1/2/3.mp4`. `server/stream.sh` plays ONE piece after a news slot, rotating 1→2→3 (`civic_idx` survives restarts), about once an hour: for Kannada the interval (CE) is computed from the real slot length (news slot + the Special that alternates with it) so it lands at ~60 min; `VN_CIVIC_EVERY` still overrides. Without the parts the full `civic.mp4` plays as before.
+- This replaces the 2-hour spacing of 9 Dec 22:32 for the full video: each piece is short, so one per hour means the whole message comes round every 3 hours.

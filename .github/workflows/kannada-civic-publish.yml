@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['kannada/civic_promo.mp4']
+    paths: ['kannada/civic_promo.mp4', 'kannada/civic_part1.mp4', 'kannada/civic_part2.mp4', 'kannada/civic_part3.mp4']
 permissions:
   contents: write
 concurrency:
@@ -23,3 +23,6 @@ jobs:
           ffprobe -v error -show_entries format=duration -of csv=p=0 civic_promo.mp4 || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; ffprobe -v error -show_entries format=duration -of csv=p=0 civic_promo.mp4; }
           cp civic_promo.mp4 civic.mp4
           gh release upload kannada-live civic.mp4 --clobber
+          # Vijay, 10 Dec 12:28: cut into 3 themed pieces, one at a time, once an hour (server/stream.sh rotates civic1 -> 2 -> 3)
+          for n in 1 2 3; do cp civic_part$n.mp4 civic$n.mp4; ffprobe -v error -show_entries format=duration -of csv=p=0 civic$n.mp4; done
+          gh release upload kannada-live civic1.mp4 civic2.mp4 civic3.mp4 --clobber
