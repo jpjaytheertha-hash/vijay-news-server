@@ -253,6 +253,118 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "49 held in crackdown on fake-app cyber fraud gangs",
+   "headline_spoken": "Forty-nine people have been arrested across eight states in a crackdown on fake-app cyber fraud gangs.",
+   "data_card": true,
+   "stat": "49",
+   "stat_label": "arrested in 8 states",
+   "facts": [
+    "Raids at 38 locations led by the Home Ministry's I4C",
+    "Over 26,000 fake-app fraud complaints this year",
+    "Report cyber fraud on helpline 1930"
+   ],
+   "sources_checked": "PIB release 10 Dec PRID 2347847 (MHA), Amit Shah (X) 10 Dec post 2130946813264032113, The Statesman 10 Dec 'Gangs using APK files to rob people busted by MHA's cyber crime cell', India TV 10 Dec, Daily Pioneer 10 Dec | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347847 https://www.thestatesman.com/india/gangs-using-apk-files-to-rob-people-busted-by-mhas-cyber-crime-cell-1503672959.html https://www.indiatvnews.com/news/india/49-held-across-8-states-in-major-cybercrime-crackdown-on-fake-govt-apps-shah-issues-advisory-for-citizens-2026-12-10-1061526",
+   "body": "Forty-nine people have been arrested in a nationwide crackdown on fake-app fraud gangs. Union Home Minister Amit Shah said the Home Ministry's cyber crime centre and police in eight states raided thirty-eight locations. Jharkhand saw the most arrests with seventeen, followed by Rajasthan with eleven and Bihar with ten. The gangs spread fake Android apps posing as government scheme or bill payment apps, which read one-time passwords and emptied bank accounts. This year, over twenty-six thousand such complaints were filed, with losses of about one hundred and thirty-three crore rupees. People are urged to avoid apps from unknown links and to report fraud on helpline one nine three zero.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Forty-nine people have been arrested",
+     "card": {
+      "label": "CYBER CRACKDOWN",
+      "title": "49 arrested in 8 states",
+      "sub": "Raids at 38 locations by I4C and state police"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Home Minister Amit Shah",
+     "image": "https://pbs.twimg.com/profile_images/2054423554737983489/dhxe-t8m_400x400.jpg",
+     "credit": "Amit Shah (X) • File photo"
+    },
+    {
+     "line": "Jharkhand saw the most arrests",
+     "card": {
+      "label": "ARRESTS BY STATE",
+      "title": "Jharkhand 17, Rajasthan 11, Bihar 10",
+      "sub": "Also UP, Delhi, Karnataka, Bengal, Gujarat"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The gangs spread fake Android",
+     "card": {
+      "label": "HOW THE FRAUD WORKED",
+      "title": "Fake government and bill-payment apps",
+      "sub": "They read OTPs and emptied bank accounts"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "This year, over twenty-six",
+     "card": {
+      "label": "FAKE-APP FRAUD IN 2026",
+      "title": "26,268 complaints",
+      "sub": "About Rs 133 crore lost"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "People are urged to avoid",
+     "card": {
+      "label": "STAY SAFE",
+      "title": "Cyber fraud helpline 1930",
+      "sub": "Report at cybercrime.gov.in"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "infographics": [
+    {
+     "line": "Jharkhand saw the most arrests",
+     "type": "bars",
+     "title": "Arrests by state",
+     "items": [
+      [
+       "Jharkhand",
+       17,
+       "gold"
+      ],
+      [
+       "Rajasthan",
+       11,
+       "white"
+      ],
+      [
+       "Bihar",
+       10,
+       "white"
+      ],
+      [
+       "UP",
+       5,
+       "white"
+      ],
+      [
+       "Others",
+       6,
+       "white"
+      ]
+     ],
+     "source": "Ministry of Home Affairs via PIB, 10 Dec 2026"
+    }
+   ],
+   "no_official": "Only Amit Shah's own X profile photo used (his 10 Dec post and the PIB/MHA release carry no pictures); X search for I4C/Cyber Dost media not possible this run (Chrome offline)."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -653,15 +765,15 @@
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Jerusalem, Israel",
-   "headline": "Knesset votes today on Eisenkot's bid to replace Netanyahu",
-   "headline_spoken": "Israel's parliament votes today on Gadi Eisenkot's new government, which could end Benjamin Netanyahu's long rule.",
+   "headline": "Knesset votes tonight on Eisenkot's bid to replace Netanyahu",
+   "headline_spoken": "Israel's parliament votes tonight on Gadi Eisenkot's new government, which could end Benjamin Netanyahu's long rule.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "sources_checked": "BBC (9 Dec 21:41 UTC, Eisenkot signs UTJ deal, 54 seats, vote Thursday) https://www.bbc.co.uk/news/articles/c54gn4yvp32jo , Al Jazeera (9 Dec, vote Thursday 2pm local, Arab parties, Netanyahu rally) https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government , Just Security Early Edition 9 Dec (vote Thursday 2 p.m.) https://www.justsecurity.org/177705/early-edition-december-9-2026/ , US News/Reuters 9 Dec https://www.usnews.com/news/world/articles/2026-12-09/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday",
-   "body": "Israel's parliament, the Knesset, holds a confidence vote this evening on a new government led by former army chief Gadi Eisenkot. Eisenkot has signed a coalition deal with the ultra-Orthodox United Torah Judaism party, lifting his bloc to 54 of the 120 seats. He needs only a simple majority, and the two Arab-led parties, with 19 seats, have pledged to abstain. Caretaker Prime Minister Benjamin Netanyahu, whose bloc now holds 46 seats, has urged supporters to fight on. The coalition deals promise a state inquiry into the security failures before the October seventh attacks. If the vote passes, Netanyahu's long run in power will come to an end.",
+   "sources_checked": "BBC (9 Dec 21:41 UTC, Eisenkot signs UTJ deal, 54 seats, vote Thursday) https://www.bbc.co.uk/news/articles/c54gn4yvp32jo , Al Jazeera (9 Dec, vote Thursday 2pm local, Arab parties, Netanyahu rally) https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government , Just Security Early Edition 9 Dec (vote Thursday 2 p.m.) https://www.justsecurity.org/177705/early-edition-december-9-2026/ , US News/Reuters 9 Dec https://www.usnews.com/news/world/articles/2026-12-09/israels-knesset-set-to-hold-confidence-vote-on-new-eisenkot-government-on-thursday ; Times of Israel liveblog 10 Dec (vote moved to 5:30 pm Israel time), The Media Line 10 Dec",
+   "body": "Israel's parliament, the Knesset, holds a confidence vote tonight, around nine Indian time, on a new government led by former army chief Gadi Eisenkot. Eisenkot has signed a coalition deal with the ultra-Orthodox United Torah Judaism party, lifting his bloc to 54 of the 120 seats. He needs only a simple majority, and the two Arab-led parties, with 19 seats, have pledged to abstain. Caretaker Prime Minister Benjamin Netanyahu, whose bloc now holds 46 seats, has urged supporters to fight on. The coalition deals promise a state inquiry into the security failures before the October seventh attacks. If the vote passes, Netanyahu's long run in power will come to an end.",
    "image_query": "israel knesset jerusalem",
    "image_queries": [
     "israel knesset jerusalem",
@@ -790,15 +902,15 @@
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Oslo, Norway",
-   "headline": "Indian-origin Navi Pillay receives Nobel Peace Prize today",
-   "headline_spoken": "Navi Pillay, a South African judge of Indian Tamil roots, receives the Nobel Peace Prize in Oslo today.",
+   "headline": "Indian-origin Navi Pillay receives Nobel Peace Prize",
+   "headline_spoken": "Navi Pillay, a judge of Indian Tamil origin, has received the Nobel Peace Prize in Oslo.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
-   "sources_checked": "Nobel Peace Center press release 9 Oct 2026 (ceremony Oslo City Hall 10 Dec) https://www.nobelpeacecenter.org/en/pressrelease/an-important-prize-in-our-time , Al Jazeera (9 Dec, Oslo news conference eve of ceremony, ICC remarks, Israel condemned) https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza , TimesLIVE 9 Oct (Durban family of Indian Tamil origin) https://www.timeslive.co.za/news/south-africa/2026-10-09-south-african-lawyer-and-former-un-rights-chief-awarded-nobel-peace-prize/ , Wikipedia 2026 Nobel Peace Prize (ceremony 10 Dec, reactions) https://en.wikipedia.org/wiki/2026_Nobel_Peace_Prize , The Hindu (X) 2129976981353886193 and NDTV (X) 2128395525879902346 (TN CM Vijay invited, left for Norway), NobelPrize (X) 2117165575281459241",
-   "body": "South African judge Navanethem Pillay, born into a family of Indian Tamil origin, receives the Nobel Peace Prize today at Oslo City Hall in Norway. The Norwegian Nobel Committee is honouring her efforts to promote peace and international law. Pillay, who is eighty-five, has served as a judge at the International Criminal Court and as the United Nations human rights chief. On the eve of the ceremony, she said she was almost certain that Israeli leaders would one day face trial over the war in Gaza. Israel has strongly condemned the award. Tamil Nadu Chief Minister C Joseph Vijay is in Oslo as a special guest of the Nobel Committee.",
+   "sources_checked": "Independent on Saturday (IOL) 10 Dec 'Judge Navi Pillay accepts 2026 Nobel Peace Prize in Oslo', Nehanda Radio 10 Dec, Deccan Chronicle live 10 Dec, nobelprize.org | https://independentonsaturday.co.za/thepost/news/2026-12-10-judge-navi-pillay-accepts-2026-nobel-peace-prize-in-oslo-on-international-human-rights-day/ https://nehandaradio.com/2026/12/10/navi-pillay-receives-nobel-peace-prize-amid-israeli-boycott-and-trump-criticism/",
+   "body": "South African judge Navanethem Pillay, born into a family of Indian Tamil origin, has received the Nobel Peace Prize at Oslo City Hall in Norway. She was given a standing ovation as she accepted the award on Human Rights Day. In her speech, Pillay recalled growing up under apartheid, when she was treated as a lesser human being because of the colour of her skin. She thanked the teachers of her Durban community who raised money to send her to university. Pillay, who is eighty-five, has served as a judge at the International Criminal Court and as the United Nations human rights chief. She is the first South African woman to win the prize.",
    "image_query": "oslo city hall nobel",
    "image_queries": [
     "oslo city hall nobel",
@@ -812,10 +924,25 @@
      "credit": "The Nobel Prize (X) • File photo"
     },
     {
-     "line": "The Norwegian Nobel Committee is",
+     "line": "She was given a standing",
      "image": "https://pbs.twimg.com/media/HULV4v9W4AAiTRY.jpg?format=jpg&name=large",
      "credit": "The Nobel Prize (X) • File photo",
      "textimg": true
+    },
+    {
+     "line": "In her speech, Pillay recalled",
+     "image": "https://video.twimg.com/amplify_video/2108600896670076929/vid/avc1/1080x1920/l2m-tepK8h2aHgCr.mp4?tag=16",
+     "credit": "The Nobel Prize (X) • File video",
+     "start": 8
+    },
+    {
+     "line": "She thanked the teachers of",
+     "card": {
+      "label": "NOBEL PEACE PRIZE",
+      "title": "Thanks to her Durban teachers",
+      "sub": "They raised money to send her to university"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Pillay, who is eighty-five, has",
@@ -823,26 +950,11 @@
      "credit": "UN Photo via UN News (official website) • File photo"
     },
     {
-     "line": "On the eve of the",
-     "image": "https://video.twimg.com/amplify_video/2108600896670076929/vid/avc1/1080x1920/l2m-tepK8h2aHgCr.mp4?tag=16",
-     "credit": "The Nobel Prize (X) • File video",
-     "start": 8
-    },
-    {
-     "line": "Israel has strongly condemned the",
+     "line": "She is the first South",
      "card": {
-      "label": "REACTION",
-      "title": "Israel condemns the award",
-      "sub": "Nobel Peace Prize"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Tamil Nadu Chief Minister C",
-     "card": {
-      "label": "TAMIL NADU LINK",
-      "title": "CM C Joseph Vijay in Oslo",
-      "sub": "Special guest of the Nobel Committee"
+      "label": "A FIRST",
+      "title": "First South African woman laureate",
+      "sub": "Nobel Peace Prize 2026"
      },
      "credit": "VNN Graphics"
     }
@@ -1041,6 +1153,58 @@
       "sub": "Canada's North Star policy"
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "India, UK deepen finance ties at New Delhi dialogue",
+   "headline_spoken": "India and the United Kingdom have agreed to deepen their finance ties at a high-level dialogue in New Delhi.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "sources_checked": "PIB release 10 Dec PRID 2347914 (Ministry of Finance) + PIB photo gallery, All India Radio newsonair 10 Dec 'FM Nirmala Sitharaman, UK Chancellor co-chair 14th India-UK EFD', Eastern Eye 9 Dec (Healey two-day visit), Asianet Newsable 10 Dec | https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347914 https://newsonair.gov.in/fm-nirmala-sitharaman-uk-chancellor-co-chair-14th-india-uk-economic-and-financial-dialogue/ https://www.easterneye.biz/john-healey-nirmala-sitharaman-india-uk-trade-deal-scotch-whisky/",
+   "body": "India and the United Kingdom have agreed to work more closely on critical minerals, green finance and fintech at their fourteenth Economic and Financial Dialogue in New Delhi. Finance Minister Nirmala Sitharaman and Britain's Chancellor of the Exchequer John Healey led the talks and adopted a joint statement. Officials of the Reserve Bank, SEBI, the Bank of England and Britain's financial watchdog took part. Both sides discussed funding for infrastructure, along with artificial intelligence and digital finance. Healey said the two countries agreed on new regional partnerships and a critical minerals forum in London. The talks come five months after the India-UK trade deal came into force.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India and the United Kingdom",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261210184742_5adea2.jpg",
+     "credit": "PIB India (pib.gov.in)"
+    },
+    {
+     "line": "Finance Minister Nirmala Sitharaman and",
+     "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/T20261210222827.JPG",
+     "credit": "PIB India (pib.gov.in)"
+    },
+    {
+     "line": "Officials of the Reserve Bank,",
+     "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/T20261210222820.JPG",
+     "credit": "PIB India (pib.gov.in)"
+    },
+    {
+     "line": "Both sides discussed funding for",
+     "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/T20261210222822.JPG",
+     "credit": "PIB India (pib.gov.in)"
+    },
+    {
+     "line": "Healey said the two countries",
+     "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/T20261210222826.JPG",
+     "credit": "PIB India (pib.gov.in)"
+    },
+    {
+     "line": "The talks come five months",
+     "image": "https://static.pib.gov.in/WriteReadData/Gallery/PhotoGallery/2026/Dec/T20261210222830.JPG",
+     "credit": "PIB India (pib.gov.in)"
     }
    ]
   },
@@ -1354,19 +1518,19 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Gqeberha, South Africa",
-   "headline": "Mandhana hits fifty as India reply to South Africa's 276",
-   "headline_spoken": "Captain Smriti Mandhana hit a fifty as India replied strongly to South Africa's 276 in the women's Test.",
+   "headline": "Mandhana hits 95 as India close in on South Africa's 276",
+   "headline_spoken": "Captain Smriti Mandhana hits ninety-five as India close in on South Africa's total in the women's Test.",
    "data_card": true,
-   "stat": "109/1",
-   "stat_label": "India at lunch, day two",
+   "stat": "263/5",
+   "stat_label": "India, trailing by 13",
    "facts": [
-    "Smriti Mandhana hits sixth Test fifty in first Test as captain",
-    "Mandhana and Yastika Bhatia add a century stand",
-    "Sayali Satghare took four for 52 on day one"
+    "Smriti Mandhana falls for 95 in her first Test as captain",
+    "Harmanpreet Kaur unbeaten on 67 with Richa Ghosh",
+    "Caitlin Wyngaard takes three wickets for South Africa"
    ],
    "icon": "pin",
-   "sources_checked": "BCCI Women (X) 10 Dec 2130967623814762735 (lunch 109/1), 2130978794332692776 (Mandhana 6th Test fifty, first as captain) , The Hawk (IANS) 10 Dec https://www.thehawk.in/news/sports/cricket/one-off-test-smriti-yastika-share-unbroken-century-stand-as-india-trail-sa-by-167-runs-at-lunch , ESPNcricinfo day 1 report https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-only-test-1543896/match-report-1 , IANS 9 Dec https://ianslive.in/one-off-test-sayali-satghare-takes-four-as-india-bowl-out-south-africa-for-276-on-day-1--20261209212905",
-   "body": "Captain Smriti Mandhana has struck a half-century in her first Test as captain, as India hit back on day two of the one-off women's Test in Gqeberha. Mandhana and Yastika Bhatia put on an unbroken century stand to take India to 109 for one at lunch. Opener Shafali Verma was the only batter out, for seven, early in the innings. Mandhana went on to reach her sixth Test fifty soon after the break. On day one, Sayali Satghare's four wickets for 52 helped bowl South Africa out for 276. Play was still going on at the time of this report.",
+   "sources_checked": "BCCI scorecard bcci.tv (live, 10 Dec 19:50 IST), Outlook India live blog 10 Dec (tea 219/5, Mandhana b Luus 95), ESPNcricinfo live scorecard | https://www.bcci.tv/matches/9d88cd92-4d2b-4901-bad2-884652a5f226/south-africa-women-vs-india-women https://www.outlookindia.com/sports/cricket/south-africa-women-vs-india-women-only-test-day-2-live-score-sa-w-vs-ind-w-scorecard-commentary-latest",
+   "body": "Captain Smriti Mandhana narrowly missed a century in her first Test as captain, falling for ninety-five on day two of the one-off women's Test in Gqeberha. She shared a century stand with Yastika Bhatia, who made forty-six, after opener Shafali Verma fell for seven. South Africa hit back with quick wickets, and Caitlin Wyngaard took three of them. Harmanpreet Kaur then steadied the innings with an unbeaten sixty-seven, with Richa Ghosh for company. India were two hundred and sixty-three for five, just thirteen runs behind, at the time of this report. On day one, Sayali Satghare's four wickets for fifty-two had bowled the hosts out for two hundred and seventy-six.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1375,64 +1539,69 @@
    "place_query": "Gqeberha",
    "shots": [
     {
-     "line": "Captain Smriti Mandhana has struck",
+     "line": "Captain Smriti Mandhana narrowly missed",
      "image": "https://pbs.twimg.com/media/HZLByDkXAAALdPO?format=jpg&name=large",
      "credit": "BCCI Women (X)"
     },
     {
-     "line": "Mandhana and Yastika Bhatia put",
+     "line": "She shared a century stand",
      "image": "https://pbs.twimg.com/media/HZK3mpCWIAAFNGb?format=jpg&name=large",
      "credit": "BCCI Women (X)",
      "textimg": true
     },
     {
-     "line": "Opener Shafali Verma was the",
+     "line": "South Africa hit back with",
      "card": {
-      "label": "FIRST WICKET",
-      "title": "Shafali Verma out for 7",
-      "sub": "India's only wicket before lunch"
+      "label": "SOUTH AFRICA STRIKE BACK",
+      "title": "Caitlin Wyngaard: 3 wickets",
+      "sub": "Yastika, Jemimah and Deepti dismissed"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Mandhana went on to reach",
-     "image": "https://pbs.twimg.com/media/HZK0HO8WIAA8D7_?format=jpg&name=large",
-     "credit": "BCCI Women (X)"
+     "line": "Harmanpreet Kaur then steadied the",
+     "card": {
+      "label": "INDIA FIGHT BACK",
+      "title": "Harmanpreet Kaur 67 not out",
+      "sub": "Richa Ghosh 28 not out"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India were two hundred and",
+     "card": {
+      "label": "WOMEN'S TEST, DAY TWO",
+      "title": "India 263/5, trail by 13",
+      "sub": "South Africa 276 all out"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "On day one, Sayali Satghare's",
      "image": "https://video.twimg.com/amplify_video/2130883391180693504/vid/avc1/1920x1080/xbybPemidn1IOhj3.mp4",
      "credit": "BCCI Women (X)",
      "start": 4
-    },
-    {
-     "line": "Play was still going on",
-     "card": {
-      "label": "WOMEN'S TEST, DAY TWO",
-      "title": "India reply to South Africa's 276",
-      "sub": "At the time of this report"
-     },
-     "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "no_official": "BCCI Women / BCCI day-two posts after tea could not be searched this run (X search needs the logged-in Chrome, which was offline); bcci.tv photo gallery has day-one pictures only. Lines 3-5 are VNN score cards."
   },
   {
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Geneva, Switzerland",
-   "headline": "Gukesh must win game 13 tonight to stay in title fight",
-   "headline_spoken": "Gukesh must win game thirteen tonight, as Sindarov needs just a draw to become world champion.",
+   "headline": "Gukesh plays must-win game 13 in world title fight",
+   "headline_spoken": "World champion D Gukesh is playing a must-win thirteenth game in his title defence.",
    "data_card": true,
    "stat": "7-5",
    "stat_label": "Sindarov leads after 12 games",
    "facts": [
     "A draw tonight makes Sindarov world champion",
-    "Game thirteen starts at 7.30 pm Indian time",
+    "Game thirteen began at 7.30 pm Indian time",
     "A Gukesh win sends the match to game 14"
    ],
    "icon": "calendar",
    "sources_checked": "ChessBase India game 12 report (7-5, game 13 on 10 Dec, rest day 9 Dec, tiebreaks 12 Dec) https://chessbase.in/news/world-championship-2026-game-12-report , gukeshvssindarov.com game 13 preview (19:30 IST, Sindarov White, game 14 Fri 11 Dec) https://gukeshvssindarov.com/en/games/13/ , chesslivefeed (Game 13 10 Dec 14:00 UTC) , Wikipedia World Chess Championship 2026 , FIDE (fide.com) photos",
-   "body": "World champion D Gukesh faces a must-win game tonight in his title defence in Geneva. Challenger Javokhir Sindarov of Uzbekistan leads seven to five after twelve games, with only two games left. A draw in game thirteen would be enough to make Sindarov the new world champion. Sindarov has the white pieces, and play begins at half past seven this evening, Indian time. If Gukesh wins, the match goes to a final classical game on Friday. He would then need another win to level the score and force rapid tiebreaks on Saturday.",
+   "body": "World champion D Gukesh is playing a must-win game tonight in his title defence in Geneva. Challenger Javokhir Sindarov of Uzbekistan leads seven to five after twelve games, with only two games left. A draw in game thirteen would be enough to make Sindarov the new world champion. Sindarov has the white pieces, and the game began at half past seven this evening, Indian time, and was still in progress at the time of this report. If Gukesh wins, the match goes to a final classical game on Friday. He would then need another win to level the score and force rapid tiebreaks on Saturday.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1441,7 +1610,7 @@
    "place_query": "Geneva",
    "shots": [
     {
-     "line": "World champion D Gukesh faces",
+     "line": "World champion D Gukesh is",
      "image": "https://www.fide.com/wp-content/uploads/WCM-2026-D10-Gukesh.jpg",
      "credit": "FIDE (fide.com) • File photo"
     },
@@ -1913,15 +2082,15 @@
    "section": "Tech News",
    "tag": "TECH",
    "place": "Hyderabad, Telangana",
-   "headline": "Apple opens its first Hyderabad store today",
-   "headline_spoken": "Apple opens its first store in Hyderabad this evening, its seventh in India.",
+   "headline": "Apple opens its first Hyderabad store",
+   "headline_spoken": "Apple has opened its first store in Hyderabad, its seventh in India.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
    "sources_checked": "India Today (9 Dec 2026) https://www.indiatoday.in/technology/news/story/apple-kukatpally-opening-tomorrow-hyderabad-store-has-one-india-first-feature-3057580-2026-12-09, ET Now (9 Dec 2026) https://www.etnownews.com/technology/apple-to-open-its-first-hyderabad-store-on-december-10-check-details-article-156643666, MacRumors (9 Dec 2026) https://www.macrumors.com/2026/12/09/apple-store-in-hyderabad-opens-tomorrow/, Apple official store page https://www.apple.com/in/retail/kukatpally/",
-   "body": "Apple opens its first store in Hyderabad today, its seventh in India. Apple Kukatpally, at Lake Shore Y Junction Mall, opens its doors at five in the evening. The company says it is India's first Apple Store built on universal design principles, with wider paths for wheelchair users, tables at different heights and better listening systems. Like all Apple stores, it runs entirely on renewable energy. Apple has also released Hyderabad-themed wallpapers inspired by the city's famous pearls. The store joins Apple's outlets in Mumbai, Delhi-NCR, Bengaluru and Pune, and will hold free Today at Apple sessions from opening day.",
+   "body": "Apple has opened its first store in Hyderabad, its seventh in India. Apple Kukatpally, at Lake Shore Y Junction Mall, opened its doors at five this evening. The company says it is India's first Apple Store built on universal design principles, with wider paths for wheelchair users, tables at different heights and better listening systems. Like all Apple stores, it runs entirely on renewable energy. Apple has also released Hyderabad-themed wallpapers inspired by the city's famous pearls. The store joins Apple's outlets in Mumbai, Delhi-NCR, Bengaluru and Pune, and will hold free Today at Apple sessions from opening day.",
    "image_query": "hyderabad kukatpally shopping mall",
    "image_queries": [
     "apple store customers iphone",
@@ -1930,7 +2099,7 @@
    "place_query": "Hyderabad",
    "shots": [
     {
-     "line": "Apple opens its first store",
+     "line": "Apple has opened its first",
      "image": "https://digitalassets-retail.cdn-apple.com/retail-image-server/61b/9ab/ff1/be4/415/9b3/ba4/716/386/691/276a57d0-ea38-33e0-88f5-76f738226f8e_hero_endframe_large.jpg",
      "credit": "Apple (official website)"
     },
@@ -1938,7 +2107,7 @@
      "line": "Apple Kukatpally, at Lake Shore",
      "card": {
       "label": "APPLE KUKATPALLY",
-      "title": "Opens at 5 pm",
+      "title": "Opened at 5 pm",
       "sub": "Lake Shore Y Junction Mall, Hyderabad"
      },
      "credit": "VNN Graphics"
