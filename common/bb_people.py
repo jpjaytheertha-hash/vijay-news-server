@@ -36,11 +36,14 @@ def _fit(txt, path, size, maxw, lo=18):
     while size > lo and _tw(txt, _font(path, size)) > maxw: size -= 2
     return _font(path, size)
 
-def face_circle(path, d):
-    """circle with the face; Haar frontal detector (OpenCV) with margin, fallback upper-centre square. None if no file."""
+def face_circle(path, d, precropped=False):
+    """circle with the face; Haar frontal detector (OpenCV) with margin, fallback upper-centre square. None if no file.
+    precropped=True: the file is already a square face crop (shorts/bigg_boss/faces/<slug>.jpg) - used whole."""
     if not path or not os.path.exists(path): return None
     im = Image.open(path).convert("RGB"); W, H = im.size; box = None
-    if cv2 is not None:
+    if precropped:
+        s = min(W, H); box = ((W - s) / 2, (H - s) / 2, (W + s) / 2, (H + s) / 2)
+    elif cv2 is not None:
         try:
             g = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
             xml = cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
@@ -157,3 +160,26 @@ def grid_card(people, title, sub, footer, credit, fonts, size=(1080, 1350), tag_
             sz = _fitsz(tg, fonts, "body", 26, cw - 30, 16); tw = _w(tg, fonts, "body", sz) + 34; yy = y0 + 6 + ic.height + 58
             d.rounded_rectangle((x0 - tw / 2, yy, x0 + tw / 2, yy + 40), 20, fill=col + (255,)); _t(d, x0, yy + 28, tg, fonts, "body", sz, (10, 18, 40) if col in (COL["gold"], COL["green"], COL["white"]) else (255, 255, 255))
     _footer(im, footer, credit, fonts, W, H); return im.convert("RGB")
+
+
+def draw_person_face(d, cx, base, s=1.0, col=(30, 44, 80), rim=(245, 183, 10), helmet=False, ang=0.0, photo=None, precropped=True, bonus=1.2):
+    """DROP-IN for the Bigg Boss video scripts' person(): same human silhouette (head + shoulders, coloured rim) but the head
+    holds the person's face photo (circle) instead of an empty head. d = ImageDraw on an RGB/RGBA PIL image. ang rotates the whole figure.
+    A person without a photo is an ERROR (Vijay 10 Dec: 'there will never be a case where no photo') - the caller must fetch/crop it."""
+    if not photo or not os.path.exists(photo): raise FileNotFoundError(f"no face photo for this person: {photo} (fetch the official still, crop to shorts/bigg_boss/faces/<slug>.jpg)")
+    ca, sa = math.cos(ang), math.sin(ang)
+    rot = lambda x, y: (cx + x * ca - y * sa, base + x * sa + y * ca)
+    body = [rot(x * s, y * s) for x, y in [(-70, 0), (-62, -150), (-40, -190), (40, -190), (62, -150), (70, 0)]]
+    d.polygon(body, fill=col, outline=rim)
+    hx, hy = rot(0, -235 * s); r = 44 * s * bonus
+    ring = max(3, int(5 * s)); R = int(r + ring)
+    im = d._image
+    fc = face_circle(photo, int(2 * r), precropped=precropped)
+    if ang: fc = fc.rotate(-math.degrees(ang), resample=Image.BICUBIC, expand=False)
+    # rim ring (supersampled) then the face
+    big = Image.new("RGBA", (2 * R * 3, 2 * R * 3), (0, 0, 0, 0)); ImageDraw.Draw(big).ellipse((0, 0, big.width - 1, big.height - 1), fill=tuple(rim) + (255,))
+    rg = big.resize((2 * R, 2 * R), Image.LANCZOS)
+    if im.mode == "RGBA": im.alpha_composite(rg, (int(hx - R), int(hy - R))); im.alpha_composite(fc, (int(hx - r), int(hy - r)))
+    else: im.paste(rg.convert("RGB"), (int(hx - R), int(hy - R)), rg); im.paste(fc.convert("RGB"), (int(hx - r), int(hy - r)), fc)
+    if helmet:
+        d.chord((hx - r - 6 * s, hy - r - 8 * s, hx + r + 6 * s, hy + r * 0.9), 180, 360, fill=(225, 29, 46), outline=(255, 255, 255), width=max(2, int(3 * s)))
