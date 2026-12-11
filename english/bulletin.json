@@ -564,9 +564,8 @@
    "place": "Washington, United States",
    "headline": "US raises H-1B wage floor by a third, Indian techies hit",
    "headline_spoken": "The United States has sharply raised the minimum pay for H-1B visa workers, a move that hits Indian professionals the most.",
-   "sources_checked": "Fox Business https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers, The Company Chronicle https://thecompanychronicle.com/story/h1b-wage-rule-entry-level-floor-33-percent-december-10-2026, Bloomberg Law https://news.bloomberglaw.com/daily-labor-report/h-1b-mandated-worker-wage-overhaul-clears-white-house-review, US Labor Department on X https://x.com/USDOL/status/2131143634997174477",
+   "sources_checked": "Fox Business https://www.foxbusiness.com/politics/trump-administration-overhauls-h1b-visa-wage-rules-protect-us-workers, The Company Chronicle https://thecompanychronicle.com/story/h1b-wage-rule-entry-level-floor-33-percent-december-10-2026, Bloomberg Law https://news.bloomberglaw.com/daily-labor-report/h-1b-mandated-worker-wage-overhaul-clears-white-house-review, US Labor Department on X https://x.com/USDOL/status/2131143634997174477 ; US Department of Labor (X) 2131155183417655454",
    "body": "The United States has raised the minimum wages that companies must pay foreign workers on H-1B visas. The Labor Department's final rule lifts the entry-level wage floor by about a third, to nearly ninety-eight thousand dollars a year. Higher skill levels go up by twenty-one to twenty-four percent. Indian professionals, who make up the largest share of H-1B workers, and Indian IT firms will feel the impact most. Labor Secretary Keith Sonderling says the rule stops employers from undercutting American workers with cheap foreign labour. The new wage rule takes effect in February and will not reopen approvals already granted.",
-   "no_official": "checked @USDOL (only picture carries a news channel logo), @WhiteHouse, dol.gov newsroom – no clean official picture of this rule",
    "place_query": "Washington",
    "shots": [
     {
@@ -580,12 +579,9 @@
     },
     {
      "line": "The Labor Department's final rule",
-     "card": {
-      "label": "ENTRY LEVEL",
-      "title": "Up by about a third",
-      "sub": "Nearly ninety-eight thousand dollars a year"
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HZNiWCdWEAAUWRO?format=jpg&name=large",
+     "credit": "US Department of Labor (X)",
+     "textimg": true
     },
     {
      "line": "Higher skill levels go up",
@@ -832,6 +828,136 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "data_card": false,
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Paris, France",
+   "headline": "France's EDF approves six new nuclear reactors",
+   "headline_spoken": "France's state power company EDF has given the final go-ahead to build six new nuclear reactors.",
+   "sources_checked": "EDF press release 10 Dec 2026 https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors ; Forbes Middle East https://www.forbesmiddleeast.com/industry/energy/edf-authorizes-792b-final-investment-decision-for-6-nuclear-reactors-in-france ; AFREEQUE/BFMTV https://afreeque.com/en/news/edf-approves-investment-in-six-epr2-reactors-first-concrete-in-2029 ; The Standard HK morning recap",
+   "body": "France's state power company EDF has given the final go-ahead to build six new nuclear reactors, its biggest building programme in decades. The board approved the plan unanimously, at an estimated cost of seventy-two point eight billion euros at twenty twenty prices. The reactors will be built in pairs at Penly, Gravelines and Bugey, with the first due to start producing power at Penly in twenty thirty-eight. A state-backed loan, free of interest during construction, will cover sixty percent of the cost, subject to approval from the European Commission. EDF is also starting studies for eight more reactors. Nuclear power already supplies about two-thirds of France's electricity.",
+   "place_query": "",
+   "shots": [
+    {
+     "line": "France's state power company EDF",
+     "image": "https://www.edf.fr/sites/groupe/files/styles/img_1066x595/public/nucleaire-de-demain.jpg?itok=jPENkAUl",
+     "credit": "EDF (edf.fr) • File photo"
+    },
+    {
+     "line": "The board approved the plan",
+     "card": {
+      "label": "FINAL GO-AHEAD",
+      "title": "72.8 billion euros",
+      "sub": "Six EPR2 reactors, at 2020 prices"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The reactors will be built",
+     "card": {
+      "label": "WHERE",
+      "title": "Penly, Gravelines, Bugey",
+      "sub": "First reactor due at Penly in 2038"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A state-backed loan, free of",
+     "card": {
+      "label": "WHO PAYS",
+      "title": "State loan for 60 percent",
+      "sub": "Interest-free while the plants are built"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "EDF is also starting studies",
+     "card": {
+      "label": "NEXT",
+      "title": "Eight more reactors studied",
+      "sub": "Decision planned for 2030"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Nuclear power already supplies about",
+     "image": "https://www.edf.fr/sites/groupe/files/styles/img_1066x595/public/nucleaire-de-demain.jpg?itok=jPENkAUl",
+     "credit": "EDF (edf.fr) • File photo"
+    }
+   ],
+   "no_official": "checked @EDFofficial (X) - no post of this decision; edf.fr press release has no photo, used EDF's own nuclear plant photo from edf.fr as file photo"
+  },
+  {
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "data_card": false,
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Washington, United States",
+   "headline": "Trump says US-China trade truce will be extended",
+   "headline_spoken": "President Donald Trump says the United States and China will extend their trade truce ahead of his meeting with Xi Jinping.",
+   "sources_checked": "AP via ClickOnDetroit https://www.clickondetroit.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/ ; Korea Times https://www.koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting ; US News https://www.usnews.com/news/business/articles/2026-12-10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi",
+   "body": "President Donald Trump says the United States and China will extend their trade truce, which was due to run out on the tenth of January. Speaking to reporters in Washington, he said the deal would get better and that China would buy many more American soybeans. Mr Trump and Chinese President Xi Jinping meet next week on the sidelines of the G20 summit in Doral, Florida, their fourth meeting this year. The truce, first agreed in June last year, ended a tariff war in which American duties on Chinese goods hit one hundred and forty-five percent. Beijing has not yet commented.",
+   "place_query": "",
+   "shots": [
+    {
+     "line": "President Donald Trump says the",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2131198428088541184/img/-DQpxds9bYz8kgKe.jpg",
+     "credit": "The White House (X)"
+    },
+    {
+     "line": "Speaking to reporters in Washington,",
+     "card": {
+      "label": "WHAT TRUMP SAID",
+      "title": "Truce extended, deal improved",
+      "sub": "China to buy more American soybeans"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Mr Trump and Chinese President",
+     "image": "https://video.twimg.com/amplify_video/2131198428088541184/vid/avc1/1280x720/hnICG_ErC2gryM9p.mp4",
+     "start": 20,
+     "credit": "The White House (X)"
+    },
+    {
+     "line": "The truce, first agreed in",
+     "card": {
+      "label": "BACKGROUND",
+      "title": "Truce since June 2025",
+      "sub": "US duties on Chinese goods had hit 145 percent"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Beijing has not yet commented.",
+     "card": {
+      "label": "NEXT WEEK",
+      "title": "Trump and Xi at the G20",
+      "sub": "Doral, Florida, their fourth meeting this year"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock shots. Line 1 photo and line 3 video: President Trump speaking at the White House on Thursday evening (Congressional Ball) - shows the person named; no official picture of his remarks to reporters or of Xi this week (checked @WhiteHouse timeline)."
   },
   {
    "section": "Business News",
@@ -1109,6 +1235,70 @@
       "sub": "Title decided with one game to spare"
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "icon": "calendar",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "stat": "388/6",
+   "stat_label": "India at stumps, day two",
+   "facts": [
+    "Harmanpreet Kaur unbeaten on 122 at stumps",
+    "Captain Smriti Mandhana out for 95",
+    "Richa Ghosh hits 88 in a 160-run stand"
+   ],
+   "data_card": true,
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Gqeberha, South Africa",
+   "headline": "Harmanpreet's maiden Test ton puts India 112 ahead",
+   "headline_spoken": "Harmanpreet Kaur hits her first Test century as India take a lead of one hundred and twelve runs against South Africa.",
+   "sources_checked": "BCCI (bcci.tv) Only Test gallery; ANI https://www.aninews.in/news/sports/cricket/sa-vs-ind-one-off-test-harmanpreet-in-history-books-with-century-india-take-112-run-lead20261210221851/ ; womencricket.com https://womencricket.com/2026/12/10/india-takes-112-runs-lead-over-south-africa-after-harmanpreet-kaur-slams-maiden-test-century/ ; Deccan Herald https://www.deccanherald.com/sports/cricket/harmanpreet-kaur-maiden-test-ton-record-stand-with-richa-put-india-in-command-vs-south-africa-4249799 ; common/research/2026-12-10-women-test-sa-ind-day2.md",
+   "body": "Harmanpreet Kaur has struck her first Test century to put India in command of the one-off women's Test against South Africa in Gqeberha. India closed the second day on three hundred and eighty-eight for six, a lead of one hundred and twelve runs. Harmanpreet is unbeaten on one hundred and twenty-two. Captain Smriti Mandhana fell just five short of a hundred, bowled for ninety-five. Wicketkeeper Richa Ghosh hit a quick eighty-eight in a sixth-wicket stand of one hundred and sixty with Harmanpreet. South Africa had been bowled out for two hundred and seventy-six on the first day.",
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Harmanpreet Kaur has struck her",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-11/bcci_harmanpreet_richa_gqeberha.jpg",
+     "credit": "BCCI (bcci.tv)"
+    },
+    {
+     "line": "India closed the second day",
+     "card": {
+      "label": "DAY TWO, STUMPS",
+      "title": "India 388 for 6",
+      "sub": "Lead by 112 runs in Gqeberha"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Harmanpreet is unbeaten on",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-11/bcci_harmanpreet_richa_gqeberha.jpg",
+     "credit": "BCCI (bcci.tv)"
+    },
+    {
+     "line": "Captain Smriti Mandhana fell just",
+     "image": "https://pbs.twimg.com/media/HZLByDkXAAALdPO?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "Wicketkeeper Richa Ghosh hit a",
+     "card": {
+      "label": "SIXTH-WICKET STAND",
+      "title": "160 runs",
+      "sub": "Richa Ghosh 88, Harmanpreet Kaur unbeaten 122"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "South Africa had been bowled",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-11/bcci_india_women_wicket_gqeberha.jpg",
+     "credit": "BCCI (bcci.tv) • Day one"
     }
    ]
   },
