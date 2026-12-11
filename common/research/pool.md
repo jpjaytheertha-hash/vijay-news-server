@@ -1,4 +1,4 @@
-# Shared news pool – Research Desk run 2026-12-11 ~06:55 IST (Chrome: X BLOCKED by bot-verification wall "Just a moment" on x.com, 2 tries, not bypassed; Grok NOT used; fallback WebSearch/WebFetch, mostly Dec-10 world briefs; India/Karnataka sources unreachable this run)
+# Shared news pool – Research Desk run 2026-12-11 ~06:55 IST (Chrome: X blocked at first, cleared by Vijay, then read OK ~07:20 IST (trending + news tab + @MEAIndia); Grok NOT used this run; fallback WebSearch/WebFetch, mostly Dec-10 world briefs; India/Karnataka sources unreachable this run)
 Note: leads below are single-source unless marked 2 sources; confirm before air. No official media found this run.
 
 ## WORLD (facts_as_of 2026-12-10 evening IST; sources: Anadolu morning briefing 10 Dec + Just Security early edition 10 Dec, private)
@@ -17,7 +17,14 @@ Note: leads below are single-source unless marked 2 sources; confirm before air.
 12. 2026-12-10-ucl-real-arsenal-porto-liverpool | sport | Real Madrid 4-2 Arsenal; Porto 2-1 Liverpool (Champions League) | 1 source | imp 3 | n
 13. 2026-12-10-eriksen-retires | sport | Christian Eriksen retires at 34 | 1 source | imp 3 | n
 14. 2026-12-10-norris-abu-dhabi-penalty-review | sport | McLaren seeks review of Norris 5-s penalty (cost constructors' P3) | 1 source | imp 2 | n
-## INDIA / KARNATAKA
+## INDIA (X read 2026-12-11 ~07:20 IST)
+0a. 2026-12-11-modi-prague-india-czech-strategic-partnership | India/world | X News (12 h ago): Modi visits Prague, India-Czech ties elevated to Strategic Partnership; @MEAIndia (Randhir Jaiswal) confirms PM in Prague, diaspora welcome | facts_as_of 2026-12-11 07:20 IST | 1 X-news + MEA post; need 2nd source (MEA/PIB release) | imp 4 | Karnataka n | media: none picked (credit @MEAIndia / @narendramodi; check newest official video)
+0b. 2026-12-11-amreli-police-parade-accused | India | Gujarat Police paraded accused harasser in Amreli – SKIP (rights concern)
+0c. 2026-12-11-nellie-assam-defence-park-clashes | India | Clashes in Assam's Nellie over defence park land talks (X News, 2 days old) | 1 source | imp 3 | n
+0d. 2026-12-11-india-mobile-manufacturing-boom | business/tech | India mobile manufacturing boom, assembly to semiconductors (X News 9 h) | 1 source | imp 2 | n
+X trends (reason not read): #JusticeForBapuji, RSS/Pranab Mukherjee/Balasaheb Deoras (RSS-related, check), GIFT Nifty/#Sensex, Bihar, Bigg Boss 20 "Qazi" winner chatter (check biggboss files), #LoveAndWar (Alia, film), Elvish x Godlike, Khan Sir, Israel/Gadi Eisenkot (see lead 3), Czech/Prague/Hague.
+
+## KARNATAKA
 No fresh verified leads this run (X blocked, Indian sites unreachable). Carry-over: 2026-12-10-nasha-mukti-sankalp-diwas (PIB, imp 3) – older than 24 h at next run, drop if not developing.
 
 ## SPECIAL QUEUE (registry gaps special)
