@@ -1,19 +1,37 @@
-# Shared news pool – Research Desk run 2026-12-10 ~22:00 IST (Chrome/X ok read-only; Grok NOT used this run: thin run, time budget; WebSearch returned only stale results)
-Note: only leads with 2 sources are "verified"; others are X-trend LEADS to confirm before use.
+# Shared news pool – Research Desk run 2026-12-11 ~06:55 IST (Chrome: X BLOCKED by bot-verification wall "Just a moment" on x.com, 2 tries, not bypassed; Grok NOT used; fallback WebSearch/WebFetch, mostly Dec-10 world briefs; India/Karnataka sources unreachable this run)
+Note: leads below are single-source unless marked 2 sources; confirm before air. No official media found this run.
 
-## VERIFIED / SEMI-VERIFIED
-1. 2026-12-10-nasha-mukti-sankalp-diwas | India/social | First "Nasha Mukti Sankalp Diwas" observed 10 Dec; 10th of every month to be observed nationwide; Union Minister Dr Virendra Kumar led, MoS Ramdas Athawale present | facts_as_of 2026-12-10 21:50 IST | sources: PIB_India (X) + MSJEGOI (X) / pib.gov.in release (private) | importance 3 | Karnataka n | media: none picked yet (credit would be @MSJEGOI / @PIB_India)
-2. 2026-12-10-sci-nobel-ceremony-optogenetics | science | already in registry (science lane owns it) – do not duplicate.
+## WORLD (facts_as_of 2026-12-10 evening IST; sources: Anadolu morning briefing 10 Dec + Just Security early edition 10 Dec, private)
+1. 2026-12-10-us-funding-shutdown-senate | world/US | Senate failed 45-50 to advance funding bill (60 needed) ahead of 11 Dec partial-shutdown deadline; House earlier passed 344-74 bill funding govt into March 2027 | 2 sources | imp 3 | Karnataka n | media none
+2. 2026-12-10-iran-trump-no-withdrawal | world | Trump rejects withdrawing US troops, says Iran "can never have a Nuclear Weapon" (ties to iran-war-hormuz Special) | 1 source (Just Security) | imp 4 | Karnataka n
+3. 2026-12-10-israel-eisenkot-confidence-vote | world | Knesset confidence vote on incoming PM Gadi Eisenkot's government from Thu 5:30 pm local | 1 source (AA) | imp 4 | Karnataka n
+4. 2026-12-10-fed-rate-hike | business/world | US Fed raised rate 25 bp to 4%-4.25% citing inflation (AA only; VERIFY, odd vs. earlier ranges) | 1 source | imp 4 | Karnataka n
+5. 2026-12-10-putin-donetsk-presser | world | Putin: full liberation of Donetsk "inevitable"; Rubio calls Zelenskyy remarks "ungrateful" | 1 source | imp 3 | n
+6. 2026-12-10-south-korea-chief-justice-impeached | world | Parliament impeached Supreme Court Chief Justice Jo Hee-de, first ever | 1 source | imp 3 | n
+7. 2026-12-10-eu-digital-euro-deal | world/business | EU Council+Parliament political agreement on digital euro and cash role | 1 source | imp 3 | n
+8. 2026-12-10-colombia-drone-helicopter | world | Colombia President De La Espriella says armed drone targeted his helicopter over Pasto, 1 woman killed | 1 source | imp 3 | n
+9. 2026-12-10-nvidia-huang-salary-1-dollar | tech/business | Nvidia cuts CEO Huang's base salary to $1, suspends cash incentives/new equity through FY2028 | 1 source | imp 3 | n
+10. 2026-12-10-iraq-gta6-ban | tech | Iraq nationwide ban on GTA VI over violence | 1 source | imp 2 | n
+11. 2026-12-10-met-office-2027-hottest | science/climate | UK Met Office: 2027 "virtually certain" hottest year on record | 1 source | imp 3 | n
+## SPORT
+12. 2026-12-10-ucl-real-arsenal-porto-liverpool | sport | Real Madrid 4-2 Arsenal; Porto 2-1 Liverpool (Champions League) | 1 source | imp 3 | n
+13. 2026-12-10-eriksen-retires | sport | Christian Eriksen retires at 34 | 1 source | imp 3 | n
+14. 2026-12-10-norris-abu-dhabi-penalty-review | sport | McLaren seeks review of Norris 5-s penalty (cost constructors' P3) | 1 source | imp 2 | n
+## INDIA / KARNATAKA
+No fresh verified leads this run (X blocked, Indian sites unreachable). Carry-over: 2026-12-10-nasha-mukti-sankalp-diwas (PIB, imp 3) – older than 24 h at next run, drop if not developing.
 
-## X LEADS (unverified, need 2nd source before use)
-- Tamil Nadu CM Vijay attends Nobel Peace Prize ceremony in Oslo (Tamil-rooted laureate); X News 113K posts, 1 day ago | imp 3 | Karnataka n
-- Red E5 bullet train testing in Japan for India's high-speed rail (X News, 1 day ago) | imp 3 | Karnataka n
-- Gujarat Police parade accused harasser in public procession (2 h ago) – skip, rights concern
-- Trending politics terms (no story text read): Prague, Capitol, Mike Johnson, Hague, Netanyahu, Navi Pillay, PM Modi
-- Sports: Harmanpreet Kaur, Smriti Mandhana, Richa Ghosh trending (women's cricket; reason not read)
-- Tech: "GPT-6.3 Astra" trending (3.5K posts, unconfirmed)
-- Entertainment/Bigg Boss trends (QAZI winner chatter) – check biggboss series files before use
-
-## SPECIAL QUEUE (registry gaps special, 10 Dec ~22:00)
-Kannada must translate from English: 2026-12-02-labour-codes, 2026-12-02-rbi-repo-emi, 2026-12-03-navy-day, 2026-12-04-rail-revolution, 2026-12-05-gdp-growth, 2026-12-06-brahmos-exports, 2026-12-06-delimitation, 2026-12-07-plastic-notes, 2026-12-09-pay-commission, 2026-12-10-india-canada
-English still missing (Kannada-first): 2026-12-08-iran-war-hormuz, 2026-12-10-sagarmala-2
+## SPECIAL QUEUE (registry gaps special)
+- kn 2026-12-02-labour-codes
+- kn 2026-12-02-rbi-repo-emi
+- kn 2026-12-03-navy-day
+- kn 2026-12-04-rail-revolution
+- kn 2026-12-05-gdp-growth
+- kn 2026-12-06-brahmos-exports
+- kn 2026-12-06-delimitation
+- kn 2026-12-07-plastic-notes
+- en 2026-12-08-iran-war-hormuz
+- kn 2026-12-09-pay-commission
+- kn 2026-12-10-india-canada
+- en 2026-12-10-sagarmala-2
+Kannada must translate: the "kn" lines above; English still missing (Kannada-first): the "en" lines. Not built by desk.
+Science: no common/research/science-2026-12-11.md yet, so no science media step this run.
