@@ -265,7 +265,10 @@ scroller_update() {
   # worked out from the playlist cycle: every KS_L seconds a Special starts KS_NE-in-stream-time.
   if [ "$CH" != english ]; then
     KS_TXT=""; KS_NE=""; KS_L=$L
-    if [ "$kind" != none ] && [ -n "$ne" ] && [ "$L" -gt 3700 ]; then
+    # Vijay, 14 Dec 19:51: Agniveer Special already live but the top scroller still said "special" – kind=now (a
+    # Special is airing) still has a queued "next" occurrence ne (the same loop's next airing), so the old
+    # `kind != none` test passed even while on air. Must be strictly kind=next (nothing on air, nothing when none).
+    if [ "$kind" = next ] && [ -n "$ne" ] && [ "$L" -gt 3700 ]; then
       f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="ವಿಶೇಷ ವಿಶ್ಲೇಷಣೆ"
       [ -n "${FDUR[$f]}" ] || FDUR[$f]=$(vdur "$f"); KS_DUR=${FDUR[$f]%.*}; KS_DUR=${KS_DUR:-1800}
       KS_TXT="ವಿಎನ್‌ಎನ್ ವಿಶೇಷ   |   “$title”   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಒಂದೇ ವಿಷಯ, ಸಂಪೂರ್ಣ ವಿವರ   |   www.vnn.media      "; KS_NE=$ne
