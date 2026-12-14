@@ -243,7 +243,7 @@ YT = {
 }
 
 if __name__ == '__main__':
-    feature(3, 'census', 'ಜನಗಣತಿ 2027: ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ ನಲವತ್ತು ಪ್ರಶ್ನೆಗಳು', 'ಜನಗಣತಿ 2027', CH, MEDIA, youtube=YT, made='2026-12-09 r1', active=True,
+    feature(3, 'census', 'ಜನಗಣತಿ 2027: ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ ನಲವತ್ತು ಪ್ರಶ್ನೆಗಳು', 'ಜನಗಣತಿ 2027', CH, MEDIA, youtube=YT, made='2026-12-09 r1', active=False,
             status='9 Dec 2026: Kannada Special adapted from the English Census Special (official PIB / Census India media), extended with verified explainer lines',
             intro=('ಹದಿನೈದು ವರ್ಷ. ಅಷ್ಟು ಕಾಲದಿಂದ ಭಾರತ ತನ್ನ ಶಾಲೆ, ಆಸ್ಪತ್ರೆ ಮತ್ತು ಪಡಿತರ ವ್ಯವಸ್ಥೆಯನ್ನು ಎರಡು ಸಾವಿರದ ಹನ್ನೊಂದರ ಲೆಕ್ಕದ ಮೇಲೆ ನಡೆಸುತ್ತಿದೆ. ಈಗ ಅದು ಬದಲಾಗಲಿದೆ. '
                    'ಈ ವಿಶೇಷ ವರದಿಯಲ್ಲಿ ಮೂರು ವಿಷಯ. ಒಂದು, ಸುಮಾರು ನೂರು ವರ್ಷಗಳ ನಂತರ ಜನಗಣತಿ ಕೇಳುವ ಜಾತಿಯ ಪ್ರಶ್ನೆ. ಎರಡು, ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ ಬರುವ ನಲವತ್ತು ಪ್ರಶ್ನೆಗಳು. ಮೂರು, ಕರ್ನಾಟಕದಲ್ಲಿ ನಿಮ್ಮ ಸರದಿ ಯಾವಾಗ ಎಂಬುದು.'),
