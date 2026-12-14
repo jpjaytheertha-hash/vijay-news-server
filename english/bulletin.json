@@ -300,51 +300,6 @@
    "scope": "common"
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi",
-   "headline": "Sri Lankan President to be chief guest at Republic Day 2027",
-   "headline_spoken": "Sri Lanka's President Anura Kumara Dissanayake will be the chief guest at the Republic Day parade next year.",
-   "data_card": false,
-   "stat": "1st",
-   "stat_label": "South Asian chief guest under Modi",
-   "facts": [
-    "Parade is on 26 January 2027",
-    "First such invite to a South Asian leader by this government",
-    "Dissanayake accepted the invitation"
-   ],
-   "icon": "calendar",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (Dissanayake to be chief guest), MEA announcement reported 13 Dec 2026",
-   "body": "Sri Lankan President Anura Kumara Dissanayake will be the chief guest at India's Republic Day celebrations on the twenty-sixth of January. It is the first time the Narendra Modi government has invited the head of a South Asian country for the occasion. The invitation signals the importance India gives to its neighbourhood and to ties with Colombo.",
-   "place_query": "New Delhi",
-   "shots": [
-    {
-     "line": "Sri Lankan President Anura Kumara",
-     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
-     "image": "pictures/pmo_H20261213223125.jpg"
-    },
-    {
-     "line": "It is the first time",
-     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
-     "image": "pictures/pmo_H20261213223135.jpeg"
-    },
-    {
-     "line": "The invitation signals the importance",
-     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
-     "image": "pictures/pmo_H20261213223124.jpg"
-    }
-   ],
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-sri-lanka-president-republic-day-guest",
-   "scope": "own",
-   "no_official": "14 Dec 13:25: MEAIndia and anuradisanayake (X) checked 13-14 Dec – no picture of the announcement; VNN information cards used"
-  },
-  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Gansu, China",
@@ -469,68 +424,6 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
-   "place": "Jerusalem, Israel",
-   "headline": "Eisenkot orders state inquiry into the October 7 failures",
-   "headline_spoken": "Israel's new Prime Minister Gadi Eisenkot says his government will set up a state inquiry into the October seventh attack.",
-   "data_card": false,
-   "stat": "1,200",
-   "stat_label": "killed in the October 7 attack",
-   "facts": [
-    "Cabinet to approve a state commission this week",
-    "Netanyahu had resisted an inquiry",
-    "30 pro-Netanyahu protesters released in Tel Aviv"
-   ],
-   "icon": "globe",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (AP: Eisenkot announces inquiry), Reuters 13 Dec 2026, Prime Minister's Office statement 13 Dec 2026",
-   "body": "Israel's new Prime Minister Gadi Eisenkot says his Cabinet will approve a state commission of inquiry into the security failures before the Hamas-led attack of October seventh, twenty twenty-three. He told the chief justice of the Supreme Court about the plan. His predecessor, Benjamin Netanyahu, had resisted such an inquiry despite public demand. In Tel Aviv, police released thirty pro-Netanyahu protesters who blocked a highway, and five officers were hurt in the protest.",
-   "place_query": "Jerusalem",
-   "shots": [
-    {
-     "line": "Israel's new Prime Minister Gadi",
-     "image": "https://pbs.twimg.com/media/HZbn2ygWMAAyRvp?format=jpg&name=large",
-     "credit": "Israeli PM's Office (X)"
-    },
-    {
-     "line": "He told the chief justice",
-     "card": {
-      "label": "SUPREME COURT",
-      "title": "Plan shared with the chief justice",
-      "sub": "Isaac Amit"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "His predecessor, Benjamin Netanyahu",
-     "card": {
-      "label": "BACKGROUND",
-      "title": "Netanyahu resisted an inquiry",
-      "sub": "Despite public demand"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "In Tel Aviv, police released",
-     "card": {
-      "label": "PROTEST",
-      "title": "30 protesters released",
-      "sub": "Five police officers were hurt"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: IsraeliPM (X) has a 13 Dec photo of Eisenkot at the PM's Office (used on line 1); no picture of the inquiry announcement",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-israel-eisenkot-oct7-inquiry",
-   "scope": "own"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
    "place": "Baric, Serbia",
    "headline": "Serbia explosives plant blasts: toll rises to 14",
    "headline_spoken": "The death toll from the blasts at an explosives plant in Serbia has risen to fourteen.",
@@ -592,6 +485,168 @@
    "no_official": "14 Dec 13:25: Serbian government (SrbijaVlada) and President Vucic (avucic) checked on X – no pictures of the site posted; VNN information cards used",
    "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
    "topic_id": "2026-12-14-serbia-explosives-plant-toll",
+   "scope": "common"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Brussels, Belgium",
+   "headline": "EU agrees 22nd package of sanctions against Russia",
+   "headline_spoken": "The European Union has agreed a fresh package of sanctions against Russia.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "sources_checked": "EU External Action/EEAS (X) 14 Dec, Kaja Kallas (X) 14 Dec, EU Council (X) 14 Dec, Sofia Globe 14 Dec https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/, Greek City Times 14 Dec, 1news.az 14 Dec",
+   "body": "European Union foreign ministers have agreed a twenty-second package of sanctions against Russia over its war in Ukraine, at a meeting in Brussels. The bloc's foreign policy chief, Kaja Kallas, said the measures go after the money Russia uses to pay for the war. The package targets crypto, energy and banks, brings in visa bans for Russian athletes and former soldiers, and goes after the shadow fleet of oil tankers. Kallas said the sanctions will now stay in place for three years. Ministers also sanctioned eight people and three groups for spreading false information, and condemned what they called a co-ordinated Russian campaign of sabotage across Europe. The package still needs formal legal approval.",
+   "shots": [
+    {
+     "line": "European Union foreign ministers have",
+     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
+     "credit": "Kaja Kallas (X)",
+     "start": 0,
+     "textimg": true
+    },
+    {
+     "line": "The bloc's foreign policy chief",
+     "image": "https://pbs.twimg.com/media/HZgN7dFXcAAEHJ-?format=jpg&name=large",
+     "credit": "EU External Action (X)",
+     "textimg": true
+    },
+    {
+     "line": "The package targets crypto",
+     "image": "https://video.twimg.com/amplify_video/2132393384593555456/vid/avc1/1080x1440/DmYVXLeLm3NEzEag.mp4",
+     "credit": "EU External Action (X)",
+     "start": 0,
+     "textimg": true
+    },
+    {
+     "line": "Kallas said the sanctions will",
+     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
+     "credit": "Kaja Kallas (X)",
+     "start": 58,
+     "textimg": true
+    },
+    {
+     "line": "Ministers also sanctioned eight people",
+     "image": "https://pbs.twimg.com/media/HZfsABuW4AAu4hS?format=jpg&name=large",
+     "credit": "EU External Action (X)",
+     "textimg": true
+    },
+    {
+     "line": "The package still needs formal",
+     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
+     "credit": "Kaja Kallas (X)",
+     "start": 96,
+     "textimg": true
+    }
+   ],
+   "visual_check": "No stock. Kallas's own doorstep video in Brussels (EU flags, English subtitles: 'political endorsement to the 22nd sanctions package' at 0-3 s, 'we are going to extend the sanctions' at ~60 s, 'a chance for a change' ~100 s); EEAS quote card with Kallas photo on her line; EEAS vertical video ('sanctions against crypto') on the measures line; EEAS statement card on the hybrid-campaign line. All frames looked at.",
+   "topic_id": "2026-12-14-eu-22nd-russia-sanctions",
+   "scope": "common"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "New Delhi",
+   "headline": "Retail inflation rises to 6.17% in November",
+   "headline_spoken": "Retail inflation in India has risen to six point one seven per cent, driven by food prices.",
+   "data_card": true,
+   "stat": "6.17%",
+   "stat_label": "Retail inflation, November",
+   "facts": [
+    "Food inflation climbs to 9.04% in November",
+    "Onion prices up nearly 118% from a year ago",
+    "Villages at 6.74%, cities at 5.46% in November"
+   ],
+   "icon": "calendar",
+   "image_query": "indian vegetable market onions",
+   "image_queries": [
+    "indian vegetable market onions",
+    "indian vegetable vendor market"
+   ],
+   "place_query": "",
+   "sources_checked": "MoSPI/GoIStats (X) CPI cards 14 Dec + PIB release (common research file), IANS via The Hawk 14 Dec https://www.thehawk.in/news/economy-and-business/indias-retail-inflation-inches-up-to-617-pc-in-november, IndexBox 14 Dec, Asianet Newsable 14 Dec; RBI 50 bps hike 4 Dec: Gulf News, Moneylife, Deccan Herald",
+   "body": "Retail inflation in India rose to six point one seven per cent in November, up from six point zero nine per cent in October, the Ministry of Statistics said. Food was the main driver, with food inflation climbing to nine point zero four per cent. Onions cost more than double what they did a year ago and garlic was up about sixty-six per cent, while tomatoes, potatoes and cauliflower were cheaper. Prices rose faster in villages, at six point seven four per cent, than in cities, at five point four six per cent. Inflation stays above the six per cent upper limit set for the Reserve Bank of India, which raised its key interest rate by half a percentage point earlier this month. Governor Sanjay Malhotra has said prices are likely to stay high for the coming quarters before they ease.",
+   "shots": [
+    {
+     "line": "Retail inflation in India rose",
+     "image": "https://pbs.twimg.com/media/HZf4h8FboAAyzRP?format=jpg&name=large",
+     "credit": "MoSPI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Food was the main driver",
+     "image": "https://pbs.twimg.com/media/HZf3dsCa4AAgvlr?format=jpg&name=large",
+     "credit": "MoSPI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Onions cost more than double",
+     "query": "indian vegetable market onions vendor",
+     "need": [
+      "onion",
+      "market"
+     ]
+    },
+    {
+     "line": "Prices rose faster in villages",
+     "image": "https://pbs.twimg.com/media/HZf1OKXb0AAgrk7?format=jpg&name=large",
+     "credit": "MoSPI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Inflation stays above the six",
+     "image": "https://video.twimg.com/amplify_video/2128821537797263360/vid/avc1/1080x1920/kF5aWQ-EY1paZZXk.mp4",
+     "credit": "Reserve Bank of India (X) • File video",
+     "start": 23,
+     "textimg": true
+    },
+    {
+     "line": "Governor Sanjay Malhotra has said",
+     "image": "https://pbs.twimg.com/media/HZQJIEsa4AAMzrY?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo"
+    }
+   ],
+   "infographics": [
+    {
+     "line": "Onions cost more than double",
+     "type": "bars",
+     "title": "Price rise in a year, %",
+     "items": [
+      [
+       "Onion",
+       117.87,
+       "red"
+      ],
+      [
+       "Garlic",
+       65.84,
+       "red"
+      ],
+      [
+       "Lemon",
+       42.48,
+       "white"
+      ],
+      [
+       "Ginger",
+       36.01,
+       "white"
+      ]
+     ],
+     "source": "MoSPI CPI November 2026 (provisional), 14 Dec 2026"
+    }
+   ],
+   "visual_check": "Stock only on the onion/tomato line: query 'indian vegetable market onions vendor' needs onion+market (Indian vegetable stall, matches the price line), with the MoSPI bars infographic over it. Other lines: MoSPI's own November CPI cards (division-wise, food, rural/urban/combined 6.17%), RBI's December policy video with the Governor's quote card, RBI photo of Governor Malhotra (Singapore, 11 Dec). All official pictures looked at.",
+   "topic_id": "2026-12-14-cpi-wpi-november-inflation",
    "scope": "common"
   },
   {
@@ -856,72 +911,6 @@
    ],
    "visual_check": "every line shows Modi with the person named (Cook on Cook lines, Pichai on Pichai lines), all official PMO/Modi/MEA photos from 14 Dec",
    "topic_id": "2026-12-14-g20-miami-modi-bilaterals",
-   "scope": "common"
-  },
-  {
-   "section": "Tech News",
-   "tag": "SCIENCE",
-   "place": "Belagavi, Karnataka",
-   "headline": "New turtle species found in Karnataka lived 66 million years ago",
-   "headline_spoken": "Scientists have named a new species of turtle from a fossil found in Belagavi district in Karnataka.",
-   "data_card": false,
-   "stat": "66m",
-   "stat_label": "years old, from the Indian drift",
-   "facts": [
-    "Fossil found near Upparahatti village, Gokak",
-    "Species named Gokakeys eos",
-    "Lived while India drifted across the Indian Ocean"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (Turtle fossil found in Karnataka), Journal of Vertebrate Paleontology study published November 2026",
-   "body": "Scientists have described a new species of extinct turtle from a fossil dug up near Upparahatti village in Belagavi district of Karnataka. Named Gokakeys eos, it lived about sixty-six million years ago, when India was still drifting across what is now the Indian Ocean, before it joined Asia. The researchers think the turtles gathered at a small waterhole during a drought and were later buried by heavy rain. The study was published in the Journal of Vertebrate Paleontology.",
-   "place_query": "Belagavi",
-   "shots": [
-    {
-     "line": "Scientists have described a new",
-     "card": {
-      "label": "FOSSIL",
-      "title": "New extinct turtle species",
-      "sub": "Upparahatti, Belagavi"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Named Gokakeys eos, it lived",
-     "card": {
-      "label": "66 MILLION YEARS",
-      "title": "Gokakeys eos",
-      "sub": "Lived while India drifted"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The researchers think the turtles",
-     "card": {
-      "label": "THE THEORY",
-      "title": "Drought waterhole, buried by rain",
-      "sub": "Researchers' explanation"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The study was published in",
-     "card": {
-      "label": "JOURNAL",
-      "title": "Journal of Vertebrate Paleontology",
-      "sub": "Published in November"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: no official account of the study team found; cards used; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-sci-karnataka-turtle-fossil",
    "scope": "common"
   },
   {
