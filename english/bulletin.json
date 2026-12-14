@@ -184,50 +184,53 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "Ottawa, Canada",
-   "headline": "India and Canada conclude a trade pact and set up a security task force",
-   "headline_spoken": "India and Canada have finished negotiating a trade pact and agreed to set up a joint task force on terrorism and crime.",
-   "data_card": true,
-   "stat": "70bn",
-   "stat_label": "Canadian dollars trade target by 2030",
-   "facts": [
-    "CEPA talks concluded during Modi's Canada visit",
-    "Deal to take effect in four to five months",
-    "Joint task force on terror, crime, cyber, narcotics"
-   ],
-   "icon": "globe",
+   "place": "Jaipur, Rajasthan",
+   "headline": "Rajasthan Assembly passes Uniform Civil Code Bill",
+   "headline_spoken": "The Rajasthan Assembly has passed the state's Uniform Civil Code Bill.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
    "image_query": "",
    "image_queries": [
     "",
     ""
    ],
-   "sources_checked": "The Hindu 13 Dec 2026 (Modi, Carney announce India-Canada trade deal), The Hindu 13 Dec 2026 (task force on transnational crime), MEA briefing by Rudrendra Tandon 12 Dec 2026",
-   "body": "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement, announced by Prime Ministers Modi and Carney in Ottawa. Commerce Minister Piyush Goyal said it will be operational within four to five months. The two countries aim to reach seventy billion Canadian dollars in trade by twenty thirty. They also agreed on a joint security task force covering terrorism, organised crime, cybersecurity and narcotics, and on a yearly summit of the two prime ministers.",
-   "place_query": "Ottawa",
+   "sources_checked": "Bhajanlal Sharma (X) 14 Dec 14:20 IST post with Assembly video and House photos, IANS via Nationpress and Punjab Kesari 14 Dec 14:13, NewsBytes 14 Dec 14:46, Dynamite News 14 Dec 15:05",
+   "body": "The Rajasthan Legislative Assembly has passed the Rajasthan Uniform Civil Code Bill, twenty twenty-six, making it the fifth state to adopt such a law. Speaker Vasudev Devnani put the bill to the House after Parliamentary Affairs Minister Jogaram Patel moved it. The law sets common rules for marriage, divorce, succession and maintenance, makes registration of marriages, divorces and live-in relationships compulsory, and bans polygamy. Scheduled Tribes and communities with constitutionally protected customary rights are kept out of its scope. Chief Minister Bhajanlal Sharma said the law gives equal rights to every citizen, while Congress members led by Leader of the Opposition Tikaram Jully walked out of the House.",
+   "place_query": "Jaipur",
    "shots": [
     {
-     "line": "India and Canada have concluded",
-     "credit": "PMO India (Ottawa, 13 Dec 2026)",
-     "image": "pictures/pmo_H20261213223129.jpg"
+     "line": "The Rajasthan Legislative Assembly has",
+     "image": "https://video.twimg.com/amplify_video/2132397760284639232/vid/avc1/1920x1080/l2ZDUAlKRk8pwM8o.mp4",
+     "credit": "Bhajanlal Sharma (X)"
     },
     {
-     "line": "Commerce Minister Piyush Goyal said",
-     "credit": "PMO India (Ottawa, 13 Dec 2026)",
-     "image": "pictures/pmo_H20261213223136.jpeg"
+     "line": "Speaker Vasudev Devnani put the",
+     "image": "https://video.twimg.com/amplify_video/2132397760284639232/vid/avc1/1920x1080/l2ZDUAlKRk8pwM8o.mp4",
+     "credit": "Bhajanlal Sharma (X)",
+     "start": 8
     },
     {
-     "line": "The two countries aim to",
-     "credit": "PMO India (Ottawa, 13 Dec 2026)",
-     "image": "pictures/pmo_H20261213223125.jpg"
+     "line": "The law sets common rules",
+     "image": "https://pbs.twimg.com/media/HZfZkf8acAATC-6?format=jpg&name=large",
+     "credit": "Bhajanlal Sharma (X)"
     },
     {
-     "line": "They also agreed on a",
-     "credit": "PMO India (Ottawa, 13 Dec 2026)",
-     "image": "pictures/pmo_H20261213223130.jpeg"
+     "line": "Scheduled Tribes and communities with",
+     "image": "https://pbs.twimg.com/media/HZfZkf5aYAAQYSG?format=jpg&name=large",
+     "credit": "Bhajanlal Sharma (X)"
+    },
+    {
+     "line": "Chief Minister Bhajanlal Sharma said",
+     "image": "https://pbs.twimg.com/media/HZfZkf2awAAfYE4?format=jpg&name=large",
+     "credit": "Bhajanlal Sharma (X)"
     }
    ],
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-12-india-canada-cepa-concluded",
+   "visual_check": "CM's X video: Speaker Devnani in the Rajasthan Assembly chair announcing (lines 1-2); CM's House photos: members raising hands in the Assembly (rules line), CM speaking in the House wide (exemptions line), CM Bhajanlal Sharma speaking at his seat (CM line). No stock.",
+   "no_official": "14 Dec 16:30 IST: Bhajanlal Sharma (X) has video + photos (used); no Congress/Tikaram Jully picture used for the walkout clause (political, kept to CM's House photo)",
+   "topic_id": "2026-12-14-rajasthan-ucc-bill-passed",
    "scope": "common"
   },
   {
@@ -592,72 +595,6 @@
    "scope": "common"
   },
   {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Vatican City",
-   "headline": "Pope Leo names seven new cardinals, including New York's archbishop",
-   "headline_spoken": "Pope Leo the Fourteenth has named his first seven cardinals.",
-   "data_card": false,
-   "stat": "7",
-   "stat_label": "new cardinals named",
-   "facts": [
-    "Includes archbishops of New York and Paris",
-    "Consistory set for 22 February",
-    "Announced after the Sunday noon blessing"
-   ],
-   "icon": "calendar",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (AP: Pope Leo XIV names new cardinals), Vatican announcement at the Sunday Angelus 13 Dec 2026",
-   "body": "Pope Leo the Fourteenth has announced his first new cardinals, seven in all, after his noon blessing. They include the archbishops of New York and Paris, Ronald Hicks and Laurent Ulrich, and the Italian archbishop Filippo Iannone. The Pope will formally make them cardinals at a ceremony on the twenty-second of February. Cardinals under eighty will one day vote in the conclave that elects his successor.",
-   "place_query": "Vatican",
-   "shots": [
-    {
-     "line": "Pope Leo the Fourteenth has",
-     "card": {
-      "label": "VATICAN",
-      "title": "Seven new cardinals",
-      "sub": "The Pope's first appointments"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "They include the archbishops of",
-     "card": {
-      "label": "NAMES",
-      "title": "Hicks, Ulrich, Iannone",
-      "sub": "New York, Paris and the Vatican"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Pope will formally make",
-     "card": {
-      "label": "CEREMONY",
-      "title": "Consistory on 22 February",
-      "sub": "Rome"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Cardinals under eighty will one",
-     "card": {
-      "label": "CONCLAVE",
-      "title": "Cardinals under 80 vote",
-      "sub": "In a future conclave"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: Pontifex (X) checked since 12 Dec – no picture posted with the announcement; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-pope-leo-new-cardinals",
-   "scope": "own"
-  },
-  {
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "New Delhi",
@@ -766,59 +703,110 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
-   "place": "Lucknow, Uttar Pradesh",
-   "headline": "Mitchell Marsh retires from the IPL, Lucknow must find a replacement",
-   "headline_spoken": "Australia's Mitchell Marsh has retired from the IPL to spend more time with his family.",
+   "place": "New Delhi",
+   "headline": "KL Rahul named Delhi Capitals captain for IPL 2027",
+   "headline_spoken": "KL Rahul has been named captain of Delhi Capitals for the twenty twenty-seven Indian Premier League.",
    "data_card": false,
-   "stat": "10",
-   "stat_label": "IPL seasons played by Marsh",
-   "facts": [
-    "Cited the 11-week IPL season and family",
-    "Lucknow Super Giants need a replacement",
-    "He will play in the Pakistan Super League"
-   ],
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "icon": "pin",
    "image_query": "",
    "image_queries": [
     "",
     ""
    ],
-   "sources_checked": "The Hindu 13 Dec 2026 (Mitchell Marsh retires from IPL), Marsh statement to 7Cricket 13 Dec 2026",
-   "body": "Australian all-rounder Mitchell Marsh has retired from the IPL after ten seasons, saying the eleven-week tournament has become too much to commit to while his young daughters are at home. Lucknow Super Giants must now find a replacement for the twenty twenty-seven season, with the auction just days away. Marsh is expected to play the shorter Pakistan Super League instead.",
-   "place_query": "Lucknow",
+   "sources_checked": "Delhi Capitals (X) 14 Dec announcement films, IANS 14 Dec https://ianslive.in/kl-rahul-appointed-delhi-capitals-captain-ahead-of-ipl-2027--20261214152354, The Tribune 14 Dec https://www.tribuneindia.com/news/delhi-capitals/delhi-capitals-appoint-kl-rahul-as-captain-ahead-of-ipl-2027, Khelnow 14 Dec (replaces Axar Patel)",
+   "body": "KL Rahul will lead Delhi Capitals in the twenty twenty-seven Indian Premier League. The franchise has named the thirty-four-year-old India batter and wicketkeeper as captain, taking over from Axar Patel. Rahul joined Delhi before the twenty twenty-five season and has scored eleven hundred and thirty-two runs in twenty-seven matches for them, with a century and eight fifties. He called the role a huge honour and said he wants the team to play positive cricket and give its fans plenty to cheer. The announcement comes two days before the IPL player auction in Goa, where Delhi will build the squad around their new captain.",
+   "place_query": "",
    "shots": [
     {
-     "line": "Australian all-rounder Mitchell Marsh",
-     "card": {
-      "label": "RETIRED",
-      "title": "Marsh retires from the IPL",
-      "sub": "After ten seasons"
-     },
-     "credit": "VNN Graphics"
+     "line": "KL Rahul will lead Delhi",
+     "image": "https://video.twimg.com/amplify_video/2132416046606995456/vid/avc1/1920x1080/ZodTcraiHMipF7lB.mp4",
+     "credit": "Delhi Capitals (X)",
+     "start": 100
     },
     {
-     "line": "Lucknow Super Giants must now",
-     "card": {
-      "label": "LSG",
-      "title": "Lucknow need a replacement",
-      "sub": "For the 2027 season"
-     },
-     "credit": "VNN Graphics"
+     "line": "The franchise has named the",
+     "image": "https://video.twimg.com/amplify_video/2132416046606995456/vid/avc1/1920x1080/ZodTcraiHMipF7lB.mp4",
+     "credit": "Delhi Capitals (X)",
+     "start": 75
     },
     {
-     "line": "Marsh is expected to play",
-     "card": {
-      "label": "NEXT",
-      "title": "Pakistan Super League",
-      "sub": "A shorter window for family time"
-     },
-     "credit": "VNN Graphics"
+     "line": "Rahul joined Delhi before the",
+     "image": "https://video.twimg.com/amplify_video/2132423883286601728/vid/avc1/1920x1080/TpC-oyUjXXfAagqj.mp4",
+     "credit": "Delhi Capitals (X)",
+     "start": 55
+    },
+    {
+     "line": "He called the role a",
+     "image": "https://video.twimg.com/amplify_video/2132416046606995456/vid/avc1/1920x1080/ZodTcraiHMipF7lB.mp4",
+     "credit": "Delhi Capitals (X)",
+     "start": 63
+    },
+    {
+     "line": "The announcement comes two days",
+     "image": "https://video.twimg.com/amplify_video/2132423883286601728/vid/avc1/1920x1080/TpC-oyUjXXfAagqj.mp4",
+     "credit": "Delhi Capitals (X)",
+     "start": 43
     }
    ],
-   "no_official": "14 Dec 13:25: LucknowIPL (X) checked since 12 Dec – posts about other players only, none on Marsh; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-mitchell-marsh-ipl-retirement",
-   "scope": "own"
+   "visual_check": "All Delhi Capitals' own announcement films: Rahul's '1 RAHUL' captain jersey reveal (100 s), Rahul seated (75 s), Rahul close-up from 'King in the North' film (55 s), Rahul close-up (63 s), Rahul on the throne set (43 s). No stock.",
+   "topic_id": "2026-12-14-kl-rahul-delhi-capitals-captain",
+   "scope": "common"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Maranello, Italy",
+   "headline": "Fred Vasseur quits as Ferrari Formula One team boss",
+   "headline_spoken": "Fred Vasseur has resigned as team principal of Ferrari's Formula One team.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "Scuderia Ferrari HP (X) official statement 14 Dec, Formula1.com 14 Dec https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw, RaceFans 14 Dec https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/, Crash.net 14 Dec, Motorsport Week 14 Dec",
+   "body": "Ferrari's Formula One team principal Fred Vasseur has resigned with immediate effect, in a surprise move just after the season ended. Vasseur said he had decided, for personal reasons, to end his four years at Maranello, and thanked the team and its fans. Ferrari finished second to Mercedes in this year's teams' championship, with Charles Leclerc and Lewis Hamilton as its drivers. Under Vasseur the team won eight Grands Prix and was runner-up twice, but its wait for a title goes back to two thousand and eight. Ferrari's chief executive Benedetto Vigna will run the team for now, and a new team principal will be chosen before the twenty twenty-seven season.",
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ferrari's Formula One team principal",
+     "image": "https://pbs.twimg.com/media/HZfRuQRW4AApMc6?format=jpg&name=large",
+     "credit": "Scuderia Ferrari HP (X)",
+     "textimg": true
+    },
+    {
+     "line": "Vasseur said he had decided",
+     "image": "https://pbs.twimg.com/media/GxKhVJtXYAAPSse?format=jpg&name=large",
+     "credit": "Scuderia Ferrari HP (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Ferrari finished second to Mercedes",
+     "image": "https://pbs.twimg.com/media/HZQKAteXkAAC6BI?format=jpg&name=large",
+     "credit": "Scuderia Ferrari HP (X)"
+    },
+    {
+     "line": "Under Vasseur the team won",
+     "image": "https://pbs.twimg.com/media/HZQJAKHWMAAoAg5?format=jpg&name=large",
+     "credit": "Scuderia Ferrari HP (X)"
+    },
+    {
+     "line": "Ferrari's chief executive Benedetto Vigna",
+     "image": "https://pbs.twimg.com/media/HZQJA1rWYAAflQ8?format=jpg&name=large",
+     "credit": "Scuderia Ferrari HP (X)"
+    }
+   ],
+   "visual_check": "Ferrari's own statement card naming Vasseur (textimg); Ferrari file portrait of Vasseur (textimg); Hamilton in Ferrari kit at Abu Dhabi (drivers line; Leclerc in a later frame not available as one picture); Ferrari crew pushing the car at Abu Dhabi season end (record line); Ferrari team on the grid at Abu Dhabi (interim/next line – no Vigna photo on Ferrari X)",
+   "no_official": "14 Dec 16:35 IST: ScuderiaFerrari (X) checked – no photo of Benedetto Vigna; team photo used on his line",
+   "topic_id": "2026-12-14-ferrari-vasseur-resigns",
+   "scope": "common"
   },
   {
    "section": "Tech News",
