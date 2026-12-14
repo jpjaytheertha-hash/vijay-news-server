@@ -1,14 +1,20 @@
 {
+ "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+ "channel_en": "VNN",
+ "byline": "A Vijaymelpal Production",
+ "date_kn": "ವಿಶೇಷ ವರದಿ",
+ "intro": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಈ ತಿಂಗಳ ಕೊನೆಗೆ ಮೊದಲ ತಂಡದ ಅಗ್ನಿವೀರರ ನಾಲ್ಕು ವರ್ಷದ ಸೇವೆ ಮುಗಿಯುತ್ತಿದೆ. ಅದಕ್ಕೆ ಮೊದಲೇ ಕೇಂದ್ರ ಸಂಪುಟ ಅವರಿಗೆ ಎರಡನೇ ಅವಕಾಶ ಕೊಟ್ಟಿದೆ. ಈ ವರದಿಯಲ್ಲಿ ಮೂರು ವಿಷಯ ನೋಡೋಣ: ಏನು ನಿರ್ಧಾರವಾಯಿತು, ಅದರ ಹಿಂದಿನ ತಂತ್ರ ಏನು, ಮತ್ತು ಕರ್ನಾಟಕದ ಯುವಕರು ಹಾಗೂ ನಿಮಗೆ ಇದರ ಅರ್ಥವೇನು.",
+ "outro": "ಇದು ಅಗ್ನಿಪಥದ ಹೊಸ ರೂಪದ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
  "feature": {
   "slot": 1,
   "name": "agnipath_extension",
   "title_kn": "ಅಗ್ನಿವೀರರಿಗೆ ಎರಡನೇ ಅವಕಾಶ: ಅಗ್ನಿಪಥದ ಹೊಸ ರೂಪ",
   "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
   "theme": "ಸೇನೆಯ ನಿರ್ಧಾರ",
-  "made": "2026-12-07",
-  "facts_as_of": "2026-12-07",
-  "active": false,
-  "status": "DRAFT, active=false so the render workflow skips it. Set active=true only after every official_todo shot is replaced with a downloaded official image/video (see claude/vishesha-draft-8-agnipath-7dec.md). | every shot is official_todo: download from the named official handle, look at it, then set image/video | ~1,900 narration words + 25 chapter cards ≈ 20–21 min estimated: measure with ffprobe; if < 20 min lengthen ch 9, 10, 24 with verified facts (official opt-in count, service orders) before render.",
+  "made": "2026-12-14",
+  "facts_as_of": "2026-12-14",
+  "active": true,
+  "status": "RENDER-READY 14 Dec 2026: all shots official (see line_audit_1.md); numbers as strips; 6 chapters added 14 Dec.",
   "youtube": {
    "title": "ಅಗ್ನಿವೀರರಿಗೆ 2 ವರ್ಷ ಹೆಚ್ಚುವರಿ ಸೇವೆ: ಪೂರ್ಣ ಕಥೆ | Agnipath Scheme Change Explained in Kannada | VNN Kannada",
    "title_alt": "ಅಗ್ನಿಪಥ ಹೊಸ ನಿಯಮ: ₹47,500 ಸಂಬಳ, 6 ವರ್ಷ | Agniveer Extension Explained in Kannada | VNN Kannada",
@@ -84,6 +90,24 @@
  },
  "stories": [
   {
+   "strips": [
+    {
+     "line": "ಮೂಲ ಯೋಜನೆಯಲ್ಲಿ ಅವರಲ್ಲಿ ನಾಲ್ಕರಲ್ಲಿ ಒಬ್ಬರು",
+     "title": "ಮೂಲ ಯೋಜನೆ",
+     "items": [
+      [
+       "1 / 4",
+       "ಖಾಯಂ ಆಗುವವರು",
+       "gold"
+      ],
+      [
+       "3 / 4",
+       "ಮನೆಗೆ ಮರಳುವವರು",
+       "white"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಮುಖ್ಯ ಪ್ರಶ್ನೆ",
    "place": "ನವದೆಹಲಿ",
@@ -105,23 +129,23 @@
    "shots": [
     {
      "line": "ಈ ತಿಂಗಳ ಮೂವತ್ತೊಂದನೇ ತಾರೀಖು ಭಾರತದ",
-     "official_todo": "ADGPI X official video: Agniveer passing-out / attestation parade (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1H7KZakAABIXa?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂಲ ಯೋಜನೆಯಲ್ಲಿ ಅವರಲ್ಲಿ ನಾಲ್ಕರಲ್ಲಿ ಒಬ್ಬರು",
-     "official_todo": "VNN card: 4 ಜನರಲ್ಲಿ 1 → ಖಾಯಂ (icons 1 gold, 3 grey)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fqh4yeyaQAAlHdh?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಆದರೆ ನವೆಂಬರ್ ನಾಲ್ಕರಂದು ಕೇಂದ್ರ ಸಂಪುಟ",
-     "official_todo": "PIB official photo: Union Cabinet meeting / Cabinet briefing 4 Nov 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZPaaBHbIAAQkYy?format=jpg&name=large",
+     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇದು ಕೇವಲ ನಿಯಮದ ತಿದ್ದುಪಡಿಯೇ, ಅಥವಾ",
-     "official_todo": "ADGPI X official photo: Agniveers in field training",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpAIVy2X0AAnIAT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -147,22 +171,40 @@
    "shots": [
     {
      "line": "ಮೊದಲ ಪ್ರಶ್ನೆ, ಅಗ್ನಿಪಥ ಯೋಜನೆ ಎಂದರೇನು,",
-     "official_todo": "VNN card: 4 questions list",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GECO8WsXEAA0dtP?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರನೇ ಪ್ರಶ್ನೆ, ಈ ನಿರ್ಧಾರ ಹೇಗೆ",
-     "official_todo": "MoD X official photo: Rajnath Singh at South Block (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HW6bxUPboAAiiKI?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕನೇ ಪ್ರಶ್ನೆ, ಕರ್ನಾಟಕದ ಯುವಕರಿಗೆ ಮತ್ತು",
-     "official_todo": "Southern Command / ARO Bengaluru official photo: recruitment rally in Karnataka (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GdXKw3MaoAAFDfS?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಹೊಸ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಯುವಕರು ಹದಿನೇಳೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೊಂದು",
+     "title": "ಸೇರುವ ವಯಸ್ಸು",
+     "items": [
+      [
+       "17½–21",
+       "ವರ್ಷ",
+       "gold"
+      ],
+      [
+       "4 ವರ್ಷ",
+       "ಸೇವೆಯ ಅವಧಿ",
+       "white"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಹಿನ್ನೆಲೆ",
    "place": "ನವದೆಹಲಿ",
@@ -184,27 +226,71 @@
    "shots": [
     {
      "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರ ಜೂನ್ ಹದಿನಾಲ್ಕರಂದು",
-     "official_todo": "PIB official photo 14 Jun 2022: RM Rajnath Singh with three Service Chiefs announcing Agnipath",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HW6bxUPboAAiiKI?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇದು ಸೇನೆ, ನೌಕಾಪಡೆ ಮತ್ತು ವಾಯುಪಡೆಯಲ್ಲಿ",
-     "official_todo": "ADGPI / Navy / IAF official photos: three services (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HKGMDaSaQAAfcCc?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ನೌಕಾಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹೊಸ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಯುವಕರು ಹದಿನೇಳೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೊಂದು",
-     "official_todo": "VNN card: ವಯಸ್ಸು 17½–21 • 4 ವರ್ಷ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnTPHLkXEAEgHjX?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಕೊರೊನಾ ಕಾಲದಲ್ಲಿ ಸುಮಾರು ಎರಡು ವರ್ಷ",
-     "official_todo": "VNN timeline card: 2020–22 ನೇಮಕಾತಿ ಸ್ಥಗಿತ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpU-9PoX0AARY55?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಮೂಲ ಯೋಜನೆಯ ಲೆಕ್ಕ ಸರಳ. ಮೊದಲ",
+     "title": "ತಿಂಗಳ ಪ್ಯಾಕೇಜ್",
+     "items": [
+      [
+       "₹30,000",
+       "1ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹33,000",
+       "2ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹36,500",
+       "3ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹40,000",
+       "4ನೇ ವರ್ಷ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಇದರಲ್ಲಿ ಶೇಕಡಾ ಮೂವತ್ತರಷ್ಟು ಹಣ ಸೇವಾ",
+     "title": "ಸೇವಾ ನಿಧಿ",
+     "items": [
+      [
+       "30%",
+       "ಯೋಧನ ಪಾಲು",
+       "gold"
+      ],
+      [
+       "30%",
+       "ಸರ್ಕಾರದ ಪಾಲು",
+       "white"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಮೂಲ ಯೋಜನೆ",
    "place": "ಸಂಖ್ಯೆಗಳಲ್ಲಿ",
@@ -226,18 +312,19 @@
    "shots": [
     {
      "line": "ಮೂಲ ಯೋಜನೆಯ ಲೆಕ್ಕ ಸರಳ. ಮೊದಲ",
-     "official_todo": "VNN card: ವರ್ಷ 1–4 ಪ್ಯಾಕೇಜ್ ₹30,000 / ₹33,000 / ₹36,500 / ₹40,000",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FVM5j6JagAA3Ztp?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಇದರಲ್ಲಿ ಶೇಕಡಾ ಮೂವತ್ತರಷ್ಟು ಹಣ ಸೇವಾ",
-     "official_todo": "VNN card: ಸೇವಾ ನಿಧಿ 30% + ಸರ್ಕಾರ ಸಮಪಾಲು",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnuFyexWIAQvfj-?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಸೇವೆಯ ಅವಧಿಯಲ್ಲಿ ನಲವತ್ತೆಂಟು ಲಕ್ಷ ರೂಪಾಯಿಯ",
-     "official_todo": "ADGPI X official photo: Agniveers on parade (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1IVT4aMAM4SZd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -263,27 +350,111 @@
    "shots": [
     {
      "line": "ಘೋಷಣೆಯ ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಹಲವು ರಾಜ್ಯಗಳಲ್ಲಿ",
-     "official_todo": "VNN timeline card (no protest footage – private/agency footage not allowed)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FmljN9nX0AEc15s?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರ ಕೊನೆ ಮತ್ತು",
-     "official_todo": "ADGPI X official video: first batch of Agniveers reporting at a regimental centre, Dec 2022 / Jan 2023",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HB90MYVawAAo1ht?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಂತರದ ವರ್ಷಗಳಲ್ಲಿ ಕೇಂದ್ರ ಗೃಹ ಸಚಿವಾಲಯ",
-     "official_todo": "MHA / CISF X official photo: CISF personnel (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FjxOGxPWQAAUJU5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಈ ಡಿಸೆಂಬರ್ ಮೂವತ್ತೊಂದರೊಳಗೆ ಮೊದಲ ತಂಡದ",
-     "official_todo": "VNN timeline card 2022 → 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1H7KZakAABIXa?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ಜುಲೈನ ಚರ್ಚೆ",
+   "place": "ನವದೆಹಲಿ",
+   "icon": "calendar",
+   "headline": "ನಿರ್ಧಾರಕ್ಕೆ ನಾಲ್ಕು ತಿಂಗಳ ಮೊದಲೇ ಚರ್ಚೆ ಶುರುವಾಗಿತ್ತು",
+   "headline_spoken": "ಈ ನಿರ್ಧಾರ ಒಂದೇ ದಿನದಲ್ಲಿ ಹುಟ್ಟಿದ್ದಲ್ಲ.",
+   "stat": "70–75%",
+   "stat_label": "ತಾಂತ್ರಿಕ ಹುದ್ದೆಗಳಲ್ಲಿ ಉಳಿಸುವ ಪ್ರಸ್ತಾವ (ವರದಿ)",
+   "facts": [
+    "ಜುಲೈನಲ್ಲಿ ಹೆಚ್ಚು ಜನರನ್ನು ಉಳಿಸಿಕೊಳ್ಳುವ ಚರ್ಚೆ",
+    "ನವೆಂಬರ್ ನಾಲ್ಕು: ಅಧಿಕೃತ ಹೆಜ್ಜೆ"
+   ],
+   "highlights": [
+    "ಜುಲೈನಲ್ಲಿ ಹೆಚ್ಚು ಜನರನ್ನು ಉಳಿಸಿಕೊಳ್ಳುವ ಚರ್ಚೆ",
+    "ನವೆಂಬರ್ ನಾಲ್ಕು: ಅಧಿಕೃತ ಹೆಜ್ಜೆ"
+   ],
+   "body": "ಈ ನಿರ್ಧಾರ ಒಂದೇ ದಿನದಲ್ಲಿ ಹುಟ್ಟಿದ್ದಲ್ಲ. ಇದಕ್ಕೆ ನಾಲ್ಕು ತಿಂಗಳ ಮೊದಲೇ ಒಳಗಿನ ಚರ್ಚೆ ಆರಂಭವಾಗಿತ್ತು. ಜುಲೈ ತಿಂಗಳಲ್ಲಿ ಸೇನಾ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ ಅಗ್ನಿವೀರರನ್ನು ಹೆಚ್ಚು ಸಂಖ್ಯೆಯಲ್ಲಿ ಉಳಿಸಿಕೊಳ್ಳುವ ಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿದೆ ಎಂದು ವರದಿಗಳು ಹೇಳಿದ್ದವು. ಕೆಲವು ತಾಂತ್ರಿಕ ಹುದ್ದೆಗಳಲ್ಲಿ ಶೇಕಡಾ ಎಪ್ಪತ್ತರಿಂದ ಎಪ್ಪತ್ತೈದರವರೆಗೆ ಉಳಿಸಿಕೊಳ್ಳುವ ಮಾತು ಬಂದಿತ್ತು. ನೌಕಾಪಡೆಯ ವಾದ ಸರಳ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ತಾಂತ್ರಿಕ ವಿಭಾಗದ ನಾವಿಕರ ತರಬೇತಿಗೆ ಮೂರು ವರ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ಬೇಕು. ಕಲಿತ ಮೇಲೆ ಅವರನ್ನು ಕಳೆದುಕೊಳ್ಳುವುದು ಲಾಭದಾಯಕವಲ್ಲ. ಆಗಿನ ಸೇನಾ ಮುಖ್ಯಸ್ಥ ಜನರಲ್ ಉಪೇಂದ್ರ ದ್ವಿವೇದಿ ಅವರು, ಬದಲಾವಣೆಗಳು ಕಾರ್ಯಾಚರಣೆಯ ಅಗತ್ಯದ ಮೇಲೆ ನಿಂತಿರಬೇಕು, ಮೊದಲೇ ನಿಗದಿಪಡಿಸಿದ ಸಂಖ್ಯೆಗಳ ಮೇಲೆ ಅಲ್ಲ ಎಂದು ಹೇಳಿದ್ದರು. ಅದೇ ಚರ್ಚೆಯಲ್ಲಿ ಕರ್ತವ್ಯದಲ್ಲಿ ಪ್ರಾಣ ಕಳೆದುಕೊಂಡ ಅಗ್ನಿವೀರರ ಕುಟುಂಬಗಳಿಗೆ ಜೀವನಪರ್ಯಂತ ನೆರವು, ಮತ್ತು ಸೇವೆಯಿಂದ ಬಂದ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ಜೀವನಪರ್ಯಂತ ವೈದ್ಯಕೀಯ ರಕ್ಷಣೆ ನೀಡುವ ಪ್ರಸ್ತಾವಗಳೂ ಇದ್ದವು ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ನವೆಂಬರ್ ನಾಲ್ಕರ ನಿರ್ಧಾರ ಆ ಚರ್ಚೆಯ ಮೊದಲ ಅಧಿಕೃತ ಹೆಜ್ಜೆ. ಆದರೆ ಇದು ಎಲ್ಲರಿಗೂ ಖಾಯಂ ಉದ್ಯೋಗ ಅಲ್ಲ, ಎರಡು ವರ್ಷದ ಹೆಚ್ಚುವರಿ ಅವಕಾಶ ಮಾತ್ರ.",
+   "sources_checked": [
+    "Outlook India 6 Jul 2026 (DMA reviewing higher retention, technical roles 70-75 %, Navy view, Gen Upendra Dwivedi: changes should follow operational needs)",
+    "Drishti IAS 11 Jul 2026 \"Armed Forces seek higher Agniveer retention\"; Swarajya news brief (retain up to 75 % of Agniveers)"
+   ],
+   "shots": [
+    {
+     "line": "ಈ ನಿರ್ಧಾರ ಒಂದೇ ದಿನದಲ್ಲಿ ಹುಟ್ಟಿದ್ದಲ್ಲ.",
+     "image": "https://pbs.twimg.com/media/HB90MYVawAAo1ht?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಜುಲೈ ತಿಂಗಳಲ್ಲಿ ಸೇನಾ ವ್ಯವಹಾರಗಳ ಇಲಾಖೆ",
+     "image": "https://pbs.twimg.com/media/HZApV2yaMAA-L7W?format=jpg&name=large",
+     "credit": "ಎಚ್‌ಕ್ಯೂ ಐಡಿಎಸ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ನೌಕಾಪಡೆಯ ವಾದ ಸರಳ ಎಂದು ವರದಿಗಳು",
+     "image": "https://pbs.twimg.com/ext_tw_video_thumb/1822477658183131137/pu/img/qTKSOO_3yV0TOD2c?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ನೌಕಾಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಆಗಿನ ಸೇನಾ ಮುಖ್ಯಸ್ಥ ಜನರಲ್ ಉಪೇಂದ್ರ",
+     "image": "https://pbs.twimg.com/media/FmljN9nX0AEc15s?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಅದೇ ಚರ್ಚೆಯಲ್ಲಿ ಕರ್ತವ್ಯದಲ್ಲಿ ಪ್ರಾಣ ಕಳೆದುಕೊಂಡ",
+     "image": "https://pbs.twimg.com/media/HUWYHSwasAAHEX7?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ನವೆಂಬರ್ ನಾಲ್ಕರ ನಿರ್ಧಾರ ಆ ಚರ್ಚೆಯ",
+     "image": "https://pbs.twimg.com/media/HY7YD0kaUAAsg6p?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "strips": [
+    {
+     "line": "ಮೊದಲನೆಯದು ಬದಲಾಗಿಲ್ಲ. ನಾಲ್ಕು ವರ್ಷದ ಕೊನೆಯಲ್ಲಿ",
+     "title": "ನಾಲ್ಕನೇ ವರ್ಷ",
+     "items": [
+      [
+       "25%",
+       "ಖಾಯಂ ಸೇವೆ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಎರಡನೆಯದು ಹೊಸದು. ಆಯ್ಕೆಯಾಗದ ಉಳಿದ ಶೇಕಡಾ",
+     "title": "ಹೊಸ ಅವಕಾಶ",
+     "items": [
+      [
+       "75%",
+       "+2 ವರ್ಷ ಅವಕಾಶ",
+       "gold"
+      ],
+      [
+       "6",
+       "ಒಟ್ಟು ವರ್ಷ",
+       "white"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ನಿರ್ಧಾರ",
    "place": "ಕೇಂದ್ರ ಸಂಪುಟ",
@@ -305,32 +476,66 @@
    "shots": [
     {
      "line": "ಕೇಂದ್ರ ಸಂಪುಟದ ನಿರ್ಧಾರದಲ್ಲಿ ಎರಡು ಭಾಗಗಳಿವೆ.",
-     "official_todo": "PIB official photo: Cabinet decisions briefing 4 Nov 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZPaaBHbIAAQkYy?format=jpg&name=large",
+     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೊದಲನೆಯದು ಬದಲಾಗಿಲ್ಲ. ನಾಲ್ಕು ವರ್ಷದ ಕೊನೆಯಲ್ಲಿ",
-     "official_todo": "VNN card: 25% → ಖಾಯಂ (4ನೇ ವರ್ಷ)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fqh4yeyaQAAlHdh?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡನೆಯದು ಹೊಸದು. ಆಯ್ಕೆಯಾಗದ ಉಳಿದ ಶೇಕಡಾ",
-     "official_todo": "VNN card: 75% → +2 ವರ್ಷ → ಖಾಯಂ ಅವಕಾಶ (6ನೇ ವರ್ಷ)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpAIVy2X0AAnIAT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಇದನ್ನು",
-     "official_todo": "@rajnathsingh X post 4 Nov 2026 (photo of RM) – show RM photo, post text as textimg only if legible",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZVd9S_aYAAGfm0?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಅಂದರೆ ಖಾಯಂ ಸೇವೆಗೆ ಈಗ ಎರಡು",
-     "official_todo": "VNN card: ಎರಡು ಬಾಗಿಲು – 4ನೇ ವರ್ಷ / 6ನೇ ವರ್ಷ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GECO8WsXEAA0dtP?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಎರಡನೇ ಅವಧಿಯಲ್ಲಿ ಸಂಬಳ ಏರುತ್ತದೆ. ಐದನೇ",
+     "title": "ಹೊಸ ತಿಂಗಳ ಪ್ಯಾಕೇಜ್",
+     "items": [
+      [
+       "₹43,500",
+       "5ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹47,500",
+       "6ನೇ ವರ್ಷ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಸೇವಾ ನಿಧಿಯಲ್ಲೂ ಬದಲಾವಣೆ ಇದೆ. ಮೊದಲು",
+     "title": "ಸೇವಾ ನಿಧಿ",
+     "items": [
+      [
+       "50 : 50",
+       "ಮೊದಲು",
+       "white"
+      ],
+      [
+       "70%",
+       "ಸರ್ಕಾರದ ಪಾಲು",
+       "gold"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಹೊಸ ಸಂಬಳ",
    "place": "ನಿಮ್ಮ ಹಣ",
@@ -352,18 +557,18 @@
    "shots": [
     {
      "line": "ಎರಡನೇ ಅವಧಿಯಲ್ಲಿ ಸಂಬಳ ಏರುತ್ತದೆ. ಐದನೇ",
-     "official_todo": "VNN card: ವರ್ಷ 1→6 ಪ್ಯಾಕೇಜ್ ಬಾರ್ ಚಾರ್ಟ್ (30,000 … 43,500, 47,500)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GdXKw3MaoAAFDfS?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಸೇವಾ ನಿಧಿಯಲ್ಲೂ ಬದಲಾವಣೆ ಇದೆ. ಮೊದಲು",
-     "official_todo": "VNN card: ಸೇವಾ ನಿಧಿ 50:50 → ಸರ್ಕಾರ 70%",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnTPHLkXEAEgHjX?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹಾಗಾಗಿ ಆರು ವರ್ಷ ಸೇವೆ ಮುಗಿಸಿ",
-     "official_todo": "ADGPI X official photo: Agniveers at training (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpU-9PoX0AARY55?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -389,27 +594,41 @@
    "shots": [
     {
      "line": "ಮೊದಲನೆಯದು ಹಿರಿತನ. ನಾಲ್ಕನೇ ವರ್ಷದಲ್ಲಿ ಖಾಯಂ",
-     "official_todo": "VNN card: ಹಿರಿತನ – 4ನೇ ವರ್ಷ ಖಾಯಂ > 6ನೇ ವರ್ಷ ಖಾಯಂ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnuFyexWIAQvfj-?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡನೆಯದು ಆಯ್ಕೆ ವಿಧಾನ.",
-     "official_todo": "VNN card: ಆಯ್ಕೆ ಮಾನದಂಡ 4 icons",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FVQokutXoAAXSrC?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಮೂರೂ ಸೇನೆಗಳ ಅಗ್ನಿವೀರರ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಒಂದೇ",
-     "official_todo": "IAF X official photo: Agniveervayu at training (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HWDVbGLbgAAtqxU?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರನೆಯದು ಮದುವೆ. ಮೂಲ ಯೋಜನೆಯಲ್ಲಿ ನಾಲ್ಕು",
-     "official_todo": "Navy X official photo: Agniveers (incl. women) passing out, INS Chilka (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2121586070601252864/img/gSwMWNbaO8COeaEI?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ನೌಕಾಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಮೂರೂ ಸೇನೆಗಳಿಂದ ಸುಮಾರು ಹದಿನೆಂಟು ಸಾವಿರದ",
+     "title": "ಮೊದಲ ತಂಡ",
+     "items": [
+      [
+       "~18,300",
+       "ಡಿಸೆಂಬರ್ 31ರೊಳಗೆ ಅವಧಿ ಪೂರ್ಣ",
+       "gold"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಎಷ್ಟು ಜನ?",
    "place": "ಮೂರೂ ಸೇನೆಗಳು",
@@ -431,18 +650,92 @@
    "shots": [
     {
      "line": "ಮೂರೂ ಸೇನೆಗಳಿಂದ ಸುಮಾರು ಹದಿನೆಂಟು ಸಾವಿರದ",
-     "official_todo": "VNN card: 18,300 (ಸುಮಾರು) – ಡಿಸೆಂಬರ್ 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1IVT4aMAM4SZd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಉಳಿದವರ ಮುಂದೆ ಈಗ ಎರಡು ದಾರಿ.",
-     "official_todo": "VNN card: ಎರಡು ದಾರಿ – +2 ವರ್ಷ / ಸೇವಾ ನಿಧಿ + ನಾಗರಿಕ ಉದ್ಯೋಗ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FmljN9nX0AEc15s?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎಷ್ಟು ಜನ ಎರಡನೇ ಅವಧಿ ಆಯ್ದುಕೊಂಡರು",
-     "official_todo": "ADGPI X official photo: soldiers (Agniveers) in a unit, recent",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HB90MYVawAAo1ht?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "strips": [
+    {
+     "line": "ಎರಡನೇ ಅವಧಿಗೆ ಹೊಸ ಸೇವಾ ನಿಧಿ",
+     "title": "ಎರಡನೇ ಅವಧಿಯ ಸೇವಾ ನಿಧಿ",
+     "items": [
+      [
+       "₹3.28 ಲಕ್ಷ",
+       "ಅಗ್ನಿವೀರನ ಪಾಲು",
+       "white"
+      ],
+      [
+       "₹7.64 ಲಕ್ಷ",
+       "ಸರ್ಕಾರದ ಪಾಲು",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ಅರ್ಹತೆ",
+   "place": "ನವದೆಹಲಿ",
+   "icon": "shield",
+   "headline": "ಎರಡನೇ ಅವಧಿ: ಯಾರಿಗೆ, ಹೇಗೆ, ಎಷ್ಟು ಹಣ?",
+   "headline_spoken": "ಎರಡನೇ ಸೇವಾ ಅವಧಿಯ ನಿಯಮಗಳನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ.",
+   "stat": "₹10.92 ಲಕ್ಷ",
+   "stat_label": "ಎರಡನೇ ಅವಧಿಯ ಸೇವಾ ನಿಧಿ (ಬಡ್ಡಿ ಬೇರೆ)",
+   "facts": [
+    "ಈಗಷ್ಟೇ ನಾಲ್ಕು ವರ್ಷ ಮುಗಿಸಿದವರಿಗೆ ಮಾತ್ರ",
+    "ಹೊಸ ಸೇವಾ ನಿಧಿ ಖಾತೆ"
+   ],
+   "highlights": [
+    "ಈಗಷ್ಟೇ ನಾಲ್ಕು ವರ್ಷ ಮುಗಿಸಿದವರಿಗೆ ಮಾತ್ರ",
+    "ಹೊಸ ಸೇವಾ ನಿಧಿ ಖಾತೆ"
+   ],
+   "body": "ಎರಡನೇ ಸೇವಾ ಅವಧಿಯ ನಿಯಮಗಳನ್ನು ಸರಳವಾಗಿ ನೋಡೋಣ. ಯಾರು ಅರ್ಜಿ ಹಾಕಬಹುದು, ಹಣ ಎಷ್ಟು ಸಿಗುತ್ತದೆ? ಇದು ಈಗಷ್ಟೇ ನಾಲ್ಕು ವರ್ಷದ ಮೊದಲ ಅವಧಿ ಮುಗಿಸಿದ ಅಗ್ನಿವೀರರಿಗೆ ಮಾತ್ರ. ಆಯ್ಕೆ ವಸ್ತುನಿಷ್ಠ ಮಾನದಂಡಗಳ ಮೇಲೆ ನಡೆಯುತ್ತದೆ ಎಂದು ವಾಯುಪಡೆ ಹೇಳಿದೆ. ಎರಡನೇ ಅವಧಿ ಬೇಡ ಎನ್ನುವವರು ಹಿಂದಿನಂತೆಯೇ ನಾಲ್ಕು ವರ್ಷದ ನಂತರ ಸೇವಾ ನಿಧಿಯೊಂದಿಗೆ ಹೊರಬರುತ್ತಾರೆ. ಎರಡನೇ ಅವಧಿಗೆ ಹೊಸ ಸೇವಾ ನಿಧಿ ಖಾತೆ ತೆರೆಯಲಾಗುತ್ತದೆ. ವಾಯುಪಡೆಯ ವಿವರಣೆಯ ಪ್ರಕಾರ ಎರಡು ವರ್ಷದಲ್ಲಿ ಅಗ್ನಿವೀರನ ಪಾಲು ಮೂರು ಲಕ್ಷದ ಇಪ್ಪತ್ತೆಂಟು ಸಾವಿರ ರೂಪಾಯಿ, ಸರ್ಕಾರದ ಪಾಲು ಏಳು ಲಕ್ಷದ ಅರವತ್ನಾಲ್ಕು ಸಾವಿರ ರೂಪಾಯಿ. ಅಂದರೆ ಎರಡು ವರ್ಷದಲ್ಲಿ ಒಟ್ಟು ಹತ್ತು ಲಕ್ಷದ ತೊಂಬತ್ತೆರಡು ಸಾವಿರ ರೂಪಾಯಿ, ಬಡ್ಡಿ ಬೇರೆ. ಇದರಲ್ಲಿ ಸರ್ಕಾರದ ಪಾಲು ಸುಮಾರು ಶೇಕಡಾ ಎಪ್ಪತ್ತು. ಒಂದು ಷರತ್ತು ಗಮನಿಸಿ. ಎರಡನೇ ಅವಧಿಯಲ್ಲಿ ಮದುವೆಗೆ ಅವಕಾಶ ಸಿಗುತ್ತದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ಆದರೆ ಎರಡನೇ ಅವಧಿ ಆಯ್ದುಕೊಳ್ಳುವಾಗ ಅವಿವಾಹಿತರಾಗಿರಬೇಕು, ಮತ್ತು ಎರಡನೇ ಅವಧಿಯ ಸುಮಾರು ನಾಲ್ಕು ವಾರದ ತರಬೇತಿ ಮುಗಿದಿರಬೇಕು.",
+   "sources_checked": [
+    "Daily Pioneer (IAF briefing, 5 Nov 2026): only Agniveers who just completed the first tour; objective criteria; fresh corpus Rs 3.28 lakh + Rs 7.64 lakh; Rs 43,500 / 47,500",
+    "Organiser 23 Nov 2026 (about 17.5-21 at joining, 21.5-25 after 4 years, up to six years in total; marriage after four weeks of training in tour two, reported)",
+    "Drishti IAS 6 Nov 2026 citing The Hindu (Govt share of Seva Nidhi 70 %)"
+   ],
+   "shots": [
+    {
+     "line": "ಎರಡನೇ ಸೇವಾ ಅವಧಿಯ ನಿಯಮಗಳನ್ನು ಸರಳವಾಗಿ",
+     "image": "https://pbs.twimg.com/media/Fqh4yeyaQAAlHdh?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇದು ಈಗಷ್ಟೇ ನಾಲ್ಕು ವರ್ಷದ ಮೊದಲ",
+     "image": "https://pbs.twimg.com/media/HWl9HDYbMAAjuPj?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಎರಡನೇ ಅವಧಿ ಬೇಡ ಎನ್ನುವವರು ಹಿಂದಿನಂತೆಯೇ",
+     "image": "https://pbs.twimg.com/media/FsUCYilXwAA6_Wp?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಎರಡನೇ ಅವಧಿಗೆ ಹೊಸ ಸೇವಾ ನಿಧಿ",
+     "image": "https://pbs.twimg.com/media/GDKKhm8bwAAyZ0n?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಅಂದರೆ ಎರಡು ವರ್ಷದಲ್ಲಿ ಒಟ್ಟು ಹತ್ತು",
+     "image": "https://pbs.twimg.com/media/GdXKw3MaoAAFDfS?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಒಂದು ಷರತ್ತು ಗಮನಿಸಿ. ಎರಡನೇ ಅವಧಿಯಲ್ಲಿ",
+     "image": "https://pbs.twimg.com/ext_tw_video_thumb/1816858948709892096/pu/img/R5x33klkB3vbwxS_?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -468,23 +761,23 @@
    "shots": [
     {
      "line": "ಸರಳವಾಗಿ ನಾಲ್ಕು ಹಂತಗಳು. ಮೊದಲು, ಮೂರೂ",
-     "official_todo": "VNN flow card: ಸೇನೆಗಳು → ಡಿಎಂಎ → ಸಂಪುಟ → ಆದೇಶ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FjxOGxPWQAAUJU5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡನೆಯದಾಗಿ, ಆ ಶಿಫಾರಸುಗಳು ರಕ್ಷಣಾ ಸಚಿವಾಲಯದ",
-     "official_todo": "HQ IDS X official photo: CDS Gen NS Raja Subramani (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZApV2yaMAA-L7W?format=jpg&name=large",
+     "credit": "ಎಚ್‌ಕ್ಯೂ ಐಡಿಎಸ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರನೆಯದಾಗಿ, ಹಣಕಾಸಿನ ಹೊರೆ ಇರುವುದರಿಂದ ಪ್ರಸ್ತಾವನೆ",
-     "official_todo": "PIB / PMIndia official photo: Union Cabinet meeting (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HW6bxUPboAAiiKI?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕನೆಯದಾಗಿ, ಪ್ರತಿ ಸೇನೆ ತನ್ನದೇ ವಿವರವಾದ",
-     "official_todo": "ADGPI X official photo: Army HQ / South Block (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1H7KZakAABIXa?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -510,18 +803,18 @@
    "shots": [
     {
      "line": "ಹಲವರು ಅಗ್ನಿವೀರರ ಅವಧಿ ಆರು ವರ್ಷಕ್ಕೆ",
-     "official_todo": "HQ IDS X official photo/video of CDS, Nov 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZPXhjpbEAA4gwb?format=jpg&name=large",
+     "credit": "ಎಚ್‌ಕ್ಯೂ ಐಡಿಎಸ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕು ವರ್ಷದ ಮೂಲ ಅವಧಿ ಹಾಗೆಯೇ",
-     "official_todo": "VNN card: 4 ವರ್ಷ = ಬದಲಿಲ್ಲ • +2 = ಆಯ್ಕೆ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fqh4yeyaQAAlHdh?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ವಾಯುಪಡೆಯ ಹಿರಿಯ ಅಧಿಕಾರಿಯೊಬ್ಬರು ಇದನ್ನು ಅಗ್ನಿವೀರರಿಗೆ",
-     "official_todo": "IAF X official photo: Agniveervayu passing out parade (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HWl9HDYbMAAjuPj?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -547,27 +840,58 @@
    "shots": [
     {
      "line": "ಹಳೆಯ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಸೇರಿದ ದಿನದಿಂದಲೇ ಯೋಧ",
-     "official_todo": "VNN comparison card: 3 columns ಹಳೆಯದು / ಮೂಲ ಅಗ್ನಿಪಥ / ಹೊಸ ಅಗ್ನಿಪಥ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FVXGfZsXoAMoJ9d?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಮೂಲ ಅಗ್ನಿಪಥದಲ್ಲಿ ನಾಲ್ಕು ವರ್ಷದ ಸೇವೆ,",
-     "official_todo": "ADGPI X official photo: Agniveers at attestation (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpAIVy2X0AAnIAT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹೊಸ ಅಗ್ನಿಪಥದಲ್ಲಿ ನಾಲ್ಕು ವರ್ಷದ ಮೂಲ",
-     "official_todo": "VNN comparison card highlight column 3",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FVXGfZsXoAMoJ9d?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ, ಹೊಸ ರೂಪ ಹಳೆಯ",
-     "official_todo": "ADGPI X official video: soldiers marching (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GECO8WsXEAA0dtP?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ನಾಲ್ಕು ವರ್ಷದ ಮೂಲ ಪ್ಯಾಕೇಜ್‌ಗಳನ್ನು ಸೇರಿಸಿದರೆ,",
+     "title": "ನಾಲ್ಕು ವರ್ಷ (ಉದಾಹರಣೆ ಲೆಕ್ಕ)",
+     "items": [
+      [
+       "₹16.74 ಲಕ್ಷ",
+       "ಒಟ್ಟು ಪ್ಯಾಕೇಜ್",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "ಐದನೇ ಮತ್ತು ಆರನೇ ವರ್ಷದ ಪ್ಯಾಕೇಜ್",
+     "title": "ಆರು ವರ್ಷ (ಉದಾಹರಣೆ ಲೆಕ್ಕ)",
+     "items": [
+      [
+       "₹10.92 ಲಕ್ಷ",
+       "5–6ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹27.66 ಲಕ್ಷ",
+       "ಒಟ್ಟು",
+       "gold"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಒಂದು ಉದಾಹರಣೆ",
    "place": "ಲೆಕ್ಕ",
@@ -589,23 +913,92 @@
    "shots": [
     {
      "line": "ಹದಿನೆಂಟು ವರ್ಷದ ಒಬ್ಬ ಯುವಕ ಅಗ್ನಿವೀರನಾಗಿ",
-     "official_todo": "ADGPI X official photo: young Agniveer recruits on day one at a regimental centre (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GdXKw3MaoAAFDfS?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕು ವರ್ಷದ ಮೂಲ ಪ್ಯಾಕೇಜ್‌ಗಳನ್ನು ಸೇರಿಸಿದರೆ,",
-     "official_todo": "VNN card: ವಯಸ್ಸು 18 → 22: ₹16.74 ಲಕ್ಷ (ಉದಾಹರಣೆ)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnTPHLkXEAEgHjX?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಐದನೇ ಮತ್ತು ಆರನೇ ವರ್ಷದ ಪ್ಯಾಕೇಜ್",
-     "official_todo": "VNN card: 22 → 24: ₹10.92 ಲಕ್ಷ • ಒಟ್ಟು ₹27.66 ಲಕ್ಷ (ಉದಾಹರಣೆ)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpU-9PoX0AARY55?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಇಪ್ಪತ್ತನಾಲ್ಕನೇ ವಯಸ್ಸಿನಲ್ಲಿ ಅವನಿಗೆ ಖಾಯಂ ಆಗುವ",
-     "official_todo": "ADGPI X official photo: soldier promoted / regular soldiers (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnuFyexWIAQvfj-?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "strips": [
+    {
+     "line": "ಸೇನೆ ಪ್ರಕಟಿಸಿದ ಅಧಿಕೃತ ವಿವರಣೆಯ ಪ್ರಕಾರ",
+     "title": "ವಿಮಾ ರಕ್ಷಣೆ",
+     "items": [
+      [
+       "₹48 ಲಕ್ಷ",
+       "ಅಗ್ನಿವೀರ ಹಣ ಕೊಡಬೇಕಿಲ್ಲ",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ಅಪಾಯದ ರಕ್ಷಣೆ",
+   "place": "ನವದೆಹಲಿ",
+   "icon": "shield",
+   "headline": "ಸೇವೆಯಲ್ಲಿ ಅಪಾಯ ಬಂದರೆ ಏನು ಸಿಗುತ್ತದೆ?",
+   "headline_spoken": "ಕುಟುಂಬಗಳು ಮೊದಲು ಕೇಳುವ ಪ್ರಶ್ನೆ ಇದು.",
+   "stat": "₹48 ಲಕ್ಷ",
+   "stat_label": "ವಿಮಾ ರಕ್ಷಣೆ (ಅಧಿಕೃತ ಮಾಹಿತಿ)",
+   "facts": [
+    "ವಿಮೆಗೆ ಅಗ್ನಿವೀರ ಹಣ ಕೊಡಬೇಕಿಲ್ಲ",
+    "ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ಪಿಂಚಣಿ ಪ್ರಶ್ನೆ ಉಳಿದಿದೆ"
+   ],
+   "highlights": [
+    "ವಿಮೆಗೆ ಅಗ್ನಿವೀರ ಹಣ ಕೊಡಬೇಕಿಲ್ಲ",
+    "ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ಪಿಂಚಣಿ ಪ್ರಶ್ನೆ ಉಳಿದಿದೆ"
+   ],
+   "body": "ಸೇನೆಯಲ್ಲಿ ಅಪಾಯ ಇದ್ದೇ ಇದೆ. ಹಾಗಾಗಿ ಕುಟುಂಬಗಳು ಮೊದಲು ಕೇಳುವ ಪ್ರಶ್ನೆ, ಏನಾದರೂ ಆದರೆ ಏನು ಸಿಗುತ್ತದೆ? ಸೇನೆ ಪ್ರಕಟಿಸಿದ ಅಧಿಕೃತ ವಿವರಣೆಯ ಪ್ರಕಾರ ಅಗ್ನಿವೀರರಿಗೆ ನಲವತ್ತೆಂಟು ಲಕ್ಷ ರೂಪಾಯಿಯ ವಿಮಾ ರಕ್ಷಣೆ ಇದೆ. ಇದಕ್ಕೆ ಅವರು ಹಣ ಕೊಡಬೇಕಿಲ್ಲ. ಸೇವೆಯಲ್ಲಿ ಪ್ರಾಣ ಕಳೆದುಕೊಂಡರೆ ಕುಟುಂಬಕ್ಕೆ ಸುಮಾರು ನಲವತ್ನಾಲ್ಕು ಲಕ್ಷ ರೂಪಾಯಿ ಹೆಚ್ಚುವರಿ ಪರಿಹಾರ ಸಿಗುತ್ತದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ಆದರೆ ಒಂದು ವಿಶ್ಲೇಷಣೆಯ ಪ್ರಶ್ನೆ ಬೇರೆ. ಅಂಗವೈಕಲ್ಯ ಬಂದರೆ ಒಂದೇ ಬಾರಿಗೆ ಮೊತ್ತ ಸಿಗುತ್ತದೆ, ಜೀವನಪರ್ಯಂತ ಪಿಂಚಣಿ ಅಲ್ಲ ಎನ್ನುವುದು ಅದರ ಆತಂಕ. ಈ ಅಂತರವನ್ನು ಸರ್ಕಾರ ಹೇಗೆ ತುಂಬುತ್ತದೆ ಎನ್ನುವುದನ್ನು ಮುಂದಿನ ಆದೇಶಗಳಲ್ಲಿ ನೋಡಬೇಕು. ಒಂದು ವಿಷಯ ನೆನಪಿಡಿ. ಸೇವಾ ನಿಧಿ ಎಂದರೆ ಯೋಧ ಮತ್ತು ಸರ್ಕಾರ ಸೇರಿಸುವ ಉಳಿತಾಯ. ಅದು ವಿಮೆಗಿಂತ ಬೇರೆ, ಸೇವೆ ಮುಗಿದಾಗ ಬಡ್ಡಿಯೊಂದಿಗೆ ಒಮ್ಮೆಲೇ ಸಿಗುತ್ತದೆ. ಎರಡನ್ನೂ ಒಂದೇ ಎಂದು ತಿಳಿಯಬೇಡಿ, ಇದು ಬಹಳ ಮುಖ್ಯ.",
+   "sources_checked": [
+    "Indian Army Agnipath information card (ADGPI X, June 2022): non-contributory insurance cover Rs 48 lakh",
+    "Outlook India (analysis, Nov 2026): reported Rs 44 lakh ex gratia + Rs 48 lakh insurance; critics: disability lump sum, no pension"
+   ],
+   "shots": [
+    {
+     "line": "ಸೇನೆಯಲ್ಲಿ ಅಪಾಯ ಇದ್ದೇ ಇದೆ. ಹಾಗಾಗಿ",
+     "image": "https://pbs.twimg.com/media/FpAIVy2X0AAnIAT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಸೇನೆ ಪ್ರಕಟಿಸಿದ ಅಧಿಕೃತ ವಿವರಣೆಯ ಪ್ರಕಾರ",
+     "image": "https://pbs.twimg.com/media/FVM5j6JagAA3Ztp?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
+    },
+    {
+     "line": "ಸೇವೆಯಲ್ಲಿ ಪ್ರಾಣ ಕಳೆದುಕೊಂಡರೆ ಕುಟುಂಬಕ್ಕೆ ಸುಮಾರು",
+     "image": "https://pbs.twimg.com/media/Fy1IVT4aMAM4SZd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಆದರೆ ಒಂದು ವಿಶ್ಲೇಷಣೆಯ ಪ್ರಶ್ನೆ ಬೇರೆ.",
+     "image": "https://pbs.twimg.com/media/GECO8WsXEAA0dtP?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಈ ಅಂತರವನ್ನು ಸರ್ಕಾರ ಹೇಗೆ ತುಂಬುತ್ತದೆ",
+     "image": "https://pbs.twimg.com/media/FpU-9PoX0AARY55?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಒಂದು ವಿಷಯ ನೆನಪಿಡಿ. ಸೇವಾ ನಿಧಿ",
+     "image": "https://pbs.twimg.com/media/FnybkHbacAAIhpZ?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -631,23 +1024,91 @@
    "shots": [
     {
      "line": "ಅಗ್ನಿಪಥ ಮೂರೂ ಸೇನೆಗಳ ಯೋಜನೆ. ಭೂಸೇನೆಯ",
-     "official_todo": "ADGPI X official photo: Army Agniveers (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1IVT4aMAM4SZd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನೌಕಾಪಡೆ ಮತ್ತು ವಾಯುಪಡೆಯಲ್ಲಿ ಮಹಿಳಾ ಅಗ್ನಿವೀರರೂ",
-     "official_todo": "Navy X official video: women Agniveers passing out parade, INS Chilka (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/ext_tw_video_thumb/1822477658183131137/pu/img/qTKSOO_3yV0TOD2c?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ನೌಕಾಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ತಾಂತ್ರಿಕ ಕೆಲಸ ಹೆಚ್ಚಿರುವ ನೌಕಾಪಡೆ ಹೆಚ್ಚು",
-     "official_todo": "Navy X official photo: sailors on a warship (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HKGMDaSaQAAfcCc?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ನೌಕಾಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ವಾಯುಪಡೆಯ ಹಿರಿಯ ಅಧಿಕಾರಿಗಳು ತಮ್ಮ ಅಗ್ನಿವೀರರಿಗೆ",
-     "official_todo": "IAF X official photo: Agniveervayu passing out parade (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FsUCYilXwAA6_Wp?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "strips": [
+    {
+     "line": "ವರದಿಗಳ ಪ್ರಕಾರ ವರ್ಷಕ್ಕೆ ನಲವತ್ತೈದರಿಂದ ಐವತ್ತು",
+     "title": "ವರ್ಷಕ್ಕೆ (ವರದಿ)",
+     "items": [
+      [
+       "45–50 ಸಾವಿರ",
+       "ಸೇರುವವರು",
+       "gold"
+      ],
+      [
+       "60–65 ಸಾವಿರ",
+       "ನಿವೃತ್ತರು",
+       "red"
+      ]
+     ]
+    }
+   ],
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ಸಂಖ್ಯೆಯ ಲೆಕ್ಕ",
+   "place": "ನವದೆಹಲಿ",
+   "icon": "shield",
+   "headline": "ಸೇರುವವರಿಗಿಂತ ನಿವೃತ್ತರು ಹೆಚ್ಚು: ಸೇನೆಯ ಲೆಕ್ಕ",
+   "headline_spoken": "ಈ ನಿರ್ಧಾರದ ಹಿಂದೆ ಒಂದು ಸರಳ ಲೆಕ್ಕ ಇದೆ.",
+   "stat": "45–50 ಸಾವಿರ",
+   "stat_label": "ವರ್ಷಕ್ಕೆ ಸೇರುವವರು (ವರದಿ)",
+   "facts": [
+    "ವರ್ಷಕ್ಕೆ ಸೇರುವವರು ನಲವತ್ತೈದರಿಂದ ಐವತ್ತು ಸಾವಿರ",
+    "ನಿವೃತ್ತರು ಅರವತ್ತರಿಂದ ಅರವತ್ತೈದು ಸಾವಿರ"
+   ],
+   "highlights": [
+    "ವರ್ಷಕ್ಕೆ ಸೇರುವವರು ನಲವತ್ತೈದರಿಂದ ಐವತ್ತು ಸಾವಿರ",
+    "ನಿವೃತ್ತರು ಅರವತ್ತರಿಂದ ಅರವತ್ತೈದು ಸಾವಿರ"
+   ],
+   "body": "ಈ ನಿರ್ಧಾರದ ಹಿಂದೆ ಒಂದು ಸರಳ ಲೆಕ್ಕ ಇದೆ. ಸೇನೆಗೆ ಬರುವವರಿಗಿಂತ ಹೊರಹೋಗುವವರು ಹೆಚ್ಚು. ವರದಿಗಳ ಪ್ರಕಾರ ವರ್ಷಕ್ಕೆ ನಲವತ್ತೈದರಿಂದ ಐವತ್ತು ಸಾವಿರ ಜನ ಸೇನೆ ಸೇರುತ್ತಾರೆ. ಆದರೆ ಅರವತ್ತರಿಂದ ಅರವತ್ತೈದು ಸಾವಿರ ಜನ ನಿವೃತ್ತರಾಗುತ್ತಾರೆ. ಇದು ಒಂದು ತೊಟ್ಟಿಗೆ ಬರುವ ನೀರಿಗಿಂತ ಹೊರಹೋಗುವ ನೀರು ಹೆಚ್ಚಿದ್ದಂತೆ. ಕೊರತೆ ಬೆಳೆಯುತ್ತಲೇ ಹೋಗುತ್ತದೆ. ಒಂದು ವರದಿ ಸೇನೆಯ ಕೊರತೆಯನ್ನು ಒಂದೂವರೆ ಲಕ್ಷದಿಂದ ಎರಡು ಲಕ್ಷ ಎನ್ನುತ್ತದೆ. ತರಬೇತಿ ಪಡೆದ ಅಗ್ನಿವೀರರನ್ನು ಇನ್ನೂ ಎರಡು ವರ್ಷ ಉಳಿಸಿಕೊಂಡರೆ ಈ ಕೊರತೆ ಸ್ವಲ್ಪ ತುಂಬಬಹುದು. ಆದರೆ ಇದು ಪೂರ್ಣ ಪರಿಹಾರ ಅಲ್ಲ ಎಂದು ತಜ್ಞರು ಹೇಳುತ್ತಾರೆ. ರಜೆಯ ವಿಷಯವೂ ಚರ್ಚೆಯಲ್ಲಿದೆ. ಅಗ್ನಿವೀರರಿಗೆ ವರ್ಷಕ್ಕೆ ಗರಿಷ್ಠ ಮೂವತ್ತು ದಿನದ ರಜೆ, ಖಾಯಂ ಸೈನಿಕರಿಗೆ ತೊಂಬತ್ತು ದಿನ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ.",
+   "sources_checked": [
+    "Outlook India (analysis, Nov 2026): intake 45,000-50,000 vs 60,000-65,000 retirements; shortage 1.5-2 lakh of about 13 lakh authorised (reported)",
+    "Outlook India 6 Jul 2026 and Drishti IAS 11 Jul 2026 (retention debate)"
+   ],
+   "shots": [
+    {
+     "line": "ಈ ನಿರ್ಧಾರದ ಹಿಂದೆ ಒಂದು ಸರಳ",
+     "image": "https://pbs.twimg.com/media/Fy1H7KZakAABIXa?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ವರದಿಗಳ ಪ್ರಕಾರ ವರ್ಷಕ್ಕೆ ನಲವತ್ತೈದರಿಂದ ಐವತ್ತು",
+     "image": "https://pbs.twimg.com/media/FnuFyexWIAQvfj-?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇದು ಒಂದು ತೊಟ್ಟಿಗೆ ಬರುವ ನೀರಿಗಿಂತ",
+     "image": "https://pbs.twimg.com/media/FnTPHLkXEAEgHjX?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ತರಬೇತಿ ಪಡೆದ ಅಗ್ನಿವೀರರನ್ನು ಇನ್ನೂ ಎರಡು",
+     "image": "https://pbs.twimg.com/media/Fqh4yeyaQAAlHdh?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ರಜೆಯ ವಿಷಯವೂ ಚರ್ಚೆಯಲ್ಲಿದೆ. ಅಗ್ನಿವೀರರಿಗೆ ವರ್ಷಕ್ಕೆ",
+     "image": "https://pbs.twimg.com/media/HLvvd2GbIAA7AyA?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -673,23 +1134,23 @@
    "shots": [
     {
      "line": "ಒಬ್ಬ ಯೋಧನನ್ನು ತಯಾರಿಸಲು ತಿಂಗಳುಗಳ ತರಬೇತಿ",
-     "official_todo": "ADGPI X official video: Agniveer training drills at a regimental centre",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FmljN9nX0AEc15s?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕು ವರ್ಷದಲ್ಲಿ ಒಬ್ಬ ಅಗ್ನಿವೀರ ಆಯುಧ,",
-     "official_todo": "ADGPI X official photo: soldiers operating drones (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZRdhA_bEAAGNC5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರ ನವೆಂಬರ್ ವೇಳೆಗೆ",
-     "official_todo": "VNN card: ಕೊರತೆ ≈ 1.8 ಲಕ್ಷ (ಅಂದಾಜು, ನವೆಂಬರ್ 2025)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FjxOGxPWQAAUJU5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ, ಇದು ಕ್ರಿಕೆಟ್ ತಂಡದಂತೆ.",
-     "official_todo": "VNN card: analogy icon – ತಯಾರಾದ ಆಟಗಾರ ಬೆಂಚಿಗೆ? ✗",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1H7KZakAABIXa?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -715,18 +1176,18 @@
    "shots": [
     {
      "line": "ಅಗ್ನಿಪಥದ ಮೂಲ ಉದ್ದೇಶ ಸೇನೆಯ ಸರಾಸರಿ",
-     "official_todo": "VNN card: ಸರಾಸರಿ ವಯಸ್ಸು ಗುರಿ ≈ 26",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/G1Hxr0jWYAAZREw?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಆದರೆ ಆಧುನಿಕ ಯುದ್ಧದಲ್ಲಿ ಡ್ರೋನ್, ಸೈಬರ್,",
-     "official_todo": "ADGPI X official video: drone / EW training (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZRdhA_bEAAGNC5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡು ವರ್ಷದ ವಿಸ್ತರಣೆ ಈ ಎರಡು",
-     "official_todo": "VNN card: ಯುವಕರು ⇄ ಅನುಭವ – ಮಧ್ಯದ ದಾರಿ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GECO8WsXEAA0dtP?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -752,23 +1213,23 @@
    "shots": [
     {
      "line": "ರಕ್ಷಣಾ ಬಜೆಟ್‌ನ ದೊಡ್ಡ ಭಾಗ ಸಂಬಳ",
-     "official_todo": "VNN card: ರಕ್ಷಣಾ ಬಜೆಟ್ – ಸಂಬಳ / ಪಿಂಚಣಿ / ಬಂಡವಾಳ (labels only, no unverified %)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GdXKw3MaoAAFDfS?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಆ ಉಳಿತಾಯ ಹೊಸ ವಿಮಾನ, ಹಡಗು",
-     "official_todo": "HAL X official photo: Tejas Mk1A, Bengaluru (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HNwaJqQbMAA69UD?format=jpg&name=large",
+     "credit": "ಎಚ್‌ಎಎಲ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಈಗ ಹೆಚ್ಚು ಅಗ್ನಿವೀರರು ಖಾಯಂ ಆದರೆ,",
-     "official_todo": "VNN card: ಪಿಂಚಣಿ ತಕ್ಕಡಿ ⇄ ಆಧುನೀಕರಣ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnTPHLkXEAEgHjX?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹಾಗಾಗಿ ಸರ್ಕಾರ ಎರಡು ಗುರಿಗಳ ನಡುವೆ",
-     "official_todo": "MoD X official photo: RM Rajnath Singh (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HY7YD0kaUAAsg6p?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -794,18 +1255,18 @@
    "shots": [
     {
      "line": "ಸರ್ಕಾರದ ಪ್ರಕಾರ ಇದು ಹಿಂದೆ ಸರಿಯುವುದಲ್ಲ,",
-     "official_todo": "PIB official photo: Cabinet briefing 4 Nov 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZPaaBHbIAAQkYy?format=jpg&name=large",
+     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಇದನ್ನು",
-     "official_todo": "@rajnathsingh X official photo (Nov 2026)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HW6bxUPboAAiiKI?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಅಗ್ನಿವೀರರ ಕೌಶಲ್ಯ, ಪ್ರೇರಣೆ ಮತ್ತು ದೈಹಿಕ",
-     "official_todo": "ADGPI X official video: Agniveers on exercise (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FpU-9PoX0AARY55?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -831,23 +1292,77 @@
    "shots": [
     {
      "line": "ಕಾಂಗ್ರೆಸ್ ಪಕ್ಷ ಈ ನಿರ್ಧಾರವನ್ನು ಸರ್ಕಾರದ",
-     "official_todo": "INC official X photo: Pawan Khera press conference (Nov 2026)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnuFyexWIAQvfj-?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಯುವ ಕಾಂಗ್ರೆಸ್ ಯೋಜನೆಯನ್ನೇ ಹಿಂಪಡೆಯಲು ಒತ್ತಾಯಿಸಿದೆ.",
-     "official_todo": "IYC official X photo (Nov 2026) or VNN quote card",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/Fy1IVT4aMAM4SZd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ರಕ್ಷಣಾ ತಜ್ಞರು ಬೇರೆ ಪ್ರಶ್ನೆಗಳನ್ನು ಎತ್ತಿದ್ದಾರೆ.",
-     "official_todo": "VNN card: ತಜ್ಞರ 4 ಪ್ರಶ್ನೆಗಳು",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FmljN9nX0AEc15s?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹೊರಬರುವವರಿಗೆ ಸೇವಾ ನಿಧಿ ಮಾತ್ರ ಸಾಕಾಗದು,",
-     "official_todo": "VNN card: ಸೇವಾ ನಿಧಿ ≠ ಉದ್ಯೋಗ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HB90MYVawAAo1ht?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ತಜ್ಞರ ದನಿ",
+   "place": "ನವದೆಹಲಿ",
+   "icon": "shield",
+   "headline": "ನಿವೃತ್ತ ಅಧಿಕಾರಿಗಳು ಮತ್ತು ವಿಶ್ಲೇಷಕರು ಏನೆನ್ನುತ್ತಾರೆ?",
+   "headline_spoken": "ರಾಜಕೀಯದ ಹೊರಗಿನ ತಜ್ಞರ ಮಾತನ್ನೂ ಕೇಳೋಣ.",
+   "stat": "4",
+   "stat_label": "ತಜ್ಞರ ಸೂಚನೆಗಳು",
+   "facts": [
+    "ಭಾಗಶಃ ಪರಿಹಾರ",
+    "ಆಯ್ಕೆ ಮಾನದಂಡ ಮುಂಚಿತವಾಗಿ ಪ್ರಕಟಿಸಿ",
+    "ಹಿರಿತನದ ಅಸಮಾನತೆ",
+    "ಮದುವೆಯ ಅವಕಾಶ"
+   ],
+   "highlights": [
+    "ಭಾಗಶಃ ಪರಿಹಾರ",
+    "ಆಯ್ಕೆ ಮಾನದಂಡ ಮುಂಚಿತವಾಗಿ ಪ್ರಕಟಿಸಿ",
+    "ಹಿರಿತನದ ಅಸಮಾನತೆ",
+    "ಮದುವೆಯ ಅವಕಾಶ"
+   ],
+   "body": "ರಾಜಕೀಯದ ಹೊರಗಿನ ತಜ್ಞರ ಮಾತನ್ನೂ ಕೇಳೋಣ. ನಿವೃತ್ತ ಮೇಜರ್ ಜನರಲ್ ಸುಧಾಕರ್ ಜೀ ಅವರ ಅಭಿಪ್ರಾಯ ಹೀಗಿದೆ. ಸೇವೆಯನ್ನು ಆರು ವರ್ಷಕ್ಕೆ ವಿಸ್ತರಿಸುವುದು ಕಾರ್ಯಾಚರಣೆಯ ಕೊರತೆಯನ್ನು ಭಾಗಶಃ ಮಾತ್ರ ಬಗೆಹರಿಸುತ್ತದೆ, ಆದರೆ ಯುವಕರ ಅನಿಶ್ಚಿತತೆಯನ್ನು ಹೆಚ್ಚು ಕಾಲ ಎಳೆಯುತ್ತದೆ. ಮದುವೆಗೆ ನಾಲ್ಕು ವರ್ಷದ ನಂತರ ಅವಕಾಶ ಕೊಡಬೇಕು ಎಂದೂ ಅವರು ಹೇಳಿದ್ದಾರೆ. ಇನ್ನೊಂದು ವಿಶ್ಲೇಷಣೆ, ಆರನೇ ವರ್ಷದ ನಂತರದ ಖಾಯಂ ಆಯ್ಕೆ ಷರತ್ತಿನ ಮೇಲೆ ನಿಂತಿದೆ ಎನ್ನುತ್ತದೆ. ಆಯ್ಕೆಯ ಮಾನದಂಡಗಳನ್ನು ಮುಂಚಿತವಾಗಿ ಪ್ರಕಟಿಸಬೇಕು ಎಂಬುದು ಅದರ ಸಲಹೆ. ನಾಲ್ಕನೇ ವರ್ಷದಲ್ಲಿ ಖಾಯಂ ಆದ ಶೇಕಡಾ ಇಪ್ಪತ್ತೈದರಷ್ಟು ಜನರಿಗಿಂತ ಆರನೇ ವರ್ಷದಲ್ಲಿ ಖಾಯಂ ಆದವರು ಹಿರಿತನದಲ್ಲಿ ಕೆಳಗೆ ಬರಬಹುದು. ಇದು ಬಡ್ತಿಯಲ್ಲಿ ಅಸಮಾನತೆ ತರಬಹುದು ಎಂಬ ಎಚ್ಚರಿಕೆಯೂ ಇದೆ. ಇವು ಸರ್ಕಾರದ ಅಧಿಕೃತ ನಿರ್ಧಾರಗಳಲ್ಲ, ತಜ್ಞರ ಅಭಿಪ್ರಾಯ ಮಾತ್ರ. ಸೇನೆ ಮತ್ತು ಸರ್ಕಾರ ಮುಂದಿನ ಆದೇಶಗಳಲ್ಲಿ ಇವಕ್ಕೆ ಉತ್ತರ ಕೊಡಬೇಕಾಗುತ್ತದೆ.",
+   "sources_checked": [
+    "Outlook India (analysis, Nov 2026): Maj Gen Sudhakar Jee (retd) quote; author on conditional absorption, screening criteria, seniority",
+    "DD India / Rajnath Singh and CDS statements 4 Nov 2026 (government position, for contrast)"
+   ],
+   "shots": [
+    {
+     "line": "ರಾಜಕೀಯದ ಹೊರಗಿನ ತಜ್ಞರ ಮಾತನ್ನೂ ಕೇಳೋಣ.",
+     "image": "https://pbs.twimg.com/media/FjxOGxPWQAAUJU5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಮದುವೆಗೆ ನಾಲ್ಕು ವರ್ಷದ ನಂತರ ಅವಕಾಶ",
+     "image": "https://pbs.twimg.com/media/HFmDYhXb0AAFpid?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇನ್ನೊಂದು ವಿಶ್ಲೇಷಣೆ, ಆರನೇ ವರ್ಷದ ನಂತರದ",
+     "image": "https://pbs.twimg.com/media/HICLbUgawAAQtE3?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ನಾಲ್ಕನೇ ವರ್ಷದಲ್ಲಿ ಖಾಯಂ ಆದ ಶೇಕಡಾ",
+     "image": "https://pbs.twimg.com/media/HAjUOwVbIAAtiQD?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇವು ಸರ್ಕಾರದ ಅಧಿಕೃತ ನಿರ್ಧಾರಗಳಲ್ಲ, ತಜ್ಞರ",
+     "image": "https://pbs.twimg.com/media/FpAIVy2X0AAnIAT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -873,23 +1388,102 @@
    "shots": [
     {
      "line": "ಹೊರಬರುವವರಿಗೆ ಕೆಲವು ದಾರಿಗಳು ಈಗಾಗಲೇ ಇವೆ.",
-     "official_todo": "CISF X official photo: CISF constables (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FjxOGxPWQAAUJU5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ವಯೋಮಿತಿ ಮತ್ತು ದೈಹಿಕ ಪರೀಕ್ಷೆಯಲ್ಲಿ ರಿಯಾಯಿತಿಯೂ",
-     "official_todo": "VNN card: 10% ಮೀಸಲು • ವಯೋಮಿತಿ ರಿಯಾಯಿತಿ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HXc471AbQAAB-qd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಹಲವು ರಾಜ್ಯಗಳು ತಮ್ಮ ಪೊಲೀಸ್ ಮತ್ತು",
-     "official_todo": "BSF X official photo: BSF personnel (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/G5soj4racAEjqsj?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಸೇವಾ ನಿಧಿಯ ಹಣವನ್ನು ಸ್ವಂತ ಉದ್ಯಮ",
-     "official_todo": "VNN card: ಸೇವಾ ನಿಧಿ → ಉದ್ಯಮ / ಶಿಕ್ಷಣ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GlQ7ofza4AIB-AI?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "strips": [
+    {
+     "line": "ಎರಡು ವರ್ಷ ಹೆಚ್ಚುವರಿ ಸೇವೆ ಮಾಡಿದರೆ",
+     "title": "ವಯಸ್ಸು",
+     "items": [
+      [
+       "17½–21",
+       "ಸೇರುವಾಗ",
+       "white"
+      ],
+      [
+       "21½–25",
+       "4 ವರ್ಷದ ನಂತರ",
+       "white"
+      ],
+      [
+       "23½–27",
+       "6 ವರ್ಷದ ನಂತರ",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+   "tag": "ವಯಸ್ಸಿನ ಲೆಕ್ಕ",
+   "place": "ನಿಮ್ಮ ಮನೆ",
+   "icon": "shield",
+   "headline": "ಆರು ವರ್ಷದ ಕೊನೆಯಲ್ಲಿ ವಯಸ್ಸು ಎಷ್ಟು?",
+   "headline_spoken": "ಈಗ ಒಂದು ಸರಳ ಪ್ರಶ್ನೆ.",
+   "stat": "23½–27",
+   "stat_label": "ಆರು ವರ್ಷದ ನಂತರದ ವಯಸ್ಸು",
+   "facts": [
+    "ಸೇರುವ ವಯಸ್ಸು ಹದಿನೇಳೂವರೆ–ಇಪ್ಪತ್ತೊಂದು",
+    "ಆರು ವರ್ಷದ ನಂತರ ಇಪ್ಪತ್ಮೂರೂವರೆ–ಇಪ್ಪತ್ತೇಳು"
+   ],
+   "highlights": [
+    "ಸೇರುವ ವಯಸ್ಸು ಹದಿನೇಳೂವರೆ–ಇಪ್ಪತ್ತೊಂದು",
+    "ಆರು ವರ್ಷದ ನಂತರ ಇಪ್ಪತ್ಮೂರೂವರೆ–ಇಪ್ಪತ್ತೇಳು"
+   ],
+   "body": "ಈಗ ಒಂದು ಸರಳ ಪ್ರಶ್ನೆ. ಆರು ವರ್ಷ ಮುಗಿದಾಗ ಒಬ್ಬ ಅಗ್ನಿವೀರನ ವಯಸ್ಸು ಎಷ್ಟಿರುತ್ತದೆ? ಸಾಮಾನ್ಯವಾಗಿ ಹದಿನೇಳೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೊಂದು ವಯಸ್ಸಿನವರು ಸೇರುತ್ತಾರೆ. ನಾಲ್ಕು ವರ್ಷದ ನಂತರ ಅವರ ವಯಸ್ಸು ಇಪ್ಪತ್ತೊಂದೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೈದು. ಎರಡು ವರ್ಷ ಹೆಚ್ಚುವರಿ ಸೇವೆ ಮಾಡಿದರೆ ಆರು ವರ್ಷದ ಕೊನೆಯಲ್ಲಿ ವಯಸ್ಸು ಇಪ್ಪತ್ಮೂರೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೇಳು. ಖಾಯಂ ಆಗದಿದ್ದರೂ ಅನುಭವ ಮತ್ತು ಸೇವಾ ನಿಧಿಯೊಂದಿಗೆ ಹೊಸ ದಾರಿ ಹುಡುಕಲು ಸಮಯ ಇರುತ್ತದೆ ಎಂದು ಕೆಲವರು ಹೇಳುತ್ತಾರೆ. ಬೇರೆ ವೃತ್ತಿ ಆರಂಭಿಸಲು ತಡವಾಗುತ್ತದೆ ಎನ್ನುವವರೂ ಇದ್ದಾರೆ. ಇಲ್ಲಿ ನೆನಪಿಡಿ, ಈ ವಯಸ್ಸುಗಳು ವರದಿಗಳಲ್ಲಿ ಬಂದ ಸಾಮಾನ್ಯ ಅಂದಾಜು. ಪ್ರತಿ ಅಗ್ನಿವೀರನ ಸೇರ್ಪಡೆಯ ತಿಂಗಳು ಬೇರೆ ಬೇರೆ ಆಗಿರುತ್ತದೆ. ಯಾವುದು ಸರಿ ಎನ್ನುವುದು ಪ್ರತಿ ಯುವಕನ ಕನಸು ಮತ್ತು ಕುಟುಂಬದ ಸ್ಥಿತಿಯ ಮೇಲೆ ನಿಂತಿದೆ. ಅದಕ್ಕೇ ಎರಡನೇ ಅವಧಿ ಆಯ್ಕೆ ಮಾತ್ರ, ಕಡ್ಡಾಯವಲ್ಲ.",
+   "sources_checked": [
+    "Organiser 23 Nov 2026 (join 17.5-21, 21.5-25 after four years, up to six years in total)",
+    "Outlook India analysis, Nov 2026 (recruits would finish six years at about 23.5-27)"
+   ],
+   "shots": [
+    {
+     "line": "ಈಗ ಒಂದು ಸರಳ ಪ್ರಶ್ನೆ. ಆರು",
+     "image": "https://pbs.twimg.com/media/HLvvd2GbIAA7AyA?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಸಾಮಾನ್ಯವಾಗಿ ಹದಿನೇಳೂವರೆಯಿಂದ ಇಪ್ಪತ್ತೊಂದು ವಯಸ್ಸಿನವರು ಸೇರುತ್ತಾರೆ.",
+     "image": "https://pbs.twimg.com/media/FVQokutXoAAXSrC?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
+    },
+    {
+     "line": "ಎರಡು ವರ್ಷ ಹೆಚ್ಚುವರಿ ಸೇವೆ ಮಾಡಿದರೆ",
+     "image": "https://pbs.twimg.com/media/FnybkHbacAAIhpZ?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಖಾಯಂ ಆಗದಿದ್ದರೂ ಅನುಭವ ಮತ್ತು ಸೇವಾ",
+     "image": "https://pbs.twimg.com/media/HUWYHSwasAAHEX7?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇಲ್ಲಿ ನೆನಪಿಡಿ, ಈ ವಯಸ್ಸುಗಳು ವರದಿಗಳಲ್ಲಿ",
+     "image": "https://pbs.twimg.com/media/HFmDYhXb0AAFpid?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಯಾವುದು ಸರಿ ಎನ್ನುವುದು ಪ್ರತಿ ಯುವಕನ",
+     "image": "https://pbs.twimg.com/media/G1Hxr0jWYAAZREw?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -915,28 +1509,28 @@
    "shots": [
     {
      "line": "ಕರ್ನಾಟಕ ಅಗ್ನಿವೀರರ ತರಬೇತಿಯ ದೊಡ್ಡ ನೆಲೆ.",
-     "official_todo": "Southern Command / @adgpi X official video: Agniveer attestation parade at MLIRC Belagavi",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HICLbUgawAAQtE3?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಬೆಳಗಾವಿಯ ಮರಾಠಾ ಲೈಟ್ ಇನ್‌ಫೆಂಟ್ರಿ ರೆಜಿಮೆಂಟಲ್",
-     "official_todo": "MLIRC / Southern Command official photo: Agniveers taking oath, Belagavi",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HAjUOwVbIAAtiQD?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಬೆಂಗಳೂರಿನ ಮದ್ರಾಸ್ ಎಂಜಿನಿಯರ್ ಗ್ರೂಪ್ ಮತ್ತು",
-     "official_todo": "Southern Command X official photo: MEG Centre Bengaluru Agniveer passing out (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HXc471AbQAAB-qd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಬೆಳಗಾವಿ, ಬಾಗಲಕೋಟೆ, ವಿಜಯಪುರ, ಕೊಡಗು ಮತ್ತು",
-     "official_todo": "VNN Karnataka map card: Belagavi, Bagalkote, Vijayapura, Kodagu, Uttara Kannada + Bengaluru/Mangaluru ARO",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/G5soj4racAEjqsj?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಬೆಂಗಳೂರು ಮತ್ತು ಮಂಗಳೂರಿನ ಸೇನಾ ನೇಮಕಾತಿ",
-     "official_todo": "ARO Bengaluru official photo: recruitment rally in Karnataka (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GDKKhm8bwAAyZ0n?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -962,23 +1556,24 @@
    "shots": [
     {
      "line": "ಮೊದಲನೆಯದು, ಖಾಯಂ ಸೇವೆಗೆ ಈಗ ಎರಡು",
-     "official_todo": "VNN card: 2 ಅವಕಾಶ – 4ನೇ / 6ನೇ ವರ್ಷ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/GlQ7ofza4AIB-AI?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡನೆಯದು, ಆಯ್ಕೆ ಸಂಪೂರ್ಣ ಕಾರ್ಯಕ್ಷಮತೆಯ ಮೇಲೆ.",
-     "official_todo": "ADGPI X official photo: Agniveer physical training (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HLvvd2GbIAA7AyA?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನೇಮಕಾತಿ ಸುದ್ದಿಗಳಿಗೆ ಸೇನೆಯ ಅಧಿಕೃತ ಜಾಲತಾಣ",
-     "official_todo": "joinindianarmy.nic.in official logo inside VNN card",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FoS4p55X0AAH6hT?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
     },
     {
      "line": "ನೇಮಕಾತಿಗೆ ಹಣ ಕೇಳುವ ದಲ್ಲಾಳಿಗಳಿಂದ ದೂರವಿರಿ.",
-     "official_todo": "VNN card: ⚠️ ನೇಮಕಾತಿ ಉಚಿತ • ದಲ್ಲಾಳಿಗಳಿಂದ ದೂರ",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HB90MYVawAAo1ht?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
@@ -1004,27 +1599,40 @@
    "shots": [
     {
      "line": "ಮೊದಲ ಮಾತು, ಅಗ್ನಿಪಥ ಯೋಜನೆ ರದ್ದಾಯಿತು.",
-     "official_todo": "VNN myth/fact card 1: \"ರದ್ದಾಯಿತು\" ✗",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/FnybkHbacAAIhpZ?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಎರಡನೇ ಮಾತು, ಇನ್ನು ಮುಂದೆ ಎಲ್ಲ",
-     "official_todo": "VNN myth/fact card 2: \"ಎಲ್ಲರೂ ಖಾಯಂ\" ✗",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HUWYHSwasAAHEX7?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರನೇ ಮಾತು, ಎರಡನೇ ಅವಧಿ ಕಡ್ಡಾಯ.",
-     "official_todo": "VNN myth/fact card 3: \"ಕಡ್ಡಾಯ\" ✗",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/G1Hxr0jWYAAZREw?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಯಾವುದೇ ಸಂದೇಶವನ್ನು ಹಂಚುವ ಮೊದಲು ರಕ್ಷಣಾ",
-     "official_todo": "PIB official logo inside VNN card",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HW6bxUPboAAiiKI?format=jpg&name=large",
+     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಮೊದಲನೆಯದು, ಡಿಸೆಂಬರ್ ಮೂವತ್ತೊಂದು. ಮೊದಲ ತಂಡದ",
+     "title": "ಪ್ರಮುಖ ದಿನ",
+     "items": [
+      [
+       "31 ಡಿಸೆಂಬರ್",
+       "ಮೊದಲ ತಂಡದ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ",
+       "gold"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಮುಂದೇನು?",
    "place": "ಗಮನಿಸಬೇಕಾದ ದಿನಗಳು",
@@ -1046,27 +1654,45 @@
    "shots": [
     {
      "line": "ಮೊದಲನೆಯದು, ಡಿಸೆಂಬರ್ ಮೂವತ್ತೊಂದು. ಮೊದಲ ತಂಡದ",
-     "official_todo": "VNN timeline card: 31 ಡಿಸೆಂಬರ್ 2026",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HFmDYhXb0AAFpid?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರನೆಯದು, ಮೂರೂ ಸೇನೆಗಳ ವಿವರವಾದ ಆದೇಶಗಳು.",
-     "official_todo": "ADGPI / Navy / IAF official crests photo or tri-service guard (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HWDVbGLbgAAtqxU?format=jpg&name=large",
+     "credit": "ಭಾರತೀಯ ವಾಯುಪಡೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕನೆಯದು, ಮುಂದಿನ ವರ್ಷದ ನೇಮಕಾತಿ ಸಂಖ್ಯೆ.",
-     "official_todo": "ARO official photo: recruitment rally (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HICLbUgawAAQtE3?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಫೆಬ್ರವರಿಯ ಕೇಂದ್ರ ಬಜೆಟ್‌ನಲ್ಲಿ ರಕ್ಷಣಾ ಸಂಬಳ",
-     "official_todo": "PIB official photo: Parliament House (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZPaaBHbIAAQkYy?format=jpg&name=large",
+     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   },
   {
+   "strips": [
+    {
+     "line": "ಮೂರು, ಐದನೇ ವರ್ಷ ತಿಂಗಳಿಗೆ ನಲವತ್ಮೂರು",
+     "title": "ಹೊಸ ಪ್ಯಾಕೇಜ್",
+     "items": [
+      [
+       "₹43,500",
+       "5ನೇ ವರ್ಷ",
+       "white"
+      ],
+      [
+       "₹47,500",
+       "6ನೇ ವರ್ಷ",
+       "gold"
+      ]
+     ]
+    }
+   ],
    "section": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
    "tag": "ಸಾರಾಂಶ",
    "place": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
@@ -1088,23 +1714,23 @@
    "shots": [
     {
      "line": "ಒಂದು, ನವೆಂಬರ್ ನಾಲ್ಕರಂದು ಕೇಂದ್ರ ಸಂಪುಟ",
-     "official_todo": "VNN recap card 1–2",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HAjUOwVbIAAtiQD?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಮೂರು, ಐದನೇ ವರ್ಷ ತಿಂಗಳಿಗೆ ನಲವತ್ಮೂರು",
-     "official_todo": "VNN recap card 3",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HZRdhA_bEAAGNC5?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ನಾಲ್ಕು, ಸರ್ಕಾರ ಇದನ್ನು ಸುಧಾರಣೆಯ ಮುಂದುವರಿಕೆ",
-     "official_todo": "VNN recap card 4",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/HXc471AbQAAB-qd?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
      "line": "ಐದು, ಡಿಸೆಂಬರ್ ಮೂವತ್ತೊಂದರಂದು ಮೊದಲ ತಂಡದ",
-     "official_todo": "Southern Command official photo: Agniveers at MLIRC Belagavi (file)",
-     "credit": ""
+     "image": "https://pbs.twimg.com/media/G5soj4racAEjqsj?format=jpg&name=large",
+     "credit": "ಎಡಿಜಿ ಪಿಐ – ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ]
   }
