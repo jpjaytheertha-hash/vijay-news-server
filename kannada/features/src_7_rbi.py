@@ -10,7 +10,8 @@ S_RBI = 'RBI Monetary Policy Statement / MPC resolution 4 Dec 2026 (rbi.org.in p
 # picture groups: 'g:NAME' rotates through the group so no picture is overused (qc_pre max 6) and never repeats back to back
 GROUPS = {
  'PPL': ['RAJ1', 'SG1', 'RAJ2', 'SG2', 'RAJ3', 'GOVF1', 'GOVF3', 'GOVF5', 'GOVF7'],
- 'RBI': ['MPC', 'EXPL', 'DIGI', 'MPR', 'FAKE', 'GOVF8'],
+ 'RBI': ['MPC', 'EXPL', 'MPR', 'GOVF8'],
+ 'LOAN': ['DIGI', 'RAJ1', 'SG1'],
  'MKT': ['NSE1', 'NSE2', 'NSE3', 'NIFTY', 'GAIN', 'LOSE', 'NSE5', 'NSE4'],
  'INF': ['CPI_OCT', 'CPI_NOV', 'CPI_DIV', 'WPI'],
 }
@@ -316,9 +317,10 @@ CH = [
 MKTK = GROUPS['MKT']
 MKTOK = {'ರೂಪಾಯಿ ಮತ್ತು ಜಗತ್ತು', 'ಷೇರುಪೇಟೆ'}
 # fewer, longer shots in the recap-type chapters (not enough relevant original pictures to show a new one per sentence)
+STR_TAGS = set(['ನಿರ್ಧಾರ', 'ಏಕೆ? ಹಣದುಬ್ಬರ', 'ನಿರ್ಧಾರ ಹೇಗೆ', 'ಬೆಳವಣಿಗೆ', 'ಮುಂದೇನಾಯಿತು?', 'ತಾಜಾ ಅಂಕಿಅಂಶ', 'ನಿಮ್ಮ ಇಎಂಐ ಲೆಕ್ಕ', 'ಠೇವಣಿದಾರರಿಗೆ', 'ರೂಪಾಯಿ ಮತ್ತು ಜಗತ್ತು', 'ದರಗಳ ಪದಕೋಶ'])
 MERGE = {'ಸಾರಾಂಶ', 'ಮುಂದೇನು?', 'ಗೊಂದಲ ಮತ್ತು ಸತ್ಯ', 'ಕರ್ನಾಟಕಕ್ಕೆ ಏನು?', 'ಎರಡೂ ಬದಿ', 'ಈ ವಿಡಿಯೋದಲ್ಲಿ', 'ಗುರಿ ಮತ್ತು ಮಿತಿ', 'ಸಮಿತಿ ಪರಿಚಯ'}
 for c in CH:
-    if c['tag'] in MERGE and not c.get('film'):
+    if (c['tag'] in MERGE or (len(c['sentences']) >= 6 and c['tag'] not in STR_TAGS)) and not c.get('film'):
         ss = c['sentences']; out = []
         for i in range(0, len(ss), 2):
             if i + 1 < len(ss): out.append((ss[i][0] + ' ' + ss[i + 1][0], ss[i][1]))
