@@ -2,1169 +2,2452 @@
  "channel": "VNN English",
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
- "date_en": "Monday, 14 December 2026",
- "intro": "Hello and welcome to VNN English. It is Monday, the fourteenth of December. Here are the top stories from India and around the world, with business, sports and science.",
+ "date_en": "Tuesday, 15 December 2026",
+ "intro": "Hello and welcome to VNN English. It is Tuesday, the fifteenth of December. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [
   {
    "section": "Breaking News",
    "tag": "BREAKING",
-   "place": "Asansol, West Bengal",
-   "headline": "Bengal mine blast: about 50 trapped, two firm officials held",
-   "headline_spoken": "About fifty workers are still trapped in a coal mine near Asansol in West Bengal, and police have arrested two officials of the private firm that runs it.",
+   "place": "Miami, United States",
+   "headline": "India and US seal interim trade deal at G20 in Miami",
+   "headline_spoken": "India and the United States seal an interim trade deal at the G20 summit in Miami.",
    "data_card": true,
-   "stat": "50",
-   "stat_label": "workers believed trapped",
+   "stat": "$500bn",
+   "stat_label": "India-US trade goal by 2030",
    "facts": [
-    "Two of five rescued workers have died",
-    "Air Force flew a 24-member team from Nagpur",
-    "IIT Dhanbad experts are advising the rescue"
+    "Deal announced as Modi met Trump at the G20 in Miami",
+    "Better US tariffs for textiles, gems, leather and toys",
+    "India shields dairy, poultry, maize and GM food imports"
    ],
-   "icon": "pin",
-   "image_query": "",
+   "icon": "globe",
+   "sources_checked": "PIB release 2349658 'India-United States Interim Bilateral Trade Agreement' (Ministry of Commerce, posted 15 Dec 02:52 IST, read 03:27 IST), Deccan Chronicle 'India, US sign first-phase trade deal at Miami G20 Summit' (02:58 IST, read 03:25), Dainik Jagran English (02:44/02:56 IST, read 03:25), Nation Press (read 03:23), Narendra Modi X posts 14 Dec (photos)",
+   "body": "India and the United States have announced the substantial conclusion of an interim trade agreement, after Prime Minister Narendra Modi met President Donald Trump on the sidelines of the G20 summit in Miami. The commerce ministry says the deal aims to take two-way trade to five hundred billion dollars by twenty-thirty. Indian textiles, gems and jewellery, leather, toys and marine products will get better tariffs in the American market. India says it has shielded sensitive farm sectors such as dairy, poultry, maize and genetically modified foods. The government says the pact opens new doors for small businesses, farmers, fishermen and skilled workers. Detailed tariff schedules are expected shortly.",
+   "image_query": "india us trade port containers",
    "image_queries": [
-    "",
-    ""
+    "india us trade port containers",
+    "indian textile export factory"
    ],
-   "sources_checked": "The Hindu (PTI) https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece, ECL chairman Satish Jha to PTI 14 Dec 2026 morning, Deccan Chronicle, The Federal (PTI) – all 13-14 Dec 2026; 13:25 update: Coal India (X) 14 Dec 12:52 IST rescue note; IAF_MCC (X) 14 Dec 08:34 IST; IANS via Social News XYZ 14 Dec (arrests, ~50 trapped); NewsBytes 14 Dec (2 arrested for negligence); Daily Jagran 14 Dec 09:00 (2 dead, 5 rescued, Nagpur team)",
-   "body": "About fifty workers are still trapped inside the Chinakuri Number Three coal mine near Asansol in West Bengal, a day after a powerful blast. The Indian Air Force flew a twenty-four-member specialised mine rescue team, with equipment and oxygen cylinders, from Nagpur to Durgapur overnight. Five workers were brought out overnight, but two of them have died. Coal India says the main ventilation fan is working again and rescuers have reached the thirteenth level, while experts from IIT Dhanbad and the CSIR mining institute are guiding the operation. Police have arrested two officials of the private company that runs the mine.",
-   "place_query": "Asansol",
+   "place_query": "Trump National Doral Miami",
    "shots": [
     {
-     "line": "About fifty workers are still",
-     "card": {
-      "label": "BREAKING",
-      "title": "Chinakuri coal mine blast",
-      "sub": "About fifty workers trapped near Asansol"
-     },
-     "credit": "VNN Graphics"
+     "line": "India and the United States",
+     "image": "https://pbs.twimg.com/media/HZg5OwcbYAETWh1?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "The Indian Air Force flew",
-     "image": "https://video.twimg.com/amplify_video/2132310547601530881/vid/avc1/464x832/JaU8rWiUOd5SGA1D.mp4",
-     "credit": "Indian Air Force (X)",
-     "start": 1
-    },
-    {
-     "line": "Five workers were brought out",
+     "line": "The commerce ministry says the",
      "card": {
-      "label": "RESCUE",
-      "title": "Five brought out, two dead",
-      "sub": "About fifty still inside",
+      "label": "KEY FACTS",
+      "title": "India-US interim trade deal",
+      "sub": "Goal: 500 billion dollars two-way trade by 2030",
       "facts": [
        [
-        "5",
-        "rescued"
+        "500 bn $",
+        "trade goal by 2030"
        ],
        [
-        "2",
-        "dead"
+        "149 bn $",
+        "goods trade in 2025"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Coal India says the main",
-     "image": "https://pbs.twimg.com/media/HZe3lJCbAAAoLDZ?format=jpg&name=large",
-     "credit": "Coal India (X)",
+     "line": "Indian textiles, gems and jewellery,",
+     "query": "indian textile factory workers sewing garments",
+     "need": [
+      "textile",
+      "indian"
+     ]
+    },
+    {
+     "line": "India says it has shielded",
+     "query": "indian dairy farmer milking cows village",
+     "need": [
+      "dairy",
+      "indian"
+     ]
+    },
+    {
+     "line": "The government says the pact",
+     "query": "indian dairy farmer milking cows village",
+     "need": [
+      "dairy",
+      "indian"
+     ]
+    },
+    {
+     "line": "Detailed tariff schedules are expected",
+     "image": "https://pbs.twimg.com/media/HZgwo_ObEAA3wWq?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    }
+   ],
+   "visual_check": "Stock 1: Indian garment/textile factory workers - illustrates textiles getting better US tariffs. Stock 2: Indian dairy farmer with cows - illustrates dairy being shielded from imports.",
+   "no_official": "",
+   "topic_id": "2026-12-15-india-us-interim-trade-deal",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Miami, United States",
+   "headline": "At G20, Modi pitches three plans for the Global South",
+   "headline_spoken": "At the G20 summit, Prime Minister Modi pitches three plans for the Global South.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "PIB release 2349657 'Prime Minister addresses the Opening Plenary Session of G20 Leaders' Summit in Miami' (PMO, 15 Dec 00:59 IST, read 03:27), Free Press Journal (updated 15 Dec 00:35 IST, read 03:22), Nation Press (00:22 IST, read 03:22), narendramodi.in, Narendra Modi X post 14 Dec 18:42 UTC, NewKerala/IANS on schedule of three sessions (read 03:21)",
+   "body": "Prime Minister Narendra Modi has urged the G20 to make GDP stand for growth that delivers for people, as world leaders opened their summit in Miami. Speaking at the opening session on growth and deregulation, he put forward three proposals aimed at developing nations. The first, G20 DEEP, is a voluntary digital platform for countries to learn from each other's reforms. G20 FAIR seeks more transparent and accountable international credit ratings, so poorer nations do not pay more to borrow because of misperceptions. G20 FAST aims to make money sent across borders faster, cheaper and safer. The summit continues today, with sessions on energy and innovation.",
+   "image_query": "g20 summit leaders miami",
+   "image_queries": [
+    "g20 summit leaders miami",
+    "world leaders summit hall"
+   ],
+   "place_query": "Trump National Doral Miami",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has",
+     "image": "https://pbs.twimg.com/media/HZgwo_ObEAA3wWq?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Speaking at the opening session",
+     "image": "https://pbs.twimg.com/media/HZhS0eVb0AAYIHf?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
      "textimg": true
     },
     {
-     "line": "Police have arrested two officials",
+     "line": "The first, G20 DEEP, is",
+     "image": "https://pbs.twimg.com/media/HZhTGyzaoAAWFOv?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "G20 FAIR seeks more transparent",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "India's three G20 proposals",
+      "sub": "DEEP: reform sharing. FAIR: fairer credit ratings. FAST: cheaper remittances",
+      "facts": [
+       [
+        "DEEP",
+        "reform-sharing platform"
+       ],
+       [
+        "FAIR",
+        "fairer credit ratings"
+       ],
+       [
+        "FAST",
+        "cheaper money transfers"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "G20 FAST aims to make",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "India's three G20 proposals",
+      "sub": "DEEP: reform sharing. FAIR: fairer credit ratings. FAST: cheaper remittances",
+      "facts": [
+       [
+        "DEEP",
+        "reform-sharing platform"
+       ],
+       [
+        "FAIR",
+        "fairer credit ratings"
+       ],
+       [
+        "FAST",
+        "cheaper money transfers"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The summit continues today, with",
+     "image": "https://pbs.twimg.com/media/HZg5OwlaEAAXRWC?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-modi-g20-deep-fair-fast",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Asansol, West Bengal",
+   "headline": "Bengal mine rescue: first body recovered, gas slows teams",
+   "headline_spoken": "At the Bengal coal mine, rescuers recover the first body as toxic gas slows the search.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "The Tribune '57 feared trapped in WB mine blast, toxic gases hamper rescue' (15 Dec 01:29 IST, read 03:24), Asianet Newsable/ANI 'Rescue teams reach Level 19 at Chinakuri mine' (14 Dec 20:30 IST, read 03:23), Nation Press 'Coal Minister Reddy reports progress' (14 Dec 23:39 IST, read 03:24), Indian Air Force X post 2132310601234051387 (C-130J airlift of rescue team, 14 Dec 08:33 IST)",
+   "body": "Rescuers at the Chinakuri coal mine near Asansol in West Bengal have recovered one body, as the search for trapped workers goes on. Teams have pushed past the nineteenth of the mine's thirty-two levels, but smoke, carbon monoxide and methane are slowing their progress. Union Coal Minister G Kishan Reddy says three injured workers are in hospital and that no one found responsible will be spared. Coal India rescue teams, more than one hundred and seventy disaster response personnel and mining experts from Dhanbad are at the site, with the Air Force flying in an extra team. Anxious families have demanded clearer updates from the administration.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Rescuers at the Chinakuri coal",
+     "card": {
+      "label": "UPDATE",
+      "title": "Chinakuri mine rescue",
+      "sub": "One body recovered, search goes on",
+      "facts": [
+       [
+        "1",
+        "body recovered"
+       ],
+       [
+        "3",
+        "injured in hospital"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Teams have pushed past the",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Rescue under way",
+      "sub": "Toxic gases slowing teams underground",
+      "facts": [
+       [
+        "19+",
+        "levels reached"
+       ],
+       [
+        "32",
+        "levels in mine"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Coal Minister G Kishan",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Rescue under way",
+      "sub": "Toxic gases slowing teams underground",
+      "facts": [
+       [
+        "19+",
+        "levels reached"
+       ],
+       [
+        "32",
+        "levels in mine"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Coal India rescue teams, more",
+     "image": "https://pbs.twimg.com/media/HZd9FkuacAAO-Wu?format=jpg&name=large",
+     "credit": "Indian Air Force (X)"
+    },
+    {
+     "line": "Anxious families have demanded clearer",
      "image": "https://pbs.twimg.com/media/HZd9FkuacAAO-Wu?format=jpg&name=large",
      "credit": "Indian Air Force (X)"
     }
    ],
-   "no_official": "14 Dec 13:25: NDRFHQ, MinOfCoal, ECL, Kishan Reddy, Suvendu Adhikari checked on X – no pictures of the mine site; used Coal India and IAF posts",
-   "visual_check": "IAF video: rescue team loading boxes into C-130J at night (IAF line); Coal India rescue note (Coal India line, textimg); IAF photo of rescue team inside the aircraft on the closing line; cards for toll lines (sensitive story, no stock)",
-   "topic_id": "2026-12-14-asansol-chinakuri-mine-blast",
-   "scope": "common"
-  },
-  {
-   "section": "Breaking News",
-   "tag": "BREAKING",
-   "place": "India and worldwide",
-   "headline": "WhatsApp, Instagram, Facebook back after two-hour outage",
-   "headline_spoken": "WhatsApp, Instagram and Facebook are working again after a two-hour outage that hit users in India and around the world.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "globe",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "sources_checked": "common/research/2026-12-14-meta-whatsapp-instagram-outage.md; Business Today 14 Dec 09:53 IST; Dimsum Daily 14 Dec (Meta apologises, two-hour outage, recovery); IBTimes Australia 14 Dec (Meta spokesperson: working to restore, apologise); X trending India 13:25 IST (WhatsApp, #Meta, #FacebookDown)",
-   "body": "WhatsApp, Instagram and Facebook are working again after a global outage of about two hours this morning. From around a quarter to ten, users across India could not send photos, refresh feeds or deliver some messages. Messenger and Meta's AI assistant were also hit, along with tools used by businesses. Meta apologised for the trouble and said its engineers restored the services step by step, but it has not said what caused the outage. WhatsApp was the top trending topic in India while the apps were down.",
-   "shots": [
-    {
-     "line": "WhatsApp, Instagram and Facebook are",
-     "image": "../common/media/2026-12-14/whatsapp_official_logo_14dec.jpg",
-     "credit": "WhatsApp (X) • File photo"
-    },
-    {
-     "line": "From around a quarter to",
-     "image": "../common/media/2026-12-14/instagram_official_logo_14dec.jpg",
-     "credit": "Instagram (X) • File photo"
-    },
-    {
-     "line": "Messenger and Meta's AI assistant",
-     "image": "../common/media/2026-12-14/meta_official_logo_14dec.jpg",
-     "credit": "Meta (X) • File photo"
-    },
-    {
-     "line": "Meta apologised for the trouble",
-     "card": {
-      "label": "RESTORED",
-      "title": "Meta apps back after two hours",
-      "sub": "Cause not yet disclosed"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "WhatsApp was the top trending",
-     "image": "../common/media/2026-12-14/whatsapp_official_logo_14dec.jpg",
-     "credit": "WhatsApp (X) • File photo"
-    }
-   ],
-   "no_official": "14 Dec 13:25: Meta, WhatsApp, instagram, Facebook, MetaNewsroom, andymstone checked on X – no posts since 13 Dec; their official logos used as file pictures",
-   "visual_check": "official app logos (WhatsApp, Instagram, Meta) on the lines naming them; restoration card on the statement line",
-   "topic_id": "2026-12-14-meta-whatsapp-instagram-outage",
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
    "scope": "common"
   },
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "States press Centre for capex support ahead of Budget",
+   "headline_spoken": "States press the Centre for more capital spending support ahead of the Union Budget.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "Nation Press 'Budget 2027-28: Sitharaman meets state FMs, 9 CMs in Delhi' (14 Dec 14:21 IST, read 03:30), The Print (14 Dec 18:40 IST, read 03:31), Assam Tribune 'Assam CM takes capex, fertiliser & minerals agenda to Delhi pre-Budget meet' (14 Dec 14:57 IST, read 03:31), NewKerala/IANS 'Assam seeks greater fiscal space' (read 03:29), Himanta Biswa Sarma X post 2132394245290164731 (14 Dec 14:06 IST, video)",
+   "body": "Chief ministers and finance ministers of the states met Union Finance Minister Nirmala Sitharaman at Bharat Mandapam in New Delhi to present their demands for the next Union Budget. Nine chief ministers, including those of Assam, Keralam, Maharashtra and Delhi, attended the pre-Budget consultation, along with three deputy chief ministers. Assam Chief Minister Himanta Biswa Sarma asked for greater fiscal room and higher central support for capital spending. He also sought help for the Namrup-Four fertiliser plant, a new gas-based urea unit and local processing of critical minerals such as titanium and tungsten. The finance ministry calls the talks part of a consultative approach to the twenty-twenty-seven to twenty-eight Budget.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "Bharat Mandapam New Delhi",
+   "shots": [
+    {
+     "line": "Chief ministers and finance ministers",
+     "image": "https://video.twimg.com/amplify_video/2132394183096975361/vid/avc1/1920x1080/Yuc5oh83NE_J-cae.mp4",
+     "start": 25,
+     "credit": "Himanta Biswa Sarma (X)"
+    },
+    {
+     "line": "Nine chief ministers, including those",
+     "image": "https://video.twimg.com/amplify_video/2132394183096975361/vid/avc1/1920x1080/Yuc5oh83NE_J-cae.mp4",
+     "start": 0,
+     "credit": "Himanta Biswa Sarma (X)",
+     "textimg": true
+    },
+    {
+     "line": "Assam Chief Minister Himanta Biswa",
+     "image": "https://video.twimg.com/amplify_video/2132394183096975361/vid/avc1/1920x1080/Yuc5oh83NE_J-cae.mp4",
+     "start": 12,
+     "credit": "Himanta Biswa Sarma (X)"
+    },
+    {
+     "line": "He also sought help for",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Assam's Budget asks",
+      "sub": "Capex support, fertiliser plants, critical minerals",
+      "facts": [
+       [
+        "Namrup-IV",
+        "fertiliser plant"
+       ],
+       [
+        "Ti, W",
+        "titanium, tungsten"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The finance ministry calls the",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Assam's Budget asks",
+      "sub": "Capex support, fertiliser plants, critical minerals",
+      "facts": [
+       [
+        "Namrup-IV",
+        "fertiliser plant"
+       ],
+       [
+        "Ti, W",
+        "titanium, tungsten"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-pre-budget-states-assam",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "Railways run special trains for stranded IndiGo flyers",
+   "headline_spoken": "Indian Railways runs special trains for passengers stranded by IndiGo cancellations.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "Ministry of Railways X post 2132446408380997658 '6 Special Train Services' (14 Dec 17:33 IST, poster), Nation Press 'IndiGo cancellations: Railways runs 6 special trains for flyers' (14 Dec 20:18 IST, read 03:36), Deccan Herald 'Indian Railways launches special trains for passengers stranded by IndiGo flight cancellations' (14 Dec 22:57 IST, read 03:36), ETV Bharat (14 Dec 20:25 IST, 287 cancellations, 51,000 passengers, Central Railway specials, read 03:37), NewKerala/IANS (15 Dec 00:39 IST)",
+   "body": "Indian Railways is running special trains for passengers stranded after IndiGo cancelled close to three hundred flights, when a global Microsoft cloud outage hit its check-in systems. The Railway Ministry has announced three pairs of special services, linking New Delhi with Patna and Mumbai, and Mumbai with Hazrat Nizamuddin in Delhi. The return train from Patna leaves at four forty this afternoon, while the trains back from Mumbai and Hazrat Nizamuddin depart shortly after midnight. Central Railway has added more specials from Mumbai to New Delhi, Secunderabad and Goa. About fifty-one thousand flyers were affected, and tickets for the specials can be booked on the railway catering and tourism website.",
+   "image_query": "indian railways train station platform",
+   "image_queries": [
+    "indian railways train station platform",
+    "indian passengers boarding train"
+   ],
+   "place_query": "New Delhi railway station",
+   "shots": [
+    {
+     "line": "Indian Railways is running special",
+     "query": "indian railways express train platform passengers",
+     "need": [
+      "indian",
+      "train"
+     ]
+    },
+    {
+     "line": "The Railway Ministry has announced",
+     "image": "https://pbs.twimg.com/media/HZf4s4CbkAAFKd9?format=jpg&name=large",
+     "credit": "Ministry of Railways (X)",
+     "textimg": true
+    },
+    {
+     "line": "The return train from Patna",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Return special trains",
+      "sub": "Patna 4:40 pm today; Mumbai and Nizamuddin after midnight",
+      "facts": [
+       [
+        "04089",
+        "Patna 4:40 pm"
+       ],
+       [
+        "04453",
+        "Mumbai 12:15 am"
+       ],
+       [
+        "09022",
+        "Nizamuddin 1 am"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Central Railway has added more",
+     "query": "indian railways train mumbai station",
+     "need": [
+      "indian",
+      "train",
+      "mumbai"
+     ]
+    },
+    {
+     "line": "About fifty-one thousand flyers were",
+     "query": "indian airport departure hall passengers waiting",
+     "need": [
+      "indian",
+      "airport",
+      "passengers"
+     ]
+    }
+   ],
+   "visual_check": "Stock 1: an Indian Railways express train at a platform with passengers - matches railways running specials. Stock 2: a train at a Mumbai station - matches Central Railway specials from Mumbai. Stock 3: passengers waiting in an Indian airport departure hall - matches flyers hit by IndiGo cancellations (no IndiGo or other channel branding).",
+   "no_official": "",
+   "topic_id": "2026-12-15-railways-specials-indigo-outage",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "UP, Tamil Nadu, Andhra top National Water Awards",
+   "headline_spoken": "Uttar Pradesh, Tamil Nadu and Andhra Pradesh top the National Water Awards.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "PIB release 2349455 'Winners for 7th National Water Awards declared today' (Ministry of Jal Shakti, 14 Dec 17:31 IST, mirrored on The NewsHour, read 03:30), NewKerala/ANI 'CR Patil announces 69 winners' (15 Dec, read 03:26), Nation Press 'National Water Awards 2025: UP, Haryana, Gujarat named top states' (read 03:30), Hi India/Punjab Kesari (headline)",
+   "body": "Uttar Pradesh, Tamil Nadu and Andhra Pradesh have emerged as the top states in the seventh National Water Awards, announced by Union Jal Shakti Minister C R Patil in New Delhi. Sixty-nine winners were chosen from ninety-two valid entries, after field checks by the Central Water Commission and the Central Ground Water Board. Uttar Pradesh won for water resource management, Tamil Nadu for the Jal Jeevan Mission tap water programme, and Andhra Pradesh for community-led water conservation. Among districts, Ganjam in Odisha, Koderma in Jharkhand and Surajpur in Chhattisgarh took first place in the three categories. The awards will be presented at Vigyan Bhawan in New Delhi on December twenty-eighth.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "Vigyan Bhawan New Delhi",
+   "shots": [
+    {
+     "line": "Uttar Pradesh, Tamil Nadu and",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261214173726_8775d7.jpg",
+     "credit": "PIB India (official website)"
+    },
+    {
+     "line": "Sixty-nine winners were chosen from",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261214173719_4a1ed9.jpg",
+     "credit": "PIB India (official website)"
+    },
+    {
+     "line": "Uttar Pradesh won for water",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Best States 2025",
+      "sub": "Seventh National Water Awards",
+      "facts": [
+       [
+        "UP",
+        "water management"
+       ],
+       [
+        "TN",
+        "Jal Jeevan Mission"
+       ],
+       [
+        "AP",
+        "water conservation"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Among districts, Ganjam in Odisha,",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image004_20261214173733_bda9a6.jpg",
+     "credit": "PIB India (official website)"
+    },
+    {
+     "line": "The awards will be presented",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261214173711_b2341c.jpg",
+     "credit": "PIB India (official website)"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-national-water-awards-2025",
+   "scope": "common"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
    "place": "Miami, United States",
-   "headline": "Modi meets Merz and Burnham at G20 in Miami",
-   "headline_spoken": "Prime Minister Modi has met German Chancellor Friedrich Merz and British Prime Minister Andy Burnham at the G20 summit in Miami.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "globe",
-   "image_query": "",
+   "headline": "Putin tells G20 there was no invasion, Europe hits back",
+   "headline_spoken": "Putin tells the G20 there was no invasion of Ukraine, and Europe hits back.",
+   "sources_checked": "AFP via Korea Times (seen 03:32 IST), AFP via Yahoo News 'Putin's brief G20 address met with sharp rebuke' (03:33 IST), Ukrinform von der Leyen 'Why not today' (03:40 IST), @vonderleyen X post 2132546287463473548 (03:41 IST)",
+   "body": "Russian President Vladimir Putin has told the Group of Twenty summit in Miami that his country never invaded Ukraine. Speaking by video from his Valdai residence, he called the war a fight for self-determination and attacked European sanctions. European leaders pushed back sharply in the room. European Commission President Ursula von der Leyen said Mr Putin started the war and could end it any day, asking, why not today. British Prime Minister Andy Burnham urged him to stop the killing now, while German Chancellor Friedrich Merz said the Russian leader talks but does not listen. The summit, hosted by US President Donald Trump, closes later today.",
+   "image_query": "G20 summit leaders Miami",
    "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "PMO India (X) 14 Dec 09:03-09:08 IST; narendramodi (X) 14 Dec; MEA India (X) 14 Dec; Outlook India 14 Dec (Modi meets Merz, Burnham, Cook, Pichai); The Week 14 Dec; The Hindu 14 Dec (Trump: very close on deal)",
-   "body": "Prime Minister Narendra Modi has begun his engagements at the G20 leaders' summit in Miami, his thirteenth G20 summit. He held talks with German Chancellor Friedrich Merz on a roadmap for the next decade of the India-Germany partnership, as the two countries mark seventy-five years of ties. With British Prime Minister Andy Burnham, he discussed the India-UK Vision twenty thirty-five and the target of doubling trade before twenty thirty. President Donald Trump, who is hosting the summit, says a trade deal with India is getting very close, and a meeting between the two leaders is expected.",
-   "place_query": "Miami",
-   "shots": [
-    {
-     "line": "Prime Minister Narendra Modi has",
-     "image": "https://pbs.twimg.com/media/HZcUpWfX0AAh80T?format=jpg&name=large",
-     "credit": "MEA India (X)"
-    },
-    {
-     "line": "He held talks with German",
-     "image": "https://pbs.twimg.com/media/HZdvcAubMAIHc8D?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "With British Prime Minister Andy",
-     "image": "https://pbs.twimg.com/media/HZdwv-obYAEhJum?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "President Donald Trump, who is",
-     "image": "https://pbs.twimg.com/media/HZeECMnbgAAYX_8?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    }
-   ],
-   "visual_check": "Modi arriving at Miami (MEA); Modi with Merz (narendramodi); Modi with Burnham; last line shows the summit bilateral setting (Modi-Merz with flags) as no Trump meeting yet",
-   "topic_id": "2026-12-14-g20-miami-modi-bilaterals",
-   "scope": "common"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Jaipur, Rajasthan",
-   "headline": "Rajasthan Assembly passes Uniform Civil Code Bill",
-   "headline_spoken": "The Rajasthan Assembly has passed the state's Uniform Civil Code Bill.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "Bhajanlal Sharma (X) 14 Dec 14:20 IST post with Assembly video and House photos, IANS via Nationpress and Punjab Kesari 14 Dec 14:13, NewsBytes 14 Dec 14:46, Dynamite News 14 Dec 15:05",
-   "body": "The Rajasthan Legislative Assembly has passed the Rajasthan Uniform Civil Code Bill, twenty twenty-six, making it the fifth state to adopt such a law. Speaker Vasudev Devnani put the bill to the House after Parliamentary Affairs Minister Jogaram Patel moved it. The law sets common rules for marriage, divorce, succession and maintenance, makes registration of marriages, divorces and live-in relationships compulsory, and bans polygamy. Scheduled Tribes and communities with constitutionally protected customary rights are kept out of its scope. Chief Minister Bhajanlal Sharma said the law gives equal rights to every citizen, while Congress members led by Leader of the Opposition Tikaram Jully walked out of the House.",
-   "place_query": "Jaipur",
-   "shots": [
-    {
-     "line": "The Rajasthan Legislative Assembly has",
-     "image": "https://video.twimg.com/amplify_video/2132397760284639232/vid/avc1/1920x1080/l2ZDUAlKRk8pwM8o.mp4",
-     "credit": "Bhajanlal Sharma (X)"
-    },
-    {
-     "line": "Speaker Vasudev Devnani put the",
-     "image": "https://video.twimg.com/amplify_video/2132397760284639232/vid/avc1/1920x1080/l2ZDUAlKRk8pwM8o.mp4",
-     "credit": "Bhajanlal Sharma (X)",
-     "start": 8
-    },
-    {
-     "line": "The law sets common rules",
-     "image": "https://pbs.twimg.com/media/HZfZkf8acAATC-6?format=jpg&name=large",
-     "credit": "Bhajanlal Sharma (X)"
-    },
-    {
-     "line": "Scheduled Tribes and communities with",
-     "image": "https://pbs.twimg.com/media/HZfZkf5aYAAQYSG?format=jpg&name=large",
-     "credit": "Bhajanlal Sharma (X)"
-    },
-    {
-     "line": "Chief Minister Bhajanlal Sharma said",
-     "image": "https://pbs.twimg.com/media/HZfZkf2awAAfYE4?format=jpg&name=large",
-     "credit": "Bhajanlal Sharma (X)"
-    }
-   ],
-   "visual_check": "CM's X video: Speaker Devnani in the Rajasthan Assembly chair announcing (lines 1-2); CM's House photos: members raising hands in the Assembly (rules line), CM speaking in the House wide (exemptions line), CM Bhajanlal Sharma speaking at his seat (CM line). No stock.",
-   "no_official": "14 Dec 16:30 IST: Bhajanlal Sharma (X) has video + photos (used); no Congress/Tikaram Jully picture used for the walkout clause (political, kept to CM's House photo)",
-   "topic_id": "2026-12-14-rajasthan-ucc-bill-passed",
-   "scope": "common"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Hyderabad, Telangana",
-   "headline": "IndiGo flights cancelled after global Microsoft Azure outage",
-   "headline_spoken": "A global Microsoft Azure outage has forced IndiGo to cancel and reschedule flights across India.",
-   "data_card": false,
-   "stat": "166",
-   "stat_label": "IndiGo flights cancelled",
-   "facts": [
-    "IndiGo systems hit at about 2 am by the outage",
-    "Systems back up and stabilising from 6.55 am",
-    "Ministry of Civil Aviation monitoring round the clock"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 14 Dec 2026 (IndiGo Azure disruption), Ministry of Civil Aviation post on X 14 Dec 2026, IndiGo posts on X 14 Dec 2026",
-   "body": "A global Microsoft Azure disruption hit IndiGo's reservation and operations systems early this morning, forcing the airline to cancel around one hundred and sixty-six flights and reschedule others. The Ministry of Civil Aviation says it is watching the situation round the clock with the airline and the airports. By about seven in the morning IndiGo said its systems were back up and services were stabilising. Passengers can take a full refund or a free change, and are asked to check their flight status before leaving for the airport.",
-   "place_query": "Hyderabad",
-   "shots": [
-    {
-     "line": "A global Microsoft Azure disruption",
-     "card": {
-      "label": "OUTAGE",
-      "title": "Microsoft Azure disruption",
-      "sub": "IndiGo systems hit early on Monday"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Ministry of Civil Aviation says",
-     "card": {
-      "label": "MINISTRY",
-      "title": "Civil Aviation Ministry",
-      "sub": "Monitoring round the clock"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "By about seven in the morning",
-     "card": {
-      "label": "RECOVERY",
-      "title": "Systems back up, stabilising",
-      "sub": "IndiGo's update at 6.55 am"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Passengers can take a full",
-     "card": {
-      "label": "PASSENGERS",
-      "title": "Full refund or free change",
-      "sub": "Check flight status before leaving"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 2026: official handles of this story checked on X (Coal India, MinOfCoal, NDRF, ECL, Kishan Reddy; IndiGo, MoCA; Gujarat Police) – they posted text only or nothing on this event; other accounts not yet opened this run; VNN information card shown instead of an unverified picture",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-indigo-azure-outage",
-   "scope": "common"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Rajrappa, Jharkhand",
-   "headline": "CISF seizes 408 tonnes of illegal coal in Jharkhand",
-   "headline_spoken": "The Central Industrial Security Force has seized four hundred and eight tonnes of illegally stored coal near the Rajrappa mines in Jharkhand.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "pin",
-   "sources_checked": "PIB release PRID 2349411 (MHA, 14 Dec 2026); PIB India (X) https://x.com/PIB_India/status/2132454348907336098; PIB Home Affairs (X) https://x.com/PIBHomeAffairs/status/2132450883783004400; CISF (X) repost 14 Dec",
-   "body": "The Central Industrial Security Force has seized four hundred and eight tonnes of illegally stored coal near the Rajrappa mines in Jharkhand. The coal had been piled up in a forest area close to the Rajrappa project of Central Coalfields Limited. Acting on intelligence and round-the-clock surveillance, a team of the force raided the site in an operation that lasted about fifteen hours. A group tried to obstruct the team, but the situation was handled peacefully, the Home Ministry said. The force says the drive is part of its zero coal leakage policy, aimed at stopping coal theft and illegal mining in the region.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
+    "G20 summit leaders Miami",
+    "Ursula von der Leyen G20"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "The Central Industrial Security Force",
-     "image": "https://pbs.twimg.com/media/HZf2RRfaEAAMEAs?format=png&name=large",
-     "credit": "PIB India (X)"
+     "line": "Russian President Vladimir Putin has",
+     "image": "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn?format=jpg&name=large",
+     "credit": "The White House (X)"
     },
     {
-     "line": "The coal had been piled",
-     "image": "https://pbs.twimg.com/media/HZf2SZGbMAAHJDl?format=png&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "Acting on intelligence and round-the-clock",
-     "image": "https://pbs.twimg.com/media/HZf2TLkaoAMM9-s?format=png&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "A group tried to obstruct",
-     "image": "https://pbs.twimg.com/media/HZf2T9ja0AAFumP?format=png&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "The force says the drive",
-     "image": "https://pbs.twimg.com/media/HZf2VKubAAAqMqZ?format=png&name=large",
-     "credit": "PIB India (X)"
-    }
-   ],
-   "visual_check": "All five lines use PIB India's own photos of the operation (looked at: aerial of the coal dump with trucks and JCB; CISF personnel with bagged coal; dog squad on the coal yard; CISF team beside a seized coal heap; loader filling a truck).",
-   "video_checked": [
-    "@CISFHQrs filter:videos since 13 Dec – photos only",
-    "@PIBHomeAffairs – photos only",
-    "@PIB_India – photos only"
-   ],
-   "topic_id": "2026-12-14-cisf-jharkhand-coal-seizure",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Khasab, Oman",
-   "headline": "Two Indian crew missing after attack on dhow near Oman",
-   "headline_spoken": "Two Indian sailors are missing after a cargo dhow with eleven Indian crew members came under attack near Khasab in Oman.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "globe",
-   "sources_checked": "MEA India (X) statement 14 Dec 2026 https://x.com/MEAIndia/status/2132469210408435878 (UAE-flagged dhow MSV Emirates 5, 11 Indian crew, attacked near Khasab 13 Dec; 6 rescued, 3 injured out of danger, 2 missing); Embassy of India Muscat (X) https://x.com/Indemb_Muscat/status/2132433485340282909 (same numbers, coordination with Omani authorities); ANI / Orissa POST 14 Dec (per common research). Attacker not named by any official – not aired.",
-   "body": "Two Indian sailors are missing after a cargo dhow with eleven Indian crew members came under attack near Khasab in Oman. The UAE-flagged dhow, Emirates Five, was reportedly hit close to the Strait of Hormuz. Six crew members were rescued safely, and three others are being treated at a hospital in Khasab and are out of danger, the Ministry of External Affairs said. The Embassy of India in Muscat says it is working closely with Omani authorities on the safety of the crew. India called the continuing attacks on commercial shipping in the region deeply worrying and condemnable, saying free navigation must be restored quickly.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Two Indian sailors are missing",
-     "image": "../common/media/2026-12-14/mea_khasab_dhow_statement_14dec.jpg",
-     "credit": "MEA India (X)",
-     "textimg": true
-    },
-    {
-     "line": "The UAE-flagged dhow, Emirates Five",
-     "image": "../common/media/2026-12-14/nasa_iss_strait_of_hormuz_file.jpg",
-     "credit": "NASA (official website) • File photo"
-    },
-    {
-     "line": "Six crew members were rescued",
+     "line": "Speaking by video from his",
      "card": {
-      "label": "CREW OF 11",
-      "title": "6 safe, 3 injured, 2 missing",
-      "sub": "Injured treated in Khasab, out of danger"
+      "label": "KEY FACTS",
+      "title": "Putin at G20 by video",
+      "sub": "Denies invasion, attacks European sanctions",
+      "facts": [
+       [
+        "Valdai",
+        "speaking from"
+       ],
+       [
+        "Lavrov",
+        "leads Russian team"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The Embassy of India in",
+     "line": "European leaders pushed back sharply",
      "card": {
-      "label": "EMBASSY OF INDIA, MUSCAT",
-      "title": "In touch with Omani authorities",
-      "sub": "Safety of the Indian crew"
+      "label": "KEY FACTS",
+      "title": "Putin at G20 by video",
+      "sub": "Denies invasion, attacks European sanctions",
+      "facts": [
+       [
+        "Valdai",
+        "speaking from"
+       ],
+       [
+        "Lavrov",
+        "leads Russian team"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "India called the continuing attacks",
-     "image": "../common/media/2026-12-14/mea_khasab_dhow_statement_14dec.jpg",
-     "credit": "MEA India (X)",
-     "textimg": true
-    }
-   ],
-   "no_official": "14 Dec 22:35: MEAIndia (X) – statement card only, no video; Indemb_Muscat (X) – text post, no media; X search 'Khasab dhow filter:media' – only outlet/unverified posts. Official MEA card + NASA ISS file photo of the Strait of Hormuz + VNN cards used.",
-   "visual_check": "No stock. MEA statement card (looked at: MEA letterhead, crew numbers, 14 Dec) on the opening and India-reaction lines; NASA ISS file photo of the Strait of Hormuz (looked at: Gulf/Musandam from orbit) for the location line; VNN cards with the verified crew numbers, embassy line and 'attacker not named'.",
-   "topic_id": "2026-12-14-oman-khasab-dhow-attack-indian-crew",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Gansu, China",
-   "headline": "China earthquake: 61 dead, 121 hurt in Gansu",
-   "headline_spoken": "Sixty-one people have died and a hundred and twenty-one were injured in an earthquake in China's Gansu province.",
-   "data_card": true,
-   "stat": "61",
-   "stat_label": "dead in the Gansu quake",
-   "facts": [
-    "Magnitude 5.8 quake at 10 km depth",
-    "121 people injured in Gansu and Ningxia",
-    "Over 900 rescuers sent to Huining county"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "sources_checked": "CGTN 14 Dec 13:01 (toll 61: 59 Gansu, 2 Ningxia); Nation Press/IANS 14 Dec (61 dead, 121 injured, 5:13 am, depth 10 km, 900+ rescuers); People's Daily 14 Dec; USGS event page",
-   "body": "A strong earthquake has killed sixty-one people in northwest China. The quake, of magnitude five point eight, struck Huining county in Gansu province before dawn, at a shallow depth of about ten kilometres. Fifty-nine people died in Gansu and two in the neighbouring Ningxia region, and a hundred and twenty-one were injured. More than nine hundred rescuers, with rescue dogs, are searching damaged buildings in snowy conditions.",
-   "shots": [
-    {
-     "line": "A strong earthquake has killed",
-     "card": {
-      "label": "EARTHQUAKE",
-      "title": "Gansu quake: 61 dead",
-      "sub": "Huining county, northwest China"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The quake, of magnitude five",
-     "image": "../common/media/2026-12-14/usgs_gansu_quake_intensity_14dec.jpg",
-     "credit": "US Geological Survey (official website)",
-     "textimg": true
-    },
-    {
-     "line": "Fifty-nine people died in Gansu",
-     "image": "../common/media/2026-12-14/usgs_gansu_quake_exposure_14dec.png",
-     "credit": "US Geological Survey (official website)",
-     "textimg": true
-    },
-    {
-     "line": "More than nine hundred rescuers",
-     "image": "../common/media/2026-12-14/nfra_huining_rescue_14dec.png",
-     "credit": "China National Fire and Rescue Administration",
-     "textimg": true
-    }
-   ],
-   "visual_check": "USGS shaking-intensity map and exposure map on the magnitude/toll lines; China fire-rescue still of rescuers carrying a stretcher in snow on the rescue line; card for the toll opener (sensitive, no stock)",
-   "topic_id": "2026-12-14-china-gansu-earthquake",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Miami, United States",
-   "headline": "Putin to join G20 by video as UK vows to call out Russia",
-   "headline_spoken": "Vladimir Putin will address the G20 by video link, and Britain says it will confront Russia over Ukraine.",
-   "data_card": false,
-   "stat": "Zoom",
-   "stat_label": "Putin joins G20 remotely",
-   "facts": [
-    "Putin declined to travel, sends Lavrov in person",
-    "Burnham will stay in the room and speak out",
-    "Britain hosts the G20 next year in Manchester"
-   ],
-   "icon": "globe",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 14 Dec 2026 (AFP), Reuters 14 Dec 2026 (Burnham on Putin at G20), AFP interview with Burnham 13 Dec 2026",
-   "body": "Russian President Vladimir Putin will join the G20 summit in Miami by video link, after declining the invitation to attend in person. President Trump says he expects leaders to be respectful. British Prime Minister Andy Burnham says he will not walk out, but will stay and call out Russia's illegal invasion of Ukraine and ask for an immediate ceasefire. He added that Mr Putin would not be invited when Britain hosts the G20 in Manchester next year.",
-   "place_query": "Miami",
-   "shots": [
-    {
-     "line": "Russian President Vladimir Putin",
-     "card": {
-      "label": "G20",
-      "title": "Putin joins by video",
-      "sub": "Declined to attend in person"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "President Trump says he",
-     "card": {
-      "label": "TRUMP",
-      "title": "Leaders should be respectful",
-      "sub": "Trump on Putin's video address"
-     },
-     "credit": "VNN Graphics"
+     "line": "European Commission President Ursula von",
+     "image": "https://pbs.twimg.com/media/HZhTik1XwAALZs9?format=jpg&name=large",
+     "credit": "Ursula von der Leyen (X)"
     },
     {
      "line": "British Prime Minister Andy Burnham",
      "card": {
-      "label": "UK",
-      "title": "Burnham will stay and speak out",
-      "sub": "Call for an immediate ceasefire"
+      "label": "UPDATE",
+      "title": "Leaders push back",
+      "sub": "Burnham: end the killing now. Merz: he talks, does not listen"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "He added that Mr Putin",
+     "line": "The summit, hosted by US",
      "card": {
-      "label": "NEXT G20",
-      "title": "Manchester hosts in 2027",
-      "sub": "No invitation for Putin"
+      "label": "UPDATE",
+      "title": "Leaders push back",
+      "sub": "Burnham: end the killing now. Merz: he talks, does not listen"
      },
      "credit": "VNN Graphics"
     }
    ],
-   "no_official": "14 Dec 13:25: MEAIndia/PMOIndia posts are on Modi's bilaterals only; Kremlin/UK PM pictures of this item not found on X 14 Dec; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-putin-g20-video-uk-russia",
-   "scope": "own"
+   "topic_id": "2026-12-15-g20-intl"
   },
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
-   "place": "Baric, Serbia",
-   "headline": "Serbia explosives plant blasts: toll rises to 14",
-   "headline_spoken": "The death toll from the blasts at an explosives plant in Serbia has risen to fourteen.",
-   "data_card": true,
-   "stat": "14",
-   "stat_label": "dead in the Baric blasts",
-   "facts": [
-    "More than 1,700 people injured",
-    "About 6,000 residents of Baric evacuated",
-    "Three days of national mourning declared"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (AP: Serbia explosives factory blast), AP 13 Dec 2026, Serbian police statement 12 Dec 2026; ABC News (14 dead, over 1,700 injured); Gulf Today 13 Dec (toll 14, mourning); IBTimes UK (toll 14)",
-   "body": "The death toll has risen to fourteen after a series of blasts at the Prva Iskra explosives plant in the town of Baric, near Belgrade. More than seventeen hundred people were injured. About six thousand residents, the entire town, were evacuated, and satellite images show the factory site in ruins. The government has declared three days of mourning, and top security officials are meeting to find the cause.",
-   "place_query": "Baric Serbia",
-   "shots": [
-    {
-     "line": "The death toll has risen",
-     "card": {
-      "label": "TOLL",
-      "title": "14 dead in Baric",
-      "sub": "Prva Iskra explosives plant"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "More than seventeen hundred people",
-     "card": {
-      "label": "INJURED",
-      "title": "Over 1,700 injured",
-      "sub": "Blasts began at 3.40 am Saturday"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "About six thousand residents, the",
-     "card": {
-      "label": "EVACUATED",
-      "title": "About 6,000 evacuated",
-      "sub": "The entire town of Baric"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The government has declared three",
-     "card": {
-      "label": "MOURNING",
-      "title": "Three days of mourning",
-      "sub": "Cause under investigation"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: Serbian government (SrbijaVlada) and President Vucic (avucic) checked on X – no pictures of the site posted; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-serbia-explosives-plant-toll",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Brussels, Belgium",
-   "headline": "EU agrees 22nd package of sanctions against Russia",
-   "headline_spoken": "The European Union has agreed a fresh package of sanctions against Russia.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "image_query": "",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
+   "place": "Moscow, Russia",
+   "headline": "Russia declares Christmas truce in Ukraine war",
+   "headline_spoken": "Russia declares a Christmas truce in the Ukraine war, with a big prisoner swap due.",
+   "sources_checked": "Particle news summary of Russia Defence Ministry statement (03:36 IST), roic.ai 'Russia Declares Christmas Ceasefire in Ukraine for December 24-26' (03:37 IST), ANI headline 'Russia announces Christmas ceasefire with Ukraine from December 24-26' (03:30 IST), urgent.news world wire 'Trump announces traditional Christmas ceasefire' (03:32 IST), Euronews/Al Jazeera 11 Dec background on 1,702-each swap",
+   "body": "Russia's Defence Ministry has announced a pause in fighting in Ukraine over Christmas, from the twenty-fourth to the twenty-sixth of December. Moscow says it will halt missile, drone and artillery strikes, but only if Ukraine does the same. Two more short truces are planned around New Year and early January. US President Donald Trump told leaders at the Group of Twenty summit that he had negotiated the Christmas pause. Ukrainian President Volodymyr Zelenskyy has backed the plan, though officials in Kyiv say they will believe it when they see it. The war's biggest prisoner exchange, one thousand seven hundred and two captives from each side, is expected this week.",
+   "image_query": "Ukraine war ceasefire",
    "image_queries": [
-    "",
-    ""
+    "Ukraine war ceasefire",
+    "Kyiv winter city"
    ],
-   "place_query": "",
-   "sources_checked": "EU External Action/EEAS (X) 14 Dec, Kaja Kallas (X) 14 Dec, EU Council (X) 14 Dec, Sofia Globe 14 Dec https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/, Greek City Times 14 Dec, 1news.az 14 Dec",
-   "body": "European Union foreign ministers have agreed a twenty-second package of sanctions against Russia over its war in Ukraine, at a meeting in Brussels. The bloc's foreign policy chief, Kaja Kallas, said the measures go after the money Russia uses to pay for the war. The package targets crypto, energy and banks, brings in visa bans for Russian athletes and former soldiers, and goes after the shadow fleet of oil tankers. Kallas said the sanctions will now stay in place for three years. Ministers also sanctioned eight people and three groups for spreading false information, and condemned what they called a co-ordinated Russian campaign of sabotage across Europe. The package still needs formal legal approval.",
+   "place_query": "Kremlin Moscow",
    "shots": [
     {
-     "line": "European Union foreign ministers have",
-     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
-     "credit": "Kaja Kallas (X)",
-     "start": 0,
+     "line": "Russia's Defence Ministry has announced",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Christmas truce declared",
+      "sub": "24 to 26 December, if Ukraine reciprocates",
+      "facts": [
+       [
+        "24-26",
+        "December truce"
+       ],
+       [
+        "3",
+        "holiday pauses planned"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Moscow says it will halt",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Christmas truce declared",
+      "sub": "24 to 26 December, if Ukraine reciprocates",
+      "facts": [
+       [
+        "24-26",
+        "December truce"
+       ],
+       [
+        "3",
+        "holiday pauses planned"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Two more short truces are",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Christmas truce declared",
+      "sub": "24 to 26 December, if Ukraine reciprocates",
+      "facts": [
+       [
+        "24-26",
+        "December truce"
+       ],
+       [
+        "3",
+        "holiday pauses planned"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "US President Donald Trump told",
+     "image": "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn?format=jpg&name=large",
+     "credit": "The White House (X)"
+    },
+    {
+     "line": "Ukrainian President Volodymyr Zelenskyy has",
+     "image": "https://pbs.twimg.com/media/HZSQR4oXcAAgYQI?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X) • File photo"
+    },
+    {
+     "line": "The war's biggest prisoner exchange,",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Biggest prisoner swap",
+      "sub": "Expected this week",
+      "facts": [
+       [
+        "1,702",
+        "from each side"
+       ],
+       [
+        "3,404",
+        "captives in all"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-russia-christmas-truce"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
+   "place": "Kuwait City, Kuwait",
+   "headline": "Trump warns Iran after drone attack on base in Kuwait",
+   "headline_spoken": "Trump warns Iran after a drone attack on an air base in Kuwait.",
+   "sources_checked": "The New Arab 'After Iran hits Kuwait, Trump warns will finish the war' (03:31 IST), Just Security Early Edition 14 Dec citing AP (03:27 IST), Al Jazeera live page 'Iran attacks Kuwait as Trump says US may go on offensive' (03:29 IST), @KuwaitArmyGHQ X 2132295736138367424 and @MOFAKuwait X 2132353959469740516 (03:45 IST)",
+   "body": "US President Donald Trump has warned that America may go on the offensive to finish the war with Iran, after a fresh drone attack on Kuwait. Iran's Revolutionary Guard said it targeted a drone command centre at the Ali Al Salem air base, which is used by US forces. Kuwait's army said its air defences responded to hostile drones before dawn. The Kuwaiti Foreign Ministry condemned the attack as a dangerous escalation and a breach of its sovereignty. Tehran called it revenge for a US strike in the Strait of Hormuz. The flare-up matters to India, with many Indians in Kuwait and much of its oil shipped through the Gulf.",
+   "image_query": "Kuwait City skyline",
+   "image_queries": [
+    "Kuwait City skyline",
+    "Persian Gulf oil tanker"
+   ],
+   "place_query": "Kuwait Towers",
+   "shots": [
+    {
+     "line": "US President Donald Trump has",
+     "card": {
+      "label": "UPDATE",
+      "title": "Trump warns Iran",
+      "sub": "US may go on the offensive to finish the war"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Iran's Revolutionary Guard said it",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Drone attack on Kuwait",
+      "sub": "Iran says it hit Ali Al Salem air base",
+      "facts": [
+       [
+        "Ali Al Salem",
+        "air base targeted"
+       ],
+       [
+        "US",
+        "forces use the base"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Kuwait's army said its air",
+     "image": "https://pbs.twimg.com/media/HZdvqoSWwAA4Axk?format=jpg&name=large",
+     "credit": "Kuwait Army (X)",
      "textimg": true
     },
     {
-     "line": "The bloc's foreign policy chief",
-     "image": "https://pbs.twimg.com/media/HZgN7dFXcAAEHJ-?format=jpg&name=large",
-     "credit": "EU External Action (X)",
+     "line": "The Kuwaiti Foreign Ministry condemned",
+     "image": "https://pbs.twimg.com/media/HZeknpZXIAArXki?format=jpg&name=large",
+     "credit": "Kuwait Foreign Ministry (X)",
      "textimg": true
     },
     {
-     "line": "The package targets crypto",
-     "image": "https://video.twimg.com/amplify_video/2132393384593555456/vid/avc1/1080x1440/DmYVXLeLm3NEzEag.mp4",
-     "credit": "EU External Action (X)",
-     "start": 0,
+     "line": "Tehran called it revenge for",
+     "image": "https://pbs.twimg.com/media/HZeknpZXIAArXki?format=jpg&name=large",
+     "credit": "Kuwait Foreign Ministry (X)",
      "textimg": true
     },
     {
-     "line": "Kallas said the sanctions will",
-     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
-     "credit": "Kaja Kallas (X)",
-     "start": 58,
-     "textimg": true
-    },
-    {
-     "line": "Ministers also sanctioned eight people",
-     "image": "https://pbs.twimg.com/media/HZfsABuW4AAu4hS?format=jpg&name=large",
-     "credit": "EU External Action (X)",
-     "textimg": true
-    },
-    {
-     "line": "The package still needs formal",
-     "image": "https://video.twimg.com/amplify_video/2132388931719098368/vid/avc1/1920x1080/4qwZ29JfpV-OCV9H.mp4",
-     "credit": "Kaja Kallas (X)",
-     "start": 96,
+     "line": "The flare-up matters to India,",
+     "image": "https://pbs.twimg.com/media/HZeknpZXIAArXki?format=jpg&name=large",
+     "credit": "Kuwait Foreign Ministry (X)",
      "textimg": true
     }
    ],
-   "visual_check": "No stock. Kallas's own doorstep video in Brussels (EU flags, English subtitles: 'political endorsement to the 22nd sanctions package' at 0-3 s, 'we are going to extend the sanctions' at ~60 s, 'a chance for a change' ~100 s); EEAS quote card with Kallas photo on her line; EEAS vertical video ('sanctions against crypto') on the measures line; EEAS statement card on the hybrid-campaign line. All frames looked at.",
-   "topic_id": "2026-12-14-eu-22nd-russia-sanctions",
+   "topic_id": "2026-12-15-iran-kuwait-trump"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
+   "place": "Miami, United States",
+   "headline": "US and Vietnam seal trade pact on G20 sidelines",
+   "headline_spoken": "The US and Vietnam seal a trade pact on the sidelines of the G20.",
+   "sources_checked": "AFP via Yahoo News Singapore 'Trump signs trade agreement with Vietnam' (03:50 IST), AP via Boston Globe 'US, Vietnam sign trade deal that includes Boeing planes' (03:48 IST), White House joint statement page whitehouse.gov (03:46 IST)",
+   "body": "US President Donald Trump and Vietnam's leader To Lam have signed a joint statement on a trade deal at the Group of Twenty summit in Miami. Vietnam will remove tariffs on almost all American exports, from vehicles and medical devices to meat. Hanoi will also buy about one billion dollars of US defence equipment, including three C-130J transport planes. Business deals worth over nineteen billion dollars came alongside, led by an order for up to twenty Boeing wide-body jets. To Lam said the trade deficit will no longer be a major issue between the two nations. Indian exporters, rivals to Vietnam in electronics and textiles, will watch closely.",
+   "image_query": "Vietnam port container ship",
+   "image_queries": [
+    "Vietnam port container ship",
+    "Hanoi city skyline"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "US President Donald Trump and",
+     "image": "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn?format=jpg&name=large",
+     "credit": "The White House (X)"
+    },
+    {
+     "line": "Vietnam will remove tariffs on",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "US-Vietnam trade pact",
+      "sub": "Tariffs on nearly all US goods to go",
+      "facts": [
+       [
+        "$1 bn",
+        "US defence buys"
+       ],
+       [
+        "$19 bn",
+        "business deals"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hanoi will also buy about",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "US-Vietnam trade pact",
+      "sub": "Tariffs on nearly all US goods to go",
+      "facts": [
+       [
+        "$1 bn",
+        "US defence buys"
+       ],
+       [
+        "$19 bn",
+        "business deals"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Business deals worth over nineteen",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Boeing order",
+      "sub": "Up to 20 wide-body jets",
+      "facts": [
+       [
+        "20",
+        "Boeing 777-9 jets"
+       ],
+       [
+        "$13.2 bn",
+        "Boeing sale"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "To Lam said the trade",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Boeing order",
+      "sub": "Up to 20 wide-body jets",
+      "facts": [
+       [
+        "20",
+        "Boeing 777-9 jets"
+       ],
+       [
+        "$13.2 bn",
+        "Boeing sale"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Indian exporters, rivals to Vietnam",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Boeing order",
+      "sub": "Up to 20 wide-body jets",
+      "facts": [
+       [
+        "20",
+        "Boeing 777-9 jets"
+       ],
+       [
+        "$13.2 bn",
+        "Boeing sale"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-us-vietnam-trade-deal"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
+   "place": "Washington, United States",
+   "headline": "US judge throws out leak case against James Comey",
+   "headline_spoken": "A US judge throws out the leak case against former FBI chief James Comey.",
+   "sources_checked": "AP via KSAT 'Judge dismisses classified leak case against ex-FBI director James Comey' (03:44 IST), PBS NewsHour same (03:43 IST), CNBC/ABC/NBC headlines in search (03:42 IST), urgent.news wire (03:32 IST)",
+   "body": "A federal judge in the United States has dismissed the criminal case accusing former Federal Bureau of Investigation Director James Comey of authorising a leak of classified information. Judge Trevor McFadden ruled that the Justice Department had missed the ten-year time limit for bringing charges. In October, prosecutors skipped a grand jury and filed charges directly, hoping to keep the case alive. The judge called that filing a legal nullity, but said a grand jury could still investigate Mr Comey and bring a timely indictment. Asked about the ruling at the Group of Twenty summit, President Donald Trump said it is impossible for his side to win in Washington.",
+   "image_query": "US federal courthouse Washington",
+   "image_queries": [
+    "US federal courthouse Washington",
+    "US Justice Department building"
+   ],
+   "place_query": "US Capitol Washington",
+   "shots": [
+    {
+     "line": "A federal judge in the",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/James_Comey_official_portrait.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "Judge Trevor McFadden ruled that",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Comey case dismissed",
+      "sub": "Ten-year limit missed, judge rules",
+      "facts": [
+       [
+        "10 yrs",
+        "time limit missed"
+       ],
+       [
+        "Oct",
+        "charges filed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In October, prosecutors skipped a",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Comey case dismissed",
+      "sub": "Ten-year limit missed, judge rules",
+      "facts": [
+       [
+        "10 yrs",
+        "time limit missed"
+       ],
+       [
+        "Oct",
+        "charges filed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The judge called that filing",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Comey case dismissed",
+      "sub": "Ten-year limit missed, judge rules",
+      "facts": [
+       [
+        "10 yrs",
+        "time limit missed"
+       ],
+       [
+        "Oct",
+        "charges filed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Asked about the ruling at",
+     "image": "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn?format=jpg&name=large",
+     "credit": "The White House (X)"
+    }
+   ],
+   "topic_id": "2026-12-15-comey-case-dismissed"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "Checked @Isaac_Herzog X post 2132572660286488889 (text only, no media), @IsraelMFA X timeline results (no Morocco appointment post with media), Eisenkot's Hebrew post cited by Hespress (no photo of the appointment); no official photo of the appointment published",
+   "scope": "common",
+   "place": "Rabat, Morocco",
+   "headline": "Morocco names its first ever ambassador to Israel",
+   "headline_spoken": "Morocco names its first ever ambassador to Israel.",
+   "sources_checked": "The National 'Morocco appoints its first ambassador to Israel' (03:44 IST), AFP via Yahoo 'Morocco names first ambassador to Israel, Eisenkot hails move' (03:45 IST), Hespress (03:47 IST), @Isaac_Herzog X 2132572660286488889 (03:49 IST)",
+   "body": "Morocco has appointed its first ambassador to Israel, six years after the two countries restored ties under the US-brokered Abraham Accords. King Mohammed the Sixth named Zineb Bentahila, formerly deputy head of Morocco's mission in Washington, to the post. Until now, both nations had only liaison offices in Rabat and Tel Aviv. Israel's new Prime Minister Gadi Eisenkot, the son of Moroccan Jewish immigrants, called it an exciting moment for all Israelis and thanked the king. President Isaac Herzog also praised what he called a historic decision. Israel has yet to name its own ambassador to Rabat.",
+   "image_query": "Rabat Morocco city",
+   "image_queries": [
+    "Rabat Morocco city",
+    "Morocco Israel flags"
+   ],
+   "place_query": "Hassan Tower Rabat",
+   "shots": [
+    {
+     "line": "Morocco has appointed its first",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "First envoy to Israel",
+      "sub": "Six years after ties restored",
+      "facts": [
+       [
+        "2020",
+        "ties restored"
+       ],
+       [
+        "1st",
+        "Moroccan ambassador"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "King Mohammed the Sixth named",
+     "card": {
+      "label": "UPDATE",
+      "title": "Zineb Bentahila",
+      "sub": "Named Morocco's ambassador to Israel"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Until now, both nations had",
+     "card": {
+      "label": "UPDATE",
+      "title": "Zineb Bentahila",
+      "sub": "Named Morocco's ambassador to Israel"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel's new Prime Minister Gadi",
+     "card": {
+      "label": "UPDATE",
+      "title": "Israel welcomes move",
+      "sub": "Eisenkot and Herzog hail historic decision"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President Isaac Herzog also praised",
+     "card": {
+      "label": "UPDATE",
+      "title": "Israel welcomes move",
+      "sub": "Eisenkot and Herzog hail historic decision"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel has yet to name",
+     "card": {
+      "label": "UPDATE",
+      "title": "Israel welcomes move",
+      "sub": "Eisenkot and Herzog hail historic decision"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-morocco-israel-ambassador"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Sensex, Nifty end flat after a volatile session",
+   "headline_spoken": "The Sensex and the Nifty ended almost flat after a volatile session.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Business Today closing bell 14 Dec (seen 03:22 IST 15 Dec), NewsDrum/PTI market close 14 Dec (seen 03:22 IST), Kotak Neo closing bell 14 Dec (search result 03:21 IST)",
+   "body": "Indian shares ended almost where they started on Monday after sharp swings. The Sensex slipped less than three points to close at eighty-four thousand, six hundred and two, while the Nifty fifty rose nearly ten points to twenty-five thousand, nine hundred and thirty-one. At one stage the Sensex was down more than five hundred points before banking and pharma shares pulled it back. Information technology, consumer goods and state-run bank stocks stayed under pressure. Analysts said traders were booking profits after the previous session's rally. They see the Nifty stuck in a range, with twenty-six thousand one hundred as a ceiling and twenty-five thousand five hundred as support.",
+   "image_query": "bombay stock exchange mumbai",
+   "image_queries": [
+    "bombay stock exchange mumbai",
+    "indian stock market trading screen"
+   ],
+   "place_query": "Bombay Stock Exchange",
+   "shots": [
+    {
+     "line": "Indian shares ended almost where",
+     "query": "bombay stock exchange building mumbai",
+     "need": [
+      "stock",
+      "exchange"
+     ]
+    },
+    {
+     "line": "The Sensex slipped less than",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Markets at close",
+      "sub": "Sensex and Nifty end flat",
+      "facts": [
+       [
+        "84,602",
+        "Sensex, down 2.64 points"
+       ],
+       [
+        "25,931",
+        "Nifty 50, up 9.70 points"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At one stage the Sensex",
+     "query": "indian stock market trading screen sensex",
+     "need": [
+      "stock",
+      "screen"
+     ]
+    },
+    {
+     "line": "Information technology, consumer goods and",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Sectors under pressure",
+      "sub": "IT, FMCG and PSU banks fell",
+      "facts": [
+       [
+        "Trent",
+        "among top losers"
+       ],
+       [
+        "ITC",
+        "among top losers"
+       ],
+       [
+        "Infosys",
+        "among top losers"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Analysts said traders were booking",
+     "query": "indian investor checking stock prices phone",
+     "need": [
+      "stock",
+      "phone"
+     ]
+    },
+    {
+     "line": "They see the Nifty stuck",
+     "card": {
+      "label": "UPDATE",
+      "title": "Nifty levels to watch",
+      "sub": "Range-bound with a positive bias",
+      "facts": [
+       [
+        "26,100",
+        "upper range"
+       ],
+       [
+        "25,500",
+        "support"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "Shot 1: exterior of the Bombay Stock Exchange tower in Mumbai – fits the line about Indian shares closing. Shot 3: Indian market ticker/trading screen with Sensex figures – fits the intraday swing line. Shot 5: Indian investor looking at share prices on a phone – fits the profit-booking line.",
+   "no_official": "Checked nseindia.com and bseindia.com (home and resources pages) for an official photo of the 14 Dec session – only logos and icons; no session picture found.",
+   "topic_id": "2026-12-15-sensex-nifty-flat-close",
    "scope": "common"
   },
   {
    "section": "Business News",
    "tag": "BUSINESS",
-   "place": "New Delhi",
-   "headline": "Retail inflation rises to 6.17% in November",
-   "headline_spoken": "Retail inflation in India has risen to six point one seven per cent, driven by food prices.",
+   "place": "New Delhi, India",
+   "headline": "Wholesale inflation eases to 11.92% in November",
+   "headline_spoken": "Wholesale inflation eased to eleven point nine two per cent in November, but stays in double digits.",
    "data_card": true,
-   "stat": "6.17%",
-   "stat_label": "Retail inflation, November",
+   "stat": "11.92%",
+   "stat_label": "Wholesale inflation, November",
    "facts": [
-    "Food inflation climbs to 9.04% in November",
-    "Onion prices up nearly 118% from a year ago",
-    "Villages at 6.74%, cities at 5.46% in November"
+    "October wholesale inflation was 12.29 per cent",
+    "Fuel and power inflation eased to 31.22 per cent",
+    "Manufactured goods inflation cooled to 9.05 per cent"
    ],
-   "icon": "calendar",
-   "image_query": "indian vegetable market onions",
+   "icon": "thermo",
+   "sources_checked": "Business Today WPI Nov 2026, 14 Dec (seen 03:22 IST 15 Dec), Business Standard WPI Nov 2026, 14 Dec (seen 03:23 IST), ANI headline 14 Dec 12:31 (search result 03:21 IST), NewsDrum/PTI market report citing govt data (03:22 IST)",
+   "body": "Wholesale prices rose a little more slowly in November, but inflation remains painfully high. Wholesale inflation came in at eleven point nine two per cent, down from twelve point two nine per cent in October, Commerce Ministry figures show. It is the third straight month in double digits. Fuel and power is still the biggest worry, with prices up more than thirty-one per cent on a year ago, while food inflation dipped to about eight and a half per cent. Manufactured goods inflation cooled to just above nine per cent. Higher wholesale costs often reach shop prices, adding to pressure on the Reserve Bank of India.",
+   "image_query": "indian wholesale vegetable market",
    "image_queries": [
-    "indian vegetable market onions",
-    "indian vegetable vendor market"
+    "indian wholesale vegetable market",
+    "indian petrol pump fuel prices"
    ],
    "place_query": "",
-   "sources_checked": "MoSPI/GoIStats (X) CPI cards 14 Dec + PIB release (common research file), IANS via The Hawk 14 Dec https://www.thehawk.in/news/economy-and-business/indias-retail-inflation-inches-up-to-617-pc-in-november, IndexBox 14 Dec, Asianet Newsable 14 Dec; RBI 50 bps hike 4 Dec: Gulf News, Moneylife, Deccan Herald",
-   "body": "Retail inflation in India rose to six point one seven per cent in November, up from six point zero nine per cent in October, the Ministry of Statistics said. Food was the main driver, with food inflation climbing to nine point zero four per cent. Onions cost more than double what they did a year ago and garlic was up about sixty-six per cent, while tomatoes, potatoes and cauliflower were cheaper. Prices rose faster in villages, at six point seven four per cent, than in cities, at five point four six per cent. Inflation stays above the six per cent upper limit set for the Reserve Bank of India, which raised its key interest rate by half a percentage point earlier this month. Governor Sanjay Malhotra has said prices are likely to stay high for the coming quarters before they ease.",
    "shots": [
     {
-     "line": "Retail inflation in India rose",
-     "image": "https://pbs.twimg.com/media/HZf4h8FboAAyzRP?format=jpg&name=large",
-     "credit": "MoSPI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Food was the main driver",
-     "image": "https://pbs.twimg.com/media/HZf3dsCa4AAgvlr?format=jpg&name=large",
-     "credit": "MoSPI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Onions cost more than double",
-     "query": "indian vegetable market onions vendor",
+     "line": "Wholesale prices rose a little",
+     "query": "indian wholesale vegetable mandi traders",
      "need": [
-      "onion",
+      "wholesale",
       "market"
      ]
     },
     {
-     "line": "Prices rose faster in villages",
-     "image": "https://pbs.twimg.com/media/HZf1OKXb0AAgrk7?format=jpg&name=large",
-     "credit": "MoSPI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Inflation stays above the six",
-     "image": "https://video.twimg.com/amplify_video/2128821537797263360/vid/avc1/1080x1920/kF5aWQ-EY1paZZXk.mp4",
-     "credit": "Reserve Bank of India (X) • File video",
-     "start": 23,
-     "textimg": true
-    },
-    {
-     "line": "Governor Sanjay Malhotra has said",
-     "image": "https://pbs.twimg.com/media/HZQJIEsa4AAMzrY?format=jpg&name=large",
-     "credit": "Reserve Bank of India (X) • File photo"
-    }
-   ],
-   "infographics": [
-    {
-     "line": "Onions cost more than double",
-     "type": "bars",
-     "title": "Price rise in a year, %",
-     "items": [
-      [
-       "Onion",
-       117.87,
-       "red"
-      ],
-      [
-       "Garlic",
-       65.84,
-       "red"
-      ],
-      [
-       "Lemon",
-       42.48,
-       "white"
-      ],
-      [
-       "Ginger",
-       36.01,
-       "white"
+     "line": "Wholesale inflation came in at",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Wholesale inflation",
+      "sub": "November vs October",
+      "facts": [
+       [
+        "11.92%",
+        "November"
+       ],
+       [
+        "12.29%",
+        "October"
+       ]
       ]
-     ],
-     "source": "MoSPI CPI November 2026 (provisional), 14 Dec 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the third straight",
+     "card": {
+      "label": "UPDATE",
+      "title": "Third month in double digits",
+      "sub": "Wholesale inflation stays above ten per cent",
+      "facts": [
+       [
+        "3",
+        "months in double digits"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Fuel and power is still",
+     "query": "indian petrol pump fuel price board",
+     "need": [
+      "petrol",
+      "fuel"
+     ]
+    },
+    {
+     "line": "Manufactured goods inflation cooled to",
+     "query": "indian factory workers manufacturing plant",
+     "need": [
+      "factory",
+      "workers"
+     ]
+    },
+    {
+     "line": "Higher wholesale costs often reach",
+     "query": "reserve bank of india building mumbai",
+     "need": [
+      "reserve",
+      "bank"
+     ]
     }
    ],
-   "visual_check": "Stock only on the onion/tomato line: query 'indian vegetable market onions vendor' needs onion+market (Indian vegetable stall, matches the price line), with the MoSPI bars infographic over it. Other lines: MoSPI's own November CPI cards (division-wise, food, rural/urban/combined 6.17%), RBI's December policy video with the Governor's quote card, RBI photo of Governor Malhotra (Singapore, 11 Dec). All official pictures looked at.",
-   "topic_id": "2026-12-14-cpi-wpi-november-inflation",
+   "visual_check": "Shot 1: traders at an Indian wholesale vegetable mandi – fits wholesale prices. Shot 4: Indian fuel station price board – fits fuel and power inflation. Shot 5: workers in an Indian factory – fits manufactured goods. Shot 6: Reserve Bank of India building – fits the line naming the RBI.",
+   "no_official": "PIB India and the Office of the Economic Adviser (DPIIT) publish the WPI release as a data table only; no photograph accompanies the November release.",
+   "topic_id": "2026-12-15-wpi-november-11-92",
    "scope": "common"
   },
   {
    "section": "Business News",
    "tag": "BUSINESS",
-   "place": "New Delhi",
-   "headline": "SpiceJet names new auditor to rescue its fundraise",
-   "headline_spoken": "SpiceJet has named a new auditor as it races to file results and save a fundraise of up to five thousand five hundred crore rupees.",
-   "data_card": false,
-   "stat": "5,500",
-   "stat_label": "crore rupees fundraise at stake",
-   "facts": [
-    "SRGA and Co named as new auditor",
-    "Trading suspension threatens the fundraise",
-    "Airline says it needs the money to survive"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu BusinessLine 14 Dec 2026 (Reuters: SpiceJet names SRGA as new auditor), Reuters 14 Dec 2026",
-   "body": "SpiceJet has appointed SRGA and Company as its new auditor as it tries to file its overdue results. The airline says a trading suspension on its shares threatens a planned fundraise of up to five thousand five hundred crore rupees, money it says it needs to survive. The appointment is meant to clear the way for the accounts that regulators require.",
-   "place_query": "New Delhi",
-   "shots": [
-    {
-     "line": "SpiceJet has appointed SRGA and",
-     "card": {
-      "label": "AUDITOR",
-      "title": "SRGA and Co appointed",
-      "sub": "New auditor for overdue results"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The airline says a trading",
-     "card": {
-      "label": "AT STAKE",
-      "title": "Up to 5,500 crore rupees",
-      "sub": "Fundraise threatened by suspension"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The appointment is meant to",
-     "card": {
-      "label": "NEXT",
-      "title": "File results, lift suspension",
-      "sub": "Regulators require the accounts"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: flyspicejet (X) checked since 12 Dec – no post on the auditor; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-spicejet-new-auditor",
-   "scope": "own"
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "place": "New Delhi",
-   "headline": "KL Rahul named Delhi Capitals captain for IPL 2027",
-   "headline_spoken": "KL Rahul has been named captain of Delhi Capitals for the twenty twenty-seven Indian Premier League.",
+   "place": "Gurugram, Haryana",
+   "headline": "ixigo to take control of Yatra in 1,081-crore deal",
+   "headline_spoken": "Travel app ixigo will take control of rival Yatra in a deal worth up to one thousand and eighty-one crore rupees.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "image_query": "",
+   "sources_checked": "Yatra Online Inc press release via StockTitan/PRNewswire, 14 Dec 4:29 PM EST (seen 03:23 IST 15 Dec), Business Upturn on NSE filing (seen 03:23 IST), MarketsMojo stock alert 15 Dec 00:23 (seen 03:22 IST), Multibagg filings summaries (search 03:23 IST)",
+   "body": "Online travel company ixigo is set to take control of rival Yatra in a deal worth up to one thousand and eighty-one crore rupees. Yatra's promoters have agreed to sell up to sixty-two point six six per cent to ixigo at one hundred and ten rupees a share. ixigo, led by co-founder Aloke Bajpai, will first buy about fifty-five point six per cent, making Yatra its subsidiary. It must also offer to buy up to twenty-six per cent more from public shareholders at the same price. Yatra's leaders say the tie-up pairs their corporate travel business with ixigo's artificial intelligence tools. The deal still needs shareholder and regulatory approvals.",
+   "image_query": "indian travellers airport terminal",
    "image_queries": [
-    "",
-    ""
+    "indian travellers airport terminal",
+    "indian business travel booking"
    ],
-   "sources_checked": "Delhi Capitals (X) 14 Dec announcement films, IANS 14 Dec https://ianslive.in/kl-rahul-appointed-delhi-capitals-captain-ahead-of-ipl-2027--20261214152354, The Tribune 14 Dec https://www.tribuneindia.com/news/delhi-capitals/delhi-capitals-appoint-kl-rahul-as-captain-ahead-of-ipl-2027, Khelnow 14 Dec (replaces Axar Patel)",
-   "body": "KL Rahul will lead Delhi Capitals in the twenty twenty-seven Indian Premier League. The franchise has named the thirty-four-year-old India batter and wicketkeeper as captain, taking over from Axar Patel. Rahul joined Delhi before the twenty twenty-five season and has scored eleven hundred and thirty-two runs in twenty-seven matches for them, with a century and eight fifties. He called the role a huge honour and said he wants the team to play positive cricket and give its fans plenty to cheer. The announcement comes two days before the IPL player auction in Goa, where Delhi will build the squad around their new captain.",
    "place_query": "",
    "shots": [
     {
-     "line": "KL Rahul will lead Delhi",
-     "image": "https://video.twimg.com/amplify_video/2132416046606995456/vid/avc1/1920x1080/ZodTcraiHMipF7lB.mp4",
-     "credit": "Delhi Capitals (X)",
-     "start": 100
+     "line": "Online travel company ixigo is",
+     "image": "https://img.youtube.com/vi/4Rj17Qklzn4/maxresdefault.jpg",
+     "credit": "ixigo (official website) • File photo"
     },
     {
-     "line": "The franchise has named the",
-     "image": "https://video.twimg.com/amplify_video/2132416046606995456/vid/avc1/1920x1080/ZodTcraiHMipF7lB.mp4",
-     "credit": "Delhi Capitals (X)",
-     "start": 75
+     "line": "Yatra's promoters have agreed to",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "ixigo-Yatra deal",
+      "sub": "Up to 62.66% at 110 rupees a share",
+      "facts": [
+       [
+        "62.66%",
+        "stake on offer"
+       ],
+       [
+        "₹110",
+        "per share, cash"
+       ],
+       [
+        "₹1,081 cr",
+        "maximum value"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Rahul joined Delhi before the",
-     "image": "https://pbs.twimg.com/media/HZfe0lYaAAAIkRM?format=jpg&name=large",
-     "credit": "Delhi Capitals (X)",
-     "textimg": true
+     "line": "ixigo, led by co-founder Aloke",
+     "image": "https://investors-site-api.ixigo.workers.dev/files/1796965551982-aloke.png",
+     "credit": "ixigo (official website) • File photo"
     },
     {
-     "line": "He called the role a",
-     "image": "https://video.twimg.com/amplify_video/2132423883286601728/vid/avc1/1920x1080/TpC-oyUjXXfAagqj.mp4",
-     "credit": "Delhi Capitals (X)",
-     "start": 55
+     "line": "It must also offer to",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Open offer",
+      "sub": "For public shareholders",
+      "facts": [
+       [
+        "26%",
+        "open offer"
+       ],
+       [
+        "₹110",
+        "same price"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "The announcement comes two days",
-     "image": "https://video.twimg.com/amplify_video/2132423883286601728/vid/avc1/1920x1080/TpC-oyUjXXfAagqj.mp4",
-     "credit": "Delhi Capitals (X)",
-     "start": 43
+     "line": "Yatra's leaders say the tie-up",
+     "query": "indian business travellers airport terminal",
+     "need": [
+      "airport",
+      "travellers"
+     ]
+    },
+    {
+     "line": "The deal still needs shareholder",
+     "card": {
+      "label": "UPDATE",
+      "title": "Approvals needed",
+      "sub": "Shareholders, lenders and regulator",
+      "facts": [
+       [
+        "EGM",
+        "shareholder vote"
+       ],
+       [
+        "SEBI",
+        "open offer rules"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "All Delhi Capitals' own announcement material: '1 RAHUL' captain jersey reveal (film, 100 s); Rahul seated (film, 75 s); DC 'Tiger King' poster of Rahul (textimg, record line); Rahul close-up from 'King in the North' film (55 s, his quote line – replaces a frame that showed Suniel Shetty); Rahul on the throne set (43 s).",
-   "topic_id": "2026-12-14-kl-rahul-delhi-capitals-captain",
+   "visual_check": "Shot 5: Indian business travellers walking through an airport terminal – fits the line about corporate travel.",
+   "no_official": "",
+   "topic_id": "2026-12-15-ixigo-yatra-deal",
    "scope": "common"
   },
   {
    "section": "Sports News",
    "tag": "SPORTS",
-   "place": "Maranello, Italy",
-   "headline": "Fred Vasseur quits as Ferrari Formula One team boss",
-   "headline_spoken": "Fred Vasseur has resigned as team principal of Ferrari's Formula One team.",
+   "place": "Goa, India",
+   "headline": "Ten teams gear up for IPL 2027 auction in Goa tomorrow",
+   "headline_spoken": "Two hundred and eighty-two players will go under the hammer at the IPL auction in Goa tomorrow.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "IPL official media advisory on iplt20.com, 3 Dec (seen 03:24 IST 15 Dec), Outlook India auction list story (seen 03:23 IST), CricTracker auction list (search 03:22 IST), ESPN fixtures for IND v SL 2nd ODI, 16 Dec Bengaluru (seen 03:23 IST)",
+   "body": "The countdown is almost over for the Indian Premier League's twenty twenty-seven player auction, which takes place in Goa tomorrow. Two hundred and eighty-two players will go under the hammer, chasing sixty-six squad places across ten franchises, with twenty-five of those reserved for overseas players. The pool has two hundred and eight Indians and seventy-four overseas cricketers, including two from associate nations. Twenty-five players have put themselves in the top base-price bracket of two crore rupees. On the same day, India's men take on Sri Lanka in Bengaluru in the second one-day international. They trail one-nil after Sri Lanka chased down three hundred and forty-one in the opener.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The countdown is almost over",
+     "image": "https://www.iplt20.com/cms/images/jot2qw8s50z1/40MazwaiXw50TSCuPDpR4F/069b23d66bb3ea4e6627c24eee45d65f/IPL_Auction_List_announcement_TN.png",
+     "credit": "IPL (official website)",
+     "textimg": true
+    },
+    {
+     "line": "Two hundred and eighty-two players",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "IPL 2027 auction",
+      "sub": "Goa, tomorrow",
+      "facts": [
+       [
+        "282",
+        "players"
+       ],
+       [
+        "66",
+        "slots"
+       ],
+       [
+        "25",
+        "overseas slots"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The pool has two hundred",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Who is in the pool",
+      "sub": "208 Indians, 74 overseas",
+      "facts": [
+       [
+        "12",
+        "capped Indians"
+       ],
+       [
+        "196",
+        "uncapped Indians"
+       ],
+       [
+        "74",
+        "overseas"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Twenty-five players have put themselves",
+     "image": "https://www.iplt20.com/cms/images/jot2qw8s50z1/0WdSfEq749rF5Tmr6q1pz/ed2a281a14e94048f41bfc66bbed5523/Auction_TN.png",
+     "credit": "IPL (official website) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "On the same day, India's",
+     "image": "https://video-images-cdn.staylive.tv/y32qu81eq4/thumbnail.jpg?aspect_ratio=16%3A9&width=1280&quality=90",
+     "credit": "BCCI (official website) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "They trail one-nil after Sri",
+     "card": {
+      "label": "UPDATE",
+      "title": "India v Sri Lanka ODIs",
+      "sub": "Sri Lanka lead 1-0",
+      "facts": [
+       [
+        "340",
+        "India, 1st ODI"
+       ],
+       [
+        "345/4",
+        "Sri Lanka won by 6 wkts"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-ipl-2027-auction-countdown",
+   "scope": "common"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Bengaluru, Karnataka",
+   "headline": "Himateja's 135 helps Hyderabad edge Haryana by four runs",
+   "headline_spoken": "A century from Kodimela Himateja helped Hyderabad edge Haryana by four runs in the Vijay Hazare Trophy.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Telangana Today match report 14 Dec (seen 03:24 IST 15 Dec), ESPNcricinfo scorecard HAR v HYD 14 Dec (search 03:24 IST), SportsTak highlights 'Hyderabad beat Haryana by 4 runs' (search 03:24 IST), News Minimalist round-up incl. Mumbai beat Services by 100 runs (seen 03:24 IST), BCCI.tv videos uploaded 14 Dec",
+   "body": "Hyderabad opened their Vijay Hazare Trophy campaign with a nail-biting four-run win over Haryana in Bengaluru on Monday. Kodimela Himateja struck a superb one hundred and thirty-five off one hundred and twenty-nine balls, with fourteen fours and seven sixes, as Hyderabad made two hundred and eighty-three. Captain Tilak Varma chipped in with fifty-one, while Haryana's Anshul Kamboj took five wickets. In reply, Himanshu Rana's one hundred and thirteen kept Haryana in the hunt, but they finished four runs short on two hundred and seventy-nine for eight. Elsewhere, Mumbai thrashed Services by one hundred runs after piling up three hundred and eighty-seven, with Yashasvi Jaiswal scoring ninety-three.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Hyderabad opened their Vijay Hazare",
+     "image": "https://video-images-cdn.staylive.tv/3x4hicjnv3/thumbnail.jpg?aspect_ratio=16%3A9&width=1280&quality=90",
+     "credit": "BCCI (official website)",
+     "textimg": true
+    },
+    {
+     "line": "Kodimela Himateja struck a superb",
+     "image": "https://video-images-cdn.staylive.tv/boq0x5hse4/thumbnail.jpg?aspect_ratio=16%3A9&width=1280&quality=90",
+     "credit": "BCCI (official website)"
+    },
+    {
+     "line": "Captain Tilak Varma chipped in",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Hyderabad 283",
+      "sub": "Haryana bowler Kamboj took five",
+      "facts": [
+       [
+        "135",
+        "K Himateja"
+       ],
+       [
+        "51",
+        "Tilak Varma"
+       ],
+       [
+        "5/58",
+        "Anshul Kamboj"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In reply, Himanshu Rana's one",
+     "image": "https://video-images-cdn.staylive.tv/94o8211e95/thumbnail.jpg?aspect_ratio=16%3A9&width=1280&quality=90",
+     "credit": "BCCI (official website)"
+    },
+    {
+     "line": "Elsewhere, Mumbai thrashed Services by",
+     "card": {
+      "label": "UPDATE",
+      "title": "Mumbai beat Services",
+      "sub": "Won by 100 runs",
+      "facts": [
+       [
+        "387",
+        "Mumbai total"
+       ],
+       [
+        "93",
+        "Yashasvi Jaiswal"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-vijay-hazare-hyderabad-haryana",
+   "scope": "common"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Cheongju, South Korea",
+   "headline": "India's men and women open World Squash Teams with 3-0 wins",
+   "headline_spoken": "India's men and women opened the World Squash Team Championships with three-nil wins.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
+   "sources_checked": "Sportstar Indian sports wrap 14 Dec via KioskNews (seen 03:23 IST 15 Dec), The Kashmir Images/PTI 14 Dec with match scores (seen 03:25 IST), ANI headline 14 Dec 23:04 (search 03:25 IST), World Squash official event page and Day 1 report (seen 03:24 IST)",
+   "body": "India's squash teams have made a perfect start at the World Team Championships in Cheongju, South Korea. The women swept China three-nil, with Anahat Singh, Rathika Seelan and veteran Joshna Chinappa all winning in straight games. Chinappa capped her win by taking her final game eleven-nil. The men were just as dominant, beating Kuwait three-nil through Veer Chotrani, Ramit Tandon and Velavan Senthilkumar. Only the top team in each three-team group reaches the round of sixteen, so the next ties matter. The women now face fifth seeds Belgium, while the men take on Spain.",
    "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "Scuderia Ferrari HP (X) official statement 14 Dec, Formula1.com 14 Dec https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw, RaceFans 14 Dec https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/, Crash.net 14 Dec, Motorsport Week 14 Dec",
-   "body": "Ferrari's Formula One team principal Fred Vasseur has resigned with immediate effect, in a surprise move just after the season ended. Vasseur said he had decided, for personal reasons, to end his four years at Maranello, and thanked the team and its fans. Ferrari finished second to Mercedes in this year's teams' championship, with Charles Leclerc and Lewis Hamilton as its drivers. Under Vasseur the team won eight Grands Prix and was runner-up twice, but its wait for a title goes back to two thousand and eight. Ferrari's chief executive Benedetto Vigna will run the team for now, and a new team principal will be chosen before the twenty twenty-seven season.",
+   "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Ferrari's Formula One team principal",
-     "image": "https://pbs.twimg.com/media/HZfRuQRW4AApMc6?format=jpg&name=large",
-     "credit": "Scuderia Ferrari HP (X)",
-     "textimg": true
+     "line": "India's squash teams have made",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "World Squash Teams, Day 1",
+      "sub": "Cheongju, South Korea",
+      "facts": [
+       [
+        "3-0",
+        "Women beat China"
+       ],
+       [
+        "3-0",
+        "Men beat Kuwait"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Vasseur said he had decided",
-     "image": "https://pbs.twimg.com/media/GxKhVJtXYAAPSse?format=jpg&name=large",
-     "credit": "Scuderia Ferrari HP (X) • File photo",
-     "textimg": true
+     "line": "The women swept China three-nil,",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "India women 3, China 0",
+      "sub": "All in straight games",
+      "facts": [
+       [
+        "Anahat Singh",
+        "11-6, 11-2, 11-6"
+       ],
+       [
+        "Rathika Seelan",
+        "11-4, 11-2, 11-5"
+       ],
+       [
+        "Joshna Chinappa",
+        "11-7, 11-7, 11-0"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Ferrari finished second to Mercedes",
-     "image": "https://pbs.twimg.com/media/HZQKAteXkAAC6BI?format=jpg&name=large",
-     "credit": "Scuderia Ferrari HP (X)"
+     "line": "Chinappa capped her win by",
+     "card": {
+      "label": "UPDATE",
+      "title": "Joshna Chinappa",
+      "sub": "Final game won 11-0",
+      "facts": [
+       [
+        "11-0",
+        "final game"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Under Vasseur the team won",
-     "image": "https://pbs.twimg.com/media/HZQJAKHWMAAoAg5?format=jpg&name=large",
-     "credit": "Scuderia Ferrari HP (X)"
+     "line": "The men were just as",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "India men 3, Kuwait 0",
+      "sub": "Group E",
+      "facts": [
+       [
+        "Veer Chotrani",
+        "won 3-0"
+       ],
+       [
+        "Ramit Tandon",
+        "won 3-0"
+       ],
+       [
+        "Velavan Senthilkumar",
+        "won 3-0"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Ferrari's chief executive Benedetto Vigna",
-     "image": "https://pbs.twimg.com/media/HZQJA1rWYAAflQ8?format=jpg&name=large",
-     "credit": "Scuderia Ferrari HP (X)"
+     "line": "Only the top team in",
+     "image": "https://www.worldsquash.sport/wp-content/uploads/2026/12/world-team-championships-2026-03321-scaled.jpg",
+     "credit": "World Squash (official website)"
+    },
+    {
+     "line": "The women now face fifth",
+     "card": {
+      "label": "UPDATE",
+      "title": "Next up",
+      "sub": "Group E",
+      "facts": [
+       [
+        "Women",
+        "v Belgium (5th seeds)"
+       ],
+       [
+        "Men",
+        "v Spain"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Ferrari's own statement card naming Vasseur (textimg); Ferrari file portrait of Vasseur (textimg); Hamilton in Ferrari kit at Abu Dhabi (drivers line; Leclerc in a later frame not available as one picture); Ferrari crew pushing the car at Abu Dhabi season end (record line); Ferrari team on the grid at Abu Dhabi (interim/next line – no Vigna photo on Ferrari X)",
-   "no_official": "14 Dec 16:35 IST: ScuderiaFerrari (X) checked – no photo of Benedetto Vigna; team photo used on his line",
-   "topic_id": "2026-12-14-ferrari-vasseur-resigns",
+   "visual_check": "",
+   "no_official": "Checked worldsquash.sport (event page and Day 1 report – pictures show other nations only, used one event-wide picture on the format line) and searched for Squash Rackets Federation of India (X) and World Squash (X) posts on India's Day 1 ties – no India match picture found.",
+   "topic_id": "2026-12-15-squash-world-teams-india-day1",
    "scope": "common"
   },
   {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Avengers: Doomsday crosses 200 crore in Indian pre-sales",
+   "headline_spoken": "Avengers Doomsday has crossed two hundred crore rupees in advance bookings in India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Sacnilk overall advance booking report, updated 14 Dec 23:20 IST (seen 03:24 IST 15 Dec), The Week 14 Dec record story (seen 03:25 IST), Business Today 14 Dec 15:14 IST (seen 03:25 IST), Hollywood Reporter India and Dynamite News 14 Dec (search 03:25 IST)",
+   "body": "Marvel's Avengers: Doomsday has sold more than two hundred crore rupees' worth of tickets in India before a single show has played. Trade trackers put advance bookings at nearly two hundred and thirteen crore rupees gross by late Monday night, with over forty-five lakh tickets booked. That is the biggest opening-weekend pre-sale on record in India, overtaking the earlier best set by Ramayana Part One and Pushpa Two. Bookings for opening day alone are past eighty crore rupees. The film, which brings back Robert Downey Junior as the villain Doctor Doom, opens in Indian cinemas on Thursday, a day ahead of its American release.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Marvel's Avengers: Doomsday has sold",
+     "image": "https://cdn.marvel.com/content/1x/avengers_doomsday_doom_livestream_card.webp",
+     "credit": "Marvel Studios (official website)"
+    },
+    {
+     "line": "Trade trackers put advance bookings",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Advance bookings in India",
+      "sub": "As of late Monday night",
+      "facts": [
+       [
+        "₹212.9 cr",
+        "gross"
+       ],
+       [
+        "45.8 lakh",
+        "tickets"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That is the biggest opening-weekend",
+     "card": {
+      "label": "UPDATE",
+      "title": "New pre-sale record",
+      "sub": "Biggest opening-weekend advance in India",
+      "facts": [
+       [
+        "#1",
+        "opening-weekend pre-sales"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bookings for opening day alone",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Opening day",
+      "sub": "Advance sales for day one",
+      "facts": [
+       [
+        "₹80 cr+",
+        "day-one advance"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The film, which brings back",
+     "image": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_mas_dsk_03.webp",
+     "credit": "Marvel Studios (official website)"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-avengers-doomsday-india-presales",
+   "scope": "common"
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Hyderabad, Telangana",
+   "headline": "Vrushakarma crosses 85 crore, Naga Chaitanya's No. 2 hit",
+   "headline_spoken": "Vrushakarma has grossed more than eighty-five crore rupees, becoming Naga Chaitanya's second-biggest hit.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "123Telugu 14 Dec 15:00 IST, makers' figure (seen 03:26 IST 15 Dec), Telugu360 14 Dec 19:32 IST (seen 03:27 IST), Koimoi and Tupaki 10-day worldwide stories (search 03:26 IST), Wikipedia film page for credits",
+   "body": "The Telugu mythological thriller Vrushakarma has grossed more than eighty-five crore rupees worldwide in its first ten days, its makers say. That makes it Naga Chaitanya's second-biggest film, behind only Thandel. The makers say the film has broken even in every market, and it has also crossed one million dollars in North America. Directed by Karthik Varma Dandu from a story by Sukumar, the film co-stars Meenakshi Chaudhary. It is produced by B V S N Prasad's Sri Venkateswara Cine Chitra together with Sukumar Writings.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Telugu mythological thriller Vrushakarma",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Vrushakarma",
+      "sub": "Ten days in cinemas",
+      "facts": [
+       [
+        "₹85.2 cr",
+        "worldwide gross"
+       ],
+       [
+        "10",
+        "days"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That makes it Naga Chaitanya's",
+     "card": {
+      "label": "UPDATE",
+      "title": "Naga Chaitanya's top grossers",
+      "sub": "Second only to Thandel",
+      "facts": [
+       [
+        "#2",
+        "Vrushakarma"
+       ],
+       [
+        "#1",
+        "Thandel"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The makers say the film",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Overseas run",
+      "sub": "Break-even in all markets",
+      "facts": [
+       [
+        "$1 million+",
+        "North America"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Directed by Karthik Varma Dandu",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "The team",
+      "sub": "Story by Sukumar",
+      "facts": [
+       [
+        "Director",
+        "Karthik Varma Dandu"
+       ],
+       [
+        "Lead",
+        "Naga Chaitanya, Meenakshi Chaudhary"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is produced by B",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Producers",
+      "sub": "Sri Venkateswara Cine Chitra, Sukumar Writings",
+      "facts": [
+       [
+        "BVSN Prasad",
+        "producer"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "Searched for the collection posts of Sri Venkateswara Cine Chitra (X), Sukumar Writings (X) and Naga Chaitanya (X) via search and tweet embeds in the 14 Dec articles (123Telugu, Telugu360, Gulte, Tupaki, Koimoi) – no post id with an image found; Wikimedia Commons file of Naga Chaitanya could not be downloaded to check.",
+   "topic_id": "2026-12-15-vrushakarma-85-crore",
+   "scope": "common"
+  },
+  {
+   "data_card": true,
+   "stat": "61.1%",
+   "stat_label": "Coding test score, up from 39.2%",
+   "facts": [
+    "New model is called DeepSeek V4.1 Flash 1214",
+    "Trained on both Nvidia and Huawei Ascend chips",
+    "Prices unchanged; free to download for developers"
+   ],
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "common",
    "section": "Tech News",
    "tag": "TECH",
-   "place": "Miami, United States",
-   "headline": "Modi meets Tim Cook and Sundar Pichai in Miami",
-   "headline_spoken": "Prime Minister Modi has met Apple's Tim Cook and Google's Sundar Pichai in Miami to talk about manufacturing and A I in India.",
+   "place": "Hangzhou, China",
+   "headline": "DeepSeek upgrades Flash AI model to run computers",
+   "headline_spoken": "DeepSeek upgrades its Flash artificial intelligence model so it can operate a computer on its own.",
+   "sources_checked": "DeepSeek API change log and news page 2026-12-14 (api-docs.deepseek.com/updates, /news/news261214) seen 03:21 IST 15 Dec, The New Stack 14 Dec 17:51 UTC seen 03:21 IST, Seeking Alpha via TradingView 14 Dec seen 03:21 IST",
+   "body": "Chinese artificial intelligence company DeepSeek has released an upgraded version of its low-cost model, called V four point one Flash. The company says the new version is far better at working on its own, and can even operate a computer in the background to finish long, multi-step tasks. On one coding test it scored sixty-one point one per cent, up from thirty-nine point two per cent for the October version. DeepSeek says it trained the model jointly on Nvidia chips and Huawei's Ascend processors. Prices stay the same, and developers can download the model for free. The scores come from DeepSeek's own tests and are yet to be checked independently.",
+   "image_query": "artificial intelligence chatbot screen",
+   "image_queries": [
+    "artificial intelligence chatbot screen",
+    "programmer coding laptop"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Chinese artificial intelligence company DeepSeek",
+     "image": "https://www.deepseek.com/images/deepseek-social.jpg",
+     "credit": "DeepSeek (official website)",
+     "textimg": true
+    },
+    {
+     "line": "The company says the new",
+     "image": "https://api-docs.deepseek.com/img/v4.1_261214_demo1.mp4",
+     "start": 2,
+     "credit": "DeepSeek (official website)"
+    },
+    {
+     "line": "On one coding test it",
+     "image": "https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png",
+     "credit": "DeepSeek (official website)",
+     "textimg": true
+    },
+    {
+     "line": "DeepSeek says it trained the",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Trained on two chip makers",
+      "sub": "Nvidia chips and Huawei Ascend processors",
+      "facts": [
+       [
+        "2",
+        "chip makers"
+       ],
+       [
+        "V4.1",
+        "Flash"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prices stay the same, and",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Same price, free download",
+      "sub": "Model weights open for developers",
+      "facts": [
+       [
+        "0",
+        "price change"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The scores come from DeepSeek's",
+     "card": {
+      "label": "UPDATE",
+      "title": "Company's own test results",
+      "sub": "Not yet checked independently",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-deepseek-v41-flash-1214"
+  },
+  {
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "icon": "globe",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "sources_checked": "PMO India (X) 14 Dec 09:20/09:23 IST; narendramodi (X) 14 Dec; MEA India (X) 14 Dec 10:53 IST; Outlook India 14 Dec (Cook and Pichai quotes); The Week 14 Dec",
-   "body": "On the sidelines of the G20 summit in Miami, Prime Minister Narendra Modi met two of the world's top technology leaders. With Apple's Executive Chairman Tim Cook, he discussed making more iPhones in India, exports and skilling young people. Mr Cook called the meeting fantastic and said he is looking forward to visiting India. With Google's Chief Executive Sundar Pichai, the talks covered Google's A I investments, including its data centre project in Visakhapatnam. They also spoke about using A I in farming, health care and Indian languages.",
-   "shots": [
-    {
-     "line": "On the sidelines of the",
-     "image": "https://pbs.twimg.com/media/HZeHtsPasAI6IAc?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    },
-    {
-     "line": "With Apple's Executive Chairman Tim",
-     "image": "https://pbs.twimg.com/media/HZd4IbfakAAS5Ip?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "Mr Cook called the meeting",
-     "image": "https://pbs.twimg.com/media/HZedBVGaUAAC6LD?format=jpg&name=large",
-     "credit": "MEA India (X)"
-    },
-    {
-     "line": "With Google's Chief Executive Sundar",
-     "image": "https://pbs.twimg.com/media/HZd9gtvaAAAnBOm?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "They also spoke about using",
-     "image": "https://pbs.twimg.com/media/HZeIjf2bUAEj_pR?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    }
-   ],
-   "visual_check": "every line shows Modi with the person named (Cook on Cook lines, Pichai on Pichai lines), all official PMO/Modi/MEA photos from 14 Dec",
-   "topic_id": "2026-12-14-g20-miami-modi-bilaterals",
-   "scope": "common"
-  },
-  {
-   "section": "Tech News",
-   "tag": "SCIENCE",
-   "place": "Chennai, Tamil Nadu",
-   "headline": "Nurse-led diet advice improves diabetes control in Chennai trial",
-   "headline_spoken": "A year-long trial shows that simple diet advice from nurses improves blood sugar control in people with diabetes.",
-   "data_card": false,
-   "stat": "140",
-   "stat_label": "health centres to get the programme",
-   "facts": [
-    "ICMR-NIE trial at Chennai primary health centres",
-    "Advice: less rice, more protein-rich food",
-    "Chennai Corporation extends it to all 140 centres"
-   ],
    "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 14 Dec 2026 (ICMR-NIE trial on nurse-led diet advice), Greater Chennai Corporation circular of 29 October 2026",
-   "body": "A year-long study by the ICMR National Institute of Epidemiology shows that simple dietary advice from nurses at government health centres helps people with diabetes control their blood sugar. Patients were advised to eat less rice and more protein-rich food. The Greater Chennai Corporation has now ordered the counselling to be extended to all one hundred and forty of its urban primary health centres, and nurses have been trained online.",
-   "place_query": "Chennai",
-   "shots": [
-    {
-     "line": "A year-long study by the",
-     "card": {
-      "label": "STUDY",
-      "title": "ICMR-NIE trial in Chennai",
-      "sub": "Nurses at primary health centres"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Patients were advised to eat",
-     "card": {
-      "label": "THE ADVICE",
-      "title": "Less rice, more protein",
-      "sub": "Simple dietary counselling"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Greater Chennai Corporation has",
-     "card": {
-      "label": "ROLL-OUT",
-      "title": "All 140 health centres",
-      "sub": "Nurses trained online"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: ICMRDELHI (X) checked since 12 Dec – no post on the trial; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-sci-nurse-led-diet-diabetes-chennai",
-   "scope": "own"
-  },
-  {
+   "visual_check": "Shot 4 stock: young Indian tech workers in a modern office - fits the line about India as a big market for the company's tools; must not show any other company's logo.",
+   "no_official": "",
+   "scope": "common",
    "section": "Tech News",
-   "tag": "SCIENCE",
-   "place": "New Delhi",
-   "headline": "Study finds lead above safe limit in Yamuna-grown winter vegetables",
-   "headline_spoken": "A study finds lead above the food safety limit in all seven winter vegetables tested from Yamuna floodplain farms in Delhi.",
-   "data_card": false,
-   "stat": "7 of 7",
-   "stat_label": "vegetables above the lead limit",
-   "facts": [
-    "CSIR-NEERI tested four Yamuna floodplain sites",
-    "Spinach had the highest lead levels",
-    "Regular eating of some may pose health risks"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 14 Dec 2026 (CSIR-NEERI study on Yamuna vegetables), CSIR-NEERI study as reported 14 Dec 2026",
-   "body": "Scientists at CSIR-NEERI have found lead above the food safety limit in all seven winter vegetables they tested from four farming sites on the Yamuna floodplains in Delhi. The vegetables were cabbage, radish, coriander, spinach, cauliflower, brinjal and fenugreek, and spinach had the highest levels. The team warns that eating some of them regularly could pose health risks, and the fields closest to the river are of special concern.",
-   "place_query": "New Delhi",
-   "shots": [
-    {
-     "line": "Scientists at CSIR-NEERI have found",
-     "card": {
-      "label": "FINDING",
-      "title": "Lead above the safe limit",
-      "sub": "All seven vegetables tested"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The vegetables were cabbage, radish",
-     "card": {
-      "label": "TESTED",
-      "title": "Seven winter vegetables",
-      "sub": "Four Yamuna floodplain sites"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The team warns that eating",
-     "card": {
-      "label": "WARNING",
-      "title": "Health risk if eaten regularly",
-      "sub": "Spinach recorded the highest levels"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 13:25: CSIR_NEERI (X) checked since 12 Dec – posts on other topics only, none on the Yamuna study; VNN information cards used",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-14-sci-yamuna-vegetables-lead",
-   "scope": "own"
-  },
-  {
-   "section": "Tech News",
-   "tag": "SCIENCE",
+   "tag": "TECH",
    "place": "Bengaluru, Karnataka",
-   "headline": "Low-cost transplant cures most children with thalassaemia",
-   "headline_spoken": "A low-cost bone marrow transplant method has freed most children with severe thalassaemia from the disease, a study led from Bengaluru shows.",
+   "headline": "ElevenLabs opens first India office in Bengaluru",
+   "headline_spoken": "Voice AI company ElevenLabs opens its first India office in Bengaluru, with free credits for a thousand Karnataka startups.",
+   "sources_checked": "ElevenLabs official blog 'elevenlabs-bengaluru-office-karnataka-mou' (datePublished 14 Dec 08:30 UTC) seen 03:22 IST 15 Dec, Business Standard 14 Dec 15:48 IST seen 03:20 IST, YourStory 14 Dec seen 03:20 IST, Analytics India Magazine and Inc42 (search listing)",
+   "body": "Voice artificial intelligence company ElevenLabs has opened its first office in India, in Bengaluru. Karnataka's Information Technology Minister Priyank Kharge opened the office, and the state signed a second agreement with the company. Under it, up to one thousand Karnataka startups will get free credits for a year for voice agents, voice synthesis, transcription and music tools, a package worth about five and a half million dollars. India is now the company's second-biggest market outside the United States, and its tools already work in fourteen Indian languages. ElevenLabs says it plans to cover all twenty-two scheduled languages within a year.",
+   "image_query": "bengaluru tech office",
+   "image_queries": [
+    "bengaluru tech office",
+    "indian startup team laptop"
+   ],
+   "place_query": "Vidhana Soudha Bengaluru",
+   "shots": [
+    {
+     "line": "Voice artificial intelligence company ElevenLabs",
+     "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mavmbn7xc8p-first-office-in-india-now-open-portrait.webp",
+     "credit": "ElevenLabs (official website)",
+     "textimg": true
+    },
+    {
+     "line": "Karnataka's Information Technology Minister Priyank",
+     "card": {
+      "label": "UPDATE",
+      "title": "Second pact with Karnataka",
+      "sub": "Office opened by IT Minister Priyank Kharge",
+      "facts": [
+       [
+        "2nd",
+        "agreement"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Under it, up to one",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Free credits for startups",
+      "sub": "For 12 months, worth about 5.5 million dollars",
+      "facts": [
+       [
+        "1,000",
+        "startups"
+       ],
+       [
+        "12",
+        "months"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India is now the company's",
+     "query": "indian startup team working laptops office",
+     "need": [
+      "indian",
+      "office"
+     ]
+    },
+    {
+     "line": "ElevenLabs says it plans to",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Indian languages",
+      "sub": "From 14 now to all 22 scheduled languages",
+      "facts": [
+       [
+        "14",
+        "now"
+       ],
+       [
+        "22",
+        "target"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-elevenlabs-bengaluru-office"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "visual_check": "",
+   "no_official": "Supreme Court of India website/X and Ministry of Education X (EduMinOfIndia) searched for 14 Dec posts on this order - none found; sensitive topic, so VNN cards used instead of stock.",
+   "scope": "common",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi, India",
+   "headline": "Supreme Court orders five harmful websites taken down",
+   "headline_spoken": "The Supreme Court gives the Centre two days to take down five websites said to harm students.",
+   "sources_checked": "ThePrint (PTI) 14 Dec 18:45 IST seen 03:23 IST 15 Dec, ETV Bharat 14 Dec 20:10 IST seen 03:23 IST, The Tribune, Asian Age, Assam Tribune (search listings 14 Dec)",
+   "body": "The Supreme Court has given the Centre two days to make sure five websites, which allegedly drew students into discussions on self-harm, are taken down. A bench of Justices J B Pardiwala and R Mahadevan passed the order on Monday while hearing a case on student suicides. The request came from the National Task Force that the court set up last year to study student mental health on campuses. The court also told the Education Ministry to release five lakh rupees for the task force, and extended its report deadline to the end of January. Anyone feeling distressed can call the national Tele-MANAS helpline on one four four one six.",
+   "image_query": "supreme court of india",
+   "image_queries": [
+    "supreme court of india",
+    "indian students campus"
+   ],
+   "place_query": "Supreme Court of India",
+   "shots": [
+    {
+     "line": "The Supreme Court has given",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Supreme_Court_of_India_01.jpg/1280px-Supreme_Court_of_India_01.jpg",
+     "credit": "Wikimedia Commons • File photo"
+    },
+    {
+     "line": "A bench of Justices J",
+     "card": {
+      "label": "UPDATE",
+      "title": "48-hour deadline",
+      "sub": "Five websites to be taken down",
+      "facts": [
+       [
+        "5",
+        "websites"
+       ],
+       [
+        "48",
+        "hours"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The request came from the",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "National Task Force",
+      "sub": "Set up by the court on student mental health",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The court also told the",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Other directions",
+      "sub": "Funds released; report due by 31 January",
+      "facts": [
+       [
+        "5 lakh",
+        "rupees"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Anyone feeling distressed can call",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Help is available",
+      "sub": "Tele-MANAS national helpline",
+      "facts": [
+       [
+        "14416",
+        "free call"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-sc-websites-student-selfharm"
+  },
+  {
    "data_card": true,
-   "stat": "93%",
-   "stat_label": "children free of thalassaemia",
+   "stat": "500 t",
+   "stat_label": "Yearly magnet capacity to start",
    "facts": [
-    "176 children treated at 7 centres in 5 countries",
-    "About 96% of the children survived the transplant",
-    "Uses four cheap WHO essential medicines"
+    "Plant built by Midwest Energy for 250 crore rupees",
+    "Magnets drive EV motors and wind turbines",
+    "More plants planned in Telangana and Maharashtra"
    ],
    "icon": "pin",
-   "sources_checked": "Blood Advances 10(21):7243-7250 (PubMed PMID 42469166, Thalassaemia International Federation page); The Hindu 14 Dec 2026 (Bengaluru); common/research/science-2026-12-14-laneB-medicine.md",
-   "body": "A low-cost bone marrow transplant method has freed most children with severe thalassaemia from the disease, a study led by doctors in Bengaluru shows. Thalassaemia is an inherited blood disorder that needs regular blood transfusions. The study followed one hundred and seventy-six children treated at seven centres in five countries, most of them in Bengaluru, Ahmedabad and Jaipur. Doctors prepared the children for the transplant using four common, inexpensive medicines from the World Health Organization's essential list. About ninety-six per cent of the children survived, and about ninety-three per cent became free of thalassaemia. Researchers say longer follow-up is needed, but the method could bring a cure to many more families.",
-   "image_query": "",
+   "visual_check": "Shot 3 (official): G Kishan Reddy photographed in Hyderabad on 14 Dec at a critical-minerals event at IIT Hyderabad (his own X post, same day) - shows the minister named in the line, not the plant. Shot 4 stock: an electric car charging in India - fits the line on magnets for carmakers.",
+   "no_official": "Searched for X posts by G Kishan Reddy, Ministry of Mines and Midwest Energy showing the plant opening; only the minister's same-day IIT Hyderabad event photos found.",
+   "scope": "common",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Hyderabad, Telangana",
+   "headline": "Ministers inaugurate Hyderabad unit making EV motor magnets",
+   "headline_spoken": "Two Union ministers have inaugurated a Hyderabad factory that makes rare-earth magnets for electric vehicle motors.",
+   "sources_checked": "Business Standard 14 Dec 19:57 IST seen 03:23 IST 15 Dec, Business Recorder (AFP) 14 Dec seen 03:23 IST, Business Upturn 14 Dec 22:59 IST seen 03:23 IST, Dawn (AFP) 14 Dec",
+   "body": "India's first commercial plant for rare-earth magnets, the small but powerful magnets that drive electric vehicle motors, has started work in Hyderabad. Midwest Energy built the two hundred and fifty crore rupee unit, which can make five hundred tonnes of magnets a year to begin with. Union Mines Minister G Kishan Reddy and Heavy Industries Minister H D Kumaraswamy opened the plant on Monday, and Reddy called it a significant milestone for self-reliance. India has depended on imports for these magnets, and Chinese export curbs last year hurt several Indian carmakers. The company plans two more plants, in Telangana and Maharashtra.",
+   "image_query": "electric car charging india",
    "image_queries": [
-    "",
-    ""
+    "electric car charging india",
+    "electric motor factory"
+   ],
+   "place_query": "Charminar Hyderabad",
+   "shots": [
+    {
+     "line": "India's first commercial plant for",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "First rare-earth magnet plant",
+      "sub": "Hyderabad unit makes magnets for EV motors",
+      "facts": [
+       [
+        "1st",
+        "in India"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Midwest Energy built the two",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Midwest Energy plant",
+      "sub": "Phase one at Bolarum, Hyderabad",
+      "facts": [
+       [
+        "250 cr",
+        "rupees"
+       ],
+       [
+        "500",
+        "tonnes a year"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Mines Minister G Kishan",
+     "image": "https://pbs.twimg.com/media/HZfA2uJagAA12Jh?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "India has depended on imports",
+     "query": "indian electric car charging station",
+     "need": [
+      "electric",
+      "car"
+     ]
+    },
+    {
+     "line": "The company plans two more",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Expansion planned",
+      "sub": "Bhootpur, Telangana and Nagpur, Maharashtra",
+      "facts": [
+       [
+        "2,000",
+        "tonnes"
+       ],
+       [
+        "3,000",
+        "tonnes"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-rare-earth-magnet-plant-hyderabad"
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "New Delhi, Delhi",
+   "headline": "UGC-NET exam for researchers enters day two",
+   "headline_spoken": "The UGC-NET exam for aspiring lecturers and researchers enters its second day.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "NTA public notice 08 Dec 2026 'Release of Admit Card for UGC-NET December 2026' on ugcnet.nta.nic.in (read 03:31, dates 14-18 and 21 Dec, helpline), Careers360 'UGC NET 2026 admit card out for December session' (8 Dec, read 03:26, 60+ subjects, gate rules), AglaSem 'UGC NET December 2026 Day 1 Analysis' (14 Dec 13:29 IST, read 03:27, 15 Dec subjects)",
+   "body": "The University Grants Commission's National Eligibility Test, known as UGC-NET, enters its second day today, with exams in more than sixty subjects running until December twenty-first. The National Testing Agency says the computer-based test is being held across the country on the fourteenth to the eighteenth and on the twenty-first. Today's papers include Public Administration, Education, Social Work, Psychology and Management. Candidates should carry a printed admit card and a valid photo ID, as gates close thirty minutes before the exam begins. Students facing problems can call the agency's helpline on zero one one, four zero seven five nine zero zero zero.",
+   "image_query": "indian students exam centre",
+   "image_queries": [
+    "indian students exam centre",
+    "indian students computer based test"
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "A low-cost bone marrow transplant",
-     "image": "pictures/sci14_thalbmt_2.jpg",
-     "credit": "U.S. Navy (public domain) • File photo"
+     "line": "The University Grants Commission's National",
+     "query": "indian students entering exam centre",
+     "need": [
+      "indian",
+      "students",
+      "exam"
+     ]
     },
     {
-     "line": "Thalassaemia is an inherited blood",
-     "image": "pictures/sci14_thalbmt_1.jpg",
-     "credit": "Dr Graham Beards, Wikimedia Commons • File photo"
+     "line": "The National Testing Agency says",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-15/nta_ugcnet_admit_notice.png",
+     "credit": "National Testing Agency (official website)",
+     "textimg": true,
+     "source_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/12/20261208672015002.pdf"
     },
     {
-     "line": "The study followed one hundred",
+     "line": "Today's papers include Public Administration,",
      "card": {
-      "label": "THE STUDY",
-      "title": "176 children, 7 centres",
-      "sub": "150 in Bengaluru, Ahmedabad and Jaipur"
+      "label": "KEY FACTS",
+      "title": "UGC-NET December 2026",
+      "sub": "Exam days: 14 to 18 and 21 December",
+      "facts": [
+       [
+        "60+",
+        "subjects"
+       ],
+       [
+        "6",
+        "exam days"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Doctors prepared the children for",
-     "card": {
-      "label": "THE METHOD",
-      "title": "Four common, cheap medicines",
-      "sub": "All on the WHO essential list"
-     },
-     "credit": "VNN Graphics"
+     "line": "Candidates should carry a printed",
+     "query": "indian students computer based test hall",
+     "need": [
+      "indian",
+      "computer",
+      "exam"
+     ]
     },
     {
-     "line": "About ninety-six per cent of",
+     "line": "Students facing problems can call",
      "card": {
-      "label": "RESULTS",
-      "title": "96% survived, 93% disease-free",
-      "sub": "After about 11 months of follow-up"
+      "label": "KEY FACTS",
+      "title": "NTA helpline",
+      "sub": "011-40759000 / ugcnet@nta.ac.in",
+      "facts": [
+       [
+        "30 min",
+        "gates close early"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "Researchers say longer follow-up",
-     "image": "pictures/sci14_thalbmt_3.jpg",
-     "credit": "Gloria Kwon, Wikimedia Commons • File photo"
     }
    ],
-   "no_official": "Sankalp India Foundation (X @SankalpIndia and sankalpindia.net) and Blood Advances (ashpublications.org) checked 14 Dec – no photos or video of the study; file pictures (marrow harvest, thalassaemia blood smear) and VNN cards used.",
-   "visual_check": "No stock. File photos looked at: bone marrow drawn into a syringe (transplant line), beta-thalassaemia blood smear (disease line), blood film (closing line); VNN cards carry the verified study numbers.",
-   "topic_id": "2026-12-14-sci-thalassaemia-bmt-sankalp",
+   "visual_check": "Stock 1: Indian students queuing/entering an exam centre - generic scene of candidates arriving for the national test. Stock 2: Indian students seated at computers in a test hall - matches a computer-based exam and admit-card rules.",
+   "no_official": "",
+   "topic_id": "2026-12-15-ugc-net-december-day-two",
    "scope": "common"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "visual_check": "Shot 1 stock: a general Pune city street - sets the place; no identifiable people from the story.",
+   "no_official": "Searched for posts by Pune City Police (X @PuneCityPolice) and Maharashtra Police on this reunion - none found; woman and daughters not named on air (privacy, past domestic hardship).",
+   "scope": "common",
+   "section": "National News",
+   "tag": "VIRAL",
+   "place": "Pune, Maharashtra",
+   "headline": "Pune police reunite sisters with mother after 30 years",
+   "headline_spoken": "Pune police reunite two sisters with their mother, almost thirty years after she went missing.",
+   "sources_checked": "ETV Bharat 14 Dec 20:53 IST seen 03:24 IST 15 Dec, Pudhari (Marathi) 14 Dec 18:43 IST seen 03:25 IST, Amar Ujala 14 Dec (search listing), Free Press Journal 14 Dec (search listing), News Dive 14 Dec 20:42 UTC seen 03:24 IST",
+   "body": "Two sisters in Pune have been reunited with their mother, almost thirty years after she went missing. The woman, now fifty-six, left her home in the city's Warje area in nineteen ninety-six after a troubled marriage, when her daughters were about five years and eighteen months old. Earlier this month, the younger daughter went to the missing persons cell at Kothrud police station with a fresh lead. Officers checked old family addresses and finally found her living in the Ghorpadi area, confirming who she was with an old photograph. For the two daughters, a wait of three decades is finally over.",
+   "image_query": "pune city street",
+   "image_queries": [
+    "pune city street",
+    "indian family emotional reunion"
+   ],
+   "place_query": "Shaniwar Wada Pune",
+   "shots": [
+    {
+     "line": "Two sisters in Pune have",
+     "query": "pune city street evening",
+     "need": [
+      "pune",
+      "street"
+     ]
+    },
+    {
+     "line": "The woman, now fifty-six, left",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Missing since 1996",
+      "sub": "Daughters were about 5 years and 18 months old",
+      "facts": [
+       [
+        "30",
+        "years apart"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Earlier this month, the younger",
+     "card": {
+      "label": "UPDATE",
+      "title": "A daughter's fresh lead",
+      "sub": "Missing persons cell, Kothrud police station",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Officers checked old family addresses",
+     "card": {
+      "label": "UPDATE",
+      "title": "Found in Ghorpadi",
+      "sub": "Identified with an old photograph",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For the two daughters, a",
+     "card": {
+      "label": "UPDATE",
+      "title": "Reunited",
+      "sub": "Mother and two daughters together again",
+      "facts": [
+       [
+        "3",
+        "decades"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "topic_id": "2026-12-15-pune-mother-daughters-reunited"
   }
  ]
 }
