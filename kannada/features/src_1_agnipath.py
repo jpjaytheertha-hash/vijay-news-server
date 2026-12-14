@@ -168,7 +168,7 @@ assert len(_tags) == len(set(_tags)), 'duplicate chapter tag'
 
 # spread pictures: no picture more than 5 times (qc_pre MAXREP 6); topical swaps first
 import collections as _co
-_ALT = ['D14', 'D0', 'D7', 'D6', 'D8', 'D17', 'D16', 'D5', 'D1'] + ['A19','A45','A10','A20','A26','A21','A27','A29','A30','A34','A1','A36','A3','A25','A32']
+_ALT = ['D14', 'D0', 'D7', 'D6', 'D8', 'D17', 'D16', 'D5'] + ['A19','A45','A10','A20','A26','A21','A27','A29','A30','A34','A1','A36','A3','A25','A32']
 _use = _co.Counter()
 for c in CH:
     prev = None

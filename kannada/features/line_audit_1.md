@@ -29,3 +29,5 @@ Honest list of NEAREST-picture lines (the original placeholder asked for somethi
 - A29: was 'Southern Command official photo: Agniveers at MLIRC Belagavi' -> nearest official picture used (not the exact event)
 
 Known gaps: no official picture of the 4 Nov 2026 Cabinet briefing was found (PIB Cabinet-room photo P1 used, date not shown); no Karnataka-specific official Agniveer picture was verified (the Belagavi search returned posts of unclear account, not used) – Karnataka chapter uses Army recruit parade photos; party handles (INC/IYC) not used – the criticism chapter shows Army photos while the narration attributes the statements; Army info card T16 shows the 2022 package (Rs 30,000-40,000, Rs 11.71 lakh) – it is shown only in chapters about the original scheme/insurance.
+
+Extra notes (14 Dec, after looking at all 49 pictures): A25 is a bank MoU photo (salary package) – used on the second-tour Seva Nidhi lines as the nearest picture; C6/C10 (HQ IDS events) are not used; D1 (foreign delegation) removed; D0 (Army kitchen training) is a weak fit for its one line.
