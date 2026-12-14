@@ -41,6 +41,11 @@ jobs:
           cache: pip
           cache-dependency-path: kannada/requirements.txt
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null; pip install -q -r requirements.txt
+      # Picture QC gate (rule 4aa; Vijay 14 Dec 2026 09:20: "do not miss the video or image qc check"):
+      # every story needs enough real original pictures/clips; a FAIL stops the render.
+      - name: shots QC gate
+        working-directory: ${{ github.workspace }}
+        run: python3 kannada/shots_qc.py kannada/bulletin.json
       - uses: actions/cache/restore@v4
         with:
           path: kannada/f5_voice
