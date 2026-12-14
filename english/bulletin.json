@@ -300,6 +300,122 @@
    "scope": "common"
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Rajrappa, Jharkhand",
+   "headline": "CISF seizes 408 tonnes of illegal coal in Jharkhand",
+   "headline_spoken": "The Central Industrial Security Force has seized four hundred and eight tonnes of illegally stored coal near the Rajrappa mines in Jharkhand.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "PIB release PRID 2349411 (MHA, 14 Dec 2026); PIB India (X) https://x.com/PIB_India/status/2132454348907336098; PIB Home Affairs (X) https://x.com/PIBHomeAffairs/status/2132450883783004400; CISF (X) repost 14 Dec",
+   "body": "The Central Industrial Security Force has seized four hundred and eight tonnes of illegally stored coal near the Rajrappa mines in Jharkhand. The coal had been piled up in a forest area close to the Rajrappa project of Central Coalfields Limited. Acting on intelligence and round-the-clock surveillance, a team of the force raided the site in an operation that lasted about fifteen hours. A group tried to obstruct the team, but the situation was handled peacefully, the Home Ministry said. The force says the drive is part of its zero coal leakage policy, aimed at stopping coal theft and illegal mining in the region.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Central Industrial Security Force",
+     "image": "https://pbs.twimg.com/media/HZf2RRfaEAAMEAs?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The coal had been piled",
+     "image": "https://pbs.twimg.com/media/HZf2SZGbMAAHJDl?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Acting on intelligence and round-the-clock",
+     "image": "https://pbs.twimg.com/media/HZf2TLkaoAMM9-s?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "A group tried to obstruct",
+     "image": "https://pbs.twimg.com/media/HZf2T9ja0AAFumP?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The force says the drive",
+     "image": "https://pbs.twimg.com/media/HZf2VKubAAAqMqZ?format=png&name=large",
+     "credit": "PIB India (X)"
+    }
+   ],
+   "visual_check": "All five lines use PIB India's own photos of the operation (looked at: aerial of the coal dump with trucks and JCB; CISF personnel with bagged coal; dog squad on the coal yard; CISF team beside a seized coal heap; loader filling a truck).",
+   "video_checked": [
+    "@CISFHQrs filter:videos since 13 Dec – photos only",
+    "@PIBHomeAffairs – photos only",
+    "@PIB_India – photos only"
+   ],
+   "topic_id": "2026-12-14-cisf-jharkhand-coal-seizure",
+   "scope": "common"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Khasab, Oman",
+   "headline": "Two Indian crew missing after attack on dhow near Oman",
+   "headline_spoken": "Two Indian sailors are missing after a cargo dhow with eleven Indian crew members came under attack near Khasab in Oman.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "MEA India (X) statement 14 Dec 2026 https://x.com/MEAIndia/status/2132469210408435878 (UAE-flagged dhow MSV Emirates 5, 11 Indian crew, attacked near Khasab 13 Dec; 6 rescued, 3 injured out of danger, 2 missing); Embassy of India Muscat (X) https://x.com/Indemb_Muscat/status/2132433485340282909 (same numbers, coordination with Omani authorities); ANI / Orissa POST 14 Dec (per common research). Attacker not named by any official – not aired.",
+   "body": "Two Indian sailors are missing after a cargo dhow with eleven Indian crew members came under attack near Khasab in Oman. The UAE-flagged dhow, Emirates Five, was reportedly hit close to the Strait of Hormuz. Six crew members were rescued safely, and three others are being treated at a hospital in Khasab and are out of danger, the Ministry of External Affairs said. The Embassy of India in Muscat says it is working closely with Omani authorities on the safety of the crew. India called the continuing attacks on commercial shipping in the region deeply worrying and condemnable, saying free navigation must be restored quickly.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two Indian sailors are missing",
+     "image": "../common/media/2026-12-14/mea_khasab_dhow_statement_14dec.jpg",
+     "credit": "MEA India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The UAE-flagged dhow, Emirates Five",
+     "image": "../common/media/2026-12-14/nasa_iss_strait_of_hormuz_file.jpg",
+     "credit": "NASA (official website) • File photo"
+    },
+    {
+     "line": "Six crew members were rescued",
+     "card": {
+      "label": "CREW OF 11",
+      "title": "6 safe, 3 injured, 2 missing",
+      "sub": "Injured treated in Khasab, out of danger"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Embassy of India in",
+     "card": {
+      "label": "EMBASSY OF INDIA, MUSCAT",
+      "title": "In touch with Omani authorities",
+      "sub": "Safety of the Indian crew"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India called the continuing attacks",
+     "image": "../common/media/2026-12-14/mea_khasab_dhow_statement_14dec.jpg",
+     "credit": "MEA India (X)",
+     "textimg": true
+    }
+   ],
+   "no_official": "14 Dec 22:35: MEAIndia (X) – statement card only, no video; Indemb_Muscat (X) – text post, no media; X search 'Khasab dhow filter:media' – only outlet/unverified posts. Official MEA card + NASA ISS file photo of the Strait of Hormuz + VNN cards used.",
+   "visual_check": "No stock. MEA statement card (looked at: MEA letterhead, crew numbers, 14 Dec) on the opening and India-reaction lines; NASA ISS file photo of the Strait of Hormuz (looked at: Gulf/Musandam from orbit) for the location line; VNN cards with the verified crew numbers, embassy line and 'attacker not named'.",
+   "topic_id": "2026-12-14-oman-khasab-dhow-attack-indian-crew",
+   "scope": "common"
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Gansu, China",
@@ -709,55 +825,6 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
-   "place": "Visakhapatnam, Andhra Pradesh",
-   "headline": "Kusal and Rathnayake hit tons as Sri Lanka beat India in first ODI",
-   "headline_spoken": "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam.",
-   "data_card": true,
-   "stat": "6",
-   "stat_label": "wickets, Sri Lanka lead the series",
-   "facts": [
-    "Kohli's 56th ODI ton, Rohit's 36th, 230 stand",
-    "Kusal Mendis 123, Pavan Rathnayake 119",
-    "Sri Lanka chased 341 with 47 balls to spare"
-   ],
-   "icon": "pin",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (India vs Sri Lanka first ODI report), The Hindu 13 Dec 2026 (Kohli scores 56th ODI hundred)",
-   "body": "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam and lead the series. Virat Kohli made a record-extending fifty-sixth ODI century, a hundred and thirty-six, and Rohit Sharma his thirty-sixth, sharing a stand of two hundred and thirty as India made three hundred and forty. Kusal Mendis and Pavan Rathnayake then hit hundreds, and their stand of two hundred and forty-three chased the target down with forty-seven balls to spare.",
-   "place_query": "Visakhapatnam",
-   "shots": [
-    {
-     "line": "Sri Lanka beat India by",
-     "credit": "BCCI (X)",
-     "image": "pictures/bcci_HZbt6cRbwAAM2bV.jpg"
-    },
-    {
-     "line": "Virat Kohli made a record-extending",
-     "credit": "BCCI (X)",
-     "image": "https://video.twimg.com/amplify_video/2132050463839465472/vid/avc1/1920x1080/rmJHmN4NiUK3ARem.mp4"
-    },
-    {
-     "line": "Kusal Mendis and Pavan Rathnayake",
-     "credit": "Sri Lanka Cricket / BCCI (X)",
-     "image": "pictures/bcci_HZbsLQcbsAEDUyl.jpg"
-    },
-    {
-     "line": "India made three hundred and",
-     "credit": "BCCI (X)",
-     "image": "https://video.twimg.com/amplify_video/2132050463839465472/vid/avc1/1920x1080/rmJHmN4NiUK3ARem.mp4"
-    }
-   ],
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
-   "topic_id": "2026-12-13-ind-sl-1st-odi-vizag",
-   "scope": "common"
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
    "place": "New Delhi",
    "headline": "KL Rahul named Delhi Capitals captain for IPL 2027",
    "headline_spoken": "KL Rahul has been named captain of Delhi Capitals for the twenty twenty-seven Indian Premier League.",
@@ -1026,6 +1093,78 @@
    "visual_check": "all lines use VNN cards that repeat the verified facts of the line",
    "topic_id": "2026-12-14-sci-yamuna-vegetables-lead",
    "scope": "own"
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Bengaluru, Karnataka",
+   "headline": "Low-cost transplant cures most children with thalassaemia",
+   "headline_spoken": "A low-cost bone marrow transplant method has freed most children with severe thalassaemia from the disease, a study led from Bengaluru shows.",
+   "data_card": true,
+   "stat": "93%",
+   "stat_label": "children free of thalassaemia",
+   "facts": [
+    "176 children treated at 7 centres in 5 countries",
+    "About 96% of the children survived the transplant",
+    "Uses four cheap WHO essential medicines"
+   ],
+   "icon": "pin",
+   "sources_checked": "Blood Advances 10(21):7243-7250 (PubMed PMID 42469166, Thalassaemia International Federation page); The Hindu 14 Dec 2026 (Bengaluru); common/research/science-2026-12-14-laneB-medicine.md",
+   "body": "A low-cost bone marrow transplant method has freed most children with severe thalassaemia from the disease, a study led by doctors in Bengaluru shows. Thalassaemia is an inherited blood disorder that needs regular blood transfusions. The study followed one hundred and seventy-six children treated at seven centres in five countries, most of them in Bengaluru, Ahmedabad and Jaipur. Doctors prepared the children for the transplant using four common, inexpensive medicines from the World Health Organization's essential list. About ninety-six per cent of the children survived, and about ninety-three per cent became free of thalassaemia. Researchers say longer follow-up is needed, but the method could bring a cure to many more families.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A low-cost bone marrow transplant",
+     "image": "pictures/sci14_thalbmt_2.jpg",
+     "credit": "U.S. Navy (public domain) • File photo"
+    },
+    {
+     "line": "Thalassaemia is an inherited blood",
+     "image": "pictures/sci14_thalbmt_1.jpg",
+     "credit": "Dr Graham Beards, Wikimedia Commons • File photo"
+    },
+    {
+     "line": "The study followed one hundred",
+     "card": {
+      "label": "THE STUDY",
+      "title": "176 children, 7 centres",
+      "sub": "150 in Bengaluru, Ahmedabad and Jaipur"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Doctors prepared the children for",
+     "card": {
+      "label": "THE METHOD",
+      "title": "Four common, cheap medicines",
+      "sub": "All on the WHO essential list"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "About ninety-six per cent of",
+     "card": {
+      "label": "RESULTS",
+      "title": "96% survived, 93% disease-free",
+      "sub": "After about 11 months of follow-up"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Researchers say longer follow-up",
+     "image": "pictures/sci14_thalbmt_3.jpg",
+     "credit": "Gloria Kwon, Wikimedia Commons • File photo"
+    }
+   ],
+   "no_official": "Sankalp India Foundation (X @SankalpIndia and sankalpindia.net) and Blood Advances (ashpublications.org) checked 14 Dec – no photos or video of the study; file pictures (marrow harvest, thalassaemia blood smear) and VNN cards used.",
+   "visual_check": "No stock. File photos looked at: bone marrow drawn into a syringe (transplant line), beta-thalassaemia blood smear (disease line), blood film (closing line); VNN cards carry the verified study numbers.",
+   "topic_id": "2026-12-14-sci-thalassaemia-bmt-sankalp",
+   "scope": "common"
   }
  ]
 }

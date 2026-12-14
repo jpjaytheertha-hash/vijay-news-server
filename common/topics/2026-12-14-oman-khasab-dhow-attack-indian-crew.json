@@ -1,7 +1,28 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-14 22:26 IST",
+   "kind": "image",
+   "note": "",
+   "path": "common/media/2026-12-14/mea_khasab_dhow_statement_14dec.jpg",
+   "source": "MEA India (X)"
+  },
+  {
+   "added": "2026-12-14 22:26 IST",
+   "kind": "image",
+   "note": "",
+   "path": "common/media/2026-12-14/nasa_iss_strait_of_hormuz_file.jpg",
+   "source": "NASA (public domain), file"
+  }
+ ],
  "created": "2026-12-14 20:36 IST",
  "jobs": {
+  "research:shared": {
+   "at": "2026-12-14 22:26 IST",
+   "by": "en",
+   "ref": "common/research/2026-12-14-oman-khasab-dhow-attack-indian-crew.md",
+   "state": "done"
+  },
   "script:kn": {
    "at": "2026-12-14 20:36 IST",
    "by": "kn",
