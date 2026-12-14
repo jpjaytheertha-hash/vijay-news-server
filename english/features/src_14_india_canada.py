@@ -1,4 +1,7 @@
 """VNN Special 14 – Specials v3 "impact story" in the VNN Special programme look (Vijay, 6 Dec 2026).
+NOTE 14 Dec 2026: 14_india_canada.json is AHEAD of this file (owner-video swap per rule 4z, CEPA-concluded refresh of the intro, act one and act seven).
+Do NOT re-run this file – it would bring back agency clips and pre-visit facts. Edit the JSON directly.
+
 
 Theme: India and Canada – from rupture to reset, on the eve of PM Narendra Modi's visit to Toronto (11 Dec 2026) and Ottawa
 (12 Dec 2026), the first bilateral visit to Canada by an Indian Prime Minister since 2015. The arc: the visit (MEA special
