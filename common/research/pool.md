@@ -1,9 +1,9 @@
-# Shared news pool – Research Desk run 2026-12-14 16:55 IST (Chrome ok: X trending read; Grok NOT used (time-box); official-handle media not re-extracted this run, media URLs live in each research file)
-X trends (India+world, 16:50): #IAFAlwaysReady, #3साल_बढ़ता_राजस्थान, #VijaySankalpSammelan, #KingTrailer, Horner/Ferrari, WhatsApp, Microsoft Azure, राजस्थान विधानसभा, IPL 2027, Vijay Hazare (Axar Patel, Sai Sudharsan), 29 IPS (transfers), श्री गुरु तेग बहादुर, Amit Shah, सीएम कमल योजना.
+# Shared news pool – Research Desk run 2026-12-14 21:45 IST (Chrome ok: X trending+news read; Grok NOT used (time-box); web search thin, so most leads carried over from the 16:55/17:30 run and re-checked only where noted)
+X trends (21:45 IST, India+world): #KingTrailer, Pranpatra/#प्राणपत्र_40_हजार, #Yogi_Ki_Pahal_CM_KAMAL, G20 Summit (57K), Rubio (98K), Zelensky, Lavrov, Asansol, PM Modi, Trump National Doral, DeepSeek-V4, Thiruparankundram, ElevenLabs Bengaluru, Karnataka private-job quota committee. Earlier 16:50: #IAFAlwaysReady, #3साल_बढ़ता_राजस्थान, #VijaySankalpSammelan, #KingTrailer, Horner/Ferrari, WhatsApp, Microsoft Azure, राजस्थान विधानसभा, IPL 2027, Vijay Hazare (Axar Patel, Sai Sudharsan), 29 IPS (transfers), श्री गुरु तेग बहादुर, Amit Shah, सीएम कमल योजना.
 Scope field: common unless noted. Single source unless 2+ listed.
 
 1. 2026-12-14-china-gansu-earthquake | world | M5.8 quake Huining, Baiyin, Gansu 05:13 local; CGTN/Nation Press: 61 dead, 121 injured, Level IV response | 13:30 IST (re-check toll) | CGTN, Nation Press, USGS | imp 5 | n | media: USGS maps in common/media/2026-12-14 | file research/2026-12-14-china-gansu-earthquake.md | developing
-2. 2026-12-14-asansol-chinakuri-mine-blast | national | Chinakuri colliery (Kulti, Asansol) blast 13 Dec ~7 pm; ~35-57 feared trapped (counts conflict), 1-2 dead reported, 2 arrested (ANI 13:27), IAF airlifted rescue team; WB CM Adhikari says PM assured support; air NO death count, attribute | 16:55 IST | ANI, Outlook, Nation Press, Telangana Today | imp 5 | n | media: OFFICIAL @IAF_MCC C-130J airlift video https://x.com/IAF_MCC/status/2132310601234051387 (credit Indian Air Force (X)); @kishanreddybjp text posts only; @NDRFHQ/WB police/CoalIndiaHQ/@SuvenduWB nothing found 17:30 | WB CM said 58 trapped (via outlet post, unconfirmed on own handle) | file research/2026-12-14-asansol-chinakuri-mine-blast.md (updated) | developing
+2. 2026-12-14-asansol-chinakuri-mine-blast | national | Chinakuri colliery (Kulti, Asansol) blast 13 Dec ~7 pm; ~35-57 feared trapped (counts conflict), 1-2 dead reported, 2 arrested (ANI 13:27), IAF airlifted rescue team; WB CM Adhikari says PM assured support; air NO death count, attribute | 16:55 IST | ANI, Outlook, Nation Press, Telangana Today | imp 5 | n | LATEST 21:45 IST (Sunday Guardian via X, outlet only): 3 workers rescued with burn injuries, 57 still feared trapped, toxic gas delaying rescue, 2 arrested; still no official toll – attribute, do not air a death count | media: OFFICIAL @IAF_MCC C-130J airlift video https://x.com/IAF_MCC/status/2132310601234051387 (credit Indian Air Force (X)); @kishanreddybjp text posts only; @NDRFHQ/WB police/CoalIndiaHQ/@SuvenduWB nothing found 17:30 | WB CM said 58 trapped (via outlet post, unconfirmed on own handle) | file research/2026-12-14-asansol-chinakuri-mine-blast.md (updated) | developing
 3. 2026-12-14-rajasthan-ucc-bill-passed | politics | Rajasthan Assembly passes UCC Bill 2026; Congress walkout; STs exempt; reported fifth state (IANS, NewsBytes) | 14:20 IST | IANS, NewsBytes, CM X | imp 4 | n | media: @BhajanlalBjp video (already in kannada/pictures raj_ucc_*) | research file | KN needs script
 4. 2026-12-14-kl-rahul-delhi-capitals-captain | sport | DC name KL Rahul IPL 2027 captain (replaces Axar); auction 16 Dec Goa | 14 Dec | IANS, Tribune, Khelnow | imp 4 | n | media: @DelhiCapitals films (URLs in research file) | KN needs script. Related: 2026-12-10-ipl-2027-auction-list (auction in 2 days; keep for 16 Dec)
 5. 2026-12-14-ferrari-vasseur-resigns | sport/world | Fred Vasseur quits as Ferrari team principal; CEO Vigna interim; Horner link NOT confirmed (do not air) | 14 Dec | formula1.com, RaceFans | imp 4 | n | media: @ScuderiaFerrari photos (research file) | KN needs script
@@ -20,23 +20,16 @@ Scope field: common unless noted. Single source unless 2+ listed.
 16. 2026-12-14-guru-tegh-bahadur-350 | India | final day of 350th martyrdom events | imp 3 | 1 source
 17. 2026-12-14-amit-shah-up-visit | politics | Shah UP visit 14-15 Dec, low priority | imp 2
 18. 2026-12-14-market-close-sensex | business | Mon 14 Dec close NOT verified (@NSEIndia/@BSEIndia 17:30: only an NSE Emerge listing post, no closing numbers; use a Closing Bell article) (latest verified: Fri 11 Dec Sensex 84,605.19 +765.42, Nifty 25,921.80 +202.35, Kotak Neo) | imp 3
-OWN-KN leads (Karnataka researches itself): 2026-12-14-blr-ecity-flyover-two-wheeler-toll (imp 3, Deccan Herald plan not final); 2026-12-14-blr-police-vacancy-ijr (imp 3); 2026-12-13-karnataka-private-job-quota-committee (imp 3); 2026-12-14-blr-ragigudda-road-protest (imp 2).
+19. 2026-12-14-g20-miami-ukraine-rifts | world | NEW 21:45: G20 Miami summit trending (57K), Rubio/Zelensky/Lavrov/Vietnam trending; X News: "G20 Summit in Miami Tackles Ukraine War Divisions" (2 days old); details/outcome NOT verified – web search returned only Sept-Oct invite stories | unverified | imp 3 | n | needs a real article before use; fold with lead 7
+20. 2026-12-14-elevenlabs-india-office-bengaluru | tech | NEW 21:45: X News "ElevenLabs Opens First India Office in Bengaluru with Government Partnership" (5 h ago, 3.8K posts). Background verified: ElevenLabs-KITS (Karnataka) MoU on Kannada voice AI, Oct 2026 (YourStory, CXOToday); NEW office announcement itself NOT verified | unverified | imp 3 | KN y | scope own-kn
+21. 2026-12-14-thiruparankundram-sc-order | India/TN | X News: Supreme Court order reignites Thiruparankundram hill festival dispute (2 days old, 54K posts); not verified | unverified | imp 2 | n
+22. 2026-12-14-deepseek-v4 | tech | DeepSeek-V4 trending in India 21:45; no verified fact yet | unverified | imp 2 | n
+OWN-KN leads (Karnataka researches itself): 2026-12-14-elevenlabs-india-office-bengaluru (see 20); 2026-12-14-blr-ecity-flyover-two-wheeler-toll (imp 3, Deccan Herald plan not final); 2026-12-14-blr-police-vacancy-ijr (imp 3); 2026-12-13-karnataka-private-job-quota-committee (imp 3); 2026-12-14-blr-ragigudda-road-protest (imp 2).
 OWN-EN leads: none new.
 Dropped (>24 h): India-Canada CEPA lead (12 Dec; stays as Special candidate), India-US Goyal remark (13 Dec), Udaipur curbs. Carry-over to re-verify: Iran-Trump, Ukraine UNSC, US funding shutdown.
 COVERAGE (dup_check): common topics EN has and KN lacks scripts for: rajasthan-ucc, kl-rahul-dc, ferrari-vasseur (EN aired 16:21); KN has and EN lacks: see dup_check.
 
-## SPECIAL QUEUE (registry gaps special, 2026-12-14 17:00)
-- kn missing: 2026-12-02-labour-codes | Two days, one letter, a safety net: the new Labour Codes
-- kn missing: 2026-12-02-rbi-repo-emi | Your EMI and the RBI: how the repo rate is decided
-- kn missing: 2026-12-03-navy-day | 33 ships through a war zone: inside India's Navy on Navy Day 2026
-- kn missing: 2026-12-04-rail-revolution | Sixteen hours to Mumbai: inside India's train revolution
-- kn missing: 2026-12-05-gdp-growth | Seven point nine: how India's economy is outpacing the world
-- kn missing: 2026-12-06-brahmos-exports | The world wants BrahMos: how India became a missile exporter
-- kn missing: 2026-12-06-delimitation | 815 seats: the new map of India's Parliament
-- kn missing: 2026-12-07-plastic-notes | Paper to plastic: the new notes in your wallet
-- en missing: 2026-12-08-iran-war-hormuz | iran-war-hormuz
-- kn missing: 2026-12-09-pay-commission | 8th Pay Commission: the number 1.17 crore families are waiting for
-- kn missing: 2026-12-10-india-canada | India and Canada: from rupture to reset
-- en missing: 2026-12-10-sagarmala-2 | sagarmala-2
-Special candidate: india-canada-cepa-concluded (update to 2026-12-10-india-canada).
-Science: science-2026-12-14.md exists; lanes A-F already committed official media (english/pictures/sci14_*) -> media step skipped this run.
+## SPECIAL QUEUE (registry gaps special, 21:45 IST)
+KN must still translate from English (kn missing): 2026-12-02-labour-codes, 2026-12-02-rbi-repo-emi, 2026-12-03-navy-day, 2026-12-04-rail-revolution, 2026-12-05-gdp-growth, 2026-12-06-brahmos-exports, 2026-12-06-delimitation, 2026-12-07-plastic-notes, 2026-12-09-pay-commission, 2026-12-10-india-canada.
+EN must still translate from Kannada (en missing): 2026-12-08-iran-war-hormuz, 2026-12-10-sagarmala-2.
+Science media 14 Dec: science-2026-12-14.md already lists committed media per item; only HELD/weak items lack pictures (Wikimedia 429, Cloudflare blocks) – not re-searched this run (Grok not used).
