@@ -1,0 +1,6 @@
+# Rajasthan Assembly passes Uniform Civil Code Bill 2026 (14 Dec 2026)
+- Official: CM Bhajanlal Sharma X https://x.com/BhajanlalBjp/status/2132397840911773751 (14 Dec 14:20 IST) – "Rajasthan Uniform Civil Code Bill, 2026 passed in the Rajasthan Legislative Assembly today"; marriage, divorce, succession, maintenance; uniform legal framework for all citizens. 15.6 s video (Speaker Vasudev Devnani in chair; members raising hands).
+- IANS (Nationpress 14:13 / Punjab Kesari 14:13): Speaker asked Parliamentary Affairs Minister Jogaram Patel to move the motion; first introduced 21 Aug; Congress MLAs led by LoP Tikaram Jully walked out (no separate law-and-order debate allowed); STs excluded. CM: "equal rights to every citizen and equal legal protection to every family".
+- NewsBytes 14:46 + Dynamite News 15:05: fifth state to pass UCC; compulsory registration of marriages, divorce decrees, live-in relationships; polygamy banned; uniform succession; STs and communities with constitutionally protected customary rights exempt.
+- Single-source (not aired): 60-day marriage registration; earlier states Uttarakhand, Gujarat, Assam, MP (Dynamite).
+- Media (kannada/pictures): raj_ucc_speaker_cm_x.mp4 (0–6.8 s of CM's video), raj_ucc_house_vote_cm_x.jpg (frame 7.15 s), raj_ucc_speaker_thumb_cm_x.jpg (X video thumbnail). Credit: Bhajanlal Sharma (X).
