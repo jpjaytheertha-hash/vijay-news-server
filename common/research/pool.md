@@ -1,46 +1,19 @@
-# Shared news pool – Research Desk run 2026-12-11 ~16:20 IST (Chrome: NOT connected (extension unreachable, retried once); Grok NOT used; fallback WebSearch/WebFetch; X trending not refreshed, India/Karnataka coverage thin)
-Note: single-source unless marked; confirm before air. No new official media found this run (Chrome needed). Leads older than 24 h dropped except developing ones.
+# Shared news pool – Research Desk run 2026-12-14 ~08:40 IST (Chrome ok; Grok NOT used (time-box), handles via WebSearch + @MEAIndia read; media URLs blocked by tool, post URLs given as credit leads)
+Note: single-source unless marked; older leads dropped. X trends: #INDvsSL, #ViratKohli, #IndiaCanadaCEPA, GIFT Nifty, Tim Cook, Sundar Pichai, Cuba, Vietnam, #WestBengal, Vizag, Astra.
 
-## INDIA / WORLD (new this run)
-0a. 2026-12-11-modi-prague-india-czech-visit | India/world | Modi in Prague 10-11 Dec, first stop of 4-country tour (Czechia, Canada, US, Belgium), first Indian PM visit since 1993; talks with PM Babis. CAUTION: "strategic partnership elevated" claim unverified (partnership on innovation dates from Jan 2024) | facts_as_of 2026-12-11 16:20 IST | 2 sources (Business Today, MEA/X) | imp 4 | Karnataka n | media: none yet (credit @MEAIndia/@narendramodi) | file research/2026-12-11-modi-prague-india-czech-visit.md
+1. 2026-12-12-india-canada-cepa-concluded | India/world/business | India-Canada CEPA negotiations concluded 12 Dec in Ottawa during Modi's visit; signing expected next year (Carney to India). Trade target differs by source ($50bn vs C$70bn by 2030) – don't air number | facts_as_of 2026-12-14 08:40 | CBC, Tribune (+AIR, 3news) | imp 5 | Karnataka n | media: @MEAIndia / @narendramodi Ottawa posts (not yet downloaded) | file research/2026-12-12-india-canada-cepa-concluded.md | kn_priority high (Special 2026-12-10-india-canada exists)
+2. 2026-12-14-g20-miami-modi-bilaterals | India/world | Modi in Miami for 21st G20 Leaders' Summit (his 13th); met German Chancellor Merz, UK PM Andy Burnham (India-UK Vision 2035, CETA, Tech Security Initiative), Google CEO Pichai (AI infra, hardware manufacturing), Apple CEO Tim Cook (manufacturing footprint) | facts_as_of 2026-12-14 08:30 | @MEAIndia posts (primary), summit preview Foreign Policy 11 Dec | imp 4 | Karnataka y (Bengaluru AI/Apple suppliers angle, check) | media: https://x.com/MEAIndia/status/2132285330984181949 (Cook), /2132286035404956126 (Pichai), /2132285770887029026 (Burnham), /2132284917623001493 (Merz), credit @MEAIndia | no research file yet (imp4 pending 2nd source)
+3. 2026-12-12-ak203-sher-indigenous-rifle | India/defence | First 100% indigenous AK-203 'Sher' handed to Rajnath Singh at IRRPL Korwa, Amethi; 6+ lakh rifle project; Army trials next | facts_as_of 2026-12-14 | Defense Post, Daily Pioneer | imp 4 | Karnataka n | media: @rajnathsingh / @DefenceMinIndia (not yet downloaded) | file research/2026-12-12-ak203-sher-indigenous-rifle.md
+4. 2026-12-13-karnataka-private-sector-local-quota-study | Karnataka | Karnataka to study job quotas for locals in private sector (X News, 1 day, 3.4K posts); 2024 bill was paused after industry pushback | 1 source (X News) – need govt/Hindu/DH confirmation | imp 3 | Karnataka y
+5. 2026-12-13-ksrtc-overcrowded-buses-students | Karnataka | Overcrowded KSRTC buses force students to cling to doors (X News, 19 h) | 1 source | imp 2 | Karnataka y
+6. 2026-12-12-imphal-rail-link-section-cleared | India | Railways clears key section to link Imphal with national network (Jiribam-Imphal line; completion target reported 2028-29) | 1 source (X News) | imp 3 | n
+7. 2026-12-13-udaipur-auto-driver-stabbing | India | Auto driver stabbed to death in Udaipur road dispute, protests (38K posts) – SKIP/handle with care (communal tension risk), not for air without official source | imp 2 | n
+8. 2026-12-14-ind-vs-sl-cricket | sport | #INDvsSL trending 39K posts, Kohli/Gill/Jadeja/Gambhir trends – match/score NOT verified (search returned stale 2024 results); check scorecard before use | 0 verified | imp 3 | n
+9. 2026-12-14-gift-nifty-markets | business | GIFT Nifty trending – no level verified | imp 2 | n
+Carry-over developing (older than 24 h, re-verify before use): 2026-12-10 US funding shutdown/Senate; Iran-Trump; Israel Eisenkot government; 2026-12-11 Modi Prague visit (research/2026-12-11-modi-prague-india-czech-visit.md; tour: Czechia, Canada, G20 Miami/US) – Modi is now on the Canada→US leg.
 
-## WORLD (facts_as_of 2026-12-10 evening IST; sources: Anadolu morning briefing 10 Dec + Just Security early edition 10 Dec, private)
-1. 2026-12-10-us-funding-shutdown-senate | world/US | Senate failed 45-50 to advance funding bill (60 needed) ahead of 11 Dec partial-shutdown deadline; House earlier passed 344-74 bill funding govt into March 2027 | 2 sources | imp 3 | Karnataka n | media none
-2. 2026-12-10-iran-trump-no-withdrawal | world | Trump rejects withdrawing US troops, says Iran "can never have a Nuclear Weapon" (ties to iran-war-hormuz Special) | 1 source (Just Security) | imp 4 | Karnataka n
-3. 2026-12-10-israel-eisenkot-confidence-vote | world | Knesset confidence vote on incoming PM Gadi Eisenkot's government from Thu 5:30 pm local | 1 source (AA) | imp 4 | Karnataka n
-4. 2026-12-10-fed-rate-hike | business/world | US Fed raised rate 25 bp to 4%-4.25% citing inflation (AA only; VERIFY, odd vs. earlier ranges) | 1 source | imp 4 | Karnataka n
-5. 2026-12-10-putin-donetsk-presser | world | Putin: full liberation of Donetsk "inevitable"; Rubio calls Zelenskyy remarks "ungrateful" | 1 source | imp 3 | n
-6. 2026-12-10-south-korea-chief-justice-impeached | world | Parliament impeached Supreme Court Chief Justice Jo Hee-de, first ever | 1 source | imp 3 | n
-7. 2026-12-10-eu-digital-euro-deal | world/business | EU Council+Parliament political agreement on digital euro and cash role | 1 source | imp 3 | n
-8. 2026-12-10-colombia-drone-helicopter | world | Colombia President De La Espriella says armed drone targeted his helicopter over Pasto, 1 woman killed | 1 source | imp 3 | n
-9. 2026-12-10-nvidia-huang-salary-1-dollar | tech/business | Nvidia cuts CEO Huang's base salary to $1, suspends cash incentives/new equity through FY2028 | 1 source | imp 3 | n
-10. 2026-12-10-iraq-gta6-ban | tech | Iraq nationwide ban on GTA VI over violence | 1 source | imp 2 | n
-11. 2026-12-10-met-office-2027-hottest | science/climate | UK Met Office: 2027 "virtually certain" hottest year on record | 1 source | imp 3 | n
-## SPORT
-12. 2026-12-10-ucl-real-arsenal-porto-liverpool | sport | Real Madrid 4-2 Arsenal; Porto 2-1 Liverpool (Champions League) | 1 source | imp 3 | n
-13. 2026-12-10-eriksen-retires | sport | Christian Eriksen retires at 34 | 1 source | imp 3 | n
-14. 2026-12-10-norris-abu-dhabi-penalty-review | sport | McLaren seeks review of Norris 5-s penalty (cost constructors' P3) | 1 source | imp 2 | n
-## INDIA (X read 2026-12-11 ~07:20 IST)
-0b. 2026-12-11-amreli-police-parade-accused | India | Gujarat Police paraded accused harasser in Amreli – SKIP (rights concern)
-0c. 2026-12-11-nellie-assam-defence-park-clashes | India | Clashes in Assam's Nellie over defence park land talks (X News, 2 days old) | 1 source | imp 3 | n
-0d. 2026-12-11-india-mobile-manufacturing-boom | business/tech | India mobile manufacturing boom, assembly to semiconductors (X News 9 h) | 1 source | imp 2 | n
-X trends (reason not read): #JusticeForBapuji, RSS/Pranab Mukherjee/Balasaheb Deoras (RSS-related, check), GIFT Nifty/#Sensex, Bihar, Bigg Boss 20 "Qazi" winner chatter (check biggboss files), #LoveAndWar (Alia, film), Elvish x Godlike, Khan Sir, Israel/Gadi Eisenkot (see lead 3), Czech/Prague/Hague.
-
-## KARNATAKA
-No fresh verified leads this run (X blocked, Indian sites unreachable). Carry-over: 2026-12-10-nasha-mukti-sankalp-diwas (PIB, imp 3) – older than 24 h at next run, drop if not developing.
-
-## SPECIAL QUEUE (registry gaps special, 2026-12-11 16:20 IST)
-- kn 2026-12-02-labour-codes
-- kn 2026-12-02-rbi-repo-emi
-- kn 2026-12-03-navy-day
-- kn 2026-12-04-rail-revolution
-- kn 2026-12-05-gdp-growth
-- kn 2026-12-06-brahmos-exports
-- kn 2026-12-06-delimitation
-- kn 2026-12-07-plastic-notes
-- en 2026-12-08-iran-war-hormuz
-- kn 2026-12-09-pay-commission
-- kn 2026-12-10-india-canada
-- en 2026-12-10-sagarmala-2
-Kannada must translate: the "kn" lines above; English still missing (Kannada-first): the "en" lines. Not built by desk.
-Science: science-2026-12-11.md exists (space items already have NASA/ESO media); media step skipped this run (Chrome down). Carry-over: 2026-12-10 world leads kept only as developing (US funding deadline 11 Dec, Iran, Fed) - re-verify; 2026-12-10-nasha-mukti-sankalp-diwas dropped (>24 h).
+## SPECIAL QUEUE (registry gaps special, 2026-12-14)
+kn must translate: 2026-12-02-labour-codes, 2026-12-02-rbi-repo-emi, 2026-12-03-navy-day, 2026-12-04-rail-revolution, 2026-12-05-gdp-growth, 2026-12-06-brahmos-exports, 2026-12-06-delimitation, 2026-12-07-plastic-notes, 2026-12-09-pay-commission, 2026-12-10-india-canada
+en still missing: 2026-12-08-iran-war-hormuz, 2026-12-10-sagarmala-2
+Special candidate (new): india-canada-cepa-concluded (ties to existing 2026-12-10-india-canada Special: add update).
+Science: no science-2026-12-14.md yet -> media step skipped.
