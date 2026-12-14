@@ -124,14 +124,19 @@ refresh() {
     # "made" date (english/features/N_*.json; a facts refresh keeps the date), or until "active": false; then it goes off air
     # by itself and the daily task reuses the slot. Kannada stream unchanged.
     # Vijay, 9 Dec 2026 (Kannada, "same rule as the English channel … keep that for 1 week"): the Kannada stream follows
-    # the same rule with a 7-day window (VN_FEATURE_DAYS overrides; English keeps 14).
+    # the same rule with a 7-day window (VN_FEATURE_DAYS overrides).
+    # Vijay, 14 Dec 2026 (English): "the old ones which are played for more than a week go offline and sit in YouTube video
+    # uploads only. new one come and replace the rotation plays" -> English window 7 days too (+1 day grace below).
+    # Fix 14 Dec: English "made" is "11 Dec 2026"; the old ${fm_%% *} kept only "11" (= today 11:00), so English Specials
+    # never expired. ISO dates ("2026-12-09 r1", Kannada) still use the first word; other dates drop a " (...)" note.
     if [ "$CH" = english ] || [ "$CH" = kannada ]; then
-      local fj_ fm_ fa_ fd_; fd_=${VN_FEATURE_DAYS:-$([ "$CH" = english ] && echo 14 || echo 7)}
+      local fj_ fm_ fa_ fd_; fd_=${VN_FEATURE_DAYS:-7}
       fj_=$(ls "$HOME"/vijay-news-server/$CH/features/${n_}_*.json 2>/dev/null | head -1)
       if [ -n "$fj_" ]; then
         fa_=$(jq -r 'if .feature.active == false then "false" else "true" end' "$fj_" 2>/dev/null); fm_=$(jq -r '.feature.made // empty' "$fj_" 2>/dev/null)
         [ "$fa_" = false ] && continue
-        fm_=$(date -d "${fm_%% *}" +%s 2>/dev/null) && [ $(( $(date +%s) - fm_ )) -gt $(( fd_ * 86400 + 86400 )) ] && continue
+        fm_=${fm_%% (*}; [[ $fm_ =~ ^[0-9]{4}- ]] && fm_=${fm_%% *}
+        fm_=$(date -d "$fm_" +%s 2>/dev/null) && [ $(( $(date +%s) - fm_ )) -gt $(( fd_ * 86400 + 86400 )) ] && continue
       fi
     fi
     if [ -s "feature${n_}_$fx_.mp4" ]; then FT+=("feature${n_}_$fx_.mp4")
