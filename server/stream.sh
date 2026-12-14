@@ -338,7 +338,8 @@ start_stream() {
   # Vijay, 10 Dec 2026 12:28: "the civic sense video is too long, cut that into 3 pieces and play one at a time, themed topics, once in 1 hr".
   # civic1/2/3.mp4 (parking + footpaths | spitting, garbage, queues | conduct + national pride) take turns, one per civic slot; civic_idx
   # keeps the turn across restarts. Without the parts the full civic.mp4 plays as before.
-  local CVS=() ci_ CVX CV_IN="$CV"; for a in "$C1" "$C2" "$C3"; do [ -n "$a" ] && CVS+=("$a"); done
+  local CVS=() ci_ CVX CV_IN="$CV"; local CV="$CV"   # local copy: the global CV (real civic.mp4 name) must never change here (14 Dec 17:37: it still did → one more needless restart)
+  for a in "$C1" "$C2" "$C3"; do [ -n "$a" ] && CVS+=("$a"); done
   # Vijay, 14 Dec 16:48 "civic sense clips get cut in between … another civic video joins": CV is overwritten below (civic1 stands
   # for "civic on"), so CUR must keep the real civic.mp4 name (CV_IN). With civic1 in CUR the main loop saw a "new" civic.mp4 on
   # every check, cleanup_old deleted and re-downloaded it, and the playlist restarted at every slot end (15:12, 16:01, 16:45…),
