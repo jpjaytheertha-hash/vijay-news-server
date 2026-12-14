@@ -338,12 +338,17 @@ start_stream() {
   # Vijay, 10 Dec 2026 12:28: "the civic sense video is too long, cut that into 3 pieces and play one at a time, themed topics, once in 1 hr".
   # civic1/2/3.mp4 (parking + footpaths | spitting, garbage, queues | conduct + national pride) take turns, one per civic slot; civic_idx
   # keeps the turn across restarts. Without the parts the full civic.mp4 plays as before.
-  local CVS=() ci_ CVX; for a in "$C1" "$C2" "$C3"; do [ -n "$a" ] && CVS+=("$a"); done
+  local CVS=() ci_ CVX CV_IN="$CV"; for a in "$C1" "$C2" "$C3"; do [ -n "$a" ] && CVS+=("$a"); done
+  # Vijay, 14 Dec 16:48 "civic sense clips get cut in between … another civic video joins": CV is overwritten below (civic1 stands
+  # for "civic on"), so CUR must keep the real civic.mp4 name (CV_IN). With civic1 in CUR the main loop saw a "new" civic.mp4 on
+  # every check, cleanup_old deleted and re-downloaded it, and the playlist restarted at every slot end (15:12, 16:01, 16:45…),
+  # cutting the civic part that sat there.
   [ ${#CVS[@]} -gt 0 ] && CV="${CVS[0]}"
   ci_=$(cat "$DIR/civic_idx" 2>/dev/null); ci_=${ci_:-0}
   if [ -n "$CV" ]; then
     cvnext=$(cat "$DIR/civic_next" 2>/dev/null)
-    [ -n "$cvnext" ] && [ "$cvnext" -le "$now" ] && { echo "$cvnext" > "$DIR/civic_aired"; ci_=$((ci_ + 1)); echo "$ci_" > "$DIR/civic_idx"; }   # it was reached before this restart
+    # it counts as aired only if it had played ~45 s before this restart; one cut just after it began plays the SAME part again
+    [ -n "$cvnext" ] && [ $(( cvnext + 45 )) -le "$now" ] && { echo "$cvnext" > "$DIR/civic_aired"; ci_=$((ci_ + 1)); echo "$ci_" > "$DIR/civic_idx"; }
     rm -f "$DIR/civic_next"
     cvlast=$(cat "$DIR/civic_aired" 2>/dev/null); cvlast=${cvlast:-0}
     cvslot=$(( db + dp + dp2 + dsc + $(vdur "$EH" || echo 0) + 35 )); [ "$cvslot" -gt 300 ] || cvslot=$(( 1620 + dsc ))
@@ -461,8 +466,8 @@ start_stream() {
     break
   done
   slot_bounds_calc; FTCUR=("${FT[@]}"); scroller_update
-  CUR="$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}"; : > "$PROG"
-  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
+  CUR="$B|$P|$P2|$WC|$CV_IN|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}"; : > "$PROG"
+  echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV_IN + civic parts: $C1 $C2 $C3 + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
     # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
     # Needs a server that can re-encode 1080p25 (Oracle Always Free Ampere A1) – enabled by that file.
