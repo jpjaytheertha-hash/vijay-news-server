@@ -12,3 +12,9 @@ MEDIA: NO official picture/video found yet (Coal Ministry, ECL, NDRF, WB govt ha
 - ANI 14 Dec ~13:27 IST: two persons arrested; WB CM Adhikari says PM Modi assured support; rescue continues. ANI 09:05: "one dead, at least 50 feared trapped", IAF airlifted specialised rescue team. Outlook: two dead, ~50 feared trapped. Telangana Today/Nation Press: 35-40 feared trapped. Live blog (khanlist): 2 killed, 57 trapped. COUNTS STILL CONFLICTING -> air only "dozens feared trapped, rescue on, two arrested" with attribution; no death number until official.
 - Sources: ANI (aninews.in 14 Dec), Outlook India, Nation Press, Telangana Today.
 - Official media: still none found; outlet footage not usable.
+
+## OFFICIAL X CHECK 14 Dec 2026 ~17:30 IST (desk, read-only)
+- @IAF_MCC (verified IAF) post https://x.com/IAF_MCC/status/2132310601234051387 (~10 h before check): C-130J airlifted 24-member specialised mine rescue team + equipment + oxygen cylinders Nagpur -> Andal airfield, Durgapur; has a VIDEO (media URL not extractable by tool; open post to download). Credit: Indian Air Force (X). USABLE official media.
+- @kishanreddybjp (Coal Minister): 19 h post = explosion at Chinakuri No.3, auctioned ECL mine, Kulti; ~8 h post = rescue efforts further strengthened, Centre-State coordination, PM's... (text cut). Text only.
+- Search result (outlet-based, CM statement): WB CM told assembly 58 workers remain trapped (outlet X post; unconfirmed on CM's own handle). Counts still conflicting: attribute.
+- @NDRFHQ: no Chinakuri post (last pinned May). @SuvenduWB / WB police / CoalIndiaHQ / ECL: no matching current post found.
