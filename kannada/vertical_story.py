@@ -28,6 +28,10 @@ ZOOM = 0.10          # total push-in over a shot
 
 def _mb():
     import make_bulletin as mb
+    if not getattr(mb, "_rupee_patched", False):      # Inter/Bebas have no rupee glyph: route it to the Kannada font
+        _o = mb.is_kn
+        mb.is_kn = lambda ch: _o(ch) or ch == "\u20b9"
+        mb._rupee_patched = True
     return mb
 
 
@@ -91,7 +95,12 @@ def vcard(story):
     num, rest = stat[:cut].strip(), stat[cut:].strip()          # digits in the display font, Kannada units in the Kannada font
     fs = 300
     while fs > 90 and d.textlength(num, font=mb.font("beb", fs)) > 900: fs -= 12
-    d.text((SW // 2, 860), num, font=mb.font("beb", fs), fill=(255, 255, 255), anchor="ms")
+    if "\u20b9" in num:   # Bebas has no rupee glyph: draw the whole figure in the Kannada font
+        fk = 200
+        while fk > 80 and d.textlength(num, font=mb.font("kn", fk)) > 900: fk -= 10
+        mb.draw_text(d, SW // 2, 790, num, fk, fill=(255, 255, 255), anchor="m")
+    else:
+        d.text((SW // 2, 860), num, font=mb.font("beb", fs), fill=(255, 255, 255), anchor="ms")
     if rest: mb.draw_text(d, SW // 2, 935, rest, 60, fill=mb.GOLD, anchor="m")
     for j, l in enumerate(mb.wrap(lab, 52, 880)[:2]): mb.draw_text(d, SW // 2, 1030 + j * 70, l, 52, fill=(190, 200, 225), anchor="m")
     y = 1160
