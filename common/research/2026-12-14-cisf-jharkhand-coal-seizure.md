@@ -1,0 +1,3 @@
+# 2026-12-14-cisf-jharkhand-coal-seizure (national, common) – Kannada evening desk 14 Dec 17:30 IST
+PIB PRID 2349411 (MHA/CISF, 14 Dec 16:50): CISF Unit CCL Kargali recovered 408 tonnes of illegally stored coal in a 15-hour raid on 13 Dec 2026 (approx 08:00–23:00), Gopo Dhawaiya Panchayat and Barkipannu Dudhmatiya forest area near Rajrappa Mines (CCL Rajrappa Project), Jharkhand. Intelligence + 24 h surveillance; obstruction by a group handled peacefully; 'Zero Coal Leakage Policy'.
+Media: 5 PIB photos kannada/pictures/pib_cisf_coal_*_14dec.* (credit CISF/PIB). No video found (@CISFHQrs, PIB checked).
