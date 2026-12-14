@@ -356,61 +356,6 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
-   "place": "Strait of Hormuz",
-   "headline": "Iran says five tankers hit naval mines in Hormuz",
-   "headline_spoken": "Iran says five tankers have hit naval mines and caught fire in the Strait of Hormuz.",
-   "data_card": false,
-   "stat": "5",
-   "stat_label": "tankers said to be hit, per Iran's claim",
-   "facts": [
-    "Claim from Iran's Revolutionary Guards navy",
-    "Ships hit despite US aircraft escorts, Iran says",
-    "The reports could not be independently verified"
-   ],
-   "icon": "globe",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "sources_checked": "The Hindu 13 Dec 2026 (wire agencies: Iran says five tankers hit naval mines), wire agencies 13 Dec 2026",
-   "body": "Iran's Revolutionary Guards navy says five tankers have struck naval mines and caught fire in the Strait of Hormuz since early Sunday. It says the incidents happened even though American military aircraft were escorting some of the ships, and claims a US drone was also lost overnight. It could not be independently verified either claim, and the United States has not confirmed them at the time of this report.",
-   "place_query": "Strait of Hormuz",
-   "shots": [
-    {
-     "line": "Iran's Revolutionary Guards navy says",
-     "card": {
-      "label": "HORMUZ",
-      "title": "Five tankers said to be hit",
-      "sub": "Claim by Iran's Revolutionary Guards"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "It says the incidents happened",
-     "card": {
-      "label": "ESCORTS",
-      "title": "Despite US aircraft escorts",
-      "sub": "According to Iran"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "It could not be independently verified",
-     "card": {
-      "label": "UNVERIFIED",
-      "title": "Not independently confirmed",
-      "sub": "At the time of this report"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
-   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
    "place": "Jerusalem, Israel",
    "headline": "Eisenkot orders state inquiry into the October 7 failures",
    "headline_spoken": "Israel's new Prime Minister Gadi Eisenkot says his government will set up a state inquiry into the October seventh attack.",
