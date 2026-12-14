@@ -260,15 +260,17 @@ scroller_update() {
   local t8 pf ptitle; t8=$(prime_t8); txt=""
   # Vijay, 6 Dec 16:22 (Kannada channel): "the scroller on the top is in English text. Also it should run only 1 hour prior
   # to the next program." Kannada channel: Kannada text, drawn as a PNG by server/scroller_png.py (ffmpeg's drawtext cannot
-  # shape Kannada) and overlaid by start_stream, only in the 60 minutes before the channel's own next Special; nothing
-  # while a Special is on air or when none is scheduled. The window is fixed when the encoder starts (KS_*), so it is
-  # worked out from the playlist cycle: every KS_L seconds a Special starts KS_NE-in-stream-time.
+  # shape Kannada) and overlaid by start_stream, only in the 30 minutes before the channel's own next Special (Vijay, 14
+  # Dec 20:58: "must run before the program and not more than 30 mins duration, in 30 mins run it 5-10 times" – window
+  # shortened from the original 60 min); nothing while a Special is on air or when none is scheduled. The window is
+  # fixed when the encoder starts (KS_*), so it is worked out from the playlist cycle: every KS_L seconds a Special
+  # starts KS_NE-in-stream-time.
   if [ "$CH" != english ]; then
     KS_TXT=""; KS_NE=""; KS_L=$L
     # Vijay, 14 Dec 19:51: Agniveer Special already live but the top scroller still said "special" – kind=now (a
     # Special is airing) still has a queued "next" occurrence ne (the same loop's next airing), so the old
     # `kind != none` test passed even while on air. Must be strictly kind=next (nothing on air, nothing when none).
-    if [ "$kind" = next ] && [ -n "$ne" ] && [ "$L" -gt 3700 ]; then
+    if [ "$kind" = next ] && [ -n "$ne" ] && [ "$L" -gt 1900 ]; then
       f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="ವಿಶೇಷ ವಿಶ್ಲೇಷಣೆ"
       [ -n "${FDUR[$f]}" ] || FDUR[$f]=$(vdur "$f"); KS_DUR=${FDUR[$f]%.*}; KS_DUR=${KS_DUR:-1800}
       KS_TXT="ವಿಎನ್‌ಎನ್ ವಿಶೇಷ   |   “$title”   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಒಂದೇ ವಿಷಯ, ಸಂಪೂರ್ಣ ವಿವರ   |   www.vnn.media      "; KS_NE=$ne
@@ -483,16 +485,18 @@ start_stream() {
     local SC_X="x=W-mod(mod(n\\,7500)*6\\,W+w):y=0"
     if [ "$CH" = kannada ]; then
       # Kannada: the scroller is a PNG overlay (Kannada text drawn by server/scroller_png.py; drawtext cannot shape Kannada),
-      # visible only in the 60 minutes before the next Kannada Special (window computed from the playlist cycle KS_L and the
-      # next Special's start KS_NE), 1 minute in every 5. No Special scheduled, or any problem making the PNG → no scroller.
+      # visible only in the 30 minutes before the next Kannada Special (Vijay, 14 Dec 20:58: window shortened from 60 to
+      # 30 min; "in 30 mins run it 5-10 times" – the existing 1-minute-in-every-5 duty cycle already gives 6 occurrences
+      # in a 30-min window, so that part is unchanged). Window computed from the playlist cycle KS_L and the next
+      # Special's start KS_NE. No Special scheduled, or any problem making the PNG → no scroller.
       local SCPNG="$DIR/scroller_kn.png" SCE
       KS_END_ACT=""   # when the Special shown in the strip has finished: the strip then restarts (see the main loop)
       if [ -n "$KS_TXT" ] && [ -n "$KS_NE" ] && python3 "$HOME/vijay-news-server/server/scroller_png.py" "$SCPNG" "$KS_TXT" >/dev/null 2>&1 && [ -s "$SCPNG" ]; then
         KS_END_ACT=$(( KS_NE + ${KS_DUR:-1800} + 60 ))
-        SCE=$(( 3600 + KS_L - ( (KS_NE - $(date +%s)) % KS_L ) ))   # window: stream time t with (t+SCE) mod KS_L < 3600
-        echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 60 min before it (every $KS_L s)"
+        SCE=$(( 1800 + KS_L - ( (KS_NE - $(date +%s)) % KS_L ) ))   # window: stream time t with (t+SCE) mod KS_L < 1800
+        echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 30 min before it (every $KS_L s)"
         TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -loop 1 -framerate 25 -i "$SCPNG" \
-          -filter_complex "[0:v]${VF}[b];[b][1:v]overlay=${SC_X}:enable='lt(mod(n\\,7500)\\,1500)*lt(mod(t+${SCE}\\,${KS_L})\\,3600)':eof_action=repeat:format=auto[o]" \
+          -filter_complex "[0:v]${VF}[b];[b][1:v]overlay=${SC_X}:enable='lt(mod(n\\,7500)\\,1500)*lt(mod(t+${SCE}\\,${KS_L})\\,1800)':eof_action=repeat:format=auto[o]" \
           -map "[o]" -map 0:a:0? -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
           -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
       else
