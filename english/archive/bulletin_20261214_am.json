@@ -1,0 +1,952 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Monday, 14 December 2026",
+ "intro": "Hello and welcome to VNN English. It is Monday, the fourteenth of December. Here are the top stories from India and around the world, with business, sports and science.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Asansol, West Bengal",
+   "headline": "Bengal coal mine blast: 48 workers still trapped",
+   "headline_spoken": "Forty-eight workers are still trapped after a blast in a coal mine near Asansol in West Bengal.",
+   "data_card": true,
+   "stat": "48",
+   "stat_label": "workers still trapped",
+   "facts": [
+    "Two of five rescued workers have died",
+    "Ventilation fan restored, rescuers go deeper",
+    "82 workers were on shift at the time"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu (PTI) https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece, ECL chairman Satish Jha to PTI 14 Dec 2026 morning, Deccan Chronicle, The Federal (PTI) – all 13-14 Dec 2026",
+   "body": "Rescue teams are pushing deeper into the Chinakuri Number Three coal mine near Asansol in West Bengal, where forty-eight workers are still trapped after a powerful blast on Sunday evening. Five workers were brought out, but two of them have died. A damaged ventilation fan has been restored, and the rescuers have moved from six to thirteen pillars, with thirty-two to go. Eighty-two workers were on duty during the second shift. The Chief Minister has told officials to keep the operation going round the clock.",
+   "place_query": "Asansol",
+   "shots": [
+    {
+     "line": "Rescue teams are pushing deeper",
+     "card": {
+      "label": "BREAKING",
+      "title": "Chinakuri coal mine blast",
+      "sub": "Near Asansol, West Bengal"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Five workers were brought out",
+     "card": {
+      "label": "RESCUED",
+      "title": "Five brought out, two dead",
+      "sub": "Forty-eight still trapped",
+      "facts": [
+       [
+        "48",
+        "trapped"
+       ],
+       [
+        "2",
+        "dead"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A damaged ventilation fan has",
+     "card": {
+      "label": "RESCUE",
+      "title": "Ventilation fan restored",
+      "sub": "Teams at thirteen of thirty-two pillars"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eighty-two workers were on duty",
+     "card": {
+      "label": "ON SHIFT",
+      "title": "82 workers on duty",
+      "sub": "Second shift, Sunday evening"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Chief Minister has told officials",
+     "card": {
+      "label": "RESCUE",
+      "title": "Operation to continue round the clock",
+      "sub": "Chief Minister's instruction"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Miami, United States",
+   "headline": "Modi arrives in Miami for G20, Trump says India deal is close",
+   "headline_spoken": "Prime Minister Modi has arrived in Miami for the G20 summit, and President Trump says a trade deal with India is getting very close.",
+   "data_card": false,
+   "stat": "3",
+   "stat_label": "day Miami visit for G20",
+   "facts": [
+    "Modi met Germany's Merz and Britain's Burnham",
+    "Trump: we are getting very close with India",
+    "Summit is hosted by Trump at his Doral resort"
+   ],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 14 Dec 2026 (Reuters/PTI), Reuters via The Hindu, PM Modi tour live blog 14 Dec 2026",
+   "body": "Prime Minister Narendra Modi has reached Miami for the G20 leaders' summit, the third leg of his four-nation tour. President Donald Trump, asked about a trade deal with India, said the two sides are getting very close. On the sidelines, Mr Modi has already held talks with German Chancellor Friedrich Merz and British Prime Minister Andy Burnham. A meeting with Mr Trump is also expected during the two-day summit, which the American President is hosting at his Doral resort.",
+   "place_query": "Miami",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223124.jpg"
+    },
+    {
+     "line": "President Donald Trump, asked about",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223123.jpg"
+    },
+    {
+     "line": "On the sidelines, Mr Modi",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223124.jpg"
+    },
+    {
+     "line": "A meeting with Mr Trump",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223123.jpg"
+    }
+   ],
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Ottawa, Canada",
+   "headline": "India and Canada conclude a trade pact and set up a security task force",
+   "headline_spoken": "India and Canada have finished negotiating a trade pact and agreed to set up a joint task force on terrorism and crime.",
+   "data_card": true,
+   "stat": "70bn",
+   "stat_label": "Canadian dollars trade target by 2030",
+   "facts": [
+    "CEPA talks concluded during Modi's Canada visit",
+    "Deal to take effect in four to five months",
+    "Joint task force on terror, crime, cyber, narcotics"
+   ],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (Modi, Carney announce India-Canada trade deal), The Hindu 13 Dec 2026 (task force on transnational crime), MEA briefing by Rudrendra Tandon 12 Dec 2026",
+   "body": "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement, announced by Prime Ministers Modi and Carney in Ottawa. Commerce Minister Piyush Goyal said it will be operational within four to five months. The two countries aim to reach seventy billion Canadian dollars in trade by twenty thirty. They also agreed on a joint security task force covering terrorism, organised crime, cybersecurity and narcotics, and on a yearly summit of the two prime ministers.",
+   "place_query": "Ottawa",
+   "shots": [
+    {
+     "line": "India and Canada have concluded",
+     "credit": "PMO India (Ottawa, 13 Dec 2026)",
+     "image": "pictures/pmo_H20261213223129.jpg"
+    },
+    {
+     "line": "Commerce Minister Piyush Goyal said",
+     "credit": "PMO India (Ottawa, 13 Dec 2026)",
+     "image": "pictures/pmo_H20261213223136.jpeg"
+    },
+    {
+     "line": "The two countries aim to",
+     "credit": "PMO India (Ottawa, 13 Dec 2026)",
+     "image": "pictures/pmo_H20261213223125.jpg"
+    },
+    {
+     "line": "They also agreed on a",
+     "credit": "PMO India (Ottawa, 13 Dec 2026)",
+     "image": "pictures/pmo_H20261213223130.jpeg"
+    }
+   ],
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Hyderabad, Telangana",
+   "headline": "IndiGo flights cancelled after global Microsoft Azure outage",
+   "headline_spoken": "A global Microsoft Azure outage has forced IndiGo to cancel and reschedule flights across India.",
+   "data_card": false,
+   "stat": "166",
+   "stat_label": "IndiGo flights cancelled",
+   "facts": [
+    "IndiGo systems hit at about 2 am by the outage",
+    "Systems back up and stabilising from 6.55 am",
+    "Ministry of Civil Aviation monitoring round the clock"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 14 Dec 2026 (IndiGo Azure disruption), Ministry of Civil Aviation post on X 14 Dec 2026, IndiGo posts on X 14 Dec 2026",
+   "body": "A global Microsoft Azure disruption hit IndiGo's reservation and operations systems early on Monday, forcing the airline to cancel around one hundred and sixty-six flights and reschedule others. The Ministry of Civil Aviation says it is watching the situation round the clock with the airline and the airports. By about seven in the morning IndiGo said its systems were back up and services were stabilising. Passengers can take a full refund or a free change, and are asked to check their flight status before leaving for the airport.",
+   "place_query": "Hyderabad",
+   "shots": [
+    {
+     "line": "A global Microsoft Azure disruption",
+     "card": {
+      "label": "OUTAGE",
+      "title": "Microsoft Azure disruption",
+      "sub": "IndiGo systems hit early on Monday"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Ministry of Civil Aviation says",
+     "card": {
+      "label": "MINISTRY",
+      "title": "Civil Aviation Ministry",
+      "sub": "Monitoring round the clock"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "By about seven in the morning",
+     "card": {
+      "label": "RECOVERY",
+      "title": "Systems back up, stabilising",
+      "sub": "IndiGo's update at 6.55 am"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Passengers can take a full",
+     "card": {
+      "label": "PASSENGERS",
+      "title": "Full refund or free change",
+      "sub": "Check flight status before leaving"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "headline": "Sri Lankan President to be chief guest at Republic Day 2027",
+   "headline_spoken": "Sri Lanka's President Anura Kumara Dissanayake will be the chief guest at the Republic Day parade next year.",
+   "data_card": false,
+   "stat": "1st",
+   "stat_label": "South Asian chief guest under Modi",
+   "facts": [
+    "Parade is on 26 January 2027",
+    "First such invite to a South Asian leader by this government",
+    "Dissanayake accepted the invitation"
+   ],
+   "icon": "calendar",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (Dissanayake to be chief guest), MEA announcement reported 13 Dec 2026",
+   "body": "Sri Lankan President Anura Kumara Dissanayake will be the chief guest at India's Republic Day celebrations on the twenty-sixth of January. It is the first time the Narendra Modi government has invited the head of a South Asian country for the occasion. The invitation signals the importance India gives to its neighbourhood and to ties with Colombo.",
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "Sri Lankan President Anura Kumara",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223125.jpg"
+    },
+    {
+     "line": "It is the first time",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223135.jpeg"
+    },
+    {
+     "line": "The invitation signals the importance",
+     "credit": "PMO India (file, Ottawa 12 Dec 2026)",
+     "image": "pictures/pmo_H20261213223124.jpg"
+    }
+   ],
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Miami, United States",
+   "headline": "Putin to join G20 by video as UK vows to call out Russia",
+   "headline_spoken": "Vladimir Putin will address the G20 by video link, and Britain says it will confront Russia over Ukraine.",
+   "data_card": false,
+   "stat": "Zoom",
+   "stat_label": "Putin joins G20 remotely",
+   "facts": [
+    "Putin declined to travel, sends Lavrov in person",
+    "Burnham will stay in the room and speak out",
+    "Britain hosts the G20 next year in Manchester"
+   ],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 14 Dec 2026 (AFP), Reuters 14 Dec 2026 (Burnham on Putin at G20), AFP interview with Burnham 13 Dec 2026",
+   "body": "Russian President Vladimir Putin will join the G20 summit in Miami by video link, after declining the invitation to attend in person. President Trump says he expects leaders to be respectful. British Prime Minister Andy Burnham says he will not walk out, but will stay and call out Russia's illegal invasion of Ukraine and ask for an immediate ceasefire. He added that Mr Putin would not be invited when Britain hosts the G20 in Manchester next year.",
+   "place_query": "Miami",
+   "shots": [
+    {
+     "line": "Russian President Vladimir Putin",
+     "card": {
+      "label": "G20",
+      "title": "Putin joins by video",
+      "sub": "Declined to attend in person"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President Trump says he",
+     "card": {
+      "label": "TRUMP",
+      "title": "Leaders should be respectful",
+      "sub": "Trump on Putin's video address"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "British Prime Minister Andy Burnham",
+     "card": {
+      "label": "UK",
+      "title": "Burnham will stay and speak out",
+      "sub": "Call for an immediate ceasefire"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He added that Mr Putin",
+     "card": {
+      "label": "NEXT G20",
+      "title": "Manchester hosts in 2027",
+      "sub": "No invitation for Putin"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Strait of Hormuz",
+   "headline": "Iran says five tankers hit naval mines in Hormuz",
+   "headline_spoken": "Iran says five tankers have hit naval mines and caught fire in the Strait of Hormuz.",
+   "data_card": false,
+   "stat": "5",
+   "stat_label": "tankers said to be hit, per Iran's claim",
+   "facts": [
+    "Claim from Iran's Revolutionary Guards navy",
+    "Ships hit despite US aircraft escorts, Iran says",
+    "The reports could not be independently verified"
+   ],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (wire agencies: Iran says five tankers hit naval mines), wire agencies 13 Dec 2026",
+   "body": "Iran's Revolutionary Guards navy says five tankers have struck naval mines and caught fire in the Strait of Hormuz since early Sunday. It says the incidents happened even though American military aircraft were escorting some of the ships, and claims a US drone was also lost overnight. It could not be independently verified either claim, and the United States has not confirmed them at the time of this report.",
+   "place_query": "Strait of Hormuz",
+   "shots": [
+    {
+     "line": "Iran's Revolutionary Guards navy says",
+     "card": {
+      "label": "HORMUZ",
+      "title": "Five tankers said to be hit",
+      "sub": "Claim by Iran's Revolutionary Guards"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It says the incidents happened",
+     "card": {
+      "label": "ESCORTS",
+      "title": "Despite US aircraft escorts",
+      "sub": "According to Iran"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It could not be independently verified",
+     "card": {
+      "label": "UNVERIFIED",
+      "title": "Not independently confirmed",
+      "sub": "At the time of this report"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Jerusalem, Israel",
+   "headline": "Eisenkot orders state inquiry into the October 7 failures",
+   "headline_spoken": "Israel's new Prime Minister Gadi Eisenkot says his government will set up a state inquiry into the October seventh attack.",
+   "data_card": false,
+   "stat": "1,200",
+   "stat_label": "killed in the October 7 attack",
+   "facts": [
+    "Cabinet to approve a state commission this week",
+    "Netanyahu had resisted an inquiry",
+    "30 pro-Netanyahu protesters released in Tel Aviv"
+   ],
+   "icon": "globe",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (AP: Eisenkot announces inquiry), Reuters 13 Dec 2026, Prime Minister's Office statement 13 Dec 2026",
+   "body": "Israel's new Prime Minister Gadi Eisenkot says his Cabinet will approve a state commission of inquiry into the security failures before the Hamas-led attack of October seventh, twenty twenty-three. He told the chief justice of the Supreme Court about the plan. His predecessor, Benjamin Netanyahu, had resisted such an inquiry despite public demand. In Tel Aviv, police released thirty pro-Netanyahu protesters who blocked a highway, and five officers were hurt in the protest.",
+   "place_query": "Jerusalem",
+   "shots": [
+    {
+     "line": "Israel's new Prime Minister Gadi",
+     "card": {
+      "label": "INQUIRY",
+      "title": "State inquiry on October 7",
+      "sub": "Cabinet to approve this week"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He told the chief justice",
+     "card": {
+      "label": "SUPREME COURT",
+      "title": "Plan shared with the chief justice",
+      "sub": "Isaac Amit"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "His predecessor, Benjamin Netanyahu",
+     "card": {
+      "label": "BACKGROUND",
+      "title": "Netanyahu resisted an inquiry",
+      "sub": "Despite public demand"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In Tel Aviv, police released",
+     "card": {
+      "label": "PROTEST",
+      "title": "30 protesters released",
+      "sub": "Five police officers were hurt"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Baric, Serbia",
+   "headline": "Serbia explosives plant blasts: 13 dead, over 1,700 hurt",
+   "headline_spoken": "Thirteen people are dead and more than seventeen hundred hurt after blasts at an explosives plant in Serbia.",
+   "data_card": true,
+   "stat": "13",
+   "stat_label": "dead in the Baric blasts",
+   "facts": [
+    "More than 1,700 people injured",
+    "About 6,000 residents of Baric evacuated",
+    "Three days of national mourning declared"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (AP: Serbia explosives factory blast), AP 13 Dec 2026, Serbian police statement 12 Dec 2026",
+   "body": "Serbian rescuers have recovered two more bodies, raising the toll to thirteen after a series of blasts at the Prva Iskra explosives plant in the town of Baric, near Belgrade. More than seventeen hundred people were injured. About six thousand residents, the entire town, were evacuated, and satellite images show the factory site in ruins. The government has declared three days of mourning, and top security officials are meeting to find the cause.",
+   "place_query": "Baric Serbia",
+   "shots": [
+    {
+     "line": "Serbian rescuers have recovered two",
+     "card": {
+      "label": "TOLL",
+      "title": "13 dead in Baric",
+      "sub": "Prva Iskra explosives plant"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than seventeen hundred people",
+     "card": {
+      "label": "INJURED",
+      "title": "Over 1,700 injured",
+      "sub": "Blasts began at 3.40 am Saturday"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "About six thousand residents, the",
+     "card": {
+      "label": "EVACUATED",
+      "title": "About 6,000 evacuated",
+      "sub": "The entire town of Baric"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government has declared three",
+     "card": {
+      "label": "MOURNING",
+      "title": "Three days of mourning",
+      "sub": "Cause under investigation"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Vatican City",
+   "headline": "Pope Leo names seven new cardinals, including New York's archbishop",
+   "headline_spoken": "Pope Leo the Fourteenth has named his first seven cardinals.",
+   "data_card": false,
+   "stat": "7",
+   "stat_label": "new cardinals named",
+   "facts": [
+    "Includes archbishops of New York and Paris",
+    "Consistory set for 22 February",
+    "Announced after the Sunday noon blessing"
+   ],
+   "icon": "calendar",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (AP: Pope Leo XIV names new cardinals), Vatican announcement at the Sunday Angelus 13 Dec 2026",
+   "body": "Pope Leo the Fourteenth has announced his first new cardinals, seven in all, after his Sunday noon blessing. They include the archbishops of New York and Paris, Ronald Hicks and Laurent Ulrich, and the Italian archbishop Filippo Iannone. The Pope will formally make them cardinals at a ceremony on the twenty-second of February. Cardinals under eighty will one day vote in the conclave that elects his successor.",
+   "place_query": "Vatican",
+   "shots": [
+    {
+     "line": "Pope Leo the Fourteenth has",
+     "card": {
+      "label": "VATICAN",
+      "title": "Seven new cardinals",
+      "sub": "The Pope's first appointments"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "They include the archbishops of",
+     "card": {
+      "label": "NAMES",
+      "title": "Hicks, Ulrich, Iannone",
+      "sub": "New York, Paris and the Vatican"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Pope will formally make",
+     "card": {
+      "label": "CEREMONY",
+      "title": "Consistory on 22 February",
+      "sub": "Rome"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Cardinals under eighty will one",
+     "card": {
+      "label": "CONCLAVE",
+      "title": "Cardinals under 80 vote",
+      "sub": "In a future conclave"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "New Delhi",
+   "headline": "SpiceJet names new auditor to rescue its fundraise",
+   "headline_spoken": "SpiceJet has named a new auditor as it races to file results and save a fundraise of up to five thousand five hundred crore rupees.",
+   "data_card": false,
+   "stat": "5,500",
+   "stat_label": "crore rupees fundraise at stake",
+   "facts": [
+    "SRGA and Co named as new auditor",
+    "Trading suspension threatens the fundraise",
+    "Airline says it needs the money to survive"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu BusinessLine 14 Dec 2026 (Reuters: SpiceJet names SRGA as new auditor), Reuters 14 Dec 2026",
+   "body": "SpiceJet has appointed SRGA and Company as its new auditor as it tries to file its overdue results. The airline says a trading suspension on its shares threatens a planned fundraise of up to five thousand five hundred crore rupees, money it says it needs to survive. The appointment is meant to clear the way for the accounts that regulators require.",
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "SpiceJet has appointed SRGA and",
+     "card": {
+      "label": "AUDITOR",
+      "title": "SRGA and Co appointed",
+      "sub": "New auditor for overdue results"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The airline says a trading",
+     "card": {
+      "label": "AT STAKE",
+      "title": "Up to 5,500 crore rupees",
+      "sub": "Fundraise threatened by suspension"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The appointment is meant to",
+     "card": {
+      "label": "NEXT",
+      "title": "File results, lift suspension",
+      "sub": "Regulators require the accounts"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Visakhapatnam, Andhra Pradesh",
+   "headline": "Kusal and Rathnayake hit tons as Sri Lanka beat India in first ODI",
+   "headline_spoken": "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam.",
+   "data_card": true,
+   "stat": "6",
+   "stat_label": "wickets, Sri Lanka lead the series",
+   "facts": [
+    "Kohli's 56th ODI ton, Rohit's 36th, 230 stand",
+    "Kusal Mendis 123, Pavan Rathnayake 119",
+    "Sri Lanka chased 341 with 47 balls to spare"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (India vs Sri Lanka first ODI report), The Hindu 13 Dec 2026 (Kohli scores 56th ODI hundred)",
+   "body": "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam and lead the series. Virat Kohli made a record-extending fifty-sixth ODI century, a hundred and thirty-six, and Rohit Sharma his thirty-sixth, sharing a stand of two hundred and thirty as India made three hundred and forty. Kusal Mendis and Pavan Rathnayake then hit hundreds, and their stand of two hundred and forty-three chased the target down with forty-seven balls to spare.",
+   "place_query": "Visakhapatnam",
+   "shots": [
+    {
+     "line": "Sri Lanka beat India by",
+     "card": {
+      "label": "RESULT",
+      "title": "Sri Lanka won by 6 wickets",
+      "sub": "First ODI, Visakhapatnam"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Virat Kohli made a record-extending",
+     "card": {
+      "label": "KOHLI",
+      "title": "56th ODI century, 136",
+      "sub": "Rohit Sharma hit his 36th"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Kusal Mendis and Pavan Rathnayake",
+     "card": {
+      "label": "SRI LANKA",
+      "title": "Mendis 123, Rathnayake 119",
+      "sub": "243-run third-wicket stand"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India made three hundred and",
+     "card": {
+      "label": "INDIA",
+      "title": "India 340 in 49.5 overs",
+      "sub": "Target of 341 chased in 47 balls less"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Lucknow, Uttar Pradesh",
+   "headline": "Mitchell Marsh retires from the IPL, Lucknow must find a replacement",
+   "headline_spoken": "Australia's Mitchell Marsh has retired from the IPL to spend more time with his family.",
+   "data_card": false,
+   "stat": "10",
+   "stat_label": "IPL seasons played by Marsh",
+   "facts": [
+    "Cited the 11-week IPL season and family",
+    "Lucknow Super Giants need a replacement",
+    "He will play in the Pakistan Super League"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (Mitchell Marsh retires from IPL), Marsh statement to 7Cricket 13 Dec 2026",
+   "body": "Australian all-rounder Mitchell Marsh has retired from the IPL after ten seasons, saying the eleven-week tournament has become too much to commit to while his young daughters are at home. Lucknow Super Giants must now find a replacement for the twenty twenty-seven season, with the auction just days away. Marsh is expected to play the shorter Pakistan Super League instead.",
+   "place_query": "Lucknow",
+   "shots": [
+    {
+     "line": "Australian all-rounder Mitchell Marsh",
+     "card": {
+      "label": "RETIRED",
+      "title": "Marsh retires from the IPL",
+      "sub": "After ten seasons"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Lucknow Super Giants must now",
+     "card": {
+      "label": "LSG",
+      "title": "Lucknow need a replacement",
+      "sub": "For the 2027 season"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Marsh is expected to play",
+     "card": {
+      "label": "NEXT",
+      "title": "Pakistan Super League",
+      "sub": "A shorter window for family time"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Belagavi, Karnataka",
+   "headline": "New turtle species found in Karnataka lived 66 million years ago",
+   "headline_spoken": "Scientists have named a new species of turtle from a fossil found in Belagavi district in Karnataka.",
+   "data_card": false,
+   "stat": "66m",
+   "stat_label": "years old, from the Indian drift",
+   "facts": [
+    "Fossil found near Upparahatti village, Gokak",
+    "Species named Gokakeys eos",
+    "Lived while India drifted across the Indian Ocean"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 13 Dec 2026 (Turtle fossil found in Karnataka), Journal of Vertebrate Paleontology study published November 2026",
+   "body": "Scientists have described a new species of extinct turtle from a fossil dug up near Upparahatti village in Belagavi district of Karnataka. Named Gokakeys eos, it lived about sixty-six million years ago, when India was still drifting across what is now the Indian Ocean, before it joined Asia. The researchers think the turtles gathered at a small waterhole during a drought and were later buried by heavy rain. The study was published in the Journal of Vertebrate Paleontology.",
+   "place_query": "Belagavi",
+   "shots": [
+    {
+     "line": "Scientists have described a new",
+     "card": {
+      "label": "FOSSIL",
+      "title": "New extinct turtle species",
+      "sub": "Upparahatti, Belagavi"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Named Gokakeys eos, it lived",
+     "card": {
+      "label": "66 MILLION YEARS",
+      "title": "Gokakeys eos",
+      "sub": "Lived while India drifted"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The researchers think the turtles",
+     "card": {
+      "label": "THE THEORY",
+      "title": "Drought waterhole, buried by rain",
+      "sub": "Researchers' explanation"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The study was published in",
+     "card": {
+      "label": "JOURNAL",
+      "title": "Journal of Vertebrate Paleontology",
+      "sub": "Published in November"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Chennai, Tamil Nadu",
+   "headline": "Nurse-led diet advice improves diabetes control in Chennai trial",
+   "headline_spoken": "A year-long trial shows that simple diet advice from nurses improves blood sugar control in people with diabetes.",
+   "data_card": false,
+   "stat": "140",
+   "stat_label": "health centres to get the programme",
+   "facts": [
+    "ICMR-NIE trial at Chennai primary health centres",
+    "Advice: less rice, more protein-rich food",
+    "Chennai Corporation extends it to all 140 centres"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 14 Dec 2026 (ICMR-NIE trial on nurse-led diet advice), Greater Chennai Corporation circular of 29 October 2026",
+   "body": "A year-long study by the ICMR National Institute of Epidemiology shows that simple dietary advice from nurses at government health centres helps people with diabetes control their blood sugar. Patients were advised to eat less rice and more protein-rich food. The Greater Chennai Corporation has now ordered the counselling to be extended to all one hundred and forty of its urban primary health centres, and nurses have been trained online.",
+   "place_query": "Chennai",
+   "shots": [
+    {
+     "line": "A year-long study by the",
+     "card": {
+      "label": "STUDY",
+      "title": "ICMR-NIE trial in Chennai",
+      "sub": "Nurses at primary health centres"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Patients were advised to eat",
+     "card": {
+      "label": "THE ADVICE",
+      "title": "Less rice, more protein",
+      "sub": "Simple dietary counselling"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Greater Chennai Corporation has",
+     "card": {
+      "label": "ROLL-OUT",
+      "title": "All 140 health centres",
+      "sub": "Nurses trained online"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "New Delhi",
+   "headline": "Study finds lead above safe limit in Yamuna-grown winter vegetables",
+   "headline_spoken": "A study finds lead above the food safety limit in all seven winter vegetables tested from Yamuna floodplain farms in Delhi.",
+   "data_card": false,
+   "stat": "7 of 7",
+   "stat_label": "vegetables above the lead limit",
+   "facts": [
+    "CSIR-NEERI tested four Yamuna floodplain sites",
+    "Spinach had the highest lead levels",
+    "Regular eating of some may pose health risks"
+   ],
+   "icon": "pin",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "The Hindu 14 Dec 2026 (CSIR-NEERI study on Yamuna vegetables), CSIR-NEERI study as reported 14 Dec 2026",
+   "body": "Scientists at CSIR-NEERI have found lead above the food safety limit in all seven winter vegetables they tested from four farming sites on the Yamuna floodplains in Delhi. The vegetables were cabbage, radish, coriander, spinach, cauliflower, brinjal and fenugreek, and spinach had the highest levels. The team warns that eating some of them regularly could pose health risks, and the fields closest to the river are of special concern.",
+   "place_query": "New Delhi",
+   "shots": [
+    {
+     "line": "Scientists at CSIR-NEERI have found",
+     "card": {
+      "label": "FINDING",
+      "title": "Lead above the safe limit",
+      "sub": "All seven vegetables tested"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The vegetables were cabbage, radish",
+     "card": {
+      "label": "TESTED",
+      "title": "Seven winter vegetables",
+      "sub": "Four Yamuna floodplain sites"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The team warns that eating",
+     "card": {
+      "label": "WARNING",
+      "title": "Health risk if eaten regularly",
+      "sub": "Spinach recorded the highest levels"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "14 Dec 2026: PMO website pmindia.gov.in checked (used where it had the picture); the X syndication feed returned HTTP 429 rate-limit for the official handle of this story, so no official post could be opened; VNN information card shown instead of an unverified picture",
+   "visual_check": "all lines use VNN cards that repeat the verified facts of the line"
+  }
+ ]
+}
