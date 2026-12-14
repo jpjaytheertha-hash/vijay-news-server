@@ -1,0 +1,5 @@
+# 2026-12-14-sc-bengaluru-civic-polls-sec – Bengaluru (GBA) civic polls (kn)
+facts_as_of: 2026-12-15 04:00 IST
+SC 14 Dec (CJI Surya Kant bench): SEC to file affidavit by 16 Dec with definite schedule; 15 Feb 2027 outer limit; "delaying tactics". ECI: technical team for revised rolls. Sources: Deccan Herald 14 Dec 14:33 IST; Udayavani/PTI 14 Dec 16:18 IST.
+Update 14 Dec evening: Minister Krishna Byre Gowda – govt ready to announce polls for the 5 city corporations once SEC finishes ward-wise/booth-wise rolls; formation and delimitation settled; govt cannot direct SEC. Sources: https://www.deccanherald.com/india/karnataka/bengaluru/gba-corporation-polls-to-be-announced-once-ward-wise-voter-lists-are-ready-minister-krishna-byre-gowda-4254266 ; https://www.etvbharat.com/en/state/gba-elections-to-be-announced-once-ward-wise-voter-lists-are-ready-karnataka-minister-krishna-byre-gowda-enn26121407928
+Media: SC official banner, I&B Ministry SC exterior file video, ECI file photo, GBA X file photo (kannada/pictures).
