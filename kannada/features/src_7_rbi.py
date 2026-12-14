@@ -313,7 +313,18 @@ CH = [
  ], icon='rupee'),
 ]
 
-ALLK = [k for g in GROUPS.values() for k in g]
+MKTK = GROUPS['MKT']
+MKTOK = {'ರೂಪಾಯಿ ಮತ್ತು ಜಗತ್ತು', 'ಷೇರುಪೇಟೆ'}
+# fewer, longer shots in the recap-type chapters (not enough relevant original pictures to show a new one per sentence)
+MERGE = {'ಸಾರಾಂಶ', 'ಮುಂದೇನು?', 'ಗೊಂದಲ ಮತ್ತು ಸತ್ಯ', 'ಕರ್ನಾಟಕಕ್ಕೆ ಏನು?', 'ಎರಡೂ ಬದಿ', 'ಈ ವಿಡಿಯೋದಲ್ಲಿ', 'ಗುರಿ ಮತ್ತು ಮಿತಿ', 'ಸಮಿತಿ ಪರಿಚಯ'}
+for c in CH:
+    if c['tag'] in MERGE and not c.get('film'):
+        ss = c['sentences']; out = []
+        for i in range(0, len(ss), 2):
+            if i + 1 < len(ss): out.append((ss[i][0] + ' ' + ss[i + 1][0], ss[i][1]))
+            else: out.append(ss[i])
+        c['sentences'] = out
+ALLK = [k for n, g in GROUPS.items() if n != 'MKT' for k in g]
 # --- resolve 'g:GROUP' picks: rotate through the group, never the same picture twice in a row, at most 5 uses per picture ---
 use = collections.Counter()
 prev_key = None
@@ -342,8 +353,9 @@ for c in CH:
         if isinstance(sp, str) and sp.startswith('g:'):
             grp = GROUPS[sp[2:]]
             cand = [k for k in grp if k != prev and use[k] < 6]
-            if not cand: cand = [k for k in ALLK if k != prev and use[k] < 6]
-            sp = min(cand, key=lambda k: (use[k], (grp + ALLK).index(k)))
+            if not cand: cand = [k for k in (ALLK + (MKTK if c['tag'] in MKTOK else [])) if k != prev and use[k] < 6]
+            if not cand: print('SHORTFALL', c['tag'], t[:40]); cand = [k for k in ALLK if k != prev]
+            sp = min(cand, key=lambda k: (use[k], (grp + ALLK + MKTK).index(k)))
             use[sp] += 1
         prev = sp if isinstance(sp, str) else prev
         new.append((t, sp))
