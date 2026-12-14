@@ -29,3 +29,9 @@ Today each channel's task repeats the same expensive steps: X trending + officia
 - One owner: only the desk writes pool.md; channels write only their own files (git pull --rebase before pushing).
 - Desk is read-only on X/Instagram (never post, like, follow, DM) as today.
 - Facts older than 48 h re-checked before reuse.
+
+
+## Update 14 Dec 2026: scope and failure fallback
+- Every pool lead gets `scope: common` (default) or `own-kn` / `own-en`. The desk researches ONLY common leads and registers them (`topic <id> "<title>"`, `claim research`, `done`). Karnataka/state items and English-only items are listed as `own-kn` / `own-en` leads with the one-line fact and sources so the channel can pick them up, but the desk does not write their research files.
+- The desk also lists "COVERAGE" in pool.md (common topics already scripted by one channel, not yet by the other) from `python3 common/dup_check.py`.
+- If the desk run fails (usage limit, Chrome down) pool.md goes stale: the first channel edition that finds pool.md older than 4 h researches the missing COMMON stories ONCE, registers them, and messages the other channel (`registry.py msg`) - the other channel waits/reads it instead of researching in parallel.

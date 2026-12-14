@@ -4,7 +4,8 @@ One file per topic (common/topics/<id>.json) and one file per note (common/conve
 Every WRITE command does: git pull --rebase -> change -> commit -> push (retries). Set VNN_NOSYNC=1 to skip git (tests).
 
   find <words>                      does a topic/asset exist? (run FIRST)  - searches id, title, assets
-  topic <id> "<title>"              create topic (id YYYY-MM-DD-english-slug)
+  topic <id> "<title>" [common|en|kn]   create topic (id YYYY-MM-DD-english-slug); scope default common
+  scope <id> <common|en|kn>         common = ONE research for both (default); en/kn = UNIQUE to that channel, only it researches it
   claim <id> <en|kn> <job>          "I am doing it"; refused with ALREADY ... if taken -> reuse the ref
   done  <id> <en|kn> <job> [ref]    finished; ref = file path or URL
   asset <id> <kind> <path|url> <source/licence> [note]   kind: image|video|audio|card|clip|map
@@ -44,14 +45,14 @@ def need(a, n):
     if len(a) < n: sys.exit(__doc__)
 def main(a):
     if not a: return print(__doc__)
-    c = a[0]; w = c in ("topic","claim","done","asset","post","msg","ack")
+    c = a[0]; w = c in ("topic","scope","claim","done","asset","post","msg","ack")
     if w or c in ("find","list","gaps","posted","inbox"): sync_in()
     if c == "find":
         need(a, 2); q = [x.lower() for x in a[1:]]
         for k, t in load_all().items():
             blob = (k + " " + t.get("title", "") + " " + json.dumps(t.get("assets", []), ensure_ascii=False)).lower()
             if all(x in blob for x in q):
-                print(k, "|", t.get("title"), "|", {j: v["state"] + "/" + v["by"] for j, v in t["jobs"].items()}, "|", len(t["assets"]), "assets",
+                print(k, "|", t.get("title"), "| scope=" + t.get("scope", "common"), "|", {j: v["state"] + "/" + v["by"] for j, v in t["jobs"].items()}, "|", len(t["assets"]), "assets",
                       "| research file" if (ROOT / "research" / (k + ".md")).exists() else "")
         return
     if c == "list":
@@ -70,12 +71,20 @@ def main(a):
     if c == "topic":
         need(a, 3)
         if not (TOP / (a[1] + ".json")).exists():
-            save(a[1], {"title": a[2], "created": now(), "jobs": {}, "assets": []}); sync_out("topic " + a[1])
+            sc = a[3] if len(a) > 3 and a[3] in ("common", "en", "kn") else "common"
+            save(a[1], {"title": a[2], "created": now(), "scope": sc, "jobs": {}, "assets": []}); sync_out("topic " + a[1])
         return print("ok")
+    if c == "scope":
+        need(a, 3); f = TOP / (a[1] + ".json")
+        if not f.exists() or a[2] not in ("common", "en", "kn"): sys.exit("usage: scope <existing-id> <common|en|kn>")
+        t = json.loads(f.read_text(encoding="utf-8")); t["scope"] = a[2]; save(a[1], t); sync_out("scope %s %s" % (a[1], a[2])); return print("ok", a[2])
     if c in ("claim", "done"):
         need(a, 4); tid, ch, job = a[1:4]; f = TOP / (tid + ".json")
         if not f.exists(): sys.exit("no such topic: create it with  topic <id> \"<title>\"  (find first!)")
         t = json.loads(f.read_text(encoding="utf-8"))
+        sc = t.get("scope", "common")
+        if c == "claim" and job in SHARED and sc in ("en", "kn") and sc != ch:
+            sys.exit("UNIQUE to %s (scope=%s): this story is that channel's own - do not research it; if it should be common run: scope %s common" % (sc, sc, tid))
         key = job + ":" + ("shared" if job in SHARED else ch); cur = t["jobs"].get(key)
         if c == "claim" and cur and cur["state"] in ("claimed", "done") and cur["by"] != ch:
             sys.exit("ALREADY %s by %s at %s -> reuse: %s" % (cur["state"], cur["by"], cur["at"], cur.get("ref", "")))
