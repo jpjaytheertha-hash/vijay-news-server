@@ -41,6 +41,9 @@ MEDIA = {
     "ls_p2": {"image": X.format("HYDQCthaUAAriwm"), "credit": "Lok Sabha Secretariat (X) • File photo"},
     "rs_v": {"image": V.format("amplify_video/2084921200200036352/vid/avc1/1920x1080/gy-3hndIYeEDpun-.mp4"), "credit": "Sansad TV (X) • File video", "dur": 4},
     # Karnataka Deputy CM D.K. Shivakumar's card, 1 Dec 2026 ('Similar population. Unequal increase in seats.')
+    # CMO Odisha (X) 10 Dec 2026: Odisha Assembly ratifies; V D Satheesan (X) 10 Dec 2026: Kerala CM's card (research desk, common/research/2026-12-10-amendment-132-14-states.md)
+    "odisha": {"image": X.format("HZKIIFNaMAAKAa2"), "credit": "CMO Odisha (X) • File photo"},
+    "satheesan": {"image": X.format("HZKsQNtacAAtHlo"), "credit": "V D Satheesan (X) • File photo", "textimg": True},
     "dks": {"image": X.format("HYcwuSUa0AAFcDc"), "credit": "DK Shivakumar (X) • File photo", "textimg": True},
 }
 
@@ -73,7 +76,7 @@ S_NEXT = ("Outlook 4 Dec 2026 (at least half of the state legislatures must rati
           "Federal 5–6 Dec 2026 (Bihar, Assam, Manipur and Andhra Pradesh sittings on 7 Dec; Bihar CM Samrat Choudhary: Bihar to be the "
           "first state to ratify) ; SCC Online 2 Dec 2026 (Delimitation Commission chaired by a serving/retired Supreme Court judge; public "
           "objections invited; orders cannot be challenged in court) ; delimitation.in (14 of 28 states needed; government aims at the "
-          "2029 general election)")
+          "2029 general election) ; common/research/2026-12-10-amendment-132-14-states.md (14 of 28 ratified by 10 Dec: Bihar, Assam, Andhra Pradesh, Madhya Pradesh, Manipur, Maharashtra, Arunachal Pradesh, Meghalaya, Mizoram, Chhattisgarh, Odisha, West Bengal, Uttarakhand, Gujarat; Kerala rejected) – The Meghalayan Express/PTI 10 Dec 2026, Udayavani 10 Dec 2026, ETV Bharat, ThePrint ; CMO Odisha (X) 10 Dec 2026")
 
 CH = [
  film("New Delhi", "The moment: 363 to 166", "The moment the Lok Sabha voted, as Speaker Om Birla announced the result.", "dd_vote", 0, 34,
@@ -169,11 +172,11 @@ CH = [
       "This official video shows Prime Minister Narendra Modi's message after the Lok Sabha vote.", S_WOMEN, tag="IN THEIR OWN WORDS",
       speaker={"name": "Narendra Modi", "role": "Prime Minister • message after the Lok Sabha vote"}),
  ch("PARLIAMENT", "Patna, Bihar", "What happens next, and what it means for you", "Act six. What happens next, and what it means for you.",
-    "14 of 28", "states must ratify", ["Bihar, Assam vote first", "Then the President", "Target: 2029 election"], S_NEXT + " ; " + S_FORMULA, [
+    "14 of 28", "states have ratified", ["14 states said yes", "Kerala said no", "Next: the President"], S_NEXT + " ; " + S_FORMULA, [
    ("The law is not done yet.", "parl_p"),
-   ("At least fourteen of India's twenty-eight state assemblies must now approve it.", FX(type="number", value=14, **{"from": 0}, label="state assemblies must ratify", sub="of 28 • then the President's assent", kicker="Next step")),
-   ("Bihar, Assam, Manipur and Andhra Pradesh hold special sittings on the seventh of December.", FX(type="timeline", title="The road to 2029", items=[["17 Apr", "First bill fails, 298–230"], ["1 Dec", "Lok Sabha: 363–166"], ["3 Dec", "Rajya Sabha: 177–65"], ["7 Dec", "First states vote"], ["Next", "14 states, then the President"], ["2029", "Target: first election"]], active=4)),
-   ("Bihar says it wants to be the first state to ratify.", "ls_p"),
+   ("At least fourteen of India's twenty-eight state assemblies had to approve it, and that mark has now been reached.", FX(type="number", value=14, **{"from": 0}, label="state assemblies have ratified", sub="of 28 needed: 14 • reached on 10 December 2026", kicker="Ratified")),
+   ("Bihar, Assam, Manipur and Andhra Pradesh voted first, on the seventh of December, and on the tenth, Gujarat became the fourteenth state to say yes.", FX(type="timeline", title="The road to 2029", items=[["17 Apr", "First bill fails, 298–230"], ["1 Dec", "Lok Sabha: 363–166"], ["3 Dec", "Rajya Sabha: 177–65"], ["7 Dec", "First states vote"], ["10 Dec", "14 states ratify"], ["Next", "The President"], ["2029", "Target: first election"]], active=4)),
+   ("Kerala's Assembly became the first to reject it, and its Chief Minister, V D Satheesan, called it anti-federal.", "satheesan"),
    ("Then a Delimitation Commission, led by a Supreme Court judge, will redraw every constituency in India.", ("parl", 0)),
    ("Your assembly constituency will be redrawn too.", "ls_p"),
    ("It must invite objections from the public before its maps become final, and its orders cannot be challenged in court.", "parl_p"),
@@ -183,7 +186,7 @@ CH = [
    ("And your state keeps the same share of power it has today, until twenty fifty-one.", FX(type="bars", title="Same share, more seats", rows=[["Uttar Pradesh", 80, 120], ["Tamil Nadu", 39, 59], ["Kerala", 20, 30], ["Assam", 14, 21], ["Punjab", 13, 20]], note="Government projection • shares frozen on the 1971 ratio until 2051")),
    ("The government's target is the twenty twenty-nine general election.", ("ls_p2", None)),
    ("Three hundred and sixty-three to one hundred and sixty-six was the vote that started it.", FX(type="versus", title="It started with one vote", left=["166", "AGAINST"], right=["363", "FOR"])),
-   ("The map of India's democracy is about to be redrawn, and the next vote is in the states.", ("rs_v", 0)),
+   ("The map of India's democracy is about to be redrawn, and the next step is the President's assent.", ("rs_v", 0)),
  ]),
 ]
 
@@ -198,5 +201,5 @@ if __name__ == "__main__":
                 'hashtags': ['#Delimitation', '#WomensReservation', '#VNNSpecial'],
                 'playlist': 'VNN Specials', 'playlist2': 'India',
                 'trend_signal': "YouTube search, this week, by views: 'Delimitation FRAUD | Why Modi Wants To Redraw India' 19.0M/4 d; Think School 'India's Game of Thrones! How the Delimitation Bill Could Change Who Rules India' 5.8M/5 d; Drishti IAS 'Delimitation: Why the Fight Over Lok Sabha Seats & Women's Reservation?' 5.4M/3 d; Lok Sabha vote live 4.1M"})
-    d["feature"].update(made="6 Dec 2026", facts_as_of="6 Dec 2026 (Parliament passed 1 and 3 Dec 2026; state ratification from 7 Dec)", look="special-v3")
+    d["feature"].update(made="6 Dec 2026", facts_as_of="11 Dec 2026 (Parliament passed 1 and 3 Dec 2026; 14 of 28 states ratified by 10 Dec, Kerala rejected; President's assent pending)", look="special-v3")
     json.dump(d, open(__file__.replace("src_10_delimitation.py", "10_delimitation.json"), "w"), ensure_ascii=False, indent=1)
