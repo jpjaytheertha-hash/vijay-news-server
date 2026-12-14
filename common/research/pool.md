@@ -1,30 +1,31 @@
-# Shared news pool – Research Desk run 2026-12-14 11:55 IST (Chrome ok: X trending read; Grok NOT used (time-box); handles/media via WebSearch+WebFetch – media URLs not extracted this run, post URLs given as credit leads)
-X trends (India+world): WhatsApp 225K, #Meta, #FacebookDown, #IndiGo, #AmitShahInUP, Guru Tegh Bahadur (martyrdom 350th), National Energy Conservation Day, Miami/G20 Leaders, Tim Cook, Andy Burnham, Pichai, Mark Zuckerberg, Arattai, "43,878 Cr" (unresolved, skip).
+# Shared news pool – Research Desk run 2026-12-14 16:55 IST (Chrome ok: X trending read; Grok NOT used (time-box); official-handle media not re-extracted this run, media URLs live in each research file)
+X trends (India+world, 16:50): #IAFAlwaysReady, #3साल_बढ़ता_राजस्थान, #VijaySankalpSammelan, #KingTrailer, Horner/Ferrari, WhatsApp, Microsoft Azure, राजस्थान विधानसभा, IPL 2027, Vijay Hazare (Axar Patel, Sai Sudharsan), 29 IPS (transfers), श्री गुरु तेग बहादुर, Amit Shah, सीएम कमल योजना.
 Scope field: common unless noted. Single source unless 2+ listed.
 
-1. 2026-12-14-meta-whatsapp-instagram-outage | tech/world | WhatsApp, Instagram, Facebook slow/not loading across India and other countries from ~09:50 IST; photos not delivering; Downdetector "thousands" (counts vary – air no number); Meta silent on cause/time as of 11:20 | facts_as_of 11:55 IST | Business Today, Statesman, Onmanorama, ETV Bharat | imp 4 | KN n | media: @Meta/@WhatsApp/@instagram logos (file, already in kannada/pictures/*_official_logo_14dec.jpg) | file research/2026-12-14-meta-whatsapp-instagram-outage.md | KN already aired 11:20; EN gap
-2. 2026-12-14-g20-miami-modi-bilaterals | India/world | Modi at 21st G20 Miami: met Merz (75 yrs strategic partnership), UK PM Burnham (Vision 2035, double trade before 2030), Apple's Tim Cook, Google's Pichai (AI infra, hardware manufacturing) | 11:50 IST | The Week, Statesman, MEA posts | imp 4 | KN y(general) | media: @MEAIndia posts /2132285330984181949 (Cook) /2132286035404956126 (Pichai) /2132285770887029026 (Burnham) /2132284917623001493 (Merz) | file research/2026-12-14-g20-miami-modi-bilaterals.md | KN dropped it at QC (pictures unreachable for renderer) – download jpgs before use
-3. 2026-12-12-india-canada-cepa-concluded | India/business | CEPA talks concluded 12 Dec Ottawa; signing 2027; Carney: duties cut/removed on >95% of trade (CP24); don't air bn targets | 2026-12-14 | CP24, Outlook (+CBC, Tribune) | imp 5 | n | file research/2026-12-12-india-canada-cepa-concluded.md | Special 2026-12-10-india-canada needs update
-4. 2026-12-14-india-us-trade-deal-goyal | business | Goyal in Ottawa 13 Dec to ANI: consensus "on the verge" on almost all issues of India-US deal | ANI, WebIndia123 | imp 3 | n | related research/2026-12-11-india-us-energy-security-partnership.md
-5. 2026-12-13-ind-sl-1st-odi-vizag | sport | 1st ODI Visakhapatnam: India 340 (Kohli 136, Rohit 116, 230 stand); SL 345/4 in 42.1 ov (Mendis 123, Rathnayake 119) won by 6 wkts, lead 3-match series 1-0; SL's highest successful chase v India | 2026-12-13 | ICC + 1 | imp 3 | n | media: @BCCI / @OfficialSLC posts (not downloaded)
-6. 2026-12-14-indigo-azure-outage | national | IndiGo systems hit by Microsoft Azure disruption; >250 cancellations reported (not official), systems restored ~07:00 IST, refund/free change | see research/2026-12-14-indigo-azure-outage.md | imp 4 | KN y(BLR, unconfirmed) | already aired KN
-7. 2026-12-14-asansol-chinakuri-mine-blast | national | Chinakuri colliery blast (Asansol), ~40 trapped, IAF C-130J airlifted 24-member rescue team | research/2026-12-14-asansol-chinakuri-mine-blast.md | imp 4 | n | developing: re-check casualties
-8. 2026-12-12-ak203-sher-indigenous-rifle | defence | file research/2026-12-12-ak203-sher-indigenous-rifle.md | imp 4 | carry-over
-9. 2026-12-14-serbia-explosives-plant-toll | world | Prva Iskra-Namenska plant, Baric (30 km SW Belgrade): blasts 12 Dec, toll 14 incl. an Indonesian national (KN sources: srbija.gov.rs, Al Jazeera 13 Dec) | imp 3 | n | developing
-10. 2026-12-14-meity-ai-regulation-draft | tech | MeitY draft AI regulatory framework (26 pp, 15 principles, IndiaAI Safety Institute, graded obligations) | per KN desk sources | imp 3 | KN y
-11. 2026-12-14-geminids-peak | science | NASA: Geminids peak night 13-14 Dec, ~50/hr under dark skies, active to 17 Dec | NASA blog 8/10 Dec | imp 2 | y
-12. 2026-12-11-market-close-sensex | business | Fri 11 Dec close: Sensex 84,605.19 (+765.42), Nifty 25,921.80 (+202.35); Mon 14 Dec session level NOT verified | Kotak Neo +1 | imp 3 | n
-13. 2026-12-14-amit-shah-up-visit | politics | Shah's UP visit rescheduled to 14-15 Dec (Mathura/Varanasi, BJP 2027 poll prep per Dynamite/Hans India) – programme not verified; neutral politics, low priority | imp 2 | n
-14. 2026-12-14-guru-tegh-bahadur-350 | India | 14 Dec = final day of 350th martyrdom anniversary events; Delhi public holiday (Indian Opinion digest) | 1 source | imp 3 | n
-15. 2026-12-13-udaipur-curbs | India | Section 163 BNSS, internet suspended 24 h in 13 police station areas after stabbing protests – sensitive, official source only | imp 2 | n
-OWN-KN leads (Karnataka researches itself):
-16. 2026-12-14-blr-ecity-flyover-two-wheeler-toll | Karnataka | NHAI plans toll exemption for two-wheelers (now Rs 25/40/785 pass) at Electronics City flyover under barrier-free tolling; bids close 31 Dec, rollout expected Mar 2027 – a PLAN, not final | Deccan Herald 14 Dec | imp 3 | scope own-kn
-17. 2026-12-14-blr-police-vacancy-ijr | Karnataka | India Justice Report (RTI): ~17% of sanctioned police posts vacant (1,918) across Bengaluru's 11 divisions as of 1 Jan 2026; Central 21.3% highest; ratio 1:663 | Deccan Herald exclusive | imp 3 | own-kn
-18. 2026-12-13-karnataka-private-job-quota-committee | Karnataka | CM DK Shivakumar to form committee on private-sector job reservation for Kannadigas (after KRV delegation 13 Dec) | in KN bulletin | imp 3 | own-kn
-19. 2026-12-14-blr-ragigudda-road-protest | Karnataka | residents protest green cover loss over Rs 2,956 crore Ragigudda project | Deccan Herald | imp 2 | own-kn
-Dropped (>24 h, not developing): Meta/KSRTC old leads, Imphal rail link, Udaipur original, GIFT Nifty. Carry-over to re-verify: Iran-Trump (IRGC/Kuwait claims on iranintl 12 Dec – unverified), Ukraine UNSC meeting 14 Dec, US funding shutdown.
+1. 2026-12-14-china-gansu-earthquake | world | M5.8 quake Huining, Baiyin, Gansu 05:13 local; CGTN/Nation Press: 61 dead, 121 injured, Level IV response | 13:30 IST (re-check toll) | CGTN, Nation Press, USGS | imp 5 | n | media: USGS maps in common/media/2026-12-14 | file research/2026-12-14-china-gansu-earthquake.md | developing
+2. 2026-12-14-asansol-chinakuri-mine-blast | national | Chinakuri colliery (Kulti, Asansol) blast 13 Dec ~7 pm; ~35-57 feared trapped (counts conflict), 1-2 dead reported, 2 arrested (ANI 13:27), IAF airlifted rescue team; WB CM Adhikari says PM assured support; air NO death count, attribute | 16:55 IST | ANI, Outlook, Nation Press, Telangana Today | imp 5 | n | media: none official yet | file research/2026-12-14-asansol-chinakuri-mine-blast.md (updated) | developing
+3. 2026-12-14-rajasthan-ucc-bill-passed | politics | Rajasthan Assembly passes UCC Bill 2026; Congress walkout; STs exempt; reported fifth state (IANS, NewsBytes) | 14:20 IST | IANS, NewsBytes, CM X | imp 4 | n | media: @BhajanlalBjp video (already in kannada/pictures raj_ucc_*) | research file | KN needs script
+4. 2026-12-14-kl-rahul-delhi-capitals-captain | sport | DC name KL Rahul IPL 2027 captain (replaces Axar); auction 16 Dec Goa | 14 Dec | IANS, Tribune, Khelnow | imp 4 | n | media: @DelhiCapitals films (URLs in research file) | KN needs script. Related: 2026-12-10-ipl-2027-auction-list (auction in 2 days; keep for 16 Dec)
+5. 2026-12-14-ferrari-vasseur-resigns | sport/world | Fred Vasseur quits as Ferrari team principal; CEO Vigna interim; Horner link NOT confirmed (do not air) | 14 Dec | formula1.com, RaceFans | imp 4 | n | media: @ScuderiaFerrari photos (research file) | KN needs script
+6. 2026-12-14-meta-whatsapp-instagram-outage | tech/world | WhatsApp/Instagram/Facebook outage from ~09:50 IST; no cause given as of 11:20 (trend still on at 16:50 – check if resolved/cause before reuse) | 11:55 IST | Business Today, Statesman | imp 4 | n | logos in kannada/pictures | file research/...outage.md
+7. 2026-12-14-g20-miami-modi-bilaterals | India/world | Modi at G20 Miami: Merz, Burnham, Cook, Pichai | 11:50 IST | The Week, Statesman, MEA | imp 4 | y | media: @MEAIndia posts (download jpgs first) | research file
+8. 2026-12-14-indigo-azure-outage | national | IndiGo hit by Azure disruption; restored ~07:00 IST; Azure trending | research file | imp 4 | KN y | aired KN
+9. 2026-12-13-ind-sl-1st-odi-vizag | sport | SL won 1st ODI by 6 wkts (345/4 chasing 340); series 1-0 | 13 Dec | ICC +1 | imp 3 | n | research file
+10. 2026-12-14-serbia-explosives-plant-toll | world | Baric plant blasts, toll 14 | imp 3 | developing
+11. 2026-12-14-meity-ai-regulation-draft | tech | MeitY draft AI framework | imp 3 | KN y
+12. 2026-12-14-geminids-peak | science | Geminids peak night 13-14 Dec, active to 17 Dec | NASA | imp 2
+13. 2026-12-12-ak203-sher-indigenous-rifle | defence | research file | imp 4 | carry-over
+14. 2026-12-14-iaf-always-ready-trend | defence | NEW LEAD: #IAFAlwaysReady / "Indian Air Force" top trend 16:50 (likely linked to IAF C-130J rescue airlift for Asansol and/or IAF campaign) – cause NOT verified; open @IAF_MCC post and confirm before use | unverified | imp 3 | n
+15. 2026-12-14-vijay-hazare-trophy | sport | NEW LEAD: Vijay Hazare Trophy, Axar Patel & Sai Sudharsan trending 14 Dec – match/result NOT verified (searches returned older seasons) | unverified | imp 2 | n
+16. 2026-12-14-guru-tegh-bahadur-350 | India | final day of 350th martyrdom events | imp 3 | 1 source
+17. 2026-12-14-amit-shah-up-visit | politics | Shah UP visit 14-15 Dec, low priority | imp 2
+18. 2026-12-14-market-close-sensex | business | Mon 14 Dec close NOT verified (latest verified: Fri 11 Dec Sensex 84,605.19 +765.42, Nifty 25,921.80 +202.35, Kotak Neo) | imp 3
+OWN-KN leads (Karnataka researches itself): 2026-12-14-blr-ecity-flyover-two-wheeler-toll (imp 3, Deccan Herald plan not final); 2026-12-14-blr-police-vacancy-ijr (imp 3); 2026-12-13-karnataka-private-job-quota-committee (imp 3); 2026-12-14-blr-ragigudda-road-protest (imp 2).
+OWN-EN leads: none new.
+Dropped (>24 h): India-Canada CEPA lead (12 Dec; stays as Special candidate), India-US Goyal remark (13 Dec), Udaipur curbs. Carry-over to re-verify: Iran-Trump, Ukraine UNSC, US funding shutdown.
+COVERAGE (dup_check): common topics EN has and KN lacks scripts for: rajasthan-ucc, kl-rahul-dc, ferrari-vasseur (EN aired 16:21); KN has and EN lacks: see dup_check.
 
-## SPECIAL QUEUE (registry gaps special, 2026-12-14 11:55)
+## SPECIAL QUEUE (registry gaps special, 2026-12-14 17:00)
 - kn missing: 2026-12-02-labour-codes | Two days, one letter, a safety net: the new Labour Codes
 - kn missing: 2026-12-02-rbi-repo-emi | Your EMI and the RBI: how the repo rate is decided
 - kn missing: 2026-12-03-navy-day | 33 ships through a war zone: inside India's Navy on Navy Day 2026
@@ -38,4 +39,4 @@ Dropped (>24 h, not developing): Meta/KSRTC old leads, Imphal rail link, Udaipur
 - kn missing: 2026-12-10-india-canada | India and Canada: from rupture to reset
 - en missing: 2026-12-10-sagarmala-2 | sagarmala-2
 Special candidate: india-canada-cepa-concluded (update to 2026-12-10-india-canada).
-Science: no science-2026-12-14.md yet -> media step skipped.
+Science: science-2026-12-14.md exists; lanes A-F already committed official media (english/pictures/sci14_*) -> media step skipped this run.
