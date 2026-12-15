@@ -1,0 +1,55 @@
+# Vijay, 15 Dec 2026 11:57: "A story can run for max of 3-4 days and per day 3 times only."
+# Lifetime half of that rule: once a VNN Special has been active for more than 4 days (by its
+# feature.made date), retire it automatically (active: false) instead of waiting for Vijay to
+# notice it repeating too often (that's what happened manually with Iran War on 14 Dec and
+# Sagarmala on 15 Dec). Committing active:false here triggers kannada-features.yml's normal
+# push path, which removes the retired slot's assets from the kannada-live release.
+# This is a data/workflow change only — it never touches server/stream.sh directly, so it is
+# NOT subject to the "ask before deploying" rule for server/ changes (claude/stream-deploy-timing-rule-14dec.md).
+name: Kannada VNN Specials auto-retire (3-4 day lifetime cap)
+on:
+  schedule:
+    - cron: "11 3 * * *"   # 08:41 IST daily
+  workflow_dispatch:
+    inputs:
+      max_age_days:
+        description: 'Override the lifetime cap in days (default 4)'
+        type: string
+        default: ''
+permissions:
+  contents: write
+jobs:
+  retire:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          MAX_AGE="${{ inputs.max_age_days }}"; MAX_AGE="${MAX_AGE:-4}"
+          NOW_EPOCH=$(date -u +%s)
+          CHANGED=0
+          for f in kannada/features/*.json; do
+            [ -e "$f" ] || continue
+            active=$(jq -r 'if .feature.active == false then "false" else "true" end' "$f")
+            [ "$active" = "true" ] || continue
+            made=$(jq -r '.feature.made // empty' "$f")
+            [ -n "$made" ] || continue
+            made_date="${made%% *}"   # "YYYY-MM-DD r..." -> "YYYY-MM-DD"
+            made_epoch=$(date -u -d "$made_date" +%s 2>/dev/null) || continue
+            age_days=$(( (NOW_EPOCH - made_epoch) / 86400 ))
+            if [ "$age_days" -gt "$MAX_AGE" ]; then
+              name=$(jq -r '.feature.name // empty' "$f")
+              echo "retiring $f (slot $(jq -r '.feature.slot' "$f"), $name): $age_days days old (cap $MAX_AGE)"
+              today=$(date -u +%F)
+              jq --arg s "$today: auto-retired from rotation ($age_days days old, over the ${MAX_AGE}-day lifetime cap – Vijay, 15 Dec) – pending a refreshed re-run" \
+                 '.feature.active = false | .feature.status = $s' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+              CHANGED=1
+            fi
+          done
+          if [ "$CHANGED" = 1 ]; then
+            git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add kannada/features/*.json
+            git commit -m "kannada: auto-retire Special(s) past the ${MAX_AGE}-day lifetime cap (Vijay, 15 Dec rule)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; echo "push retry $i"; sleep $((10*i)); done
+          else
+            echo "nothing to retire"
+          fi
