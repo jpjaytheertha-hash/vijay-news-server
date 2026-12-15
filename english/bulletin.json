@@ -21,8 +21,8 @@
     "India shields dairy, poultry, maize and GM food imports"
    ],
    "icon": "globe",
-   "sources_checked": "PIB release 2349658 'India-United States Interim Bilateral Trade Agreement' (Ministry of Commerce, posted 15 Dec 02:52 IST, read 03:27 IST), Deccan Chronicle 'India, US sign first-phase trade deal at Miami G20 Summit' (02:58 IST, read 03:25), Dainik Jagran English (02:44/02:56 IST, read 03:25), Nation Press (read 03:23), Narendra Modi X posts 14 Dec (photos)",
-   "body": "India and the United States have announced the substantial conclusion of an interim trade agreement, after Prime Minister Narendra Modi met President Donald Trump on the sidelines of the G20 summit in Miami. The commerce ministry says the deal aims to take two-way trade to five hundred billion dollars by twenty-thirty. Indian textiles, gems and jewellery, leather, toys and marine products will get better tariffs in the American market. India says it has shielded sensitive farm sectors such as dairy, poultry, maize and genetically modified foods. The government says the pact opens new doors for small businesses, farmers, fishermen and skilled workers. Detailed tariff schedules are expected shortly.",
+   "sources_checked": "pib.gov.in release 2349658 'India-United States Interim Bilateral Trade Agreement' (15 Dec 02:52 IST), deccanchronicle.com 'India, US sign first-phase trade deal at Miami G20 Summit' (02:58 IST), Narendra Modi X post 2132601409166348567 (meeting with Trump, 15 Dec 03:49 IST, read 07:40), Piyush Goyal X posts 2132594337276195070 (signing video) and 2132644115355677177 (farm items excluded, 06:39 IST)",
+   "body": "India and the United States have announced the substantial conclusion of an interim trade agreement, after Prime Minister Narendra Modi met President Donald Trump on the sidelines of the G20 summit in Miami. Prime Minister Modi says the deal opens new opportunities for farmers, fishermen and small businesses. The commerce ministry says the aim is to take two-way trade to five hundred billion dollars by twenty-thirty. Indian textiles, gems and jewellery, leather, toys and marine products will get better tariffs in the American market. Commerce Minister Piyush Goyal says farmers' interests are non-negotiable, with dairy, poultry, maize and genetically modified foods kept out of the deal. Detailed tariff schedules are expected shortly.",
    "image_query": "india us trade port containers",
    "image_queries": [
     "india us trade port containers",
@@ -32,7 +32,13 @@
    "shots": [
     {
      "line": "India and the United States",
-     "image": "https://pbs.twimg.com/media/HZg5OwcbYAETWh1?format=jpg&name=large",
+     "image": "https://video.twimg.com/amplify_video/2132594064424067072/vid/avc1/1920x1080/XhS8tFhp03LBYkVA.mp4",
+     "start": 20,
+     "credit": "Piyush Goyal (X)"
+    },
+    {
+     "line": "Prime Minister Modi says the",
+     "image": "https://pbs.twimg.com/media/HZiFi1ybsAAL1u5?format=jpg&name=large",
      "credit": "Narendra Modi (X)"
     },
     {
@@ -56,35 +62,22 @@
     },
     {
      "line": "Indian textiles, gems and jewellery,",
-     "query": "indian textile factory workers sewing garments",
-     "need": [
-      "textile",
-      "indian"
-     ]
+     "image": "https://pbs.twimg.com/media/HZisg0SasAEMd56?format=jpg&name=large",
+     "credit": "Piyush Goyal (X)",
+     "textimg": true
     },
     {
-     "line": "India says it has shielded",
-     "query": "indian dairy farmer milking cows village",
-     "need": [
-      "dairy",
-      "indian"
-     ]
-    },
-    {
-     "line": "The government says the pact",
-     "query": "indian dairy farmer milking cows village",
-     "need": [
-      "dairy",
-      "indian"
-     ]
+     "line": "Commerce Minister Piyush Goyal says",
+     "image": "https://pbs.twimg.com/media/HZiFhkHaUAA5EtP?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
      "line": "Detailed tariff schedules are expected",
-     "image": "https://pbs.twimg.com/media/HZgwo_ObEAA3wWq?format=jpg&name=large",
+     "image": "https://pbs.twimg.com/media/HZiFkTFbwAAqs0r?format=jpg&name=large",
      "credit": "Narendra Modi (X)"
     }
    ],
-   "visual_check": "Stock 1: Indian garment/textile factory workers - illustrates textiles getting better US tariffs. Stock 2: Indian dairy farmer with cows - illustrates dairy being shielded from imports.",
+   "visual_check": "",
    "no_official": "",
    "topic_id": "2026-12-15-india-us-interim-trade-deal",
    "scope": "common"
@@ -187,40 +180,32 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Asansol, West Bengal",
-   "headline": "Bengal mine rescue: first body recovered, gas slows teams",
-   "headline_spoken": "At the Bengal coal mine, rescuers recover the first body as toxic gas slows the search.",
+   "headline": "Bengal mine rescue: air leak sealed, search goes on",
+   "headline_spoken": "At the Chinakuri coal mine in Bengal, rescuers seal a major air leak as the search for trapped workers goes on.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "sources_checked": "The Tribune '57 feared trapped in WB mine blast, toxic gases hamper rescue' (15 Dec 01:29 IST, read 03:24), Asianet Newsable/ANI 'Rescue teams reach Level 19 at Chinakuri mine' (14 Dec 20:30 IST, read 03:23), Nation Press 'Coal Minister Reddy reports progress' (14 Dec 23:39 IST, read 03:24), Indian Air Force X post 2132310601234051387 (C-130J airlift of rescue team, 14 Dec 08:33 IST)",
-   "body": "Rescuers at the Chinakuri coal mine near Asansol in West Bengal have recovered one body, as the search for trapped workers goes on. Teams have pushed past the nineteenth of the mine's thirty-two levels, but smoke, carbon monoxide and methane are slowing their progress. Union Coal Minister G Kishan Reddy says three injured workers are in hospital and that no one found responsible will be spared. Coal India rescue teams, more than one hundred and seventy disaster response personnel and mining experts from Dhanbad are at the site, with the Air Force flying in an extra team. Anxious families have demanded clearer updates from the administration.",
+   "sources_checked": "Coal India X post 2132646876608688501 (rescue update, 15 Dec 06:50 IST, read 07:45), G Kishan Reddy X posts 2132536434980753512 and 2132553904315580505 (14 Dec 23:31 / 00:40 IST), thestatesman.com 'Tensions flare at Chinakuri colliery' (14 Dec 17:22 IST), thedailyjagran.com Asansol mine update (14 Dec), tribuneindia.com (15 Dec 01:29 IST)",
+   "body": "Rescue teams at the Chinakuri coal mine near Asansol in West Bengal are racing to repair the mine's ventilation, as the search for trapped workers goes on. Coal India says a major air leak at a ventilation door has been sealed, and material is being moved in to strengthen the airflow further. Toxic gases, including carbon monoxide, have slowed the teams on the way to the deepest of the mine's thirty-two levels. Union Coal Minister G Kishan Reddy, who visited the rescue camp with Chief Minister Suvendu Adhikari, says twenty-seven specialised rescue teams are at work. The minister also met three injured workers in hospital and asked officials to ensure the best possible care. The Air Force has flown in an extra team, while families of the missing wait anxiously at the pithead.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Rescuers at the Chinakuri coal",
-     "card": {
-      "label": "UPDATE",
-      "title": "Chinakuri mine rescue",
-      "sub": "One body recovered, search goes on",
-      "facts": [
-       [
-        "1",
-        "body recovered"
-       ],
-       [
-        "3",
-        "injured in hospital"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "line": "Rescue teams at the Chinakuri",
+     "image": "https://pbs.twimg.com/media/HZhKlOIbsAAML2k?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "Teams have pushed past the",
+     "line": "Coal India says a major",
+     "image": "https://pbs.twimg.com/media/HZiuYxZaoAAdIca?format=jpg&name=large",
+     "credit": "Coal India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Toxic gases, including carbon monoxide,",
      "card": {
       "label": "KEY FACTS",
       "title": "Rescue under way",
@@ -240,30 +225,17 @@
     },
     {
      "line": "Union Coal Minister G Kishan",
-     "card": {
-      "label": "KEY FACTS",
-      "title": "Rescue under way",
-      "sub": "Toxic gases slowing teams underground",
-      "facts": [
-       [
-        "19+",
-        "levels reached"
-       ],
-       [
-        "32",
-        "levels in mine"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HZhKkxmbUAA6Jnw?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "Coal India rescue teams, more",
-     "image": "https://pbs.twimg.com/media/HZd9FkuacAAO-Wu?format=jpg&name=large",
-     "credit": "Indian Air Force (X)"
+     "line": "The minister also met three",
+     "image": "https://pbs.twimg.com/media/HZhQ67Sa0AAIZtI?format=jpg&name=large",
+     "credit": "Coal India (X)",
+     "textimg": true
     },
     {
-     "line": "Anxious families have demanded clearer",
+     "line": "The Air Force has flown",
      "image": "https://pbs.twimg.com/media/HZd9FkuacAAO-Wu?format=jpg&name=large",
      "credit": "Indian Air Force (X)"
     }
@@ -1301,6 +1273,104 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
+   "place": "New Delhi, India",
+   "headline": "Exports rise 11% in November, imports widen trade gap",
+   "headline_spoken": "India's exports rose about eleven per cent in November, but a jump in imports widened the trade gap.",
+   "data_card": true,
+   "stat": "11%",
+   "stat_label": "Goods export growth, November",
+   "facts": [
+    "Goods exports rise to 42.08 billion dollars in November",
+    "Goods imports jump to 91.71 billion dollars",
+    "April-November total exports reach 645 billion dollars"
+   ],
+   "icon": "globe",
+   "sources_checked": "PIB India X post 2132453854780240281 (Commerce Ministry trade data, 14 Dec 18:03 IST), newsdrum.in 'India's exports rise 10.22% in November, trade deficit widens' (14 Dec 17:25 IST), battleias.com current affairs 14 Dec (PIB figures), english.punjabkesari.com (14 Dec)",
+   "body": "India's exports grew in November, but a sharp jump in imports pushed the trade deficit much wider. Merchandise exports rose about eleven per cent to forty-two point zero eight billion dollars, Commerce Ministry figures show. Imports of goods climbed to ninety-one point seven one billion dollars, led by petroleum, gold, silver and electronic goods. That left a goods trade deficit of forty-nine point six three billion dollars for the month. Counting services, India's total exports from April to November reached six hundred and forty-five billion dollars, up more than fifteen per cent. The figures come just as India and the United States seal their interim trade deal.",
+   "image_query": "indian port container terminal",
+   "image_queries": [
+    "indian port container terminal",
+    "indian cargo ship cranes"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's exports grew in November,",
+     "image": "https://pbs.twimg.com/media/HZf_eDyakAAVpIE?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Merchandise exports rose about eleven",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Goods trade, November",
+      "sub": "Exports up about 11 per cent on a year ago",
+      "facts": [
+       [
+        "42.08 bn $",
+        "exports"
+       ],
+       [
+        "91.71 bn $",
+        "imports"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Imports of goods climbed to",
+     "query": "indian port container terminal cranes ship",
+     "need": [
+      "container",
+      "port"
+     ]
+    },
+    {
+     "line": "That left a goods trade",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "Goods trade deficit",
+      "sub": "November",
+      "facts": [
+       [
+        "49.63 bn $",
+        "deficit"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Counting services, India's total exports",
+     "card": {
+      "label": "KEY FACTS",
+      "title": "April to November exports",
+      "sub": "Goods and services, up more than 15 per cent",
+      "facts": [
+       [
+        "645 bn $",
+        "total exports"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The figures come just as",
+     "image": "https://pbs.twimg.com/media/HZiFhkHaUAA5EtP?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    }
+   ],
+   "visual_check": "Stock 1 (imports line): container port with cranes and cargo ship - shows goods trade arriving; must look Indian/neutral port, no foreign flags.",
+   "no_official": "",
+   "topic_id": "2026-12-15-india-november-trade-data",
+   "scope": "common"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
    "place": "Gurugram, Haryana",
    "headline": "ixigo to take control of Yatra in 1,081-crore deal",
    "headline_spoken": "Travel app ixigo will take control of rival Yatra in a deal worth up to one thousand and eighty-one crore rupees.",
@@ -2279,6 +2349,68 @@
     }
    ],
    "topic_id": "2026-12-15-rare-earth-magnet-plant-hyderabad"
+  },
+  {
+   "section": "National News",
+   "tag": "SCIENCE",
+   "place": "Bay of Bengal, India",
+   "headline": "Matsya6000 submersible dives 503 metres in sea trial",
+   "headline_spoken": "India's own deep-sea submersible, Matsya six thousand, dives five hundred and three metres in its first open-ocean trial.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "MoES GoI X post 2132432144622571652 (video, 14 Dec 16:36 IST), Dr Jitendra Singh X post 2132372600861139105 (14 Dec 12:40 IST), nationpress.com 'Matsya6000 completes sea trial' (14 Dec 13:23 IST), indianmasterminds.com (14 Dec), currentaffairs.adda247.com",
+   "body": "India's own deep-sea submersible, Matsya six thousand, has completed its first uncrewed trials in the open ocean, diving to five hundred and three metres in the Bay of Bengal. It was built by the National Institute of Ocean Technology in Chennai under the Samudrayaan mission. The Earth Sciences Ministry calls it a landmark achievement in India's deep-ocean exploration. Engineers in the mission control room tracked every stage of the dive, before the craft was lifted back on board the ship. The submersible is designed to carry three people down to six thousand metres, a depth very few countries can reach. Further trials will take it deeper, step by step, before scientists dive in it.",
+   "image_query": "research ship ocean deck",
+   "image_queries": [
+    "research ship ocean deck",
+    "deep sea ocean water"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's own deep-sea submersible, Matsya",
+     "image": "https://video.twimg.com/amplify_video/2132432039941226496/vid/avc1/1920x1080/e7QrieG-kUPE3drC.mp4",
+     "start": 5,
+     "credit": "MoES GoI (X)"
+    },
+    {
+     "line": "It was built by the",
+     "image": "https://video.twimg.com/amplify_video/2132372467645812736/vid/avc1/720x1280/lcYeS6mmqeie0NnO.mp4",
+     "start": 35,
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "The Earth Sciences Ministry calls",
+     "image": "https://pbs.twimg.com/media/HZO5INfaUAAfHXZ?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)",
+     "textimg": true
+    },
+    {
+     "line": "Engineers in the mission control",
+     "image": "https://video.twimg.com/amplify_video/2132432039941226496/vid/avc1/1920x1080/e7QrieG-kUPE3drC.mp4",
+     "start": 21,
+     "credit": "MoES GoI (X)"
+    },
+    {
+     "line": "The submersible is designed to",
+     "image": "https://video.twimg.com/amplify_video/2132432039941226496/vid/avc1/1920x1080/e7QrieG-kUPE3drC.mp4",
+     "start": 50,
+     "credit": "MoES GoI (X)"
+    },
+    {
+     "line": "Further trials will take it",
+     "image": "https://video.twimg.com/amplify_video/2132432039941226496/vid/avc1/1920x1080/e7QrieG-kUPE3drC.mp4",
+     "start": 60,
+     "credit": "MoES GoI (X)"
+    }
+   ],
+   "visual_check": "",
+   "no_official": "",
+   "topic_id": "2026-12-15-matsya6000-503m-trial",
+   "scope": "common"
   },
   {
    "section": "National News",
