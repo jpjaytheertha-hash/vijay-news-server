@@ -326,6 +326,18 @@ start_stream() {
     if [ "$fnum" -ge 4 ]; then FE=1; elif [ "$fnum" -ge 2 ]; then FE=2; else FE=4; fi
   fi
   if [ "$fnum" -gt 0 ]; then
+    # Vijay, 15 Dec 2026 11:57: "A story can run for max of 3-4 days and per day 3 times only."
+    # Kannada only: tally each Special that actually aired (elapsed in feature_sched since the last restart,
+    # same check as the feature_idx advance just below) into a per-slot, per-IST-day count, used by the
+    # 3x/day cap at selection time further down.
+    local DCF; [ "$CH" = kannada ] && DCF="$DIR/feature_daycount_$(TZ=Asia/Kolkata date +%F)"
+    if [ "$CH" = kannada ] && [ -s "$DIR/feature_sched" ]; then
+      while read -r _t idx; do
+        local sf sn c; sf="${FT[$(( idx % fnum ))]}"; sn=${sf#feature}; sn=${sn%%_*}
+        c=$(awk -v s="$sn" '$1==s{print $2}' "$DCF" 2>/dev/null); c=${c:-0}
+        { [ -s "$DCF" ] && awk -v s="$sn" '$1!=s' "$DCF"; echo "$sn $((c+1))"; } > "$DCF.tmp" 2>/dev/null && mv "$DCF.tmp" "$DCF"
+      done < <(awk -v n="$now" '$1<=n{print $1,$2}' "$DIR/feature_sched")
+    fi
     if [ -s "$DIR/feature_sched" ]; then   # the latest feature that was due before this restart counts as aired
       fq=$(awk -v n="$now" '$1<=n' "$DIR/feature_sched" | sort -n | tail -1)
       [ -n "$fq" ] && { echo "${fq%% *}" > "$DIR/feature_aired"; echo $(( ${fq##* } + 1 )) > "$DIR/feature_idx"; }
@@ -447,8 +459,24 @@ start_stream() {
           printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ehl=$eht_
         fi
         if [ "$fnum" -gt 0 ] && [ $(( (ns - foff) % FE )) -eq 0 ] && [ "$ns" -ge "$foff" ]; then
-          a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
-          printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
+          if [ "$CH" = kannada ]; then
+            # Vijay, 15 Dec 2026: max 3 airings/day per Special. Walk forward from fi_ for a slot still under
+            # today's cap; if every active Special has already hit 3 today, skip the Special this slot (news only).
+            local try=0 cand csn cc chosen=""
+            while [ "$try" -lt "$fnum" ]; do
+              cand="${FT[$(( (fi_ + try) % fnum ))]}"; csn=${cand#feature}; csn=${csn%%_*}
+              cc=$(awk -v s="$csn" '$1==s{print $2}' "$DCF" 2>/dev/null); cc=${cc:-0}
+              if [ "$cc" -lt 3 ]; then chosen="$cand"; fi_=$(( fi_ + try + 1 )); break; fi
+              try=$((try + 1))
+            done
+            if [ -n "$chosen" ]; then
+              a="$chosen"; echo "$(( now + tot + cyc )) $(( fi_ - 1 ))" >> "$DIR/feature_sched"
+              printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
+            fi
+          else
+            a="${FT[$(( fi_ % fnum ))]}"; echo "$(( now + tot + cyc )) $fi_" >> "$DIR/feature_sched"; fi_=$((fi_ + 1))
+            printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
+          fi
         fi
         wc -l < playlist.txt >> "$DIR/slot_ends"     # a news slot (incl. its promos / Special) ends here
         k=$((k + 1))
