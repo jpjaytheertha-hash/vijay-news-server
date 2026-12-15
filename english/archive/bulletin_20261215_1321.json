@@ -1945,7 +1945,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "visual_check": "Two sisters in Pune have…: stock clip for 'pune city street evening' (needs pune, street) – generic scene matching the sentence | The woman, now fifty-six, le…: stock clip for 'indian woman walking market street' (needs indian, woman) – generic scene matching the sentence | Earlier this month, the youn…: stock clip for 'indian police station officer desk phone' (needs indian, police) – generic scene matching the sentence | Officers checked old family …: stock clip for 'old residential lane pune street india' (needs pune, street) – generic scene matching the sentence | For the two daughters, a…: stock clip for 'indian family home doorway evening' (needs indian, home) – generic scene matching the sentence",
+   "visual_check": "Render 0801efa: all five Pune stock searches returned no clip (QC FAIL 'NO picture at all'); replaced by five different VNN information cards, text only from the story body (rule 2g: a card is better than an irrelevant picture)",
    "no_official": "Searched for posts by Pune City Police (X @PuneCityPolice) and Maharashtra Police on this reunion - none found; woman and daughters not named on air (privacy, past domestic hardship).",
    "scope": "common",
    "section": "National News",
@@ -1964,43 +1964,58 @@
    "shots": [
     {
      "line": "Two sisters in Pune have",
-     "query": "pune city street evening",
-     "need": [
-      "pune",
-      "street"
-     ]
+     "card": {
+      "label": "REUNITED",
+      "title": "Pune: sisters find their mother",
+      "sub": "Reunited almost thirty years after she went missing",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The woman, now fifty-six, left",
-     "query": "indian woman walking market street",
-     "need": [
-      "indian",
-      "woman"
-     ]
+     "card": {
+      "label": "MISSING SINCE 1996",
+      "title": "Left home in Warje",
+      "sub": "Daughters were about five years and eighteen months old",
+      "facts": [
+       [
+        "56",
+        "years old now"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Earlier this month, the younger",
-     "query": "indian police station officer desk phone",
-     "need": [
-      "indian",
-      "police"
-     ]
+     "card": {
+      "label": "THE FRESH LEAD",
+      "title": "Kothrud police station",
+      "sub": "Younger daughter took a new lead to the missing persons cell",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Officers checked old family addresses",
-     "query": "old residential lane pune street india",
-     "need": [
-      "pune",
-      "street"
-     ]
+     "card": {
+      "label": "FOUND",
+      "title": "Living in Ghorpadi",
+      "sub": "Identity confirmed with an old photograph",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "For the two daughters, a",
-     "query": "indian family home doorway evening",
-     "need": [
-      "indian",
-      "home"
-     ]
+     "card": {
+      "label": "THIRTY YEARS",
+      "title": "A three-decade wait ends",
+      "sub": "Pune City Police missing persons cell",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "topic_id": "2026-12-15-pune-mother-daughters-reunited"
