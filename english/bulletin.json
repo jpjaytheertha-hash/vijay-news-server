@@ -180,7 +180,7 @@
      "credit": "Indian Air Force (X)"
     }
    ],
-   "visual_check": "Toxic gases, including carbo…: stock clip for 'coal mine rescue team india underground' (needs coal, mine, rescue) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Toxic gases, including carbo…: stock clip for 'coal mine rescue team india underground' (needs coal, mine, rescue) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
    "scope": "common"
@@ -239,7 +239,7 @@
      ]
     }
    ],
-   "visual_check": "He also sought help for…: stock clip for 'indian finance minister budget meeting delhi' (needs finance, budget) – generic scene that matches the sentence; no wrong person, place or event | The finance ministry calls t…: stock clip for 'north block finance ministry delhi' (needs finance, ministry, delhi) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "He also sought help for…: stock clip for 'indian finance minister budget meeting delhi' (needs finance, budget) – generic scene matching the sentence | The finance ministry calls t…: stock clip for 'north block finance ministry delhi' (needs finance, ministry, delhi) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-pre-budget-states-assam",
    "scope": "common"
@@ -306,7 +306,7 @@
      ]
     }
    ],
-   "visual_check": "Indian Railways is running s…: stock clip for 'indian railways express train platform passengers' (needs indian, train) – generic scene that matches the sentence; no wrong person, place or event | The return train from Patna…: stock clip for 'indian railways train patna station platform' (needs indian, train, patna) – generic scene that matches the sentence; no wrong person, place or event | Central Railway has added mo…: stock clip for 'indian railways train mumbai station' (needs indian, train, mumbai) – generic scene that matches the sentence; no wrong person, place or event | About fifty-one thousand fly…: stock clip for 'indian airport departure hall passengers waiting' (needs indian, airport, passengers) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Indian Railways is running s…: stock clip for 'indian railways express train platform passengers' (needs indian, train) – generic scene matching the sentence | The return train from Patna…: stock clip for 'indian railways train patna station platform' (needs indian, train, patna) – generic scene matching the sentence | Central Railway has added mo…: stock clip for 'indian railways train mumbai station' (needs indian, train, mumbai) – generic scene matching the sentence | About fifty-one thousand fly…: stock clip for 'indian airport departure hall passengers waiting' (needs indian, airport, passengers) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-railways-specials-indigo-outage",
    "scope": "common"
@@ -357,7 +357,7 @@
      "credit": "PIB India (official website)"
     }
    ],
-   "visual_check": "Uttar Pradesh won for water…: stock clip for 'india river water conservation farmland' (needs india, water) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Uttar Pradesh won for water…: stock clip for 'india river water conservation farmland' (needs india, water) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-national-water-awards-2025",
    "scope": "common"
@@ -426,7 +426,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "Russia's Defence Ministry ha…: stock clip for 'moscow kremlin red square winter' (needs moscow, kremlin) – generic scene that matches the sentence; no wrong person, place or event | Moscow says it will halt…: stock clip for 'russian military artillery ukraine front line' (needs russian, ukraine) – generic scene that matches the sentence; no wrong person, place or event | Two more short truces are…: stock clip for 'christmas tree snow city lights russia' (needs christmas, russia) – generic scene that matches the sentence; no wrong person, place or event | The war's biggest prisoner e…: stock clip for 'ukraine prisoners of war exchange soldiers' (needs ukraine, prisoners) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Russia's Defence Ministry ha…: stock clip for 'moscow kremlin red square winter' (needs moscow, kremlin) – generic scene matching the sentence | Moscow says it will halt…: stock clip for 'russian military artillery ukraine front line' (needs russian, ukraine) – generic scene matching the sentence | Two more short truces are…: stock clip for 'christmas tree snow city lights russia' (needs christmas, russia) – generic scene matching the sentence | The war's biggest prisoner e…: stock clip for 'ukraine prisoners of war exchange soldiers' (needs ukraine, prisoners) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "place": "Moscow, Russia",
@@ -494,7 +494,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "US President Donald Trump ha…: stock clip for 'white house washington dc exterior' (needs white, house) – generic scene that matches the sentence; no wrong person, place or event | Iran's Revolutionary Guard s…: stock clip for 'kuwait city skyline' (needs kuwait, city) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "US President Donald Trump ha…: stock clip for 'white house washington dc exterior' (needs white, house) – generic scene matching the sentence | Iran's Revolutionary Guard s…: stock clip for 'kuwait city skyline' (needs kuwait, city) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "place": "Kuwait City, Kuwait",
@@ -560,7 +560,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "Vietnam will remove tariffs …: stock clip for 'vietnam container port ships' (needs vietnam, port) – generic scene that matches the sentence; no wrong person, place or event | Hanoi will also buy about…: stock clip for 'vietnam agriculture farm export' (needs vietnam, farm) – generic scene that matches the sentence; no wrong person, place or event | Business deals worth over ni…: stock clip for 'boeing airplane aircraft assembly' (needs boeing, aircraft) – generic scene that matches the sentence; no wrong person, place or event | To Lam said the trade…: stock clip for 'hanoi vietnam city skyline' (needs hanoi, vietnam) – generic scene that matches the sentence; no wrong person, place or event | Indian exporters, rivals to …: stock clip for 'indian garment exporters textile factory' (needs indian, textile, factory) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Vietnam will remove tariffs …: stock clip for 'vietnam container port ships' (needs vietnam, port) – generic scene matching the sentence | Hanoi will also buy about…: stock clip for 'vietnam agriculture farm export' (needs vietnam, farm) – generic scene matching the sentence | To Lam said the trade…: stock clip for 'hanoi vietnam city skyline' (needs hanoi, vietnam) – generic scene matching the sentence | Indian exporters, rivals to …: stock clip for 'indian garment exporters textile factory' (needs indian, textile, factory) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "place": "Miami, United States",
@@ -598,11 +598,8 @@
     },
     {
      "line": "Business deals worth over nineteen",
-     "query": "boeing airplane aircraft assembly",
-     "need": [
-      "boeing",
-      "aircraft"
-     ]
+     "image": "https://pbs.twimg.com/media/HZg6BHEXUAAgsxn?format=jpg&name=large",
+     "credit": "The White House (X)"
     },
     {
      "line": "To Lam said the trade",
@@ -632,7 +629,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "Judge Trevor McFadden ruled …: stock clip for 'federal courthouse washington dc' (needs federal, court, washington) – generic scene that matches the sentence; no wrong person, place or event | In October, prosecutors skip…: stock clip for 'judge gavel law books courtroom' (needs judge, gavel) – generic scene that matches the sentence; no wrong person, place or event | The judge called that filing…: stock clip for 'us department of justice building washington' (needs justice, department) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Judge Trevor McFadden ruled …: stock clip for 'federal courthouse washington dc' (needs federal, court, washington) – generic scene matching the sentence | In October, prosecutors skip…: stock clip for 'judge gavel law books courtroom' (needs judge, gavel) – generic scene matching the sentence | The judge called that filing…: stock clip for 'us department of justice building washington' (needs justice, department) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "place": "Washington, United States",
@@ -693,7 +690,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "Morocco has appointed its fi…: stock clip for 'rabat morocco city' (needs rabat, morocco) – generic scene that matches the sentence; no wrong person, place or event | King Mohammed the Sixth name…: stock clip for 'royal palace rabat morocco' (needs royal, palace, rabat) – generic scene that matches the sentence; no wrong person, place or event | Until now, both nations had…: stock clip for 'morocco flag israel flag' (needs morocco, flag, israel) – generic scene that matches the sentence; no wrong person, place or event | Israel's new Prime Minister …: stock clip for 'jerusalem israel skyline' (needs jerusalem, israel) – generic scene that matches the sentence; no wrong person, place or event | President Isaac Herzog also …: stock clip for 'jerusalem knesset israel' (needs jerusalem, israel) – generic scene that matches the sentence; no wrong person, place or event | Israel has yet to name…: stock clip for 'tel aviv israel skyline' (needs tel, aviv, israel) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Morocco has appointed its fi…: stock clip for 'rabat morocco city' (needs rabat, morocco) – generic scene matching the sentence | King Mohammed the Sixth name…: stock clip for 'royal palace rabat morocco' (needs royal, palace, rabat) – generic scene matching the sentence | Until now, both nations had…: stock clip for 'morocco flag israel flag' (needs morocco, flag, israel) – generic scene matching the sentence | Israel's new Prime Minister …: stock clip for 'jerusalem israel skyline' (needs jerusalem, israel) – generic scene matching the sentence | President Isaac Herzog also …: stock clip for 'jerusalem knesset israel' (needs jerusalem, israel) – generic scene matching the sentence | Israel has yet to name…: stock clip for 'tel aviv israel skyline' (needs tel, aviv, israel) – generic scene matching the sentence",
    "no_official": "Checked @Isaac_Herzog X post 2132572660286488889 (text only, no media), @IsraelMFA X timeline results (no Morocco appointment post with media), Eisenkot's Hebrew post cited by Hespress (no photo of the appointment); no official photo of the appointment published",
    "scope": "common",
    "place": "Rabat, Morocco",
@@ -793,11 +790,11 @@
     },
     {
      "line": "The Sensex jumped about three hundred",
-     "query": "bombay stock exchange building mumbai",
+     "query": "stock market ticker screen numbers",
      "need": [
       "stock",
-      "exchange",
-      "mumbai"
+      "market",
+      "screen"
      ]
     },
     {
@@ -834,7 +831,7 @@
      ]
     }
    ],
-   "visual_check": "The India-US interim…: Narendra Modi (X) photo of the Modi-Trump meeting where the deal was welcomed – the deal the line is about | The Sensex jumped…: stock clip Bombay Stock Exchange building, Mumbai (needs stock, exchange, mumbai) – the market named in the line | Automobile, state-run bank…: stock trading-screen clip – a market screen for a line about sector moves | But the gains faded…: stock Indian traders at screens – market action | At the time of this report…: stock Nifty chart screen – index level line | Traders are now watching…: stock Indian textile factory – the exporters named in the line",
+   "visual_check": "The Sensex jumped about thre…: stock clip for 'stock market ticker screen numbers' (needs stock, market, screen) – generic scene matching the sentence | Automobile, state-run bank a…: stock clip for 'indian stock market trading screen sensex' (needs stock, screen) – generic scene matching the sentence | But the gains faded within…: stock clip for 'indian stock market screen traders mumbai' (needs stock, market, indian) – generic scene matching the sentence | At the time of this report…: stock clip for 'nifty stock chart screen india' (needs stock, chart) – generic scene matching the sentence | Traders are now watching how…: stock clip for 'indian textile factory workers garments' (needs textile, factory) – generic scene matching the sentence",
    "no_official": "Checked nseindia.com, bseindia.com and @NSEIndia / @BSEIndia (X) for a picture of the 15 Dec session – logos and notices only; the deal itself is shown with Narendra Modi (X).",
    "topic_id": "2026-12-15-sensex-nifty-flat-close",
    "scope": "common"
@@ -912,7 +909,7 @@
      ]
     }
    ],
-   "visual_check": "Wholesale prices rose a litt…: stock clip for 'indian wholesale vegetable mandi traders' (needs wholesale, market) – generic scene that matches the sentence; no wrong person, place or event | Wholesale inflation came in …: stock clip for 'indian wholesale market vegetables mandi' (needs indian, market) – generic scene that matches the sentence; no wrong person, place or event | It is the third straight…: stock clip for 'india commodity price steel fuel industrial' (needs india, price) – generic scene that matches the sentence; no wrong person, place or event | Fuel and power is still…: stock clip for 'indian petrol pump fuel price board' (needs petrol, fuel) – generic scene that matches the sentence; no wrong person, place or event | Manufactured goods inflation…: stock clip for 'indian factory workers manufacturing plant' (needs factory, workers) – generic scene that matches the sentence; no wrong person, place or event | Higher wholesale costs often…: stock clip for 'reserve bank of india building mumbai' (needs reserve, bank) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Wholesale prices rose a litt…: stock clip for 'indian wholesale vegetable mandi traders' (needs wholesale, market) – generic scene matching the sentence | Wholesale inflation came in …: stock clip for 'indian wholesale market vegetables mandi' (needs indian, market) – generic scene matching the sentence | It is the third straight…: stock clip for 'india commodity price steel fuel industrial' (needs india, price) – generic scene matching the sentence | Fuel and power is still…: stock clip for 'indian petrol pump fuel price board' (needs petrol, fuel) – generic scene matching the sentence | Manufactured goods inflation…: stock clip for 'indian factory workers manufacturing plant' (needs factory, workers) – generic scene matching the sentence | Higher wholesale costs often…: stock clip for 'reserve bank of india building mumbai' (needs reserve, bank) – generic scene matching the sentence",
    "no_official": "PIB India and the Office of the Economic Adviser (DPIIT) publish the WPI release as a data table only; no photograph accompanies the November release.",
    "topic_id": "2026-12-15-wpi-november-11-92",
    "scope": "common"
@@ -987,7 +984,7 @@
      "credit": "Narendra Modi (X)"
     }
    ],
-   "visual_check": "Merchandise exports rose abo…: stock clip for 'indian port container cargo ship' (needs indian, port, container) – generic scene that matches the sentence; no wrong person, place or event | Imports of goods climbed to…: stock clip for 'indian port container terminal cranes ship' (needs container, port) – generic scene that matches the sentence; no wrong person, place or event | That left a goods trade…: stock clip for 'indian port imports cargo crane' (needs indian, port, cargo) – generic scene that matches the sentence; no wrong person, place or event | Counting services, India's t…: stock clip for 'india services exports it office' (needs india, office) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Merchandise exports rose abo…: stock clip for 'indian port container cargo ship' (needs indian, port, container) – generic scene matching the sentence | Imports of goods climbed to…: stock clip for 'indian port container terminal cranes ship' (needs container, port) – generic scene matching the sentence | That left a goods trade…: stock clip for 'indian port imports cargo crane' (needs indian, port, cargo) – generic scene matching the sentence | Counting services, India's t…: stock clip for 'india services exports it office' (needs india, office) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-india-november-trade-data",
    "scope": "common"
@@ -1056,7 +1053,7 @@
      ]
     }
    ],
-   "visual_check": "Yatra's promoters have agree…: stock clip for 'indian travel booking app smartphone flight' (needs indian, travel, flight) – generic scene that matches the sentence; no wrong person, place or event | It must also offer to…: stock clip for 'stock market india shares trading' (needs stock, india) – generic scene that matches the sentence; no wrong person, place or event | Yatra's leaders say the tie-…: stock clip for 'indian business travellers airport terminal' (needs airport, travellers) – generic scene that matches the sentence; no wrong person, place or event | The deal still needs shareho…: stock clip for 'gurugram haryana office towers' (needs gurugram, office) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Yatra's promoters have agree…: stock clip for 'indian travel booking app smartphone flight' (needs indian, travel, flight) – generic scene matching the sentence | It must also offer to…: stock clip for 'stock market india shares trading' (needs stock, india) – generic scene matching the sentence | Yatra's leaders say the tie-…: stock clip for 'indian business travellers airport terminal' (needs airport, travellers) – generic scene matching the sentence | The deal still needs shareho…: stock clip for 'gurugram haryana office towers' (needs gurugram, office) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-ixigo-yatra-deal",
    "scope": "common"
@@ -1245,35 +1242,23 @@
    "shots": [
     {
      "line": "India's squash teams have made",
-     "query": "squash court players rally",
-     "need": [
-      "squash",
-      "court"
-     ]
+     "image": "https://pbs.twimg.com/media/HZdg8RXbUAA826t?format=jpg&name=large",
+     "credit": "World Squash (X) • event picture"
     },
     {
      "line": "The women swept China three-nil,",
-     "query": "squash player india women racket",
-     "need": [
-      "squash",
-      "player"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2132454267264843776/vid/avc1/1920x1080/rAkeWY1OGp7OtiBf.mp4",
+     "credit": "World Squash (X) • event picture"
     },
     {
      "line": "Chinappa capped her win by",
-     "query": "squash racket ball court",
-     "need": [
-      "squash",
-      "racket"
-     ]
+     "image": "https://pbs.twimg.com/media/HZdg8RXbUAA826t?format=jpg&name=large",
+     "credit": "World Squash (X) • event picture"
     },
     {
      "line": "The men were just as",
-     "query": "squash match men rally court",
-     "need": [
-      "squash",
-      "match"
-     ]
+     "image": "https://video.twimg.com/amplify_video/2132454267264843776/vid/avc1/1920x1080/rAkeWY1OGp7OtiBf.mp4",
+     "credit": "World Squash (X) • event picture"
     },
     {
      "line": "Only the top team in",
@@ -1282,15 +1267,12 @@
     },
     {
      "line": "The women now face fifth",
-     "query": "squash tournament court spectators",
-     "need": [
-      "squash",
-      "tournament"
-     ]
+     "image": "https://pbs.twimg.com/media/HZdg8RXbUAA826t?format=jpg&name=large",
+     "credit": "World Squash (X) • event picture"
     }
    ],
    "visual_check": "India's squash teams have ma…: stock clip for 'squash court players rally' (needs squash, court) – generic scene that matches the sentence; no wrong person, place or event | The women swept China three-…: stock clip for 'squash player india women racket' (needs squash, player) – generic scene that matches the sentence; no wrong person, place or event | Chinappa capped her win by…: stock clip for 'squash racket ball court' (needs squash, racket) – generic scene that matches the sentence; no wrong person, place or event | The men were just as…: stock clip for 'squash match men rally court' (needs squash, match) – generic scene that matches the sentence; no wrong person, place or event | The women now face fifth…: stock clip for 'squash tournament court spectators' (needs squash, tournament) – generic scene that matches the sentence; no wrong person, place or event",
-   "no_official": "Checked worldsquash.sport (event page and Day 1 report – pictures show other nations only, used one event-wide picture on the format line) and searched for Squash Rackets Federation of India (X) and World Squash (X) posts on India's Day 1 ties – no India match picture found.",
+   "no_official": "World Squash (X) pictures are event-wide (Egypt match video, Cheongju glass court); no India match picture was posted",
    "topic_id": "2026-12-15-squash-world-teams-india-day1",
    "scope": "common"
   },
@@ -1400,7 +1382,7 @@
     "Prices unchanged; free to download for developers"
    ],
    "icon": "globe",
-   "visual_check": "DeepSeek says it trained the…: stock clip for 'computer chips semiconductor circuit board' (needs chip, semiconductor) – generic scene that matches the sentence; no wrong person, place or event | Prices stay the same, and…: stock clip for 'artificial intelligence software code screen' (needs artificial, intelligence) – generic scene that matches the sentence; no wrong person, place or event | The scores come from DeepSee…: stock clip for 'data analytics benchmark chart screen' (needs data, chart) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "DeepSeek says it trained the…: stock clip for 'computer chips semiconductor circuit board' (needs chip, semiconductor) – generic scene matching the sentence | Prices stay the same, and…: stock clip for 'artificial intelligence software code screen' (needs artificial, intelligence) – generic scene matching the sentence | The scores come from DeepSee…: stock clip for 'data analytics benchmark chart screen' (needs data, chart) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "section": "Tech News",
@@ -1534,7 +1516,7 @@
      "textimg": true
     }
    ],
-   "visual_check": "LTN Compute builds data centres…: stock clip of server racks in a data centre (needs server, data) – exactly what the line describes; no logo, no foreign landmark",
+   "visual_check": "LTN Compute builds data cent…: stock clip for 'data center server racks blue lights' (needs server, data) – generic scene matching the sentence",
    "no_official": "No picture of the deal itself: checked @larsentoubro, @nvidia, @NVIDIAIndia (X) and larsentoubro.com press releases on 15 Dec 10:40 IST – L&T's own file cards on its NVIDIA AI factory plans are used.",
    "topic_id": "2026-12-15-nvidia-lt-ltn-compute-stake",
    "scope": "common"
@@ -1545,7 +1527,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "visual_check": "Karnataka's Information Tech…: stock clip for 'bengaluru vidhana soudha karnataka' (needs bengaluru, karnataka) – generic scene that matches the sentence; no wrong person, place or event | Under it, up to one…: stock clip for 'indian startup office laptop team bengaluru' (needs indian, startup, bengaluru) – generic scene that matches the sentence; no wrong person, place or event | India is now the company's…: stock clip for 'indian startup team working laptops office' (needs indian, office) – generic scene that matches the sentence; no wrong person, place or event | ElevenLabs says it plans to…: stock clip for 'indian languages speech voice microphone' (needs indian, voice) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Karnataka's Information Tech…: stock clip for 'bengaluru vidhana soudha karnataka' (needs bengaluru, karnataka) – generic scene matching the sentence | Under it, up to one…: stock clip for 'indian startup office laptop team bengaluru' (needs indian, startup, bengaluru) – generic scene matching the sentence | India is now the company's…: stock clip for 'indian startup team working laptops office' (needs indian, office) – generic scene matching the sentence | ElevenLabs says it plans to…: stock clip for 'indian languages speech voice microphone' (needs indian, voice) – generic scene matching the sentence",
    "no_official": "",
    "scope": "common",
    "section": "Tech News",
@@ -1610,7 +1592,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "visual_check": "A bench of Justices J…: stock clip for 'supreme court of india building delhi' (needs supreme, court, india) – generic scene that matches the sentence; no wrong person, place or event | The request came from the…: stock clip for 'india government office delhi' (needs india, delhi) – generic scene that matches the sentence; no wrong person, place or event | The court also told the…: stock clip for 'indian court law gavel' (needs india, court) – generic scene that matches the sentence; no wrong person, place or event | Anyone feeling distressed ca…: stock clip for 'indian woman talking on phone helpline' (needs indian, phone) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "A bench of Justices J…: stock clip for 'supreme court of india building delhi' (needs supreme, court, india) – generic scene matching the sentence | The request came from the…: stock clip for 'india government office delhi' (needs india, delhi) – generic scene matching the sentence | The court also told the…: stock clip for 'indian court law gavel' (needs india, court) – generic scene matching the sentence | Anyone feeling distressed ca…: stock clip for 'indian woman talking on phone helpline' (needs indian, phone) – generic scene matching the sentence",
    "no_official": "Supreme Court of India website/X and Ministry of Education X (EduMinOfIndia) searched for 14 Dec posts on this order - none found; sensitive topic, so VNN cards used instead of stock.",
    "scope": "common",
    "section": "Tech News",
@@ -1678,7 +1660,7 @@
     "More plants planned in Telangana and Maharashtra"
    ],
    "icon": "pin",
-   "visual_check": "India's first commercial pla…: stock clip for 'rare earth magnet metal industrial' (needs rare, earth, magnet) – generic scene that matches the sentence; no wrong person, place or event | Midwest Energy built the two…: stock clip for 'hyderabad india industrial factory' (needs hyderabad, factory) – generic scene that matches the sentence; no wrong person, place or event | India has depended on import…: stock clip for 'indian electric car charging station' (needs electric, car) – generic scene that matches the sentence; no wrong person, place or event | The company plans two more…: stock clip for 'electric vehicle motor factory india' (needs electric, vehicle, india) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "India's first commercial pla…: stock clip for 'magnet metal industrial' (needs magnet, metal) – generic scene matching the sentence | Midwest Energy built the two…: stock clip for 'hyderabad india industrial factory' (needs hyderabad, factory) – generic scene matching the sentence | India has depended on import…: stock clip for 'indian electric car charging station' (needs electric, car) – generic scene matching the sentence | The company plans two more…: stock clip for 'electric motor machinery industrial plant' (needs electric, motor) – generic scene matching the sentence",
    "no_official": "Searched for X posts by G Kishan Reddy, Ministry of Mines and Midwest Energy showing the plant opening; only the minister's same-day IIT Hyderabad event photos found.",
    "scope": "common",
    "section": "Tech News",
@@ -1697,11 +1679,10 @@
    "shots": [
     {
      "line": "India's first commercial plant for",
-     "query": "rare earth magnet metal industrial",
+     "query": "magnet metal industrial",
      "need": [
-      "rare",
-      "earth",
-      "magnet"
+      "magnet",
+      "metal"
      ]
     },
     {
@@ -1727,11 +1708,10 @@
     },
     {
      "line": "The company plans two more",
-     "query": "electric vehicle motor factory india",
+     "query": "electric motor machinery industrial plant",
      "need": [
       "electric",
-      "vehicle",
-      "india"
+      "motor"
      ]
     }
    ],
@@ -1862,7 +1842,7 @@
      ]
     }
    ],
-   "visual_check": "The University Grants Commis…: stock clip for 'indian students entering exam centre' (needs indian, students, exam) – generic scene that matches the sentence; no wrong person, place or event | Today's papers include Publi…: stock clip for 'indian students exam hall writing paper' (needs indian, students, exam) – generic scene that matches the sentence; no wrong person, place or event | Candidates should carry a pr…: stock clip for 'indian students computer based test hall' (needs indian, computer, exam) – generic scene that matches the sentence; no wrong person, place or event | Students facing problems can…: stock clip for 'indian student call helpline phone' (needs indian, student) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "The University Grants Commis…: stock clip for 'indian students entering exam centre' (needs indian, students, exam) – generic scene matching the sentence | Today's papers include Publi…: stock clip for 'indian students exam hall writing paper' (needs indian, students, exam) – generic scene matching the sentence | Candidates should carry a pr…: stock clip for 'indian students computer based test hall' (needs indian, computer, exam) – generic scene matching the sentence | Students facing problems can…: stock clip for 'indian student call helpline phone' (needs indian, student) – generic scene matching the sentence",
    "no_official": "",
    "topic_id": "2026-12-15-ugc-net-december-day-two",
    "scope": "common"
@@ -1873,7 +1853,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "visual_check": "Two sisters in Pune have…: stock clip for 'pune city street evening' (needs pune, street) – generic scene that matches the sentence; no wrong person, place or event | The woman, now fifty-six, le…: stock clip for 'pune city maharashtra skyline' (needs pune, city) – generic scene that matches the sentence; no wrong person, place or event | Earlier this month, the youn…: stock clip for 'indian police station officer desk phone' (needs indian, police) – generic scene that matches the sentence; no wrong person, place or event | Officers checked old family …: stock clip for 'old residential lane pune street india' (needs pune, street) – generic scene that matches the sentence; no wrong person, place or event | For the two daughters, a…: stock clip for 'indian mother daughters family hugging home' (needs indian, family) – generic scene that matches the sentence; no wrong person, place or event",
+   "visual_check": "Two sisters in Pune have…: stock clip for 'pune city street evening' (needs pune, street) – generic scene matching the sentence | The woman, now fifty-six, le…: stock clip for 'pune city maharashtra skyline' (needs pune, city) – generic scene matching the sentence | Earlier this month, the youn…: stock clip for 'indian police station officer desk phone' (needs indian, police) – generic scene matching the sentence | Officers checked old family …: stock clip for 'old residential lane pune street india' (needs pune, street) – generic scene matching the sentence | For the two daughters, a…: stock clip for 'indian family home doorway evening' (needs indian, home) – generic scene matching the sentence",
    "no_official": "Searched for posts by Pune City Police (X @PuneCityPolice) and Maharashtra Police on this reunion - none found; woman and daughters not named on air (privacy, past domestic hardship).",
    "scope": "common",
    "section": "National News",
@@ -1924,10 +1904,10 @@
     },
     {
      "line": "For the two daughters, a",
-     "query": "indian mother daughters family hugging home",
+     "query": "indian family home doorway evening",
      "need": [
       "indian",
-      "family"
+      "home"
      ]
     }
    ],
