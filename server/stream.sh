@@ -557,10 +557,14 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 0.3; start_stream; cleanup_old
-  elif [ "$CH" = kannada ] && [ -n "$KS_END_ACT" ] && [ "$(date +%s)" -gt "$KS_END_ACT" ] && boundary_wait; then
+  elif [ "$CH" = kannada ] && [ -n "$KS_END_ACT" ] && [ "$(date +%s)" -gt "$KS_END_ACT" ]; then
     # Vijay, 9 Dec 22:16: the Special was over but the top scroller still said "8:23 PM" – the strip's text and window are fixed
     # when the encoder starts and repeat every playlist cycle. Once the Special it announces has finished, rebuild (new time).
-    echo "$(date '+%F %H:%M') Kannada Special finished – refreshing the top scroller time"; stop_stream; sleep 0.3; start_stream; cleanup_old
+    # Vijay, 15 Dec 07:47: this still lingered after the telecast because it waited for boundary_wait (a slot end, up to
+    # ~90 min away) before correcting itself. A stale/wrong scroller is itself an on-air error, so this one switches at
+    # once (no boundary_wait) – accepting one more short reconnect blip right after each Special ends, in exchange for
+    # never showing an already-aired Special's old time again.
+    echo "$(date '+%F %H:%M') Kannada Special finished – refreshing the top scroller time now"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif prime_due && boundary_wait && prime_ok_now; then
     echo "$(date '+%F %H:%M') 8 PM VNN Special – rebuilding the playlist so the premiere starts at 8 PM"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif [ "$ING" = backup ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt ${VN_BACKUP_YIELD:-900} ]; then
