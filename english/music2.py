@@ -80,13 +80,13 @@ def drums(buf, at, bars, dense=True, g=1.0):
         o = at + b * 4 * B
         for k in range(16):
             tt = o + k * S16
-            if k in (0, 6, 10) or (dense and k == 14): place(buf, kick(), tt, .9 * g)
+            if k in (0, 6, 10) or (dense and k == 14): kick()  # no kick (Vijay 15 Dec: 'kul')
             if k in (4, 12): place(buf, snare(), tt, .55 * g)
             place(buf, hat(), tt, (.16 if k % 2 else .1) * g)
         if dense:  # tom fill on last beat
-            for i, m in enumerate([50, 47, 43, 40]): place(buf, tom(m), o + 3 * B + i * S16, .55 * g)
+            for i, m in enumerate([50, 47, 43, 40]): tom(m)  # no tom fill ('kul')
         else:
-            for k in (2, 7, 11): place(buf, tom(45), o + k * S16, .35 * g)
+            for k in (2, 7, 11): tom(45)  # no toms ('kul')
 
 def ostinato(buf, at, bars, root_shift, g=.32):
     for b in range(bars):
@@ -97,7 +97,7 @@ def ostinato(buf, at, bars, root_shift, g=.32):
 def intro():
     d = 11.0; buf = np.zeros(int(d * SR))
     place(buf, whoosh(1.2), 0, .7)
-    for i, m in enumerate([36, 36, 36]): place(buf, tom(m + 7, .5), .2 + i * B * .5, .5)
+    for i, m in enumerate([36, 36, 36]): tom(m + 7, .5)  # no tom lead-in ('kul')
     place(buf, impact(), 1.2, 1.0)
     place(buf, brass([60, 63, 67, 72], 1.0), 1.2, .55)
     ostinato(buf, 1.2, 4, [0, -4, -2, -5])
