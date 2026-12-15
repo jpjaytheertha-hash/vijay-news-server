@@ -1,0 +1,6 @@
+# 2026-12-15-vht-tn-bihar-sudharsan-sooryavanshi – Vijay Hazare Trophy: TN beat Bihar by 4 runs (Rajkot, Mon 14 Dec 2026)
+facts_as_of: 2026-12-15 10:45 IST   owner: en
+- Tamil Nadu 422/6 (50): B Sai Sudharsan 231 (153 b, 26x4, 9x6) on List A captaincy debut – highest List A score by a captain; N Jagadeesan 114 (116). Opening stand 333+ (TN 333/0 after 42 overs). [BCCI Domestic X live posts; TNCA X; Yahoo Sports; SportsTak]
+- Bihar 418/8 (50), lost by 4 runs; needed 15 off the last over. Vaibhav Sooryavanshi (captain, 15 y 262 d – youngest captain in men's List A) 102 off 42 (hundred in 41 balls, 3x4, 13x6), opening stand 152 with Ashish Kumar; Piyush Singh 123. Varun Chakravarthy 3/62. [BCCI Domestic X 15.4 ov wicket post; Rajasthan Royals website; Deccan Herald; Yahoo Sports]
+- Venue Rajkot (SportsTak). Elite group, VHT 2026-27 opener for both.
+Media: TNCA (X) post 2132477333860966603 photos HZgUzq1aMAArUC0 (Sudharsan stat card), HZgU0TtbEAAg6eD (Jagadeesan), HZgU0tfasAAO7eR (Varun), HZgU1KVaYAImjGn (result card) – all textimg; Rajasthan Royals (X) 2132411005242421480 HZfYgUwbMAAx2qL (Sooryavanshi 102 poster, textimg). No BCCI Domestic video of this match found (checked @BCCIdomestic, @BCCI, @TNCACricket, @rajasthanroyals, @gujarat_titans since 14 Dec).

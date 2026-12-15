@@ -1,0 +1,6 @@
+# 2026-12-15-nvidia-lt-ltn-compute-stake – NVIDIA takes 14.04% of L&T's AI compute arm LTN Compute
+facts_as_of: 2026-12-15 10:45 IST   owner: en
+- NVIDIA invests Rs 218.60 crore by preferential allotment for a 14.04% stake in LTN Compute Pvt Ltd, subsidiary of Vyoma.AI Ltd (wholly owned by L&T). Vyoma also put in Rs 1,238.50 crore more, holding 85.96%; Vyoma keeps control (majority of board, management). [Business Today 15 Dec 09:08 IST; BW Disrupt; Dealroom ($23.7M); letsdatascience]
+- LTN Compute: India-centric AI compute, cloud and data-centre infrastructure; investment to support "gigawatt-scale-ready AI Factory infrastructure in India" for hyperscalers, enterprises, neoclouds, research labs. Background: Aug 2026 Together AI order for India's largest NVIDIA B300 AI factory at Chennai (10,000-GPU cluster); Feb 2026 L&T-NVIDIA GW-scale AI factory plan (L&T X).
+- L&T closed Rs 4,175 on Mon 14 Dec (+0.24%).
+Media: Larsen & Toubro (X) file cards: HPlsT-6aIAAfaXG (Chennai AI factory render, Aug), HBbYn8Za4AAmPmi (L&T-NVIDIA GW AI factory, Feb), HXyTOQEaIAABtd_ (Chennai 10,000 GPU cluster, Nov), G6qmamkbQAAMEpM (Vyoma logo) – textimg, File. No post on the deal itself by @larsentoubro / @nvidia / @NVIDIAIndia (checked 10:40 IST).

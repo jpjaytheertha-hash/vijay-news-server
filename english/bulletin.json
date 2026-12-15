@@ -766,15 +766,19 @@
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
-   "headline": "Sensex, Nifty end flat after a volatile session",
-   "headline_spoken": "The Sensex and the Nifty ended almost flat after a volatile session.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
+   "headline": "Trade deal cheer lifts Sensex early, gains fade",
+   "headline_spoken": "The India-US trade deal lifted the Sensex in early trade, but the gains faded within the hour.",
+   "data_card": true,
+   "stat": "+381",
+   "stat_label": "Sensex points at the early high",
+   "facts": [
+    "Sensex jumps 381 points to 84,984 at the open",
+    "Nifty crosses 26,050 soon after the opening bell",
+    "Infosys and Mahindra shares drag the indices lower"
+   ],
    "icon": "pin",
-   "sources_checked": "Business Today closing bell 14 Dec (seen 03:22 IST 15 Dec), NewsDrum/PTI market close 14 Dec (seen 03:22 IST), Kotak Neo closing bell 14 Dec (search result 03:21 IST)",
-   "body": "Indian shares ended almost where they started on Monday after sharp swings. The Sensex slipped less than three points to close at eighty-four thousand, six hundred and two, while the Nifty fifty rose nearly ten points to twenty-five thousand, nine hundred and thirty-one. At one stage the Sensex was down more than five hundred points before banking and pharma shares pulled it back. Information technology, consumer goods and state-run bank stocks stayed under pressure. Analysts said traders were booking profits after the previous session's rally. They see the Nifty stuck in a range, with twenty-six thousand one hundred as a ceiling and twenty-five thousand five hundred as support.",
+   "sources_checked": "IANS market report 15 Dec 09:32 IST (Sensex +381 at 84,984.44, Nifty 26,050.20), Upstox market update 15 Dec 09:31 IST (Sensex 84,648 +45, Nifty 25,941 +10; Infosys, Power Grid, M&M top losers), Business Standard market live 15 Dec headline (Sensex down 200, Nifty below 25,900), Free Press Journal 15 Dec",
+   "body": "The India-US interim trade deal gave the stock market a strong start on Tuesday. The Sensex jumped about three hundred and eighty points to nearly eighty-five thousand in early trade, and the Nifty fifty climbed past twenty-six thousand and fifty. Automobile, state-run bank and pharma shares led the early rally. But the gains faded within the hour as Infosys, Power Grid and Mahindra and Mahindra shares slipped. At the time of this report, both indices were trading slightly below Monday's close. Traders are now watching how exporters, especially textile and gems makers, gain from the deal.",
    "image_query": "bombay stock exchange mumbai",
    "image_queries": [
     "bombay stock exchange mumbai",
@@ -783,15 +787,12 @@
    "place_query": "Bombay Stock Exchange",
    "shots": [
     {
-     "line": "Indian shares ended almost where",
-     "query": "bombay stock exchange building mumbai",
-     "need": [
-      "stock",
-      "exchange"
-     ]
+     "line": "The India-US interim trade deal gave",
+     "image": "https://pbs.twimg.com/media/HZiFhkHaUAA5EtP?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "The Sensex slipped less than",
+     "line": "The Sensex jumped about three hundred",
      "query": "bombay stock exchange building mumbai",
      "need": [
       "stock",
@@ -800,7 +801,7 @@
      ]
     },
     {
-     "line": "At one stage the Sensex",
+     "line": "Automobile, state-run bank and pharma",
      "query": "indian stock market trading screen sensex",
      "need": [
       "stock",
@@ -808,7 +809,7 @@
      ]
     },
     {
-     "line": "Information technology, consumer goods and",
+     "line": "But the gains faded within",
      "query": "indian stock market screen traders mumbai",
      "need": [
       "stock",
@@ -817,24 +818,24 @@
      ]
     },
     {
-     "line": "Analysts said traders were booking",
-     "query": "indian investor checking stock prices phone",
-     "need": [
-      "stock",
-      "phone"
-     ]
-    },
-    {
-     "line": "They see the Nifty stuck",
+     "line": "At the time of this report",
      "query": "nifty stock chart screen india",
      "need": [
       "stock",
       "chart"
      ]
+    },
+    {
+     "line": "Traders are now watching how",
+     "query": "indian textile factory workers garments",
+     "need": [
+      "textile",
+      "factory"
+     ]
     }
    ],
-   "visual_check": "Indian shares ended almost w…: stock clip for 'bombay stock exchange building mumbai' (needs stock, exchange) – generic scene that matches the sentence; no wrong person, place or event | The Sensex slipped less than…: stock clip for 'bombay stock exchange building mumbai' (needs stock, exchange, mumbai) – generic scene that matches the sentence; no wrong person, place or event | At one stage the Sensex…: stock clip for 'indian stock market trading screen sensex' (needs stock, screen) – generic scene that matches the sentence; no wrong person, place or event | Information technology, cons…: stock clip for 'indian stock market screen traders mumbai' (needs stock, market, indian) – generic scene that matches the sentence; no wrong person, place or event | Analysts said traders were b…: stock clip for 'indian investor checking stock prices phone' (needs stock, phone) – generic scene that matches the sentence; no wrong person, place or event | They see the Nifty stuck…: stock clip for 'nifty stock chart screen india' (needs stock, chart) – generic scene that matches the sentence; no wrong person, place or event",
-   "no_official": "Checked nseindia.com and bseindia.com (home and resources pages) for an official photo of the 14 Dec session – only logos and icons; no session picture found.",
+   "visual_check": "The India-US interim…: Narendra Modi (X) photo of the Modi-Trump meeting where the deal was welcomed – the deal the line is about | The Sensex jumped…: stock clip Bombay Stock Exchange building, Mumbai (needs stock, exchange, mumbai) – the market named in the line | Automobile, state-run bank…: stock trading-screen clip – a market screen for a line about sector moves | But the gains faded…: stock Indian traders at screens – market action | At the time of this report…: stock Nifty chart screen – index level line | Traders are now watching…: stock Indian textile factory – the exporters named in the line",
+   "no_official": "Checked nseindia.com, bseindia.com and @NSEIndia / @BSEIndia (X) for a picture of the 15 Dec session – logos and notices only; the deal itself is shown with Narendra Modi (X).",
    "topic_id": "2026-12-15-sensex-nifty-flat-close",
    "scope": "common"
   },
@@ -1163,6 +1164,71 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
+   "place": "Rajkot, Gujarat",
+   "headline": "Sudharsan's 231 sinks Sooryavanshi's Bihar by four runs",
+   "headline_spoken": "Sai Sudharsan's two hundred and thirty-one helped Tamil Nadu beat Vaibhav Sooryavanshi's Bihar by just four runs.",
+   "data_card": true,
+   "stat": "231",
+   "stat_label": "Sai Sudharsan, off 153 balls",
+   "icon": "pin",
+   "facts": [
+    "Tamil Nadu pile up 422 for 6 in their fifty overs",
+    "Sooryavanshi hits a 41-ball hundred with 13 sixes",
+    "Bihar finish on 418 for 8, four runs short of the target"
+   ],
+   "sources_checked": "BCCI Domestic (X) live posts TNvBIH 14 Dec (Sudharsan 231 off 153, Sooryavanshi 102 off 41/42, 3x4 13x6), TNCA (X) result post 14 Dec, Rajasthan Royals website 14 Dec (youngest List A captain, 15 y 262 d), Yahoo Sports 14 Dec (TN 422/6, Bihar 418/8, Piyush Singh 123), SportsTak 14 Dec (Rajkot, highest List A score by a captain), Deccan Herald 14 Dec",
+   "body": "Two young captains lit up the Vijay Hazare Trophy in Rajkot. Tamil Nadu skipper Sai Sudharsan smashed two hundred and thirty-one off one hundred and fifty-three balls, the highest one-day score by a captain in List A cricket. N Jagadeesan added one hundred and fourteen as Tamil Nadu piled up four hundred and twenty-two for six. Bihar's fifteen-year-old captain Vaibhav Sooryavanshi, the youngest ever to lead a men's List A side, hit back with a hundred in just forty-one balls, including thirteen sixes. Piyush Singh made one hundred and twenty-three, but Bihar finished on four hundred and eighteen, losing by four runs. Varun Chakravarthy took three wickets for Tamil Nadu.",
+   "image_query": "cricket match stadium india",
+   "image_queries": [
+    "cricket match stadium india",
+    "cricket batsman hitting six"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two young captains lit up",
+     "image": "https://pbs.twimg.com/media/HZgU1KVaYAImjGn?format=jpg&name=large",
+     "credit": "TNCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "Tamil Nadu skipper Sai Sudharsan smashed",
+     "image": "https://pbs.twimg.com/media/HZgUzq1aMAArUC0?format=jpg&name=large",
+     "credit": "TNCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "N Jagadeesan added one hundred",
+     "image": "https://pbs.twimg.com/media/HZgU0TtbEAAg6eD?format=jpg&name=large",
+     "credit": "TNCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "Bihar's fifteen-year-old captain Vaibhav Sooryavanshi",
+     "image": "https://pbs.twimg.com/media/HZfYgUwbMAAx2qL?format=jpg&name=large",
+     "credit": "Rajasthan Royals (X)",
+     "textimg": true
+    },
+    {
+     "line": "Piyush Singh made one hundred",
+     "image": "https://pbs.twimg.com/media/HZgU1KVaYAImjGn?format=jpg&name=large",
+     "credit": "TNCA (X)",
+     "textimg": true
+    },
+    {
+     "line": "Varun Chakravarthy took three wickets",
+     "image": "https://pbs.twimg.com/media/HZgU0tfasAAO7eR?format=jpg&name=large",
+     "credit": "TNCA (X)",
+     "textimg": true
+    }
+   ],
+   "no_official": "No match VIDEO: checked @BCCIdomestic (only text live updates for TNvBIH), @BCCI, @TNCACricket, @rajasthanroyals, @gujarat_titans since 14 Dec – photos/cards only (TNCA, Rajasthan Royals) used.",
+   "topic_id": "2026-12-15-vht-tn-bihar-sudharsan-sooryavanshi",
+   "scope": "common"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
    "place": "Cheongju, South Korea",
    "headline": "India's men and women open World Squash Teams with 3-0 wins",
    "headline_spoken": "India's men and women opened the World Squash Team Championships with three-nil wins.",
@@ -1395,6 +1461,83 @@
     }
    ],
    "topic_id": "2026-12-15-deepseek-v41-flash-1214"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Mumbai, Maharashtra",
+   "headline": "NVIDIA buys 14% of L&T's AI computing arm",
+   "headline_spoken": "Chip giant NVIDIA is buying a fourteen per cent stake in Larsen and Toubro's artificial intelligence computing arm.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Business Today 15 Dec 09:08 IST (L&T exchange filing: Rs 218.60 cr for 14.04%, Vyoma Rs 1,238.50 cr, 85.96%), BW Disrupt 15 Dec, Dealroom 15 Dec ($23.7 m), letsdatascience 15 Dec; background Larsen & Toubro (X) posts Aug/Nov 2026",
+   "body": "American chip giant NVIDIA is taking a stake in India's artificial intelligence infrastructure. It will invest two hundred and eighteen crore rupees for just over fourteen per cent of LTN Compute, the AI computing arm of Larsen and Toubro's company Vyoma. Vyoma is putting in another one thousand, two hundred and thirty-eight crore rupees and keeps control of the business. LTN Compute builds data centres packed with powerful chips that train and run AI models in India. The company says the money will help it build AI factories on a gigawatt scale. It is already setting up a ten thousand chip cluster at its Chennai campus.",
+   "image_query": "data center server racks",
+   "image_queries": [
+    "data center server racks",
+    "computer chips circuit board"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "American chip giant NVIDIA is taking",
+     "image": "https://pbs.twimg.com/media/HBbYn8Za4AAmPmi?format=jpg&name=large",
+     "credit": "Larsen & Toubro (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "It will invest two hundred",
+     "card": {
+      "label": "AI INVESTMENT",
+      "title": "NVIDIA buys 14.04% of LTN Compute",
+      "sub": "AI computing arm of L&T's Vyoma",
+      "facts": [
+       [
+        "218",
+        "crore rupees"
+       ],
+       [
+        "14%",
+        "stake"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Vyoma is putting in another",
+     "image": "https://pbs.twimg.com/media/G6qmamkbQAAMEpM?format=jpg&name=large",
+     "credit": "Larsen & Toubro (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "LTN Compute builds data centres",
+     "query": "data center server racks blue lights",
+     "need": [
+      "server",
+      "data"
+     ]
+    },
+    {
+     "line": "The company says the money",
+     "image": "https://pbs.twimg.com/media/HPlsT-6aIAAfaXG?format=jpg&name=large",
+     "credit": "Larsen & Toubro (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "It is already setting up",
+     "image": "https://pbs.twimg.com/media/HXyTOQEaIAABtd_?format=jpg&name=large",
+     "credit": "Larsen & Toubro (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "visual_check": "LTN Compute builds data centres…: stock clip of server racks in a data centre (needs server, data) – exactly what the line describes; no logo, no foreign landmark",
+   "no_official": "No picture of the deal itself: checked @larsentoubro, @nvidia, @NVIDIAIndia (X) and larsentoubro.com press releases on 15 Dec 10:40 IST – L&T's own file cards on its NVIDIA AI factory plans are used.",
+   "topic_id": "2026-12-15-nvidia-lt-ltn-compute-stake",
+   "scope": "common"
   },
   {
    "data_card": false,
