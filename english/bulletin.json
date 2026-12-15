@@ -903,37 +903,71 @@
     },
     {
      "line": "The Sensex, which jumped about",
-     "query": "indian stock market trading screen sensex",
-     "need": [
-      "stock",
-      "screen"
-     ]
+     "card": {
+      "label": "MARKETS",
+      "title": "Sensex at the close",
+      "sub": "Early jump of about 380 points turned into a loss",
+      "facts": [
+       [
+        "84,459",
+        "close"
+       ],
+       [
+        "-142",
+        "points"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The Nifty fifty slipped thirty",
-     "query": "stock market ticker screen numbers",
-     "need": [
-      "stock",
-      "market",
-      "screen"
-     ]
+     "card": {
+      "label": "MARKETS",
+      "title": "Nifty 50 at the close",
+      "sub": "Ends just above 25,900",
+      "facts": [
+       [
+        "25,900",
+        "close"
+       ],
+       [
+        "-30",
+        "points"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Ten of sixteen major sectors",
-     "query": "indian stock market screen traders mumbai",
-     "need": [
-      "stock",
-      "market",
-      "indian"
-     ]
+     "card": {
+      "label": "MARKETS",
+      "title": "Sectors in the red",
+      "sub": "Inflation worries and weak Asian markets",
+      "facts": [
+       [
+        "10 of 16",
+        "sectors down"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Pharma shares bucked the trend",
-     "query": "indian pharmaceutical factory medicine tablets",
-     "need": [
-      "pharmaceutical",
-      "medicine"
-     ]
+     "card": {
+      "label": "GAINERS",
+      "title": "Pharma bucks the trend",
+      "sub": "Zero-tariff access for Indian generic medicines",
+      "facts": [
+       [
+        "+2.5%",
+        "Sun Pharma"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Export-linked textile, seafood and jewellery",
@@ -944,7 +978,7 @@
      ]
     }
    ],
-   "visual_check": "The Sensex, which jumped…: stock 'indian stock market trading screen sensex' – market screen for the index move | The Nifty fifty slipped…: stock ticker screen – index numbers for the Nifty line | Ten of sixteen…: Indian traders at screens – the session's mood | Pharma shares bucked…: Indian medicine factory/tablets – the pharma gainers | Export-linked textile…: Indian garment workers – textile exporters that rose",
+   "visual_check": "Stock clips for this story did not load in the 19:21 render (QC: 1 of 6 shots found); index lines now VNN cards from the story text | Export-linked textile…: Indian garment workers – textile exporters that rose",
    "no_official": "Checked nseindia.com, bseindia.com and @NSEIndia / @BSEIndia (X) for a picture of the 15 Dec session – logos and notices only; the deal itself is shown with Narendra Modi (X).",
    "topic_id": "2026-12-15-sensex-nifty-flat-close",
    "scope": "common"
@@ -1140,39 +1174,79 @@
     },
     {
      "line": "Urban unemployment dropped to six",
-     "query": "indian construction workers city building site",
-     "need": [
-      "construction",
-      "workers"
-     ]
+     "card": {
+      "label": "JOBS",
+      "title": "Towns and villages",
+      "sub": "Unemployment, November vs October",
+      "facts": [
+       [
+        "6.3%",
+        "urban"
+       ],
+       [
+        "3.9%",
+        "rural"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The share of people working",
-     "query": "indian factory workers assembly line",
-     "need": [
-      "factory",
-      "workers"
-     ]
+     "card": {
+      "label": "JOBS",
+      "title": "Labour force participation",
+      "sub": "People working or looking for work",
+      "facts": [
+       [
+        "56.3%",
+        "November"
+       ],
+       [
+        "55.7%",
+        "October"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Women led the gain, with",
-     "query": "indian women workers textile factory sewing",
-     "need": [
-      "women",
-      "sewing"
-     ]
+     "card": {
+      "label": "JOBS",
+      "title": "Women at work",
+      "sub": "Female labour force participation",
+      "facts": [
+       [
+        "36.1%",
+        "November"
+       ],
+       [
+        "35%",
+        "October"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The share of people actually",
-     "query": "indian workers office computers team",
-     "need": [
-      "office",
-      "workers"
-     ]
+     "card": {
+      "label": "JOBS",
+      "title": "People in jobs",
+      "sub": "Worker population ratio",
+      "facts": [
+       [
+        "53.7%",
+        "November"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Urban unemployment dropped…: Indian construction workers on a city site – urban jobs | The share of people working…: Indian factory assembly line – people at work | Women led the gain…: Indian women at sewing machines – women joining work | The share of people actually…: Indian office team at computers – people in jobs",
-   "no_official": "Checked GoIStats, PIB_India, LabourMinistry (X) and mospi.gov.in for a video of the November PLFS release – infographics only (used); worker lines use stock.",
+   "visual_check": "Stock clips did not load in the 19:21 render (QC: 2 of 6 shots found); data lines now VNN cards from the story text",
+   "no_official": "Checked GoIStats, PIB_India, LabourMinistry (X) and mospi.gov.in for a video of the November PLFS release – infographics only (used); data lines are VNN cards.",
    "topic_id": "2026-12-15-plfs-november-unemployment-4-7",
    "scope": "common"
   },
@@ -1226,11 +1300,18 @@
     },
     {
      "line": "The second loan, of about",
-     "query": "rooftop solar panels house india",
-     "need": [
-      "solar",
-      "roof"
-     ]
+     "card": {
+      "label": "TRIPURA",
+      "title": "Rooftop solar for Tripura",
+      "sub": "Clean power for low-income households",
+      "facts": [
+       [
+        "$175.5m",
+        "loan"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "It will also help modernise",
@@ -1241,7 +1322,7 @@
      ]
     }
    ],
-   "visual_check": "The larger loan…: Indian rural road being built – road upgrade | These all-weather roads…: tractor/farmers on an Indian village road – farmers reaching markets | The second loan…: solar panels on a house roof – rooftop solar | It will also help…: power substation/grid lines – grid modernisation",
+   "visual_check": "The larger loan…: Indian rural road being built | These all-weather roads…: Indian village road | Second loan line: VNN card (stock showed a foreign-looking housing estate in the 19:21 render) | It will also help…: power grid/substation",
    "no_official": "Checked FinMinIndia, PIB_India, ADB_HQ (X) and pib.gov.in for a photo or video of the signing – only the release card and the PIB card were posted (both used); road and solar lines use stock.",
    "topic_id": "2026-12-15-adb-loans-karnataka-roads-tripura-solar",
    "scope": "common"
