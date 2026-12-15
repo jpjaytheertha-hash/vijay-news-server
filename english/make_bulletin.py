@@ -600,7 +600,7 @@ def main(cfg_path, out_mp4):
     if not batched and not has_clip and os.environ.get("VN_TTS", "auto") in ("auto", "gemini") and os.path.exists(GEMINI_KEYFILE):
         for attempt in range(3):   # Google "Puck" is the channel voice: try hard before falling back
             try:
-                print("Voice: Google Gemini 'Puck' (3 requests)…", flush=True)
+                print(f"Voice: Google Gemini '{__import__('tts').GEMINI_VOICE}' (batched)…", flush=True)
                 engine = synth_batch(texts, work); batched = True; break
             except Exception as e:
                 daily = "per day" in str(e).lower() or "PerDay" in str(e)

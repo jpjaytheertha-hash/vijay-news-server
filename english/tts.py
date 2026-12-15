@@ -97,7 +97,14 @@ GEMINI_KEYFILE = os.path.expanduser("~/.vijaynews_en_gemini_key")
 GEMINI_MODEL = os.environ.get("VN_GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
 GEMINI_VOICE = os.environ.get("VN_GEMINI_VOICE", "Puck")   # female: Kore, Aoede · male: Charon, Puck
 # Vijay, 27 Nov: "India English tone, but a standard real one, near to normal human speaking or reading tone and pronunciations"
-VOICE_BRIEF = ("a warm, confident Indian woman newsreader – a standard Indian English newsreader on a national English news channel: a natural, educated Indian English "
+# 15 Dec 2026 (Vijay: "sudden voice change in the middle of the news, male to female"): the batch prompts (intro, headlines)
+# told the male voice to be "an Indian woman newsreader", so those clips came out in a female timbre while the single-story
+# clips (neutral VN_GEMINI_STYLE) stayed male. The brief now follows the voice's gender, and CACHE_SALT makes every clip
+# recorded under the old wording be recorded again once.
+_MALE = {"Fenrir", "Puck", "Charon", "Orus", "Alnilam", "Algenib", "Achird", "Enceladus", "Iapetus", "Rasalgethi", "Sadaltager", "Schedar", "Umbriel", "Zubenelgenubi", "Gacrux", "Algieba"}
+_WHO = "man" if os.environ.get("VN_GEMINI_VOICE", "Puck") in _MALE else "woman"
+CACHE_SALT = "|m2" + _WHO
+VOICE_BRIEF = ("a warm, confident Indian " + _WHO + " newsreader – a standard Indian English newsreader on a national English news channel: a natural, educated Indian English "
                "accent that is clear and neutral – never exaggerated, never American or British, never sing-song or robotic. "
                "Speak like a real person reading the news to the viewer: normal conversational pace, natural pauses and "
                "intonation, slight emphasis on the key fact, relaxed and confident. Indian names, places and words "
@@ -228,12 +235,12 @@ def synth_batch(items, work, groups=None):
         groups = [head + tail] + [st[i:i + size] for i in range(0, len(st), size)]
     out = {}
     def cache_path(k):
-        h = hashlib.md5((GEMINI_VOICE + GEMINI_MODEL + normalize(text[k])).encode()).hexdigest()[:10]
+        h = hashlib.md5((GEMINI_VOICE + CACHE_SALT + GEMINI_MODEL + normalize(text[k])).encode()).hexdigest()[:10]
         p_ = os.path.join(work, f"{k}.puck_{h}.npy")
         if not os.path.exists(p_):   # same text already recorded by another Puck model -> reuse it (saves requests)
             for m in GEMINI_MODELS:
                 for nt in (normalize(text[k]), normalize(text[k], spell=False)):
-                    h2 = hashlib.md5((GEMINI_VOICE + m + nt).encode()).hexdigest()[:10]
+                    h2 = hashlib.md5((GEMINI_VOICE + CACHE_SALT + m + nt).encode()).hexdigest()[:10]
                     q = os.path.join(work, f"{k}.puck_{h2}.npy")
                     if os.path.exists(q): return q
         return p_
@@ -271,9 +278,9 @@ def puck_cached(items, work):
     got = {}
     for k, t in items:
         for m in [GEMINI_MODEL] + GEMINI_MODELS:
-            h = hashlib.md5((GEMINI_VOICE + m + normalize(t)).encode()).hexdigest()[:10]
+            h = hashlib.md5((GEMINI_VOICE + CACHE_SALT + m + normalize(t)).encode()).hexdigest()[:10]
             for nt in (normalize(t), normalize(t, spell=False)):   # also reuse clips recorded before numbers were spelled out
-                h = hashlib.md5((GEMINI_VOICE + m + nt).encode()).hexdigest()[:10]
+                h = hashlib.md5((GEMINI_VOICE + CACHE_SALT + m + nt).encode()).hexdigest()[:10]
                 q = os.path.join(work, f"{k}.puck_{h}.npy")
                 if os.path.exists(q): break
             if os.path.exists(q):
