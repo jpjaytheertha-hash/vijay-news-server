@@ -15,3 +15,10 @@ The Tribune '57 feared trapped in WB mine blast, toxic gases hamper rescue' (15 
 - https://pbs.twimg.com/media/HZd9FkuacAAO-Wu?format=jpg&name=large | Indian Air Force (X)
 
 no_official: 
+
+## DESK UPDATE 2026-12-16 07:30 IST (facts_as_of 15 Dec 21:55-22:32 IST)
+- Toll rose to 5 dead on Tue 15 Dec as NDRF recovered four more bodies (CM Suvendu Adhikari); explosion ~7 pm Sun 13 Dec at Chinakuri No.3 colliery, Paschim Bardhaman – [Deccan Herald 15 Dec 21:55](https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-toll-rises-to-five-army-and-australian-team-join-rescue-4255508), [Daily Excelsior](https://www.dailyexcelsior.com/chinakuri-mine-blast-toll-rises-to-five-army-teams-to-join-rescue-operations), also Gulf News/Millennium Post/Asianet ("5 dead, 53 feared trapped")
+- Trapped count disputed: CM 57 (Assembly Mon), ECL chairman/PWD minister 51, Asianet 53 – air "about 50 feared trapped, figures vary"
+- Army personnel to be deployed; specialised Australian team expected on site Wed 16 Dec. Rescuers reached ~1.2 km inside; toxic/explosive gases, damaged main fan, debris block progress
+- Official @CoalIndiaHQ card 15 Dec 22:32 IST (verified open): 4 rescue teams continue underground; extra telephone installed at 19th pillar; 16 trained SCCL rescuers with breathing apparatus reach Durgapur 16 Dec
+- Media: https://x.com/CoalIndiaHQ/status/2132884095294443974 (4 text infographic cards in Hindi/Bengali, credit Coal India Limited (X)); image URLs not extractable (X blocks query strings) – screenshot/crop or re-card with own text
