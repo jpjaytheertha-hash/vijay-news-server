@@ -7,84 +7,18 @@
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [
   {
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "visual_check": "",
-   "no_official": "",
-   "scope": "common",
-   "section": "Breaking News",
-   "tag": "BREAKING",
-   "place": "Goa, India",
-   "icon": "calendar",
-   "headline": "Pathirana's record 28 crore tops IPL auction; 57 sold so far",
-   "headline_spoken": "Matheesha Pathirana's record twenty-eight crore rupees deal with Mumbai Indians tops a big day at the IPL auction in Goa.",
-   "sources_checked": "iplt20.com/auction/2027 live 18:25 IST (57 players sold, Rs 216.9 Cr spent; Pathirana MI 28 Cr, Baker DC 24 Cr, Nahid Rana RR 15 Cr, Stokes KKR 14 Cr, James Coles RR 7.2 Cr, status Live); IndianPremierLeague (X) 2133175910375567858 (Nahid Rana record Bangladeshi, video), 2133182820193546580 (Coles RR 7.20 Cr); Rajasthan Royals (X) 2133175782055022897; earlier IPL (X) 2133151927932448854 (Baker), Boult PBKS (2133105803339125037); Kolkata Knight Riders (X) Stokes; previous record Pant Rs 27 crore",
-   "body": "Sri Lankan fast bowler Matheesha Pathirana remains the costliest buy of the Indian Premier League auction in Goa, after Mumbai Indians paid a record twenty-eight crore rupees for him. The bid beats the earlier record of twenty-seven crore rupees paid for Rishabh Pant. Delhi Capitals made the next big splash, paying twenty-four crore rupees for England fast bowler Sonny Baker. England all-rounder Ben Stokes went to Kolkata Knight Riders for fourteen crore rupees, while Punjab Kings signed New Zealand pacer Trent Boult for five crore twenty lakh rupees. Rajasthan Royals then paid fifteen crore rupees for Bangladesh fast bowler Nahid Rana, the most expensive Bangladeshi player in the league's history, and seven crore twenty lakh rupees for English batter James Coles. The official auction page now shows fifty-seven players sold for two hundred and sixteen crore rupees, and bidding is still on.",
-   "shots": [
-    {
-     "line": "Sri Lankan fast bowler Matheesha",
-     "image": "https://video.twimg.com/amplify_video/2133098472920535040/vid/avc1/1920x1080/dZkQ8322d7w40Gx2.mp4",
-     "start": 6,
-     "credit": "IPL (X)"
-    },
-    {
-     "line": "The bid beats the earlier",
-     "image": "https://pbs.twimg.com/media/HZpIldwasAEHXxH?format=jpg&name=large",
-     "credit": "IPL (X)",
-     "textimg": true
-    },
-    {
-     "line": "Delhi Capitals made the next",
-     "image": "https://pbs.twimg.com/media/HZp6S6XbEAAbwtn?format=jpg&name=large",
-     "credit": "IPL (X)",
-     "textimg": true
-    },
-    {
-     "line": "England all-rounder Ben Stokes went",
-     "image": "https://video.twimg.com/amplify_video/2133088392531603456/vid/avc1/1920x1080/vhsQMCdfRV1bgk4-.mp4",
-     "start": 18,
-     "credit": "Kolkata Knight Riders (X)"
-    },
-    {
-     "line": "Punjab Kings signed New Zealand",
-     "image": "https://video.twimg.com/amplify_video/2133105660749606912/vid/avc1/1920x1080/Fa2JN5oQE7Ou8e1Q.mp4",
-     "start": 30,
-     "credit": "IPL (X)"
-    },
-    {
-     "line": "Rajasthan Royals then paid fifteen",
-     "image": "https://video.twimg.com/amplify_video/2133175767005806592/vid/avc1/1920x1080/V90TuuDonK714v0E.mp4",
-     "start": 20,
-     "credit": "IPL (X)"
-    },
-    {
-     "line": "The official auction page now",
-     "image": "https://video.twimg.com/amplify_video/2133107085865033728/vid/avc1/1920x1080/OlyztHs2bSUE0ZXp.mp4",
-     "credit": "IPL (X)",
-     "start": 4
-    }
-   ],
-   "video_check": "All four IPL/KKR videos 1920x1080 landscape, frames looked at: Pathirana auction (auctioneer + Pathirana bid graphic, team tables) from 6 s; Stokes intro card/bidding from 18 s; Boult bid graphic + tables from 30 s; Chahar video = auction floor tables from 4 s. Pathirana 'Rs 28 CR' MI card and Deshpande CSK 'Rs 3.2 CR' card viewed (textimg). | 16:21 update: Sonny Baker DC Rs 24 CR card (IPL X) viewed - player portrait + SOLD card (textimg). Chahar-video floor shot kept for totals line.",
-   "topic_id": "2026-12-16-ipl-2027-auction-day"
-  },
-  {
    "section": "Breaking News",
    "tag": "BREAKING",
    "place": "Brussels, Belgium",
-   "headline": "Modi arrives in Brussels to sign India-EU trade deal",
-   "headline_spoken": "Prime Minister Modi has arrived in Brussels, where India and the European Union are set to sign their free trade agreement.",
+   "headline": "India and EU sign their biggest-ever trade deal",
+   "headline_spoken": "India and the European Union have signed their landmark free trade agreement in Brussels.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "sources_checked": "MEA India (X) 2132985446854746467 and 2132982729981481149 (PM emplaned for Brussels/Belgium official visit 16-17 Dec, 05:15 IST 16 Dec) and 2132976368640000220 (departure from Miami); Business Standard 'India-EU trade deal to be signed on Dec 16 during PM Modi's Brussels visit' (Modi and von der Leyen to sign; >99% of Indian exports by value; duties up to 10% on ~$33 bn labour-intensive exports to zero; dinner with 27 EU leaders; CEOs); Gulf News 15 Dec (talks 2007-2013, resumed 2022, concluded 27 Jan 2026; EU Council authorised signing 9 Dec; European Parliament consent needed before tariffs fall; rice, dairy, sugar, poultry excluded; India cuts/eliminates tariffs on 96.6% of EU imports by value; talks with Belgian PM Bart De Wever expected); News On AIR 13 Dec (Brussels 16-17 Dec, final leg of four-nation tour, FTA signing on 16th); The Federal (EU chief: FTA to be signed 16 Dec); Narendra Modi (X) 2133104131430879602, 16 Dec ~13:05 IST: 'Landed in Brussels' (no photo yet; MEA/IndiainEU checked 13:30 IST, no arrival media); 16:21 update: MEA India (X) 2133118857439015203 and PMO India (X) 2133132272656122156 (PM arrived in Brussels, received at airport by Deputy PM and Foreign Minister Maxime Prevot); PIB India (X) 2133128516514509053 arrival video; signing not yet reported at 16:30 IST",
-   "body": "Prime Minister Narendra Modi has arrived in Brussels, where he and European Commission President Ursula von der Leyen are set to sign the India-European Union free trade agreement. He was received at the airport by Belgium's Deputy Prime Minister and Foreign Minister Maxime Prevot, after flying in from Miami at the end of the G20 summit. Once in force, the pact opens the European market to over ninety-nine percent of India's exports by value, scrapping duties on about thirty-three billion dollars of goods like textiles, leather and jewellery. India will cut or remove tariffs on most goods from Europe, but rice, dairy, sugar and poultry are kept out of the deal. Talks that began in two thousand seven were wrapped up in New Delhi in January, and the European Parliament must still approve the pact before tariffs fall. In Brussels, Mr Modi will also hold talks with Belgian Prime Minister Bart De Wever and meet leaders of all twenty-seven member countries.",
+   "sources_checked": "Narendra Modi (X) 2133239603377393993 22:05 IST ('we signed the India-EU FTA, the LARGEST EVER FTA'; 99.5% of India's exports preferential access; 2 billion people, 25% of world GDP; thanks Costa, von der Leyen); PIB India (X) 2133238212655230992 (signed in presence of PM, Costa, von der Leyen; video); Piyush Goyal (X) 2133220832952627358 (signing video, 'Mother of All Trade Deals') and 2133229208210194554 (96.8% of EU tariff lines, 99.5% of exports); MEA India (X) 2133220528844345646 and PIB India (X) 2133232433919312353 (India-Belgium joint statement, Strategic Partnership); Gulf News 15 Dec (European Parliament consent needed; rice, dairy, sugar, poultry excluded); Business Standard (signing plan, labour-intensive exports); X trending #IndiaEUTradeDeal, Brussels 19.9K, Leyen 26.4K",
+   "body": "India and the European Union have signed their landmark free trade agreement in Brussels, the largest such deal in India's history. Commerce Minister Piyush Goyal signed the pact in the presence of Prime Minister Narendra Modi, European Council President Antonio Costa and European Commission President Ursula von der Leyen. Mr Modi called it a blueprint for shared prosperity for two billion people. Once in force, the pact gives preferential access to ninety-nine and a half percent of India's exports to Europe, while rice, dairy, sugar and poultry are kept out. The European Parliament must still approve the deal before tariffs fall. Earlier, Mr Modi and Belgian Prime Minister Bart De Wever agreed to raise ties between their countries to a strategic partnership.",
    "image_query": "brussels european commission building",
    "image_queries": [
     "brussels european commission building",
@@ -93,77 +27,130 @@
    "place_query": "Brussels Grand Place",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi has",
-     "image": "https://video.twimg.com/amplify_video/2133125237399314432/vid/avc1/1920x1080/-ZEOeAsuxhhl3osG.mp4",
+     "line": "India and the European Union have signed",
+     "image": "https://video.twimg.com/amplify_video/2133235698899763203/vid/avc1/1920x1080/6WXKtBAYo8wGB48P.mp4",
      "start": 0,
      "credit": "PIB India (X)"
     },
     {
-     "line": "He was received at the",
-     "image": "https://pbs.twimg.com/media/HZpoXylbEAIurFt?format=jpg&name=large",
-     "credit": "PMO India (X)"
+     "line": "Commerce Minister Piyush Goyal signed",
+     "image": "https://video.twimg.com/amplify_video/2133220254356811777/vid/avc1/1920x1080/0qcq0_hbeSEnUtG5.mp4",
+     "start": 40,
+     "credit": "Piyush Goyal (X)"
     },
     {
-     "line": "Once in force, the pact",
-     "query": "indian textile factory workers sewing garments",
-     "need": [
-      "textile",
-      "sewing"
-     ]
+     "line": "Mr Modi called it a blueprint",
+     "image": "https://pbs.twimg.com/media/HZrKFZ9aQAAABpv?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
     },
     {
-     "line": "India will cut or remove",
-     "query": "container ship port cargo cranes",
-     "need": [
-      "container",
-      "port"
-     ]
+     "line": "Once in force, the pact gives",
+     "image": "https://pbs.twimg.com/media/HZrJ-02bcAE0xFt?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     },
     {
-     "line": "Talks that began in two",
+     "line": "The European Parliament must still",
      "card": {
       "label": "INDIA-EU TRADE DEAL",
-      "title": "From 2007 talks to signing",
-      "sub": "Talks began in 2007 and were wrapped up in New Delhi in January; the European Parliament must still approve the pact.",
+      "title": "Signed, next: European Parliament",
+      "sub": "The European Parliament must still approve the deal before tariffs fall.",
       "facts": [
        [
-        "2007",
-        "talks began"
+        "99.5%",
+        "India's exports get access"
        ],
        [
-        "99%",
-        "India's exports by value get access"
+        "2 bn",
+        "people covered"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "In Brussels, Mr Modi will",
-     "image": "https://video.twimg.com/amplify_video/2132982562196705280/vid/avc1/1440x1440/IZINJ1xxgUrlNxti.mp4",
-     "start": 11,
-     "textimg": true,
+     "line": "Earlier, Mr Modi and Belgian",
+     "image": "https://pbs.twimg.com/media/HZq0BYzXoAE7zHq?format=jpg&name=large",
      "credit": "MEA India (X)"
     }
    ],
-   "visual_check": "Official: MEA India-EU video from 2 s = PM Modi with Antonio Costa and Ursula von der Leyen (file, Hyderabad House), title 'PM Modi's visit to Belgium 16-17 Dec' - watched; MEA departure photo = Modi waving at aircraft door in Miami rain - viewed; MEA Belgium video from 11 s = Belgian PM Bart De Wever with Modi (Sept 2026 visit) - watched. Stock: 'indian textile factory workers sewing garments' fits the textiles/leather export line; 'container ship port cargo cranes' fits the tariffs/trade line. Square MEA videos are shown whole over blurred fill. | 16:21: PIB arrival video 1920x1080 viewed (Modi on aircraft steps, guard of honour, handshake with Prevot); PMO photo of Modi greeting Prevot on tarmac viewed.",
+   "visual_check": "All official. PIB signing video 1920x1080 27 s watched: Modi with Costa and von der Leyen, signing tables, leaders applauding with signed folders. Goyal video 1920x1080 from 40 s: Goyal and Sefcovic signing at table with Modi behind. Modi (X) photo: Goyal, Costa, Modi, von der Leyen, Sefcovic with signed folders. PIB 'Mother of all trade deals' poster (textimg). MEA photo: Modi and De Wever handshake, Brussels. VNN card numbers from body only.",
    "no_official": "",
    "topic_id": "2026-12-16-india-eu-fta-signing-brussels",
-   "scope": "common"
+   "scope": "common",
+   "video_check": "PIB signing video and Goyal signing video both 1920x1080 landscape with sound, frames viewed."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "visual_check": "All official IPL/KKR media, no stock.",
+   "no_official": "",
+   "scope": "common",
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Goa, India",
+   "icon": "calendar",
+   "headline": "IPL auction ends: 68 sold for 223 crore, Pathirana tops",
+   "headline_spoken": "The IPL auction in Goa is over, with sixty-eight players sold and Matheesha Pathirana the costliest at a record twenty-eight crore rupees.",
+   "sources_checked": "iplt20.com/auction/2027 22:25 IST ('officially concluded in Goa'; INR 223.25 Cr on 68 players; 21 overseas, 43 uncapped; most expensive Pathirana Rs 28 Cr MI); IndianPremierLeague (X) 2133200447569789162 (Pathirana most expensive in IPL history), 2133208576047108496 ('An eventful day comes to an end in Goa', photos), 2133220402352779291 ('10 teams, 10 finalized squads, historic 20th edition'), 2133189068582502557 (last player Aman Khan PBKS); earlier IPL (X) 2133151927932448854 (Baker DC 24 Cr); Kolkata Knight Riders (X) Stokes 14 Cr; previous record Pant Rs 27 crore",
+   "body": "The Indian Premier League player auction in Goa is over, with the ten teams spending two hundred and twenty-three crore rupees on sixty-eight players. Sri Lankan fast bowler Matheesha Pathirana is the most expensive player in the league's history, after Mumbai Indians paid twenty-eight crore rupees for him. That beats the earlier record of twenty-seven crore rupees paid for Rishabh Pant. Delhi Capitals paid twenty-four crore rupees for England fast bowler Sonny Baker, and Kolkata Knight Riders signed Ben Stokes for fourteen crore. Forty-three uncapped players and twenty-one overseas stars found new teams. All ten squads are now complete for the league's twentieth season.",
+   "shots": [
+    {
+     "line": "The Indian Premier League player auction",
+     "image": "https://video.twimg.com/amplify_video/2133107085865033728/vid/avc1/1920x1080/OlyztHs2bSUE0ZXp.mp4",
+     "start": 4,
+     "credit": "IPL (X)"
+    },
+    {
+     "line": "Sri Lankan fast bowler Matheesha",
+     "image": "https://video.twimg.com/amplify_video/2133098472920535040/vid/avc1/1920x1080/dZkQ8322d7w40Gx2.mp4",
+     "start": 6,
+     "credit": "IPL (X)"
+    },
+    {
+     "line": "That beats the earlier record",
+     "image": "https://pbs.twimg.com/media/HZqmemyasAAHC8Q?format=jpg&name=large",
+     "credit": "IPL (X)",
+     "textimg": true
+    },
+    {
+     "line": "Delhi Capitals paid twenty-four",
+     "image": "https://video.twimg.com/amplify_video/2133088392531603456/vid/avc1/1920x1080/vhsQMCdfRV1bgk4-.mp4",
+     "start": 18,
+     "credit": "Kolkata Knight Riders (X)"
+    },
+    {
+     "line": "Forty-three uncapped players",
+     "image": "https://pbs.twimg.com/media/HZqtJIcaMAAWDq-?format=jpg&name=large",
+     "credit": "IPL (X)"
+    },
+    {
+     "line": "All ten squads are now",
+     "image": "https://pbs.twimg.com/media/HZqtKysbAAAe0wf?format=jpg&name=large",
+     "credit": "IPL (X)"
+    }
+   ],
+   "video_check": "All four IPL/KKR videos 1920x1080 landscape, frames looked at: Pathirana auction (auctioneer + Pathirana bid graphic, team tables) from 6 s; Stokes intro card/bidding from 18 s; Boult bid graphic + tables from 30 s; Chahar video = auction floor tables from 4 s. Pathirana 'Rs 28 CR' MI card and Deshpande CSK 'Rs 3.2 CR' card viewed (textimg). | 16:21 update: Sonny Baker DC Rs 24 CR card (IPL X) viewed - player portrait + SOLD card (textimg). Chahar-video floor shot kept for totals line. | 22:21: IPL 'eventful day comes to an end' photos viewed (BCCI officials at auction table; IPL trophy); Pathirana 'Most expensive player 28 Cr' MI card viewed (textimg). Note: KKR Stokes video sits on the Baker/Stokes line.",
+   "topic_id": "2026-12-16-ipl-2027-auction-day"
   },
   {
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Asansol, West Bengal",
-   "headline": "Bengal mine toll rises to 18, Australian expert called in",
-   "headline_spoken": "Eighteen miners are now confirmed dead at a coal mine in West Bengal, and an Australian rescue expert has been called in.",
+   "headline": "Mine toll 18; PMO reviews rescue, families get 97 lakh",
+   "headline_spoken": "The Prime Minister's Office has reviewed the rescue at the Chinakuri coal mine in West Bengal, where eighteen bodies have been recovered.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "sources_checked": "Eastern Coalfields Limited (X) 2133047412826820937 press bulletin, status 08:30 IST 16 Dec (18 confirmed dead, 8 recovered, 10 located); Open Magazine 16 Dec 09:59 IST (18 dead per ECL bulletin, 85 Army personnel); Deccan Herald 16 Dec 08:21 IST (eight bodies recovered, Army and Australian team join); Nation Press 16 Dec 09:23 IST (Arnold Dix expected this afternoon); G Kishan Reddy (X) 2133046043894001748 (Govt seeks Arnold Dix's help)",
-   "body": "Eighteen miners are now confirmed dead after the blast at the Chinakuri coal mine near Asansol in West Bengal, Eastern Coalfields said this morning. Ten more bodies have been located deep inside the mine, and rescuers are working to bring them out, after eight were recovered so far. Officials have still given differing counts of how many workers may be trapped underground. Eighty-five Army personnel are joining the operation, as toxic gases and a damaged ventilation fan slow the teams. Union Coal Minister G Kishan Reddy says the government has sought the help of Australian tunnelling expert Arnold Dix, who guided the Silkyara tunnel rescue in twenty twenty-three. Dix is expected to reach Asansol later today.",
+   "sources_checked": "PIB India (X) 2133220501095137414 20:49 IST (high-level meeting at PMO; Coal Ministry, NDRF, NDMA, West Bengal govt, CIL and ECL CMDs); Coal Ministry (X) 2133193406692102359 press bulletin 17:30 IST (18 bodies recovered since Sunday; Dix arrived Asansol; CIL gas monitoring; Army engineers and six PARA SF commandos; NDRF and mine rescue round the clock) and 2133227056553205916; Eastern Coalfields (X) 2133214203154674032 (Dix at ECL HQ with ECL team, photos); G Kishan Reddy (X) 2133224893663875574 21:07 IST (Rs 97 lakh per deceased worker jointly CIL and WB govt; job for one adult, free CIL medical treatment, free education for children, PMAY priority); earlier Deccan Herald, Gulf News",
+   "body": "The Prime Minister's Office has reviewed the rescue at the Chinakuri coal mine near Asansol in West Bengal, where eighteen bodies have now been recovered since Sunday's blast. Officials of the Coal Ministry, the disaster response force, the West Bengal government and Coal India took part in the high-level meeting. Australian tunnelling expert Arnold Dix, who guided the Silkyara tunnel rescue, has reached Asansol and studied the mine maps with Eastern Coalfields officials. Army engineers and a team of special forces commandos are helping the rescuers, as Coal India brings in advanced gas monitoring equipment. Coal Minister G Kishan Reddy says the family of each worker who died will get ninety-seven lakh rupees, along with a job, free treatment and free education for the children.",
    "image_query": "coal mine rescue team",
    "image_queries": [
     "coal mine rescue team",
@@ -172,54 +159,33 @@
    "place_query": "",
    "shots": [
     {
-     "line": "Eighteen miners are now confirmed",
+     "line": "The Prime Minister's Office has",
      "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
-     "start": 0,
-     "credit": "G Kishan Reddy (X)"
+     "credit": "G Kishan Reddy (X) • File video"
     },
     {
-     "line": "Ten more bodies have been",
-     "image": "https://pbs.twimg.com/media/HZobUBqbkAAMcSu?format=jpg&name=large",
-     "textimg": true,
-     "credit": "Eastern Coalfields Limited (X)"
+     "line": "Officials of the Coal Ministry",
+     "image": "https://pbs.twimg.com/media/HZq4Z6gbUAAjGun?format=jpg&name=large",
+     "credit": "PIB India (X)"
     },
     {
-     "line": "Officials have still given differing",
-     "card": {
-      "label": "MINE RESCUE",
-      "title": "Chinakuri No. 3 colliery",
-      "sub": "Eighteen confirmed dead; counts of those trapped still differ.",
-      "facts": [
-       [
-        "18",
-        "confirmed dead"
-       ],
-       [
-        "8",
-        "bodies recovered"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "line": "Australian tunnelling expert Arnold",
+     "image": "https://pbs.twimg.com/media/HZqy-nQboAAPIld?format=jpg&name=large",
+     "credit": "Eastern Coalfields (X)"
     },
     {
-     "line": "Eighty-five Army personnel are joining",
-     "image": "https://video.twimg.com/amplify_video/2132873024114483205/vid/avc1/848x478/VWdvTlKjsEHXae6e.mp4",
-     "start": 0,
-     "credit": "G Kishan Reddy (X)"
+     "line": "Army engineers and a team",
+     "image": "https://pbs.twimg.com/media/HZqgF1ubUAA6X2M?format=jpg&name=large",
+     "credit": "Ministry of Coal (X)",
+     "textimg": true
     },
     {
-     "line": "Union Coal Minister G Kishan",
+     "line": "Coal Minister G Kishan Reddy",
      "image": "https://pbs.twimg.com/media/HZlDwbEboAAp5Bd?format=jpg&name=large",
-     "credit": "G Kishan Reddy (X)"
-    },
-    {
-     "line": "Dix is expected to reach",
-     "image": "https://pbs.twimg.com/media/HZoaD5aa8AAImwd?format=jpg&name=large",
      "credit": "G Kishan Reddy (X) • File photo"
     }
    ],
-   "visual_check": "Sensitive (deaths): no stock. Line 1 and 4: official @kishanreddybjp videos (rescuers with breathing apparatus entering the incline; lit mine tunnel), watched. Line 2: ECL press bulletin card 08:30 IST 16 Dec (textimg), viewed. Line 3: VNN card, figures from body only. Line 5: minister G Kishan Reddy at review meeting (@kishanreddybjp photo). Line 6: Arnold Dix in hard hat at Silkyara 2023, posted by @kishanreddybjp today (file photo), viewed.",
+   "visual_check": "Sensitive (deaths): no stock. Line 1 official minister video of rescuers at the mine incline (file, 15 Dec). Line 2 PIB card of PMO meeting. Line 3 ECL photo: Arnold Dix studying mine maps with ECL officials at ECL HQ (viewed). Line 4 Coal India/ECL press bulletin 17:30 (textimg, viewed). Line 5 G Kishan Reddy at review meeting (file photo).",
    "no_official": "",
    "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
    "scope": "common"
@@ -281,7 +247,7 @@
    "visual_check": "All official, watched/viewed 07:40 IST: ADGPI Vijay Diwas film from 0 s (archival 1971 soldiers, then title cards - textimg); MoD photo of service chiefs under Field Marshal Manekshaw's statue (eve event, file); Rajnath Singh video from 8 s = the minister speaking (square, shown whole); President's video from 0 s = President Murmu arriving at Army House; Eastern Command photo = Army band performing 'Shaurya Tarangini' in Kolkata; MoD photo = Army band playing the new tunes (eve).",
    "no_official": "",
    "topic_id": "2026-12-16-vijay-diwas-55",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -340,7 +306,7 @@
    "visual_check": "Official: Modi at G20 Miami 2026 backdrop (waving) and Modi with Xi and Trump at the summit venue - both posted by @narendramodi at this same summit (day one), viewed. Stock: 'indian woman cooking on lpg gas stove' plainly matches the clean-cooking line; 'electric power transformer substation' matches the transformer line; 'young indian startup team working laptops' matches startups/AI line. | Note: No official VIDEO of the energy session found: X timelines not reachable (syndication rate-limited), PIB release 2350134 has no photos, pmindia.gov.in has no Session 2 page yet (404 at 03:35 IST). Official photos are day-one summit photos from @narendramodi. | 07:45 update: line 1 now MEA India photo from the Energy Abundance session itself (Modi speaking at the G20 table, viewed). | 10:40 update: line 1 = @narendramodi G20 Miami film from 70 s (Modi speaking at the summit table, 'Energy security is the foundation…' subtitle), watched; line 3 = MEA photo of Modi at the energy session.",
    "no_official": "",
    "topic_id": "2026-12-16-modi-g20-energy-session",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -468,7 +434,7 @@
    "visual_check": "Official: President Murmu file video (National Handicrafts Awards, 1920x1080, @rashtrapatibhvn, 11 Dec) on the line naming her; file photo of the President presenting an award (viewed). Stock: 'meenakshi amman temple madurai gopuram' (the named temple), 'bharatanatyam classical dance performance' (Kalakshetra is a Bharatanatyam institution), 'indian school students science exhibition' (children's science exhibition). | Note: Tour starts today - no photos yet. presidentofindia.nic.in release has no photos; PIB 2349982 has none; X timelines not reachable this run - file video/photo from @rashtrapatibhvn used.",
    "no_official": "",
    "topic_id": "2026-12-16-president-murmu-south-tour",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -529,7 +495,7 @@
    "visual_check": "Official PIB photos of the 15 Dec Jal Shakti programme (viewed): stage group shot under 'Garibi se Samriddhi ki Or' banner; C R Patil at the podium; collage of beneficiaries/sarpanches speaking; Minister of State at podium. Stock: 'indian village woman filling water from tap' for tap connections line; 'northeast india village people assam' for the DoNER event line.",
    "no_official": "",
    "topic_id": "2026-12-16-poverty-milestone-ministries",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -843,6 +809,74 @@
    "topic_id": "2026-12-16-zelenskyy-step-down-trump"
   },
   {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "no_official": "Checked UNPeacekeeping, UN_Spokesperson, UN, antonioguterres, UNDOF search, IDF, Nepal MoFA, Nepali Army on X 22:30 IST: no photo/video of the incident posted; only the MEA India statement card. Video: none from an official account (only news channels' posts, not used).",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Golan, southern Syria",
+   "icon": "globe",
+   "topic_id": "2026-12-16-undof-peacekeepers-killed-syria",
+   "scope": "own",
+   "headline": "Two UN peacekeepers killed in Syria; India condemns attack",
+   "headline_spoken": "Two United Nations peacekeepers from Nepal have been killed by artillery fire in southern Syria, and India has strongly condemned the attack.",
+   "body": "Two United Nations peacekeepers from Nepal have been killed and fifteen others wounded when an artillery shell hit a UN post in southern Syria. The soldiers served with the UN force that has watched over the buffer zone near the Golan Heights for decades. Israel's military said its troops fired the shell by mistake, apologised, and has ordered a quick inquiry. India strongly condemned the attack, paid tribute to the fallen Blue Helmets from Nepal, and called for a full investigation, urging all sides to keep UN peacekeepers safe.",
+   "sources_checked": "MEA India (X) 2133239727465672827 22:05 IST statement (India condemns attack of 16 Dec on UNDOF peacekeepers in southern Syria; tribute to fallen Blue Helmets from Nepal; UNSC Res 2589 accountability; investigation); Al-Monitor 16 Dec (2 UNDOF peacekeepers killed, 15 wounded, UN Position 12 Mount Hermon; IDF confirmed troops mistakenly fired artillery shell, apologised, inquiry ordered by Lt Gen Eyal Zamir); Haaretz 16 Dec (two Nepalese peacekeepers killed by accidental IDF artillery fire); Arab News 16 Dec",
+   "shots": [
+    {
+     "line": "Two United Nations peacekeepers from",
+     "card": {
+      "label": "SOUTHERN SYRIA",
+      "title": "Two UN peacekeepers killed",
+      "sub": "An artillery shell hit a UN post in southern Syria.",
+      "facts": [
+       [
+        "2",
+        "peacekeepers killed"
+       ],
+       [
+        "15",
+        "wounded"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The soldiers served with the",
+     "card": {
+      "label": "UN PEACEKEEPING",
+      "title": "UN force on the Golan",
+      "sub": "The force has watched over the buffer zone near the Golan Heights for decades.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel's military said its troops",
+     "card": {
+      "label": "INQUIRY",
+      "title": "Fired by mistake, says Israel",
+      "sub": "Israel's military apologised and has ordered a quick inquiry.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India strongly condemned the attack",
+     "image": "https://pbs.twimg.com/media/HZrKOSiWUAE-K7W?format=jpg&name=large",
+     "credit": "MEA India (X)",
+     "textimg": true
+    }
+   ],
+   "visual_check": "Sensitive (deaths): no stock, no footage of the dead. India line: MEA official statement card (viewed). Other lines VNN information cards with text from the body only."
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "data_card": false,
@@ -852,7 +886,7 @@
    "icon": "globe",
    "visual_check": "",
    "no_official": "",
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "Miami, United States",
    "headline": "G20 ends with Doral Declaration, UK takes over chair",
@@ -1001,7 +1035,7 @@
    "icon": "globe",
    "visual_check": "",
    "no_official": "",
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "Miami, United States",
    "headline": "Trump tells Erdogan Turkey will get F-35 jets quickly",
@@ -1146,7 +1180,7 @@
    "icon": "pin",
    "visual_check": "",
    "no_official": "Sensitive (deaths): no stock. Used USGS ShakeMap and PAGER exposure maps (official). China MEM / CGTN not usable (state media); NFRA still from 14 Dec already aired.",
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "Huining, Gansu, China",
    "headline": "China quake toll hits 62, 7,000 moved in freezing cold",
@@ -1802,52 +1836,53 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Bengaluru, Karnataka",
-   "headline": "Rohit hits 37th ODI ton as India pile on runs in Bengaluru",
-   "headline_spoken": "Rohit Sharma has struck his thirty-seventh one-day international century as India pile on runs against Sri Lanka in Bengaluru.",
+   "headline": "Rohit's 179 powers India to series-levelling win",
+   "headline_spoken": "Rohit Sharma's one hundred and seventy-nine powers India to a ninety-six run win over Sri Lanka in Bengaluru, levelling the series.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
-   "sources_checked": "BCCI (X) 16 Dec: 2133141783689539924 (Rohit 37th ODI century, 2 hundreds in a row), 2133134199209218461 (century opening stand Gill-Rohit), 2133139303396171985 (Gill 21st ODI fifty), 2133145286394692069 (Rohit shots video); Google live score 16:35 IST India 239/2 (31 ov), Rohit 148* off 105 (Indian Express); Sportstar live 'Rohit scores century, Kohli at crease after Gill departs'; Times of India live 'Virat Kohli falls cheaply'; Sportskeeda 2nd ODI Rohit fifty; 1st ODI result SL won (BCCI X)",
-   "body": "Rohit Sharma has struck his thirty-seventh one-day international century, his second in a row, as India pile on runs against Sri Lanka in the second match in Bengaluru. Rohit and captain Shubman Gill put on a century stand for the opening wicket at the Chinnaswamy Stadium. Gill made his twenty-first ODI half-century before he fell, and Virat Kohli was also out cheaply. At the time of this report, India were two hundred and thirty-nine for two after thirty-one overs, with Rohit unbeaten on one hundred and forty-eight off one hundred and five balls. Sri Lanka lead the three-match series one-nil, so India need a win here to keep it alive.",
+   "sources_checked": "bcci.tv match centre 2nd ODI 16 Dec (India win by 96 runs; IND 397/8, SL 301 in 39.4 ov; Wellalage 94, Hasaranga 58; Siraj 3/83, Bumrah 2/37); BCCI (X) 2133181333107310888 (innings break 397/8, Rohit 179, fifties Kishan, Gill), 2133165155630637368 (179 off 122, 16 fours 11 sixes), 2133238479748489405 (Bumrah seals win, 100th ODI win v SL, series 1-1), 2133243045835612619 (Rohit Player of the Match, back-to-back hundreds, 37th ODI ton); X trending Dunith Wellalage, Siraj, Sri Lanka",
+   "body": "Rohit Sharma's blazing one hundred and seventy-nine has powered India to a ninety-six run win over Sri Lanka in the second one-day international in Bengaluru. Rohit hit sixteen fours and eleven sixes off one hundred and twenty-two balls, his thirty-seventh ODI century and his second in a row. With half-centuries from Ishan Kishan and captain Shubman Gill, India made three hundred and ninety-seven for eight. Sri Lanka were bowled out for three hundred and one, despite ninety-four from Dunith Wellalage, as Mohammed Siraj took three wickets. Jasprit Bumrah sealed the win, India's hundredth ODI victory over Sri Lanka, and the series is now level at one-all ahead of the decider.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Rohit Sharma has struck his",
+     "line": "Rohit Sharma's blazing one hundred",
      "image": "https://video.twimg.com/amplify_video/2133144905811894272/vid/avc1/1920x1080/yRB_0lUUhkqYZkGP.mp4",
      "start": 0,
      "credit": "BCCI (X)"
     },
     {
-     "line": "Rohit and captain Shubman Gill",
+     "line": "Rohit hit sixteen fours",
+     "image": "https://pbs.twimg.com/media/HZrK-p2aMAAKJn8?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "With half-centuries from Ishan",
      "image": "https://pbs.twimg.com/media/HZppdKkbkAAf_Wg?format=jpg&name=large",
      "credit": "BCCI (X)"
     },
     {
-     "line": "Gill made his twenty-first ODI",
-     "image": "https://pbs.twimg.com/media/HZpuz_facAA-AiJ?format=jpg&name=large",
+     "line": "Sri Lanka were bowled out",
+     "image": "https://pbs.twimg.com/media/HZrDH6Sb0AA6brD?format=jpg&name=large",
      "credit": "BCCI (X)"
     },
     {
-     "line": "At the time of this",
-     "image": "https://pbs.twimg.com/media/HZpyYPAaEAAoOTa?format=jpg&name=large",
+     "line": "Jasprit Bumrah sealed the win",
+     "image": "https://video.twimg.com/amplify_video/2133238368335183875/vid/avc1/1920x1080/lvih73MIRttgG5Cg.mp4",
+     "start": 6,
      "credit": "BCCI (X)"
-    },
-    {
-     "line": "Sri Lanka lead the three-match",
-     "image": "pictures/bcci_HZbsLQcbsAEDUyl.jpg",
-     "credit": "BCCI (X) • File photo",
-     "textimg": true
     }
    ],
    "visual_check": "",
    "no_official": "",
    "topic_id": "2026-12-16-ind-sl-2nd-odi-bengaluru",
-   "scope": "own",
-   "video_check": "BCCI (X) 16 Dec 'Delightful shots, super sixes' 1920x1080, 19 s: Rohit batting at Chinnaswamy, scorebug IND v SL - frames viewed from 0 s. Photos viewed: Gill+Rohit mid-pitch, Gill raising bat, Rohit hundred celebration."
+   "scope": "common",
+   "video_check": "BCCI (X) 16 Dec 'Delightful shots, super sixes' 1920x1080, 19 s: Rohit batting at Chinnaswamy, scorebug IND v SL - frames viewed from 0 s. Photos viewed: Gill+Rohit mid-pitch, Gill raising bat, Rohit hundred celebration. | 22:21: BCCI 'Bumrah seals the win' 1920x1080 60 s watched (scorebug SL 301-9, Bumrah wicket, team celebrations, handshakes); Rohit Player of the Match card (179 off 122, textimg) and Siraj with team-mates photo viewed."
   },
   {
    "data_card": false,
@@ -2078,7 +2113,7 @@
    "visual_check": "ISRO video (848x478 landscape webm with audio, 1 min 52 s, from the 15 Dec release page): frames at 20 s show IL-76 and drogue, at 60 s twin red-white main canopies – start 50. ISRO photo (567x378 webp – small) shows two red-white canopies with platform over fields; if the render cannot take webm/webp, local copies at scratchpad/ct/para.webm and ct/para.jpg.",
    "no_official": "",
    "topic_id": "2026-12-16-gaganyaan-two-stage-parachute-test",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "Tech News",
@@ -2130,7 +2165,7 @@
    "visual_check": "All four photos are from CMO Andhra Pradesh (X) post 2132437252869607764 (14 Dec): Naidu chairing the SHIGRA review meeting with officials and dashboard screens the day before the launch – marked File photo. Pawan Kalyan is not in these photos. No launch-day (15 Dec) CMO post ID found in time.",
    "no_official": "",
    "topic_id": "2026-12-16-andhra-shigra-legal-ai-stack",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "data_card": false,
@@ -2289,7 +2324,74 @@
    "visual_check": "Shots 1 and 3: two different official portraits of Prof. Pradeep from IIT Madras press releases (Aug 2026 landscape 2048x1365; Feb 2024 square), both viewed - he is seated in front of bookshelves, no other logos/text. Shot 4 stock: should show water flowing from a tap / clean drinking water in an Indian setting - matches the line on safe drinking water; reject if it shows a non-Indian setting or a branded product. Shots 2 and 5: VNN cards, text only from the body.",
    "no_official": "No IIT Madras press-release photo or X post for this NAI honour found (iitm.ac.in press-release list checked 03:30 IST - latest Pradeep release is the Aug 2026 European Academy one, its portrait reused); NAI site has only the list PDF.",
    "topic_id": "2026-12-16-pradeep-nai-fellow",
-   "scope": "own"
+   "scope": "common"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "no_official": "",
+   "section": "National News",
+   "tag": "SCIENCE",
+   "place": "Hyderabad, Telangana",
+   "icon": "globe",
+   "topic_id": "2026-12-16-satheesh-reddy-aiaa-fellow",
+   "scope": "own",
+   "headline": "Ex-DRDO chief Satheesh Reddy elected US aerospace Fellow",
+   "headline_spoken": "Former DRDO chief G Satheesh Reddy has been elected a Fellow of the American Institute of Aeronautics and Astronautics.",
+   "body": "Former Defence Research and Development Organisation chief G Satheesh Reddy has been elected a Fellow of the American Institute of Aeronautics and Astronautics, one of the top honours in aerospace. He is only the second Indian scientist to get it, after the late Professor Roddam Narasimha in nineteen ninety-three. The institute named him in its Fellows class of twenty twenty-seven for four decades of work in defence and aerospace research. As DRDO chief, he led Mission Shakti, India's first anti-satellite missile test, and the hypersonic technology demonstrator. For students, his journey from an engineering college in Hyderabad to the world's top aerospace society shows where science can take you.",
+   "sources_checked": "AIAA (X) 2132893764180234692, 15 Dec (Class of 2027 Fellows; card shows G Satheesh Reddy, National Security Advisory Board); DD News 16 Dec (second Indian in about nine decades after Prof Roddam Narasimha 1993; HSTDV, Mission Shakti; induction 17 May 2027 Washington DC); Deccan Chronicle 16 Dec (JNTU Hyderabad alumnus, chief architect of Mission Shakti, four decades); IIT Hyderabad (X) 2133151434342367559; Aeronautical Society of India (X) 2133151102157885939; X trending #CongratulationsDrReddy, Fellowship, DRDO Chief",
+   "shots": [
+    {
+     "line": "Former Defence Research and Development",
+     "image": "https://video.twimg.com/ext_tw_video/2007786542023204864/pu/vid/avc1/1920x1080/SYi4VEJvfDIKe-yc.mp4",
+     "start": 11,
+     "credit": "G Satheesh Reddy (X) • File video"
+    },
+    {
+     "line": "He is only the second",
+     "image": "https://pbs.twimg.com/media/HZpqcpAaEAAMUlU?format=jpg&name=large",
+     "credit": "IIT Hyderabad (X)",
+     "textimg": true
+    },
+    {
+     "line": "The institute named him",
+     "image": "https://pbs.twimg.com/media/HZmPYD2XkAExLrM?format=jpg&name=large",
+     "credit": "AIAA (X)",
+     "textimg": true
+    },
+    {
+     "line": "As DRDO chief, he led",
+     "image": "https://pbs.twimg.com/media/G90Ys8lbsAEmSZ8?format=jpg&name=large",
+     "credit": "G Satheesh Reddy (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "For students, his journey",
+     "card": {
+      "label": "SCIENCE",
+      "title": "Second Indian AIAA Fellow",
+      "sub": "After Professor Roddam Narasimha in 1993, G Satheesh Reddy joins the class of 2027.",
+      "facts": [
+       [
+        "1993",
+        "first Indian, Narasimha"
+       ],
+       [
+        "2027",
+        "Reddy's class"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "All official. Video: Reddy's own post, Tejas-25 seminar Bengaluru Jan 2026, 1920x1080, from 11 s = 'Address by guest of honour Dr G Satheesh Reddy' slide with him at the lectern (file). IIT Hyderabad congratulations card with his photo; AIAA Fellows class of 2027 card listing him; his Tejas-25 photo at the lectern with his achievements slide (Mission Shakti listed). Card text from body.",
+   "video_check": "Tejas-25 video 1920x1080 landscape with sound, 31 s; frames viewed, start 11 s on his address."
   },
   {
    "section": "National News",
@@ -2461,7 +2563,7 @@
    "visual_check": "Shot 1: official CISF CCTV clip, landscape 1024x576, 24 s with sound track, viewed frames 0.5-22 s: airport hall, two passengers on escalator, one falls backwards, CISF officer at the bottom stops the escalator and climbs up - matches the story; no other channel logo. Played from start so the fall and rescue run under the opening line. Shot 2: the same post's official video thumbnail (different asset, still frame of the escalator). Cards for the rescue/outcome lines so the clip is not reused.",
    "no_official": "",
    "topic_id": "2026-12-16-cisf-goa-escalator-rescue",
-   "scope": "own"
+   "scope": "common"
   }
  ]
 }
