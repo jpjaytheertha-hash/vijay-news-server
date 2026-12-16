@@ -89,6 +89,79 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Asansol, West Bengal",
+   "headline": "Bengal mine toll rises to 18, Australian expert called in",
+   "headline_spoken": "Eighteen miners are now confirmed dead at a coal mine in West Bengal, and an Australian rescue expert has been called in.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "Eastern Coalfields Limited (X) 2133047412826820937 press bulletin, status 08:30 IST 16 Dec (18 confirmed dead, 8 recovered, 10 located); Open Magazine 16 Dec 09:59 IST (18 dead per ECL bulletin, 85 Army personnel); Deccan Herald 16 Dec 08:21 IST (eight bodies recovered, Army and Australian team join); Nation Press 16 Dec 09:23 IST (Arnold Dix expected this afternoon); G Kishan Reddy (X) 2133046043894001748 (Govt seeks Arnold Dix's help)",
+   "body": "Eighteen miners are now confirmed dead after the blast at the Chinakuri coal mine near Asansol in West Bengal, Eastern Coalfields said this morning. Ten more bodies have been located deep inside the mine, and rescuers are working to bring them out, after eight were recovered so far. Officials have still given differing counts of how many workers may be trapped underground. Eighty-five Army personnel are joining the operation, as toxic gases and a damaged ventilation fan slow the teams. Union Coal Minister G Kishan Reddy says the government has sought the help of Australian tunnelling expert Arnold Dix, who guided the Silkyara tunnel rescue in twenty twenty-three. Dix is expected to reach Asansol later today.",
+   "image_query": "coal mine rescue team",
+   "image_queries": [
+    "coal mine rescue team",
+    "coal mine entrance india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Eighteen miners are now confirmed",
+     "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
+     "start": 0,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Ten more bodies have been",
+     "image": "https://pbs.twimg.com/media/HZobUBqbkAAMcSu?format=jpg&name=large",
+     "textimg": true,
+     "credit": "Eastern Coalfields Limited (X)"
+    },
+    {
+     "line": "Officials have still given differing",
+     "card": {
+      "label": "MINE RESCUE",
+      "title": "Chinakuri No. 3 colliery",
+      "sub": "Eighteen confirmed dead; counts of those trapped still differ.",
+      "facts": [
+       [
+        "18",
+        "confirmed dead"
+       ],
+       [
+        "8",
+        "bodies recovered"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eighty-five Army personnel are joining",
+     "image": "https://video.twimg.com/amplify_video/2132873024114483205/vid/avc1/848x478/VWdvTlKjsEHXae6e.mp4",
+     "start": 0,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Union Coal Minister G Kishan",
+     "image": "https://pbs.twimg.com/media/HZlDwbEboAAp5Bd?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Dix is expected to reach",
+     "image": "https://pbs.twimg.com/media/HZoaD5aa8AAImwd?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X) • File photo"
+    }
+   ],
+   "visual_check": "Sensitive (deaths): no stock. Line 1 and 4: official @kishanreddybjp videos (rescuers with breathing apparatus entering the incline; lit mine tunnel), watched. Line 2: ECL press bulletin card 08:30 IST 16 Dec (textimg), viewed. Line 3: VNN card, figures from body only. Line 5: minister G Kishan Reddy at review meeting (@kishanreddybjp photo). Line 6: Arnold Dix in hard hat at Silkyara 2023, posted by @kishanreddybjp today (file photo), viewed.",
+   "no_official": "",
+   "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "headline": "India marks Vijay Diwas, 55 years since 1971 victory",
    "headline_spoken": "India marks Vijay Diwas, fifty-five years since victory in the nineteen seventy-one war.",
@@ -149,73 +222,6 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
-   "place": "Asansol, West Bengal",
-   "headline": "Army, Australian experts join Bengal mine rescue",
-   "headline_spoken": "The Army and experts from Australia join the rescue at a coal mine in West Bengal, where five miners have died.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "pin",
-   "sources_checked": "ThePrint/PTI 'Bengal mine blast: Death toll rises to five, 53 trapped; Army, Australian teams to join rescue ops' (15 Dec 22:46 IST); Deccan Herald 'Toll rises to five, Army and Australian team join rescue' (15 Dec 21:55); The Statesman (four bodies beyond Level 28, CM confirms); G Kishan Reddy (X) 2132873079592542358 and 2132810602049647076 (rescue update, review meetings); Coal India Limited (X) 2132884095294443974 (16 SCCL rescuers with breathing apparatus reach Durgapur 16 Dec)",
-   "body": "The Army and a team of specialists from Australia are joining the rescue at the Chinakuri coal mine near Asansol in West Bengal, where five miners are now confirmed dead. Rescuers recovered four more bodies on Tuesday, while around fifty workers are still feared trapped, though official counts differ. Teams have pushed about one point two kilometres inside, but toxic gases and a damaged main ventilation fan are slowing them, and five rescuers fell ill from the fumes. Union Coal Minister G Kishan Reddy says specialised teams from several coal companies are at the site, and sixteen trained rescuers from Singareni are also joining. The minister has been reviewing the operation with officials in a series of meetings.",
-   "image_query": "coal mine rescue team",
-   "image_queries": [
-    "coal mine rescue team",
-    "coal mine entrance india"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "The Army and a team",
-     "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
-     "start": 0,
-     "credit": "G Kishan Reddy (X)"
-    },
-    {
-     "line": "Rescuers recovered four more bodies",
-     "card": {
-      "label": "MINE RESCUE",
-      "title": "Chinakuri No. 3 colliery",
-      "sub": "Five miners confirmed dead; around fifty still feared trapped, official counts differ.",
-      "facts": [
-       [
-        "5",
-        "dead"
-       ],
-       [
-        "about 50",
-        "feared trapped"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Teams have pushed about one",
-     "image": "https://video.twimg.com/amplify_video/2132873024114483205/vid/avc1/848x478/VWdvTlKjsEHXae6e.mp4",
-     "start": 0,
-     "credit": "G Kishan Reddy (X)"
-    },
-    {
-     "line": "Union Coal Minister G Kishan",
-     "image": "https://pbs.twimg.com/media/HZlDwbEboAAp5Bd?format=jpg&name=large",
-     "credit": "G Kishan Reddy (X)"
-    },
-    {
-     "line": "The minister has been reviewing",
-     "image": "https://pbs.twimg.com/media/HZlDvupaEAAZoQ8?format=jpg&name=large",
-     "credit": "G Kishan Reddy (X)"
-    }
-   ],
-   "visual_check": "Sensitive (deaths): no stock. Official videos from @kishanreddybjp watched: rescuers in helmets and breathing apparatus entering the incline (sign 'Travelling Roadway') and walking a lit mine tunnel - landscape 848x478. Two @kishanreddybjp photos viewed: minister G Kishan Reddy at a review meeting at the Ministry of Coal and Mines. Line 2 is a VNN card with facts from the body only.",
-   "no_official": "",
-   "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
-   "scope": "common"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "place": "Miami, United States",
    "headline": "Modi pitches G20 clean cooking pact, 100 GW nuclear goal",
    "headline_spoken": "At the G20 summit, Prime Minister Modi proposes a clean cooking partnership and sets a one hundred gigawatt nuclear goal.",
@@ -224,7 +230,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "sources_checked": "PIB release 2350134 (English page) / 2350135 (Hindi) 'Prime Minister's remarks at the G20 Summit: Session 2 Energy Abundance' (PMO, posted 16 Dec 00:14 IST, read 03:30 IST, full text of the speech); pmindia.gov.in news list (Session 1 remarks and ACITI summit 15 Dec, same summit, read 03:35); yesterday's verified research common/research/2026-12-15-modi-g20-deep-fair-fast.md (summit schedule: energy and innovation sessions on day two). NOTE: second independent outlet for Session 2 not found by search at 03:40 IST - PIB Hindi + English releases carry the full official text.; narendramodi.in (PM official website) G20 energy session text; MEA India (X) 2132919635020316929 (PM at G20 Energy Abundance session, clean cooking partnership)",
+   "sources_checked": "PIB release 2350134 (English page) / 2350135 (Hindi) 'Prime Minister's remarks at the G20 Summit: Session 2 Energy Abundance' (PMO, posted 16 Dec 00:14 IST, read 03:30 IST, full text of the speech); pmindia.gov.in news list (Session 1 remarks and ACITI summit 15 Dec, same summit, read 03:35); yesterday's verified research common/research/2026-12-15-modi-g20-deep-fair-fast.md (summit schedule: energy and innovation sessions on day two). NOTE: second independent outlet for Session 2 not found by search at 03:40 IST - PIB Hindi + English releases carry the full official text.; narendramodi.in (PM official website) G20 energy session text; MEA India (X) 2132919635020316929 (PM at G20 Energy Abundance session, clean cooking partnership); Narendra Modi (X) 2133041928128094684 (16 Dec 09:00 IST G20 Miami video, Modi at energy session)",
    "body": "Prime Minister Narendra Modi has proposed a G20 Clean Cooking Partnership, as the summit in Miami turned to energy overnight. He said one in every four people worldwide still cooks without clean fuel, while India has given LPG connections to ten and a half crore women. Modi said non-fossil sources now make up about fifty-five percent of India's power capacity, and India is aiming for one hundred gigawatts of nuclear power by twenty-forty-seven. He called for joint work on grid equipment, saying large transformers can take four years to arrive. On artificial intelligence, he proposed giving researchers and startups in the Global South computing credits through a G20 partnership.",
    "image_query": "g20 summit miami leaders",
    "image_queries": [
@@ -235,8 +241,9 @@
    "shots": [
     {
      "line": "Prime Minister Narendra Modi has",
-     "image": "https://pbs.twimg.com/media/HZmZkjjXcAA-Fau?format=jpg&name=large",
-     "credit": "MEA India (X)"
+     "image": "https://video.twimg.com/amplify_video/2132960606705885184/vid/avc1/1920x1080/JUhnwgDbmqKyYQL3.mp4",
+     "start": 70,
+     "credit": "Narendra Modi (X)"
     },
     {
      "line": "He said one in every",
@@ -248,8 +255,8 @@
     },
     {
      "line": "Modi said non-fossil sources now",
-     "image": "https://pbs.twimg.com/media/HZg5OwcbYAETWh1?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "image": "https://pbs.twimg.com/media/HZmZkjjXcAA-Fau?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
      "line": "He called for joint work",
@@ -266,7 +273,7 @@
      ]
     }
    ],
-   "visual_check": "Official: Modi at G20 Miami 2026 backdrop (waving) and Modi with Xi and Trump at the summit venue - both posted by @narendramodi at this same summit (day one), viewed. Stock: 'indian woman cooking on lpg gas stove' plainly matches the clean-cooking line; 'electric power transformer substation' matches the transformer line; 'young indian startup team working laptops' matches startups/AI line. | Note: No official VIDEO of the energy session found: X timelines not reachable (syndication rate-limited), PIB release 2350134 has no photos, pmindia.gov.in has no Session 2 page yet (404 at 03:35 IST). Official photos are day-one summit photos from @narendramodi. | 07:45 update: line 1 now MEA India photo from the Energy Abundance session itself (Modi speaking at the G20 table, viewed).",
+   "visual_check": "Official: Modi at G20 Miami 2026 backdrop (waving) and Modi with Xi and Trump at the summit venue - both posted by @narendramodi at this same summit (day one), viewed. Stock: 'indian woman cooking on lpg gas stove' plainly matches the clean-cooking line; 'electric power transformer substation' matches the transformer line; 'young indian startup team working laptops' matches startups/AI line. | Note: No official VIDEO of the energy session found: X timelines not reachable (syndication rate-limited), PIB release 2350134 has no photos, pmindia.gov.in has no Session 2 page yet (404 at 03:35 IST). Official photos are day-one summit photos from @narendramodi. | 07:45 update: line 1 now MEA India photo from the Energy Abundance session itself (Modi speaking at the G20 table, viewed). | 10:40 update: line 1 = @narendramodi G20 Miami film from 70 s (Modi speaking at the summit table, 'Energy security is the foundation…' subtitle), watched; line 3 = MEA photo of Modi at the energy session.",
    "no_official": "",
    "topic_id": "2026-12-16-modi-g20-energy-session",
    "scope": "own"
@@ -579,6 +586,64 @@
    "no_official": "Shivraj Singh Chouhan's media remarks not shown (no official photo/video URL reachable; he is not named in the body). PIB releases 2349937 and 2349942 carry no photos.",
    "topic_id": "2026-12-16-us-deal-farm-pharma-safeguards",
    "scope": "own"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Belarus-Ukraine border",
+   "headline": "Russia, Ukraine hold second stage of biggest prisoner swap",
+   "headline_spoken": "Russia and Ukraine hold the second stage of the biggest prisoner exchange of the war.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "CBS News 'Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border' (15 Dec); AP via ABC News 'major prisoner swap underway, exchanging 500 from each side' (15 Dec); Kyiv Independent 15 Dec (US envoys expected at Dec 16 exchange); Volodymyr Zelenskyy (X) 2132917131901813144, 2132874752633303252, 2132880144692109815",
+   "body": "Russia and Ukraine are set to carry out the second stage of the biggest prisoner exchange of the war today, at the border between Belarus and Ukraine. On the first day, five hundred prisoners of war from each side were handed over, and freed Ukrainian soldiers wrapped themselves in their national flag as they reached home. President Volodymyr Zelensky said he hopes the second stage goes smoothly, and thanked the United States for backing what he called a principled humanitarian process. The swap was agreed at talks in Abu Dhabi in November, with the United States and the United Arab Emirates mediating, and is meant to cover three thousand four hundred and four prisoners in all. Some of those freed are seriously ill or badly wounded. Two American envoys are expected at the border for the exchange.",
+   "image_query": "ukrainian soldiers flags prisoner exchange",
+   "image_queries": [
+    "ukrainian soldiers flags prisoner exchange",
+    "border crossing buses night"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Russia and Ukraine are set",
+     "image": "https://video.twimg.com/amplify_video/2132874602665713664/vid/avc1/1920x1080/ZnJdIcFFz30lsPVz.mp4",
+     "start": 6,
+     "credit": "Volodymyr Zelenskyy (X)"
+    },
+    {
+     "line": "On the first day, five",
+     "image": "https://pbs.twimg.com/media/HZmC8w_WEAAZYio?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
+    },
+    {
+     "line": "President Volodymyr Zelensky said he",
+     "image": "https://video.twimg.com/amplify_video/2132917055053582337/vid/avc1/1920x1080/ITKuRHp-m4-0BSBo.mp4",
+     "start": 4,
+     "credit": "Volodymyr Zelenskyy (X)"
+    },
+    {
+     "line": "The swap was agreed at",
+     "image": "https://pbs.twimg.com/media/HZmDAkRXAAAtvj2?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
+    },
+    {
+     "line": "Some of those freed are",
+     "image": "https://pbs.twimg.com/media/HZmC7vQXMAAImSQ?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
+    },
+    {
+     "line": "Two American envoys are expected",
+     "image": "https://pbs.twimg.com/media/HZmDBlGXoAA-rRI?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X)"
+    }
+   ],
+   "visual_check": "All official @ZelenskyyUa, viewed/watched 10:35 IST: line 1 'Home' film from 6 s (freed soldiers in flags, coordination HQ staff, buses at the border at night); line 2 photo freed soldiers holding a brigade banner; line 3 Zelensky's address video (Zelensky speaking); line 4 freed soldiers with a unit flag; line 5 smiling freed soldier wrapped in flags; line 6 crowd and buses at the border at night.",
+   "no_official": "",
+   "topic_id": "2026-12-16-russia-ukraine-pow-swap-biggest",
+   "scope": "common"
   },
   {
    "section": "International News",

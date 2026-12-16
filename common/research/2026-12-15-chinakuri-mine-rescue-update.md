@@ -22,3 +22,8 @@ no_official:
 - Army personnel to be deployed; specialised Australian team expected on site Wed 16 Dec. Rescuers reached ~1.2 km inside; toxic/explosive gases, damaged main fan, debris block progress
 - Official @CoalIndiaHQ card 15 Dec 22:32 IST (verified open): 4 rescue teams continue underground; extra telephone installed at 19th pillar; 16 trained SCCL rescuers with breathing apparatus reach Durgapur 16 Dec
 - Media: https://x.com/CoalIndiaHQ/status/2132884095294443974 (4 text infographic cards in Hindi/Bengali, credit Coal India Limited (X)); image URLs not extractable (X blocks query strings) – screenshot/crop or re-card with own text
+
+## UPDATE 16 Dec 10:40 IST (en)
+- ECL press bulletin, status 08:30 16 Dec (@easterncoal X 2133047412826820937): 10 more bodies located; confirmed fatalities 18; 8 recovered (1 on 13 Dec night, 7 overnight); recovering remaining 10. Also Open Magazine 16 Dec 09:59 (18 dead per ECL; 85 Army personnel deployed; trapped count unresolved 40/50-60/57). Deccan Herald/Statesman/Free Press: 8 dead (recovered), ~50 trapped.
+- G Kishan Reddy (X 2133046043894001748, 09:16 IST): Govt sought help of Prof Arnold Dix (Australia, Silkyara-Barkot 2023); Dix expected to arrive in India this afternoon and go to Asansol (Nation Press 09:23).
+- Media: ECL bulletin card https://pbs.twimg.com/media/HZobUBqbkAAMcSu (textimg); Dix file photo https://pbs.twimg.com/media/HZoaD5aa8AAImwd (credit G Kishan Reddy (X) • File photo).
