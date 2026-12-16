@@ -430,7 +430,7 @@
     "Orange alert for cold day in 14 districts of Uttar Pradesh"
    ],
    "scope": "common",
-   "visual_check": "Line 1 stock: a fog-covered road on a winter morning – generic north Indian winter fog, matches topic; not a place-scenery shot.",
+   "visual_check": "Line 1 stock: a fog-covered road on a winter morning – generic north Indian winter fog, matches topic; not a place-scenery shot. | 04:30 QC-sheet review: stock 'dense fog highway traffic india winter' replaced by VNN card (render picked an off-topic clip).",
    "no_official": "Checked mausam.imd.gov.in press releases (latest found 12 Dec) and @Indiametdept posts via search – no image for 16–17 Dec.",
    "place": "Lucknow, Uttar Pradesh",
    "icon": "thermo",
@@ -448,11 +448,13 @@
    "shots": [
     {
      "line": "Dense fog and a cold",
-     "query": "dense fog highway traffic india winter",
-     "need": [
-      "fog",
-      "traffic"
-     ]
+     "card": {
+      "label": "COLD WAVE",
+      "title": "Fog and cold grip north India",
+      "sub": "Dense fog and a cold wave are tightening their grip on north India.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Delhi recorded its coldest morning",
@@ -1093,20 +1095,22 @@
    "icon": "calendar",
    "sources_checked": "Business Standard live blog 16 Dec 2026 (url ...126121600094): Sensex -922.59 (1.09%) to 83,537.32, Nifty -233.90 (0.9%) to 25,666.70, 22 of 30 Sensex stocks lower, HCL Tech worst then SBI, Infosys, TCS; Sun Pharma, Tata Steel, Power Grid best; PSU Bank index nearly -4%; reasons: global risk aversion, weak tech, monetary tightening fears, uncertainty over final tariff structure of India-US interim trade deal. Upstox market wrap 16 Dec 2026 (16:53 IST): Sensex 83,537.32; PSU Bank -3.6%, IT -2.8%; HCL Tech -4.3%, SBI -4%, Infosys -3.1%. Free Press Journal + IBTimes rupee stories 16 Dec repeat Sensex -922.59 to 83,537.32 and Nifty -233.90 to 25,666.70.",
    "body": "Indian shares had a heavy session yesterday, with the benchmark indices falling about one per cent. The Sensex lost nine hundred and twenty-three points to close at eighty-three thousand five hundred and thirty-seven. The Nifty fell two hundred and thirty-four points to end at twenty-five thousand six hundred and sixty-seven. Public sector bank and information technology stocks led the fall, with HCL Technologies, State Bank of India and Infosys among the top losers. Sun Pharma, Tata Steel and Power Grid bucked the trend. Weak global cues, fears of tighter central bank policy and uncertainty over final tariffs under the India-US interim trade deal weighed on sentiment.",
-   "image_query": "bombay stock exchange mumbai",
+   "image_query": "stock market trading screen",
    "image_queries": [
-    "bombay stock exchange mumbai",
-    "stock market screen red"
+    "stock market trading screen",
+    "stock market chart screen red"
    ],
-   "place_query": "Bombay Stock Exchange Dalal Street",
+   "place_query": "",
    "shots": [
     {
      "line": "Indian shares had a heavy",
-     "query": "bombay stock exchange building mumbai",
-     "need": [
-      "stock",
-      "exchange"
-     ]
+     "card": {
+      "label": "MARKETS",
+      "title": "A heavy session for Indian shares",
+      "sub": "Indian shares had a heavy session yesterday, with the benchmark indices falling about one per cent.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The Sensex lost nine hundred",
@@ -1216,7 +1220,7 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Stock shot: should show the BSE tower / Dalal Street in Mumbai – fits an Indian market-close story and its place. Rest are VNN cards with numbers from the body.",
+   "visual_check": "Stock shot: should show the BSE tower / Dalal Street in Mumbai – fits an Indian market-close story and its place. Rest are VNN cards with numbers from the body. | 04:30 QC-sheet review: stock 'bombay stock exchange building mumbai' replaced by VNN card (render picked an off-topic clip).",
    "no_official": "Searched X for @NSEIndia/@BSEIndia posts on the 16 Dec close – nothing found; routine market close has no official event photo.",
    "topic_id": "2026-12-17-sensex-falls-923",
    "scope": "common"
@@ -1347,10 +1351,10 @@
    "body": "The rupee gave up some of its recent gains yesterday, slipping twelve paise to settle at ninety-two point one one against the US dollar. A day earlier, it had closed at a nine-month high. Costlier crude oil, a firmer dollar and the sell-off in local shares weighed on the currency. Brent crude rose nearly one per cent to about eighty-four dollars a barrel, which raises India's import bill. Hopes around the India-US interim trade deal and recent foreign investment limited the losses. One currency analyst expects the rupee to trade between ninety-one point eight five and ninety-two point five in the near term.",
    "image_query": "indian rupee notes dollar",
    "image_queries": [
-    "indian rupee currency notes",
-    "oil barrels crude price"
+    "indian rupee notes dollar",
+    "indian rupee currency notes"
    ],
-   "place_query": "Reserve Bank of India Mumbai",
+   "place_query": "",
    "shots": [
     {
      "line": "The rupee gave up some",
@@ -1404,11 +1408,13 @@
     },
     {
      "line": "Brent crude rose nearly one",
-     "query": "crude oil barrels refinery storage",
-     "need": [
-      "oil",
-      "barrel"
-     ]
+     "card": {
+      "label": "CRUDE OIL",
+      "title": "Brent up nearly one per cent",
+      "sub": "Brent crude rose nearly one per cent to about eighty-four dollars a barrel, which raises India's import bill.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Hopes around the India-US interim",
@@ -1449,7 +1455,7 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Stock 1: close-up of Indian rupee notes – plainly the currency story. Stock 2: oil barrels – generic crude-oil visual, not place-specific. Rest VNN cards.",
+   "visual_check": "Stock 1: close-up of Indian rupee notes – plainly the currency story. Stock 2: oil barrels – generic crude-oil visual, not place-specific. Rest VNN cards. | 04:30 QC-sheet review: stock 'crude oil barrels refinery storage' replaced by VNN card (render picked an off-topic clip).",
    "no_official": "Searched for RBI/exchange official posts on the day's rupee move – none; reference rate data has no photo.",
    "topic_id": "2026-12-17-rupee-92-11",
    "scope": "common"
@@ -2246,20 +2252,22 @@
    "icon": "thermo",
    "sources_checked": "Tribune India 16 Dec 20:20 IST (Jal Shakti Ministry statement: NMCG to monitor four-year study 'Glacier Melt Runoff Changes... Upper Ganga Basin' by NIH Roorkee with IIT Roorkee, started 8 Jan, up to Devprayag incl. Bhagirathi/Alaknanda; Oct 19-31 field campaign; new weather station near Chorabari and Companion glaciers at Kedarnath plus instruments on Saraswati river; Gangotri station; mass measurements at Chorabari, Companion, Satopanth; eight benchmark glaciers Gangotri, Satopanth, Nanda Ghunti, Pindari, Chorabari, Khatling, Doodhganga, Raikana); Asian Age 16 Dec 19:22 IST (Ministry of Jal Shakti: mass balance analysed for Chorabari, Satopanth, Pindari; same study title, NIH + IIT Roorkee, eight glaciers); headlines also seen from PIB ('From Himalayan Glaciers to the Ganga: NMCG Advances Scientific Monitoring', 16 Dec), ThePrint, DD India, Business Standard (via Google News, 16 Dec).",
    "body": "Scientists are now closely tracking how melting Himalayan glaciers feed the river Ganga. The National Mission for Clean Ganga is backing a four-year study by the National Institute of Hydrology and the Indian Institute of Technology in Roorkee. The team has picked eight benchmark glaciers, including Gangotri, Satopanth, Pindari and Chorabari. New weather and river monitoring stations have been set up near Kedarnath, close to the Chorabari glacier. Changes in ice mass have already been measured on three of the glaciers. The Jal Shakti Ministry says the data will show how a warming climate could change the river's water supply in the years ahead.",
-   "image_query": "himalayan glacier gangotri",
+   "image_query": "ganga river rishikesh",
    "image_queries": [
-    "himalayan glacier gangotri",
-    "ganga river rishikesh"
+    "ganga river rishikesh",
+    "ganga river rishikesh uttarakhand"
    ],
    "place_query": "Ganga river Uttarakhand mountains",
    "shots": [
     {
      "line": "Scientists are now closely tracking how",
-     "query": "himalayan glacier snow mountains india",
-     "need": [
-      "glacier",
-      "mountain"
-     ]
+     "card": {
+      "label": "HIMALAYAN GLACIERS",
+      "title": "Tracking glacier melt into the Ganga",
+      "sub": "Scientists are now closely tracking how melting Himalayan glaciers feed the river Ganga.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The National Mission for Clean",
@@ -2325,7 +2333,7 @@
      ]
     }
    ],
-   "visual_check": "Shot 1 stock: snow-covered Himalayan glacier/mountain valley (Gangotri-type landscape) - fits 'melting Himalayan glaciers'; reject if Alps/Patagonia-style tourist scenes with non-Indian markers or people. Shot 6 stock (only place-scenery shot): the Ganga flowing between hills at Rishikesh/Uttarakhand - fits 'river's water supply'; reject if Varanasi ghats crowds or non-Indian river. Cards carry only facts in the body.",
+   "visual_check": "Shot 1 stock: snow-covered Himalayan glacier/mountain valley (Gangotri-type landscape) - fits 'melting Himalayan glaciers'; reject if Alps/Patagonia-style tourist scenes with non-Indian markers or people. Shot 6 stock (only place-scenery shot): the Ganga flowing between hills at Rishikesh/Uttarakhand - fits 'river's water supply'; reject if Varanasi ghats crowds or non-Indian river. Cards carry only facts in the body. | 04:30 QC-sheet review: stock 'himalayan glacier snow mountains india' replaced by VNN card (render picked an off-topic clip).",
    "no_official": "Checked: PIB release 'From Himalayan Glaciers to the Ganga' exists (16 Dec) but carries no photo we could locate on pib.gov.in; nmcg.nic.in checked – no photo of the study; @cleanganganmcg / @MoJSDoWRRDGR X posts: no post ID found via web search – no official photo used.",
    "topic_id": "2026-12-17-himalayan-glacier-ganga-study",
    "scope": "common"
