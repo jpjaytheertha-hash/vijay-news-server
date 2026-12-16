@@ -9,74 +9,209 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Brussels, Belgium",
+   "headline": "Modi heads to Brussels to sign India-EU trade deal today",
+   "headline_spoken": "Prime Minister Modi heads to Brussels, where India and the European Union are set to sign their free trade agreement today.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "visual_check": "",
-   "no_official": "",
-   "scope": "own",
-   "place_query": "",
-   "place": "Miami, United States",
-   "headline": "G20 ends with Doral Declaration, UK takes over chair",
-   "headline_spoken": "The G20 summit in Miami ends with the Doral Declaration, and Britain takes over the chair.",
-   "sources_checked": "TRT World 'Trump hails G20 summit's Doral Declaration' (seen 03:20 IST); political.org 'Trump closes G20 with Doral Declaration' 15 Dec (03:22 IST); CBS News live updates 15 Dec 20:11 UTC (Burnham handed G20 leadership); Yahoo/USA Today live updates (Doral Declaration in closing remarks)",
-   "body": "The Group of Twenty summit in Miami has closed with a joint text that US President Donald Trump named the Doral Declaration. It backs a bigger role for the private sector, cuts to excessive regulation, pro-growth policies and wider access to critical minerals. The text says the world economy stayed resilient despite ongoing wars, but makes no direct mention of Russia's war in Ukraine. It also welcomes more than two and a half billion dollars in aid to fight Ebola. Mr Trump handed the presidency to British Prime Minister Andy Burnham, who called it a proud moment for the United Kingdom. Britain will chair the group for the next year.",
-   "image_query": "G20 summit leaders family photo Miami",
+   "sources_checked": "MEA India (X) 2132985446854746467 and 2132982729981481149 (PM emplaned for Brussels/Belgium official visit 16-17 Dec, 05:15 IST 16 Dec) and 2132976368640000220 (departure from Miami); Business Standard 'India-EU trade deal to be signed on Dec 16 during PM Modi's Brussels visit' (Modi and von der Leyen to sign; >99% of Indian exports by value; duties up to 10% on ~$33 bn labour-intensive exports to zero; dinner with 27 EU leaders; CEOs); Gulf News 15 Dec (talks 2007-2013, resumed 2022, concluded 27 Jan 2026; EU Council authorised signing 9 Dec; European Parliament consent needed before tariffs fall; rice, dairy, sugar, poultry excluded; India cuts/eliminates tariffs on 96.6% of EU imports by value; talks with Belgian PM Bart De Wever expected); News On AIR 13 Dec (Brussels 16-17 Dec, final leg of four-nation tour, FTA signing on 16th); The Federal (EU chief: FTA to be signed 16 Dec)",
+   "body": "Prime Minister Narendra Modi is on his way to Brussels, where he and European Commission President Ursula von der Leyen are set to sign the India-European Union free trade agreement today. He flew out of Miami overnight after the G20 summit, for the last stop of his four-nation tour. Once in force, the pact opens the European market to over ninety-nine percent of India's exports by value, scrapping duties on about thirty-three billion dollars of goods like textiles, leather and jewellery. India will cut or remove tariffs on most goods from Europe, but rice, dairy, sugar and poultry are kept out of the deal. Talks that began in two thousand seven were wrapped up in New Delhi in January, and the European Parliament must still approve the pact before tariffs fall. In Brussels, Mr Modi will also hold talks with Belgian Prime Minister Bart De Wever and meet leaders of all twenty-seven member countries.",
+   "image_query": "brussels european commission building",
+   "image_queries": [
+    "brussels european commission building",
+    "container ship port india"
+   ],
+   "place_query": "Brussels Grand Place",
    "shots": [
     {
-     "line": "The Group of Twenty summit",
-     "image": "https://www.iletisim.gov.tr/images/uploads/icerik/_tam/G20-AI%CC%87LE-FOTOSU-14-12-26.jpeg",
-     "credit": "Turkish Directorate of Communications (official website)"
+     "line": "Prime Minister Narendra Modi is",
+     "image": "https://video.twimg.com/amplify_video/2132985246878408705/vid/avc1/1080x1080/zAHIur0_eeh37cSQ.mp4",
+     "start": 2,
+     "textimg": true,
+     "credit": "MEA India (X)"
     },
     {
-     "line": "It backs a bigger role",
-     "image": "https://www.akorda.kz/assets/media/img-9979-2.jpg",
-     "credit": "Akorda, Presidency of Kazakhstan (official website)"
+     "line": "He flew out of Miami",
+     "image": "https://pbs.twimg.com/media/HZnasmrWQAAd_HO?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
-     "line": "The text says the world",
+     "line": "Once in force, the pact",
+     "query": "indian textile factory workers sewing garments",
+     "need": [
+      "textile",
+      "sewing"
+     ]
+    },
+    {
+     "line": "India will cut or remove",
+     "query": "container ship port cargo cranes",
+     "need": [
+      "container",
+      "port"
+     ]
+    },
+    {
+     "line": "Talks that began in two",
      "card": {
-      "label": "BREAKING",
-      "title": "Miami",
-      "sub": "The text says the world economy stayed resilient…"
+      "label": "INDIA-EU TRADE DEAL",
+      "title": "From 2007 talks to signing",
+      "sub": "Talks began in 2007 and were wrapped up in New Delhi in January; the European Parliament must still approve the pact.",
+      "facts": [
+       [
+        "2007",
+        "talks began"
+       ],
+       [
+        "99%",
+        "India's exports by value get access"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "It also welcomes more than",
-     "card": {
-      "label": "BREAKING",
-      "title": "Miami",
-      "sub": "It also welcomes more than two and a half billion…"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Mr Trump handed the presidency",
-     "card": {
-      "label": "BREAKING",
-      "title": "Miami",
-      "sub": "Mr Trump handed the presidency to British Prime…"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Britain will chair the group",
-     "card": {
-      "label": "BREAKING",
-      "title": "Miami",
-      "sub": "Britain will chair the group for the next year"
-     },
-     "credit": "VNN Graphics"
+     "line": "In Brussels, Mr Modi will",
+     "image": "https://video.twimg.com/amplify_video/2132982562196705280/vid/avc1/1440x1440/IZINJ1xxgUrlNxti.mp4",
+     "start": 11,
+     "textimg": true,
+     "credit": "MEA India (X)"
     }
    ],
-   "topic_id": "2026-12-16-g20-doral-declaration",
+   "visual_check": "Official: MEA India-EU video from 2 s = PM Modi with Antonio Costa and Ursula von der Leyen (file, Hyderabad House), title 'PM Modi's visit to Belgium 16-17 Dec' - watched; MEA departure photo = Modi waving at aircraft door in Miami rain - viewed; MEA Belgium video from 11 s = Belgian PM Bart De Wever with Modi (Sept 2026 visit) - watched. Stock: 'indian textile factory workers sewing garments' fits the textiles/leather export line; 'container ship port cargo cranes' fits the tariffs/trade line. Square MEA videos are shown whole over blurred fill.",
+   "no_official": "",
+   "topic_id": "2026-12-16-india-eu-fta-signing-brussels",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "India marks Vijay Diwas, 55 years since 1971 victory",
+   "headline_spoken": "India marks Vijay Diwas, fifty-five years since victory in the nineteen seventy-one war.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "Asianet Newsable/ANI (6 Dec 2026, read 03:44 IST): Eastern Command Vijay Diwas Bike Ride 2026 marks 55th anniversary of the 1971 victory, homage at Vijay Smarak Kolkata; Vajiram and Ravi 'Vijay Diwas 2026' explainer (16 Dec, 1971 war, Dhaka surrender, birth of Bangladesh); Ministry of Defence X post 2132740751553687979 and PIB India X 2132732504364986606 (15 Dec: raga-based martial tunes released on the eve of Vijay Diwas, Army band played 'Vijay').; Indian Army ADGPI (X) 2133014355319152985 (16 Dec 07:10 IST: Vijay Diwas, 13 days, over 93,000 surrendered); Rajnath Singh (X) 2133014387057455343 (16 Dec tribute); President of India (X) 2132889348383379557 (15 Dec: President at 'At Home' at Army House on the eve of Vijay Diwas); Eastern Command (X) 2132799539140776232 ('Shaurya Tarangini' musical tribute, Vijay Diwas 2026)",
+   "body": "India is marking Vijay Diwas today, fifty-five years since its victory in the nineteen seventy-one war. On this day in that year, around ninety-three thousand Pakistani troops surrendered in Dhaka after a thirteen-day war, leading to the birth of Bangladesh. Defence Minister Rajnath Singh bowed to the courage and sacrifice of the armed forces, saying the nation will forever remain indebted to them. The evening before, President Droupadi Murmu attended the At Home reception at Army House in New Delhi. The Army's Eastern Command, which led the campaign, has marked the anniversary in Kolkata with a musical tribute to its soldiers. An Army band in Delhi also played a new martial tune named Vijay, based on an Indian raga.",
+   "image_query": "indian army soldiers war memorial",
    "image_queries": [
-    "G20 summit leaders family photo Miami",
-    "G20 leaders summit session table"
-   ]
+    "indian army soldiers war memorial",
+    "india gate wreath"
+   ],
+   "place_query": "National War Memorial New Delhi",
+   "shots": [
+    {
+     "line": "India is marking Vijay Diwas",
+     "image": "https://video.twimg.com/amplify_video/2133014210758213632/vid/avc1/1920x1080/jlmIfypGzEpX20p0.mp4",
+     "start": 0,
+     "textimg": true,
+     "credit": "Indian Army ADGPI (X)"
+    },
+    {
+     "line": "On this day in that",
+     "image": "https://pbs.twimg.com/media/HZkEVBub0AAmCTQ?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    },
+    {
+     "line": "Defence Minister Rajnath Singh bowed",
+     "image": "https://video.twimg.com/amplify_video/2133014345219178496/vid/avc1/1080x1080/Xr-Ho2cRJez-rL81.mp4",
+     "start": 8,
+     "credit": "Rajnath Singh (X)"
+    },
+    {
+     "line": "The evening before, President Droupadi",
+     "image": "https://video.twimg.com/amplify_video/2132888893653647360/vid/avc1/1920x1080/Mr3Cym9R8ZpypfiB.mp4",
+     "start": 0,
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "The Army's Eastern Command, which",
+     "image": "https://pbs.twimg.com/media/HZk5ao0aIAATniX?format=jpg&name=large",
+     "credit": "Eastern Command, Indian Army (X)"
+    },
+    {
+     "line": "An Army band in Delhi",
+     "image": "https://pbs.twimg.com/media/HZkET2MbUAAC6Wl?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    }
+   ],
+   "visual_check": "All official, watched/viewed 07:40 IST: ADGPI Vijay Diwas film from 0 s (archival 1971 soldiers, then title cards - textimg); MoD photo of service chiefs under Field Marshal Manekshaw's statue (eve event, file); Rajnath Singh video from 8 s = the minister speaking (square, shown whole); President's video from 0 s = President Murmu arriving at Army House; Eastern Command photo = Army band performing 'Shaurya Tarangini' in Kolkata; MoD photo = Army band playing the new tunes (eve).",
+   "no_official": "",
+   "topic_id": "2026-12-16-vijay-diwas-55",
+   "scope": "own"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Asansol, West Bengal",
+   "headline": "Army, Australian experts join Bengal mine rescue",
+   "headline_spoken": "The Army and experts from Australia join the rescue at a coal mine in West Bengal, where five miners have died.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "ThePrint/PTI 'Bengal mine blast: Death toll rises to five, 53 trapped; Army, Australian teams to join rescue ops' (15 Dec 22:46 IST); Deccan Herald 'Toll rises to five, Army and Australian team join rescue' (15 Dec 21:55); The Statesman (four bodies beyond Level 28, CM confirms); G Kishan Reddy (X) 2132873079592542358 and 2132810602049647076 (rescue update, review meetings); Coal India Limited (X) 2132884095294443974 (16 SCCL rescuers with breathing apparatus reach Durgapur 16 Dec)",
+   "body": "The Army and a team of specialists from Australia are joining the rescue at the Chinakuri coal mine near Asansol in West Bengal, where five miners are now confirmed dead. Rescuers recovered four more bodies on Tuesday, while around fifty workers are still feared trapped, though official counts differ. Teams have pushed about one point two kilometres inside, but toxic gases and a damaged main ventilation fan are slowing them, and five rescuers fell ill from the fumes. Union Coal Minister G Kishan Reddy says specialised teams from several coal companies are at the site, and sixteen trained rescuers from Singareni are also joining. The minister has been reviewing the operation with officials in a series of meetings.",
+   "image_query": "coal mine rescue team",
+   "image_queries": [
+    "coal mine rescue team",
+    "coal mine entrance india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Army and a team",
+     "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
+     "start": 0,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Rescuers recovered four more bodies",
+     "card": {
+      "label": "MINE RESCUE",
+      "title": "Chinakuri No. 3 colliery",
+      "sub": "Five miners confirmed dead; around fifty still feared trapped, official counts differ.",
+      "facts": [
+       [
+        "5",
+        "dead"
+       ],
+       [
+        "about 50",
+        "feared trapped"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Teams have pushed about one",
+     "image": "https://video.twimg.com/amplify_video/2132873024114483205/vid/avc1/848x478/VWdvTlKjsEHXae6e.mp4",
+     "start": 0,
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Union Coal Minister G Kishan",
+     "image": "https://pbs.twimg.com/media/HZlDwbEboAAp5Bd?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "The minister has been reviewing",
+     "image": "https://pbs.twimg.com/media/HZlDvupaEAAZoQ8?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    }
+   ],
+   "visual_check": "Sensitive (deaths): no stock. Official videos from @kishanreddybjp watched: rescuers in helmets and breathing apparatus entering the incline (sign 'Travelling Roadway') and walking a lit mine tunnel - landscape 848x478. Two @kishanreddybjp photos viewed: minister G Kishan Reddy at a review meeting at the Ministry of Coal and Mines. Line 2 is a VNN card with facts from the body only.",
+   "no_official": "",
+   "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -89,7 +224,7 @@
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "sources_checked": "PIB release 2350134 (English page) / 2350135 (Hindi) 'Prime Minister's remarks at the G20 Summit: Session 2 Energy Abundance' (PMO, posted 16 Dec 00:14 IST, read 03:30 IST, full text of the speech); pmindia.gov.in news list (Session 1 remarks and ACITI summit 15 Dec, same summit, read 03:35); yesterday's verified research common/research/2026-12-15-modi-g20-deep-fair-fast.md (summit schedule: energy and innovation sessions on day two). NOTE: second independent outlet for Session 2 not found by search at 03:40 IST - PIB Hindi + English releases carry the full official text.; narendramodi.in (PM official website) G20 energy session text",
+   "sources_checked": "PIB release 2350134 (English page) / 2350135 (Hindi) 'Prime Minister's remarks at the G20 Summit: Session 2 Energy Abundance' (PMO, posted 16 Dec 00:14 IST, read 03:30 IST, full text of the speech); pmindia.gov.in news list (Session 1 remarks and ACITI summit 15 Dec, same summit, read 03:35); yesterday's verified research common/research/2026-12-15-modi-g20-deep-fair-fast.md (summit schedule: energy and innovation sessions on day two). NOTE: second independent outlet for Session 2 not found by search at 03:40 IST - PIB Hindi + English releases carry the full official text.; narendramodi.in (PM official website) G20 energy session text; MEA India (X) 2132919635020316929 (PM at G20 Energy Abundance session, clean cooking partnership)",
    "body": "Prime Minister Narendra Modi has proposed a G20 Clean Cooking Partnership, as the summit in Miami turned to energy overnight. He said one in every four people worldwide still cooks without clean fuel, while India has given LPG connections to ten and a half crore women. Modi said non-fossil sources now make up about fifty-five percent of India's power capacity, and India is aiming for one hundred gigawatts of nuclear power by twenty-forty-seven. He called for joint work on grid equipment, saying large transformers can take four years to arrive. On artificial intelligence, he proposed giving researchers and startups in the Global South computing credits through a G20 partnership.",
    "image_query": "g20 summit miami leaders",
    "image_queries": [
@@ -100,8 +235,8 @@
    "shots": [
     {
      "line": "Prime Minister Narendra Modi has",
-     "image": "https://pbs.twimg.com/media/HZgwo_ObEAA3wWq?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
+     "image": "https://pbs.twimg.com/media/HZmZkjjXcAA-Fau?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
      "line": "He said one in every",
@@ -131,7 +266,7 @@
      ]
     }
    ],
-   "visual_check": "Official: Modi at G20 Miami 2026 backdrop (waving) and Modi with Xi and Trump at the summit venue - both posted by @narendramodi at this same summit (day one), viewed. Stock: 'indian woman cooking on lpg gas stove' plainly matches the clean-cooking line; 'electric power transformer substation' matches the transformer line; 'young indian startup team working laptops' matches startups/AI line. | Note: No official VIDEO of the energy session found: X timelines not reachable (syndication rate-limited), PIB release 2350134 has no photos, pmindia.gov.in has no Session 2 page yet (404 at 03:35 IST). Official photos are day-one summit photos from @narendramodi.",
+   "visual_check": "Official: Modi at G20 Miami 2026 backdrop (waving) and Modi with Xi and Trump at the summit venue - both posted by @narendramodi at this same summit (day one), viewed. Stock: 'indian woman cooking on lpg gas stove' plainly matches the clean-cooking line; 'electric power transformer substation' matches the transformer line; 'young indian startup team working laptops' matches startups/AI line. | Note: No official VIDEO of the energy session found: X timelines not reachable (syndication rate-limited), PIB release 2350134 has no photos, pmindia.gov.in has no Session 2 page yet (404 at 03:35 IST). Official photos are day-one summit photos from @narendramodi. | 07:45 update: line 1 now MEA India photo from the Energy Abundance session itself (Modi speaking at the G20 table, viewed).",
    "no_official": "",
    "topic_id": "2026-12-16-modi-g20-energy-session",
    "scope": "own"
@@ -446,61 +581,76 @@
    "scope": "own"
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi, Delhi",
-   "headline": "India marks Vijay Diwas, 55 years since 1971 victory",
-   "headline_spoken": "India marks Vijay Diwas, fifty-five years since victory in the nineteen seventy-one war.",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "icon": "calendar",
-   "sources_checked": "Asianet Newsable/ANI (6 Dec 2026, read 03:44 IST): Eastern Command Vijay Diwas Bike Ride 2026 marks 55th anniversary of the 1971 victory, homage at Vijay Smarak Kolkata; Vajiram and Ravi 'Vijay Diwas 2026' explainer (16 Dec, 1971 war, Dhaka surrender, birth of Bangladesh); Ministry of Defence X post 2132740751553687979 and PIB India X 2132732504364986606 (15 Dec: raga-based martial tunes released on the eve of Vijay Diwas, Army band played 'Vijay').",
-   "body": "India is marking Vijay Diwas today, fifty-five years since its victory in the nineteen seventy-one war. On this day in that year, around ninety-three thousand Pakistani troops surrendered in Dhaka after a thirteen-day war, leading to the birth of Bangladesh. The Army's Eastern Command, which led the campaign, has held events in Kolkata in the run-up to the anniversary, paying homage to the soldiers who fell. On the eve of the anniversary, an Army band in Delhi played a new martial tune named Vijay, based on an Indian raga. Tributes will be paid to the war's heroes at memorials across the country through the day.",
-   "image_query": "indian army soldiers war memorial",
-   "image_queries": [
-    "indian army soldiers war memorial",
-    "india gate wreath"
-   ],
-   "place_query": "National War Memorial New Delhi",
+   "icon": "globe",
+   "visual_check": "",
+   "no_official": "",
+   "scope": "own",
+   "place_query": "",
+   "place": "Miami, United States",
+   "headline": "G20 ends with Doral Declaration, UK takes over chair",
+   "headline_spoken": "The G20 summit in Miami ends with the Doral Declaration, and Britain takes over the chair.",
+   "sources_checked": "TRT World 'Trump hails G20 summit's Doral Declaration' (seen 03:20 IST); political.org 'Trump closes G20 with Doral Declaration' 15 Dec (03:22 IST); CBS News live updates 15 Dec 20:11 UTC (Burnham handed G20 leadership); Yahoo/USA Today live updates (Doral Declaration in closing remarks)",
+   "body": "The Group of Twenty summit in Miami has closed with a joint text that US President Donald Trump named the Doral Declaration. It backs a bigger role for the private sector, cuts to excessive regulation, pro-growth policies and wider access to critical minerals. The text says the world economy stayed resilient despite ongoing wars, but makes no direct mention of Russia's war in Ukraine. It also welcomes more than two and a half billion dollars in aid to fight Ebola. Mr Trump handed the presidency to British Prime Minister Andy Burnham, who called it a proud moment for the United Kingdom. Britain will chair the group for the next year.",
+   "image_query": "G20 summit leaders family photo Miami",
    "shots": [
     {
-     "line": "India is marking Vijay Diwas",
-     "image": "https://pbs.twimg.com/media/HZkEVBub0AAmCTQ?format=jpg&name=large",
-     "credit": "Ministry of Defence (X) • File photo"
+     "line": "The Group of Twenty summit",
+     "image": "https://www.iletisim.gov.tr/images/uploads/icerik/_tam/G20-AI%CC%87LE-FOTOSU-14-12-26.jpeg",
+     "credit": "Turkish Directorate of Communications (official website)"
     },
     {
-     "line": "On this day in that",
-     "query": "indian army soldiers saluting flag",
-     "need": [
-      "soldiers"
-     ]
+     "line": "It backs a bigger role",
+     "image": "https://www.akorda.kz/assets/media/img-9979-2.jpg",
+     "credit": "Akorda, Presidency of Kazakhstan (official website)"
     },
     {
-     "line": "The Army's Eastern Command, which",
-     "query": "kolkata victoria memorial",
-     "need": [
-      "kolkata"
-     ]
+     "line": "The text says the world",
+     "card": {
+      "label": "BREAKING",
+      "title": "Miami",
+      "sub": "The text says the world economy stayed resilient…"
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "On the eve of the",
-     "image": "https://pbs.twimg.com/media/HZkET2MbUAAC6Wl?format=jpg&name=large",
-     "credit": "Ministry of Defence (X)"
+     "line": "It also welcomes more than",
+     "card": {
+      "label": "BREAKING",
+      "title": "Miami",
+      "sub": "It also welcomes more than two and a half billion…"
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Tributes will be paid to",
-     "query": "india gate war memorial new delhi",
-     "need": [
-      "memorial"
-     ]
+     "line": "Mr Trump handed the presidency",
+     "card": {
+      "label": "BREAKING",
+      "title": "Miami",
+      "sub": "Mr Trump handed the presidency to British Prime…"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Britain will chair the group",
+     "card": {
+      "label": "BREAKING",
+      "title": "Miami",
+      "sub": "Britain will chair the group for the next year"
+     },
+     "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "Official MoD photos from the eve-of-Vijay-Diwas event at the Manekshaw Centre (viewed): service chiefs and Defence Minister under the statue of Field Marshal Manekshaw; Army band playing the new tunes. Stock: 'indian army soldiers saluting flag' (anniversary line), 'kolkata victoria memorial' (Eastern Command Kolkata line), 'india gate war memorial new delhi' (tributes line). | Note: Today's ceremonies have not happened yet at 04:00 IST; @adgpi / @easterncomd / @DefenceMinIndia timelines not reachable this run - no official video found.",
-   "no_official": "",
-   "topic_id": "2026-12-16-vijay-diwas-55",
-   "scope": "own"
+   "topic_id": "2026-12-16-g20-doral-declaration",
+   "image_queries": [
+    "G20 summit leaders family photo Miami",
+    "G20 leaders summit session table"
+   ]
   },
   {
    "section": "International News",
