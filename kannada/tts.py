@@ -234,11 +234,17 @@ def normalize(text, spell=True, latin=True):
     text = re.sub(r"ಒಂಬೈನೂರ", "ಒಂಬತ್ತು ನೂರ", text)
     if spell: text = spell_numbers(text)   # Vijay, 26 Nov: read numbers like a human news reader, in Kannada words
     text = re.sub(r"(?<=\S)-(?=\S)", " ", text)   # "ಜಿಪಿಟಿ-6" -> "ಜಿಪಿಟಿ 6"
-    # Initials spoken as ONE word, like Kannada TV: "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್" -> "ಡಿಕೆ ಶಿವಕುಮಾರ್"
-    text = re.sub(rf"(?<![{KN}])({INIT}\.\s?(?:{INIT}\.\s?){{1,3}})",
-                  lambda m: _join([g for g in re.split(r"\.\s?", m.group(1)) if g]) + "\x01 ", text)
-    # acronyms letter by letter (ಐಸಿಎಂಆರ್ -> ಐ ಸಿ ಎಂ ಆರ್); dotted initials joined above are kept as one word
-    text = re.sub(rf"[{KN}]+", lambda m: m.group(0) if "\x00" in m.group(0) else (_spell(m.group(0)) or m.group(0)), text)
+    # Initials spoken as ONE word, like Kannada TV: "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್" -> "ಡಿಕೆ ಶಿವಕುಮಾರ್".
+    # Vijay, 16 Dec 2026: scripts write initials space-separated with NO dots ("ಡಿ ಕೆ ಶಿವಕುಮಾರ್"), which this rule
+    # never matched (it required a dot after every letter) - so each initial was read as its own word with a pause.
+    # A dot (optionally + space) OR a bare space now both count as the separator between initials.
+    _ISEP = r"(?:\.\s?|\s)"
+    text = re.sub(rf"(?<![{KN}])({INIT}{_ISEP}(?:{INIT}{_ISEP}){{1,3}})",
+                  lambda m: _join([g for g in re.split(r"\.\s?|\s", m.group(1)) if g]) + "\x01 ", text)
+    # acronyms letter by letter (ಐಸಿಎಂಆರ್ -> ಐ ಸಿ ಎಂ ಆರ್); joined initials (marked \x01 above) are kept as one word.
+    # Vijay, 16 Dec 2026: this checked for "\x00" but the marker written above is "\x01" - the joined initials were
+    # silently re-split back into separate letters by _spell() right here, undoing the fuse every time (dotted or not).
+    text = re.sub(rf"[{KN}]+\x01?", lambda m: m.group(0) if m.group(0).endswith("\x01") else (_spell(m.group(0)) or m.group(0)), text)
     # standalone abbreviations only (not word endings like "ಹಾಸನ.")
     text = re.sub(rf"(?<![{KN}])ಶೇ\.\s*", "ಶೇಕಡಾ ", text)
     text = re.sub(rf"(?<![{KN}])ರೂ\.\s*", "ರೂಪಾಯಿ ", text)
@@ -572,7 +578,7 @@ def _list_pauses(t):
 _NUMW = "\u0c92\u0c82\u0ca6\u0cc1|\u0c8e\u0cb0\u0ca1\u0cc1|\u0cae\u0cc2\u0cb0\u0cc1|\u0ca8\u0cbe\u0cb2\u0ccd\u0c95\u0cc1|\u0c90\u0ca6\u0cc1|\u0c86\u0cb0\u0cc1|\u0c8f\u0cb3\u0cc1|\u0c8e\u0c82\u0c9f\u0cc1|\u0c92\u0c82\u0cac\u0ca4\u0ccd\u0ca4\u0cc1|\u0cb9\u0ca4\u0ccd\u0ca4\u0cc1"
 _ORDW = "\u0cae\u0cca\u0ca6\u0cb2\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8e\u0cb0\u0ca1\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0cae\u0cc2\u0cb0\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0ca8\u0cbe\u0cb2\u0ccd\u0c95\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c90\u0ca6\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c86\u0cb0\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8f\u0cb3\u0ca8\u0cc6\u0caf\u0ca6\u0cc1|\u0c8e\u0c82\u0c9f\u0ca8\u0cc6\u0caf\u0ca6\u0cc1"
 _MYTH_NO = re.compile(rf"(\u0cae\u0cbf\u0ca5\u0ccd\u0caf\u0cc6|\u0cae\u0cbf\u0ca5\u0ccd\u0caf|\u0cb8\u0ca4\u0ccd\u0caf)\s+({_NUMW})\s*[:,]?\s+")
-_MYTH_FACT = re.compile(r"(\u0cae\u0cbf\u0ca5\u0ccd\u0caf\u0cc6|\u0cae\u0cbf\u0ca5\u0ccd\u0caf|\u0cb8\u0ca4\u0ccd\u0caf)\s*[:\-\u2013]\s*")
+_MYTH_FACT = re.compile(r"(\u0cae\u0cbf\u0ca5\u0ccd\u0caf\u0cc6|\u0cae\u0cbf\u0ca5\u0ccd\u0caf|\u0cb8\u0ca4\u0ccd\u0caf)\s*[:\-\u2013.]\s*")
 _POINTER = re.compile(rf"(?:^|(?<=[.?!] ))({_ORDW}|{_NUMW})\s*[,:]\s+")
 
 
