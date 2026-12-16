@@ -519,7 +519,9 @@ start_stream() {
       # Special's start KS_NE. No Special scheduled, or any problem making the PNG → no scroller.
       local SCPNG="$DIR/scroller_kn.png" SCE
       KS_END_ACT=""   # when the Special shown in the strip has finished: the strip then restarts (see the main loop)
+      KS_START_ACT=""  # when the Special shown in the strip actually starts airing: the strip restarts THEN too (see the main loop)
       if [ -n "$KS_TXT" ] && [ -n "$KS_NE" ] && python3 "$HOME/vijay-news-server/server/scroller_png.py" "$SCPNG" "$KS_TXT" >/dev/null 2>&1 && [ -s "$SCPNG" ]; then
+        KS_START_ACT=$KS_NE
         KS_END_ACT=$(( KS_NE + ${KS_DUR:-1800} + 60 ))
         SCE=$(( 1800 + KS_L - ( (KS_NE - $(date +%s)) % KS_L ) ))   # window: stream time t with (t+SCE) mod KS_L < 1800
         echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 30 min before it (every $KS_L s)"
@@ -585,6 +587,14 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 0.3; start_stream; cleanup_old
+  elif [ "$CH" = kannada ] && [ -n "$KS_START_ACT" ] && [ "$(date +%s)" -ge "$KS_START_ACT" ]; then
+    # Vijay, 15 Dec 22:00: the scroller was still announcing "at 7:47 PM" WHILE that very Special was airing. The PNG
+    # text and its show/hide window are both baked into the ffmpeg filter once at encoder start and then repeat on a
+    # fixed period for as long as this encoder keeps running – they do not know the special has actually started, so a
+    # stale pre-show banner can resurface on a later playlist cycle even during the special's own airtime. Restart the
+    # instant the announced start time arrives (no boundary_wait, same reasoning as the end-time fix below): the fresh
+    # encoder recomputes kind=now → no scroller text at all → nothing stale can show during the airing.
+    echo "$(date '+%F %H:%M') Kannada Special starting now – clearing the top scroller for the airing"; stop_stream; sleep 0.3; start_stream; cleanup_old
   elif [ "$CH" = kannada ] && [ -n "$KS_END_ACT" ] && [ "$(date +%s)" -gt "$KS_END_ACT" ]; then
     # Vijay, 9 Dec 22:16: the Special was over but the top scroller still said "8:23 PM" – the strip's text and window are fixed
     # when the encoder starts and repeat every playlist cycle. Once the Special it announces has finished, rebuild (new time).
