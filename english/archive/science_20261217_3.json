@@ -279,6 +279,11 @@
      "credit": "Daderot / Wikimedia Commons (public domain) • File photo (MIT campus)"
     },
     {
+     "line": "Called Algo-Pilot, it was built",
+     "image": "pictures/sci17p3_mit_dome.jpg",
+     "credit": "Daderot / Wikimedia Commons (public domain) • File photo (MIT campus)"
+    },
+    {
      "line": "A small steering model picks",
      "card": {
       "label": "THREE-STEP SYSTEM",
@@ -293,6 +298,15 @@
      "credit": "Daderot / Wikimedia Commons (public domain) • File photo (MIT campus)"
     },
     {
+     "line": "It also did better on",
+     "card": {
+      "label": "THREE-STEP SYSTEM",
+      "title": "Steer, guide, execute",
+      "sub": "A small model picks the method, two more format and solve"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
      "line": "Uses include planning tasks for",
      "card": {
       "label": "WHERE IT HELPS",
@@ -300,11 +314,6 @@
       "sub": "Task planning and routing problems"
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "It will be presented at",
-     "image": "pictures/sci17p3_mit_dome.jpg",
-     "credit": "Daderot / Wikimedia Commons (public domain) • File photo (MIT campus)"
     }
    ],
    "strips": [
@@ -367,6 +376,11 @@
      "credit": "Tisquesusa / Wikimedia Commons CC BY 4.0 • File photo (Muisca raft detail, Museo del Oro)"
     },
     {
+     "line": "They used a portable X-ray",
+     "image": "pictures/sci17p3_muisca_balsa.jpg",
+     "credit": "Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons CC BY-SA 4.0 • File photo (Muisca raft, Museo del Oro)"
+    },
+    {
      "line": "Gold content ranged from thirty",
      "image": "pictures/sci17p3_muisca_balsa.jpg",
      "credit": "Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons CC BY-SA 4.0 • File photo (Muisca raft, Museo del Oro)"
@@ -377,8 +391,8 @@
      "credit": "Tisquesusa / Wikimedia Commons CC BY 4.0 • File photo (Muisca raft detail, Museo del Oro)"
     },
     {
-     "line": "The limit: this is one",
-     "image": "pictures/sci17p3_muisca_balsa.jpg",
+     "line": "The team wants to compare",
+     "image": "pictures/sci17p3_muisca_balsa_z1.jpg",
      "credit": "Mariordo (Mario Roberto Durán Ortiz) / Wikimedia Commons CC BY-SA 4.0 • File photo (Muisca raft, Museo del Oro)"
     }
    ],
@@ -721,6 +735,15 @@
      "credit": "Cerevisae / Wikimedia Commons CC BY-SA 4.0 • File photo (mammography)"
     },
     {
+     "line": "For such patients, fewer drugs",
+     "card": {
+      "label": "STOP-HER2 TRIAL",
+      "title": "Nine centres, one question",
+      "sub": "Can long-controlled patients pause treatment?"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
      "line": "Follow-up is planned for ten",
      "card": {
       "label": "FOLLOW-UP",
@@ -852,7 +875,7 @@
     "Fundamental result; quantum use is speculation"
    ],
    "sources_checked": "University of California, Riverside release 7 Dec 2026 (primary, Nature Physics, opened); The Quantum Insider 9 Dec 2026 (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "Physicists have seen a hidden orbital state of light and matter in a sheet only two atoms thick. A team at the University of California, Riverside, with partners in four countries, worked with two layers of a material called moh-lib-den-um dye-sul-fide. An electron in one layer pairs with a missing-electron hole in the other, forming an ek-si-ton. Normally one orbital arrangement of this pair is dark, meaning it gives out no light. An electric field mixes it with a bright state, so the hidden one lights up, as reported in the journal Nature Physics. Such orbital motion could one day offer a new way to store or handle quantum information. That is speculation: this is a basic observation, with no measured values quoted.",
+   "body": "Physicists have seen a hidden orbital state of light and matter in a sheet only two atoms thick. A team at the University of California, Riverside, with partners in four countries, worked with two layers of a material called moh-lib-den-um dye-sul-fide. An electron in one layer pairs with a missing-electron hole in the other, forming an ek-si-ton. Normally one orbital arrangement of this pair is dark, meaning it gives out no light. An electric field mixes it with a bright state, so the hidden one lights up, as published in the journal Nature Physics. Such orbital motion could one day offer a new way to store or handle quantum information. That is speculation: this is a basic observation, with no measured values quoted.",
    "image_query": "",
    "image_queries": [
     "",
@@ -871,6 +894,15 @@
       "label": "TWO ATOMIC LAYERS",
       "title": "Electron in one, hole in the other",
       "sub": "An interlayer exciton"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "An electron in one layer",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "A possible new way to handle quantum information",
+      "sub": "Speculation for now"
      },
      "credit": "VNN Graphics"
     },
@@ -1023,6 +1055,15 @@
      "line": "A solar cell made of",
      "image": "pictures/sci17p3_perovskite_cell.jpg",
      "credit": "Dennis Schroeder / NREL (public domain) • File photo (perovskite solar cell)"
+    },
+    {
+     "line": "Researchers at the federal polytechnic",
+     "card": {
+      "label": "THE REAL HURDLE",
+      "title": "Lifespan, not efficiency",
+      "sub": "Panels must last for years outdoors"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "A large additive molecule slows",
@@ -1365,8 +1406,8 @@
     "About 90% of the sulfur takes part in charging",
     "Projected over 500 watt-hours per kilogram; 82% kept after 500 cycles"
    ],
-   "sources_checked": "Stanford Report 1 Dec 2026 (primary); Nature Materials paper online 20 Nov 2026 (opened); electrive 11 Dec 2026; facts as of 17 Dec 2026 IST (carried from 14 Dec)",
-   "body": "Stanford University and its national accelerator laboratory have built a solid-state lithium-sulfur battery storing about twenty-five percent more energy than the best similar cells reported, in the journal Nature Materials. Two processing changes did it: partly lithiating the sulfur-electrolyte contact, and storing the sulfur in a vacuum for forty-eight hours to strip its oxide skin. As a result, about ninety percent of the sulfur now takes part in charging. Projected for a full pouch cell, that points to over five hundred watt-hours per kilogram, against about three hundred for today's lithium-ion cells. At a one-hour charge rate, the cell kept eighty-two percent of its capacity after five hundred cycles. Cheaper, lighter batteries like this could one day suit electric vehicles. But five hundred is a projection, commercial use needs about two thousand cycles, and lithium filaments that cause short circuits remain unsolved.",
+   "sources_checked": "Stanford Report 1 Dec 2026 (primary), Nature Materials paper online 20 Nov 2026 (opened), electrive 11 Dec 2026; facts as of 17 Dec 2026 IST (carried from 14 Dec)",
+   "body": "Stanford University and its national accelerator laboratory have built a solid-state lithium-sulfur battery storing about twenty-five percent more energy than the best similar cells so far, in the journal Nature Materials. Two processing changes did it: partly lithiating the sulfur-electrolyte contact, and storing the sulfur in a vacuum for forty-eight hours to strip its oxide skin. As a result, about ninety percent of the sulfur now takes part in charging. Projected for a full pouch cell, that points to over five hundred watt-hours per kilogram, against about three hundred for today's lithium-ion cells. At a one-hour charge rate, the cell kept eighty-two percent of its capacity after five hundred cycles. Cheaper, lighter batteries like this could one day suit electric vehicles. But five hundred is a projection, commercial use needs about two thousand cycles, and lithium filaments that cause short circuits remain unsolved.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1507,6 +1548,15 @@
      "line": "Fast dopamine spikes made short",
      "image": "pictures/sci17p3_dbs.png",
      "credit": "Andreashorn / Wikimedia Commons CC BY-SA 4.0 • Illustration (deep brain stimulation electrodes, file art)"
+    },
+    {
+     "line": "This may help explain timing",
+     "card": {
+      "label": "WAKE FOREST AND LONDON",
+      "title": "Human dopamine, live",
+      "sub": "Recorded during deep brain stimulation surgery"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "strips": [
@@ -1559,6 +1609,15 @@
      "credit": "NASA and L. Hustak (STScI) • Illustration (white dwarf feeding from a companion, file art)"
     },
     {
+     "line": "Astronomers at the University of",
+     "card": {
+      "label": "ONE SYSTEM",
+      "title": "One in five is a model estimate",
+      "sub": "Not a survey"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
      "line": "A brown dwarf, the failed",
      "image": "pictures/sci17p3_dwarf_nova.png",
      "credit": "NASA and L. Hustak (STScI) • Illustration (white dwarf feeding from a companion, file art)"
@@ -1578,7 +1637,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "It is one system, and",
+     "line": "Models suggest up to one",
      "card": {
       "label": "ONE SYSTEM",
       "title": "One in five is a model estimate",
@@ -1637,6 +1696,11 @@
    "place_query": "",
    "shots": [
     {
+     "line": "A newer itch drug has",
+     "image": "pictures/sci17p3_mountsinai.jpg",
+     "credit": "Powership / Wikimedia Commons (public domain) • File photo (Mount Sinai campus, New York)"
+    },
+    {
      "line": "Doctors at the Icahn School",
      "image": "pictures/sci17p3_mountsinai.jpg",
      "credit": "Powership / Wikimedia Commons (public domain) • File photo (Mount Sinai campus, New York)"
@@ -1665,9 +1729,13 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "It was a retrospective review",
-     "image": "pictures/sci17p3_mountsinai.jpg",
-     "credit": "Powership / Wikimedia Commons (public domain) • File photo (Mount Sinai campus, New York)"
+     "line": "Prospective trials and longer safety",
+     "card": {
+      "label": "THE ITCH SIGNAL",
+      "title": "An antibody against interleukin thirty-one",
+      "sub": "It blocks a protein that signals itch"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "strips": [
