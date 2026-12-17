@@ -421,6 +421,90 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-17-tmc-disqualification-21-mps",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "TMC asks Speaker to disqualify 21 of its Lok Sabha MPs",
+   "headline_spoken": "The Trinamool Congress has asked the Lok Sabha Speaker to disqualify twenty-one of its own members of Parliament.",
+   "body": "The Trinamool Congress has asked Lok Sabha Speaker Om Birla to disqualify twenty-one of its own members of Parliament. Senior leaders Derek O'Brien and Mahua Moitra handed over the petitions under the anti-defection law. The party says the MPs defied its whip and voted for the constitutional amendment bill linked to delimitation during the special sitting. Twenty of them had earlier announced a merger with another party, which the Trinamool says is not valid unless the party itself merges. The twenty-first, Kirti Azad, says he voted for women's empowerment and has not left the party. The Speaker will now decide on the petitions.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "sources_checked": "Daily Jagran (16 Dec 17:33 IST): petitions signed by Abhishek Banerjee, presented by Derek O'Brien and Mahua Moitra to Speaker Om Birla; 20 MPs who announced merger with NCPI + Kirti Azad; whip on Delimitation Bill / Constitution (132nd Amendment) Bill in December special sitting; Tenth Schedule 2(1)(b); TMC: merger needs the party to merge; Azad: voted for women's empowerment, not left TMC, press conference 17 Dec. Daily Pioneer (16 Dec): 21 petitions to Om Birla; Speaker decides, filing does not automatically disqualify. ANI headline (16 Dec) and Indian Opinion digest confirm. Neutral: both sides stated.",
+   "visual_check": "Line 1: institutions.json Lok Sabha Secretariat (X) file photo – Speaker Om Birla at the podium in the Central Hall (shows the Speaker named in the line). Line 3: institutions.json Sansad TV (X) file photo – treasury benches standing in the Lok Sabha, Sansad TV caption band (textimg). Other lines: VNN cards. No party or politician handles (rule).",
+   "no_official": "",
+   "shots": [
+    {
+     "line": "The Trinamool Congress has asked",
+     "image": "https://pbs.twimg.com/media/HYDQCthaUAAriwm?format=jpg&name=large",
+     "credit": "Lok Sabha Secretariat (X) • File photo"
+    },
+    {
+     "line": "Senior leaders Derek O'Brien and",
+     "card": {
+      "label": "ANTI-DEFECTION LAW",
+      "title": "21 petitions to the Speaker",
+      "sub": "Handed over by Derek O'Brien and Mahua Moitra",
+      "facts": [
+       [
+        "21",
+        "MPs"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The party says the MPs",
+     "image": "https://pbs.twimg.com/media/HYWYz9naoAAooTM?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Twenty of them had earlier",
+     "card": {
+      "label": "TRINAMOOL CONGRESS",
+      "title": "Merger claim disputed",
+      "sub": "Party says a merger needs the party itself to merge",
+      "facts": [
+       [
+        "20",
+        "MPs"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The twenty-first, Kirti Azad, says",
+     "card": {
+      "label": "KIRTI AZAD",
+      "title": "'Voted for women's empowerment'",
+      "sub": "Says he has not left the party",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Speaker will now decide",
+     "card": {
+      "label": "WHAT NEXT",
+      "title": "Speaker to decide",
+      "sub": "Filing a petition does not disqualify anyone by itself",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": true,
    "stat": "5.2°C",
    "stat_label": "Delhi's coldest morning of season",
@@ -1077,6 +1161,88 @@
    "no_official": "",
    "topic_id": "2026-12-17-london-kazakh-uzbek-listings",
    "scope": "common"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-17-am-naik-dies",
+   "place": "Mumbai, Maharashtra",
+   "icon": "pin",
+   "headline": "L&T's AM Naik, builder of an engineering giant, dies at 84",
+   "headline_spoken": "Anil Manibhai Naik, the man who built Larsen and Toubro into an engineering giant, has died at the age of eighty-four.",
+   "body": "Anil Manibhai Naik, who built Larsen and Toubro into an engineering giant, has died in Mumbai at the age of eighty-four. He joined the company as a junior engineer in nineteen sixty-five and led it for more than two decades. Under him, yearly revenue grew from about five thousand crore rupees to one point two five lakh crore rupees, and he fought off hostile takeover bids. Prime Minister Narendra Modi called him a stalwart of Indian industry and praised his work in education, healthcare and skills. A Padma Vibhushan awardee, he had pledged three-quarters of his wealth to charity. Chairman S N Subrahmanyan said his contribution was immeasurable.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "sources_checked": "narendramodi (X) post 2133215832943804753, 16 Dec 20:31 IST (tribute text + photo, via syndication). Daily Jagran (16 Dec): died Wednesday evening in Mumbai aged 84 after illness; joined 1965 as junior engineer; MD&CEO 1999, CMD Dec 2003, group exec chairman 2012-17; revenue Rs 5,000 cr to Rs 1.25 lakh cr 1999-2017; resisted Reliance/Aditya Birla takeover bids; Padma Vibhushan 2019; pledged 75% of wealth to charity; SN Subrahmanyan quote. Nation Press (16 Dec): died 6:30 pm per L&T; joined 1965; PM Modi X tribute. Indian Opinion digest 16 Dec 22:28 IST confirms. L&T leadership page (larsentoubro.com) photos.",
+   "visual_check": "Sensitive (obituary): official photos + VNN cards only, no stock. L&T website portrait (1200x502, Naik on wood backdrop, face whole). narendramodi (X) photo 1000x887: Naik and PM Modi with bouquet, has 'FILE PHOTO' tag – shown on the Modi line. L&T website 1640x780: Naik receiving Padma Vibhushan from President Kovind (2019) – on the Padma line. Three distinct assets, no repeats.",
+   "no_official": "",
+   "shots": [
+    {
+     "line": "Anil Manibhai Naik, who built",
+     "image": "https://2025prodstorageaccount-eqdyc8g8hpccdfez.a02.azurefd.net/ltprod/media/ntmjjchy/a-m-naik.webp",
+     "credit": "Larsen & Toubro (official website) • File photo"
+    },
+    {
+     "line": "He joined the company as",
+     "card": {
+      "label": "OBITUARY",
+      "title": "AM Naik dies at 84",
+      "sub": "Joined L&T as a junior engineer in 1965",
+      "facts": [
+       [
+        "1965",
+        "Joined L&T"
+       ],
+       [
+        "84",
+        "Years"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Under him, yearly revenue grew",
+     "card": {
+      "label": "L&T UNDER AM NAIK",
+      "title": "₹5,000 cr to ₹1.25 lakh cr",
+      "sub": "Yearly revenue, 1999 to 2017",
+      "facts": [
+       [
+        "₹1.25 lakh cr",
+        "Revenue 2017"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prime Minister Narendra Modi called",
+     "image": "https://pbs.twimg.com/media/HZq0QShagAAeCkA?format=jpg&name=large",
+     "credit": "narendramodi (X) • File photo"
+    },
+    {
+     "line": "A Padma Vibhushan awardee, he",
+     "image": "https://2025prodstorageaccount-eqdyc8g8hpccdfez.a02.azurefd.net/ltprod/media/hbpaw1on/a-m-naik-padma-vibhushan.webp",
+     "credit": "Larsen & Toubro (official website) • File photo"
+    },
+    {
+     "line": "Chairman S N Subrahmanyan said",
+     "card": {
+      "label": "TRIBUTE",
+      "title": "'Contribution immeasurable'",
+      "sub": "L&T Chairman S N Subrahmanyan",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
   },
   {
    "section": "Business News",
@@ -2038,6 +2204,99 @@
    "no_official": "",
    "topic_id": "2026-12-17-physical-intelligence-pi1",
    "scope": "common"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-17-google-gemini-titanium",
+   "place": "California, USA",
+   "icon": "globe",
+   "headline": "Google unveils Gemini Titanium, an AI to hunt cyber flaws",
+   "headline_spoken": "Google has unveiled Gemini Titanium, an artificial intelligence model built to find and fix cyber security flaws.",
+   "body": "Google has launched Gemini Titanium, its first artificial intelligence model built only for cyber defence. It is not open to everyone: governments, critical infrastructure operators and vetted security researchers get access through a new partner programme. Google says testers used it to find more than one hundred unknown flaws in critical internet systems within forty-eight hours. Its own Chrome security team found one hundred and forty previously unknown bugs in the browser's code with it. The company warns that attackers are now using AI agents to automate attacks, so standard defences are no longer enough. Google says the model beat rival systems from OpenAI and Anthropic on several security tests.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "sources_checked": "GoogleAI (X) post 2133231268032651678, 16 Dec 21:32 IST (launch text + video, via syndication). Google blog 'Advancing frontier cyber defense with Gemini Titanium' (16 Dec): Chrome team 140 previously unknown vulnerabilities, 5x more verified, patches better in 97%+; 'standard defense is no longer enough'. TechCrunch (16 Dec): first dedicated frontier cyber model, limited partners, 100+ zero-days in 48 h by five researchers/groups, beats OpenAI GPT Astra and Anthropic Claude Fable on WebExploitBench/SRE Bench/SEC-bench Pro, Fairwind Beacon tier. Quartz (16 Dec): access via Fairwind Beacon for critical infrastructure operators, allied governments, vetted researchers.",
+   "visual_check": "GoogleAI (X) 1920x1080 video, 8 s, looked at all frames: blue shield animation with 'Gemini Titanium' wordmark (textimg). Blog cover is the same shield frame – not used (no duplicate). Other lines: VNN cards with the numbers from the body; no stock.",
+   "no_official": "",
+   "shots": [
+    {
+     "line": "Google has launched Gemini Titanium",
+     "image": "https://video.twimg.com/amplify_video/2133231090470895616/vid/avc1/1920x1080/wfYtZqyOw0jzduVd.mp4",
+     "credit": "GoogleAI (X)",
+     "textimg": true
+    },
+    {
+     "line": "It is not open to",
+     "card": {
+      "label": "GEMINI TITANIUM",
+      "title": "Only for vetted defenders",
+      "sub": "Governments, infrastructure operators, security researchers",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Google says testers used it",
+     "card": {
+      "label": "GEMINI TITANIUM",
+      "title": "100+ unknown flaws in 48 hours",
+      "sub": "Critical internet systems",
+      "facts": [
+       [
+        "100+",
+        "Unknown flaws"
+       ],
+       [
+        "48",
+        "Hours"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its own Chrome security team",
+     "card": {
+      "label": "CHROME",
+      "title": "140 new bugs found",
+      "sub": "Previously unknown flaws in the browser's code",
+      "facts": [
+       [
+        "140",
+        "Bugs"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The company warns that attackers",
+     "card": {
+      "label": "CYBER DEFENCE",
+      "title": "AI agents automating attacks",
+      "sub": "Standard defences are no longer enough",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Google says the model beat",
+     "card": {
+      "label": "GEMINI TITANIUM",
+      "title": "Ahead on security tests",
+      "sub": "Against rival models from OpenAI and Anthropic",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
   },
   {
    "section": "Tech News",
