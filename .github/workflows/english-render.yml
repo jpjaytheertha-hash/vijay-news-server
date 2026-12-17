@@ -165,7 +165,10 @@ jobs:
         run: |
           STAMP=$(cat promo.py promo_clips/*.mp4 branding/office_walkthrough_en.mp4 audio2/*.wav tts.py | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo_stamp.txt -O - 2>/dev/null || true)
-          if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
+          # Vijay, 17 Dec 22:44: "hope you are not making the audio every day? If so stop it immediately. Use the same promo."
+          # FROZEN: the promo is never re-voiced by itself (an edit to tts.py / audio2 / promo.py used to re-make it and spend
+          # voice credits). It is made only when it is MISSING or when someone ticks "promo" on a manual run.
+          if [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
             VN_TTS=gemini python3 promo.py promo.mp4 2>&1 | tail -3
             # a promo that cannot be voiced must never hold up the bulletin: the last good promo stays on air
             if [ -s promo.mp4 ]; then echo "$STAMP" > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
@@ -176,7 +179,8 @@ jobs:
         run: |
           STAMP=$(cat promo2.py music_promo2.py tts.py brand.py $(ls promo2_assets/shot* 2>/dev/null) | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo2_stamp.txt -O - 2>/dev/null || true)
-          if [ "${{ inputs.promo }}" = "true" ] || [ "$STAMP" != "$OLD" ]; then
+          # FROZEN (Vijay, 17 Dec 22:44): re-made only when missing or on a manual "promo" run.
+          if [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
             VN_TTS=gemini python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
