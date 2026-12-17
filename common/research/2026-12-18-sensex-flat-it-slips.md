@@ -1,0 +1,7 @@
+# Sensex claws back 600 points to end flat as IT slips
+
+Indian shares staged a late recovery yesterday, with the Sensex climbing back more than six hundred points from its low of the day. The thirty-share index closed up forty-nine points at eighty-three thousand, five hundred and eighty-six, while the Nifty slipped six points to twenty-five thousand, six hundred and sixty. Information technology stocks fell about two per cent on worries that higher American interest rates could squeeze client spending. Pharma stocks rose, and Brent crude climbed to eighty-seven point four dollars a barrel after fresh tanker attacks in West Asia. Foreign investors have now bought Indian shares for three straight sessions.
+
+Sources: Business Today closing bell 17 Dec 2026 (businesstoday.in ...574074-2026-12-17); HDFC Sky market close report 17 Dec 2026; DSIJ closing bell 17 Dec 2026 headline (recovered 600+ from day's low, IT -2.10%); Kotak Neo closing bell 17 Dec 2026 headline. Figures: Sensex +49.23 to 83,586.55; Nifty -6.45 to 25,660.25; Nifty IT ~-2%; Pharma +1.4%; Brent +1.4% to $87.40; FII net buy Rs 1,984 cr on 16 Dec.
+
+Visuals: No official picture found; all six lines are VNN cards. Wall Street's overnight close for 17 Dec could not be confirmed in time, so it is left out. The rupee close is also left out because sources conflict: a sidebar says 95.81, and an earlier VNN headline said 92.11.
