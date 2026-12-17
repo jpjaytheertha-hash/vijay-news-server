@@ -1085,8 +1085,19 @@ def main(cfg_path, out_mp4):
                         art_ = icon(s.get("icon", "pin"), 520) if (bg_ is None and not ai_) else None
                         for ix_, spec_ in cardpos_:
                             bgi_ = ai_.get(ix_, bg_)
-                            dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
-                            if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
+                            # Vijay, 17 Dec 2026: "VNN graphics … add a bit of animation and text labels so viewers understand without audio" -> animated card clip
+                            # (strap slides in, label chip pops, numbers count up, slow push-in); a label chip is always shown (cards.make_card_video)
+                            dest = os.path.join(cdir, "broll", "cardv3_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".mp4")
+                            if os.environ.get("VN_CARD_ANIM", "1") == "1":
+                                try:
+                                    if not os.path.exists(dest): _cards2.make_card_video(spec_, dest, bg=bgi_, art=art_, default_label=(s.get("tag") or s.get("section") or "NEWS UPDATE"))
+                                except Exception as e_anim:
+                                    print("animated card failed, still card used:", e_anim, flush=True)
+                                    dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
+                                    if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
+                            else:
+                                dest = os.path.join(cdir, "broll", "cardv2_" + _h.md5((json.dumps(spec_, sort_keys=True) + str(bgi_)).encode()).hexdigest()[:12] + ".png")
+                                if not os.path.exists(dest): _cards2.make_card(spec_, dest, bg=bgi_, art=art_)
                             sp_[ix_] = dest
                             print("LINEVIS", i + 1, ix_ + 1, ("pixabay" if ix_ in pxk_ else "commons" if ix_ in wcr_ else "ai" if ix_ in ai_ else "story-picture" if bg_ else "navy"), flush=True)
                             if ix_ in ai_:
@@ -1101,7 +1112,7 @@ def main(cfg_path, out_mp4):
                         _st = _px.still_from_video(sp_[0])
                         if _st: s["broll_still"] = _st
                     for k_, (a_, c_) in enumerate(zip(sp_, kd_)):
-                        if not os.path.basename(a_).startswith("cardv2_"): print("LINEVIS", i + 1, k_ + 1, {"official": "official", "pixabay": "pixabay", "ai": "ai"}.get(c_, c_), flush=True)
+                        if not os.path.basename(a_).startswith(("cardv2_", "cardv3_")): print("LINEVIS", i + 1, k_ + 1, {"official": "official", "pixabay": "pixabay", "ai": "ai"}.get(c_, c_), flush=True)
                     print("shots for story", i + 1, ":", ", ".join(f"{os.path.basename(a)}@{b:.2f}({c})" for a, b, c in zip(sp_, st_, kd_)), flush=True)
             # Vijay, 26 Nov: a short video clip per story (looped while it is read) – free Pixabay clip first
             if not s.get("broll") and os.environ.get("VN_PIXABAY", "1") == "1":
