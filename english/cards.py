@@ -162,11 +162,38 @@ def _count_text(val, k):
     return txt + m.group(2)
 
 
+def _panel(w, h, r, top_rgb=(30, 54, 112), bot_rgb=(8, 16, 40), alpha=238, shadow=True, pad=40, edge=(255, 255, 255)):
+    """3D-looking raised panel: soft drop shadow, vertical gradient body, bright top bevel line, faint bottom rim.
+    Returns an RGBA image of size (w + 2*pad, h + 2*pad) with the body at (pad, pad)."""
+    from PIL import ImageFilter
+    out = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
+    if shadow:
+        sh = Image.new("RGBA", out.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((pad, pad + 14, pad + w, pad + h + 14), r, fill=(0, 0, 0, 150))
+        out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    g = np.linspace(0, 1, h)[:, None, None]
+    body = (np.array(top_rgb, np.float32) * (1 - g) + np.array(bot_rgb, np.float32) * g)
+    body = np.repeat(body, w, 1).astype(np.uint8)
+    b = Image.fromarray(body, "RGB").convert("RGBA")
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), r, fill=alpha); b.putalpha(m)
+    d = ImageDraw.Draw(b, "RGBA")
+    d.rounded_rectangle((1, 1, w - 2, h - 2), r, outline=edge + (46,), width=2)                      # rim light
+    d.line((r, 3, w - r, 3), fill=edge + (120,), width=2)                                            # top bevel highlight
+    d.line((r, h - 3, w - r, h - 3), fill=(0, 0, 0, 90), width=2)                                    # bottom shade
+    out.alpha_composite(b, (pad, pad))
+    return out
+
+
 def make_card_video(spec, out_mp4, bg=None, art=None, dur=7.0, fps=25, default_label=""):
     import subprocess
     spec = dict(spec)
     if not spec.get("label"): spec["label"] = (default_label or "NEWS UPDATE")
-    base = _base(bg, art)
+    base = _base(bg, None)   # the topic icon is animated separately below (floating, shadowed)
+    # rich backdrop: soft vignette + warm light bloom top-right (depth)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    vig = 1 - 0.38 * np.clip(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2, 0, 1.6) / 1.6
+    bloom = np.exp(-(((xx - W * 0.82) / 520) ** 2 + ((yy - H * 0.12) / 360) ** 2))[..., None] * np.array([40, 26, 6], np.float32)
+    arr = np.array(base.convert("RGB"), np.float32) * vig[..., None] + bloom
+    base = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA")
     probe = ImageDraw.Draw(base, "RGBA")
     X0, XW = 240, 1440
     title = spec.get("title", ""); ft = None
@@ -176,23 +203,26 @@ def make_card_video(spec, out_mp4, bg=None, art=None, dur=7.0, fps=25, default_l
     ls = ls[:2]; fsub = _f("inter-latin-600-normal.ttf", 38)
     sub = _wrap(probe, spec.get("sub", ""), fsub, XW)[:1] if spec.get("sub") else []
     hh = 36 + len(ls) * int(size * 1.12) + (52 if sub else 0) + 24
-    top = 850 - hh
-    # strap layer (box + words) drawn once, moved per frame
-    strap = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(strap, "RGBA")
-    d.rounded_rectangle((200, top, 1720, 850), 14, fill=(10, 20, 48, 232)); d.rectangle((200, top, 210, 850), fill=GOLD)
-    ty = top + 24
+    top = 850 - hh; PAD = 40
+    # strap: raised 3D panel + gold edge bar + words (title drop-shadowed)
+    strap = _panel(1520, hh, 14, pad=PAD)
+    d = ImageDraw.Draw(strap, "RGBA")
+    gb = np.linspace(0, 1, hh)[:, None, None]; bar = (np.array((255, 214, 80), np.float32) * (1 - gb) + np.array((214, 140, 0), np.float32) * gb)
+    strap.paste(Image.fromarray(np.repeat(bar, 10, 1).astype(np.uint8), "RGB"), (PAD, PAD))
+    ty = PAD + 24
     for l in ls:
-        d.text((X0, ty), l, font=ft, fill=WHITE, anchor="la"); ty += int(size * 1.12)
-    if sub: d.text((X0, ty + 6), sub[0], font=fsub, fill=GOLD, anchor="la")
-    crop_box = (190, top - 40, 1730, 860)
-    strap_c = strap.crop(crop_box)
-    # label chip layer
+        d.text((X0 - 200 + PAD + 2, ty + 3), l, font=ft, fill=(0, 0, 0, 140), anchor="la")      # text shadow
+        d.text((X0 - 200 + PAD, ty), l, font=ft, fill=WHITE, anchor="la"); ty += int(size * 1.12)
+    if sub: d.text((X0 - 200 + PAD, ty + 6), sub[0], font=fsub, fill=GOLD, anchor="la")
+    s_origin = (200 - PAD, top - PAD)
+    s_alpha = np.array(strap.getchannel("A"), np.float32) / 255.0
+    # label chip: red glossy pill with shadow
     fl = _f("inter-latin-800-normal.ttf", 28); lab = spec["label"].upper(); lw = int(probe.textlength(lab, font=fl) + 36)
-    chip = Image.new("RGBA", (lw + 8, 58), (0, 0, 0, 0)); dc = ImageDraw.Draw(chip, "RGBA")
-    dc.rounded_rectangle((0, 4, lw, 54), 8, fill=RED); dc.text((18, 29), lab, font=fl, fill=WHITE, anchor="lm")
+    chip = _panel(lw, 50, 8, top_rgb=(255, 78, 92), bot_rgb=(176, 14, 34), alpha=255, pad=14, edge=(255, 255, 255))
+    ImageDraw.Draw(chip, "RGBA").text((14 + 18, 14 + 25), lab, font=fl, fill=WHITE, anchor="lm")
     facts = [f for f in (spec.get("facts") or [])][:3]
     fv, fk = _f("bebas-neue-latin-400-normal.ttf", 64), _f("inter-latin-600-normal.ttf", 28)
-    n = int(dur * fps); t_in = 0.15            # strap starts 0.15 s in
+    n = int(dur * fps); t_in = 0.15
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out_mp4]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -200,35 +230,58 @@ def make_card_video(spec, out_mp4, bg=None, art=None, dur=7.0, fps=25, default_l
         import cv2
         base_np = np.array(base.convert("RGB"))
     except Exception: cv2 = None
+    art_l = None
+    if art is not None:
+        from PIL import ImageFilter
+        a0 = art.convert("RGBA"); k0 = 520 / max(a0.size); a0 = a0.resize((int(a0.width * k0), int(a0.height * k0)), Image.LANCZOS)
+        sh0 = Image.new("RGBA", (a0.width + 120, a0.height + 120), (0, 0, 0, 0))
+        sh0.paste((0, 0, 0, 150), (60, 80), a0.getchannel("A")); sh0 = sh0.filter(ImageFilter.GaussianBlur(22))
+        glow = Image.new("RGBA", sh0.size, (0, 0, 0, 0)); glow.paste((90, 150, 255, 120), (60, 60), a0.getchannel("A")); glow = glow.filter(ImageFilter.GaussianBlur(30))
+        art_l = Image.alpha_composite(Image.alpha_composite(sh0, glow), Image.new("RGBA", sh0.size, (0, 0, 0, 0)))
+        a1 = a0.copy(); a1.putalpha(a1.getchannel("A").point(lambda v: int(v * 0.55))); art_l.alpha_composite(a1, (60, 60))
+    sw_, sh_ = strap.size
+    gx = np.arange(sw_, dtype=np.float32)[None, :]; gy = np.arange(sh_, dtype=np.float32)[:, None]
     for fi in range(n):
         t = fi / fps
-        if cv2 is not None:   # slow push-in 1.00 -> 1.04 over the clip, then hold
-            z = 1.0 + 0.04 * min(1.0, t / dur)
+        if cv2 is not None:   # parallax push-in 1.00 -> 1.05 over the clip
+            z = 1.0 + 0.05 * min(1.0, t / dur)
             M = np.array([[z, 0, (1 - z) * W / 2], [0, z, (1 - z) * H / 2]], np.float32)
             fr = Image.fromarray(cv2.warpAffine(base_np, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)).convert("RGBA")
         else: fr = base.copy()
+        if art_l is not None:   # floating, softly pulsing 3D-style topic icon behind the strap
+            fl_ = 1 + 0.03 * np.sin(2 * np.pi * t / 4.0); al = art_l.resize((int(art_l.width * fl_), int(art_l.height * fl_)), Image.LANCZOS)
+            al.putalpha(al.getchannel("A").point(lambda v, e=_ease(t / 0.8): int(v * e)))
+            fr.alpha_composite(al, (W // 2 - al.width // 2, 300 - al.height // 2 + 90 + int(12 * np.sin(2 * np.pi * t / 3.2))))
         a = _ease((t - t_in) / 0.6)
-        if a > 0:   # strap slides up 70 px while fading in
-            sc = strap_c.copy()
+        bob = 3 * np.sin(2 * np.pi * t / 3.6) * (1 if a >= 1 else 0)          # gentle float once settled
+        if a > 0:
+            sc = strap.copy()
+            # glint: a diagonal light band sweeps the panel every 3.6 s (starts at 1.0 s)
+            ph = ((t - 1.0) % 3.6) / 1.1
+            if t >= 1.0 and ph < 1:
+                cx = -200 + ph * (sw_ + 400); band = np.clip(1 - np.abs((gx - gy * 0.6) - cx) / 90, 0, 1) * 0.30
+                add = (band * s_alpha * 255).astype(np.uint8)
+                arr_s = np.array(sc); arr_s[..., :3] = np.clip(arr_s[..., :3].astype(np.int16) + add[..., None], 0, 255).astype(np.uint8); sc = Image.fromarray(arr_s, "RGBA")
             if a < 1: sc.putalpha(sc.getchannel("A").point(lambda v, a=a: int(v * a)))
-            fr.alpha_composite(sc, (crop_box[0], crop_box[1] + int((1 - a) * 70)))
+            fr.alpha_composite(sc, (s_origin[0], s_origin[1] + int((1 - a) * 70 + bob)))
         a2 = _ease((t - (t_in + 0.35)) / 0.35)
-        if a2 > 0:  # label chip pops (scale 0.7 -> 1) at the strap's top-left
-            sc = 0.7 + 0.3 * a2; ch = chip.resize((max(1, int(chip.width * sc)), max(1, int(chip.height * sc))), Image.LANCZOS)
+        if a2 > 0:
+            sc2 = 0.7 + 0.3 * a2; ch = chip.resize((max(1, int(chip.width * sc2)), max(1, int(chip.height * sc2))), Image.LANCZOS)
             ch.putalpha(ch.getchannel("A").point(lambda v, a=a2: int(v * a)))
-            fr.alpha_composite(ch, (X0 - 20, top - 25 - 4 + (chip.height - ch.height) // 2))
-        if facts:   # number chips slide in one by one and count up
+            fr.alpha_composite(ch, (X0 - 20 - 14, top - 25 - 14 + (chip.height - ch.height) // 2 + int(bob)))
+        if facts:
             dd = ImageDraw.Draw(fr, "RGBA"); x0 = 200
             for j, (val, key) in enumerate(facts):
                 st = t_in + 0.6 + 0.25 * j; aj = _ease((t - st) / 0.4)
                 wv = dd.textlength(str(val), font=fv); wk = dd.textlength(str(key), font=fk); cw = int(wv + wk + 70)
                 if aj > 0:
-                    lay = Image.new("RGBA", (cw + 4, 74), (0, 0, 0, 0)); dl = ImageDraw.Draw(lay, "RGBA")
-                    dl.rounded_rectangle((0, 2, cw, 72), 14, fill=(10, 20, 48, 215), outline=(255, 255, 255, 50), width=2)
+                    lay = _panel(cw, 70, 14, top_rgb=(34, 60, 124), bot_rgb=(10, 20, 50), alpha=235, pad=14)
+                    dl = ImageDraw.Draw(lay, "RGBA")
                     shown = _count_text(val, _ease((t - st - 0.1) / 0.9))
-                    dl.text((22, 37), shown, font=fv, fill=GOLD, anchor="lm"); dl.text((36 + wv, 39), str(key), font=fk, fill=WHITE, anchor="lm")
+                    dl.text((14 + 23, 14 + 38), shown, font=fv, fill=(0, 0, 0, 150), anchor="lm")
+                    dl.text((14 + 22, 14 + 35), shown, font=fv, fill=GOLD, anchor="lm"); dl.text((14 + 36 + wv, 14 + 37), str(key), font=fk, fill=WHITE, anchor="lm")
                     lay.putalpha(lay.getchannel("A").point(lambda v, a=aj: int(v * a)))
-                    fr.alpha_composite(lay, (x0, top - 112 + int((1 - aj) * 24)))
+                    fr.alpha_composite(lay, (x0 - 14, top - 112 - 14 + int((1 - aj) * 24 + bob * 0.6)))
                 x0 += cw + 20
         pr.stdin.write(fr.convert("RGB").tobytes())
     pr.stdin.close(); pr.wait()
