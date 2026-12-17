@@ -1,0 +1,25 @@
+# Vijay, 17 Dec 2026 22:59: "lock and re-use the same promos we have today". Copies the promos now on air in release
+# english-live into release english-promos-locked (never overwritten once there). Copies files only: no voice, no render.
+name: English promo lock (copy only)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/english-promo-lock.yml']
+permissions:
+  contents: write
+jobs:
+  lock:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          R=english-promos-locked
+          gh release view "$R" >/dev/null 2>&1 || gh release create "$R" --title "LOCKED promos – 17 Dec 2026 (do not rebuild)" --notes "Copy of the promos on air on 17 Dec 2026. Never re-voice or re-make; restore from here." --latest=false
+          mkdir w && cd w
+          have=$(gh release view "$R" --json assets -q '.assets[].name')
+          for n in promo.mp4 promo2.mp4 civic.mp4 aipromo3.mp4 ehpromo.mp4 wish.mp4 specialpromo.mp4; do
+            if echo "$have" | grep -qx "$n"; then echo "$n already locked"; continue; fi
+            gh release download english-live -p "$n" && gh release upload "$R" "$n" && echo "locked $n"
+          done
+          gh release view "$R" --json assets -q '.assets[]|"\(.name) \(.size)"'
