@@ -83,3 +83,6 @@ Chapters (start m:ss, band-detected; S1 estimated):
 - 25:44  ವಾರದ ಮಾತ್ರೆ: ಮಲೇರಿಯಾ ದಾಖಲು ಅರ್ಧಕ್ಕೆ  [ವೈದ್ಯಕೀಯ]  (2026-12-14-sci-hprime-sickle-cell)
 
 Note for the uploader: the first ~4 minutes of each part are the standard headline roundup (ಮುಖ್ಯಾಂಶಗಳು) after the opener; story chapters start after it.
+
+## Gate 5 live frame
+Promote workflow run 50012795444 succeeded 14:13 IST (17 Dec); science1-3.mp4 are in release kannada-live. A real live frame was NOT checked in this unattended cloud run (no browser/live tab; the parts play in round rotation after the next regular bulletin) = LIMIT, to be looked at by the next run/uploader.
