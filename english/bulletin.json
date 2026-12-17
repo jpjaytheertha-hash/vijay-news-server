@@ -229,6 +229,89 @@
    ]
   },
   {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "no_official": "Checked 17 Dec: X @in_greensm (last post 14 Nov, nothing on the incident), @BlrCityPolice (latest posts are advisories and events, nothing on this case), @CMofKarnataka (nothing). Footage only on news outlets and private accounts, which are not used.",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "Bengaluru, Karnataka",
+   "topic_id": "2026-12-17-green-sm-cab-attack-bengaluru",
+   "headline": "Green SM cab vandalised near Bengaluru airport, driver assaulted",
+   "headline_spoken": "A cab of the ride-hailing firm Green SM was vandalised near Bengaluru airport and its driver was allegedly assaulted.",
+   "body": "A cab of the Vietnamese ride-hailing firm Green SM was vandalised near Bengaluru's international airport on Wednesday, and its driver was allegedly assaulted. Police say a group of men stopped the cab at Galamma Circle, smashed its side mirrors and damaged the windscreen. Reports say the driver's uniform was set on fire. The driver, who was working on hire, has filed a complaint and police have registered a case. The attack comes amid protests by local taxi operators against the company's entry into Karnataka. The state government has reportedly told transport officials to stop registering more Green SM taxis until further orders.",
+   "visual_check": "Assault story: VNN information cards only, no stock, no faces; no official footage exists.",
+   "sources_checked": "Deccan Herald 16 Dec (FIR registered by Bagalur police after Green SM cab attacked near KIA); The News Minute 16 Dec (Galamma Circle, side mirrors smashed, stones, windshield damaged, driver on rental basis filed complaint; protests against firm's entry); Siasat 16 Dec (violent over new taxi entry); Khanlist (uniform set on fire); Moneycontrol headline (uniform set on fire); NewsKarnataka (state told officials to stop registering more Green SM taxis).",
+   "shots": [
+    {
+     "line": "A cab of the Vietnamese",
+     "card": {
+      "label": "BENGALURU",
+      "title": "Green SM cab vandalised",
+      "sub": "Near the international airport",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Police say a group of men",
+     "card": {
+      "label": "GALAMMA CIRCLE",
+      "title": "Mirrors smashed, windscreen damaged",
+      "sub": "Cab stopped by a group of men",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Reports say the driver's uniform",
+     "card": {
+      "label": "DRIVER",
+      "title": "Driver allegedly assaulted",
+      "sub": "Complaint filed, case registered",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The driver, who was working",
+     "card": {
+      "label": "POLICE CASE",
+      "title": "Complaint filed, case registered",
+      "sub": "Driver was working on hire",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The attack comes amid protests",
+     "card": {
+      "label": "TAXI PROTESTS",
+      "title": "Local operators oppose Green SM",
+      "sub": "Entry into Karnataka disputed",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state government has reportedly",
+     "card": {
+      "label": "TRANSPORT DEPARTMENT",
+      "title": "No more Green SM registrations",
+      "sub": "Reportedly until further orders",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "National News",
    "tag": "NATIONAL",
    "data_card": false,
@@ -1742,6 +1825,94 @@
    "scope": "common"
   },
   {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "no_official": "",
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "icon": "pin",
+   "place": "Bengaluru, Karnataka",
+   "topic_id": "2026-12-17-bengaluru-north-municipal-bonds",
+   "headline": "Bengaluru returns to bond market after 29 years, raises Rs 200 crore",
+   "headline_spoken": "Bengaluru has returned to the bond market after twenty-nine years, with its North City Corporation listing bonds worth two hundred crore rupees.",
+   "body": "Bengaluru has returned to the bond market after twenty-nine years. The Bengaluru North City Corporation listed municipal bonds worth two hundred crore rupees on the National Stock Exchange on Wednesday. Chief Minister D K Shivakumar rang the ceremonial bell at the listing. The money will fund elevated corridors in the city. The bonds carry a double-A-plus credit rating and no state government guarantee. Investors bid more than seven times the base issue of one hundred crore rupees.",
+   "visual_check": "Official X portrait videos of the ceremony shown as posters, whole over blurred fill: CMofKarnataka poster (Shivakumar at the bell) and GBA_office poster (ceremony glimpses). Other lines: VNN cards, no stock.",
+   "sources_checked": "Deccan Herald 16 Dec (listed Wednesday in presence of CM DK Shivakumar, minister Krishna Byre Gowda, NSE reps; first return to capital market in 29 yrs; elevated corridors); Public TV English 16 Dec; ANI via webindia123 16 Dec 18:41 IST (AA+ rating without state guarantee, net borrowing cost 6.6%); The Bengaluru Live 16 Dec (Rs 199.99 cr at 8.47%, bids Rs 708 cr vs Rs 100 cr base); official X: CMofKarnataka 2133241202728399326, GBA_office 2133221373501985222 (Dec 16).",
+   "shots": [
+    {
+     "line": "Bengaluru has returned to the bond market",
+     "image": "https://pbs.twimg.com/media/HZrLahCbEAAJlAW.jpg",
+     "credit": "CM of Karnataka (X)"
+    },
+    {
+     "line": "The Bengaluru North City Corporation listed",
+     "card": {
+      "label": "BOND LISTING",
+      "title": "Rs 200 crore on the NSE",
+      "sub": "Bengaluru North City Corporation",
+      "facts": [
+       [
+        "200",
+        "crore rupees"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Minister D K Shivakumar rang",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2133221103514583040/img/4T0brb_N_Ef36IUs.jpg",
+     "credit": "Greater Bengaluru Authority (X)"
+    },
+    {
+     "line": "The money will fund elevated corridors",
+     "card": {
+      "label": "URBAN FINANCE",
+      "title": "Funding for elevated corridors",
+      "sub": "Raised without a state guarantee",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bonds carry a double-A-plus",
+     "card": {
+      "label": "CREDIT RATING",
+      "title": "AA+ rating",
+      "sub": "No state government guarantee",
+      "facts": [
+       [
+        "AA+",
+        "rating"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Investors bid more than seven times",
+     "card": {
+      "label": "DEMAND",
+      "title": "Over 7 times the base issue",
+      "sub": "Base issue of Rs 100 crore",
+      "facts": [
+       [
+        "7x",
+        "base issue"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Goa, India",
@@ -2773,6 +2944,74 @@
    "no_official": "Checked: PIB release 'From Himalayan Glaciers to the Ganga' exists (16 Dec) but carries no photo we could locate on pib.gov.in; nmcg.nic.in checked – no photo of the study; @cleanganganmcg / @MoJSDoWRRDGR X posts: no post ID found via web search – no official photo used.",
    "topic_id": "2026-12-17-himalayan-glacier-ganga-study",
    "scope": "common"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "no_official": "",
+   "section": "National News",
+   "tag": "SCIENCE",
+   "icon": "pin",
+   "place": "Kota, Rajasthan",
+   "topic_id": "2026-12-17-swan-goose-kota",
+   "headline": "Rare Swan Goose photographed in Rajasthan's Mukundra Hills",
+   "headline_spoken": "A rare, endangered Swan Goose from East Asia has been photographed at the Mukundra Hills Tiger Reserve in Rajasthan.",
+   "body": "A rare bird from East Asia has been photographed in Rajasthan. The Rajasthan Forest Department says an endangered Swan Goose has been recorded at the Mukundra Hills Tiger Reserve in Kota. The bird was first sighted earlier this month at the Nalsarovar Bird Sanctuary in Gujarat. The department says it is the first time the species has been documented in India. The Swan Goose breeds in Mongolia, north-eastern China and the Russian Far East, and normally winters in China. It is listed as endangered.",
+   "visual_check": "Three photos from the Rajasthan Forest Department's own post (1080x1350 portrait, shown whole over blurred fill), one per line; other lines VNN cards. No stock.",
+   "sources_checked": "Rajasthan Forest Department (X) 2133175395843485970 (Dec 16: recorded in India for the first time in documented history; first sighted at Nalsarovar, photographed at Mukundra); Asianet Newsable 17 Dec (same, endangered, Mukundara Hills Tiger Reserve Kota); GKToday 17 Dec (photographic record, Anser cygnoides, breeding Mongolia/NE China/Russian Far East, IUCN Endangered); Clarity UPSC (Nalsarovar photograph 6 Dec, first for Gujarat).",
+   "shots": [
+    {
+     "line": "A rare bird from East Asia",
+     "image": "https://pbs.twimg.com/media/HZqPk6QbsAAW6ul.jpg",
+     "credit": "Rajasthan Forest Department (X)"
+    },
+    {
+     "line": "The Rajasthan Forest Department says",
+     "image": "https://pbs.twimg.com/media/HZqPk6MbAAA4_G-.jpg",
+     "credit": "Rajasthan Forest Department (X)"
+    },
+    {
+     "line": "The bird was first sighted earlier",
+     "card": {
+      "label": "NALSAROVAR, GUJARAT",
+      "title": "First sighted in Gujarat",
+      "sub": "Then photographed in Kota, Rajasthan",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The department says it is the first",
+     "image": "https://pbs.twimg.com/media/HZqPk6iakAAB1w0.jpg",
+     "credit": "Rajasthan Forest Department (X)"
+    },
+    {
+     "line": "The Swan Goose breeds in Mongolia",
+     "card": {
+      "label": "SWAN GOOSE",
+      "title": "Breeds in East Asia",
+      "sub": "Mongolia, north-eastern China, Russian Far East",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is listed as endangered",
+     "card": {
+      "label": "CONSERVATION",
+      "title": "Listed as endangered",
+      "sub": "Red Data Book",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
   },
   {
    "section": "National News",
