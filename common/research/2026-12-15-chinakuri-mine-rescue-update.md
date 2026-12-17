@@ -27,3 +27,10 @@ no_official:
 - ECL press bulletin, status 08:30 16 Dec (@easterncoal X 2133047412826820937): 10 more bodies located; confirmed fatalities 18; 8 recovered (1 on 13 Dec night, 7 overnight); recovering remaining 10. Also Open Magazine 16 Dec 09:59 (18 dead per ECL; 85 Army personnel deployed; trapped count unresolved 40/50-60/57). Deccan Herald/Statesman/Free Press: 8 dead (recovered), ~50 trapped.
 - G Kishan Reddy (X 2133046043894001748, 09:16 IST): Govt sought help of Prof Arnold Dix (Australia, Silkyara-Barkot 2023); Dix expected to arrive in India this afternoon and go to Asansol (Nation Press 09:23).
 - Media: ECL bulletin card https://pbs.twimg.com/media/HZobUBqbkAAMcSu (textimg); Dix file photo https://pbs.twimg.com/media/HZoaD5aa8AAImwd (credit G Kishan Reddy (X) • File photo).
+
+## UPDATE 17 Dec 13:35 IST (en)
+- Toll 33: 15 more bodies located (ECL CMD Satish Jha to PTI; ECL press bulletin 12:00 hrs 17 Dec @easterncoal 2133460349194301843, pbs HZuS37xa4AAPe9E, textimg). Five teams near pillar 53 (~1,900 m); FAB shifted to pillar 47 (~1,800 m). Business Standard/PTI + Tribune 17 Dec.
+- Third accused Rakesh Garai arrested (Kulti PS FIR); 7 named incl. owner Alok Agarwal; raids in Jharkhand, UP.
+- Relief: Rs 97 lakh per deceased (ECL Rs 77 lakh + state Rs 20 lakh), Rs 5 lakh per injured (ECL card @easterncoal 2133390379663990871, pbs HZtTPRsaUAA96gf); PMNRF Rs 2 lakh / Rs 50,000.
+- G Kishan Reddy met West Bengal DGP in Kolkata (X 2133449860405985725, photo pbs HZuJVW0bsAErZ23).
+- PIB rescue video 2133263574516838689 is portrait 900x1600 – not usable on 16:9.

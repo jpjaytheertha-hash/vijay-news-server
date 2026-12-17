@@ -9,6 +9,142 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Brussels, Belgium",
+   "icon": "globe",
+   "headline": "India and EU sign landmark free trade agreement",
+   "headline_spoken": "India and the European Union have signed a landmark free trade agreement in Brussels.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-16-india-eu-fta-signing-brussels",
+   "body": "India and the European Union have signed their free trade agreement in Brussels, the largest such deal in India's history. Prime Minister Narendra Modi said the pact gives preferential access to ninety-nine point five per cent of India's exports to the European market. Duties of up to ten per cent on textiles, leather, footwear, gems and engineering goods are set to go to zero once the deal comes into force. India will in turn cut or remove tariffs on most European goods, while rice, dairy, sugar and poultry stay protected. The deal still needs the European Parliament's consent before the tariff cuts begin. Mr Modi also held a first-ever meeting with the leaders of all twenty-seven European Union nations, and his four-nation tour ends today.",
+   "image_query": "brussels european commission building",
+   "image_queries": [
+    "brussels european commission building",
+    "container ship port india"
+   ],
+   "place_query": "Brussels Grand Place",
+   "sources_checked": "Narendra Modi (X) 2133239603377393993 (signed, largest ever FTA, 99.5% preferential access); PIB India (X) 2133238212655230992 signing video; ANI 16 Dec 20:47 IST; Tribune; India TV; Gulf News/EU Council (zero duty up to 10% on labour-intensive exports, rice/dairy/sugar/poultry excluded, EP consent needed); Business Standard. Research file common/research/2026-12-16-india-eu-fta-signing-brussels.md.",
+   "visual_check": "No stock. Signing video (PIB) shows Modi, Costa, von der Leyen handshake and exchange of signed copies; Modi speaking video at Brussels; Modi X signing photo; PMO X Metsola photo; PIB X video of all EU leaders with Modi.",
+   "shots": [
+    {
+     "line": "India and the European Union have signed",
+     "image": "https://video.twimg.com/amplify_video/2133235698899763203/vid/avc1/1920x1080/6WXKtBAYo8wGB48P.mp4",
+     "start": 0,
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Prime Minister Narendra Modi said",
+     "image": "https://video.twimg.com/amplify_video/2133229767466065920/vid/avc1/1920x1080/Q6RQ7afh5ZWbISqD.mp4",
+     "start": 4,
+     "credit": "Piyush Goyal (X)"
+    },
+    {
+     "line": "Duties of up to ten per cent",
+     "image": "https://pbs.twimg.com/media/HZrKFZ9aQAAABpv?format=jpg&name=large",
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "India will in turn cut",
+     "card": {
+      "label": "INDIA-EU FTA",
+      "title": "Farm goods protected",
+      "sub": "Rice, dairy, sugar and poultry stay protected.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The deal still needs",
+     "image": "https://pbs.twimg.com/media/HZtsqZ8bYAAvXU1?format=jpg&name=large",
+     "credit": "PMO India (X)"
+    },
+    {
+     "line": "Mr Modi also held a first-ever",
+     "image": "https://video.twimg.com/amplify_video/2133464572803821568/vid/avc1/1920x1080/j9A-sSCMRDa9c-_B.mp4",
+     "start": 0,
+     "credit": "PIB India (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Asansol, West Bengal",
+   "icon": "pin",
+   "headline": "Bengal mine blast toll rises to 33 as 15 more bodies found",
+   "headline_spoken": "The death toll in the Chinakuri coal mine blast in West Bengal has risen to thirty-three.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-15-chinakuri-mine-rescue-update",
+   "body": "The death toll in the Chinakuri coal mine blast near Asansol in West Bengal has risen to thirty-three. Rescuers have located fifteen more bodies deep inside the mine, and efforts are on to bring them to the surface. Five rescue teams are now searching about one thousand nine hundred metres from the mine's entrance, while ventilation is being strengthened. Union Coal Minister G Kishan Reddy met the state's police chief in Kolkata to review the operation. The families of each worker who died will get ninety-seven lakh rupees from Eastern Coalfields and the state government. Police have arrested a third accused, and raids are on to trace the others.",
+   "image_query": "coal mine india",
+   "image_queries": [
+    "coal mine india",
+    "asansol west bengal"
+   ],
+   "place_query": "Asansol West Bengal",
+   "sources_checked": "Eastern Coalfields (X) press bulletin 12:00 hrs 17 Dec (15 bodies located, FAB pillar 47 ~1,800 m, five teams near pillar 53 ~1,900 m, ventilation); Eastern Coalfields (X) relief card (Rs 97 lakh per deceased, Rs 5 lakh injured); G Kishan Reddy (X) 2133449860405985725 (met West Bengal DGP in Kolkata); Business Standard/PTI 17 Dec (toll 33, ECL CMD Satish Jha, third accused Rakesh Garai arrested, raids); The Tribune 17 Dec (15 more bodies, toll 33); Daily Pioneer.",
+   "visual_check": "Sensitive (deaths): no stock, no bodies. Official ECL press bulletin card (textimg), ECL relief card (textimg), Coal Minister X photo with DGP; other lines VNN cards. PIB rescue video is portrait 1080x1920 - not used (rule 2/15 Dec).",
+   "no_official": "Video: PIB_India (X) 2133263574516838689 rescue video is portrait 900x1600 (not usable); easterncoal, CoalIndiaHQ, kishanreddybjp, NDRFHQ, MinOfCoal checked 16-17 Dec - no landscape video.",
+   "shots": [
+    {
+     "line": "The death toll in the Chinakuri",
+     "card": {
+      "label": "MINE BLAST",
+      "title": "Toll rises to 33",
+      "sub": "Chinakuri No. 3 mine near Asansol, West Bengal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Rescuers have located fifteen",
+     "image": "https://pbs.twimg.com/media/HZuS37xa4AAPe9E?format=jpg&name=large",
+     "credit": "Eastern Coalfields (X)",
+     "textimg": true
+    },
+    {
+     "line": "Five rescue teams are now",
+     "card": {
+      "label": "RESCUE",
+      "title": "Five teams underground",
+      "sub": "Searching deep inside the mine as ventilation is strengthened",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Coal Minister G Kishan Reddy",
+     "image": "https://pbs.twimg.com/media/HZuJVW0bsAErZ23?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "The families of each worker",
+     "image": "https://pbs.twimg.com/media/HZtTPRsaUAA96gf?format=jpg&name=large",
+     "credit": "Eastern Coalfields (X)",
+     "textimg": true
+    },
+    {
+     "line": "Police have arrested a third",
+     "card": {
+      "label": "POLICE PROBE",
+      "title": "Third accused arrested",
+      "sub": "Raids are on to trace the others.",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -100,100 +236,41 @@
    "stat_label": "",
    "facts": [],
    "scope": "common",
-   "visual_check": "Line 1: pmindia.gov.in photo H20261216223433 – Modi joining hands with Costa and von der Leyen before EU/India flags, landscape 2200x1428, from Brussels 16 Dec. Line 2: pmindia.gov.in H20261216223434 – Modi, Costa, von der Leyen applauding with Piyush Goyal and Maros Sefcovic holding signed folders, landscape 2200x1454. Different assets. | 10:21: line 4 narendramodi X photo – Modi with India-EU business leaders group photo (flags, landscape 1280x836); line 5 PMO X photo – Modi shaking hands with Roberta Metsola before EP backdrop; line 6 PMO X photo – Modi with business leaders group, EU/India flags. All looked at.",
-   "no_official": "",
-   "place": "Brussels, Belgium",
-   "icon": "globe",
-   "headline": "Modi meets leaders of all 27 EU nations, a first",
-   "headline_spoken": "Prime Minister Narendra Modi has held a first-ever meeting with the leaders of all twenty-seven European Union countries in Brussels.",
-   "body": "Prime Minister Narendra Modi has held a first-ever meeting with the leaders of all twenty-seven European Union countries in Brussels. He called it a meeting of two continents and two billion aspirations, making up a quarter of the global economy. India also signed an agreement to join Horizon Europe, one of the world's biggest research and innovation programmes. Both sides will bring industry into their Trade and Technology Council to build trusted supply chains. European Parliament President Roberta Metsola also held talks with him, and European companies were urged to triple their investments in India within five years. He also met business leaders from both sides, and his four-nation tour ends today.",
-   "image_query": "brussels european quarter",
-   "image_queries": [
-    "brussels european quarter",
-    "european parliament building brussels"
-   ],
-   "place_query": "Brussels Grand Place",
-   "sources_checked": "PIB (PRID 2350659, 16 Dec 21:50 IST, PM's press statement with Costa and von der Leyen): 'for the first time leaders of India and all EU countries will meet together', two continents, two billion aspirations, one-fourth of global economy; agreement for India's participation in Horizon Europe; industry to be added to Trade and Technology Council; trade ~200 bn euro. pmindia.gov.in (16 Dec): PM met European Parliament President Roberta Metsola; India-EU Business Roundtable – urged European businesses to triple investments in India in five years; visit page lists 10–17 Dec tour and interaction with leaders of the 27 EU member states. The Hindu live blog: PM met Metsola and MEPs, family photo with European leaders (Meloni selfies), Irish PM Martin, Dutch PM Jetten hail FTA. Livemint: India joins Horizon Europe. NOT a repeat of FTA signing – built around EU-27 meeting, Horizon Europe, TTC. | 17 Dec: PMO India (X) 2133418391931416607 (met Metsola and MEPs, event with industry leaders); Narendra Modi (X) 2133286685454860476.",
-   "topic_id": "2026-12-17-modi-eu27-leaders-meeting",
-   "shots": [
-    {
-     "line": "Prime Minister Narendra Modi has",
-     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/12/H20261216223433.jpg",
-     "credit": "PMO India (official website)"
-    },
-    {
-     "line": "He called it a meeting",
-     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/12/H20261216223434.jpg",
-     "credit": "PMO India (official website)"
-    },
-    {
-     "line": "India also signed an agreement",
-     "card": {
-      "label": "INDIA-EU",
-      "title": "India joins Horizon Europe",
-      "sub": "One of the world's biggest research and innovation programmes.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Both sides will bring industry",
-     "image": "https://pbs.twimg.com/media/HZr0fuCa8AAZH6P?format=jpg&name=large",
-     "credit": "Narendra Modi (X)"
-    },
-    {
-     "line": "European Parliament President Roberta Metsola",
-     "image": "https://pbs.twimg.com/media/HZtsqZ8bYAAvXU1?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    },
-    {
-     "line": "He also met business leaders",
-     "image": "https://pbs.twimg.com/media/HZtsta_bgAArJol?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
    "visual_check": "Line 1: presidentofindia.gov.in gallery vg5_8163 – President Murmu standing centre at the Hornbill Festival inauguration, Kisama, Nagaland, 1 Dec 2026; wide landscape 8256x3812 – marked File photo. Line 4 stock: Meenakshi Amman temple gopuram, Madurai – matches the temple named in that line (only place shot). | Stock Meenakshi gopuram line replaced by the President's own Madurai video.",
    "no_official": "",
    "place": "Chennai, Tamil Nadu",
    "icon": "calendar",
-   "headline": "President Murmu in Chennai today for Kalakshetra at 90",
-   "headline_spoken": "President Droupadi Murmu is in Chennai today for the ninetieth anniversary celebrations of the Kalakshetra Foundation.",
-   "body": "President Droupadi Murmu is in Chennai today on the second day of her Tamil Nadu visit. She will attend the seventy-third annual art festival and the ninetieth anniversary celebrations of the Kalakshetra Foundation. She will also launch a Brahma Kumaris initiative for a value-based society in Tamil Nadu. Her stops yesterday were the Ramanathaswamy Temple in Rameswaram and the Meenakshi Sundareswarar Temple in Madurai, where she offered prayers. In Rameswaram, she also spoke with municipal sanitation workers cleaning the seashore. She travels to Puducherry tomorrow before a winter stay in Hyderabad.",
+   "headline": "President Murmu opens Kalakshetra's 90th-year arts festival",
+   "headline_spoken": "President Droupadi Murmu has opened the Kalakshetra Foundation's ninetieth-year arts festival in Chennai.",
+   "body": "President Droupadi Murmu has opened the seventy-third annual arts festival of the Kalakshetra Foundation in Chennai, marking ninety years of the famous dance and music school. The festival runs until the twenty-seventh of December. A dance drama from the Ramayana was staged at the opening. She will also launch a Brahma Kumaris initiative for a value-based society in Tamil Nadu. Yesterday, she offered prayers at the Ramanathaswamy Temple in Rameswaram and the Meenakshi Sundareswarar Temple in Madurai, and spoke with sanitation workers cleaning the seashore. She travels to Puducherry tomorrow before a winter stay in Hyderabad.",
    "image_query": "chennai marina city",
    "image_queries": [
     "madurai meenakshi temple",
     "chennai city"
    ],
    "place_query": "Chennai city",
-   "sources_checked": "presidentofindia.nic.in press release (15 Dec, 'President to visit Tamil Nadu, Puducherry and Telangana from Dec 16 to 24'): 16 Dec Rameswaram + Meenakshi Amman temple; 17 Dec Chennai – 73rd Annual Art Festival and 90 years of Kalakshetra Foundation, state launch of Brahma Kumaris 'Value-based Society for Golden Era of Tamil Nadu'; 18 Dec Puducherry (Rashtriya Bal Vaigyanik Pradarshani, Auroville Lit Fest, Pondicherry University convocation), evening Hyderabad, Rashtrapati Nilayam till 24 Dec. The Hindu (16 Dec): offered prayers at Ramanathaswamy Temple and Meenakshi Sundareswarar Temple, interacted with Rameswaram sanitation workers at Agni Theertham. ThePrint/ETV Bharat headlines confirm. NOTE: an older release on the same site lists a different Dec 16–22 itinerary (Karnataka/Vellore) – superseded; used the 15 Dec release matching the actual 16 Dec visit.",
+   "sources_checked": "presidentofindia.nic.in press release (15 Dec, 'President to visit Tamil Nadu, Puducherry and Telangana from Dec 16 to 24'): 16 Dec Rameswaram + Meenakshi Amman temple; 17 Dec Chennai – 73rd Annual Art Festival and 90 years of Kalakshetra Foundation, state launch of Brahma Kumaris 'Value-based Society for Golden Era of Tamil Nadu'; 18 Dec Puducherry (Rashtriya Bal Vaigyanik Pradarshani, Auroville Lit Fest, Pondicherry University convocation), evening Hyderabad, Rashtrapati Nilayam till 24 Dec. The Hindu (16 Dec): offered prayers at Ramanathaswamy Temple and Meenakshi Sundareswarar Temple, interacted with Rameswaram sanitation workers at Agni Theertham. ThePrint/ETV Bharat headlines confirm. NOTE: an older release on the same site lists a different Dec 16–22 itinerary (Karnataka/Vellore) – superseded; used the 15 Dec release matching the actual 16 Dec visit. | 13:35 update: President of India (X) 2133469596460224937 (inaugurated 73rd Annual Arts Festival 2026, 90 years of Kalakshetra; banner: 17-27 Dec; Ramayana dance drama photos); Ministry of Culture banner.",
    "topic_id": "2026-12-17-president-murmu-chennai-kalakshetra",
    "shots": [
     {
-     "line": "President Droupadi Murmu is in",
-     "image": "https://www.presidentofindia.gov.in/files/photo_gallery/vg5_8163.jpg",
-     "credit": "President of India (official website) • File photo"
+     "line": "President Droupadi Murmu has opened",
+     "image": "https://pbs.twimg.com/media/HZuay-gagAA_dun?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
     },
     {
-     "line": "She will attend the seventy-third",
-     "card": {
-      "label": "PRESIDENT IN CHENNAI",
-      "title": "Kalakshetra at 90",
-      "sub": "Seventy-third annual art festival",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "The festival runs until",
+     "image": "https://pbs.twimg.com/media/HZua4BPb0AE1A7a?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
     },
     {
-     "line": "She will also launch a",
+     "line": "A dance drama from the",
+     "image": "https://pbs.twimg.com/media/HZua_WHacAATy1U?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "She will also launch",
      "card": {
       "label": "PRESIDENT IN CHENNAI",
       "title": "Value-based society initiative",
@@ -203,26 +280,15 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Her stops yesterday",
+     "line": "Yesterday, she offered prayers",
      "image": "https://video.twimg.com/amplify_video/2133222272815251456/vid/avc1/1920x1080/6v3IscRUPg6dxvIv.mp4",
      "start": 10,
      "credit": "President of India (X)"
     },
     {
-     "line": "In Rameswaram, she also spoke",
-     "image": "https://video.twimg.com/amplify_video/2133194710131060736/vid/avc1/1920x1080/UNbc23jomcfDFjpv.mp4",
-     "start": 53,
+     "line": "She travels to Puducherry",
+     "image": "https://pbs.twimg.com/media/HZubDIlbEAAO6uu?format=jpg&name=large",
      "credit": "President of India (X)"
-    },
-    {
-     "line": "She travels to Puducherry tomorrow",
-     "card": {
-      "label": "PRESIDENT'S TOUR",
-      "title": "Next: Puducherry, Hyderabad",
-      "sub": "She travels to Puducherry tomorrow before a winter stay in Hyderabad.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
     }
    ],
    "video_check": "10:21: rashtrapatibhvn X videos 1920x1080 viewed: Meenakshi Amman temple (Murmu receiving prasad from priests, ~10 s on); Rameswaram (Murmu on the seashore at ~53 s, end of clip)."
@@ -662,6 +728,67 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Defence ministry gets faster buying powers in revamp",
+   "headline_spoken": "Defence Minister Rajnath Singh has released new financial powers to speed up buying for the armed forces.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-17-mod-revised-financial-powers",
+   "body": "Defence Minister Rajnath Singh has released revised financial powers for officials within the Defence Ministry in New Delhi. The new rules let the Department of Military Affairs approve buys of up to one thousand crore rupees for ammunition, fuel and naval and aviation stores. They also cover the quality assurance wing and the National Cadet Corps for the first time. A separate schedule will speed up the health scheme for ex-servicemen. Together with powers given to the forces in June, the changes cover buying worth over one lakh twenty-five thousand crore rupees, and they come into force on the twenty-first of December.",
+   "image_query": "indian army soldiers parade",
+   "image_queries": [
+    "indian army soldiers parade",
+    "indian navy warship"
+   ],
+   "place_query": "India Gate Delhi",
+   "sources_checked": "PIB India (X) 2133461865762005064; Ministry of Defence spokesperson (X) 2133455421138727347; Rajnath Singh (X) 2133449459283673364; DD News website 17 Dec (DFPM-2026, Rs 1,000 crore for Secretary DMA, DGQA and DGNCC added, ECHS schedule, Rs 1.25 lakh crore with DFPDS, effective 21 Dec). Research common/research/2026-12-17-mod-revised-financial-powers.md.",
+   "visual_check": "All official photos of the release event, Rajnath Singh visible on his line; cards for the number lines.",
+   "no_official": "Video: rajnathsingh, SpokespersonMoD, DefenceMinIndia, PIB_India (X) checked 17 Dec 13:30 IST - photos only, no video posted.",
+   "shots": [
+    {
+     "line": "Defence Minister Rajnath Singh has",
+     "image": "https://pbs.twimg.com/media/HZuI-DeaMAA0Rev?format=jpg&name=large",
+     "credit": "Rajnath Singh (X)"
+    },
+    {
+     "line": "The new rules let the",
+     "card": {
+      "label": "DEFENCE REFORM",
+      "title": "Faster buying powers",
+      "sub": "Ammunition, fuel, naval and aviation stores",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "They also cover the quality",
+     "image": "https://pbs.twimg.com/media/HZuTkhObIAAKBQm?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "A separate schedule will speed",
+     "card": {
+      "label": "EX-SERVICEMEN",
+      "title": "Health scheme schedule",
+      "sub": "A separate schedule for the ex-servicemen health scheme",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Together with powers given",
+     "image": "https://pbs.twimg.com/media/HZuOO_ibkAAs4Jk?format=jpg&name=large",
+     "credit": "Ministry of Defence (X)"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Brussels, Belgium",
@@ -1055,80 +1182,6 @@
    "visual_check": "Shot 1: UN News library photo used on today's Bhutan story – Bhutanese students in gho/kira with scout scarves inspecting a water container (mosquito-breeding check), landscape 1170x530; marked File photo. Rest VNN cards.",
    "no_official": "",
    "topic_id": "2026-12-17-bhutan-malaria-free",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Brussels, Belgium",
-   "headline": "EU formally names Hernandez de Cos as next ECB chief",
-   "headline_spoken": "European Union leaders have formally appointed Pablo Hernandez de Cos as the next head of the European Central Bank.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "globe",
-   "sources_checked": "Consilium (European Council) press release 16 Dec 22:45 CET 'Pablo Hernández de Cos appointed President of the European Central Bank' (European Council appointed him; Laurence Boone and Markus Brunnermeier appointed to ECB executive board); Consilium media advisory 15 Dec (European Council meeting 16 Dec); Al Jazeera / ITV / Gulf News 26 Nov (leaders chose Spain's former central bank head to succeed Lagarde).",
-   "body": "European Union leaders have formally appointed Spain's Pablo Hernandez de Cos as the next President of the European Central Bank. The former Bank of Spain governor will succeed Christine Lagarde at the helm of the central bank for the countries that use the euro. Leaders had chosen him for the post last month. The European Council also named French economist Laurence Boone and economist Markus Brunnermeier to the bank's executive board. The appointments were made at a summit of European Union leaders in Brussels.",
-   "image_query": "european central bank frankfurt",
-   "image_queries": [
-    "european central bank frankfurt",
-    "euro banknotes coins"
-   ],
-   "place_query": "Brussels European Council building",
-   "shots": [
-    {
-     "line": "European Union leaders have formally",
-     "card": {
-      "label": "EUROPEAN CENTRAL BANK",
-      "title": "Hernandez de Cos appointed",
-      "sub": "Spain's Pablo Hernandez de Cos will be the next President of the European Central Bank.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The former Bank of Spain",
-     "query": "european central bank tower frankfurt",
-     "need": [
-      "frankfurt",
-      "bank"
-     ]
-    },
-    {
-     "line": "Leaders had chosen him for",
-     "card": {
-      "label": "ECB LEADERSHIP",
-      "title": "Pick confirmed",
-      "sub": "Leaders had chosen him for the post last month.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The European Council also named",
-     "card": {
-      "label": "ECB EXECUTIVE BOARD",
-      "title": "Two new board members",
-      "sub": "Laurence Boone and Markus Brunnermeier named to the executive board.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The appointments were made at",
-     "card": {
-      "label": "EUROPEAN COUNCIL",
-      "title": "Brussels summit",
-      "sub": "The appointments were made at a summit of EU leaders in Brussels.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "Stock shot: European Central Bank tower in Frankfurt – the bank's headquarters, plainly matches an ECB leadership story (only place shot). Cards for the rest.",
-   "no_official": "Checked consilium.europa.eu press release (page behind browser check, RSS text only) and ECB/European Council audiovisual – no usable official photo of Hernández de Cos retrieved",
-   "topic_id": "2026-12-17-ecb-hernandez-de-cos",
    "scope": "common"
   },
   {
