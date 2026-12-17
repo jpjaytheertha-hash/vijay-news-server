@@ -1,0 +1,3 @@
+# Bengaluru North City Corporation municipal bonds listed on NSE (17 Dec 2026)
+Facts (from EN bulletin 17 Dec research; re-check before reuse): Bengaluru back in bond market after 29 years; Bengaluru North City Corporation listed Rs 200 crore municipal bonds on NSE on Wed 16 Dec; CM D K Shivakumar rang the ceremonial bell; funds for elevated corridors; AA+ rating, no state guarantee; bids >7x the Rs 100 crore base issue.
+MEDIA: https://pbs.twimg.com/media/HZrLahCbEAAJlAW.jpg (CM of Karnataka X); https://pbs.twimg.com/amplify_video_thumb/2133221103514583040/img/4T0brb_N_Ef36IUs.jpg (GBA X video thumb); kannada/pictures/x_NSE_BULL1.jpg (NSE X, file photo)

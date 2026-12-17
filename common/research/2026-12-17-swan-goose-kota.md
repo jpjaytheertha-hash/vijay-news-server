@@ -1,0 +1,3 @@
+# Rare Swan Goose photographed at Mukundra Hills Tiger Reserve, Kota (17 Dec 2026)
+Facts (Rajasthan Forest Department X, EN bulletin 17 Dec): endangered Swan Goose recorded at Mukundra Hills TR, Kota; first sighted earlier this month at Nalsarovar Bird Sanctuary, Gujarat; department says first documented record of the species in India; breeds in Mongolia, NE China, Russian Far East; normally winters in China; endangered.
+MEDIA: https://pbs.twimg.com/media/HZqPk6QbsAAW6ul.jpg, https://pbs.twimg.com/media/HZqPk6MbAAA4_G-.jpg, https://pbs.twimg.com/media/HZqPk6iakAAB1w0.jpg (Rajasthan Forest Department X)
