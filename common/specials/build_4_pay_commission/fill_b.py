@@ -143,9 +143,9 @@ tx['youtube'] = {
  'title_alt2': 'ಒಂದು ಕೋಟಿ ಹದಿನೇಳು ಲಕ್ಷ ಮನೆಗಳು ಕಾಯುವ ಸಂಖ್ಯೆ: 8ನೇ ವೇತನ ಆಯೋಗ | 8th CPC Explained | VNN Kannada',
  'description': ('ಎಂಟನೇ ವೇತನ ಆಯೋಗ ಎಂದರೇನು? ಕೇಂದ್ರ ನೌಕರರು, ಸೈನಿಕರು ಮತ್ತು ಪಿಂಚಣಿದಾರರ ಹೊಸ ಸಂಬಳ ಹೇಗೆ ನಿರ್ಧಾರವಾಗುತ್ತದೆ, ಫಿಟ್‌ಮೆಂಟ್ ಅಂಶ ಎಂದರೇನು, ತುಟ್ಟಿಭತ್ಯೆ ಶೇಕಡ ಅರವತ್ತಮೂರು ಏನು ಹೇಳುತ್ತದೆ, ವರದಿ ಯಾವಾಗ ಬರಬಹುದು ಮತ್ತು ಕರ್ನಾಟಕಕ್ಕೆ ಇದರ ಅರ್ಥವೇನು ಎಂದು ಸರಳವಾಗಿ ವಿವರಿಸುವ ವಿಎನ್‌ಎನ್ ವಿಶೇಷ.\n'
                  '8th Pay Commission explained in Kannada: fitment factor, DA at 63%, pensioners, report timeline (about May 2027) and what it means for Karnataka.\n\n'
-                 '@@CHAPTERS@@\n\nಲೈವ್: https://www.youtube.com/@VNNKannada/live\n'
+                 '{CHAPTERS}\n\nಈ ವಿಡಿಯೋದಲ್ಲಿ ನೀವು ತಿಳಿಯುವುದು:\n• ವೇತನ ಆಯೋಗ ಎಂದರೇನು, ನಿರ್ಧಾರ ಹೇಗೆ ಆಗುತ್ತದೆ\n• ತುಟ್ಟಿಭತ್ಯೆ ಅರವತ್ತಮೂರು ಪ್ರತಿಶತ, ಫಿಟ್‌ಮೆಂಟ್ ಅಂಶದ ಚರ್ಚೆ, ಪಿಂಚಣಿದಾರರ ಪ್ರಶ್ನೆ\n• ಹೊಸ ವೇತನ ಯಾವಾಗ ಬರಬಹುದು, ಕರ್ನಾಟಕಕ್ಕೆ ಏನು\n\nಲೈವ್ ವೀಕ್ಷಿಸಿ: https://www.youtube.com/@VNNKannada/live\n'
                  'ಈ ವಿಡಿಯೋದ ಸ್ಕ್ರಿಪ್ಟ್, ಧ್ವನಿ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ತಯಾರಿಸಲ್ಪಟ್ಟಿವೆ. ಅಂಕಿ ಅಂಶಗಳು ಸರ್ಕಾರದ ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ. ಇದು ಹೂಡಿಕೆ ಅಥವಾ ಕಾನೂನು ಸಲಹೆ ಅಲ್ಲ.\n'
-                 '@@CREDITS@@\n\n#VNNKannada #8thPayCommission #PayCommission #KannadaNews'),
+                 '{CREDITS}\n\n#VNNKannada #8thPayCommission #PayCommission #KannadaNews'),
  'tags': ['ಎಂಟನೇ ವೇತನ ಆಯೋಗ', '8ನೇ ವೇತನ ಆಯೋಗ', '8th pay commission', '8th pay commission kannada', '8th CPC', 'fitment factor', 'ಫಿಟ್‌ಮೆಂಟ್ ಅಂಶ', 'ತುಟ್ಟಿಭತ್ಯೆ', 'DA hike', 'dearness allowance', 'central government employees', 'ಕೇಂದ್ರ ಸರ್ಕಾರಿ ನೌಕರರು', 'ಪಿಂಚಣಿದಾರರು', 'pensioners', 'salary hike 2027', 'ವೇತನ ಆಯೋಗ', 'vetana ayoga', 'Ranjana Prakash Desai', 'Ashwini Vaishnaw', 'union cabinet decision', 'ಸಂಪುಟ ನಿರ್ಧಾರ', 'karnataka employees pay', 'VNN Kannada', 'ವಿಎನ್‌ಎನ್ ಕನ್ನಡ'],
  'playlist': 'ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಸಂಪುಟ ನಿರ್ಧಾರ', 'category': 'News & Politics', 'language': 'kn', 'altered_content': True, 'made_for_kids': False,
  'title_en': '8th Pay Commission Explained: Fitment Factor, DA 63%, When New Pay Comes | VNN Kannada',
