@@ -1,5 +1,5 @@
 # 2026-12-16-india-eu-fta-signing-brussels – PM Modi in Brussels; India-EU FTA to be signed 16 Dec
-facts_as_of: 2026-12-16 07:40 IST (signing not yet happened – update with the actual signing)    owner: en
+facts_as_of: 2026-12-17 12:05 IST (SIGNED 16 Dec, confirmed)    owner: en
 ## Verified facts
 - PM Modi emplaned from Miami for Brussels/Belgium official visit 16-17 Dec (MEA India X 2132985446854746467, 2132982729981481149, 2132976368640000220); final leg of four-nation tour (News On AIR 13 Dec).
 - Modi and European Commission President Ursula von der Leyen to sign India-EU FTA on 16 Dec in Brussels (Business Standard; The Federal; Gulf News).
@@ -11,3 +11,8 @@ facts_as_of: 2026-12-16 07:40 IST (signing not yet happened – update with the 
 - MEA India-EU video https://video.twimg.com/amplify_video/2132985246878408705/vid/avc1/1080x1080/zAHIur0_eeh37cSQ.mp4 (square, text overlays; 2 s Modi+Costa+von der Leyen file; 24 s FTA conclusion exchange Jan 2026) – MEA India (X)
 - MEA Belgium video https://video.twimg.com/amplify_video/2132982562196705280/vid/avc1/1440x1440/IZINJ1xxgUrlNxti.mp4 (11 s Bart De Wever with Modi, Sept 2026) – MEA India (X)
 - MEA departure photo https://pbs.twimg.com/media/HZnasmrWQAAd_HO?format=jpg&name=large (Modi waving at aircraft door, Miami) – MEA India (X)
+
+## UPDATE 17 Dec 12:05 IST (desk) – SIGNING CONFIRMED
+- India-EU FTA SIGNED in Brussels on 16 Dec by Modi and von der Leyen with Costa present; Modi's own X post (@narendramodi 2133239603377393993, opened): 'largest ever FTA in our history', preferential access for 99.5% of India's exports to the EU, 2 billion people, 25% of world GDP – [ANI](https://www.aninews.in/news/world/europe/india-eu-sign-landmark-fta-in-presence-of-pm-modi-eu-leaders-costa-von-der-leyen20261216204729/), [India TV](https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065), [Tribune](https://www.tribuneindia.com/news/world/pm-modi-holds-delegation-level-talks-with-eu-leaders-costa-von-der-leyen-as-india-eu-seal-landmark-fta).
+- Business Standard headline figure: 93% of exports duty-free (differs from Modi's 99.5% preferential access; quote Modi's wording, attribute). Ratification/EP consent still needed before tariff cuts; Grok lead (unverified): ratification in 3-4 months.
+- Media: official post https://x.com/narendramodi/status/2133239603377393993 (7 images/1 video; credit Narendra Modi / PMO India; direct URLs not extractable by desk tool – channels fetch via syndication).
