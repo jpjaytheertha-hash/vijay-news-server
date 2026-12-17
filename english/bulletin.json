@@ -229,89 +229,6 @@
    ]
   },
   {
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "no_official": "Checked 17 Dec: X @in_greensm (last post 14 Nov, nothing on the incident), @BlrCityPolice (latest posts are advisories and events, nothing on this case), @CMofKarnataka (nothing). Footage only on news outlets and private accounts, which are not used.",
-   "section": "National News",
-   "tag": "NATIONAL",
-   "icon": "pin",
-   "place": "Bengaluru, Karnataka",
-   "topic_id": "2026-12-17-green-sm-cab-attack-bengaluru",
-   "headline": "Green SM cab vandalised near Bengaluru airport, driver assaulted",
-   "headline_spoken": "A cab of the ride-hailing firm Green SM was vandalised near Bengaluru airport and its driver was allegedly assaulted.",
-   "body": "A cab of the Vietnamese ride-hailing firm Green SM was vandalised near Bengaluru's international airport on Wednesday, and its driver was allegedly assaulted. Police say a group of men stopped the cab at Galamma Circle, smashed its side mirrors and damaged the windscreen. Reports say the driver's uniform was set on fire. The driver, who was working on hire, has filed a complaint and police have registered a case. The attack comes amid protests by local taxi operators against the company's entry into Karnataka. The state government has reportedly told transport officials to stop registering more Green SM taxis until further orders.",
-   "visual_check": "Assault story: VNN information cards only, no stock, no faces; no official footage exists.",
-   "sources_checked": "Deccan Herald 16 Dec (FIR registered by Bagalur police after Green SM cab attacked near KIA); The News Minute 16 Dec (Galamma Circle, side mirrors smashed, stones, windshield damaged, driver on rental basis filed complaint; protests against firm's entry); Siasat 16 Dec (violent over new taxi entry); Khanlist (uniform set on fire); Moneycontrol headline (uniform set on fire); NewsKarnataka (state told officials to stop registering more Green SM taxis).",
-   "shots": [
-    {
-     "line": "A cab of the Vietnamese",
-     "card": {
-      "label": "BENGALURU",
-      "title": "Green SM cab vandalised",
-      "sub": "Near the international airport",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Police say a group of men",
-     "card": {
-      "label": "GALAMMA CIRCLE",
-      "title": "Mirrors smashed, windscreen damaged",
-      "sub": "Cab stopped by a group of men",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Reports say the driver's uniform",
-     "card": {
-      "label": "DRIVER",
-      "title": "Driver allegedly assaulted",
-      "sub": "Complaint filed, case registered",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The driver, who was working",
-     "card": {
-      "label": "POLICE CASE",
-      "title": "Complaint filed, case registered",
-      "sub": "Driver was working on hire",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The attack comes amid protests",
-     "card": {
-      "label": "TAXI PROTESTS",
-      "title": "Local operators oppose Green SM",
-      "sub": "Entry into Karnataka disputed",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The state government has reportedly",
-     "card": {
-      "label": "TRANSPORT DEPARTMENT",
-      "title": "No more Green SM registrations",
-      "sub": "Reportedly until further orders",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
    "section": "National News",
    "tag": "NATIONAL",
    "data_card": false,
@@ -384,36 +301,33 @@
    "stat_label": "",
    "facts": [],
    "scope": "common",
-   "visual_check": "Line 4 stock: snowy Kashmir valley with mountains – place scenery matching the Jammu-Srinagar winter route (only place shot). | 10:21: line 1 = Railway Minister's own X photo of a Vande Bharat on the Chenab bridge (portrait, shown whole, no text); this image only, others kept.",
-   "no_official": "",
+   "visual_check": "No stock. 19:21: line 1 Jitendra Singh X photo – video-link screen showing the decorated Jammu-Srinagar Vande Bharat at Jammu station and the two ministers; line 2 both ministers waving green flags; line 3 ministers at the desk with tricolour; line 5 Vaishnaw's X photo of a Vande Bharat on the Chenab bridge (file). Cards from the body.",
+   "no_official": "Video: DrJitendraSingh (X) 2133530481501303003 inaugural-run clip is portrait 1080x1920 (not usable); AshwiniVaishnaw, RailMinIndia, NorthernRailways checked 17 Dec – no landscape video of the run.",
    "place": "Jammu, Jammu and Kashmir",
    "icon": "pin",
-   "headline": "Third Jammu-Srinagar Vande Bharat rolls out today",
-   "headline_spoken": "A third Vande Bharat Express between Jammu and Srinagar will be inaugurated today.",
-   "body": "A third Vande Bharat Express between Jammu and Srinagar will be flagged off from Jammu station this afternoon, just ahead of the winter holiday rush to Kashmir. Union Minister Jitendra Singh said the new service will boost tourism and all-weather connectivity in Jammu and Kashmir. The eight-coach train will stop at Udhampur and Katra, and the regular service will run six days a week. The two existing Vande Bharat services on the route have carried more than seventeen lakh passengers so far. The trains are specially built to run in extreme cold and cover the journey in under five hours.",
-   "image_query": "kashmir snow valley",
-   "image_queries": [
-    "kashmir snow valley",
-    "snow mountains kashmir"
-   ],
-   "place_query": "Srinagar Kashmir snow",
-   "sources_checked": "Indian Express (16 Dec): Union MoS Jitendra Singh on X – third Vande Bharat service to be inaugurated tomorrow (17 Dec) Jammu–Srinagar, boost to tourism and all-weather connectivity, earlier two services carried over 17 lakh; trains designed for extreme cold, under five hours. India Today (16 Dec): third pair inaugurated Thursday 17 Dec, waiting lists touching 300, REGRET on some dates. Also The Tribune, Daily Excelsior, Kashmir Observer headlines (16 Dec) – launch on 17 Dec. | 17 Dec: Greater Kashmir (flag-off at Jammu station Thursday afternoon, train 02607, 8 coaches, stops Udhampur & Katra, regular 26407/26408 six days a week), The Kashmir Images / Northlines (flag-off today); Ashwini Vaishnaw (X) 2133173468787265752 'Stay tuned' images.",
+   "headline": "Third Jammu-Srinagar Vande Bharat flagged off",
+   "headline_spoken": "A third Vande Bharat Express between Jammu and Srinagar has been flagged off.",
+   "body": "A third Vande Bharat Express between Jammu and Srinagar has been flagged off, just ahead of the winter holiday rush to Kashmir. Railway Minister Ashwini Vaishnaw and Union Minister Jitendra Singh flagged it off by video link from New Delhi. Jitendra Singh said the train to Kashmir stands for the coming together of hearts. The eight-coach train will stop at Udhampur and Katra, and the regular service will run six days a week. The two existing Vande Bharat services on the route have carried more than seventeen lakh passengers so far. The trains have heated windscreens and heating systems built for sub-zero cold.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "sources_checked": "Indian Express (16 Dec): Union MoS Jitendra Singh on X – third Vande Bharat service to be inaugurated tomorrow (17 Dec) Jammu–Srinagar, boost to tourism and all-weather connectivity, earlier two services carried over 17 lakh; trains designed for extreme cold, under five hours. India Today (16 Dec): third pair inaugurated Thursday 17 Dec, waiting lists touching 300, REGRET on some dates. Also The Tribune, Daily Excelsior, Kashmir Observer headlines (16 Dec) – launch on 17 Dec. | 17 Dec: Greater Kashmir (flag-off at Jammu station Thursday afternoon, train 02607, 8 coaches, stops Udhampur & Katra, regular 26407/26408 six days a week), The Kashmir Images / Northlines (flag-off today); Ashwini Vaishnaw (X) 2133173468787265752 'Stay tuned' images. | 19:21: Dr Jitendra Singh (X) 2133555699938664900 (flagged off virtually from New Delhi with Vaishnaw; 'Train to Kashmir … unification of hearts'); Business Today 17 Dec (flagged off by VC from New Delhi, 26407/26408, 8 coaches, six days a week, Udhampur & Katra stops, heated windshields); The Statesman 17 Dec; Kashmir-based outlets.",
    "topic_id": "2026-12-17-third-jammu-srinagar-vande-bharat",
    "shots": [
     {
      "line": "A third Vande Bharat Express",
-     "image": "https://pbs.twimg.com/media/HZqN9QUbYAA9HSB?format=jpg&name=large",
-     "credit": "Ashwini Vaishnaw (X)"
+     "image": "https://pbs.twimg.com/media/HZvpgUJaYAAsiXJ?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
     },
     {
-     "line": "Union Minister Jitendra Singh said",
-     "card": {
-      "label": "JITENDRA SINGH",
-      "title": "Boost to tourism",
-      "sub": "The new service will boost tourism and all-weather connectivity.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Railway Minister Ashwini Vaishnaw and",
+     "image": "https://pbs.twimg.com/media/HZvpcDYakAADuyE?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "Jitendra Singh said the train",
+     "image": "https://pbs.twimg.com/media/HZvpdaFbAAAmGub?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
     },
     {
      "line": "The eight-coach train will stop",
@@ -436,29 +350,15 @@
     },
     {
      "line": "The two existing Vande Bharat",
-     "card": {
-      "label": "VANDE BHARAT IN J&K",
-      "title": "Over 17 lakh passengers",
-      "sub": "Carried by the two existing services",
-      "facts": [
-       [
-        "17 lakh",
-        "passengers so far"
-       ],
-       [
-        "2",
-        "existing services"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HZqN9QUbYAA9HSB?format=jpg&name=large",
+     "credit": "Ashwini Vaishnaw (X) • File photo"
     },
     {
-     "line": "The trains are specially built",
+     "line": "The trains have heated windscreens",
      "card": {
       "label": "BUILT FOR WINTER",
-      "title": "Under five hours",
-      "sub": "The trains are specially built to run in extreme cold.",
+      "title": "Heated windscreens",
+      "sub": "Heating systems for sub-zero cold",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -874,6 +774,80 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
+   "place": "Gulf of Aden, off Djibouti",
+   "icon": "globe",
+   "headline": "Tanker attacked off Djibouti, two Indian sailors missing",
+   "headline_spoken": "Two Indian sailors are feared missing after an oil tanker was attacked off the coast of Djibouti.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Two Indian sailors are feared missing after an oil and chemical tanker was attacked off the coast of Djibouti. India has condemned the attack on the tanker, the M T Lilac, and said twelve of the people on board were Indian. The ship was hit by an unidentified projectile in the western Gulf of Aden and later sank. Nineteen of the twenty-three crew members have been rescued and brought ashore, Shipping Minister Sarbananda Sonowal said. The Indian Navy is searching for the missing, while the Indian Embassy in Djibouti is looking after the rescued sailors. The external affairs ministry said attacks on commercial ships in the region must end.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "sources_checked": "MEA India (X) 2133486153760202889 statement 17 Dec (condemn attack on MT LILAC off Djibouti 16 Dec; 12 Indians aboard, 2 feared missing; Embassy coordinating SAR; Indian Navy SAR; attacks on shipping must end); Sarbananda Sonowal (X) 2133493523899101360 (Dominica-flagged tanker, unidentified projectile, western Gulf of Aden, sank; 23 aboard, 19 rescued, 4 unaccounted incl. 2 Indians); India in Djibouti (X) 2133500035203486007; The Statesman 17 Dec; india.com 17 Dec.",
+   "shots": [
+    {
+     "line": "Two Indian sailors are feared",
+     "card": {
+      "label": "GULF OF ADEN",
+      "title": "Tanker attacked off Djibouti",
+      "sub": "Two Indian sailors feared missing",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India has condemned the attack",
+     "image": "https://pbs.twimg.com/media/HZuqWASWYAAxqd8?format=jpg&name=large",
+     "credit": "MEA India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The ship was hit by",
+     "card": {
+      "label": "MT LILAC",
+      "title": "Hit by a projectile, ship sank",
+      "sub": "Western Gulf of Aden, off Djibouti",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Nineteen of the twenty-three",
+     "image": "https://pbs.twimg.com/media/HZu2-B7WYAAy7po?format=jpg&name=large",
+     "credit": "India in Djibouti (X)"
+    },
+    {
+     "line": "The Indian Navy is searching",
+     "card": {
+      "label": "SEARCH AND RESCUE",
+      "title": "Indian Navy searching",
+      "sub": "Embassy in Djibouti looking after rescued sailors",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The external affairs ministry said",
+     "card": {
+      "label": "INDIA",
+      "title": "Attacks on ships must end",
+      "sub": "Ministry of External Affairs",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock (attack with missing crew: sensitive). Line 2 MEA X statement card (text, textimg). Line 4 India in Djibouti X photo: rescued Indian sailors standing with an Indian naval officer at the embassy (landscape, faces whole, no injuries shown). Other lines VNN cards from the body.",
+   "no_official": "Video: MEAIndia, indiannavy, sarbanandsonwal, indiaindjibouti, shipmin_india, DGShippingIndia checked 17 Dec – no video of the incident or the search.",
+   "topic_id": "2026-12-17-mt-lilac-djibouti-attack",
+   "scope": "common"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
    "place": "Brussels, Belgium",
    "icon": "globe",
    "headline": "Belgium joins Indo-Pacific push in strategic pact with India",
@@ -1021,77 +995,6 @@
    "visual_check": "Shot 1: UN Photo/Mark Garten picture from today's final press conference – Guterres at the podium mic in front of UN blue backdrop, landscape 1170x530, looked at it. Other lines VNN cards (Golan line sensitive – card only).",
    "no_official": "",
    "topic_id": "2026-12-17-guterres-farewell",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Paris, France",
-   "headline": "Zelenskyy in Paris as missile shield coalition meets",
-   "headline_spoken": "Volodymyr Zelenskyy has met Emmanuel Macron in Paris as a European coalition works on a missile shield for Ukraine.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "globe",
-   "sources_checked": "Elysee.fr 16 Dec 'Anti-ballistic missile coalition meeting' (Macron received Zelensky at the Elysee on Wednesday 16 Dec; coalition launched 13 July in Paris; heads of state/government discussion; collective responsibility to help Ukraine defend airspace, civilians, infrastructure; Christmas/New Year ceasefires should pave way to armistice and peace); The Star/Reuters 11 Dec (Macron announced the 16 Dec Paris meeting after call with Zelenskiy; diplomats said Zelenskiy expected to attend); Kyiv Independent & Interfax-Ukraine previews of the meeting; Euronews/PBS July (coalition of Ukraine + 9 European countries formed in Paris).",
-   "body": "Ukrainian President Volodymyr Zelenskyy has met French President Emmanuel Macron at the Elysee Palace in Paris. The two leaders opened a meeting of the Anti-Ballistic Missile Coalition, a European group formed earlier this year to help Ukraine build its own shield against Russian ballistic missiles. Heads of state and government of the member countries then joined the talks. Mr Macron said Europe has a collective duty to help Ukraine defend its airspace, its civilians and its infrastructure. He said the truces proposed for Christmas and the New Year should pave the way for an armistice and lasting peace.",
-   "image_query": "elysee palace paris",
-   "image_queries": [
-    "elysee palace paris",
-    "eiffel tower paris winter"
-   ],
-   "place_query": "Elysee Palace Paris",
-   "shots": [
-    {
-     "line": "Ukrainian President Volodymyr Zelenskyy has met",
-     "image": "https://www.elysee.fr/images/default/0001/21/6e54a99d81ac54fa6a4edfae6b26b3a0b75014df.jpg",
-     "credit": "Élysée (official website)"
-    },
-    {
-     "line": "The two leaders opened a",
-     "card": {
-      "label": "ANTI-BALLISTIC COALITION",
-      "title": "A European missile shield for Ukraine",
-      "sub": "A European group helping Ukraine build its own shield against Russian ballistic missiles.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Heads of state and government",
-     "card": {
-      "label": "PARIS MEETING",
-      "title": "Leaders join the talks",
-      "sub": "Heads of state and government of the member countries joined the talks.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Mr Macron said Europe has",
-     "card": {
-      "label": "EMMANUEL MACRON",
-      "title": "\"A collective duty\"",
-      "sub": "Help Ukraine defend its airspace, its civilians and its infrastructure.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He said the truces proposed",
-     "card": {
-      "label": "UKRAINE WAR",
-      "title": "From truce to armistice",
-      "sub": "Christmas and New Year truces should pave the way for an armistice and lasting peace.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "visual_check": "Shot 1: Élysée official photo (copyright Alexandra Lebon in EXIF), lead image of today's Élysée article – Macron shaking hands with Zelenskyy on the Élysée steps between Republican Guards, 2048x1365 landscape, looked at it. Rest VNN cards.",
-   "no_official": "",
-   "topic_id": "2026-12-17-paris-anti-ballistic-coalition",
    "scope": "common"
   },
   {
@@ -1265,99 +1168,6 @@
    "visual_check": "Shot 1: UN News library photo used on today's Bhutan story – Bhutanese students in gho/kira with scout scarves inspecting a water container (mosquito-breeding check), landscape 1170x530; marked File photo. Rest VNN cards.",
    "no_official": "",
    "topic_id": "2026-12-17-bhutan-malaria-free",
-   "scope": "common"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "London, United Kingdom",
-   "headline": "Kazakh, Uzbek state giants pick London for listings",
-   "headline_spoken": "Kazakhstan and Uzbekistan will list at least nine big state-owned companies on the London Stock Exchange.",
-   "data_card": true,
-   "stat": "£65 bn",
-   "stat_label": "value of firms to list in London",
-   "facts": [
-    "At least nine state firms will list in London",
-    "Four Kazakh firms are worth up to £50 billion",
-    "Listings could add up to £600 million to UK"
-   ],
-   "icon": "globe",
-   "sources_checked": "GOV.UK / Prime Minister's Office press release 16 Dec 'Britain backs business: London chosen for landmark Kazakh and Uzbek listings worth up to £65bn' (deals reached by PM Andy Burnham with Tokayev and Mirziyoyev at G20 Miami; at least nine state firms over three years; up to £65bn value, up to £600m to UK economy; four Kazakh firms up to £50bn, first IPO early 2027; 'vote of confidence'); Akorda.kz 15 Dec (Tokayev attended G20 Miami sessions); Élysée G20 page (family photo with Tokayev, Mirziyoyev). NOTE: no independent second outlet found yet (search index lagging) – official release only.",
-   "body": "Kazakhstan and Uzbekistan have chosen London for the stock market listings of at least nine big state-owned companies. British Prime Minister Andy Burnham sealed the deals with Presidents Kassym-Jomart Tokayev and Shavkat Mirziyoyev at the Group of Twenty summit in Miami. The firms together are valued at up to sixty-five billion pounds, and the listings could bring up to six hundred million pounds to Britain's economy. Four Kazakh companies worth up to fifty billion pounds are set to list, the first of them early next year. The British government called it a vote of confidence in the country as an investment destination.",
-   "image_query": "london stock exchange city",
-   "image_queries": [
-    "london city skyline",
-    "london stock exchange"
-   ],
-   "place_query": "City of London skyline",
-   "shots": [
-    {
-     "line": "Kazakhstan and Uzbekistan have chosen",
-     "card": {
-      "label": "LONDON LISTINGS",
-      "title": "Nine state firms head to London",
-      "sub": "At least nine big state-owned companies to list in London.",
-      "facts": [
-       [
-        "9",
-        "state-owned firms"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "British Prime Minister Andy Burnham",
-     "image": "https://www.elysee.fr/images/default/0001/21/c3a547db1de90ec0569dc8ddbbc93cbc1c2e2b87.jpg",
-     "credit": "Élysée (official website)"
-    },
-    {
-     "line": "The firms together are valued",
-     "card": {
-      "label": "LONDON LISTINGS",
-      "title": "Up to 65 billion pounds",
-      "sub": "Listings could bring up to six hundred million pounds to Britain's economy.",
-      "facts": [
-       [
-        "£65 bn",
-        "value of firms"
-       ],
-       [
-        "£600 mn",
-        "to UK economy"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Four Kazakh companies worth up",
-     "card": {
-      "label": "KAZAKHSTAN",
-      "title": "Four firms, first listing next year",
-      "sub": "Four Kazakh companies worth up to fifty billion pounds are set to list.",
-      "facts": [
-       [
-        "4",
-        "Kazakh firms"
-       ],
-       [
-        "£50 bn",
-        "their value"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The British government called it",
-     "image": "https://assets.publishing.service.gov.uk/media/5a37daeaed915d5a5f96602b/s960_number10.jpg",
-     "credit": "Prime Minister's Office, 10 Downing Street (official website) • File photo"
-    }
-   ],
-   "visual_check": "Shot 2: Élysée official G20 Miami family photo – leaders on red steps; Kazakhstan's Tokayev and Uzbekistan's Mirziyoyev visible front-left, 2047x1365 landscape, looked at it. Shot 5: GOV.UK Number 10 official image – black door of 10 Downing Street, landscape 960x640, file photo.",
-   "no_official": "",
-   "topic_id": "2026-12-17-london-kazakh-uzbek-listings",
    "scope": "common"
   },
   {
@@ -1978,115 +1788,84 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Cheongju, South Korea",
-   "headline": "India's squash men face Switzerland in world quarters",
-   "headline_spoken": "India's men take on Switzerland in the quarter-finals of the World Squash Team Championships today.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
    "icon": "globe",
-   "sources_checked": "World Squash official report (worldsquash.sport, published 16 Dec 15:06 UTC: 'Also through are England, Malaysia, India and Switzerland'; quarter-finals 17 Dec from 11:00 GMT+9); The Tribune/ANI 17 Dec 00:27 IST (India men bt Germany 2-0: Abhay bt Kandra 15-13 11-4 12-10, Velavan bt Omlor 11-4 11-6 11-8; women lost 0-2 to Hong Kong China; QF v Switzerland Thursday); The Bridge 16 Dec 19:03 IST (same scores; women go to 9th-16th classification). Note: game-by-game scores for women's defeats disagree in order between sources, so not used.",
-   "body": "India's men take on Switzerland in the quarter-finals of the World Squash Team Championships in Cheongju, South Korea, today. They booked their place with a two-nil win over Germany in the round of sixteen. Abhay Singh edged a tight first game against Raphael Kandra before closing out the match in straight games. Velavan Senthilkumar then beat Yannik Omlor eleven-four, eleven-six, eleven-eight to seal the tie. India's women were knocked out by Hong Kong, China, after defeats for Anahat Singh and Joshna Chinappa. They will now play classification matches for places nine to sixteen.",
+   "headline": "India's squash men reach first-ever World Team semi-final",
+   "headline_spoken": "India's men have reached the semi-finals of the World Squash Team Championships for the first time.",
+   "data_card": true,
+   "stat": "2-0",
+   "stat_label": "India beat Switzerland",
+   "facts": [
+    "India beat Switzerland 2-0 in the quarter-final",
+    "First World Team semi-final, a medal assured",
+    "India meet France in the semi-final on Friday"
+   ],
+   "body": "India's men have reached the semi-finals of the World Squash Team Championships for the first time, assuring the country a medal. They beat Switzerland two-nil in the quarter-final in Cheongju, South Korea. Ramit Tandon gave India the lead, beating Nicolas Mueller in straight games. Abhay Singh then sealed it, edging two tight games against Dimitri Steinmann twelve-ten before winning the third eleven-four. India's best finish before this was fifth place, two years ago. The team now meets France in the semi-final on Friday.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
+   "sources_checked": "World Squash (X) 2133542621611999233 ('History made for India … first-ever spot in the semi-finals', Abhay 3-0 v Steinmann) and 2133536880020873398; The Bridge 17 Dec (India 2-0 Switzerland: Tandon bt Mueller 11-7 11-5 11-8, Abhay bt Steinmann 12-10 12-10 11-4; first semi, medal assured; best before 5th in 2024; SF v France Friday); Deccan Chronicle 17 Dec (same scores, at least bronze, France on Friday).",
    "shots": [
     {
-     "line": "India's men take on Switzerland",
+     "line": "India's men have reached",
+     "image": "https://video.twimg.com/amplify_video/2133542542348066816/vid/avc1/1920x1080/e7UgjnrIO7rJxZBf.mp4",
+     "start": 22,
+     "credit": "World Squash (X)"
+    },
+    {
+     "line": "They beat Switzerland two-nil",
+     "card": {
+      "label": "QUARTER-FINAL",
+      "title": "India 2-0 Switzerland",
+      "sub": "World Squash Team Championships, Cheongju",
+      "facts": [
+       [
+        "2-0",
+        "vs Switzerland"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ramit Tandon gave India the lead",
+     "card": {
+      "label": "MATCH 1",
+      "title": "Ramit Tandon bt Nicolas Mueller",
+      "sub": "11-7, 11-5, 11-8",
+      "facts": [
+       [
+        "3-0",
+        "Games"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Abhay Singh then sealed it",
+     "image": "https://video.twimg.com/amplify_video/2133536837926793216/vid/avc1/1920x1080/btn_RrWL1mY35RSN.mp4",
+     "start": 0,
+     "credit": "World Squash (X)"
+    },
+    {
+     "line": "India's best finish before this",
      "image": "https://www.worldsquash.sport/wp-content/uploads/2026/12/world-team-championships-2026-03321-1536x1024.jpg",
      "credit": "World Squash (official website) • File photo"
     },
     {
-     "line": "They booked their place with",
+     "line": "The team now meets France",
      "card": {
-      "label": "SQUASH",
-      "title": "India 2-0 Germany",
-      "sub": "Men's round of sixteen, Cheongju",
-      "facts": [
-       [
-        "2-0",
-        "vs Germany"
-       ],
-       [
-        "QF",
-        "vs Switzerland today"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Abhay Singh edged a tight",
-     "card": {
-      "label": "MEN",
-      "title": "Abhay Singh bt Raphael Kandra",
-      "sub": "Straight games after a tight opener",
-      "facts": [
-       [
-        "15-13",
-        "Game one"
-       ],
-       [
-        "3-0",
-        "Games"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Velavan Senthilkumar then beat Yannik",
-     "card": {
-      "label": "MEN",
-      "title": "Velavan Senthilkumar bt Yannik Omlor",
-      "sub": "11-4, 11-6, 11-8",
-      "facts": [
-       [
-        "3-0",
-        "Games"
-       ],
-       [
-        "2-0",
-        "Tie sealed"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "India's women were knocked out",
-     "card": {
-      "label": "WOMEN",
-      "title": "India 0-2 Hong Kong, China",
-      "sub": "Anahat Singh and Joshna Chinappa beaten",
-      "facts": [
-       [
-        "0-2",
-        "vs Hong Kong, China"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "They will now play classification",
-     "card": {
-      "label": "WOMEN",
-      "title": "Classification round",
-      "sub": "Places nine to sixteen",
-      "facts": [
-       [
-        "9-16",
-        "Places at stake"
-       ]
-      ]
+      "label": "SEMI-FINAL",
+      "title": "India vs France",
+      "sub": "Friday, Cheongju",
+      "facts": []
      },
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "World Squash photo world-team-championships-2026-03321 (1536x1024, landscape): glass court with World Squash Team Championships 2026 branding in Korea, players mid-rally from day one of this event - generic event shot, no Indian player identifiable, so marked File photo and used only on the scene-setting line. Remaining lines VNN scorecards.",
-   "no_official": "",
-   "topic_id": "2026-12-17-squash-men-quarterfinal",
+   "visual_check": "No stock (sports). Line 1 World Squash X video 1920x1080 35 s: Abhay Singh v Steinmann, winning rally from 22 s and Abhay kneeling in celebration ~28-32 s (frames viewed, scoreboard Singh 2-0). Line 4 World Squash X video 1920x1080 21 s: Abhay v Steinmann rally, scoreboard Singh 11-10 (game one, frames viewed). Line 5 World Squash website photo of the Cheongju glass court (file). Cards from the body.",
+   "no_official": "Photo/video of Ramit Tandon: WorldSquash (X) and worldsquash.sport checked 17 Dec – only Abhay Singh clips; card used.",
+   "topic_id": "2026-12-17-squash-india-maiden-semifinal",
    "scope": "common"
   },
   {
@@ -2844,105 +2623,6 @@
    "visual_check": "Motorola press image from its India Signature 27 page (2560x1876, landscape): a hand holding the green vegan-leather phone showing the four-lens camera module with Motorola logo and B&O mark – the actual product, from the global launch, so File photo. Rejected motorola.com blog image (1708x2560 portrait) and @motorolaindia post photo (1080x1440 portrait).",
    "no_official": "",
    "topic_id": "2026-12-17-motorola-signature-27-sale",
-   "scope": "common"
-  },
-  {
-   "section": "National News",
-   "tag": "SCIENCE",
-   "place": "Roorkee, Uttarakhand",
-   "headline": "Study tracks how Himalayan glacier melt feeds the Ganga",
-   "headline_spoken": "A four-year scientific study is tracking how melting Himalayan glaciers feed the river Ganga.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "thermo",
-   "sources_checked": "Tribune India 16 Dec 20:20 IST (Jal Shakti Ministry statement: NMCG to monitor four-year study 'Glacier Melt Runoff Changes... Upper Ganga Basin' by NIH Roorkee with IIT Roorkee, started 8 Jan, up to Devprayag incl. Bhagirathi/Alaknanda; Oct 19-31 field campaign; new weather station near Chorabari and Companion glaciers at Kedarnath plus instruments on Saraswati river; Gangotri station; mass measurements at Chorabari, Companion, Satopanth; eight benchmark glaciers Gangotri, Satopanth, Nanda Ghunti, Pindari, Chorabari, Khatling, Doodhganga, Raikana); Asian Age 16 Dec 19:22 IST (Ministry of Jal Shakti: mass balance analysed for Chorabari, Satopanth, Pindari; same study title, NIH + IIT Roorkee, eight glaciers); headlines also seen from PIB ('From Himalayan Glaciers to the Ganga: NMCG Advances Scientific Monitoring', 16 Dec), ThePrint, DD India, Business Standard (via Google News, 16 Dec).",
-   "body": "Scientists are now closely tracking how melting Himalayan glaciers feed the river Ganga. The National Mission for Clean Ganga is backing a four-year study by the National Institute of Hydrology and the Indian Institute of Technology in Roorkee. The team has picked eight benchmark glaciers, including Gangotri, Satopanth, Pindari and Chorabari. New weather and river monitoring stations have been set up near Kedarnath, close to the Chorabari glacier. Changes in ice mass have already been measured on three of the glaciers. The Jal Shakti Ministry says the data will show how a warming climate could change the river's water supply in the years ahead.",
-   "image_query": "ganga river rishikesh",
-   "image_queries": [
-    "ganga river rishikesh",
-    "ganga river rishikesh uttarakhand"
-   ],
-   "place_query": "Ganga river Uttarakhand mountains",
-   "shots": [
-    {
-     "line": "Scientists are now closely tracking how",
-     "card": {
-      "label": "HIMALAYAN GLACIERS",
-      "title": "Tracking glacier melt into the Ganga",
-      "sub": "Scientists are now closely tracking how melting Himalayan glaciers feed the river Ganga.",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The National Mission for Clean",
-     "card": {
-      "label": "SCIENCE",
-      "title": "Four-year Upper Ganga glacier study",
-      "sub": "National Institute of Hydrology and IIT Roorkee",
-      "facts": [
-       [
-        "4",
-        "years"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The team has picked eight",
-     "card": {
-      "label": "BENCHMARK GLACIERS",
-      "title": "Gangotri, Satopanth, Pindari, Chorabari",
-      "sub": "Eight glaciers picked for detailed study",
-      "facts": [
-       [
-        "8",
-        "benchmark glaciers"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "New weather and river monitoring",
-     "card": {
-      "label": "FIELD STATIONS",
-      "title": "New stations near Kedarnath",
-      "sub": "Close to the Chorabari glacier",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Changes in ice mass have",
-     "card": {
-      "label": "PROGRESS",
-      "title": "Ice mass measured on three glaciers",
-      "sub": "Work on the rest is under way",
-      "facts": [
-       [
-        "3",
-        "glaciers measured"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Jal Shakti Ministry says",
-     "query": "ganga river rishikesh mountains",
-     "need": [
-      "river",
-      "ganga"
-     ]
-    }
-   ],
-   "visual_check": "Shot 1 stock: snow-covered Himalayan glacier/mountain valley (Gangotri-type landscape) - fits 'melting Himalayan glaciers'; reject if Alps/Patagonia-style tourist scenes with non-Indian markers or people. Shot 6 stock (only place-scenery shot): the Ganga flowing between hills at Rishikesh/Uttarakhand - fits 'river's water supply'; reject if Varanasi ghats crowds or non-Indian river. Cards carry only facts in the body. | 04:30 QC-sheet review: stock 'himalayan glacier snow mountains india' replaced by VNN card (render picked an off-topic clip).",
-   "no_official": "Checked: PIB release 'From Himalayan Glaciers to the Ganga' exists (16 Dec) but carries no photo we could locate on pib.gov.in; nmcg.nic.in checked – no photo of the study; @cleanganganmcg / @MoJSDoWRRDGR X posts: no post ID found via web search – no official photo used.",
-   "topic_id": "2026-12-17-himalayan-glacier-ganga-study",
    "scope": "common"
   },
   {
