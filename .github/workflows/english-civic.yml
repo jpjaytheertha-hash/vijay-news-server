@@ -7,9 +7,7 @@
 name: English civic promo
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['english/civic/**', '.github/workflows/english-civic.yml']
+  # LOCKED (Vijay, 17 Dec 22:53): promos are never rebuilt or re-voiced by a push. Manual run only, only when Vijay names the promo.
 permissions:
   contents: write
 concurrency:

@@ -6,9 +6,7 @@
 name: English AI promos publish
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['english/promo_clips/ai_channel/aipromo*.mp4', '.github/workflows/english-aipromo-publish.yml', 'english/promo_clips/earthenhues/ehpromo.mp4', 'english/promo_clips/special/specialpromo.mp4']
+  # LOCKED (Vijay, 17 Dec 22:53): promos are never rebuilt or re-voiced by a push. Manual run only, only when Vijay names the promo.
 permissions:
   contents: write
 concurrency:

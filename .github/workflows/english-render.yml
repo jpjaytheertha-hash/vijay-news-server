@@ -168,7 +168,9 @@ jobs:
           # Vijay, 17 Dec 22:44: "hope you are not making the audio every day? If so stop it immediately. Use the same promo."
           # FROZEN: the promo is never re-voiced by itself (an edit to tts.py / audio2 / promo.py used to re-make it and spend
           # voice credits). It is made only when it is MISSING or when someone ticks "promo" on a manual run.
-          if [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
+          if [ "${{ inputs.promo }}" != "true" ] && [ -z "$OLD" ] && gh release download english-promos-locked -p promo.mp4 -O promo.mp4 2>/dev/null && [ -s promo.mp4 ]; then
+            echo "promo: restored the LOCKED copy (not re-made)"; echo locked > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
+          elif [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
             VN_TTS=gemini python3 promo.py promo.mp4 2>&1 | tail -3
             # a promo that cannot be voiced must never hold up the bulletin: the last good promo stays on air
             if [ -s promo.mp4 ]; then echo "$STAMP" > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
@@ -180,7 +182,9 @@ jobs:
           STAMP=$(cat promo2.py music_promo2.py tts.py brand.py $(ls promo2_assets/shot* 2>/dev/null) | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p promo2_stamp.txt -O - 2>/dev/null || true)
           # FROZEN (Vijay, 17 Dec 22:44): re-made only when missing or on a manual "promo" run.
-          if [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
+          if [ "${{ inputs.promo }}" != "true" ] && [ -z "$OLD" ] && gh release download english-promos-locked -p promo2.mp4 -O promo2.mp4 2>/dev/null && [ -s promo2.mp4 ]; then
+            echo "promo2: restored the LOCKED copy (not re-made)"; echo locked > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber
+          elif [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
             VN_TTS=gemini python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
@@ -189,7 +193,7 @@ jobs:
         run: |
           STAMP=$(cat make_bulletin.py brand.py sponsor/* | md5sum | cut -c1-12)
           OLD=$(gh release download "$REL" -p wish_stamp.txt -O - 2>/dev/null || true)
-          if [ "$STAMP" != "$OLD" ] && [ -f sponsor/lake_botanica_wish_bg.jpg ]; then
+          if [ -z "$OLD" ] && [ -f sponsor/lake_botanica_wish_bg.jpg ]; then   # LOCKED: only when missing
             VN_WISH_ONLY=1 VN_SHORTS=0 python3 make_bulletin.py bulletin.json wish.mp4 2>&1 | grep -v '^frame' | tail -3
             if [ -s wish.mp4 ]; then echo "$STAMP" > wish_stamp.txt; gh release upload "$REL" wish.mp4 wish_stamp.txt --clobber; fi
           else echo "wish card unchanged"; fi
