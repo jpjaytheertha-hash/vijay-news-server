@@ -1,0 +1,5 @@
+# Bank of Japan raises rate to 1.5%, highest since 1995 (18 Dec 2026)
+Importance 3 (global markets, yen, Indian markets watch). Scope common.
+FACTS (2 sources): BoJ raised short-term policy rate by 25 bp, 1.25% -> 1.50% at December MPM, announced Fri 18 Dec 2026 (Tokyo). Highest since 1995 ("31-year high"). Vote 7-2 (dissent: Toichiro Asada, Ayano Sato - FXStreet). Widely expected. Yen strengthened briefly after the decision; USD/JPY volatile near 161. Governor Kazuo Ueda press conference later the same day - markets watch for 2027 hike signals. Weak yen raising import costs cited as a driver (Aju Press).
+Sources: Aju Press 18 Dec 2026 (1.5%, 7-2, highest in 31 years); FXStreet 18 Dec 2026 (1.25->1.50, highest since 1995, 7-2, Asada/Sato dissent, yen reaction); Investing.com Asia FX 18 Dec (yen holds gains after hike); Bank_of_Japan_e (X) posts 18 Dec: "Change in the Guideline for Money Market Operations" (text/link only).
+MEDIA: no official photo/video - Bank_of_Japan_e (X) posted only text links; kantei / JPN_PMO (X) nothing on the decision. Use VNN cards + Tokyo/yen stock.
