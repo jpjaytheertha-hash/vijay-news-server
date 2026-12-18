@@ -18,9 +18,9 @@ on:
         type: string
         default: ''
       voice:
-        description: 'f5 = FREE Kore clone (Vijay 2 Dec 20:06, default; backup Microsoft Neerja, never paid) · puck = Google Kore → Sarvam → Neerja'
+        description: 'gemini = Google Puck (Vijay 18 Dec 2026, default) · f5 = old free Kore clone (not used any more)'
         type: string
-        default: 'f5'
+        default: 'gemini'
 concurrency:
   group: english-features-${{ github.ref_name }}
   cancel-in-progress: false
@@ -52,7 +52,7 @@ jobs:
   # keep them on release english-f5-voice (made once, reused by every later render of an unchanged sentence).
   voiceplan:
     needs: plan
-    if: needs.plan.outputs.list != '[]' && (inputs.voice || 'f5') == 'f5'
+    if: needs.plan.outputs.list != '[]' && (inputs.voice || 'gemini') == 'f5'
     runs-on: ubuntu-24.04
     outputs:
       chunks: ${{ steps.v.outputs.chunks }}
@@ -129,14 +129,14 @@ jobs:
         working-directory: english
     env:
       TZ: Asia/Kolkata
-      VN_TTS: ${{ (inputs.voice || 'f5') == 'f5' && 'edge' || inputs.voice }}   # f5: pre-voiced clips; if any is missing, free Neerja – never a paid voice
+      VN_TTS: ${{ (inputs.voice || 'gemini') == 'f5' && 'edge' || (inputs.voice || 'gemini') }}   # f5: pre-voiced clips; if any is missing, free Neerja – never a paid voice
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu
       VN_MIN_PUCK_STORIES: '999'
-      VN_GEMINI_VOICE: Kore      # same voice as the bulletin (CHANNELS_MAP)
+      VN_GEMINI_VOICE: Puck      # Vijay, 18 Dec 2026 17:51: "voice tone of the special program is not good. Use Google Puck voice for all" (was the F5 Kore clone)
       VN_BODY_GROUP: '1'
       VN_GEMINI_SLEEP: '2'
-      VN_VOICE: en-IN-NeerjaExpressiveNeural
+      VN_VOICE: en-IN-PrabhatNeural   # male backup only if Google fails (Puck is male)
       VN_VBITRATE: '6000'        # ~30 min → ~1.35 GB (14 Specials kept on the stream server's disk)
       VN_MAX_SHOTS: '14'         # one shot per sentence, up to 14 per act (Specials v2: fewer, richer acts)
       VN_FEATURE: '1'
@@ -148,7 +148,7 @@ jobs:
       VN_SARVAM_PACE: '0.95'
       # documentary narration: same Kore voice and accent rules as the bulletin (tts.py VOICE_BRIEF), a little slower
       VN_GEMINI_STYLE: >-
-        Read the following English text exactly as written, as a warm, confident Indian woman presenting a documentary
+        Read the following English text exactly as written, as a warm, confident Indian man presenting a documentary
         special on a national English news channel: a natural, educated, neutral Indian English accent (never American,
         British, sing-song or robotic); an unhurried, measured documentary pace with natural pauses between sentences
         and a slight emphasis on key facts and numbers. Indian names, places and words (crore, lakh, rupees, Lok Sabha)
@@ -181,7 +181,7 @@ jobs:
           [ -n "$SARVAM" ] && printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key
           true
       - name: Free Kore-clone clips
-        if: (inputs.voice || 'f5') == 'f5'
+        if: (inputs.voice || 'gemini') == 'f5'
         run: |
           mkdir -p features/prevoiced && { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true
           echo "VN_PREVOICED=$PWD/features/prevoiced" >> $GITHUB_ENV; ls features/prevoiced | wc -l

@@ -301,3 +301,6 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## No dark side shade without text (Vijay, 18 Dec 2026)
 - A dark left-side shade may only appear behind a headline/caption that is actually on screen, and fades with it. Specials (VN_FEATURE=1, no headline panel) get only the thin top/bottom shading. Applies to all future Specials and bulletins (make_bulletin.py, `SPEC` -> `GRAD_TB`).
+
+## Specials narrator = Google Puck (Vijay, 18 Dec 2026 17:51)
+- "The voice tone of the special program is not good. Use Google Puck voice for all." Specials (english-features.yml) now voice every line, headings and outro with Google Gemini TTS **Puck** (male Indian-newsreader brief). The old F5 Kore clone is off (`voice` default = gemini). Backup if Google fails: Microsoft Prabhat (male). The bulletin voice stays Fenrir.
