@@ -293,3 +293,8 @@ What went wrong on 5 Dec: the gate only asked "does every line have a shot?". Th
 
 ### NEVER another outlet's video - STRICT (Vijay, 10 Dec 2026 22:03; same as kannada/CHANNEL_RULES.md 4z)
 No video/clip/frame/audio from a news channel, agency, paper or media account (ANI, PTI, News Arena India, NDTV, TV9, DD News relays ...) in any VNN video, Special, bulletin, Short, Reel or YouTube upload, even of an official event and even with credit. Only the owner's own verified upload (ISRO, PIB, PMO, MEA, state govt, sports body, company ...). Scan every video shot credit/URL for outlet names before each render. Open finding 10 Dec: english/features/10_delimitation, 12_navic, 14_india_canada use ANI / PTI / DD News / News Arena India clips - to be replaced before they are uploaded to YouTube.
+
+## Every story needs a real picture or video (Vijay, 18 Dec 2026 17:36 – binding, no exceptions)
+- No story may air without a real image or video. Order: original video/image of the event -> official X/PIB/organiser handle -> the organisation's logo, building or recent general footage (Google -> Google office footage; Supreme Court -> its building; BSE -> Dalal Street).
+- Never a guessed stock photo, an AI backdrop or a navy-only card. Cards take their backdrop from the story's first real image, so each card-heavy story must carry at least one image+credit shot.
+- qc.py now FAILS any story with no image+credit shot; `no_official` is no longer an excuse.

@@ -222,8 +222,9 @@ for i, s in enumerate(stories, 1):
                 for it in _inst:
                     if any(_re.search(m, sent_) for m in it["match"]): off.append({"credit": it["media"][0]["credit"], "image": it["media"][0]["image"]}); break
     except Exception: pass
-    if not off and not s.get("no_official"): F(f"story {i}: no real official picture/video (add an image+credit shot, or no_official with what was checked)")
-    elif not off: Wn(f"story {i}: LIMIT no official picture/video – {s['no_official'][:120]}")
+    # Vijay, 18 Dec 17:36: "There can't be a story WITHOUT an image or video. Never a case. Original video/image, company
+    # logo or recent general footage of the place/organisation." -> no exceptions: no_official no longer excuses a story.
+    if not off: F(f"story {i}: NO real picture/video – every story needs an original image/video, or the organisation's logo/building/recent footage (image+credit shot). no_official is not an excuse")
     # a named VIP must be SHOWN: PM, President, ministers named in the body need their own official picture
     for who, keys in (("PM Modi", ("Narendra Modi", "Prime Minister Modi")), ("President Murmu", ("Droupadi Murmu", "President Murmu"))):
         if any(k in s.get("body", "") for k in keys) and not any(any(h in (sh.get("credit") or "") for h in ("PMO", "narendramodi", "Narendra Modi", "PIB", "MEA", "President", "rashtrapatibhvn", "Jaishankar")) for sh in off):
