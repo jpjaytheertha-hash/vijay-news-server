@@ -540,20 +540,48 @@ start_stream() {
     else
       VF+=",drawtext=fontfile=$F:textfile=$DIR/scroller.txt:reload=1:expansion=none:fontsize=26:fontcolor=white:box=1:boxcolor=0xE11D2E@0.95:boxborderw=8|12:"
       VF+="x=w-mod(mod(n\\,7500)*6\\,w+tw):y=6:enable='lt(mod(n\\,7500)\\,1500)'"
+      if gl_on; then
+        if gl_enc_alive; then   # encoder already on air: only the feeder is replaced – no reconnect, no blip
+          gl_feeder; echo "$(date '+%F %H:%M') gapless: feeder replaced, encoder stays connected" >&2
+        else
+          [ -p "$GL_FIFO" ] || { rm -f "$GL_FIFO"; mkfifo "$GL_FIFO"; }
+          exec 9<>"$GL_FIFO"; GL_T0=$(date +%s.%N)
+          TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -fflags +genpts+discardcorrupt -probesize 10M -analyzeduration 5M -f mpegts -i "$GL_FIFO" \
+            -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+            -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a aac -b:a 192k "${OUT[@]}" 9<&- &
+          GL_ENC=$!; STARTED=$(date +%s); gl_feeder; echo "$(date '+%F %H:%M') gapless encoder started" >&2
+        fi
+      else
       TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
         -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
         -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
+      fi
     fi
   else
   ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy \
     -progress "$PROG" -stats_period 5 "${OUT[@]}" &
   fi
-  PID=$!; STARTED=$(date +%s)
+  if gl_on && [ -n "$GL_ENC" ]; then PID=$GL_ENC; else PID=$!; STARTED=$(date +%s); fi
 }
 # Vijay, 9 Dec 2026 09:57 (frozen frame before the promo greeting at the 09:11 "new video – switching" restart): the old encoder
 # used to get a fixed 2 s + 1 s pause before the new one started (YouTube froze on the last frame for 4-5 s). Now stop waits only
 # until ffmpeg has really exited (polled every 0.1 s, kill -9 after 2 s) and the new encoder starts at once.
-stop_stream() { [ -n "$PID" ] && kill "$PID" 2>/dev/null; local i_=0; while [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ $i_ -lt 20 ]; do sleep 0.1; i_=$((i_+1)); done; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; }
+# GAPLESS switching (Vijay, 18 Dec 2026 18:07: "YouTube is not receiving enough video" at every programme switch). Opt-in per channel
+# with the file ~/.vijaynews_gapless_<channel> (English only; Kannada keeps its own scroller logic). One ENCODER (drawtext strip + scroller ->
+# YouTube) stays connected for hours; a cheap copy-only FEEDER plays playlist.txt into a named pipe. At a programme switch only the feeder
+# is replaced (timestamps continue via -output_ts_offset), so YouTube never sees the connection drop. Delete the file to go back.
+GL_FIFO="$DIR/feed.ts"; GL_ENC=""; FPID=""; GL_T0=0
+gl_on() { [ "$CH" != kannada ] && [ -f "$HOME/.vijaynews_gapless_$CH" ] && [ -f "$HOME/.vijaynews_clock_$CH" ]; }
+gl_enc_alive() { [ -n "$GL_ENC" ] && kill -0 "$GL_ENC" 2>/dev/null; }
+gl_feeder() {   # copy-only player of playlist.txt into the pipe, timestamps continuing from the encoder's start
+  local off; off=$(awk -v n="$(date +%s.%N)" -v t="$GL_T0" 'BEGIN{o=n-t; if(o<0)o=0; printf "%.3f", o}')
+  ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -c copy -output_ts_offset "$off" \
+    -progress "$PROG" -stats_period 5 -f mpegts pipe:1 > "$GL_FIFO" 2>> "$DIR/feeder.err" &
+  FPID=$!
+}
+gl_stop_feeder() { [ -n "$FPID" ] && kill "$FPID" 2>/dev/null; [ -n "$FPID" ] && wait "$FPID" 2>/dev/null; FPID=""; }
+stop_stream() { gl_stop_feeder; [ -n "$PID" ] && kill "$PID" 2>/dev/null; local i_=0; while [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ $i_ -lt 20 ]; do sleep 0.1; i_=$((i_+1)); done; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; GL_ENC=""; exec 9>&- 2>/dev/null; }
+stop_for_switch() { if gl_on && gl_enc_alive; then gl_stop_feeder; else stop_stream; sleep 0.3; fi; }   # gapless: only the feeder changes
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
   for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 civic[123]_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 science[123]_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
@@ -584,12 +612,13 @@ while true; do
   if [ "$(ingest_now)" != "$ING" ] && [ -n "$PID" ]; then
     ING=$(ingest_now); set_out; echo "$(date '+%F %H:%M') YouTube ingest → $ING"; stop_stream; sleep 0.3; start_stream
   fi
+  if gl_on && gl_enc_alive && [ -n "$FPID" ] && ! kill -0 "$FPID" 2>/dev/null; then echo "$(date '+%F %H:%M') gapless: feeder ended – restarting the feeder only"; gl_feeder; fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
     [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in ${VN_DROP_GAP:-45} s (a shorter gap left YouTube stuck on Preparing stream, 18 Dec)"; sleep ${VN_DROP_GAP:-45}; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
-    echo "$(date '+%F %H:%M') new video – switching"; stop_stream; sleep 0.3; start_stream; cleanup_old
+    echo "$(date '+%F %H:%M') new video – switching"; stop_for_switch; start_stream; cleanup_old
   elif [ "$CH" = kannada ] && [ -n "$KS_START_ACT" ] && [ "$(date +%s)" -ge "$KS_START_ACT" ]; then
     # Vijay, 15 Dec 22:00: the scroller was still announcing "at 7:47 PM" WHILE that very Special was airing. The PNG
     # text and its show/hide window are both baked into the ffmpeg filter once at encoder start and then repeat on a

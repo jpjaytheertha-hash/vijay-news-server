@@ -36,3 +36,7 @@ Written 5 Dec 2026 after the English stream sat dead for ~5 h (YouTube ended the
 5. Server unreachable/Oracle locked -> Vijay signs in to Oracle; nothing else needed from him.
 - Known quirk: while no broadcast is live, `/live` resolves to the stale scheduled event G4nS0pck5lQ (1 Dec Lok Sabha). Leave it unless Vijay says delete.
 - Planned: move English to the Oracle A1 server when capacity appears (checked daily 09:05 IST); keep micro running until A1 is confirmed live.
+
+## Gapless programme switching (18 Dec 2026) – English, opt-in
+- `server/stream.sh`: with the file `~/.vijaynews_gapless_english` on the stream server, one encoder (strip + scroller -> YouTube) stays connected and only a copy-only feeder is replaced at each news-slot switch (pipe `feed.ts`, timestamps continue via `-output_ts_offset`). No reconnect = no YouTube "not receiving enough video" warning. Tested in a sandbox with three switches: no video/audio gap over 0.15 s.
+- Enable: `ssh -i ~/.ssh/vn_micro ubuntu@129.225.122.77 'touch ~/.vijaynews_gapless_english'`; disable: `rm` the same file (next restart goes back to the old way). Log lines: "gapless encoder started" / "gapless: feeder replaced". Kannada is untouched.
