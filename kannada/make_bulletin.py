@@ -102,6 +102,29 @@ def punch(fr, k, seed):
 def ease(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
 def rrect(d, box, r, fill): d.rounded_rectangle(box, r, fill=fill)
 
+# ---------------------------------------------------------------- never credit a competing news outlet (Vijay, 18 Dec 2026
+# 18:27 IST, recurring mistake: "on reels you posting on facebook and instagram, do not mention TV9, vishwavani etc, they
+# are also a news media we cannot quote their names"). A shot's/clip's "credit" field is written by research and is meant
+# to name the OWNER of the picture/video (a ministry, department, team, company...), never a rival news channel or paper -
+# channel-rules.md 2b already bans using another outlet's photos/footage at all, so a credit naming one means the asset
+# itself should never have been picked, not just that its on-screen label needs rewording. This is a safety net: if a
+# blacklisted outlet name still slips into a credit string from research, strip the whole credit (never partially rewrite
+# it to look like a real citation) rather than let it reach the screen / a Reel / Facebook / Instagram post.
+OUTLET_BLACKLIST = (
+    "tv9", "tv 9", "ಟಿವಿ9", "ಟಿವಿ 9", "vishwavani", "ವಿಶ್ವವಾಣಿ", "ani", "pti", "ndtv", "news18", "ನ್ಯೂಸ್18",
+    "ಸುವರ್ಣ ನ್ಯೂಸ್", "suvarna news", "public tv", "ಪಬ್ಲಿಕ್ ಟಿವಿ", "kasturi news", "ಕಸ್ತೂರಿ news", "prajavani",
+    "ಪ್ರಜಾವಾಣಿ", "udayavani", "ಉದಯವಾಣಿ", "vijaya karnataka", "ವಿಜಯ ಕರ್ನಾಟಕ", "deccan herald", "the hindu",
+    "times of india", "indian express", "hindustan times", "india today", "zee news", "ಜೀ ನ್ಯೂಸ್", "aaj tak",
+    "republic tv", "cnn", "bbc", "al jazeera", "ians", "news arena india", "dd news",
+)
+def sanitize_credit(txt):
+    if not txt: return txt
+    low = txt.lower()
+    if any(o in low for o in OUTLET_BLACKLIST):
+        print("CREDIT BLOCKED (outlet name found, dropping credit):", txt[:80], flush=True)
+        return None
+    return txt
+
 # ---------------------------------------------------------------- static art
 def make_bg():
     g = np.linspace(0, 1, H)[:, None, None]
@@ -696,7 +719,7 @@ def main(cfg_path, out_mp4):
             if subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", _cut],
                               capture_output=True, text=True).stdout.strip() != "audio": raise RuntimeError("film has no audio track")
             _s["special_clip"] = _cut; _s["broll"] = _cut
-            _s["credit"] = "ವಿಡಿಯೋ ಕೃಪೆ: " + re.sub(r"\s*•.*$", "", _f.get("credit", "")).strip()
+            _s["credit"] = sanitize_credit("ವಿಡಿಯೋ ಕೃಪೆ: " + re.sub(r"\s*•.*$", "", _f.get("credit", "")).strip())
             print(f"film for chapter {_i + 1}: {os.path.basename(_src)} {_ss:g}s +{_du:g}s with its own sound", flush=True)
         except Exception as e:
             print(f"film for chapter {_i + 1} failed - narration only:", str(e)[:150], flush=True)
@@ -976,8 +999,8 @@ def main(cfg_path, out_mp4):
                         pos = body_.find((sh.get("line") or "").strip()[:25]) if sh.get("line") else -1
                         sp_.append(p_); st_.append(pos / n_ if pos >= 0 else None); kd_.append(kind_)
                         if sh.get("textimg") or os.path.basename(p_).startswith("vn_"): TEXTIMG.add(os.path.basename(p_))
-                        s.setdefault("_shot_credits", []).append(("ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"]) if sh.get("credit") else None)
-                        if kind_ == "official" and not s.get("credit"): s["credit"] = "ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"]
+                        s.setdefault("_shot_credits", []).append(sanitize_credit("ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"]) if sh.get("credit") else None)
+                        if kind_ == "official" and not s.get("credit"): s["credit"] = sanitize_credit("ಚಿತ್ರ ಕೃಪೆ: " + sh["credit"])
                 s.pop("place_query_active", None)
                 if sp_:
                     for j in range(len(st_)):   # shots without a found line: spread evenly between neighbours
@@ -1001,7 +1024,7 @@ def main(cfg_path, out_mp4):
                     if os.path.exists(dest): offs.append(dest)
                 if offs:
                     s["broll"] = offs[0]; s["_official"] = offs; BSRC[i] = "official"
-                    s["credit"] = s.get("credit") or ("ಚಿತ್ರ ಕೃಪೆ: " + (s["official_media"][0].get("credit") or "ಅಧಿಕೃತ ಖಾತೆ (ಎಕ್ಸ್)"))
+                    s["credit"] = s.get("credit") or sanitize_credit("ಚಿತ್ರ ಕೃಪೆ: " + (s["official_media"][0].get("credit") or "ಅಧಿಕೃತ ಖಾತೆ (ಎಕ್ಸ್)"))
                     print("official media for story", i + 1, ":", ", ".join(os.path.basename(x) for x in offs), flush=True)
             # Vijay, 26 Nov: a short video clip per story (looped while it is read) – free Pixabay clip first
             if not s.get("broll") and os.environ.get("VN_PIXABAY", "1") == "1":
@@ -1055,7 +1078,7 @@ def main(cfg_path, out_mp4):
     def sp_label(i, txt=None):   # "ವಿಡಿಯೋ ಕೃಪೆ: …" label for real footage (never the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label); txt = per-shot credit
         if txt: i = ("t", txt)
         if i not in _SPL:
-            txt = txt or stories[i].get("credit", "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"); w_ = int(text_w(txt, 24)) + 40
+            txt = txt or stories[i].get("credit") or "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"; w_ = int(text_w(txt, 24)) + 40
             im = Image.new("RGBA", (w_, 44), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
             dd.rounded_rectangle((0, 0, w_ - 1, 43), 10, fill=(0, 0, 0, 170)); draw_text(dd, w_ // 2, 32, txt, 24, anchor="m", bold=False)
             _SPL[i] = im
