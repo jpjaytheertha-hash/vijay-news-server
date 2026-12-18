@@ -61,15 +61,27 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         # Vijay, 17 Dec 22:43 "the players image is looking like very poor skilled photo editor": no hard-edged duotone rectangle.
         # The sourced OFFICIAL photo is cut out (rembg), kept in natural colour, and lit like the rest of the card:
         # blue-gold glow behind, soft contact shadow, thin rim light on the edge, the bottom fading into the card.
-        pl = Image.open(cutout).convert("RGBA"); sc = 640 / pl.width; pl = pl.resize((640, int(pl.height * sc)), Image.LANCZOS)
-        px, py = W - pl.width + 50, 1280 - pl.height
-        al = pl.getchannel("A").filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.3))   # eat the halo, feather the edge
-        rgb = np.array(pl.convert("RGB"), np.float32); rgb = np.clip((rgb - 128) * 1.08 + 128 + 4, 0, 255)          # a touch of punch
-        rgb = rgb * np.array([0.96, 1.0, 1.06], np.float32)                                                          # cool IPL-night grade
+        pl = Image.open(cutout).convert("RGBA"); TW = 610; sc = TW / pl.width; pl = pl.resize((TW, int(pl.height * sc)), Image.LANCZOS)
+        px, py = W - pl.width + 8, 505          # bleeds off the right edge like a hero portrait, not a sticker
+        al = pl.getchannel("A")
+        rgb = np.array(pl.convert("RGB"), np.float32)
+        rgb = cv2.bilateralFilter(rgb, 7, 28, 7)                                   # retouch: smooth skin grain, keep edges
+        rgb = np.where(rgb > 190, 190 + (rgb - 190) * 0.45, rgb)                    # tame blown highlights (left cheek glow)
+        # light-matching grade: scene is cool IPL night with a gold kicker -> cool the shadows, warm the highlights, keep skin natural
+        lum = rgb.mean(2, keepdims=True) / 255.0
+        rgb = rgb * (1 + (0.5 - lum) * 0.0) + (1 - lum) * np.array([-4, 4, 26], np.float32) * 0.9            # blue lift in the shadows
+        rgb = rgb + np.clip(lum - 0.55, 0, 1) * np.array([14, 8, -6], np.float32)                           # warm highlights
+        # edge light-wrap: the card's blue spills over the silhouette edge by a few px, so the person sits IN the scene
+        edge = np.array(al, np.float32) / 255; edge_in = cv2.GaussianBlur(edge, (0, 0), 6); wrap = np.clip(1 - edge_in * 1.0, 0, 1) * (edge > 0.02)
+        wrap = np.clip(wrap * 1.8, 0, 1)[..., None]
+        xs = np.linspace(0, 1, rgb.shape[1], dtype=np.float32)[None, :, None]
+        rgb = rgb * (1 - 0.4 * wrap) + wrap * 0.4 * (np.array([70, 120, 235], np.float32) * (1 - xs) + np.array([255, 196, 110], np.float32) * xs)
+        # fall into shadow toward the bottom (collar sinks into the card instead of a cut line)
+        ys = np.linspace(0, 1, rgb.shape[0], dtype=np.float32)[:, None, None]; rgb = rgb * (1 - 0.65 * np.clip((ys - 0.62) / 0.38, 0, 1) ** 1.3)
         pl = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB").convert("RGBA"); pl.putalpha(al)
         pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-        gd.ellipse((px - 140, py + 40, W + 160, 1360), fill=(70, 130, 255, 120)); gd.ellipse((px + 60, py + 200, W + 60, 1300), fill=(255, 190, 70, 70))
+        gd.ellipse((px - 200, py - 40, W + 200, 1420), fill=(70, 130, 255, 130)); gd.ellipse((px + 140, py + 120, W + 160, 1250), fill=(255, 190, 70, 80))
         pnl.alpha_composite(glow.filter(ImageFilter.GaussianBlur(70)))
         full = Image.new("RGBA", (W, H), (0, 0, 0, 0)); full.alpha_composite(pl, (px, py))
         fa = np.array(full.getchannel("A"), np.float32)
@@ -79,7 +91,7 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         rim_a = np.clip(fa - np.array(Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.MinFilter(9)), np.float32), 0, 255)
         rl = Image.new("RGBA", (W, H), (150, 200, 255, 0)); rl.putalpha(Image.fromarray(rim_a.astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v * 0.8)))
         pnl.alpha_composite(full); pnl.alpha_composite(rl)
-        fade = np.ones((H, 1), np.float32); y0 = 1130; fade[y0:1290, 0] = np.linspace(1, 0, 160); fade[1290:, 0] = 0
+        fade = np.ones((H, 1), np.float32); y0 = 1040; fade[y0:1300, 0] = np.linspace(1, 0, 260) ** 1.2; fade[1300:, 0] = 0
         pnl.putalpha(Image.fromarray((np.array(pnl.getchannel("A"), np.float32) * fade).astype(np.uint8)))
     else:
         # ---- photo panel (diagonal, duotone, 3D shadow) ----
@@ -166,5 +178,5 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
 
 
 if __name__ == "__main__":
-    build_reel("/tmp/ipl/baker_anim2.mp4", "/tmp/ipl/baker.jpg", (0, 70, 620, 1010), "IPL 2027 • AUCTION", "SECOND-COSTLIEST|BUY SO FAR", "Sonny Baker goes to Delhi Capitals", "24", "CRORE",
-               [("DELHI CAPITALS", "blue"), ("ENGLAND • PACER", "blue"), ("SOLD", "red")], "ONLY PATHIRANA (28 CR) COST MORE", "Photo: IPL (X)", cutout="/tmp/ipl/baker_player.png", dur=4.0)
+    build_reel("/tmp/ipl/baker_anim3.mp4", "/tmp/ipl/baker.jpg", (0, 70, 620, 1010), "IPL 2027 • AUCTION", "SECOND-COSTLIEST|BUY SO FAR", "Sonny Baker goes to Delhi Capitals", "24", "CRORE",
+               [("DELHI CAPITALS", "blue"), ("ENGLAND • PACER", "blue"), ("SOLD", "red")], "ONLY PATHIRANA (28 CR) COST MORE", "Photo: IPL (X)", cutout="/tmp/ipl/baker_matte.png", dur=4.0)
