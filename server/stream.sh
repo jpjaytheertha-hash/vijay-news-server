@@ -585,6 +585,17 @@ stop_for_switch() { if gl_on && gl_enc_alive; then gl_stop_feeder; else stop_str
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
   for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 civic[123]_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 science[123]_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
+# wd_slow: 0 = the output has advanced < 50 % of real time over the last 90+ s (hung/starved connection). Baseline resets on any restart
+# (out_time goes backwards) so a programme switch or a new feeder never counts.
+wd_slow() {
+  local ot now adv
+  ot=$(grep -a '^out_time_us=' "$PROG" 2>/dev/null | tail -1 | cut -d= -f2); [[ "$ot" =~ ^[0-9]+$ ]] || return 1
+  now=$(date +%s)
+  if [ -z "$WD_T0" ] || [ "$ot" -lt "${WD_OT0:-0}" ]; then WD_T0=$now; WD_OT0=$ot; return 1; fi
+  [ $(( now - WD_T0 )) -ge "${WD_SLOW_SECS:-90}" ] || return 1
+  adv=$(( (ot - WD_OT0) / 1000000 )); local el=$(( now - WD_T0 )); WD_T0=$now; WD_OT0=$ot
+  [ "$adv" -lt $(( el / 2 )) ]
+}
 trap 'stop_stream; exit 0' INT TERM
 echo "=== Vijay News $CH stream server $(date '+%F %H:%M') ==="
 SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/null; U=0
@@ -648,6 +659,10 @@ while true; do
     echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
+  elif [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then
+    # Vijay, 18 Dec 2026 18:15: YouTube buffered for 18 min. ffmpeg was alive and its progress file fresh, but the RTMP connection was hung:
+    # 2 min 17 s of video in 17 min (speed 0.14x, ~1 KB sent in 10 s). The old watchdog only noticed a progress file older than 60 s.
+    echo "$(date '+%F %H:%M') WATCHDOG: sending video at under half real time for ${WD_SLOW_SECS:-90}+ s (hung connection) – reconnecting"; WD_T0=""; stop_stream; sleep ${VN_DROP_GAP:-45}; start_stream
   fi
   scroller_update; sleep ${NAP:-20}; NAP=20
 done
