@@ -1,7 +1,7 @@
 """VNN Special 2 – Specials v3 "impact story" in the VNN Special programme look (Vijay, 6 Dec 2026).
 
 Theme: SpiceJet grounded – the airline that stopped flying, and what India's airline crisis means for passengers.
-Arc: the day the planes stood still (zero flights, DGCA schedule cut, pause to 17 Dec, the Ministry's passenger cell) ->
+Arc: the day the planes stood still (zero flights, DGCA schedule cut, pause to 17 Dec, extended to 31 Dec, the Ministry's passenger cell) ->
 the airline that refused to die (2005 launch, Dec 2014 fuel grounding, 2015 rescue, Jet's fall, 737 MAX, losses) -> the
 boom around it (74 -> 164 airports, third-largest domestic market, UDAN; minister in Lok Sabha) -> the graveyard
 (Kingfisher, Jet, Go First, 11 carriers in a decade) -> two Decembers (IndiGo Dec 2025 and the Ministry's fare caps,
@@ -110,7 +110,7 @@ S_NOW = ("https://www.siasat.com/from-66-flights-to-0-cash-crunch-forces-spiceje
          "https://www.republicworld.com/business/protecting-passenger-interest-is-our-priority-centre-gives-spicejet-until-december-10-to-fix-operations-2026-12-08-142843 ; "
          "https://www.goodreturns.in/news/spicejet-flight-cancellations-flights-suspended-tickets-cancelled-how-passengers-can-claim-refunds-1553079.html "
          "(minister 10 Dec: 'whatever rights are for the passengers, they have to be guarded') ; https://newsonair.gov.in/government-is-working-to-ensure-that-spicejet-resumes-its-operations-civil-aviation-minister-ram-mohan-naidu/ "
-         "(10 Dec: Government working to ensure SpiceJet resumes; DGCA granted time)")
+         "(10 Dec: Government working to ensure SpiceJet resumes; DGCA granted time)" + " ; Refresh 18 Dec 2026: pause extended to 31 Dec 2026 (reported 15 Dec, PTI sources) – https://www.oneindia.com/india/spicejet-extends-scheduled-flight-suspension-till-31-december-amid-financial-crisis-8289743.html ; https://www.thehansindia.com/news/national/spicejet-extends-flight-suspension-until-december-31-amid-financial-crisis-1151888 ; https://www.siasat.com/spicejet-grounds-flights-till-december-31-amid-cash-crunch-woes-3601901/amp/")
 S_HIST = ("https://openthemagazine.com/business/bse-suspends-trading-in-spicejet-shares-why-does-the-airline-plunge-into-crisis-again-and-again-explained "
           "(first flight Delhi-Ahmedabad 23 May 2005; ModiLuft roots; Ajay Singh back 2015; 737 MAX grounding took 13 aircraft in Mar 2019; "
           "Jet stopped in Apr 2019) ; https://en.wikipedia.org/wiki/SpiceJet (Maran control 2010, sold back to Ajay Singh Jan 2015; took over "
@@ -165,7 +165,7 @@ S_NEXT = ("https://www.theweek.in/wire-updates/business/2026/11/30/domestic-air-
 
 CH = [
  ch("BUSINESS", "New Delhi", "The day the planes stood still", "Act one. The day the planes stood still.",
-    "0", "scheduled SpiceJet flights", ["66 flights cut to 20", "Pause till 17 December", "Passenger cell set up"], S_NOW, [
+    "0", "scheduled SpiceJet flights", ["66 flights cut to 20", "Pause till 31 December", "Passenger cell set up"], S_NOW, [
    ("Picture an airline with a full flight schedule, ticket counters at airports across India, and a booking website that still sells seats.", "sj_crew"),
    ("Now picture it flying not a single scheduled flight in a whole day.", FX(type="number", value=0, suffix=" FLIGHTS", label="scheduled SpiceJet flights in one day", sub="it had DGCA approval for 66 a day only weeks earlier", kicker="The day it stopped")),
    ("That is what happened to SpiceJet, once India's second-largest airline.", "sj_kid"),
@@ -173,7 +173,7 @@ CH = [
    ("The regulator, the DGCA, had already cut its approved schedule from sixty-six flights a day to twenty.", FX(type="versus", title="SpiceJet's approved daily flights", left=["66", "BEFORE"], right=["20", "AFTER DGCA CUT"], note="a cut of about 70 percent • DGCA order")),
    ("At a meeting chaired by Civil Aviation Minister Ram Mohan Naidu, the Ministry told the airline to fly every approved flight without cancellations.", "rv2"),
    ("It could not.", FX(type="title", kicker="The answer", text="It could not")),
-   ("The airline then asked for permission to pause all scheduled flights, first until the tenth of December, and then until the seventeenth.", FX(type="timeline", title="The pause", items=[["5 Dec", "Flights paused"], ["10 Dec", "First deadline"], ["11 Dec", "Restart missed"], ["17 Dec", "New deadline"]], active=3)),
+   ("The airline then paused all scheduled flights, first until the tenth of December, then until the seventeenth, and now until the thirty-first.", FX(type="timeline", title="The pause", items=[["5 Dec", "Flights paused"], ["10 Dec", "First deadline"], ["17 Dec", "Second deadline"], ["31 Dec", "Latest deadline"]], active=3)),
    ("Only charter flights kept going.", FX(type="title", kicker="Still flying", text="Charter flights only")),
    ("The minister said the government had given SpiceJet the time it asked for.", FX(type="quote", text="Protecting passenger interest is our priority.", name="Ram Mohan Naidu Kinjarapu", role="Union Civil Aviation Minister • 8 December 2026")),
    ("The Ministry set up a special cell for cancellations, refunds and restoring seats on the routes SpiceJet used to fly.", "rv3"),
@@ -288,14 +288,14 @@ CH = [
       S_NEXT, tag="IN THEIR OWN WORDS",
       speaker={"name": "Ram Mohan Naidu Kinjarapu", "role": "Union Civil Aviation Minister • Lok Sabha Question Hour, April 2025"}),
  ch("INDIA", "New Delhi", "The deadline", "And finally. The deadline.",
-    "17 DEC", "SpiceJet's restart deadline", ["Check your flight", "Ask for a refund", "Ministry helpline"], S_NEXT + " ; " + S_NOW, [
-   ("For SpiceJet, the next date to watch is the seventeenth of December, when its pause is due to end.", FX(type="timeline", title="What to watch", items=[["3 Dec", "Zero flights"], ["10 Dec", "Shares suspended"], ["17 Dec", "Pause due to end"], ["Next", "Funds or no funds"]], active=2)),
+    "31 DEC", "SpiceJet's latest restart date", ["Check your flight", "Ask for a refund", "Ministry helpline"], S_NEXT + " ; " + S_NOW, [
+   ("For SpiceJet, the next date to watch is the thirty-first of December, when its extended pause is due to end.", FX(type="timeline", title="What to watch", items=[["3 Dec", "Zero flights"], ["10 Dec", "Shares suspended"], ["17 Dec", "Pause extended"], ["31 Dec", "Pause due to end"]], active=3)),
    ("If new money arrives, it may fly a smaller schedule; if not, it could join the list of fallen airlines.", "sj_kid"),
    ("The government has said it wants the airline back in the air, but not at the cost of the people who paid for tickets.", FX(type="quote", text="The government's vision is to ensure that SpiceJet gets back on its feet and resumes operations.", name="Ram Mohan Naidu Kinjarapu", role="Union Civil Aviation Minister • 10 December 2026")),
    ("If you hold a SpiceJet ticket, check your flight status before you leave for the airport.", FX(type="title", kicker="If you hold a ticket", text="Check before you go")),
    ("If your flight is cancelled, you are entitled to a refund or another arrangement under the DGCA's passenger rules.", FX(type="title", kicker="Your right", text="Refund or rebooking")),
    ("If the airline does not respond, you can complain on the AirSewa app or portal, or call the Ministry's helpline on zero one one, two four six zero four two eight three.", FX(type="title", kicker="Ministry helpline", text="011-24604283 • AirSewa")),
-   ("Twelve years ago, SpiceJet was grounded for a day over fuel bills and came back.", FX(type="versus", title="SpiceJet grounded", left=["1", "DAYS, 2014"], right=["15+", "DAYS, 2026"], note="2014: fuel dues • 2026: cash crunch, pause to 17 December")),
+   ("Twelve years ago, SpiceJet was grounded for a day over fuel bills and came back.", FX(type="versus", title="SpiceJet grounded", left=["1", "DAY, 2014"], right=["25+", "DAYS, 2026"], note="2014: fuel dues • 2026: cash crunch, pause to 31 December")),
    ("This time, the airports are bigger, the market is bigger, and the stakes are bigger.", "nm3"),
    ("India's skies are not short of passengers; they are short of airlines strong enough to carry them.", "no1"),
    ("Whether SpiceJet takes off again or not, that is the problem India's aviation now has to solve.", "me2"),
@@ -307,11 +307,11 @@ if __name__ == "__main__":
                 "On one day this month, an airline that was once India's second-largest did not fly a single scheduled flight. Its planes are still on the ground. In this VNN Special: how SpiceJet fell out of the sky, what the government is doing for stranded passengers, and what India's airline crisis means for the fare you pay.",
                 CH, MEDIA, youtube={
                     'title': "SpiceJet Crisis Explained: Why the Airline Stopped Flying and What It Means for You | VNN Special",
-                    'hook': "ZERO FLIGHTS IN A DAY", 'hook2': 'REFUNDS • FARES • 17 DEC DEADLINE',
-                    'first': "SpiceJet crisis explained: why SpiceJet suspended all scheduled flights till 17 December 2026, the DGCA schedule cut from 66 to 20, the Rs 1,843 crore loss, the Civil Aviation Ministry's refund cell, India's fallen airlines and what it means for air fares and passengers.",
+                    'hook': "ZERO FLIGHTS IN A DAY", 'hook2': 'REFUNDS • FARES • 31 DEC DEADLINE',
+                    'first': "SpiceJet crisis explained: why SpiceJet suspended all scheduled flights till 31 December 2026 (extended from 17 December), the DGCA schedule cut from 66 to 20, the Rs 1,843 crore loss, the Civil Aviation Ministry's refund cell, India's fallen airlines and what it means for air fares and passengers.",
                     'tags': ['SpiceJet crisis', 'SpiceJet news', 'SpiceJet flights cancelled', 'SpiceJet refund', 'SpiceJet shutdown', 'Ram Mohan Naidu', 'DGCA', 'Indian aviation crisis', 'IndiGo market share', 'UDAN scheme', 'Jet Airways', 'Go First', 'airfare India', 'AirSewa', 'Civil Aviation Ministry'],
                     'hashtags': ['#SpiceJet', '#IndianAviation', '#VNNSpecial'],
                     'playlist': 'VNN Specials', 'playlist2': 'Business & Economy',
                     'trend_signal': "YouTube search, this week, by views (14 Dec 2026): The Deshbhakt 'Has India's Aviation Dream Turned Into A Nightmare? | Crisis Deeper Than SpiceJet?' 1.90M/5 d; Think School 'WTF Is Wrong With SpiceJet?' 1.15M/5 d; StudyIQ 'SpiceJet crisis: India's aviation market in trouble?' 526K/5 d; RJ Raunac 'Kyon doob rahi hai SpiceJet?' 354K/4 d; Telangana Eye 324K/3 d; Harsh Solanki 'New Airline in India?' 217K/3 d"})
-    d["feature"].update(made="14 Dec 2026", facts_as_of="14 Dec 2026 (scheduled flights paused to 17 Dec; BSE suspension 10 Dec; FY26 results 6 Dec; DGCA October 2026 data)", look="special-v3")
+    d["feature"].update(made="14 Dec 2026", facts_as_of="18 Dec 2026 (scheduled flights paused to 31 Dec – extended on 15 Dec from 17 Dec; BSE suspension 10 Dec; FY26 results 6 Dec; DGCA October 2026 data)", look="special-v3")
     json.dump(d, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "2_spicejet_grounded.json"), "w"), ensure_ascii=False, indent=1)
