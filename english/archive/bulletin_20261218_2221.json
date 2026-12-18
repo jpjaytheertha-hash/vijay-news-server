@@ -1,0 +1,2401 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Friday, 18 December 2026",
+ "intro": "Hello and welcome to VNN English. It is Friday, the eighteenth of December. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Washington, United States",
+   "icon": "globe",
+   "headline": "Congress overrides Trump veto, Epstein files bill is law",
+   "headline_spoken": "The United States Congress has overridden President Donald Trump's veto, and a bill on the Epstein files is now law.",
+   "data_card": true,
+   "stat": "98–1",
+   "stat_label": "Senate override vote",
+   "facts": [
+    "Senate voted 98 to 1 to override",
+    "House had voted 415 to 5 earlier",
+    "Justice Department plans court fight"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-us-congress-overrides-epstein-veto",
+   "body": "The United States Congress has overridden President Donald Trump's veto, turning a bill on the Jeffrey Epstein files into law. The Senate voted ninety-eight to one, hours after the House of Representatives backed the override by four hundred and fifteen votes to five. The law lets survivors, states and members of Congress go to court over Epstein records that are still withheld or blacked out. Senate Democratic leader Chuck Schumer said the survivors deserve justice. Attorney General Todd Blanche said the Justice Department will fight parts of the law in court, calling them unconstitutional.",
+   "image_query": "capitol building washington",
+   "image_queries": [
+    "capitol building washington",
+    "american flag waving"
+   ],
+   "place_query": "Washington capitol",
+   "sources_checked": "Al Jazeera live blog 17 Dec 2026 (Senate 98-1 after House 415-5), Fox News 17 Dec 14:03 EST (Tuberville lone no, Schumer quote, Blanche: parts 'we're going to have to fight in court'), Forbes 17 Dec 13:42 EST (what the law does, House no votes), NBC News headline 'Congress overrides Trump's veto'. NEW development vs earlier English BREAKING (House override only): Senate override, bill now law.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "WhiteHouse, RapidResponse47, SenSchumer, SenateGOP, SenateDems (X) and senate.gov looked for – no clean official picture of the Senate override vote; C-SPAN clips not used.",
+   "shots": [
+    {
+     "line": "The United States Congress has overridden",
+     "card": {
+      "label": "WASHINGTON",
+      "title": "Veto overridden",
+      "sub": "Epstein files bill becomes law",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Senate voted ninety-eight to one,",
+     "image": "pictures/real/us_capitol_west.jpg",
+     "credit": "Wikimedia Commons (US Capitol)"
+    },
+    {
+     "line": "The law lets survivors, states and",
+     "card": {
+      "label": "WHAT THE LAW DOES",
+      "title": "Right to sue",
+      "sub": "Over withheld or redacted Epstein files",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Senate Democratic leader Chuck Schumer said",
+     "card": {
+      "label": "CHUCK SCHUMER",
+      "title": "\"Survivors deserve justice\"",
+      "sub": "Senate Democratic leader",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Attorney General Todd Blanche said the",
+     "card": {
+      "label": "JUSTICE DEPARTMENT",
+      "title": "Court challenge ahead",
+      "sub": "Calls parts of law unconstitutional",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Asansol, West Bengal",
+   "icon": "pin",
+   "headline": "Bengal mine rescue resumes after pause, toll at 42",
+   "headline_spoken": "Rescue work has resumed at the Bengal coal mine after a twelve-hour pause, with the death toll at forty-two.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-bengal-mine-toll-36-safety-audit",
+   "body": "The death toll in the Chinakuri coal mine explosion in West Bengal's Paschim Bardhaman district stands at forty-two, and at least twenty workers are still feared trapped. Rescue work restarted this evening after a twelve-hour pause, once a broken ventilation fan inside the mine was repaired. Dangerous levels of methane and carbon monoxide are slowing the work, and experts warn that moving too fast could set off another explosion. Union Coal and Mines Minister G Kishan Reddy has ordered a safety audit of every mine in the country, public and private. Police have so far arrested three people, including the manager of the private firm that was extracting coal.",
+   "image_query": "coal mine rescue team entrance",
+   "image_queries": [
+    "coal mine rescue team entrance",
+    "coal mine safety inspection India"
+   ],
+   "place_query": "Asansol West Bengal",
+   "sources_checked": "The Statesman 18 Dec 2026 (toll 42, Coal India 6 am update: 3,000 m zone, ~700 m unexplored), ANI 18 Dec 10:45 IST (toll rises to 42 as six more bodies located), AP via Local10 18 Dec (toll 42); earlier: The Hindu 18 Dec 02:00 IST (safety audit of all mines), Hindustan Times 17 Dec (third arrest); G Kishan Reddy (X) site-review photos. Update 18 Dec evening: ThePrint (PTI) 18:47 IST, BusinessToday 18 Dec, The Week 18 Dec.",
+   "visual_check": "Sensitive (deaths): no stock. G Kishan Reddy's own X photos from the mine site (looked at 13:38 IST): rescue teams in helmets with the minister, the minister and rescue expert studying mine maps, the minister at the review table – on the toll, rescue-progress and audit lines. Gas line and arrest line are VNN cards. NEW vs 10:21 edition: toll 36 -> 42, rescuers at 3,000 m.",
+   "shots": [
+    {
+     "line": "The death toll in the Chinakuri",
+     "image": "https://pbs.twimg.com/media/HZwMIlabEAAZUob?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Rescue work restarted this evening",
+     "image": "https://pbs.twimg.com/media/HZwMJH4bgAEQLIl?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Dangerous levels of methane and",
+     "card": {
+      "label": "RESCUE",
+      "title": "Twenty still feared trapped",
+      "sub": "Methane and carbon monoxide slow the teams",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Coal and Mines Minister G",
+     "image": "https://pbs.twimg.com/media/HZwMH29bQAAX63B?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Police have so far arrested",
+     "card": {
+      "label": "ARREST",
+      "title": "Three accused held",
+      "sub": "Including manager of private coal firm",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "PIB_India (X) 17 Dec rescue video and kishanreddybjp (X) 17 Dec video are portrait 1080x1920 – not used (rule: no portrait clips)."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "PM Modi back home, reviews Bengal mine rescue at airport",
+   "headline_spoken": "Prime Minister Narendra Modi is back home, and reviewed the Bengal mine rescue at the airport itself.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-pm-modi-returns-four-nation-tour",
+   "body": "Prime Minister Narendra Modi is back in New Delhi after a four-nation tour of the Czech Republic, Canada, the United States and Belgium. Straight after landing, he chaired a high-level meeting at the airport itself to review the rescue at the Chinakuri mine in Asansol, West Bengal. He directed that every effort be made to rescue the trapped workers, to bring out the bodies of those who died with dignity, and to keep their families informed. He also asked officials to study the disaster and find ways to stop it from happening again. During the eight-day trip, India signed trade agreements with Canada, the United States and the European Union, which the Prime Minister says will open new doors for young Indians.",
+   "image_query": "Prime Minister aircraft arrival Delhi",
+   "image_queries": [
+    "Prime Minister aircraft arrival Delhi",
+    "Indira Gandhi International Airport"
+   ],
+   "place_query": "Indira Gandhi International Airport New Delhi",
+   "sources_checked": "PMO release on PIB (PRID 2351247, 18 Dec 2026 09:37 IST: PM chairs review at airport on return), narendramodi (X) 18 Dec 09:46 IST post on Asansol review, narendramodi (X) 07:15 IST post on three trade deals, PIB_India (X) #TradeDealHattrick post 18 Dec; earlier: MEA India (X) departure from Brussels, research file 2026-12-18-pm-modi-returns-four-nation-tour.",
+   "visual_check": "No stock shots: MEA departure photo of the PM on his line, VNN cards for the airport review, PIB trade-deal poster (textimg).",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi is back",
+     "image": "https://pbs.twimg.com/media/HZv9dJqXIAAp_Os?format=jpg&name=large",
+     "credit": "MEA India (X)"
+    },
+    {
+     "line": "Straight after landing, he chaired",
+     "card": {
+      "label": "AIRPORT REVIEW",
+      "title": "Chinakuri mine rescue reviewed",
+      "sub": "High-level meeting on arrival, New Delhi",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He directed that every effort",
+     "card": {
+      "label": "PM'S DIRECTIONS",
+      "title": "Rescue, dignity, keep families informed",
+      "sub": "Chinakuri No. 3 mine, Asansol",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He also asked officials to",
+     "card": {
+      "label": "PREVENT REPEAT",
+      "title": "Study the disaster, fix the gaps",
+      "sub": "Safety of rescue teams to be ensured",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "During the eight-day trip, India",
+     "image": "https://pbs.twimg.com/media/HZy21ISbMAAvS6R?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    }
+   ],
+   "no_official": "narendramodi (X) and PMOIndia (X) checked 18 Dec 10:30 IST: airport review posted as text only (no photo/video yet); PM's 56-s trade-deal video is a Hindi-text card, not used; PIB_India (X) poster used for trade line."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Bengaluru",
+   "icon": "globe",
+   "headline": "IAF clears home-made Tejas Mk1A jet for induction",
+   "headline_spoken": "The Indian Air Force has cleared the made-in-India Tejas Mk1A fighter jet for induction.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-iaf-clears-tejas-mk1a-induction",
+   "body": "India's home-grown fighter jet programme has crossed a big hurdle. The Indian Air Force has cleared the Tejas Mk1A, built by Hindustan Aeronautics Limited, for induction into its fleet. The first jets could reach the Air Force as early as the end of this month, or in early January. The Air Force has accepted a few limits on the jet's radar for now, to be fixed after the first aircraft are handed over. Eighty-three jets were ordered in 2021 for about thirty-six thousand four hundred crore rupees, and ninety-seven more last year. The Air Force expects its first Mk1A squadron by the end of March.",
+   "image_query": "indian fighter jet runway",
+   "image_queries": [
+    "indian fighter jet runway",
+    "fighter jet takeoff airbase"
+   ],
+   "place_query": "",
+   "sources_checked": "ThePrint 18 Dec 2026; Moneycontrol via Inshorts 18 Dec 2026; X trending India 'Tejas Mk1A'; checked IAF_MCC, HALHQBLR, SpokespersonMoD on X - no new post today, file media used (research file 2026-12-18-iaf-clears-tejas-mk1a-induction).",
+   "visual_check": "No stock. Looked at all: IAF file video (Aero India 2025 Tejas sortie, 1280x720 landscape, start 36 s = Tejas lining up and taking off); HAL file photo of a Tejas Mk1A head-on on the runway with weapons; MoD file photo of a Mk1A at HAL Nashik with water salute; HAL file photo of a Mk1A centre fuselage on its assembly jig; MoD file photo of the Raksha Mantri flagging off the first Nashik-built Mk1A.",
+   "shots": [
+    {
+     "line": "India's home-grown fighter jet programme",
+     "image": "https://video.twimg.com/ext_tw_video/1888628210071375872/pu/vid/avc1/1280x720/Ze_q-sHfKxncZMdx.mp4",
+     "start": 36,
+     "dur": 9,
+     "credit": "Indian Air Force (X) • File video"
+    },
+    {
+     "line": "The Indian Air Force has cleared",
+     "image": "https://pbs.twimg.com/media/HNwaJqQbMAA69UD?format=jpg&name=large",
+     "credit": "HAL (X) • File photo"
+    },
+    {
+     "line": "The first jets could reach",
+     "image": "https://pbs.twimg.com/media/G3dIS0SWcAATP2c?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    },
+    {
+     "line": "The Air Force has accepted",
+     "image": "https://pbs.twimg.com/media/G0D-JrtXQAADiWv?format=jpg&name=large",
+     "credit": "HAL (X) • File photo"
+    },
+    {
+     "line": "Eighty-three jets were ordered",
+     "image": "https://pbs.twimg.com/media/G3dIS0VWgAA5-oA?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    },
+    {
+     "line": "The Air Force expects its",
+     "image": "https://video.twimg.com/ext_tw_video/1888628210071375872/pu/vid/avc1/1280x720/Ze_q-sHfKxncZMdx.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "Indian Air Force (X) • File video"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "First international flight on India-made green jet fuel",
+   "headline_spoken": "An Air India flight to London has become India's first international commercial flight to run on home-made sustainable aviation fuel.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-india-first-intl-saf-flight",
+   "body": "An Air India flight from Delhi to London has become India's first international commercial flight powered by sustainable aviation fuel made in India. The green fuel was produced by IndianOil at its Panipat refinery in Haryana, partly from used cooking oil. Petroleum Minister Hardeep Singh Puri said India is ready to become a reliable global supplier of this fuel. Civil Aviation Minister Ram Mohan Naidu said a home-grown industry could cut crude oil imports by five to seven billion dollars a year. India plans to blend one per cent of this fuel in international flights from 2027, rising to two per cent in 2028.",
+   "image_query": "airplane refuelling airport tarmac",
+   "image_queries": [
+    "airplane refuelling airport tarmac",
+    "oil refinery india"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 18 Dec posts 2133887110520434902 and 2133899988535247050; Business Standard 18 Dec; Free Press Journal 18 Dec; ANI 18 Dec (research file 2026-12-18-india-first-intl-saf-flight).",
+   "visual_check": "No stock. Looked at all: Ram Mohan Naidu X photos from T3 Delhi - team in front of the Air India aircraft; Puri and Naidu pressing the button at the IndianOil SAF fuelling truck; ministers holding the SAF sample beside the IndianOil Aviation truck; ministers walking on the apron; Hardeep Puri's own video (1920x1080, with sound) of him speaking at the SAF event, used on his line.",
+   "shots": [
+    {
+     "line": "An Air India flight from",
+     "image": "https://pbs.twimg.com/media/HZ0uI4daAAAWkV_?format=jpg&name=large",
+     "credit": "Ram Mohan Naidu (X)"
+    },
+    {
+     "line": "The green fuel was produced",
+     "image": "https://pbs.twimg.com/media/HZ0uI4Za8AAKK3v?format=jpg&name=large",
+     "credit": "Ram Mohan Naidu (X)"
+    },
+    {
+     "line": "Petroleum Minister Hardeep Singh Puri",
+     "image": "https://video.twimg.com/amplify_video/2133893122627432448/vid/avc1/1920x1080/VwDvVX0lA-aejfEv.mp4",
+     "start": 2,
+     "dur": 9,
+     "credit": "Hardeep Singh Puri (X)"
+    },
+    {
+     "line": "Civil Aviation Minister Ram Mohan",
+     "image": "https://pbs.twimg.com/media/HZ0uI4SaAAAyQ3t?format=jpg&name=large",
+     "credit": "Ram Mohan Naidu (X)"
+    },
+    {
+     "line": "India plans to blend one",
+     "image": "https://pbs.twimg.com/media/HZ0uI4caoAA0Uz4?format=jpg&name=large",
+     "credit": "Ram Mohan Naidu (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "India, US navies sign pact to rescue each other's submarines",
+   "headline_spoken": "The Indian Navy and the United States Navy have signed a pact to help rescue each other's submarines in an emergency.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-india-us-navy-submarine-rescue-moa",
+   "body": "The navies of India and the United States have agreed to come to each other's help if a submarine gets into trouble at sea. Under a new memorandum of arrangement, each navy can use the other's submarine rescue assets to search for and rescue crews in distress. India already operates its own Deep Submergence Rescue Vehicle, a small rescue submarine that can reach a stricken boat deep under water. The pact also provides for exchange visits, access to shore facilities, yearly tabletop exercises and joint drills. It has been signed under the ten-year framework for the India-US major defence partnership, agreed in October last year.",
+   "image_query": "indian navy ship at sea",
+   "image_queries": [
+    "indian navy ship at sea",
+    "submarine at sea navy"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 18 Dec 2026 post 2133838532057968959 (Ministry of Defence), Bharat Shakti 18 Dec, IANS via The Hawk / Nation Press 18 Dec (research file 2026-12-18-india-us-navy-submarine-rescue-moa).",
+   "visual_check": "No stock. Looked at all: PIB photo of the US and Indian admirals signing at a table with both flags; PIB photo of a rescue submersible under water; Indian Navy file video (Exercise Pacific Reach 2025) from inside a rescue submersible diving, 1280x720 landscape; PIB photo of an Indian Navy rescue support ship at sea; PIB photo of the two officers with flags after signing.",
+   "shots": [
+    {
+     "line": "The navies of India and",
+     "image": "https://pbs.twimg.com/media/HZzqugRbIAAxukU?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Under a new memorandum of",
+     "image": "https://pbs.twimg.com/media/HZzqv4_aAAAC6MP?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "India already operates its own",
+     "image": "https://video.twimg.com/ext_tw_video/1973382798149869568/pu/vid/avc1/1280x720/zbE-zzn2ePzeo69A.mp4",
+     "start": 8,
+     "dur": 8,
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "The pact also provides for",
+     "image": "https://pbs.twimg.com/media/HZzqw-kbAAArybX?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "It has been signed under",
+     "image": "https://pbs.twimg.com/media/HZzqvNibUAAkuqm?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Ferozepur, Punjab",
+   "icon": "pin",
+   "headline": "BSF shoots dead armed Pakistani intruder in Ferozepur",
+   "headline_spoken": "The Border Security Force shoots dead an armed Pakistani intruder on the Punjab border.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-bsf-ferozepur-intruder",
+   "body": "The Border Security Force has shot dead an armed intruder from Pakistan along the international border in Punjab's Ferozepur district. A patrol spotted movement near the fence in the Mamdot area before dawn, and when challenged, the intruder opened fire on the troops. The force retaliated and recovered a pistol, a Pakistani identity card, four bags and sixteen thousand six hundred and fifty Pakistani rupees. The Border Security Force has lodged a strong protest with the Pakistan Rangers. It has also stepped up vigil under Operation Cutting Edge, citing dense fog and inputs on infiltration attempts ahead of Republic Day.",
+   "image_query": "BSF patrol border fence Punjab",
+   "image_queries": [
+    "BSF patrol border fence Punjab",
+    "Indian border fence fog"
+   ],
+   "place_query": "Ferozepur Punjab India-Pakistan border",
+   "sources_checked": "The Hindu 18 Dec 2026 00:11 IST (BSF foils infiltration bid along Punjab border, article71826394), Hindustan Times 17 Dec 2026 14:34 IST (BSF kills Pakistani intruder in Ferozepur, BSF press release quoted), Tribune 17 Dec.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "Checked: BSF_Punjab (X), BSF_India (X), pib.gov.in – no official picture of the Mamdot incident located in article embeds.",
+   "shots": [
+    {
+     "line": "The Border Security Force has shot",
+     "card": {
+      "label": "BORDER",
+      "title": "Intruder shot dead",
+      "sub": "Mamdot, Ferozepur, Punjab",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A patrol spotted movement near the",
+     "image": "pictures/real/bsf_dg_salute.jpg",
+     "credit": "BSF (X)"
+    },
+    {
+     "line": "The force retaliated and recovered a",
+     "card": {
+      "label": "RECOVERED",
+      "title": "Pistol, ID card, 4 bags",
+      "sub": "Rs 16,650 Pakistani currency",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Border Security Force has lodged",
+     "card": {
+      "label": "PROTEST",
+      "title": "Strong protest lodged",
+      "sub": "With Pakistan Rangers",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It has also stepped up vigil",
+     "card": {
+      "label": "OPERATION",
+      "title": "Cutting Edge",
+      "sub": "Vigil stepped up in dense fog",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Supreme Court asks Bar Council to weigh menstrual leave",
+   "headline_spoken": "The Supreme Court asks the Bar Council of India to consider a menstrual leave policy for law students.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-sc-bci-menstrual-leave-law-students",
+   "body": "The Supreme Court has asked the Bar Council of India to examine a menstrual leave policy for law students, saying uniform attendance rules may not account for the difficulties women face. A three-judge bench led by Justice Vikram Nath said the council should consult the Consortium of National Law Universities and others. The case came from a postgraduate law student in Maharashtra who was barred from exams with fifty-one per cent attendance against the required seventy-five. The court did not overturn that decision, but said any policy must respect dignity, privacy and fairness. It also suggested online classes where possible for affected students.",
+   "image_query": "judge gavel courtroom",
+   "image_queries": [
+    "judge gavel courtroom",
+    "law books library"
+   ],
+   "place_query": "India Gate Delhi",
+   "sources_checked": "The Hindu 17 Dec 2026 22:51 IST (Supreme Court asks BCI to consider menstrual leave policy, article71828079), LiveLaw daily round-up 17 Dec 2026 (SC asks BCI, NLU consortium to frame policy).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "Checked: sci.gov.in, BCI official site – judgment PDF only, no picture; no official X picture.",
+   "shots": [
+    {
+     "line": "The Supreme Court has asked the",
+     "card": {
+      "label": "SUPREME COURT",
+      "title": "Menstrual leave policy",
+      "sub": "Bar Council of India asked to examine",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A three-judge bench led by Justice",
+     "image": "pictures/real/supreme_court_india.jpg",
+     "credit": "Wikimedia Commons (Supreme Court of India)"
+    },
+    {
+     "line": "The case came from a postgraduate",
+     "card": {
+      "label": "ATTENDANCE",
+      "title": "51% vs 75% needed",
+      "sub": "LL.M. student, Maharashtra NLU",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The court did not overturn that",
+     "card": {
+      "label": "PRINCIPLES",
+      "title": "Dignity, privacy, fairness",
+      "sub": "Exam bar not overturned",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It also suggested online classes where",
+     "card": {
+      "label": "SUGGESTION",
+      "title": "Online classes",
+      "sub": "Where feasible",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Collegium picks ASG K.M. Nataraj for Supreme Court",
+   "headline_spoken": "The Supreme Court Collegium has recommended Additional Solicitor General K M Nataraj as a judge of the Supreme Court.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-collegium-km-nataraj-supreme-court",
+   "body": "The Supreme Court Collegium, led by Chief Justice of India Surya Kant, has recommended Additional Solicitor General K M Nataraj for appointment as a judge of the Supreme Court. Nataraj, a senior advocate from Puttur in Karnataka's Dakshina Kannada district, began his practice at a magistrate's court in Mangaluru in the early nineteen nineties. He went on to serve as Karnataka's Additional Advocate General, and has argued the Union government's cases in the Supreme Court as Additional Solicitor General since twenty nineteen. If the Centre clears the name, he will be only the twelfth lawyer to go straight from the Bar to the top court. The court now has thirty-six judges against a sanctioned strength of thirty-eight.",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    "indian lawyers court corridor"
+   ],
+   "place_query": "",
+   "sources_checked": "Bar & Bench 18 Dec 2026, The Tribune 18 Dec 2026 (research file 2026-12-18-collegium-km-nataraj-supreme-court; also SC Observer (X), SCC Online).",
+   "no_official": "No official photo or video of K M Nataraj: PIB_India, LawMinIndia, arjunrammeghwal, CMofKarnataka, sansad_tv, PIB_Bengaluru (X) checked 18 Dec 13:20 IST. Supreme Court lines use the court's official file footage (Ministry of I&B video, Sansad TV photo); his career lines are VNN cards.",
+   "shots": [
+    {
+     "line": "The Supreme Court Collegium, led",
+     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
+     "start": 3,
+     "dur": 5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "line": "Nataraj, a senior advocate from",
+     "card": {
+      "label": "FROM THE BAR",
+      "title": "K M Nataraj",
+      "sub": "Senior advocate from Puttur, Dakshina Kannada",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He went on to serve",
+     "card": {
+      "label": "CAREER",
+      "title": "Additional Solicitor General",
+      "sub": "In the Supreme Court since 2019; earlier Karnataka Additional Advocate General",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "If the Centre clears the",
+     "card": {
+      "label": "IF CLEARED",
+      "title": "12th judge straight from the Bar",
+      "sub": "Name now goes to the Centre",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The court now has thirty-six",
+     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Hazaribagh, Jharkhand",
+   "icon": "pin",
+   "headline": "CISF makes its biggest-ever illegal coal seizure",
+   "headline_spoken": "The Central Industrial Security Force has seized two thousand tonnes of illegal coal in Jharkhand, its biggest haul ever.",
+   "topic_id": "2026-12-18-cisf-hazaribagh-coal-seizure",
+   "body": "The Central Industrial Security Force has made its largest-ever single seizure of illegal coal, in the forests of Hazaribagh in Jharkhand. About two thousand tonnes of illegally mined coal was found hidden in five dumps in the Indra forest area, under Barkagaon police station. Drones were used to spot the concealed stocks deep inside the dense forest. Around one hundred personnel from three units took part in the overnight operation, carrying body-worn cameras. Arrangements are being made to move the coal in trucks of Central Coalfields Limited. The haul follows two smaller seizures in the same coal belt earlier this month, as the force steps up its drive against coal theft.",
+   "image_query": "indian coal mine trucks",
+   "image_queries": [
+    "indian coal mine trucks",
+    "coal heap forest india"
+   ],
+   "sources_checked": "CISF HQrs (X) post 17 Dec 16:40 IST + Hindi post 18:06 IST; PIB India (X) 17 Dec 15:27 IST (largest-ever single coal seizure, 2,000 MT, Hazaribagh forest, 100 personnel, drones, five dumps); The Hawk/IANS 17 Dec (Indra forest, Barkagaon PS, units CCL NK, Piparwar, Magadh-Amrapali, body-worn cameras, CCL informed); Indian Masterminds 17 Dec (CCL Hyva trucks, earlier 408 MT Rajrappa 13 Dec and 338 MT NTPC Badam 10-11 Dec).",
+   "visual_check": "All official photos viewed 18 Dec 07:30: CISF team with rifles at night beside coal heap; tunnel mouth in rock face with personnel; inside tunnel looking out at coal heap; personnel inside tunnel with coal sacks; two loaded blue tipper trucks. Video: CISFHQrs and PIB_India posted photos only (no operation video) - photos on every line, card for the last line.",
+   "shots": [
+    {
+     "line": "The Central Industrial Security Force has",
+     "image": "https://pbs.twimg.com/media/HZvIyQTakAAT79W?format=jpg&name=large",
+     "credit": "CISF (X)"
+    },
+    {
+     "line": "About two thousand tonnes of illegally",
+     "image": "https://pbs.twimg.com/media/HZu4QLdb0AAvWW-?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Drones were used to spot",
+     "image": "https://pbs.twimg.com/media/HZvI4d8a8AAh-jh?format=jpg&name=large",
+     "credit": "CISF (X)"
+    },
+    {
+     "line": "Around one hundred personnel from three",
+     "image": "https://pbs.twimg.com/media/HZu4OYTbkAAfD-U?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Arrangements are being made to move",
+     "image": "https://pbs.twimg.com/media/HZvI7V7a8AE9eTs?format=jpg&name=large",
+     "credit": "CISF (X)"
+    },
+    {
+     "line": "The haul follows two smaller seizures",
+     "card": {
+      "label": "COAL THEFT DRIVE",
+      "title": "2,000 tonnes in one raid",
+      "sub": "After 408 and 338 tonne seizures this month",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Strait of Hormuz, Gulf",
+   "icon": "globe",
+   "headline": "Iran hits eight oil tankers in a day, most since war began",
+   "headline_spoken": "Iran has struck at least eight oil tankers in a single day, the most since the war in the Gulf began.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-iran-record-tanker-strikes",
+   "body": "Iran has struck at least eight oil tankers across the Gulf region in twenty-four hours, the highest single-day count since the war with the United States and Israel began. Six of the ships were carrying crude oil. Drones hit two tankers near Iraq's Basra port and others off Fujairah in the United Arab Emirates, and a vessel crossing the Strait of Hormuz was also hit. Analysts link the surge to the American blockade on Iranian oil. The waterway is a key route for India's crude imports, and shipping firms are now watching the next moves closely.",
+   "image_query": "oil tanker at sea Gulf",
+   "image_queries": [
+    "oil tanker at sea Gulf",
+    "Strait of Hormuz shipping"
+   ],
+   "place_query": "Strait of Hormuz",
+   "sources_checked": "Reuters via BOE Report 17 Dec 2026 (at least 8 tankers in 24h, 6 crude, Basra, Fujairah, UKMTO Thursday Hormuz hit, Dryad Global quote), Al Jazeera 17 Dec 'Iran attacks most tankers in single day since start of war', Modern Diplomacy 17 Dec, Just Security 17 Dec (Mulberry, 3 missing). Djibouti/Lilac already in prev headlines – not repeated as lead.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "UK_MTO (UKMTO website), CENTCOM (X), Iran's IRGC-linked outlets not official-usable – no clean official picture of the strikes found.",
+   "shots": [
+    {
+     "line": "Iran has struck at least eight",
+     "card": {
+      "label": "GULF SHIPPING",
+      "title": "8 tankers in 24 hours",
+      "sub": "Highest single-day count of the war",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Six of the ships were carrying",
+     "image": "pictures/real/strait_of_hormuz.jpg",
+     "credit": "Wikimedia Commons (NASA MODIS, Strait of Hormuz)"
+    },
+    {
+     "line": "Drones hit two tankers near Iraq's",
+     "card": {
+      "label": "WHERE THEY WERE HIT",
+      "title": "Basra • Fujairah • Hormuz",
+      "sub": "Iraq, UAE and the Strait",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Analysts link the surge to the",
+     "card": {
+      "label": "US BLOCKADE",
+      "title": "Pressure on Iranian oil",
+      "sub": "Iran targets Gulf export routes",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The waterway is a key route",
+     "card": {
+      "label": "INDIA ANGLE",
+      "title": "Crude imports at risk",
+      "sub": "Hormuz is a key supply route",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "New Delhi / Jerusalem",
+   "icon": "globe",
+   "topic_id": "2026-12-18-modi-eisenkot-call",
+   "headline": "PM Modi speaks to Israel's new PM Gadi Eisenkot",
+   "headline_spoken": "Prime Minister Narendra Modi has held his first call with Israel's new Prime Minister, Gadi Eisenkot.",
+   "body": "Prime Minister Narendra Modi has spoken to Israel's new Prime Minister, Gadi Eisenkot, for the first time since he took office. Mr Modi congratulated him and said both sides want to take the India-Israel Special Strategic Partnership to new heights. The two leaders discussed trade and investment, defence and security, farming and technology. Mr Eisenkot said he would move forward the proposed free trade agreement between the two countries. They also talked about the situation in West Asia and Iran. The former army chief was sworn in last week at the head of a minority government, ending Benjamin Netanyahu's long run in power.",
+   "image_query": "india israel flags",
+   "image_queries": [
+    "india israel flags",
+    "jerusalem old city"
+   ],
+   "place_query": "",
+   "sources_checked": "narendramodi (X) 2133918538733662582 18 Dec 2026, PIB India (X) 2133925531007791463, The Tribune/ANI 18 Dec 2026 (topics: trade, defence, agriculture, tech, Iran/West Asia; Eisenkot to advance FTA; sworn in last week, Knesset 58-50, minority govt), Free Press Journal 18 Dec, Times of Israel/Axios (Eisenkot sworn in 10 Dec).",
+   "visual_check": "No stock. Line 1: Narendra Modi (X) photo from Brussels 17 Dec, Modi smiling among European leaders (file photo). Line 4: Prime Minister of Israel (X) video 1280x720 of Eisenkot seated, talking (CENTCOM meeting 17 Dec). Line 5: Israel PMO photo of Eisenkot greeting US CENTCOM commander in Jerusalem (security/Iran line). Line 6: Israel PMO photo 18 Dec, Eisenkot chairing meeting under Israeli flags. Lines 2-3 VNN cards. Looked at all.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has spoken",
+     "image": "https://pbs.twimg.com/media/HZtiTVbbEAA-S15?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Mr Modi congratulated him and",
+     "card": {
+      "label": "INDIA-ISRAEL",
+      "title": "Special Strategic Partnership",
+      "sub": "'To new heights', says PM Modi",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The two leaders discussed trade",
+     "card": {
+      "label": "ON THE TABLE",
+      "title": "Trade • Defence • Farming • Tech",
+      "sub": "First call since Eisenkot took office",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Mr Eisenkot said he would",
+     "image": "https://video.twimg.com/amplify_video/2133653479574949889/vid/avc1/1280x720/0W1U28wu9cYLL1JF.mp4",
+     "start": 5,
+     "dur": 6,
+     "credit": "Prime Minister of Israel (X) • File video"
+    },
+    {
+     "line": "They also talked about the",
+     "image": "https://pbs.twimg.com/media/HZxCkOvWYAATj6M?format=jpg&name=large",
+     "credit": "Prime Minister of Israel (X) • File photo"
+    },
+    {
+     "line": "The former army chief was",
+     "image": "https://pbs.twimg.com/media/HZ0sGLQXsAAvsnt?format=jpg&name=large",
+     "credit": "Prime Minister of Israel (X)"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Brussels, Belgium",
+   "icon": "globe",
+   "headline": "EU opens final membership talks for Ukraine, Moldova",
+   "headline_spoken": "The European Union has opened the last chapters of membership talks with Ukraine and Moldova.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-eu-ukraine-moldova-final-clusters",
+   "body": "The European Union has formally opened the last two groups of membership talks with Ukraine and Moldova at meetings in Brussels. The new talks cover the green agenda and transport links, and farming, resources and regional funds. With this step, negotiations are now open on all thirty-three chapters for both countries. Enlargement Commissioner Marta Kos called it a fantastic day for Ukraine and for Europe, and said the work on reforms must speed up next year. She told Moldova that all the gates are now open, and that it is on track to close most chapters next year. Commission President Ursula von der Leyen has also released a further three billion euros to keep the Ukrainian state running.",
+   "image_query": "European Union flags Brussels",
+   "image_queries": [
+    "European Union flags Brussels",
+    "Berlaymont building Brussels"
+   ],
+   "place_query": "Berlaymont Brussels",
+   "sources_checked": "Kyiv Independent 17 Dec (EU envoys formally agree to open 2 remaining clusters, IGC 18 Dec chaired by Thomas Byrne, Hungary/Slovakia withdrew objections), Kyiv Independent 17 Dec (EU greenlights EUR 3bn, Ukraine Facility, von der Leyen quote), eunews.it, Interfax-Ukraine, LB.ua 17 Dec (all 27 agree). X: vonderleyen 2133505114543476848 (17 Dec 10:10 UTC), ThomasByrneTD 2133491357343707175 (17 Dec 09:15 UTC, no media), KoretskyiUA 2133507738252529912 (no media). | UPDATE 22:21 IST: European Western Balkans 18 Dec 2026 (clusters 4 and 5 opened, all 33 chapters, Kos quotes), Marta Kos (X) posts 2133873507381485660 and 2133894508978851889 (18 Dec), Hromadske/LB.ua 17 Dec.",
+   "visual_check": "No stock. Looked at both Marta Kos (X) videos, 1920x1080, Kos at the lectern with EU and Ukraine flags (start 0: 'today is a very special day for Ukraine') and with EU and Moldova flags (start 30: 'Congratulations, Moldova'); her own burned-in subtitles only, no promo text. Von der Leyen line: her own video thumbnail (Zelenskyy and von der Leyen with signed folders). Other lines VNN cards.",
+   "shots": [
+    {
+     "line": "The European Union has formally opened",
+     "image": "https://video.twimg.com/amplify_video/2133868415030837248/vid/avc1/1920x1080/exSSG9a8IHAEOAPC.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "Marta Kos (X)"
+    },
+    {
+     "line": "The new talks cover the",
+     "card": {
+      "label": "CLUSTERS FOUR AND FIVE",
+      "title": "Green agenda • Farming",
+      "sub": "Transport links, resources, regional funds",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "With this step, negotiations are",
+     "card": {
+      "label": "EU ENLARGEMENT",
+      "title": "All 33 chapters open",
+      "sub": "Ukraine and Moldova",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Enlargement Commissioner Marta Kos called",
+     "card": {
+      "label": "MARTA KOS",
+      "title": "'A fantastic day for Ukraine'",
+      "sub": "EU Enlargement Commissioner",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "She told Moldova that all",
+     "image": "https://video.twimg.com/amplify_video/2133893648806756352/vid/avc1/1920x1080/MEoxiVlpA-iorpT2.mp4",
+     "start": 30,
+     "dur": 7,
+     "credit": "Marta Kos (X)"
+    },
+    {
+     "line": "Commission President Ursula von der",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2133505086395465728/img/IW6lBDfwfRWM8oDs.jpg?name=large",
+     "credit": "Ursula von der Leyen (X)"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Paris, France",
+   "icon": "globe",
+   "headline": "France's top court rejects Marine Le Pen's legal challenge",
+   "headline_spoken": "France's highest court has turned down a legal challenge by far-right leader Marine Le Pen in her embezzlement case.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-france-court-rejects-le-pen-challenge",
+   "body": "France's highest court has turned down a constitutional challenge by far-right leader Marine Le Pen in her embezzlement case. Her lawyers had argued that European Union money should not count as public funds. The Court of Cassation refused to send the question to the Constitutional Council, and will now hear her main appeal in early March, with a ruling expected about a month later. That timing matters, because the first round of France's presidential election comes in April, and some polls favour Ms Le Pen. She denies wrongdoing and has vowed to campaign whatever happens.",
+   "image_query": "Paris Palais de Justice",
+   "image_queries": [
+    "Paris Palais de Justice",
+    "French presidential Elysee Palace"
+   ],
+   "place_query": "Palais de Justice Paris",
+   "sources_checked": "Al Jazeera 17 Dec 2026 (Court of Cassation refused to refer QPC, appeal hearing March 4, first round April 18, 2027), Reuters World News Summary via Devdiscourse 11 Dec 2026 (court to hear appeal March 4, rule within four weeks).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "courdecassation.fr, Conseil constitutionnel, MLP_officiel (X) looked for – nothing usable on this ruling (a party post would not be neutral).",
+   "shots": [
+    {
+     "line": "France's highest court has turned down",
+     "card": {
+      "label": "COURT OF CASSATION",
+      "title": "Le Pen challenge rejected",
+      "sub": "Embezzlement case",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Her lawyers had argued that European",
+     "image": "pictures/real/france_cc.jpg",
+     "credit": "Wikimedia Commons (Conseil constitutionnel, Paris)"
+    },
+    {
+     "line": "The Court of Cassation refused to",
+     "card": {
+      "label": "NEXT STEP",
+      "title": "Appeal hearing in March",
+      "sub": "Ruling about a month later",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That timing matters, because the first",
+     "card": {
+      "label": "FRANCE 2027",
+      "title": "Election first round in April",
+      "sub": "Some polls favour Le Pen",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "She denies wrongdoing and has vowed",
+     "card": {
+      "label": "MARINE LE PEN",
+      "title": "Denies wrongdoing",
+      "sub": "Vows to campaign",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Buenos Aires, Argentina",
+   "icon": "globe",
+   "headline": "Argentina scraps 2027 primaries in boost for Milei",
+   "headline_spoken": "Argentina has suspended its presidential primaries for next year's election, a move seen as helping President Javier Milei.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-argentina-suspends-primaries",
+   "body": "Argentina's Congress has suspended presidential primaries for next year's general election, a change seen as helping President Javier Milei's bid for a second term. The Chamber of Deputies passed the measure by one hundred and thirty-nine votes to one hundred and thirteen, after the Senate approved it last month. The law also cuts public funding for parties and ends mandatory presidential debates before the first round. The government says primaries cost hundreds of millions of dollars and should be a matter for parties. Critics say the move weakens democracy and spares Mr Milei an early test.",
+   "image_query": "Argentina Congress building Buenos Aires",
+   "image_queries": [
+    "Argentina Congress building Buenos Aires",
+    "Casa Rosada Buenos Aires"
+   ],
+   "place_query": "Palacio del Congreso Buenos Aires",
+   "sources_checked": "Al Jazeera 17 Dec 2026 (Deputies 139-113 Wednesday, Senate 43-29 late Nov, cuts party funding, ends mandatory debates, Milei's office quotes, Karina Milei post), Milei's office statement (Oficina del Presidente).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "OPRArgentina (X), KarinaMileiOk (X), casarosada.gob.ar, hcdn.gob.ar looked for – no picture of the vote found in time.",
+   "shots": [
+    {
+     "line": "Argentina's Congress has suspended presidential primaries",
+     "card": {
+      "label": "ARGENTINA",
+      "title": "Primaries suspended",
+      "sub": "For the 2027 election",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Chamber of Deputies passed the",
+     "image": "pictures/real/casa_rosada.jpg",
+     "credit": "Wikimedia Commons (Casa Rosada, Buenos Aires)"
+    },
+    {
+     "line": "The law also cuts public funding",
+     "card": {
+      "label": "ALSO IN THE LAW",
+      "title": "Less party funding",
+      "sub": "No mandatory debates",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government says primaries cost hundreds",
+     "card": {
+      "label": "GOVERNMENT VIEW",
+      "title": "Cost-saving reform",
+      "sub": "A matter for parties",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Critics say the move weakens democracy",
+     "card": {
+      "label": "CRITICS",
+      "title": "\"Weakens democracy\"",
+      "sub": "Spares Milei an early test",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai, Maharashtra",
+   "icon": "pin",
+   "headline": "Sensex claws back 600 points to end flat as IT slips",
+   "headline_spoken": "The Sensex recovered more than six hundred points from the day's low to close flat, as IT stocks slipped.",
+   "data_card": true,
+   "stat": "83,587",
+   "stat_label": "Sensex close, up 49 points",
+   "facts": [
+    "Sensex ended up 49 points at 83,586.55",
+    "Nifty slipped 6 points to close at 25,660",
+    "Brent crude rose to 87.40 dollars a barrel"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-sensex-flat-it-slips",
+   "body": "Indian shares staged a late recovery yesterday, with the Sensex climbing back more than six hundred points from its low of the day. The thirty-share index closed up forty-nine points at eighty-three thousand, five hundred and eighty-six, while the Nifty slipped six points to twenty-five thousand, six hundred and sixty. Information technology stocks fell about two per cent on worries that higher American interest rates could squeeze client spending. Pharma stocks rose, and Brent crude climbed to eighty-seven point four dollars a barrel after fresh tanker attacks in West Asia. Foreign investors have now bought Indian shares for three straight sessions.",
+   "image_query": "Bombay Stock Exchange building Mumbai",
+   "image_queries": [
+    "Bombay Stock Exchange building Mumbai",
+    "stock trader screens India"
+   ],
+   "place_query": "Bombay Stock Exchange Dalal Street",
+   "sources_checked": "Business Today closing bell 17 Dec 2026 (businesstoday.in ...574074-2026-12-17), HDFC Sky market close report 17 Dec 2026, DSIJ closing bell 17 Dec 2026 headline (recovered 600+ from day's low, IT -2.10%), Kotak Neo closing bell 17 Dec 2026 headline. Figures: Sensex +49.23 to 83,586.55, Nifty -6.45 to 25,660.25, Nifty IT ~-2%, Pharma +1.4%, Brent +1.4% to $87.40, FII net buy Rs 1,984 cr on 16 Dec.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "BSEIndia (X), NSEIndia (X), bseindia.com, nseindia.com – no picture of this session found to attach",
+   "shots": [
+    {
+     "line": "Indian shares staged a late recovery",
+     "card": {
+      "label": "MARKETS",
+      "title": "Sensex recovers late",
+      "sub": "Up 600+ points from the day's low",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The thirty-share index closed up",
+     "image": "pictures/real/bse_dalal_street.jpg",
+     "credit": "Wikimedia Commons (BSE, Dalal Street)"
+    },
+    {
+     "line": "Information technology stocks fell about",
+     "card": {
+      "label": "IT SLIDE",
+      "title": "Nifty IT down about 2%",
+      "sub": "TCS, Infosys, HCL Tech led losses",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Pharma stocks rose, and Brent",
+     "card": {
+      "label": "CRUDE",
+      "title": "Brent 87.40 dollars",
+      "sub": "Up 1.4% after tanker attacks",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Foreign investors have now bought",
+     "card": {
+      "label": "FII FLOWS",
+      "title": "Third day of buying",
+      "sub": "Net buy of 1,984 crore rupees",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai, Maharashtra",
+   "icon": "pin",
+   "headline": "Atomberg jumps 31% on debut, OYO parent PRISM lists higher",
+   "headline_spoken": "Atomberg's shares jumped thirty-one per cent on debut, while OYO's parent PRISM listed slightly higher.",
+   "data_card": true,
+   "stat": "+31%",
+   "stat_label": "Atomberg listing gain on NSE",
+   "facts": [
+    "Atomberg opens at 166 rupees vs 127 issue price",
+    "Atomberg's IPO drew bids for 132 times the shares",
+    "OYO parent PRISM lists at 13.50 rupees, up 3.85%"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-oyo-atomberg-listing",
+   "body": "Fan and appliance maker Atomberg Technologies made a strong stock market debut today. Its shares opened at one hundred and sixty-six rupees on the National Stock Exchange, about thirty-one per cent above the issue price of one hundred and twenty-seven rupees. The Pune-based company's one thousand three hundred and twenty-nine crore rupee issue had drawn bids for more than one hundred and thirty-two times the shares on offer. PRISM, the parent company of hotel platform OYO, had a quieter start. Its shares opened at thirteen rupees and fifty paise, nearly four per cent above the issue price of thirteen rupees.",
+   "image_query": "OYO hotel room India",
+   "image_queries": [
+    "OYO hotel room India",
+    "ceiling fan factory India"
+   ],
+   "place_query": "National Stock Exchange Mumbai",
+   "sources_checked": "NSEIndia (X) Atomberg listing post 18 Dec 10:15 IST; Upstox 18 Dec (Atomberg NSE 166 vs 127, +30.71%, BSE 164.90; PRISM 13.50 vs 13, +3.85%); Business Standard 18 Dec (Atomberg 31% premium); NewsBytes 18 Dec (PRISM 3.85% premium); research file 2026-12-18-oyo-atomberg-listing.",
+   "visual_check": "No stock shots: NSE India listing-ceremony photos on the Atomberg lines (group on stage, podium, bell), VNN cards for the PRISM lines.",
+   "no_official": "oyorooms (X), OYOIndia (X), riteshagar (X), BSEIndia (X) checked 18 Dec 10:40 IST - no PRISM listing picture or video; Atomberg listing photos from NSEIndia (X); no listing video posted yet.",
+   "shots": [
+    {
+     "line": "Fan and appliance maker Atomberg",
+     "image": "https://pbs.twimg.com/media/HZy6sChaIAACfkd?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "Its shares opened at one hundred",
+     "image": "https://pbs.twimg.com/media/HZy6tOybUAAcyId?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "The Pune-based company's one thousand",
+     "image": "https://pbs.twimg.com/media/HZy6ssKacAA3YGU?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "PRISM, the parent company of",
+     "card": {
+      "label": "PRISM (OYO)",
+      "title": "A quieter start",
+      "sub": "Listed on NSE and BSE today",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its shares opened at thirteen",
+     "card": {
+      "label": "PRISM LISTING",
+      "title": "13.50 rupees vs 13 issue price",
+      "sub": "Up nearly 4 per cent",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Tokyo, Japan",
+   "icon": "globe",
+   "headline": "Bank of Japan lifts interest rate to highest since 1995",
+   "headline_spoken": "The Bank of Japan has raised its interest rate to the highest level since nineteen ninety-five.",
+   "data_card": true,
+   "stat": "1.5%",
+   "stat_label": "Bank of Japan policy rate",
+   "facts": [
+    "Bank of Japan raises key rate to 1.5% from 1.25%",
+    "Highest Japanese interest rate since 1995",
+    "Board votes 7-2 in favour of the quarter-point hike"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-boj-rate-hike-1-5",
+   "body": "Japan's central bank has raised its key interest rate to one point five per cent, the highest level since nineteen ninety-five. The Bank of Japan lifted the rate by a quarter of a percentage point from one point two five per cent at its policy meeting in Tokyo. Seven of the nine board members voted for the move, while two disagreed. A weak yen, which pushes up the cost of imports, has kept pressure on the bank to act. The yen strengthened briefly after the decision. Markets now await the governor's news conference for clues on more rate rises next year.",
+   "image_query": "tokyo financial district skyscrapers",
+   "image_queries": [
+    "tokyo financial district skyscrapers",
+    "currency exchange rate trading screen"
+   ],
+   "place_query": "Tokyo city skyline",
+   "sources_checked": "Aju Press 18 Dec 2026 (1.5%, 7-2 vote, highest in 31 years); FXStreet 18 Dec 2026 (1.25 to 1.50%, highest since 1995, 7-2, yen strengthened); Investing.com Asia FX 18 Dec (yen holds gains after BOJ hike); Bank_of_Japan_e (X) 18 Dec 'Change in the Guideline for Money Market Operations'.",
+   "no_official": "Bank_of_Japan_e (X) - text/link posts only, no photo or video; kantei (X) and JPN_PMO (X) - nothing on the decision; boj.or.jp - statement PDF only. VNN cards + Tokyo/yen stock.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "shots": [
+    {
+     "line": "Japan's central bank has raised",
+     "card": {
+      "label": "RATE HIKE",
+      "title": "Bank of Japan: 1.5%",
+      "sub": "Highest since 1995",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Bank of Japan lifted the",
+     "image": "pictures/real/bank_of_japan.jpg",
+     "credit": "Wikimedia Commons (Bank of Japan)"
+    },
+    {
+     "line": "Seven of the nine board members",
+     "card": {
+      "label": "BOARD VOTE",
+      "title": "7 for, 2 against",
+      "sub": "Quarter-point rise from 1.25%",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A weak yen, which pushes",
+     "card": {
+      "label": "WEAK YEN",
+      "title": "Imports cost more",
+      "sub": "Pressure on the Bank of Japan to act",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The yen strengthened briefly after",
+     "image": "pictures/real/bank_of_japan.jpg",
+     "credit": "Wikimedia Commons (Bank of Japan)"
+    },
+    {
+     "line": "Markets now await the governor's",
+     "card": {
+      "label": "WHAT NEXT",
+      "title": "Governor's news conference",
+      "sub": "Clues on more rate rises in 2027",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "New Delhi",
+   "icon": "pin",
+   "topic_id": "2026-12-18-youth-olympic-medallists-felicitated",
+   "headline": "Sports Minister honours India's Youth Olympic medal winners",
+   "headline_spoken": "Sports Minister Mansukh Mandaviya has honoured India's medal winners from the Youth Olympic Games in Dakar.",
+   "body": "India's young Olympians have been honoured in New Delhi for their haul at the Youth Olympic Games in Dakar, Senegal. Union Sports Minister Mansukh Mandaviya met eight of the nine medal winners and their coaches at his residence. India sent a seventeen-member team, and nine of them came home with ten medals, two gold, three silver and five bronze. That is the country's second-best showing ever at the Youth Olympics, with medals across seven sports. The minister said the result shows the depth of young talent now coming through India's sports system.",
+   "image_query": "young athletes medals india",
+   "image_queries": [
+    "young athletes medals india",
+    "youth olympic games athletes"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB release 17 Dec 2026 19:29 (PRID 2351129, Mandaviya felicitates 8 of 9 medallists, 17-member contingent, 9 athletes, 10 medals: 2 gold 3 silver 5 bronze, 7 disciplines, second-best YOG), News On AIR 13 Nov 2026 (India 10 medals: 2-3-5 at Dakar 2026), newsage.in and The Kashmir Images 17 Dec (felicitation).",
+   "visual_check": "Four PIB photos looked at (all 1280x854): group photo of medallists with the minister holding an India jersey; minister speaking; minister with athletes at the felicitation table; wide shot of the meeting room. No stock.",
+   "shots": [
+    {
+     "line": "India's young Olympians have been",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/1000727134_20261217193050_bbe4eb.jpg",
+     "credit": "PIB India (website)"
+    },
+    {
+     "line": "Union Sports Minister Mansukh Mandaviya met",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/1000727137_20261217193020_5df098.jpg",
+     "credit": "PIB India (website)"
+    },
+    {
+     "line": "India sent a seventeen-member team,",
+     "card": {
+      "label": "DAKAR 2026",
+      "title": "10 medals: 2 gold, 3 silver, 5 bronze",
+      "sub": "9 of 17 athletes won medals",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That is the country's second-best",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/1000727138_20261217193011_ae268f.jpg",
+     "credit": "PIB India (website)"
+    },
+    {
+     "line": "The minister said the result",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/1000727136_20261217192954_de2388.jpg",
+     "credit": "PIB India (website)"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Cape Town, South Africa",
+   "icon": "globe",
+   "headline": "Harmanpreet's India eye ODI series win in Cape Town",
+   "headline_spoken": "After Harmanpreet Kaur's century, India's women can clinch the one-day series against South Africa in Cape Town tomorrow.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-india-women-sa-2nd-odi-preview",
+   "body": "India's women can seal their one-day series in South Africa tomorrow. Captain Harmanpreet Kaur set up an eighty-run win in the opening match at Paarl with a commanding hundred and ten off one hundred and three balls. That leaves India one up in the three-match series. The second game will be played at Newlands in Cape Town, starting at half past five in the evening, Indian time. The final match follows in Bloemfontein. A series win would give India a big lift ahead of the Women's Champions Trophy, which India hosts early next year.",
+   "image_query": "women cricket match stadium",
+   "image_queries": [
+    "women cricket match stadium",
+    "cricket fans cheering stadium"
+   ],
+   "place_query": "Cape Town Table Mountain",
+   "sources_checked": "newsonair 16 Dec 2026 'India beat hosts South Africa by 80 runs in first ODI in Paarl', Wisden SA-W v IND-W schedule (2nd ODI Sat 19 Dec Newlands 5:30 PM IST, 3rd ODI 22 Dec Bloemfontein), bcci.tv video 'Raw reactions to Harmanpreet Kaur's Paarl special' (graphic shows 110 (103))., BCCI fixtures page 17 Dec (Australia Women vs South Africa Women at Mumbai, ICC Women's Champions Trophy, 26 Feb 2027).",
+   "visual_check": "Harmanpreet's 110 (103) comes from the official BCCI graphic. A text source was not fetched to confirm it, so check it or drop the score. Line 2 uses the official BCCI image (bcci.tv) of Harmanpreet walking off at Paarl with a '110 (103)' caption, 1280x720, which I looked at. The other lines use VNN cards. The body is only about 70 words; it can be padded if needed.",
+   "shots": [
+    {
+     "line": "India's women can seal their",
+     "card": {
+      "label": "WOMEN'S ODI",
+      "title": "India lead 1-0",
+      "sub": "Three-match series in South Africa",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Captain Harmanpreet Kaur set up an",
+     "image": "https://video-images-cdn.staylive.tv/35tkxgoy6q/thumbnail.jpg",
+     "credit": "BCCI (website)"
+    },
+    {
+     "line": "That leaves India one up",
+     "card": {
+      "label": "SERIES",
+      "title": "India 1, South Africa 0",
+      "sub": "Won by 80 runs at Paarl",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The second game will be",
+     "card": {
+      "label": "2ND ODI",
+      "title": "Newlands, Cape Town",
+      "sub": "5:30 pm IST tomorrow",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The final match follows in",
+     "card": {
+      "label": "3RD ODI",
+      "title": "Bloemfontein",
+      "sub": "22 December",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A series win would give",
+     "card": {
+      "label": "WHAT'S AT STAKE",
+      "title": "Series win in sight",
+      "sub": "Women's Champions Trophy in India early next year",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Dubai, UAE",
+   "icon": "globe",
+   "topic_id": "2026-12-18-india-u19-women-asia-cup-final",
+   "headline": "India's U19 women storm into Asia Cup final",
+   "headline_spoken": "India's under-nineteen women have reached the Asia Cup final with a fifty-five run win over Bangladesh.",
+   "body": "India's under-nineteen women are through to the final of the Asia Cup after beating Bangladesh by fifty-five runs in Dubai. Opener Ira Jadhav led the way with fifty-one off forty-six balls, and Bhavika Ahire added a quick forty-five as India made one hundred and forty-one for four in their twenty overs. Bangladesh never got going and were bowled out for eighty-six. Maitri Maniar was the pick of the bowlers, with three wickets for fourteen runs. India will face Sri Lanka in the final on Sunday at the same ground.",
+   "image_query": "women cricket team celebration",
+   "image_queries": [
+    "women cricket team celebration",
+    "cricket ground dubai"
+   ],
+   "place_query": "",
+   "sources_checked": "BCCI Women (X) 2133896068488462659 and 2133896584043827367 (18 Dec 2026: won by 55 runs, Ira Jadhav 51, Bhavika Ahire 45, Maitri Maniar 3/14), SportsTak 18 Dec 2026 (141/4 v 86 all out in 17.3 ov, ICC Academy Dubai, final v Sri Lanka Sun 20 Dec), Daily Pioneer 18 Dec 2026.",
+   "visual_check": "No stock. All BCCI Women (X) photos from the match, looked at each: 'Into the Final' team poster (text, textimg); India batter raising her bat for the fifty with partner; India players celebrating a wicket in a huddle; bowler with both arms up celebrating; player with folded hands thanking. No BCCI Women video of this match posted.",
+   "no_official": "BCCI Women (X) and BCCI (X) checked for a match video 18 Dec: only photos and a poster posted.",
+   "shots": [
+    {
+     "line": "India's under-nineteen women are through",
+     "image": "https://pbs.twimg.com/media/HZ0fFc7bcAAQM-F?format=jpg&name=large",
+     "credit": "BCCI Women (X)",
+     "textimg": true
+    },
+    {
+     "line": "Opener Ira Jadhav led the",
+     "image": "https://pbs.twimg.com/media/HZ0fipRbMAArQ3h?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "Bangladesh never got going and",
+     "image": "https://pbs.twimg.com/media/HZ0fkOxb0AAQ52P?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "Maitri Maniar was the pick",
+     "image": "https://pbs.twimg.com/media/HZ0fk29asAAHB4A?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "India will face Sri Lanka",
+     "image": "https://pbs.twimg.com/media/HZ0fjqFbgAAdgFN?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Hyderabad, Telangana",
+   "icon": "pin",
+   "headline": "Maharashtra race clear at Khelo India Youth Games",
+   "headline_spoken": "Maharashtra have opened up a big lead at the Khelo India Youth Games in Telangana.",
+   "data_card": true,
+   "stat": "43",
+   "stat_label": "Maharashtra gold medals",
+   "facts": [
+    "Maharashtra lead with 43 gold and 86 medals",
+    "Haryana second with 26 gold, 45 medals in all",
+    "Haryana won 11 of 20 boxing gold medals"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-khelo-india-youth-games-tally",
+   "body": "Maharashtra have opened up a big lead at the Khelo India Youth Games in Telangana. At the halfway mark, the state had forty-three gold medals and eighty-six medals in all. Haryana are second with twenty-six gold and forty-five medals in all, and Karnataka are third. Swimmers Aditi Hegde and Saanvi Deshwal have each won seven gold medals in the pool at Gachibowli. Haryana's boxers took eleven of the twenty gold medals on offer, and the hosts' girls won their first basketball title.",
+   "image_query": "young athletes swimming race india",
+   "image_queries": [
+    "young athletes swimming race india",
+    "indian youth boxing match"
+   ],
+   "place_query": "Hyderabad Charminar",
+   "sources_checked": "newsonair 17 Dec 2026 'Maharashtra leads Khelo India Youth Games 2026 medal tally with 43 gold, Haryana remains second' (M'tra 43-15-28=86, Haryana 26-9-10=45, Karnataka 10-20-11=41, Hegde and Deshwal 7 golds each, Haryana 11 of 20 boxing golds, Telangana women's basketball title, beat TN 85-52). Second source not confirmed in time (earlier-day reports in Telangana Today and newsonair agree that Maharashtra lead).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "kheloindia (X), Media_SAI (X), kheloindia.gov.in – no Day 6 picture found to attach",
+   "shots": [
+    {
+     "line": "Maharashtra have opened up a",
+     "card": {
+      "label": "KHELO INDIA",
+      "title": "Youth Games, Telangana",
+      "sub": "Maharashtra top the table",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At the halfway mark, the",
+     "image": "https://video.twimg.com/amplify_video/2133776613951283200/vid/avc1/1280x720/KBU78IgdWO94AWui.mp4",
+     "credit": "Khelo India (X)",
+     "start": 40
+    },
+    {
+     "line": "Haryana are second with twenty-six",
+     "card": {
+      "label": "STANDINGS",
+      "title": "2. Haryana  3. Karnataka",
+      "sub": "Haryana 26 gold, Karnataka 10",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Swimmers Aditi Hegde and Saanvi",
+     "card": {
+      "label": "SWIMMING",
+      "title": "Seven golds each",
+      "sub": "Aditi Hegde, Saanvi Deshwal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Haryana's boxers took eleven of",
+     "card": {
+      "label": "BOXING",
+      "title": "Haryana 11 of 20 golds",
+      "sub": "Telangana girls win basketball title",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Thiruvananthapuram, Kerala",
+   "icon": "pin",
+   "headline": "Brazil's Gugu's World wins top prize at Kerala film festival",
+   "headline_spoken": "The Brazilian film Gugu's World has won the top prize at the International Film Festival of Kerala.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-iffk-closes",
+   "body": "The thirty-first International Film Festival of Kerala has closed in Thiruvananthapuram, and the Brazilian film Gugu's World has won its top honour. The Golden Crow Pheasant for best film carries a cash prize of twenty lakh rupees. The Tamil film Selvi won the award for best director, for Sailesh Rathnakumar. The Malayalam film Chevittorma, directed by Leo Thadevoos, won the audience prize along with two critics' awards. More than two hundred and fifty films were shown across nineteen venues over eight days. The festival opened with Fjord, the Palme d'Or winner by Romanian director Cristian Mungiu.",
+   "image_query": "film festival audience Kerala",
+   "image_queries": [
+    "film festival audience Kerala",
+    "cinema theatre screening crowd"
+   ],
+   "place_query": "Nishagandhi Auditorium Thiruvananthapuram",
+   "sources_checked": "iffk.in official site (dates 11-18 Dec 2026, fetched 18 Dec), newsonair.gov.in 11 Dec 2026 (250+ films, 19 venues), ThePrint/PTI 11 Dec 2026 (opening film Fjord, Makhmalbaf award), Hollywood Reporter India + Onmanorama 14 Nov 2026 (Padayaatra in International Competition), highonfilms (closes 18 Dec). | UPDATE 22:21 IST: The Federal 18 Dec 2026 (IFFK 2026 winners list), Matrix News 18 Dec 2026 (Gugu's World, Allan Deberton, Rs 20 lakh, Selvi best director Sailesh Rathnakumar), NewsBytes 18 Dec.",
+   "visual_check": "iffk1.png: official IFFK 2026 banner from iffk.in, 1946x808, text-heavy (festival name, Thiruvananthapuram 11-18 December, IFFK logo) - looked at it. Other lines use VNN cards.",
+   "shots": [
+    {
+     "line": "The thirty-first International Film Festival",
+     "image": "https://iffk.in/uploads/Mainsliders/iffk-bg-5.png",
+     "credit": "IFFK (website)",
+     "textimg": true
+    },
+    {
+     "line": "The Golden Crow Pheasant for",
+     "card": {
+      "label": "GOLDEN CROW PHEASANT",
+      "title": "Gugu's World",
+      "sub": "Best film, Brazil • Rs 20 lakh prize",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Tamil film Selvi won",
+     "card": {
+      "label": "BEST DIRECTOR",
+      "title": "Selvi",
+      "sub": "Sailesh Rathnakumar, Tamil",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Malayalam film Chevittorma, directed",
+     "card": {
+      "label": "AUDIENCE PRIZE",
+      "title": "Chevittorma",
+      "sub": "Leo Thadevoos, Malayalam",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "More than two hundred and fifty",
+     "card": {
+      "label": "IFFK 2026",
+      "title": "250+ films, 19 venues",
+      "sub": "Eight days of cinema in Thiruvananthapuram",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The festival opened with Fjord,",
+     "card": {
+      "label": "OPENING FILM",
+      "title": "Fjord",
+      "sub": "Cristian Mungiu's Palme d'Or winner",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "Checked iffk.in and Kerala State Chalachitra Academy / IFFK social handles for closing-ceremony photos at 22:30 IST: none posted yet; official IFFK banner used."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "place_query": "",
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Mumbai, Maharashtra",
+   "icon": "pin",
+   "headline": "Avengers: Doomsday sets Hollywood opening record in India",
+   "headline_spoken": "Avengers: Doomsday has made the biggest opening day ever for a Hollywood film in India.",
+   "topic_id": "2026-12-18-avengers-doomsday-india-day1-record",
+   "body": "Marvel's Avengers: Doomsday has made the biggest opening day ever for a Hollywood film in India. Early trade estimates put its first-day earnings at well over one hundred crore rupees net, the first time a Hollywood release has crossed that mark on day one. That is about double the earlier Hollywood record, set by Spider-Man: Brand New Day. Directed by the Russo brothers, the film brings back Robert Downey Junior, this time as the villain Doctor Doom. The English version earned the most, with the Hindi, Tamil and Telugu versions also drawing big crowds. The film opens in the United States today, on the same day as Dune: Part Three.",
+   "image_query": "cinema audience watching movie",
+   "image_queries": [
+    "cinema audience watching movie",
+    "movie theatre screen india"
+   ],
+   "sources_checked": "ETV Bharat 17 Dec 20:47 IST (Sacnilk running Day 1: Rs 118.35 cr net, first Hollywood film past Rs 100 cr net on day 1, previous Hollywood record Spider-Man: Brand New Day ~Rs 60 cr; English Rs 65.6 cr, Hindi, Tamil, Telugu); Koimoi 17 Dec 23:04 IST (estimate Rs 131 cr net, biggest Hollywood opening in India, Spider-Man BND Rs 61 cr); The Hindu morning digest 18 Dec ('Dunesday': Avengers: Doomsday and Dune: Part Three open same day in US); research file 2026-12-17-avengers-doomsday-india-release (Russo brothers, RDJ as Doctor Doom, India release a day before US). X trending #1 India 07:20 IST (#AvengersDoomsday 247K).",
+   "visual_check": "Marvel Studios (X) 18 Dec 'Doomsday is here' 16:9 1920x1080 31 s video viewed frame by frame: from 24 s clean film scenes (Shang-Chi, then Avengers group with Thor and Captain America's shield) with no on-screen text (text 'DOOM', 'TONIGHT', 'ARRIVES' sits at 6-21 s, avoided). Disney official film page stills viewed: heroes assembled in a high-tech hall; masked Doctor Doom in green hood; heroes meeting in the desert before a giant wave. Cards for the box-office numbers and the US release.",
+   "shots": [
+    {
+     "line": "Marvel's Avengers: Doomsday has made",
+     "image": "https://video.twimg.com/amplify_video/2133736658063527936/vid/avc1/1920x1080/dKZpiPiKNJJ_v_FE.mp4",
+     "credit": "Marvel Studios (X)",
+     "start": 24
+    },
+    {
+     "line": "Early trade estimates put its first-day",
+     "card": {
+      "label": "INDIA BOX OFFICE",
+      "title": "Over 100 crore on day one",
+      "sub": "First Hollywood film to cross the mark on opening day",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That is about double the earlier",
+     "image": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_1_9269927f.jpeg",
+     "credit": "Marvel Studios / Disney (official website)"
+    },
+    {
+     "line": "Directed by the Russo brothers,",
+     "image": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengersdoomsday_dr_doom_6cc246af.jpeg",
+     "credit": "Marvel Studios / Disney (official website)"
+    },
+    {
+     "line": "The English version earned the most,",
+     "image": "https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_3_0ad5c6ab.jpeg",
+     "credit": "Marvel Studios / Disney (official website)"
+    },
+    {
+     "line": "The film opens in the United",
+     "card": {
+      "label": "US RELEASE TODAY",
+      "title": "Doomsday and Dune",
+      "sub": "Two Hollywood giants open on the same day",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New York, United States",
+   "icon": "globe",
+   "headline": "Accenture starts year with 19.4 billion dollar quarter",
+   "headline_spoken": "Accenture's revenue rose five per cent to nineteen point four billion dollars, a key signal for Indian IT.",
+   "data_card": true,
+   "stat": "$19.4B",
+   "stat_label": "Accenture Q1 revenue",
+   "facts": [
+    "Revenue up five per cent in local currency",
+    "New bookings of 21.5 billion dollars",
+    "Full-year growth outlook kept at 3 to 6 per cent"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-accenture-q1-fy27",
+   "body": "Global consulting giant Accenture has opened its financial year with revenue of nineteen point four billion dollars, up five per cent in local currency. Its results are closely watched as a signal for Indian information technology firms like Infosys and TCS. New bookings came in at twenty-one point five billion dollars, including thirty-two deals worth over a hundred million dollars each. Chief Executive Julie Sweet said clients are seeing new openings created by artificial intelligence. The company kept its full-year growth outlook at three to six per cent. It did, however, trim its forecast for full-year earnings per share, and Indian IT shares will react when markets open today.",
+   "image_query": "IT office workers India",
+   "image_queries": [
+    "IT office workers India",
+    "Bengaluru tech park"
+   ],
+   "place_query": "",
+   "sources_checked": "Accenture newsroom release 17 Dec 2026 'Accenture Reports First-Quarter Fiscal 2027 Results' + PDF (newsroom.accenture.com/content/1qfy27-earnings/...pdf) - all figures, Accenture newsroom 1 Dec 2026 announcement of 17 Dec release date. Independent outlet coverage of the Dec 2026 result not yet indexed at writing - lead please cross-check one outlet., Kotak Neo 17 Dec (revenue +4% to $19.44bn, FY27 EPS guidance cut), CNBC TV18 17 Dec (revenue grows 4%, EPS guidance cut), Livemint 17 Dec (shares up 7% pre-market).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "newsroom.accenture.com release page (only default logo image); no Julie Sweet photo sourced; cards used.",
+   "shots": [
+    {
+     "line": "Global consulting giant Accenture has opened",
+     "card": {
+      "label": "Q1 FY27",
+      "title": "$19.4 billion revenue",
+      "sub": "Up 5% in local currency",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its results are closely watched as",
+     "image": "pictures/real/accenture_dublin.jpg",
+     "credit": "Wikimedia Commons (Accenture, Dublin)"
+    },
+    {
+     "line": "New bookings came in at twenty-one",
+     "card": {
+      "label": "BOOKINGS",
+      "title": "$21.5 billion",
+      "sub": "32 deals above $100 million each",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Executive Julie Sweet said clients",
+     "card": {
+      "label": "CEO SPEAKS",
+      "title": "Julie Sweet",
+      "sub": "AI creating new opportunities for clients",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The company kept its full-year growth",
+     "card": {
+      "label": "OUTLOOK",
+      "title": "3% to 6% growth",
+      "sub": "Full-year fiscal 2027 guidance unchanged",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It did, however, trim its",
+     "card": {
+      "label": "WATCH TODAY",
+      "title": "Indian IT stocks",
+      "sub": "Infosys, TCS in focus after Accenture",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": true,
+   "stat": "$63.6bn",
+   "stat_label": "Micron quarterly revenue",
+   "facts": [
+    "Micron revenue jumps to $63.6 billion in a quarter",
+    "Next quarter guided higher, at about $68 billion",
+    "Shares slip about 5% after hours despite record"
+   ],
+   "scope": "common",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Boise, USA",
+   "icon": "globe",
+   "topic_id": "2026-12-18-micron-record-quarter",
+   "headline": "AI memory boom lifts Micron to record $63.6 billion quarter",
+   "headline_spoken": "American memory chip maker Micron has posted record quarterly revenue of more than sixty-three billion dollars, driven by artificial intelligence.",
+   "body": "The artificial intelligence boom has driven American memory chip maker Micron to another record. Its revenue for the quarter jumped to sixty-three point six billion dollars, nearly five times what it earned a year ago. Demand for the high-speed memory that powers artificial intelligence data centres is far ahead of supply. Micron expects revenue of about sixty-eight billion dollars in the next quarter, and has added thirty-six billion dollars to its share buyback. Even so, its shares slipped about five per cent in late trading, as investors had hoped for more. Micron is also building a chip assembly and test plant at Sanand in Gujarat.",
+   "image_query": "computer memory chips factory",
+   "image_queries": [
+    "computer memory chips factory",
+    "semiconductor wafer cleanroom"
+   ],
+   "place_query": "",
+   "sources_checked": "Micron 8-K exhibit 99.1 (sec.gov) 17 Dec 2026 (revenue $63.61bn vs $13.64bn year ago, FQ2 guide $68.0bn +/-1.5bn, $36bn buyback increase), Yahoo Finance 17 Dec (shares fall 5% after hours), Investing.com 17 Dec (shares slip 5%), CNBC 17 Dec (beats). Sanand plant: Micron's ATMP facility in Gujarat (long-standing, PIB/company).",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "Checked investors.micron.com, micron.com newsroom (og image is only the logo), Micron's 8-K on sec.gov - no news photo or video of the results.",
+   "shots": [
+    {
+     "line": "The artificial intelligence boom has",
+     "card": {
+      "label": "RECORD QUARTER",
+      "title": "$63.6 billion revenue",
+      "sub": "Nearly five times a year ago",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its revenue for the quarter",
+     "image": "pictures/real/micron_hq.png",
+     "credit": "Wikimedia Commons (Micron Technology)"
+    },
+    {
+     "line": "Demand for the high-speed memory",
+     "image": "pictures/real/micron_hq.png",
+     "credit": "Wikimedia Commons (Micron Technology)"
+    },
+    {
+     "line": "Micron expects revenue of about",
+     "card": {
+      "label": "OUTLOOK",
+      "title": "About $68 billion next",
+      "sub": "Plus $36 billion more for buybacks",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Even so, its shares slipped",
+     "card": {
+      "label": "MARKET REACTION",
+      "title": "Shares down ~5% after hours",
+      "sub": "Investors had hoped for more",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Micron is also building a",
+     "image": "pictures/real/micron_hq.png",
+     "credit": "Wikimedia Commons (Micron Technology)"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "California, USA",
+   "icon": "globe",
+   "topic_id": "2026-12-18-gemini-live-agent-upgrade",
+   "headline": "Gemini Live can now finish tasks after you hang up",
+   "headline_spoken": "Google's Gemini Live voice assistant can now carry out tasks in the background, even after you hang up.",
+   "body": "Google has rolled out what it calls the biggest upgrade yet to Gemini Live, its voice assistant. Gemini Live can now handle several jobs while you keep talking, like finding a restaurant, replying to an email and setting a reminder. You can point your phone camera at objects or share your screen, and it will turn what it sees into a spreadsheet or a document. It also keeps working after you hang up, and sends a notification when the task is done. Google says it will ask for permission before sending an email or changing a shared file. The update is free on Android and iPhone, in more than seventy languages.",
+   "image_query": "person talking to smartphone assistant",
+   "image_queries": [
+    "person talking to smartphone assistant",
+    "smartphone voice assistant use"
+   ],
+   "place_query": "",
+   "sources_checked": "blog.google 17 Dec 2026 'The biggest upgrade to Gemini Live yet' (Pulkit Kapur, parallel tasks, camera/screen to Docs/Sheets, continues after hang-up, permission before sending, free Android/iOS 70+ languages), The Times of India 17 Dec, NDTV Profit 17 Dec, YourStory 17 Dec (Gemini Live Duplex 1 model).",
+   "visual_check": "Google blog header image looked at: the 'Ask Gemini' glowing input bar on black (1300x731) - official product visual. Other lines cards and one plain stock of a person speaking to a phone.",
+   "shots": [
+    {
+     "line": "Google has rolled out what",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_gel-4_copy.width-1300.png",
+     "credit": "Google (website)"
+    },
+    {
+     "line": "Gemini Live can now handle",
+     "card": {
+      "label": "GEMINI LIVE",
+      "title": "Several jobs at once",
+      "sub": "Book, reply, remind - while you keep talking",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "You can point your phone",
+     "card": {
+      "label": "SHOW, DON'T TELL",
+      "title": "Camera to spreadsheet",
+      "sub": "Screen sharing turns research into a document",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It also keeps working after",
+     "query": "person talking to smartphone voice assistant",
+     "need": [
+      "smartphone",
+      "person"
+     ]
+    },
+    {
+     "line": "Google says it will ask",
+     "card": {
+      "label": "IN CONTROL",
+      "title": "Asks before it sends",
+      "sub": "Permission before emails and shared-file edits",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The update is free on",
+     "card": {
+      "label": "AVAILABLE NOW",
+      "title": "Free in 70+ languages",
+      "sub": "Android and iPhone",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "place_query": "Brussels European Commission building",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Brussels, Belgium",
+   "icon": "globe",
+   "headline": "EU fines TikTok record 1.91 billion euros over addictive design",
+   "headline_spoken": "The European Union has fined TikTok a record one point nine one billion euros over its addictive app design.",
+   "topic_id": "2026-12-18-eu-fines-tiktok-dsa",
+   "body": "The European Union has fined TikTok a record one point nine one billion euros, over app features it says keep users hooked. The European Commission says infinite scroll, autoplay and highly personalised feeds harm the physical and mental well-being of users, especially children. It is the biggest penalty yet under the bloc's Digital Services Act, more than three times any earlier fine. Executive Vice-President Henna Virkkunen said social media platforms cannot put profits over well-being. TikTok must pay within three months and submit a plan to change its design by the end of May. The company says it strongly disagrees and will challenge the decision in the European courts.",
+   "image_query": "teenager scrolling smartphone video app",
+   "image_queries": [
+    "teenager scrolling smartphone video app",
+    "european commission building brussels"
+   ],
+   "sources_checked": "European Commission press release 17 Dec 2026 (digital-strategy.ec.europa.eu: EUR 1.91 bn, infinite scroll, autoplay, personalised feeds, minors; Virkkunen quote 'profits over well-being'); European Commission (X), Digital EU (X), Henna Virkkunen (X) 17 Dec; Euronews 17 Dec (record DSA fine, more than triple any earlier DSA penalty, pay within 3 months, action plan by end of May 2027, TikTok 'strongly disagrees', will challenge in EU courts); Irish Examiner / Engadget 17 Dec.",
+   "visual_check": "Official posters viewed (all text graphics -> textimg): European Commission (X) purple card 'EUR 1.91 billion fine on TikTok under the Digital Services Act'; Digital EU (X) card 'TikTok fined EUR 1.91 billion for breaching the Digital Services Act'; Henna Virkkunen (X) card 'Commission fines TikTok EUR 1,91 billion for breaching the DSA'. Stock on line 2 only: a young person scrolling short videos on a phone, fits 'infinite scroll, autoplay' (no logo). Video: EU_Commission, DigitalEU, HennaVirkkunen and EC_AVService checked on X 18 Dec - no landscape video of the TikTok decision; cards for the deadline and TikTok's reply.",
+   "shots": [
+    {
+     "line": "The European Union has fined TikTok",
+     "image": "https://pbs.twimg.com/media/HZvswZ2XMAATY7B?format=jpg&name=large",
+     "credit": "European Commission (X)",
+     "textimg": true
+    },
+    {
+     "line": "The European Commission says infinite scroll,",
+     "query": "teenager scrolling smartphone video app",
+     "need": [
+      "smartphone",
+      "scrolling"
+     ]
+    },
+    {
+     "line": "It is the biggest penalty yet",
+     "image": "https://pbs.twimg.com/media/HZvLNFBW8AALIla?format=jpg&name=large",
+     "credit": "Digital EU (X)",
+     "textimg": true
+    },
+    {
+     "line": "Executive Vice-President Henna Virkkunen said",
+     "image": "https://pbs.twimg.com/media/HZvF5y3XgAAehqA?format=jpg&name=large",
+     "credit": "Henna Virkkunen (X)",
+     "textimg": true
+    },
+    {
+     "line": "TikTok must pay within three months",
+     "card": {
+      "label": "WHAT TIKTOK MUST DO",
+      "title": "Pay in 3 months",
+      "sub": "Redesign plan due by end of May",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The company says it strongly disagrees",
+     "card": {
+      "label": "TIKTOK RESPONDS",
+      "title": "Will challenge in court",
+      "sub": "Says it strongly disagrees with the decision",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi",
+   "icon": "pin",
+   "topic_id": "2026-12-18-iit-kharagpur-bprd-ai-policing",
+   "headline": "IIT Kharagpur to help police build AI crime-fighting tools",
+   "headline_spoken": "IIT Kharagpur has joined hands with the police research bureau to develop artificial intelligence tools for policing.",
+   "body": "Artificial intelligence is set to play a bigger role in Indian policing. The Indian Institute of Technology Kharagpur has signed an agreement with the Bureau of Police Research and Development, which works under the Union Home Ministry. The two will work together on artificial intelligence research, new technology and training for police officers. The aim is to tackle modern challenges such as cyber crime with tools built on real police experience. The institute's research dean, Professor Surjya Kanta Pal, said the partnership joins academic expertise with the bureau's field knowledge.",
+   "image_query": "indian police control room computers",
+   "image_queries": [
+    "indian police control room computers",
+    "students computer lab india"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB Kolkata release 17 Dec 2026 17:41 (PRID 2351040, MoU signed in New Delhi by Prof Surjya Kanta Pal, Dean R&D IIT KGP, and Gopesh Agrawal IG Modernisation BPR&D, in presence of DG Alok Kumar Mittal), The Statesman 17 Dec 2026 'IIT Kharagpur, police research bureau join hands to develop AI-powered policing systems'.",
+   "visual_check": "PIB release photo of the MoU signing looked at (exchange of the signed agreement). Other lines cards; one plain stock of a police control room only where it matches.",
+   "shots": [
+    {
+     "line": "Artificial intelligence is set to",
+     "card": {
+      "label": "AI IN POLICING",
+      "title": "IIT Kharagpur + BPR&D",
+      "sub": "Agreement signed in New Delhi",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Indian Institute of Technology",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/a1_20261217174238_0aa596.jpeg",
+     "credit": "PIB India (website)"
+    },
+    {
+     "line": "The two will work together",
+     "card": {
+      "label": "THE PLAN",
+      "title": "Research, tech, training",
+      "sub": "Artificial intelligence tools for police officers",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The aim is to tackle",
+     "query": "indian police cyber crime control room computers",
+     "need": [
+      "police",
+      "computer"
+     ]
+    },
+    {
+     "line": "The institute's research dean, Professor",
+     "card": {
+      "label": "IIT KHARAGPUR",
+      "title": "Prof Surjya Kanta Pal",
+      "sub": "Dean, Research and Development",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "Puducherry",
+   "icon": "pin",
+   "topic_id": "2026-12-18-murmu-pondicherry-university-convocation",
+   "headline": "India needs world-class research universities: President",
+   "headline_spoken": "President Droupadi Murmu has said India needs universities that produce world-class research and encourage entrepreneurship.",
+   "body": "President Droupadi Murmu has told graduates at Pondicherry University that India needs universities that produce world-class research and encourage entrepreneurship. She was speaking at the university's thirty-first convocation at Kalapet, where more than twenty-six thousand students received degrees and diplomas. The President said research-focused universities are essential to the goal of a developed India by twenty forty-seven, and urged closer links with industry. She praised the university's community college for opening doors to students from poorer families. Her advice to the graduates was simple: dream big, work hard, keep learning and stay compassionate. Puducherry's Lieutenant Governor and Chief Minister were also at the ceremony.",
+   "image_query": "indian university convocation graduates",
+   "image_queries": [
+    "indian university convocation graduates",
+    "indian students graduation gowns"
+   ],
+   "place_query": "",
+   "sources_checked": "President of India (X) 2133886837894819976 / 2133920812596166912 18 Dec 2026, PIB release PRID 2351546 (18 Dec 2026, President at 31st convocation, quotes), DNP India 18 Dec 2026 (26,399 degrees, CM Rangaswamy, LG Kailashnathan), Social News XYZ (IANS) 18 Dec.",
+   "visual_check": "No stock. Line 1: President of India (X) video 1920x1080, from 10 s the President speaking at the lectern. Other lines: President of India (X) photos from the convocation stage - conferring degrees on students (three different photos, banner '31st Convocation' behind) and a wide stage view. Looked at all.",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has told",
+     "image": "https://video.twimg.com/amplify_video/2133920716454326273/vid/avc1/1920x1080/08gG0LTg_TaMtObH.mp4",
+     "start": 10,
+     "dur": 9,
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "She was speaking at the",
+     "image": "https://pbs.twimg.com/media/HZ0Wh56aoAAsM9P?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The President said research-focused universities",
+     "image": "https://pbs.twimg.com/media/HZ0Wi2magAAqtbc?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
+    },
+    {
+     "line": "She praised the university's community",
+     "image": "https://pbs.twimg.com/media/HZ0WktOasAEv-5Q?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Her advice to the graduates",
+     "image": "https://pbs.twimg.com/media/HZ0WfS4b0AAR1KO?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Puducherry's Lieutenant Governor and Chief",
+     "image": "https://pbs.twimg.com/media/HZ0Wm3LboAAAcE2?format=jpg&name=large",
+     "credit": "President of India (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "Puducherry",
+   "icon": "pin",
+   "headline": "President Murmu opens national children's science fair",
+   "headline_spoken": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry",
+   "body": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry, where students from across India show their own inventions. The fifty-third Rashtriya Bal Vaigyanik Pradarshani, run by the National Council of Educational Research and Training, is on for six days by the sea front. Its theme is science for a developed and self-reliant India, with working models on green energy, farming, plastics, saving water and health. The President walked through the stalls and spoke to the young exhibitors about their projects. Later, at the Auroville Literature Festival, she said technology can help preserve fragile manuscripts and bring books to readers in many languages. For students, it shows how classroom science can solve real problems close to home.",
+   "image_query": "indian students science exhibition models",
+   "image_queries": [
+    "indian students science exhibition models",
+    "indian school students science project"
+   ],
+   "place_query": "",
+   "sources_checked": "President of India (X) 18 Dec 2026 posts 2133837460144787560, 2133851073102373019, 2133826753798049856; Mangalorean.com (IANS) preview with NCERT, theme and dates; Social News XYZ / Nation Press (IANS) 18 Dec; PIB release 2349982 (research file 2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry).",
+   "visual_check": "No stock. Looked at all: President of India photos - the President at the 'SDG Edubot' exhibit with a student; wide group photo with hundreds of students in the venue; the President at a solar photovoltaic module model; the President with rows of students in blue jackets (two different photos); President of India video of the President speaking at the lectern in Auroville, 1920x1080, saying the technology line.",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has opened",
+     "image": "https://pbs.twimg.com/media/HZzpnJnbEAEW_Q2?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "The fifty-third Rashtriya Bal Vaigyanik",
+     "image": "https://pbs.twimg.com/media/HZzpv7bbQAAQwe4?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Its theme is science for",
+     "image": "https://pbs.twimg.com/media/HZzpo3sboAArPOl?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "The President walked through the",
+     "image": "https://pbs.twimg.com/media/HZzpsdFawAA4N3e?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Later, at the Auroville Literature",
+     "image": "https://video.twimg.com/amplify_video/2133820152882085888/vid/avc1/1920x1080/kQIbCXiTitpes97a.mp4",
+     "start": 0,
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "For students, it shows how",
+     "image": "https://pbs.twimg.com/media/HZzpuhdbEAAxn5x?format=jpg&name=large",
+     "credit": "President of India (X)"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Bengaluru, Karnataka",
+   "icon": "pin",
+   "headline": "Indian scientists build smart glass that beats the heat",
+   "headline_spoken": "Indian scientists have built a self-cleaning smart glass that keeps homes and cars cooler.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-smart-glass-cens-iitg",
+   "body": "Scientists at Bengaluru's Centre for Nano and Soft Matter Sciences and the Indian Institute of Technology Guwahati have built a clear window coating that blocks heat and cleans itself. Windows can cause up to half of a building's energy loss. The coating stacks about fifteen ultra-thin layers of titanium dioxide and silicon dioxide on glass. It lets in nearly seventy-eight per cent of daylight, yet blocks ninety-six per cent of ultraviolet rays and seventy-six per cent of infrared heat. In tests, spaces behind it stayed up to fourteen point five degrees cooler than with plain glass. The team has filed an Indian patent, eyeing use in homes and cars.",
+   "image_query": "glass windows office building sunlight",
+   "image_queries": [
+    "glass windows office building sunlight",
+    "air conditioner units building wall"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB (Ministry of Science and Technology) release PRID 2350771, 17 Dec 2026 11:18 IST https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350771 , India Today Science 17 Dec 2026 17:02 IST, Economic Times 17 Dec 2026, Autocar Professional 17 Dec 2026. Published in Advanced Functional Materials.",
+   "visual_check": "Shot 1: PIB release infographic (610x267, smallish) 'All-Dielectric Self-Cleaning Window Coating' showing layer stack, UV 96.2% blocked / visible 77.8% / IR 76.3% blocked, self-cleaning droplet – looked at it, mostly diagram with text so textimg true. Other lines: VNN cards and plain stock of glass buildings / AC units (non-sensitive science story). PIB release had no photo of the team or lab.",
+   "shots": [
+    {
+     "line": "Scientists at Bengaluru's Centre for Nano",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261217112001_c07906.jpg",
+     "credit": "PIB India (website)",
+     "textimg": true
+    },
+    {
+     "line": "Windows can cause up to half",
+     "query": "glass facade office building sunlight India",
+     "need": [
+      "glass",
+      "building"
+     ]
+    },
+    {
+     "line": "The coating stacks about fifteen ultra-thin",
+     "card": {
+      "label": "HOW IT WORKS",
+      "title": "15 nano-layers on glass",
+      "sub": "Titanium dioxide and silicon dioxide, no metal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It lets in nearly seventy-eight",
+     "card": {
+      "label": "SMART GLASS",
+      "title": "Light in, heat out",
+      "sub": "Visible light 77.8% in, UV 96.2% and infrared 76.3% blocked",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In tests, spaces behind it stayed",
+     "card": {
+      "label": "TEST RESULT",
+      "title": "Up to 14.5°C cooler",
+      "sub": "11°C cooler in outdoor trials vs plain glass",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The team has filed an Indian",
+     "query": "air conditioner units apartment building India",
+     "need": [
+      "air conditioner",
+      "building"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Guwahati, Assam",
+   "icon": "pin",
+   "headline": "Indian scientists decode genome of native Ghoongroo pig",
+   "headline_spoken": "Indian scientists have decoded the complete genome of the Ghoongroo, India's first registered pig breed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-icar-ghoongroo-pig-genome",
+   "body": "Scientists of the Indian Council of Agricultural Research have decoded the complete genetic blueprint of the Ghoongroo, an indigenous Indian pig breed. The black-coated Ghoongroo, first found in West Bengal and now reared across Assam and the north-east, is the first pig breed ever registered in India. A team at the National Research Centre on Pig in Guwahati sequenced two animals, producing more than five hundred and twenty-seven million pairs of genetic readings. The data, now free for anyone on a global genome database, can help find genes for large litters, heat tolerance and resistance to diseases such as African swine fever. For students, it shows how genome science can protect native animals and raise the incomes of small farmers.",
+   "image_query": "pig farm india",
+   "image_queries": [
+    "pig farm india",
+    "genetics laboratory scientist dna"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 18 Dec 12:04 IST and ICAR (X) 18 Dec 10:27 IST official posts; businessline 18 Dec 2026; Tripura Star News 18 Dec 2026 (release text, NCBI PRJNA1522140); Business News Week 18 Dec 2026.",
+   "no_official": "No official VIDEO: icarindia, PIB_India, ChouhanShivraj (X) checked 18 Dec 13:35 IST – photos and posters only.",
+   "visual_check": "No stock. Looked at all pictures 13:35 IST: PIB's two clean photos of the black Ghoongroo pig in its pen (lines 1-2); ICAR's own posters 'What has been achieved' (NCBI, ICAR-NRCP Guwahati), 'Why is genome sequencing important' (litter size, heat, feed, African swine fever) and 'A bigger impact' (rural livelihoods, North-East) on lines 3-5, textimg.",
+   "shots": [
+    {
+     "line": "Scientists of the Indian Council",
+     "image": "https://pbs.twimg.com/media/HZzTYxnbIAAzzVS?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The black-coated Ghoongroo, first found",
+     "image": "https://pbs.twimg.com/media/HZzTZiSasAAzozC?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "A team at the National",
+     "image": "https://pbs.twimg.com/media/HZy9Wy1bsAAzrQm?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
+    },
+    {
+     "line": "The data, now free for",
+     "image": "https://pbs.twimg.com/media/HZy9ZYqbwAAScIH?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
+    },
+    {
+     "line": "For students, it shows how",
+     "image": "https://pbs.twimg.com/media/HZy9akHaQAAIfHX?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "UPSC engineering services result out, 469 selected",
+   "headline_spoken": "The Union Public Service Commission has declared the engineering services final result, with four hundred and sixty-nine candidates selected.",
+   "data_card": true,
+   "stat": "469",
+   "stat_label": "Engineers recommended",
+   "facts": [
+    "469 engineers recommended for central services",
+    "540 vacancies were on offer this year",
+    "117 of the recommended names are provisional"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-upsc-ese-final-result",
+   "body": "The Union Public Service Commission has declared the final result of the Engineering Services Examination, recommending four hundred and sixty-nine engineers for government jobs. The selected engineers will join Group A and Group B technical services in central ministries and departments. The selection followed a written test earlier this year and interviews that ran for about six weeks. Five hundred and forty vacancies were on offer, and one hundred and seventeen of the names are provisional. Candidates can find the merit list on the commission's website, upsc dot gov dot in.",
+   "image_query": "students writing exam hall",
+   "image_queries": [
+    "students writing exam hall",
+    "graduation ceremony students"
+   ],
+   "place_query": "",
+   "sources_checked": "Jagran Josh 17 Dec 2026 (result released 17 Dec on upsc.gov.in, 469 recommended incl. 117 provisional, 540 vacancies, written June, interviews 21 Sep–30 Oct 2026), PW (Physics Wallah) 17 Dec 2026 report on ESE 2026 final result toppers. upsc.gov.in result page itself did not load from this container for direct check.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "upsc.gov.in final results page (PDF list only, no photo); UPSC has no picture with the result. Cards used.",
+   "shots": [
+    {
+     "line": "The Union Public Service Commission has",
+     "card": {
+      "label": "RESULT OUT",
+      "title": "UPSC ESE 2026 final result",
+      "sub": "469 engineers recommended for appointment",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The selected engineers will join Group",
+     "image": "pictures/real/upsc_dholpur_house.jpg",
+     "credit": "Wikimedia Commons (UPSC, Dholpur House)"
+    },
+    {
+     "line": "The selection followed a written test",
+     "card": {
+      "label": "HOW THEY GOT IN",
+      "title": "Written test, then interview",
+      "sub": "Interviews ran about six weeks",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Five hundred and forty vacancies were",
+     "card": {
+      "label": "THE NUMBERS",
+      "title": "540 posts, 469 picks",
+      "sub": "117 recommendations are provisional",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Candidates can find the merit list",
+     "card": {
+      "label": "CHECK RESULT",
+      "title": "upsc.gov.in",
+      "sub": "Merit list with names and roll numbers",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "VIRAL",
+   "place": "Koppal, Karnataka",
+   "icon": "pin",
+   "headline": "Koppal youth cracks 12 govt exams, says no to 11 jobs",
+   "headline_spoken": "A young man from Karnataka's Koppal cleared twelve government exams and turned down eleven jobs to chase his dream of becoming an administrator.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-koppal-youth-12-govt-jobs",
+   "body": "A twenty-seven-year-old from a daily-wage family in Karnataka's Koppal district has cleared twelve government recruitment exams, and turned down eleven of the jobs. Shankargouda Patil, whose parents work as labourers, says his real dream is to become an administrator. He will take just one post, as a second division assistant in the Agriculture Marketing Department, while preparing for the state administrative service and the civil services. He studies seven to eight hours a day from a rented room, helped by a monthly state allowance of three thousand rupees. He has twice cleared the state service preliminary exam, and says he will keep trying until he gets there.",
+   "image_query": "student studying books",
+   "image_queries": [
+    "student studying books",
+    "indian village fields"
+   ],
+   "place_query": "",
+   "sources_checked": "Education Times (TOI group) 18 Dec 2026 00:41 IST, NDTV Education 17 Dec 2026, Moneycontrol 17 Dec 2026, India Today 17 Dec 2026, Times of India 17 Dec 2026 ('Koppal youth bags 11 govt jobs, chooses agricultural marketing dept'). Facts: Neeralagi village, Koppal taluk, parents daily-wage labourers, B.Ed 2024 + TET, Yuva Nidhi Rs 3,000/month since Dec 2024, KAS prelims cleared twice, joins as SDA, Agriculture Marketing Dept, 7-8 h study/day.",
+   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
+   "no_official": "Karnataka govt / DC Koppal handles, Yuva Nidhi scheme pages – checked via news search, no official photo of this candidate; only outlets' own photos exist (not usable).",
+   "shots": [
+    {
+     "line": "A twenty-seven-year-old from a daily-wage",
+     "card": {
+      "label": "12 OUT OF 12",
+      "title": "12 govt exams cleared",
+      "sub": "Koppal youth from a daily-wage family",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Shankargouda Patil, whose parents work as",
+     "image": "pictures/real/koppal_city.jpg",
+     "credit": "Wikimedia Commons (Koppal)"
+    },
+    {
+     "line": "He will take just one post",
+     "card": {
+      "label": "HIS CHOICE",
+      "title": "1 job taken, 11 declined",
+      "sub": "Joins Agriculture Marketing Department",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He studies seven to eight hours",
+     "card": {
+      "label": "THE GRIND",
+      "title": "7-8 hours a day",
+      "sub": "Rented room, Rs 3,000 monthly Yuva Nidhi support",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He has twice cleared the state",
+     "card": {
+      "label": "NEXT GOAL",
+      "title": "KAS or IAS",
+      "sub": "'My dream is to become an administrator'",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  }
+ ]
+}
