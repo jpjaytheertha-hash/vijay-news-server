@@ -659,7 +659,7 @@ while true; do
     echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
-  elif [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then
+  elif [ "$CH" != kannada ] && [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then
     # Vijay, 18 Dec 2026 18:15: YouTube buffered for 18 min. ffmpeg was alive and its progress file fresh, but the RTMP connection was hung:
     # 2 min 17 s of video in 17 min (speed 0.14x, ~1 KB sent in 10 s). The old watchdog only noticed a progress file older than 60 s.
     echo "$(date '+%F %H:%M') WATCHDOG: sending video at under half real time for ${WD_SLOW_SECS:-90}+ s (hung connection) – reconnecting"; WD_T0=""; stop_stream; sleep ${VN_DROP_GAP:-45}; start_stream
