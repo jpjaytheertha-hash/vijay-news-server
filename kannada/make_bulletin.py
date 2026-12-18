@@ -1072,21 +1072,29 @@ def main(cfg_path, out_mp4):
                         brolls[i] = BRoll(bp, ln, (W, H) if FULLB else None)
                     print("visual for story", i + 1, ":", ", ".join(os.path.basename(x) for x in ([bp] + more[:3] if s.get("_shots") else [bp] + (more[:2] if more and ln >= 12 else []))), flush=True)
                 except Exception as e: print("visual skipped for story", i + 1, ":", e, flush=True)
-    LBL_Y = H - 124   # picture/video credit + "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" labels: bottom-right, just above the ticker (Vijay, 5 Dec 2026 17:19; was top-right)
+    LBL_Y = H - 178   # picture/video credit + "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" labels: bottom-right, just above the ticker (Vijay, 5 Dec 2026 17:19; was top-right).
+    # Vijay, 18 Dec 2026 21:08: "the video or image credit placement at the right bottom side sometime block the text
+    # appearing on the screen, so place it slightly above and reduce font and remove background black box in it." Moved
+    # up further from the caption band (was H-124), font shrunk and the solid box replaced by a soft text shadow below.
     SPR = {}; _SPL = {}; RB = {}
     ROLL_DIM = Image.new("RGBA", (W, H), (6, 12, 30, 105))   # darken the headline background video a little
+    def _shadow_label(w_, h_, txt, size):
+        # Vijay, 18 Dec 2026 21:08: no solid background box any more - a soft dark drop-shadow under the text keeps it
+        # readable over any picture/video without blocking what's behind it, and takes far less vertical room.
+        im = Image.new("RGBA", (w_, h_), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
+        cy = h_ - 10
+        for dx, dy, a in ((0, 2, 110), (1, 1, 90), (-1, 1, 90), (0, 1, 90)):
+            draw_text(dd, w_ // 2 + dx, cy + dy, txt, size, fill=(0, 0, 0, a), anchor="m", bold=False)
+        draw_text(dd, w_ // 2, cy, txt, size, fill=(235, 235, 235, 255), anchor="m", bold=False)
+        return im
     def sp_label(i, txt=None):   # "ವಿಡಿಯೋ ಕೃಪೆ: …" label for real footage (never the "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ" label); txt = per-shot credit
         if txt: i = ("t", txt)
         if i not in _SPL:
-            txt = txt or stories[i].get("credit") or "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"; w_ = int(text_w(txt, 24)) + 40
-            im = Image.new("RGBA", (w_, 44), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
-            dd.rounded_rectangle((0, 0, w_ - 1, 43), 10, fill=(0, 0, 0, 170)); draw_text(dd, w_ // 2, 32, txt, 24, anchor="m", bold=False)
-            _SPL[i] = im
+            txt = txt or stories[i].get("credit") or "ವಿಡಿಯೋ ಕೃಪೆ: ಸಾಮಾಜಿಕ ಜಾಲತಾಣ"; w_ = int(text_w(txt, 19)) + 24
+            _SPL[i] = _shadow_label(w_, 34, txt, 19)
         return _SPL[i]
-    BLABEL = Image.new("RGBA", (250, 40), (0, 0, 0, 0)); bl = ImageDraw.Draw(BLABEL)
-    bl.rounded_rectangle((0, 0, 249, 39), 10, fill=(0, 0, 0, 150)); draw_text(bl, 125, 29, "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ", 22, anchor="m", bold=False)
-    PLABEL = Image.new("RGBA", (300, 40), (0, 0, 0, 0)); pl_ = ImageDraw.Draw(PLABEL)
-    pl_.rounded_rectangle((0, 0, 299, 39), 10, fill=(0, 0, 0, 150)); draw_text(pl_, 150, 29, "ಸಾಂಕೇತಿಕ ದೃಶ್ಯ • Pixabay", 22, anchor="m", bold=False)
+    BLABEL = _shadow_label(210, 30, "AI ಸಾಂಕೇತಿಕ ದೃಶ್ಯ", 18)
+    PLABEL = _shadow_label(250, 30, "ಸಾಂಕೇತಿಕ ದೃಶ್ಯ • Pixabay", 18)
     if not HAS_A: pass
     else: BSRC = {}
     if brolls:
@@ -1398,10 +1406,14 @@ def main(cfg_path, out_mp4):
                     if _kd == "official":
                         _sc = stories[data].get("_shot_credits") or []; _lb = sp_label(data, _sc[_seg] if _seg < len(_sc) else None)
                         fr.alpha_composite(_lb, (W - 60 - _lb.width, LBL_Y - _lb.height))
-                    else: fr.alpha_composite(PLABEL if _kd == "pixabay" else BLABEL, (W - 60 - (300 if _kd == "pixabay" else 250), LBL_Y - 40))
+                    else:
+                        _lbl = PLABEL if _kd == "pixabay" else BLABEL
+                        fr.alpha_composite(_lbl, (W - 60 - _lbl.width, LBL_Y - _lbl.height))
                 elif stories[data].get("special_clip") or (stories[data].get("_official") and _seg < OFFN.get(data, 1)):
                     fr.alpha_composite(sp_label(data), (W - 60 - sp_label(data).width, LBL_Y - sp_label(data).height))
-                else: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (W - 60 - (300 if BSRC.get(data) == "pixabay" else 250), LBL_Y - 40))
+                else:
+                    _lbl = PLABEL if BSRC.get(data) == "pixabay" else BLABEL
+                    fr.alpha_composite(_lbl, (W - 60 - _lbl.width, LBL_Y - _lbl.height))
             elif data in brolls:
                 bim = brolls[data].at(lt)
                 if bim is not None:
