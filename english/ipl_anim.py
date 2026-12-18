@@ -51,7 +51,7 @@ def extruded_text(s, font, depth=14, top=GOLD2, bot=(235, 150, 20), side=(120, 6
     return out
 
 
-def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, ribbon, credit, handle="@VNNmedia", dur=8.0, fps=25, cutout=None):
+def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, ribbon, credit, handle="@VNNmedia", dur=8.0, fps=25, cutout=None, ring=((205, 30, 55), (30, 70, 190))):
     import cv2
     # ---- static background (parallax layer) ----
     bg = C.blue_base(W, H)
@@ -61,8 +61,8 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         # Vijay, 17 Dec 22:43 "the players image is looking like very poor skilled photo editor": no hard-edged duotone rectangle.
         # The sourced OFFICIAL photo is cut out (rembg), kept in natural colour, and lit like the rest of the card:
         # blue-gold glow behind, soft contact shadow, thin rim light on the edge, the bottom fading into the card.
-        pl = Image.open(cutout).convert("RGBA"); TW = 610; sc = TW / pl.width; pl = pl.resize((TW, int(pl.height * sc)), Image.LANCZOS)
-        px, py = W - pl.width + 8, 505          # bleeds off the right edge like a hero portrait, not a sticker
+        pl = Image.open(cutout).convert("RGBA"); TW = 560; sc = TW / pl.width; pl = pl.resize((TW, int(pl.height * sc)), Image.LANCZOS)
+        px, py = (W - pl.width) // 2, 465          # 18 Dec: centred and fully visible (official handles: face is the hero, never cropped/covered; right edge = Reels/Shorts buttons)
         al = pl.getchannel("A")
         rgb = np.array(pl.convert("RGB"), np.float32)
         rgb = cv2.bilateralFilter(rgb, 7, 28, 7)                                   # retouch: smooth skin grain, keep edges
@@ -81,8 +81,11 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         pl = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB").convert("RGBA"); pl.putalpha(al)
         pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
-        gd.ellipse((px - 200, py - 40, W + 200, 1420), fill=(70, 130, 255, 130)); gd.ellipse((px + 140, py + 120, W + 160, 1250), fill=(255, 190, 70, 80))
-        pnl.alpha_composite(glow.filter(ImageFilter.GaussianBlur(70)))
+        cx_, cy_ = W // 2, py + 450
+        gd.ellipse((cx_ - 440, cy_ - 440, cx_ + 440, cy_ + 440), fill=ring[0] + (235,)); gd.ellipse((cx_ - 365, cy_ - 365, cx_ + 365, cy_ + 365), fill=ring[1] + (255,))
+        gd.ellipse((cx_ - 310, cy_ - 310, cx_ + 310, cy_ + 310), fill=(255, 255, 255, 22)); gd.ellipse((cx_ - 440, cy_ - 440, cx_ + 440, cy_ + 440), outline=(255, 214, 120, 210), width=5)
+        gd.ellipse((cx_ - 20, cy_ + 120, cx_ + 20, cy_ + 160), fill=(0, 0, 0, 0))
+        pnl.alpha_composite(glow.filter(ImageFilter.GaussianBlur(2)))
         full = Image.new("RGBA", (W, H), (0, 0, 0, 0)); full.alpha_composite(pl, (px, py))
         fa = np.array(full.getchannel("A"), np.float32)
         sh = Image.new("RGBA", (W, H), (0, 0, 10, 0)); sh.putalpha(Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.GaussianBlur(24)).point(lambda v: int(v * 0.7)))
@@ -91,7 +94,7 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         rim_a = np.clip(fa - np.array(Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.MinFilter(9)), np.float32), 0, 255)
         rl = Image.new("RGBA", (W, H), (150, 200, 255, 0)); rl.putalpha(Image.fromarray(rim_a.astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v * 0.8)))
         pnl.alpha_composite(full); pnl.alpha_composite(rl)
-        fade = np.ones((H, 1), np.float32); y0 = 1040; fade[y0:1300, 0] = np.linspace(1, 0, 260) ** 1.2; fade[1300:, 0] = 0
+        fade = np.ones((H, 1), np.float32); y0 = 1060; fade[y0:1330, 0] = np.linspace(1, 0, 270) ** 1.2; fade[1330:, 0] = 0
         pnl.putalpha(Image.fromarray((np.array(pnl.getchannel("A"), np.float32) * fade).astype(np.uint8)))
     else:
         # ---- photo panel (diagonal, duotone, 3D shadow) ----
@@ -142,29 +145,29 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
         # photo panel slides in from the right, then floats
         a = ease((t - 0.1) / 0.8); fl = 6 * np.sin(2 * np.pi * t / 3.4) if a >= 1 else 0
         p2 = pnl.copy(); p2.putalpha(p2.getchannel("A").point(lambda v, a=a: int(v * a)))
-        fr.alpha_composite(p2, (int((1 - a) * 420), int(fl)))
+        fr.alpha_composite(p2, (0, int(fl) + int((1 - a) * 160)))
         fr.alpha_composite(top_l)
         a1 = ease((t - 0.3) / 0.5); tc = tagc.copy(); tc.putalpha(tc.getchannel("A").point(lambda v, a=a1: int(v * a))); fr.alpha_composite(tc, (W - tw - 14 - 40, 28 + int((1 - a1) * -30)))
         a2 = ease((t - 0.5) / 0.6); h2 = hl.copy(); h2.putalpha(h2.getchannel("A").point(lambda v, a=a2: int(v * a))); fr.alpha_composite(h2, (int((1 - a2) * -120), 50))
         # chips
-        y = 720
+        tot_w = sum(c.width - 32 for c in chip_imgs) + 14 * (len(chip_imgs) - 1); cx0 = (W - tot_w) // 2
         for j, c in enumerate(chip_imgs):
             aj = ease((t - (0.9 + 0.25 * j)) / 0.45)
             if aj > 0:
-                cc = c.copy(); cc.putalpha(cc.getchannel("A").point(lambda v, a=aj: int(v * a))); fr.alpha_composite(cc, (40 - 16 + int((1 - aj) * -200), y - 16 + int(fl * 0.4)))
-            y += 96
+                cc = c.copy(); cc.putalpha(cc.getchannel("A").point(lambda v, a=aj: int(v * a))); fr.alpha_composite(cc, (cx0 - 16, 1545 - 16 + int((1 - aj) * 60)))
+            cx0 += c.width - 32 + 14
         # price numeral: counts up 1.3 s -> 2.4 s with a pop at the end
         k = ease((t - 1.3) / 1.1); val = n_end * k
         txt = f"{val:.{dec}f}" if dec else f"{int(round(val))}"
         pop = 1.0
+        nw_ = int(ImageDraw.Draw(Image.new('L', (4, 4))).textlength(f'{n_end:.{dec}f}' if dec else f'{int(round(n_end))}', font=big)) + 20; nx0 = (W - (nw_ + sfx.width)) // 2 - 20
         if t > 2.4: pop = 1 + 0.10 * max(0, 1 - (t - 2.4) / 0.35) * np.sin((t - 2.4) * 18)
         num_img = extruded_text(txt, big, depth=18)
         if t > 1.2:
             if pop != 1.0: num_img = num_img.resize((int(num_img.width * pop), int(num_img.height * pop)), Image.LANCZOS)
             an = ease((t - 1.2) / 0.3); num_img.putalpha(num_img.getchannel("A").point(lambda v, a=an: int(v * a)))
-            fr.alpha_composite(num_img, (0, 1250 + int(fl * 0.3)))
-            wsf = ImageDraw.Draw(Image.new("L", (4, 4))).textlength(txt, font=big) + 60
-            asf = ease((t - 1.9) / 0.4); s2 = sfx.copy(); s2.putalpha(s2.getchannel("A").point(lambda v, a=asf: int(v * a))); fr.alpha_composite(s2, (int(wsf) + 20, 1440))
+            fr.alpha_composite(num_img, (nx0, 1195 + int(fl * 0.3)))
+            asf = ease((t - 1.9) / 0.4); s2 = sfx.copy(); s2.putalpha(s2.getchannel("A").point(lambda v, a=asf: int(v * a))); fr.alpha_composite(s2, (nx0 + nw_ + 6, 1385))
         # ribbon rises, glint sweeps
         ar = ease((t - 0.2) / 0.7); r2 = rb.copy()
         ph_ = ((t - 1.5) % 3.2) / 1.0
