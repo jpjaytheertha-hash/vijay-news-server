@@ -249,6 +249,13 @@ def normalize(text, spell=True, latin=True):
     text = re.sub(rf"(?<![{KN}])ಶೇ\.\s*", "ಶೇಕಡಾ ", text)
     text = re.sub(rf"(?<![{KN}])ರೂ\.\s*", "ರೂಪಾಯಿ ", text)
     text = re.sub(rf"([{KN}]+)\x01", r"\1", text).replace("\x01", "")
+    # Vijay, 18 Dec 2026: "again the AI is pronounced as Aie...it should be said as A I" - ಎ ಐ was already split
+    # correctly (both from Latin "AI" above and from any script that still writes the joined Kannada "ಎಐ", e.g.
+    # promo.py's voice lines, which _spell() splits into "ಎ ಐ" a few lines up) but a bare space between two
+    # vowel-sounding letters still glides into one blended sound ("Aie") in every voice engine - Kannada-style
+    # vowel sandhi across the word boundary. A comma forces a real pause so each letter is said on its own,
+    # the way real initials are read. Rule: claude/voice-ai-letters-rule.md
+    text = re.sub(r"ಎ ಐ", "ಎ, ಐ", text)
     text = text.replace(";", ".")
     return re.sub(r"\s+", " ", text).strip()
 
