@@ -161,65 +161,67 @@
    "tag": "NATIONAL",
    "place": "New Delhi",
    "icon": "pin",
-   "headline": "PM Modi returns home today after four-nation tour",
-   "headline_spoken": "Prime Minister Narendra Modi returns home this morning after his four-nation tour.",
+   "headline": "PM Modi back home, reviews Bengal mine rescue at airport",
+   "headline_spoken": "Prime Minister Narendra Modi is back home, and reviewed the Bengal mine rescue at the airport itself.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-18-pm-modi-returns-four-nation-tour",
-   "body": "Prime Minister Narendra Modi returns to New Delhi this morning, wrapping up a four-nation tour of the Czech Republic, Canada, the United States and Belgium. During the eight-day trip, India signed trade agreements with Canada, the United States and the European Union. A planned welcome by Union ministers at Indira Gandhi International Airport has been called off in view of the coal mine tragedy in West Bengal. In his final engagements in Brussels, Mr Modi held talks with Ukrainian President Volodymyr Zelenskyy on peace efforts. The European Union's trade commissioner says work is under way to bring the trade pact into force early next year.",
+   "body": "Prime Minister Narendra Modi is back in New Delhi after a four-nation tour of the Czech Republic, Canada, the United States and Belgium. Straight after landing, he chaired a high-level meeting at the airport itself to review the rescue at the Chinakuri mine in Asansol, West Bengal. He directed that every effort be made to rescue the trapped workers, to bring out the bodies of those who died with dignity, and to keep their families informed. He also asked officials to study the disaster and find ways to stop it from happening again. During the eight-day trip, India signed trade agreements with Canada, the United States and the European Union, which the Prime Minister says will open new doors for young Indians.",
    "image_query": "Prime Minister aircraft arrival Delhi",
    "image_queries": [
     "Prime Minister aircraft arrival Delhi",
     "Indira Gandhi International Airport"
    ],
    "place_query": "Indira Gandhi International Airport New Delhi",
-   "sources_checked": "The Hindu 17 Dec 2026 22:13 IST (Welcome ceremony for PM Modi at IGI Airport cancelled, article71828348), pmindia.gov.in visit announcement (10-17 Dec 2026 itinerary), HT 17 Dec 18:53 (EU trade commissioner: FTA in effect early 2027), HT/IE 17 Dec (Modi-Zelenskyy meeting).",
-   "visual_check": "MEA India (X) photo: Modi waves from the aircraft door on departure from Brussels; PMO India (X) photo: Modi-Zelenskyy handshake (both viewed for the 17 Dec 22:21 edition). Other lines cards.",
+   "sources_checked": "PMO release on PIB (PRID 2351247, 18 Dec 2026 09:37 IST: PM chairs review at airport on return), narendramodi (X) 18 Dec 09:46 IST post on Asansol review, narendramodi (X) 07:15 IST post on three trade deals, PIB_India (X) #TradeDealHattrick post 18 Dec; earlier: MEA India (X) departure from Brussels, research file 2026-12-18-pm-modi-returns-four-nation-tour.",
+   "visual_check": "No stock shots: MEA departure photo of the PM on his line, VNN cards for the airport review, PIB trade-deal poster (textimg).",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi returns to",
+     "line": "Prime Minister Narendra Modi is back",
      "image": "https://pbs.twimg.com/media/HZv9dJqXIAAp_Os?format=jpg&name=large",
      "credit": "MEA India (X)"
     },
     {
-     "line": "During the eight-day trip, India signed",
+     "line": "Straight after landing, he chaired",
      "card": {
-      "label": "TRADE DEALS",
-      "title": "Three trade pacts",
-      "sub": "Canada, United States, European Union",
+      "label": "AIRPORT REVIEW",
+      "title": "Chinakuri mine rescue reviewed",
+      "sub": "High-level meeting on arrival, New Delhi",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "A planned welcome by Union ministers",
+     "line": "He directed that every effort",
      "card": {
-      "label": "WELCOME CANCELLED",
-      "title": "Airport event called off",
-      "sub": "In view of Bengal mine tragedy",
+      "label": "PM'S DIRECTIONS",
+      "title": "Rescue, dignity, keep families informed",
+      "sub": "Chinakuri No. 3 mine, Asansol",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "In his final engagements in Brussels,",
-     "image": "https://pbs.twimg.com/media/HZvoEF8bsAAJFPR?format=jpg&name=large",
-     "credit": "PMO India (X)"
-    },
-    {
-     "line": "The European Union's trade commissioner says",
+     "line": "He also asked officials to",
      "card": {
-      "label": "INDIA-EU FTA",
-      "title": "In force early next year",
-      "sub": "EU trade commissioner",
+      "label": "PREVENT REPEAT",
+      "title": "Study the disaster, fix the gaps",
+      "sub": "Safety of rescue teams to be ensured",
       "facts": []
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "During the eight-day trip, India",
+     "image": "https://pbs.twimg.com/media/HZy21ISbMAAvS6R?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
     }
-   ]
+   ],
+   "no_official": "narendramodi (X) and PMOIndia (X) checked 18 Dec 10:30 IST: airport review posted as text only (no photo/video yet); PM's 56-s trade-deal video is a Hindi-text card, not used; PIB_India (X) poster used for trade line."
   },
   {
    "section": "National News",
@@ -568,6 +570,82 @@
       "label": "COAL THEFT DRIVE",
       "title": "2,000 tonnes in one raid",
       "sub": "After 408 and 338 tonne seizures this month",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "India unveils climate finance taxonomy for green investment",
+   "headline_spoken": "India has released its climate finance taxonomy, an official guide to green investment.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-india-climate-finance-taxonomy",
+   "body": "India now has an official guide to what counts as a green investment. The Finance Ministry's Department of Economic Affairs has released the framework of India's Climate Finance Taxonomy. It sorts economic activities into those that cut or avoid emissions, and those that help heavy industries such as steel and cement move to cleaner technology. Banks, investors and companies can use it to label loans, bonds and funds as climate-friendly, though it is voluntary. The aim is to draw more money into clean energy and climate adaptation, and help India meet its climate goals. Expert committees will now set detailed rules for each sector.",
+   "image_query": "solar panels farm india",
+   "image_queries": [
+    "solar panels farm india",
+    "indian steel plant workers"
+   ],
+   "place_query": "",
+   "sources_checked": "FinMinIndia (X) 17 Dec 2026 release post; PIB_India (X) 18 Dec 10:27 IST post; Business Standard 17 Dec 2026 (tiers, sectors, committees, voluntary, living document); newsage.in.",
+   "no_official": "FinMinIndia (X) and PIB_India (X) posted only the framework cover (used); no video of the release on FinMinIndia, PIB_India, dea.gov.in.",
+   "visual_check": "Steel shot: Indian steel plant / molten metal for the heavy-industry line. Bank shot: Indian bank branch for the banks-and-investors line. Solar shot: Indian solar farm for clean energy line. All plainly match their lines; renderer India-strict pass.",
+   "shots": [
+    {
+     "line": "India now has an official guide",
+     "image": "https://pbs.twimg.com/media/HZv_0vEawAAIKls?format=jpg&name=large",
+     "credit": "Ministry of Finance (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Finance Ministry's Department of",
+     "card": {
+      "label": "FINANCE MINISTRY",
+      "title": "Climate Finance Taxonomy",
+      "sub": "Framework released by Department of Economic Affairs",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It sorts economic activities into",
+     "query": "indian steel plant molten metal workers",
+     "need": [
+      "steel",
+      "metal"
+     ]
+    },
+    {
+     "line": "Banks, investors and companies can",
+     "query": "indian bank branch customers counter",
+     "need": [
+      "bank",
+      "india"
+     ]
+    },
+    {
+     "line": "The aim is to draw more",
+     "query": "solar panels farm india sunlight",
+     "need": [
+      "solar",
+      "panel"
+     ]
+    },
+    {
+     "line": "Expert committees will now set",
+     "card": {
+      "label": "NEXT STEP",
+      "title": "Sector rules from expert committees",
+      "sub": "Power, mobility, buildings, farming, steel, cement",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -1037,71 +1115,60 @@
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
    "icon": "pin",
-   "headline": "OYO parent PRISM and Atomberg debut on bourses today",
-   "headline_spoken": "OYO's parent company PRISM and appliance maker Atomberg list their shares on the stock exchanges today.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
+   "headline": "Atomberg jumps 31% on debut, OYO parent PRISM lists higher",
+   "headline_spoken": "Atomberg's shares jumped thirty-one per cent on debut, while OYO's parent PRISM listed slightly higher.",
+   "data_card": true,
+   "stat": "+31%",
+   "stat_label": "Atomberg listing gain on NSE",
+   "facts": [
+    "Atomberg opens at 166 rupees vs 127 issue price",
+    "Atomberg's IPO drew bids for 132 times the shares",
+    "OYO parent PRISM lists at 13.50 rupees, up 3.85%"
+   ],
    "scope": "common",
    "topic_id": "2026-12-18-oyo-atomberg-listing",
-   "body": "Two big new listings hit the stock exchanges today. PRISM, the parent company of hotel platform OYO, lists after its three thousand three hundred and fifty crore rupee public issue drew bids one point seven four times the shares on offer. The shares were sold at up to thirteen rupees each, valuing the company at around twenty-three thousand crore rupees. Pune-based fan and appliance maker Atomberg Technologies also lists, after its one thousand three hundred and twenty-nine crore rupee issue drew bids for more than one hundred and thirty-two times the shares on offer. Investors will watch whether the strong demand turns into listing-day gains.",
+   "body": "Fan and appliance maker Atomberg Technologies made a strong stock market debut today. Its shares opened at one hundred and sixty-six rupees on the National Stock Exchange, about thirty-one per cent above the issue price of one hundred and twenty-seven rupees. The Pune-based company's one thousand three hundred and twenty-nine crore rupee issue had drawn bids for more than one hundred and thirty-two times the shares on offer. PRISM, the parent company of hotel platform OYO, had a quieter start. Its shares opened at thirteen rupees and fifty paise, nearly four per cent above the issue price of thirteen rupees.",
    "image_query": "OYO hotel room India",
    "image_queries": [
     "OYO hotel room India",
     "ceiling fan factory India"
    ],
    "place_query": "National Stock Exchange Mumbai",
-   "sources_checked": "Inc42 final update 15 Dec 2026 (PRISM 1.74x, QIB 1.58x, retail 2.64x, NII 1.46x, Rs 3,350 cr fresh issue, band Rs 12-13, ~Rs 23,000 cr valuation), TechStory 15 Dec (1.74x, Rs 22,957 cr post-issue valuation, listing 18 Dec), Goodreturns 17 Dec (listing Friday 18 Dec NSE/BSE), Atomberg: PTI via The Week 15 Dec 2026 (132.55x, Rs 1,329 cr, band Rs 120-127, listing 18 Dec), arthneeti listing pages (both list Fri 18 Dec).",
-   "visual_check": "No official picture verified, so every line uses a VNN card. Stock footage (OYO hotel, fan factory) is possible as a fallback but is not used on these lines. Please check the opening prices after 10 am today.",
-   "no_official": "oyorooms (X), atomberg (X), NSEIndia (X), BSEIndia (X) – no listing-ceremony picture yet (ceremony is later today)",
+   "sources_checked": "NSEIndia (X) Atomberg listing post 18 Dec 10:15 IST; Upstox 18 Dec (Atomberg NSE 166 vs 127, +30.71%, BSE 164.90; PRISM 13.50 vs 13, +3.85%); Business Standard 18 Dec (Atomberg 31% premium); NewsBytes 18 Dec (PRISM 3.85% premium); research file 2026-12-18-oyo-atomberg-listing.",
+   "visual_check": "No stock shots: NSE India listing-ceremony photos on the Atomberg lines (group on stage, podium, bell), VNN cards for the PRISM lines.",
+   "no_official": "oyorooms (X), OYOIndia (X), riteshagar (X), BSEIndia (X) checked 18 Dec 10:40 IST - no PRISM listing picture or video; Atomberg listing photos from NSEIndia (X); no listing video posted yet.",
    "shots": [
     {
-     "line": "Two big new listings hit",
-     "card": {
-      "label": "IPO DEBUTS",
-      "title": "PRISM (OYO) and Atomberg",
-      "sub": "Both list on NSE and BSE today",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Fan and appliance maker Atomberg",
+     "image": "https://pbs.twimg.com/media/HZy6sChaIAACfkd?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "Its shares opened at one hundred",
+     "image": "https://pbs.twimg.com/media/HZy6tOybUAAcyId?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "The Pune-based company's one thousand",
+     "image": "https://pbs.twimg.com/media/HZy6ssKacAA3YGU?format=jpg&name=large",
+     "credit": "NSE India (X)"
     },
     {
      "line": "PRISM, the parent company of",
      "card": {
-      "label": "PRISM IPO",
-      "title": "Subscribed 1.74 times",
-      "sub": "3,350 crore rupees, all fresh issue",
+      "label": "PRISM (OYO)",
+      "title": "A quieter start",
+      "sub": "Listed on NSE and BSE today",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The shares were sold at",
+     "line": "Its shares opened at thirteen",
      "card": {
-      "label": "PRICE",
-      "title": "Up to 13 rupees a share",
-      "sub": "Valuation about 23,000 crore rupees",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Pune-based fan and appliance maker",
-     "card": {
-      "label": "ATOMBERG IPO",
-      "title": "Subscribed 132.55 times",
-      "sub": "1,329 crore rupees, 120-127 rupee band",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Investors will watch whether the",
-     "card": {
-      "label": "LISTING DAY",
-      "title": "Eyes on opening price",
-      "sub": "Trading starts 10 am",
+      "label": "PRISM LISTING",
+      "title": "13.50 rupees vs 13 issue price",
+      "sub": "Up nearly 4 per cent",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -1178,6 +1245,90 @@
       "label": "KEY DATES",
       "title": "Closes 21 December",
       "sub": "Listing planned 24 December",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Tokyo, Japan",
+   "icon": "globe",
+   "headline": "Bank of Japan lifts interest rate to highest since 1995",
+   "headline_spoken": "The Bank of Japan has raised its interest rate to the highest level since nineteen ninety-five.",
+   "data_card": true,
+   "stat": "1.5%",
+   "stat_label": "Bank of Japan policy rate",
+   "facts": [
+    "Bank of Japan raises key rate to 1.5% from 1.25%",
+    "Highest Japanese interest rate since 1995",
+    "Board votes 7-2 in favour of the quarter-point hike"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-18-boj-rate-hike-1-5",
+   "body": "Japan's central bank has raised its key interest rate to one point five per cent, the highest level since nineteen ninety-five. The Bank of Japan lifted the rate by a quarter of a percentage point from one point two five per cent at its policy meeting in Tokyo. Seven of the nine board members voted for the move, while two disagreed. A weak yen, which pushes up the cost of imports, has kept pressure on the bank to act. The yen strengthened briefly after the decision. Markets now await the governor's news conference for clues on more rate rises next year.",
+   "image_query": "tokyo financial district skyscrapers",
+   "image_queries": [
+    "tokyo financial district skyscrapers",
+    "japanese yen banknotes"
+   ],
+   "place_query": "Tokyo city skyline",
+   "sources_checked": "Aju Press 18 Dec 2026 (1.5%, 7-2 vote, highest in 31 years); FXStreet 18 Dec 2026 (1.25 to 1.50%, highest since 1995, 7-2, yen strengthened); Investing.com Asia FX 18 Dec (yen holds gains after BOJ hike); Bank_of_Japan_e (X) 18 Dec 'Change in the Guideline for Money Market Operations'.",
+   "no_official": "Bank_of_Japan_e (X) - text/link posts only, no photo or video; kantei (X) and JPN_PMO (X) - nothing on the decision; boj.or.jp - statement PDF only. VNN cards + Tokyo/yen stock.",
+   "visual_check": "Tokyo shot: Tokyo financial district towers for the line on the Tokyo policy meeting. Yen shot: Japanese yen banknotes for the weak-yen line. Trading screen: currency rates on a screen for the yen-reaction line. Foreign story, Japanese place, no India look needed.",
+   "shots": [
+    {
+     "line": "Japan's central bank has raised",
+     "card": {
+      "label": "RATE HIKE",
+      "title": "Bank of Japan: 1.5%",
+      "sub": "Highest since 1995",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Bank of Japan lifted the",
+     "query": "tokyo financial district skyscrapers",
+     "need": [
+      "tokyo",
+      "skyscraper"
+     ]
+    },
+    {
+     "line": "Seven of the nine board members",
+     "card": {
+      "label": "BOARD VOTE",
+      "title": "7 for, 2 against",
+      "sub": "Quarter-point rise from 1.25%",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A weak yen, which pushes",
+     "query": "japanese yen banknotes money",
+     "need": [
+      "yen",
+      "money"
+     ]
+    },
+    {
+     "line": "The yen strengthened briefly after",
+     "query": "currency exchange rate trading screen",
+     "need": [
+      "trading",
+      "screen"
+     ]
+    },
+    {
+     "line": "Markets now await the governor's",
+     "card": {
+      "label": "WHAT NEXT",
+      "title": "Governor's news conference",
+      "sub": "Clues on more rate rises in 2027",
       "facts": []
      },
      "credit": "VNN Graphics"
