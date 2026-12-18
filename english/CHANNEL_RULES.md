@@ -298,3 +298,6 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - No story may air without a real image or video. Order: original video/image of the event -> official X/PIB/organiser handle -> the organisation's logo, building or recent general footage (Google -> Google office footage; Supreme Court -> its building; BSE -> Dalal Street).
 - Never a guessed stock photo, an AI backdrop or a navy-only card. Cards take their backdrop from the story's first real image, so each card-heavy story must carry at least one image+credit shot.
 - qc.py now FAILS any story with no image+credit shot; `no_official` is no longer an excuse.
+
+## No dark side shade without text (Vijay, 18 Dec 2026)
+- A dark left-side shade may only appear behind a headline/caption that is actually on screen, and fades with it. Specials (VN_FEATURE=1, no headline panel) get only the thin top/bottom shading. Applies to all future Specials and bulletins (make_bulletin.py, `SPEC` -> `GRAD_TB`).
