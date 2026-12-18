@@ -879,6 +879,7 @@ def main(cfg_path, out_mp4):
         _g = np.zeros((H, W), np.uint8); _g[H - 210:, :] = (np.linspace(0, 1, 210) ** 1.6 * 205).astype(np.uint8)[:, None]
         chrome.alpha_composite(Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(_g, "L")]))
         cd.rectangle((0, H - SB, W, H), fill=NAVY); cd.rectangle((0, H - SB - 2, W, H - SB), fill=GOLD)
+        chrome.alpha_composite(BUG, (60, 50))   # Vijay, 18 Dec 2026 17:57: "VNN logo disappears in the special program" – the VNN corner logo stays on screen in every Special (logo only: no SPECIAL tag / act label, 8 Dec)
         _site = brand.WEBSITE.replace("https://", "").replace("http://", "").rstrip("/")
         _lw = text_w("LIVE", 22) + 30; _st = "VNN SPECIAL  |  " + _site; _sw2 = text_w(_st, 22) + 28
         cd.rectangle((24, H - 40, 24 + _lw, H - 10), fill=(225, 29, 46)); draw_text(cd, 24 + _lw // 2, H - 17, "LIVE", 22, anchor="m")

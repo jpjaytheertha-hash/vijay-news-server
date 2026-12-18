@@ -304,3 +304,6 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## Specials narrator = Google Puck (Vijay, 18 Dec 2026 17:51)
 - "The voice tone of the special program is not good. Use Google Puck voice for all." Specials (english-features.yml) now voice every line, headings and outro with Google Gemini TTS **Puck** (male Indian-newsreader brief). The old F5 Kore clone is off (`voice` default = gemini). Backup if Google fails: Microsoft Prabhat (male). The bulletin voice stays Fenrir.
+
+## VNN logo stays on screen in Specials (Vijay, 18 Dec 2026 17:57)
+- Specials show the VNN corner logo (top-left, logo only – no SPECIAL tag or act label) on every segment except the opening animation and end slates, which carry the logo themselves.
