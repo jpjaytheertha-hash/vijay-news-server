@@ -251,11 +251,16 @@ def normalize(text, spell=True, latin=True):
     text = re.sub(rf"([{KN}]+)\x01", r"\1", text).replace("\x01", "")
     # Vijay, 18 Dec 2026: "again the AI is pronounced as Aie...it should be said as A I" - ಎ ಐ was already split
     # correctly (both from Latin "AI" above and from any script that still writes the joined Kannada "ಎಐ", e.g.
-    # promo.py's voice lines, which _spell() splits into "ಎ ಐ" a few lines up) but a bare space between two
-    # vowel-sounding letters still glides into one blended sound ("Aie") in every voice engine - Kannada-style
-    # vowel sandhi across the word boundary. A comma forces a real pause so each letter is said on its own,
-    # the way real initials are read. Rule: claude/voice-ai-letters-rule.md
-    text = re.sub(r"ಎ ಐ", "ಎ, ಐ", text)
+    # promo.py's voice lines, which _spell() splits into "ಎ ಐ" a few lines up) but TWO THINGS still glide it back
+    # into one blended sound ("Aie"): (1) the 16 Dec initials-joiner just above this (INIT/_ISEP regex) treats a
+    # bare "ಎ ಐ" exactly like two single-letter initials and silently re-fuses it into "ಎಐ" with NO space at all
+    # (confirmed: normalize("...new AI model.") returned "...new ಎಐ model." - zero space - even though this line
+    # used to insert a space); (2) even where a bare space does survive, the voice still blends the two vowel
+    # letters across the word boundary (Kannada-style vowel sandhi). Match BOTH the fused and the spaced form
+    # here (this runs after the initials-joiner and after its \x01 marker is stripped, so it sees whichever form
+    # is actually left) and force a real comma pause so each letter is said on its own, the way real initials are
+    # read. Rule: claude/voice-ai-letters-rule.md
+    text = re.sub(r"ಎ\s*ಐ", "ಎ, ಐ", text)
     text = text.replace(";", ".")
     return re.sub(r"\s+", " ", text).strip()
 
