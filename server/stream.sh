@@ -73,6 +73,9 @@ yt_offline() {   # returns 0 only when YouTube clearly says the channel's /live 
   [ -n "$h" ] || return 1
   case "$h" in *'"isLiveNow":true'*|*'"isLive":true'*) return 1 ;; esac
   case "$h" in *LIVE_STREAM_OFFLINE*|*'"isLiveNow":false'*) return 0 ;; esac
+  # 18 Dec 2026: English sat dead 16:24→17:12 IST ("Preparing stream") – in that state /live is just the plain channel page
+  # (canonical = /channel/<id>, no watch?v=, none of the flags above), which used to count as "unclear = fine". It is OFFLINE.
+  case "$h" in *'rel="canonical" href="https://www.youtube.com/channel/'*) return 0 ;; esac
   return 1
 }
 
@@ -582,7 +585,7 @@ while true; do
     ING=$(ingest_now); set_out; echo "$(date '+%F %H:%M') YouTube ingest → $ING"; stop_stream; sleep 0.3; start_stream
   fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
-    [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in 3 s"; sleep 3; }
+    [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in ${VN_DROP_GAP:-45} s (a shorter gap left YouTube stuck on Preparing stream, 18 Dec)"; sleep ${VN_DROP_GAP:-45}; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
