@@ -51,26 +51,51 @@ def extruded_text(s, font, depth=14, top=GOLD2, bot=(235, 150, 20), side=(120, 6
     return out
 
 
-def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, ribbon, credit, handle="@VNNmedia", dur=8.0, fps=25):
+def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, ribbon, credit, handle="@VNNmedia", dur=8.0, fps=25, cutout=None):
     import cv2
     # ---- static background (parallax layer) ----
     bg = C.blue_base(W, H)
     base_np = np.array(bg.convert("RGB"))
-    # ---- photo panel (diagonal, duotone, 3D shadow) ----
-    stx, sbx = 640, 500
-    ph = Image.open(photo).convert("RGB").crop(crop); sc = 640 / ph.width; ph = ph.resize((int(ph.width * sc), int(ph.height * sc)), Image.LANCZOS)
-    duo = C.apply_duotone(ph, C.DEEP, (235, 244, 255))
-    mask = Image.new("L", (W, H), 0); ImageDraw.Draw(mask).polygon([(stx, 400), (W, 400), (W, 1280), (sbx, 1280)], fill=255)
-    pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); px = W - duo.width + 20; py = 520 - 0
-    # soft vertical fade at the photo bottom
-    fade = np.ones((duo.height, 1), np.float32); n = int(duo.height * 0.2); fade[-n:, 0] = np.linspace(1, 0, n)
-    pa = Image.fromarray((np.array(Image.new("L", duo.size, 255), np.float32) * fade).astype(np.uint8))
-    tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); tmp.paste(duo.convert("RGBA"), (px, 1280 - duo.height), pa)
-    tmp.putalpha(Image.fromarray(np.minimum(np.array(tmp.getchannel("A")), np.array(mask))))
-    shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sm = tmp.getchannel("A").filter(ImageFilter.GaussianBlur(26)); shadow.paste((0, 0, 20, 190), (-18, 22), sm)
-    pnl.alpha_composite(shadow); pnl.alpha_composite(tmp)
-    seam = Image.new("RGBA", (W, H), (0, 0, 0, 0)); C.seam_line(seam, (stx, 400), (sbx, 1280))
-    pnl.alpha_composite(seam)
+    # ---- player panel ----
+    if cutout:
+        # Vijay, 17 Dec 22:43 "the players image is looking like very poor skilled photo editor": no hard-edged duotone rectangle.
+        # The sourced OFFICIAL photo is cut out (rembg), kept in natural colour, and lit like the rest of the card:
+        # blue-gold glow behind, soft contact shadow, thin rim light on the edge, the bottom fading into the card.
+        pl = Image.open(cutout).convert("RGBA"); sc = 640 / pl.width; pl = pl.resize((640, int(pl.height * sc)), Image.LANCZOS)
+        px, py = W - pl.width + 50, 1280 - pl.height
+        al = pl.getchannel("A").filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.3))   # eat the halo, feather the edge
+        rgb = np.array(pl.convert("RGB"), np.float32); rgb = np.clip((rgb - 128) * 1.08 + 128 + 4, 0, 255)          # a touch of punch
+        rgb = rgb * np.array([0.96, 1.0, 1.06], np.float32)                                                          # cool IPL-night grade
+        pl = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB").convert("RGBA"); pl.putalpha(al)
+        pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
+        gd.ellipse((px - 140, py + 40, W + 160, 1360), fill=(70, 130, 255, 120)); gd.ellipse((px + 60, py + 200, W + 60, 1300), fill=(255, 190, 70, 70))
+        pnl.alpha_composite(glow.filter(ImageFilter.GaussianBlur(70)))
+        full = Image.new("RGBA", (W, H), (0, 0, 0, 0)); full.alpha_composite(pl, (px, py))
+        fa = np.array(full.getchannel("A"), np.float32)
+        sh = Image.new("RGBA", (W, H), (0, 0, 10, 0)); sh.putalpha(Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.GaussianBlur(24)).point(lambda v: int(v * 0.7)))
+        pnl.alpha_composite(sh, (-22, 18))
+        rim = Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.GaussianBlur(3))
+        rim_a = np.clip(fa - np.array(Image.fromarray(fa.astype(np.uint8)).filter(ImageFilter.MinFilter(9)), np.float32), 0, 255)
+        rl = Image.new("RGBA", (W, H), (150, 200, 255, 0)); rl.putalpha(Image.fromarray(rim_a.astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)).point(lambda v: int(v * 0.8)))
+        pnl.alpha_composite(full); pnl.alpha_composite(rl)
+        fade = np.ones((H, 1), np.float32); y0 = 1130; fade[y0:1290, 0] = np.linspace(1, 0, 160); fade[1290:, 0] = 0
+        pnl.putalpha(Image.fromarray((np.array(pnl.getchannel("A"), np.float32) * fade).astype(np.uint8)))
+    else:
+        # ---- photo panel (diagonal, duotone, 3D shadow) ----
+        stx, sbx = 640, 500
+        ph = Image.open(photo).convert("RGB").crop(crop); sc = 640 / ph.width; ph = ph.resize((int(ph.width * sc), int(ph.height * sc)), Image.LANCZOS)
+        duo = C.apply_duotone(ph, C.DEEP, (235, 244, 255))
+        mask = Image.new("L", (W, H), 0); ImageDraw.Draw(mask).polygon([(stx, 400), (W, 400), (W, 1280), (sbx, 1280)], fill=255)
+        pnl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); px = W - duo.width + 20; py = 520 - 0
+        fade = np.ones((duo.height, 1), np.float32); n = int(duo.height * 0.2); fade[-n:, 0] = np.linspace(1, 0, n)
+        pa = Image.fromarray((np.array(Image.new("L", duo.size, 255), np.float32) * fade).astype(np.uint8))
+        tmp = Image.new("RGBA", (W, H), (0, 0, 0, 0)); tmp.paste(duo.convert("RGBA"), (px, 1280 - duo.height), pa)
+        tmp.putalpha(Image.fromarray(np.minimum(np.array(tmp.getchannel("A")), np.array(mask))))
+        shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sm = tmp.getchannel("A").filter(ImageFilter.GaussianBlur(26)); shadow.paste((0, 0, 20, 190), (-18, 22), sm)
+        pnl.alpha_composite(shadow); pnl.alpha_composite(tmp)
+        seam = Image.new("RGBA", (W, H), (0, 0, 0, 0)); C.seam_line(seam, (stx, 400), (sbx, 1280))
+        pnl.alpha_composite(seam)
     # ---- static texts ----
     logo = brand.full(84); top_l = Image.new("RGBA", (W, H), (0, 0, 0, 0)); top_l.alpha_composite(logo.convert("RGBA"), (36, 34))
     tf = F(32); tw = int(ImageDraw.Draw(Image.new("L", (4, 4))).textlength(tag, font=tf)) + 54
@@ -141,5 +166,5 @@ def build_reel(out_mp4, photo, crop, tag, head, sub, num, num_suffix, chips, rib
 
 
 if __name__ == "__main__":
-    build_reel("/tmp/ipl/baker_anim.mp4", "/tmp/ipl/baker.jpg", (0, 70, 620, 1010), "IPL 2027 • AUCTION", "SECOND-COSTLIEST|BUY SO FAR", "Sonny Baker goes to Delhi Capitals", "24", "CRORE",
-               [("DELHI CAPITALS", "blue"), ("ENGLAND • FAST BOWLER", "blue"), ("SOLD", "red")], "ONLY PATHIRANA (28 CR) COST MORE", "Photo: IPL (X)")
+    build_reel("/tmp/ipl/baker_anim2.mp4", "/tmp/ipl/baker.jpg", (0, 70, 620, 1010), "IPL 2027 • AUCTION", "SECOND-COSTLIEST|BUY SO FAR", "Sonny Baker goes to Delhi Capitals", "24", "CRORE",
+               [("DELHI CAPITALS", "blue"), ("ENGLAND • PACER", "blue"), ("SOLD", "red")], "ONLY PATHIRANA (28 CR) COST MORE", "Photo: IPL (X)", cutout="/tmp/ipl/baker_player.png", dur=4.0)
