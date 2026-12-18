@@ -23,6 +23,9 @@ jobs:
             local h; h=$(curl -fsSL -m 25 -A "Mozilla/5.0" -H "Accept-Language: en" -b "CONSENT=YES+1; SOCS=CAI" "https://www.youtube.com/channel/$1/live" 2>/dev/null | head -c 3000000) || { echo unknown; return; }
             case "$h" in *'"isLiveNow":true'*|*'"isLive":true'*) echo live; return;; esac
             case "$h" in *LIVE_STREAM_OFFLINE*|*'"isLiveNow":false'*) echo offline; return;; esac
+            # 18 Dec: with no broadcast YouTube serves the plain channel page (canonical = /channel/..., no watch?v=) and
+            # none of the flags above -> that is OFFLINE too (the English stream was down for hours and stayed "unknown").
+            case "$h" in *'rel="canonical" href="https://www.youtube.com/channel/'*) echo offline; return;; esac
             echo unknown
           }
           for pair in english:UCxjASXuE7XMOMKaCPmML0Cw kannada:UCU6Jmy4g_BcI4o7QvPehLdg; do
