@@ -517,13 +517,28 @@ def breaking_badge(t):
     return _bdg[key]
 
 def tag_chip(s):
+    # Vijay, 18 Dec 2026 17:46 IST: "the label below the logo... In the special program when there is no
+    # categories a dot appears in the box. Remove it when no text." This chip used to always draw "• " + place
+    # even when the category (tag) and/or place is empty (no section set, e.g. some Specials) - leaving a lone
+    # "•" bullet sitting alone in the box with nothing before or after it. Now: the place segment ("• <place>")
+    # is only drawn when place is non-empty; the tag/category box is only drawn when tag is non-empty; and if
+    # BOTH are empty, no chip is drawn at all (an empty 1x1 transparent image) rather than an empty box.
     if s["headline"] not in _chipc:
-        tw_ = text_w(s["tag"], 28); pw_ = text_w("• " + s["place"], 28)
-        im = Image.new("RGBA", (int(tw_ + pw_ + 120), 56), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        d.rounded_rectangle((0, 0, im.width - 1, 55), 12, fill=(4, 10, 28, 170))
-        d.rounded_rectangle((0, 0, int(tw_ + 40), 55), 12, fill=RED); draw_text(d, 20, 40, s["tag"], 28)
-        draw_text(d, tw_ + 62, 40, "• " + s["place"], 28, fill=GOLD)
-        _chipc[s["headline"]] = im
+        tag_ = (s.get("tag") or "").strip(); place_ = (s.get("place") or "").strip()
+        if not tag_ and not place_:
+            _chipc[s["headline"]] = Image.new("RGBA", (1, 1), (0, 0, 0, 0))
+        else:
+            tw_ = text_w(tag_, 28) if tag_ else 0
+            place_txt = ("• " + place_) if place_ else ""
+            pw_ = text_w(place_txt, 28) if place_txt else 0
+            pad_tag = 40 if tag_ else 0
+            im = Image.new("RGBA", (int(tw_ + pw_ + (120 if tag_ and place_txt else 70)), 56), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+            d.rounded_rectangle((0, 0, im.width - 1, 55), 12, fill=(4, 10, 28, 170))
+            if tag_:
+                d.rounded_rectangle((0, 0, int(tw_ + pad_tag), 55), 12, fill=RED); draw_text(d, 20, 40, tag_, 28)
+            if place_txt:
+                draw_text(d, (tw_ + 62 if tag_ else 20), 40, place_txt, 28, fill=GOLD)
+            _chipc[s["headline"]] = im
     return _chipc[s["headline"]]
 TEXTIMG = set()   # Vijay, 28 Nov 13:08: shots that carry their own text (our graphics, posters) – no front text over them
 
