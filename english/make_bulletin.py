@@ -1170,7 +1170,7 @@ def main(cfg_path, out_mp4):
     GRAD = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if brolls and FULLB:
         xs = np.linspace(0, 1, W); ys = np.linspace(0, 1, H)
-        ax = np.clip(1.15 - xs / 0.62, 0, 1) ** 1.4 * 205
+        ax = np.clip(1.0 - xs / 0.50, 0, 1) ** 1.6 * 150   # 18 Dec: narrower + lighter side shade (was 62 % wide, 205)
         ay = np.maximum(np.clip(1 - ys / 0.20, 0, 1) * 150, np.clip((ys - 0.72) / 0.28, 0, 1) * 170)
         a = np.clip(np.maximum(ax[None, :], ay[:, None]), 0, 225).astype(np.uint8)
         GRAD = Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [Image.fromarray(a, "L")])
@@ -1556,8 +1556,10 @@ def main(cfg_path, out_mp4):
                     v = bim.convert("RGBA"); al = min(1, lt / 0.5)
                     fr = v if al >= 1 else Image.blend(fr, v, al)
                 if os.environ.get("VN_CAPTIONS", "1") == "1":
-                    _gl = 1 - min(1, max(0, lt - HEAD_HOLD) / 0.5)
-                    fr.alpha_composite(GRAD_FADE[int(round(_gl * 10))])
+                    _gl = min(1, lt / 0.2) * (1 - min(1, max(0, lt - HEAD_HOLD) / 0.5))   # fades in/out together with the headline text
+                    # Vijay, 18 Dec 17:43: the dark side shadow came and went and blocked the picture. It exists only to
+                    # back the headline text, so no headline panel (SPEC layout) -> no side shadow; only top/bottom shading.
+                    fr.alpha_composite(GRAD_TB if SPEC else GRAD_FADE[int(round(_gl * 10))])
                 else: fr.alpha_composite(GRAD)
                 fr.alpha_composite(chrome)
                 if not SPEC: o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
