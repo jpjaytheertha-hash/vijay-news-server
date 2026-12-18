@@ -369,16 +369,24 @@ def tag_chip_img(s):
     return _TAGC[k]
 
 def credit_label(txt):
-    """Top-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)")."""
-    if txt not in _CL and "VNN" in txt:   # our own graphics: VNN as the logo, never plain text (Vijay 30 Nov 13:06)
-        t_ = brand.logo_text(txt, 22, weight=600); w_ = t_.width + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0))
-        ImageDraw.Draw(im).rounded_rectangle((0, 0, w_ - 1, 39), 10, fill=(0, 0, 0, 150)); im.alpha_composite(t_, (20, (40 - t_.height) // 2 + 2))
-        _CL[txt] = im
-    if txt not in _CL:
-        w_ = int(round(text_w(txt, 22, False))) + 40; im = Image.new("RGBA", (w_, 40), (0, 0, 0, 0)); d_ = ImageDraw.Draw(im)
-        d_.rounded_rectangle((0, 0, w_ - 1, 39), 10, fill=(0, 0, 0, 150)); draw_text(d_, w_ // 2, 29, txt, 22, anchor="m", bold=False)
-        _CL[txt] = im
-    return _CL[txt]
+    """Bottom-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)").
+    Vijay, 18 Dec 2026 21:08: smaller font, no black box, sits a little higher so it never covers the on-screen text.
+    Legibility without a box: a soft dark halo behind the text."""
+    if txt in _CL: return _CL[txt]
+    SZ = 16
+    if "VNN" in txt:   # our own graphics: VNN as the logo, never plain text (Vijay 30 Nov 13:06)
+        t_ = brand.logo_text(txt, SZ, weight=600)
+        w_, h_ = t_.width + 24, t_.height + 16; im = Image.new("RGBA", (w_, h_), (0, 0, 0, 0))
+        im.alpha_composite(t_, (12, 8))
+    else:
+        w_ = int(round(text_w(txt, SZ, False))) + 24; h_ = 34
+        mask = Image.new("L", (w_, h_), 0); draw_text(ImageDraw.Draw(mask), w_ // 2, 23, txt, SZ, fill=255, anchor="m", bold=False)
+        halo = Image.new("RGBA", (w_, h_), (0, 0, 0, 0)); halo.putalpha(mask.filter(ImageFilter.GaussianBlur(3)).point(lambda v: min(255, int(v * 2.2))))
+        im = halo; ImageDraw.Draw(im)
+        txtim = Image.new("RGBA", (w_, h_), (0, 0, 0, 0)); draw_text(ImageDraw.Draw(txtim), w_ // 2, 23, txt, SZ, fill=(255, 255, 255, 235), anchor="m", bold=False)
+        im.alpha_composite(txtim)
+    _CL[txt] = im
+    return im
 
 def paste_clip(fr, im, cx, bottom):
     x0, y0 = int(cx - im.width / 2), int(bottom - im.height)
@@ -1606,7 +1614,7 @@ def main(cfg_path, out_mp4):
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
                 if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
                     _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
-                    _cl_ = credit_label(_ct); _cy_ = H - 124 - _cl_.height   # bottom-right above the ticker (Vijay, 5 Dec 2026)
+                    _cl_ = credit_label(_ct); _cy_ = H - 156 - _cl_.height   # bottom-right, a little above the ticker so it never covers text (Vijay 5 Dec; raised 18 Dec 21:08)
                     if SPEC: _cy_ = 50   # top-right; the top-left is empty in a Special since 8 Dec 2026
                     fr.alpha_composite(_cl_, (W - 60 - _cl_.width, _cy_))
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))

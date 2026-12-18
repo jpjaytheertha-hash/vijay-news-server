@@ -307,3 +307,6 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## VNN logo stays on screen in Specials (Vijay, 18 Dec 2026 17:57)
 - Specials show the VNN corner logo (top-left, logo only – no SPECIAL tag or act label) on every segment except the opening animation and end slates, which carry the logo themselves.
+
+## Picture/video credit placement (Vijay, 18 Dec 2026 21:08)
+- Bottom-right, a little higher above the ticker (H-156), small font (16 px), NO black box (soft dark halo only), so it never covers on-screen text.
