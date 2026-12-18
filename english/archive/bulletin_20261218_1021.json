@@ -593,12 +593,12 @@
    "image_query": "solar panels farm india",
    "image_queries": [
     "solar panels farm india",
-    "indian steel plant workers"
+    "solar panels farm india sunlight"
    ],
    "place_query": "",
    "sources_checked": "FinMinIndia (X) 17 Dec 2026 release post; PIB_India (X) 18 Dec 10:27 IST post; Business Standard 17 Dec 2026 (tiers, sectors, committees, voluntary, living document); newsage.in.",
    "no_official": "FinMinIndia (X) and PIB_India (X) posted only the framework cover (used); no video of the release on FinMinIndia, PIB_India, dea.gov.in.",
-   "visual_check": "Steel shot: Indian steel plant / molten metal for the heavy-industry line. Bank shot: Indian bank branch for the banks-and-investors line. Solar shot: Indian solar farm for clean energy line. All plainly match their lines; renderer India-strict pass.",
+   "visual_check": "Solar shot: solar farm aerial (tags solar farm, renewable energy) for the clean-energy line; steel and bank stock searches found nothing matching, so those lines are VNN cards.",
    "shots": [
     {
      "line": "India now has an official guide",
@@ -618,19 +618,23 @@
     },
     {
      "line": "It sorts economic activities into",
-     "query": "indian steel plant molten metal workers",
-     "need": [
-      "steel",
-      "metal"
-     ]
+     "card": {
+      "label": "TWO CATEGORIES",
+      "title": "Climate-supportive and transition",
+      "sub": "Steel and cement among priority sectors",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Banks, investors and companies can",
-     "query": "indian bank branch customers counter",
-     "need": [
-      "bank",
-      "india"
-     ]
+     "card": {
+      "label": "WHO USES IT",
+      "title": "Banks, investors, companies",
+      "sub": "Loans, bonds and funds - voluntary guide",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The aim is to draw more",
@@ -816,10 +820,10 @@
    "scope": "common",
    "topic_id": "2026-12-18-us-house-rejects-defence-bill",
    "body": "The United States House of Representatives has rejected the annual defence bill for the third time in less than a week. The measure, worth about one point one five trillion dollars, failed by two hundred and sixteen votes to two hundred and five. Most Democrats opposed it because it sets no limits on spending for the war with Iran, and fifteen Republicans joined them. The bill has passed every year since nineteen sixty-one. If it fails, pay raises for troops and new construction projects would be put on hold, though the Pentagon keeps running.",
-   "image_query": "capitol building washington",
+   "image_query": "us capitol dome washington dc",
    "image_queries": [
-    "capitol building washington",
-    "pentagon building"
+    "us capitol dome washington dc",
+    "capitol building washington"
    ],
    "place_query": "Washington capitol",
    "sources_checked": "Al Jazeera 17 Dec 2026 (216-205, third time in a week, 15 Republicans, NDAA passed every year since 1961, Burchett/Spartz quotes, Thune), Just Security Early Edition 17 Dec (House defeated NDAA, short of two-thirds for expedited passage).",
@@ -1272,12 +1276,12 @@
    "image_query": "tokyo financial district skyscrapers",
    "image_queries": [
     "tokyo financial district skyscrapers",
-    "japanese yen banknotes"
+    "currency exchange rate trading screen"
    ],
    "place_query": "Tokyo city skyline",
    "sources_checked": "Aju Press 18 Dec 2026 (1.5%, 7-2 vote, highest in 31 years); FXStreet 18 Dec 2026 (1.25 to 1.50%, highest since 1995, 7-2, yen strengthened); Investing.com Asia FX 18 Dec (yen holds gains after BOJ hike); Bank_of_Japan_e (X) 18 Dec 'Change in the Guideline for Money Market Operations'.",
    "no_official": "Bank_of_Japan_e (X) - text/link posts only, no photo or video; kantei (X) and JPN_PMO (X) - nothing on the decision; boj.or.jp - statement PDF only. VNN cards + Tokyo/yen stock.",
-   "visual_check": "Tokyo shot: Tokyo financial district towers for the line on the Tokyo policy meeting. Yen shot: Japanese yen banknotes for the weak-yen line. Trading screen: currency rates on a screen for the yen-reaction line. Foreign story, Japanese place, no India look needed.",
+   "visual_check": "Tokyo shot: Tokyo financial-district towers (tags tokyo, japan, financial district) for the Tokyo policy-meeting line. Trading screen: forex rates on a screen for the yen-reaction line. Weak-yen line is a VNN card (stock yen search returned US dollar notes - rejected).",
    "shots": [
     {
      "line": "Japan's central bank has raised",
@@ -1309,11 +1313,13 @@
     },
     {
      "line": "A weak yen, which pushes",
-     "query": "japanese yen banknotes money",
-     "need": [
-      "yen",
-      "money"
-     ]
+     "card": {
+      "label": "WEAK YEN",
+      "title": "Imports cost more",
+      "sub": "Pressure on the Bank of Japan to act",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The yen strengthened briefly after",
