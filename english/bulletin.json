@@ -91,70 +91,61 @@
    "tag": "NATIONAL",
    "place": "Asansol, West Bengal",
    "icon": "pin",
-   "headline": "Bengal mine toll hits 36; Centre orders audit of all mines",
-   "headline_spoken": "The Bengal coal mine death toll rises to thirty-six, and the Centre orders a safety audit of every mine in the country.",
+   "headline": "Bengal mine toll rises to 42 as rescuers go deeper",
+   "headline_spoken": "The death toll in the Bengal coal mine explosion has risen to forty-two, as rescuers push deeper into the mine.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-18-bengal-mine-toll-36-safety-audit",
-   "body": "The death toll in the Chinakuri coal mine explosion in West Bengal's Paschim Bardhaman district has risen to thirty-six, after eighteen more bodies were found inside. At least twenty-eight workers are still feared trapped, and mining experts say their chances of survival are now remote. Union Coal and Mines Minister G Kishan Reddy has announced a safety audit of all mines in the country, public and private, to be led by the Directorate General of Mines Safety. Rescue teams still have about one point three kilometres to cover, and experts warn of possible secondary explosions. Police have arrested a third accused, the manager of the private firm that was extracting coal.",
+   "body": "The death toll in the Chinakuri coal mine explosion in West Bengal's Paschim Bardhaman district has risen to forty-two, after rescuers found six more bodies deep inside the mine today. Rescue teams have now reached about three thousand metres into the mine, but around seven hundred metres are still to be searched. Dangerous levels of methane and carbon monoxide are slowing the work, and officials warn of the risk of another explosion. Union Coal and Mines Minister G Kishan Reddy has ordered a safety audit of every mine in the country, public and private. Police have so far arrested three people, including the manager of the private firm that was extracting coal.",
    "image_query": "coal mine rescue team entrance",
    "image_queries": [
     "coal mine rescue team entrance",
     "coal mine safety inspection India"
    ],
    "place_query": "Asansol West Bengal",
-   "sources_checked": "The Hindu 18 Dec 2026 02:00 IST (Union government to conduct safety audit of all coal mines, article71828212), Hindustan Times 17 Dec 2026 22:49 IST (Asansol mine blast: Toll mounts to 36), Hindu live blog 18 Dec 02:13 IST (18 more bodies, toll 36).",
-   "visual_check": "Sensitive (deaths): no stock. Coal Minister G Kishan Reddy's own X photo (viewed in the 17 Dec edition) on his line; other lines VNN cards. NEW DEVELOPMENT vs prev headline 'toll rises to 33': toll now 36 + nationwide mine safety audit announced + third arrest. All shots are VNN info cards; no official picture found. Sensitive story: no stock.",
+   "sources_checked": "The Statesman 18 Dec 2026 (toll 42, Coal India 6 am update: 3,000 m zone, ~700 m unexplored), ANI 18 Dec 10:45 IST (toll rises to 42 as six more bodies located), AP via Local10 18 Dec (toll 42); earlier: The Hindu 18 Dec 02:00 IST (safety audit of all mines), Hindustan Times 17 Dec (third arrest); G Kishan Reddy (X) site-review photos.",
+   "visual_check": "Sensitive (deaths): no stock. G Kishan Reddy's own X photos from the mine site (looked at 13:38 IST): rescue teams in helmets with the minister, the minister and rescue expert studying mine maps, the minister at the review table – on the toll, rescue-progress and audit lines. Gas line and arrest line are VNN cards. NEW vs 10:21 edition: toll 36 -> 42, rescuers at 3,000 m.",
    "shots": [
     {
      "line": "The death toll in the Chinakuri",
-     "card": {
-      "label": "MINE TRAGEDY",
-      "title": "Toll rises to 36",
-      "sub": "Chinakuri mine, Paschim Bardhaman, West Bengal",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HZwMIlabEAAZUob?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "At least twenty-eight workers are still",
+     "line": "Rescue teams have now reached",
+     "image": "https://pbs.twimg.com/media/HZwMJH4bgAEQLIl?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X)"
+    },
+    {
+     "line": "Dangerous levels of methane and",
      "card": {
-      "label": "STILL TRAPPED",
-      "title": "At least 28 missing",
-      "sub": "Experts say survival chances remote",
+      "label": "RESCUE",
+      "title": "700 metres still to search",
+      "sub": "Methane and carbon monoxide slow the teams",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
      "line": "Union Coal and Mines Minister G",
-     "image": "https://pbs.twimg.com/media/HZuJVW0bsAErZ23?format=jpg&name=large",
+     "image": "https://pbs.twimg.com/media/HZwMH29bQAAX63B?format=jpg&name=large",
      "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "Rescue teams still have about one",
-     "card": {
-      "label": "RESCUE",
-      "title": "1.3 km still to cover",
-      "sub": "Risk of secondary explosions",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Police have arrested a third accused,",
+     "line": "Police have so far arrested",
      "card": {
       "label": "ARREST",
-      "title": "Third accused held",
-      "sub": "Manager of private coal firm",
+      "title": "Three accused held",
+      "sub": "Including manager of private coal firm",
       "facts": []
      },
      "credit": "VNN Graphics"
     }
-   ]
+   ],
+   "video_checked": "PIB_India (X) 17 Dec rescue video and kishanreddybjp (X) 17 Dec video are portrait 1080x1920 – not used (rule: no portrait clips)."
   },
   {
    "section": "National News",
@@ -372,6 +363,73 @@
       "facts": []
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Collegium picks ASG K.M. Nataraj for Supreme Court",
+   "headline_spoken": "The Supreme Court Collegium has recommended Additional Solicitor General K M Nataraj as a judge of the Supreme Court.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-collegium-km-nataraj-supreme-court",
+   "body": "The Supreme Court Collegium, led by Chief Justice of India Surya Kant, has recommended Additional Solicitor General K M Nataraj for appointment as a judge of the Supreme Court. Nataraj, a senior advocate from Puttur in Karnataka's Dakshina Kannada district, began his practice at a magistrate's court in Mangaluru in the early nineteen nineties. He went on to serve as Karnataka's Additional Advocate General, and has argued the Union government's cases in the Supreme Court as Additional Solicitor General since twenty nineteen. If the Centre clears the name, he will be only the twelfth lawyer to go straight from the Bar to the top court. The court now has thirty-six judges against a sanctioned strength of thirty-eight.",
+   "image_query": "supreme court of india building",
+   "image_queries": [
+    "supreme court of india building",
+    "indian lawyers court corridor"
+   ],
+   "place_query": "",
+   "sources_checked": "Bar & Bench 18 Dec 2026, The Tribune 18 Dec 2026 (research file 2026-12-18-collegium-km-nataraj-supreme-court; also SC Observer (X), SCC Online).",
+   "no_official": "No official photo or video of K M Nataraj: PIB_India, LawMinIndia, arjunrammeghwal, CMofKarnataka, sansad_tv, PIB_Bengaluru (X) checked 18 Dec 13:20 IST. Supreme Court lines use the court's official file footage (Ministry of I&B video, Sansad TV photo); his career lines are VNN cards.",
+   "shots": [
+    {
+     "line": "The Supreme Court Collegium, led",
+     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
+     "start": 3,
+     "dur": 5,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "line": "Nataraj, a senior advocate from",
+     "card": {
+      "label": "FROM THE BAR",
+      "title": "K M Nataraj",
+      "sub": "Senior advocate from Puttur, Dakshina Kannada",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He went on to serve",
+     "card": {
+      "label": "CAREER",
+      "title": "Additional Solicitor General",
+      "sub": "In the Supreme Court since 2019; earlier Karnataka Additional Advocate General",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "If the Centre clears the",
+     "card": {
+      "label": "IF CLEARED",
+      "title": "12th judge straight from the Bar",
+      "sub": "Name now goes to the Centre",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The court now has thirty-six",
+     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
     }
    ]
   },
@@ -2250,6 +2308,60 @@
       "air conditioner",
       "building"
      ]
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Guwahati, Assam",
+   "icon": "pin",
+   "headline": "Indian scientists decode genome of native Ghoongroo pig",
+   "headline_spoken": "Indian scientists have decoded the complete genome of the Ghoongroo, India's first registered pig breed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-icar-ghoongroo-pig-genome",
+   "body": "Scientists of the Indian Council of Agricultural Research have decoded the complete genetic blueprint of the Ghoongroo, an indigenous Indian pig breed. The black-coated Ghoongroo, first found in West Bengal and now reared across Assam and the north-east, is the first pig breed ever registered in India. A team at the National Research Centre on Pig in Guwahati sequenced two animals, producing more than five hundred and twenty-seven million pairs of genetic readings. The data, now free for anyone on a global genome database, can help find genes for large litters, heat tolerance and resistance to diseases such as African swine fever. For students, it shows how genome science can protect native animals and raise the incomes of small farmers.",
+   "image_query": "pig farm india",
+   "image_queries": [
+    "pig farm india",
+    "genetics laboratory scientist dna"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 18 Dec 12:04 IST and ICAR (X) 18 Dec 10:27 IST official posts; businessline 18 Dec 2026; Tripura Star News 18 Dec 2026 (release text, NCBI PRJNA1522140); Business News Week 18 Dec 2026.",
+   "no_official": "No official VIDEO: icarindia, PIB_India, ChouhanShivraj (X) checked 18 Dec 13:35 IST – photos and posters only.",
+   "visual_check": "No stock. Looked at all pictures 13:35 IST: PIB's two clean photos of the black Ghoongroo pig in its pen (lines 1-2); ICAR's own posters 'What has been achieved' (NCBI, ICAR-NRCP Guwahati), 'Why is genome sequencing important' (litter size, heat, feed, African swine fever) and 'A bigger impact' (rural livelihoods, North-East) on lines 3-5, textimg.",
+   "shots": [
+    {
+     "line": "Scientists of the Indian Council",
+     "image": "https://pbs.twimg.com/media/HZzTYxnbIAAzzVS?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The black-coated Ghoongroo, first found",
+     "image": "https://pbs.twimg.com/media/HZzTZiSasAAzozC?format=png&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "A team at the National",
+     "image": "https://pbs.twimg.com/media/HZy9Wy1bsAAzrQm?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
+    },
+    {
+     "line": "The data, now free for",
+     "image": "https://pbs.twimg.com/media/HZy9ZYqbwAAScIH?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
+    },
+    {
+     "line": "For students, it shows how",
+     "image": "https://pbs.twimg.com/media/HZy9akHaQAAIfHX?format=jpg&name=large",
+     "credit": "ICAR (X)",
+     "textimg": true
     }
    ]
   },
