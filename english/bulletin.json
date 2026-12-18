@@ -217,6 +217,58 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "India, US navies sign pact to rescue each other's submarines",
+   "headline_spoken": "The Indian Navy and the United States Navy have signed a pact to help rescue each other's submarines in an emergency.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-india-us-navy-submarine-rescue-moa",
+   "body": "The navies of India and the United States have agreed to come to each other's help if a submarine gets into trouble at sea. Under a new memorandum of arrangement, each navy can use the other's submarine rescue assets to search for and rescue crews in distress. India already operates its own Deep Submergence Rescue Vehicle, a small rescue submarine that can reach a stricken boat deep under water. The pact also provides for exchange visits, access to shore facilities, yearly tabletop exercises and joint drills. It has been signed under the ten-year framework for the India-US major defence partnership, agreed in October last year.",
+   "image_query": "indian navy ship at sea",
+   "image_queries": [
+    "indian navy ship at sea",
+    "submarine at sea navy"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 18 Dec 2026 post 2133838532057968959 (Ministry of Defence), Bharat Shakti 18 Dec, IANS via The Hawk / Nation Press 18 Dec (research file 2026-12-18-india-us-navy-submarine-rescue-moa).",
+   "visual_check": "No stock. Looked at all: PIB photo of the US and Indian admirals signing at a table with both flags; PIB photo of a rescue submersible under water; Indian Navy file video (Exercise Pacific Reach 2025) from inside a rescue submersible diving, 1280x720 landscape; PIB photo of an Indian Navy rescue support ship at sea; PIB photo of the two officers with flags after signing.",
+   "shots": [
+    {
+     "line": "The navies of India and",
+     "image": "https://pbs.twimg.com/media/HZzqugRbIAAxukU?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Under a new memorandum of",
+     "image": "https://pbs.twimg.com/media/HZzqv4_aAAAC6MP?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "India already operates its own",
+     "image": "https://video.twimg.com/ext_tw_video/1973382798149869568/pu/vid/avc1/1280x720/zbE-zzn2ePzeo69A.mp4",
+     "start": 8,
+     "dur": 8,
+     "credit": "Indian Navy (X) • File video"
+    },
+    {
+     "line": "The pact also provides for",
+     "image": "https://pbs.twimg.com/media/HZzqw-kbAAArybX?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "It has been signed under",
+     "image": "https://pbs.twimg.com/media/HZzqvNibUAAkuqm?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Ferozepur, Punjab",
    "icon": "pin",
    "headline": "BSF shoots dead armed Pakistani intruder in Ferozepur",
@@ -1240,82 +1292,6 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
-   "place": "Mumbai, Maharashtra",
-   "icon": "pin",
-   "headline": "Carlsberg India's 3,673-crore IPO gets a slow start",
-   "headline_spoken": "The public issue of Carlsberg India, maker of Tuborg beer, got off to a slow start.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-18-carlsberg-india-ipo",
-   "body": "Carlsberg India, the maker of Tuborg and Carlsberg Elephant beers, has opened its three thousand six hundred and seventy-three crore rupee share sale. The entire issue is an offer for sale by its promoter, South Asian Breweries, so the company itself gets no new money. Shares are priced between four hundred and four and four hundred and twenty-five rupees, valuing the brewer at about twenty-four thousand, five hundred crore rupees. By midday on the first day, bids covered only about a fifth of the shares on offer. The issue stays open until early next week, with listing planned soon after.",
-   "image_query": "beer bottling plant India",
-   "image_queries": [
-    "beer bottling plant India",
-    "Tuborg beer bottles"
-   ],
-   "place_query": "",
-   "sources_checked": "PTI via YourStory 14 Dec 2026 (band Rs 404-425, Rs 3,673 cr OFS of 8.64 cr shares, ~Rs 24,485 cr valuation, opens 17 Dec, closes 21 Dec, listing 24 Dec, FY26 revenue Rs 8,708.8 cr, profit Rs 534.51 cr), Kotak Neo 13 Dec 2026 (OFS by South Asian Breweries, dates), arthneeti subscription page (0.22x at 1 pm, 17 Dec).",
-   "visual_check": "No official picture verified, so all lines use VNN cards. The day-one subscription is a midday figure (0.22 times), so the body says 'by midday'. The full-day figure was not available.",
-   "no_official": "CarlsbergGroup (X), carlsberggroup.com newsroom, carlsbergindia website – no IPO picture found",
-   "shots": [
-    {
-     "line": "Carlsberg India, the maker of",
-     "card": {
-      "label": "IPO",
-      "title": "Carlsberg India IPO",
-      "sub": "3,673 crore rupees",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The entire issue is an",
-     "card": {
-      "label": "OFFER FOR SALE",
-      "title": "Promoter sells shares",
-      "sub": "South Asian Breweries; no fresh issue",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Shares are priced between four",
-     "card": {
-      "label": "PRICE BAND",
-      "title": "404 to 425 rupees",
-      "sub": "Valuation about 24,485 crore rupees",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "By midday on the first",
-     "card": {
-      "label": "DAY ONE",
-      "title": "0.22 times subscribed",
-      "sub": "By 1 pm on day one",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The issue stays open until early",
-     "card": {
-      "label": "KEY DATES",
-      "title": "Closes 21 December",
-      "sub": "Listing planned 24 December",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
    "place": "Tokyo, Japan",
    "icon": "globe",
    "headline": "Bank of Japan lifts interest rate to highest since 1995",
@@ -2231,6 +2207,62 @@
       "facts": []
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "Puducherry",
+   "icon": "pin",
+   "headline": "President Murmu opens national children's science fair",
+   "headline_spoken": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry",
+   "body": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry, where students from across India show their own inventions. The fifty-third Rashtriya Bal Vaigyanik Pradarshani, run by the National Council of Educational Research and Training, is on for six days by the sea front. Its theme is science for a developed and self-reliant India, with working models on green energy, farming, plastics, saving water and health. The President walked through the stalls and spoke to the young exhibitors about their projects. Later, at the Auroville Literature Festival, she said technology can help preserve fragile manuscripts and bring books to readers in many languages. For students, it shows how classroom science can solve real problems close to home.",
+   "image_query": "indian students science exhibition models",
+   "image_queries": [
+    "indian students science exhibition models",
+    "indian school students science project"
+   ],
+   "place_query": "",
+   "sources_checked": "President of India (X) 18 Dec 2026 posts 2133837460144787560, 2133851073102373019, 2133826753798049856; Mangalorean.com (IANS) preview with NCERT, theme and dates; Social News XYZ / Nation Press (IANS) 18 Dec; PIB release 2349982 (research file 2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry).",
+   "visual_check": "No stock. Looked at all: President of India photos - the President at the 'SDG Edubot' exhibit with a student; wide group photo with hundreds of students in the venue; the President at a solar photovoltaic module model; the President with rows of students in blue jackets (two different photos); President of India video of the President speaking at the lectern in Auroville, 1920x1080, saying the technology line.",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has opened",
+     "image": "https://pbs.twimg.com/media/HZzpnJnbEAEW_Q2?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "The fifty-third Rashtriya Bal Vaigyanik",
+     "image": "https://pbs.twimg.com/media/HZzpv7bbQAAQwe4?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Its theme is science for",
+     "image": "https://pbs.twimg.com/media/HZzpo3sboAArPOl?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "The President walked through the",
+     "image": "https://pbs.twimg.com/media/HZzpsdFawAA4N3e?format=jpg&name=large",
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Later, at the Auroville Literature",
+     "image": "https://video.twimg.com/amplify_video/2133820152882085888/vid/avc1/1920x1080/kQIbCXiTitpes97a.mp4",
+     "start": 0,
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "For students, it shows how",
+     "image": "https://pbs.twimg.com/media/HZzpuhdbEAAxn5x?format=jpg&name=large",
+     "credit": "President of India (X)"
     }
    ]
   },
