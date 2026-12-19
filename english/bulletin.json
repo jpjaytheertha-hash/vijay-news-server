@@ -9,6 +9,75 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Off Mauritius, Indian Ocean",
+   "icon": "pin",
+   "headline": "Indian Navy helps Mauritius seize 360 kg of drugs at sea",
+   "headline_spoken": "The Indian Navy has helped Mauritius seize about three hundred and sixty kilograms of drugs at sea.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-19-navy-mauritius-meth-seizure",
+   "body": "The Indian Navy has helped Mauritius make its biggest ever drug seizure at sea, about three hundred and sixty kilograms of crystal methamphetamine. Mauritius asked India for help after word of a suspected smuggling run near its waters. A Navy P-8I surveillance plane tracked down the boat, a wooden dhow, about four hundred and fifty nautical miles north-east of the capital, Port Louis. The warship INS Ikshak then closed in, carrying commandos of the Mauritius National Coast Guard. Its helicopter spotted people on board throwing packages into the sea, but the ship recovered eighteen of them. The drugs are valued at more than five hundred crore rupees, and the operation shows India's growing role as a security partner in the Indian Ocean.",
+   "image_query": "navy warship sea patrol",
+   "image_queries": [
+    "navy warship sea patrol",
+    "maritime patrol aircraft ocean"
+   ],
+   "place_query": "",
+   "sources_checked": "Indian Navy / SpokespersonNavy (X) 2133946400325202054, 18 Dec 2026 20:54 IST (INS Ikshak, P-8I, CGS Barracuda, Mauritian special forces, ~360 kg crystal meth, largest drug haul ever seized at sea by Mauritius); PIB India (X) 2134190204252717297, 19 Dec 2026 (request from Mauritius 16 Dec, P-8I found the dhow ~450 nm NE of Port Louis, helicopter saw packages jettisoned, 18 packages recovered, value over Rs 500 crore); DD India (X) 2134188391466160314 and JioNews (X) 2134189739779797483 (same operation).",
+   "visual_check": "No stock. Indian Navy (X) only, each looked at: aerial video of INS Ikshak and a boat closing on the dhow at sea (lead, own sound); photo of the P-8I aircraft over the sea; surveillance-camera video of the dhow with boarding boats alongside; VNN card for the 18 packages; photo of Navy and Mauritius commandos on the ship's deck with the seized packages (one hooded person, face covered).",
+   "shots": [
+    {
+     "line": "The Indian Navy has helped",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/indiannavy_p8i_ikshak_aerial.mp4",
+     "start": 0,
+     "dur": 10,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "Mauritius asked India for help",
+     "card": {
+      "label": "MAURITIUS ASKS INDIA",
+      "title": "Suspected smuggling run",
+      "sub": "Indian Navy sent to help",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A Navy P-8I surveillance plane",
+     "image": "https://pbs.twimg.com/media/HZ09Co7aUAAPhA9?format=jpg&name=large",
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "The warship INS Ikshak then",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/indiannavy_ikshak_dhow_boarding.mp4",
+     "start": 0,
+     "dur": 10,
+     "credit": "Indian Navy (X)"
+    },
+    {
+     "line": "Its helicopter spotted people on",
+     "card": {
+      "label": "SEIZED AT SEA",
+      "title": "18 packages recovered",
+      "sub": "Crystal methamphetamine, about 360 kg",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The drugs are valued at",
+     "image": "https://pbs.twimg.com/media/HZ09Co8bkAAk1JO?format=jpg&name=large",
+     "credit": "Indian Navy (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi",
    "icon": "pin",
    "headline": "Japan lends Rs 6,624 crore to extend Delhi Metro",
@@ -587,221 +656,59 @@
    ]
   },
   {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Brussels, Belgium",
-   "icon": "globe",
-   "headline": "EU opens final membership talks for Ukraine, Moldova",
-   "headline_spoken": "The European Union has opened the last chapters of membership talks with Ukraine and Moldova.",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Ahmedabad, Gujarat",
+   "icon": "pin",
+   "headline": "India, Sri Lanka play ODI series decider in Ahmedabad",
+   "headline_spoken": "India and Sri Lanka play the deciding match of their one-day series in Ahmedabad this afternoon.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
-   "topic_id": "2026-12-18-eu-ukraine-moldova-final-clusters",
-   "body": "The European Union has formally opened the last two groups of membership talks with Ukraine and Moldova at meetings in Brussels. The new talks cover the green agenda and transport links, and farming, resources and regional funds. With this step, negotiations are now open on all thirty-three chapters for both countries. Enlargement Commissioner Marta Kos called it a fantastic day for Ukraine and for Europe, and said the work on reforms must speed up next year. She told Moldova that all the gates are now open, and that it is on track to close most chapters next year. Commission President Ursula von der Leyen has also released a further three billion euros to keep the Ukrainian state running.",
-   "image_query": "European Union flags Brussels",
+   "topic_id": "2026-12-17-ind-sl-odi-decider",
+   "body": "India and Sri Lanka meet in Ahmedabad this afternoon to settle their one-day series, which stands at one match each. The deciding game at the city's giant cricket stadium begins at two o'clock, Indian time, and the winner takes the trophy. India forced the decider with a ninety-six-run win in Bengaluru, built on Rohit Sharma's one hundred and seventy-nine off one hundred and twenty-two balls. Ishan Kishan added a brisk sixty-four as India piled up three hundred and ninety-seven for eight. Sri Lanka had won the opening match by six wickets, so both teams arrive with a lot to play for.",
+   "image_query": "cricket stadium ahmedabad",
    "image_queries": [
-    "European Union flags Brussels",
-    "Berlaymont building Brussels"
+    "cricket stadium ahmedabad",
+    "india cricket team practice"
    ],
-   "place_query": "Berlaymont Brussels",
-   "sources_checked": "Kyiv Independent 17 Dec (EU envoys formally agree to open 2 remaining clusters, IGC 18 Dec chaired by Thomas Byrne, Hungary/Slovakia withdrew objections), Kyiv Independent 17 Dec (EU greenlights EUR 3bn, Ukraine Facility, von der Leyen quote), eunews.it, Interfax-Ukraine, LB.ua 17 Dec (all 27 agree). X: vonderleyen 2133505114543476848 (17 Dec 10:10 UTC), ThomasByrneTD 2133491357343707175 (17 Dec 09:15 UTC, no media), KoretskyiUA 2133507738252529912 (no media). | UPDATE 22:21 IST: European Western Balkans 18 Dec 2026 (clusters 4 and 5 opened, all 33 chapters, Kos quotes), Marta Kos (X) posts 2133873507381485660 and 2133894508978851889 (18 Dec), Hromadske/LB.ua 17 Dec.",
-   "visual_check": "No stock. Looked at both Marta Kos (X) videos, 1920x1080, Kos at the lectern with EU and Ukraine flags (start 0: 'today is a very special day for Ukraine') and with EU and Moldova flags (start 30: 'Congratulations, Moldova'); her own burned-in subtitles only, no promo text. Von der Leyen line: her own video thumbnail (Zelenskyy and von der Leyen with signed folders). Other lines VNN cards.",
+   "place_query": "",
+   "sources_checked": "BCCI (X) 2134187312796029102 and 2134166636689314231, 19 Dec 2026 (3rd ODI, Narendra Modi Stadium Ahmedabad, 2:00 PM IST, series decider); Deccan Herald/PTI 16 Dec 2026 (2nd ODI: India 397/8, SL 301, won by 96; Rohit 179 off 122, Kishan 64; series 1-1); CricketAddictor schedule (1st ODI SL won by 6 wkts 13 Dec; 3rd ODI 19 Dec Ahmedabad 2 PM); BCCI.tv video thumbnails Rohit 179(122), Kishan 64(46).",
+   "visual_check": "No stock. BCCI only, each looked at: BCCI (X) video of the empty Ahmedabad stadium with the AHMEDABAD letters (own sound, lead); BCCI matchday poster (Rohit Sharma and Virat Kohli, stadium, 19 Dec 2 PM, text image); BCCI.tv graphic of Rohit Sharma raising his bat, 179 (122); BCCI.tv graphic of Ishan Kishan, 64 (46); BCCI (X) video of India players at the nets before the decider.",
    "shots": [
     {
-     "line": "The European Union has formally opened",
-     "image": "https://video.twimg.com/amplify_video/2133868415030837248/vid/avc1/1920x1080/exSSG9a8IHAEOAPC.mp4",
-     "start": 0,
+     "line": "India and Sri Lanka meet",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/bcci_indsl_decider_ahmedabad.mp4",
+     "start": 4,
      "dur": 8,
-     "credit": "Marta Kos (X)"
+     "credit": "BCCI (X)"
     },
     {
-     "line": "The new talks cover the",
-     "card": {
-      "label": "CLUSTERS FOUR AND FIVE",
-      "title": "Green agenda • Farming",
-      "sub": "Transport links, resources, regional funds",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "The deciding game at the",
+     "image": "https://pbs.twimg.com/media/HZ4oAVWbwAA_A1y?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
     },
     {
-     "line": "With this step, negotiations are",
-     "card": {
-      "label": "EU ENLARGEMENT",
-      "title": "All 33 chapters open",
-      "sub": "Ukraine and Moldova",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "India forced the decider with",
+     "image": "https://video-images-cdn.staylive.tv/cggrcqg7ys/thumbnail.jpg?aspect_ratio=16%3A9&width=1920&quality=90",
+     "credit": "BCCI (official website) • File photo",
+     "textimg": true
     },
     {
-     "line": "Enlargement Commissioner Marta Kos called",
-     "card": {
-      "label": "MARTA KOS",
-      "title": "'A fantastic day for Ukraine'",
-      "sub": "EU Enlargement Commissioner",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Ishan Kishan added a brisk",
+     "image": "https://video-images-cdn.staylive.tv/3n7z8d8uzs/thumbnail.jpg?aspect_ratio=16%3A9&width=1920&quality=90",
+     "credit": "BCCI (official website) • File photo",
+     "textimg": true
     },
     {
-     "line": "She told Moldova that all",
-     "image": "https://video.twimg.com/amplify_video/2133893648806756352/vid/avc1/1920x1080/MEoxiVlpA-iorpT2.mp4",
-     "start": 30,
-     "dur": 7,
-     "credit": "Marta Kos (X)"
-    },
-    {
-     "line": "Commission President Ursula von der",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2133505086395465728/img/IW6lBDfwfRWM8oDs.jpg?name=large",
-     "credit": "Ursula von der Leyen (X)"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "Tokyo, Japan",
-   "icon": "globe",
-   "headline": "Bank of Japan lifts interest rate to highest since 1995",
-   "headline_spoken": "The Bank of Japan has raised its interest rate to the highest level since nineteen ninety-five.",
-   "data_card": true,
-   "stat": "1.5%",
-   "stat_label": "Bank of Japan policy rate",
-   "facts": [
-    "Bank of Japan raises key rate to 1.5% from 1.25%",
-    "Highest Japanese interest rate since 1995",
-    "Board votes 7-2 in favour of the quarter-point hike"
-   ],
-   "scope": "common",
-   "topic_id": "2026-12-18-boj-rate-hike-1-5",
-   "body": "Japan's central bank has raised its key interest rate to one point five per cent, the highest level since nineteen ninety-five. The Bank of Japan lifted the rate by a quarter of a percentage point from one point two five per cent at its policy meeting in Tokyo. Seven of the nine board members voted for the move, while two disagreed. A weak yen, which pushes up the cost of imports, has kept pressure on the bank to act. The yen strengthened briefly after the decision. Markets now await the governor's news conference for clues on more rate rises next year.",
-   "image_query": "tokyo financial district skyscrapers",
-   "image_queries": [
-    "tokyo financial district skyscrapers",
-    "currency exchange rate trading screen"
-   ],
-   "place_query": "Tokyo city skyline",
-   "sources_checked": "Aju Press 18 Dec 2026 (1.5%, 7-2 vote, highest in 31 years); FXStreet 18 Dec 2026 (1.25 to 1.50%, highest since 1995, 7-2, yen strengthened); Investing.com Asia FX 18 Dec (yen holds gains after BOJ hike); Bank_of_Japan_e (X) 18 Dec 'Change in the Guideline for Money Market Operations'.",
-   "no_official": "Bank_of_Japan_e (X) - text/link posts only, no photo or video; kantei (X) and JPN_PMO (X) - nothing on the decision; boj.or.jp - statement PDF only. VNN cards + Tokyo/yen stock.",
-   "visual_check": "Real picture/video per Vijay rule 18 Dec: official or Commons visual of the subject; no stock/AI.",
-   "shots": [
-    {
-     "line": "Japan's central bank has raised",
-     "card": {
-      "label": "RATE HIKE",
-      "title": "Bank of Japan: 1.5%",
-      "sub": "Highest since 1995",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Bank of Japan lifted the",
-     "image": "pictures/real/bank_of_japan.jpg",
-     "credit": "Wikimedia Commons (Bank of Japan)"
-    },
-    {
-     "line": "Seven of the nine board members",
-     "card": {
-      "label": "BOARD VOTE",
-      "title": "7 for, 2 against",
-      "sub": "Quarter-point rise from 1.25%",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A weak yen, which pushes",
-     "card": {
-      "label": "WEAK YEN",
-      "title": "Imports cost more",
-      "sub": "Pressure on the Bank of Japan to act",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The yen strengthened briefly after",
-     "image": "pictures/real/bank_of_japan.jpg",
-     "credit": "Wikimedia Commons (Bank of Japan)"
-    },
-    {
-     "line": "Markets now await the governor's",
-     "card": {
-      "label": "WHAT NEXT",
-      "title": "Governor's news conference",
-      "sub": "Clues on more rate rises in 2027",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "Mumbai, Maharashtra",
-   "icon": "pin",
-   "headline": "Atomberg jumps 31% on debut, OYO parent PRISM lists higher",
-   "headline_spoken": "Atomberg's shares jumped thirty-one per cent on debut, while OYO's parent PRISM listed slightly higher.",
-   "data_card": true,
-   "stat": "+31%",
-   "stat_label": "Atomberg listing gain on NSE",
-   "facts": [
-    "Atomberg opens at 166 rupees vs 127 issue price",
-    "Atomberg's IPO drew bids for 132 times the shares",
-    "OYO parent PRISM lists at 13.50 rupees, up 3.85%"
-   ],
-   "scope": "common",
-   "topic_id": "2026-12-18-oyo-atomberg-listing",
-   "body": "Fan and appliance maker Atomberg Technologies made a strong stock market debut today. Its shares opened at one hundred and sixty-six rupees on the National Stock Exchange, about thirty-one per cent above the issue price of one hundred and twenty-seven rupees. The Pune-based company's one thousand three hundred and twenty-nine crore rupee issue had drawn bids for more than one hundred and thirty-two times the shares on offer. PRISM, the parent company of hotel platform OYO, had a quieter start. Its shares opened at thirteen rupees and fifty paise, nearly four per cent above the issue price of thirteen rupees.",
-   "image_query": "OYO hotel room India",
-   "image_queries": [
-    "OYO hotel room India",
-    "ceiling fan factory India"
-   ],
-   "place_query": "National Stock Exchange Mumbai",
-   "sources_checked": "NSEIndia (X) Atomberg listing post 18 Dec 10:15 IST; Upstox 18 Dec (Atomberg NSE 166 vs 127, +30.71%, BSE 164.90; PRISM 13.50 vs 13, +3.85%); Business Standard 18 Dec (Atomberg 31% premium); NewsBytes 18 Dec (PRISM 3.85% premium); research file 2026-12-18-oyo-atomberg-listing.",
-   "visual_check": "No stock shots: NSE India listing-ceremony photos on the Atomberg lines (group on stage, podium, bell), VNN cards for the PRISM lines.",
-   "no_official": "oyorooms (X), OYOIndia (X), riteshagar (X), BSEIndia (X) checked 18 Dec 10:40 IST - no PRISM listing picture or video; Atomberg listing photos from NSEIndia (X); no listing video posted yet.",
-   "shots": [
-    {
-     "line": "Fan and appliance maker Atomberg",
-     "image": "https://pbs.twimg.com/media/HZy6sChaIAACfkd?format=jpg&name=large",
-     "credit": "NSE India (X)"
-    },
-    {
-     "line": "Its shares opened at one hundred",
-     "image": "https://pbs.twimg.com/media/HZy6tOybUAAcyId?format=jpg&name=large",
-     "credit": "NSE India (X)"
-    },
-    {
-     "line": "The Pune-based company's one thousand",
-     "image": "https://pbs.twimg.com/media/HZy6ssKacAA3YGU?format=jpg&name=large",
-     "credit": "NSE India (X)"
-    },
-    {
-     "line": "PRISM, the parent company of",
-     "card": {
-      "label": "PRISM (OYO)",
-      "title": "A quieter start",
-      "sub": "Listed on NSE and BSE today",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Its shares opened at thirteen",
-     "card": {
-      "label": "PRISM LISTING",
-      "title": "13.50 rupees vs 13 issue price",
-      "sub": "Up nearly 4 per cent",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Sri Lanka had won the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/bcci_indsl_decider_nets.mp4",
+     "start": 0,
+     "dur": 12,
+     "credit": "BCCI (X)"
     }
    ]
   },
@@ -1069,88 +976,6 @@
    "video_checked": "Ministry of Tourism, Gajendra Singh Shekhawat, Prime Video India (X) 18-19 Dec 2026: no video of the signing; photos used."
   },
   {
-   "section": "Cinema News",
-   "tag": "CINEMA",
-   "place": "Thiruvananthapuram, Kerala",
-   "icon": "pin",
-   "headline": "Brazil's Gugu's World wins top prize at Kerala film festival",
-   "headline_spoken": "The Brazilian film Gugu's World has won the top prize at the International Film Festival of Kerala.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-18-iffk-closes",
-   "body": "The thirty-first International Film Festival of Kerala has closed in Thiruvananthapuram, and the Brazilian film Gugu's World has won its top honour. The Golden Crow Pheasant for best film carries a cash prize of twenty lakh rupees. The Tamil film Selvi won the award for best director, for Sailesh Rathnakumar. The Malayalam film Chevittorma, directed by Leo Thadevoos, won the audience prize along with two critics' awards. More than two hundred and fifty films were shown across nineteen venues over eight days. The festival opened with Fjord, the Palme d'Or winner by Romanian director Cristian Mungiu.",
-   "image_query": "film festival audience Kerala",
-   "image_queries": [
-    "film festival audience Kerala",
-    "cinema theatre screening crowd"
-   ],
-   "place_query": "Nishagandhi Auditorium Thiruvananthapuram",
-   "sources_checked": "iffk.in official site (dates 11-18 Dec 2026, fetched 18 Dec), newsonair.gov.in 11 Dec 2026 (250+ films, 19 venues), ThePrint/PTI 11 Dec 2026 (opening film Fjord, Makhmalbaf award), Hollywood Reporter India + Onmanorama 14 Nov 2026 (Padayaatra in International Competition), highonfilms (closes 18 Dec). | UPDATE 22:21 IST: The Federal 18 Dec 2026 (IFFK 2026 winners list), Matrix News 18 Dec 2026 (Gugu's World, Allan Deberton, Rs 20 lakh, Selvi best director Sailesh Rathnakumar), NewsBytes 18 Dec.",
-   "visual_check": "iffk1.png: official IFFK 2026 banner from iffk.in, 1946x808, text-heavy (festival name, Thiruvananthapuram 11-18 December, IFFK logo) - looked at it. Other lines use VNN cards.",
-   "shots": [
-    {
-     "line": "The thirty-first International Film Festival",
-     "image": "https://iffk.in/uploads/Mainsliders/iffk-bg-5.png",
-     "credit": "IFFK (website)",
-     "textimg": true
-    },
-    {
-     "line": "The Golden Crow Pheasant for",
-     "card": {
-      "label": "GOLDEN CROW PHEASANT",
-      "title": "Gugu's World",
-      "sub": "Best film, Brazil • Rs 20 lakh prize",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Tamil film Selvi won",
-     "card": {
-      "label": "BEST DIRECTOR",
-      "title": "Selvi",
-      "sub": "Sailesh Rathnakumar, Tamil",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Malayalam film Chevittorma, directed",
-     "card": {
-      "label": "AUDIENCE PRIZE",
-      "title": "Chevittorma",
-      "sub": "Leo Thadevoos, Malayalam",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "More than two hundred and fifty",
-     "card": {
-      "label": "IFFK 2026",
-      "title": "250+ films, 19 venues",
-      "sub": "Eight days of cinema in Thiruvananthapuram",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The festival opened with Fjord,",
-     "card": {
-      "label": "OPENING FILM",
-      "title": "Fjord",
-      "sub": "Cristian Mungiu's Palme d'Or winner",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "Checked iffk.in and Kerala State Chalachitra Academy / IFFK social handles for closing-ceremony photos at 22:30 IST: none posted yet; official IFFK banner used."
-  },
-  {
    "section": "Tech News",
    "tag": "TECH",
    "place": "New Delhi",
@@ -1336,6 +1161,71 @@
      "line": "For students, it shows how",
      "image": "https://pbs.twimg.com/media/HZzpuhdbEAAxn5x?format=jpg&name=large",
      "credit": "President of India (X)"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Colorado, United States",
+   "icon": "globe",
+   "headline": "First new US land mammal in 88 years: a tiny shrew",
+   "headline_spoken": "Scientists have found a tiny new shrew, the first new land mammal described in the United States in eighty-eight years.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-19-sci-new-shrew-colorado",
+   "body": "Scientists in the United States have found a new kind of shrew, the first new land mammal described in the country in eighty-eight years. The tiny animal is named the Miipuvuchi shrew, from a Ute word meaning tiny, and it lives high in the Colorado mountains. A team led by Christy McCain at the University of Colorado Boulder compared its skull, body measurements and DNA with four related shrews. They used micro-CT scans to study fine details of its jaw and teeth. Its skull is only about one point three centimetres long, and just nine of these shrews have ever been found, in some hundred and twenty-five thousand trap attempts. For students, it is a reminder that careful observation can still turn up new species, even in well-studied places.",
+   "image_query": "small shrew forest floor",
+   "image_queries": [
+    "small shrew forest floor",
+    "colorado mountain forest"
+   ],
+   "place_query": "",
+   "sources_checked": "CU Boulder Today (colorado.edu/today, 15 Dec 2026: Sorex miipuvuchi, Ute word for tiny, Christy McCain, Journal of Mammalogy, 9 individuals after ~125,000 trap attempts, skull ~1.3 cm, 2,300-2,600 m, previous new US land mammal 1938); Gizmodo (first new land mammal in the US in 88 years); CU Boulder (X) 2133690746360271171, 18 Dec 2026.",
+   "visual_check": "No stock. CU Boulder (X) official video, cut into separate clips, each looked at: Christy McCain opening a museum specimen cabinet (lead, own sound); aspen forest in the Colorado mountains; McCain speaking in the forest with her name strap; micro-CT scan and close-up of the shrew's jaw with 1 mm scale; CU Boulder photo of the shrew skull with 1 mm scale; skull beside a paper clip and coin.",
+   "shots": [
+    {
+     "line": "Scientists in the United States",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/cuboulder_shrew_museum.mp4",
+     "start": 0,
+     "dur": 9,
+     "credit": "CU Boulder (X)"
+    },
+    {
+     "line": "The tiny animal is named",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/cuboulder_shrew_habitat.mp4",
+     "start": 4,
+     "dur": 4,
+     "credit": "CU Boulder (X)"
+    },
+    {
+     "line": "A team led by Christy",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/cuboulder_shrew_mccain.mp4",
+     "start": 0,
+     "dur": 10,
+     "credit": "CU Boulder (X)"
+    },
+    {
+     "line": "They used micro-CT scans to",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/cuboulder_shrew_jaw_microct.mp4",
+     "start": 0,
+     "dur": 12,
+     "credit": "CU Boulder (X)"
+    },
+    {
+     "line": "Its skull is only about",
+     "image": "https://pbs.twimg.com/media/HZxka2fWMAAgMdv?format=jpg&name=large",
+     "credit": "CU Boulder (X)"
+    },
+    {
+     "line": "For students, it is a",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/cuboulder_shrew_skull_coin.mp4",
+     "start": 0,
+     "dur": 8,
+     "credit": "CU Boulder (X)"
     }
    ]
   },
