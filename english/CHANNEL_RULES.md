@@ -317,7 +317,7 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - Content that is NOT in the live stream (IPL hero/flash cards, Bigg Boss pieces, polls, anything made only for social): a separate voice IS allowed (Vijay, 19 Dec 2026 09:27: "Only which are not live streamed then ok to add separate audio") – the usual voice rules apply (Bigg Boss: Puck via english-biggboss-voice; IPL: the channel voice). If such a story later airs in the bulletin/a Special, its reels are cut from the aired file with its audio.
 
 ## Headline pointers keep the BGM (Vijay, 19 Dec 2026 15:16)
-"The background BGM music is not coming from bulletin pointers, when 1 by 1 comes during the headline callouts." Cause: each pointer restarted its own bed (0.4 s fade in/out, 0.18 gain). Now ONE continuous bed runs under the intro line + all headline pointers (VN_BED_ROLL, default 0.32), fading only at both ends.
+"The background BGM music is not coming from bulletin pointers, when 1 by 1 comes during the headline callouts." Cause: each pointer restarted its own bed (0.4 s fade in/out, 0.18 gain). Now ONE continuous bed runs under the intro line + all headline pointers (VN_BED_ROLL, default 0.85 after the 0.32 try was still inaudible), fading only at both ends.
 
 ## LIVE / time-based stories are rewritten to the CURRENT state at every edition (Vijay, 19 Dec 2026 16:18)
 "Time based news error – the sports news still says today the match is between India and Sri Lanka. Morning before the match starts it is ok, but once the match starts and is half way done it still says the same. It should show the current live score, and whenever this news comes it should show the latest update of the match going on."

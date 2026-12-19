@@ -857,13 +857,13 @@ def main(cfg_path, out_mp4):
     # Vijay, 19 Dec 2026 15:16: "the background BGM music is not coming from bulletin pointers, when 1 by 1 comes during the
     # headline callouts" – every headline used to restart its own bed (0.4 s fade in/out each, 0.18 gain = 20 dB under the
     # voice), so the music pulsed off between pointers and was barely audible. Now ONE continuous bed runs under the whole
-    # headline block (intro line + every pointer), at VN_BED_ROLL (default 0.32), fading only at its two ends.
+    # headline block (intro line + every pointer), at VN_BED_ROLL (default 0.85 – the 0.32 render of 19 Dec 16:45 measured -36 dB under the voice, still inaudible), fading only at its two ends.
     _hb = [(st, ln) for k, st, ln, d in tl if k in ("list", "roll")]
     if _hb:
         _h0 = _hb[0][0]; _h1 = max(a + b for a, b in _hb); n = int((_h1 - _h0) * SR)
         reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
         fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.8 * SR))[:, None]
-        put(reps * fade, _h0, float(os.environ.get("VN_BED_ROLL", "0.32")))
+        put(reps * fade, _h0, float(os.environ.get("VN_BED_ROLL", "0.85")))
     # the outro (7.5 s) ends exactly where the end card's signature starts – it used to run 0.5 s into it (overlap)
     put(outro_m, CLOSE[1] + CLOSE[2] - len(outro_m) / SR, 0.9)
     for kind, st, ln, d in tl:
