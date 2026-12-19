@@ -318,3 +318,13 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## Headline pointers keep the BGM (Vijay, 19 Dec 2026 15:16)
 "The background BGM music is not coming from bulletin pointers, when 1 by 1 comes during the headline callouts." Cause: each pointer restarted its own bed (0.4 s fade in/out, 0.18 gain). Now ONE continuous bed runs under the intro line + all headline pointers (VN_BED_ROLL, default 0.32), fading only at both ends.
+
+## LIVE / time-based stories are rewritten to the CURRENT state at every edition (Vijay, 19 Dec 2026 16:18)
+"Time based news error – the sports news still says today the match is between India and Sri Lanka. Morning before the match starts it is ok, but once the match starts and is half way done it still says the same. It should show the current live score, and whenever this news comes it should show the latest update of the match going on."
+- A match / event story is written for the state it is in AT RENDER TIME, never left as the morning preview. Before every bulletin edit and refresh the duty editor re-checks every sports match, vote, hearing, launch, rescue etc. dated "today" and rewrites it:
+  - not started: preview (time, venue, stakes);
+  - in progress: headline + opening line carry the LIVE score and the turning point (e.g. "SL 150/4 after 31 overs, Bumrah double strike"), with "at the last update" wording and a `live_as_of` field (IST time + score);
+  - finished: result, margin, player of the match; the preview is dropped.
+- Live-score facts come from the live blogs (Cricinfo/Cricbuzz/BCCI X), at least two agreeing; ignore aggregator pages that show an old match (e.g. a FanCode page showing the 2023 series).
+- Never "this afternoon / today the match is between…" once play has started. Women's, domestic and other matches are included.
+- The cricket refresh task (every 2 h) and every bulletin edit apply this; renders take 40–90 min, so write "at the last update" and keep the score recent.
