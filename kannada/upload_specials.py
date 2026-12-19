@@ -43,6 +43,19 @@ def playlist_id(at, title, cache={}):
         cache[k] = r["id"]; print("  created playlist:", title)
     return cache[k]
 
+def set_thumbnail(vid, jpg_path, at):
+    if not jpg_path or not os.path.exists(jpg_path):
+        print("  thumbnail: no file, skipped"); return
+    data = open(jpg_path, "rb").read()
+    req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
+        data, method="POST", headers={"Authorization": "Bearer " + at, "Content-Type": "image/jpeg"})
+    try:
+        urllib.request.urlopen(req, timeout=120)
+        print("  thumbnail: set ->", os.path.basename(jpg_path))
+    except urllib.error.HTTPError as e:
+        print("  thumbnail: FAILED", e.code, e.read().decode(errors="replace")[:300])
+
+
 def upload(path, body, at):
     size = os.path.getsize(path)
     req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(body).encode(), method="POST",
@@ -138,6 +151,12 @@ def main():
                 "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
         print(f"Special {slot}: uploading {os.path.getsize(mp4)//1048576} MB - {y['title'][:60]}")
         vid = upload(mp4, body, at)["id"]; print(f"  uploaded https://youtu.be/{vid}   ")
+        try:
+            import special_thumbs
+            out169, _ = special_thumbs.build(slot)
+            set_thumbnail(vid, out169, at)
+        except Exception as e:
+            print("  thumbnail: FAILED (generation)", e)
         pls = y.get("playlist", []); pls = [pls] if isinstance(pls, str) else list(pls)
         if MAIN_PL not in pls: pls.append(MAIN_PL)
         for p in pls:
