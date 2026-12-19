@@ -448,6 +448,22 @@ def active_strip(s, lt, ln):
             return title, items, a, int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
     return None
 _stc = {}
+# Vijay, 19 Dec 2026: the big number (or, less often, the label) sometimes spilled past its own box on air.
+# Cause: ws[] (per-item box width) is capped at 560px for visual balance, but the shared group font size `bs`/`ls`
+# was only ever reduced to keep the SUM of (already-capped) box widths under MAXW - a single wide item that hit
+# the 560 cap never got its own font shrunk, so its text was drawn wider than the box it was capped into. Fix:
+# shrink THIS item's font independently until it actually fits inside its own box (inner width w_ - 2*PAD / w_ - PAD),
+# with a safety floor so it never goes unreadably small. strip_qc.py calls these same two helpers so the QC checks
+# the real drawing path, not a re-derived guess.
+def fit_big_size(big, w_, bs0=78):
+    ibs = bs0
+    while ibs > 40 and _big_w(big, ibs) > w_ - 2 * 36: ibs -= 4
+    return ibs
+def fit_lab_size(lab, w_, ls0=30):
+    ils = ls0
+    if lab:
+        while ils > 18 and max((text_w(wd, ils) for wd in lab.split(" ")), default=0) > w_ - 36: ils -= 2
+    return ils
 def strip_layer(title, items):
     """small RGBA: heading tab on top, number blocks below (opaque enough to read over any picture)"""
     key = json.dumps([title, items], ensure_ascii=False)
@@ -471,9 +487,11 @@ def strip_layer(title, items):
     for i, w_ in zip(items, ws):
         big, lab = i[0], (i[1] if len(i) > 1 else ""); col = STRIP_COL.get((i[2] if len(i) > 2 else "white"), WHITE)
         d.rounded_rectangle((x, y0, x + w_, y0 + BH), 22, fill=(6, 14, 40, 232)); d.rounded_rectangle((x, y0, x + w_, y0 + BH), 22, outline=col, width=4)
-        _big_draw(d, x + w_ / 2, y0 + 92, big, bs, col)
-        lines = wrap(lab, ls, w_ - PAD)[:2]; yb = y0 + (146 if len(lines) == 1 else 134)
-        for j, l in enumerate(lines): draw_text(d, x + w_ / 2, yb + j * 34, l, ls, fill=(235, 238, 245), anchor="m")
+        ibs = fit_big_size(big, w_, bs)
+        _big_draw(d, x + w_ / 2, y0 + 92, big, ibs, col)
+        ils = fit_lab_size(lab, w_, ls)
+        lines = wrap(lab, ils, w_ - PAD)[:2]; yb = y0 + (146 if len(lines) == 1 else 134)
+        for j, l in enumerate(lines): draw_text(d, x + w_ / 2, yb + j * 34, l, ils, fill=(235, 238, 245), anchor="m")
         x += w_ + GAP
     if len(_stc) > 60: _stc.clear()
     _stc[key] = im; return im
