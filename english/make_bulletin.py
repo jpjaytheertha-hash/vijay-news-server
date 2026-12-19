@@ -368,6 +368,29 @@ def tag_chip_img(s):
         _TAGC[k] = im
     return _TAGC[k]
 
+# ---------------------------------------------------------------- never credit a competing news outlet (Vijay, 18 Dec 2026
+# 18:27 IST, recurring mistake: "on reels you posting on facebook and instagram, do not mention TV9, vishwavani etc, they
+# are also a news media we cannot quote their names" - ported from kannada/make_bulletin.py, same rule applies to English.
+# A shot's/clip's "credit" field is written by research and is meant to name the OWNER of the picture/video (a ministry,
+# department, team, company...), never a rival news channel or paper - channel-rules.md already bans using another
+# outlet's photos/footage at all, so a credit naming one means the asset itself should never have been picked, not just
+# that its on-screen label needs rewording. This is a safety net: if a blacklisted outlet name still slips into a credit
+# string from research, strip the whole credit (never partially rewrite it to look like a real citation) rather than
+# let it reach the screen / a Reel / Facebook / Instagram post.
+OUTLET_BLACKLIST = (
+    "tv9", "tv 9", "vishwavani", "ani", "pti", "ndtv", "news18", "suvarna news", "public tv", "kasturi news",
+    "prajavani", "udayavani", "vijaya karnataka", "deccan herald", "the hindu", "times of india", "indian express",
+    "hindustan times", "india today", "zee news", "aaj tak", "republic tv", "cnn", "bbc", "al jazeera", "ians",
+    "news arena india", "dd news",
+)
+def sanitize_credit(txt):
+    if not txt: return txt
+    low = txt.lower()
+    if any(o in low for o in OUTLET_BLACKLIST):
+        print("CREDIT BLOCKED (outlet name found, dropping credit):", txt[:80], flush=True)
+        return None
+    return txt
+
 def credit_label(txt):
     """Bottom-right label for an official photo/video: its own credit (e.g. "Photo: PIB (X)").
     Vijay, 18 Dec 2026 21:08: smaller font, no black box, sits a little higher so it never covers the on-screen text.
@@ -1612,8 +1635,8 @@ def main(cfg_path, out_mp4):
             if data in brolls and FULLB:
                 _b = brolls[data]; _seg = _b.index(max(0, lt)) if hasattr(_b, "index") else 0
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
-                if _kd == "official" and ((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit")):
-                    _ct = (getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data]["credit"]
+                _ct = sanitize_credit((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit"))
+                if _kd == "official" and _ct:
                     _cl_ = credit_label(_ct); _cy_ = H - 156 - _cl_.height   # bottom-right, a little above the ticker so it never covers text (Vijay 5 Dec; raised 18 Dec 21:08)
                     if SPEC: _cy_ = 50   # top-right; the top-left is empty in a Special since 8 Dec 2026
                     fr.alpha_composite(_cl_, (W - 60 - _cl_.width, _cy_))
