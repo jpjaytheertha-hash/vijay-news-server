@@ -40,3 +40,6 @@ Written 5 Dec 2026 after the English stream sat dead for ~5 h (YouTube ended the
 ## Gapless programme switching (18 Dec 2026) – English, opt-in
 - `server/stream.sh`: with the file `~/.vijaynews_gapless_english` on the stream server, one encoder (strip + scroller -> YouTube) stays connected and only a copy-only feeder is replaced at each news-slot switch (pipe `feed.ts`, timestamps continue via `-output_ts_offset`). No reconnect = no YouTube "not receiving enough video" warning. Tested in a sandbox with three switches: no video/audio gap over 0.15 s.
 - Enable: `ssh -i ~/.ssh/vn_micro ubuntu@129.225.122.77 'touch ~/.vijaynews_gapless_english'`; disable: `rm` the same file (next restart goes back to the old way). Log lines: "gapless encoder started" / "gapless: feeder replaced". Kannada is untouched.
+
+## Gapless mode FAILED on its first real start (19 Dec 2026 20:58) – DO NOT re-enable until fixed
+With `~/.vijaynews_gapless_english` set, the encoder started at 20:58, progress ran at 1x and Studio showed signal "Excellent", but the broadcast never played (loading, nothing live) for 18 min. Flag removed and the stream restarted with a 180 s gap at ~21:13 -> live again 21:16. Cause not yet found (suspect the pipe/-output_ts_offset feed giving YouTube no valid keyframes). Test it only on a spare stream key, never on the live channel.
