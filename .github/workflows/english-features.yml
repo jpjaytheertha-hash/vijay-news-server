@@ -173,11 +173,13 @@ jobs:
         env:
           PIXABAY: ${{ secrets.PIXABAY_KEY }}
           GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          GEMINI_EN2: ${{ secrets.GEMINI_EN_KEY2 }}
           SARVAM: ${{ secrets.SARVAM_KEY }}
         run: |
           umask 077
           [ -n "$PIXABAY" ] && printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key
           [ -n "$GEMINI_EN" ] && printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+          [ -n "$GEMINI_EN2" ] && printf %s "$GEMINI_EN2" > ~/.vijaynews_en_gemini_key2 || true
           [ -n "$SARVAM" ] && printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key
           true
       - name: Free Kore-clone clips

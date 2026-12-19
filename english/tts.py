@@ -92,6 +92,10 @@ def _edge(text, wav):
 # SEPARATE key for the English channel (a second free Google AI Studio key in its own Google Cloud project has its own
 # free quota). Without it the English channel uses the Microsoft Indian-English voice and never touches the Kannada key.
 GEMINI_KEYFILE = os.path.expanduser("~/.vijaynews_en_gemini_key")
+# Vijay, 19 Dec 2026 20:54: "you can use google AI studio also" – a SECOND English AI Studio key (own Google Cloud project, own daily
+# quota; GitHub secret GEMINI_EN_KEY2 -> ~/.vijaynews_en_gemini_key2, pasted by Vijay) is used when every model of the first key hit its
+# daily limit, so the bulletin stays in Fenrir instead of dropping to the Microsoft backup voice (16:45 render of 19 Dec).
+GEMINI_KEYFILES = [GEMINI_KEYFILE, os.path.expanduser("~/.vijaynews_en_gemini_key2")]
 # Vijay, 25 Nov 2026: "the news read for Rahul Gandhi section voice is good. Try retaining that for all."
 # That clip was a single-story request on gemini-2.5-flash-preview-tts (Puck) -> make that the standard.
 GEMINI_MODEL = os.environ.get("VN_GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
@@ -120,40 +124,41 @@ def _gemini_pcm(prompt):
     when one model's free quota is used up, the next model is tried (each has its own quota)."""
     import json, base64, urllib.request, urllib.error, time
     import numpy as np
-    key = open(GEMINI_KEYFILE).read().strip()
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE}}}}}
     last = None
-    for model in [m for m in GEMINI_MODELS if m not in _SPENT]:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(4):
-            req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                         headers={"Content-Type": "application/json", "x-goog-api-key": key})
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    data = json.load(r)
-                try:
-                    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-                    return np.frombuffer(pcm, dtype=np.int16)
-                except (KeyError, IndexError):
-                    why = (data.get("candidates") or [{}])[0].get("finishReason") or str(data.get("promptFeedback", ""))[:120]
-                    last = RuntimeError(f"Google TTS returned no audio ({why})")
-                    if attempt < 1: time.sleep(20); continue
-                    raise last
-            except urllib.error.HTTPError as e:
-                msg = e.read().decode("utf-8", "ignore")
-                if e.code in (500, 503) and attempt < 3:
-                    time.sleep(20 * (attempt + 1)); continue
-                if e.code == 429:
-                    daily = "perday" in msg.lower().replace("_", "").replace(" ", "") or "per day" in msg.lower()
-                    if not daily and attempt < 1:
-                        time.sleep(65); continue   # per-minute limit: wait once
-                    print(f"  quota used up on {model} – trying next model", flush=True)
-                    _SPENT.add(model); last = RuntimeError(f"Google TTS HTTP 429 per day: {model}"); break
-                if e.code == 404:
-                    _SPENT.add(model); last = RuntimeError(f"Google TTS model not available: {model}"); break
-                raise RuntimeError(f"Google TTS HTTP {e.code}: {msg[:300]}")
+    for ki, kf in enumerate([f for f in GEMINI_KEYFILES if os.path.exists(f)]):
+      key = open(kf).read().strip()
+      for model in [m for m in GEMINI_MODELS if (ki, m) not in _SPENT]:
+          url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+          for attempt in range(4):
+              req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                           headers={"Content-Type": "application/json", "x-goog-api-key": key})
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      data = json.load(r)
+                  try:
+                      pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                      return np.frombuffer(pcm, dtype=np.int16)
+                  except (KeyError, IndexError):
+                      why = (data.get("candidates") or [{}])[0].get("finishReason") or str(data.get("promptFeedback", ""))[:120]
+                      last = RuntimeError(f"Google TTS returned no audio ({why})")
+                      if attempt < 1: time.sleep(20); continue
+                      raise last
+              except urllib.error.HTTPError as e:
+                  msg = e.read().decode("utf-8", "ignore")
+                  if e.code in (500, 503) and attempt < 3:
+                      time.sleep(20 * (attempt + 1)); continue
+                  if e.code == 429:
+                      daily = "perday" in msg.lower().replace("_", "").replace(" ", "") or "per day" in msg.lower()
+                      if not daily and attempt < 1:
+                          time.sleep(65); continue   # per-minute limit: wait once
+                      print(f"  quota used up on {model} – trying next model/key", flush=True)
+                      _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS HTTP 429 per day: {model}"); break
+                  if e.code == 404:
+                      _SPENT.add((ki, model)); last = RuntimeError(f"Google TTS model not available: {model}"); break
+                  raise RuntimeError(f"Google TTS HTTP {e.code}: {msg[:300]}")
     raise last or RuntimeError("Google TTS: no model available")
 
 def _post(raw, wav):
