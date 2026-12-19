@@ -328,3 +328,13 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - Live-score facts come from the live blogs (Cricinfo/Cricbuzz/BCCI X), at least two agreeing; ignore aggregator pages that show an old match (e.g. a FanCode page showing the 2023 series).
 - Never "this afternoon / today the match is between…" once play has started. Women's, domestic and other matches are included.
 - The cricket refresh task (every 2 h) and every bulletin edit apply this; renders take 40–90 min, so write "at the last update" and keep the score recent.
+
+## Every video ends into the LIVE stream (Vijay, 19 Dec 2026 22:58)
+"For any live streaming when it ends, the next video should default to the next live streaming link (generic live stream link); also for all other videos going forward, when the actual video ends the next video link should be the LIVE streaming link/video."
+- YouTube long videos (story videos, Specials, Bigg Boss/IPL pieces, past-stream recordings): in YouTube Studio -> the video -> Editor -> **End screen** (needs >= 25 s; the last 5-20 s): add a **Video** element -> "Choose video" -> the channel's CURRENT LIVE BROADCAST (find its id with `curl https://www.youtube.com/channel/UCxjASXuE7XMOMKaCPmML0Cw/live` -> first `"videoId":"…"`; 19 Dec it was 7xIj4-L-ODM, it changes only when the broadcast is recreated) – never "latest upload" / "best for viewer". Add a **Subscribe**-free layout: one big video tile bottom-right, nothing over the VNN end card text. Description line 1 on every upload: "WATCH LIVE 24x7 -> https://www.youtube.com/@VNNenglish/live" (the generic link always points to the running stream).
+- YouTube Shorts have no end screens: put the same live link in the description's first line and in the pinned comment.
+- Playlists: the Shorts/story playlists get the live stream video as the LAST item so autoplay lands on it.
+- Facebook / Instagram / X posts: the caption's first line carries the live link (YouTube @VNNenglish/live); Facebook video "call to action" = Watch live when offered.
+- The live stream's own recordings (after a stream ends): end screen = the next live broadcast the same way.
+- Check at each upload run: if the live video id in the end screens no longer matches the running broadcast, re-point the last 10 uploads' end screens (Studio -> Content -> filter).
+- Never auto-play claims, no "subscribe" asks (existing rule).
