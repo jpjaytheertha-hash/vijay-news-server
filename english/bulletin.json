@@ -155,43 +155,106 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Chennai, Tamil Nadu",
+   "icon": "pin",
+   "headline": "Two white tiger cubs born at Chennai's Vandalur zoo",
+   "headline_spoken": "Two white tiger cubs have been born at Chennai's Vandalur zoo, the first there in six years.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-19-vandalur-white-tiger-cubs",
+   "body": "There is happy news from Chennai, where two white tiger cubs have been born at the Arignar Anna Zoological Park in Vandalur, the zoo's first in six years. The cubs, one male and one female, were born on the second of November to the tigress Venilla and the tiger Nilavan, who died earlier this month after an illness. The zoo says the cubs and their mother are healthy and active, and are being watched closely by its vets and keepers. Visitors will have to wait a few months to see them in the open, but a live camera feed from their shelter is being shown on screens near the white tiger enclosure.",
+   "sources_checked": "Vandalur Zoo (X) 2134243022535811110 (19 Dec, two cubs after six years, live feed on LED screens); Tamil Nadu Forest Department (X) 2134249042968494507 (same poster); ThePrint (PTI) 19 Dec (born 2 Nov, one male one female, parents Nilavan and Venilla, Nilavan died 14 Dec, on view after a few months); Vikatan 19 Dec; X News tab trending 19 Dec.",
+   "visual_check": "No stock. Each looked at: Vandalur Zoo (X) 19 Dec 'Two new stripes of joy' poster with photo of both cubs (text image); VNN card for birth date and parents (from body text); Vandalur Zoo (X) file poster of one of its adult white tigers ('Adopt our majestic white tiger', 2023) on the care line; Vandalur Zoo (X) file poster 'Live streaming white tigers' (2023) on the live-camera line. Not used: a photo posted by a Tamil Nadu minister's handle (no verified badge seen). No official video of the cubs found.",
+   "image_query": "white tiger zoo",
+   "image_queries": [
+    "white tiger zoo",
+    "white tiger cub"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "There is happy news from",
+     "image": "https://pbs.twimg.com/media/HZ5aoDkbAAAq98p?format=jpg&name=large",
+     "credit": "Vandalur Zoo (X)",
+     "textimg": true
+    },
+    {
+     "line": "The cubs, one male and",
+     "card": {
+      "label": "VANDALUR ZOO",
+      "title": "Born on 2 November",
+      "sub": "One male, one female, to tigress Venilla",
+      "facts": [
+       [
+        "6",
+        "years since the last white cubs"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The zoo says the cubs",
+     "image": "https://pbs.twimg.com/media/GAFI9Z9aoAAbY2x?format=jpg&name=large",
+     "credit": "Vandalur Zoo (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Visitors will have to wait",
+     "image": "https://pbs.twimg.com/media/F7KwSmRbIAANnLU?format=jpg&name=large",
+     "credit": "Vandalur Zoo (X) • File photo",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Asansol, West Bengal",
    "icon": "pin",
-   "headline": "Bengal mine rescue resumes after pause, toll at 42",
-   "headline_spoken": "Rescue work has resumed at the Bengal coal mine after a twelve-hour pause, with the death toll at forty-two.",
+   "headline": "Bengal mine: 34 of 42 bodies recovered, drilling planned",
+   "headline_spoken": "Rescuers at the Chinakuri coal mine in Bengal have brought out thirty-four of the forty-two bodies found, and now plan to drill from the surface.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-18-bengal-mine-toll-36-safety-audit",
-   "body": "The death toll in the Chinakuri coal mine explosion in West Bengal's Paschim Bardhaman district stands at forty-two, and at least twenty workers are still feared trapped. Rescue work restarted this evening after a twelve-hour pause, once a broken ventilation fan inside the mine was repaired. Dangerous levels of methane and carbon monoxide are slowing the work, and experts warn that moving too fast could set off another explosion. Union Coal and Mines Minister G Kishan Reddy has ordered a safety audit of every mine in the country, public and private. Police have so far arrested three people, including the manager of the private firm that was extracting coal.",
+   "body": "Rescuers at the Chinakuri coal mine in West Bengal's Paschim Bardhaman district have now brought out thirty-four of the forty-two bodies located inside, eleven of them overnight. Teams have reached the areas where the remaining workers are feared trapped, but flooding and toxic gases are slowing the final stretch. Officials plan to drill a narrow borehole from the surface to test the air and pump in nitrogen, work expected to take at least three days. Union Coal and Mines Minister G Kishan Reddy has ordered a safety audit of every mine in the country, public and private. Police have so far arrested three people, including the manager of the private firm that was extracting coal.",
    "image_query": "coal mine rescue team entrance",
    "image_queries": [
     "coal mine rescue team entrance",
     "coal mine safety inspection India"
    ],
    "place_query": "Asansol West Bengal",
-   "sources_checked": "The Statesman 18 Dec 2026 (toll 42, Coal India 6 am update: 3,000 m zone, ~700 m unexplored), ANI 18 Dec 10:45 IST (toll rises to 42 as six more bodies located), AP via Local10 18 Dec (toll 42); earlier: The Hindu 18 Dec 02:00 IST (safety audit of all mines), Hindustan Times 17 Dec (third arrest); G Kishan Reddy (X) site-review photos. Update 18 Dec evening: ThePrint (PTI) 18:47 IST, BusinessToday 18 Dec, The Week 18 Dec.",
-   "visual_check": "Sensitive (deaths): no stock. G Kishan Reddy's own X photos from the mine site (looked at 13:38 IST): rescue teams in helmets with the minister, the minister and rescue expert studying mine maps, the minister at the review table – on the toll, rescue-progress and audit lines. Gas line and arrest line are VNN cards. NEW vs 10:21 edition: toll 36 -> 42, rescuers at 3,000 m.",
+   "sources_checked": "19 Dec 2026: ThePrint (PTI) 08:45 IST (34 of 42 bodies recovered, 11 overnight, teams reach areas where workers feared trapped), The Week 19 Dec (surface borehole with nitrogen injection, at least three days; waterlogging, methane/CO; ECL), The Federal 19 Dec; earlier: The Statesman/ANI/AP 18 Dec (toll 42), The Hindu 18 Dec (all-mine safety audit), Hindustan Times 17 Dec (third arrest); G Kishan Reddy (X) site-review photos.",
+   "visual_check": "Sensitive (deaths): no stock. G Kishan Reddy's own X photos from the mine site (looked at 13:38 IST): rescue teams in helmets with the minister, the minister and rescue expert studying mine maps, the minister at the review table – on the toll, rescue-progress and audit lines. Gas line and arrest line are VNN cards. NEW vs 13:21 edition: 34 of 42 bodies recovered, surface drilling plan (VNN card from body text).",
    "shots": [
     {
-     "line": "The death toll in the Chinakuri",
+     "line": "Rescuers at the Chinakuri coal",
      "image": "https://pbs.twimg.com/media/HZwMIlabEAAZUob?format=jpg&name=large",
      "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "Rescue work restarted this evening",
+     "line": "Teams have reached the areas",
      "image": "https://pbs.twimg.com/media/HZwMJH4bgAEQLIl?format=jpg&name=large",
      "credit": "G Kishan Reddy (X)"
     },
     {
-     "line": "Dangerous levels of methane and",
+     "line": "Officials plan to drill a",
      "card": {
-      "label": "RESCUE",
-      "title": "Twenty still feared trapped",
-      "sub": "Methane and carbon monoxide slow the teams",
-      "facts": []
+      "label": "NEXT STEP",
+      "title": "Borehole from the surface",
+      "sub": "Test the air, pump in nitrogen",
+      "facts": [
+       [
+        "3",
+        "days at least"
+       ]
+      ]
      },
      "credit": "VNN Graphics"
     },
@@ -403,121 +466,57 @@
    ]
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Jaipur, Rajasthan",
    "icon": "globe",
-   "headline": "India, US navies sign pact to rescue each other's submarines",
-   "headline_spoken": "The Indian Navy and the United States Navy have signed a pact to help rescue each other's submarines in an emergency.",
+   "headline": "India hosts last BRICS Sherpa meet, to hand chair to China",
+   "headline_spoken": "India is hosting the last meeting of its BRICS chairship in Jaipur, where it will hand the chair over to China.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
-   "topic_id": "2026-12-18-india-us-navy-submarine-rescue-moa",
-   "body": "The navies of India and the United States have agreed to come to each other's help if a submarine gets into trouble at sea. Under a new memorandum of arrangement, each navy can use the other's submarine rescue assets to search for and rescue crews in distress. India already operates its own Deep Submergence Rescue Vehicle, a small rescue submarine that can reach a stricken boat deep under water. The pact also provides for exchange visits, access to shore facilities, yearly tabletop exercises and joint drills. It has been signed under the ten-year framework for the India-US major defence partnership, agreed in October last year.",
-   "image_query": "indian navy ship at sea",
+   "topic_id": "2026-12-19-brics-sherpa-jaipur-china-handover",
+   "body": "Top negotiators of the BRICS group of emerging economies have gathered in Jaipur for the last major meeting of India's year as chair. The two-day meeting of BRICS Sherpas and their deputies is being chaired by India's Sherpa, Rudrendra Tandon, Secretary East in the Ministry of External Affairs. Delegates are reviewing what was achieved this year under India's theme of building for resilience, innovation, cooperation and sustainability. The meeting also marks the formal handover to China, which takes over the chair next year and will host the nineteenth BRICS summit, after India hosted the eighteenth in New Delhi in September. Delegates will also be shown Jaipur's heritage and culture.",
+   "sources_checked": "MEA India (X) 2134209089504989573 (19 Dec 14:17 IST, fourth Sherpa meeting, Jaipur, chaired by Rudrendra Tandon, Sous-Sherpa Shambhu L Hakki); IANS via OMMCOM News 19 Dec (two days, handover to China, 19th summit, Mao Ning); DNP India 19 Dec (19-20 Dec, chairship theme); ANI 19 Dec.",
+   "visual_check": "No stock. MEA India (X) photos from the Jaipur meeting, each looked at: plenary hall with delegations and 'Fourth BRICS Sherpa Meeting' backdrop; head table with India's delegation; delegates' family photo in the garden (two frames). No MEA video of the meeting found.",
+   "image_query": "conference hall delegates meeting",
    "image_queries": [
-    "indian navy ship at sea",
-    "submarine at sea navy"
+    "conference hall delegates meeting",
+    "jaipur heritage palace"
    ],
    "place_query": "",
-   "sources_checked": "PIB India (X) 18 Dec 2026 post 2133838532057968959 (Ministry of Defence), Bharat Shakti 18 Dec, IANS via The Hawk / Nation Press 18 Dec (research file 2026-12-18-india-us-navy-submarine-rescue-moa).",
-   "visual_check": "No stock. Looked at all: PIB photo of the US and Indian admirals signing at a table with both flags; PIB photo of a rescue submersible under water; Indian Navy file video (Exercise Pacific Reach 2025) from inside a rescue submersible diving, 1280x720 landscape; PIB photo of an Indian Navy rescue support ship at sea; PIB photo of the two officers with flags after signing.",
    "shots": [
     {
-     "line": "The navies of India and",
-     "image": "https://pbs.twimg.com/media/HZzqugRbIAAxukU?format=jpg&name=large",
-     "credit": "PIB India (X)"
+     "line": "Top negotiators of the BRICS",
+     "image": "https://pbs.twimg.com/media/HZ4714JbwAA7saj?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
-     "line": "Under a new memorandum of",
-     "image": "https://pbs.twimg.com/media/HZzqv4_aAAAC6MP?format=jpg&name=large",
-     "credit": "PIB India (X)"
+     "line": "The two-day meeting of BRICS",
+     "image": "https://pbs.twimg.com/media/HZ4714XbAAAnEGz?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
-     "line": "India already operates its own",
-     "image": "https://video.twimg.com/ext_tw_video/1973382798149869568/pu/vid/avc1/1280x720/zbE-zzn2ePzeo69A.mp4",
-     "start": 8,
-     "dur": 8,
-     "credit": "Indian Navy (X) • File video"
+     "line": "Delegates are reviewing what was",
+     "image": "https://pbs.twimg.com/media/HZ4714TakAEmbWP?format=jpg&name=large",
+     "credit": "MEA India (X)"
     },
     {
-     "line": "The pact also provides for",
-     "image": "https://pbs.twimg.com/media/HZzqw-kbAAArybX?format=jpg&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "It has been signed under",
-     "image": "https://pbs.twimg.com/media/HZzqvNibUAAkuqm?format=jpg&name=large",
-     "credit": "PIB India (X)"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi",
-   "icon": "pin",
-   "headline": "Collegium picks ASG K.M. Nataraj for Supreme Court",
-   "headline_spoken": "The Supreme Court Collegium has recommended Additional Solicitor General K M Nataraj as a judge of the Supreme Court.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-18-collegium-km-nataraj-supreme-court",
-   "body": "The Supreme Court Collegium, led by Chief Justice of India Surya Kant, has recommended Additional Solicitor General K M Nataraj for appointment as a judge of the Supreme Court. Nataraj, a senior advocate from Puttur in Karnataka's Dakshina Kannada district, began his practice at a magistrate's court in Mangaluru in the early nineteen nineties. He went on to serve as Karnataka's Additional Advocate General, and has argued the Union government's cases in the Supreme Court as Additional Solicitor General since twenty nineteen. If the Centre clears the name, he will be only the twelfth lawyer to go straight from the Bar to the top court. The court now has thirty-six judges against a sanctioned strength of thirty-eight.",
-   "image_query": "supreme court of india building",
-   "image_queries": [
-    "supreme court of india building",
-    "indian lawyers court corridor"
-   ],
-   "place_query": "",
-   "sources_checked": "Bar & Bench 18 Dec 2026, The Tribune 18 Dec 2026 (research file 2026-12-18-collegium-km-nataraj-supreme-court; also SC Observer (X), SCC Online).",
-   "no_official": "No official photo or video of K M Nataraj: PIB_India, LawMinIndia, arjunrammeghwal, CMofKarnataka, sansad_tv, PIB_Bengaluru (X) checked 18 Dec 13:20 IST. Supreme Court lines use the court's official file footage (Ministry of I&B video, Sansad TV photo); his career lines are VNN cards.",
-   "shots": [
-    {
-     "line": "The Supreme Court Collegium, led",
-     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
-     "start": 3,
-     "dur": 5,
-     "credit": "Ministry of I&B (X) • File video"
-    },
-    {
-     "line": "Nataraj, a senior advocate from",
+     "line": "The meeting also marks the",
      "card": {
-      "label": "FROM THE BAR",
-      "title": "K M Nataraj",
-      "sub": "Senior advocate from Puttur, Dakshina Kannada",
+      "label": "BRICS CHAIR",
+      "title": "India hands over to China",
+      "sub": "China chairs BRICS next year, hosts the nineteenth summit",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "He went on to serve",
-     "card": {
-      "label": "CAREER",
-      "title": "Additional Solicitor General",
-      "sub": "In the Supreme Court since 2019; earlier Karnataka Additional Advocate General",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "If the Centre clears the",
-     "card": {
-      "label": "IF CLEARED",
-      "title": "12th judge straight from the Bar",
-      "sub": "Name now goes to the Centre",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The court now has thirty-six",
-     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
-     "credit": "Sansad TV (X) • File photo"
+     "line": "Delegates will also be shown",
+     "image": "https://pbs.twimg.com/media/HZ4714FasAARVww?format=jpg&name=large",
+     "credit": "MEA India (X)"
     }
    ]
   },
@@ -660,58 +659,60 @@
    "tag": "SPORTS",
    "place": "Ahmedabad, Gujarat",
    "icon": "pin",
-   "headline": "Bumrah double strike drags India back into series decider",
-   "headline_spoken": "India are fighting back in the deciding one-day match against Sri Lanka in Ahmedabad, where Jasprit Bumrah has struck twice in one over.",
+   "headline": "India chase 312 to win series decider against Sri Lanka",
+   "headline_spoken": "India are chasing three hundred and twelve to win the one-day series against Sri Lanka in Ahmedabad, and were one hundred and sixteen for one at the last update.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-17-ind-sl-odi-decider",
-   "body": "India and Sri Lanka meet in the series decider in Ahmedabad, which began at two o'clock with the series level at one match each, and Sri Lanka, batting first, were one hundred and fifty for four after thirty-one overs at the last update. Jasprit Bumrah removed Pathum Nissanka for sixty-three and struck again in the same over to send Pavan Rathnayake back for a duck, and Washington Sundar then dismissed Janith Liyanage. India forced the decider with a ninety-six-run win in Bengaluru, built on Rohit Sharma's one hundred and seventy-nine. Ishan Kishan added a brisk sixty-four as India piled up three hundred and ninety-seven for eight. Sri Lanka had won the opening match by six wickets, so today's winner takes the trophy.",
+   "body": "India are chasing three hundred and twelve to win the one-day series against Sri Lanka in Ahmedabad, and at the last update they were one hundred and sixteen for one after eighteen overs. Captain Shubman Gill has reached a half-century and is batting with Virat Kohli, after Rohit Sharma fell for twenty-five. Sri Lanka had posted three hundred and eleven for five, built on a century from their captain Kusal Mendis, who made one hundred and eight. Dasun Shanaka then hit an unbeaten seventy-nine off just sixty-one balls. Jasprit Bumrah bowled a double-wicket maiden, removing Pathum Nissanka and Pavan Rathnayake in one over. With the series level at one match each, the winner takes the trophy.",
    "image_query": "cricket stadium ahmedabad",
    "image_queries": [
     "cricket stadium ahmedabad",
     "india cricket team practice"
    ],
    "place_query": "",
-   "sources_checked": "BCCI (X) 2134187312796029102 and 2134166636689314231, 19 Dec 2026 (3rd ODI, Narendra Modi Stadium Ahmedabad, 2:00 PM IST, series decider); Deccan Herald/PTI 16 Dec 2026 (2nd ODI: India 397/8, SL 301, won by 96; Rohit 179 off 122, Kishan 64; series 1-1); CricketAddictor schedule (1st ODI SL won by 6 wkts 13 Dec; 3rd ODI 19 Dec Ahmedabad 2 PM); BCCI.tv video thumbnails Rohit 179(122), Kishan 64(46). | LIVE 19 Dec 2026 ~16:20 IST: Cricinfo live blog (Nissanka 63 off 72, SL 95/2 in 18.3 ov), India TV live blog (Bumrah two wickets and a maiden over), Outlook live (SL 150/4 after 31, Sundar dismisses Liyanage 14).",
-   "visual_check": "No stock. BCCI only, each looked at: BCCI (X) video of the empty Ahmedabad stadium with the AHMEDABAD letters (own sound, lead); BCCI matchday poster (Rohit Sharma and Virat Kohli, stadium, 19 Dec 2 PM, text image); BCCI.tv graphic of Rohit Sharma raising his bat, 179 (122); BCCI.tv graphic of Ishan Kishan, 64 (46); BCCI (X) video of India players at the nets before the decider.",
+   "sources_checked": "LIVE 19 Dec 2026 ~19:30 IST: Cricinfo live scores + full scorecard (SL 311/5: Kusal Mendis 108 off 113, Shanaka 79* off 61, Nissanka 63; Bumrah 10-1-63-2; IND 116/1 in 18 ov, T:312), BCCI (X) 2134262069793030162 (innings break, target 312), 2134275683463619057 and 2134283405068280111 (Gill 50, Kohli at crease, 100 up), 2134230080935301286 (Bumrah double-wicket maiden), India.com live blog (Rohit Sharma out for 25 to Asitha Fernando). Earlier: Deccan Herald/PTI 16 Dec (2nd ODI, series 1-1).",
+   "visual_check": "No stock. BCCI only, each looked at 19:30 IST: BCCI (X) video of the Ahmedabad stadium with AHMEDABAD letters (own sound, lead); BCCI photo of Shubman Gill raising his bat for his fifty; BCCI innings-break graphic SL 311/5, Kusal Mendis 108 (113), India need 312 (text image); BCCI photo of Washington Sundar celebrating a wicket; BCCI Bumrah 19th-over graphic W..W double-wicket maiden (text image); BCCI photo of Gill and Kohli batting together.",
    "shots": [
     {
-     "line": "India and Sri Lanka meet",
+     "line": "India are chasing three hundred",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/bcci_indsl_decider_ahmedabad.mp4",
      "start": 4,
      "dur": 8,
      "credit": "BCCI (X)"
     },
     {
-     "line": "Jasprit Bumrah removed Pathum",
-     "image": "https://pbs.twimg.com/media/HZ4oAVWbwAA_A1y?format=jpg&name=large",
+     "line": "Captain Shubman Gill has reached",
+     "image": "https://pbs.twimg.com/media/HZ5_XheaoAEPGfF?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "Sri Lanka had posted three",
+     "image": "https://pbs.twimg.com/media/HZ5sATXboAEMAZ4?format=jpg&name=large",
      "credit": "BCCI (X)",
      "textimg": true
     },
     {
-     "line": "India forced the decider with",
-     "image": "https://video-images-cdn.staylive.tv/cggrcqg7ys/thumbnail.jpg?aspect_ratio=16%3A9&width=1920&quality=90",
-     "credit": "BCCI (official website) • File photo",
+     "line": "Dasun Shanaka then hit an",
+     "image": "https://pbs.twimg.com/media/HZ5UKFobAAAs4Cb?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "Jasprit Bumrah bowled a double-wicket",
+     "image": "https://pbs.twimg.com/media/HZ5O7GwbYAABXrQ?format=jpg&name=large",
+     "credit": "BCCI (X)",
      "textimg": true
     },
     {
-     "line": "Ishan Kishan added a brisk",
-     "image": "https://video-images-cdn.staylive.tv/3n7z8d8uzs/thumbnail.jpg?aspect_ratio=16%3A9&width=1920&quality=90",
-     "credit": "BCCI (official website) • File photo",
-     "textimg": true
-    },
-    {
-     "line": "Sri Lanka had won the",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-19/bcci_indsl_decider_nets.mp4",
-     "start": 0,
-     "dur": 12,
+     "line": "With the series level at",
+     "image": "https://pbs.twimg.com/media/HZ5_WhbasAAuhq_?format=jpg&name=large",
      "credit": "BCCI (X)"
     }
    ],
-   "live_as_of": "2026-12-19 16:25 IST - SL 150/4 after 31 overs (SL batting first)"
+   "live_as_of": "2026-12-19 19:30 IST - IND 116/1 after 18 overs chasing 312 (SL 311/5)"
   },
   {
    "section": "Sports News",
@@ -783,80 +784,51 @@
    "tag": "SPORTS",
    "place": "Cape Town, South Africa",
    "icon": "globe",
-   "headline": "Harmanpreet's India eye ODI series win in Cape Town",
-   "headline_spoken": "After Harmanpreet Kaur's century, India's women can clinch the one-day series against South Africa in Cape Town today.",
+   "headline": "Shafali, Harmanpreet power India women past 200",
+   "headline_spoken": "India's women are past two hundred for two in the second one-day match in Cape Town, with Shafali Verma and Harmanpreet Kaur in charge.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-18-india-women-sa-2nd-odi-preview",
-   "body": "India's women can seal their one-day series in South Africa today. Captain Harmanpreet Kaur set up an eighty-run win in the opening match at Paarl with a commanding hundred and ten off one hundred and three balls. That leaves India one up in the three-match series. The second game will be played at Newlands in Cape Town, starting at half past five in the evening, Indian time. The final match follows in Bloemfontein. A series win would give India a big lift ahead of the Women's Champions Trophy, which India hosts early next year.",
-   "image_query": "women cricket match stadium",
+   "body": "India's women are piling on the runs in the second one-day match against South Africa at Newlands in Cape Town, and were two hundred and two for two after thirty overs at the last update. Captain Smriti Mandhana set the tone with sixty-six off just forty-six balls, her thirty-sixth one-day fifty, which also took her past five thousand five hundred runs in the format. Pratika Rawal made twenty-four before Nonkululeko Mlaba took both wickets. Shafali Verma has raced to a half-century, and Harmanpreet Kaur, who hit one hundred and ten in the opening win, is again among the runs. India lead the three-match series one-nil, so a win here would seal it.",
+   "image_query": "women cricket match india",
    "image_queries": [
-    "women cricket match stadium",
-    "cricket fans cheering stadium"
+    "women cricket match india",
+    "women cricket batting"
    ],
    "place_query": "Cape Town Table Mountain",
-   "sources_checked": "newsonair 16 Dec 2026 'India beat hosts South Africa by 80 runs in first ODI in Paarl', Wisden SA-W v IND-W schedule (2nd ODI Sat 19 Dec Newlands 5:30 PM IST, 3rd ODI 22 Dec Bloemfontein), bcci.tv video 'Raw reactions to Harmanpreet Kaur's Paarl special' (graphic shows 110 (103))., BCCI fixtures page 17 Dec (Australia Women vs South Africa Women at Mumbai, ICC Women's Champions Trophy, 26 Feb 2027).",
-   "visual_check": "Harmanpreet's 110 (103) comes from the official BCCI graphic. A text source was not fetched to confirm it, so check it or drop the score. Line 2 uses the official BCCI image (bcci.tv) of Harmanpreet walking off at Paarl with a '110 (103)' caption, 1280x720, which I looked at. The other lines use VNN cards. The body is only about 70 words; it can be padded if needed.",
+   "sources_checked": "LIVE 19 Dec 2026 ~19:30 IST: Cricinfo full scorecard (IND-W 195/2 in 28.5 ov then 202/2 in 30.2: Mandhana (c) 66 off 46, Rawal 24, Shafali 49*, Harmanpreet 44*; Mlaba 2/28; Newlands, toss IND bat), BCCI Women (X) 2134270528911475080 (Captain Smriti Mandhana ODI fifty no. 36, 5500 ODI runs), 2134286576012206134 (Shafali fifty), 2134281905075785968 (150 up, Shafali-Harmanpreet fifty stand), 2134252083687969047 (toss); 1st ODI: newsonair 16 Dec + news24online (Harmanpreet 110, won by 80 runs).",
+   "visual_check": "No stock. BCCI Women (X) photos from today's match, each looked at: Shafali Verma driving (fifty); Smriti Mandhana raising her bat for her fifty with partner; Mandhana and SA captain at the toss; Harmanpreet Kaur and Shafali Verma mid-pitch; India team walking out at Newlands under Table Mountain. Fixed: earlier preview wrongly called Harmanpreet the captain (Mandhana is captain).",
    "shots": [
     {
-     "line": "India's women can seal their",
-     "card": {
-      "label": "WOMEN'S ODI",
-      "title": "India lead 1-0",
-      "sub": "Three-match series in South Africa",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "India's women are piling on",
+     "image": "https://pbs.twimg.com/media/HZ6B49pX0AAsO4_?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     },
     {
-     "line": "Captain Harmanpreet Kaur set up an",
-     "image": "https://video-images-cdn.staylive.tv/35tkxgoy6q/thumbnail.jpg",
-     "credit": "BCCI (website)"
+     "line": "Captain Smriti Mandhana set the",
+     "image": "https://pbs.twimg.com/media/HZ5zrlqaAAAquPO?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     },
     {
-     "line": "That leaves India one up",
-     "card": {
-      "label": "SERIES",
-      "title": "India 1, South Africa 0",
-      "sub": "Won by 80 runs at Paarl",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Pratika Rawal made twenty-four before",
+     "image": "https://pbs.twimg.com/media/HZ5i2LlacAANaQS?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     },
     {
-     "line": "The second game will be",
-     "card": {
-      "label": "2ND ODI",
-      "title": "Newlands, Cape Town",
-      "sub": "5:30 pm IST today",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Shafali Verma has raced to",
+     "image": "https://pbs.twimg.com/media/HZ597S1WsAAMkAK?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     },
     {
-     "line": "The final match follows in",
-     "card": {
-      "label": "3RD ODI",
-      "title": "Bloemfontein",
-      "sub": "22 December",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A series win would give",
-     "card": {
-      "label": "WHAT'S AT STAKE",
-      "title": "Series win in sight",
-      "sub": "Women's Champions Trophy in India early next year",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "India lead the three-match series",
+     "image": "https://pbs.twimg.com/media/HZ5rJ-sbcAA2HSs?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     }
-   ]
+   ],
+   "live_as_of": "2026-12-19 19:30 IST - IND-W 202/2 after 30.2 overs (batting first)"
   },
   {
    "data_card": false,
@@ -871,7 +843,7 @@
    "topic_id": "2026-12-18-india-u19-women-asia-cup-final",
    "headline": "India's U19 women storm into Asia Cup final",
    "headline_spoken": "India's under-nineteen women have reached the Asia Cup final with a fifty-five run win over Bangladesh.",
-   "body": "India's under-nineteen women are through to the final of the Asia Cup after beating Bangladesh by fifty-five runs in Dubai. Opener Ira Jadhav led the way with fifty-one off forty-six balls, and Bhavika Ahire added a quick forty-five as India made one hundred and forty-one for four in their twenty overs. Bangladesh never got going and were bowled out for eighty-six. Maitri Maniar was the pick of the bowlers, with three wickets for fourteen runs. India now face Sri Lanka in the title match at the same ground.",
+   "body": "India's under-nineteen women are through to the final of the Asia Cup after beating Bangladesh by fifty-five runs in Dubai. Opener Ira Jadhav led the way with fifty-one off forty-six balls, and Bhavika Ahire added a quick forty-five as India made one hundred and forty-one for four in their twenty overs. Bangladesh never got going and were bowled out for eighty-six. Maitri Maniar was the pick of the bowlers, with three wickets for fourteen runs. India now face Sri Lanka in the title match at the same ground on Sunday.",
    "image_query": "women cricket team celebration",
    "image_queries": [
     "women cricket team celebration",
@@ -1049,6 +1021,60 @@
    "video_checked": "Ashwini Vaishnaw (X) 2134139099581948064 and MeitY (X) 2134143157210337681 have launch videos but both are vertical (1080x1920 and 720x960) - not usable on the 16:9 frame; photos used."
   },
   {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "AIIMS Delhi convocation: Nadda asks doctors to serve new AIIMS",
+   "headline_spoken": "At the All India Institute of Medical Sciences convocation in Delhi, Health Minister J P Nadda asked new doctors to serve at the newer AIIMS.",
+   "data_card": true,
+   "stat": "1.43L",
+   "stat_label": "MBBS seats now, up from 51,000",
+   "facts": [
+    "India now has 863 medical colleges, up from 387",
+    "MBBS seats have grown from 51,000 to over 1.43 lakh",
+    "Target: 75,000 more medical seats by 2029"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-19-aiims-delhi-52nd-convocation",
+   "body": "Union Health Minister J P Nadda has asked young doctors graduating from the All India Institute of Medical Sciences in New Delhi to take their skills to the newer AIIMS across the country. Speaking at the institute's fifty-second convocation, he said the AIIMS network has grown from one institute to twenty-three, and the same high standards must be kept everywhere. India now has eight hundred and sixty-three medical colleges, up from three hundred and eighty-seven in twenty fourteen, and MBBS seats have grown from about fifty-one thousand to over one lakh forty-three thousand. The government aims to add seventy-five thousand more medical seats by twenty twenty-nine. Five former teachers received lifetime achievement awards.",
+   "sources_checked": "PIB India (X) 2134210490708734173; JP Nadda (X) 2134251632330211793; AIIMS New Delhi (X) 2134267841222242676 (five former faculty, Lifetime Achievement Awards); Dainik Jagran English 19 Dec (23 AIIMS, 863 colleges vs 387, UG 51,000 -> 1.43 lakh, PG 31,000 -> 91,000, 75,000 seats by 2029); ANI 19 Dec; The Hawk 19 Dec.",
+   "visual_check": "No stock. JP Nadda (X) photos from the convocation, each looked at: Nadda being welcomed with a bouquet; Nadda speaking at the AIIMS lectern; the Vigyan Bhawan hall full of graduates; Nadda presenting an award to a senior doctor; group photo of awardees with Nadda. No video found.",
+   "image_query": "indian medical graduates convocation",
+   "image_queries": [
+    "indian medical graduates convocation",
+    "indian doctors hospital"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Union Health Minister J P",
+     "image": "https://pbs.twimg.com/media/HZ5ieo6bUAATkfG?format=jpg&name=large",
+     "credit": "J P Nadda (X)"
+    },
+    {
+     "line": "Speaking at the institute's fifty-second",
+     "image": "https://pbs.twimg.com/media/HZ5iZpUbcAAo3kU?format=jpg&name=large",
+     "credit": "J P Nadda (X)"
+    },
+    {
+     "line": "India now has eight hundred",
+     "image": "https://pbs.twimg.com/media/HZ5iff_bsAAf9DB?format=jpg&name=large",
+     "credit": "J P Nadda (X)"
+    },
+    {
+     "line": "The government aims to add",
+     "image": "https://pbs.twimg.com/media/HZ5igl_a4AAe0sR?format=jpg&name=large",
+     "credit": "J P Nadda (X)"
+    },
+    {
+     "line": "Five former teachers received lifetime",
+     "image": "https://pbs.twimg.com/media/HZ5ibtRbAAETjD5?format=jpg&name=large",
+     "credit": "J P Nadda (X)"
+    }
+   ]
+  },
+  {
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -1106,62 +1132,6 @@
      "image": "https://pbs.twimg.com/media/HZ0Wm3LboAAAcE2?format=jpg&name=large",
      "credit": "President of India (X)",
      "textimg": true
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "EDUCATION",
-   "place": "Puducherry",
-   "icon": "pin",
-   "headline": "President Murmu opens national children's science fair",
-   "headline_spoken": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry",
-   "body": "President Droupadi Murmu has opened the national children's science exhibition in Puducherry, where students from across India show their own inventions. The fifty-third Rashtriya Bal Vaigyanik Pradarshani, run by the National Council of Educational Research and Training, is on for six days by the sea front. Its theme is science for a developed and self-reliant India, with working models on green energy, farming, plastics, saving water and health. The President walked through the stalls and spoke to the young exhibitors about their projects. Later, at the Auroville Literature Festival, she said technology can help preserve fragile manuscripts and bring books to readers in many languages. For students, it shows how classroom science can solve real problems close to home.",
-   "image_query": "indian students science exhibition models",
-   "image_queries": [
-    "indian students science exhibition models",
-    "indian school students science project"
-   ],
-   "place_query": "",
-   "sources_checked": "President of India (X) 18 Dec 2026 posts 2133837460144787560, 2133851073102373019, 2133826753798049856; Mangalorean.com (IANS) preview with NCERT, theme and dates; Social News XYZ / Nation Press (IANS) 18 Dec; PIB release 2349982 (research file 2026-12-18-murmu-bal-vaigyanik-pradarshani-puducherry).",
-   "visual_check": "No stock. Looked at all: President of India photos - the President at the 'SDG Edubot' exhibit with a student; wide group photo with hundreds of students in the venue; the President at a solar photovoltaic module model; the President with rows of students in blue jackets (two different photos); President of India video of the President speaking at the lectern in Auroville, 1920x1080, saying the technology line.",
-   "shots": [
-    {
-     "line": "President Droupadi Murmu has opened",
-     "image": "https://pbs.twimg.com/media/HZzpnJnbEAEW_Q2?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "The fifty-third Rashtriya Bal Vaigyanik",
-     "image": "https://pbs.twimg.com/media/HZzpv7bbQAAQwe4?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "Its theme is science for",
-     "image": "https://pbs.twimg.com/media/HZzpo3sboAArPOl?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "The President walked through the",
-     "image": "https://pbs.twimg.com/media/HZzpsdFawAA4N3e?format=jpg&name=large",
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "Later, at the Auroville Literature",
-     "image": "https://video.twimg.com/amplify_video/2133820152882085888/vid/avc1/1920x1080/kQIbCXiTitpes97a.mp4",
-     "start": 0,
-     "credit": "President of India (X)"
-    },
-    {
-     "line": "For students, it shows how",
-     "image": "https://pbs.twimg.com/media/HZzpuhdbEAAxn5x?format=jpg&name=large",
-     "credit": "President of India (X)"
     }
    ]
   },
@@ -1227,60 +1197,6 @@
      "start": 0,
      "dur": 8,
      "credit": "CU Boulder (X)"
-    }
-   ]
-  },
-  {
-   "section": "Tech News",
-   "tag": "SCIENCE",
-   "place": "Guwahati, Assam",
-   "icon": "pin",
-   "headline": "Indian scientists decode genome of native Ghoongroo pig",
-   "headline_spoken": "Indian scientists have decoded the complete genome of the Ghoongroo, India's first registered pig breed.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-18-icar-ghoongroo-pig-genome",
-   "body": "Scientists of the Indian Council of Agricultural Research have decoded the complete genetic blueprint of the Ghoongroo, an indigenous Indian pig breed. The black-coated Ghoongroo, first found in West Bengal and now reared across Assam and the north-east, is the first pig breed ever registered in India. A team at the National Research Centre on Pig in Guwahati sequenced two animals, producing more than five hundred and twenty-seven million pairs of genetic readings. The data, now free for anyone on a global genome database, can help find genes for large litters, heat tolerance and resistance to diseases such as African swine fever. For students, it shows how genome science can protect native animals and raise the incomes of small farmers.",
-   "image_query": "pig farm india",
-   "image_queries": [
-    "pig farm india",
-    "genetics laboratory scientist dna"
-   ],
-   "place_query": "",
-   "sources_checked": "PIB India (X) 18 Dec 12:04 IST and ICAR (X) 18 Dec 10:27 IST official posts; businessline 18 Dec 2026; Tripura Star News 18 Dec 2026 (release text, NCBI PRJNA1522140); Business News Week 18 Dec 2026.",
-   "no_official": "No official VIDEO: icarindia, PIB_India, ChouhanShivraj (X) checked 18 Dec 13:35 IST – photos and posters only.",
-   "visual_check": "No stock. Looked at all pictures 13:35 IST: PIB's two clean photos of the black Ghoongroo pig in its pen (lines 1-2); ICAR's own posters 'What has been achieved' (NCBI, ICAR-NRCP Guwahati), 'Why is genome sequencing important' (litter size, heat, feed, African swine fever) and 'A bigger impact' (rural livelihoods, North-East) on lines 3-5, textimg.",
-   "shots": [
-    {
-     "line": "Scientists of the Indian Council",
-     "image": "https://pbs.twimg.com/media/HZzTYxnbIAAzzVS?format=png&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "The black-coated Ghoongroo, first found",
-     "image": "https://pbs.twimg.com/media/HZzTZiSasAAzozC?format=png&name=large",
-     "credit": "PIB India (X)"
-    },
-    {
-     "line": "A team at the National",
-     "image": "https://pbs.twimg.com/media/HZy9Wy1bsAAzrQm?format=jpg&name=large",
-     "credit": "ICAR (X)",
-     "textimg": true
-    },
-    {
-     "line": "The data, now free for",
-     "image": "https://pbs.twimg.com/media/HZy9ZYqbwAAScIH?format=jpg&name=large",
-     "credit": "ICAR (X)",
-     "textimg": true
-    },
-    {
-     "line": "For students, it shows how",
-     "image": "https://pbs.twimg.com/media/HZy9akHaQAAIfHX?format=jpg&name=large",
-     "credit": "ICAR (X)",
-     "textimg": true
     }
    ]
   }
