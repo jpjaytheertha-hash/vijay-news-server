@@ -310,3 +310,8 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## Picture/video credit placement (Vijay, 18 Dec 2026 21:08)
 - Bottom-right, a little higher above the ticker (H-156), small font (16 px), NO black box (soft dark halo only), so it never covers on-screen text.
+
+## NO SEPARATE VOICE FOR SOCIAL POSTS (Vijay, 19 Dec 2026 09:26 – STRICT, wins over every task prompt and doc)
+"Are you generating voice separately for social media posts like reels? If yes don't do. Use the same video what it goes in live streaming and use the same audio. Just crop it the way it is posting now."
+- Every reel, Short, Facebook/Instagram/X video and YouTube piece of a story, promo or Special is CUT from the file that airs on the live stream (bulletin.mp4, featureN.mp4, promo/civic files, the Special's own file) with THAT file's own audio (same voice, same BGM), cropped to 9:16 by `reelcut.py` (audio is copied from the same time range). No TTS call, no Gemini/Puck/Edge/Kokoro/F5 clip, no `english-biggboss-voice` / any voice workflow, no re-recorded narration for any social post. Voice for the stream is made once, at render, by the render pipeline.
+- Content that is NOT in the stream (IPL hero/flash cards, Bigg Boss cards, polls): no spoken narration at all – on-screen captions + the brand BGM only, or first put the story into the bulletin/Special so it airs and then cut the reel from the aired file. Official clips keep their own original sound where the zero-strike rules allow it.
