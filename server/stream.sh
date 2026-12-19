@@ -291,6 +291,19 @@ scroller_update() {
   [ -n "$txt" ] || { : > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"; return 0; }
   printf '%s      ' "$txt" > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"
 }
+# Vijay, 19 Dec 2026 21:22: live cricket score card, bottom right, 5 s every 60 s, both channels (clock-strip
+# servers only). server/live_score.py does its own network fetch + internal throttling (a cricket-data API,
+# polled every ~5 min to stay inside the free tier - NOT every call to this function) and is slow (network), so
+# it always runs in the background and is skipped outright if a previous run is still going (lock file). score1/2/3.txt
+# are created empty on first call so the reload=1 drawtext filters above never hit a missing file at ffmpeg start.
+score_update() {
+  [ -f "$HOME/.vijaynews_clock_$CH" ] || return 0
+  for f in score1 score2 score3; do [ -f "$DIR/$f.txt" ] || : > "$DIR/$f.txt"; done
+  local lock="$DIR/live_score.lock"
+  if [ -f "$lock" ] && [ $(( $(date +%s) - $(stat -c %Y "$lock" 2>/dev/null || echo 0) )) -lt 240 ]; then return 0; fi
+  : > "$lock"
+  ( python3 "$HOME/vijay-news-server/server/live_score.py" "$DIR" >>"$DIR/live_score.log" 2>&1; rm -f "$lock" ) &
+}
 start_stream() {
   PEND_SINCE=""; FORCE_SWITCH=""
   # Playlist = one ~30-minute cycle, looped. Every news slot is wrapped in channel promos
@@ -502,7 +515,7 @@ start_stream() {
     fi
     break
   done
-  slot_bounds_calc; FTCUR=("${FT[@]}"); scroller_update
+  slot_bounds_calc; FTCUR=("${FT[@]}"); scroller_update; score_update
   CUR="$B|$P|$P2|$WC|$CV_IN|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}"; : > "$PROG"
   echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV_IN + civic parts: $C1 $C2 $C3 + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
@@ -511,6 +524,14 @@ start_stream() {
     local F="$HOME/vijay-news-server/english/fonts/inter-latin-800-normal.ttf"
     local VF="drawtext=fontfile=$F:text='LIVE':fontsize=22:fontcolor=white:box=1:boxcolor=0xE11D2E@1.0:boxborderw=8|15:x=24:y=h-33,"
     VF+="drawtext=fontfile=$F:text='%{localtime\:%d-%m-%Y}  |  %{localtime\:%A}  |  %{localtime\:%I}\:%{localtime\:%M} %{localtime\:%p} IST  |  www.vnn.media':fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@1.0:boxborderw=8|14:x=99:y=h-33"
+    # Live cricket score card (Vijay, 19 Dec 2026 21:22: "once in 1 min for 5 sec showing the scores, batters
+    # score, bowlers wickets", bottom right). Populated by server/live_score.py (called from the main loop below,
+    # ~every 5 min) into score1/2/3.txt in $DIR; reload=1 re-reads each frame, same trick as scroller.txt. Empty
+    # files (no live match) draw as an ~empty box = effectively invisible. Never blocks the stream if the files
+    # are missing or the fetch fails - score_init (below) always creates them first.
+    VF+=",drawtext=fontfile=$F:textfile=$DIR/score1.txt:reload=1:expansion=none:fontsize=24:fontcolor=white:box=1:boxcolor=0x0B1A3A@0.92:boxborderw=8|12:x=w-tw-24:y=h-182:enable='lt(mod(t\\,60)\\,5)'"
+    VF+=",drawtext=fontfile=$F:textfile=$DIR/score2.txt:reload=1:expansion=none:fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@0.92:boxborderw=8|10:x=w-tw-24:y=h-136:enable='lt(mod(t\\,60)\\,5)'"
+    VF+=",drawtext=fontfile=$F:textfile=$DIR/score3.txt:reload=1:expansion=none:fontsize=22:fontcolor=white:box=1:boxcolor=0x0B1A3A@0.92:boxborderw=8|10:x=w-tw-24:y=h-92:enable='lt(mod(t\\,60)\\,5)'"
     # Smooth scroll (6 Dec QC): x from the frame number = a constant 6 px every frame (x from time moved 6,6,4,6 px = judder
     # that looks blurry); 1 minute in every 5 = 1500 of every 7500 frames; expansion=none so a "%" in a title cannot break it.
     local SC_X="x=W-mod(mod(n\\,7500)*6\\,W+w):y=0"
@@ -664,5 +685,5 @@ while true; do
     # 2 min 17 s of video in 17 min (speed 0.14x, ~1 KB sent in 10 s). The old watchdog only noticed a progress file older than 60 s.
     echo "$(date '+%F %H:%M') WATCHDOG: sending video at under half real time for ${WD_SLOW_SECS:-90}+ s (hung connection) – reconnecting"; WD_T0=""; stop_stream; sleep ${VN_DROP_GAP:-45}; start_stream
   fi
-  scroller_update; sleep ${NAP:-20}; NAP=20
+  scroller_update; score_update; sleep ${NAP:-20}; NAP=20
 done
