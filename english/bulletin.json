@@ -222,6 +222,59 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Tambaram, Chennai",
+   "icon": "pin",
+   "headline": "IAF to induct home-made HTT-40 'Ankur' trainer",
+   "headline_spoken": "The Indian Air Force is set to induct the home-made HTT-40 trainer aircraft, named Ankur.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-iaf-htt40-ankur-induction",
+   "body": "The Indian Air Force will formally induct its first home-made basic trainer, the HTT-40, in two days' time at Air Force Station Tambaram near Chennai. Built by Hindustan Aeronautics Limited and named Ankur, it has a modern glass cockpit to help trainee pilots move smoothly to jet trainers. The Defence Ministry ordered seventy of them in a deal worth over six thousand eight hundred crore rupees, and the first three were handed over in September. At the ceremony, the Air Force chief and the head of the Training Command will both fly the Ankur during an aerial display. About sixty per cent of the aircraft is made in India.",
+   "image_query": "indian air force trainer aircraft",
+   "image_queries": [
+    "indian air force trainer aircraft",
+    "indian air force pilots airbase"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) post 20 Dec 2026 10:15 IST (induction 22 Dec at AFS Tambaram, named Ankur, CAS and AOC-in-C Training Command to fly it, glass cockpit); The Tribune 15 Dec 2026 (70 aircraft, HAL contract 2023 over Rs 6,800 crore, first three delivered in September, ~60% indigenous, complements PC-7 fleet); SpokespersonMoD / Rajnath Singh (X) 18 Sep 2026 handover posts",
+   "visual_check": "All official, looked at: shot 1 MoD file video 0:14-0:30 HTT-40 in flight (landscape 1280x720, no text in that range); shot 2 HTT-40 on tarmac; shot 3 Rajnath Singh with officials beside the HTT-40 marked ANKUR (Sep handover, file); shot 4 PIB text card on the 22 Dec induction (textimg); shot 5 HAL handover ceremony with certificate. No stock.",
+   "shots": [
+    {
+     "line": "The Indian Air Force will",
+     "image": "https://video.twimg.com/ext_tw_video/1588887721107283968/pu/vid/1280x720/VYtKBbQK3tQ64apI.mp4",
+     "start": 14,
+     "dur": 16,
+     "credit": "Ministry of Defence (X) • File video"
+    },
+    {
+     "line": "Built by Hindustan Aeronautics Limited",
+     "image": "https://pbs.twimg.com/media/HSgU2F0bgAAbRFv?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    },
+    {
+     "line": "The Defence Ministry ordered seventy",
+     "image": "https://pbs.twimg.com/media/HSgacMga8AAMnnO?format=jpg&name=large",
+     "credit": "Rajnath Singh (X) • File photo"
+    },
+    {
+     "line": "At the ceremony, the Air",
+     "image": "https://pbs.twimg.com/media/HZ9NmdJbkAEuxwA?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "About sixty per cent of",
+     "image": "https://pbs.twimg.com/media/HSgU2F2aoAA8pRD?format=jpg&name=large",
+     "credit": "Ministry of Defence (X) • File photo"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "icon": "thermo",
    "headline": "Very dense fog, severe cold day warning for UP",
@@ -232,20 +285,22 @@
    "facts": [],
    "scope": "own",
    "topic_id": "2026-12-20-imd-fog-cold-day-depression",
-   "body": "Very dense fog is likely over Uttar Pradesh and Bihar today, the India Meteorological Department said in its latest bulletin. Severe cold day conditions are expected in parts of Uttar Pradesh and Himachal Pradesh, while Punjab, Haryana, Chandigarh and Delhi could also see dense fog. On Saturday morning, visibility dropped to zero in Bareilly, Saharanpur, Kushinagar and Gorakhpur. Widespread rain or snow is forecast over Jammu, Kashmir and Ladakh from today, with isolated heavy falls. A low-pressure area over the southwest Bay of Bengal is expected to intensify into a depression by tomorrow. Night temperatures in northwest India are likely to rise gradually by four to six degrees this week.",
+   "body": "Very dense fog is likely over Uttar Pradesh and Bihar today, the India Meteorological Department said in its latest bulletin. Severe cold day conditions are expected in parts of Uttar Pradesh and Himachal Pradesh. On Saturday morning, visibility dropped to zero in Bareilly, Saharanpur, Kushinagar and Gorakhpur. Two back-to-back western disturbances will bring snow to Kashmir from tonight, with heavy falls likely in Gulmarg, Sonamarg and Pahalgam. A low-pressure area over the southwest Bay of Bengal is expected to intensify into a depression by tomorrow. Night temperatures in northwest India are likely to rise gradually by four to six degrees this week.",
    "image_query": "indian highway dense fog morning",
    "image_queries": [
     "indian highway dense fog morning",
     "indian city winter fog traffic"
    ],
    "place_query": "",
-   "sources_checked": "IMD All India Weather Forecast Bulletin, issued 19 Dec 2026 20:40 IST (mausam.imd.gov.in) - very dense fog UP 19-25, Bihar 19-20; severe cold day UP 19-20, HP 20-21; dense fog Punjab/Haryana/Chandigarh/Delhi 19-20; visibility 0 m Bareilly, Saharanpur, Kushinagar, Gorakhpur (0830 IST 19 Dec); widespread rain/snow J&K-Ladakh 20-22 with isolated heavy 20-21; low to become depression around 21 Dec; min temp rise 4-6 C NW India; newsonair.gov.in 18 Dec 2026 21:22 IST (IMD dense fog, cold day, low pressure, WD)",
-   "visual_check": "Shots 1 and 4: official IMD INSAT-3DS satellite images from mausam.imd.gov.in (verified 200 image/jpeg 2002x2242, viewed: infrared and water-vapour imagery over India; live URL refreshes every half hour). Shot 2 stock must show a foggy Indian road or highway with poor visibility - matches the fog warning (non-sensitive weather story). Others are VNN cards with body facts only.",
+   "sources_checked": "IMD All India Weather Forecast Bulletin, issued 19 Dec 2026 20:40 IST (mausam.imd.gov.in) - very dense fog UP 19-25, Bihar 19-20; severe cold day UP 19-20, HP 20-21; dense fog Punjab/Haryana/Chandigarh/Delhi 19-20; visibility 0 m Bareilly, Saharanpur, Kushinagar, Gorakhpur (0830 IST 19 Dec); widespread rain/snow J&K-Ladakh 20-22 with isolated heavy 20-21; low to become depression around 21 Dec; min temp rise 4-6 C NW India; newsonair.gov.in 18 Dec 2026 21:22 IST (IMD dense fog, cold day, low pressure, WD); 10:21 update: IMD (X) Daily Weather Briefing 19 Dec (two intense western disturbances, isolated heavy rain/snow over Kashmir Valley 20, 21 and 25 Dec); Kashmir Convener 19 Dec (IMD: moderate-heavy snow higher reaches Gulmarg, Sonamarg, Pahalgam from night of 20 Dec); Revoi/AIR 18 Dec",
+   "visual_check": "Shots 1 and 4: official IMD INSAT-3DS satellite images from mausam.imd.gov.in (verified 200 image/jpeg 2002x2242, viewed: infrared and water-vapour imagery over India; live URL refreshes every half hour). Shot 2 stock must show a foggy Indian road or highway with poor visibility - matches the fog warning (non-sensitive weather story). Others are VNN cards with body facts only. | 10:21: shot 1 now IMD's own Daily Weather Briefing video (1280x720, from 0:22 the 'Highlights' slide on fog over UP/Bihar and Kashmir snow, scientist presenting) - looked at frame sheet.",
    "shots": [
     {
      "line": "Very dense fog is likely",
-     "image": "https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg",
-     "credit": "IMD (website)"
+     "image": "https://video.twimg.com/amplify_video/2134232024357703680/vid/avc1/1280x720/_9EIMz_AxrU3N3mg.mp4",
+     "start": 22,
+     "dur": 20,
+     "credit": "India Meteorological Department (X)"
     },
     {
      "line": "Severe cold day conditions are",
@@ -266,7 +321,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Widespread rain or snow is",
+     "line": "Two back-to-back western disturbances",
      "image": "https://mausam.imd.gov.in/Satellite/3Dasiasec_wv.jpg",
      "credit": "IMD (website)"
     },
