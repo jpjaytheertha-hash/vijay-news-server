@@ -33,7 +33,19 @@ jobs:
             [ "$active" = "true" ] || continue
             made=$(jq -r '.feature.made // empty' "$f")
             [ -n "$made" ] || continue
-            made_date="${made%% *}"   # "YYYY-MM-DD r..." -> "YYYY-MM-DD"
+            # Vijay, 20 Dec 2026 20:57 ("special stories not airing as planned"): this script's naive
+            # "${made%% *}" took only the FIRST WORD of "made" to get an ISO date for `date -d`. That's
+            # correct for "2026-12-09 r1" (ISO -> "2026-12-09"), but for a non-ISO "D Mon YYYY" date like
+            # "3 Dec 2026" or "20 Dec 2026" it took only the leading number ("3", "20") - and `date -d "3"`
+            # / `date -d "20"` parse a bare number as TODAY at that HOUR, not as a day-of-month in the past.
+            # That silently zeroed the computed age every time, so a Special with a non-ISO made date (slot
+            # 6 navy_day: "3 Dec 2026", slot 7 delimitation: "20 Dec 2026") never aged past 0 days here and
+            # never auto-retired - exactly the bug server/stream.sh's playlist code already hit and fixed on
+            # 14 Dec (same "${fm_%% *}" mistake, see stream.sh's generate_playlist comment). Porting that
+            # same fix here: only take the first word when the date is ISO-style (starts with a 4-digit
+            # year); otherwise pass the full "D Mon YYYY" string to `date -d`, which parses it correctly.
+            made_date="${made%% (*}"
+            [[ $made_date =~ ^[0-9]{4}- ]] && made_date="${made_date%% *}"
             made_epoch=$(date -u -d "$made_date" +%s 2>/dev/null) || continue
             age_days=$(( (NOW_EPOCH - made_epoch) / 86400 ))
             if [ "$age_days" -gt "$MAX_AGE" ]; then
