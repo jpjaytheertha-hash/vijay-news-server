@@ -1,0 +1,7 @@
+# SSB 63rd Raising Day (20 Dec 2026) - facts_as_of 20 Dec 19:45 IST (EN desk)
+- Sashastra Seema Bal marked its 63rd Raising Day on 20 Dec 2026; set up 1963; guards the 1,751 km India-Nepal and 699 km India-Bhutan borders.
+- PM Narendra Modi (X 2134599467424997778): "Warm greetings to all Sashastra Seema Bal personnel on their Raising Day ... nation takes immense pride in the courage and commitment with which they safeguard our borders."
+- Amit Shah (X 2134480806341210324): professionalism and patriotism, "iron-clad valour", stellar services during disasters, "People's Force", salutes martyrs.
+- DG SSB Sanjay Singhal greeted the force, reaffirmed commitment to securing Indo-Nepal and Indo-Bhutan borders (SSB_INDIA X 2134452755930771883, 2134448142745747885).
+Sources: SSB India (X), Narendra Modi (X), Amit Shah (X), The Chenab Times 20 Dec, Hans India 20 Dec, Northeast News 20 Dec.
+Media (official, looked at; no video posted): Amit Shah X photos HZ8y-PkbQAA6TLt (women contingent), HZ8y-PpbIAAnM74 (patrol, mountains), HZ8y-PqbcAAJjkY (armoured vehicle drill), HZ8y-Qha0AAy13n (dog squad), HZ8y-PwasAAf53q (parade); Narendra Modi X photos HZ-eximbYAAz6u1 (snow patrol), HZ-ery-bcAAazQm, HZ-eukAa0AAmJMU, HZ-e0vpawAEfwG- (jungle ops), HZ-e2zwbcAAMJPK (parade with dogs); SSB India X posters HZ8VNl_a4AAz-ff, HZ8VP1KbkAEg5zN (textimg). URL form https://pbs.twimg.com/media/<id>?format=jpg&name=large
