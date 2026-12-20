@@ -1,7 +1,14 @@
 {
  "assets": [],
  "created": "2026-12-20 03:39 IST",
- "jobs": {},
- "scope": "en",
+ "jobs": {
+  "research:shared": {
+   "at": "2026-12-21 03:57 IST",
+   "by": "kn",
+   "ref": "common/research/2026-12-20-starship-flight-16.md",
+   "state": "done"
+  }
+ },
+ "scope": "common",
  "title": "SpaceX to attempt double catch on Starship flight today"
 }

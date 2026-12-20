@@ -1,0 +1,6 @@
+# Arsenal 3-2 Manchester United (Premier League, Emirates Stadium, Sun 20 Dec 2026) - facts_as_of 21 Dec 03:50 IST (KN morning run)
+- Arsenal won 3-2 at home; lead at the top extended to six points.
+- Goals: Christos Tzolis 7' (first Arsenal goal), Piero Hincapie 32' (diving header, Ben White cross), Bruno Fernandes pen 45+ (Gabriel foul on Maguire), Kai Havertz 49' (volley), Fernandes header ~53' (Rashford cross). Dalot hit the post.
+- Managers: Mikel Arteta (Arsenal), Mauricio Pochettino (United). United were 19th on 11 pts before the game; reported to spend Christmas bottom for the first time in 90 years.
+Sources: manutd.com report 20 Dec (score, Fernandes penalty photo); justarsenal.com match report 20 Dec (scorers/minutes, six points clear); The Standard (HK) Morning Recap 21 Dec (six points; United bottom at Christmas first time in 90 years); ESPN preview (table before game).
+Media (official, club website, looked at): https://dynamic-crop-cdn.scoreplay.io/472/8442196/media_140406550_140074608_compressed.jpg (Fernandes on the ball v Arsenal, portrait); https://dynamic-crop-cdn.scoreplay.io/472/8442612/media_140419583_140087708.jpg (Fernandes penalty, portrait). Credit Manchester United (website). No video found (X not reachable without Chrome; arsenal.com returned 503).
