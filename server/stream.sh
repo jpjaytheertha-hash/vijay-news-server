@@ -19,8 +19,10 @@ API="https://api.github.com/repos/$REPO/releases/tags/$CH-live"
 # Vijay, 6 Dec 15:30 "time stamp and day date disappears": the micro server (no clock marker) started a Kannada encoder that sent
 # the same primary ingest as the A1 – YouTube showed the copy feed with no strip. Kannada may only be sent by a host that draws
 # the LIVE | date | time strip (marker ~/.vijaynews_clock_kannada = the A1). Any other host refuses to start.
-if [ "$CH" = kannada ] && [ ! -f "$HOME/.vijaynews_clock_kannada" ]; then
-  echo "$(date '+%F %H:%M') REFUSED: this host has no clock strip marker – only the A1 may send the Kannada stream"; sleep 3600; exit 1
+if [ ! -f "$HOME/.vijaynews_clock_$CH" ]; then
+  # Vijay, 20 Dec 2026 16:26 "time stamp is again gone": the old micro (129.225.114.117) was found running vijaynews-stream@english in
+  # plain copy mode (no strip) on the SAME key as the A1 - YouTube alternated between the two feeds. Now English refuses too.
+  echo "$(date '+%F %H:%M') REFUSED: this host has no clock strip marker – only the A1 may send the $CH stream"; sleep 3600; exit 1
 fi
 URL_A="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
 URL_B="rtmp://b.rtmp.youtube.com/live2?backup=1/$(cat "$KEYFILE")"

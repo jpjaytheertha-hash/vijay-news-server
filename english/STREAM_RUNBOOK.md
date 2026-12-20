@@ -43,3 +43,6 @@ Written 5 Dec 2026 after the English stream sat dead for ~5 h (YouTube ended the
 
 ## Gapless mode FAILED on its first real start (19 Dec 2026 20:58) – DO NOT re-enable until fixed
 With `~/.vijaynews_gapless_english` set, the encoder started at 20:58, progress ran at 1x and Studio showed signal "Excellent", but the broadcast never played (loading, nothing live) for 18 min. Flag removed and the stream restarted with a 180 s gap at ~21:13 -> live again 21:16. Cause not yet found (suspect the pipe/-output_ts_offset feed giving YouTube no valid keyframes). Test it only on a spare stream key, never on the live channel.
+
+## Time stamp "gone again" = a SECOND sender on the same key (20 Dec 2026 16:26)
+Symptom: the LIVE | date | time strip disappears and comes back (09:16 gone, 12:40 back, 16:22 gone). The A1 (129.225.122.77) ffmpeg had the strip all the time, but the old micro (129.225.114.117) was running `vijaynews-stream@english` in copy mode (no strip) on the same key; YouTube alternated feeds. Fix: `sudo systemctl stop && disable vijaynews-stream@english` on the micro; stream.sh now refuses to run any channel on a host without ~/.vijaynews_clock_<channel>. English streams ONLY from the A1.
