@@ -1,0 +1,10 @@
+# Over 52 lakh Jan Dhan accounts opened in two months (facts_as_of 20 Dec 2026; researched by the VNN English run, recorded as common by the Kannada evening run)
+
+FACTS (as aired by English, checked there in >=2 sources):
+A nationwide financial inclusion campaign has opened over fifty-two lakh new Jan Dhan bank accounts in two months, the Finance Ministry said. Camps have been held in about one lakh ninety-eight thousand gram panchayats and urban local bodies so far. The drive has added one crore thirty-seven lakh enrolments to the Suraksha Bima accident cover and over eighty lakh to the Jeevan Jyoti Bima life cover. Banks have completed two crore sixty-two lakh re-KYC updates and settled unclaimed deposits worth four hundred and eighty-three crore rupees. Financial Services Secretary Sanjay Lohia reviewed a camp in Faridabad, Haryana. The campaign runs until the fifteenth of next month.
+
+SOURCES: PIB release PRID 2351982 (Ministry of Finance, DFS) 19 Dec 2026 21:11 IST - campaign 21 Oct 2026-15 Jan 2027, camps in 1.98 lakh GPs/ULBs, 52.50 lakh PMJDY, 80.22 lakh PMJJBY, 1.37 crore PMSBY, 23.80 lakh APY, 2.62 crore re-KYC, 2.26 lakh unclaimed deposits Rs 483 crore; Secretary Sanjay Lohia at Chandawali, Faridabad; newsonair.gov.in (Finance Ministry launches nationwide financial inclusion campaign at panchayat/ULB level, Oct 2026)
+
+MEDIA (official, credits): https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261219213217_951a34.jpg (PIB India (website)); https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261219213228_bd6b4c.jpg (PIB India (website)); https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261219213255_bec19d.jpg (PIB India (website))
+
+VIDEO CHECK: Checked FinMinIndia (X) for the current financial-inclusion campaign (21 Oct 2026-15 Jan 2027) - only an old (28 Aug 2025) PMJDY 11-year-anniversary video found, not this campaign; using it would misdate the story. No fresh official video. Official PIB photos used.

@@ -1,0 +1,10 @@
+# Navy commissions INS Amini and diving craft DSC A22 (facts_as_of 20 Dec 2026; researched by the VNN English run, recorded as common by the Kannada evening run)
+
+FACTS (as aired by English, checked there in >=2 sources):
+The Indian Navy has commissioned two indigenous vessels, the anti-submarine warfare shallow water craft INS Amini and the diving support craft DSC A22, at the Naval Dockyard in Visakhapatnam. Vice Admiral Sanjay Bhalla, chief of the Eastern Naval Command, presided over the ceremony. INS Amini, built by Garden Reach Shipbuilders and Engineers in Kolkata, carries lightweight torpedoes, indigenous rocket launchers and sonar to hunt submarines. The catamaran-hulled DSC A22, built by Titagarh Rail Systems, will support diving, underwater repairs and salvage work. INS Amini has over eighty percent indigenous content, and DSC A22 over seventy percent. Together they strengthen the Navy's underwater reach on the eastern seaboard.
+
+SOURCES: PIB release PRID 2351841 (Ministry of Defence) 19 Dec 2026 14:37 IST - commissioned 18 Dec at Naval Dockyard Visakhapatnam, VAdm Sanjay Bhalla FOC-in-C ENC, GRSE / Titagarh Rail Systems, >80% and >70% indigenous content; newsonair.gov.in 17 Dec 2026 (Navy to induct two indigenously built platforms in Visakhapatnam); indiasentinels.com (crest unveiled ahead of 18 Dec commissioning); Indian Navy / SpokespersonNavy (X) 18 Dec (#DSCA22 commissioning video, official) - official video now used
+
+MEDIA (official, credits): https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-20/navy_amini_dsca22.mp4 (Indian Navy (X)); https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(8)_20261219144015_a068b6.jpeg (PIB India (website)); https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(4)_20261219143932_f2d118.jpeg (PIB India (website)); https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(3)_20261219143920_349e2a.jpeg (PIB India (website))
+
+VIDEO CHECK: official video in shots

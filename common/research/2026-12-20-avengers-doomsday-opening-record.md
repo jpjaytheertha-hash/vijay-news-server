@@ -1,0 +1,10 @@
+# Avengers: Doomsday sets all-time opening day record (facts_as_of 20 Dec 2026; researched by the VNN English run, recorded as common by the Kannada evening run)
+
+FACTS (as aired by English, checked there in >=2 sources):
+Marvel's Avengers: Doomsday has set an all-time opening-day record at the North American box office. The film earned one hundred and eighty million dollars on its first day, including seventy-five million dollars from Thursday previews. That beats the record of nearly one hundred and seventy million dollars set by Spider-Man: Brand New Day earlier this year. Worldwide, it had collected about five hundred and thirty-three million dollars by the end of Friday, with three hundred and fifty-three million dollars from overseas. In India, trade trackers estimate it crossed two hundred crore rupees gross in its first two days. Industry estimates suggest it is heading for the biggest opening weekend ever.
+
+SOURCES: TheWrap (19 Dec 16:08 UTC: $105M Friday + $75M previews = $180M, prior record Spider-Man: Brand New Day $169.8M, $533M global incl $353M intl, weekend est $377M); adigitalboom/The Numbers (19 Dec: $180M opening day record, $388M weekend projection, $353M intl labelled Disney estimate); Variety (record $75M previews); India: India TV (18 Dec, crosses Rs 200 cr in 2 days) and Pinkvilla (Rs 230 cr gross in two days) - figure phrased as tracker estimate. Previous opening weekend record $360M (Spider-Man) vs projections $377-388M.
+
+MEDIA (official, credits): https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_1_9269927f.jpeg?region=0%2C0%2C1300%2C730 (Disney (website)); https://lumiere-a.akamaihd.net/v1/images/g_movies_avengersdoomsday_final_poster_53e86aac.jpeg?region=0%2C0%2C1300%2C730 (Disney (website)); https://lumiere-a.akamaihd.net/v1/images/g_disneymovies_avengers_doomsday_2_408b0d2a.jpeg?region=0%2C0%2C1300%2C730 (Disney (website))
+
+VIDEO CHECK: Checked MarvelStudios (X) for a Doomsday opening-day-record post - no video found (trailers are not coverage of the box-office record itself, and would be promotional, not news footage). Commons/card visuals used.
