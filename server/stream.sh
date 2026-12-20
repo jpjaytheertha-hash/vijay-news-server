@@ -24,6 +24,9 @@ if [ ! -f "$HOME/.vijaynews_clock_$CH" ]; then
   # plain copy mode (no strip) on the SAME key as the A1 - YouTube alternated between the two feeds. Now English refuses too.
   echo "$(date '+%F %H:%M') REFUSED: this host has no clock strip marker – only the A1 may send the $CH stream"; sleep 3600; exit 1
 fi
+# Video bitrate. Vijay, 20 Dec 2026 16:28: YouTube suggests 6800 Kbps for the English stream (it sent 12 Mbps CBR); "yes" to lowering it.
+# English only; Kannada keeps 12 Mbps. Override per host with VN_VB / VN_VBB (e.g. 12M / 24M) in the service environment.
+VB=12M; VBB=24M; [ "$CH" = english ] && { VB=6800k; VBB=13600k; }; VB=${VN_VB:-$VB}; VBB=${VN_VBB:-$VBB}
 URL_A="rtmp://a.rtmp.youtube.com/live2/$(cat "$KEYFILE")"
 URL_B="rtmp://b.rtmp.youtube.com/live2?backup=1/$(cat "$KEYFILE")"
 URL="$URL_A"; ING=primary; ING_WANT=primary; ING_AT=0
@@ -553,11 +556,11 @@ start_stream() {
         echo "$(date '+%F %H:%M') Kannada top scroller: Special at $(TZ=Asia/Kolkata date -d "@$KS_NE" +%H:%M) IST, shown 30 min before it (every $KS_L s)"
         TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt -loop 1 -framerate 25 -i "$SCPNG" \
           -filter_complex "[0:v]${VF}[b];[b][1:v]overlay=${SC_X}:enable='lt(mod(n\\,7500)\\,1500)*lt(mod(t+${SCE}\\,${KS_L})\\,1800)':eof_action=repeat:format=auto[o]" \
-          -map "[o]" -map 0:a:0? -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+          -map "[o]" -map 0:a:0? -c:v libx264 -preset veryfast -b:v $VB -minrate $VB -maxrate $VB -bufsize $VBB -x264-params nal-hrd=cbr \
           -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
       else
         TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
-          -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+          -vf "$VF" -c:v libx264 -preset veryfast -b:v $VB -minrate $VB -maxrate $VB -bufsize $VBB -x264-params nal-hrd=cbr \
           -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
       fi
     else
@@ -570,13 +573,13 @@ start_stream() {
           [ -p "$GL_FIFO" ] || { rm -f "$GL_FIFO"; mkfifo "$GL_FIFO"; }
           exec 9<>"$GL_FIFO"; GL_T0=$(date +%s.%N)
           TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -fflags +genpts+discardcorrupt -probesize 10M -analyzeduration 5M -f mpegts -i "$GL_FIFO" \
-            -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+            -vf "$VF" -c:v libx264 -preset veryfast -b:v $VB -minrate $VB -maxrate $VB -bufsize $VBB -x264-params nal-hrd=cbr \
             -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a aac -b:a 192k "${OUT[@]}" 9<&- &
           GL_ENC=$!; STARTED=$(date +%s); gl_feeder; echo "$(date '+%F %H:%M') gapless encoder started" >&2
         fi
       else
       TZ=Asia/Kolkata ffmpeg -hide_banner -loglevel error -re -stream_loop -1 -f concat -safe 0 -i playlist.txt \
-        -vf "$VF" -c:v libx264 -preset veryfast -b:v 12M -minrate 12M -maxrate 12M -bufsize 24M -x264-params nal-hrd=cbr \
+        -vf "$VF" -c:v libx264 -preset veryfast -b:v $VB -minrate $VB -maxrate $VB -bufsize $VBB -x264-params nal-hrd=cbr \
         -g 50 -keyint_min 50 -r 25 -pix_fmt yuv420p -c:a copy -progress "$PROG" -stats_period 5 "${OUT[@]}" &
       fi
     fi
