@@ -17,7 +17,9 @@ IDLE_EVERY = 1800          # 30 min while no match is live (a match is picked up
 # Free tier = 100 hits/day PER KEY. Each channel's server has its own ~/.vnn_cricket_api_key; if two servers ever share
 # one key the budget must be split, so each stops at DAILY_BUDGET (default 45 = half of 100) and the card simply keeps
 # the last score until the next day (IST). Set VN_SCORE_DAILY=90 on a server that has its OWN key.
-DAILY_BUDGET = int(os.environ.get("VN_SCORE_DAILY", "45"))
+# A server that has its OWN key (not shared with the other channel) creates the marker file ~/.vnn_cricket_key_own
+# (touch it) and then gets 90 calls/day; without the marker the safe shared-key budget of 45 applies.
+DAILY_BUDGET = int(os.environ.get("VN_SCORE_DAILY") or (90 if os.path.exists(os.path.expanduser("~/.vnn_cricket_key_own")) else 45))
 STATE_NAME = "live_score_state.json"
 
 
