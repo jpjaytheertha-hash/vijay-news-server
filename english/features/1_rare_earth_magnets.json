@@ -1,0 +1,1268 @@
+{
+ "feature": {
+  "slot": 1,
+  "name": "rare_earth_magnets",
+  "title": "Rare earth magnets: India takes on China",
+  "series": "VNN Special",
+  "active": true,
+  "made": "20 Dec 2026",
+  "facts_as_of": "20 Dec 2026 (Hyderabad plant inaugurated 14 Dec 2026, sales from January 2027; China's paused curbs run to 10 Jan 2027)",
+  "look": "special-v3"
+ },
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "",
+ "intro": "The motor in every electric scooter runs on a magnet smaller than a matchbox. Until a factory near Hyderabad, India did not make a single one at commercial scale, and nine in ten came from China. In this VNN Special: why one country holds the key, what India is spending to break that grip, and what it means for your car, your phone and your power.",
+ "youtube": {
+  "title": "India's First Rare Earth Magnet Plant Explained: Can India Break China's Grip? | VNN Special",
+  "hook": "CHINA'S MAGNET GRIP",
+  "hook2": "INDIA STARTS MAKING ITS OWN",
+  "first": "India's first rare earth permanent magnet plant explained: the Hyderabad factory opened by H D Kumaraswamy, the ₹7,280 crore scheme, China's export curbs and the January pause deadline, India's 8.52 million tonnes of rare earths, and what it means for EVs, phones and defence.",
+  "tags": [
+   "rare earth magnets India",
+   "India first rare earth magnet plant",
+   "rare earth permanent magnet Hyderabad",
+   "Midwest Energy rare earth",
+   "Kumaraswamy rare earth",
+   "China rare earth export ban India",
+   "REPM scheme 7280 crore",
+   "National Critical Mineral Mission",
+   "rare earth explained",
+   "neodymium magnet India",
+   "EV motor magnet",
+   "India vs China rare earth",
+   "critical minerals India",
+   "PM Modi critical minerals",
+   "rare earth corridors budget"
+  ],
+  "hashtags": [
+   "#RareEarth",
+   "#AatmanirbharBharat",
+   "#VNNSpecial"
+  ],
+  "playlist": "VNN Specials",
+  "playlist2": "Business & Economy",
+  "trend_signal": "YouTube search, this week, by views (20 Dec 2026): rare earth / India's first magnet plant ≈ 1.6M in under a week – Ranveer Allahbadia 'Can India Break China's 40-Year Rare Earth Monopoly?' 694K/4 d; Coffee With Sumeet Jaiswal 'Secret Magnet Plant' 197K/1 d; 'India discovered something in its salt deposits' 198K/5 d; ANI Kumaraswamy update 116K/4 d; Study Glows 91K/4 d; Angel investments 'January 10' 87K/3 d; X: Al Jazeera English 51.6K views"
+ },
+ "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "Hyderabad, Telangana",
+   "headline": "The magnet in your pocket",
+   "headline_spoken": "Act one. The magnet in your pocket.",
+   "stat": "100%",
+   "stat_label": "magnets imported",
+   "facts": [
+    "Smaller than a matchbox",
+    "Inside every EV motor",
+    "Nine in ten from China"
+   ],
+   "body": "Picture a grey block of metal, smaller than a matchbox. Hold two of them close and you will struggle to pull them apart. This is a rare earth permanent magnet, and your life quietly runs on it. It spins the motor of an electric scooter, it moves the speaker in your phone, and it turns the giant wind turbines on our coasts. It goes into defence systems and aircraft, and into the electronics of hospital machines. The secret is in its name: a family of seventeen metals called rare earths. Neodymium is the star of that family, and it makes the strongest magnets known to industry. Its powder is mixed with iron and boron, pressed into shape and baked at very high heat, which is why engineers call it a sintered magnet. Without it, the electric vehicle future that India is betting on would simply stall. Here is the problem. Until now, India did not make these magnets at commercial scale at all. Close to nine out of every ten came from one country: China. For years, nobody outside the factories noticed, because the magnets kept arriving, cheap and on time. Then, one spring, the tap was turned.",
+   "sources_checked": "PIB, Ministry of Heavy Industries, 15 Dec 2026 release 2349783 (sintered NdFeB magnets for EV traction motors, wind turbines, defence systems, medical electronics), Al Jazeera 15 Dec 2026 (India imports all of its rare-earth permanent magnets, 90% from China; rare earths are 17 metals – 15 lanthanides plus scandium and yttrium; used in EVs, smartphones, electronics and defence equipment), PIB Cabinet release 2194684, 26 Nov 2025 (demand met primarily through imports), https://pib.gov.in/PressReleasePage.aspx?PRID=2349783, https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters, https://pib.gov.in/PressReleasePage.aspx?PRID=2194684, https://www.autocarpro.in/news/acma-report-highlights-november-china-rare-earth-risk-134452",
+   "shots": [
+    {
+     "line": "Picture a grey block of",
+     "image": "https://pbs.twimg.com/media/HZjq0jvbIAA58W4?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Hold two of them close",
+     "fx": {
+      "type": "title",
+      "kicker": "Neodymium • Iron • Boron",
+      "text": "The strongest permanent magnet"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "This is a rare earth",
+     "image": "https://pbs.twimg.com/media/HZkvDIAbsAAhBJb?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo"
+    },
+    {
+     "line": "It spins the motor of",
+     "fx": {
+      "type": "title",
+      "kicker": "Where it hides",
+      "text": "EVs • Phones • Wind • Defence"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It goes into defence systems",
+     "image": "https://pbs.twimg.com/media/HZjqx86a0AA-pgA?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "The secret is in its",
+     "fx": {
+      "type": "number",
+      "value": 17,
+      "label": "rare earth elements",
+      "sub": "15 lanthanides + scandium + yttrium",
+      "kicker": "The family"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Neodymium is the star of",
+     "image": "https://pbs.twimg.com/media/HZjq1bWaUAAQtUc?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Its powder is mixed with",
+     "image": "https://pbs.twimg.com/media/HZjq3ABa8AAD3f7?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Without it, the electric vehicle",
+     "fx": {
+      "type": "title",
+      "kicker": "Why it matters",
+      "text": "No magnet, no EV"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Here is the problem.",
+     "fx": {
+      "type": "title",
+      "kicker": "The problem",
+      "text": "Made in India? No."
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Until now, India did not",
+     "fx": {
+      "type": "number",
+      "value": 100,
+      "suffix": "%",
+      "label": "of India's rare earth magnets imported",
+      "sub": "before the Hyderabad plant",
+      "kicker": "Dependence"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Close to nine out of",
+     "fx": {
+      "type": "ring",
+      "value": 90,
+      "suffix": "%",
+      "label": "of India's magnet imports from China",
+      "sub": "Al Jazeera, industry estimates",
+      "kicker": "One supplier"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For years, nobody outside the",
+     "image": "https://pbs.twimg.com/media/HZjq2TlaMAAsNrr?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Then, one spring, the tap",
+     "fx": {
+      "type": "title",
+      "kicker": "Coming up",
+      "text": "The day the tap tightened"
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "tag": "WORLD",
+   "section": "VNN Special",
+   "place": "Beijing and New Delhi",
+   "headline": "The day the tap tightened",
+   "headline_spoken": "Act two. The day the tap tightened.",
+   "stat": "7",
+   "stat_label": "metals restricted",
+   "facts": [
+    "April 2025 curbs",
+    "Car plants worried",
+    "Pause ends January 2027"
+   ],
+   "body": "April of last year: China placed seven rare earth metals under export control. Overnight, magnets could leave China only with a special licence, and buyers had to explain exactly how they would be used. Factories that build electric scooters and cars suddenly found their next shipment of magnets held up. Indian carmakers and component makers warned that their assembly lines could grind to a halt within weeks as stocks ran low. New Delhi moved fast: the Heavy Industries and Mines ministries met industry in a joint meeting to find a way out. Some shipments were cleared only after Indian buyers gave assurances on how the magnets would be used. A few months later, China added five more rare earth metals to its list. After a trade truce with America, those new curbs were paused, not cancelled. And that pause now runs only until the tenth of January. Why does one country hold so much power? Over decades, China built mines, refineries and magnet factories at a scale no one else matched, while the rest of the world bought the cheap result. China mines at least six of every ten tonnes of rare earths in the world. It refines at least nine of every ten, and that refining step is the real choke point. Watch how the government itself explains that risk, and its answer.",
+   "sources_checked": "PIB release 2349783 (April 2025 export restrictions and licensing hurdles on magnets from China; joint meeting with the Ministry of Mines on 17 June 2025), Al Jazeera 15 Dec 2026 (seven metals restricted in 2025, end-use declarations; Indian firms warned auto production could come to a grinding halt; some shipments cleared only after assurances; five more metals added in October 2025, then paused; China mines at least 60% and processes at least 90%), S&P Global 9 Nov 2026 and SMM 9 Nov 2026 (suspension of the October 2025 controls extended from 10 Nov 2026 to 10 Jan 2027; April 2025 controls on samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium stay in force), https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027, https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027, https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters, https://pib.gov.in/PressReleasePage.aspx?PRID=2349783",
+   "shots": [
+    {
+     "line": "April of last year: China",
+     "fx": {
+      "type": "number",
+      "value": 7,
+      "label": "rare earth metals under Chinese export control",
+      "sub": "samarium • gadolinium • terbium • dysprosium • more",
+      "kicker": "April 2025"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Overnight, magnets could leave China",
+     "fx": {
+      "type": "title",
+      "kicker": "New rules",
+      "text": "Licence • End-use declaration"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Factories that build electric scooters",
+     "image": "https://pbs.twimg.com/media/HZjqxHtasAEp9HK?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Indian carmakers and component makers",
+     "fx": {
+      "type": "title",
+      "kicker": "Industry warning",
+      "text": "Assembly lines at risk"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "New Delhi moved fast: the",
+     "image": "https://pbs.twimg.com/media/HZlknSdaMAAXAGi?format=jpg&name=large",
+     "credit": "Ministry of Heavy Industries (X) • File photo"
+    },
+    {
+     "line": "Some shipments were cleared only",
+     "fx": {
+      "type": "title",
+      "kicker": "The price of supply",
+      "text": "Conditions attached"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A few months later, China",
+     "fx": {
+      "type": "number",
+      "value": 12,
+      "from": 7,
+      "label": "rare earth metals on China's control lists",
+      "sub": "five added in October 2025",
+      "kicker": "Then"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "After a trade truce with",
+     "fx": {
+      "type": "title",
+      "kicker": "Paused",
+      "text": "Not cancelled"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And that pause now runs",
+     "fx": {
+      "type": "timeline",
+      "title": "China's rare earth curbs",
+      "items": [
+       [
+        "Apr 2025",
+        "7 metals controlled"
+       ],
+       [
+        "Oct 2025",
+        "5 more added"
+       ],
+       [
+        "Nov 2025",
+        "New curbs paused"
+       ],
+       [
+        "10 Jan 2027",
+        "Pause ends"
+       ]
+      ],
+      "active": 3
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Why does one country hold",
+     "fx": {
+      "type": "title",
+      "kicker": "The real question",
+      "text": "Why China?"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Over decades, China built mines,",
+     "fx": {
+      "type": "title",
+      "kicker": "Decades of building",
+      "text": "Mines • Refineries • Factories"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "China mines at least six",
+     "fx": {
+      "type": "ring",
+      "value": 60,
+      "suffix": "%",
+      "label": "of world rare earth mining",
+      "sub": "at least • China",
+      "kicker": "Mining"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It refines at least nine",
+     "fx": {
+      "type": "ring",
+      "value": 90,
+      "suffix": "%",
+      "label": "of world rare earth processing",
+      "sub": "at least • China",
+      "kicker": "Processing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Watch how the government itself",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pib_processing.mp4",
+     "credit": "PIB India (X) • File video",
+     "start": 12
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pib_processing.mp4",
+    "credit": "PIB India (X) • File video",
+    "start": 0,
+    "dur": 88
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "Where the world's minerals are processed",
+   "headline_spoken": "How the government explains the processing risk.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "In this official explainer, the Press Information Bureau says the processing of critical minerals is concentrated in just a few places, putting supply chains at risk, and explains the government's new scheme to build processing plants in India.",
+   "sources_checked": "PIB release 2349783 (April 2025 export restrictions and licensing hurdles on magnets from China; joint meeting with the Ministry of Mines on 17 June 2025), Al Jazeera 15 Dec 2026 (seven metals restricted in 2025, end-use declarations; Indian firms warned auto production could come to a grinding halt; some shipments cleared only after assurances; five more metals added in October 2025, then paused; China mines at least 60% and processes at least 90%), S&P Global 9 Nov 2026 and SMM 9 Nov 2026 (suspension of the October 2025 controls extended from 10 Nov 2026 to 10 Jan 2027; April 2025 controls on samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium stay in force), https://www.spglobal.com/energy/en/news-research/latest-news/metals/110926-china-extends-rare-earth-export-suspension-to-january-2027, https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027, https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters, https://pib.gov.in/PressReleasePage.aspx?PRID=2349783",
+   "shots": [
+    {
+     "line": "In this official explainer, the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pib_processing.mp4",
+     "credit": "PIB India (X) • File video",
+     "start": 0,
+     "dur": 88
+    }
+   ]
+  },
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "Kerala, Odisha and Rajasthan",
+   "headline": "Rich in sand, poor in magnets",
+   "headline_spoken": "Act three. Rich in sand, poor in magnets.",
+   "stat": "8.52 MT",
+   "stat_label": "rare earth oxide resources",
+   "facts": [
+    "Third-largest reserves",
+    "Beach sands of the south",
+    "Tiny production"
+   ],
+   "body": "Here is the twist: India is not poor in rare earths. The government told Parliament that India holds about eight and a half million tonnes of rare earth oxides. Most of it lies in the black beach sands of Kerala, Tamil Nadu, Andhra Pradesh and Odisha. The rest sits in hard rock in Rajasthan and Gujarat, where scientists of the Department of Atomic Energy found three deposits. In all, the Atomic Minerals Directorate has mapped one hundred and thirty-nine rare earth deposits across the country. By the United States Geological Survey's count, that is the third-largest reserve on the planet. Yet India produced only about two thousand nine hundred tonnes of rare earths in a year. In the same year, China produced about two hundred and seventy thousand tonnes, nearly a hundred times more. Why the gap? Our beach sands carry monazite, which also holds thorium, a nuclear material, so mining has long been tightly controlled. The deposits are low grade, and India built almost no plants to turn oxides into metal and magnets. So India dug up the sand, but bought the finished magnet from abroad. Now the government is opening up: forty-six critical mineral blocks, including rare earth blocks, have already been auctioned. In Parliament, the Prime Minister put it in one line.",
+   "sources_checked": "PIB, Rajya Sabha reply 2 Apr 2026 release 2248182 / 2248437 (about 8.52 million tonnes of rare earth oxide resources: 7.23 Mt in 13.15 Mt of beach-sand monazite, 1.29 Mt in hard-rock deposits in Rajasthan and Gujarat), PIB Ministry of Mines 3 Feb 2026 release 2222902 (139 deposits; 46 critical mineral blocks auctioned), Reuters via Yahoo Finance (third-largest reserves, 6.9 million tons, USGS), ANI/LatestLY 29 Dec 2025 (India produced 2,900 t in 2024 vs China 270,000 t), Telangana Today/IANS 2 Apr 2026 (low-grade deposits, regulatory constraints, limited processing), Ministry of Heavy Industries (X) 25 Mar 2026 (PM in Parliament), https://pib.gov.in/PressReleasePage.aspx?PRID=2248182, https://pib.gov.in/PressReleasePage.aspx?PRID=2222902, https://finance.yahoo.com/news/india-targets-rare-earth-permanent-075327788.html, https://www.latestly.com/agency-news/business-news-india-ranks-3rd-in-rare-earth-reserves-but-trails-in-production-due-to-structural-bottlenecks-in-mining-report-7255556.html, https://telanganatoday.com/india-holds-8-52-million-tonnes-of-rare-earth-resources, https://x.com/MHI_GoI/status/2036716640495407127",
+   "shots": [
+    {
+     "line": "Here is the twist: India",
+     "fx": {
+      "type": "title",
+      "kicker": "The twist",
+      "text": "India sits on a treasure"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government told Parliament that",
+     "fx": {
+      "type": "number",
+      "value": 8.52,
+      "dec": 2,
+      "suffix": " MT",
+      "label": "rare earth oxide resources in India",
+      "sub": "Atomic Minerals Directorate • Rajya Sabha reply",
+      "kicker": "Resources"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Most of it lies in",
+     "fx": {
+      "type": "versus",
+      "title": "Where India's rare earths lie",
+      "left": [
+       "7.23 MT",
+       "BEACH SANDS"
+      ],
+      "right": [
+       "1.29 MT",
+       "HARD ROCK"
+      ],
+      "note": "Rajya Sabha reply, April 2026"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The rest sits in hard",
+     "image": "https://pbs.twimg.com/media/HZfA4BzaoAA6HIW?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X) • File photo"
+    },
+    {
+     "line": "In all, the Atomic Minerals",
+     "fx": {
+      "type": "number",
+      "value": 139,
+      "label": "rare earth deposits mapped in India",
+      "sub": "136 beach-sand + 3 hard-rock deposits",
+      "kicker": "Mapped"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "By the United States Geological",
+     "fx": {
+      "type": "number",
+      "value": 3,
+      "prefix": "NO. ",
+      "label": "India's rank in rare earth reserves",
+      "sub": "after China and Brazil • USGS",
+      "kicker": "World ranking"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Yet India produced only about",
+     "fx": {
+      "type": "number",
+      "value": 2900,
+      "suffix": " T",
+      "label": "rare earths produced by India",
+      "sub": "2024 • under 1% of the world • USGS",
+      "kicker": "Production"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In the same year, China",
+     "fx": {
+      "type": "number",
+      "value": 270000,
+      "suffix": " T",
+      "label": "rare earths produced by China",
+      "sub": "2024 • USGS",
+      "kicker": "China"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Why the gap?",
+     "fx": {
+      "type": "title",
+      "kicker": "Why the gap",
+      "text": "Grade • Rules • Refining"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Our beach sands carry monazite,",
+     "fx": {
+      "type": "title",
+      "kicker": "Monazite",
+      "text": "Rare earths + thorium"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The deposits are low grade,",
+     "image": "https://pbs.twimg.com/media/HZku9anboAAPyAp?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo"
+    },
+    {
+     "line": "So India dug up the",
+     "fx": {
+      "type": "title",
+      "kicker": "The paradox",
+      "text": "Sand at home, magnets from abroad"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Now the government is opening",
+     "fx": {
+      "type": "number",
+      "value": 46,
+      "label": "critical mineral blocks auctioned",
+      "sub": "including rare earth blocks",
+      "kicker": "Opening up"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In Parliament, the Prime Minister",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_parliament.mp4",
+     "credit": "Ministry of Heavy Industries (X) • File video • Narendra Modi",
+     "start": 2
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_parliament.mp4",
+    "credit": "Ministry of Heavy Industries (X) • File video • Narendra Modi",
+    "start": 0,
+    "dur": 9.85
+   },
+   "speaker": {
+    "name": "Narendra Modi",
+    "role": "Prime Minister • Parliament"
+   },
+   "tag": "IN THEIR OWN WORDS",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "In Parliament",
+   "headline_spoken": "Prime Minister Narendra Modi in Parliament.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "In this official video, Prime Minister Narendra Modi tells Parliament that big steps are being taken to reduce foreign dependence in rare earth minerals.",
+   "sources_checked": "PIB, Rajya Sabha reply 2 Apr 2026 release 2248182 / 2248437 (about 8.52 million tonnes of rare earth oxide resources: 7.23 Mt in 13.15 Mt of beach-sand monazite, 1.29 Mt in hard-rock deposits in Rajasthan and Gujarat), PIB Ministry of Mines 3 Feb 2026 release 2222902 (139 deposits; 46 critical mineral blocks auctioned), Reuters via Yahoo Finance (third-largest reserves, 6.9 million tons, USGS), ANI/LatestLY 29 Dec 2025 (India produced 2,900 t in 2024 vs China 270,000 t), Telangana Today/IANS 2 Apr 2026 (low-grade deposits, regulatory constraints, limited processing), Ministry of Heavy Industries (X) 25 Mar 2026 (PM in Parliament), https://pib.gov.in/PressReleasePage.aspx?PRID=2248182, https://pib.gov.in/PressReleasePage.aspx?PRID=2222902, https://finance.yahoo.com/news/india-targets-rare-earth-permanent-075327788.html, https://www.latestly.com/agency-news/business-news-india-ranks-3rd-in-rare-earth-reserves-but-trails-in-production-due-to-structural-bottlenecks-in-mining-report-7255556.html, https://telanganatoday.com/india-holds-8-52-million-tonnes-of-rare-earth-resources, https://x.com/MHI_GoI/status/2036716640495407127",
+   "shots": [
+    {
+     "line": "In this official video, Prime",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_parliament.mp4",
+     "credit": "Ministry of Heavy Industries (X) • File video • Narendra Modi",
+     "start": 0,
+     "dur": 9.85
+    }
+   ]
+  },
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "From the Red Fort",
+   "headline_spoken": "Act four. From the Red Fort.",
+   "stat": "34,300",
+   "stat_label": "crore mission",
+   "facts": [
+    "National mission",
+    "Deals abroad",
+    "Trust in India"
+   ],
+   "body": "He took the same message to the ramparts of the Red Fort on Independence Day. A developed India, he said, must also be a self-reliant India. He pointed to semiconductors, where chip plants have started and the first chip exports have begun. Then he turned to the next frontier: the Prime Minister said all of modern technology now depends on critical minerals. He spoke of a national mission to find them, and of agreements with many countries to secure them. That National Critical Mineral Mission was approved by the Cabinet in January last year. It will explore for minerals on land and offshore, speed up mining approvals, and help Indian companies buy mineral assets abroad. It also proposes a national stockpile, so that India is never caught empty-handed again. Customs duty on most critical minerals had already been removed to make them cheaper to bring in. Mines Minister G Kishan Reddy has been lining up partners, including an Australia-India critical minerals research hub at IIT Hyderabad. Japan, too, has held talks with India on mining the hard-rock rare earths of Rajasthan. Listen to the Prime Minister in his own words.",
+   "sources_checked": "Narendra Modi (X) 15 Aug 2026 ('A Viksit Bharat must also be an Aatmanirbhar Bharat … Semiconductor plants have started, chip exports have begun … critical minerals') https://x.com/narendramodi/status/2088522791654248456, PIB 29 Jan 2025 release 2097308 (NCMM: exploration on land and offshore, fast-track approvals, assets abroad, stockpile; customs duty removed on most critical minerals), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097308, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission/, Reuters via Angel One 4 Mar 2026 (Japan talks on Rajasthan rare earths) https://www.angelone.in/news/economy/india-japan-discuss-joint-exploration-of-rare-earth-deposits-in-rajasthan, G Kishan Reddy (X) IIT Hyderabad symposium https://x.com/kishanreddybjp/status/2132385698221281461, PIB India (X) 15 Aug 2026, PM's 80th Independence Day address (critical minerals; National Critical Mineral Mission), Ministry of Heavy Industries (X) 15 Aug 2026 (same quote in Hindi), https://x.com/PIB_India/status/2088469711243874358, https://x.com/MHI_GoI/status/2088534721106231758",
+   "shots": [
+    {
+     "line": "He took the same message",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 8
+    },
+    {
+     "line": "A developed India, he said,",
+     "fx": {
+      "type": "quote",
+      "text": "A Viksit Bharat must also be an Aatmanirbhar Bharat.",
+      "name": "Narendra Modi",
+      "role": "Prime Minister • Independence Day"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He pointed to semiconductors, where",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 12
+    },
+    {
+     "line": "Then he turned to the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 24
+    },
+    {
+     "line": "He spoke of a national",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 28
+    },
+    {
+     "line": "That National Critical Mineral Mission",
+     "fx": {
+      "type": "number",
+      "value": 34300,
+      "prefix": "₹",
+      "suffix": " CR",
+      "label": "National Critical Mineral Mission",
+      "sub": "₹16,300 cr government + ₹18,000 cr by PSUs",
+      "kicker": "Seven years"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It will explore for minerals",
+     "fx": {
+      "type": "title",
+      "kicker": "The mission",
+      "text": "Explore • Mine • Buy abroad"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It also proposes a national",
+     "fx": {
+      "type": "title",
+      "kicker": "Insurance",
+      "text": "A national stockpile"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Customs duty on most critical",
+     "fx": {
+      "type": "number",
+      "value": 0,
+      "suffix": "%",
+      "label": "customs duty on most critical minerals",
+      "sub": "removed in the Union Budget 2024-25",
+      "kicker": "Duty"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Mines Minister G Kishan Reddy",
+     "image": "https://pbs.twimg.com/media/HZfA4BzaoAA6HIW?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X) • File photo"
+    },
+    {
+     "line": "Japan, too, has held talks",
+     "fx": {
+      "type": "title",
+      "kicker": "Partners",
+      "text": "Australia • Japan"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Listen to the Prime Minister",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 32
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+    "credit": "PIB India (X) • File video • Narendra Modi",
+    "start": 0,
+    "dur": 39.5
+   },
+   "speaker": {
+    "name": "Narendra Modi",
+    "role": "Prime Minister • Independence Day, Red Fort"
+   },
+   "tag": "IN THEIR OWN WORDS",
+   "section": "VNN Special",
+   "place": "Red Fort, New Delhi",
+   "headline": "Critical minerals",
+   "headline_spoken": "Prime Minister Narendra Modi on critical minerals, from the Red Fort.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "In this official video from the Red Fort, Prime Minister Narendra Modi says all technology depends on critical minerals, and that India has launched a national mission and is signing agreements with many countries.",
+   "sources_checked": "Narendra Modi (X) 15 Aug 2026 ('A Viksit Bharat must also be an Aatmanirbhar Bharat … Semiconductor plants have started, chip exports have begun … critical minerals') https://x.com/narendramodi/status/2088522791654248456, PIB 29 Jan 2025 release 2097308 (NCMM: exploration on land and offshore, fast-track approvals, assets abroad, stockpile; customs duty removed on most critical minerals), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097308, https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-critical-mineral-mission/, Reuters via Angel One 4 Mar 2026 (Japan talks on Rajasthan rare earths) https://www.angelone.in/news/economy/india-japan-discuss-joint-exploration-of-rare-earth-deposits-in-rajasthan, G Kishan Reddy (X) IIT Hyderabad symposium https://x.com/kishanreddybjp/status/2132385698221281461, PIB India (X) 15 Aug 2026, PM's 80th Independence Day address (critical minerals; National Critical Mineral Mission), Ministry of Heavy Industries (X) 15 Aug 2026 (same quote in Hindi), https://x.com/PIB_India/status/2088469711243874358, https://x.com/MHI_GoI/status/2088534721106231758",
+   "shots": [
+    {
+     "line": "In this official video from",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 0,
+     "dur": 39.5
+    }
+   ]
+  },
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "Seven thousand two hundred and eighty crore",
+   "headline_spoken": "Act five. Seven thousand two hundred and eighty crore.",
+   "stat": "₹7,280 CR",
+   "stat_label": "magnet scheme",
+   "facts": [
+    "6,000 tonnes a year",
+    "Mine to magnet",
+    "Rare earth corridors"
+   ],
+   "body": "Speeches need money behind them. In November last year, the Union Cabinet chaired by Prime Minister Modi took the big decision. It approved a seven thousand two hundred and eighty crore rupee scheme, the first of its kind, only for rare earth magnets. Six thousand four hundred and fifty crore goes as incentives on every magnet sold, for five years, and seven hundred and fifty crore helps build the factories. The goal is six thousand tonnes of magnets a year, made in India, from start to finish. Start to finish means oxide to metal, metal to alloy, and alloy to the finished magnet. The incentive is paid only on magnets actually sold, so public money follows real production, not promises. The scheme backs fully integrated plants that do all four steps in India, not ones that simply assemble imported parts. Why now? The government expects India's use of these magnets to double by the end of this decade. This year's Budget went further, with dedicated rare earth corridors in Odisha, Kerala, Andhra Pradesh and Tamil Nadu. Another two thousand eight hundred and fourteen crore rupees will help build plants to process lithium and nickel. And under the electronics components scheme, the first magnet unit was cleared too. Electronics and IT Minister Ashwini Vaishnaw was proud of one detail.",
+   "sources_checked": "PIB Cabinet 26 Nov 2025 release 2194684 / 2194687 (Rs 7,280 cr; Rs 6,450 cr sales-linked incentives over five years; Rs 750 cr capital subsidy; 6,000 MTPA; seven years; oxides to metals to alloys to magnets; consumption to double 2025-2030), Business Standard 26 Nov 2025, PIB 29 Jan 2025 release 2097308 (National Critical Mineral Mission: Rs 16,300 cr + Rs 18,000 cr by PSUs, Rs 34,300 cr over seven years), PIB backgrounder 2 Feb 2026 (Budget 2026-27 rare earth corridors in Odisha, Kerala, Andhra Pradesh, Tamil Nadu), PIB India (X) 6 Nov 2026 (Rs 2,814 cr capex scheme, 30% subsidy, two lithium and two nickel plants), Ashwini Vaishnaw (X) 30 Mar 2026 (75 ECMS projects, first rare earth permanent magnet unit approved), https://pib.gov.in/PressReleasePage.aspx?PRID=2194687, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097308, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202622776601.pdf, https://www.business-standard.com/economy/news/cabinet-scheme-rare-earth-elements-permanent-magnets-125112600755_1.html, https://x.com/PIB_India/status/2118670046390272326, https://x.com/AshwiniVaishnaw/status/2038659070304092663",
+   "shots": [
+    {
+     "line": "Speeches need money behind them.",
+     "fx": {
+      "type": "title",
+      "kicker": "The plan",
+      "text": "Mine to magnet"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In November last year, the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_pm_redfort.mp4",
+     "credit": "PIB India (X) • File video • Narendra Modi",
+     "start": 20
+    },
+    {
+     "line": "It approved a seven thousand",
+     "fx": {
+      "type": "number",
+      "value": 7280,
+      "prefix": "₹",
+      "suffix": " CR",
+      "label": "scheme for rare earth magnets",
+      "sub": "Union Cabinet • November 2025",
+      "kicker": "The big decision"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Six thousand four hundred and",
+     "fx": {
+      "type": "versus",
+      "title": "Where the money goes (₹ crore)",
+      "left": [
+       "6,450",
+       "SALES INCENTIVES"
+      ],
+      "right": [
+       "750",
+       "CAPITAL SUBSIDY"
+      ],
+      "note": "PIB, Union Cabinet"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The goal is six thousand",
+     "fx": {
+      "type": "number",
+      "value": 6000,
+      "suffix": " T",
+      "label": "magnets a year, made in India",
+      "sub": "target capacity under the scheme",
+      "kicker": "Target"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Start to finish means oxide",
+     "fx": {
+      "type": "timeline",
+      "title": "Mine to magnet",
+      "items": [
+       [
+        "Oxide",
+        "from sand"
+       ],
+       [
+        "Metal",
+        "refined"
+       ],
+       [
+        "Alloy",
+        "NdFeB"
+       ],
+       [
+        "Magnet",
+        "finished"
+       ]
+      ],
+      "active": 3
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The incentive is paid only",
+     "fx": {
+      "type": "title",
+      "kicker": "Sales-linked",
+      "text": "Paid per magnet sold"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The scheme backs fully integrated",
+     "image": "https://pbs.twimg.com/media/HZkvDIAbsAAhBJb?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo"
+    },
+    {
+     "line": "Why now?",
+     "fx": {
+      "type": "number",
+      "value": 2,
+      "suffix": "X",
+      "label": "India's magnet demand by 2030",
+      "sub": "Union Cabinet estimate",
+      "kicker": "Demand"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government expects India's use",
+     "fx": {
+      "type": "number",
+      "value": 2,
+      "suffix": "X",
+      "label": "India's magnet demand by 2030",
+      "sub": "Union Cabinet estimate",
+      "kicker": "Demand"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "This year's Budget went further,",
+     "fx": {
+      "type": "title",
+      "kicker": "Budget 2026-27",
+      "text": "Rare earth corridors"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Another two thousand eight hundred",
+     "fx": {
+      "type": "number",
+      "value": 2814,
+      "prefix": "₹",
+      "suffix": " CR",
+      "label": "critical mineral processing scheme",
+      "sub": "4 plants • 30% capital subsidy",
+      "kicker": "Lithium • Nickel"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And under the electronics components",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_vaishnaw_ecms.mp4",
+     "credit": "Ashwini Vaishnaw (X) • File video",
+     "start": 4
+    },
+    {
+     "line": "Electronics and IT Minister Ashwini",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_vaishnaw_ecms.mp4",
+     "credit": "Ashwini Vaishnaw (X) • File video",
+     "start": 14
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_vaishnaw_ecms.mp4",
+    "credit": "Ashwini Vaishnaw (X) • File video",
+    "start": 0,
+    "dur": 27
+   },
+   "speaker": {
+    "name": "Ashwini Vaishnaw",
+    "role": "Minister of Electronics and IT"
+   },
+   "tag": "IN THEIR OWN WORDS",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "Our own technology",
+   "headline_spoken": "Electronics and IT Minister Ashwini Vaishnaw.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "In this official video, Minister Ashwini Vaishnaw says the first rare earth permanent magnet unit has been approved, built on the company's own technology by a group of IIT Kanpur graduates.",
+   "sources_checked": "PIB Cabinet 26 Nov 2025 release 2194684 / 2194687 (Rs 7,280 cr; Rs 6,450 cr sales-linked incentives over five years; Rs 750 cr capital subsidy; 6,000 MTPA; seven years; oxides to metals to alloys to magnets; consumption to double 2025-2030), Business Standard 26 Nov 2025, PIB 29 Jan 2025 release 2097308 (National Critical Mineral Mission: Rs 16,300 cr + Rs 18,000 cr by PSUs, Rs 34,300 cr over seven years), PIB backgrounder 2 Feb 2026 (Budget 2026-27 rare earth corridors in Odisha, Kerala, Andhra Pradesh, Tamil Nadu), PIB India (X) 6 Nov 2026 (Rs 2,814 cr capex scheme, 30% subsidy, two lithium and two nickel plants), Ashwini Vaishnaw (X) 30 Mar 2026 (75 ECMS projects, first rare earth permanent magnet unit approved), https://pib.gov.in/PressReleasePage.aspx?PRID=2194687, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097308, https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc202622776601.pdf, https://www.business-standard.com/economy/news/cabinet-scheme-rare-earth-elements-permanent-magnets-125112600755_1.html, https://x.com/PIB_India/status/2118670046390272326, https://x.com/AshwiniVaishnaw/status/2038659070304092663",
+   "shots": [
+    {
+     "line": "In this official video, Minister",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_vaishnaw_ecms.mp4",
+     "credit": "Ashwini Vaishnaw (X) • File video",
+     "start": 0,
+     "dur": 27
+    }
+   ]
+  },
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "IDA Bollaram, Hyderabad",
+   "headline": "Inside Bollaram",
+   "headline_spoken": "Act six. Inside Bollaram.",
+   "stat": "500 T",
+   "stat_label": "a year to start",
+   "facts": [
+    "Opened on 14 December",
+    "Sales from January",
+    "5,000 tonnes by 2029"
+   ],
+   "body": "Now come to an industrial estate on the edge of Hyderabad. Marigold petals, a traditional lamp, a yellow ribbon, and behind them, India's first commercial-scale rare earth magnet plant. Heavy Industries and Steel Minister H D Kumaraswamy cut that ribbon on the fourteenth of December. The plant belongs to Midwest Energy, and it cost about two hundred and fifty crore rupees. It starts with five hundred tonnes of magnets a year. The technology is Indian, developed with the government's Non-Ferrous Materials Technology Development Centre in Hyderabad. The raw oxides come from the state-run Indian Rare Earths Limited, locked in until twenty twenty-eight, with more from Sri Lanka and Indonesia. The first magnets go on sale in January. Under the national scheme, the company has also won a letter of intent for twelve hundred tonnes a year. It plans two more plants: two thousand tonnes a year at Bhootpur in Telangana, and three thousand at Nagpur in Maharashtra. The company expects its margins to grow with size, from about seven or eight per cent today to between ten and fifteen per cent. The aim is five thousand tonnes a year by twenty twenty-nine. At the opening, the minister held one of the very first Indian-made magnets in his hand, as the workers who made it looked on. Here is how he sees the bigger goal.",
+   "sources_checked": "PIB release 2349783, 15 Dec 2026 (Rs 250 cr; 500 TPA; IDA Bollaram and Pashamylaram, Sangareddy; NFTDC; oxides to coated magnets; LoI for 1,200 MTPA in Nov 2026; IREL raw material to 2028 plus Sri Lanka and Indonesia; Rs 2,500 cr to 5,000 TPA by 2029 – 2,000 at Bhootpur, 3,000 at Nagpur; sales from January 2027; 25-30% above Chinese prices; margins 7-8% to 10-15%; attendees), HD Kumaraswamy (X) 15 Dec 2026 ('500 TPA today toward 5,000 TPA by 2029'), Al Jazeera 15 Dec 2026, India in Georgia (X) 9 Dec 2026 (technology of the Nuclear Fuel Complex and NFTDC), Business Today 9 Dec 2026 (Kishan Reddy at the CII Global Mining Summit), https://x.com/hd_kumaraswamy/status/2132713033227202599, https://x.com/IndEmbGeorgia/status/2130579067204260113, https://www.businesstoday.in/latest/economy/story/looking-beyond-china-indias-first-rare-earth-magnet-plant-to-open-on-december-14-572136-2026-12-09, https://pib.gov.in/PressReleasePage.aspx?PRID=2349783, https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters",
+   "shots": [
+    {
+     "line": "Now come to an industrial",
+     "image": "https://pbs.twimg.com/media/HZjq7cTacAA_QUV?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Marigold petals, a traditional lamp,",
+     "image": "https://pbs.twimg.com/media/HZjq6s6agAAvdtk?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "Heavy Industries and Steel Minister",
+     "image": "https://pbs.twimg.com/media/HZjquC3bwAARukW?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "The plant belongs to Midwest",
+     "fx": {
+      "type": "number",
+      "value": 250,
+      "prefix": "₹",
+      "suffix": " CR",
+      "label": "investment in the Hyderabad plant",
+      "sub": "Midwest Energy • IDA Bollaram",
+      "kicker": "The plant"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It starts with five hundred",
+     "fx": {
+      "type": "number",
+      "value": 500,
+      "suffix": " T",
+      "label": "magnets a year, phase one",
+      "sub": "sintered neodymium-iron-boron",
+      "kicker": "Capacity"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The technology is Indian, developed",
+     "image": "https://pbs.twimg.com/media/HZjq3ABa8AAD3f7?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "The raw oxides come from",
+     "fx": {
+      "type": "title",
+      "kicker": "Raw material",
+      "text": "IREL • Sri Lanka • Indonesia"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The first magnets go on",
+     "fx": {
+      "type": "timeline",
+      "title": "The Hyderabad plant",
+      "items": [
+       [
+        "14 Dec 2026",
+        "Inaugurated"
+       ],
+       [
+        "Jan 2027",
+        "Sales begin"
+       ],
+       [
+        "2028",
+        "IREL supply locked"
+       ],
+       [
+        "2029",
+        "5,000 T a year"
+       ]
+      ],
+      "active": 1
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Under the national scheme, the",
+     "fx": {
+      "type": "number",
+      "value": 1200,
+      "suffix": " T",
+      "label": "a year under the ₹7,280 cr scheme",
+      "sub": "letter of intent, Ministry of Heavy Industries",
+      "kicker": "Next step"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It plans two more plants:",
+     "fx": {
+      "type": "versus",
+      "title": "Two more plants (tonnes a year)",
+      "left": [
+       "2,000",
+       "BHOOTPUR, TELANGANA"
+      ],
+      "right": [
+       "3,000",
+       "NAGPUR, MAHARASHTRA"
+      ],
+      "note": "Company plan, PIB"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The company expects its margins",
+     "fx": {
+      "type": "number",
+      "value": 15,
+      "from": 8,
+      "suffix": "%",
+      "label": "operating margin expected at scale",
+      "sub": "up from 7-8% at the start • PIB",
+      "kicker": "Margins"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The aim is five thousand",
+     "fx": {
+      "type": "number",
+      "value": 5000,
+      "from": 500,
+      "suffix": " T",
+      "label": "a year by 2029",
+      "sub": "about ₹2,500 cr more investment",
+      "kicker": "Ten times bigger"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At the opening, the minister",
+     "image": "https://pbs.twimg.com/media/HZlknSbbkAAMV8i?format=jpg&name=large",
+     "credit": "Ministry of Heavy Industries (X) • File photo"
+    },
+    {
+     "line": "Here is how he sees",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_kumaraswamy.mp4",
+     "credit": "HD Kumaraswamy (X) • File video",
+     "start": 2
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_kumaraswamy.mp4",
+    "credit": "HD Kumaraswamy (X) • File video",
+    "start": 0,
+    "dur": 33.5
+   },
+   "speaker": {
+    "name": "H D Kumaraswamy",
+    "role": "Minister of Heavy Industries and Steel"
+   },
+   "tag": "IN THEIR OWN WORDS",
+   "section": "VNN Special",
+   "place": "New Delhi",
+   "headline": "Not just import substitution",
+   "headline_spoken": "Heavy Industries Minister H D Kumaraswamy.",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "In this official video, Minister H D Kumaraswamy says India's ambition should not stop at replacing imports, and that India should aim to become a credible global supplier of permanent magnets.",
+   "sources_checked": "PIB release 2349783, 15 Dec 2026 (Rs 250 cr; 500 TPA; IDA Bollaram and Pashamylaram, Sangareddy; NFTDC; oxides to coated magnets; LoI for 1,200 MTPA in Nov 2026; IREL raw material to 2028 plus Sri Lanka and Indonesia; Rs 2,500 cr to 5,000 TPA by 2029 – 2,000 at Bhootpur, 3,000 at Nagpur; sales from January 2027; 25-30% above Chinese prices; margins 7-8% to 10-15%; attendees), HD Kumaraswamy (X) 15 Dec 2026 ('500 TPA today toward 5,000 TPA by 2029'), Al Jazeera 15 Dec 2026, India in Georgia (X) 9 Dec 2026 (technology of the Nuclear Fuel Complex and NFTDC), Business Today 9 Dec 2026 (Kishan Reddy at the CII Global Mining Summit), https://x.com/hd_kumaraswamy/status/2132713033227202599, https://x.com/IndEmbGeorgia/status/2130579067204260113, https://www.businesstoday.in/latest/economy/story/looking-beyond-china-indias-first-rare-earth-magnet-plant-to-open-on-december-14-572136-2026-12-09, https://pib.gov.in/PressReleasePage.aspx?PRID=2349783, https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters",
+   "shots": [
+    {
+     "line": "In this official video, Minister",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/rem_kumaraswamy.mp4",
+     "credit": "HD Kumaraswamy (X) • File video",
+     "start": 0,
+     "dur": 33.5
+    }
+   ]
+  },
+  {
+   "tag": "INDIA",
+   "section": "VNN Special",
+   "place": "Hyderabad and New Delhi",
+   "headline": "The honest maths",
+   "headline_spoken": "Act seven. The honest maths, and what it means for you.",
+   "stat": "25-30%",
+   "stat_label": "dearer than China",
+   "facts": [
+    "Small start",
+    "Costly at first",
+    "Scale by 2029"
+   ],
+   "body": "So, is the problem solved? Not yet, and the numbers say why. India already uses about four thousand tonnes of these magnets a year, eight times what the new plant can make in its first phase. The first Indian magnets also cost twenty-five to thirty per cent more than Chinese ones, the company says. Experts add a warning: a magnet factory is only the last step, and India still has to build mining and refining in between. And the clock is ticking, because China's pause on its newest curbs ends on the tenth of January. The minister's own estimate is three to four years before Indian output meets industry's core needs. And what does all this mean for you? The scooter or car you buy, the phone in your hand, and the power from a wind farm all depend on this magnet. When supply is made at home, a decision in another capital cannot stop an Indian assembly line. Mines Minister G Kishan Reddy says new rare earth deposits in Rajasthan can turn the state into a hub for processing and manufacturing. Not long ago, India made none of these magnets at commercial scale. Soon, five hundred tonnes a year will roll out of Hyderabad, with ten times that planned. The magnet is small, but the race to make it is one of the biggest of our time.",
+   "sources_checked": "Al Jazeera 15 Dec 2026 (India needs about 4,000 t a year; government estimate 8,200 t by 2030; Midwest prices 25-30% above Chinese until 2029; Shivani Dhiman, UC Davis: India must build the whole value chain, secure raw materials and midstream capability), PIB release 2349783 (price parity expected at 5,000 TPA; Kumaraswamy: domestic production will scale over three to four years), PIB Cabinet 26 Nov 2025 (demand to double by 2030), S&P Global 9 Nov 2026 (pause to 10 Jan 2027), https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters, https://pib.gov.in/PressReleasePage.aspx?PRID=2349783, https://pib.gov.in/PressReleasePage.aspx?PRID=2194684, PIB release 2349783, HD Kumaraswamy (X) 19 Nov 2026 video ('India should aspire to become a credible global supplier of permanent magnets'), G Kishan Reddy (X) 10-12 Dec 2026 (rare earth and heavy rare earth deposits in Rajasthan), All India Radio / newsonair 10 Dec 2026 and GKToday 10 Dec 2026 (Pravasi Rajasthani Diwas, newly identified rare earth reserves), G Kishan Reddy (X) IIT Hyderabad Australia-India Critical Minerals Research Hub symposium, https://x.com/hd_kumaraswamy/status/2123388961653751957, https://x.com/kishanreddybjp/status/2131748225648664848, https://newsonair.gov.in/pravasi-rajasthani-diwas-celebrated-in-jaipur-governor-haribhau-bagde-cm-bhajan-lal-sharma-inaugurate-event/, https://www.gktoday.in/second-pravasi-rajasthani-diwas-draws-diaspora-investment/, https://x.com/kishanreddybjp/status/2132385698221281461",
+   "shots": [
+    {
+     "line": "So, is the problem solved?",
+     "fx": {
+      "type": "title",
+      "kicker": "The real question",
+      "text": "Problem solved?"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Not yet, and the numbers",
+     "image": "https://pbs.twimg.com/media/HZjqxHtasAEp9HK?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "India already uses about four",
+     "fx": {
+      "type": "versus",
+      "title": "Need versus supply (tonnes a year)",
+      "left": [
+       "4,000",
+       "INDIA'S NEED"
+      ],
+      "right": [
+       "500",
+       "NEW PLANT, PHASE ONE"
+      ],
+      "note": "Al Jazeera, PIB"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The first Indian magnets also",
+     "fx": {
+      "type": "number",
+      "value": 30,
+      "suffix": "%",
+      "label": "costlier than Chinese magnets",
+      "sub": "25-30% at first • parity expected at 5,000 T",
+      "kicker": "Price gap"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Experts add a warning: a",
+     "fx": {
+      "type": "title",
+      "kicker": "Expert view",
+      "text": "Build the whole chain"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And the clock is ticking,",
+     "fx": {
+      "type": "title",
+      "kicker": "Deadline",
+      "text": "10 January 2027"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The minister's own estimate is",
+     "fx": {
+      "type": "number",
+      "value": 4,
+      "suffix": " YRS",
+      "label": "to meet industry's core needs",
+      "sub": "3-4 years • Kumaraswamy",
+      "kicker": "Timeline"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And what does all this",
+     "image": "https://pbs.twimg.com/media/HZjqyxwawAE6QFZ?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    },
+    {
+     "line": "The scooter or car you",
+     "fx": {
+      "type": "title",
+      "kicker": "For you",
+      "text": "Scooter • Car • Phone • Power"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "When supply is made at",
+     "image": "https://pbs.twimg.com/media/HZkuuc-aEAAmTT9?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo"
+    },
+    {
+     "line": "Mines Minister G Kishan Reddy",
+     "image": "https://pbs.twimg.com/media/HZfA2uJagAA12Jh?format=jpg&name=large",
+     "credit": "G Kishan Reddy (X) • File photo"
+    },
+    {
+     "line": "Not long ago, India made",
+     "fx": {
+      "type": "number",
+      "value": 0,
+      "label": "magnets made at commercial scale",
+      "sub": "before the Hyderabad plant",
+      "kicker": "Then"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Soon, five hundred tonnes a",
+     "fx": {
+      "type": "number",
+      "value": 5000,
+      "from": 500,
+      "suffix": " T",
+      "label": "tonnes a year planned by 2029",
+      "sub": "from 500 tonnes today",
+      "kicker": "Next"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The magnet is small, but",
+     "image": "https://pbs.twimg.com/media/HZjqzpoasAAV32S?format=jpg&name=large",
+     "credit": "HD Kumaraswamy (X) • File photo"
+    }
+   ]
+  }
+ ]
+}
