@@ -163,14 +163,14 @@
         "indian parliament house aerial view"
       ],
       "place_query": "",
-      "sources_checked": "Sansad TV (X) 20 Dec ~11:00 IST (meeting under way at Parliament Annexe); Arjun Ram Meghwal (X) 20 Dec (chaired by Rajnath Singh, with J P Nadda, Kiren Rijiju); Deccan Herald 20 Dec (Rajnath Singh chaired, Rijiju convened, opposition to raise SIR, tribal rights, banking reforms; session 21-30 Dec, 7 sittings, 6 new bills incl. 3 GST); zoomnews.in 20 Dec (issues raised incl. short duration); newsonair.gov.in 19 Dec (10-day session, ends 30 Dec)",
+      "sources_checked": "Sansad TV (X) 20 Dec ~11:00 IST (meeting under way at Parliament Annexe); Arjun Ram Meghwal (X) 20 Dec (chaired by Rajnath Singh, with J P Nadda, Kiren Rijiju); Deccan Herald 20 Dec (Rajnath Singh chaired, Rijiju convened, opposition to raise SIR, tribal rights, banking reforms; session 21-30 Dec, 7 sittings, 6 new bills incl. 3 GST); zoomnews.in 20 Dec (issues raised incl. short duration); newsonair.gov.in 19 Dec (10-day session, ends 30 Dec); Sansad TV (X) 20 Dec ~15:50 IST (fresh video post: meeting concluded, 51 members/31 parties attended, posted by @sansad_tv) - official video now used (tweet id 2134566979340292296)",
       "visual_check": "All official photos of today's meeting, looked at: 1 Sansad TV wide of the meeting hall in the Parliament Annexe; 2 Rajnath Singh walking in with Arjun Ram Meghwal and Kiren Rijiju (Rajnath shown on his line); 3 dais with Meghwal, Rijiju, Rajnath Singh, J P Nadda; 4 leaders seated around the hall; 5 wide view of the full hall; 6 Sansad TV view of dais and members. No stock.",
-      "no_official": "No official video of the meeting found (Sansad_TV, MoPA_India, KirenRijiju, rajnathsingh checked) - official photos used on every line.",
       "shots": [
         {
           "line": "Leaders of political parties met",
-          "image": "https://pbs.twimg.com/media/HZ9ZkLEbQAAbb66?format=jpg&name=large",
-          "credit": "Sansad TV (X)"
+          "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-20/sansadtv_allparty_winter_session.mp4",
+          "credit": "Sansad TV (X)",
+          "dur": 10
         },
         {
           "line": "Defence Minister Rajnath Singh chaired",
@@ -347,13 +347,14 @@
         "indian navy ship visakhapatnam harbour"
       ],
       "place_query": "",
-      "sources_checked": "PIB release PRID 2351841 (Ministry of Defence) 19 Dec 2026 14:37 IST - commissioned 18 Dec at Naval Dockyard Visakhapatnam, VAdm Sanjay Bhalla FOC-in-C ENC, GRSE / Titagarh Rail Systems, >80% and >70% indigenous content; newsonair.gov.in 17 Dec 2026 (Navy to induct two indigenously built platforms in Visakhapatnam); indiasentinels.com (crest unveiled ahead of 18 Dec commissioning)",
+      "sources_checked": "PIB release PRID 2351841 (Ministry of Defence) 19 Dec 2026 14:37 IST - commissioned 18 Dec at Naval Dockyard Visakhapatnam, VAdm Sanjay Bhalla FOC-in-C ENC, GRSE / Titagarh Rail Systems, >80% and >70% indigenous content; newsonair.gov.in 17 Dec 2026 (Navy to induct two indigenously built platforms in Visakhapatnam); indiasentinels.com (crest unveiled ahead of 18 Dec commissioning); Indian Navy / SpokespersonNavy (X) 18 Dec (#DSCA22 commissioning video, official) - official video now used",
       "visual_check": "All photos from the PIB release 2351841 (verified 200 image/jpeg, 2560 px wide, viewed): shot 1 crew and officers on deck with ship crests; shot 2 the admiral signing the commissioning document; shot 3 guard of honour; shot 4 officers seated on deck before the ship's superstructure. Cards use body facts only. No stock.",
       "shots": [
         {
           "line": "The Indian Navy has commissioned",
-          "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/Pic(2)(1)_20261219143908_d87c6d.jpeg",
-          "credit": "PIB India (website)"
+          "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-20/navy_amini_dsca22.mp4",
+          "credit": "Indian Navy (X)",
+          "dur": 10
         },
         {
           "line": "Vice Admiral Sanjay Bhalla, chief",
@@ -529,7 +530,8 @@
           },
           "credit": "VNN Graphics"
         }
-      ]
+      ],
+      "no_official": "Checked PRODefRjsthn and other MoD regional spokesperson handles for the 19 Dec Ranchi ESM job fair (Dipatoli Cantonment) - only an unrelated Jaipur-corps veterans event found; no official video of the Ranchi fair itself. Official photos used."
     },
     {
       "section": "National News",
@@ -605,7 +607,8 @@
           },
           "credit": "VNN Graphics"
         }
-      ]
+      ],
+      "no_official": "Checked FinMinIndia (X) for the current financial-inclusion campaign (21 Oct 2026-15 Jan 2027) - only an old (28 Aug 2025) PMJDY 11-year-anniversary video found, not this campaign; using it would misdate the story. No fresh official video. Official PIB photos used."
     },
     {
       "section": "National News",
@@ -666,7 +669,8 @@
           "credit": "Narendra Modi (X)",
           "textimg": true
         }
-      ]
+      ],
+      "no_official": "narendramodi (X) 19 Dec post itself is a 12-image graphic carousel (Avengers-style cards), not a video - checked the post directly, confirmed images only, no video exists for this post. Official images from the post used."
     },
     {
       "section": "International News",
@@ -1629,7 +1633,8 @@
           },
           "credit": "VNN Graphics"
         }
-      ]
+      ],
+      "no_official": "Checked BCCI (X) and bcci.tv (client-rendered, no thumbnails, same limitation noted on story 1) for Services vs Saurashtra Vijay Hazare highlights - no official video post found. Official photos/cards used."
     },
     {
       "section": "Cinema News",
@@ -1704,7 +1709,8 @@
           },
           "credit": "VNN Graphics"
         }
-      ]
+      ],
+      "no_official": "Checked MarvelStudios (X) for a Doomsday opening-day-record post - no video found (trailers are not coverage of the box-office record itself, and would be promotional, not news footage). Commons/card visuals used."
     },
     {
       "section": "Cinema News",
@@ -2033,14 +2039,15 @@
         "indian woman using smartphone"
       ],
       "place_query": "",
-      "sources_checked": "openai.com 'Introducing GPT-Live-1.2 with full-duplex video' dated 18 Dec 2026 (read directly: default for Plus/Pro/Business/Enterprise with live video + screen share on iOS/Android; 'Quip' version for Free/Go; 15 new voices incl. English (India); API access); The Daily Star 18-19 Dec 2026 ('ChatGPT can now see and respond to users through live video'); AI Weekly digest 19 Dec 2026; Sam on AI brief 19 Dec 2026. FRESHNESS NOTE: launch dated 18 Dec (~36 h old) – not in yesterday's avoid list.",
+      "sources_checked": "openai.com 'Introducing GPT-Live-1.2 with full-duplex video' dated 18 Dec 2026 (read directly: default for Plus/Pro/Business/Enterprise with live video + screen share on iOS/Android; 'Quip' version for Free/Go; 15 new voices incl. English (India); API access); The Daily Star 18-19 Dec 2026 ('ChatGPT can now see and respond to users through live video'); AI Weekly digest 19 Dec 2026; Sam on AI brief 19 Dec 2026. FRESHNESS NOTE: launch dated 18 Dec (~36 h old) – not in yesterday's avoid list.; OpenAI (X) 18 Dec (official GPT-Live-1.2 video demo clip) - official video now used",
       "visual_check": "OpenAI official social image from openai.com og:image (images.ctfassets.net is OpenAI's own CMS CDN; verified 200 image/png 1600x900, viewed: hands holding phone pointing camera at a cup, text 'Live video in ChatGPT Voice') – textimg. Cards only body facts. No stock.",
       "shots": [
         {
           "line": "OpenAI has rolled out a",
-          "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-          "credit": "OpenAI (website)",
-          "textimg": true
+          "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-20/openai_gptlive_demo.mp4",
+          "credit": "OpenAI (X)",
+          "textimg": true,
+          "dur": 10
         },
         {
           "line": "Users can point their phone",
@@ -2236,7 +2243,8 @@
           },
           "credit": "VNN Graphics"
         }
-      ]
+      ],
+      "no_official": "Checked for an official Gati Shakti Vishwavidyalaya / Railway Ministry video of the 19 Dec Court meeting - only an unrelated Sep 2026 Kutch freight-rail video found on a regional outlet account (barred as non-original/outlet). No official video of this event. Official PIB photos used."
     },
     {
       "section": "National News",

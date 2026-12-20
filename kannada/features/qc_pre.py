@@ -30,23 +30,25 @@ if not d.get("intro") or not d.get("outro"): bad.append("intro/outro missing")
 if words < 2300: bad.append(f"only {words} words (<2300: likely under 20 min)")
 
 # Vijay, 20 Dec 2026 13:54: "there are many news for which there is no original videos... ensure for each news you get
-# the original video." original-media-rule.md 0b-i has called for a counted, QUOTA'd, PRINTED video-shot check on every
-# Special promote since 14 Dec ("video shots: N / M (quota: Q)"), but this script (the actual pre-render FAIL gate) never
-# implemented it - it only ever lived in the markdown docs, which is exactly why the shortfall kept recurring. A "query"
-# (stock) shot is never an original video even when the candidate happens to be an mp4 - Specials never use stock anyway.
+# the original video." Vijay, 20 Dec 2026 16:14 (tightened, replaces the old quota): every chapter needs a real video.
+# The ONLY exception is a chapter where an original video never existed at all for that news point - proven by a
+# documented search ("video_checked" list, or English-style "no_official" text), not just an empty/missing field.
+# For a genuinely video-less chapter the fallback order is: (1) image, (2) AI-generated video/image. Any other
+# chapter with no video and no documented proof none exists must be patched with a real video before this can pass -
+# no quota, no aggregate average. A "query" (stock) shot is never an original video - Specials never use stock anyway.
 VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
 def _has_video(sh):
     pth = (sh.get("image") or sh.get("video") or "").split("?")[0].lower()
     return pth.endswith(VIDEO_EXT)
+def _video_proof(s):
+    return s.get("video_checked") or (s.get("no_official") or "").strip() or None
 nvid = sum(1 for s in d["stories"] if any(_has_video(sh) for sh in s["shots"]))
-novid_unchecked = [i for i, s in enumerate(d["stories"], 1) if not any(_has_video(sh) for sh in s["shots"]) and not s.get("video_checked")]
-VIDEO_QUOTA = 8
-print(f"video shots: {nvid} / {len(d['stories'])} stories (quota: {VIDEO_QUOTA})")
-if nvid < VIDEO_QUOTA and novid_unchecked:
-    bad.append(f"video shots {nvid}/{len(d['stories'])} below quota {VIDEO_QUOTA}, and stor{'y' if len(novid_unchecked) == 1 else 'ies'} "
-               f"{novid_unchecked} have no video_checked list proving a real search was done (original-media-rule 0b-i)")
-elif nvid < VIDEO_QUOTA:
-    print(f"WARN: video shots {nvid}/{len(d['stories'])} below quota {VIDEO_QUOTA} (every under-quota story has a video_checked list on record)")
+missing = [i for i, s in enumerate(d["stories"], 1) if not any(_has_video(sh) for sh in s["shots"]) and not _video_proof(s)]
+print(f"video shots: {nvid} / {len(d['stories'])} stories (zero-exceptions: every chapter needs video or documented proof none exists)")
+if missing:
+    bad.append(f"chapter{'s' if len(missing) != 1 else ''} {missing} ha{'s' if len(missing) == 1 else 've'} no video and no "
+               f"documented proof (video_checked/no_official) that no original video exists - find and patch in a real "
+               f"video, or record the search if genuinely none exists (Vijay, 20 Dec 2026 16:14)")
 
 print(f"{os.path.basename(f)}: {len(d['stories'])} chapters, {words} words, {sum(use.values())} shots, {len(use)} distinct pictures")
 for b in bad: print("FAIL:", b)

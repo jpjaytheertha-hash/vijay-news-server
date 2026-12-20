@@ -21,28 +21,31 @@ for n, s in enumerate(d["stories"], 1):
 print("PASS" if not bad else f"FAIL: {bad} stories with too few pictures")
 
 # Vijay, 20 Dec 2026 13:54: "there are many news for which there is no original videos... ensure for each news you get
-# the original video of the news." original-media-rule.md 0b-i/0b-ii has called for a counted, QUOTA'd, PRINTED video-shot
-# check on every push since 14 Dec ("video shots: N / M (quota: Q)"), but kannada-render.yml's only gate (this script)
-# never implemented it - it only ever lived in the markdown docs, which is exactly why the shortfall kept recurring.
-# A "query" (stock-fetched) shot is never an original video even when the candidate happens to be an mp4.
+# the original video of the news." Vijay, 20 Dec 2026 16:14 (tightened, replaces the old quota): every story needs a
+# real video. The ONLY exception is a story where an original video never existed at all for that news point -
+# proven by a documented search ("video_checked" list here; English uses "no_official"), not just an empty/missing
+# field. For a genuinely video-less story the fallback order is: (1) image, (2) AI-generated video/image. Any other
+# story with no video and no documented proof none exists must be patched with a real video before this can pass -
+# no quota, no aggregate average. A "query" (stock-fetched) shot is never an original video even when the candidate
+# happens to be an mp4.
 VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
 def _has_video(sh):
     pth = (sh.get("image") or sh.get("video") or "").split("?")[0].lower()
     return pth.endswith(VIDEO_EXT) and not sh.get("query")
+def _video_proof(s):
+    return s.get("video_checked") or (s.get("no_official") or "").strip() or None
 stories = d["stories"]
 nvid = sum(1 for s in stories if any(_has_video(sh) for sh in (s.get("shots") or [])))
-novid_unchecked = [i for i, s in enumerate(stories, 1)
-                   if not any(_has_video(sh) for sh in (s.get("shots") or [])) and not s.get("video_checked")]
-VIDEO_QUOTA = max(6, round(0.25 * len(stories))) if stories else 0
+missing = [i for i, s in enumerate(stories, 1)
+           if not any(_has_video(sh) for sh in (s.get("shots") or [])) and not _video_proof(s)]
 vid_fail = False
 if stories:
-    print(f"video shots: {nvid} / {len(stories)} stories (quota: {VIDEO_QUOTA})")
-    if nvid < VIDEO_QUOTA and novid_unchecked:
-        print(f"FAIL: video shots {nvid}/{len(stories)} below quota {VIDEO_QUOTA}, and stor{'y' if len(novid_unchecked) == 1 else 'ies'} "
-              f"{novid_unchecked} have no video_checked list proving a real search was done (original-media-rule 0b-i)")
+    print(f"video shots: {nvid} / {len(stories)} stories (zero-exceptions: every story needs video or documented proof none exists)")
+    if missing:
+        print(f"FAIL: stor{'y' if len(missing) == 1 else 'ies'} {missing} ha{'s' if len(missing) == 1 else 've'} no video and no "
+              f"documented proof (video_checked) that no original video exists - find and patch in a real video, or "
+              f"record the search if genuinely none exists (Vijay, 20 Dec 2026 16:14)")
         vid_fail = True
-    elif nvid < VIDEO_QUOTA:
-        print(f"WARN: video shots {nvid}/{len(stories)} below quota {VIDEO_QUOTA} (every under-quota story has a video_checked list on record)")
     else:
-        print(f"OK: video shot quota met: {nvid}/{len(stories)} (quota {VIDEO_QUOTA})")
+        print(f"OK: every story has either a real video ({nvid}/{len(stories)}) or documented proof none exists")
 sys.exit(1 if (bad or vid_fail) else 0)
