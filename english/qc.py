@@ -231,6 +231,30 @@ for i, s in enumerate(stories, 1):
             F(f"story {i}: {who} is named but no official photo/video of {who} is planned")
 if stories and all(any((sh or {}).get("image") for sh in s.get("shots", [])) for s in stories): OK("every story has a real official picture/video")
 
+# Vijay, 20 Dec 2026 13:54: "there are many news for which there is no original videos... ensure for each news you get
+# the original video of the news." original-media-rule.md 0b-i/0b-ii already called for a counted, QUOTA'd, PRINTED
+# video-shot check on every push/promote ("video shots: N / M (quota: Q)") since 14 Dec, but it only ever lived in the
+# markdown docs - this script (the actual FAIL gate) never implemented it, which is exactly why the shortfall kept
+# recurring. The check above only requires a picture-OR-video; this one specifically counts VIDEO shots (never a stock
+# fetch - a "query" shot is not an original video even if the candidate happens to be an mp4) against the rule's quota.
+VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
+def _has_video(sh):
+    p = ((sh or {}).get("image") or (sh or {}).get("video") or "").split("?")[0].lower()
+    return p.endswith(VIDEO_EXT) and not (sh or {}).get("query")
+if stories:
+    nvid = sum(1 for s in stories if any(_has_video(sh) for sh in s.get("shots", [])))
+    novid_unchecked = [i for i, s in enumerate(stories, 1)
+                       if not any(_has_video(sh) for sh in s.get("shots", [])) and not s.get("video_checked")]
+    VIDEO_QUOTA = 8 if FEATURE else max(6, round(0.25 * len(stories)))
+    print(f"video shots: {nvid} / {len(stories)} stories (quota: {VIDEO_QUOTA})")
+    if nvid < VIDEO_QUOTA and novid_unchecked:
+        F(f"video shots {nvid}/{len(stories)} below quota {VIDEO_QUOTA}, and stor{'y' if len(novid_unchecked) == 1 else 'ies'} "
+          f"{novid_unchecked} have no video_checked list proving a real search was done (original-media-rule 0b-i)")
+    elif nvid < VIDEO_QUOTA:
+        Wn(f"video shots {nvid}/{len(stories)} below quota {VIDEO_QUOTA} (every under-quota story has a video_checked list on record)")
+    else:
+        OK(f"video shot quota met: {nvid}/{len(stories)} (quota {VIDEO_QUOTA})")
+
 # foreign place clip on an Indian story (rulebook 2a.3)
 FOREIGN = ("shanghai", "beijing", "china", "dubai", "london", "new york", "washington", "paris", "tokyo", "moscow", "sydney", "toronto", "berlin", "singapore")
 # render.log order: the "pixabay ... for 'query'" lines of a story come right BEFORE its "visual for story N" line

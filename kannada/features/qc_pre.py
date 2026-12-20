@@ -28,6 +28,26 @@ for im, n in use.items():
     if n > MAXREP: bad.append(f"picture reused {n}x (max {MAXREP}): {im}")
 if not d.get("intro") or not d.get("outro"): bad.append("intro/outro missing")
 if words < 2300: bad.append(f"only {words} words (<2300: likely under 20 min)")
+
+# Vijay, 20 Dec 2026 13:54: "there are many news for which there is no original videos... ensure for each news you get
+# the original video." original-media-rule.md 0b-i has called for a counted, QUOTA'd, PRINTED video-shot check on every
+# Special promote since 14 Dec ("video shots: N / M (quota: Q)"), but this script (the actual pre-render FAIL gate) never
+# implemented it - it only ever lived in the markdown docs, which is exactly why the shortfall kept recurring. A "query"
+# (stock) shot is never an original video even when the candidate happens to be an mp4 - Specials never use stock anyway.
+VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
+def _has_video(sh):
+    pth = (sh.get("image") or sh.get("video") or "").split("?")[0].lower()
+    return pth.endswith(VIDEO_EXT)
+nvid = sum(1 for s in d["stories"] if any(_has_video(sh) for sh in s["shots"]))
+novid_unchecked = [i for i, s in enumerate(d["stories"], 1) if not any(_has_video(sh) for sh in s["shots"]) and not s.get("video_checked")]
+VIDEO_QUOTA = 8
+print(f"video shots: {nvid} / {len(d['stories'])} stories (quota: {VIDEO_QUOTA})")
+if nvid < VIDEO_QUOTA and novid_unchecked:
+    bad.append(f"video shots {nvid}/{len(d['stories'])} below quota {VIDEO_QUOTA}, and stor{'y' if len(novid_unchecked) == 1 else 'ies'} "
+               f"{novid_unchecked} have no video_checked list proving a real search was done (original-media-rule 0b-i)")
+elif nvid < VIDEO_QUOTA:
+    print(f"WARN: video shots {nvid}/{len(d['stories'])} below quota {VIDEO_QUOTA} (every under-quota story has a video_checked list on record)")
+
 print(f"{os.path.basename(f)}: {len(d['stories'])} chapters, {words} words, {sum(use.values())} shots, {len(use)} distinct pictures")
 for b in bad: print("FAIL:", b)
 print("PRE-QC", "FAIL" if bad else "PASS"); sys.exit(1 if bad else 0)
