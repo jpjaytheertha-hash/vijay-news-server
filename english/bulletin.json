@@ -75,6 +75,89 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Ferozepur, Punjab",
+   "icon": "pin",
+   "headline": "India, Pakistan summon diplomats over border killing",
+   "headline_spoken": "India and Pakistan have summoned each other's diplomats over a deadly shooting on the Punjab border.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-india-pak-envoys-border-killing",
+   "body": "India and Pakistan have summoned each other's diplomats over a deadly shooting on the Punjab border. The Border Security Force says an armed intruder crossed about one hundred and eighty metres into Indian territory in Ferozepur district before dawn on Thursday and fired at a patrol in dense fog. Troops fired back in self-defence, and weapons, ammunition and a large quantity of drugs were found on him, the External Affairs Ministry said. Pakistan says the man was an unarmed farmer and wants an impartial investigation. India says Pakistan Rangers have refused to identify the man or take back his body. The force has stepped up its vigil along the border.",
+   "image_query": "indian border security force fence",
+   "image_queries": [
+    "indian border security force fence",
+    "indian border patrol punjab"
+   ],
+   "place_query": "",
+   "sources_checked": "BSF (X) statement 19 Dec 2026 (post 2134328935353848186: intruder well inside Indian territory, ~4 AM, dense fog, opened fire, retaliation in self-defence, two meetings with Pakistan Rangers, ID card shared, armed with weapon, ammunition, drugs); Assam Tribune 20 Dec 2026 (MEA: 180 m inside, body remains with BSF, India lodged strong protest; Pakistan summoned Deputy HC Satyanjal Pandey); Washington Post / ABC News 20 Dec 2026 (Pakistan and India in diplomatic spat over border killing); Xinhua 20 Dec 2026",
+   "visual_check": "Shot 1: BSF (X) 1 Dec 2026 Raising Day film (1280x720 landscape, looked at frame sheet): 0-6 s BSF troops standing guard along the border fence - labelled File video; matches the border line. Other lines are VNN cards with body facts only. Security/death story: no stock.",
+   "no_official": "Fresh media checked: BSF_India, BSF_Punjab, MEAIndia (X) 17-20 Dec - the BSF statement and MEA response are text only, no photo/video of the incident or the summons; BSF file video of border troops used.",
+   "shots": [
+    {
+     "line": "India and Pakistan have summoned",
+     "image": "https://video.twimg.com/amplify_video/2127578332783058944/vid/avc1/1280x720/ewSoG9CFrKzA0DkZ.mp4",
+     "start": 0,
+     "dur": 6,
+     "credit": "BSF (X) • File video"
+    },
+    {
+     "line": "The Border Security Force says",
+     "card": {
+      "label": "FEROZEPUR, PUNJAB",
+      "title": "Intruder 180 metres inside India",
+      "sub": "Fired at BSF patrol in dense fog, says BSF",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Troops fired back in self-defence",
+     "card": {
+      "label": "INDIA'S ACCOUNT",
+      "title": "Weapons, ammunition, drugs found",
+      "sub": "External Affairs Ministry",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Pakistan says the man",
+     "card": {
+      "label": "PAKISTAN'S CLAIM",
+      "title": "Says he was an unarmed farmer",
+      "sub": "Seeks an impartial investigation",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India says Pakistan Rangers",
+     "card": {
+      "label": "BODY WITH BSF",
+      "title": "Rangers refuse to identify him",
+      "sub": "India lodges strong protest",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The force has stepped up",
+     "card": {
+      "label": "BORDER",
+      "title": "Vigil stepped up",
+      "sub": "Punjab border, ahead of Republic Day",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Tirumala, Andhra Pradesh",
    "icon": "pin",
    "headline": "Vaikunta Ekadasi: Tirumala opens heavenly gate for 10 days",
@@ -250,14 +333,14 @@
    "facts": [],
    "scope": "common",
    "topic_id": "2026-12-20-imd-fog-cold-day-depression",
-   "body": "Very dense fog is likely over Uttar Pradesh and Bihar today, the India Meteorological Department said in its latest bulletin. Severe cold day conditions are expected in parts of Uttar Pradesh and Himachal Pradesh. On Saturday morning, visibility dropped to zero in Bareilly, Saharanpur, Kushinagar and Gorakhpur. Two back-to-back western disturbances will bring snow to Kashmir from tonight, with heavy falls likely in Gulmarg, Sonamarg and Pahalgam. A low-pressure area over the southwest Bay of Bengal is expected to intensify into a depression by tomorrow. Night temperatures in northwest India are likely to rise gradually by four to six degrees this week.",
+   "body": "Very dense fog is likely over Uttar Pradesh and Bihar today, the India Meteorological Department said in its latest bulletin. Severe cold day conditions are expected in parts of Uttar Pradesh and Himachal Pradesh. On Saturday morning, visibility dropped to zero in Bareilly, Saharanpur, Kushinagar and Gorakhpur. Fresh snow has begun in the higher reaches of Kashmir, with several inches expected in Sonamarg, Pahalgam and Gulmarg as the forty-day Chillai Kalan winter spell begins tomorrow. A low-pressure area over the southwest Bay of Bengal is expected to intensify into a depression by tomorrow. Night temperatures in northwest India are likely to rise gradually by four to six degrees this week.",
    "image_query": "indian highway dense fog morning",
    "image_queries": [
     "indian highway dense fog morning",
     "indian city winter fog traffic"
    ],
    "place_query": "",
-   "sources_checked": "IMD All India Weather Forecast Bulletin, issued 19 Dec 2026 20:40 IST (mausam.imd.gov.in) - very dense fog UP 19-25, Bihar 19-20; severe cold day UP 19-20, HP 20-21; dense fog Punjab/Haryana/Chandigarh/Delhi 19-20; visibility 0 m Bareilly, Saharanpur, Kushinagar, Gorakhpur (0830 IST 19 Dec); widespread rain/snow J&K-Ladakh 20-22 with isolated heavy 20-21; low to become depression around 21 Dec; min temp rise 4-6 C NW India; newsonair.gov.in 18 Dec 2026 21:22 IST (IMD dense fog, cold day, low pressure, WD); 10:21 update: IMD (X) Daily Weather Briefing 19 Dec (two intense western disturbances, isolated heavy rain/snow over Kashmir Valley 20, 21 and 25 Dec); Kashmir Convener 19 Dec (IMD: moderate-heavy snow higher reaches Gulmarg, Sonamarg, Pahalgam from night of 20 Dec); Revoi/AIR 18 Dec",
+   "sources_checked": "IMD All India Weather Forecast Bulletin, issued 19 Dec 2026 20:40 IST (mausam.imd.gov.in) - very dense fog UP 19-25, Bihar 19-20; severe cold day UP 19-20, HP 20-21; dense fog Punjab/Haryana/Chandigarh/Delhi 19-20; visibility 0 m Bareilly, Saharanpur, Kushinagar, Gorakhpur (0830 IST 19 Dec); widespread rain/snow J&K-Ladakh 20-22 with isolated heavy 20-21; low to become depression around 21 Dec; min temp rise 4-6 C NW India; newsonair.gov.in 18 Dec 2026 21:22 IST (IMD dense fog, cold day, low pressure, WD); 10:21 update: IMD (X) Daily Weather Briefing 19 Dec (two intense western disturbances, isolated heavy rain/snow over Kashmir Valley 20, 21 and 25 Dec); Kashmir Convener 19 Dec (IMD: moderate-heavy snow higher reaches Gulmarg, Sonamarg, Pahalgam from night of 20 Dec); Revoi/AIR 18 Dec; 22:21 update: Kashmir Life 20 Dec 2026 19:03 IST (fresh snow in higher reaches Sunday, Sonamarg 3-9 in, Pahalgam 2-8, Gulmarg 1-6, system active through 21 Dec start of Chillai Kalan, MeT Srinagar advisory); The Chenab Times 20 Dec 2026 (Kashmir braces for Chillai Kalan with rain and snow)",
    "visual_check": "Shots 1 and 4: official IMD INSAT-3DS satellite images from mausam.imd.gov.in (verified 200 image/jpeg 2002x2242, viewed: infrared and water-vapour imagery over India; live URL refreshes every half hour). Shot 2 stock must show a foggy Indian road or highway with poor visibility - matches the fog warning (non-sensitive weather story). Others are VNN cards with body facts only. | 10:21: shot 1 now IMD's own Daily Weather Briefing video (1280x720, from 0:22 the 'Highlights' slide on fog over UP/Bihar and Kashmir snow, scientist presenting) - looked at frame sheet.",
    "shots": [
     {
@@ -286,7 +369,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Two back-to-back western disturbances",
+     "line": "Fresh snow has begun in",
      "image": "https://mausam.imd.gov.in/Satellite/3Dasiasec_wv.jpg",
      "credit": "IMD (website)"
     },
@@ -1486,6 +1569,76 @@
       "facts": []
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "New Delhi, Delhi",
+   "icon": "globe",
+   "headline": "India's pharma industry to hit 130 billion dollars by 2030",
+   "headline_spoken": "India's pharma industry is on course to reach one hundred and thirty billion dollars by twenty thirty, says Jitendra Singh.",
+   "data_card": true,
+   "stat": "$130bn",
+   "stat_label": "Pharma industry target by 2030",
+   "facts": [
+    "Indian pharma industry worth over $60 billion now",
+    "Pharma exports cross ₹2.63 lakh crore in 2025-26",
+    "Goal: global pharma powerhouse by 2047"
+   ],
+   "scope": "common",
+   "topic_id": "2026-12-20-pharma-congress-jitendra-singh",
+   "body": "India is moving from being the pharmacy of the world to a global pharma powerhouse, says Union Minister Jitendra Singh. He was speaking at the seventy-fifth Indian Pharmaceutical Congress at Yashobhoomi in New Delhi. The minister said the Indian pharma industry is worth over sixty billion dollars and could reach one hundred and thirty billion dollars by twenty thirty. Pharma exports crossed two lakh sixty-three thousand crore rupees last financial year. He invited companies to partner with the government in nuclear medicine, precision medicine and biomanufacturing. The aim is to make India a pharma powerhouse by twenty forty-seven.",
+   "image_query": "indian pharmaceutical conference delhi",
+   "image_queries": [
+    "indian pharmaceutical conference delhi",
+    "indian medicine factory workers"
+   ],
+   "place_query": "",
+   "sources_checked": "PIB India (X) 20 Dec 2026 17:05 IST (post 2134613623180017974: MoS Dr Jitendra Singh, Dr K.C. Chatterjee Memorial Lecture, 75th Indian Pharmaceutical Congress, industry >$60 bn, $130 bn by 2030, exports >Rs 2.63 lakh crore 2025-26, nuclear/precision medicine, deep ocean, biomanufacturing); newsonair.gov.in 20 Dec 2026 16:52 (exports over Rs 2 lakh crore, $60 bn, $130 bn by 2030, powerhouse by 2047); thehawk.in 20 Dec 2026; Dr Jitendra Singh (X) 20 Dec (Yashobhoomi, New Delhi)",
+   "visual_check": "All official photos of today's lecture, looked at: 1 PIB India (X) Jitendra Singh at the podium with the audience (minister shown on his line); 2 Dr Jitendra Singh (X) the minister speaking from the dais beside the panel; 5 delegates in the hall; 6 the minister with organisers and memento before the 75th Indian Pharmaceutical Congress banner. Cards: body numbers only. No stock.",
+   "no_official": "Video searched: DrJitendraSingh, OfficeOfDrJS, PIB_India, IndiaDST (X) 20 Dec - only photos of the lecture were posted, no video of it exists on official handles.",
+   "shots": [
+    {
+     "line": "India is moving from being",
+     "image": "https://pbs.twimg.com/media/HZ-qldBbkAAuqJN?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "He was speaking at the",
+     "image": "https://pbs.twimg.com/media/HZ_MRTXa8AAGgJ1?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "The minister said the Indian",
+     "card": {
+      "label": "PHARMA INDUSTRY",
+      "title": "$60 billion now",
+      "sub": "Could reach $130 billion by 2030",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Pharma exports crossed two lakh",
+     "card": {
+      "label": "PHARMA EXPORTS 2025-26",
+      "title": "₹2.63 lakh crore",
+      "sub": "Last financial year",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He invited companies to partner",
+     "image": "https://pbs.twimg.com/media/HZ_MRTLboAAkhP9?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
+    },
+    {
+     "line": "The aim is to make",
+     "image": "https://pbs.twimg.com/media/HZ_MRTRbkAAGRIL?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)"
     }
    ]
   },
