@@ -90,6 +90,62 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Tirumala, Andhra Pradesh",
+   "icon": "pin",
+   "headline": "Vaikunta Ekadasi: Tirumala opens heavenly gate for 10 days",
+   "headline_spoken": "Tirumala has opened its Vaikunta Dwaram, the heavenly gate, for ten days of special darshan on Vaikunta Ekadasi.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-vaikunta-ekadasi-tirumala-srirangam",
+   "body": "Lakhs of devotees are thronging Vishnu temples across the south as Vaikunta Ekadasi is celebrated today. At Tirumala, the Vaikunta Dwaram, the sacred inner gateway of the Venkateswara temple, was opened in the early hours for ten days of special darshan. About thirty-three lakh devotees registered online, and close to one lakh sixty thousand were picked in an electronic draw for the first two days. The temple trust says ninety-two per cent of the darshan time is kept for ordinary devotees, and a control room is watching the crowds. In Tamil Nadu, the Srirangam Ranganathaswamy temple expects up to one and a half lakh devotees for the opening of its Paramapada Vasal.",
+   "image_query": "tirumala temple devotees queue",
+   "image_queries": [
+    "tirumala temple devotees queue",
+    "hindu temple flower decoration india"
+   ],
+   "place_query": "",
+   "sources_checked": "Deccan Herald/PTI 19-20 Dec (TTD release: 10 days 20-29 Dec, 33 lakh registered, 1.59 lakh e-draw, 92% time for common devotees); telugu.oneindia.com 20 Dec (gate opened ~2:30 am, flowers, AI CCTV control room); ANI 19 Dec + dnpindia 19 Dec (Srirangam 1-1.5 lakh expected, Paramapada Vasal Sunday); TTDevasthanams (X) posts 19-20 Dec; X trending India #VaikuntaEkadasi.",
+   "visual_check": "All TTD (X) photos looked at: temple flower decorations, flower-decorated corridor with officials walking, Tirumala temple with queue enclosures, command control room screens. Srirangam line: no official picture -> VNN card.",
+   "no_official": "Srirangam: checked tnhrcedept and srirangamTemple on X since 19 Dec - no official post; only news outlets (not used). TTD videos of 20 Dec are portrait 1080x1920 - not used.",
+   "shots": [
+    {
+     "line": "Lakhs of devotees are thronging",
+     "image": "https://pbs.twimg.com/media/HZ6q7klbMAAeBVc?format=jpg&name=large",
+     "credit": "TTD (X)"
+    },
+    {
+     "line": "At Tirumala, the Vaikunta Dwaram,",
+     "image": "https://pbs.twimg.com/media/HZ6q6UcbUAARQOy?format=jpg&name=large",
+     "credit": "TTD (X)"
+    },
+    {
+     "line": "About thirty-three lakh devotees registered",
+     "image": "https://pbs.twimg.com/media/HZ6q8zoaoAAoLlu?format=jpg&name=large",
+     "credit": "TTD (X)"
+    },
+    {
+     "line": "The temple trust says ninety-two",
+     "image": "https://pbs.twimg.com/media/HZ60hdsaMAEFxHQ?format=jpg&name=large",
+     "credit": "TTD (X)"
+    },
+    {
+     "line": "In Tamil Nadu, the Srirangam",
+     "card": {
+      "label": "SRIRANGAM, TAMIL NADU",
+      "title": "Paramapada Vasal opens",
+      "sub": "Up to one and a half lakh devotees expected",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "icon": "calendar",
    "headline": "All-party meet today, Winter Session opens tomorrow",
@@ -453,6 +509,138 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "PM Modi's Avengers-style 'Endgame' post goes viral",
+   "headline_spoken": "Prime Minister Narendra Modi's Avengers-style post on India's long-standing challenges has gone viral.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-pm-modi-endgame-post",
+   "body": "Prime Minister Narendra Modi has borrowed from the Avengers films to talk about what his government calls the end of India's long-standing challenges. His post, captioned it is endgame for many long standing challenges, came a day after the new Avengers film opened in cinemas. In twelve comic-style cards, it says Naxalism has run out of time and the age of fear in Jammu and Kashmir cannot come back. Other cards speak of extreme poverty, cooking on smoky stoves, and India once being called one of the fragile five economies. The last card, on computer chips, ends with the line, we will do it ourselves. The post has drawn more than two million views on X.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "sources_checked": "narendramodi (X) post 19 Dec 16:45 IST, opened 20 Dec 07:35 IST (2.5M views, 12 images looked at); ANI 19 Dec ('No time stone needed...'); The Federal 19 Dec; Free Press Journal 19 Dec (all 12 cards listed).",
+   "visual_check": "All 12 images of the PM's post looked at: opening text card, Naxalism TVs card, J&K clock tower card, chulha card, fragile five card, terrorism card showing PM Modi with cheering soldiers, semiconductor card. Posters with text -> textimg.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has",
+     "image": "https://pbs.twimg.com/media/HZ5dVvmasAAcUDr?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "His post, captioned it is",
+     "image": "https://pbs.twimg.com/media/HZ5dVvzbEAEk4l3?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "In twelve comic-style cards, it",
+     "image": "https://pbs.twimg.com/media/HZ5dVvlbcAEXN7r?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "Other cards speak of extreme",
+     "image": "https://pbs.twimg.com/media/HZ5dVvna0AAmP4s?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "The last card, on computer",
+     "image": "https://pbs.twimg.com/media/HZ5dVvuagAAW5eM?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "The post has drawn more",
+     "image": "https://pbs.twimg.com/media/HZ5dVvraQAAGW9X?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "New York, United States",
+   "icon": "globe",
+   "headline": "UN to get caretaker chief as Guterres term ends",
+   "headline_spoken": "The United Nations is set to get a caretaker chief after the Security Council failed to agree on a new Secretary-General.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-un-caretaker-secretary-general",
+   "body": "For the first time since nineteen sixty-one, the United Nations Security Council has failed to choose a new Secretary-General in time. Antonio Guterres ends his ten-year term on the thirty-first of this month. Eleven rounds of voting since July produced no candidate backed by all five permanent members, each of which holds a veto. Diplomats say the council has settled on Catherine Pollard of Guyana, a senior UN management official, as caretaker for about two months. She would run the organisation but would not make major appointments or launch diplomatic initiatives. Council members meet on Monday to formalise the choice, and the General Assembly will then take the final decision.",
+   "image_query": "united nations headquarters new york",
+   "image_queries": [
+    "united nations headquarters new york",
+    "new york city skyline"
+   ],
+   "place_query": "",
+   "sources_checked": "Al Jazeera 19 Dec 2026 (11 votes since July, 7 candidates, Pollard 66 Guyanese USG, 2 months extendable, meet Monday, first since 1961); AP via Greater Kashmir / Washington Post / Seattle Times 18-19 Dec (same facts, Monday 21 Dec, GA final decision).",
+   "visual_check": "UN News (X) photo looked at: Security Council members raising hands in a vote, chamber with country name plates (a 19 Dec vote, used for the council line). UN Spokesperson (X) photos looked at: Guterres speaking at the General Assembly podium; Guterres' final press briefing room. Pollard line: no official photo -> VNN card.",
+   "no_official": "Catherine Pollard: checked UN, UN_News_Centre, UN_Spokesperson, UNPhotos on X since 17 Dec - no photo of her; UN News video of Guterres is portrait 720x1280 (not used).",
+   "shots": [
+    {
+     "line": "For the first time since",
+     "image": "https://pbs.twimg.com/media/HZ2QzSIXwAEAVl-?format=jpg&name=large",
+     "credit": "UN News (X)"
+    },
+    {
+     "line": "Antonio Guterres ends his ten-year",
+     "image": "https://pbs.twimg.com/media/HZh_U1IW4AA2cXV?format=jpg&name=large",
+     "credit": "UN Spokesperson (X)"
+    },
+    {
+     "line": "Eleven rounds of voting since",
+     "card": {
+      "label": "UN SECURITY COUNCIL",
+      "title": "11 votes, no winner",
+      "sub": "No candidate backed by all five permanent members",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Diplomats say the council has",
+     "card": {
+      "label": "CARETAKER",
+      "title": "Catherine Pollard",
+      "sub": "Senior UN management official from Guyana",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "She would run the organisation",
+     "image": "https://pbs.twimg.com/media/HZrEsLmW4AAelr_?format=jpg&name=large",
+     "credit": "UN Spokesperson (X)"
+    },
+    {
+     "line": "Council members meet on Monday",
+     "card": {
+      "label": "NEXT STEP",
+      "title": "Council meets Monday",
+      "sub": "General Assembly takes the final decision",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Strait of Hormuz, Gulf",
@@ -465,14 +653,14 @@
    "facts": [],
    "scope": "own",
    "topic_id": "2026-12-20-iran-tanker-attacks-widen",
-   "body": "Iran has stepped up its attacks on merchant ships, hitting tankers beyond the Strait of Hormuz. Vessels at the Fujairah anchorage in the United Arab Emirates and near Iraq's Basra port were among those struck. At least eight oil tankers were hit in a single day, the most since the war began. Tehran is trying to break a United States naval blockade that has nearly halted its visible crude exports. Insurance for one voyage through the region now costs six to ten million dollars. For India, which buys much of its oil and gas from the Gulf, this means costlier fuel imports and greater danger for Indian sailors.",
+   "body": "Iran has stepped up its attacks on merchant ships, hitting tankers beyond the Strait of Hormuz. Vessels at the Fujairah anchorage in the United Arab Emirates and near Iraq's Basra port were among those struck. At least eight oil tankers were hit in a single day, the most since the war began. Tehran is trying to break a United States naval blockade that has nearly halted its visible crude exports. Overnight, Iran's Revolutionary Guards said two more oil tankers caught fire after hitting sea mines in the Strait of Hormuz. For India, which buys much of its oil and gas from the Gulf, this means costlier fuel imports and greater danger for Indian sailors.",
    "image_query": "oil tanker at sea gulf",
    "image_queries": [
     "oil tanker at sea gulf",
     "tankers anchored offshore port"
    ],
    "place_query": "",
-   "sources_checked": "tilt.now 19 Dec 2026 (eight tankers in 24 h, Fujairah anchorage, near Basra, highest since war began); NewsBytes 19 Dec 2026 (attacks beyond Hormuz, ships at anchor, Fujairah/Oman, EOS Risk Group insurance 6-10 mn dollars); Washington Post headline 19 Dec 'With little progress breaking U.S. blockade, Iran escalates attacks'; Arab News Pakistan 17 Dec (blockade nearly halted Iran's visible crude exports); Google News world cluster 19 Dec ('Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor').",
+   "sources_checked": "tilt.now 19 Dec 2026 (eight tankers in 24 h, Fujairah anchorage, near Basra, highest since war began); NewsBytes 19 Dec 2026 (attacks beyond Hormuz, ships at anchor, Fujairah/Oman, EOS Risk Group insurance 6-10 mn dollars); Washington Post headline 19 Dec 'With little progress breaking U.S. blockade, Iran escalates attacks'; Arab News Pakistan 17 Dec (blockade nearly halted Iran's visible crude exports); Google News world cluster 19 Dec ('Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor').; 20 Dec update: Bernama + Turkiye Today + Al Jazeera headline (IRGC says two oil tankers on fire after hitting mines in Hormuz, Iran's claim).",
    "visual_check": "hormuz.jpg checked: Wikimedia Commons map of the Strait of Hormuz showing Iran, UAE, Oman, Persian Gulf and sea lanes – has its own map labels (textimg). Other shots are VNN cards using body numbers only. No stock.",
    "no_official": "No fresh official picture: checked centcom.mil / defense.gov news pages and UKMTO advisories via search – no photo of the 19 Dec attacks; IRGC/Iranian state outlets excluded as non-neutral/outlet images.",
    "shots": [
@@ -513,11 +701,11 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Insurance for one voyage through",
+     "line": "Overnight, Iran's Revolutionary Guards said",
      "card": {
-      "label": "SHIPPING COST",
-      "title": "Six to ten million dollars",
-      "sub": "Insurance for one voyage",
+      "label": "STRAIT OF HORMUZ",
+      "title": "Two more tankers on fire",
+      "sub": "Hit sea mines, Revolutionary Guards say",
       "facts": []
      },
      "credit": "VNN Graphics"
