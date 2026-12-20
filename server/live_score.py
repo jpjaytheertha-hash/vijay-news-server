@@ -12,7 +12,12 @@ Needs an API key in ~/.vnn_cricket_api_key (one line, from cricketdata.org / Cri
 import json, os, re, sys, time, urllib.request, urllib.error
 
 KEY_FILE = os.path.expanduser("~/.vnn_cricket_api_key")
-FETCH_EVERY = 300          # 5 min between real API calls (free tier is 100 hits/day; ~288 would be the max possible)
+FETCH_EVERY = 300          # 5 min between real API calls while a match is live
+IDLE_EVERY = 1800          # 30 min while no match is live (a match is picked up within 30 min of starting)
+# Free tier = 100 hits/day PER KEY. Each channel's server has its own ~/.vnn_cricket_api_key; if two servers ever share
+# one key the budget must be split, so each stops at DAILY_BUDGET (default 45 = half of 100) and the card simply keeps
+# the last score until the next day (IST). Set VN_SCORE_DAILY=90 on a server that has its OWN key.
+DAILY_BUDGET = int(os.environ.get("VN_SCORE_DAILY", "45"))
 STATE_NAME = "live_score_state.json"
 
 
@@ -110,17 +115,26 @@ def main():
     except (OSError, ValueError):
         state = {}
     now = time.time()
-    if now - state.get("fetched_at", 0) < FETCH_EVERY:
+    gap = FETCH_EVERY if state.get("live") else IDLE_EVERY
+    if now - state.get("fetched_at", 0) < gap:
         return   # too soon - the on-screen card keeps showing whatever was last written
+    day = time.strftime("%Y-%m-%d", time.gmtime(now + 19800))   # IST day
+    if state.get("day") != day:
+        state["day"], state["calls"] = day, 0
+    if state.get("calls", 0) >= DAILY_BUDGET:
+        state["fetched_at"] = now
+        json.dump(state, open(state_path, "w")); return   # budget spent: keep last card until tomorrow
     state["fetched_at"] = now
     key = api_key()
     if not key:
         write_atomic(s1, ""); write_atomic(s2, ""); write_atomic(s3, "")
         json.dump(state, open(state_path, "w")); return
     try:
+        state["calls"] = state.get("calls", 0) + 1
         r = get(f"https://api.cricapi.com/v1/currentMatches?apikey={key}&offset=0")
         matches = r.get("data") or []
         m = pick_match(matches)
+        state["live"] = bool(m)
         if not m:
             write_atomic(s1, ""); write_atomic(s2, ""); write_atomic(s3, "")
         else:
