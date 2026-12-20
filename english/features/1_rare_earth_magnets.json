@@ -616,10 +616,10 @@
      "fx": {
       "type": "number",
       "value": 34300,
-      "prefix": "₹",
+      "prefix": "Rs ",
       "suffix": " CR",
       "label": "National Critical Mineral Mission",
-      "sub": "₹16,300 cr government + ₹18,000 cr by PSUs",
+      "sub": "Rs 16,300 cr government + Rs 18,000 cr by PSUs",
       "kicker": "Seven years"
      },
      "credit": "VNN Graphics"
@@ -717,7 +717,7 @@
    "place": "New Delhi",
    "headline": "Seven thousand two hundred and eighty crore",
    "headline_spoken": "Act five. Seven thousand two hundred and eighty crore.",
-   "stat": "₹7,280 CR",
+   "stat": "Rs 7,280 CR",
    "stat_label": "magnet scheme",
    "facts": [
     "6,000 tonnes a year",
@@ -747,7 +747,7 @@
      "fx": {
       "type": "number",
       "value": 7280,
-      "prefix": "₹",
+      "prefix": "Rs ",
       "suffix": " CR",
       "label": "scheme for rare earth magnets",
       "sub": "Union Cabinet • November 2025",
@@ -759,7 +759,7 @@
      "line": "Six thousand four hundred and",
      "fx": {
       "type": "versus",
-      "title": "Where the money goes (₹ crore)",
+      "title": "Where the money goes (Rs crore)",
       "left": [
        "6,450",
        "SALES INCENTIVES"
@@ -863,7 +863,7 @@
      "fx": {
       "type": "number",
       "value": 2814,
-      "prefix": "₹",
+      "prefix": "Rs ",
       "suffix": " CR",
       "label": "critical mineral processing scheme",
       "sub": "4 plants • 30% capital subsidy",
@@ -956,7 +956,7 @@
      "fx": {
       "type": "number",
       "value": 250,
-      "prefix": "₹",
+      "prefix": "Rs ",
       "suffix": " CR",
       "label": "investment in the Hyderabad plant",
       "sub": "Midwest Energy • IDA Bollaram",
@@ -1023,7 +1023,7 @@
       "type": "number",
       "value": 1200,
       "suffix": " T",
-      "label": "a year under the ₹7,280 cr scheme",
+      "label": "a year under the Rs 7,280 cr scheme",
       "sub": "letter of intent, Ministry of Heavy Industries",
       "kicker": "Next step"
      },
@@ -1067,7 +1067,7 @@
       "from": 500,
       "suffix": " T",
       "label": "a year by 2029",
-      "sub": "about ₹2,500 cr more investment",
+      "sub": "about Rs 2,500 cr more investment",
       "kicker": "Ten times bigger"
      },
      "credit": "VNN Graphics"
