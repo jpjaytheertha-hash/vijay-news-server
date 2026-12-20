@@ -16,7 +16,7 @@ if [ "$CH" = "fb-english" ]; then   # Facebook Page "Vijay News English" → Liv
   F="$HOME/.vijaynews_en_fb_stream"
   echo "Paste the Facebook SERVER URL (rtmps://live-api-s.facebook.com:443/rtmp/), then Enter:"; read -r FU
   echo "Paste the Facebook PERSISTENT STREAM KEY, then Enter (not shown):"; read -r -s FK; echo
-  [ -n "$FU" ] && [ -n "$FK" ] && printf "%s\n%s\n" "$FU" "$FK" > "$F" && echo "saved ✓" && sudo systemctl restart vijaynews-stream@english 2>/dev/null
+  [ -n "$FU" ] && [ -n "$FK" ] && printf "%s\n%s\n" "$FU" "$FK" > "$F" && echo "saved ✓ - NOT restarted (a quick restart can leave YouTube offline). Apply with the safe restart: sudo systemctl stop vijaynews-stream@english; sleep 180; sudo systemctl start vijaynews-stream@english"
   exit 0
 fi
 case "$CH" in english) F="$HOME/.vijaynews_en_streamkey"; N="Vijay News ENGLISH";; kannada) F="$HOME/.vijaynews_streamkey"; N="Vijay News (Kannada)";; *) echo "english or kannada"; exit 1;; esac
