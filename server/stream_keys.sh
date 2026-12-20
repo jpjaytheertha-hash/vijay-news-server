@@ -9,7 +9,7 @@ if [ "$CH" = "x-english" ]; then   # X Live Studio (@VijayNews24x7) → Manage S
   F="$HOME/.vijaynews_en_x_stream"
   echo "Paste the X RTMP SERVER URL (Vijay News on X), then Enter:"; read -r XU
   echo "Paste the X STREAM KEY, then Enter (not shown):"; read -r -s XK; echo
-  [ -n "$XU" ] && [ -n "$XK" ] && printf "%s\n%s\n" "$XU" "$XK" > "$F" && echo "saved ✓" && sudo systemctl restart vijaynews-stream@english 2>/dev/null
+  [ -n "$XU" ] && [ -n "$XK" ] && printf "%s\n%s\n" "$XU" "$XK" > "$F" && echo "saved ✓ - NOT restarted (a quick restart can leave YouTube offline). Apply with the safe restart: sudo systemctl stop vijaynews-stream@english; sleep 180; sudo systemctl start vijaynews-stream@english"
   exit 0
 fi
 if [ "$CH" = "fb-english" ]; then   # Facebook Page "Vijay News English" → Live Producer → Streaming software → persistent key
