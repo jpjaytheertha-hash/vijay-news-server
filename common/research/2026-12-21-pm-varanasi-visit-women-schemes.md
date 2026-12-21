@@ -1,0 +1,5 @@
+# PM Modi to visit Varanasi, 22 Dec 2026 (facts as of 21 Dec 22:40 IST)
+Sources: PIB release PRID 2352319 (PMO, 21 Dec 14:46); PIB India (X) post 21 Dec.
+- 22 Dec 2026: ~10:30 inaugurates Sadguru Netra Chikitsalaya, Kashi (100-bed eye hospital; cataract, retina/uveitis, cornea/refractive, glaucoma, paediatric, oculoplasty, ocular oncology; eye bank). Surgeries 15,000 in year 1 -> 50,000 by year 5 -> long-term 1 lakh/yr.
+- ~12:45 Nari Samman Karyakram at Sampurnanand Sanskrit Vishwavidyalaya: first instalment Rs 10,000 under CM Kamal Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana; up to Rs 20,000 in 2 instalments); scooties to ~2,500 meritorious girl students (Rani Laxmibai Scooty Yojana, with registration + insurance); ~Rs 105 crore bonus to 4 lakh+ Banas Dairy milk producers.
+Media (official): common/media/2026-12-21/narendramodi_varanasi_roadshow_25oct.mp4 (Narendra Modi (X), file video 25 Oct 2026, PM waving from car, crowds); narendramodi_varanasi_women_workers_25oct.mp4 (Narendra Modi (X) 'From Varanasi to the world', PM with women garment workers, file video).
