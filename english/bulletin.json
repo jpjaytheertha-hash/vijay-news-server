@@ -17,59 +17,56 @@
    "place_query": "",
    "place": "New Delhi, Delhi",
    "icon": "calendar",
-   "headline": "Parliament's short Winter Session opens today",
-   "headline_spoken": "Parliament's Winter Session opens today, with six bills on the government's list.",
-   "topic_id": "2026-12-21-winter-session-opens",
-   "body": "Parliament's Winter Session opens today, with just seven sittings planned over ten days. It is the shortest Winter Session in two decades. The government has listed six bills, including three linked amendments to the Goods and Services Tax laws and a bill to bring India's anti-doping law in line with the new world code. A banking governance reform bill and an extension of special laws for Delhi are also on the list. Opposition parties want debates on tribal unrest in Chhattisgarh, the revision of electoral rolls and the West Bengal coal mine disaster. Parliamentary Affairs Minister Kiren Rijiju says the government is ready to discuss all issues under the rules.",
+   "headline": "Winter Session opens, PM calls for productive debate",
+   "headline_spoken": "Parliament's Winter Session is under way, with Prime Minister Narendra Modi calling for a productive session.",
+   "topic_id": "2026-12-21-parliament-winter-session-opens",
+   "body": "Parliament's short Winter Session got under way this morning, with Prime Minister Narendra Modi calling for constructive debate. Speaking to the media at Parliament, he hoped for meaningful discussion and a positive exchange of ideas. In the Lok Sabha's Question Hour, Finance Minister Nirmala Sitharaman answered questions on gold loans given by non-banking finance companies. Parliamentary Affairs Minister Kiren Rijiju took on the Congress over tribal issues and said the party had long neglected them. Both Houses paid tribute to former members and were adjourned until two in the afternoon. Seven sittings are planned, the shortest Winter Session in two decades, with six bills listed.",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
     "lok sabha chamber session"
    ],
-   "sources_checked": "PIB release PRID 2352096 (all-party meeting, 20 Dec 2026 16:07 IST: session 21-30 Dec, 7 sittings over 10 days); The Week (20 Dec 2026, six bills, Rijiju quote 'ready to discuss all issues under the rules'); India TV News (20 Dec 2026, shortest Winter Session in two decades, six bills from Parliamentary Bulletin, Opposition demands on Chhattisgarh, SIR, Bengal mine).",
-   "visual_check": "PIB p1: Rajnath Singh, Kiren Rijiju, Arjun Ram Meghwal and J P Nadda at the head table of the all-party meeting in the Parliament House Annexe – fits session opener; PIB p2: wide shot of party leaders around the meeting hall table – fits 'shortest session' line; VNN cards for the bill list lines; PIB p3: Kiren Rijiju speaking to the media at Parliament – fits his quote line. No other channel's logo.",
-   "no_official": "Video used: SansadTV (X) all-party meeting briefing by Kiren Rijiju (20 Dec). X search (from:@sansad_tv OR @KirenRijiju OR @LokSabhaSectt) since 20 Dec filter:videos: no video of today's opening yet (session starts 11 AM).",
+   "sources_checked": "PIB India (X) 2134884437045449124 + 2134908072804147597 (21 Dec 2026 ~11:30-12:40 IST, PM Modi's media statement ahead of the session, photos + video) and PIB PMO release 'PM addresses media ahead of Winter Session' (21 Dec); SansadTV (X) 2134898181683192216 (11:56 IST, FM Sitharaman Question Hour reply on NBFC gold loans), 2134908735734845444 (12:38 IST, Rijiju on tribal issues in Lok Sabha), 2134898773893800101 + 2134899920662618582 (Lok Sabha 11:58 / Rajya Sabha 12:03 adjourned till 2 PM); Lok Sabha Speaker (X) 2134910947529777251 (obituary references); session length/bills: PIB PRID 2352096 (20 Dec), The Week, India TV News (20 Dec).",
+   "visual_check": "PIB (X) video: PM Modi at the Bharatiya Sansad lectern with Rijiju, Jitendra Singh and Meghwal, speaking (watched 0-108 s) - opener; PIB (X) photo HaC3NBDaQAAdaCW: PM at the lectern close-up - his quote line; SansadTV video: Nirmala Sitharaman standing in Lok Sabha answering (from 11:18 frame) - FM line; SansadTV video: Kiren Rijiju speaking in Lok Sabha with Minister strap - Rijiju line; PIB photo HaC3Nlma4AAL2ZB: PM with ministers at Parliament - adjourned line; VNN card for sittings/bills. Lok Sabha Speaker obituary clip is portrait 1080x1920 - not used.",
+   "no_official": "Videos used: PIB India (X) PM statement, SansadTV (X) Lok Sabha clips. X search (from:@sansad_tv OR @KirenRijiju OR @loksabhaspeaker OR @OfficeOfOmBirla) since 21 Dec: the obituary video is portrait only (not used).",
    "shots": [
     {
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261220160814_c0237a.jpg",
-     "credit": "PIB India",
-     "line": "Parliament's Winter Session opens today,"
+     "line": "Parliament's short Winter Session got",
+     "image": "../common/media/2026-12-21/pib_pm_winter_session_media_21dec.mp4",
+     "start": 1,
+     "credit": "PIB India (X)"
     },
     {
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261220160823_d8080a.jpg",
-     "credit": "PIB India",
-     "line": "It is the shortest Winter"
+     "line": "Speaking to the media at",
+     "image": "https://pbs.twimg.com/media/HaC3NBDaQAAdaCW?format=jpg&name=large",
+     "credit": "PIB India (X)"
     },
     {
+     "line": "In the Lok Sabha's Question Hour,",
+     "image": "../common/media/2026-12-21/sansadtv_sitharaman_question_hour_21dec.mp4",
+     "start": 2,
+     "credit": "SansadTV (X)"
+    },
+    {
+     "line": "Parliamentary Affairs Minister Kiren Rijiju took",
+     "image": "../common/media/2026-12-21/sansadtv_rijiju_lok_sabha_21dec.mp4",
+     "start": 1,
+     "credit": "SansadTV (X)"
+    },
+    {
+     "line": "Both Houses paid tribute to",
+     "image": "https://pbs.twimg.com/media/HaC3Nlma4AAL2ZB?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Seven sittings are planned,",
      "card": {
       "label": "WINTER SESSION",
-      "title": "Six bills listed",
-      "sub": "Three linked GST amendments, anti-doping law update",
+      "title": "Seven sittings, six bills",
+      "sub": "Shortest Winter Session in two decades",
       "facts": []
      },
-     "credit": "VNN Graphics",
-     "line": "The government has listed six"
-    },
-    {
-     "card": {
-      "label": "ALSO ON THE LIST",
-      "title": "Banking reform, Delhi laws",
-      "sub": "Banking governance reform and extension of special laws for Delhi",
-      "facts": []
-     },
-     "credit": "VNN Graphics",
-     "line": "A banking governance reform bill"
-    },
-    {
-     "line": "Opposition parties want debates on",
-     "image": "../common/media/2026-12-21/sansadtv_rijiju_allparty_20dec.mp4",
-     "start": 2,
-     "credit": "SansadTV (X) • File video"
-    },
-    {
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261220160830_b2cff0.jpg",
-     "credit": "PIB India",
-     "line": "Parliamentary Affairs Minister Kiren Rijiju"
+     "credit": "VNN Graphics"
     }
    ]
   },
@@ -130,6 +127,76 @@
    ],
    "no_official": "Video used: Narendra Modi (X) clip of his National Executive speech on the trade deals (20 Dec).",
    "visual_check": "No stock. Line 1: PM Modi speaking at the meeting (own X video, watched 0-60 s). Line 2: stage with banner, Amit Shah at the lectern, PM seated. Line 3: PM's own trade-deal post card. Line 4: Amit Shah at the lectern. Line 5: executive members seated in the hall. Line 6: PM Modi greeted at the venue."
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": true,
+   "stat": "271GW",
+   "stat_label": "Record peak power demand met",
+   "facts": [
+    "India met a record 271 GW peak power demand",
+    "Power shortage down to 0.2% from 4.2% in 2013-14",
+    "Installed capacity crosses 563 GW in October"
+   ],
+   "scope": "common",
+   "place_query": "",
+   "place": "New Delhi, Delhi",
+   "icon": "pin",
+   "headline": "India meets record 271 GW power demand, shortages near zero",
+   "headline_spoken": "India met a record peak electricity demand of about two hundred and seventy one gigawatts this year, the Power Ministry says.",
+   "topic_id": "2026-12-21-power-ministry-year-end-review",
+   "body": "India met a record peak electricity demand of about two hundred and seventy one gigawatts this year, says the Power Ministry's year-end review. That is roughly double the peak the country handled in twenty thirteen fourteen. Power shortages at the national level have fallen to just zero point two per cent, from over four per cent. Villages now get about twenty two and a half hours of power a day, up from twelve and a half. Installed generation capacity has more than doubled to over five hundred and sixty three gigawatts. Electricity use per person has risen to about one thousand four hundred and eighty eight units a year.",
+   "image_query": "indian power plant",
+   "image_queries": [
+    "indian power plant",
+    "indian power transmission lines"
+   ],
+   "sources_checked": "PIB release PRID 2352234 'Year End Review 2026 - Ministry of Power' (21 Dec 2026, 271 GW peak met in FY 2026-27 up to Oct, shortage 0.2% vs 4.2% in FY14, rural supply 22.6 h vs 12.5 h, capacity 563.113 GW vs 249 GW, per capita 1,488 kWh) + PIB India (X) 2134903169625027059 (12:15 IST); Construction World ('India meets peak power demand of 271 GW'); Down To Earth power demand tracker (all-time high ~270.8 GW).",
+   "visual_check": "All Ministry of Power year-end infographics from the PIB release, looked at: 271 GW peak demand bar chart (opener + doubling line is the same chart, so the card shows the doubling instead), PIB 'Year End Review 2026 Ministry of Power' title card (shortage line), distribution/smart-meter infographic with a lineman photo (rural supply line), 563 GW capacity chart, 1,488 kWh per-capita chart. All carry text -> textimg.",
+   "no_official": "X search (from:@MinOfPower OR @PIB_India) since 19 Dec filter:videos: no video for the year-end review; @MinOfPower posted nothing since 19 Dec. Infographics from the PIB release used.",
+   "shots": [
+    {
+     "line": "India met a record peak",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261221115134_c7ed28.jpg",
+     "credit": "Ministry of Power (PIB)",
+     "textimg": true
+    },
+    {
+     "line": "That is roughly double the",
+     "card": {
+      "label": "PEAK DEMAND MET",
+      "title": "Roughly doubled in a decade",
+      "sub": "Record peak met this year",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Power shortages at the national",
+     "image": "https://pbs.twimg.com/media/HaCy1aDaYAALxdQ?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Villages now get about",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image004_20261221115338_2aaff1.jpg",
+     "credit": "Ministry of Power (PIB)",
+     "textimg": true
+    },
+    {
+     "line": "Installed generation capacity has more",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261221115244_74a6e6.jpg",
+     "credit": "Ministry of Power (PIB)",
+     "textimg": true
+    },
+    {
+     "line": "Electricity use per person has",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261221115214_bd613d.jpg",
+     "credit": "Ministry of Power (PIB)",
+     "textimg": true
+    }
+   ]
   },
   {
    "section": "National News",
