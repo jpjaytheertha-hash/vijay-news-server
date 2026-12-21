@@ -28,7 +28,7 @@
    ],
    "sources_checked": "PIB release PRID 2352096 (all-party meeting, 20 Dec 2026 16:07 IST: session 21-30 Dec, 7 sittings over 10 days); The Week (20 Dec 2026, six bills, Rijiju quote 'ready to discuss all issues under the rules'); India TV News (20 Dec 2026, shortest Winter Session in two decades, six bills from Parliamentary Bulletin, Opposition demands on Chhattisgarh, SIR, Bengal mine).",
    "visual_check": "PIB p1: Rajnath Singh, Kiren Rijiju, Arjun Ram Meghwal and J P Nadda at the head table of the all-party meeting in the Parliament House Annexe – fits session opener; PIB p2: wide shot of party leaders around the meeting hall table – fits 'shortest session' line; VNN cards for the bill list lines; PIB p3: Kiren Rijiju speaking to the media at Parliament – fits his quote line. No other channel's logo.",
-   "no_official": "Checked pib.gov.in (Parliamentary Affairs, all-party meeting release), sansad.in and newsonair.gov.in; no original video of the session opening was found – it begins after the bulletin.",
+   "no_official": "Video used: SansadTV (X) all-party meeting briefing by Kiren Rijiju (20 Dec). X search (from:@sansad_tv OR @KirenRijiju OR @LokSabhaSectt) since 20 Dec filter:videos: no video of today's opening yet (session starts 11 AM).",
    "shots": [
     {
      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261220160814_c0237a.jpg",
@@ -61,14 +61,10 @@
      "line": "A banking governance reform bill"
     },
     {
-     "card": {
-      "label": "OPPOSITION DEMANDS",
-      "title": "Debates sought",
-      "sub": "Chhattisgarh tribal unrest, electoral rolls, Bengal mine disaster",
-      "facts": []
-     },
-     "credit": "VNN Graphics",
-     "line": "Opposition parties want debates on"
+     "line": "Opposition parties want debates on",
+     "image": "../common/media/2026-12-21/sansadtv_rijiju_allparty_20dec.mp4",
+     "start": 2,
+     "credit": "SansadTV (X) • File video"
     },
     {
      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261220160830_b2cff0.jpg",
@@ -76,6 +72,64 @@
      "line": "Parliamentary Affairs Minister Kiren Rijiju"
     }
    ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "PM Modi asks BJP to take trade deals to every home",
+   "headline_spoken": "Prime Minister Narendra Modi has asked BJP workers to take India's new trade deals to every home.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-bjp-national-executive-trade-deals",
+   "sources_checked": "Narendra Modi (X) speech video 20 Dec; Amit Shah (X) post on the political resolution 20 Dec; Deccan Herald (21 Dec, national executive adopts three resolutions); Kashmir Vision / Particle (21 Dec)",
+   "body": "Prime Minister Narendra Modi has asked members of the Bharatiya Janata Party to take India's new trade agreements to every home. Speaking at the close of the party's two-day National Executive meeting in New Delhi, he said the recent deals would open nearly half of the world economy to Indian goods. He said farmers, young people and small producers would gain new markets. Home Minister Amit Shah moved the main political resolution, which praised the Prime Minister's twelve years in office. The resolution also sharply criticised the Congress and the Leader of the Opposition, Rahul Gandhi. The party says its workers will now prepare for the coming elections.",
+   "image_query": "indian parliament building",
+   "image_queries": [
+    "indian parliament building",
+    "india trade port containers"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has asked",
+     "image": "../common/media/2026-12-21/narendramodi_bjp_exec_trade_20dec.mp4",
+     "start": 7,
+     "credit": "Narendra Modi (X)"
+    },
+    {
+     "line": "Speaking at the close of",
+     "image": "https://pbs.twimg.com/media/HZ_0b_oasAAqpEK?format=jpg&name=large",
+     "credit": "Amit Shah (X)"
+    },
+    {
+     "line": "He said farmers, young people",
+     "image": "https://pbs.twimg.com/media/HZ_sE1UbkAA8gfr?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "textimg": true
+    },
+    {
+     "line": "Home Minister Amit Shah moved",
+     "image": "https://pbs.twimg.com/media/HZ_0b_mb0AAnpCe?format=jpg&name=large",
+     "credit": "Amit Shah (X)"
+    },
+    {
+     "line": "The resolution also sharply criticised",
+     "image": "https://pbs.twimg.com/media/HZ_0b_pbQAAhuiY?format=jpg&name=large",
+     "credit": "Amit Shah (X)"
+    },
+    {
+     "line": "The party says its workers",
+     "image": "https://pbs.twimg.com/media/HZ_0b_pagAAUbiY?format=jpg&name=large",
+     "credit": "Amit Shah (X)"
+    }
+   ],
+   "no_official": "Video used: Narendra Modi (X) clip of his National Executive speech on the trade deals (20 Dec).",
+   "visual_check": "No stock. Line 1: PM Modi speaking at the meeting (own X video, watched 0-60 s). Line 2: stage with banner, Amit Shah at the lectern, PM seated. Line 3: PM's own trade-deal post card. Line 4: Amit Shah at the lectern. Line 5: executive members seated in the hall. Line 6: PM Modi greeted at the venue."
   },
   {
    "section": "National News",
@@ -99,7 +153,7 @@
    ],
    "sources_checked": "Kashmir Observer (20 Dec 2026, Chillai Kalan 21 Dec-30 Jan; Srinagar -2.5C, Gulmarg -5.8C; MeT forecast rain/snow 20-21 Dec, second spell 24-26 Dec; travel advisory); NationPress (20 Dec 2026, 'Kashmir sub-zero: Srinagar at -2.5C, snow forecast till Dec 26'); The Kashmir Images (21 Dec 2026, Chillai Kalan to begin amid rain, snowfall forecast); newsonair.gov.in (20 Dec 2026 21:19, IMD heavy snowfall likely over J&K).",
    "visual_check": "Wikimedia Gulmarg gondola over snow slopes – fits opener and Gulmarg line; Wikimedia snow-covered Gulmarg huts and pines – fits forecast line; Wikimedia Apharwat peak snowfields – fits higher reaches/next spell; card for advisory line. File photos, no channel logos.",
-   "no_official": "Checked mausam.imd.gov.in, Meteorological Centre Srinagar and newsonair.gov.in; no original video of the Chillai Kalan onset was found.",
+   "no_official": "Video used: India Meteorological Department (X) daily weather briefing 20 Dec (warning map). X search (from:@Indiametdept OR @diprjk OR @OfficeOfLGJandK) since 20 Dec filter:videos: no Kashmir-specific Chillai Kalan clip.",
    "shots": [
     {
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Gulmarg_gondola.JPG/1280px-Gulmarg_gondola.JPG",
@@ -112,9 +166,10 @@
      "line": "Srinagar recorded a low of"
     },
     {
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Apharwat_Peak_Gulmarg.jpg/1280px-Apharwat_Peak_Gulmarg.jpg",
-     "credit": "Wikimedia Commons • File photo",
-     "line": "The weather office has forecast"
+     "line": "The weather office has forecast",
+     "image": "../common/media/2026-12-21/imd_briefing_warnings_21dec_map.mp4",
+     "start": 5,
+     "credit": "India Meteorological Department (X)"
     },
     {
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Gulmarg-Gondala.JPG/1280px-Gulmarg-Gondala.JPG",
@@ -155,7 +210,7 @@
    ],
    "sources_checked": "Open magazine (updated 20 Dec 2026 09:51 IST: 35 bodies recovered per ECL 8am bulletin, handover from Monday subject to DNA, six in custody incl. MD, Army divers and NDRF, flooding); Business Standard (20 Dec 2026 20:11, updated 23:20 IST: CM Suvendu Adhikari said handovers begin Monday subject to DNA, likely to take longer); The Statesman (35th body recovered); Millennium Post (six arrested in Chinakuri case).",
    "visual_check": "Coal India Limited logo (parent of Eastern Coalfields, mine owner) from coalindia.in – organisation image for the opener, text logo; Coal India official banner of heavy mining machinery in an opencast mine – general mining visual for the rescue line, has Hindi slogan text; cards for DNA, toll and custody lines. No stock on this sensitive story.",
-   "no_official": "Checked coalindia.in, easterncoal.nic.in (unreachable), coal.gov.in and pib.gov.in; no original video of the rescue or handover was found.",
+   "no_official": "X search (from:@CoalIndiaHQ OR @easterncoal OR @WBPolice) since 20 Dec filter:videos: no video of the remains handover; @WBPolice posted only a road-safety clip.",
    "shots": [
     {
      "image": "https://d3u7ubx0okog7j.cloudfront.net/images/CIL_Logo__Final-01.original.png",
@@ -223,7 +278,7 @@
    ],
    "sources_checked": "newsonair.gov.in (20 Dec 2026 15:36 IST, Karnataka reviews preparations for 16th Aero India, 8-12 Feb 2027, Yelahanka, monthly reviews); Deccan Herald/PTI (20 Dec 2026 14:49 IST, Chief Secretary Shalini Rajneesh chaired review, parking linked to online ticketing, shuttle buses); Varthabharati (20 Dec 2026, Feb 8-12 at Yelahanka Air Force Station).",
    "visual_check": "Wikimedia Aero India 2025 photos: fighter jet with ground crew at Yelahanka (opener), Tejas in flight (event line), officials posing before a fighter at the show (review line), fighter jet nose with crew (amenities line); cards for ticketing and monthly-review lines. All real Aero India file photos, no channel logos.",
-   "no_official": "Checked aeroindia.gov.in, mod.gov.in, pib.gov.in and newsonair.gov.in; no original video of the review meeting was found.",
+   "no_official": "X search (from:@AeroIndiashow OR @DefProdnIndia OR @CMofKarnataka OR @rajnathsingh) since 20 Dec filter:videos: no video posted about the preparations.",
    "shots": [
     {
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Aero_India_2025_%288871378%29.jpg/1280px-Aero_India_2025_%288871378%29.jpg",
@@ -289,7 +344,7 @@
    ],
    "sources_checked": "The Week (20 Dec 2026, Vessel Owners Association indefinite cargo suspension from Monday, 36 Keralam crew on four vessels, High Court plan); Onmanorama (20 Dec 2026, Androth hartal Monday, dhow owners to move High Court, administration: no shortage); newsonair.gov.in (20 Dec 2026 13:30, Lakshadweep Administration rejoinder: no restriction on essential commodities, Entry and Exit Regulations for internal security); Daijiworld (Lakshadweep denies restrictions).",
    "visual_check": "Wikimedia Kavaratti boat on open sea – fits cargo-service opener; Wikimedia silhouette of a man on a boat deck off Kavaratti – fits stranded-crew line; cards for regulations, shutdown and administration lines. File photos, no logos.",
-   "no_official": "Checked lakshadweep.gov.in, pib.gov.in and newsonair.gov.in; no original video of the cargo halt was found.",
+   "no_official": "X search 'Lakshadweep cargo' since 19 Dec filter:videos: only news-channel clips (never used), no official account among the results.",
    "shots": [
     {
      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Boat_at_Kavaratti_%285800227258%29.jpg/1280px-Boat_at_Kavaratti_%285800227258%29.jpg",
@@ -355,7 +410,7 @@
    ],
    "sources_checked": "PIB release PRID 2352116 (Ministry of Health, 20 Dec 2026 ~17:35 IST: SOPs for 36 State De-Addiction Centres, Nasha Mukt Bharat 2029, 2,500 trained, outpatient-first); Morung Express/IANS (20 Dec 2026); Northeast News (Health Ministry clears SOPs for 36 state de-addiction centres); The Statesman (AIIMS Delhi centre trains 2,500 healthcare personnel).",
    "visual_check": "PIB h8: staff group photo outside the NDDTC AIIMS New Delhi building with its name sign – fits procedures line; PIB h3: review meeting hall – fits opener; PIB h4: Health Secretary touring the centre with officials – fits visit line; PIB h5: Secretary at a department desk with doctors in white coats – fits training line; PIB h1: doctors in white coats lined up – fits patients line; card for drug-free target line.",
-   "no_official": "Checked pib.gov.in (Ministry of Health release with photos), mohfw.gov.in and aiims.edu; no original video of the visit was found.",
+   "no_official": "X search (from:@MoHFW_INDIA OR @JPNadda OR @AIIMS_NEWDELHI) since 20 Dec filter:videos: only an anti-vaping awareness clip and party-meeting speech clips, nothing on the de-addiction centres.",
    "shots": [
     {
      "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image003_20261220173507_4d87b8.jpg",
@@ -416,13 +471,13 @@
    ],
    "sources_checked": "IMD All India Weather Forecast Bulletin issued 20 Dec 2026 21:35 IST (mausam.imd.gov.in: WML over SW Bay of Bengal to intensify into depression in 24 hrs; dense/very dense fog East UP on 21 Dec; cold day HP, Uttarakhand, UP, Bihar; isolated heavy rain TN 24-26 Dec); newsonair.gov.in (20 Dec 2026 21:19 IST, IMD forecasts dense fog in Uttarakhand, Haryana, UP, Bihar, WB, Odisha, NE; low to intensify into depression).",
    "visual_check": "IMD official INSAT-3DS infrared satellite image (live URL, frame of 02:30 IST today) showing the cloud mass over the Bay of Bengal – fits the depression opener, has IMD header text; IMD official photo of officials under the India Meteorological Department signboard – organisation image for the forecast line; cards for fog, cold day and Tamil Nadu rain lines. Stock fog road for fog line avoided; cards used.",
-   "no_official": "Checked mausam.imd.gov.in (bulletin, satellite, radar) and newsonair.gov.in; no original video was found.",
+   "no_official": "Video used: India Meteorological Department (X) daily weather briefing 20 Dec, satellite section showing the Bay of Bengal system.",
    "shots": [
     {
-     "image": "https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg",
-     "credit": "IMD (official website)",
-     "textimg": true,
-     "line": "A well-marked low-pressure area over"
+     "line": "A well-marked low-pressure area over",
+     "image": "../common/media/2026-12-21/imd_briefing_satellite_20dec.mp4",
+     "start": 5,
+     "credit": "India Meteorological Department (X)"
     },
     {
      "image": "https://mausam.imd.gov.in/gallery/Albums/7/1_2026_11_14_09_24_53.jpg",
@@ -462,6 +517,76 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Chennai, Tamil Nadu",
+   "icon": "pin",
+   "headline": "Chennai hosts tenth Siddha Day on One Health theme",
+   "headline_spoken": "India marks the tenth Siddha Day in Chennai, with the theme Siddha for One Health.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-tenth-siddha-day-chennai",
+   "sources_checked": "PIB India (X) post 20 Dec 17:52 (theme, venue, chief guest); Ministry of Ayush (X) posts 19-21 Dec incl. Gazette resolution fixing Siddha Day; PIB release on 9th Siddha Day (Jan 2026) for background",
+   "body": "India marks the tenth Siddha Day today, with the main event at Kalaivanar Arangam in Chennai. The Ministry of Ayush has chosen the theme Siddha for One Health, linking the health of people, animals, plants and the environment. Siddha is one of India's oldest systems of medicine, rooted in Tamil Nadu, and the day honours Siddhar Agathiyar, revered as its father. Tamil Nadu Governor Rajendra Vishwanath Arlekar is the chief guest, with Ayush Minister of State Prataprao Jadhav as guest of honour. Through a gazette resolution, the ministry has now fixed this date as Siddha Day every year. It is also showcasing medicinal plant gardens and the old surgical branch of Siddha.",
+   "image_query": "siddha medicine herbs",
+   "image_queries": [
+    "siddha medicine herbs",
+    "medicinal plants garden india"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India marks the tenth Siddha",
+     "image": "https://pbs.twimg.com/media/HZ-2iaFbAAAb4Ip?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Ministry of Ayush has",
+     "image": "https://pbs.twimg.com/media/HZ1sQRsaYAARC9a?format=jpg&name=large",
+     "credit": "Ministry of Ayush (X)",
+     "textimg": true
+    },
+    {
+     "line": "Siddha is one of India's",
+     "card": {
+      "label": "SIDDHA MEDICINE",
+      "title": "Rooted in Tamil Nadu",
+      "sub": "Day honours Siddhar Agathiyar",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Tamil Nadu Governor Rajendra Vishwanath",
+     "card": {
+      "label": "CHIEF GUEST",
+      "title": "Governor R. V. Arlekar",
+      "sub": "Minister of State Prataprao Jadhav, guest of honour",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Through a gazette resolution, the",
+     "image": "https://pbs.twimg.com/media/HZ5TcYibkAAUK8t?format=jpg&name=large",
+     "credit": "Ministry of Ayush (X)",
+     "textimg": true
+    },
+    {
+     "line": "It is also showcasing medicinal",
+     "image": "https://pbs.twimg.com/media/HZ1sOKCbwAA9kcD?format=jpg&name=large",
+     "credit": "Ministry of Ayush (X)",
+     "textimg": true
+    }
+   ],
+   "no_official": "X search (from:@moayush OR @PIB_India) since 19 Dec filter:videos: @moayush posted only a portrait 1080x1920 expert clip (watched) and a live broadcast of the event; no landscape video, official posters and gazette used.",
+   "visual_check": "No stock. Line 1: PIB card on the event. Line 2: Ayush poster with the One Health theme and the Mettur medicinal plants garden list. Lines 3-4: VNN cards over the official picture. Line 5: Gazette of India resolution on Siddha Day. Line 6: Ayush poster with the Siddha medicinal plants garden photo."
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "data_card": false,
@@ -483,7 +608,7 @@
    ],
    "sources_checked": "Euronews 20 Dec 2026 20:08 CET (rally, Qassem, Salam, Aoun, deaths); Arab News 20 Dec 2026 (rally, clashes, gunfire, army deployment, one named dead); AP via WRAL 20 Dec 2026 (thousands rallied, largest in weeks).",
    "visual_check": "Image 1: Naim Qassem seated in an interview (Commons file photo), fits the line about his speech. Image 2: Grand Serail, Lebanon's government headquarters in Beirut with Lebanese flag, fits the army/calm line as Beirut government seat. Image 3: Nawaf Salam portrait (UN Photo via Commons), fits his quote. Cards for rally and shooting lines.",
-   "no_official": "Checked the official websites of the governments involved and Wikimedia Commons; no original official video of this event was found, so file photos and VNN cards are used.",
+   "no_official": "X search from:@LebarmyOfficial since 19 Dec filter:videos: no video posted about the rally shooting.",
    "shots": [
     {
      "line": "Tens of thousands of Hezbollah",
@@ -544,7 +669,7 @@
    ],
    "sources_checked": "Kyiv Post 20 Dec 2026 15:36 (General Staff: 20+ hits on rail section, unusable); Euronews 20 Dec 2026 10:30 CET (Aksyonov: 200+ drones and missiles, traffic suspended, Friday attack, Zelenskyy 4 killed 65 injured); Irish Times 20 Dec 2026 (second attack in days); Morning Star 20 Dec 2026 (4 killed 65 wounded Zaporizhzhia).",
    "visual_check": "Image 1: aerial file photo of the Crimean Bridge arch and road/rail spans over the Kerch Strait (2019), fits the bridge lines. Image 2: official portrait of Volodymyr Zelenskyy, fits his casualty statement. Cards for General Staff claim, Aksyonov claim and second-attack line.",
-   "no_official": "Checked Ukraine General Staff statements and Wikimedia Commons; no original official video of the strike was found.",
+   "no_official": "X search (from:@GeneralStaffUA OR @ZelenskyyUa) since 19 Dec filter:videos: videos on aid and strike recovery only, none of the Crimean Bridge strike.",
    "shots": [
     {
      "line": "Ukraine has launched a fresh",
@@ -610,7 +735,7 @@
    ],
    "sources_checked": "Euronews 20 Dec 2026 (US intelligence belief, 16 dead, 1,700+ injured, Gasic sabotage, Zakharova reply); Japan Times 20 Dec 2026 and France 24 20 Dec 2026 (US believes Russia behind blast); Arab News 20 Dec 2026.",
    "visual_check": "Image 1: aerial file photo of Barič on the Sava river, titled as showing the Barič explosives plant area, fits the blast-location line. Image 2: Maria Zakharova portrait at a press event (2024 Commons file), fits her reaction. Cards for intelligence claim and Serbian investigation lines.",
-   "no_official": "Checked the official websites of the governments involved and Wikimedia Commons; no original official video of this event was found, so file photos and VNN cards are used.",
+   "no_official": "X search from:@avucic since 19 Dec filter:videos: only a family greeting clip, nothing on the factory blast.",
    "shots": [
     {
      "line": "American intelligence now believes Russia's",
@@ -676,7 +801,7 @@
    ],
    "sources_checked": "OSV News 20 Dec 2026 (Angelus: truce, Cuba, Lampedusa); NPR 20 Dec 2026 (pope welcomes Cuba prisoner release and Ukraine ceasefire); Crux Dec 2026; US News 15 Dec 2026 and Denver Gazette 17 Dec 2026 (Cuba pardons 709).",
    "visual_check": "Image 1: Pope Leo XIV portrait in white papal cassock (Commons file photo), fits the line naming him. Image 2: St Peter's Square, Vatican, aerial file photo, fits the Angelus address. Image 3: Havana Malecon seafront aerial, fits the Cuba line. Image 4: Lampedusa island aerial, fits the shipwreck prayer line. Card for the pardon-number line.",
-   "no_official": "Checked vatican.va / Vatican press office and Wikimedia Commons; no original Vatican video was found, so file photos are used.",
+   "no_official": "X search (from:@Pontifex OR @VaticanNews) since 19 Dec filter:videos: the truce appeal clip from @VaticanNews is portrait 1080x1920 (rule: portrait is treated as no video), photos used.",
    "shots": [
     {
      "line": "Pope Leo the Fourteenth has",
@@ -732,7 +857,7 @@
    ],
    "sources_checked": "The National 20 Dec 2026 (nine hanged, largest since 2017, Hammoud church, Karak Castle 2016, families attended, King's vow); AP via WRAL/ABC 20 Dec 2026 (nine executed, church toll 10); Morning Star 20 Dec 2026 (nine hanged, church attack killed 10).",
    "visual_check": "Image 1: Kerak (Karak) Castle and town file photo, fits the Karak Castle attack line. Image 2: King Abdullah II portrait (London 2025 file photo), fits his vow. Cards for executions, church and families lines.",
-   "no_official": "Checked the official websites of the governments involved and Wikimedia Commons; no original official video of this event was found, so file photos and VNN cards are used.",
+   "no_official": "X search (from:@PetraNewsAgency OR @RHCJO) since 19 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Jordan has carried out its",
@@ -798,7 +923,7 @@
    ],
    "sources_checked": "Euronews 20 Dec 2026 (Jeddah drone attack, al-Maliki firm response, 10 killed 33 injured claim, Ras Isa); The New Arab 19/20 Dec 2026 (10 killed 33 wounded, road and gas station north of Sanaa, truce collapsed July); AP via WRAL 20 Dec 2026 (Houthi drone attack on Jeddah gas company).",
    "visual_check": "Image 1: Jeddah Red Sea waterfront file photo, fits the Jeddah attack line. Image 2: Old City of Sanaa tower houses file photo, fits the Sanaa strikes line. Cards for escalation, coalition and truce lines.",
-   "no_official": "Checked the official websites of the governments involved and Wikimedia Commons; no original official video of this event was found, so file photos and VNN cards are used.",
+   "no_official": "X search from:@spagov since 19 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "The conflict between Saudi Arabia",
@@ -931,7 +1056,7 @@
    "place_query": "",
    "sources_checked": "BCCI media advisory on bcci.tv (20 Dec 2026, 13:18 IST); Business Standard BCCI says no financial loss (20 Dec 2026); Business Standard BCCI, state scheme accounts hit in 92 cr fraud (19 Dec 2026); India.com BCCI statement report quoting Pune Police (20 Dec 2026, 13:33 IST); Deccan Herald (Dec 2026).",
    "visual_check": "Picture 1: BCCI crest graphic from bcci.tv, fits the cricket board line. Picture 2: Bank of Maharashtra official share graphic with the bank's logo, fits the bank line. Cards: VNN text cards for police figures, the two accounts and the reversal; no stock used as story involves a crime.",
-   "no_official": "Checked bcci.tv, bankofmaharashtra.bank.in and Pune Police; only a written statement, no original video found.",
+   "no_official": "X search (from:@mahabank OR @BSEIndia) since 20 Dec filter:videos: no video; @BCCI statement on X is text only.",
    "shots": [
     {
      "line": "The Board of Control for",
@@ -1001,7 +1126,7 @@
    "place_query": "",
    "sources_checked": "Business Standard oil, FII trading, US GDP, inflation data to drive market this week (20 Dec 2026); Outlook Money stock market cues this week (20 Dec 2026, 18:04 IST); Univest Friday close figures Nifty 25,728.55 (20 Dec 2026).",
    "visual_check": "Picture: PIB file photo inside BSE, Mumbai, showing the bronze bull statue and BSE logo at a listing event, fits the stock markets line. Cards: VNN text cards for flows, Nifty close, crude and US data; no stock used.",
-   "no_official": "Checked bseindia.com, nseindia.com and pib.gov.in; no original market video found.",
+   "no_official": "X search (from:@NSEIndia OR @BSEIndia) since 20 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Indian stock markets begin a",
@@ -1076,7 +1201,7 @@
    "place_query": "",
    "sources_checked": "Al Jazeera match report (20 Dec 2026); LBC report (20 Dec 2026, 19:17 UTC); Yahoo Sports report (20 Dec 2026); ESPN match page Arsenal 3-2 Man Utd with goal minutes (20 Dec 2026).",
    "visual_check": "Picture 1: Arsenal club crest from arsenal.com, fits the Arsenal win line. Picture 2: Old Trafford empty stand reading MANCHESTER UNITED from manutd.com official share image, fits the United line. Cards: VNN result cards for goals; no stock (sports).",
-   "no_official": "Checked arsenal.com, manutd.com and premierleague.com; highlights videos are not downloadable from these sites, no original video found.",
+   "no_official": "X search (from:@Arsenal OR @ManUtd) since 20 Dec filter:videos: highlights posted only as a square 1080x1080 clip (@Arsenal) and a portrait 1080x1920 clip (@ManUtd), both watched; no landscape video, photos used.",
    "shots": [
     {
      "line": "Manchester United will spend Christmas",
@@ -1146,7 +1271,7 @@
    "place_query": "",
    "sources_checked": "Sportstar (via KioskNews) Nikhat, Minakshi and Jaismine clinch national titles (20 Dec 2026, 12:04 UTC); Hindustan Times (via KioskNews) Nikhat seals comeback with national gold (20 Dec 2026); Indian Opinion national 54kg title report (20 Dec 2026).",
    "visual_check": "Picture: PIB file photo of Nikhat Zareen holding a gold medal with a flower garland, fits the opening line about her. Cards: VNN text cards for the final, the other champions and World Championships qualification; no stock (sports).",
-   "no_official": "Checked pib.gov.in and Sports Authority of India pages; no original video of the final was found.",
+   "no_official": "X search (from:@BFI_official OR @nikhat_zareen OR @Media_SAI) since 20 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Two-time world champion Nikhat Zareen",
@@ -1221,17 +1346,13 @@
    "place_query": "",
    "sources_checked": "Onmanorama match report (20 Dec 2026); Khel Now match report (20 Dec 2026, 16:47 UTC); Millennium Post ISL report (20 Dec 2026); Sportslightmedia report on Bibiano Fernandes-led Odisha (20 Dec 2026).",
    "visual_check": "Picture: Odisha FC players in purple training kit warming up, from the official indiansuperleague.com preview of this match, fits the Odisha line. Cards: VNN text cards for result, saves and table; no stock (sports).",
-   "no_official": "Checked indiansuperleague.com, the-aiff.com and both club sites; highlights are embedded streams, no downloadable original video found.",
+   "no_official": "Video used: Indian Super League (X) match highlights of Odisha FC v Kerala Blasters (20 Dec).",
    "shots": [
     {
      "line": "Kerala Blasters stretched their unbeaten",
-     "card": {
-      "label": "INDIAN SUPER LEAGUE",
-      "title": "Odisha FC 0 - 0 Kerala Blasters",
-      "sub": "Blasters unbeaten in seven",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "image": "../common/media/2026-12-21/isl_odisha_kerala_fulltime_20dec.mp4",
+     "start": 12,
+     "credit": "Indian Super League (X)"
     },
     {
      "line": "Both goalkeepers starred at the",
@@ -1240,13 +1361,9 @@
     },
     {
      "line": "Amrinder Singh twice denied Odisha,",
-     "card": {
-      "label": "KEY SAVES",
-      "title": "Amrinder Singh and Hrithik Tiwari",
-      "sub": "Both keepers starred",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "image": "../common/media/2026-12-21/isl_odisha_kerala_highlights_20dec.mp4",
+     "start": 24,
+     "credit": "Indian Super League (X)"
     },
     {
      "line": "The point lifts the Blasters",
@@ -1292,7 +1409,7 @@
    ],
    "place_query": "",
    "visual_check": "No stock (sports). Line 1: AIFF photo, Praful Patel at the head table in front of the All India Football Federation backdrop. Line 2: AIFF photo of the new Executive Committee, Kalyan Chaubey's Vice President nameplate in front. Lines 3-4: VNN cards over the AIFF picture (dues, FIFA/AFC calls). Line 5: AIFF quote card with Patel's photo and his 'captain … team player' words (textimg).",
-   "no_official": "Checked Indian Football / AIFF (X) and the-aiff.com: the press conference video is only a YouTube link, no downloadable original video; photos used.",
+   "no_official": "X search from:@IndianFootball since 20 Dec filter:videos: only a U17 women throwback clip, no video of Praful Patel taking charge.",
    "shots": [
     {
      "line": "Praful Patel is back in",
@@ -1358,7 +1475,7 @@
    "place_query": "",
    "sources_checked": "Global opening ~$181M, domestic ~$78M: Collider 20 Dec 2026 11:33 EST; Just Jared 20 Dec 2026 17:04 UTC (citing Variety; Part Two opened $82.5M domestic); India net Rs 20.65 cr by Sunday afternoon, gross Rs 24.49 cr vs Rs 13.52 cr for Part Two's 3 days, English Rs 19.81 cr: The Week 20 Dec 2026 15:14 IST; India net Rs 21.87 cr incl. partial Sunday: FlickOnClick 20 Dec 2026 19:36 IST; Sacnilk day-wise 20 Dec 2026. Global figure is a Sunday studio estimate.",
    "visual_check": "Images 1 and 4: official Dune: Part Three character posters from the Warner Bros. film page (Paul with blue eyes, and Chani) with 'The Epic Conclusion' and the Dune Part Three title – the film itself (textimg, portrait posters). Cards carry the collection numbers.",
-   "no_official": "Checked the Warner Bros. Dune: Part Three page and its official gallery; only a YouTube trailer embed was offered, no downloadable original video.",
+   "no_official": "X search (from:@dunemovie OR @wbpicturesIN) since 19 Dec filter:videos: @dunemovie clips are portrait 1080x1350 (watched), no landscape video.",
    "shots": [
     {
      "line": "Director Denis Villeneuve's Dune: Part",
@@ -1436,7 +1553,7 @@
    "place_query": "",
    "sources_checked": "ZEE5 premiere 25 Dec 2026 in Telugu, Tamil, Kannada, Malayalam, Hindi; theatrical release 4 Dec 2026; director Karthik Varma Dandu, story Sukumar, cast Meenakshi Chaudhary, Jayaram: Filmibeat 20 Dec 2026 20:31 IST; ZEE5 25 Dec, 'just three weeks after its theatrical release', music B. Ajaneesh Loknath: 123Telugu 20 Dec 2026 20:03 IST.",
    "visual_check": "Image 2: official ZEE5 logo (grey Z with multicoloured 5) – the streaming platform named in the line. Naga Chaitanya Commons photo could not be downloaded (Wikimedia rate limit) so other lines are VNN cards.",
-   "no_official": "Checked ZEE5 website (app-only page, no assets served) and Wikimedia Commons; no original video or official still was obtainable.",
+   "no_official": "X search (from:@ZEE5India OR @chay_akkineni) since 19 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Telugu star Naga Chaitanya's mythical",
@@ -1582,7 +1699,7 @@
    "place_query": "",
    "sources_checked": "Starship countdown halted by ground-side propellant leak, SpaceX statement 'Standing down from today's launch attempt due to a ground side issue', Musk quote, next try Monday 4 pm EST (02:30 IST Tue), stand down to January if no flight by Tuesday: Inquisitr 20 Dec 2026 21:40 UTC; AP via NBC26 20 Dec 2026 16:39 ET; mission plan (double catch, Booster 23/Ship 43, 3 pm CT window = 02:30 IST 21 Dec, January 4 fallback): Teslarati 20 Dec 2026; space.com headline 'Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak' (search result).",
    "visual_check": "Image 1: Wikimedia Commons file photo of a Starship and Super Heavy lifting off beside the Starbase launch tower (flight five) – shows the rocket and tower the story is about. Image 5: NASA photo from the International Space Station of a Starship launch plume rising from the Starbase coast in Texas – fits the line about the launch tower/site. Cards for quotes, timing and fallback plan.",
-   "no_official": "Checked SpaceX website (spacex.com launches page) and NASA image library; no original video of the aborted countdown was available as a downloadable landscape file.",
+   "no_official": "Video used: SpaceX (X) clip of a Starship ship catch at the tower (posted 21 Dec). X search from:@SpaceX since 19 Dec filter:videos: no clip of the halted countdown itself.",
    "shots": [
     {
      "line": "SpaceX has called off the",
@@ -1623,8 +1740,9 @@
     },
     {
      "line": "On this flight, SpaceX hopes",
-     "image": "https://images-assets.nasa.gov/image/iss072e220043/iss072e220043~large.jpg",
-     "credit": "NASA (official website)"
+     "image": "../common/media/2026-12-21/spacex_starship_ship_catch_tower.mp4",
+     "start": 9,
+     "credit": "SpaceX (X) • File video"
     },
     {
      "line": "If it does not fly",
@@ -1660,7 +1778,7 @@
    "place_query": "",
    "sources_checked": "Nasdaq statement that Anthropic 'will be added to the Nasdaq 100 index, effective before market open on December 21, 2026', other inclusions GM, Hilton, Kimberly-Clark, Medline; 'first pure-play AI company to enter public markets': Reuters via Investing.com 11 Dec 2026; record close +12.8% to $155.07, ~$2.07 trillion value, November IPO, J.P. Morgan estimate ~$12.7bn index buying: DataForge AI news 20 Dec 2026; CNBC 3 Dec 2026 'Anthropic will join the Nasdaq-100 on Dec 21' and Dealroom 'up to $12B in buying' (search results).",
    "visual_check": "Image 1: Anthropic official newsroom banner with the Anthropic logo and the word 'News' – the company itself (textimg). Image 4: Wikimedia Commons file photo of the Nasdaq MarketSite tower in Times Square with the Nasdaq logo (its screen shows an unrelated promo, marked textimg) – fits the index line. Cards for market figures.",
-   "no_official": "Checked Anthropic newsroom and Nasdaq website; no original video of the index inclusion was found.",
+   "no_official": "X search (from:@AnthropicAI OR @Nasdaq) since 19 Dec filter:videos: only a Forbes Under 30 clip from @Nasdaq, nothing on the index inclusion.",
    "shots": [
     {
      "line": "Artificial intelligence company Anthropic joins",
@@ -1738,7 +1856,7 @@
    "place_query": "",
    "sources_checked": "Pindrop: 2.6 million+ AI-placed calls to monitored US businesses since July, most non-malicious, one bot called 60 financial institutions 350+ times; HSBC warning, Wells Fargo terms, Reality Defender quote 'The response is evolving going into 2027': Express Gazette 20 Dec 2026 01:01 UTC (citing BBC News); AI Weekly daily digest 20 Dec 2026 ('Pindrop counted over 2.6 million AI-made calls to US businesses since July'); Ai Miracle 'Automated AI Phone Bots: 2.6M Calls, Banks Push Back' (search result).",
    "visual_check": "Image 2: Pindrop's official website banner with the Pindrop logo and voice-security interface (synthetic voice vs live voice labels) – the firm behind the figures (textimg). Other lines are VNN cards, no real picture of the calls exists.",
-   "no_official": "Checked Pindrop official website and newsroom; no original video about the call figures was found.",
+   "no_official": "X search from:@pindrop since 19 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Artificial intelligence assistants are now",
@@ -1820,7 +1938,7 @@
    "place_query": "",
    "sources_checked": "NPCI circular OC No. 241/2026-27 (issued 4 Nov 2026): from 23 Dec 2026 most P2M disputes route to the Payee PSP instead of beneficiary bank, exceptions timed-out/BHIM, older disputes stay on old route, customer process/timelines/compensation unchanged: Nextinera 8 Dec 2026; Oxon Fintech 8 Dec 2026 ('eligible person-to-merchant (P2M) disputes will be routed to the merchant's payment service provider (Payee PSP)' from 23 Dec); Elets BFSI 'UPI Dispute Rules: NPCI's New Reason Codes' (search result).",
    "visual_check": "Image 1: official UPI logo (grey UPI letters with orange and green arrow and 'Unified Payments Interface' wordmark) from Wikimedia Commons – identifies the payment system in the story (textimg). Remaining lines are VNN cards of the rule details.",
-   "no_official": "Checked PIB releases; no original video on the dispute-routing change was found.",
+   "no_official": "X search from:@NPCI_NPCI since 20 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "Complaints about disputed payments to",
@@ -1902,7 +2020,7 @@
    "place_query": "",
    "sources_checked": "NTA schedule for 21 Dec: Shift I 9am-12 noon (Economics, Sanskrit, Politics...), Shift II 3-6pm (Sociology, Yoga, Statistics...), Rajasthani (code 43) re-exam for all registered candidates after technical issue with Hindi display of Paper I on 16 Dec Shift II, old admit card and old centre: CareerIndia 19 Dec 2026 07:01 IST; iCBSE 18 Dec 2026 19:01 IST (quoting NTA notice); exam window 14-18 & 21 Dec: Daily Pioneer (NTA revised calendar) 27 Oct 2026.",
    "visual_check": "Image 1: UGC official website banner showing the UGC headquarters building in New Delhi with its nameplate (right half is an Academic Bank of Credit graphic, marked textimg). Image 2: NTA official website slider of hands typing on a laptop keyboard – fits the computer-based exam shifts. Cards for subjects and re-test rules.",
-   "no_official": "Checked nta.ac.in, ugcnet.nta.ac.in and ugc.gov.in; no original video about the final day or the re-test was found.",
+   "no_official": "X search (from:@NTA_Exams OR @ugc_india) since 20 Dec filter:videos: no video posted.",
    "shots": [
     {
      "line": "The National Eligibility Test for",
@@ -1979,7 +2097,7 @@
    "place_query": "",
    "sources_checked": "Solstice 20:50 UTC 21 Dec = 2:20 am IST 22 Dec, 21 Dec shortest day, Delhi 10h19m, Chennai 11h21m, Leh 9h52m, Srinagar 9h53m: Business Today 30 Nov 2026 (author calculation citing EarthSky); solstice 3:50 pm EST 21 Dec 2026, Northern Hemisphere tilted farthest from Sun, days lengthen afterwards: FOX 5 New York 1 Dec 2026; EarthSky / Royal Museums Greenwich explainer pages (search results).",
    "visual_check": "Image 1: NASA/NOAA GOES satellite view of the whole Earth taken at the December solstice of 2011 (date stamp 111222 at top), showing the Northern Hemisphere in winter light – fits the solstice line. Other lines are VNN explainer cards.",
-   "no_official": "Checked NASA image library and NASA Goddard; no original landscape video for this year's solstice was found.",
+   "no_official": "X search (from:@NASA OR @isro) since 20 Dec filter:videos: no solstice video posted.",
    "shots": [
     {
      "line": "Today brings the shortest day",
@@ -2060,7 +2178,7 @@
    "place_query": "",
    "sources_checked": "Woman constable of Suryapet Town PS cared for 4-month-old at Govt Junior College Suryapet; Chandur CI drove candidate to correct centre, arrived 3 minutes before start: Deccan Chronicle 20 Dec 2026 22:56 IST; Suryapet/Nalgonda/Sangareddy acts of help: Deccan Chronicle 20 Dec 2026 13:17 IST; Lokal (Telugu) 'Constable picks up toddler for mother taking exam' (search result, not openable); exam held 20 Dec, 3,56,201 of 3,89,246 appeared (91.51%): Hyderabad Mail 20 Dec 2026 17:58 IST.",
    "visual_check": "Image 1: official Government of Telangana emblem (round seal with Kakatiya arch and Charminar) – identifies the state whose police feature (textimg). Image 2: Wikimedia Commons file photo overview of Suryapet town – the place of the main act. No photo of the officers was available from official sources, so other lines are cards.",
-   "no_official": "Checked Telangana State Police and TGPRB websites (no assets served) and telangana.gov.in; no original video of the gestures was found.",
+   "no_official": "X search (from:@TelanganaDGP OR @hydcitypolice) since 20 Dec filter:videos: only a police cricket tournament clip, none of the exam-centre gestures.",
    "shots": [
     {
      "line": "Police in Telangana won hearts",
