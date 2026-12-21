@@ -32,8 +32,12 @@ VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
 def _has_video(sh):
     pth = (sh.get("image") or sh.get("video") or "").split("?")[0].lower()
     return pth.endswith(VIDEO_EXT) and not sh.get("query")
+import os, sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "common"))
+from video_proof import proof_ok as _proof_ok
 def _video_proof(s):
-    return s.get("video_checked") or (s.get("no_official") or "").strip() or None
+    # STRICT (Vijay, 21 Dec 2026 10:05): proof must name an X/YouTube account really checked and contain no access excuse
+    return _proof_ok(s.get("video_checked"), s.get("no_official"))[0]
 stories = d["stories"]
 nvid = sum(1 for s in stories if any(_has_video(sh) for sh in (s.get("shots") or [])))
 missing = [i for i, s in enumerate(stories, 1)
@@ -43,8 +47,10 @@ if stories:
     print(f"video shots: {nvid} / {len(stories)} stories (zero-exceptions: every story needs video or documented proof none exists)")
     if missing:
         print(f"FAIL: stor{'y' if len(missing) == 1 else 'ies'} {missing} ha{'s' if len(missing) == 1 else 've'} no video and no "
-              f"documented proof (video_checked) that no original video exists - find and patch in a real video, or "
-              f"record the search if genuinely none exists (Vijay, 20 Dec 2026 16:14)")
+              f"valid proof (video_checked must name the X/YouTube accounts checked, no access excuse) that no original "
+              f"video exists - find and patch in a real video, or record a real X/YouTube search (Vijay, 21 Dec 2026 10:05)")
+        for i in missing:
+            print("   story", i, "->", _proof_ok(stories[i-1].get("video_checked"), stories[i-1].get("no_official"))[1])
         vid_fail = True
     else:
         print(f"OK: every story has either a real video ({nvid}/{len(stories)}) or documented proof none exists")

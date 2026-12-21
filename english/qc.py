@@ -244,9 +244,12 @@ VIDEO_EXT = (".mp4", ".mov", ".webm", ".m4v")
 def _has_video(sh):
     p = ((sh or {}).get("image") or (sh or {}).get("video") or "").split("?")[0].lower()
     return p.endswith(VIDEO_EXT) and not (sh or {}).get("query")
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "common"))
+from video_proof import proof_ok as _proof_ok
 def _video_proof(s):
-    # proof that NO original video exists anywhere for this story, not merely that the field is absent
-    return (s.get("no_official") or "").strip() or (s.get("video_checked") or None)
+    # STRICT (Vijay, 21 Dec 2026 10:05): proof must name an X/YouTube account really checked and contain no access excuse
+    return _proof_ok(s.get("no_official"), s.get("video_checked"))[0]
 if stories:
     nvid = sum(1 for s in stories if any(_has_video(sh) for sh in s.get("shots", [])))
     missing = [i for i, s in enumerate(stories, 1)
@@ -254,8 +257,11 @@ if stories:
     print(f"video shots: {nvid} / {len(stories)} stories (zero-exceptions: every story needs video or documented proof none exists)")
     if missing:
         F(f"stor{'y' if len(missing) == 1 else 'ies'} {missing} ha{'s' if len(missing) == 1 else 've'} no video and no "
-          f"documented proof (no_official/video_checked) that no original video exists - find and patch in a real "
-          f"video, or record the search if genuinely none exists (Vijay, 20 Dec 2026 16:14)")
+          f"valid proof (no_official/video_checked must name the X/YouTube accounts checked, no access excuse) that no "
+          f"original video exists - find and patch in a real video, or record a real X/YouTube search (Vijay, 21 Dec 2026 10:05)")
+        for i in missing:
+            if not any(_has_video(sh) for sh in stories[i-1].get("shots", [])):
+                print("   story", i, "->", _proof_ok(stories[i-1].get("no_official"), stories[i-1].get("video_checked"))[1])
     else:
         OK(f"every story has either a real video ({nvid}/{len(stories)}) or documented proof none exists")
 

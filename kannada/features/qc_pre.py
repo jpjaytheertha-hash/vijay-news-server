@@ -41,7 +41,9 @@ def _has_video(sh):
     pth = (sh.get("image") or sh.get("video") or "").split("?")[0].lower()
     return pth.endswith(VIDEO_EXT)
 def _video_proof(s):
-    return s.get("video_checked") or (s.get("no_official") or "").strip() or None
+    sys.path.insert(0, os.path.join(K, "..", "common"))
+    from video_proof import proof_ok
+    return proof_ok(s.get("video_checked"), s.get("no_official"))[0]
 nvid = sum(1 for s in d["stories"] if any(_has_video(sh) for sh in s["shots"]))
 missing = [i for i, s in enumerate(d["stories"], 1) if not any(_has_video(sh) for sh in s["shots"]) and not _video_proof(s)]
 print(f"video shots: {nvid} / {len(d['stories'])} stories (zero-exceptions: every chapter needs video or documented proof none exists)")
