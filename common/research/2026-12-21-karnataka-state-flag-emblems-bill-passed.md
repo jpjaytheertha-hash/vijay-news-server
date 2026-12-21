@@ -13,3 +13,15 @@ facts_as_of: 2026-12-21 16:55 IST    owner: kn (desk draft)
 - None official yet. Re-check @CMofKarnataka, @KarnatakaVarthe, @DKShivakumar, Karnataka Legislature before air; never use outlet footage.
 ## Open questions
 - Exact bill passed today (one or both), flag design/colours, Legislative Council step, Governor assent, opposition stand.
+
+## UPDATE 21 Dec 19:35 IST (en) - passage CONFIRMED
+- Sources: Dynamite News / Public TV English (ANI) 21 Dec; @CMofKarnataka + @DKShivakumar posts 21 Dec.
+- Karnataka State Symbols (Prevention of Improper Use) Bill 2026 passed UNANIMOUSLY in the Assembly, special two-day session at Vidhana Soudha, Bengaluru; CM D.K. Shivakumar unveiled the state flag on the floor of the House.
+- Flag: two equal horizontal bands, yellow over red, 3:2; Gandaberunda shield flanked by Sharabhas at centre. Ranks below the National Flag; never above or larger than the Tricolour.
+- Penalties: improper use up to Rs 25,000; repeat within 3 years up to Rs 1 lakh; desecration / deliberate disruption of the state song up to 6 months jail and/or up to Rs 50,000. Customary, cultural and private use protected.
+- State song: Kuvempu's "Jaya Bharata Jananiya Tanujate" (2 min 30 s); National Anthem first at official functions. Described as the first state law of its kind.
+- CM also spoke in the debate on the Karnataka Asmite and Cultural Symbols Protection Bill 2026 (CMofKarnataka X 2135002606091346055).
+## Official media (21 Dec, all looked at)
+- DKShivakumar (X) 2134936704935236014: HaDRnLMa0AAJjBv (CM holding the new flag in the House), HaDRnLgaoAAaUEV (CM with ministers/MLAs holding the flag, Assembly). CMofKarnataka (X) 2134938447169380368 same two frames (HaDTMJlaUAAmwvh, HaDTMJnbMAAZ6S0).
+- CMofKarnataka (X) 2134985789184586029: Kannada-text posters of the CM (HaD-QURb0AAVlhR CM with flag).
+- Videos (unveiling 2134979573498757583, debate 2135002606091346055, DKS 2135004104099598640/2134978882352861532) are all PORTRAIT 1080x1920 - not usable as bulletin video (rule 15 Dec).
