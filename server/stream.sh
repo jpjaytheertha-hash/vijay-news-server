@@ -54,7 +54,7 @@ SIDES=""
 for SF in "$XFILE" "$FBFILE"; do
   if [ -s "$SF" ]; then
     SU="$(sed -n 1p "$SF" | tr -d '\r')"; SK="$(sed -n 2p "$SF" | tr -d '\r')"
-    SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore]${SU%/}/$SK"
+    SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore:use_fifo=1:fifo_options=drop_pkts_on_overflow=1\\:attempt_recovery=1\\:recovery_wait_time=5]${SU%/}/$SK"   # 21 Dec: own FIFO thread, so a hung X/Facebook connection can never stall the YouTube output
   fi
 done
 set_out() {
@@ -682,7 +682,7 @@ while true; do
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
     echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 0.3; start_stream
   elif [ -n "$YT_CH" ] && [ -n "$PID" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt "$YT_GRACE" ] && [ $(( $(date +%s) - YT_LAST )) -ge 55 ] && { YT_LAST=$(date +%s); if yt_offline; then YT_BAD=$((YT_BAD+1)); else YT_BAD=0; fi; [ "$YT_BAD" -ge 3 ]; }; then
-    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
+    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-$([ "$CH" = english ] && echo 180 || echo 90)}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   elif [ "$CH" != kannada ] && [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then

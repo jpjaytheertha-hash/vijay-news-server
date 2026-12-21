@@ -46,3 +46,9 @@ With `~/.vijaynews_gapless_english` set, the encoder started at 20:58, progress 
 
 ## Time stamp "gone again" = a SECOND sender on the same key (20 Dec 2026 16:26)
 Symptom: the LIVE | date | time strip disappears and comes back (09:16 gone, 12:40 back, 16:22 gone). The A1 (129.225.122.77) ffmpeg had the strip all the time, but the old micro (129.225.114.117) was running `vijaynews-stream@english` in copy mode (no strip) on the same key; YouTube alternated feeds. Fix: `sudo systemctl stop && disable vijaynews-stream@english` on the micro; stream.sh now refuses to run any channel on a host without ~/.vijaynews_clock_<channel>. English streams ONLY from the A1.
+
+## 21 Dec 2026 – offline 02:54–09:20 IST with the encoder running (X side output suspected)
+- Symptom: ffmpeg healthy (speed 1x, sending), YouTube showed the channel OFFLINE, watchdog reconnected every ~18 min (90 s gap) for 6 h without effect.
+- Back live after: X side output switched off (`mv ~/.vijaynews_en_x_stream{,.off}`) + 180 s gap restart. Two changes at once, so the exact cause is unproven; both are now hardened.
+- Hardening (commit after e3ac3b7): side outputs (X / Facebook) now run through their own FIFO thread (`use_fifo=1`, drop on overflow, auto-recover) so a hung side connection cannot stall YouTube; English watchdog reconnect gap default 90 s -> 180 s (`VN_YT_RECONNECT_GAP`).
+- To re-enable X later: `mv ~/.vijaynews_en_x_stream.off ~/.vijaynews_en_x_stream`, then the safe restart (stop; sleep 180; start). Watch YouTube for an hour.
