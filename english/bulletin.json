@@ -284,6 +284,83 @@
    "stat_label": "",
    "facts": [],
    "scope": "own",
+   "topic_id": "2026-12-21-karnataka-state-flag-law-en",
+   "place_query": "",
+   "place": "Bengaluru, Karnataka",
+   "icon": "pin",
+   "headline": "Karnataka gives its state flag legal status",
+   "headline_spoken": "Karnataka's Assembly has passed a law giving legal status to the state flag, emblem and song.",
+   "body": "Karnataka's Legislative Assembly has unanimously passed a bill that gives legal status to the state's flag, emblem and state song. Chief Minister D K Shivakumar unveiled the yellow and red flag in the House, at a special session in Bengaluru. The flag carries the state's Gandaberunda shield at its centre, and it must always rank below the national Tricolour. Misusing the flag or emblem can draw a fine of up to twenty-five thousand rupees, while desecrating them can mean up to six months in jail. People remain free to use the flag at cultural, traditional and private events. Kuvempu's Jaya Bharata Jananiya Tanujate becomes the protected state song.",
+   "image_query": "karnataka assembly session",
+   "image_queries": [
+    "karnataka assembly session",
+    "bengaluru vidhana soudha"
+   ],
+   "sources_checked": "CMofKarnataka (X 2134979573498757583 unveiling, 2135002606091346055 debate, 21 Dec); DKShivakumar (X 2134936704935236014, 21 Dec); Dynamite News 21 Dec (bill passed unanimously, design, penalties, state song); Public TV English / ANI 21 Dec (same facts, special session at Vidhana Soudha).",
+   "visual_check": "All official, looked at: DKShivakumar (X) HaDRnLgaoAAaUEV - CM with ministers and MLAs holding the new flag in the Assembly (opening line on the bill); HaDRnLMa0AAJjBv - CM alone holding the flag in the House (line naming him); CMofKarnataka (X) poster HaD-QURb0AAVlhR - CM with the flag, Kannada text (textimg) for the free-use line; VNN cards for the design and penalty lines; CMofKarnataka (X) poster HaD-QUMbcAAumkr - CM reading in the House, for the state-song line (textimg).",
+   "no_official": "No landscape video: X search (from:CMofKarnataka OR from:DKShivakumar OR from:KarnatakaVarthe) since 21 Dec filter:media - videos 2134979573498757583, 2135002606091346055, 2134978882352861532, 2135004104099598640 are all portrait 1080x1920 (not usable, rule 15 Dec).",
+   "shots": [
+    {
+     "line": "Karnataka's Legislative Assembly has unanimously",
+     "image": "https://pbs.twimg.com/media/HaDRnLgaoAAaUEV?format=jpg&name=large",
+     "credit": "DK Shivakumar (X)"
+    },
+    {
+     "line": "Chief Minister D K Shivakumar",
+     "image": "https://pbs.twimg.com/media/HaDRnLMa0AAJjBv?format=jpg&name=large",
+     "credit": "DK Shivakumar (X)"
+    },
+    {
+     "line": "The flag carries the state's",
+     "card": {
+      "label": "KARNATAKA STATE FLAG",
+      "title": "Yellow over red, Gandaberunda shield",
+      "sub": "Always ranks below the national Tricolour",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Misusing the flag or emblem",
+     "card": {
+      "label": "NEW LAW: PENALTIES",
+      "title": "Fines and jail for misuse",
+      "sub": "Karnataka State Symbols Bill",
+      "facts": [
+       [
+        "25,000",
+        "rupees fine"
+       ],
+       [
+        "6 months",
+        "jail for desecration"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "People remain free to use",
+     "image": "https://pbs.twimg.com/media/HaD-QURb0AAVlhR?format=jpg&name=large",
+     "credit": "CM of Karnataka (X)",
+     "textimg": true
+    },
+    {
+     "line": "Kuvempu's Jaya Bharata Jananiya Tanujate",
+     "image": "https://pbs.twimg.com/media/HaD-QUMbcAAumkr?format=jpg&name=large",
+     "credit": "CM of Karnataka (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "own",
    "place_query": "",
    "place": "Srinagar, Jammu and Kashmir",
    "icon": "thermo",
@@ -464,72 +541,6 @@
      },
      "credit": "VNN Graphics",
      "line": "The state will now hold"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "own",
-   "place_query": "",
-   "place": "Kavaratti, Lakshadweep",
-   "icon": "pin",
-   "headline": "Lakshadweep cargo boat owners halt services",
-   "headline_spoken": "Cargo boat owners have announced an indefinite halt to services to Lakshadweep from today.",
-   "topic_id": "2026-12-21-lakshadweep-cargo-halt",
-   "body": "Cargo boat owners have announced an indefinite halt to services to Lakshadweep from today, deepening a row over new shipping rules. The vessel owners say strict enforcement of the islands' entry and exit regulations has held up even cleared cargo. Around thirty-six crew members from Keralam are stranded on four wooden cargo boats at the islands, and owners plan to approach the High Court. Residents of Androth island have also called a shutdown for today. The Lakshadweep Administration says the rules are meant for internal security, and that there is no restriction on essential goods and no shortage.",
-   "image_query": "lakshadweep island boat",
-   "image_queries": [
-    "lakshadweep island boat",
-    "wooden cargo boat sea"
-   ],
-   "sources_checked": "The Week (20 Dec 2026, Vessel Owners Association indefinite cargo suspension from Monday, 36 Keralam crew on four vessels, High Court plan); Onmanorama (20 Dec 2026, Androth hartal Monday, dhow owners to move High Court, administration: no shortage); newsonair.gov.in (20 Dec 2026 13:30, Lakshadweep Administration rejoinder: no restriction on essential commodities, Entry and Exit Regulations for internal security); Daijiworld (Lakshadweep denies restrictions).",
-   "visual_check": "Wikimedia Kavaratti boat on open sea – fits cargo-service opener; Wikimedia silhouette of a man on a boat deck off Kavaratti – fits stranded-crew line; cards for regulations, shutdown and administration lines. File photos, no logos.",
-   "no_official": "X search 'Lakshadweep cargo' since 19 Dec filter:videos: only news-channel clips (never used), no official account among the results.",
-   "shots": [
-    {
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Boat_at_Kavaratti_%285800227258%29.jpg/1280px-Boat_at_Kavaratti_%285800227258%29.jpg",
-     "credit": "Wikimedia Commons • File photo",
-     "line": "Cargo boat owners have announced"
-    },
-    {
-     "card": {
-      "label": "LAKSHADWEEP",
-      "title": "Cargo held up",
-      "sub": "Owners say entry and exit rules have stalled cleared cargo",
-      "facts": []
-     },
-     "credit": "VNN Graphics",
-     "line": "The vessel owners say strict"
-    },
-    {
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kavaratti_Island%2C_Lakshadweep_20160326-_DSC1890.jpg/1280px-Kavaratti_Island%2C_Lakshadweep_20160326-_DSC1890.jpg",
-     "credit": "Wikimedia Commons • File photo",
-     "line": "Around thirty-six crew members from"
-    },
-    {
-     "card": {
-      "label": "ANDROTH ISLAND",
-      "title": "Shutdown called",
-      "sub": "Residents call a shutdown for today",
-      "facts": []
-     },
-     "credit": "VNN Graphics",
-     "line": "Residents of Androth island have"
-    },
-    {
-     "card": {
-      "label": "ADMINISTRATION",
-      "title": "No shortage, says UT",
-      "sub": "Rules for internal security, no curb on essential goods",
-      "facts": []
-     },
-     "credit": "VNN Graphics",
-     "line": "The Lakshadweep Administration says the"
     }
    ]
   },
@@ -1256,74 +1267,61 @@
    ]
   },
   {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "Mumbai, Maharashtra",
-   "icon": "calendar",
-   "headline": "Markets open short Christmas week, eyes on oil and FII flows",
-   "headline_spoken": "Indian markets begin a holiday-shortened week, with oil prices and foreign money in focus.",
-   "data_card": true,
-   "stat": "25,729",
-   "stat_label": "Nifty 50 close last week",
-   "facts": [
-    "Foreign investors net bought ₹10,393 crore last week",
-    "Domestic institutions net sold ₹890 crore last week",
-    "Markets shut for Christmas, four trading days this week"
-   ],
-   "scope": "own",
-   "topic_id": "2026-12-21-markets-week-ahead",
-   "body": "Indian stock markets begin a holiday-shortened week today, with trading shut for Christmas. Foreign investors bought shares worth about ten thousand three hundred and ninety three crore rupees last week, while domestic institutions sold about eight hundred and ninety crore rupees. Even so, the Nifty slipped about three quarters of a percent over the week to close near twenty five thousand seven hundred and twenty nine. Traders will watch crude oil, which rose sharply last week amid worries over the Middle East. American growth and inflation figures due this week could also set the tone, and analysts expect the market to consolidate.",
-   "image_query": "mumbai stock exchange building",
-   "image_queries": [
-    "mumbai stock exchange building",
-    "stock market trading screen india"
-   ],
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-22-ind-sl-t20i-rajkot-preview",
    "place_query": "",
-   "sources_checked": "Business Standard oil, FII trading, US GDP, inflation data to drive market this week (20 Dec 2026); Outlook Money stock market cues this week (20 Dec 2026, 18:04 IST); Univest Friday close figures Nifty 25,728.55 (20 Dec 2026).",
-   "visual_check": "Picture: PIB file photo inside BSE, Mumbai, showing the bronze bull statue and BSE logo at a listing event, fits the stock markets line. Cards: VNN text cards for flows, Nifty close, crude and US data; no stock used.",
-   "no_official": "X search (from:@NSEIndia OR @BSEIndia) since 20 Dec filter:videos: no video posted.",
+   "place": "Rajkot, Gujarat",
+   "icon": "pin",
+   "headline": "India and Sri Lanka begin T20 series in Rajkot",
+   "headline_spoken": "India and Sri Lanka begin a three-match Twenty20 series in Rajkot.",
+   "body": "India and Sri Lanka begin a three-match Twenty20 international series in Rajkot, with the later games in Cuttack and Pune. India come in on a high after taking the one-day series two-one in Ahmedabad, sealed by a record stand between Shubman Gill and Virat Kohli. Shreyas Iyer leads the T20 side, with Tilak Varma as his deputy. Fast bowler Mohammed Siraj returns to the format, while Sanju Samson and Bhuvneshwar Kumar have been left out. Sri Lanka, led by Kusal Mendis, will be without leg-spinner Wanindu Hasaranga, who is being rested.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "BCCI (X 2135000410750664805 Rajkot prep, 21 Dec; 2134320283435884970 ODI series 2-1, 19 Dec); Wisden 20 Dec (schedule Rajkot/Cuttack/Pune, Iyer captain, Varma vice, Siraj back, Samson and Bhuvneshwar out, Mendis captain, Hasaranga rested); Outlook India 21 Dec (same, 7 pm IST, Niranjan Shah Stadium).",
+   "visual_check": "All BCCI (X), looked at: HaELiH0awAAmN3M - India squad warming up at the Saurashtra Cricket Association stadium, Rajkot (opening line); ODI video - winning chase at 310-1 then Gill and Kohli together (start 7 s, Gill/Kohli line); HaELjJ3a0AEknGL - Shreyas Iyer at practice (captain line); VNN cards for the squad-change and Sri Lanka lines.",
+   "no_official": "No T20 series video or Sri Lanka picture yet: X search (from:BCCI OR from:OfficialSLC) since 19 Dec INDvSL/Rajkot - BCCI only prep photos; OfficialSLC only women's and U19 posts.",
    "shots": [
     {
-     "line": "Indian stock markets begin a",
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/image003D390.jpg",
-     "credit": "PIB India"
+     "line": "India and Sri Lanka begin",
+     "image": "https://pbs.twimg.com/media/HaELiH0awAAmN3M?format=jpg&name=large",
+     "credit": "BCCI (X)"
     },
     {
-     "line": "Foreign investors bought shares worth",
+     "line": "India come in on a",
+     "image": "../common/media/2026-12-21/bcci_odi_series_win_ahmedabad_19dec.mp4",
+     "start": 7,
+     "credit": "BCCI (X) • File video"
+    },
+    {
+     "line": "Shreyas Iyer leads the T20",
+     "image": "https://pbs.twimg.com/media/HaELjJ3a0AEknGL?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "Fast bowler Mohammed Siraj returns",
      "card": {
-      "label": "FLOWS LAST WEEK",
-      "title": "FIIs bought 10,393 crore rupees",
-      "sub": "Domestic institutions sold 890 crore rupees",
+      "label": "INDIA T20 SQUAD",
+      "title": "Siraj returns to the T20 side",
+      "sub": "Sanju Samson, Bhuvneshwar Kumar left out",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Even so, the Nifty slipped",
+     "line": "Sri Lanka, led by Kusal",
      "card": {
-      "label": "NIFTY 50",
-      "title": "Closed near 25,729",
-      "sub": "Down about 0.75% for the week",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Traders will watch crude oil,",
-     "card": {
-      "label": "WATCH",
-      "title": "Crude oil",
-      "sub": "Rose sharply last week",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "American growth and inflation figures",
-     "card": {
-      "label": "THIS WEEK",
-      "title": "US growth and inflation data",
-      "sub": "Analysts expect consolidation",
+      "label": "SRI LANKA",
+      "title": "Kusal Mendis captains",
+      "sub": "Wanindu Hasaranga rested",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -2067,6 +2065,88 @@
   {
    "section": "Tech News",
    "tag": "TECH",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-subscription-trap-rajya-sabha",
+   "place_query": "",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "MP seeks one-click exit from app subscription traps",
+   "headline_spoken": "A Rajya Sabha member wants cancelling an app subscription to be as easy as signing up.",
+   "body": "Rajya Sabha member Raghav Chadha has asked for a law that makes cancelling an app subscription as easy as signing up. He told the House that streaming, music and productivity apps take one click to join, but hide the cancel button deep inside their menus. Many users, young and old, forget about auto-debits that keep charging them every month. He wants one-click cancellation, optional auto-renewal, and a monthly reminder asking users whether they wish to continue. He pointed to India's existing guidelines against dark patterns in apps, and said countries such as Germany already have laws on subscription traps.",
+   "image_query": "smartphone subscription app india",
+   "image_queries": [
+    "smartphone subscription app india",
+    "indian user phone payment"
+   ],
+   "sources_checked": "Raghav Chadha (X 2134913580885782912, Sansad TV Rajya Sabha feed 21 Dec 11:42 IST); Deccan Herald / PTI 21 Dec (Zero Hour, demands, CCPA dark-pattern guidelines); India TV 21 Dec (one-click cancel, optional auto-renewal, monthly notification, Germany).",
+   "visual_check": "Raghav Chadha (X) video - Sansad TV feed of him speaking in the Rajya Sabha, 1920x1080, looked at 7 frames (2-95 s), opener with his own sound on the line naming him; Rajya Sabha file video (Sansad TV, institutions.json) for the line 'told the House'; VNN cards for the auto-debit, demands and dark-pattern lines (no official picture of an app screen exists).",
+   "no_official": "No photo: X search from:raghav_chadha subscription, (from:sansad_tv OR from:raghav_chadha) since 21 Dec filter:media - only the speech video; from:jagograhakjago 'dark patterns' filter:images - only old event posters (Oct 2026), not used.",
+   "shots": [
+    {
+     "line": "Rajya Sabha member Raghav Chadha",
+     "image": "../common/media/2026-12-21/raghav_chadha_rajya_sabha_subscription_trap_21dec.mp4",
+     "start": 2,
+     "credit": "Raghav Chadha (X)"
+    },
+    {
+     "line": "He told the House that",
+     "image": "https://video.twimg.com/amplify_video/2084921200200036352/vid/avc1/1920x1080/gy-3hndIYeEDpun-.mp4",
+     "start": 0,
+     "dur": 4,
+     "credit": "Sansad TV (X) • File video"
+    },
+    {
+     "line": "Many users, young and old,",
+     "card": {
+      "label": "SUBSCRIPTION TRAP",
+      "title": "One click in, a maze to get out",
+      "sub": "Auto-debits keep charging every month",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He wants one-click cancellation, optional",
+     "card": {
+      "label": "THE DEMAND",
+      "title": "Make leaving as easy as joining",
+      "sub": "Raised in the Rajya Sabha",
+      "facts": [
+       [
+        "1 click",
+        "to cancel"
+       ],
+       [
+        "Optional",
+        "auto-renewal"
+       ],
+       [
+        "Monthly",
+        "reminder"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He pointed to India's existing",
+     "card": {
+      "label": "DARK PATTERNS",
+      "title": "Rules against tricks in apps",
+      "sub": "Germany already has a subscription-trap law",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
    "place": "Mumbai, Maharashtra",
    "icon": "calendar",
    "headline": "UPI shop payment complaints get a new route this week",
@@ -2151,15 +2231,15 @@
    "tag": "EDUCATION",
    "place": "New Delhi, India",
    "icon": "calendar",
-   "headline": "UGC NET exam cycle ends today with Rajasthani re-test",
-   "headline_spoken": "The UGC NET exam cycle ends today, with a re-test for Rajasthani candidates.",
+   "headline": "UGC NET exam cycle ends with Rajasthani re-test",
+   "headline_spoken": "The UGC NET exam cycle has ended, with a re-test for Rajasthani candidates.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "own",
    "topic_id": "2026-12-21-ugc-net-final-day",
-   "body": "The National Eligibility Test for the University Grants Commission wraps up today with its final day of papers. The National Testing Agency is holding two shifts, from nine in the morning and from three in the afternoon. Subjects today include Economics, Sociology, Sanskrit, Statistics and Yoga. The agency is also re-conducting the Rajasthani paper for all registered candidates, after a technical glitch hit the Hindi version of Paper One last week. Those candidates must carry their old admit card to their original centre. The test decides eligibility for assistant professor posts and research fellowships.",
+   "body": "The National Eligibility Test for the University Grants Commission wrapped up today with its final day of papers. The National Testing Agency held two shifts, from nine in the morning and from three in the afternoon. Subjects today included Economics, Sociology, Sanskrit, Statistics and Yoga. The agency also re-conducted the Rajasthani paper for all registered candidates, after a technical glitch hit the Hindi version of Paper One last week. Those candidates had to carry their old admit card to their original centre. The test decides eligibility for assistant professor posts and research fellowships.",
    "image_query": "students exam hall india",
    "image_queries": [
     "students exam hall india",
@@ -2177,12 +2257,12 @@
      "textimg": true
     },
     {
-     "line": "The National Testing Agency is",
+     "line": "The National Testing Agency held",
      "image": "https://nta.ac.in/img/slider3.png",
      "credit": "NTA (official website)"
     },
     {
-     "line": "Subjects today include Economics, Sociology,",
+     "line": "Subjects today included Economics, Sociology,",
      "card": {
       "label": "TODAY'S PAPERS",
       "title": "Economics, Sociology, Sanskrit",
@@ -2192,7 +2272,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "The agency is also re-conducting",
+     "line": "The agency also re-conducted",
      "card": {
       "label": "RE-TEST",
       "title": "Rajasthani paper again",
@@ -2202,7 +2282,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Those candidates must carry their",
+     "line": "Those candidates had to carry",
      "card": {
       "label": "CANDIDATES NOTE",
       "title": "Carry your old admit card",
