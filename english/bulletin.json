@@ -1065,8 +1065,8 @@
     "Bruno Fernandes scored both goals for United",
     "Arsenal lead the Premier League by six points"
    ],
-   "scope": "own",
-   "topic_id": "2026-12-21-arsenal-man-united",
+   "scope": "common",
+   "topic_id": "2026-12-21-arsenal-3-2-man-utd",
    "body": "Manchester United will spend Christmas at the bottom of the Premier League after a three-two defeat at Arsenal last night. Christos Tzolis struck early and Piero Hincapie headed a second, before Bruno Fernandes converted a penalty just before half-time. Kai Havertz restored the two-goal cushion soon after the break, but Fernandes headed in a Marcus Rashford cross moments later. The win sends Mikel Arteta's leaders six points clear at the top. United, under Mauricio Pochettino, have just eleven points from sixteen games.",
    "image_query": "emirates stadium london football",
    "image_queries": [
@@ -1271,6 +1271,68 @@
    ]
   },
   {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Gurugram, Haryana",
+   "icon": "pin",
+   "headline": "Praful Patel takes charge of Indian football again",
+   "headline_spoken": "Praful Patel has taken charge of Indian football again, as President of the All India Football Federation.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-praful-patel-aiff-president",
+   "sources_checked": "Indian Football / AIFF (X) post 2134706439885406625 (20 Dec 2026 23:14 IST, first press conference and EC meeting in Gurugram); India TV News (20 Dec 2026, dues about Rs 51.8 crore, help from FIFA, AFC, government); Khel Now (press conference 20 Dec, Holiday Inn Gurugram, 'first call to the FIFA President'; election result: unopposed, 2026-2030, Chaubey VP).",
+   "body": "Praful Patel is back in charge of Indian football. He has taken over as President of the All India Football Federation, elected unopposed for the 2026 to 2030 term, with outgoing chief Kalyan Chaubey now a Vice President. At his first press conference in Gurugram, Patel said the federation still owes about fifty two crore rupees from its recent friendlies, including the matches against Brazil and Uruguay. He says the money cannot be paid upfront, and his first calls will be to the presidents of FIFA and the Asian Football Confederation. Patel says he is the captain but also a team player, and asked fans and clubs to help rebuild trust.",
+   "image_query": "all india football federation meeting",
+   "image_queries": [
+    "all india football federation meeting",
+    "india football team match"
+   ],
+   "place_query": "",
+   "visual_check": "No stock (sports). Line 1: AIFF photo, Praful Patel at the head table in front of the All India Football Federation backdrop. Line 2: AIFF photo of the new Executive Committee, Kalyan Chaubey's Vice President nameplate in front. Lines 3-4: VNN cards over the AIFF picture (dues, FIFA/AFC calls). Line 5: AIFF quote card with Patel's photo and his 'captain … team player' words (textimg).",
+   "no_official": "Checked Indian Football / AIFF (X) and the-aiff.com: the press conference video is only a YouTube link, no downloadable original video; photos used.",
+   "shots": [
+    {
+     "line": "Praful Patel is back in",
+     "image": "https://pbs.twimg.com/media/HaAAMD9acAAG7kv?format=jpg&name=large",
+     "credit": "Indian Football (X)"
+    },
+    {
+     "line": "He has taken over as",
+     "image": "https://pbs.twimg.com/media/HaAAMEBagAAdNvf?format=jpg&name=large",
+     "credit": "Indian Football (X)"
+    },
+    {
+     "line": "At his first press conference",
+     "card": {
+      "label": "AIFF FINANCES",
+      "title": "About 52 crore owed",
+      "sub": "Dues from recent friendlies incl. Brazil, Uruguay",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "He says the money cannot",
+     "card": {
+      "label": "FIRST CALLS",
+      "title": "FIFA and AFC",
+      "sub": "Help sought to clear the friendlies' dues",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Patel says he is the",
+     "image": "https://pbs.twimg.com/media/HaAAMD-awAEOAxS?format=jpg&name=large",
+     "credit": "Indian Football (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
    "section": "Cinema News",
    "tag": "CINEMA",
    "place": "Los Angeles, United States",
@@ -1436,6 +1498,71 @@
   {
    "section": "Tech News",
    "tag": "TECH",
+   "place": "Thiruvananthapuram, Kerala",
+   "icon": "globe",
+   "headline": "ISRO clears capsule upright test for Gaganyaan",
+   "headline_spoken": "ISRO has cleared a key safety test that keeps the Gaganyaan crew capsule upright after splashdown.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-gaganyaan-cmus-uprighting-test",
+   "sources_checked": "ISRO website release 'Successful Development of CMUS for Gaganyaan G1 mission' (20 Dec 2026); The Tribune (20 Dec 2026 22:31 IST); DT Next (21 Dec 2026, test on 18 Dec, G1 proposed Feb 2027).",
+   "body": "ISRO has cleared another safety test for Gaganyaan, India's human spaceflight mission. Engineers at the Liquid Propulsion Systems Centre in Thiruvananthapuram tested the system that keeps the crew capsule upright after it splashes down in the sea. Three floats of four hundred litres each inflated together on a model capsule, in the same order planned for a real flight. The space agency says they filled within the time the design demands. The system uses high-pressure gas bottles and backup floats, and can keep a capsule of six tonnes afloat. It follows last week's parachute drop test, as ISRO prepares for G1, the first uncrewed flight carrying the robot Vyommitra.",
+   "image_query": "isro gaganyaan crew module test",
+   "image_queries": [
+    "isro gaganyaan crew module test",
+    "space capsule splashdown sea recovery"
+   ],
+   "place_query": "",
+   "visual_check": "No stock. Line 1: ISRO website video of the uprighting test – orange floats inflating on the simulated crew module in the LPSC test hall (watched 1/4/8/12 s). Line 2: ISRO photo of the same module with floats folded – the system before the test. Line 3: ISRO photo of the module with the floats fully inflated – the three floats line. Lines 4-5: VNN cards over the ISRO picture (timing met, six-tonne capacity). Line 6: ISRO parachute air-drop test photo (15 Dec), labelled File photo – fits 'last week's parachute drop test'.",
+   "shots": [
+    {
+     "line": "ISRO has cleared another safety",
+     "image": "../common/media/2026-12-21/isro_gaganyaan_cmus_test_20dec.mp4",
+     "credit": "ISRO (official website)"
+    },
+    {
+     "line": "Engineers at the Liquid Propulsion",
+     "image": "../common/media/2026-12-21/isro_gaganyaan_cmus_floats_folded_20dec.jpg",
+     "credit": "ISRO (official website)"
+    },
+    {
+     "line": "Three floats of four hundred",
+     "image": "../common/media/2026-12-21/isro_gaganyaan_cmus_floats_inflated_20dec.jpg",
+     "credit": "ISRO (official website)"
+    },
+    {
+     "line": "The space agency says they",
+     "card": {
+      "label": "GAGANYAAN SAFETY",
+      "title": "Floats filled on time",
+      "sub": "Inflation time met the design requirement",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The system uses high-pressure gas",
+     "card": {
+      "label": "UPRIGHTING SYSTEM",
+      "title": "Keeps 6 tonnes afloat",
+      "sub": "Gas bottles, primary and backup floats",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It follows last week's parachute",
+     "image": "pictures/isro_gaganyaan_parachute_20261215.jpg",
+     "credit": "ISRO (official website) • File photo"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
    "place": "Starbase, Texas, United States",
    "icon": "globe",
    "headline": "SpaceX calls off Starship flight sixteen after pad leak",
@@ -1444,8 +1571,8 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
-   "topic_id": "2026-12-21-starship-flight16-scrub",
+   "scope": "common",
+   "topic_id": "2026-12-20-starship-flight-16",
    "body": "SpaceX has called off the sixteenth test flight of its giant Starship rocket after a ground equipment leak at its Texas launch site. The countdown stopped automatically when the rocket was almost half fuelled. Elon Musk said questionable weather and launch pad glitches made it prudent to push the date. The company says it could try again as early as the small hours of tomorrow, India time, if the problem is fixed quickly. On this flight, SpaceX hopes to catch both the booster and the ship back at the launch tower for the first time. If it does not fly within two days, SpaceX will pause until early next year.",
    "image_query": "rocket launch pad texas",
    "image_queries": [
