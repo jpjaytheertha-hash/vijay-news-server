@@ -13,21 +13,98 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-delhi-sangam-vihar-dtc-bus-crash",
+   "place_query": "",
+   "place": "Sangam Vihar, New Delhi",
+   "icon": "pin",
+   "headline": "Six killed as DTC electric bus crashes in south Delhi",
+   "headline_spoken": "Six people have been killed after a Delhi Transport Corporation electric bus crashed in Sangam Vihar in south Delhi.",
+   "body": "At least six people have died and more than thirty are injured after a Delhi Transport Corporation electric bus went out of control in Sangam Vihar in south Delhi. Police say the bus ran over people near the Hamdard traffic signal and crashed into several vehicles and a wall. The injured have been taken to hospitals, including the All India Institute of Medical Sciences. Prime Minister Narendra Modi said the loss of lives was saddening and wished the injured a quick recovery. The Delhi government has announced financial help for the families of those who died. The driver has been detained, and an investigation is under way into the cause.",
+   "image_query": "delhi police",
+   "image_queries": [
+    "delhi police",
+    "delhi hospital"
+   ],
+   "sources_checked": "Delhi Police via PTI news alert (X, ~15:30 IST: six killed, 30 injured); The Hindu (X 2134958849618510123: DTC electric bus lost control near Hamdard traffic signal, Sangam Vihar, hit vehicles, people and a wall, at least six dead); Indian Express (X: 6 killed); ANI (injured to AIIMS); official: LG Delhi (X 2134962074178535626 - driver detained, probe, traffic regulated), CMO Delhi (X 2134953328635457888 - CM Rekha Gupta directs financial assistance to families), PMO India (X 2134961556953633170 - PM's condolence).",
+   "visual_check": "Sensitive story (deaths): no stock, no agency crash footage. South District Police (X) card of its bus-checking drive (DTC bus interiors, police logo; 10 Dec, file) - organisation image for the opening line; PIB India (X) photo of PM Modi at Parliament today (HaC3NBDaQAAdaCW, sombre lectern shot) - his condolence line; VNN cards for the place, hospitals, aid and probe lines (facts from the body only).",
+   "no_official": "No official video or scene photo: X search (from:DelhiPolice OR DCPSouthDelhi OR LtGovDelhi OR CMODelhi OR gupta_rekha OR PMOIndia) since 21 Dec - text posts only (condolences, probe); DTC/Transport Delhi handles - no post. Agency videos (ANI, PTI) not used by rule.",
+   "shots": [
+    {
+     "line": "At least six people have died",
+     "image": "https://pbs.twimg.com/media/HZLsK-LbMAEoYn2?format=jpg&name=large",
+     "credit": "South District Police, Delhi (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Police say the bus ran",
+     "card": {
+      "label": "SANGAM VIHAR, SOUTH DELHI",
+      "title": "Bus hits people, vehicles and a wall",
+      "sub": "Near the Hamdard traffic signal, Mehrauli-Badarpur Road",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The injured have been taken",
+     "card": {
+      "label": "INJURED",
+      "title": "More than 30 in hospital",
+      "sub": "Including the All India Institute of Medical Sciences",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prime Minister Narendra Modi said",
+     "image": "https://pbs.twimg.com/media/HaC3NBDaQAAdaCW?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The Delhi government has announced",
+     "card": {
+      "label": "DELHI GOVERNMENT",
+      "title": "Financial help for families",
+      "sub": "For the families of those who died",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The driver has been detained,",
+     "card": {
+      "label": "INVESTIGATION",
+      "title": "Driver detained",
+      "sub": "Probe into the cause of the crash",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
    "scope": "own",
    "place_query": "",
    "place": "New Delhi, Delhi",
    "icon": "calendar",
-   "headline": "Winter Session opens, PM calls for productive debate",
-   "headline_spoken": "Parliament's Winter Session is under way, with Prime Minister Narendra Modi calling for a productive session.",
+   "headline": "PM seeks productive session, Goyal hails trade deals",
+   "headline_spoken": "As Parliament's Winter Session opened, Prime Minister Narendra Modi called for productive debate, and Commerce Minister Piyush Goyal hailed three new trade deals.",
    "topic_id": "2026-12-21-parliament-winter-session-opens",
-   "body": "Parliament's short Winter Session got under way this morning, with Prime Minister Narendra Modi calling for constructive debate. Speaking to the media at Parliament, he hoped for meaningful discussion and a positive exchange of ideas. In the Lok Sabha's Question Hour, Finance Minister Nirmala Sitharaman answered questions on gold loans given by non-banking finance companies. Parliamentary Affairs Minister Kiren Rijiju took on the Congress over tribal issues and said the party had long neglected them. Both Houses paid tribute to former members and were adjourned until two in the afternoon. Seven sittings are planned, the shortest Winter Session in two decades, with six bills listed.",
+   "body": "Parliament's short Winter Session got under way this morning, with Prime Minister Narendra Modi calling for constructive debate. Speaking to the media at Parliament, he hoped for meaningful discussion and a positive exchange of ideas. In the Lok Sabha's Question Hour, Finance Minister Nirmala Sitharaman answered questions on gold loans given by non-banking finance companies. Parliamentary Affairs Minister Kiren Rijiju took aim at the Congress, saying it had long neglected tribal issues. In the Rajya Sabha, Commerce Minister Piyush Goyal called the new trade deals with the European Union, the United States and Canada a historic hat-trick for India's economic diplomacy. Seven sittings are planned, the shortest Winter Session in two decades, with six bills listed.",
    "image_query": "indian parliament building",
    "image_queries": [
     "indian parliament building",
     "lok sabha chamber session"
    ],
-   "sources_checked": "PIB India (X) 2134884437045449124 + 2134908072804147597 (21 Dec 2026 ~11:30-12:40 IST, PM Modi's media statement ahead of the session, photos + video) and PIB PMO release 'PM addresses media ahead of Winter Session' (21 Dec); SansadTV (X) 2134898181683192216 (11:56 IST, FM Sitharaman Question Hour reply on NBFC gold loans), 2134908735734845444 (12:38 IST, Rijiju on tribal issues in Lok Sabha), 2134898773893800101 + 2134899920662618582 (Lok Sabha 11:58 / Rajya Sabha 12:03 adjourned till 2 PM); Lok Sabha Speaker (X) 2134910947529777251 (obituary references); session length/bills: PIB PRID 2352096 (20 Dec), The Week, India TV News (20 Dec).",
-   "visual_check": "PIB (X) video: PM Modi at the Bharatiya Sansad lectern with Rijiju, Jitendra Singh and Meghwal, speaking (watched 0-108 s) - opener; PIB (X) photo HaC3NBDaQAAdaCW: PM at the lectern close-up - his quote line; SansadTV video: Nirmala Sitharaman standing in Lok Sabha answering (from 11:18 frame) - FM line; SansadTV video: Kiren Rijiju speaking in Lok Sabha with Minister strap - Rijiju line; PIB photo HaC3Nlma4AAL2ZB: PM with ministers at Parliament - adjourned line; VNN card for sittings/bills. Lok Sabha Speaker obituary clip is portrait 1080x1920 - not used.",
+   "sources_checked": "PIB India (X) 2134884437045449124 + 2134908072804147597 (21 Dec 2026 ~11:30-12:40 IST, PM Modi's media statement ahead of the session, photos + video) and PIB PMO release 'PM addresses media ahead of Winter Session' (21 Dec); SansadTV (X) 2134898181683192216 (11:56 IST, FM Sitharaman Question Hour reply on NBFC gold loans), 2134908735734845444 (12:38 IST, Rijiju on tribal issues in Lok Sabha), 2134898773893800101 + 2134899920662618582 (Lok Sabha 11:58 / Rajya Sabha 12:03 adjourned till 2 PM); Lok Sabha Speaker (X) 2134910947529777251 (obituary references); session length/bills: PIB PRID 2352096 (20 Dec), The Week, India TV News (20 Dec). | Afternoon update: SansadTV (X) 2134956331094196702 (15:47 IST, Piyush Goyal suo-motu statement in Rajya Sabha on India-Canada CEPA, India-US interim deal, India-EU FTA - 'historic hat-trick'), 2134958353881395362 (Rajya Sabha adjourned till 11 AM 22 Dec); India-EU FTA signed 16 Dec per same statement and earlier bulletins.",
+   "visual_check": "PIB (X) video: PM Modi at the Bharatiya Sansad lectern with Rijiju, Jitendra Singh and Meghwal, speaking (watched 0-108 s) - opener; PIB (X) photo HaC3NBDaQAAdaCW: PM at the lectern close-up - his quote line; SansadTV video: Nirmala Sitharaman standing in Lok Sabha answering (from 11:18 frame) - FM line; SansadTV video: Kiren Rijiju speaking in Lok Sabha with Minister strap - Rijiju line; PIB photo HaC3Nlma4AAL2ZB: PM with ministers at Parliament - adjourned line; VNN card for sittings/bills. Lok Sabha Speaker obituary clip is portrait 1080x1920 - not used. | 16:21 update: SansadTV video of Piyush Goyal reading his statement in the Rajya Sabha, 1920x1080, Chairman C.P. Radhakrishnan in chair strap (watched 0-48 s) - Goyal line; tribute/adjourned line and its PIB photo dropped.",
    "no_official": "Videos used: PIB India (X) PM statement, SansadTV (X) Lok Sabha clips. X search (from:@sansad_tv OR @KirenRijiju OR @loksabhaspeaker OR @OfficeOfOmBirla) since 21 Dec: the obituary video is portrait only (not used).",
    "shots": [
     {
@@ -54,9 +131,10 @@
      "credit": "SansadTV (X)"
     },
     {
-     "line": "Both Houses paid tribute to",
-     "image": "https://pbs.twimg.com/media/HaC3Nlma4AAL2ZB?format=jpg&name=large",
-     "credit": "PIB India (X)"
+     "line": "In the Rajya Sabha, Commerce",
+     "image": "../common/media/2026-12-21/sansadtv_goyal_trade_deals_rajya_sabha_21dec.mp4",
+     "start": 2,
+     "credit": "SansadTV (X)"
     },
     {
      "line": "Seven sittings are planned,",
@@ -654,6 +732,72 @@
    "visual_check": "No stock. Line 1: PIB card on the event. Line 2: Ayush poster with the One Health theme and the Mettur medicinal plants garden list. Lines 3-4: VNN cards over the official picture. Line 5: Gazette of India resolution on Siddha Day. Line 6: Ayush poster with the Siddha medicinal plants garden photo."
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-tenkasi-malayadipatti-skeletons",
+   "place_query": "",
+   "place": "Tenkasi, Tamil Nadu",
+   "icon": "pin",
+   "headline": "3,000-year-old skeletons found in Tamil Nadu dig",
+   "headline_spoken": "Two human skeletons about three thousand years old have been found in an excavation in Tamil Nadu.",
+   "body": "Archaeologists in Tamil Nadu have unearthed two human skeletons believed to be about three thousand years old. The state's Department of Archaeology found them during excavations at Malayadipatti in Tenkasi district, each measuring about five point seven feet. Their age has been estimated from pieces of ancient pottery found close by. To confirm it, organic samples have been sent to a laboratory in the United States, while Madurai Kamaraj University is running DNA tests. The state government calls it an important milestone that could show how ancient Tamils lived and buried their dead. For students, it is a lesson in how science reads history hidden in the soil.",
+   "image_query": "archaeological excavation india",
+   "image_queries": [
+    "archaeological excavation india",
+    "ancient pottery shards"
+   ],
+   "sources_checked": "CMOTamilNadu (X 2134950615478640945, 21 Dec ~15:30 IST: two skeletons ~5.7 ft, Malayadipatti, Karivalamvandhanallur, Tenkasi; ~3,000 years from pottery; samples to Beta Analytic, USA; DNA via Madurai Kamaraj University); The Hindu (X 2134703049642049653, 20 Dec: intact remains, Iron Age/Early Historic, peacock-motif pottery, ~5,000 artefacts); ANI (X 2134592709050728784, 20 Dec).",
+   "visual_check": "CMOTamilNadu (X) photos, all looked at: HaDZ39xagAAyqXA close view of a skeleton lying in the trench - opener; HaDZ5ZrakAAHWgg trench from above with both burials and scale bars - department/site line; HaDZ4bnbYAAv6lr skeleton with red-and-black pottery pieces beside it - pottery line; HaDZ46mbYAAOTUg aerial of the excavation pit - government/milestone line; VNN cards for the lab/DNA and student lines. Archaeological remains, nothing graphic.",
+   "no_official": "No official video: X search (from:CMOTamilnadu OR TNDIPRNEWS OR tnarchaeology OR ThangamThenarasu) filter:videos since 19 Dec - none on the dig (ANI/The Hindu videos not used by rule).",
+   "shots": [
+    {
+     "line": "Archaeologists in Tamil Nadu have",
+     "image": "https://pbs.twimg.com/media/HaDZ39xagAAyqXA?format=jpg&name=large",
+     "credit": "CMOTamilNadu (X)"
+    },
+    {
+     "line": "The state's Department of Archaeology",
+     "image": "https://pbs.twimg.com/media/HaDZ5ZrakAAHWgg?format=jpg&name=large",
+     "credit": "CMOTamilNadu (X)"
+    },
+    {
+     "line": "Their age has been estimated",
+     "image": "https://pbs.twimg.com/media/HaDZ4bnbYAAv6lr?format=jpg&name=large",
+     "credit": "CMOTamilNadu (X)"
+    },
+    {
+     "line": "To confirm it, organic samples",
+     "card": {
+      "label": "NEXT: SCIENCE TESTS",
+      "title": "Carbon dating and DNA",
+      "sub": "Lab in the United States, Madurai Kamaraj University",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state government calls it",
+     "image": "https://pbs.twimg.com/media/HaDZ46mbYAAOTUg?format=jpg&name=large",
+     "credit": "CMOTamilNadu (X)"
+    },
+    {
+     "line": "For students, it is a",
+     "card": {
+      "label": "MALAYADIPATTI, TENKASI",
+      "title": "History hidden in the soil",
+      "sub": "Two skeletons, about 3,000 years old",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "data_card": false,
@@ -843,62 +987,6 @@
       "facts": []
      },
      "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "own",
-   "place_query": "",
-   "place": "Vatican City",
-   "icon": "globe",
-   "headline": "Pope Leo welcomes holiday truce in Ukraine war",
-   "headline_spoken": "Pope Leo has welcomed the holiday pause in fighting between Russia and Ukraine.",
-   "topic_id": "2026-12-21-pope-angelus-truce",
-   "body": "Pope Leo the Fourteenth has welcomed the planned pause in fighting between Russia and Ukraine over the Christmas and New Year holidays. Speaking to pilgrims at the Vatican yesterday, the pope said he hoped the commitments would be honoured and would lead to a lasting ceasefire and a just peace. He also praised Cuba's decision to free another group of prisoners for Christmas, and urged other countries to do the same. Cuba has announced pardons for seven hundred and nine prisoners. The pope also prayed for migrants, including several children, who died in a shipwreck off the Italian island of Lampedusa.",
-   "image_query": "saint peters square vatican",
-   "image_queries": [
-    "saint peters square vatican",
-    "vatican basilica crowd"
-   ],
-   "sources_checked": "OSV News 20 Dec 2026 (Angelus: truce, Cuba, Lampedusa); NPR 20 Dec 2026 (pope welcomes Cuba prisoner release and Ukraine ceasefire); Crux Dec 2026; US News 15 Dec 2026 and Denver Gazette 17 Dec 2026 (Cuba pardons 709).",
-   "visual_check": "Image 1: Pope Leo XIV portrait in white papal cassock (Commons file photo), fits the line naming him. Image 2: St Peter's Square, Vatican, aerial file photo, fits the Angelus address. Image 3: Havana Malecon seafront aerial, fits the Cuba line. Image 4: Lampedusa island aerial, fits the shipwreck prayer line. Card for the pardon-number line.",
-   "no_official": "X search (from:@Pontifex OR @VaticanNews) since 19 Dec filter:videos: the truce appeal clip from @VaticanNews is portrait 1080x1920 (rule: portrait is treated as no video), photos used.",
-   "shots": [
-    {
-     "line": "Pope Leo the Fourteenth has",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/960px-Pope_Leo_XIV_3_%283x4_cropped%29.png",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Speaking to pilgrims at the",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg/1280px-St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "He also praised Cuba's decision",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/DJI_0197_crp_wiki.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Cuba has announced pardons for",
-     "card": {
-      "label": "CUBA",
-      "title": "Seven hundred and nine pardons",
-      "sub": "Released for Christmas",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The pope also prayed for",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
-     "credit": "Wikimedia Commons • File photo"
     }
    ]
   },
@@ -1245,6 +1333,61 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-nz-beat-australia-adelaide-test",
+   "place_query": "",
+   "place": "Adelaide, Australia",
+   "icon": "globe",
+   "headline": "New Zealand stun Australia by 77 runs in Adelaide",
+   "headline_spoken": "New Zealand have beaten Australia by seventy-seven runs in the Adelaide Test.",
+   "body": "New Zealand have pulled off a famous Test win in Australia, beating the hosts by seventy-seven runs in Adelaide. Set three hundred and fifty-one to win, Australia were bowled out for two hundred and seventy-three on the final day. Fast bowler Matt Fisher took four wickets, Rachin Ravindra three and Michael Rae two, as Australia lost their last seven wickets for fifty runs. A direct-hit run-out by Glenn Phillips turned the game, soon after Steve Smith passed Allan Border to become Australia's second-highest Test run-scorer. It is New Zealand's first Test win in Australia since twenty eleven, and their first ever in Adelaide.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "sources_checked": "cricket.com.au match report 'Relentless Kiwis storm to famous Test win late on day five' (21 Dec: target 351, all out 273, Fisher 4-48, Ravindra 3-28, Rae 2-52, 7-50 collapse, Phillips run-out of Green, Smith passed Border, first win in Adelaide); BLACKCAPS (X 2134934370045526410: win by 77 runs, scores 384, 363, 329/8d, 273); ICC (X 2134939496483557851: first Test win in Australia in 15 years, Hobart 2011).",
+   "visual_check": "cricket.com.au (X) video 1280x720 (watched 0-35 s): Starc caught, Michael Rae arms aloft, team huddle - opener (match video, own sound); cricket.com.au scorecard card HaDHXdbbYAA8z2l (NZ players hugging + both innings scores) - target/all-out line, textimg; BLACKCAPS photo HaDkdp2WoAAimMO Rae celebrating with fans - bowlers line; ICC photo HaDlmARagAAAvDX NZ players running to celebrate at Adelaide 2026 (top half Hobart 2011) - turning-point line, textimg; BLACKCAPS 'End of match - win by 77 runs' HaDPferWIAAbc0u - closing line, textimg. No stock.",
+   "no_official": "Landscape official videos: only the Rae/Starc wicket clip; other cricket.com.au/BLACKCAPS clips today (winning moment, Smith passes Border, Fisher hat-trick ball, Rae interview) are portrait 1080x1920 - not used (X search from:cricketcomau OR BLACKCAPS OR ICC filter:videos since 21 Dec).",
+   "shots": [
+    {
+     "line": "New Zealand have pulled off",
+     "image": "../common/media/2026-12-21/cricketcomau_rae_starc_wicket_adelaide_21dec.mp4",
+     "start": 3,
+     "credit": "cricket.com.au (X)"
+    },
+    {
+     "line": "Set three hundred and fifty-one",
+     "image": "https://pbs.twimg.com/media/HaDHXdbbYAA8z2l?format=jpg&name=large",
+     "credit": "cricket.com.au (X)",
+     "textimg": true
+    },
+    {
+     "line": "Fast bowler Matt Fisher took",
+     "image": "https://pbs.twimg.com/media/HaDkdp2WoAAimMO?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)"
+    },
+    {
+     "line": "A direct-hit run-out by Glenn",
+     "image": "https://pbs.twimg.com/media/HaDlmARagAAAvDX?format=jpg&name=large",
+     "credit": "ICC (X)",
+     "textimg": true
+    },
+    {
+     "line": "It is New Zealand's first",
+     "image": "https://pbs.twimg.com/media/HaDPferWIAAbc0u?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)",
+     "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
    "place": "London, United Kingdom",
    "icon": "globe",
    "headline": "Arsenal beat Man United 3-2, United bottom at Christmas",
@@ -1451,68 +1594,6 @@
       "facts": []
      },
      "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "place": "Gurugram, Haryana",
-   "icon": "pin",
-   "headline": "Praful Patel takes charge of Indian football again",
-   "headline_spoken": "Praful Patel has taken charge of Indian football again, as President of the All India Football Federation.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-20-praful-patel-aiff-president",
-   "sources_checked": "Indian Football / AIFF (X) post 2134706439885406625 (20 Dec 2026 23:14 IST, first press conference and EC meeting in Gurugram); India TV News (20 Dec 2026, dues about Rs 51.8 crore, help from FIFA, AFC, government); Khel Now (press conference 20 Dec, Holiday Inn Gurugram, 'first call to the FIFA President'; election result: unopposed, 2026-2030, Chaubey VP).",
-   "body": "Praful Patel is back in charge of Indian football. He has taken over as President of the All India Football Federation, elected unopposed for the 2026 to 2030 term, with outgoing chief Kalyan Chaubey now a Vice President. At his first press conference in Gurugram, Patel said the federation still owes about fifty two crore rupees from its recent friendlies, including the matches against Brazil and Uruguay. He says the money cannot be paid upfront, and his first calls will be to the presidents of FIFA and the Asian Football Confederation. Patel says he is the captain but also a team player, and asked fans and clubs to help rebuild trust.",
-   "image_query": "all india football federation meeting",
-   "image_queries": [
-    "all india football federation meeting",
-    "india football team match"
-   ],
-   "place_query": "",
-   "visual_check": "No stock (sports). Line 1: AIFF photo, Praful Patel at the head table in front of the All India Football Federation backdrop. Line 2: AIFF photo of the new Executive Committee, Kalyan Chaubey's Vice President nameplate in front. Lines 3-4: VNN cards over the AIFF picture (dues, FIFA/AFC calls). Line 5: AIFF quote card with Patel's photo and his 'captain … team player' words (textimg).",
-   "no_official": "X search from:@IndianFootball since 20 Dec filter:videos: only a U17 women throwback clip, no video of Praful Patel taking charge.",
-   "shots": [
-    {
-     "line": "Praful Patel is back in",
-     "image": "https://pbs.twimg.com/media/HaAAMD9acAAG7kv?format=jpg&name=large",
-     "credit": "Indian Football (X)"
-    },
-    {
-     "line": "He has taken over as",
-     "image": "https://pbs.twimg.com/media/HaAAMEBagAAdNvf?format=jpg&name=large",
-     "credit": "Indian Football (X)"
-    },
-    {
-     "line": "At his first press conference",
-     "card": {
-      "label": "AIFF FINANCES",
-      "title": "About 52 crore owed",
-      "sub": "Dues from recent friendlies incl. Brazil, Uruguay",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "He says the money cannot",
-     "card": {
-      "label": "FIRST CALLS",
-      "title": "FIFA and AFC",
-      "sub": "Help sought to clear the friendlies' dues",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Patel says he is the",
-     "image": "https://pbs.twimg.com/media/HaAAMD-awAEOAxS?format=jpg&name=large",
-     "credit": "Indian Football (X)",
-     "textimg": true
     }
    ]
   },
