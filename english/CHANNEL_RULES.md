@@ -338,3 +338,10 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - The live stream's own recordings (after a stream ends): end screen = the next live broadcast the same way.
 - Check at each upload run: if the live video id in the end screens no longer matches the running broadcast, re-point the last 10 uploads' end screens (Studio -> Content -> filter).
 - Never auto-play claims, no "subscribe" asks (existing rule).
+
+## X posts carry their OWN picture or video (Vijay, 21 Dec 2026 09:14/09:31)
+- Problem: every X post showed the same fixed preview image, because the post was a link and X built its card from the vnn.media page's single fixed `og-english.jpg` / `og-vnn.jpg` (the story pages have no picture of their own).
+- Rule: EVERY X post attaches the story's own real picture, or its video clip, directly to the post (upload it, do not rely on a link card). X shows an attached image/video instead of a link card, so the preview is always that story's picture.
+- The text keeps the live link and "Website: https://www.vnn.media/" lines; they are plain text under the attached media. If X still adds a link card, remove it before posting (the small x on the card) so only the attached media shows.
+- The attached picture follows the normal picture rules: a real official picture or video of that story (credited), never a broadcaster/outlet/agency photo, a VNN card only when nothing official exists. QC: look at the composer preview before pressing Post; no post without its own media.
+- Reels/Shorts posted to X as native video already satisfy this; it applies to text-and-link posts.
