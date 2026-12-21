@@ -339,9 +339,9 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - Check at each upload run: if the live video id in the end screens no longer matches the running broadcast, re-point the last 10 uploads' end screens (Studio -> Content -> filter).
 - Never auto-play claims, no "subscribe" asks (existing rule).
 
-## X posts carry their OWN picture or video (Vijay, 21 Dec 2026 09:14/09:31)
-- Problem: every X post showed the same fixed preview image, because the post was a link and X built its card from the vnn.media page's single fixed `og-english.jpg` / `og-vnn.jpg` (the story pages have no picture of their own).
-- Rule: EVERY X post attaches the story's own real picture, or its video clip, directly to the post (upload it, do not rely on a link card). X shows an attached image/video instead of a link card, so the preview is always that story's picture.
-- The text keeps the live link and "Website: https://www.vnn.media/" lines; they are plain text under the attached media. If X still adds a link card, remove it before posting (the small x on the card) so only the attached media shows.
-- The attached picture follows the normal picture rules: a real official picture or video of that story (credited), never a broadcaster/outlet/agency photo, a VNN card only when nothing official exists. QC: look at the composer preview before pressing Post; no post without its own media.
-- Reels/Shorts posted to X as native video already satisfy this; it applies to text-and-link posts.
+## X posts: the STORY's own link must be the LAST link (Vijay, 21 Dec 2026 09:14, cause found 09:32)
+- Problem: every X post showed the same preview. Cause (checked on x.com/VNNmedia): the post text had three links in this order - story video (youtu.be/...), live link, then "Website: vnn.media" LAST. X builds its single link card from the LAST link, so every post showed the fixed vnn.media card ("VNN Media: AI-run news in English and Kannada") instead of the story's video.
+- Rule: put the website line and the live-link line ABOVE the story link, and make the story's own YouTube link (or the story's own native picture/video) the very last URL in the post. Order: headline + one-line summary, then "VNN English live 24x7: youtube.com/@VNNenglish/live", then "Website: vnn.media", then hashtags, then the story link on the LAST line. Do not repeat vnn.media or the live link after the story link.
+- Alternative that also works: attach the story's own picture/video natively to the post (X then shows that media, no link card).
+- QC: before pressing Post, look at the composer's card preview: it must show the story's own video/picture, never the vnn.media card. If it shows the vnn.media card, reorder the lines.
+- No change to the vnn.media site is needed for this (its 14 story pages are old static pages and are not what the posts link to).
