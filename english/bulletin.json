@@ -209,6 +209,74 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Varanasi, Uttar Pradesh",
+   "icon": "pin",
+   "headline": "PM Modi to hand women grants and scooties in Varanasi",
+   "headline_spoken": "Prime Minister Narendra Modi is due in Varanasi with grants for women and scooties for girl students.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-pm-varanasi-visit-women-schemes",
+   "sources_checked": "PIB release PRID 2352319 (Prime Minister's Office, 21 Dec 2026 14:46: programme, schemes, figures); PIB India (X) post 21 Dec on the visit; PMO India (X).",
+   "body": "Prime Minister Narendra Modi is due in his constituency, Varanasi in Uttar Pradesh, for a visit focused on women and girl students. At a Nari Samman programme, he will release the first instalment of ten thousand rupees under the state's CM Kamal Yojana, which gives eligible women up to twenty thousand rupees for small businesses. He will also hand over scooties to about two thousand five hundred meritorious girl students. Earlier, he will open a one-hundred-bed eye hospital in Kashi with its own eye bank. It aims to grow from fifteen thousand surgeries in its first year to fifty thousand by its fifth.",
+   "image_query": "varanasi ghats ganga",
+   "image_queries": [
+    "varanasi ghats ganga",
+    "indian women self help group"
+   ],
+   "place_query": "Varanasi ghats",
+   "visual_check": "No stock shots. Narendra Modi (X) file videos from his 25 Oct 2026 Varanasi visit, looked at frame by frame: roadshow clip - PM waving from his car to crowds in a Varanasi street (start 1 s, PM line); garment-unit clip - PM with women workers in Varanasi (start 3 s, women's grant line). VNN cards for the scooty, eye hospital and surgery-target lines, text from the body only.",
+   "no_official": "No picture of the new eye hospital or the scooty scheme: X search (from:PMOIndia OR from:PIB_India OR from:narendramodi) Varanasi since 21 Dec - only the text/infographic announcement; file videos from @narendramodi used for the PM.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi is due",
+     "image": "../common/media/2026-12-21/narendramodi_varanasi_roadshow_25oct.mp4",
+     "start": 1,
+     "credit": "Narendra Modi (X) • File video"
+    },
+    {
+     "line": "At a Nari Samman programme",
+     "image": "../common/media/2026-12-21/narendramodi_varanasi_women_workers_25oct.mp4",
+     "start": 3,
+     "credit": "Narendra Modi (X) • File video"
+    },
+    {
+     "line": "He will also hand over",
+     "card": {
+      "label": "RANI LAXMIBAI SCOOTY YOJANA",
+      "title": "Scooties for 2,500 girl students",
+      "sub": "Meritorious students, for travel to college",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Earlier, he will open a",
+     "card": {
+      "label": "KASHI",
+      "title": "100-bed eye hospital",
+      "sub": "Sadguru Netra Chikitsalaya, with an eye bank",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It aims to grow from",
+     "card": {
+      "label": "EYE SURGERIES A YEAR",
+      "title": "15,000 to 50,000",
+      "sub": "First year to fifth year",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": true,
    "stat": "271GW",
    "stat_label": "Record peak power demand met",
@@ -547,6 +615,72 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Goa",
+   "icon": "pin",
+   "headline": "Coast Guard commissions new patrol ship Aparajit",
+   "headline_spoken": "The Indian Coast Guard has commissioned a new home-built fast patrol vessel, Aparajit.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-icg-fpv-aparajit-commissioned",
+   "sources_checked": "PIB release PRID 2352412 (Ministry of Defence, 21 Dec 2026 16:11); Indian Coast Guard (X) post 2134983189286486106, 21 Dec (venue Goa Shipyard, base Haldia, roles).",
+   "body": "The Indian Coast Guard has added a new ship to its fleet. The fast patrol vessel Aparajit was commissioned at Goa Shipyard, which designed and built it in India. Inspector General Bhisham Sharma, who commands the Coast Guard's western region, put the ship into service. Aparajit will be based at Haldia in West Bengal, guarding the eastern coast. It will carry out patrols, search and rescue at sea, anti-smuggling operations and pollution response. The Defence Ministry says the ship is another step towards self-reliance in shipbuilding.",
+   "image_query": "indian coast guard ship sea",
+   "image_queries": [
+    "indian coast guard ship sea",
+    "goa shipyard harbour"
+   ],
+   "place_query": "",
+   "visual_check": "No stock shots. All Indian Coast Guard (X) photos of the commissioning, looked at: HaD7QS0aUAEc8dG officers beside the unveiled Aparajit name board; HaD7QS7aEAATGt4 officers on the ship's deck with the name board; HaD7QSzbcAAcT_B the commander signing the commissioning document; HaD7QS0acAAtGW3 the ship's crew group photo.",
+   "no_official": "No video: X search (from:goashipyardltd OR from:IndiaCoastGuard) Aparajit OR FPV filter:videos - only a 2025 post; photos used.",
+   "shots": [
+    {
+     "line": "The Indian Coast Guard has",
+     "image": "https://pbs.twimg.com/media/HaD7QS7aEAATGt4?format=jpg&name=large",
+     "credit": "Indian Coast Guard (X)"
+    },
+    {
+     "line": "The fast patrol vessel Aparajit",
+     "image": "https://pbs.twimg.com/media/HaD7QS0aUAEc8dG?format=jpg&name=large",
+     "credit": "Indian Coast Guard (X)"
+    },
+    {
+     "line": "Inspector General Bhisham Sharma, who",
+     "image": "https://pbs.twimg.com/media/HaD7QSzbcAAcT_B?format=jpg&name=large",
+     "credit": "Indian Coast Guard (X)"
+    },
+    {
+     "line": "Aparajit will be based at",
+     "card": {
+      "label": "ICGS APARAJIT",
+      "title": "Based at Haldia",
+      "sub": "West Bengal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It will carry out patrols,",
+     "image": "https://pbs.twimg.com/media/HaD7QS0acAAtGW3?format=jpg&name=large",
+     "credit": "Indian Coast Guard (X)"
+    },
+    {
+     "line": "The Defence Ministry says the",
+     "card": {
+      "label": "MINISTRY OF DEFENCE",
+      "title": "Built in India",
+      "sub": "Goa Shipyard Limited",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -671,76 +805,6 @@
      "line": "Tamil Nadu and Puducherry could"
     }
    ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Chennai, Tamil Nadu",
-   "icon": "pin",
-   "headline": "Chennai hosts tenth Siddha Day on One Health theme",
-   "headline_spoken": "India marks the tenth Siddha Day in Chennai, with the theme Siddha for One Health.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "topic_id": "2026-12-21-tenth-siddha-day-chennai",
-   "sources_checked": "PIB India (X) post 20 Dec 17:52 (theme, venue, chief guest); Ministry of Ayush (X) posts 19-21 Dec incl. Gazette resolution fixing Siddha Day; PIB release on 9th Siddha Day (Jan 2026) for background",
-   "body": "India marks the tenth Siddha Day today, with the main event at Kalaivanar Arangam in Chennai. The Ministry of Ayush has chosen the theme Siddha for One Health, linking the health of people, animals, plants and the environment. Siddha is one of India's oldest systems of medicine, rooted in Tamil Nadu, and the day honours Siddhar Agathiyar, revered as its father. Tamil Nadu Governor Rajendra Vishwanath Arlekar is the chief guest, with Ayush Minister of State Prataprao Jadhav as guest of honour. Through a gazette resolution, the ministry has now fixed this date as Siddha Day every year. It is also showcasing medicinal plant gardens and the old surgical branch of Siddha.",
-   "image_query": "siddha medicine herbs",
-   "image_queries": [
-    "siddha medicine herbs",
-    "medicinal plants garden india"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "India marks the tenth Siddha",
-     "image": "https://pbs.twimg.com/media/HZ-2iaFbAAAb4Ip?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
-    },
-    {
-     "line": "The Ministry of Ayush has",
-     "image": "https://pbs.twimg.com/media/HZ1sQRsaYAARC9a?format=jpg&name=large",
-     "credit": "Ministry of Ayush (X)",
-     "textimg": true
-    },
-    {
-     "line": "Siddha is one of India's",
-     "card": {
-      "label": "SIDDHA MEDICINE",
-      "title": "Rooted in Tamil Nadu",
-      "sub": "Day honours Siddhar Agathiyar",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Tamil Nadu Governor Rajendra Vishwanath",
-     "card": {
-      "label": "CHIEF GUEST",
-      "title": "Governor R. V. Arlekar",
-      "sub": "Minister of State Prataprao Jadhav, guest of honour",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Through a gazette resolution, the",
-     "image": "https://pbs.twimg.com/media/HZ5TcYibkAAUK8t?format=jpg&name=large",
-     "credit": "Ministry of Ayush (X)",
-     "textimg": true
-    },
-    {
-     "line": "It is also showcasing medicinal",
-     "image": "https://pbs.twimg.com/media/HZ1sOKCbwAA9kcD?format=jpg&name=large",
-     "credit": "Ministry of Ayush (X)",
-     "textimg": true
-    }
-   ],
-   "no_official": "X search (from:@moayush OR @PIB_India) since 19 Dec filter:videos: @moayush posted only a portrait 1080x1920 expert clip (watched) and a live broadcast of the event; no landscape video, official posters and gazette used.",
-   "visual_check": "No stock. Line 1: PIB card on the event. Line 2: Ayush poster with the One Health theme and the Mettur medicinal plants garden list. Lines 3-4: VNN cards over the official picture. Line 5: Gazette of India resolution on Siddha Day. Line 6: Ayush poster with the Siddha medicinal plants garden photo."
   },
   {
    "section": "National News",
@@ -998,72 +1062,6 @@
       "facts": []
      },
      "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "own",
-   "place_query": "",
-   "place": "Amman, Jordan",
-   "icon": "globe",
-   "headline": "Jordan hangs nine convicted of terror attacks",
-   "headline_spoken": "Jordan has hanged nine people convicted of terrorism, including three over a church attack.",
-   "topic_id": "2026-12-21-jordan-executions",
-   "body": "Jordan has carried out its largest mass execution in nearly a decade, hanging nine people convicted of terrorism. Three of them were convicted over an attack on a funeral at a Greek Orthodox church in the southern Karak region this autumn, which killed ten people. The other six were convicted in separate cases, including a deadly attack on Karak Castle in twenty sixteen that was claimed by the Islamic State group. Families of the church attack victims were allowed to attend the executions. King Abdullah the Second had vowed the harshest punishment, saying extremists would never be allowed to threaten the country's unity.",
-   "image_query": "amman city jordan skyline",
-   "image_queries": [
-    "amman city jordan skyline",
-    "karak castle jordan"
-   ],
-   "sources_checked": "The National 20 Dec 2026 (nine hanged, largest since 2017, Hammoud church, Karak Castle 2016, families attended, King's vow); AP via WRAL/ABC 20 Dec 2026 (nine executed, church toll 10); Morning Star 20 Dec 2026 (nine hanged, church attack killed 10).",
-   "visual_check": "Image 1: Kerak (Karak) Castle and town file photo, fits the Karak Castle attack line. Image 2: King Abdullah II portrait (London 2025 file photo), fits his vow. Cards for executions, church and families lines.",
-   "no_official": "X search (from:@PetraNewsAgency OR @RHCJO) since 19 Dec filter:videos: no video posted.",
-   "shots": [
-    {
-     "line": "Jordan has carried out its",
-     "card": {
-      "label": "JORDAN",
-      "title": "Nine hanged for terrorism",
-      "sub": "Largest in nearly a decade",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Three of them were convicted",
-     "card": {
-      "label": "CHURCH ATTACK",
-      "title": "Three convicted",
-      "sub": "Ten people killed at funeral",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The other six were convicted",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Kerak_BW_1.JPG/1280px-Kerak_BW_1.JPG",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Families of the church attack",
-     "card": {
-      "label": "JORDAN",
-      "title": "Victims' families attended",
-      "sub": "",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "King Abdullah the Second had",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Abdullah_II_portrait_crop_3_at_10_Downing_Street_June_2025.jpg",
-     "credit": "Wikimedia Commons • File photo"
     }
    ]
   },
@@ -2227,6 +2225,58 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "EDUCATION",
+   "place": "Hyderabad, Telangana",
+   "icon": "pin",
+   "headline": "President Murmu tells language graduates: keep pride in India",
+   "headline_spoken": "President Droupadi Murmu has told language graduates in Hyderabad to go global but keep their pride in India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-murmu-eflu-convocation-udyan-utsav",
+   "sources_checked": "PIB release PRID 2352637 (President's Secretariat, 21 Dec 2026 19:26, speech points); President of India (X) posts 21 Dec (convocation video 2135024579202687081, Udyan Utsav 2135009209188311131 with dates and book); PIB India (X) 2135020390514897020.",
+   "body": "President Droupadi Murmu has told students of the English and Foreign Languages University in Hyderabad to make their mark on the world while keeping the spirit of India in their hearts. Speaking at the university's second convocation, she said languages and literature connect people across places, cultures and centuries. She praised its focus on women's writing, Dalit and tribal literature, and Indian writing in English. She asked graduates to help people around them, especially the poor, and to make nation first their motto. Earlier, the President opened Udyan Utsav at Rashtrapati Nilayam, where the gardens open to visitors from the second to the tenth of January.",
+   "image_query": "indian university graduation ceremony",
+   "image_queries": [
+    "indian university graduation ceremony",
+    "flower garden india"
+   ],
+   "place_query": "",
+   "visual_check": "No stock shots. President of India (X) convocation video, watched: entrance gate with convocation banner (0 s), the President's procession (start 8 s), President speaking at the podium (start 50 s); PIB India (X) photos: HaEdtZLbkAEWfi_ the President handing a degree to a graduate; HaEdc2WasAApChs the President at the podium. President of India (X) HaETUoRaAAAZpPT the President beside a flower peacock at Rashtrapati Nilayam (Udyan Utsav line).",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has told",
+     "image": "../common/media/2026-12-21/rashtrapatibhvn_eflu_convocation_21dec.mp4",
+     "start": 8,
+     "credit": "President of India (X)"
+    },
+    {
+     "line": "Speaking at the university's second",
+     "image": "https://pbs.twimg.com/media/HaEdc2WasAApChs?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "She praised its focus on",
+     "image": "https://pbs.twimg.com/media/HaEdtZLbkAEWfi_?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "She asked graduates to help",
+     "image": "https://pbs.twimg.com/media/HaEdTKjbMAAUrfv?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Earlier, the President opened Udyan",
+     "image": "https://pbs.twimg.com/media/HaETUoRaAAAZpPT?format=jpg&name=large",
+     "credit": "President of India (X)"
+    }
+   ]
+  },
+  {
    "section": "Tech News",
    "tag": "EDUCATION",
    "place": "New Delhi, India",
@@ -2297,87 +2347,6 @@
       "label": "UGC NET",
       "title": "Eligibility test",
       "sub": "Assistant professor posts and research fellowships",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Tech News",
-   "tag": "SCIENCE",
-   "place": "New Delhi, India",
-   "icon": "thermo",
-   "headline": "Today is the shortest day of the year across India",
-   "headline_spoken": "Today is the shortest day and the longest night of the year across India.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "own",
-   "topic_id": "2026-12-21-winter-solstice-shortest-day",
-   "body": "Today brings the shortest day and the longest night of the year across India and the rest of the northern half of the globe. This is the winter solstice, when the Northern Hemisphere is tilted farthest away from the Sun. The exact moment falls at two twenty in the early hours of tomorrow, India time. Delhi gets only about ten hours and nineteen minutes of daylight today, while Chennai gets about eleven hours and twenty-one minutes. Places farther north, such as Leh and Srinagar, get under ten hours. From tomorrow, days will slowly start getting longer again.",
-   "image_query": "winter sunset india city",
-   "image_queries": [
-    "winter sunset india city",
-    "early sunset sky clouds"
-   ],
-   "place_query": "",
-   "sources_checked": "Solstice 20:50 UTC 21 Dec = 2:20 am IST 22 Dec, 21 Dec shortest day, Delhi 10h19m, Chennai 11h21m, Leh 9h52m, Srinagar 9h53m: Business Today 30 Nov 2026 (author calculation citing EarthSky); solstice 3:50 pm EST 21 Dec 2026, Northern Hemisphere tilted farthest from Sun, days lengthen afterwards: FOX 5 New York 1 Dec 2026; EarthSky / Royal Museums Greenwich explainer pages (search results).",
-   "visual_check": "Image 1: NASA/NOAA GOES satellite view of the whole Earth taken at the December solstice of 2011 (date stamp 111222 at top), showing the Northern Hemisphere in winter light – fits the solstice line. Other lines are VNN explainer cards.",
-   "no_official": "X search (from:@NASA OR @isro) since 20 Dec filter:videos: no solstice video posted.",
-   "shots": [
-    {
-     "line": "Today brings the shortest day",
-     "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001807/GSFC_20171208_Archive_e001807~large.jpg",
-     "credit": "NASA (official website)"
-    },
-    {
-     "line": "This is the winter solstice,",
-     "card": {
-      "label": "WINTER SOLSTICE",
-      "title": "Northern Hemisphere tilted away",
-      "sub": "Sun takes its lowest path in the sky",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The exact moment falls at",
-     "card": {
-      "label": "EXACT MOMENT",
-      "title": "Two twenty in the morning",
-      "sub": "Early hours of tomorrow, India time",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Delhi gets only about ten",
-     "card": {
-      "label": "DAYLIGHT TODAY",
-      "title": "Delhi about 10 hours 19 minutes",
-      "sub": "Chennai about 11 hours 21 minutes",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Places farther north, such as",
-     "card": {
-      "label": "FARTHER NORTH",
-      "title": "Leh and Srinagar",
-      "sub": "Less than ten hours of daylight",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "From tomorrow, days will slowly",
-     "card": {
-      "label": "FROM TOMORROW",
-      "title": "Days grow longer",
-      "sub": "Slowly, until the summer solstice",
       "facts": []
      },
      "credit": "VNN Graphics"
