@@ -2,16 +2,16 @@
  "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
  "channel_en": "VNN",
  "byline": "A Vijaymelpal Production",
- "date_kn": "ಡಿಸೆಂಬರ್ 22, 2026 | ಮಂಗಳವಾರ",
- "intro": "ಶುಭ ಸಂಜೆ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
+ "date_kn": "ಡಿಸೆಂಬರ್ 23, 2026 | ಬುಧವಾರ",
+ "intro": "ಶುಭೋದಯ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
  "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
  "stories": [
   {
-   "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
+   "section": "ರಾಜ್ಯ ಸುದ್ದಿ",
    "tag": "ಪುನರ್ವಿಂಗಡಣೆ",
    "place": "ಬೆಂಗಳೂರು",
    "icon": "alert",
-   "headline": "ಪುನರ್ವಿಂಗಡಣೆ ತಿದ್ದುಪಡಿ ವಿರುದ್ಧ ವಿಧಾನಸಭೆ ನಿರ್ಣಯ",
+   "headline": "ಪುನರ್ವಿಂಗಡಣೆ ತಿದ್ದುಪಡಿಗೆ ವಿಧಾನಸಭೆ ವಿರೋಧ",
    "headline_spoken": "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿಯನ್ನು ವಿರೋಧಿಸುವ ನಿರ್ಣಯವನ್ನು ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಅಂಗೀಕರಿಸಿದೆ.",
    "data_story": false,
    "stat": "",
@@ -60,77 +60,53 @@
   },
   {
    "section": "ರಾಜ್ಯ ಸುದ್ದಿ",
-   "tag": "ನಾಡಧ್ವಜ",
-   "place": "ಬೆಂಗಳೂರು",
+   "tag": "ಮೇಕೆದಾಟು",
+   "place": "ಚೆನ್ನೈ",
    "icon": "news",
-   "headline": "ನಾಡಧ್ವಜ, ಲಾಂಛನ ಮಸೂದೆಗೆ ವಿಧಾನಸಭೆ ಅಂಗೀಕಾರ",
-   "headline_spoken": "ನಾಡಧ್ವಜ, ಲಾಂಛನ ಹಾಗೂ ನಾಡಗೀತೆಗೆ ಕಾನೂನಿನ ಮಾನ್ಯತೆ ನೀಡುವ ಮಸೂದೆಯನ್ನು ವಿಧಾನಸಭೆ ಸರ್ವಾನುಮತದಿಂದ ಅಂಗೀಕರಿಸಿದೆ.",
-   "data_story": true,
+   "headline": "ಮೇಕೆದಾಟು: ಚೆನ್ನೈನಲ್ಲಿ ಇಂದು ಸರ್ವಪಕ್ಷ ಸಭೆ",
+   "headline_spoken": "ಕರ್ನಾಟಕದ ಮೇಕೆದಾಟು ಅಣೆಕಟ್ಟು ಯೋಜನೆ ಕುರಿತು ಚರ್ಚಿಸಲು ಡಿಎಂಕೆ ಅಧ್ಯಕ್ಷ ಎಂ ಕೆ ಸ್ಟಾಲಿನ್ ಇಂದು ಚೆನ್ನೈನಲ್ಲಿ ಸರ್ವಪಕ್ಷ ಸಭೆ ಕರೆದಿದ್ದಾರೆ.",
+   "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ನಾಡಧ್ವಜ ಮಸೂದೆ ಸರ್ವಾನುಮತದ ಅಂಗೀಕಾರ",
-    "ದುರ್ಬಳಕೆಗೆ ರೂ. 25,000 ದಂಡ",
-    "ಬೆಂಗಳೂರು"
+    "ಸ್ಟಾಲಿನ್ ಕರೆದ ಸರ್ವಪಕ್ಷ ಸಭೆ ಇಂದು",
+    "ಪ್ರಧಾನಿಗೆ ತಮಿಳುನಾಡು ಸಿಎಂ ಪತ್ರ",
+    "ಕುಡಿಯುವ ನೀರಿಗೆ ಯೋಜನೆ ಅಗತ್ಯ: ಕರ್ನಾಟಕ"
    ],
-   "source": "The Federal 21 Dec; DT Next 21 Dec; ANI 21 Dec headline; common research file (bills tabled 9 Dec, ThePrint/Outlook)",
-   "body": "ಕರ್ನಾಟಕದ ನಾಡಧ್ವಜ, ಲಾಂಛನ ಹಾಗೂ ನಾಡಗೀತೆಗೆ ಕಾನೂನಿನ ಮಾನ್ಯತೆ ನೀಡುವ ರಾಜ್ಯ ಚಿಹ್ನೆಗಳ ದುರ್ಬಳಕೆ ತಡೆ ಮಸೂದೆಯನ್ನು ವಿಧಾನಸಭೆ ಸೋಮವಾರ ಸರ್ವಾನುಮತದಿಂದ ಅಂಗೀಕರಿಸಿದೆ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ನಡೆದ ವಿಶೇಷ ಅಧಿವೇಶನದಲ್ಲಿ ಮಸೂದೆ ಮಂಡಿಸಿದ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ ಕೆ ಶಿವಕುಮಾರ್, ಹಳದಿ ಕೆಂಪು ಬಣ್ಣದ ನಾಡಧ್ವಜವನ್ನು ಪ್ರದರ್ಶಿಸಿ ಅದನ್ನು ರಾಜ್ಯದ ಜನತೆಗೆ ಅರ್ಪಿಸಿದರು. ಧ್ವಜದ ಮಧ್ಯದಲ್ಲಿ ಎರಡೂ ಬದಿ ಶರಭಗಳಿರುವ ಗಂಡಭೇರುಂಡದ ಗುರಾಣಿ ಇದ್ದು, ಕುವೆಂಪು ಅವರ ಜಯ ಭಾರತ ಜನನಿಯ ತನುಜಾತೆ ಗೀತೆ ನಾಡಗೀತೆಯಾಗಿ ಕಾನೂನಿನ ರಕ್ಷಣೆ ಪಡೆಯಲಿದೆ. ಲಾಂಛನದ ಅನಧಿಕೃತ ಬಳಕೆಗೆ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ರೂಪಾಯಿ ದಂಡ, ಸ್ವಂತ ಲಾಭಕ್ಕೆ ಬಳಸಿದರೆ ಆರು ತಿಂಗಳವರೆಗೆ ಜೈಲು ಹಾಗೂ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿವರೆಗೆ ದಂಡ ವಿಧಿಸಲು ಮಸೂದೆಯಲ್ಲಿ ಅವಕಾಶವಿದೆ. ಆದರೆ ಜನರು ಸಾಂಸ್ಕೃತಿಕ, ಸಾಹಿತ್ಯಿಕ ಹಾಗೂ ಸಾಂಪ್ರದಾಯಿಕ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಹಳದಿ ಕೆಂಪು ಧ್ವಜ ಬಳಸಲು ಯಾವುದೇ ನಿರ್ಬಂಧವಿಲ್ಲ. ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರಲ್ಲಿ ನಾಡಧ್ವಜಕ್ಕೆ ಮಾನ್ಯತೆ ಕೋರಿದ್ದ ರಾಜ್ಯದ ಮನವಿಯನ್ನು ಕೇಂದ್ರ ಸರ್ಕಾರ ತಿರಸ್ಕರಿಸಿತ್ತು.",
+   "source": "ANI via Asianet Newsable 21 Dec 18:00 IST (Stalin all-party meeting 23 Dec, The Accord Metropolitan, T. Nagar, Chennai; Kanimozhi adjournment motion); Asianet 'Tamil Nadu parties unite against Mekedatu'; previous TN CM letter facts from common research 2026-12-21-mekedatu-tn-cm-letter-pm",
+   "body": "ಕಾವೇರಿ ನದಿಗೆ ಕರ್ನಾಟಕ ಉದ್ದೇಶಿಸಿರುವ ಮೇಕೆದಾಟು ಅಣೆಕಟ್ಟು ಯೋಜನೆಯ ವಿರುದ್ಧ ತಮಿಳುನಾಡಿನಲ್ಲಿ ರಾಜಕೀಯ ಒತ್ತಡ ಹೆಚ್ಚುತ್ತಿದೆ. ಈ ವಿಷಯ ಚರ್ಚಿಸಲು ಡಿಎಂಕೆ ಅಧ್ಯಕ್ಷ ಹಾಗೂ ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ ಎಂ ಕೆ ಸ್ಟಾಲಿನ್ ಇಂದು ಚೆನ್ನೈನಲ್ಲಿ ಎಲ್ಲ ಪಕ್ಷಗಳ ಸಭೆ ಕರೆದಿದ್ದಾರೆ. ಸರ್ವಪಕ್ಷ ಸಭೆಗಾಗಿ ಪದೇಪದೇ ಮನವಿ ಮಾಡಿದರೂ ರಾಜ್ಯ ಸರ್ಕಾರ ಸ್ಪಂದಿಸದ ಕಾರಣ ತಾವೇ ಮುಂದಾಗಿರುವುದಾಗಿ ಸ್ಟಾಲಿನ್ ಹೇಳಿದ್ದಾರೆ. ಮುಖ್ಯಮಂತ್ರಿ ಸಿ ಜೋಸೆಫ್ ವಿಜಯ್ ಈಗಾಗಲೇ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರಿಗೆ ಪತ್ರ ಬರೆದು, ಅಣೆಕಟ್ಟು ಸ್ಥಳದ ಸಮೀಕ್ಷೆಗೆ ನೀಡಿರುವ ಒಪ್ಪಿಗೆಯನ್ನು ಹಿಂಪಡೆಯುವಂತೆ ಕೋರಿದ್ದಾರೆ. ಕೆಳಭಾಗದ ರಾಜ್ಯವಾದ ತಮಿಳುನಾಡಿನ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಯೋಜನೆ ಮುಂದುವರಿಸಬಾರದು ಎಂಬುದು ಅಲ್ಲಿನ ಪಕ್ಷಗಳ ಒತ್ತಾಯ. ಬೆಂಗಳೂರಿನ ಕುಡಿಯುವ ನೀರು ಹಾಗೂ ವಿದ್ಯುತ್ ಉತ್ಪಾದನೆಗೆ ಈ ಯೋಜನೆ ಅಗತ್ಯ ಎಂದು ಕರ್ನಾಟಕ ಸರ್ಕಾರ ಹೇಳುತ್ತಾ ಬಂದಿದೆ.",
    "shots": [
     {
-     "image": "pictures/dks_assembly_sites.mp4",
-     "credit": "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "line": "ಕರ್ನಾಟಕದ ನಾಡಧ್ವಜ, ಲಾಂಛನ ಹಾಗೂ"
+     "line": "ಕಾವೇರಿ ನದಿಗೆ ಕರ್ನಾಟಕ ಉದ್ದೇಶಿಸಿರುವ",
+     "image": "https://video.twimg.com/amplify_video/2135000336578629632/vid/avc1/1920x1080/8TD3knL9yKKjNIvp.mp4?tag=29",
+     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
+     "start": 28
     },
     {
-     "image": "pictures/dks_nk_assembly_a.mp4",
-     "credit": "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "line": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ನಡೆದ ವಿಶೇಷ ಅಧಿವೇಶನದಲ್ಲಿ"
+     "line": "ಸರ್ವಪಕ್ಷ ಸಭೆಗಾಗಿ ಪದೇಪದೇ ಮನವಿ",
+     "image": "https://pbs.twimg.com/media/HaENS2XbsAAFEuH?format=jpg&name=large",
+     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
+     "textimg": true
     },
     {
-     "image": "https://pbs.twimg.com/media/HYhiS3lbwAAEItf?format=jpg&name=large",
-     "credit": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಧ್ವಜದ ಮಧ್ಯದಲ್ಲಿ ಎರಡೂ ಬದಿ"
+     "line": "ಮುಖ್ಯಮಂತ್ರಿ ಸಿ ಜೋಸೆಫ್ ವಿಜಯ್",
+     "image": "https://pbs.twimg.com/media/HaERvU9aMAE8Xpn?format=jpg&name=large",
+     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
+     "textimg": true
     },
     {
-     "image": "https://pbs.twimg.com/media/HYhiS3PbEAEu7PA?format=jpg&name=large",
-     "credit": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಆದರೆ ಜನರು ಸಾಂಸ್ಕೃತಿಕ, ಸಾಹಿತ್ಯಿಕ"
-    },
-    {
-     "image": "pictures/dks_nk_assembly_b.mp4",
-     "credit": "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "line": "ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರಲ್ಲಿ ನಾಡಧ್ವಜಕ್ಕೆ"
+     "line": "ಕೆಳಭಾಗದ ರಾಜ್ಯವಾದ ತಮಿಳುನಾಡಿನ ಒಪ್ಪಿಗೆ",
+     "image": "https://pbs.twimg.com/media/HaESYCYa0AAVteO?format=jpg&name=large",
+     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
+     "textimg": true
     }
    ],
    "image_query": "",
    "place_query": "",
-   "topic_id": "2026-12-21-karnataka-state-flag-emblems-bill-passed",
-   "scope": "own",
+   "topic_id": "2026-12-21-mekedatu-tn-cm-letter-pm",
+   "scope": "common",
    "video_checked": [
-    "@CMofKarnataka and @DKShivakumar X search for 'flag' by the VNN research desk 16:55 IST: no post of today's flag release yet; file Assembly clips from @DKShivakumar (X) used"
-   ],
-   "strips": [
-    {
-     "line": "ಲಾಂಛನದ ಅನಧಿಕೃತ ಬಳಕೆಗೆ ಇಪ್ಪತ್ತೈದು",
-     "title": "ಮಸೂದೆಯ ದಂಡ",
-     "items": [
-      [
-       "ರೂ. 25,000",
-       "ಲಾಂಛನ ದುರ್ಬಳಕೆ",
-       "gold"
-      ],
-      [
-       "6 ತಿಂಗಳು",
-       "ಗರಿಷ್ಠ ಜೈಲು",
-       "red"
-      ],
-      [
-       "ರೂ. 50,000",
-       "ಸ್ವಂತ ಲಾಭಕ್ಕೆ ಬಳಕೆ",
-       "white"
-      ]
-     ]
-    }
+    "Mekedatu site footage: checked @CMOTamilnadu, @TNDIPRNEWS (X) since 20 Dec – letter posted as posters/press release only, no site video; Karnataka Water Resources not checked for site video (not needed for this line plan)."
    ]
   },
   {
@@ -139,7 +115,7 @@
    "place": "ದಕ್ಷಿಣ ಕನ್ನಡ",
    "icon": "alert",
    "headline": "ದಕ್ಷಿಣ ಕನ್ನಡದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ",
-   "headline_spoken": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದ್ದು, ಯಾವುದೇ ಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
+   "headline_spoken": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಮಂಗಳವಾರ ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದ್ದು, ಯಾವುದೇ ಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
    "data_story": true,
    "stat": "",
    "stat_label": "",
@@ -149,12 +125,12 @@
     "ದಕ್ಷಿಣ ಕನ್ನಡ"
    ],
    "source": "breaking desk 22 Dec 11:40 IST: @NCS_Earthquake X post 07:33 IST (M4.0, 07:20:21 IST, 12.926N 75.550E, depth 5 km, Dakshina Kannada) + riseq.seismo.gov.in event page (75 km E of Mangalore, Reviewed); PTI via ThePrint 22 Dec (felt in Hassan/Kodagu, panic, no damage); India TV 22 Dec (felt in Hassan, Chikkamagaluru)",
-   "body": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು 7 ಗಂಟೆ 20 ನಿಮಿಷಕ್ಕೆ ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ ತಿಳಿಸಿದೆ. ಮಂಗಳೂರಿನಿಂದ ಸುಮಾರು 75 ಕಿಲೋಮೀಟರ್ ಪೂರ್ವಕ್ಕೆ, ಭೂಮಿಯ ಐದು ಕಿಲೋಮೀಟರ್ ಆಳದಲ್ಲಿ ಕಂಪನದ ಕೇಂದ್ರಬಿಂದು ಇತ್ತು ಎಂದು ಕೇಂದ್ರ ಹೇಳಿದೆ. ದಕ್ಷಿಣ ಕನ್ನಡದ ಜೊತೆಗೆ ಹಾಸನ ಜಿಲ್ಲೆಯ ಹಳ್ಳಿಗಳಲ್ಲೂ ಕಂಪನದ ಅನುಭವವಾಗಿದ್ದು ಆತಂಕಗೊಂಡ ಜನರು ಮನೆಯಿಂದ ಹೊರಗೆ ಓಡಿ ಬಂದರು; ಈವರೆಗೆ ಯಾವುದೇ ಪ್ರಾಣಹಾನಿ ಅಥವಾ ಆಸ್ತಿಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
+   "body": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಮಂಗಳವಾರ 7 ಗಂಟೆ 20 ನಿಮಿಷಕ್ಕೆ ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ ತಿಳಿಸಿದೆ. ಮಂಗಳೂರಿನಿಂದ ಸುಮಾರು 75 ಕಿಲೋಮೀಟರ್ ಪೂರ್ವಕ್ಕೆ, ಭೂಮಿಯ ಐದು ಕಿಲೋಮೀಟರ್ ಆಳದಲ್ಲಿ ಕಂಪನದ ಕೇಂದ್ರಬಿಂದು ಇತ್ತು ಎಂದು ಕೇಂದ್ರ ಹೇಳಿದೆ. ದಕ್ಷಿಣ ಕನ್ನಡದ ಜೊತೆಗೆ ಹಾಸನ ಜಿಲ್ಲೆಯ ಹಳ್ಳಿಗಳಲ್ಲೂ ಕಂಪನದ ಅನುಭವವಾಗಿದ್ದು ಆತಂಕಗೊಂಡ ಜನರು ಮನೆಯಿಂದ ಹೊರಗೆ ಓಡಿ ಬಂದರು; ಈವರೆಗೆ ಯಾವುದೇ ಪ್ರಾಣಹಾನಿ ಅಥವಾ ಆಸ್ತಿಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
    "shots": [
     {
      "image": "pictures/ncs_dkquake_22dec.jpg",
      "credit": "ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ (ಎಕ್ಸ್)",
-     "line": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು 7 ಗಂಟೆ",
+     "line": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಮಂಗಳವಾರ 7 ಗಂಟೆ",
      "textimg": true
     },
     {
@@ -199,126 +175,86 @@
    ]
   },
   {
-   "section": "ರಾಜ್ಯ ಸುದ್ದಿ",
-   "tag": "ಮೇಕೆದಾಟು",
-   "place": "ಚೆನ್ನೈ",
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ಮಣಿಪುರ",
+   "place": "ಇಂಫಾಲ, ಮಣಿಪುರ",
    "icon": "news",
-   "headline": "ಮೇಕೆದಾಟು ಸಮೀಕ್ಷೆ ತಡೆಗೆ ತಮಿಳುನಾಡು ಪತ್ರ",
-   "headline_spoken": "ಮೇಕೆದಾಟು ಅಣೆಕಟ್ಟು ಸ್ಥಳದ ಸಮೀಕ್ಷೆ ನಿಲ್ಲಿಸುವಂತೆ ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಪ್ರಧಾನಿಗೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ.",
+   "headline": "ಮಣಿಪುರ: 153 ಉಗ್ರರಿಂದ ಶಸ್ತ್ರಾಸ್ತ್ರ ತ್ಯಾಗ",
+   "headline_spoken": "ಮಣಿಪುರದಲ್ಲಿ ನಿಷೇಧಿತ ಕಾಂಗ್ಲೈಪಾಕ್ ಕಮ್ಯುನಿಸ್ಟ್ ಪಕ್ಷದ ನೂರ ಐವತ್ಮೂರು ಸದಸ್ಯರು ಶಸ್ತ್ರಾಸ್ತ್ರ ತ್ಯಜಿಸಿ ಮುಖ್ಯವಾಹಿನಿಗೆ ಮರಳಿದ್ದಾರೆ.",
    "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ಮೇಕೆದಾಟು ಸಮೀಕ್ಷೆ ನಿಲ್ಲಿಸಲು ತಮಿಳುನಾಡು ಮನವಿ",
-    "ಮುಂದಿನ ವಾರ ಸರ್ವಪಕ್ಷ ಸಭೆ",
-    "ಕಾವೇರಿ"
+    "153 ಕೆಸಿಪಿ ಸದಸ್ಯರ ಶರಣಾಗತಿ",
+    "122 ಬಂದೂಕು, 800ಕ್ಕೂ ಹೆಚ್ಚು ಮದ್ದುಗುಂಡು",
+    "ರೂ. 4 ಲಕ್ಷ ಠೇವಣಿ, 3 ವರ್ಷ ಭತ್ಯೆ"
    ],
-   "source": "https://x.com/CMOTamilnadu/status/2135008408600490297 (letter + press release 1266, 21 Dec); https://thefederal.com/the-federal-focus/mekedatu-row-tn-cm-vijay-writes-to-pm-modi-266977; https://www.etvbharat.com/en/state/dmk-chief-stalin-calls-for-all-party-meeting-over-mekedatu-dam-enn26122106217; https://www.thehansindia.com/tamilnadu/vijay-writes-to-pm-assails-wildlife-panels-nod-for-survey-1154304",
-   "body": "ಕಾವೇರಿ ನದಿಗೆ ಕರ್ನಾಟಕ ಉದ್ದೇಶಿಸಿರುವ ಮೇಕೆದಾಟು ಅಣೆಕಟ್ಟು ಸ್ಥಳದ ಸಮೀಕ್ಷೆಯನ್ನು ತಡೆಯುವಂತೆ ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಸಿ ಜೋಸೆಫ್ ವಿಜಯ್ ಕೇಂದ್ರ ಸರ್ಕಾರವನ್ನು ಕೋರಿದ್ದಾರೆ. ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರಿಗೆ ಬರೆದ ಪತ್ರದಲ್ಲಿ, ಸ್ಥಳದಲ್ಲಿ ಸಮೀಕ್ಷೆ ಹಾಗೂ ಕೊರೆಯುವ ಕೆಲಸಕ್ಕೆ ರಾಷ್ಟ್ರೀಯ ವನ್ಯಜೀವಿ ಮಂಡಳಿಯ ಸಮಿತಿ ನೀಡಿರುವ ಷರತ್ತುಬದ್ಧ ಒಪ್ಪಿಗೆಯನ್ನು ಹಿಂಪಡೆಯಬೇಕು ಎಂದು ಅವರು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ. ಕೆಳಭಾಗದ ರಾಜ್ಯವಾದ ತಮಿಳುನಾಡಿನ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಕರ್ನಾಟಕ ಅಲ್ಲಿ ಕೊಳವೆ ಬಾವಿ ಕೊರೆಯಬಾರದು ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ. ಈ ಜಲವರ್ಷದಲ್ಲಿ ಈಗಾಗಲೇ ಸಂಕಷ್ಟದಲ್ಲಿರುವ ಕಾವೇರಿ ಮುಖಜ ಭೂಮಿಯ ರೈತರಲ್ಲಿ ಈ ನಿರ್ಧಾರ ತೀವ್ರ ನೋವು ಉಂಟುಮಾಡಿದೆ ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ತಿಳಿಸಿದ್ದಾರೆ. ಅಣೆಕಟ್ಟು ವಿಷಯದ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು ಮುಂದಿನ ವಾರ ಎಲ್ಲ ಶಾಸಕಾಂಗ ಪಕ್ಷಗಳ ಸಭೆಯನ್ನೂ ಅವರು ಕರೆದಿದ್ದಾರೆ.",
+   "source": " | common research 2026-12-22-manipur-kcp-153-cadres-surrender (VNN English 22:21 IST)",
+   "body": "ಮಣಿಪುರದಲ್ಲಿ ಶಾಂತಿಯತ್ತ ಮಹತ್ವದ ಹೆಜ್ಜೆಯಾಗಿ, ನಿಷೇಧಿತ ಕಾಂಗ್ಲೈಪಾಕ್ ಕಮ್ಯುನಿಸ್ಟ್ ಪಕ್ಷದ ಮೂರು ಬಣಗಳ ನೂರ ಐವತ್ಮೂರು ಸದಸ್ಯರು ಇಂಫಾಲದಲ್ಲಿ ಶಸ್ತ್ರಾಸ್ತ್ರ ತ್ಯಜಿಸಿದ್ದಾರೆ. ಮಣಿಪುರ ರೈಫಲ್ಸ್ ಕವಾಯತು ಮೈದಾನದಲ್ಲಿ ನಡೆದ ಸ್ವಾಗತ ಸಮಾರಂಭದಲ್ಲಿ ಅವರು ನೂರ ಇಪ್ಪತ್ತೆರಡು ಬಂದೂಕುಗಳು, ಎಂಟು ನೂರಕ್ಕೂ ಹೆಚ್ಚು ಸುತ್ತು ಮದ್ದುಗುಂಡು, ಗ್ರೆನೇಡ್ ಹಾಗೂ ಸ್ಫೋಟಕಗಳನ್ನು ಒಪ್ಪಿಸಿದರು. ರಾಜ್ಯ ಪೊಲೀಸ್ ಮಹಾನಿರ್ದೇಶಕ ಮುಕೇಶ್ ಸಿಂಗ್ ಅವರನ್ನು ಸ್ವಾಗತಿಸಿ, ಇನ್ನೂ ಭೂಗತರಾಗಿರುವವರು ಹಿಂಸೆಯ ಬದಲು ಮಾತುಕತೆಯ ದಾರಿ ಹಿಡಿಯಬೇಕು ಎಂದು ಕರೆ ನೀಡಿದರು. ಅಸ್ಸಾಂ ರೈಫಲ್ಸ್, ಸೇನೆ ಹಾಗೂ ರಾಜ್ಯ ಪೊಲೀಸರ ನಿರಂತರ ಸಂಪರ್ಕ ಪ್ರಯತ್ನದ ಫಲವಾಗಿ ಈ ಶರಣಾಗತಿ ನಡೆದಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ತಿಳಿಸಿದ್ದಾರೆ. ಅರ್ಹರಿಗೆ ಪುನರ್ವಸತಿ ಯೋಜನೆಯಡಿ ನಾಲ್ಕು ಲಕ್ಷ ರೂಪಾಯಿ ಠೇವಣಿ ಹಾಗೂ ಮೂರು ವರ್ಷಗಳ ಕಾಲ ಮಾಸಿಕ ಭತ್ಯೆ ಸಿಗಲಿದೆ.",
    "shots": [
     {
-     "line": "ಕಾವೇರಿ ನದಿಗೆ ಕರ್ನಾಟಕ ಉದ್ದೇಶಿಸಿರುವ",
-     "image": "https://video.twimg.com/amplify_video/2135000336578629632/vid/avc1/1920x1080/8TD3knL9yKKjNIvp.mp4?tag=29",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "start": 28
-    },
-    {
-     "line": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರಿಗೆ",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/pib_pm_winter_session_media_21dec.mp4",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1
-    },
-    {
-     "line": "ಕೆಳಭಾಗದ ರಾಜ್ಯವಾದ ತಮಿಳುನಾಡಿನ ಒಪ್ಪಿಗೆ",
-     "image": "https://pbs.twimg.com/media/HaERvU9aMAE8Xpn?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
+     "line": "ಮಣಿಪುರದಲ್ಲಿ ಶಾಂತಿಯತ್ತ ಮಹತ್ವದ ಹೆಜ್ಜೆಯಾಗಿ,",
+     "image": "https://video.twimg.com/amplify_video/2135379885107617792/vid/avc1/1080x1920/lOISct9VWY_jQ9GY.mp4",
+     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)",
+     "start": 22,
      "textimg": true
     },
     {
-     "line": "ಈ ಜಲವರ್ಷದಲ್ಲಿ ಈಗಾಗಲೇ ಸಂಕಷ್ಟದಲ್ಲಿರುವ",
-     "image": "https://pbs.twimg.com/media/HaESYCYa0AAVteO?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "textimg": true
+     "line": "ಮಣಿಪುರ ರೈಫಲ್ಸ್ ಕವಾಯತು ಮೈದಾನದಲ್ಲಿ",
+     "image": "https://pbs.twimg.com/media/HaJLatbacAA7bFz?format=jpg&name=large",
+     "credit": "ಮಣಿಪುರ ಪೊಲೀಸ್ (ಎಕ್ಸ್)"
     },
     {
-     "line": "ಅಣೆಕಟ್ಟು ವಿಷಯದ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು",
-     "image": "https://pbs.twimg.com/media/HaENS2XbsAAFEuH?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "textimg": true
+     "line": "ರಾಜ್ಯ ಪೊಲೀಸ್ ಮಹಾನಿರ್ದೇಶಕ ಮುಕೇಶ್",
+     "image": "https://pbs.twimg.com/media/HaJLYgWbIAEOMy6?format=jpg&name=large",
+     "credit": "ಮಣಿಪುರ ಪೊಲೀಸ್ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "",
    "place_query": "",
-   "topic_id": "2026-12-21-mekedatu-tn-cm-letter-pm",
+   "topic_id": "2026-12-22-manipur-kcp-153-cadres-surrender",
    "scope": "common",
-   "video_checked": [
-    "Mekedatu site footage: checked @CMOTamilnadu, @TNDIPRNEWS (X) since 20 Dec – letter posted as posters/press release only, no site video; Karnataka Water Resources not checked for site video (not needed for this line plan)."
-   ]
-  },
-  {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ವಾರಾಣಸಿ",
-   "place": "ವಾರಾಣಸಿ, ಉತ್ತರ ಪ್ರದೇಶ",
-   "icon": "health",
-   "headline": "ವಾರಾಣಸಿಯಲ್ಲಿ ನೂರು ಹಾಸಿಗೆಯ ಕಣ್ಣಿನ ಆಸ್ಪತ್ರೆ",
-   "headline_spoken": "ವಾರಾಣಸಿಯಲ್ಲಿ ನೂರು ಹಾಸಿಗೆಗಳ ಹೊಸ ಕಣ್ಣಿನ ಆಸ್ಪತ್ರೆಯನ್ನು ಪ್ರಧಾನಿ ಮೋದಿ ಉದ್ಘಾಟಿಸಿದ್ದಾರೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ನೂರು ಹಾಸಿಗೆಯ ಕಣ್ಣಿನ ಆಸ್ಪತ್ರೆ ಉದ್ಘಾಟನೆ",
-    "ಮೊದಲ ವರ್ಷ 15,000 ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ಗುರಿ",
-    "ವಾರಾಣಸಿ"
-   ],
-   "source": "Narendra Modi (X) 22 Dec posts 2135216290608628021 (programmes) and 2135262480402424063 (speech video); PIB India (X) 2135282159330213974 (3 crore patients, 36 lakh surgeries quote) and 2135255440816791976; PIB release PRID 2352319 (21 Dec, hospital details, Kamal Yojana, scooties); https://www.deccanherald.com/india/uttar-pradesh/pm-modi-inaugurates-eye-hospital-in-varanasi-2-4263289 (22 Dec 13:00); https://newsable.asianetnews.com/india/pm-modi-inaugurates-modern-eye-hospital-and-women-empowerment-schemes-articleshow-utsitof (22 Dec); ANI 22 Dec",
-   "body": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು ತಮ್ಮ ಲೋಕಸಭಾ ಕ್ಷೇತ್ರ ವಾರಾಣಸಿಗೆ ಭೇಟಿ ನೀಡಿದರು. ಅಲ್ಲಿ ಸದ್ಗುರು ನೇತ್ರ ಚಿಕಿತ್ಸಾಲಯ ಎಂಬ ನೂರು ಹಾಸಿಗೆಗಳ ಹೊಸ ಕಣ್ಣಿನ ಆಸ್ಪತ್ರೆಯನ್ನು ಅವರು ಉದ್ಘಾಟಿಸಿದರು. ಕಣ್ಣಿನ ಪೊರೆ, ರೆಟಿನಾ, ಕಾರ್ನಿಯಾ, ಗ್ಲುಕೋಮಾ ಹಾಗೂ ಮಕ್ಕಳ ಕಣ್ಣಿನ ಚಿಕಿತ್ಸೆ ಒಂದೇ ಸೂರಿನಡಿ ಸಿಗಲಿದ್ದು, ನೇತ್ರ ಭಂಡಾರವೂ ಇಲ್ಲಿರಲಿದೆ. ಮೊದಲ ವರ್ಷ ಹದಿನೈದು ಸಾವಿರ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ನಡೆಸುವ ಗುರಿ ಇದ್ದು, ಮುಂದೆ ವರ್ಷಕ್ಕೆ ಒಂದು ಲಕ್ಷಕ್ಕೆ ಏರಿಸುವ ಯೋಜನೆ ಇದೆ. ಈ ಅಭಿಯಾನದ ಉಚಿತ ನೇತ್ರ ಶಿಬಿರಗಳಿಂದ ಮೂರು ಕೋಟಿಗೂ ಹೆಚ್ಚು ರೋಗಿಗಳಿಗೆ ನೆರವಾಗಿದ್ದು, ಮೂವತ್ತಾರು ಲಕ್ಷ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ ನಡೆದಿವೆ ಎಂದು ಪ್ರಧಾನಿ ಹೇಳಿದರು. ನಗರದ ಮಹಿಳಾ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಮಹಿಳೆಯರಿಗೆ ರಾಜ್ಯ ಸರ್ಕಾರದ ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿಯ ಮೊದಲ ಕಂತು ಸಿಗಲಿದ್ದು, ಸುಮಾರು ಎರಡು ಸಾವಿರದ ಐನೂರು ಪ್ರತಿಭಾವಂತ ವಿದ್ಯಾರ್ಥಿನಿಯರಿಗೆ ಸ್ಕೂಟಿ ನೀಡಲಾಗುತ್ತದೆ.",
-   "shots": [
-    {
-     "line": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/narendramodi_varanasi_roadshow_25oct.mp4",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 15
-    },
-    {
-     "line": "ಅಲ್ಲಿ ಸದ್ಗುರು ನೇತ್ರ ಚಿಕಿತ್ಸಾಲಯ",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2135278569857363968/img/MU93VvH8gZJtnhlv.jpg",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಈ ಅಭಿಯಾನದ ಉಚಿತ ನೇತ್ರ",
-     "image": "https://pbs.twimg.com/amplify_video_thumb/2135254412629315584/img/Dv8kRZevRUw30Xb0.jpg",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-21-pm-varanasi-visit-women-schemes",
-   "scope": "common",
-   "video_checked": [
-    "X search 22 Dec (from:narendramodi OR from:PMOIndia OR from:PIB_India OR from:CMOfficeUP) Varanasi since:2026-12-22 – today's speech videos exist (@narendramodi 2135262480402424063, @PIB_India 2135255440816791976) but their mp4 could not be taken in this run, so the official Narendra Modi (X) Varanasi file video (25 Oct) plus today's PIB India (X) frames are used."
-   ],
    "strips": [
     {
-     "line": "ಮೊದಲ ವರ್ಷ ಹದಿನೈದು ಸಾವಿರ",
-     "title": "ಕಣ್ಣಿನ ಆಸ್ಪತ್ರೆ",
+     "line": "ಮಣಿಪುರ ರೈಫಲ್ಸ್ ಕವಾಯತು ಮೈದಾನದಲ್ಲಿ",
+     "title": "ಒಪ್ಪಿಸಿದ ಶಸ್ತ್ರಾಸ್ತ್ರ",
      "items": [
       [
-       "100",
-       "ಹಾಸಿಗೆಗಳು",
+       "153",
+       "ಶರಣಾದವರು",
        "gold"
       ],
       [
-       "15,000",
-       "ಮೊದಲ ವರ್ಷದ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆ",
+       "122",
+       "ಬಂದೂಕುಗಳು",
        "white"
       ],
       [
-       "1 ಲಕ್ಷ",
-       "ವಾರ್ಷಿಕ ಗುರಿ",
+       "800+",
+       "ಸುತ್ತು ಮದ್ದುಗುಂಡು",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "ಅರ್ಹರಿಗೆ ಪುನರ್ವಸತಿ ಯೋಜನೆಯಡಿ ನಾಲ್ಕು",
+     "title": "ಪುನರ್ವಸತಿ",
+     "items": [
+      [
+       "ರೂ. 4 ಲಕ್ಷ",
+       "ಠೇವಣಿ",
        "gold"
+      ],
+      [
+       "3 ವರ್ಷ",
+       "ಮಾಸಿಕ ಭತ್ಯೆ",
+       "white"
       ]
      ]
     }
+   ],
+   "video_checked": [
+    "X search in Chrome, 22 Dec 22:40 IST: (from:@PIB_India, @manipur_police, @official_dgar, @adgpi, @spearcorps) KCP since 21 Dec – PIB India video report of the ceremony (post 2135383255402926252) used; Manipur Police posted photos only."
    ]
   },
   {
@@ -326,41 +262,41 @@
    "tag": "ಸಂಸತ್",
    "place": "ನವದೆಹಲಿ",
    "icon": "news",
-   "headline": "ಸಂಸತ್ತಿನಲ್ಲಿ ಜಿಎಸ್‌ಟಿ ಮಸೂದೆ ಮಂಡನೆ",
-   "headline_spoken": "ಜಿ ಎಸ್ ಟಿ ಕಾನೂನು ತಿದ್ದುಪಡಿಯ ಮೂರು ಮಸೂದೆಗಳು ಸೇರಿ ಐದು ಮಸೂದೆಗಳ ಮಂಡನೆಯ ನಂತರ ಸಂಸತ್ ಅಧಿವೇಶನ ಎರಡನೇ ದಿನಕ್ಕೆ ಕಾಲಿಟ್ಟಿದೆ.",
+   "headline": "ಲೋಕಸಭೆ: 1.57 ಲಕ್ಷ ಕೋಟಿ ಪೂರಕ ಬೇಡಿಕೆಗೆ ಅಸ್ತು",
+   "headline_spoken": "ಒಂದು ಲಕ್ಷದ ಐವತ್ತೇಳು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗಳ ಹೆಚ್ಚುವರಿ ವೆಚ್ಚದ ಮೊದಲ ಕಂತಿನ ಪೂರಕ ಬೇಡಿಕೆಗಳಿಗೆ ಲೋಕಸಭೆ ಅನುಮೋದನೆ ನೀಡಿದೆ.",
    "data_story": true,
-   "stat": "",
-   "stat_label": "",
+   "stat": "1.57",
+   "stat_label": "ಲಕ್ಷ ಕೋಟಿ ರೂ.",
    "facts": [
-    "ಜಿಎಸ್‌ಟಿ ತಿದ್ದುಪಡಿಯ ಮೂರು ಮಸೂದೆ",
-    "ಹೆಚ್ಚುವರಿ ವೆಚ್ಚ ರೂ. 1.1 ಲಕ್ಷ ಕೋಟಿ",
-    "ನವದೆಹಲಿ"
+    "ರೂ. 1.57 ಲಕ್ಷ ಕೋಟಿ ಹೆಚ್ಚುವರಿ ವೆಚ್ಚ",
+    "ರಸಗೊಬ್ಬರ ಸಬ್ಸಿಡಿಗೆ ರೂ. 40,461 ಕೋಟಿ",
+    "ವಿನಿಯೋಗ ಮಸೂದೆಗೂ ಅಂಗೀಕಾರ"
    ],
-   "source": "https://indianexpress.com/article/india/parliament-winter-session-gst-bills-delhi-laws-anti-doping-amendment-2026-11015504/ (21 Dec, 5 bills incl. GST and anti-doping); https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece (21 Dec, tribal rights protests); https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece (21 Dec); https://indianexpress.com/article/india/new-parliament-building-cost-1275-crore-govt-rajya-sabha-mp-housing-plan-11015529/ (21 Dec, building cost); Livemint/Business Standard 21 Dec: Sitharaman introduces three GST amendment bills; Indian Express live: Rajya Sabha resumes 11 AM Tuesday",
-   "body": "ಗದ್ದಲದ ಆರಂಭದ ನಂತರ ಸಂಸತ್ತಿನ ಕಿರು ಚಳಿಗಾಲದ ಅಧಿವೇಶನ ಇಂದು ಎರಡನೇ ದಿನಕ್ಕೆ ಕಾಲಿಟ್ಟಿದೆ. ಸೋಮವಾರ ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಲೋಕಸಭೆಯಲ್ಲಿ ಸರಕು ಹಾಗೂ ಸೇವಾ ತೆರಿಗೆ ಕಾನೂನುಗಳ ತಿದ್ದುಪಡಿಯ ಮೂರು ಮಸೂದೆಗಳನ್ನು ಮಂಡಿಸಿದರು. ಉದ್ದೀಪನ ಮದ್ದು ತಡೆ ಕಾನೂನನ್ನು ಬಲಪಡಿಸುವ ಮಸೂದೆ ಸೇರಿ ಒಟ್ಟು ಐದು ಮಸೂದೆಗಳು ಮಂಡನೆಯಾಗಿವೆ. ಮುಖ್ಯವಾಗಿ ಸಬ್ಸಿಡಿಗಳಿಗಾಗಿ ಒಂದು ಲಕ್ಷದ ಹತ್ತು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ಹೆಚ್ಚುವರಿ ವೆಚ್ಚಕ್ಕೆ ಸರ್ಕಾರ ಅನುಮತಿ ಕೋರಿದೆ. ಬುಡಕಟ್ಟು ಹಕ್ಕುಗಳ ವಿಷಯದಲ್ಲಿ ಪ್ರತಿಪಕ್ಷಗಳ ಪ್ರತಿಭಟನೆಯಿಂದ ಎರಡೂ ಸದನಗಳ ಕಲಾಪಕ್ಕೆ ಅಡ್ಡಿಯಾಯಿತು. ಹೊಸ ಸಂಸತ್ ಭವನಕ್ಕೆ ಒಂಬತ್ತು ನೂರ ಎಪ್ಪತ್ತೊಂದು ಕೋಟಿ ರೂಪಾಯಿ ಅಂದಾಜಿನ ಬದಲು ಒಂದು ಸಾವಿರದ ಇನ್ನೂರ ಎಪ್ಪತ್ತೈದು ಕೋಟಿ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗಿದೆ ಎಂದು ಸರ್ಕಾರ ರಾಜ್ಯಸಭೆಗೆ ತಿಳಿಸಿದೆ.",
+   "source": "ANI 22 Dec 21:43 IST 'Lok Sabha passes first batch of Supplementary Demands for Grants for 2026-27'; Business Upturn 22 Dec (gross 1,57,702.19 cr, net cash 1,10,426.60 cr, fertilisers 40,461.18 cr, food ~12,689 cr, defence net ~18,063 cr); RatedNews (Appropriation Bill passed)",
+   "body": "ಸಂಸತ್ತಿನ ಚಳಿಗಾಲದ ಅಧಿವೇಶನದಲ್ಲಿ ಪ್ರಸಕ್ತ ಹಣಕಾಸು ವರ್ಷದ ಮೊದಲ ಕಂತಿನ ಪೂರಕ ಅನುದಾನ ಬೇಡಿಕೆಗಳಿಗೆ ಲೋಕಸಭೆ ಮಂಗಳವಾರ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ. ಒಟ್ಟು ಒಂದು ಲಕ್ಷದ ಐವತ್ತೇಳು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗಳ ಹೆಚ್ಚುವರಿ ವೆಚ್ಚಕ್ಕೆ ಅನುಮತಿ ಕೋರಲಾಗಿತ್ತು, ಇದರಲ್ಲಿ ನಿವ್ವಳ ನಗದು ವೆಚ್ಚ ಸುಮಾರು ಒಂದು ಲಕ್ಷದ ಹತ್ತು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ. ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಮಂಡಿಸಿದ ಈ ಬೇಡಿಕೆಗಳಲ್ಲಿ ರಸಗೊಬ್ಬರ ಸಬ್ಸಿಡಿಗೆ ಅತಿ ಹೆಚ್ಚು, ಅಂದರೆ ನಲವತ್ತು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ಮೊತ್ತ ಮೀಸಲಾಗಿದೆ. ಆಹಾರ ಸಬ್ಸಿಡಿಗೆ ಸುಮಾರು ಹನ್ನೆರಡು ಸಾವಿರದ ಏಳು ನೂರ ಕೋಟಿ ರೂಪಾಯಿ ಹಾಗೂ ರಕ್ಷಣಾ ಸೇವೆಗಳಿಗೆ ಹದಿನೆಂಟು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ನಿಗದಿಯಾಗಿದೆ. ಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿನಿಯೋಗ ಮಸೂದೆಯನ್ನೂ ಲೋಕಸಭೆ ಅಂಗೀಕರಿಸಿದ್ದು, ಈ ಮೊತ್ತವನ್ನು ಸಂಚಿತ ನಿಧಿಯಿಂದ ಬಳಸಲು ದಾರಿ ಸುಗಮವಾಗಿದೆ.",
    "shots": [
     {
-     "line": "ಗದ್ದಲದ ಆರಂಭದ ನಂತರ ಸಂಸತ್ತಿನ",
+     "line": "ಸಂಸತ್ತಿನ ಚಳಿಗಾಲದ ಅಧಿವೇಶನದಲ್ಲಿ ಪ್ರಸಕ್ತ",
      "image": "https://pbs.twimg.com/media/HYm9JwTa8AAB8ef?format=jpg&name=large",
      "credit": "ಸಂಸದ್ ಟಿವಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
      "textimg": true
     },
     {
-     "line": "ಸೋಮವಾರ ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ",
+     "line": "ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/sansadtv_sitharaman_question_hour_21dec.mp4",
      "credit": "ಸಂಸದ್ ಟಿವಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 2,
      "textimg": true
     },
     {
-     "line": "ಉದ್ದೀಪನ ಮದ್ದು ತಡೆ ಕಾನೂನನ್ನು",
+     "line": "ಆಹಾರ ಸಬ್ಸಿಡಿಗೆ ಸುಮಾರು ಹನ್ನೆರಡು",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/sansadtv_rijiju_lok_sabha_21dec.mp4",
      "credit": "ಸಂಸದ್ ಟಿವಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 2,
      "textimg": true
     },
     {
-     "line": "ಹೊಸ ಸಂಸತ್ ಭವನಕ್ಕೆ ಒಂಬತ್ತು",
+     "line": "ಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿನಿಯೋಗ ಮಸೂದೆಯನ್ನೂ",
      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
      "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
     }
@@ -371,145 +307,42 @@
    "scope": "common",
    "strips": [
     {
-     "line": "ಮುಖ್ಯವಾಗಿ ಸಬ್ಸಿಡಿಗಳಿಗಾಗಿ ಒಂದು ಲಕ್ಷದ",
-     "title": "ಹೆಚ್ಚುವರಿ ವೆಚ್ಚ",
+     "line": "ಒಟ್ಟು ಒಂದು ಲಕ್ಷದ ಐವತ್ತೇಳು",
+     "title": "ಪೂರಕ ಬೇಡಿಕೆ",
      "items": [
       [
-       "ರೂ. 1.1 ಲಕ್ಷ ಕೋಟಿ",
-       "ಮುಖ್ಯವಾಗಿ ಸಬ್ಸಿಡಿ",
+       "ರೂ. 1.57 ಲಕ್ಷ ಕೋಟಿ",
+       "ಒಟ್ಟು",
        "gold"
+      ],
+      [
+       "ರೂ. 1.10 ಲಕ್ಷ ಕೋಟಿ",
+       "ನಿವ್ವಳ ನಗದು",
+       "white"
       ]
      ]
     },
     {
-     "line": "ಹೊಸ ಸಂಸತ್ ಭವನಕ್ಕೆ ಒಂಬತ್ತು",
-     "title": "ಹೊಸ ಸಂಸತ್ ಭವನ",
+     "line": "ಆಹಾರ ಸಬ್ಸಿಡಿಗೆ ಸುಮಾರು ಹನ್ನೆರಡು",
+     "title": "ಪ್ರಮುಖ ಹಂಚಿಕೆ",
      "items": [
       [
-       "ರೂ. 971 ಕೋಟಿ",
-       "ಅಂದಾಜು",
+       "ರೂ. 40,461 ಕೋ",
+       "ರಸಗೊಬ್ಬರ",
+       "gold"
+      ],
+      [
+       "ರೂ. 12,689 ಕೋ",
+       "ಆಹಾರ",
        "white"
       ],
       [
-       "ರೂ. 1,275 ಕೋಟಿ",
-       "ನಿಜವಾದ ವೆಚ್ಚ",
-       "red"
+       "ರೂ. 18,063 ಕೋ",
+       "ರಕ್ಷಣೆ",
+       "white"
       ]
      ]
     }
-   ]
-  },
-  {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ವಿದೇಶಾಂಗ",
-   "place": "ನವದೆಹಲಿ",
-   "icon": "globe",
-   "headline": "ಪ್ರಧಾನಿ ಪ್ರವಾಸ: ಮೂರು ವ್ಯಾಪಾರ ಒಪ್ಪಂದ",
-   "headline_spoken": "ಪ್ರಧಾನಿಯವರ ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸ ಭಾರತಕ್ಕೆ ಮೂರು ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳನ್ನು ತಂದಿದೆ ಎಂದು ಜೈಶಂಕರ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸ, ಮೂರು ಒಪ್ಪಂದ",
-    "ಐರೋಪ್ಯ ಒಕ್ಕೂಟದೊಂದಿಗೆ ದೊಡ್ಡ ಎಫ್‌ಟಿಎ",
-    "ನವದೆಹಲಿ"
-   ],
-   "source": "https://x.com/MEAIndia/status/2135087427694068178 (Lok Sabha statement video 21 Dec); https://www.businesstoday.in/india/story/we-engage-with-all-but-choose-our-own-path-jaishankar-on-pms-trips-new-trade-deals-574722-2026-12-21; https://newsonair.gov.in/eam-s-jaishankar-says-in-lok-sabha-indias-approach-to-global-uncertainty-has-been-to-de-risk-and-diversify-its-economic-partnerships/; https://x.com/narendramodi/status/2132601409166348567",
-   "body": "ಇತ್ತೀಚಿನ ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸದಿಂದ ಭಾರತಕ್ಕೆ ಮೂರು ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳ ಹ್ಯಾಟ್ರಿಕ್ ಸಿಕ್ಕಿದೆ ಎಂದು ವಿದೇಶಾಂಗ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದ್ದಾರೆ. ಈ ತಿಂಗಳು ಎಂಟು ದಿನಗಳ ಅವಧಿಯಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಚೆಕ್ ಗಣರಾಜ್ಯ, ಕೆನಡಾ, ಅಮೆರಿಕ ಹಾಗೂ ಬೆಲ್ಜಿಯಂಗೆ ಭೇಟಿ ನೀಡಿದ್ದರು. ಪ್ರಾಗ್‌ನಲ್ಲಿ ಚೆಕ್ ಗಣರಾಜ್ಯದೊಂದಿಗಿನ ಸಂಬಂಧವನ್ನು ಪೂರ್ಣ ಕಾರ್ಯತಂತ್ರದ ಪಾಲುದಾರಿಕೆಗೆ ಏರಿಸಿ ಏಳು ಒಪ್ಪಂದಗಳಿಗೆ ಸಹಿ ಹಾಕಲಾಯಿತು. ಕೆನಡಾದೊಂದಿಗೆ ರಕ್ಷಣೆ ಹಾಗೂ ಇಂಧನ ಸಹಕಾರ ಮತ್ತು ಭಯೋತ್ಪಾದನೆ ವಿರುದ್ಧ ಜಂಟಿ ಕಾರ್ಯಪಡೆ ರಚನೆಗೆ ಭಾರತ ಒಪ್ಪಿದೆ. ಮಿಯಾಮಿಯಲ್ಲಿ ನಡೆದ ಜಿ ಇಪ್ಪತ್ತು ಶೃಂಗಸಭೆಯ ಸಂದರ್ಭದಲ್ಲಿ ಭಾರತ ಹಾಗೂ ಅಮೆರಿಕ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಪೂರ್ಣಗೊಳಿಸಿವೆ. ಬ್ರಸೆಲ್ಸ್‌ನಲ್ಲಿ ಭಾರತ ಹಾಗೂ ಐರೋಪ್ಯ ಒಕ್ಕೂಟ ದೇಶದ ಇತಿಹಾಸದಲ್ಲೇ ಅತಿ ದೊಡ್ಡ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿವೆ.",
-   "shots": [
-    {
-     "line": "ಇತ್ತೀಚಿನ ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸದಿಂದ",
-     "image": "https://video.twimg.com/amplify_video/2135085214997319681/vid/avc1/1920x1080/L0UjasvnCqprRdDb.mp4?tag=29",
-     "credit": "ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ (ಎಕ್ಸ್)",
-     "start": 60
-    },
-    {
-     "line": "ಈ ತಿಂಗಳು ಎಂಟು ದಿನಗಳ",
-     "image": "https://pbs.twimg.com/media/HZO0R5QbIAAPzyY?format=jpg&name=large",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಪ್ರಾಗ್‌ನಲ್ಲಿ ಚೆಕ್ ಗಣರಾಜ್ಯದೊಂದಿಗಿನ ಸಂಬಂಧವನ್ನು",
-     "image": "https://pbs.twimg.com/media/HZO0R5ObYAAdbGM?format=jpg&name=large",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಕೆನಡಾದೊಂದಿಗೆ ರಕ್ಷಣೆ ಹಾಗೂ ಇಂಧನ",
-     "image": "https://pbs.twimg.com/media/HZYzsBdaUAEsELc?format=jpg&name=large",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಮಿಯಾಮಿಯಲ್ಲಿ ನಡೆದ ಜಿ ಇಪ್ಪತ್ತು",
-     "image": "https://pbs.twimg.com/media/HZiFhkHaUAA5EtP?format=jpg&name=large",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಬ್ರಸೆಲ್ಸ್‌ನಲ್ಲಿ ಭಾರತ ಹಾಗೂ ಐರೋಪ್ಯ",
-     "image": "https://pbs.twimg.com/media/HZrKFZ9aQAAABpv?format=jpg&name=large",
-     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-21-jaishankar-lok-sabha-pm-tour",
-   "scope": "common"
-  },
-  {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ರಕ್ಷಣೆ",
-   "place": "ನವದೆಹಲಿ",
-   "icon": "shield",
-   "headline": "ಈಜಿಪ್ಟ್ ರಕ್ಷಣಾ ಸಚಿವರೊಂದಿಗೆ ರಾಜನಾಥ್ ಮಾತುಕತೆ",
-   "headline_spoken": "ಈಜಿಪ್ಟ್‌ನ ರಕ್ಷಣಾ ಸಚಿವರೊಂದಿಗೆ ರಾಜನಾಥ್ ಸಿಂಗ್ ನವದೆಹಲಿಯಲ್ಲಿ ಮಾತುಕತೆ ನಡೆಸಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ರಕ್ಷಣಾ ಉಪಕರಣ ಜಂಟಿ ತಯಾರಿಕೆ ಚರ್ಚೆ",
-    "ಮೊದಲ ಭಾರತ ಭೇಟಿ",
-    "ನವದೆಹಲಿ"
-   ],
-   "source": "https://x.com/rajnathsingh/status/2135010556881031227 (Rajnath Singh, 21 Dec); https://x.com/PIB_India/status/2135234519347392704 (PIB, 22 Dec); https://www.freepressjournal.in/business/dm-rajnath-singh-holds-talks-with-egyptian-defence-minister-emphasises-joint-production-indian-ocean-stability (21 Dec); https://www.deccanchronicle.com/nation/rajnath-to-hold-defence-talks-with-egyptian-counterpart-2015811 (preview); common/research/2026-12-20-egypt-defence-minister-india-visit.md",
-   "body": "ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್ ಅವರು ಮೊದಲ ಬಾರಿ ಭಾರತಕ್ಕೆ ಬಂದಿರುವ ಈಜಿಪ್ಟ್‌ನ ರಕ್ಷಣಾ ಸಚಿವ ಲೆಫ್ಟಿನೆಂಟ್ ಜನರಲ್ ಅಶ್ರಫ್ ಸಲೇಂ ಜಾಹೆರ್ ಅವರೊಂದಿಗೆ ನವದೆಹಲಿಯಲ್ಲಿ ಮಾತುಕತೆ ನಡೆಸಿದರು. ಜಂಟಿ ಉದ್ಯಮಗಳು ಹಾಗೂ ತಂತ್ರಜ್ಞಾನ ಹಂಚಿಕೆಯ ಮೂಲಕ ರಕ್ಷಣಾ ಉಪಕರಣಗಳನ್ನು ಒಟ್ಟಾಗಿ ತಯಾರಿಸುವ ಬಗ್ಗೆ ಇಬ್ಬರೂ ಚರ್ಚಿಸಿದರು. ಈಜಿಪ್ಟ್ ಪ್ರಮುಖ ಕಾರ್ಯತಂತ್ರದ ಪಾಲುದಾರ ದೇಶ ಎಂದ ರಾಜನಾಥ್ ಸಿಂಗ್, ಹಿಂದೂ ಮಹಾಸಾಗರದಲ್ಲಿನ ಶಾಂತಿ ಎರಡೂ ದೇಶಗಳಿಗೆ ಹಿತ ಎಂದರು. ತಮ್ಮ ದೇಶದ ಸಶಸ್ತ್ರ ಪಡೆಗಳ ಮುಖ್ಯಸ್ಥರೂ ಆಗಿರುವ ಈಜಿಪ್ಟ್ ಸಚಿವರಿಗೆ ಗೌರವ ರಕ್ಷೆ ನೀಡಲಾಯಿತು. ಮೂರು ವರ್ಷಗಳ ಹಿಂದೆ ಎರಡೂ ದೇಶಗಳು ಕಾರ್ಯತಂತ್ರದ ಪಾಲುದಾರರಾಗಿದ್ದು, ಅವರ ವಿಶೇಷ ಪಡೆಗಳು ಸೈಕ್ಲೋನ್ ಎಂಬ ಸಮರಾಭ್ಯಾಸದಲ್ಲಿ ಜೊತೆಯಾಗಿ ತರಬೇತಿ ಪಡೆಯುತ್ತವೆ. ನಾಲ್ಕು ವರ್ಷಗಳ ಹಿಂದೆ ಈಜಿಪ್ಟ್‌ನಲ್ಲಿ ಸಹಿ ಹಾಕಿದ್ದ ರಕ್ಷಣಾ ಒಪ್ಪಂದವನ್ನೂ ರಾಜನಾಥ್ ಸಿಂಗ್ ನೆನಪಿಸಿಕೊಂಡರು.",
-   "shots": [
-    {
-     "line": "ರಕ್ಷಣಾ ಸಚಿವ ರಾಜನಾಥ್ ಸಿಂಗ್",
-     "image": "https://pbs.twimg.com/media/HaETgQQbEAAdxK8?format=jpg&name=large",
-     "credit": "ರಾಜನಾಥ್ ಸಿಂಗ್ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಜಂಟಿ ಉದ್ಯಮಗಳು ಹಾಗೂ ತಂತ್ರಜ್ಞಾನ",
-     "image": "https://pbs.twimg.com/media/HaHe0MebEAA3F1d?format=jpg&name=large",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಈಜಿಪ್ಟ್ ಪ್ರಮುಖ ಕಾರ್ಯತಂತ್ರದ ಪಾಲುದಾರ",
-     "image": "https://pbs.twimg.com/media/HaHe3RqbMAAksNp?format=jpg&name=large",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ತಮ್ಮ ದೇಶದ ಸಶಸ್ತ್ರ ಪಡೆಗಳ",
-     "image": "https://pbs.twimg.com/media/HaHe_gbbIAApYDy?format=jpg&name=large",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಮೂರು ವರ್ಷಗಳ ಹಿಂದೆ ಎರಡೂ",
-     "image": "https://video.twimg.com/ext_tw_video/2041788945261019136/pu/vid/avc1/1920x1080/K8MyqsTxCyba1sRV.mp4",
-     "credit": "ಭಾರತೀಯ ಸೇನೆ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 46
-    },
-    {
-     "line": "ನಾಲ್ಕು ವರ್ಷಗಳ ಹಿಂದೆ ಈಜಿಪ್ಟ್‌ನಲ್ಲಿ",
-     "image": "https://pbs.twimg.com/media/HaHe6OxbAAAhbtr?format=jpg&name=large",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-20-egypt-defence-minister-india-visit",
-   "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 10:30 IST: (Egypt OR Zaher) from:@rajnathsingh, @DefenceMinIndia, @adgpi, @PIB_India, @IndiaInEgypt, @EgyptinIndia since 20 Dec – meeting posted as photos only; ADG PI Indian Army (X) Exercise Cyclone video used as file video for the exercise line."
    ]
   },
   {
@@ -517,134 +350,46 @@
    "tag": "ಗಣಿ ದುರಂತ",
    "place": "ಅಸನ್ಸೋಲ್, ಪಶ್ಚಿಮ ಬಂಗಾಳ",
    "icon": "alert",
-   "headline": "ಚಿನಾಕುರಿ ಗಣಿ: ಉದ್ಯೋಗ ಖಾತರಿಗೆ ಕುಟುಂಬಗಳ ಪಟ್ಟು",
-   "headline_spoken": "ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ದುರಂತದಲ್ಲಿ ಮೃತಪಟ್ಟವರ ಕುಟುಂಬಗಳು ಉದ್ಯೋಗ ಖಾತರಿ ಸಿಗುವವರೆಗೆ ಶವ ಪಡೆಯಲು ನಿರಾಕರಿಸಿವೆ.",
+   "headline": "ಚಿನಾಕುರಿ: ಉದ್ಯೋಗ ಭರವಸೆ, ಮೃತದೇಹ ಸ್ವೀಕಾರ",
+   "headline_spoken": "ಚಿನಾಕುರಿ ಗಣಿ ದುರಂತದ ಮೃತರ ಕುಟುಂಬಗಳಿಗೆ ಕಾಯಂ ಉದ್ಯೋಗದ ಲಿಖಿತ ಭರವಸೆ ಸಿಕ್ಕ ನಂತರ ಕುಟುಂಬಗಳು ಮೃತದೇಹಗಳನ್ನು ಸ್ವೀಕರಿಸಿವೆ.",
    "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ಆರು ಕಾರ್ಮಿಕರ ಕುಟುಂಬಗಳಿಂದ ಶವ ನಿರಾಕರಣೆ",
-    "ಇನ್ನೂ ಇಪ್ಪತ್ತು ಮಂದಿ ಸಿಲುಕಿರುವ ಶಂಕೆ",
-    "ಪಶ್ಚಿಮ ಬಂಗಾಳ"
+    "ಮೃತರ ಕುಟುಂಬಕ್ಕೆ ಕಾಯಂ ಉದ್ಯೋಗ ಭರವಸೆ",
+    "ಡಿಎನ್‌ಎ ಮೂಲಕ 17 ಕಾರ್ಮಿಕರ ಗುರುತು",
+    "ರಕ್ಷಣಾ ಕಾರ್ಯ ಮುಂದುವರಿಕೆ"
    ],
-   "source": "The New Indian Express 21 Dec 'Six families reject bodies over Coal India jobs row; 20 feared trapped': https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQm81MHg1czVJT2ZsTS03eG9BM0lDWlJ6a0JBYW43eUgzcWhHN09IczBYQk5zUFVhTGp1ZFl4alU2UDIzekxWNVctR0RiVGpwcVdVdDN1OFI5b3pkV3N3UXhqSm9ZUmRNdEp0UnBNNnZrQ2JzU01tUEY5Ql9obXlYX1NwNEJNYjhaTGxRWHNHZnNqTDhyNjEyYVdLZUxyc2w1ZDc4S1JVWnpHR1lkX3hXQ0hUUmFtYm1XZHRQUmFobDBfRjhwYTJOcV8wR2dZcklZaUlLUDRlcDNMUW5UeGpYWllEeDJZajZicVFYMA?oc=5 ; Telegraph India 21 Dec 'Families of six dead workers refuse bodies, demand written job assurance' and 'Private firm director arrested in Gujarat': https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRXlGMU1iQzZnX3VuMEVlR1RkUElQMGh6eDlyM0g0OFZ1Y3lIUnE0Zm9Jd2w3ZGFhM1YwOUcyN3J5S1U2b2l2UEpNaER4ZV9IYW5VRjFzRGdPbkFEX0dDUmtrVjU3V1M3UjlydlpRMG91eXEyS2xmV2ZKYnUxSFd2MDBVb1FueEVWbTRKUkZRTF9HNDdXYU9xVkxuNnFkbDVRV0VuNXg4SEFJUE45WUxuZjdvMkE0Vk9JLW9KSVVEWHZjSWh1bXd2V0JNMGNDVEVfUHc?oc=5 ; https://www.thehansindia.com/news/national/tension-erupts-outside-bengal-coal-mine-as-police-clash-with-families-of-trapped-workers-1151438 ; Reuters 21 Dec 'families clash with police as rescue drags into ninth day'; Business Standard 21 Dec ECL CMD Satish Jha 'didn't have full operational control'; MillenniumPost 21 Dec toxic gases hamper rescue",
-   "body": "ಒಂದು ವಾರಕ್ಕೂ ಹೆಚ್ಚು ಕಾಲದಿಂದ ರಕ್ಷಣಾ ಕಾರ್ಯ ನಡೆಯುತ್ತಿರುವ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿಯಲ್ಲಿ ಆಕ್ರೋಶ ಹೆಚ್ಚುತ್ತಿದೆ. ಕೋಲ್ ಇಂಡಿಯಾ ಉದ್ಯೋಗದ ಲಿಖಿತ ಭರವಸೆ ನೀಡುವವರೆಗೆ ಶವಗಳನ್ನು ಪಡೆಯುವುದಿಲ್ಲ ಎಂದು ಮೃತಪಟ್ಟ ಆರು ಕಾರ್ಮಿಕರ ಕುಟುಂಬಗಳು ಪಟ್ಟು ಹಿಡಿದಿವೆ. ನಾಪತ್ತೆಯಾದವರ ಸಂಬಂಧಿಕರು ಗಣಿಯ ಬಳಿ ಪೊಲೀಸರೊಂದಿಗೆ ಘರ್ಷಣೆ ನಡೆಸಿದ್ದು, ತಮಗೆ ಪರಿಹಾರವಲ್ಲ, ಮಾಹಿತಿ ಬೇಕು ಎಂದು ಹೇಳುತ್ತಿದ್ದಾರೆ. ವಿಷಾನಿಲ ಹಾಗೂ ನೀರಿನಿಂದ ರಕ್ಷಣಾ ಕಾರ್ಯ ನಿಧಾನವಾಗಿದ್ದು, ಸುಮಾರು ಇಪ್ಪತ್ತು ಕಾರ್ಮಿಕರು ಇನ್ನೂ ಒಳಗೆ ಸಿಲುಕಿರುವ ಆತಂಕವಿದೆ. ಗಣಿ ನಿರ್ವಹಣಾ ಕಂಪನಿಯ ನಿರ್ದೇಶಕರೊಬ್ಬರನ್ನು ಪೊಲೀಸರು ಗುಜರಾತ್‌ನಲ್ಲಿ ಬಂಧಿಸಿದ್ದಾರೆ. ಗಣಿಯ ಸಂಪೂರ್ಣ ಕಾರ್ಯಾಚರಣೆಯ ನಿಯಂತ್ರಣ ಆ ಕಂಪನಿಯ ಬಳಿ ಇರಲಿಲ್ಲ ಎಂದು ಈಸ್ಟರ್ನ್ ಕೋಲ್‌ಫೀಲ್ಡ್ಸ್ ಮುಖ್ಯಸ್ಥರು ಹೇಳಿದ್ದಾರೆ.",
+   "source": "Business Standard 22 Dec 'Six families receive bodies after 10 days of anguish'; BusinessToday 22 Dec 'ECL agrees to give permanent jobs to kin'; Varthabharati 22 Dec; Millennium Post 23 Dec (17 identified by DNA, 12 bodies handed over)",
+   "body": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು ಗಣಿ ಸ್ಫೋಟದಲ್ಲಿ ಮೃತಪಟ್ಟ ಕಾರ್ಮಿಕರ ಕುಟುಂಬಗಳ ಪಟ್ಟಿಗೆ ಕೊನೆಗೂ ಫಲ ಸಿಕ್ಕಿದೆ. ಪ್ರತಿ ಮೃತ ಕಾರ್ಮಿಕನ ಕುಟುಂಬದ ಒಬ್ಬ ಅರ್ಹ ಸದಸ್ಯರಿಗೆ ಕಾಯಂ ಉದ್ಯೋಗ ನೀಡುವುದಾಗಿ ಕೋಲ್ ಇಂಡಿಯಾದ ಅಂಗಸಂಸ್ಥೆ ಈಸ್ಟರ್ನ್ ಕೋಲ್‌ಫೀಲ್ಡ್ಸ್ ಲಿಖಿತ ಭರವಸೆ ನೀಡಿದೆ. ಇದರ ಬೆನ್ನಲ್ಲೇ ಹತ್ತು ದಿನಗಳ ಸಂಕಟದ ನಂತರ ಕುಟುಂಬಗಳು ಮೃತದೇಹಗಳನ್ನು ಸ್ವೀಕರಿಸಿ ಅಂತಿಮ ಸಂಸ್ಕಾರಕ್ಕೆ ಕೊಂಡೊಯ್ದಿವೆ. ಡಿ ಎನ್ ಎ ಪರೀಕ್ಷೆಯಿಂದ ಇದುವರೆಗೆ ಹದಿನೇಳು ಕಾರ್ಮಿಕರ ಗುರುತು ಪತ್ತೆಯಾಗಿದ್ದು, ಉಳಿದವರ ಗುರುತಿನ ಕೆಲಸ ಮುಂದುವರಿದಿದೆ. ವಿಷಾನಿಲ ಹಾಗೂ ನೀರಿನ ಸಮಸ್ಯೆಯ ನಡುವೆಯೂ ಗಣಿಯೊಳಗೆ ಸಿಲುಕಿರುವವರ ಪತ್ತೆಗೆ ರಕ್ಷಣಾ ಕಾರ್ಯ ಮುಂದುವರಿದಿದೆ.",
    "shots": [
     {
-     "line": "ಒಂದು ವಾರಕ್ಕೂ ಹೆಚ್ಚು ಕಾಲದಿಂದ",
+     "line": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಚಿನಾಕುರಿ ಕಲ್ಲಿದ್ದಲು",
      "image": "https://pbs.twimg.com/media/HZwMIlabEAAZUob?format=jpg&name=large",
      "credit": "ಜಿ ಕಿಶನ್ ರೆಡ್ಡಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
-     "line": "ವಿಷಾನಿಲ ಹಾಗೂ ನೀರಿನಿಂದ ರಕ್ಷಣಾ",
-     "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
-     "credit": "ಜಿ ಕಿಶನ್ ರೆಡ್ಡಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1
-    },
-    {
-     "line": "ಗಣಿಯ ಸಂಪೂರ್ಣ ಕಾರ್ಯಾಚರಣೆಯ ನಿಯಂತ್ರಣ",
+     "line": "ಪ್ರತಿ ಮೃತ ಕಾರ್ಮಿಕನ ಕುಟುಂಬದ",
      "image": "https://pbs.twimg.com/media/HZuS37xa4AAPe9E?format=jpg&name=large",
      "credit": "ಈಸ್ಟರ್ನ್ ಕೋಲ್‌ಫೀಲ್ಡ್ಸ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
      "textimg": true
+    },
+    {
+     "line": "ಡಿ ಎನ್ ಎ ಪರೀಕ್ಷೆಯಿಂದ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/kannada/pictures/coalindia_chinakuri_inaug_file.jpg",
+     "credit": "ಕೋಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ವಿಷಾನಿಲ ಹಾಗೂ ನೀರಿನ ಸಮಸ್ಯೆಯ",
+     "image": "https://video.twimg.com/amplify_video/2132873048533688320/vid/avc1/848x478/F4mj8rMq-AAbZQCr.mp4",
+     "credit": "ಜಿ ಕಿಶನ್ ರೆಡ್ಡಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1
     }
    ],
    "image_query": "",
    "place_query": "",
    "topic_id": "2026-12-22-chinakuri-families-refuse-bodies",
    "scope": "common"
-  },
-  {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ವಿಶ್ವಸಂಸ್ಥೆ",
-   "place": "ನ್ಯೂಯಾರ್ಕ್, ಅಮೆರಿಕ",
-   "icon": "globe",
-   "headline": "ವಿಶ್ವಸಂಸ್ಥೆ ಹಂಗಾಮಿ ಮುಖ್ಯಸ್ಥೆಯಾಗಿ ಪೊಲಾರ್ಡ್",
-   "headline_spoken": "ವಿಶ್ವಸಂಸ್ಥೆಯ ಹಂಗಾಮಿ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಅವರ ಹೆಸರನ್ನು ಭದ್ರತಾ ಮಂಡಳಿ ಶಿಫಾರಸು ಮಾಡಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಹಂಗಾಮಿ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿಯಾಗಿ ಶಿಫಾರಸು",
-    "ಎರಡು ತಿಂಗಳ ಅವಧಿ",
-    "ನ್ಯೂಯಾರ್ಕ್"
-   ],
-   "source": "https://news.un.org/en/story/2026/12/1169042 (21 Dec); https://www.yahoo.com/news/world/articles/security-council-recommends-senior-un-210930828.html (21 Dec, AP); https://jewishinsider.com/2026/12/un-security-council-catherine-pollard-temporary-secretary-general/ (21 Dec)",
-   "body": "ಆಂಟೋನಿಯೊ ಗುಟೆರಸ್ ಅವರ ಉತ್ತರಾಧಿಕಾರಿ ಆಯ್ಕೆಯಲ್ಲಿ ಸದಸ್ಯ ರಾಷ್ಟ್ರಗಳ ನಡುವೆ ಒಮ್ಮತ ಮೂಡದ ಕಾರಣ, ಹಿರಿಯ ಅಧಿಕಾರಿ ಕ್ಯಾಥರೀನ್ ಪೊಲಾರ್ಡ್ ಅವರನ್ನು ಹಂಗಾಮಿ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿಯಾಗಿ ವಿಶ್ವಸಂಸ್ಥೆ ಭದ್ರತಾ ಮಂಡಳಿ ಶಿಫಾರಸು ಮಾಡಿದೆ. ಅಂತಿಮ ನಿರ್ಧಾರ ಈಗ ನೂರ ತೊಂಬತ್ಮೂರು ಸದಸ್ಯ ರಾಷ್ಟ್ರಗಳ ಮಹಾಸಭೆಯ ಕೈಯಲ್ಲಿದೆ. ನೇಮಕವಾದರೆ ಪೊಲಾರ್ಡ್ ಅವರು ಹೊಸ ವರ್ಷದ ಆರಂಭದಿಂದ ಎರಡು ತಿಂಗಳು ಹುದ್ದೆಯಲ್ಲಿರಲಿದ್ದಾರೆ. ನಿರ್ಣಯದ ಪ್ರಕಾರ ಅವರು ಕಾಯಂ ಪ್ರಧಾನ ಕಾರ್ಯದರ್ಶಿ ಹುದ್ದೆಗೆ ಸ್ಪರ್ಧಿಸುವಂತಿಲ್ಲ. ಗಯಾನಾ ದೇಶದ ಪೊಲಾರ್ಡ್ ಅವರು ಸಾವಿರದ ಒಂಬತ್ತು ನೂರ ಎಂಬತ್ತೊಂಬತ್ತರಲ್ಲಿ ವಿಶ್ವಸಂಸ್ಥೆ ಸೇರಿದ್ದು, ಈಗ ಅದರ ನಿರ್ವಹಣಾ ಕಾರ್ಯತಂತ್ರ ವಿಭಾಗದ ಮುಖ್ಯಸ್ಥರಾಗಿದ್ದಾರೆ. ಗುಟೆರಸ್ ಅವರ ಐದು ವರ್ಷಗಳ ಎರಡನೇ ಅವಧಿ ಈ ತಿಂಗಳ ಕೊನೆಗೆ ಮುಕ್ತಾಯವಾಗುತ್ತದೆ.",
-   "shots": [
-    {
-     "line": "ಆಂಟೋನಿಯೊ ಗುಟೆರಸ್ ಅವರ ಉತ್ತರಾಧಿಕಾರಿ",
-     "image": "https://cdnapisec.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_rn8i72qo/format/url/protocol/https/flavorParamId/43/a.mp4",
-     "credit": "ವಿಶ್ವಸಂಸ್ಥೆ ವೆಬ್ ಟಿವಿ",
-     "start": 5
-    },
-    {
-     "line": "ಅಂತಿಮ ನಿರ್ಧಾರ ಈಗ ನೂರ",
-     "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/09-04-2026_UNP_SG_nameplate.jpg/image560x340cropped.jpg",
-     "credit": "ವಿಶ್ವಸಂಸ್ಥೆ • ಕಡತ ಚಿತ್ರ",
-     "textimg": true
-    },
-    {
-     "line": "ನಿರ್ಣಯದ ಪ್ರಕಾರ ಅವರು ಕಾಯಂ",
-     "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image1170x530cropped.jpg",
-     "credit": "ವಿಶ್ವಸಂಸ್ಥೆ"
-    },
-    {
-     "line": "ಗಯಾನಾ ದೇಶದ ಪೊಲಾರ್ಡ್ ಅವರು",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/70th_Anniversary_of_Austria%E2%80%99s_UN_Membership_%2801315601%29_%28cropped%29.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-un-pollard-caretaker",
-   "scope": "common"
-  },
-  {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ರೊಮೇನಿಯಾ",
-   "place": "ಬುಕಾರೆಸ್ಟ್, ರೊಮೇನಿಯಾ",
-   "icon": "shield",
-   "headline": "ರೊಮೇನಿಯಾಗೆ ನ್ಯಾಟೋ ಡ್ರೋನ್ ನಿಗ್ರಹ ಉಪಕರಣ",
-   "headline_spoken": "ಕಪ್ಪು ಸಮುದ್ರದಲ್ಲಿ ಹಡಗುಗಳ ಮೇಲೆ ಡ್ರೋನ್ ದಾಳಿಯ ನಂತರ ನ್ಯಾಟೋ ಮಿತ್ರ ರಾಷ್ಟ್ರಗಳು ರೊಮೇನಿಯಾಗೆ ಡ್ರೋನ್ ನಿಗ್ರಹ ಉಪಕರಣ ಕಳುಹಿಸಿವೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ರೊಮೇನಿಯಾಗೆ ಡ್ರೋನ್ ನಿಗ್ರಹ ವ್ಯವಸ್ಥೆ",
-    "ಕಳೆದ ವಾರ ಮೂರು ಹಡಗುಗಳ ಮೇಲೆ ದಾಳಿ",
-    "ಕಪ್ಪು ಸಮುದ್ರ"
-   ],
-   "source": "https://uk.news.yahoo.com/nato-allies-deploy-anti-drone-175543277.html (21 Dec, Reuters); https://cyprus-mail.com/2026/12/21/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount (21 Dec); https://www.byteseu.com/2604326/ (21 Dec)",
-   "body": "ಕಪ್ಪು ಸಮುದ್ರದಲ್ಲಿ ವಾಣಿಜ್ಯ ಹಡಗುಗಳ ಮೇಲೆ ಸರಣಿ ಮಾರಕ ಡ್ರೋನ್ ದಾಳಿ ನಡೆದ ನಂತರ, ಕಳೆದ ಎರಡು ವಾರಗಳಲ್ಲಿ ನ್ಯಾಟೋ ಮಿತ್ರ ರಾಷ್ಟ್ರಗಳು ರೊಮೇನಿಯಾಗೆ ಡ್ರೋನ್ ನಿಗ್ರಹ ಉಪಕರಣಗಳನ್ನು ಕಳುಹಿಸಿವೆ. ಈ ಜಾಮಿಂಗ್ ಹಾಗೂ ಪ್ರತಿಬಂಧಕ ವ್ಯವಸ್ಥೆಗಳು ಮುಂದಿನ ವರ್ಷದ ಆರಂಭದಲ್ಲಿ ಕಾರ್ಯಾರಂಭ ಮಾಡಲಿವೆ ಎಂದು ರೊಮೇನಿಯಾ ಸರ್ಕಾರದ ಮೂಲ ತಿಳಿಸಿದೆ. ಕ್ರಿಮಿಯಾದಿಂದ ರಷ್ಯಾ ಹಾರಿಸಿದ ಡ್ರೋನ್‌ಗಳು ಕಳೆದ ವಾರದ ಕೊನೆಯಲ್ಲಿ ಮೂರು ಹಡಗುಗಳಿಗೆ ಅಪ್ಪಳಿಸಿವೆ ಎಂದು ಅಧ್ಯಕ್ಷ ನಿಕುಶೊರ್ ಡಾನ್ ಹೇಳಿದ್ದಾರೆ. ರೊಮೇನಿಯಾ ಹಾಗೂ ಬಲ್ಗೇರಿಯಾ ಸಮುದ್ರ ತೀರದ ಈ ದಾಳಿಗಳಲ್ಲಿ ಶರತ್ಕಾಲದಿಂದ ಈಚೆಗೆ ಹತ್ತಾರು ನಾವಿಕರು ಮೃತಪಟ್ಟಿದ್ದಾರೆ ಅಥವಾ ನಾಪತ್ತೆಯಾಗಿದ್ದಾರೆ. ಈ ವರ್ಷ ತನ್ನ ವಾಯುಪ್ರದೇಶದಲ್ಲಿ ರೊಮೇನಿಯಾ ಕನಿಷ್ಠ ಏಳು ಡ್ರೋನ್‌ಗಳನ್ನು ಹೊಡೆದುರುಳಿಸಿದೆ. ಉಕ್ರೇನ್‌ನ ನೆರೆಯ ದೇಶಗಳನ್ನು ಗುರಿಯಾಗಿಸಿಲ್ಲ ಎಂದು ಮಾಸ್ಕೋ ಪದೇ ಪದೇ ನಿರಾಕರಿಸುತ್ತಿದೆ.",
-   "shots": [
-    {
-     "line": "ಕಪ್ಪು ಸಮುದ್ರದಲ್ಲಿ ವಾಣಿಜ್ಯ ಹಡಗುಗಳ",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
-     "credit": "ನಾಸಾ / ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಕ್ರಿಮಿಯಾದಿಂದ ರಷ್ಯಾ ಹಾರಿಸಿದ ಡ್ರೋನ್‌ಗಳು",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Nicusor_Dan_in_2026.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ರೊಮೇನಿಯಾ ಹಾಗೂ ಬಲ್ಗೇರಿಯಾ ಸಮುದ್ರ",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Dig_portuar.jpg/1280px-Dig_portuar.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಈ ವರ್ಷ ತನ್ನ ವಾಯುಪ್ರದೇಶದಲ್ಲಿ",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Cazaresulinaoras2.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-nato-romania-anti-drone",
-   "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 08:40 IST: (from @NATO, @NATO_MARCOM, @MApNRomania, @NicusorDanRO) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited."
-   ]
   },
   {
    "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
@@ -694,196 +439,80 @@
    ]
   },
   {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಫಿಲಿಪ್ಪೀನ್ಸ್",
-   "place": "ಮನಿಲಾ, ಫಿಲಿಪ್ಪೀನ್ಸ್",
-   "icon": "globe",
-   "headline": "ಫಿಲಿಪ್ಪೀನ್ಸ್ ಉಪಾಧ್ಯಕ್ಷ ಸ್ಥಾನಕ್ಕೆ ಟಿಟೊ ಸೊಟ್ಟೊ",
-   "headline_spoken": "ಫಿಲಿಪ್ಪೀನ್ಸ್‌ನ ಹೊಸ ಉಪಾಧ್ಯಕ್ಷರಾಗಿ ಹಿರಿಯ ಸೆನೆಟರ್ ಟಿಟೊ ಸೊಟ್ಟೊ ಅವರನ್ನು ಅಧ್ಯಕ್ಷ ಮಾರ್ಕೊಸ್ ನಾಮನಿರ್ದೇಶನ ಮಾಡಿದ್ದಾರೆ.",
+   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
+   "tag": "ಮಹಿಳಾ ಕ್ರಿಕೆಟ್",
+   "place": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
+   "icon": "cricket",
+   "headline": "ಮಹಿಳಾ ಏಕದಿನ: ಭಾರತಕ್ಕೆ 3-0 ಕ್ಲೀನ್ ಸ್ವೀಪ್",
+   "headline_spoken": "ಸ್ಮೃತಿ ಮಂಧನಾ ಹಾಗೂ ಶಫಾಲಿ ವರ್ಮಾ ಅವರ ಶತಕಗಳ ನೆರವಿನಿಂದ ಭಾರತ ಮಹಿಳಾ ತಂಡ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ನೂರ ಐವತ್ನಾಲ್ಕು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿ ಸರಣಿ ಗೆದ್ದಿದೆ.",
    "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ಉಪಾಧ್ಯಕ್ಷ ಸ್ಥಾನಕ್ಕೆ ಸೊಟ್ಟೊ ನಾಮನಿರ್ದೇಶನ",
-    "ಐದು ಅವಧಿಯ ಸೆನೆಟರ್",
-    "ಮನಿಲಾ"
+    "ಭಾರತ 378/5, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ 224",
+    "ಮಂಧನಾ 137, ಶಫಾಲಿ 131",
+    "ಸರಣಿ 3-0"
    ],
-   "source": "https://www.manilatimes.net/2026/12/22/news/national/sotto-is-marcos-choice-as-next-vp/2495625 (22 Dec); https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president (21 Dec); https://www.freemalaysiatoday.com/category/world/2026/12/21/philippines-marcos-nominates-veteran-senator-sotto-for-vice-president (21 Dec)",
-   "body": "ಫಿಲಿಪ್ಪೀನ್ಸ್ ಅಧ್ಯಕ್ಷ ಫರ್ಡಿನಾಂಡ್ ಮಾರ್ಕೊಸ್ ಜೂನಿಯರ್ ಅವರು ಟಿಟೊ ಸೊಟ್ಟೊ ಎಂದೇ ಜನಪ್ರಿಯರಾದ ಹಿರಿಯ ಸೆನೆಟರ್ ವಿಸೆಂಟೆ ಸೊಟ್ಟೊ ಅವರನ್ನು ದೇಶದ ಹೊಸ ಉಪಾಧ್ಯಕ್ಷರಾಗಿ ನಾಮನಿರ್ದೇಶನ ಮಾಡಿದ್ದಾರೆ. ವಿವರಿಸಲಾಗದ ಸಂಪತ್ತಿನ ಆರೋಪದಲ್ಲಿ ಕಳೆದ ವಾರ ಸೆನೆಟ್ ಸಾರಾ ಡುಟೆರ್ಟೆ ಅವರನ್ನು ದೋಷಿ ಎಂದು ತೀರ್ಮಾನಿಸಿ ಹುದ್ದೆಯಿಂದ ಕೆಳಗಿಳಿಸಿದ ನಂತರ ಈ ಸ್ಥಾನ ಖಾಲಿಯಾಗಿತ್ತು. ಐದು ಅವಧಿ ಸೇವೆ ಸಲ್ಲಿಸಿರುವ ಸೊಟ್ಟೊ ದೇಶದ ಇತಿಹಾಸದಲ್ಲೇ ಅತಿ ದೀರ್ಘ ಕಾಲದ ಸೆನೆಟರ್ ಎಂದು ಮಾರ್ಕೊಸ್ ಹೇಳಿದ್ದಾರೆ. ಈ ನಾಮನಿರ್ದೇಶನಕ್ಕೆ ಸೆನೆಟ್ ಹಾಗೂ ಜನಪ್ರತಿನಿಧಿ ಸಭೆ ಎರಡರಲ್ಲೂ ಬಹುಮತದ ಒಪ್ಪಿಗೆ ಬೇಕಾಗಿದ್ದು, ಬುಧವಾರ ಮತದಾನ ನಡೆಯುವ ನಿರೀಕ್ಷೆಯಿದೆ. ಒಪ್ಪಿಗೆ ಸಿಕ್ಕರೆ ಮಾಜಿ ಹಾಸ್ಯನಟರೂ ಆಗಿರುವ ಸೊಟ್ಟೊ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆಂಟರ ಮಧ್ಯಭಾಗದವರೆಗೆ ಉಪಾಧ್ಯಕ್ಷರಾಗಿರಲಿದ್ದಾರೆ.",
+   "source": "Outlook India match report 22 Dec (India 378/5, SA 224 all out in 39th over, won by 154 runs, 3-0; Mandhana 137, Shafali 131 maiden ODI ton + 4/31, PoM and PoS); ANI/IANS 22 Dec (378/5 India's highest ODI total v SA); CricketWorld 22 Dec (154-run win)",
+   "body": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಹಾಗೂ ಕೊನೆಯ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ನೂರ ಐವತ್ನಾಲ್ಕು ರನ್‌ಗಳಿಂದ ಮಣಿಸಿ, ಸರಣಿಯನ್ನು ಮೂರು ಸೊನ್ನೆಯಿಂದ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿದೆ. ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ಭಾರತ ಐದು ವಿಕೆಟ್‌ಗೆ ಮುನ್ನೂರ ಎಪ್ಪತ್ತೆಂಟು ರನ್ ಗಳಿಸಿತು, ಇದು ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧ ಭಾರತದ ಅತಿ ದೊಡ್ಡ ಏಕದಿನ ಮೊತ್ತ. ನಾಯಕಿ ಸ್ಮೃತಿ ಮಂಧನಾ ಹದಿನೈದು ಬೌಂಡರಿ ಹಾಗೂ ಎರಡು ಸಿಕ್ಸರ್ ಸಹಿತ ನೂರ ಮೂವತ್ತೇಳು ರನ್ ಬಾರಿಸಿದರು. ಶಫಾಲಿ ವರ್ಮಾ ಐದು ಸಿಕ್ಸರ್ ಸಹಿತ ನೂರ ಮೂವತ್ತೊಂದು ರನ್ ಗಳಿಸಿ ತಮ್ಮ ಮೊದಲ ಏಕದಿನ ಶತಕ ದಾಖಲಿಸಿದರು. ಬಳಿಕ ಬೌಲಿಂಗ್‌ನಲ್ಲೂ ಮಿಂಚಿದ ಶಫಾಲಿ ಮೂವತ್ತೊಂದು ರನ್‌ಗೆ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದು, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ಇನ್ನೂರ ಇಪ್ಪತ್ನಾಲ್ಕು ರನ್‌ಗೆ ಆಲೌಟ್ ಮಾಡಿದರು. ಪಂದ್ಯಶ್ರೇಷ್ಠ ಹಾಗೂ ಸರಣಿಶ್ರೇಷ್ಠ ಎರಡೂ ಪ್ರಶಸ್ತಿಗಳು ಶಫಾಲಿ ವರ್ಮಾ ಅವರ ಪಾಲಾದವು.",
    "shots": [
     {
-     "line": "ಫಿಲಿಪ್ಪೀನ್ಸ್ ಅಧ್ಯಕ್ಷ ಫರ್ಡಿನಾಂಡ್ ಮಾರ್ಕೊಸ್",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/Portrait_of_President_Ferdinand_R._Marcos%2C_Jr_%28cropped2%29.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಹಾಗೂ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-22/bcciwomen_bloemfontein_matchday_22dec.mp4",
+     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)",
+     "start": 4
     },
     {
-     "line": "ವಿವರಿಸಲಾಗದ ಸಂಪತ್ತಿನ ಆರೋಪದಲ್ಲಿ ಕಳೆದ",
-     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/GSIS_Building_%28Pasay%3B_12-13-2020%29.jpg/1280px-GSIS_Building_%28Pasay%3B_12-13-2020%29.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ಭಾರತ",
+     "image": "https://pbs.twimg.com/media/HaJ1RsgacAEt5Of?format=jpg&name=large",
+     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)",
+     "textimg": true
     },
     {
-     "line": "ಐದು ಅವಧಿ ಸೇವೆ ಸಲ್ಲಿಸಿರುವ",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Vicente_C._Sotto_III%2C_Senate_portrait_2025.png",
-     "credit": "ಫಿಲಿಪ್ಪೀನ್ಸ್ ಸೆನೆಟ್ / ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
+     "line": "ನಾಯಕಿ ಸ್ಮೃತಿ ಮಂಧನಾ ಹದಿನೈದು",
+     "image": "https://pbs.twimg.com/media/HaJk7dFXQAACLMp?format=jpg&name=large",
+     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)"
     },
     {
-     "line": "ಈ ನಾಮನಿರ್ದೇಶನಕ್ಕೆ ಸೆನೆಟ್ ಹಾಗೂ",
-     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8a/Batasan_front_qc.jpg/1280px-Batasan_front_qc.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಶಫಾಲಿ ವರ್ಮಾ ಐದು ಸಿಕ್ಸರ್",
+     "image": "https://pbs.twimg.com/media/HaJoLtnWYAAPT1x?format=jpg&name=large",
+     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)"
+    },
+    {
+     "line": "ಬಳಿಕ ಬೌಲಿಂಗ್‌ನಲ್ಲೂ ಮಿಂಚಿದ ಶಫಾಲಿ",
+     "image": "https://pbs.twimg.com/media/HaJ-XEoWcAAhwnm?format=jpg&name=large",
+     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "",
    "place_query": "",
-   "topic_id": "2026-12-22-philippines-sotto-vp",
+   "topic_id": "2026-12-22-india-women-sa-3rd-odi-bloemfontein",
    "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 08:40 IST: (from @pcogovph, @senatePH, @titosotto) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited."
-   ]
-  },
-  {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಎಬೋಲಾ",
-   "place": "ಕಾಂಗೋ",
-   "icon": "health",
-   "headline": "ಶಾಂತಿ ಇಲ್ಲದೆ ಎಬೋಲಾ ತಡೆ ಅಸಾಧ್ಯ: ಡಬ್ಲ್ಯುಎಚ್‌ಒ",
-   "headline_spoken": "ಕಾಂಗೋದಲ್ಲಿ ಶಾಂತಿ ನೆಲೆಸಿದರೆ ಮಾತ್ರ ಎಬೋಲಾ ತಡೆಯಲು ಸಾಧ್ಯ ಎಂದು ವಿಶ್ವ ಆರೋಗ್ಯ ಸಂಸ್ಥೆಯ ಮುಖ್ಯಸ್ಥರು ಹೇಳಿದ್ದಾರೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "13,500ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿಗೆ ಸೋಂಕು",
-    "ಸುಮಾರು 6,800 ಸಾವು",
-    "ಕಾಂಗೋ"
-   ],
-   "source": "https://news.un.org/en/story/2026/12/1169037 (21 Dec); https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola (20-21 Dec); https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says (21 Dec)",
-   "body": "ಪೂರ್ವ ಕಾಂಗೋದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಸಶಸ್ತ್ರ ಹಿಂಸಾಚಾರ ಅಲ್ಲಿನ ಎಬೋಲಾ ಹರಡುವಿಕೆಗೆ ಇಂಬು ನೀಡುತ್ತಿದೆ ಎಂದು ವಿಶ್ವ ಆರೋಗ್ಯ ಸಂಸ್ಥೆಯ ಮುಖ್ಯಸ್ಥ ಟೆಡ್ರೊಸ್ ಅಧಾನಮ್ ಗೆಬ್ರೆಯೆಸಸ್ ಎಚ್ಚರಿಸಿದ್ದಾರೆ. ಆ ಪ್ರದೇಶದ ಭೇಟಿ ಮುಗಿಸಿದ ಟೆಡ್ರೊಸ್, ಆರೋಗ್ಯ ಕಾರ್ಯಕರ್ತರಿಗೆ ಕೆಲಸ ಮಾಡಲು ಭದ್ರತೆ ಬೇಕು, ಎಬೋಲಾ ತಡೆಯಲು ಶಾಂತಿ ಅಗತ್ಯ ಎಂದು ಹೇಳಿದರು. ಈ ಸಾಂಕ್ರಾಮಿಕ ಈವರೆಗೆ ಹದಿಮೂರು ಸಾವಿರದ ಐನೂರಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿಗೆ ತಗುಲಿದ್ದು, ಸುಮಾರು ಆರು ಸಾವಿರದ ಎಂಟು ನೂರ ಜನರನ್ನು ಬಲಿ ತೆಗೆದುಕೊಂಡಿದೆ. ಸಾಂಕ್ರಾಮಿಕ ಆರಂಭವಾದಾಗಿನಿಂದ ಆರೋಗ್ಯ ಸೇವೆಗಳ ಮೇಲೆ ನೂರ ಮೂವತ್ತಕ್ಕೂ ಹೆಚ್ಚು ದಾಳಿಗಳು ದಾಖಲಾಗಿವೆ. ಇತುರಿ ಪ್ರಾಂತ್ಯದಲ್ಲಿ ಹೊಸ ಲಸಿಕೆ ಪ್ರಯೋಗ ಕೇಂದ್ರ ಉದ್ಘಾಟಿಸಿದ ಟೆಡ್ರೊಸ್, ಆರು ತಿಂಗಳ ಮಾನವೀಯ ಕದನ ವಿರಾಮಕ್ಕೆ ಬೆಂಬಲ ನೀಡುವಂತೆ ವಿಶ್ವಸಂಸ್ಥೆ ಭದ್ರತಾ ಮಂಡಳಿಯನ್ನು ಒತ್ತಾಯಿಸಿದರು.",
-   "shots": [
-    {
-     "line": "ಪೂರ್ವ ಕಾಂಗೋದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಸಶಸ್ತ್ರ",
-     "image": "https://cdn.who.int/media/images/default-source/emergencies-and-disasters/2026---ebola-outbreak---drc/director-general-visits-ituri-province-dr-congo-december-2026.tmb-1200v.jpg",
-     "credit": "ವಿಶ್ವ ಆರೋಗ್ಯ ಸಂಸ್ಥೆ"
-    },
-    {
-     "line": "ಆ ಪ್ರದೇಶದ ಭೇಟಿ ಮುಗಿಸಿದ",
-     "image": "https://cdn.who.int/media/images/default-source/emergencies-and-disasters/2026---ebola-outbreak---drc/director-general-visit-to-dr-congo-december-2026.tmb-1920v.jpg",
-     "credit": "ವಿಶ್ವ ಆರೋಗ್ಯ ಸಂಸ್ಥೆ"
-    },
-    {
-     "line": "ಇತುರಿ ಪ್ರಾಂತ್ಯದಲ್ಲಿ ಹೊಸ ಲಸಿಕೆ",
-     "image": "https://cdn.who.int/media/images/default-source/topics/diseases-and-conditions/ebola-virus/ebola-vaccine-trial-in-drc.tmb-768v.jpg",
-     "credit": "ವಿಶ್ವ ಆರೋಗ್ಯ ಸಂಸ್ಥೆ • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-who-ebola-congo-peace",
-   "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 08:40 IST: (from @WHO, @DrTedros, @WHOAFRO) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited."
-   ],
    "strips": [
     {
-     "line": "ಈ ಸಾಂಕ್ರಾಮಿಕ ಈವರೆಗೆ ಹದಿಮೂರು",
-     "title": "ಎಬೋಲಾ ಸಾಂಕ್ರಾಮಿಕ",
+     "line": "ಬಳಿಕ ಬೌಲಿಂಗ್‌ನಲ್ಲೂ ಮಿಂಚಿದ ಶಫಾಲಿ",
+     "title": "ಮೂರನೇ ಏಕದಿನ",
      "items": [
       [
-       "13,500+",
-       "ಸೋಂಕಿತರು",
+       "378/5",
+       "ಭಾರತ",
        "gold"
       ],
       [
-       "~6,800",
-       "ಸಾವು",
-       "red"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "section": "ವಾಣಿಜ್ಯ ಸುದ್ದಿ",
-   "tag": "ಚಿನ್ನದ ಸಾಲ",
-   "place": "ನವದೆಹಲಿ",
-   "icon": "news",
-   "headline": "ಚಿನ್ನದ ದರ ಕುಸಿತ: 53,000 ಸಾಲಗಾರರಿಗೆ ನೋಟಿಸ್",
-   "headline_spoken": "ಚಿನ್ನದ ದರ ಇಳಿಕೆಯಿಂದ ಸಾರ್ವಜನಿಕ ಬ್ಯಾಂಕುಗಳು ಆರು ತಿಂಗಳಲ್ಲಿ ಐವತ್ಮೂರು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಚಿನ್ನದ ಸಾಲಗಾರರಿಗೆ ನೋಟಿಸ್ ಕಳುಹಿಸಿವೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "53,000 ಚಿನ್ನದ ಸಾಲಗಾರರಿಗೆ ನೋಟಿಸ್",
-    "ಕಳೆದ ವರ್ಷಕ್ಕಿಂತ ಎರಡು ಪಟ್ಟು",
-    "ತಮಿಳುನಾಡು ಮೊದಲು"
-   ],
-   "source": "https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html (21 Dec); https://www.deccanchronicle.com/fall-in-gold-prices-trigger-50k-margin-calls-by-nationalised-banks-tamil-nadu-tops-the-list (21 Dec); https://www.moneylife.in/article/finance-minister-sitharaman-asks-banks-to-give-gold-loan-borrowers-time-before-auctions/82381.html (21 Dec)",
-   "body": "ಚಿನ್ನದ ದರ ಇಳಿಕೆಯಿಂದಾಗಿ ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕುಗಳು ಆರು ತಿಂಗಳಲ್ಲಿ ಐವತ್ಮೂರು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಚಿನ್ನದ ಸಾಲಗಾರರಿಗೆ ನೋಟಿಸ್ ಕಳುಹಿಸಿವೆ. ಹೆಚ್ಚಿನ ಚಿನ್ನ ಅಡವಿಡಲು ಅಥವಾ ಸಾಲದ ಒಂದು ಭಾಗ ಮರುಪಾವತಿಸಲು ಈ ನೋಟಿಸ್‌ಗಳು ಸೂಚಿಸುತ್ತವೆ ಎಂದು ಹಣಕಾಸು ಸಚಿವಾಲಯ ಸೋಮವಾರ ಲೋಕಸಭೆಗೆ ತಿಳಿಸಿದೆ. ಇದು ಕಳೆದ ಇಡೀ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ಕಳುಹಿಸಿದ್ದ ನೋಟಿಸ್‌ಗಳ ಎರಡು ಪಟ್ಟಿಗಿಂತ ಹೆಚ್ಚು. ಈ ಪಟ್ಟಿಯಲ್ಲಿ ತಮಿಳುನಾಡು ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿದ್ದು, ತೆಲಂಗಾಣ ಹಾಗೂ ಒಡಿಶಾ ನಂತರದ ಸ್ಥಾನಗಳಲ್ಲಿವೆ. ಸಾಲಗಾರರಿಗೆ ಕಾಲಾವಕಾಶ ನೀಡಿ, ಹರಾಜನ್ನು ಕೊನೆಯ ಆಯ್ಕೆಯಾಗಿ ಮಾತ್ರ ಪರಿಗಣಿಸುವಂತೆ ಬ್ಯಾಂಕೇತರ ಹಣಕಾಸು ಸಂಸ್ಥೆಗಳಿಗೆ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಸೂಚಿಸಿದೆ ಎಂದು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಹೇಳಿದರು. ಸಾಲ ಮತ್ತು ಮೌಲ್ಯದ ಅನುಪಾತದ ಮಿತಿ ಬದಲಿಸುವ ಯಾವುದೇ ಯೋಜನೆ ಇಲ್ಲ ಎಂದೂ ಅವರು ಸ್ಪಷ್ಟಪಡಿಸಿದರು.",
-   "shots": [
-    {
-     "line": "ಚಿನ್ನದ ದರ ಇಳಿಕೆಯಿಂದಾಗಿ ಸಾರ್ವಜನಿಕ",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/916_Bangles.jpg/1280px-916_Bangles.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಹೆಚ್ಚಿನ ಚಿನ್ನ ಅಡವಿಡಲು ಅಥವಾ",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/A_golden_chain.JPG/1280px-A_golden_chain.JPG",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಸಾಲಗಾರರಿಗೆ ಕಾಲಾವಕಾಶ ನೀಡಿ, ಹರಾಜನ್ನು",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Union_Minister_of_Finance%2C_Smt._Nirmala_Sitharaman_addressing_a_press_conference_in_July_2023.jpg/1280px-Union_Minister_of_Finance%2C_Smt._Nirmala_Sitharaman_addressing_a_press_conference_in_July_2023.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಸಾಲ ಮತ್ತು ಮೌಲ್ಯದ ಅನುಪಾತದ",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/e/e6/RBI-Tower.jpg",
-     "credit": "ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-gold-loan-margin-calls",
-   "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 08:40 IST: (from @nsitharamanoffice, @FinMinIndia) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited."
-   ],
-   "strips": [
-    {
-     "line": "ಚಿನ್ನದ ದರ ಇಳಿಕೆಯಿಂದಾಗಿ ಸಾರ್ವಜನಿಕ",
-     "title": "ಚಿನ್ನದ ಸಾಲ ನೋಟಿಸ್",
-     "items": [
-      [
-       "53,000+",
-       "ಆರು ತಿಂಗಳಲ್ಲಿ ನೋಟಿಸ್",
-       "gold"
-      ],
-      [
-       "2 ಪಟ್ಟು",
-       "ಕಳೆದ ಇಡೀ ವರ್ಷಕ್ಕಿಂತ",
-       "red"
-      ]
-     ]
-    },
-    {
-     "line": "ಈ ಪಟ್ಟಿಯಲ್ಲಿ ತಮಿಳುನಾಡು ಮೊದಲ",
-     "title": "ಹೆಚ್ಚು ನೋಟಿಸ್",
-     "items": [
-      [
-       "1",
-       "ತಮಿಳುನಾಡು",
-       "gold"
-      ],
-      [
-       "2",
-       "ತೆಲಂಗಾಣ",
+       "224",
+       "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
        "white"
       ],
       [
-       "3",
-       "ಒಡಿಶಾ",
-       "white"
+       "3-0",
+       "ಸರಣಿ",
+       "gold"
       ]
      ]
     }
+   ],
+   "video_checked": [
+    "X search in Chrome, 22 Dec 22:35 IST: from:@BCCIWomen since 22 Dec filter:videos – only the match-day video (post 2135305538615554181), used on line 1; match photos from @BCCIWomen for the other lines."
    ]
   },
   {
@@ -901,8 +530,8 @@
     "ಅಕ್ಷರ್ ಪಟೇಲ್ 26ಕ್ಕೆ 4 ವಿಕೆಟ್",
     "ಭಾರತ 169/5 (16.3 ಓವರ್), ಸರಣಿಯಲ್ಲಿ 1-0"
    ],
-   "source": "BCCI (X) posts 2135417904971878732, 2135392627856228589, 2135404305062691235, 2135407924503797939, 2135405370109739225, 2135410154908918172 (22 Dec); https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patel-abhishek-sharma-power-india-to-five-wicket-win-over-sri-lanka (IANS, 22 Dec); https://www.espncricinfo.com/live-cricket-score (India 169/5 in 16.3 ov, won by 5 wkts, 22 Dec 22:25 IST)",
-   "body": "ರಾಜ್‌ಕೋಟ್‌ನಲ್ಲಿ ನಡೆದ ಮೊದಲ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ ಐದು ವಿಕೆಟ್‌ಗಳ ಜಯ ಸಾಧಿಸಿದ್ದು, ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ ಒಂದು–ಸೊನ್ನೆ ಮುನ್ನಡೆ ಪಡೆದಿದೆ. ಟಾಸ್ ಗೆದ್ದ ಭಾರತ ಮೊದಲು ಬೌಲಿಂಗ್ ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿತು. ಶ್ರೀಲಂಕಾ ಇಪ್ಪತ್ತು ಓವರ್‌ಗಳಲ್ಲಿ ಎಂಟು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ ನೂರ ಅರವತ್ತೆಂಟು ರನ್ ಗಳಿಸಿತು. ಕಾಮಿಂದು ಮೆಂಡಿಸ್ ಇಪ್ಪತ್ತಾರು ಎಸೆತಗಳಲ್ಲಿ ಐವತ್ತೆಂಟು ರನ್ ಬಾರಿಸಿದರು. ಎಡಗೈ ಸ್ಪಿನ್ನರ್ ಅಕ್ಷರ್ ಪಟೇಲ್ ಇಪ್ಪತ್ತಾರು ರನ್ ನೀಡಿ ನಾಲ್ಕು ವಿಕೆಟ್ ಕಬಳಿಸಿದರು. ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಭಾರತದ ಪರ ಅಭಿಷೇಕ್ ಶರ್ಮಾ ಹತ್ತೊಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ನಲವತ್ತೆಂಟು ರನ್ ಸಿಡಿಸಿದರು. ಇಶಾನ್ ಕಿಶನ್ ನಲವತ್ತೊಂದು ರನ್ ಸೇರಿಸಿದರು. ಭಾರತ ಇಪ್ಪತ್ತೊಂದು ಎಸೆತಗಳು ಬಾಕಿ ಇರುವಂತೆಯೇ ಐದು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ ನೂರ ಅರವತ್ತೊಂಬತ್ತು ರನ್ ಗಳಿಸಿ ಗೆಲುವಿನ ದಡ ಸೇರಿತು. ಹದಿನೈದು ವರ್ಷದ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಒಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ಇಪ್ಪತ್ಮೂರು ರನ್ ಗಳಿಸಿದರು.",
+   "source": "BCCI (X) posts 2135417904971878732, 2135392627856228589, 2135404305062691235, 2135407924503797939, 2135405370109739225, 2135410154908918172 (22 Dec); https://www.thehawk.in/news/sports/cricket/1st-t20i-axar-patel-abhishek-sharma-power-india-to-five-wicket-win-over-sri-lanka (IANS, 22 Dec); https://www.espncricinfo.com/live-cricket-score (India 169/5 in 16.3 ov, won by 5 wkts, 22 Dec 22:25 IST) | Wisden schedule: 2nd T20I Barabati Stadium Cuttack 24 Dec, 3rd MCA Pune 27 Dec, 7pm IST",
+   "body": "ರಾಜ್‌ಕೋಟ್‌ನಲ್ಲಿ ನಡೆದ ಮೊದಲ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಶ್ರೀಲಂಕಾ ವಿರುದ್ಧ ಐದು ವಿಕೆಟ್‌ಗಳ ಜಯ ಸಾಧಿಸಿದ್ದು, ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ ಒಂದು–ಸೊನ್ನೆ ಮುನ್ನಡೆ ಪಡೆದಿದೆ. ಟಾಸ್ ಗೆದ್ದ ಭಾರತ ಮೊದಲು ಬೌಲಿಂಗ್ ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿತು. ಶ್ರೀಲಂಕಾ ಇಪ್ಪತ್ತು ಓವರ್‌ಗಳಲ್ಲಿ ಎಂಟು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ ನೂರ ಅರವತ್ತೆಂಟು ರನ್ ಗಳಿಸಿತು. ಕಾಮಿಂದು ಮೆಂಡಿಸ್ ಇಪ್ಪತ್ತಾರು ಎಸೆತಗಳಲ್ಲಿ ಐವತ್ತೆಂಟು ರನ್ ಬಾರಿಸಿದರು. ಎಡಗೈ ಸ್ಪಿನ್ನರ್ ಅಕ್ಷರ್ ಪಟೇಲ್ ಇಪ್ಪತ್ತಾರು ರನ್ ನೀಡಿ ನಾಲ್ಕು ವಿಕೆಟ್ ಕಬಳಿಸಿದರು. ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಭಾರತದ ಪರ ಅಭಿಷೇಕ್ ಶರ್ಮಾ ಹತ್ತೊಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ನಲವತ್ತೆಂಟು ರನ್ ಸಿಡಿಸಿದರು. ಇಶಾನ್ ಕಿಶನ್ ನಲವತ್ತೊಂದು ರನ್ ಸೇರಿಸಿದರು. ಭಾರತ ಇಪ್ಪತ್ತೊಂದು ಎಸೆತಗಳು ಬಾಕಿ ಇರುವಂತೆಯೇ ಐದು ವಿಕೆಟ್ ನಷ್ಟಕ್ಕೆ ನೂರ ಅರವತ್ತೊಂಬತ್ತು ರನ್ ಗಳಿಸಿ ಗೆಲುವಿನ ದಡ ಸೇರಿತು. ಹದಿನೈದು ವರ್ಷದ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಒಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ಇಪ್ಪತ್ಮೂರು ರನ್ ಗಳಿಸಿದರು. ಸರಣಿಯ ಎರಡನೇ ಪಂದ್ಯ ನಾಳೆ ಒಡಿಶಾದ ಕಟಕ್‌ನಲ್ಲಿರುವ ಬಾರಾಬತಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆಯಲಿದೆ.",
    "shots": [
     {
      "line": "ರಾಜ್‌ಕೋಟ್‌ನಲ್ಲಿ ನಡೆದ ಮೊದಲ ಟಿ ಟ್ವೆಂಟಿ",
@@ -961,342 +590,77 @@
       ]
      ]
     }
-   ],
-   "sources_checked": [
-    "BCCI (X) official result/wicket posts 22 Dec",
-    "thehawk.in (IANS) match report 22 Dec 23:15 IST: India chose to bowl; SL 168/8 (Kamindu 58 off 26); Axar 4/26; India 169/5 in 16.3 ov (Abhishek 48 off 19, Ishan 41); Sooryavanshi 23 off 9",
-    "ESPNcricinfo result via VNN English desk 22:25 IST",
-    "CORRECTION: 19:48 version wrongly said India chose to bat; 84/2 after 8 ov removed"
    ]
   },
   {
    "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ಮಹಿಳಾ ಕ್ರಿಕೆಟ್",
-   "place": "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
-   "icon": "cricket",
-   "headline": "ಮಹಿಳಾ ಏಕದಿನ: ಕ್ಲೀನ್ ಸ್ವೀಪ್‌ನತ್ತ ಭಾರತ",
-   "headline_spoken": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧದ ಮೂರನೇ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡ ಸರಣಿ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಗುರಿಯೊಂದಿಗೆ ಆಡುತ್ತಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಸರಣಿ ಈಗಾಗಲೇ 2-0 ಭಾರತದ ಕೈಯಲ್ಲಿ",
-    "ಹರ್ಮನ್‌ಪ್ರೀತ್ 98, ರಿಚಾ ಘೋಷ್ ಅಜೇಯ 79",
-    "ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್"
-   ],
-   "source": "BCCI Women (X) posts 2135319963829490081, 2135305538615554181, 2135248806577131891 (22 Dec); https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-2nd-odi-2026-match-report (20 Dec); https://www.aninews.in/news/sports/cricket/india-women-register-130-run-victory-over-south-africa-in-second-odi-take-2-0-lead-in-series20261220012957/ (20 Dec)",
-   "body": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧ ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಮೂರನೇ ಹಾಗೂ ಕೊನೆಯ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಗುರಿ ಹೊಂದಿದೆ. ಮಾಂಗಾಂಗ್ ಓವಲ್‌ನಲ್ಲಿ ಭಾರತೀಯ ಕಾಲಮಾನ ಐದೂವರೆ ಗಂಟೆಗೆ ಪಂದ್ಯ ಆರಂಭವಾಗಿದ್ದು, ವರದಿ ಸಿದ್ಧವಾಗುವ ಹೊತ್ತಿಗೆ ಆಟ ನಡೆಯುತ್ತಿತ್ತು. ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯನ್ನು ಭಾರತ ಈಗಾಗಲೇ ಎರಡು ಸೊನ್ನೆಯಿಂದ ಗೆದ್ದುಕೊಂಡಿದೆ. ಕೇಪ್ ಟೌನ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ ಪಂದ್ಯದಲ್ಲಿ ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ಅವರ ತೊಂಬತ್ತೆಂಟು ಹಾಗೂ ರಿಚಾ ಘೋಷ್ ಅವರ ಅಜೇಯ ಎಪ್ಪತ್ತೊಂಬತ್ತು ರನ್ ನೆರವಿನಿಂದ ಭಾರತ ಐದು ವಿಕೆಟ್‌ಗೆ ಮುನ್ನೂರ ಅರವತ್ತಾರು ರನ್ ಪೇರಿಸಿತ್ತು. ನಂತರ ಸಾಯಲಿ ಸತ್ಘರೆ ನಾಲ್ಕು ವಿಕೆಟ್ ಪಡೆದು ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ಇನ್ನೂರ ಮೂವತ್ತಾರು ರನ್‌ಗೆ ಆಲೌಟ್ ಮಾಡಿದ್ದರು. ಮೂರನೇ ಗೆಲುವು ಸಿಕ್ಕರೆ ಭಾರತಕ್ಕೆ ಈ ಪ್ರವಾಸ ಪರಿಪೂರ್ಣ ಅಂತ್ಯ ಕಾಣಲಿದೆ.",
-   "shots": [
-    {
-     "line": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧ ಬ್ಲೂಮ್‌ಫಾಂಟೇನ್‌ನಲ್ಲಿ",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-22/bcciwomen_bloemfontein_matchday_22dec.mp4",
-     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)",
-     "start": 4
-    },
-    {
-     "line": "ಮಾಂಗಾಂಗ್ ಓವಲ್‌ನಲ್ಲಿ ಭಾರತೀಯ ಕಾಲಮಾನ",
-     "image": "https://pbs.twimg.com/media/HaItqUbbUAEHaLS?format=jpg&name=large",
-     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)",
-     "textimg": true
-    },
-    {
-     "line": "ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯನ್ನು ಭಾರತ",
-     "image": "https://pbs.twimg.com/media/HaHsm3iXcAAxDkv?format=jpg&name=large",
-     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಮೂರನೇ ಗೆಲುವು ಸಿಕ್ಕರೆ ಭಾರತಕ್ಕೆ",
-     "image": "https://pbs.twimg.com/media/HaHsogZXMAAm4g3?format=jpg&name=large",
-     "credit": "ಬಿಸಿಸಿಐ ವುಮೆನ್ (ಎಕ್ಸ್)"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-india-women-sa-3rd-odi-bloemfontein",
-   "scope": "common",
-   "video_checked": [
-    "X search in Chrome, 22 Dec 16:30 IST: from:@BCCIWomen, @BCCI since 22 Dec – match-day video used (BCCI Women (X) post 2135305538615554181)."
-   ],
-   "strips": [
-    {
-     "line": "ಕೇಪ್ ಟೌನ್‌ನಲ್ಲಿ ನಡೆದ ಎರಡನೇ",
-     "title": "ಎರಡನೇ ಏಕದಿನ",
-     "items": [
-      [
-       "366/5",
-       "ಭಾರತ",
-       "gold"
-      ],
-      [
-       "98",
-       "ಹರ್ಮನ್‌ಪ್ರೀತ್",
-       "white"
-      ],
-      [
-       "79*",
-       "ರಿಚಾ ಘೋಷ್",
-       "white"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ಐಪಿಎಲ್",
-   "place": "ಕೋಲ್ಕತ್ತಾ, ಪಶ್ಚಿಮ ಬಂಗಾಳ",
-   "icon": "cricket",
-   "headline": "ಕೆಕೆಆರ್ ನಾಯಕರಾಗಿ ಬೆನ್ ಸ್ಟೋಕ್ಸ್",
-   "headline_spoken": "ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್ ತಂಡ ಮುಂದಿನ ಐ ಪಿ ಎಲ್ ಋತುವಿಗೆ ಬೆನ್ ಸ್ಟೋಕ್ಸ್ ಅವರನ್ನು ನಾಯಕರನ್ನಾಗಿ ನೇಮಿಸಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಕೆಕೆಆರ್ ನಾಯಕ ಬೆನ್ ಸ್ಟೋಕ್ಸ್",
-    "ಹರಾಜಿನಲ್ಲಿ ರೂ. 14 ಕೋಟಿ",
-    "ಕೋಲ್ಕತ್ತಾ"
-   ],
-   "source": "https://www.kkr.in/news/ben-stokes-to-captain-kolkata-knight-riders-in-tata-ipl-2027 (KKR official, 21 Dec); https://www.cricbuzz.com/cricket-news/141398/ben-stokes-named-kkr-captain-ahead-of-ipl-2027 (21 Dec); https://indianexpress.com/article/sports/cricket/kolkata-knight-riders-ben-stokes-captain-ipl-2027-11015424/ (21 Dec)",
-   "body": "ಮುಂದಿನ ಇಂಡಿಯನ್ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಋತುವಿಗೆ ಇಂಗ್ಲೆಂಡ್‌ನ ಆಲ್‌ರೌಂಡರ್ ಬೆನ್ ಸ್ಟೋಕ್ಸ್ ಅವರನ್ನು ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್ ನಾಯಕರನ್ನಾಗಿ ಘೋಷಿಸಿದೆ. ಮೂರು ಬಾರಿಯ ಚಾಂಪಿಯನ್ ತಂಡ ಕಳೆದ ವಾರ ಗೋವಾದಲ್ಲಿ ನಡೆದ ಹರಾಜಿನಲ್ಲಿ ಹದಿನಾಲ್ಕು ಕೋಟಿ ರೂಪಾಯಿಗೆ ಅವರನ್ನು ಖರೀದಿಸಿತ್ತು. ಕಳೆದ ಎರಡು ಋತುಗಳಲ್ಲೂ ಪ್ಲೇಆಫ್ ತಲುಪದ ತಂಡದ ನಾಯಕತ್ವವನ್ನು ಅಜಿಂಕ್ಯ ರಹಾನೆ ಅವರಿಂದ ಸ್ಟೋಕ್ಸ್ ವಹಿಸಿಕೊಳ್ಳಲಿದ್ದಾರೆ. ಕೋಲ್ಕತ್ತಾಗೆ ನಾಲ್ಕನೇ ಟ್ರೋಫಿ ತರುವ ಆಶಯವಿದೆ, ಹೆಚ್ಚಿನ ನಿರೀಕ್ಷೆಗಳೇ ನಾಯಕನಿಗೆ ಬೇಕಾದದ್ದು ಎಂದು ಸ್ಟೋಕ್ಸ್ ಹೇಳಿದ್ದಾರೆ. ಅವರ ಅನುಭವ ಹಾಗೂ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನೋಭಾವ ತಂಡಕ್ಕೆ ಸೂಕ್ತ ಎಂದು ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಹಣಾಧಿಕಾರಿ ವೆಂಕಿ ಮೈಸೂರು ಹೇಳಿದ್ದಾರೆ. ಮೂರು ಋತುಗಳ ಬಳಿಕ ಸ್ಟೋಕ್ಸ್ ಈ ಲೀಗ್‌ಗೆ ಮರಳುತ್ತಿದ್ದಾರೆ.",
-   "shots": [
-    {
-     "line": "ಮುಂದಿನ ಇಂಡಿಯನ್ ಪ್ರೀಮಿಯರ್ ಲೀಗ್",
-     "image": "https://video.twimg.com/amplify_video/2135022882543828996/vid/avc1/2160x2700/I6aYHBNjMvSREIBi.mp4?tag=29",
-     "credit": "ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್ (ಎಕ್ಸ್)",
-     "start": 14
-    },
-    {
-     "line": "ಮೂರು ಬಾರಿಯ ಚಾಂಪಿಯನ್ ತಂಡ",
-     "image": "https://www.kkr.in/static-assets/waf-images/80/bd/5e/16-9/mSu9oZWGJZ.jpg",
-     "credit": "ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್"
-    },
-    {
-     "line": "ಕೋಲ್ಕತ್ತಾಗೆ ನಾಲ್ಕನೇ ಟ್ರೋಫಿ ತರುವ",
-     "image": "https://www.kkr.in/static-assets/waf-images/5b/44/53/16-9/9Ml779rnon.jpg",
-     "credit": "ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್",
-     "textimg": true
-    },
-    {
-     "line": "ಮೂರು ಋತುಗಳ ಬಳಿಕ ಸ್ಟೋಕ್ಸ್",
-     "image": "https://www.kkr.in/static-assets/waf-images/27/20/43/0/SvEprLZWcW.jpg",
-     "credit": "ಕೋಲ್ಕತ್ತಾ ನೈಟ್ ರೈಡರ್ಸ್",
-     "textimg": true
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-stokes-kkr-captain",
-   "scope": "common"
-  },
-  {
-   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ಫುಟ್‌ಬಾಲ್",
-   "place": "ಲಂಡನ್, ಬ್ರಿಟನ್",
+   "tag": "ಖೇಲೋ ಇಂಡಿಯಾ",
+   "place": "ಹೈದರಾಬಾದ್, ತೆಲಂಗಾಣ",
    "icon": "trophy",
-   "headline": "ಚೆಲ್ಸಿಗೆ ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಆಘಾತ: 2-0 ಗೆಲುವು",
-   "headline_spoken": "ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪಂದ್ಯದಲ್ಲಿ ಆಸ್ಟನ್ ವಿಲ್ಲಾ ತಂಡ ಚೆಲ್ಸಿಯನ್ನು ಅದರ ತವರಿನಲ್ಲೇ ಎರಡು ಸೊನ್ನೆಯಿಂದ ಸೋಲಿಸಿದೆ.",
+   "headline": "ಖೇಲೋ ಇಂಡಿಯಾ: ಮಹಾರಾಷ್ಟ್ರಕ್ಕೆ ಮತ್ತೆ ಪ್ರಶಸ್ತಿ",
+   "headline_spoken": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ನಡೆದ ಖೇಲೋ ಇಂಡಿಯಾ ಯುವ ಕ್ರೀಡಾಕೂಟಕ್ಕೆ ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ತೆರೆ ಎಳೆದಿದ್ದು, ಮಹಾರಾಷ್ಟ್ರ ಸತತ ನಾಲ್ಕನೇ ಬಾರಿ ಸಮಗ್ರ ಪ್ರಶಸ್ತಿ ಗೆದ್ದಿದೆ.",
    "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ಆಸ್ಟನ್ ವಿಲ್ಲಾ 2-0 ಚೆಲ್ಸಿ",
-    "ಅಲಿಸನ್‌ರಿಂದ ಎರಡೂ ಗೋಲು",
-    "ಲಂಡನ್"
+    "ಮಹಾರಾಷ್ಟ್ರಕ್ಕೆ 143 ಪದಕ, 58 ಚಿನ್ನ",
+    "ಹರಿಯಾಣ ಎರಡನೇ, ರಾಜಸ್ಥಾನ ಮೂರನೇ",
+    "5,000ಕ್ಕೂ ಹೆಚ್ಚು ಯುವ ಕ್ರೀಡಾಪಟುಗಳು"
    ],
-   "source": "https://www.vavel.com/en-us/soccer/2026/12/21/1284765-chelsea-vs-aston-villa-live-score-premier-league.html (full time, 21 Dec); https://www.goal.com/en/news/video-red-card-sparks-emery-fury-against-chelsea-as-overturned-dismissal-reignites-refereeing-row/blt6d2a8e8d857306e7 (21 Dec); https://tribuna.com/en/news/2026-12-21-chelsea-lose-to-aston-villa-20-despite-playing-against-10-men-for-almost-entire-second-ha/ (21 Dec)",
-   "body": "ಈ ಸುತ್ತಿನ ಕೊನೆಯ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪಂದ್ಯದಲ್ಲಿ ಆಸ್ಟನ್ ವಿಲ್ಲಾ ತಂಡ ಸ್ಟಾಮ್‌ಫರ್ಡ್ ಬ್ರಿಡ್ಜ್‌ನಲ್ಲಿ ಚೆಲ್ಸಿಯನ್ನು ಎರಡು ಸೊನ್ನೆಯಿಂದ ಸೋಲಿಸಿತು. ಒಂಬತ್ತನೇ ನಿಮಿಷದಲ್ಲಿ ಹೆಡರ್ ಮೂಲಕ ಖಾತೆ ತೆರೆದ ಅಲಿಸನ್, ಮೊದಲಾರ್ಧದಲ್ಲೇ ಎರಡೂ ಗೋಲು ಬಾರಿಸಿದರು. ಮಿಡ್‌ಫೀಲ್ಡರ್ ಜೊವಾವೊ ಗೋಮ್ಸ್ ಎರಡನೇ ಹಳದಿ ಕಾರ್ಡ್‌ನಿಂದ ಹೊರನಡೆದ ನಂತರ ವಿಲ್ಲಾ ದ್ವಿತೀಯಾರ್ಧದ ಬಹುಪಾಲು ಹತ್ತೇ ಆಟಗಾರರೊಂದಿಗೆ ಆಡಿತು. ಅಲಿಸನ್‌ಗೂ ನೇರ ಕೆಂಪು ಕಾರ್ಡ್ ತೋರಿಸಲಾಗಿತ್ತು, ಆದರೆ ವಿಡಿಯೋ ಪರಿಶೀಲನೆಯ ನಂತರ ರೆಫರಿ ಅದನ್ನು ಹಿಂಪಡೆದರು. ದ್ವಿತೀಯಾರ್ಧದ ಆರಂಭದಲ್ಲಿ ಚೆಲ್ಸಿ ಬಾರಿಸಿದ ಗೋಲು ಆಫ್‌ಸೈಡ್ ಕಾರಣಕ್ಕೆ ರದ್ದಾಯಿತು, ನಂತರ ತಂಡಕ್ಕೆ ಪುಟಿದೇಳಲು ಆಗಲಿಲ್ಲ. ಗೋಮ್ಸ್ ಅವರನ್ನು ಹೊರಕಳುಹಿಸಿದ್ದಕ್ಕೆ ವಿಲ್ಲಾ ವ್ಯವಸ್ಥಾಪಕ ಉನಾಯ್ ಎಮೆರಿ ಮೈದಾನದ ಅಂಚಿನಲ್ಲಿ ತೀವ್ರ ಅಸಮಾಧಾನ ವ್ಯಕ್ತಪಡಿಸಿದರು.",
+   "source": " | common research 2026-12-22-kiyg-closing-maharashtra-champions",
+   "body": "ಹೈದರಾಬಾದ್‌ನ ಗಚ್ಚಿಬೌಲಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ ಸಮಾರಂಭದಲ್ಲಿ ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ಖೇಲೋ ಇಂಡಿಯಾ ಯುವ ಕ್ರೀಡಾಕೂಟಕ್ಕೆ ತೆರೆ ಎಳೆದರು. ಆರೋಗ್ಯವಂತ, ಆತ್ಮವಿಶ್ವಾಸಿ ಹಾಗೂ ಶಿಸ್ತಿನ ಯುವಜನರೇ ಭಾರತವನ್ನು ವಿಕಸಿತ ರಾಷ್ಟ್ರದತ್ತ ಮುನ್ನಡೆಸುತ್ತಾರೆ ಎಂದು ಅವರು ಯುವ ಕ್ರೀಡಾಪಟುಗಳಿಗೆ ಹೇಳಿದರು. ಐವತ್ತೆಂಟು ಚಿನ್ನ ಸೇರಿ ನೂರ ನಲವತ್ಮೂರು ಪದಕಗಳೊಂದಿಗೆ ಮಹಾರಾಷ್ಟ್ರ ಸತತ ನಾಲ್ಕನೇ ಬಾರಿ ಸಮಗ್ರ ಪ್ರಶಸ್ತಿ ಗೆದ್ದುಕೊಂಡಿತು. ನಲವತ್ತೊಂಬತ್ತು ಚಿನ್ನದೊಂದಿಗೆ ಹರಿಯಾಣ ಎರಡನೇ ಸ್ಥಾನ ಹಾಗೂ ರಾಜಸ್ಥಾನ ಮೂರನೇ ಸ್ಥಾನ ಪಡೆದವು. ಹನ್ನೆರಡು ದಿನಗಳ ಕಾಲ ಇಪ್ಪತ್ತೇಳು ಕ್ರೀಡೆಗಳಲ್ಲಿ ಎಲ್ಲ ರಾಜ್ಯಗಳು ಹಾಗೂ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಐದು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಕ್ರೀಡಾಪಟುಗಳು ಸ್ಪರ್ಧಿಸಿದ್ದರು. ಮಹಾರಾಷ್ಟ್ರದ ಈಜುಪಟುಗಳಾದ ಸಾನ್ವಿ ದೇಶ್ವಾಲ್ ಹಾಗೂ ಅದಿತಿ ಹೆಗಡೆ ತಲಾ ಏಳು ಚಿನ್ನ ಗೆದ್ದು ಕೂಟದ ತಾರೆಯರಾದರು.",
    "shots": [
     {
-     "line": "ಈ ಸುತ್ತಿನ ಕೊನೆಯ ಪ್ರೀಮಿಯರ್",
-     "image": "https://images.gc.avfcservices.co.uk/fit-in/1280x1280/d4cd71d0-fbcc-11f1-8b80-d5af7684f336.jpg",
-     "credit": "ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಎಫ್‌ಸಿ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಹೈದರಾಬಾದ್‌ನ ಗಚ್ಚಿಬೌಲಿ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ",
+     "image": "https://video.twimg.com/amplify_video/2135390199169581056/vid/avc1/1280x720/12A_eDsD7nO6uVIa.mp4",
+     "credit": "ಭಾರತದ ರಾಷ್ಟ್ರಪತಿ (ಎಕ್ಸ್)",
+     "start": 0
     },
     {
-     "line": "ಮಿಡ್‌ಫೀಲ್ಡರ್ ಜೊವಾವೊ ಗೋಮ್ಸ್ ಎರಡನೇ",
-     "image": "https://images.gc.avfcservices.co.uk/fit-in/1280x1280/77ff00b0-fd69-11f1-9e6b-5f858f2438a6.jpg",
-     "credit": "ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಎಫ್‌ಸಿ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಆರೋಗ್ಯವಂತ, ಆತ್ಮವಿಶ್ವಾಸಿ ಹಾಗೂ ಶಿಸ್ತಿನ",
+     "image": "https://pbs.twimg.com/media/HaJ8bAwbUAAKxwn?format=jpg&name=large",
+     "credit": "ಭಾರತದ ರಾಷ್ಟ್ರಪತಿ (ಎಕ್ಸ್)"
     },
     {
-     "line": "ಅಲಿಸನ್‌ಗೂ ನೇರ ಕೆಂಪು ಕಾರ್ಡ್",
-     "image": "https://images.gc.avfcservices.co.uk/fit-in/1280x1280/d4d931a0-fbcc-11f1-aa69-cd0f3cc55dea.jpg",
-     "credit": "ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಎಫ್‌ಸಿ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಐವತ್ತೆಂಟು ಚಿನ್ನ ಸೇರಿ ನೂರ",
+     "image": "https://pbs.twimg.com/media/HaJ73kXaQAAs7uC?format=jpg&name=large",
+     "credit": "ಭಾರತದ ರಾಷ್ಟ್ರಪತಿ (ಎಕ್ಸ್)"
     },
     {
-     "line": "ದ್ವಿತೀಯಾರ್ಧದ ಆರಂಭದಲ್ಲಿ ಚೆಲ್ಸಿ ಬಾರಿಸಿದ",
-     "image": "https://video.twimg.com/amplify_video/2135164800250388480/vid/avc1/1080x1350/JT-plvnFIWJY2oGx.mp4?tag=29",
-     "credit": "ಚೆಲ್ಸಿ ಎಫ್‌ಸಿ (ಎಕ್ಸ್)",
-     "start": 4
-    },
-    {
-     "line": "ಗೋಮ್ಸ್ ಅವರನ್ನು ಹೊರಕಳುಹಿಸಿದ್ದಕ್ಕೆ ವಿಲ್ಲಾ",
-     "image": "https://images.gc.avfcservices.co.uk/fit-in/1280x1280/19c99990-faf5-11f1-8c28-2f8995af3237.jpg",
-     "credit": "ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಎಫ್‌ಸಿ • ಕಡತ ಚಿತ್ರ"
+     "line": "ಹನ್ನೆರಡು ದಿನಗಳ ಕಾಲ ಇಪ್ಪತ್ತೇಳು",
+     "image": "https://pbs.twimg.com/media/HaJ7V_0acAIXjVT?format=jpg&name=large",
+     "credit": "ಖೇಲೋ ಇಂಡಿಯಾ (ಎಕ್ಸ್)"
     }
    ],
    "image_query": "",
    "place_query": "",
-   "topic_id": "2026-12-22-chelsea-0-2-aston-villa",
-   "scope": "common"
-  },
-  {
-   "section": "ಸಿನಿಮಾ ಸುದ್ದಿ",
-   "tag": "ಬಾಕ್ಸ್ ಆಫೀಸ್",
-   "place": "ಮುಂಬೈ",
-   "icon": "film",
-   "headline": "ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ: ಐದು ದಿನದಲ್ಲಿ 368 ಕೋಟಿ",
-   "headline_spoken": "ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರ ಭಾರತದಲ್ಲಿ ಮೊದಲ ಐದು ದಿನಗಳಲ್ಲಿ ಸುಮಾರು ಮುನ್ನೂರ ಅರವತ್ತೆಂಟು ಕೋಟಿ ರೂಪಾಯಿ ಗಳಿಸಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಭಾರತದಲ್ಲಿ ಐದು ದಿನಕ್ಕೆ ರೂ. 368 ಕೋಟಿ",
-    "ಜಾಗತಿಕ ಆರಂಭ 977 ಮಿಲಿಯನ್ ಡಾಲರ್",
-    "ಮುಂಬೈ"
-   ],
-   "source": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-5-mcu-film-collects-11-crore-despite-monday-dip-crosses-368-crore-101797868593190.html (21 Dec); https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_5 (21 Dec); https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/ (global $977.2M, China $120.9M, 21 Dec)",
-   "body": "ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರ ಭಾರತದಲ್ಲಿ ಮೊದಲ ಐದು ದಿನಗಳಲ್ಲಿ ಸುಮಾರು ಮುನ್ನೂರ ಅರವತ್ತೆಂಟು ಕೋಟಿ ರೂಪಾಯಿ ಗಳಿಸಿದೆ. ನೂರ ಇಪ್ಪತ್ತಾರು ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚಿನ ದಾಖಲೆಯ ಆರಂಭದ ನಂತರ ವಾರಾಂತ್ಯದ ಪ್ರತಿ ದಿನ ಸುಮಾರು ಎಂಬತ್ತು ಕೋಟಿ ರೂಪಾಯಿ ಗಳಿಸಿತು. ವಾರಾಂತ್ಯದ ನಂತರದ ಮೊದಲ ಕೆಲಸದ ದಿನವಾದ ಸೋಮವಾರ ಗಳಿಕೆ ಸುಮಾರು ಹನ್ನೊಂದು ಕೋಟಿ ರೂಪಾಯಿಗೆ ಇಳಿಯಿತು. ವಿಶ್ವದಾದ್ಯಂತ ರುಸ್ಸೋ ಸಹೋದರರ ಈ ಚಿತ್ರ ಒಂಬತ್ತು ನೂರ ಎಪ್ಪತ್ತೇಳು ಮಿಲಿಯನ್ ಡಾಲರ್ ಗಳಿಕೆಯೊಂದಿಗೆ ಇತಿಹಾಸದ ಎರಡನೇ ಅತಿದೊಡ್ಡ ಆರಂಭ ಕಂಡಿದೆ. ಇದೇ ನಿರ್ದೇಶಕರ ಅವೆಂಜರ್ಸ್ ಎಂಡ್‌ಗೇಮ್ ಮಾತ್ರ ಒಂದು ಪಾಯಿಂಟ್ ಎರಡು ಎರಡು ಬಿಲಿಯನ್ ಡಾಲರ್‌ನೊಂದಿಗೆ ಇದಕ್ಕಿಂತ ದೊಡ್ಡ ಆರಂಭ ಪಡೆದಿತ್ತು. ಸುಮಾರು ನೂರ ಇಪ್ಪತ್ತೊಂದು ಮಿಲಿಯನ್ ಡಾಲರ್ ಗಳಿಕೆಯೊಂದಿಗೆ ಚೀನಾ ಈ ಚಿತ್ರದ ಅತಿದೊಡ್ಡ ವಿದೇಶಿ ಮಾರುಕಟ್ಟೆಯಾಗಿದೆ.",
-   "shots": [
-    {
-     "line": "ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರ",
-     "image": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/5359769168001/1ad26473-57f5-4bb3-8035-2de592d82265/2e82afc5-5b09-49d6-9927-2d7931e141d6/main.mp4?fastly_token=NmQwMWFkMWRfOTMyYTMyN2Q2MTZhOWU5MGFmNzVkMTAwNjMyZDg0ZDg5ZTQwNjM1MmI2Y2RlMzA3YzZlOGVlYzE5OTgwYjk3Y18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNTM1OTc2OTE2ODAwMS8xYWQyNjQ3My01N2Y1LTRiYjMtODAzNS0yZGU1OTJkODIyNjUvMmU4MmFmYzUtNWIwOS00OWQ2LTk5MjctMmQ3OTMxZTE0MWQ2L21haW4ubXA0",
-     "credit": "ಮಾರ್ವೆಲ್ ಸ್ಟುಡಿಯೋಸ್ • ಕಡತ ದೃಶ್ಯ",
-     "start": 40
-    },
-    {
-     "line": "ನೂರ ಇಪ್ಪತ್ತಾರು ಕೋಟಿ ರೂಪಾಯಿಗೂ",
-     "image": "https://cdn.marvel.com/content/1x/avengers_doomsday_reed_shangchi_yelena_sam_0.webp",
-     "credit": "ಮಾರ್ವೆಲ್ ಸ್ಟುಡಿಯೋಸ್"
-    },
-    {
-     "line": "ವಿಶ್ವದಾದ್ಯಂತ ರುಸ್ಸೋ ಸಹೋದರರ ಈ",
-     "image": "https://cdn.marvel.com/content/1x/avengers_doomsday_scott_alexei_johnny.webp",
-     "credit": "ಮಾರ್ವೆಲ್ ಸ್ಟುಡಿಯೋಸ್"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-doomsday-india-five-days",
+   "topic_id": "2026-12-22-kiyg-closing-maharashtra-champions",
    "scope": "common",
    "strips": [
     {
-     "line": "ನೂರ ಇಪ್ಪತ್ತಾರು ಕೋಟಿ ರೂಪಾಯಿಗೂ",
-     "title": "ಭಾರತದ ಗಳಿಕೆ",
+     "line": "ಐವತ್ತೆಂಟು ಚಿನ್ನ ಸೇರಿ ನೂರ",
+     "title": "ಪದಕ ಪಟ್ಟಿ",
      "items": [
       [
-       "ರೂ. 126 ಕೋಟಿ+",
-       "ಮೊದಲ ದಿನ",
+       "143",
+       "ಮಹಾರಾಷ್ಟ್ರ ಪದಕ",
        "gold"
       ],
       [
-       "ರೂ. 368 ಕೋಟಿ",
-       "ಐದು ದಿನ",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "ವಿಶ್ವದಾದ್ಯಂತ ರುಸ್ಸೋ ಸಹೋದರರ ಈ",
-     "title": "ಜಾಗತಿಕ ಆರಂಭ",
-     "items": [
-      [
-       "977 ಮಿ. ಡಾಲರ್",
-       "ಡೂಮ್ಸ್‌ಡೇ",
+       "58",
+       "ಚಿನ್ನ",
        "gold"
       ],
       [
-       "1.22 ಬಿ. ಡಾಲರ್",
-       "ಎಂಡ್‌ಗೇಮ್",
+       "49",
+       "ಹರಿಯಾಣ ಚಿನ್ನ",
        "white"
       ]
      ]
     }
-   ]
-  },
-  {
-   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ವಿದ್ಯುತ್ ವಾಹನ",
-   "place": "ಚೆನ್ನೈ, ತಮಿಳುನಾಡು",
-   "icon": "news",
-   "headline": "ಟಾಟಾ ಸಿಯೆರಾ ವಿನ್ಯಾಸ ವಿವಾದ: ಫಾಕ್ಸ್‌ಕಾನ್‌ಗೆ ತಡೆ",
-   "headline_spoken": "ಟಾಟಾ ಸಿಯೆರಾ ವಿನ್ಯಾಸ ಹೋಲುವ ವಿದ್ಯುತ್ ಕಾರಿನ ತಯಾರಿಕೆ ಹಾಗೂ ಮಾರಾಟಕ್ಕೆ ಮದ್ರಾಸ್ ಹೈಕೋರ್ಟ್ ಫಾಕ್ಸ್‌ಕಾನ್‌ಗೆ ತಡೆ ನೀಡಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಫಾಕ್ಸ್‌ಕಾನ್ ಮಾಡೆಲ್ ಎ ಕಾರಿಗೆ ತಡೆ",
-    "ಮುಂದಿನ ತಿಂಗಳು ಮರು ವಿಚಾರಣೆ",
-    "ಚೆನ್ನೈ"
    ],
-   "source": "https://www.carandbike.com/news/foxconn-rips-off-sierra-madras-high-court-backs-tata-motors-in-design-dispute-4655369 (21 Dec); https://www.cartoq.com/car-news/foxconn-electric-suv-banned-tata-sierra-design/ (21 Dec); https://www.livemint.com/auto-news/foxconns-model-a-ev-barred-from-india-after-tata-motors-alleges-it-copied-the-new-sierra-s-design-11797876890903.html (21 Dec)",
-   "body": "ಭಾರತದಲ್ಲಿ ತನ್ನ ಉದ್ದೇಶಿತ ವಿದ್ಯುತ್ ಎಸ್ ಯು ವಿ ತಯಾರಿಸುವುದು ಅಥವಾ ಮಾರುವುದಕ್ಕೆ ತೈವಾನ್‌ನ ಫಾಕ್ಸ್‌ಕಾನ್ ಕಂಪನಿಗೆ ಮದ್ರಾಸ್ ಹೈಕೋರ್ಟ್ ತಡೆ ನೀಡಿದೆ. ಫಾಕ್ಸ್‌ಕಾನ್ ಮಾಡೆಲ್ ಎ ಕಾರು ಗ್ರಿಲ್, ದೀಪಗಳಿಂದ ಹಿಡಿದು ಮೇಲ್ಛಾವಣಿ ಹಾಗೂ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ವರೆಗೆ ತನ್ನ ಸಿಯೆರಾ ವಿನ್ಯಾಸವನ್ನು ನಕಲು ಮಾಡಿದೆ ಎಂದು ಟಾಟಾ ಮೋಟಾರ್ಸ್ ಹೇಳಿದೆ. ಎರಡರ ನಡುವೆ ಎದ್ದು ಕಾಣುವ ಹೋಲಿಕೆ ಇದ್ದು, ಖರೀದಿದಾರರು ಗೊಂದಲಕ್ಕೆ ಒಳಗಾಗಬಹುದು ಎಂದು ನ್ಯಾಯಾಧೀಶರು ಅಭಿಪ್ರಾಯಪಟ್ಟಿದ್ದಾರೆ. ವಿವಾದಿತ ವಿನ್ಯಾಸದ ವಾಹನಗಳ ತಯಾರಿಕೆ, ಆಮದು, ಜಾಹೀರಾತು ಅಥವಾ ಮಾರಾಟ ಮಾಡದಂತೆ ಫಾಕ್ಸ್‌ಕಾನ್ ಹಾಗೂ ಅದರ ಸಮೂಹ ಕಂಪನಿಗಳಿಗೆ ಮಧ್ಯಂತರ ಆದೇಶ ನಿರ್ಬಂಧ ಹೇರಿದೆ. ಫಾಕ್ಸ್‌ಕಾನ್ ಇನ್ನೂ ತನ್ನ ವಾದ ಮಂಡಿಸಬೇಕಿದ್ದು, ಮುಂದಿನ ತಿಂಗಳು ಪ್ರಕರಣದ ವಿಚಾರಣೆ ಮತ್ತೆ ನಡೆಯಲಿದೆ. ಐಫೋನ್ ತಯಾರಿಸುವ ಈ ಕಂಪನಿ ಭಾರತದ ವಿದ್ಯುತ್ ಕಾರು ಮಾರುಕಟ್ಟೆ ಪ್ರವೇಶಿಸುವ ಪ್ರಯತ್ನದಲ್ಲಿತ್ತು.",
-   "shots": [
-    {
-     "line": "ಫಾಕ್ಸ್‌ಕಾನ್ ಮಾಡೆಲ್ ಎ ಕಾರು",
-     "image": "https://cars.tatamotors.com/content/dam/tml/pv/products/sierra/year-2025/ice/promoting-vc/360-exterior/coorg-clouds/CoorgCloud-0.png",
-     "credit": "ಟಾಟಾ ಮೋಟಾರ್ಸ್ • ಕಡತ ಚಿತ್ರ",
-     "textimg": false
-    },
-    {
-     "line": "ಎರಡರ ನಡುವೆ ಎದ್ದು ಕಾಣುವ",
-     "image": "https://cars.tatamotors.com/content/dam/tml/pv/products/sierra/year-2026/ice/promoting-vc/staticfeaturebuckets/design/exterior/dark-mascot-sierra.jpg",
-     "credit": "ಟಾಟಾ ಮೋಟಾರ್ಸ್ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಐಫೋನ್ ತಯಾರಿಸುವ ಈ ಕಂಪನಿ",
-     "image": "https://pbs.twimg.com/media/HXbA559WcAAFWVO.jpg?name=orig",
-     "credit": "ಫಾಕ್ಸ್‌ಕಾನ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "textimg": true
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-foxconn-ev-tata-sierra-injunction",
-   "scope": "common",
    "video_checked": [
-    "X search in Chrome, 22 Dec 08:40 IST: (from @HonHai_Foxconn, @TataMotors) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited."
-   ]
-  },
-  {
-   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಮಕ್ಕಳ ಸುರಕ್ಷೆ",
-   "place": "ನವದೆಹಲಿ",
-   "icon": "news",
-   "headline": "ಮಕ್ಕಳ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷೆಗೆ ಕರಡು ಮಾರ್ಗಸೂಚಿ",
-   "headline_spoken": "ಮಕ್ಕಳ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ, ಗೇಮಿಂಗ್ ಹಾಗೂ ಎ ಐ ಬಳಕೆಯ ಸುರಕ್ಷೆಗಾಗಿ ಮಕ್ಕಳ ಹಕ್ಕುಗಳ ಆಯೋಗ ಕರಡು ಮಾರ್ಗಸೂಚಿ ಬಿಡುಗಡೆ ಮಾಡಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "13 ವರ್ಷದೊಳಗೆ ಪೋಷಕರ ಒಪ್ಪಿಗೆ ಕಡ್ಡಾಯ",
-    "ಜನವರಿ 20ರವರೆಗೆ ಅಭಿಪ್ರಾಯಕ್ಕೆ ಅವಕಾಶ",
-    "ನವದೆಹಲಿ"
-   ],
-   "source": "common research 2026-12-20-ncpcr-child-safety-online-draft (common/research/2026-12-20-ncpcr-child-safety-online-draft.md)",
-   "body": "ಮಕ್ಕಳು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ, ಗೇಮಿಂಗ್ ಹಾಗೂ ಎ ಐ ವೇದಿಕೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಬಳಸುವಂತೆ ಮಾಡಲು ರಾಷ್ಟ್ರೀಯ ಮಕ್ಕಳ ಹಕ್ಕುಗಳ ರಕ್ಷಣಾ ಆಯೋಗ ಕರಡು ಮಾರ್ಗಸೂಚಿ ಬಿಡುಗಡೆ ಮಾಡಿದ್ದು, ಇದು ನಿಷೇಧವಲ್ಲ, ನಿಯಂತ್ರಣ ಎಂದು ಹೇಳಿದೆ. ಹದಿಮೂರು ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗೆ ಪೋಷಕರ ದೃಢೀಕೃತ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ಮಾತ್ರ ಖಾತೆ ತೆರೆಯಲು ಅವಕಾಶ ನೀಡಬೇಕು, ಮಕ್ಕಳ ಖಾತೆಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಖಾಸಗಿಯಾಗಿರಬೇಕು ಹಾಗೂ ಅವರಿಗೆ ಗುರಿಯಾಗಿಸಿದ ಜಾಹೀರಾತು ತೋರಿಸಬಾರದು ಎಂದು ಕರಡು ಹೇಳುತ್ತದೆ. ನಿದ್ರೆಯ ಸಮಯ ಹಾಗೂ ಶಾಲಾ ಅವಧಿಯಲ್ಲಿ ನೋಟಿಫಿಕೇಶನ್‌ಗಳನ್ನು ನಿಲ್ಲಿಸಬೇಕು, ಮಗುವಿನ ತಿರುಚಿದ ಚಿತ್ರಗಳ ಕುರಿತ ದೂರಿಗೆ ಎರಡು ಗಂಟೆಯೊಳಗೆ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದೂ ಸೂಚಿಸಲಾಗಿದೆ. ಜನವರಿ ಇಪ್ಪತ್ತರವರೆಗೆ ಸಾರ್ವಜನಿಕರು ಕರಡಿನ ಬಗ್ಗೆ ಅಭಿಪ್ರಾಯ ಸಲ್ಲಿಸಬಹುದು.",
-   "shots": [
-    {
-     "image": "https://pbs.twimg.com/media/HZ9XHiwbMAAaDML?format=jpg&name=large",
-     "credit": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್)",
-     "line": "ಮಕ್ಕಳು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ, ಗೇಮಿಂಗ್",
-     "textimg": true
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HW75XnpaoAAW2OP?format=jpg&name=large",
-     "credit": "ಎನ್‌ಸಿಪಿಸಿಆರ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಹದಿಮೂರು ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗೆ ಪೋಷಕರ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HW75YSqbYAAPEO5?format=jpg&name=large",
-     "credit": "ಎನ್‌ಸಿಪಿಸಿಆರ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ನಿದ್ರೆಯ ಸಮಯ ಹಾಗೂ ಶಾಲಾ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-20-ncpcr-child-safety-online-draft",
-   "scope": "common",
-   "video_checked": [
-    "Shared desk X search 20 Dec (common/research/2026-12-20-ncpcr-child-safety-online-draft.md): NCPCR_ (X), PIB_India (X), MinistryWCD (X) checked - no official video posted; PIB card and NCPCR file photos used."
+    "X search in Chrome, 22 Dec 22:35 IST: (from:@kheloindia OR @Media_SAI OR @IndiaSports OR @rashtrapatibhvn) since 22 Dec filter:videos – President of India speech video at the closing ceremony (post 2135394517193023915) used."
    ]
   },
   {
@@ -1304,44 +668,44 @@
    "tag": "ಸ್ಟಾರ್‌ಶಿಪ್",
    "place": "ಟೆಕ್ಸಾಸ್, ಅಮೆರಿಕ",
    "icon": "rocket",
-   "headline": "ಸ್ಟಾರ್‌ಶಿಪ್ ಬೂಸ್ಟರ್ ಮತ್ತೆ ಗೋಪುರದ ತೋಳಿಗೆ",
-   "headline_spoken": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್‌ನ ಸ್ಟಾರ್‌ಶಿಪ್ ರಾಕೆಟ್ ಉಡಾವಣೆಯಾಗಿದ್ದು, ಅದರ ಬೂಸ್ಟರ್ ಮರಳಿ ಬಂದು ಉಡಾವಣಾ ಗೋಪುರದ ತೋಳುಗಳಿಗೆ ಸಿಕ್ಕಿದೆ.",
+   "headline": "ಸ್ಟಾರ್‌ಶಿಪ್: ಎರಡೂ ಹಂತ ಮರುಪಡೆದ ಸ್ಪೇಸ್‌ಎಕ್ಸ್",
+   "headline_spoken": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ ತನ್ನ ಸ್ಟಾರ್‌ಶಿಪ್ ರಾಕೆಟ್‌ನ ಬೂಸ್ಟರ್ ಜೊತೆಗೆ ಮೇಲಿನ ಹಂತದ ನೌಕೆಯನ್ನೂ ಉಡಾವಣಾ ಗೋಪುರದಲ್ಲೇ ಹಿಡಿದು, ಒಂದೇ ಹಾರಾಟದಲ್ಲಿ ಎರಡೂ ಹಂತಗಳನ್ನು ಮರುಪಡೆದಿದೆ.",
    "data_story": false,
    "stat": "",
    "stat_label": "",
    "facts": [
-    "ಬೂಸ್ಟರ್ ಗೋಪುರದ ತೋಳಿಗೆ",
-    "24 ಸ್ಟಾರ್‌ಲಿಂಕ್ ಉಪಗ್ರಹ",
-    "ಟೆಕ್ಸಾಸ್"
+    "ಬೂಸ್ಟರ್ ಹಾಗೂ ನೌಕೆ ಎರಡೂ ಗೋಪುರಕ್ಕೆ",
+    "24 ಸ್ಟಾರ್‌ಲಿಂಕ್ ಉಪಗ್ರಹ ಬಿಡುಗಡೆ",
+    "ಎರಡೂ ಹಂತ ಮತ್ತೆ ಹಾರಾಟಕ್ಕೆ"
    ],
-   "source": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/ (21 Dec US); https://www.hindustantimes.com/world-news/us-news/spacexs-starship-flight-16-lifts-off-from-starbase-in-texas-101797886239293.html (22 Dec); https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch (22 Dec); SpaceX posts https://x.com/SpaceX/status/2135123539711697034 and https://x.com/SpaceX/status/2135128499014787518",
-   "body": "ಇಂಧನ ಸೋರಿಕೆಯಿಂದ ಒಂದು ದಿನ ಮುಂದೂಡಿಕೆಯಾಗಿದ್ದ ಸ್ಪೇಸ್‌ಎಕ್ಸ್‌ನ ದೈತ್ಯ ಸ್ಟಾರ್‌ಶಿಪ್ ರಾಕೆಟ್ ಇಂದು ಭಾರತೀಯ ಕಾಲಮಾನ ನಸುಕಿನಲ್ಲಿ ಟೆಕ್ಸಾಸ್‌ನಿಂದ ಉಡಾವಣೆಯಾಯಿತು. ಉಡಾವಣೆಯಾದ ಸುಮಾರು ಏಳು ನಿಮಿಷಗಳ ನಂತರ ಸೂಪರ್ ಹೆವಿ ಬೂಸ್ಟರ್ ಮರಳಿ ಹಾರಿಬಂದು ಉಡಾವಣಾ ಗೋಪುರದ ದೈತ್ಯ ತೋಳುಗಳಿಗೆ ಸಿಕ್ಕಿಕೊಂಡಿತು. ನಂತರ ಸ್ಟಾರ್‌ಶಿಪ್ ಮೇಲಿನ ಹಂತ ತನ್ನ ಎಂಜಿನ್ ಚಾಲೂ ಮಾಡಿ ಕಕ್ಷೆ ತಲುಪಿ, ಇಪ್ಪತ್ನಾಲ್ಕು ಸ್ಟಾರ್‌ಲಿಂಕ್ ಇಂಟರ್ನೆಟ್ ಉಪಗ್ರಹಗಳ ಬಿಡುಗಡೆ ಆರಂಭಿಸಿತು. ಈ ನೌಕೆಯನ್ನೂ ಮರಳಿ ತಂದು ಬುಧವಾರ ನಸುಕಿನಲ್ಲಿ ಗೋಪುರದಿಂದಲೇ ಹಿಡಿಯಲು ಸ್ಪೇಸ್‌ಎಕ್ಸ್ ಯೋಜಿಸಿದೆ. ಇದು ಯಶಸ್ವಿಯಾದರೆ ಒಂದೇ ಹಾರಾಟದಲ್ಲಿ ರಾಕೆಟ್‌ನ ಎರಡೂ ಹಂತಗಳನ್ನು ಮರುಪಡೆದ ಮೊದಲ ನಿದರ್ಶನವಾಗಲಿದೆ.",
+   "source": "Interesting Engineering 22 Dec 'SpaceX catches both Starship stages in historic rocket recovery' (22.5 h apart, 24 Starlink, Musk quote); Space.com Flight 16 live 22 Dec 'TOWER CATCH ... double landing success'; Starlust live (Ship 43 caught); Euronews 22 Dec 'SpaceX completes historic double catch'; SpaceX (X) launch videos",
+   "body": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್‌ನ ದೈತ್ಯ ಸ್ಟಾರ್‌ಶಿಪ್ ರಾಕೆಟ್‌ನ ಎರಡೂ ಹಂತಗಳನ್ನು ಒಂದೇ ಹಾರಾಟದಲ್ಲಿ ಉಡಾವಣಾ ಗೋಪುರದ ತೋಳುಗಳಿಂದ ಹಿಡಿದು ಮರುಪಡೆಯಲಾಗಿದ್ದು, ಇದು ವಿಶ್ವದಲ್ಲೇ ಮೊದಲು. ಹದಿನಾರನೇ ಪರೀಕ್ಷಾ ಹಾರಾಟದಲ್ಲಿ ಉಡಾವಣೆಯಾದ ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಸೂಪರ್ ಹೆವಿ ಬೂಸ್ಟರ್ ಟೆಕ್ಸಾಸ್‌ನ ಸ್ಟಾರ್‌ಬೇಸ್ ಗೋಪುರಕ್ಕೆ ಮರಳಿ ಸಿಕ್ಕಿಕೊಂಡಿತ್ತು. ಕಕ್ಷೆಯಲ್ಲಿ ಇಪ್ಪತ್ನಾಲ್ಕು ಸ್ಟಾರ್‌ಲಿಂಕ್ ಉಪಗ್ರಹಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದ ಮೇಲಿನ ಹಂತದ ನೌಕೆ, ಸುಮಾರು ಇಪ್ಪತ್ತೆರಡೂವರೆ ಗಂಟೆಗಳ ಬಳಿಕ ಮರಳಿ ಬಂದು ಗೋಪುರದ ತೋಳುಗಳಿಗೆ ಸಿಕ್ಕಿತು. ನೌಕೆ ಹಾಗೂ ಬೂಸ್ಟರ್ ಎರಡೂ ಸುಸ್ಥಿತಿಯಲ್ಲಿದ್ದು, ಮತ್ತೆ ಹಾರಾಟಕ್ಕೆ ಬಳಸಲಾಗುವುದು ಎಂದು ಸ್ಪೇಸ್‌ಎಕ್ಸ್ ಮುಖ್ಯಸ್ಥ ಇಲಾನ್ ಮಸ್ಕ್ ಹೇಳಿದ್ದಾರೆ. ಸಂಪೂರ್ಣ ಮರುಬಳಕೆಯ ರಾಕೆಟ್‌ನತ್ತ ಇದು ದೊಡ್ಡ ಹೆಜ್ಜೆಯಾಗಿದ್ದು, ಬಾಹ್ಯಾಕಾಶ ಯಾನದ ವೆಚ್ಚ ಗಣನೀಯವಾಗಿ ಇಳಿಯುವ ನಿರೀಕ್ಷೆ ಇದೆ.",
    "shots": [
     {
-     "line": "ಇಂಧನ ಸೋರಿಕೆಯಿಂದ ಒಂದು ದಿನ",
+     "line": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್‌ನ ದೈತ್ಯ ಸ್ಟಾರ್‌ಶಿಪ್ ರಾಕೆಟ್‌ನ",
      "image": "https://video.twimg.com/amplify_video/2135121771154071553/vid/avc1/1920x1080/t6wwwWS_onLtHUki.mp4?tag=29",
      "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)",
      "start": 2
     },
     {
-     "line": "ಉಡಾವಣೆಯಾದ ಸುಮಾರು ಏಳು ನಿಮಿಷಗಳ",
+     "line": "ಹದಿನಾರನೇ ಪರೀಕ್ಷಾ ಹಾರಾಟದಲ್ಲಿ ಉಡಾವಣೆಯಾದ",
      "image": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/1920x1080/OpeJJEdyMDQDULjv.mp4?tag=29",
      "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)",
      "start": 18
     },
     {
-     "line": "ನಂತರ ಸ್ಟಾರ್‌ಶಿಪ್ ಮೇಲಿನ ಹಂತ",
+     "line": "ಕಕ್ಷೆಯಲ್ಲಿ ಇಪ್ಪತ್ನಾಲ್ಕು ಸ್ಟಾರ್‌ಲಿಂಕ್ ಉಪಗ್ರಹಗಳನ್ನು",
      "image": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/1920x1080/yBdgV9C4vIP5dcOI.mp4?tag=29",
      "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)",
      "start": 2
     },
     {
-     "line": "ಈ ನೌಕೆಯನ್ನೂ ಮರಳಿ ತಂದು",
+     "line": "ನೌಕೆ ಹಾಗೂ ಬೂಸ್ಟರ್ ಎರಡೂ",
      "image": "https://pbs.twimg.com/media/HaFrlQ2XYAABofx.jpg?name=orig",
      "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)"
     },
     {
-     "line": "ಇದು ಯಶಸ್ವಿಯಾದರೆ ಒಂದೇ ಹಾರಾಟದಲ್ಲಿ",
+     "line": "ಸಂಪೂರ್ಣ ಮರುಬಳಕೆಯ ರಾಕೆಟ್‌ನತ್ತ ಇದು",
      "image": "https://video.twimg.com/amplify_video/2135122500216352768/vid/avc1/1920x1080/_QREFVk5CCUz7hra.mp4?tag=29",
      "credit": "ಸ್ಪೇಸ್‌ಎಕ್ಸ್ (ಎಕ್ಸ್)",
      "start": 2
@@ -1420,98 +784,6 @@
    ]
   },
   {
-   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಪುರಾತತ್ವ",
-   "place": "ತೆಂಕಾಸಿ, ತಮಿಳುನಾಡು",
-   "icon": "news",
-   "headline": "ತಮಿಳುನಾಡು: 3,000 ವರ್ಷ ಹಳೆಯ ಅಸ್ಥಿಪಂಜರ ಪತ್ತೆ",
-   "headline_spoken": "ತಮಿಳುನಾಡಿನ ತೆಂಕಾಸಿ ಜಿಲ್ಲೆಯಲ್ಲಿ ಸುಮಾರು ಮೂರು ಸಾವಿರ ವರ್ಷ ಹಳೆಯದು ಎನ್ನಲಾದ ಎರಡು ಮಾನವ ಅಸ್ಥಿಪಂಜರಗಳು ಪತ್ತೆಯಾಗಿವೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಎರಡು ಅಸ್ಥಿಪಂಜರ, ಸುಮಾರು 3,000 ವರ್ಷ",
-    "ಅಮೆರಿಕದ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪರೀಕ್ಷೆ",
-    "ತೆಂಕಾಸಿ"
-   ],
-   "source": "common research 2026-12-21-tenkasi-malayadipatti-skeletons",
-   "body": "ತಮಿಳುನಾಡಿನಲ್ಲಿ ಸುಮಾರು ಮೂರು ಸಾವಿರ ವರ್ಷಗಳಷ್ಟು ಹಳೆಯದು ಎನ್ನಲಾದ ಎರಡು ಮಾನವ ಅಸ್ಥಿಪಂಜರಗಳು ಉತ್ಖನನದಲ್ಲಿ ಪತ್ತೆಯಾಗಿವೆ. ತೆಂಕಾಸಿ ಜಿಲ್ಲೆಯ ಮಲಯಡಿಪಟ್ಟಿಯಲ್ಲಿ ರಾಜ್ಯ ಪುರಾತತ್ವ ಇಲಾಖೆ ನಡೆಸಿದ ಉತ್ಖನನದಲ್ಲಿ ಸಿಕ್ಕ ಈ ಅಸ್ಥಿಪಂಜರಗಳು ತಲಾ ಸುಮಾರು ಐದು ಪಾಯಿಂಟ್ ಏಳು ಅಡಿ ಉದ್ದವಿವೆ. ಸಮೀಪದಲ್ಲಿ ದೊರೆತ ಪ್ರಾಚೀನ ಮಡಕೆ ಚೂರುಗಳ ಆಧಾರದಲ್ಲಿ ಅವುಗಳ ವಯಸ್ಸನ್ನು ಅಂದಾಜಿಸಲಾಗಿದೆ. ಇದನ್ನು ಖಚಿತಪಡಿಸಲು ಸಾವಯವ ಮಾದರಿಗಳನ್ನು ಅಮೆರಿಕದ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಕಳುಹಿಸಲಾಗಿದ್ದು, ಮಧುರೈ ಕಾಮರಾಜ್ ವಿಶ್ವವಿದ್ಯಾಲಯ ಡಿಎನ್ಎ ಪರೀಕ್ಷೆ ನಡೆಸುತ್ತಿದೆ. ಪ್ರಾಚೀನ ತಮಿಳರ ಜೀವನ ಹಾಗೂ ಶವಸಂಸ್ಕಾರ ಪದ್ಧತಿಯ ಮೇಲೆ ಇದು ಬೆಳಕು ಚೆಲ್ಲಬಹುದು ಎಂದು ತಮಿಳುನಾಡು ಸರ್ಕಾರ ಹೇಳಿದೆ. ಮಣ್ಣಿನಡಿ ಅಡಗಿರುವ ಇತಿಹಾಸವನ್ನು ವಿಜ್ಞಾನ ಹೇಗೆ ಓದುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಇದು ಉತ್ತಮ ಉದಾಹರಣೆ.",
-   "shots": [
-    {
-     "image": "https://pbs.twimg.com/media/HaDZ39xagAAyqXA?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "line": "ತಮಿಳುನಾಡಿನಲ್ಲಿ ಸುಮಾರು ಮೂರು ಸಾವಿರ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaDZ5ZrakAAHWgg?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "line": "ತೆಂಕಾಸಿ ಜಿಲ್ಲೆಯ ಮಲಯಡಿಪಟ್ಟಿಯಲ್ಲಿ ರಾಜ್ಯ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaDZ4bnbYAAv6lr?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "line": "ಸಮೀಪದಲ್ಲಿ ದೊರೆತ ಪ್ರಾಚೀನ ಮಡಕೆ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaDZ46mbYAAOTUg?format=jpg&name=large",
-     "credit": "ತಮಿಳುನಾಡು ಮುಖ್ಯಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್)",
-     "line": "ಪ್ರಾಚೀನ ತಮಿಳರ ಜೀವನ ಹಾಗೂ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-21-tenkasi-malayadipatti-skeletons",
-   "scope": "common",
-   "video_checked": [
-    "VNN English desk X search 21 Dec (shared, not repeated): No official video: X search (from:CMOTamilnadu OR TNDIPRNEWS OR tnarchaeology OR ThangamThenarasu) filter:videos since 19 Dec - none on the dig (ANI/The Hindu videos not used by rule)."
-   ]
-  },
-  {
-   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಉಲ್ಕಾಪಾತ",
-   "place": "ಭಾರತ",
-   "icon": "science",
-   "headline": "ಉರ್ಸಿಡ್ ಉಲ್ಕಾಪಾತ: ಆಕಾಶ ವೀಕ್ಷಣೆಗೆ ಅವಕಾಶ",
-   "headline_spoken": "ಭಾರತದ ಆಕಾಶ ವೀಕ್ಷಕರು ಇಂದು ಉರ್ಸಿಡ್ ಉಲ್ಕಾಪಾತವನ್ನು ನೋಡಬಹುದು.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಗಂಟೆಗೆ ಐದರಿಂದ ಹತ್ತು ಉಲ್ಕೆ",
-    "ಟಟಲ್ ಧೂಮಕೇತುವಿನ ಧೂಳು",
-    "ಭಾರತ"
-   ],
-   "source": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/ (peak ~22:00 UTC 22 Dec = 03:30 IST 23 Dec, 5-10/hr, gibbous moon, radiant near Kochab, comet 8P/Tuttle); https://www.farmersalmanac.com/ursid-meteor-shower (IMO peak 22 Dec, near-full moon, full moon 23 Dec)",
-   "body": "ಭಾರತದ ಆಕಾಶ ವೀಕ್ಷಕರು ಇಂದು ಉರ್ಸಿಡ್ ಉಲ್ಕಾಪಾತವನ್ನು ಕಣ್ತುಂಬಿಕೊಳ್ಳಬಹುದು. ಬುಧವಾರ ನಸುಕಿನ ಮೂರೂವರೆ ಗಂಟೆ ಸುಮಾರಿಗೆ ಇದು ಉತ್ತುಂಗಕ್ಕೆ ತಲುಪಲಿದ್ದು, ಗಂಟೆಗೆ ಐದರಿಂದ ಹತ್ತು ಉಲ್ಕೆಗಳು ಮಾತ್ರ ಕಾಣಿಸುವ ನಿರೀಕ್ಷೆಯಿದೆ. ಟಟಲ್ ಧೂಮಕೇತು ಬಿಟ್ಟುಹೋದ ಸಣ್ಣ ಧೂಳಿನ ಕಣಗಳು ಭೂಮಿಯ ವಾತಾವರಣಕ್ಕೆ ಅಪ್ಪಳಿಸಿ ಉರಿಯುವುದೇ ಈ ಬೀಳುವ ನಕ್ಷತ್ರಗಳು. ಮಧ್ಯರಾತ್ರಿ ಕಳೆದ ನಂತರ ಉತ್ತರ ದಿಕ್ಕಿನ ಆಕಾಶದ ಕೆಳಭಾಗದಲ್ಲಿರುವ ಲಿಟಲ್ ಡಿಪ್ಪರ್ ನಕ್ಷತ್ರಪುಂಜದಿಂದ ಇವು ಹಾರಿಬರುವಂತೆ ಕಾಣುತ್ತವೆ. ಬಹುತೇಕ ಪೂರ್ಣ ಚಂದ್ರನ ಬೆಳಕು ಮಸುಕಾದ ಉಲ್ಕೆಗಳನ್ನು ಮರೆಮಾಡುವುದರಿಂದ, ಕತ್ತಲಿನ ಸ್ಥಳ ಆಯ್ಕೆ ಮಾಡಿ ಚಂದ್ರನನ್ನು ಮರ ಅಥವಾ ಕಟ್ಟಡದ ಹಿಂದೆ ಇರಿಸಿಕೊಳ್ಳಿ. ದೂರದರ್ಶಕ ಬೇಕಿಲ್ಲ, ತಾಳ್ಮೆ ಹಾಗೂ ಬೆಚ್ಚನೆಯ ಉಡುಪು ಇದ್ದರೆ ಸಾಕು.",
-   "shots": [
-    {
-     "line": "ಭಾರತದ ಆಕಾಶ ವೀಕ್ಷಕರು ಇಂದು",
-     "image": "https://images-assets.nasa.gov/image/NHQ202508030001/NHQ202508030001~large.jpg",
-     "credit": "ನಾಸಾ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಬುಧವಾರ ನಸುಕಿನ ಮೂರೂವರೆ ಗಂಟೆ",
-     "image": "https://images-assets.nasa.gov/video/JPL-20261130-WHATSUf-0001-Whats_Up_December_2026/JPL-20261130-WHATSUf-0001-Whats_Up_December_2026~medium.mp4",
-     "credit": "ನಾಸಾ/ಜೆಪಿಎಲ್ • ಕಡತ ದೃಶ್ಯ",
-     "start": 64
-    },
-    {
-     "line": "ಬಹುತೇಕ ಪೂರ್ಣ ಚಂದ್ರನ ಬೆಳಕು",
-     "image": "https://images-assets.nasa.gov/image/NHQ202108100009/NHQ202108100009~large.jpg",
-     "credit": "ನಾಸಾ • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ದೂರದರ್ಶಕ ಬೇಕಿಲ್ಲ, ತಾಳ್ಮೆ ಹಾಗೂ",
-     "image": "https://images-assets.nasa.gov/image/NHQ202108110003/NHQ202108110003~large.jpg",
-     "credit": "ನಾಸಾ • ಕಡತ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "place_query": "",
-   "topic_id": "2026-12-22-ursid-meteor-shower-peak",
-   "scope": "common"
-  },
-  {
    "section": "ಶಿಕ್ಷಣ ಸುದ್ದಿ",
    "tag": "ಗಣಿತ ದಿನ",
    "place": "ಕುಂಭಕೋಣಂ, ತಮಿಳುನಾಡು",
@@ -1527,7 +799,7 @@
     "ಕುಂಭಕೋಣಂ"
    ],
    "source": "https://mathematics.stanford.edu/news/sarah-peluse-awarded-2026-sastra-ramanujan-prize (conference 20-22 Dec, Kumbakonam); https://www.drishtiias.com/state-pcs-current-affairs/sarah-peluse-wins-2026-sastra-ramanujan-award ; https://vajiramandravi.com/current-affairs/srinivasa-ramanujan-birth-anniversary-2026/ (21 Dec, Maths Day 22 Dec)",
-   "body": "ಮಹಾನ್ ಗಣಿತಜ್ಞ ಶ್ರೀನಿವಾಸ ರಾಮಾನುಜನ್ ಅವರ ಜನ್ಮದಿನವಾದ ಇಂದು ದೇಶದಾದ್ಯಂತ ರಾಷ್ಟ್ರೀಯ ಗಣಿತ ದಿನ ಆಚರಿಸಲಾಗುತ್ತಿದೆ. ಈರೋಡ್‌ನಲ್ಲಿ ಜನಿಸಿದ ಅವರು ಉನ್ನತ ಗಣಿತವನ್ನು ತಾವೇ ಕಲಿತು, ನಂತರ ಕೇಂಬ್ರಿಡ್ಜ್ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಕೆಲಸ ಮಾಡಿದರು. ಈ ವಾರ ಅವರ ಊರು ಕುಂಭಕೋಣಂನ ಶಾಸ್ತ್ರ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಸಂಖ್ಯಾ ಸಿದ್ಧಾಂತದ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಮ್ಮೇಳನ ನಡೆಯುತ್ತಿದೆ. ಅಲ್ಲಿ ಮೂವತ್ತೆರಡು ವರ್ಷದೊಳಗಿನ ಗಣಿತಜ್ಞರಿಗೆ ನೀಡುವ ಶಾಸ್ತ್ರ ರಾಮಾನುಜನ್ ಪ್ರಶಸ್ತಿಯನ್ನು ಸ್ಟ್ಯಾನ್‌ಫರ್ಡ್ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಗಣಿತಜ್ಞೆ ಸಾರಾ ಪೆಲೂಸ್ ಅವರಿಗೆ ಪ್ರದಾನ ಮಾಡಲಾಗುತ್ತಿದೆ. ಪೂರ್ಣಾಂಕಗಳಲ್ಲಿ ಅಡಗಿರುವ ಮಾದರಿಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಸಂಕಲನ ಸಂಯೋಜನಾ ಶಾಸ್ತ್ರ ಅವರ ಕ್ಷೇತ್ರ. ಕುತೂಹಲ ಹಾಗೂ ಅಭ್ಯಾಸ ಸಣ್ಣ ಊರಿನ ಆಲೋಚನೆಯನ್ನೂ ಜಗತ್ತಿಗೆ ಕೊಂಡೊಯ್ಯಬಲ್ಲದು ಎಂಬುದನ್ನು ಈ ದಿನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೆನಪಿಸುತ್ತದೆ.",
+   "body": "ಮಹಾನ್ ಗಣಿತಜ್ಞ ಶ್ರೀನಿವಾಸ ರಾಮಾನುಜನ್ ಅವರ ಜನ್ಮದಿನವಾದ ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೆರಡರಂದು ದೇಶದಾದ್ಯಂತ ರಾಷ್ಟ್ರೀಯ ಗಣಿತ ದಿನ ಆಚರಿಸಲಾಯಿತು. ಈರೋಡ್‌ನಲ್ಲಿ ಜನಿಸಿದ ಅವರು ಉನ್ನತ ಗಣಿತವನ್ನು ತಾವೇ ಕಲಿತು, ನಂತರ ಕೇಂಬ್ರಿಡ್ಜ್ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಕೆಲಸ ಮಾಡಿದರು. ಈ ವಾರ ಅವರ ಊರು ಕುಂಭಕೋಣಂನ ಶಾಸ್ತ್ರ ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಸಂಖ್ಯಾ ಸಿದ್ಧಾಂತದ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಮ್ಮೇಳನ ನಡೆಯುತ್ತಿದೆ. ಅಲ್ಲಿ ಮೂವತ್ತೆರಡು ವರ್ಷದೊಳಗಿನ ಗಣಿತಜ್ಞರಿಗೆ ನೀಡುವ ಶಾಸ್ತ್ರ ರಾಮಾನುಜನ್ ಪ್ರಶಸ್ತಿಯನ್ನು ಸ್ಟ್ಯಾನ್‌ಫರ್ಡ್ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಗಣಿತಜ್ಞೆ ಸಾರಾ ಪೆಲೂಸ್ ಅವರಿಗೆ ಪ್ರದಾನ ಮಾಡಲಾಗುತ್ತಿದೆ. ಪೂರ್ಣಾಂಕಗಳಲ್ಲಿ ಅಡಗಿರುವ ಮಾದರಿಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುವ ಸಂಕಲನ ಸಂಯೋಜನಾ ಶಾಸ್ತ್ರ ಅವರ ಕ್ಷೇತ್ರ. ಕುತೂಹಲ ಹಾಗೂ ಅಭ್ಯಾಸ ಸಣ್ಣ ಊರಿನ ಆಲೋಚನೆಯನ್ನೂ ಜಗತ್ತಿಗೆ ಕೊಂಡೊಯ್ಯಬಲ್ಲದು ಎಂಬುದನ್ನು ಗಣಿತ ದಿನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನೆನಪಿಸುತ್ತದೆ.",
    "shots": [
     {
      "line": "ಮಹಾನ್ ಗಣಿತಜ್ಞ ಶ್ರೀನಿವಾಸ ರಾಮಾನುಜನ್",
