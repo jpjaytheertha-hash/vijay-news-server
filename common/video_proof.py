@@ -10,6 +10,10 @@ EXCUSE = re.compile(r"(?i)not reachable|unreachable|no chrome|cloud run|no devic
                     r"cannot|can.t (open|reach|access)|unavailable|no access|not downloadable|no downloadable|"
                     r"not available for download|embed only|trailer embed|not fetched|were not|was not able")
 SEARCHED = re.compile(r"(?i)@\w{2,}|x\.com/|twitter\.com/|youtube\.com/|youtu\.be/|\byoutube\b|\bX search\b|\(X\)")
+# 22 Dec 2026 (Vijay: "again a lot of news bulletin missing original video"): writers dismissed real official clips as
+# "no landscape video" / "portrait only" / "square clip". The renderers show portrait and square clips WHOLE over a blurred
+# fill (english/make_bulletin.py ~l.186, kannada/make_bulletin.py ~l.210), so orientation is never a reason to say no video exists.
+ORIENT = re.compile(r"(?i)landscape|portrait|\bsquare\b|vertical|9:16|4:5|1080x1920|1080x1080|720x1280")
 def _flat(p):
     if not p: return ""
     if isinstance(p, (list, tuple)): return " ; ".join(str(x) for x in p)
@@ -20,5 +24,7 @@ def proof_ok(*notes):
     if not t: return False, "no proof written"
     m = EXCUSE.search(t)
     if m: return False, f"access excuse, not a check ('{m.group(0)}')"
+    m = ORIENT.search(t)
+    if m: return False, f"orientation is not a reason ('{m.group(0)}'): a portrait/square official clip is used whole over a blurred fill - use it"
     if not SEARCHED.search(t): return False, "names no X/YouTube account or search - a website list does not prove no video exists"
     return True, ""
