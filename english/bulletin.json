@@ -506,6 +506,92 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "New Delhi, India",
+   "icon": "pin",
+   "headline": "Rare disease policy widened to cover 68 conditions",
+   "headline_spoken": "The government has widened its rare disease policy to cover sixty-eight conditions.",
+   "data_card": true,
+   "stat": "68",
+   "stat_label": "Rare diseases now covered",
+   "facts": [
+    "Rare disease policy now covers 68 conditions",
+    "Five new conditions added after expert review",
+    "Up to 50 lakh rupees aid at 16 centres"
+   ],
+   "scope": "own",
+   "topic_id": "2026-12-22-rare-diseases-policy-68",
+   "sources_checked": "PIB India (X) post 2135315978359890207 and pib.gov.in release (22 Dec); Ministry of Health (X) @MoHFW_INDIA post 2135298790043369903 (22 Dec); https://www.tribuneindia.com/news/health/health-ministry-expands-rare-disease-policy-coverage-to-68-conditions-in-india (22 Dec); https://ehealth.eletsonline.com/2026/12/national-policy-rare-diseases-five-added/ (22 Dec)",
+   "body": "More families living with rare diseases can now get help from the government. The Union Health Ministry has added five more conditions to the National Policy for Rare Diseases, taking the list from sixty-three to sixty-eight. The new entries include tuberous sclerosis, lysinuric protein intolerance, LRBA deficiency and some inherited bone marrow failure disorders. Eligible patients can get financial help of up to fifty lakh rupees for their treatment. The money goes straight to sixteen Centres of Excellence across the country, which treat the patients. The change follows a scientific review by the health ministry's central technical committee for rare diseases.",
+   "image_query": "indian hospital doctor patient",
+   "image_queries": [
+    "indian hospital doctor patient",
+    "indian hospital ward care"
+   ],
+   "place_query": "",
+   "visual_check": "S1 PIB India (X) official poster of today's announcement (text, textimg). S2-S5 VNN cards with numbers and names from the body only. S6 VNN card on the expert committee, text from the body.",
+   "no_official": "X search in Chrome, 22 Dec 16:35 IST: from:@MoHFW_INDIA, @JPNadda, @PIBHealth, @PIB_India since 21 Dec – the rare-disease posts carry only the PIB poster; no video of any orientation on this decision (their videos today are on Ayushman Bharat and other topics). Poster used as credited.",
+   "shots": [
+    {
+     "line": "More families living with rare",
+     "image": "https://pbs.twimg.com/media/HaIpWPnaUAAYeCV?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Union Health Ministry has",
+     "card": {
+      "label": "RARE DISEASES",
+      "title": "63 to 68 conditions",
+      "sub": "Five more added to the national policy",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The new entries include tuberous",
+     "card": {
+      "label": "NEWLY ADDED",
+      "title": "Tuberous sclerosis, LPI, LRBA",
+      "sub": "And some inherited bone marrow failure disorders",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eligible patients can get financial",
+     "card": {
+      "label": "FINANCIAL HELP",
+      "title": "Up to 50 lakh rupees",
+      "sub": "For each eligible patient's treatment",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The money goes straight to",
+     "card": {
+      "label": "WHERE TREATED",
+      "title": "16 Centres of Excellence",
+      "sub": "Funds go directly to the centres",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The change follows a scientific",
+     "card": {
+      "label": "EXPERT REVIEW",
+      "title": "Central technical committee",
+      "sub": "Health ministry panel for rare diseases",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Asansol, West Bengal",
    "icon": "pin",
    "headline": "Chinakuri families refuse bodies, seek job guarantee",
@@ -1412,81 +1498,6 @@
    ]
   },
   {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "New York, United States",
-   "icon": "globe",
-   "headline": "Wall Street up fourth day as Anthropic shares slip",
-   "headline_spoken": "Wall Street has risen for a fourth straight day, while Anthropic shares slipped after joining the Nasdaq-100.",
-   "data_card": true,
-   "stat": "+0.66%",
-   "stat_label": "S&P 500 overnight",
-   "facts": [
-    "S&P 500 closed at 7,349, a fourth gain",
-    "Dow rose 225 points to close at 49,800",
-    "Sensex fell 377 points to a one-month low"
-   ],
-   "scope": "own",
-   "topic_id": "2026-12-22-wall-street-fourth-day-anthropic-slips",
-   "sources_checked": "https://www.devdiscourse.com/article/international/4024192-us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb (22 Dec IST); https://www.proactiveinvestors.com/companies/news/1103874/markets-live-wall-street-opens-higher-as-technology-stocks-rally-anthropic-slides-on-nasdaq-100-debut-1103874.html (21 Dec); https://hdfcsky.com/news/market-close-report-today-december-21-2026-nifty-sensex-decline-as-psu-banks-pharma-stocks-drag (21 Dec, Sensex -377); https://dailypioneer.com/business/sensex-falls-377-points-nifty-slips-166-amid-psu-bank-selloff (21 Dec, PSU banks, crude); one-month closing low also per Moneylife/CNBC-TV18 headlines (21 Dec)",
-   "body": "US stocks rose for a fourth straight session overnight, led by Alphabet and Meta. The Standard and Poor's 500 gained two-thirds of a per cent, and the Nasdaq rose half a per cent. Anthropic shares fell about four per cent in their first session as part of the Nasdaq-100 index, as some investors booked profits. Traders now await a key US inflation reading later this week. Back home, the Sensex fell three hundred and seventy-seven points yesterday to a one-month low, as public sector bank shares and costly crude weighed. Markets here will watch oil prices and foreign fund flows today.",
-   "image_query": "Wall Street New York",
-   "image_queries": [
-    "Wall Street New York",
-    "stock exchange floor"
-   ],
-   "place_query": "",
-   "visual_check": "L1 Wall Street street sign in New York – US markets. L2 New York Stock Exchange trading floor – index moves. L3 card on Anthropic fall. L4 card on inflation data this week. L5 BSE tower in Mumbai – Sensex line. L6 card on what to watch today.",
-   "no_official": "X search in Chrome, 22 Dec 08:40 IST: (from @NYSE, @Nasdaq) since 19-20 Dec filter:videos – no video of any kind on this story (their videos are on other topics). Pictures used as credited.",
-   "shots": [
-    {
-     "line": "US stocks rose for a",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Wall_Street_Sign_NYC.jpg/1280px-Wall_Street_Sign_NYC.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "The Standard and Poor's 500",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/NYSE127.jpg/1280px-NYSE127.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Anthropic shares fell about four",
-     "card": {
-      "label": "ANTHROPIC",
-      "title": "Shares down about 4%",
-      "sub": "First session in the Nasdaq-100",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Traders now await a key",
-     "card": {
-      "label": "THIS WEEK",
-      "title": "US inflation data due",
-      "sub": "Next test for the rally",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Back home, the Sensex fell",
-     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bombay_Stock_Exchange.jpg/1280px-Bombay_Stock_Exchange.jpg",
-     "credit": "Wikimedia Commons • File photo"
-    },
-    {
-     "line": "Markets here will watch oil",
-     "card": {
-      "label": "WATCH TODAY",
-      "title": "Oil and foreign flows",
-      "sub": "Sensex at a one-month low",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Rajkot, Gujarat",
@@ -1554,6 +1565,74 @@
       "facts": []
      },
      "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Bloemfontein, South Africa",
+   "icon": "calendar",
+   "headline": "India women chase clean sweep in final ODI",
+   "headline_spoken": "India's women are chasing a clean sweep against South Africa in the final one-day international.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "own",
+   "topic_id": "2026-12-22-india-women-sa-3rd-odi-bloemfontein",
+   "sources_checked": "BCCI Women (X) posts 2135319963829490081, 2135305538615554181, 2135248806577131891 (22 Dec); https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-2nd-odi-2026-match-report (20 Dec); https://www.aninews.in/news/sports/cricket/india-women-register-130-run-victory-over-south-africa-in-second-odi-take-2-0-lead-in-series20261220012957/ (20 Dec)",
+   "body": "India's women are chasing a clean sweep against South Africa in the third and final one-day international in Bloemfontein. Play at the Mangaung Oval is scheduled to begin at half past five in the evening, India time. India have already sealed the three-match series, two-nil. In the second match in Cape Town, they piled up three hundred and sixty-six for five, with Harmanpreet Kaur making ninety-eight and Richa Ghosh an unbeaten seventy-nine. Sayali Satghare then took four wickets as South Africa were bowled out for two hundred and thirty-six. A third win would give India a perfect finish to the tour.",
+   "image_query": "india women cricket team",
+   "image_queries": [
+    "india women cricket team",
+    "women cricket match stadium"
+   ],
+   "place_query": "",
+   "visual_check": "S1 BCCI Women (X) match-day video: 'Third ODI Bloemfontein' title over the ground, then India's nets session (start 4). S2 BCCI Women (X) match-day poster, Mangaung Oval 5:30 PM IST (textimg). S3 BCCI Women (X) photo: Indian batter in the nets in Bloemfontein today. S4/S5 VNN cards with the second-ODI scores from the body. S6 BCCI Women (X) photo: Indian batter walking out at training today.",
+   "video_checked": "X search in Chrome, 22 Dec 16:30 IST: from:@BCCIWomen, @BCCI since 22 Dec – match-day video used (BCCI Women (X) post 2135305538615554181).",
+   "shots": [
+    {
+     "line": "India's women are chasing a",
+     "image": "../common/media/2026-12-22/bcciwomen_bloemfontein_matchday_22dec.mp4",
+     "credit": "BCCI Women (X)",
+     "start": 4
+    },
+    {
+     "line": "Play at the Mangaung Oval",
+     "image": "https://pbs.twimg.com/media/HaItqUbbUAEHaLS?format=jpg&name=large",
+     "credit": "BCCI Women (X)",
+     "textimg": true
+    },
+    {
+     "line": "India have already sealed the",
+     "image": "https://pbs.twimg.com/media/HaHsm3iXcAAxDkv?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "In the second match in",
+     "card": {
+      "label": "2ND ODI, CAPE TOWN",
+      "title": "India 366 for 5",
+      "sub": "Harmanpreet Kaur 98, Richa Ghosh 79 not out",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Sayali Satghare then took four",
+     "card": {
+      "label": "130-RUN WIN",
+      "title": "South Africa 236 all out",
+      "sub": "Sayali Satghare 4 for 43",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A third win would give",
+     "image": "https://pbs.twimg.com/media/HaHsogZXMAAm4g3?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
     }
    ]
   },
