@@ -2,1764 +2,1650 @@
  "channel": "VNN English",
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
- "date_en": "Thursday, 17 December 2026",
+ "date_en": "Tuesday, 22 December 2026",
  "segment": "national_international",
  "segment_part": 1,
- "segment_parts": 3,
+ "segment_parts": 1,
  "intro": "Hello and welcome to VNN English. This is National and International News, part one: today's research, innovation, science and technology from India and around the world.",
  "outro": "That was National and International News from VNN. You're watching VNN, Vijay News Network.",
  "stories": [
   {
    "section": "National and International News",
    "tag": "SPACE",
-   "place": "NASA, USA",
-   "headline": "Mars rovers close a year of records",
-   "headline_spoken": "NASA's two Mars rovers are closing out a year of records.",
+   "place": "Early universe",
+   "headline": "Webb may have seen the first stars ever, in a tiny galaxy called Hebe",
+   "headline_spoken": "The James Webb Space Telescope may have spotted the very first stars, in a tiny galaxy called Hebe.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Perseverance has driven 45.22 km, farther than any vehicle on another world",
-    "Curiosity drilled its 49th hole and found rice-sized crystal flakes in a boulder",
-    "Curiosity passes Opportunity's 5,111 sols on 23 December, a date still ahead"
+    "Seen about 440 million years after the Big Bang, beside the galaxy GN-z11",
+    "Pristine-star models fit best; black holes and Wolf-Rayet stars ruled out",
+    "Stars may average over 100 Suns; two clusters each about half or more first-generation stars"
    ],
-   "sources_checked": "NASA/JPL news release 8 Dec 2026 (primary, re-opened 17 Dec); NASA mission pages and Phys.org visual story (second); facts as of 17 Dec 2026 IST",
-   "body": "NASA's two Mars rovers are closing out a year of records. Perseverance has now driven about forty-five kilometres on the red planet, more than a full marathon, passing the distance covered by Opportunity, the old record holder. Its self-driving software judged the terrain for more than ninety per cent of that way. Meanwhile Curiosity, climbing Mount Sharp, has drilled its forty-ninth hole and found rice-sized flakes in a boulder, a sign that the start of Mars's dry era was surprisingly wet. Curiosity's own record is still ahead: on twenty-third December it will pass Opportunity's five thousand one hundred and eleven Martian days and become the longest-working craft on another planet. The wet-Mars reading is the team's interpretation, not a settled fact.",
+   "sources_checked": "NASA Webb release 18 Dec 2026 (primary, opened); papers in A&A Letters, MNRAS and ApJL (DOIs checked); second report 18 Dec 2026; facts as of 18 Dec 2026 IST",
+   "body": "Astronomers may have caught the first stars that ever lit up the universe. The James Webb Space Telescope studied a tiny galaxy called Hebe, seen as it was about four hundred and forty million years after the Big Bang. Its light carries a strong glow of helium and hydrogen. Three separate research teams compared that glow with computer models, and ruled out black holes and a rare kind of hot, massive star. What fitted best were pristine stars, made almost purely of hydrogen and helium, with almost no heavier elements. Those stars may weigh more than a hundred Suns on average, and sit in two clusters. Hebe is a faint match next to the bonfire of a much brighter neighbour, so the signal is delicate. The teams say they may have found these stars, not that it is proven. A similar claim in this region, made in twenty twenty-three, stayed inconclusive. More Webb observations will test it.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "NASA's two Mars rovers are",
-     "image": "pictures/sci17p1_mars_drive.mp4",
-     "credit": "NASA/JPL-Caltech"
+     "line": "Astronomers may have caught the",
+     "image": "pictures/sci22p1_webb_1.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS (processing A. Pagan, STScI)"
     },
     {
-     "line": "Perseverance has now driven about",
-     "image": "pictures/sci17p1_mars_mishemokwa.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS"
+     "line": "The James Webb Space Telescope",
+     "image": "pictures/sci22p1_webb_2.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
     },
     {
-     "line": "Its self-driving software judged the",
-     "image": "pictures/sci17p1_mars_chiuchiu.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS"
+     "line": "Its light carries a strong",
+     "image": "pictures/sci22p1_webb_4.mp4",
+     "credit": "NASA/ESA/CSA/STScI/JADES • File footage (JADES deep-field survey)",
+     "start": 0.0
     },
     {
-     "line": "Meanwhile Curiosity, climbing Mount Sharp,",
-     "image": "pictures/sci17p1_mars_nazca.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS"
+     "line": "What fitted best were pristine",
+     "image": "pictures/sci22p1_webb_3.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
     },
     {
-     "line": "Curiosity's own record is still",
-     "image": "pictures/sci17p1_mars_drive.mp4",
-     "credit": "NASA/JPL-Caltech"
+     "line": "Those stars may weigh more",
+     "image": "pictures/sci22p1_webb_1.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS (processing A. Pagan, STScI)"
     },
     {
-     "line": "The wet-Mars reading is the",
-     "image": "pictures/sci17p1_mars_mishemokwa.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS"
+     "line": "Hebe is a faint match",
+     "image": "pictures/sci22p1_webb_2.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
+    },
+    {
+     "line": "A similar claim in this",
+     "image": "pictures/sci22p1_webb_4.mp4",
+     "credit": "NASA/ESA/CSA/STScI/JADES • File footage (JADES deep-field survey)",
+     "start": 0.0
+    },
+    {
+     "line": "More Webb observations will test",
+     "image": "pictures/sci22p1_webb_3.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
     }
    ],
    "strips": [
     {
-     "line": "Perseverance has now driven about",
-     "title": "Mars distance record",
+     "line": "The James Webb Space Telescope",
+     "title": "Hebe seen at",
      "items": [
       [
-       "45.22 km",
-       "Perseverance",
+       "440 million",
+       "years after Big Bang",
        "gold"
-      ],
-      [
-       "45.16 km",
-       "Opportunity",
-       "white"
       ]
      ]
     },
     {
-     "line": "The wet-Mars reading is the",
-     "title": "Longest-working on another planet",
+     "line": "Those stars may weigh more",
+     "title": "Model estimate",
      "items": [
       [
-       "5,112",
-       "Curiosity sols on 23 Dec",
+       "100+ Suns",
+       "average star mass",
        "gold"
       ],
       [
-       "5,111",
-       "Opportunity",
+       "2",
+       "clusters",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "Real NASA/JPL-Caltech pictures: Perseverance's own navigation-camera drive video from 11 Oct (sped up, the day it broke the record), Curiosity's panorama of the Mishe Mokwa butte, the Chiu Chiu boulder with crystal flakes and the Nazca drill hole. All exact subjects, no file footage needed. No faces."
+   "visual_check": "NASA/STScI release images: Hebe in the NIRCam field beside GN-z11, the context graphic and the NIRSpec spectrum of the exact galaxy. The 3D fly-through of the JADES deep field is survey footage of the same programme, labelled File footage."
   },
   {
    "section": "National and International News",
    "tag": "MEDICINE",
-   "place": "IISc Bengaluru, India",
-   "headline": "IISc finds why bird-flu H5N1 spreads so well",
-   "headline_spoken": "Researchers at the Indian Institute of Science in Bengaluru have found a molecular clue to how bird flu spreads.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "H5N1 clade 2.3.4.4b pairs a six-sugar-site HA with a long-stalk NA",
-    "Removing one sugar site favours the long-stalk partner",
-    "Cell and mouse experiments only; no human data"
-   ],
-   "sources_checked": "IISc release 11 Dec 2026 (primary, re-opened 17 Dec; paper in The EMBO Journal, DOI 10.1038/s44318-026-00967-x); Deccan-region press coverage 11 Dec (second); facts as of 17 Dec 2026 IST",
-   "body": "Researchers at the Indian Institute of Science in Bengaluru have found a molecular clue to how bird flu spreads so well. The H five N one virus carries two proteins on its surface: H A, which helps it enter cells, and N A, which helps new viruses leave. They have to work as a matched pair. In recent H five viruses, H A carries six sugar attachment points, and removing one near its binding site makes it pair better with a long-stalk N A. Experiments in cells and in mice showed this combination copies more efficiently. The work, led by Kesavardhana Sannula, could give surveillance teams a concrete marker to watch. It is laboratory work, with no human data and no estimate of risk to people.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Researchers at the Indian Institute",
-     "image": "pictures/sci17p1_h5n1_plaque.jpg",
-     "credit": "Kesavardhana lab, IISc"
-    },
-    {
-     "line": "The H five N one",
-     "image": "pictures/sci_iiscbldg.jpg",
-     "credit": "IISc • File footage"
-    },
-    {
-     "line": "They have to work as",
-     "image": "pictures/sci_iiscbldg.jpg",
-     "credit": "IISc • File footage"
-    },
-    {
-     "line": "In recent H five viruses,",
-     "image": "pictures/sci17p1_h5n1_plaque.jpg",
-     "credit": "Kesavardhana lab, IISc"
-    },
-    {
-     "line": "Experiments in cells and in",
-     "image": "pictures/sci17p1_h5n1_plaque.jpg",
-     "credit": "Kesavardhana lab, IISc"
-    },
-    {
-     "line": "The work, led by Kesavardhana",
-     "image": "pictures/sci_iiscbldg.jpg",
-     "credit": "IISc • File footage"
-    }
-   ],
-   "strips": [
-    {
-     "line": "They have to work as",
-     "title": "Surface protein pairing",
-     "items": [
-      [
-       "6",
-       "sugar sites on HA",
-       "gold"
-      ],
-      [
-       "1",
-       "site removed",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Real lab photograph supplied by IISc (viral plaque assays, credited Kesavardhana lab) and an IISc campus File footage picture. IISc's own concept illustration was NOT used because the release says it was made with AI assistance. No stock."
-  },
-  {
-   "section": "National and International News",
-   "tag": "NATURE",
-   "place": "Veracruz and Hidalgo, Mexico",
-   "headline": "Museum-jar snake from 1965 is a new species",
-   "headline_spoken": "A snake that sat in a museum for sixty-one years has turned out to be new to science.",
+   "place": "Saskatchewan, Canada and Hamilton, Canada",
+   "headline": "Farm-soil antibiotic jams tuberculosis bacteria's protein factory",
+   "headline_spoken": "An antibiotic found in a clump of Canadian farm soil jams the protein factory of tuberculosis bacteria.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Specimen collected in 1965; new garter snake Thamnophis citlaltepetl",
-    "About 5% DNA difference from nearest relatives, per the university",
-    "Range stretched about 150 km; under 5% of suitable cloud forest is protected"
+    "Saskemycin from Streptomyces WAC00040, soil near Regina; Nature, 17 Dec 2026",
+    "Picked from about 4,000 extracts; fewer than 1 in a billion TB cells resisted at high doses",
+    "TB killed 1.13 million people in 2025 (WHO); lab work only, mice given it died"
    ],
-   "sources_checked": "ZooKeys 1299:67-108, 4 Dec 2026 (primary, opened, CC BY 4.0); University of Illinois release via ScienceDaily 7 Dec 2026 (second); facts as of 17 Dec 2026 IST",
-   "body": "A snake that sat in a museum jar for sixty-one years has turned out to be a species new to science. A student noticed that one specimen, collected in nineteen sixty-five, looked odd. Researchers from the University of Illinois measured about fifty body features and compared DNA, and confirmed a new garter snake from the cloud forests of Mexico. Its DNA differs from its nearest relatives by roughly five per cent, according to the university. Six more snakes were found on return trips, stretching its known range by about a hundred and fifty kilometres. The find matters because more than half the original cloud forest was lost by the year two thousand, and only about five per cent of suitable forest is protected. Next comes a conservation assessment of the animal.",
+   "sources_checked": "Nature paper 17 Dec 2026, DOI 10.1038/s41586-026-11422-6 (primary, open access, figures opened); McMaster University release 17 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "A clump of ordinary farm soil near Regina, in Canada, has handed researchers a new antibiotic against tuberculosis bacteria. Scientists at Mac-Master University, with the Broad Institute and the University of Hamburg, screened about four thousand extracts and picked one soil microbe's compound, called saskemycin. It works by sitting in a pocket of the bacterial ribosome, the cell's protein factory, and jamming it. Most bacteria carry a tiny chemical tag at that spot that keeps such drugs out, but tuberculosis bacteria lack the enzyme that adds it. In the lab it killed tuberculosis strains at very low doses, and fewer than one in a billion cells became resistant. Tuberculosis killed about one point one three million people in twenty twenty-five, says the World Health Organization. But this is not a medicine yet. Mice given the natural compound died, so the team is redesigning it into safer versions.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A snake that sat in",
-     "image": "pictures/sci17p1_snake_museum.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "A clump of ordinary farm",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
     },
     {
-     "line": "A student noticed that one",
-     "image": "pictures/sci17p1_snake_live.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "Scientists at Mac-Master University, with",
+     "image": "pictures/sci22p1_saske_2.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
     },
     {
-     "line": "Researchers from the University of",
-     "image": "pictures/sci17p1_snake_forest.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "It works by sitting in",
+     "image": "pictures/sci22p1_saske_3.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
     },
     {
-     "line": "Its DNA differs from its",
-     "image": "pictures/sci17p1_snake_map.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "Most bacteria carry a tiny",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
     },
     {
-     "line": "Six more snakes were found",
-     "image": "pictures/sci17p1_snake_museum.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "Tuberculosis killed about one point",
+     "image": "pictures/sci22p1_saske_2.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
     },
     {
-     "line": "The find matters because more",
-     "image": "pictures/sci17p1_snake_live.jpg",
-     "credit": "Kutok et al. 2026, ZooKeys, CC BY 4.0"
+     "line": "But this is not a",
+     "image": "pictures/sci22p1_saske_3.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "Mice given the natural compound",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
     }
    ],
    "strips": [
     {
-     "line": "Its DNA differs from its",
-     "title": "New species vs nearest relatives",
+     "line": "Tuberculosis killed about one point",
+     "title": "Tuberculosis deaths in 2025",
      "items": [
       [
-       "5%",
-       "DNA difference",
+       "1.13 million",
+       "people (WHO)",
        "gold"
       ]
      ]
     },
     {
-     "line": "Six more snakes were found",
-     "title": "Range stretched",
+     "line": "In the lab it killed",
+     "title": "Resistance at high dose",
      "items": [
       [
-       "150 km",
-       "wider range",
-       "gold"
-      ],
-      [
-       "6",
-       "new animals found",
+       "<1 in 1 billion",
+       "cells became resistant",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "Figures from the open-access paper (CC BY 4.0): the preserved holotype specimen, the same snake alive, the cloud-forest river where it lives and the range map. Exact subject. The press photo (licence unstated) was not used."
+   "visual_check": "McMaster University's own photo of the lead researcher in the lab, and Figures 1 and 2 of the open-access Nature paper (CC BY 4.0) showing the exact compound and its killing curves. TB stock illustration not used."
   },
   {
    "section": "National and International News",
    "tag": "TECH",
-   "place": "IISc Bengaluru, India",
-   "headline": "IISc simulates 80,000 electrons on exascale machines",
-   "headline_spoken": "Scientists in Bengaluru have simulated about eighty thousand electrons from first principles on some of the most powerful supercomputers.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "78,988 electrons simulated on 9,600 GPUs, under 7 minutes per step",
-    "Data traffic between GPUs cut 4 to 6.4 times",
-    "A simulation tool: no new material was built or tested"
-   ],
-   "sources_checked": "IISc news page 9 Dec 2026 (primary, opened 14 Dec); arXiv preprint 2605.30128 (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "Scientists at the Indian Institute of Science in Bengaluru have simulated about eighty thousand electrons from first principles, a scale that earlier runs of this type could not reach. The team, working with the University of Michigan and Argonne National Laboratory in the United States, wrote software for graphics processors that models magnetic materials made of twisted, atom-thin layers. Its trick is to do most of the heavy arithmetic at lower precision while checking errors as it goes, and to compress the data the processors pass to each other. On the Aurora supercomputer, using about nine thousand six hundred processors, each step took under seven minutes. Earlier runs with these magnetic effects managed only a few thousand electrons. This is a simulation tool, so no new material has been built, and it needs exascale machines that most labs do not have.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Scientists at the Indian Institute",
-     "image": "pictures/sci17p1_aurora.jpg",
-     "credit": "Argonne National Laboratory • Illustration (Aurora design render)"
-    },
-    {
-     "line": "The team, working with the",
-     "image": "pictures/sci_iiscbldg_z1.jpg",
-     "credit": "IISc • File footage"
-    },
-    {
-     "line": "Its trick is to do",
-     "image": "pictures/sci_iiscbldg_z2.jpg",
-     "credit": "IISc • File footage"
-    },
-    {
-     "line": "On the Aurora supercomputer, using",
-     "image": "pictures/sci17p1_aurora.jpg",
-     "credit": "Argonne National Laboratory • Illustration (Aurora design render)"
-    },
-    {
-     "line": "Earlier runs with these magnetic",
-     "image": "pictures/sci17p1_aurora.jpg",
-     "credit": "Argonne National Laboratory • Illustration (Aurora design render)"
-    },
-    {
-     "line": "This is a simulation tool,",
-     "image": "pictures/sci_iiscbldg_z3.jpg",
-     "credit": "IISc • File footage"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Its trick is to do",
-     "title": "Largest run",
-     "items": [
-      [
-       "80,000",
-       "electrons",
-       "gold"
-      ],
-      [
-       "9,600",
-       "processors",
-       "white"
-      ],
-      [
-       "< 7 min",
-       "per step",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No licensed photo exists for this work. Shows an IISc campus File footage picture and Argonne's official design render of the Aurora supercomputer (labelled Illustration: it is a render, not a photograph of the machine used). No stock, no AI pictures."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "CERN, Switzerland",
-   "headline": "Higgs boson caught decaying into two muons",
-   "headline_spoken": "At the Large Hadron Collider, the Atlas experiment has found its strongest evidence yet that the Higgs boson decays into two muons.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "4.3 sigma significance (5 is the discovery bar)",
-    "Only about 1 Higgs in 5,000 decays this way",
-    "First analysis using ATLAS's complete third-run data"
-   ],
-   "sources_checked": "ATLAS Physics Briefing 8 Dec 2026 (primary, re-opened 17 Dec); ScienceDaily 12 Dec 2026 and CERN EP newsletter (second); facts as of 17 Dec 2026 IST",
-   "body": "At the Large Hadron Collider, the Atlas experiment has found its strongest evidence yet that the Higgs boson sometimes decays into two muons, heavier cousins of the electron. The result stands at four point three sigma, short of the five sigma needed to call it a discovery. Only about one Higgs in five thousand decays this way, and ordinary muon pairs from other processes are about a thousand times more common, so machine learning sorted the collisions into twenty-three categories. For the first time, Atlas used all of its third-run data, analysed within five months of the run ending. The measured rate agrees with the Standard Model's prediction within errors. It matters because it directly tests whether the Higgs field gives mass to the muon. The result is a preprint, not yet peer reviewed.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "At the Large Hadron Collider,",
-     "image": "pictures/sci17p1_atlas_calo.jpg",
-     "credit": "Maximilien Brice, CERN, CC BY 4.0 • File footage (ATLAS detector)"
-    },
-    {
-     "line": "The result stands at four",
-     "image": "pictures/sci14_higgs_2.jpg",
-     "credit": "ATLAS Collaboration/CERN"
-    },
-    {
-     "line": "Only about one Higgs in",
-     "image": "pictures/sci14_higgs_1.png",
-     "credit": "ATLAS Collaboration/CERN"
-    },
-    {
-     "line": "For the first time, Atlas",
-     "image": "pictures/sci14_higgs_3.png",
-     "credit": "ATLAS Collaboration/CERN"
-    },
-    {
-     "line": "The measured rate agrees with",
-     "image": "pictures/sci17p1_atlas_calo.jpg",
-     "credit": "Maximilien Brice, CERN, CC BY 4.0 • File footage (ATLAS detector)"
-    },
-    {
-     "line": "It matters because it directly",
-     "image": "pictures/sci14_higgs_2.jpg",
-     "credit": "ATLAS Collaboration/CERN"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The result stands at four",
-     "title": "Evidence, not yet discovery",
-     "items": [
-      [
-       "4.3",
-       "sigma",
-       "gold"
-      ],
-      [
-       "5",
-       "sigma needed",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "Only about one Higgs in",
-     "title": "How rare",
-     "items": [
-      [
-       "1 in 5,000",
-       "Higgs decays to muons",
-       "gold"
-      ],
-      [
-       "23",
-       "event categories",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "ATLAS's own data figures and event display from the 8 Dec briefing (ATLAS Collaboration/CERN; briefing pages are open CERN content, confirm CC BY before YouTube) and a CC BY CERN photo of the ATLAS detector during construction, labelled File footage. No CERN video was available offline."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "Shanghai, China",
-   "headline": "Low-dose gene therapy improves hearing in people born deaf",
-   "headline_spoken": "A low-dose gene therapy has improved hearing in children and young adults who were born deaf.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "8 people aged 1 to 28, one ear each, single injection",
-    "Brain-response threshold 94.4 dB to 53.1 dB at 4 weeks, 41.3 dB at 26 weeks",
-    "Small trial, no control group; hearing improved but not normal"
-   ],
-   "sources_checked": "Nature Medicine online 7 Dec 2026 (primary, abstract read); Hearing Health Matters 7 Dec 2026 (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "A low-dose gene therapy has improved hearing in children and young adults who were born deaf because of a faulty gene called otoferlin. Researchers led from Shanghai Jiao Tong University gave eight people, aged one to twenty-eight, a single injection of a harmless virus carrying a working copy of the gene into one ear. The dose was only ten microlitres, far less than in earlier trials. Average thresholds on a brain-response hearing test improved from about ninety-four decibels to fifty-three after four weeks, and to forty-one after twenty-six weeks. All side effects were mild and resolved. The honest limits are plain: just eight participants, no comparison group, and six months of follow-up, and hearing improved but did not become normal. A five-year safety study is planned.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A low-dose gene therapy has",
-     "image": "pictures/sci17p1_cochlea_nidcd.jpg",
-     "credit": "Dr. Bechara Kachar, NIDCD (NIH, public domain) • File footage (mammalian cochlea micrograph)"
-    },
-    {
-     "line": "Researchers led from Shanghai Jiao",
-     "image": "pictures/sci17p1_hairsyn_nidcd.jpg",
-     "credit": "Roux, Fuchs, Glowatzki, Johns Hopkins Medicine, via NIDCD (NIH) • File footage (inner-ear hair-cell synapses)"
-    },
-    {
-     "line": "The dose was only ten",
-     "image": "pictures/sci17p1_hairsyn_nidcd.jpg",
-     "credit": "Roux, Fuchs, Glowatzki, Johns Hopkins Medicine, via NIDCD (NIH) • File footage (inner-ear hair-cell synapses)"
-    },
-    {
-     "line": "Average thresholds on a brain-response",
-     "image": "pictures/sci17p1_cochlea_nidcd.jpg",
-     "credit": "Dr. Bechara Kachar, NIDCD (NIH, public domain) • File footage (mammalian cochlea micrograph)"
-    },
-    {
-     "line": "All side effects were mild",
-     "image": "pictures/sci17p1_cochlea_nidcd.jpg",
-     "credit": "Dr. Bechara Kachar, NIDCD (NIH, public domain) • File footage (mammalian cochlea micrograph)"
-    },
-    {
-     "line": "The honest limits are plain:",
-     "image": "pictures/sci17p1_hairsyn_nidcd.jpg",
-     "credit": "Roux, Fuchs, Glowatzki, Johns Hopkins Medicine, via NIDCD (NIH) • File footage (inner-ear hair-cell synapses)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The dose was only ten",
-     "title": "Hearing threshold, lower is better",
-     "items": [
-      [
-       "94 dB",
-       "before",
-       "white"
-      ],
-      [
-       "53 dB",
-       "4 weeks",
-       "gold"
-      ],
-      [
-       "41 dB",
-       "26 weeks",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "File footage from NIH's NIDCD library (public domain): a colourised micrograph of a mammalian cochlea and hair-cell synapses in the inner ear (otoferlin works at these synapses). Not from the Shanghai trial; no patient photo was available and the Nature Medicine figures are NC-ND, so not used."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "NASA, USA",
-   "headline": "Tightest giant black-hole pair in the young universe",
-   "headline_spoken": "NASA's Chandra X-ray Observatory has helped confirm the tightest pair of giant black holes known in the young universe.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Two black holes only about 570 light-years apart",
-    "System is 11.8 billion light-years away, seen when the universe was about 2 billion years old",
-    "One object; the merger timing is a projection"
-   ],
-   "sources_checked": "NASA Chandra release 9 Dec 2026 (primary, opened); Chandra X-ray Center page and arXiv MUSE paper 2609.31826 (second); facts as of 17 Dec 2026 IST",
-   "body": "NASA's Chandra X-ray Observatory has helped confirm the tightest pair of giant black holes known in the young universe. The two sit only about five hundred and seventy light-years apart, in a system eleven point eight billion light-years away, seen as it was when the universe was about two billion years old. A galaxy in between acts as a magnifying lens, splitting the light and letting astronomers separate the pair. An earlier hint in twenty twenty-one left open whether the second X-ray source was just a jet; far deeper data now show it needs a second black hole, hidden behind gas and dust. Each has at least ten million times the Sun's mass. They are not yet bound together, and a merger could be about two billion years away. It is one object, and that timing is a projection.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "NASA's Chandra X-ray Observatory has",
-     "image": "pictures/sci14_chandra_pair_4.mp4",
-     "credit": "NASA/CXC"
-    },
-    {
-     "line": "The two sit only about",
-     "image": "pictures/sci14_chandra_pair_1.jpg",
-     "credit": "NASA/CXC/SAO/M.Weiss • Illustration (artist's concept)"
-    },
-    {
-     "line": "A galaxy in between acts",
-     "image": "pictures/sci14_chandra_pair_2.jpg",
-     "credit": "X-ray: NASA/CXC/SAO/D. Schwartz et al.; Infrared: NASA/ESA/STScI/Univ. of Arizona"
-    },
-    {
-     "line": "An earlier hint in twenty",
-     "image": "pictures/sci14_chandra_pair_4.mp4",
-     "credit": "NASA/CXC"
-    },
-    {
-     "line": "Each has at least ten",
-     "image": "pictures/sci14_chandra_pair_1.jpg",
-     "credit": "NASA/CXC/SAO/M.Weiss • Illustration (artist's concept)"
-    },
-    {
-     "line": "They are not yet bound",
-     "image": "pictures/sci14_chandra_pair_2.jpg",
-     "credit": "X-ray: NASA/CXC/SAO/D. Schwartz et al.; Infrared: NASA/ESA/STScI/Univ. of Arizona"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The two sit only about",
-     "title": "Record-tight pair",
-     "items": [
-      [
-       "570",
-       "light-years apart",
-       "gold"
-      ],
-      [
-       "11.8 billion",
-       "light-years away",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "NASA/CXC: the real X-ray plus infrared composite of MG B2016+112, NASA's own video of the data composite, and the artist's concept (labelled Illustration; NASA marks it 'Artist's concept')."
-  },
-  {
-   "section": "National and International News",
-   "tag": "NATURE",
-   "place": "Central and South Asia",
-   "headline": "About 6,118 snow leopards remain, and still declining",
-   "headline_spoken": "A fresh global count puts the number of adult snow leopards at about six thousand one hundred and eighteen.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "About 6,118 adults across 12 countries; status stays Vulnerable",
-    "Projected fall of at least 10% over 24 years",
-    "Higher number reflects better counting, not more cats"
-   ],
-   "sources_checked": "WWF news story on the IUCN snow leopard estimate, Dec 2026 (opened 14 Dec); Down To Earth report (opened 14 Dec; IUCN Red List page not retrieved); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "A fresh global count puts the number of adult snow leopards at about six thousand one hundred and eighteen, spread over twelve countries. It sounds like good news, but it is not. The conservation union that made the estimate calls it a revised baseline, the result of better counting rather than more cats, and the species stays Vulnerable. It is projected to fall by at least ten per cent over the next twenty-four years, and climate change could shrink suitable habitat by nine to thirty per cent by twenty fifty. India, with snow leopards across Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh, is one of only six countries with rigorous, standardised survey estimates. Nearly seventy per cent of their habitat is still unexplored, so more surveys come next.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A fresh global count puts",
-     "image": "pictures/sci17p1_snow_snow.jpg",
-     "credit": "In india travel / Wikimedia Commons, CC BY-SA 4.0 • File footage"
-    },
-    {
-     "line": "It sounds like good news,",
-     "image": "pictures/sci17p1_snow_ladakh.jpg",
-     "credit": "Sneedicture / Wikimedia Commons, CC BY 4.0 • File footage (Ladakh)"
-    },
-    {
-     "line": "The conservation union that made",
-     "image": "pictures/sci17p1_snow_brecher.jpg",
-     "credit": "Rolf Dietrich Brecher / Wikimedia Commons, CC BY-SA 2.0 • File footage"
-    },
-    {
-     "line": "It is projected to fall",
-     "image": "pictures/sci17p1_snow_snow.jpg",
-     "credit": "In india travel / Wikimedia Commons, CC BY-SA 4.0 • File footage"
-    },
-    {
-     "line": "India, with snow leopards across",
-     "image": "pictures/sci17p1_snow_ladakh.jpg",
-     "credit": "Sneedicture / Wikimedia Commons, CC BY 4.0 • File footage (Ladakh)"
-    },
-    {
-     "line": "Nearly seventy per cent of",
-     "image": "pictures/sci17p1_snow_brecher.jpg",
-     "credit": "Rolf Dietrich Brecher / Wikimedia Commons, CC BY-SA 2.0 • File footage"
-    }
-   ],
-   "strips": [
-    {
-     "line": "It sounds like good news,",
-     "title": "Global snow leopard count",
-     "items": [
-      [
-       "6,118",
-       "adult animals",
-       "gold"
-      ],
-      [
-       "12",
-       "countries",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "It is projected to fall",
-     "title": "Outlook",
-     "items": [
-      [
-       "-10%",
-       "projected in 24 years",
-       "gold"
-      ],
-      [
-       "9-30%",
-       "habitat loss by 2050",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No official IUCN photo was available; labelled File footage: a Sikkim Zoo clip (Wikimedia Commons, CC BY 2.0) and Commons photos of snow leopards (CC BY / CC BY-SA). None claims to show the surveyed animals."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ROBOTICS",
-   "place": "Hong Kong",
-   "headline": "AI trains tiny medical robots in under ten minutes",
-   "headline_spoken": "Researchers in Hong Kong have taught an AI to steer tiny medical robots through blood-vessel mazes in under ten minutes.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Training cut from hours or days to under 10 minutes",
-    "About 190,000 learning steps per second across 10,000+ simulated vessels",
-    "Simulation and models only; no animal or patient test"
-   ],
-   "sources_checked": "PolyU Research and Innovation Office release 8 Dec 2026 (primary, opened 17 Dec); arXiv 2608.00854 and EurekAlert copy (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "Researchers at the Hong Kong Polytechnic University have taught an artificial intelligence to steer tiny medical robots through blood-vessel mazes in under ten minutes. Training that normally takes hours or even days was cut by running more than ten thousand simulated vessel layouts at once, at about one hundred and ninety thousand learning steps every second. A new reward design also taught the robot smoother, safer moves: jerky movement fell by at least thirty-three point seven per cent. The learned skill carried over to other robot types without retraining, and the work appeared in the journal Nature Machine Intelligence. Such robots might one day deliver drugs inside the body. For now it is simulation and a human-scale vessel model, with realistic scans still to be added, and no animal or patient has been tested.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Researchers at the Hong Kong",
-     "image": "pictures/sci17p1_polyu_team.jpg",
-     "credit": "PolyU"
-    },
-    {
-     "line": "Training that normally takes hours",
-     "image": "pictures/sci17p1_polyu_framework.jpg",
-     "credit": "PolyU"
-    },
-    {
-     "line": "A new reward design also",
-     "image": "pictures/sci17p1_polyu_nav.jpg",
-     "credit": "PolyU"
-    },
-    {
-     "line": "The learned skill carried over",
-     "image": "pictures/sci17p1_polyu_team.jpg",
-     "credit": "PolyU"
-    },
-    {
-     "line": "Such robots might one day",
-     "image": "pictures/sci17p1_polyu_framework.jpg",
-     "credit": "PolyU"
-    },
-    {
-     "line": "For now it is simulation",
-     "image": "pictures/sci17p1_polyu_nav.jpg",
-     "credit": "PolyU"
-    }
-   ],
-   "strips": [
-    {
-     "line": "A new reward design also",
-     "title": "Training speed-up",
-     "items": [
-      [
-       "< 10 min",
-       "training",
-       "gold"
-      ],
-      [
-       "190,000",
-       "steps per second",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "The learned skill carried over",
-     "title": "Smoother moves",
-     "items": [
-      [
-       "33.7%",
-       "less jerky motion",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "PolyU's own release pictures: the research team in the lab, the framework figure and the microrobot navigation test in a vessel model. Licence not stated on the page: confirm licence. Release photos only; no outlet images."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "Houston, USA",
-   "headline": "Existing drug shrinks risky lung nodules in early trial",
-   "headline_spoken": "An anti-inflammatory drug already used for other diseases has shrunk risky lung nodules in an early trial.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "First 15 patients analysed: 10 had smaller lesions",
-    "14 of 15 still free of lung cancer at six months",
-    "Interim, no control group; does not show prevention"
-   ],
-   "sources_checked": "MD Anderson news release 10 Dec 2026 (primary, opened); Nature Medicine 10 Dec 2026 and News-Medical (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "An anti-inflammatory drug already used for other diseases has shrunk risky lung nodules in an early trial at the M D Anderson Cancer Center in the United States, with Mount Sinai. The drug blocks an inflammation signal called I L one beta. Patients whose nodules were growing or persisting, and so at high risk of turning into cancer, got an injection every three weeks, up to eight doses. Among the first fifteen analysed, ten had smaller lesions, and fourteen were still free of lung cancer at six months. Today doctors can only watch such nodules, so even a hint of a brake is interesting. But the limits are strong: fifteen people, short follow-up, no comparison group, and the original goal was changed. It does not show that the drug prevents lung cancer; thirty-five more patients are being enrolled.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "An anti-inflammatory drug already used",
-     "image": "pictures/sci17p1_lung_md.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    },
-    {
-     "line": "The drug blocks an inflammation",
-     "image": "pictures/sci17p1_lung_zoom.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    },
-    {
-     "line": "Patients whose nodules were growing",
-     "image": "pictures/sci17p1_lung_zoom.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    },
-    {
-     "line": "Among the first fifteen analysed,",
-     "image": "pictures/sci17p1_lung_md.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    },
-    {
-     "line": "Today doctors can only watch",
-     "image": "pictures/sci17p1_lung_md.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    },
-    {
-     "line": "But the limits are strong:",
-     "image": "pictures/sci17p1_lung_zoom.jpg",
-     "credit": "UT MD Anderson • Illustration"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Patients whose nodules were growing",
-     "title": "Interim results",
-     "items": [
-      [
-       "10 of 15",
-       "nodules smaller",
-       "gold"
-      ],
-      [
-       "14 of 15",
-       "cancer-free at 6 months",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "The institution's own press image (a chest X-ray style graphic, credited UT MD Anderson) and a closer crop of it, labelled Illustration: it is not a patient scan from this trial. Press-use only; confirm licence. No stock."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "Germany",
-   "headline": "Neanderthals rubbed red ochre into hides 51,000 years ago",
-   "headline_spoken": "Neanderthals were rubbing red ochre into animal hides about fifty-one thousand years ago.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Ochre residue in microcracks of 3 horse-rib tools about 51,000 years old",
-    "30 other worked bones at the site lack it",
-    "Purpose, tanning or colour, is not proven"
-   ],
-   "sources_checked": "AAAS/EurekAlert release 9 Dec 2026 on the Science Advances paper (primary; journal page blocked); Sci.News 9 Dec 2026 and Archaeology magazine 10 Dec (second); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "Neanderthals were rubbing red ochre into animal hides about fifty-one thousand years ago. Researchers found iron-rich ochre residue deep in the microscopic cracks of three bone tools from a site in northern Germany. The tools, made from horse ribs, show wear exactly where they touched skin, while thirty other worked bones from the same site carry no such residue. The team, led by Jerome Robitaille, suggests the ochre may have helped waterproof or preserve hides in cold, damp Ice Age Europe. Ochre is the same earth pigment people have used on cave walls for thousands of years. But the authors caution that the evidence does not show whether it was used for tanning or for colour, and only three tools were studied. Tests on other Neanderthal sites should follow.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Neanderthals were rubbing red ochre",
-     "image": "pictures/sci17p1_neand_museum.jpg",
-     "credit": "Neanderthal-Museum, Mettmann / Wikimedia Commons, CC BY-SA 4.0 • File footage (reconstruction)"
-    },
-    {
-     "line": "Researchers found iron-rich ochre residue",
-     "image": "pictures/sci17p1_ochre.jpg",
-     "credit": "Marco Almbauer / Wikimedia Commons, CC BY-SA 3.0 • File footage (ochre pigment)"
-    },
-    {
-     "line": "The tools, made from horse",
-     "image": "pictures/sci17p1_neand_brno.jpg",
-     "credit": "Jaroslav A. Polák / Wikimedia Commons, CC0 • File footage (museum diorama)"
-    },
-    {
-     "line": "The team, led by Jerome",
-     "image": "pictures/sci17p1_neand_museum.jpg",
-     "credit": "Neanderthal-Museum, Mettmann / Wikimedia Commons, CC BY-SA 4.0 • File footage (reconstruction)"
-    },
-    {
-     "line": "Ochre is the same earth",
-     "image": "pictures/sci17p1_ochre.jpg",
-     "credit": "Marco Almbauer / Wikimedia Commons, CC BY-SA 3.0 • File footage (ochre pigment)"
-    },
-    {
-     "line": "But the authors caution that",
-     "image": "pictures/sci17p1_neand_brno.jpg",
-     "credit": "Jaroslav A. Polák / Wikimedia Commons, CC0 • File footage (museum diorama)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The tools, made from horse",
-     "title": "The evidence",
-     "items": [
-      [
-       "3",
-       "bone tools",
-       "gold"
-      ],
-      [
-       "51,000",
-       "years old",
-       "white"
-      ],
-      [
-       "30",
-       "other bones: no residue",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No open-licence photo of the tools exists. Labelled File footage: a museum reconstruction of a Neanderthal working a hide (Neanderthal-Museum, CC BY-SA 4.0), a museum diorama (CC0) and a photo of ochre pigment (CC BY-SA 3.0). None shows the actual tools."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Sriharikota, India",
-   "headline": "NavIC is back to four working satellites",
-   "headline_spoken": "ISRO's new satellite has restored India's Navik navigation service to four working satellites.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "NVS-03 operational from 3 Dec 2026 at 111.75 degrees East",
-    "Four satellites, the minimum for standalone positioning, are working again",
-    "Designed for seven; no accuracy figures published"
-   ],
-   "sources_checked": "ISRO update 4 Dec 2026 (primary, re-opened 17 Dec); Business Standard 4 Dec 2026 (second); facts as of 17 Dec 2026 IST",
-   "body": "India's satellite navigation system, Navik, is back to four working satellites. ISRO said its new satellite, N V S three, was made operational on third December after in-orbit tests were completed. It was launched on a G S L V rocket from Sriharikota in late October and placed in geosynchronous orbit at one hundred and eleven point seven five degrees east. Four satellites is the minimum for standalone positioning, so the position and timing service is restored. It had lapsed in March, when the last working atomic clock on an older satellite failed. N V S three carries an indigenous atomic clock along with imported ones, and adds a new L one signal. The limit: the system was designed for seven satellites, and no accuracy figures have been published. Two more satellites are in development.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "India's satellite navigation system, Navik,",
-     "image": "pictures/sci14_nvs03_5.mp4",
-     "credit": "ISRO"
-    },
-    {
-     "line": "ISRO said its new satellite,",
-     "image": "pictures/sci14_nvs03_3.jpg",
-     "credit": "ISRO • File footage (GSLV-F18 on the pad)"
-    },
-    {
-     "line": "It was launched on a",
-     "image": "pictures/sci14_nvs03_1.jpg",
-     "credit": "ISRO"
-    },
-    {
-     "line": "It had lapsed in March,",
-     "image": "pictures/sci14_nvs03_2.jpg",
-     "credit": "ISRO"
-    },
-    {
-     "line": "N V S three carries",
-     "image": "pictures/sci14_nvs03_5.mp4",
-     "credit": "ISRO"
-    },
-    {
-     "line": "The limit: the system was",
-     "image": "pictures/sci14_nvs03_3.jpg",
-     "credit": "ISRO • File footage (GSLV-F18 on the pad)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "It had lapsed in March,",
-     "title": "Navik service restored",
-     "items": [
-      [
-       "4",
-       "working satellites",
-       "gold"
-      ],
-      [
-       "7",
-       "in the design",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "ISRO's own launch pictures and its liftoff onboard-views clip (GSLV-F18/NVS-03). Exact mission; one pad picture labelled File footage because it shows the rocket before launch. Credit ISRO (website material)."
-  },
-  {
-   "section": "National and International News",
-   "tag": "NATURE",
-   "place": "Odisha, India",
-   "headline": "Three new marine worms found off Odisha, one in polystyrene foam",
-   "headline_spoken": "Scientists have described three new species of marine worm from the Odisha coast.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "Three new species from Mahanadi estuary and Balasore beaches",
-    "One was found living inside polystyrene foam on a beach",
-    "A habitat note: no claim that it eats plastic"
-   ],
-   "sources_checked": "European Journal of Taxonomy vol 1138, 10 Dec 2026 (primary, re-opened 17 Dec, CC BY 4.0); Statesman 10 Dec 2026 (second); facts as of 17 Dec 2026 IST",
-   "body": "Scientists from the Zoological Survey of India and partners have described three new species of marine worm from the Odisha coast. The animals were collected between July twenty twenty-five and February twenty twenty-six, in the Mahanadi estuary and on beaches in Balasore. One species was found living inside polystyrene foam on a beach. That is a habitat observation, not proof that it eats or breaks down plastic, and the team makes no such claim. The paper in the European Journal of Taxonomy also provides identification keys and notes that such worms could serve as indicators of coastal health. Much of India's marine life is still unnamed, and every description adds a baseline for future surveys. The study reports no counts or depth data.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Scientists from the Zoological Survey",
-     "image": "pictures/sci17p1_worm_map.jpg",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    },
-    {
-     "line": "The animals were collected between",
-     "image": "pictures/sci17p1_worm_mud.mp4",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    },
-    {
-     "line": "One species was found living",
-     "image": "pictures/sci17p1_worm_foam.mp4",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    },
-    {
-     "line": "That is a habitat observation,",
-     "image": "pictures/sci17p1_worm_sites.jpg",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    },
-    {
-     "line": "The paper in the European",
-     "image": "pictures/sci17p1_worm_map.jpg",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    },
-    {
-     "line": "Much of India's marine life",
-     "image": "pictures/sci17p1_worm_mud.mp4",
-     "credit": "Pradhan, Villalobos-Guerrero & Mohapatra, European Journal of Taxonomy 2026, CC BY 4.0"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The animals were collected between",
-     "title": "New to science",
-     "items": [
-      [
-       "3",
-       "new worm species",
-       "gold"
-      ],
-      [
-       "Jul-Feb",
-       "sampling period",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "The authors' own field video of a live worm on mud and of hands opening the polystyrene foam with a worm inside (supplementary files, CC BY 4.0; vertical phone footage shown with a blurred fill), the journal's site map and sampling photos. Exact subjects."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ROBOTICS",
-   "place": "Massachusetts, USA",
-   "headline": "Robot finds its place from satellite pictures, no GPS",
-   "headline_spoken": "Engineers at MIT have built a robot that finds its place without G P S by matching what it sees to a satellite photograph.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Method named Meridian matches lines and dots from camera and aerial image",
-    "Stayed within about 2 metres in every test environment",
-    "Tested on one rover near Boston; Moon and Mars use is a plan"
-   ],
-   "sources_checked": "MIT News 10 Dec 2026 (primary, opened); IEEE Robotics and Automation Letters paper, arXiv 2606.06312 (second); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "Engineers at MIT have built a robot that finds its place without G P S by matching what it sees to a satellite photograph. The method, called Meridian, turns an aerial image into a simple map of lines, such as trail edges, and dots, such as trees and benches. It does the same with the rover's own camera view, and matches the two using how far the robot has driven and turned. It needs no training on the area, and works in parks and forests, not only on city streets. Tested on a briefcase-sized, four-wheeled rover near Boston, it stayed within about two metres of its true position, even when the satellite image showed another season. The hope is use where G P S fails, even on the Moon or Mars, but that is a plan, not a test.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Engineers at MIT have built",
-     "image": "pictures/sci14_meridian_1.jpg",
-     "credit": "Jennifer Chu, MIT"
-    },
-    {
-     "line": "The method, called Meridian, turns",
-     "image": "pictures/sci14_meridian_2.jpg",
-     "credit": "Jennifer Chu, MIT"
-    },
-    {
-     "line": "It does the same with",
-     "image": "pictures/sci14_meridian_3.jpg",
-     "credit": "Jennifer Chu, MIT"
-    },
-    {
-     "line": "It needs no training on",
-     "image": "pictures/sci17p1_cadre.jpg",
-     "credit": "NASA/JPL-Caltech • File footage (CADRE rover)"
-    },
-    {
-     "line": "Tested on a briefcase-sized, four-wheeled",
-     "image": "pictures/sci14_meridian_1.jpg",
-     "credit": "Jennifer Chu, MIT"
-    },
-    {
-     "line": "The hope is use where",
-     "image": "pictures/sci14_meridian_2.jpg",
-     "credit": "Jennifer Chu, MIT"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Tested on a briefcase-sized, four-wheeled",
-     "title": "Location error",
-     "items": [
-      [
-       "~2 m",
-       "in every test",
-       "gold"
-      ],
-      [
-       "0",
-       "GPS used",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "MIT's own photograph by Jennifer Chu (the tablet showing the aerial map, and the researchers with the rover; two crops of the same photo) and a NASA/JPL file photo of the CADRE rover, labelled File footage (a different rover, used only to show a small robot rover)."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "London, UK",
-   "headline": "Recorded dengue cases have risen 34-fold since 1990",
-   "headline_spoken": "A global study estimates that recorded dengue cases have risen thirty-four-fold since nineteen ninety.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "143 countries, 1990 to 2024; about 74 million recorded cases",
-    "Yearly cases up from about 433,000 to 14.7 million",
-    "South Asia growing about 15% a year"
-   ],
-   "sources_checked": "Nature, online 9 Dec 2026, doi 10.1038/s41586-026-11419-1 (primary, re-opened 17 Dec, figures CC BY 4.0); The Hindu/PTI 10 Dec 2026 (second); facts as of 17 Dec 2026 IST",
-   "body": "A global study estimates that recorded dengue cases have risen thirty-four-fold since nineteen ninety. Researchers led by the London School of Hygiene and Tropical Medicine rebuilt month-by-month records for a hundred and forty-three countries, from nineteen ninety to twenty twenty-four, filling gaps with statistical methods. They estimate seventy-four million recorded cases over those years, with yearly cases growing from about four hundred and thirty-three thousand to fourteen point seven million. South Asia, including India, is among the fastest-growing regions, at about fifteen per cent a year. These are recorded cases, not true infections, and the uncertainty range is wide; the study also did not test why numbers rose. It still gives health planners a clearer long-term picture of a mosquito-borne disease. The study was published in the journal Nature.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A global study estimates that",
-     "image": "pictures/sci17p1_aedes_x.jpg",
-     "credit": "Army Medicine / Wikimedia Commons, CC BY 2.0 • File footage (Aedes mosquito)"
-    },
-    {
-     "line": "Researchers led by the London",
-     "image": "pictures/sci17p1_dengue_cum.jpg",
-     "credit": "Lim et al., Nature 2026, CC BY 4.0"
-    },
-    {
-     "line": "They estimate seventy-four million reported",
-     "image": "pictures/sci17p1_dengue_share.jpg",
-     "credit": "Lim et al., Nature 2026, CC BY 4.0"
-    },
-    {
-     "line": "South Asia, including India, is",
-     "image": "pictures/sci17p1_aedes_x.jpg",
-     "credit": "Army Medicine / Wikimedia Commons, CC BY 2.0 • File footage (Aedes mosquito)"
-    },
-    {
-     "line": "These are reported cases, not",
-     "image": "pictures/sci17p1_dengue_cum.jpg",
-     "credit": "Lim et al., Nature 2026, CC BY 4.0"
-    },
-    {
-     "line": "It still gives health planners",
-     "image": "pictures/sci17p1_dengue_share.jpg",
-     "credit": "Lim et al., Nature 2026, CC BY 4.0"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Researchers led by the London",
-     "title": "Dengue since 1990",
-     "items": [
-      [
-       "34x",
-       "more yearly cases",
-       "gold"
-      ],
-      [
-       "143",
-       "countries",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "They estimate seventy-four million reported",
-     "title": "Yearly reported cases",
-     "items": [
-      [
-       "433,000",
-       "in 1990",
-       "white"
-      ],
-      [
-       "14.7 million",
-       "in 2024",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Two data figures from the Nature paper (cumulative cases; share by region), CC BY 4.0, shown as graphics, and a Wikimedia Commons photo of an Aedes aegypti mosquito (CC BY 2.0) labelled File footage."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Los Angeles, USA",
-   "headline": "A planet's shadow vanished from telescope data",
-   "headline_spoken": "A planet's shadow has vanished from astronomers' data, the first known case of its kind.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Jupiter-sized planet with an 8.25-day orbit stopped crossing its star in 2026",
-    "Dips drifted by up to 6 hours over 7 years of Tess data",
-    "Hidden planet is inferred from models, not seen"
-   ],
-   "sources_checked": "arXiv 2611.13343 (primary, opened 17 Dec; ApJ Letters); UCLA newsroom release and Sci.News (second, opened 17 Dec); facts as of 17 Dec 2026 IST",
-   "body": "A planet's shadow has vanished from astronomers' data, the first known case of its kind. The planet, about the size of Jupiter, circles its star every eight point two five days. Seven years of brightness records from NASA's Tess satellite, plus a ground telescope at Kitt Peak, show its dips in starlight shifting by up to six hours, growing shorter and shallower, and then ending in twenty twenty-six. Computer models by a team led from the University of California, Los Angeles say an unseen planet on a tilted orbit is slowly twisting this planet's orbit, like a wobbling top, so it no longer crosses our line of sight. The crossings may return in thirty to fifty years. The hidden planet is inferred from models, not seen, so astronomers will keep watching.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A planet's shadow has vanished",
-     "image": "pictures/sci17p1_transit_anim.mp4",
-     "credit": "NASA's Goddard Space Flight Center • Illustration (generic transit animation)"
-    },
-    {
-     "line": "The planet, about the size",
-     "image": "pictures/sci17p1_tess.jpg",
-     "credit": "NASA/Orbital ATK • File footage (TESS before launch)"
-    },
-    {
-     "line": "Seven years of brightness records",
-     "image": "pictures/sci17p1_hotjupiter.jpg",
-     "credit": "ESA/NASA/JPL-Caltech • Illustration (generic hot Jupiter)"
-    },
-    {
-     "line": "Computer models by a team",
-     "image": "pictures/sci17p1_transit_anim.mp4",
-     "credit": "NASA's Goddard Space Flight Center • Illustration (generic transit animation)"
-    },
-    {
-     "line": "The crossings may return in",
-     "image": "pictures/sci17p1_tess.jpg",
-     "credit": "NASA/Orbital ATK • File footage (TESS before launch)"
-    },
-    {
-     "line": "The hidden planet is inferred",
-     "image": "pictures/sci17p1_hotjupiter.jpg",
-     "credit": "ESA/NASA/JPL-Caltech • Illustration (generic hot Jupiter)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Seven years of brightness records",
-     "title": "Vanishing transits",
-     "items": [
-      [
-       "6 hours",
-       "timing drift",
-       "gold"
-      ],
-      [
-       "7 years",
-       "of Tess data",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "The crossings may return in",
-     "title": "When it may return",
-     "items": [
-      [
-       "30-50",
-       "years (model)",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No official picture of this system exists. NASA animation of a generic planet transit (labelled Illustration), TESS pre-launch photo (File footage) and a generic ESA/NASA hot-Jupiter artwork (Illustration). Each label says it is not this planet."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ENVIRONMENT",
-   "place": "Global",
-   "headline": "Nearly half of freshwater clams, mussels and snails threatened",
-   "headline_spoken": "Almost half of the world's freshwater clams, mussels and snails are threatened with extinction.",
+   "place": "Bengaluru and Guwahati, India",
+   "headline": "Indian-made window coating cuts indoor heat by up to 14.5 degrees and cleans itself",
+   "headline_spoken": "Indian scientists have made a window coating that cuts indoor heat by up to fourteen point five degrees, and cleans itself.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "thermo",
    "facts": [
-    "5,586 species assessed; 44% threatened",
-    "2.2% already extinct versus 0.4% for other freshwater animals",
-    "Europe has 483 threatened species, North America 431"
+    "CeNS Bengaluru with IIT Guwahati; about 15 nanoscale layers of titanium dioxide and silicon dioxide",
+    "77.8% visible light passes; 96.2% UV and 76.3% infrared blocked",
+    "Room 14.5 C cooler in a solar simulator, 11 C outdoors; patent filed Sept 2025"
    ],
-   "sources_checked": "IUCN Red List update release 3 Dec 2026 (primary, re-opened 17 Dec); Down To Earth 2026 report (second, opened 14 Dec); facts as of 17 Dec 2026 IST",
-   "body": "Almost half of the world's freshwater clams, mussels and snails are threatened with extinction. In its first global assessment of these animals, the International Union for Conservation of Nature looked at five thousand five hundred and eighty-six species and found forty-four per cent threatened, mainly because of water extraction and drought. Two point two per cent have already gone extinct, more than five times the share for other freshwater animals. These animals filter and clean water, so losing them harms river health. Europe has the most threatened species, four hundred and eighty-three, followed by North America with four hundred and thirty-one. The assessment gives no separate figures for India. It will be used to decide which rivers to protect first.",
+   "sources_checked": "PIB / Ministry of Science and Technology release 17 Dec 2026, PRID 2350771 (primary); Advanced Functional Materials paper as reported by two Indian science desks 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Scientists in India have made a window coating that keeps rooms cooler and cleans itself in the rain. A team at the Centre for Nano and Soft Matter Sciences in Bengaluru, working with IIT Guwahati, stacked about fifteen ultra-thin layers of titanium dioxide and silicon dioxide on glass. These layers have no metal and no tint, yet they decide which sunlight gets through. About seventy-eight per cent of visible light passes, while about ninety-six per cent of ultraviolet and seventy-six per cent of infrared are blocked. In a solar simulator, the room stayed up to fourteen point five degrees Celsius cooler than behind ordinary glass, and eleven degrees cooler outdoors. Water also spreads flat on the surface and carries dust away. Windows can account for up to half of a building's energy loss. The fourteen point five is a laboratory best case. Cost, durability and a commercial date are not yet reported, and the patent is filed, not granted.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Almost half of the world's",
-     "image": "pictures/sci17p1_fanshell.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "Scientists in India have made",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
     },
     {
-     "line": "In its first global assessment",
-     "image": "pictures/sci17p1_fanshell.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "These layers have no metal",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
     },
     {
-     "line": "Two point two per cent",
-     "image": "pictures/sci17p1_fanshell.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "About seventy-eight per cent of",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
     },
     {
-     "line": "These animals filter and clean",
-     "image": "pictures/sci17p1_fanshell_z1.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "In a solar simulator, the",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
     },
     {
-     "line": "Europe has the most threatened",
-     "image": "pictures/sci17p1_fanshell_z2.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "Windows can account for up",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
     },
     {
-     "line": "The assessment gives no separate",
-     "image": "pictures/sci17p1_fanshell_z3.jpg",
-     "credit": "Monte McGregor • File footage (fanshell mussel)"
+     "line": "Cost, durability and a commercial",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
     }
    ],
    "strips": [
     {
-     "line": "Almost half of the world's",
-     "title": "Freshwater molluscs",
+     "line": "About seventy-eight per cent of",
+     "title": "Light blocked",
      "items": [
       [
-       "5,586",
-       "species assessed",
+       "96%",
+       "ultraviolet",
+       "gold"
+      ],
+      [
+       "76%",
+       "infrared",
        "white"
       ],
       [
-       "44%",
-       "threatened",
+       "78%",
+       "visible light passes",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "In a solar simulator, the",
+     "title": "Cooler than ordinary glass",
+     "items": [
+      [
+       "14.5 C",
+       "lab best case",
+       "gold"
+      ],
+      [
+       "11 C",
+       "outdoors",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "PIB infographic of this exact coating (610 px, has text) and a CeNS thin-film laboratory photo from the institute's own site, labelled File footage. No exact lab or window photo was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Shanghai, China",
+   "headline": "Fusion machine in Shanghai holds plasma for 5 hours 30 minutes",
+   "headline_spoken": "A fusion machine in Shanghai has held its plasma for five hours and thirty minutes.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Energy Singularity HH70 tokamak, experiment 10,699 on 11 Dec 2026",
+    "Discharge lasted 19,835 seconds, up from 11,339 s in an earlier run",
+    "Company statement; a long discharge is not net energy gain"
+   ],
+   "sources_checked": "Energy Singularity company statement 11 Dec 2026 (primary, opened); second report 2026 (opened); facts as of 11 Dec 2026 IST",
+   "body": "A fusion machine in Shanghai has kept its plasma going for five hours and thirty minutes. A private company, Energy Singularity, ran its H H seventy tokamak, and in one experiment the plasma lasted nineteen thousand eight hundred and thirty-five seconds. The magnets are made from high-temperature superconductors, which carry current without loss, so they can hold a steady field for hours. Earlier runs on the same machine lasted one hundred and twenty seconds, three hundred and thirty-five, one thousand three hundred and thirty-seven, and over eleven thousand, as current and heating were raised step by step. It matters because a fusion power plant has to run for hours, not seconds. But this is the company's own statement, not yet independently reviewed, and a long discharge is not the same as producing more energy than the machine uses.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A fusion machine in Shanghai",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "A private company, Energy Singularity,",
+     "image": "pictures/sci22p1_hh70_2.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "The magnets are made from",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "It matters because a fusion",
+     "image": "pictures/sci22p1_hh70_2.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "But this is the company's",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A private company, Energy Singularity,",
+     "title": "Plasma discharge",
+     "items": [
+      [
+       "5 h 30 min",
+       "19,835 seconds",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Earlier runs on the same",
+     "title": "Earlier runs on the same machine",
+     "items": [
+      [
+       "120 s",
+       "first run",
+       "white"
+      ],
+      [
+       "335 s",
+       "second run",
+       "white"
+      ],
+      [
+       "1,337 s",
+       "third run",
+       "white"
+      ],
+      [
+       "11,339 s",
+       "",
        "gold"
       ]
      ]
     }
    ],
-   "visual_check": "Fanshell mussel photograph credited Monte McGregor on the IUCN release (licence not stated: confirm licence) and a Commons mussel photo (CC BY 2.0); both labelled File footage as they are examples of the group, not a specific assessed population."
+   "visual_check": "Energy Singularity's own pictures from its release page: the control-room display showing this shot, number 10699, at 20004 seconds, and the data plot. No video found; the artist impression stock image was not used."
   },
   {
    "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "Rome, Italy",
-   "headline": "3D scan hints the Colosseum's lost lettering honoured Domitian",
-   "headline_spoken": "A laser scan suggests the Colosseum's lost lettering may have honoured Emperor Domitian.",
+   "tag": "NATURE",
+   "place": "California, United States",
+   "headline": "Honeybee seminal fluid carries natural acids that fight a gut parasite",
+   "headline_spoken": "Honeybee seminal fluid carries natural acids that can fight a gut parasite.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Scan points 0.035 mm apart; some holes only about 1 mm deep",
-    "Fixing-hole pattern may fit a text crediting Domitian, not only Vespasian and Titus",
-    "The true wording may never be certain"
+    "UC Riverside (Boris Baer), PNAS, release 16 Dec 2026; 165 compounds found",
+    "Benzoic, citric and oxalic acids plus a protein cut Nosema infection by about 73%",
+    "Lab-scale bee trials, not field-tested"
    ],
-   "sources_checked": "University of Warwick release 3 Dec 2026 (primary, opened 14 Dec; Journal of Roman Archaeology); PopSci 11 Dec 2026 and EurekAlert (second); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "A three-dimensional laser scan suggests that the lost lettering on the Colosseum may have honoured Emperor Domitian, not only Vespasian and Titus as long believed. The original bronze letters are gone, leaving only the holes where they were pinned. A team from the University of Warwick, with the Colosseum's archaeological park, mapped each hole with a portable arm scanner, taking measurements just thirty-five micrometres apart; some holes are only about one millimetre deep. They then tested which letters could have fitted. If right, it could explain why Domitian's name vanished after his assassination in the year ninety-six, when his memory was officially erased. The authors say the true wording may never be certain, because some holes were cut away when the marble was reused. A one-year pilot continues on more blocks.",
+   "sources_checked": "UC Riverside release 16 Dec 2026 and PNAS DOI 10.1073/pnas.2637573123 (primary, opened); second report 2026 (opened); facts as of 20 Dec 2026 IST",
+   "body": "Honeybee seminal fluid carries natural acids that fight a gut parasite. A team led by Boris Baer at the University of California, Riverside, analysed the fluid and found a hundred and sixty-five compounds. They tested three acids, benzoic, citric and oxalic, along with a protein, on bees infected with Nosema ceranae, a parasite that attacks the bee's gut. Infection fell by about seventy-three per cent compared with bees fed plain sugar water. Even food-grade acids mixed into sugar water helped. That matters because Nosema is one of the troubles hitting bee colonies, and a food-safe protection is an attractive idea. The result was published in a leading American science journal. For now, though, this is laboratory-scale work on small groups of bees. Nothing has been tested in real hives, so it is not yet a treatment.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A three-dimensional laser scan suggests",
-     "image": "pictures/sci17p1_colosseum_ext.jpg",
-     "credit": "NateBergin / Wikimedia Commons, CC BY 4.0 • File footage"
+     "line": "Honeybee seminal fluid carries natural",
+     "image": "pictures/sci22p1_bee_1.jpg",
+     "credit": "Ruedi Wittwer (via UC Riverside)"
     },
     {
-     "line": "The original bronze letters are",
-     "image": "pictures/sci17p1_colosseum_scan.jpg",
-     "credit": "University of Warwick"
+     "line": "A team led by Boris",
+     "image": "pictures/sci22p1_bee_v1.mp4",
+     "credit": "NASA/Goddard • File footage (honeybees on the comb)",
+     "start": 0.0
     },
     {
-     "line": "A team from the University",
-     "image": "pictures/sci17p1_colosseum_ext2.jpg",
-     "credit": "Jean-Pol Grandmont / Wikimedia Commons, CC BY-SA 3.0 • File footage"
+     "line": "They tested three acids, benzoic,",
+     "image": "pictures/sci22p1_bee_2.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
     },
     {
-     "line": "They then tested which letters",
-     "image": "pictures/sci17p1_colosseum_ext.jpg",
-     "credit": "NateBergin / Wikimedia Commons, CC BY 4.0 • File footage"
+     "line": "Infection fell by about seventy-three",
+     "image": "pictures/sci22p1_bee_3.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
     },
     {
-     "line": "If right, it could explain",
-     "image": "pictures/sci17p1_colosseum_scan.jpg",
-     "credit": "University of Warwick"
+     "line": "Even food-grade acids mixed into",
+     "image": "pictures/sci22p1_bee_1.jpg",
+     "credit": "Ruedi Wittwer (via UC Riverside)"
     },
     {
-     "line": "The authors say the true",
-     "image": "pictures/sci17p1_colosseum_ext2.jpg",
-     "credit": "Jean-Pol Grandmont / Wikimedia Commons, CC BY-SA 3.0 • File footage"
+     "line": "The result was published in",
+     "image": "pictures/sci22p1_bee_v1.mp4",
+     "credit": "NASA/Goddard • File footage (honeybees on the comb)",
+     "start": 0.0
+    },
+    {
+     "line": "For now, though, this is",
+     "image": "pictures/sci22p1_bee_2.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
+    },
+    {
+     "line": "Nothing has been tested in",
+     "image": "pictures/sci22p1_bee_3.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
     }
    ],
    "strips": [
     {
-     "line": "They then tested which letters",
-     "title": "Scan detail",
+     "line": "Infection fell by about seventy-three",
+     "title": "Nosema infection",
      "items": [
       [
-       "0.035 mm",
-       "between points",
+       "73% less",
+       "with the acids vs plain sugar water",
        "gold"
-      ],
+      ]
+     ]
+    },
+    {
+     "line": "They tested three acids, benzoic,",
+     "title": "Compounds found",
+     "items": [
       [
-       "~1 mm",
-       "hole depth",
+       "165",
+       "in the fluid",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "University of Warwick's own photograph of the scanning on the Colosseum block, plus Wikimedia Commons Colosseum photos (CC BY, CC BY-SA) labelled File footage. No outlet pictures."
+   "visual_check": "UC Riverside's release photos: a honeybee on a flower and the microscope work counting Nosema spores in the lab. The comb clip is NASA's own honeybee footage of the same species, labelled File footage."
   },
   {
    "section": "National and International News",
    "tag": "MEDICINE",
-   "place": "Houston, USA",
-   "headline": "Ultra-processed food linked to double the risk of one heart failure type",
-   "headline_spoken": "People who ate the most ultra-processed food had more than double the risk of one type of heart failure.",
+   "place": "Lucknow and Bengaluru, India",
+   "headline": "A cell-surface receptor also works inside aggressive breast cancer cells",
+   "headline_spoken": "Indian researchers have found that a cell-surface receptor also works inside aggressive breast cancer cells.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "6,531 adults aged 45 to 84 followed",
-    "Highest versus lowest intake: more than 2x risk of stiff-heart failure",
-    "About half the extra risk ran through belly fat"
+    "CSIR-CDRI Lucknow with IISc Bengaluru; Journal of Clinical Investigation, Dec 2026",
+    "CXCR4 inside the cell grips RPL35A and protects it from breakdown",
+    "A six-amino-acid stretch is the contact point; cell and lab-model work only"
    ],
-   "sources_checked": "U T Health Houston release via EurekAlert 11 Dec 2026 (primary, opened; JACC: Heart Failure DOI 10.1016/j.jchf.2026.103571); News-Medical 12 Dec 2026 (second, opened); facts as of 17 Dec 2026 IST",
-   "body": "People who ate the most ultra-processed food had more than double the risk of one type of heart failure, in a large American study. Researchers at U T Health Houston followed six thousand five hundred and thirty-one adults aged forty-five to eighty-four who had no heart disease at the start, and related their eating to who later developed heart failure. The type involved is heart failure with preserved ejection fraction, where the heart muscle is stiff. Extra belly fat, measured by waist-to-height ratio, explained about half of the added risk. That points to belly fat as a main route by which processed diets may harm the heart, which matters as packaged foods grow in Indian diets. But this is observational: it shows a link, not a cause, and covers American adults only. Other populations and trials are needed.",
+   "sources_checked": "Journal of Clinical Investigation DOI 10.1172/JCI202631, in press 9 Dec 2026 (primary, opened); research news desk report Dec 2026 (second); facts as of 21 Dec 2026 IST",
+   "body": "Indian researchers have found a hidden job for a protein that sits on cancer cells. The protein, called C X C R four, is usually known as a receptor on the cell surface. A team from the C S I R Central Drug Research Institute in Lucknow and the Indian Institute of Science in Bengaluru found that in aggressive triple-negative breast cancer cells it also works inside the cell. There it grips a ribosomal protein, R P L thirty-five A, and protects it from being broken down, so the cells make more protein and grow faster. A stretch of just six amino acids on the receptor is the contact point, which makes it a possible handle for a future drug. The work, in the Journal of Clinical Investigation, is on cells and laboratory models. There is no drug and no trial yet, and this is not medical advice.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "People who ate the most",
-     "image": "pictures/sci17p1_uth_author.jpg",
-     "credit": "UTHealth Houston"
+     "line": "Indian researchers have found a",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
     },
     {
-     "line": "Researchers at U T Health",
-     "image": "pictures/sci17p1_uth_zoom.jpg",
-     "credit": "UTHealth Houston"
+     "line": "A team from the C",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
     },
     {
-     "line": "The type involved is heart",
-     "image": "pictures/sci17p1_uth_zoom.jpg",
-     "credit": "UTHealth Houston"
-    },
-    {
-     "line": "Extra belly fat, measured by",
-     "image": "pictures/sci17p1_uth_author.jpg",
-     "credit": "UTHealth Houston"
-    },
-    {
-     "line": "That points to belly fat",
-     "image": "pictures/sci17p1_uth_author.jpg",
-     "credit": "UTHealth Houston"
-    },
-    {
-     "line": "But this is observational: it",
-     "image": "pictures/sci17p1_uth_zoom.jpg",
-     "credit": "UTHealth Houston"
+     "line": "The work, in the Journal",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
     }
    ],
    "strips": [
     {
-     "line": "People who ate the most",
-     "title": "Heavy intake vs lowest",
+     "line": "The work, in the Journal",
+     "title": "Contact point on the receptor",
      "items": [
       [
-       "2x+",
-       "risk of stiff-heart failure",
+       "6",
+       "amino acids",
        "gold"
-      ],
-      [
-       "6,531",
-       "adults followed",
-       "white"
       ]
      ]
     }
    ],
-   "visual_check": "UTHealth Houston's own release photo of the lead author (a press image, confirm licence) in two framings, and a CC BY diagram of the heart in heart failure labelled Illustration. No stock food pictures."
+   "visual_check": "The graphical abstract of the paper itself (CC BY 4.0), showing intracellular CXCR4 and RPL35A in triple-negative breast cancer cells. No CDRI or IISc picture was published."
   },
   {
    "section": "National and International News",
-   "tag": "ROBOTICS",
-   "place": "Tokyo, Japan",
-   "headline": "Chemical mix makes lab-grown muscle 16 times stronger",
-   "headline_spoken": "Engineers in Tokyo have made lab-grown muscle about sixteen times stronger by changing the chemical mix it grows in.",
+   "tag": "AI",
+   "place": "Cambridge, United States",
+   "headline": "AI draft cuts time to describe space images by 96 percent, with people checking every word",
+   "headline_spoken": "An A I draft cuts the time to describe space pictures by ninety-six per cent, with people checking every word.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Contraction force raised 15.6 times",
-    "30 stacked tissues gave about 55 millinewtons",
-    "Lifted a coin of about 5 g by only 3.4 mm"
+    "NASA Chandra X-ray Center, release 3 Dec 2026; 645 Chandra images",
+    "One model drafts, a second picks the best, human experts edit",
+    "About 96% faster; few drafts were perfect"
    ],
-   "sources_checked": "University of Tokyo release via EurekAlert 2 Dec 2026 (primary, Science Advances DOI 10.1126/sciadv.aei9288); JST release 3 Dec 2026 (second, opened 17 Dec); facts as of 17 Dec 2026 IST",
-   "body": "Engineers at the University of Tokyo have made lab-grown muscle about sixteen times stronger by changing the chemical mix it grows in. Led by Professor Shoji Takeuchi, the team screened combinations of growth chemicals on mouse muscle cells, then grew the best into strips, stacked them in a frame and triggered them with electric pulses. Contraction force rose fifteen point six times, and thirty tissues together produced about fifty-five millinewtons. Muscle-powered soft robots need exactly this kind of strength and reliability. Yet the limit is plain: the device lifted a coin weighing about five grams by only three point four millimetres. The cells come from a mouse cell line, and bigger tissues will need a way to supply oxygen and nutrients. A patent is pending.",
+   "sources_checked": "NASA Chandra X-ray Center release 3 Dec 2026 (primary); Frontiers in Artificial Intelligence paper DOI 10.3389/frai.2026.1740372 (second); facts as of 3 Dec 2026 IST",
+   "body": "Artificial intelligence is helping describe space pictures for people who cannot see them, with humans checking every word. NASA's Chandra X-ray Center in the United States tried a two-step method on six hundred and forty-five Chandra images. One language model writes several descriptions of an image, a second model picks the best, and then human experts edit it. The method made the work about ninety-six per cent faster, cutting preparation from about an hour to a few minutes. The point is access, so that blind and low-vision readers can explore astronomy pictures at scale. There is a caution, though. Few AI drafts were perfect, and an outside researcher warns that a convincing description is not always an accurate one. That is why people still edit every description. The study treats AI as a first draft, not the last word.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Engineers at the University of",
-     "image": "pictures/sci17p1_muscle_top.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "Artificial intelligence is helping describe",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
     },
     {
-     "line": "Led by Professor Shoji Takeuchi,",
-     "image": "pictures/sci17p1_muscle_coin.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "NASA's Chandra X-ray Center in",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
     },
     {
-     "line": "Contraction force rose fifteen point",
-     "image": "pictures/sci17p1_muscle_coin.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "One language model writes several",
+     "image": "pictures/sci22p1_chandra_2.jpg",
+     "credit": "NASA/CXC/SAO"
     },
     {
-     "line": "Muscle-powered soft robots need exactly",
-     "image": "pictures/sci17p1_muscle_top.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "The method made the work",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
     },
     {
-     "line": "Yet the limit is plain:",
-     "image": "pictures/sci17p1_muscle_top.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "The point is access, so",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
     },
     {
-     "line": "The cells come from a",
-     "image": "pictures/sci17p1_muscle_coin.jpg",
-     "credit": "University of Tokyo / JST"
+     "line": "Few AI drafts were perfect,",
+     "image": "pictures/sci22p1_chandra_2.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "That is why people still",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "The study treats AI as",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
     }
    ],
    "strips": [
     {
-     "line": "Contraction force rose fifteen point",
-     "title": "Lab-grown muscle",
+     "line": "NASA's Chandra X-ray Center in",
+     "title": "Chandra images described",
      "items": [
       [
-       "15.6x",
-       "more force",
+       "645",
+       "images",
        "gold"
-      ],
+      ]
+     ]
+    },
+    {
+     "line": "The method made the work",
+     "title": "Time to write a description",
+     "items": [
       [
-       "55 mN",
-       "30 tissues",
-       "white"
+       "96% faster",
+       "about an hour to minutes",
+       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "The research team's own photograph (via the Japan Science and Technology Agency release) of the stacked muscle actuator lifting a coin; two crops of the same photo. Exact subject; licence not stated: confirm licence."
+   "visual_check": "Chandra X-ray Center's own pictures from its AI project page, and its own 3D model clip of a supernova remnant, labelled File footage. All NASA/CXC/SAO credit."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "South-western France",
+   "headline": "Six Ice Age genomes show hunter-gatherers in France were linked from Spain to Siberia",
+   "headline_spoken": "Six Ice Age genomes show that hunter-gatherers in France were linked to people from Spain to Siberia.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Trinity College Dublin with Cambridge and CNRS/Bordeaux; Nature, 2 Dec 2026",
+    "Six people who lived 23,000 to 13,000 years ago",
+    "A larger migration about 14,200 years ago as the climate warmed"
+   ],
+   "sources_checked": "Nature DOI 10.1038/s41586-026-11193-0 (primary); Trinity College Dublin release 2 Dec 2026 (second); facts as of 2 Dec 2026 IST",
+   "body": "Ice Age hunter-gatherers in France were part of a wide network, not isolated groups. Researchers at Trinity College Dublin, with colleagues at Cambridge and in Bordeaux, read ancient DNA from six people who lived in south-western France between twenty-three thousand and thirteen thousand years ago. One woman, who lived about twenty-three thousand years ago, carried ancestry from three regions, with links reaching as far as Siberia. The genomes also show a movement of people about nineteen thousand years ago, and a much larger migration about fourteen thousand two hundred years ago, as the climate warmed. So Ice Age Europe looks less like separate pockets and more like a connected web. The study has only six genomes, and the movement nineteen thousand years ago left little trace in culture, so the picture will sharpen as more ancient DNA is read.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ice Age hunter-gatherers in France",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    },
+    {
+     "line": "Researchers at Trinity College Dublin,",
+     "image": "pictures/sci22p1_icedna_2.jpg",
+     "credit": "Nature 2026 (open access)"
+    },
+    {
+     "line": "One woman, who lived about",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    },
+    {
+     "line": "So Ice Age Europe looks",
+     "image": "pictures/sci22p1_icedna_2.jpg",
+     "credit": "Nature 2026 (open access)"
+    },
+    {
+     "line": "The study has only six",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at Trinity College Dublin,",
+     "title": "Ancient genomes",
+     "items": [
+      [
+       "6",
+       "people",
+       "gold"
+      ],
+      [
+       "23,000-13,000",
+       "years ago",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The genomes also show a",
+     "title": "Larger migration",
+     "items": [
+      [
+       "14,200",
+       "years ago",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Trinity College Dublin's release image of the cave burial context and Figure 1 of the Nature paper (ancestry maps). Neither is a stock picture."
   },
   {
    "section": "National and International News",
    "tag": "SPACE",
-   "place": "Bengaluru, India",
-   "headline": "Bengaluru astrophysicists: the Sun's spinning jets are curtains",
-   "headline_spoken": "Astrophysicists in Bengaluru have shown why the Sun's jets seem to spin.",
+   "place": "The Moon",
+   "headline": "Japan's Slim lander photographed what may be a rock from the Moon's mantle",
+   "headline_spoken": "Japan's Slim lander has photographed what may be a rock from the Moon's mantle.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "pin",
+   "icon": "globe",
    "facts": [
-    "Spicules look like spinning needles but simulations show curtain-like sheets",
-    "Hundreds of spiralling columns also appeared in the simulation",
-    "Computation equal to about 600 PCs for 2 months; simulation, not direct observation"
+    "Rock nicknamed Dalmatian with olivine crystals; ten rocks studied together, a first",
+    "Papers in Science and Science Advances, release 17 Dec 2026",
+    "Origin called most likely the mantle, thrown up by an impact; one landing site"
    ],
-   "sources_checked": "PIB release 10 Dec 2026 (primary, opened 14 Dec); The Astrophysical Journal DOI 10.3847/1538-4357/ae8999 and AAS Nova Oct 2026 (second, listed); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "Astrophysicists in Bengaluru have shown why the Sun's jets seem to spin. Spicules are narrow jets of hot, magnetised gas that shoot up from the Sun's lower atmosphere, with millions present at any moment, and most of their material falls back within minutes. A team at the Indian Institute of Astrophysics, with the University of Newcastle in Australia, ran three-dimensional simulations that show the gas forming pleated, curtain-like sheets, so an apparent spin in flat images need not mean a solid cylinder rotating. The simulations also revealed hundreds of spiralling columns. The calculation, on a supercomputer at the Indian Institute of Science, equalled about six hundred ordinary computers working for two months. It is a simulation compared with observations, not a direct three-dimensional view. The paper, published recently, may mean estimates of the jets' mass and energy need revisiting.",
+   "sources_checked": "Science DOI 10.1126/science.ads9600 and Science Advances DOI 10.1126/sciadv.aef2247 (primary, from release); university release 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Japan's Slim lander has photographed what may be a piece of the Moon's mantle lying on the surface. Slim, the Smart Lander for Investigating Moon, used its camera and spectral instruments on a rock nicknamed Dalmatian, which holds olivine crystals several centimetres across. Two Japanese research teams compared the rocks with orbiter data, and one of them studied ten rocks together, which is a first. Olivine rich in magnesium is what the mantle should be made of. If it really is mantle, it supports the idea that the young Moon was covered by a magma ocean that separated into layers. The origin is called most likely, not certain. An impact probably threw the rock up, and the study covers a single landing site. Next, scientists will compare these results with lunar samples. The papers appear in Science and Science Advances.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Astrophysicists in Bengaluru have shown",
-     "image": "pictures/sci17p1_spicules_hinode.mp4",
-     "credit": "NASA / Hinode • File footage (spicules at the Sun's edge)"
+     "line": "Japan's Slim lander has photographed",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
     },
     {
-     "line": "Spicules are narrow jets of",
-     "image": "pictures/sci14_spicules_2.jpg",
-     "credit": "NASA/SDO • File footage"
+     "line": "Slim, the Smart Lander for",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
     },
     {
-     "line": "A team at the Indian",
-     "image": "pictures/sci14_spicules_2.jpg",
-     "credit": "NASA/SDO • File footage"
+     "line": "Two Japanese research teams compared",
+     "image": "pictures/sci22p1_slim_2.jpg",
+     "credit": "JAXA • File footage (landing-site map)"
     },
     {
-     "line": "The simulations also revealed hundreds",
-     "image": "pictures/sci17p1_spicules_hinode.mp4",
-     "credit": "NASA / Hinode • File footage (spicules at the Sun's edge)",
-     "start": 4.0
+     "line": "Olivine rich in magnesium is",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
     },
     {
-     "line": "The calculation, on a supercomputer",
-     "image": "pictures/sci17p1_spicules_hinode.mp4",
-     "credit": "NASA / Hinode • File footage (spicules at the Sun's edge)"
+     "line": "If it really is mantle,",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
     },
     {
-     "line": "It is a simulation compared",
-     "image": "pictures/sci14_spicules_2.jpg",
-     "credit": "NASA/SDO • File footage"
+     "line": "An impact probably threw the",
+     "image": "pictures/sci22p1_slim_2.jpg",
+     "credit": "JAXA • File footage (landing-site map)"
+    },
+    {
+     "line": "Next, scientists will compare these",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
+    },
+    {
+     "line": "The papers appear in Science",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
     }
    ],
    "strips": [
     {
-     "line": "The calculation, on a supercomputer",
-     "title": "Computation",
+     "line": "Two Japanese research teams compared",
+     "title": "Studied together",
      "items": [
       [
-       "600",
-       "PCs equivalent",
+       "10",
+       "lunar rocks, a first",
        "gold"
-      ],
-      [
-       "2 months",
-       "of running",
-       "white"
       ]
      ]
     }
    ],
-   "visual_check": "NASA material only, labelled File footage: Hinode's real movie of spicules at the Sun's edge and an SDO full-disc picture. PIB supplied no picture; the Indian team's simulation images are not licensed, so none are shown."
+   "visual_check": "JAXA and Ritsumeikan University's mosaic with the ten studied rocks numbered, JAXA's landing-site map and JAXA's own Slim landing animation (CG), the last two labelled File footage. No picture of the Dalmatian rock itself was published at usable size."
   },
   {
    "section": "National and International News",
-   "tag": "EDUCATION",
-   "place": "IIT Madras, India",
-   "headline": "Indian students win four of seven top awards at first International Space Games",
-   "headline_spoken": "Indian university students have won four of the seven top awards at the first International Space Games.",
+   "tag": "MEDICINE",
+   "place": "Houston, United States",
+   "headline": "Pill for a rare lung cancer shrinks tumours in 75 percent of untreated patients in early trial",
+   "headline_spoken": "A pill for a rare type of lung cancer shrank tumours in three out of four untreated patients in an early trial.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "pin",
+   "icon": "globe",
    "facts": [
-    "4 of 7 major awards, the most by any country",
-    "Team of seven IIT Madras rocketry students plus IIT Roorkee, IIT Bombay and Delhi University students",
-    "First edition; release written by the institute"
+    "Sevabertinib, SOHO-01 trial, MD Anderson; New England Journal of Medicine, 16 Dec 2026",
+    "73 untreated patients: 75% responded, median response 15.1 months",
+    "Phase 1/2, company-funded; resistance in about a third; phase 3 planned"
    ],
-   "sources_checked": "IIT Madras press release 2 Dec 2026 (primary, opened 14 Dec); Hans India and Deccan Chronicle coverage (second, listed); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "Indian university students have won four of the seven major awards at the first International Space Games, a contest where teams run a mock space mission. The Indian team was built around seven students of the IIT Madras rocketry team, Abhyuday, joined by students from IIT Roorkee, IIT Bombay and Delhi University. A crew handled mission control, rover and drone tasks, while an Earth-lab team gave remote science support, as real missions do, despite communication delays and language barriers. Four of seven awards was the most won by any country, along with a special certificate for overall performance. It shows undergraduates competing in mission operations, not only in building hardware. The limits: this was a first edition, open to teams from a group of partner countries, and the account comes from the institute itself.",
+   "sources_checked": "New England Journal of Medicine 16 Dec 2026 (primary); MD Anderson Cancer Center release 16 Dec 2026 (second); facts as of 16 Dec 2026 IST",
+   "body": "A pill has shrunk tumours in three out of four patients with a rare type of lung cancer, in an early trial. The drug, sevabertinib, blocks a mutated H E R two protein that drives the cancer. In the trial, run at M D Anderson Cancer Center and published in the New England Journal of Medicine, seventy-three patients who had not been treated before took it, and seventy-five per cent responded. The response lasted a median of fifteen months, and the cancer stayed under control for a median of thirteen and a half months. Among thirty-one patients whose cancer had spread to the brain, twenty-six per cent saw tumours in the brain respond. Diarrhoea was the most common side effect, and in about a third the cancer later found a way around the drug. It was a small, early, company-funded trial, so a larger phase three study will compare it with standard treatment. This is research, not medical advice.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Indian university students have won",
-     "image": "pictures/sci17p1_iitm_games.jpg",
-     "credit": "IIT Madras"
+     "line": "A pill has shrunk tumours",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
     },
     {
-     "line": "The Indian team was built",
-     "image": "pictures/sci17p1_games_zoom.jpg",
-     "credit": "IIT Madras"
+     "line": "The response lasted a median",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
     },
     {
-     "line": "A crew handled mission control,",
-     "image": "pictures/sci17p1_games_zoom.jpg",
-     "credit": "IIT Madras"
-    },
-    {
-     "line": "Four of seven awards was",
-     "image": "pictures/sci17p1_iitm_games.jpg",
-     "credit": "IIT Madras"
-    },
-    {
-     "line": "It shows undergraduates competing in",
-     "image": "pictures/sci17p1_iitm_games.jpg",
-     "credit": "IIT Madras"
-    },
-    {
-     "line": "The limits: this was a",
-     "image": "pictures/sci17p1_games_zoom.jpg",
-     "credit": "IIT Madras"
+     "line": "Diarrhoea was the most common",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
     }
    ],
    "strips": [
     {
-     "line": "A crew handled mission control,",
-     "title": "Awards won",
+     "line": "In the trial, run at",
+     "title": "Untreated patients in the trial",
      "items": [
       [
-       "4 of 7",
-       "major awards",
+       "75%",
+       "responded",
        "gold"
       ],
       [
-       "1",
-       "special certificate",
+       "73",
+       "patients",
        "white"
+      ]
+     ]
+    },
+    {
+     "line": "Among thirty-one patients whose cancer",
+     "title": "Brain spread",
+     "items": [
+      [
+       "26%",
+       "brain tumours responded",
+       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "IIT Madras's own press-release photograph of the Indian team on stage at the Games (adults, no faces covered). The second shot is a closer crop of the same photo. Credit IIT Madras."
+   "visual_check": "MD Anderson's own illustration from the SOHO-01 release, labelled File footage; no photograph of the drug or trial was published. The conference-abstract card was not used."
   },
   {
    "section": "National and International News",
-   "tag": "ACHIEVEMENT",
-   "place": "Bengaluru, India",
-   "headline": "K. VijayRaghavan becomes first Indian Foreign Secretary of the Royal Society",
-   "headline_spoken": "A Bengaluru biologist has been named Foreign Secretary of the Royal Society, the national academy of sciences of the United Kingdom.",
+   "tag": "TECH",
+   "place": "Rochester, United States",
+   "headline": "Timed electrical pulses line up thousands of atomic magnets in a silicon chip",
+   "headline_spoken": "Timed electrical pulses can line up thousands of atomic magnets inside a silicon chip, with no big magnet needed.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "pin",
+   "icon": "globe",
    "facts": [
-    "First Indian scientist to hold the post, and a Royal Society Vice President",
-    "First Foreign Secretary to serve from overseas",
-    "The Royal Society was founded in 1660"
+    "University of Rochester (John Nichol), Science, 17 Dec 2026",
+    "Spin-orbit coupling makes moving electrons lock nuclear spins together",
+    "No measured gain in qubit reliability yet"
    ],
-   "sources_checked": "NCBS news 2 Dec 2026 (primary, opened); BioSpectrum India and ThePrint, Dec 2026 (second, opened; Royal Society profile page seen); facts as of 14 Dec, carried, 17 Dec 2026 IST",
-   "body": "A Bengaluru biologist has been named Foreign Secretary of the Royal Society, the national academy of sciences of the United Kingdom, which was founded in sixteen sixty. Professor Krishnaswamy Vijay Raghavan, who studies how the nervous system of the fruit fly is built, helped build the National Centre for Biological Sciences, and has served as Secretary of the Department of Biotechnology and as India's Principal Scientific Adviser. The appointment was announced around the second of December. He is the first Indian scientist to hold the post, and the first Foreign Secretary to serve from overseas, sharing the role with Professor Alison Noble. It gives India a senior voice in global science advice on issues like climate and artificial intelligence. It is an honour, not a research result, and the start date of his term has not been stated.",
+   "sources_checked": "Science DOI 10.1126/science.aek1747 (primary); University of Rochester release 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Engineers have found a way to line up thousands of atomic magnets inside a silicon chip using only electrical pulses. Researchers at the University of Rochester in the United States moved electrons with carefully timed pulses. Through a property called spin-orbit coupling, the moving electrons nudged the nuclei of silicon atoms so that their tiny magnetic spins fell into step, a process called phase locking. Normally this needs a large external magnet. Why care? Nuclear spins hold their state for a long time, so they are candidates for the memory of future quantum computers. The study, in the journal Science, confirms a theory in a real chip. It was funded by the United States Army Research Office. But it has not yet shown any improvement in how reliable a quantum bit is, so that remains the next test.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A Bengaluru biologist has been",
-     "image": "pictures/sci17p1_vr_ncbs.jpg",
-     "credit": "NCBS"
+     "line": "Engineers have found a way",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
     },
     {
-     "line": "Professor Krishnaswamy Vijay Raghavan, who",
-     "image": "pictures/sci17p1_vr_board.jpg",
-     "credit": "NCBS"
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
     },
     {
-     "line": "The appointment was announced around",
-     "image": "pictures/sci17p1_vr_board.jpg",
-     "credit": "NCBS"
+     "line": "Through a property called spin-orbit",
+     "image": "pictures/sci22p1_silicon_3.jpg",
+     "credit": "University of Rochester"
     },
     {
-     "line": "He is the first Indian",
-     "image": "pictures/sci17p1_vr_ncbs.jpg",
-     "credit": "NCBS"
+     "line": "Normally this needs a large",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
     },
     {
-     "line": "It gives India a senior",
-     "image": "pictures/sci17p1_vr_ncbs.jpg",
-     "credit": "NCBS"
+     "line": "Why care?",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
     },
     {
-     "line": "It is an honour, not",
-     "image": "pictures/sci17p1_vr_board.jpg",
-     "credit": "NCBS"
+     "line": "The study, in the journal",
+     "image": "pictures/sci22p1_silicon_3.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "It was funded by the",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "But it has not yet",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Locked together",
+     "items": [
+      [
+       "1000s",
+       "nuclear spins in one chip",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Rochester's own release photos of the Nichol lab's silicon quantum device, the researcher holding the chip and the dilution refrigerator it is cooled in."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Hawaii, United States",
+   "headline": "Two corals build two very different mucus coats: one a tight mesh, one a loose gel",
+   "headline_spoken": "Two corals build two very different mucus coats, one a tight mesh and the other a loose gel.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Hawaii at Manoa with Hainan University; Journal of Colloid and Interface Science",
+    "Stony coral Favites pentagona vs soft coral Xenia umbellata",
+    "Stony coral mucus resisted compression more; two species only"
+   ],
+   "sources_checked": "Journal of Colloid and Interface Science DOI 10.1016/j.jcis.2026.142128 (primary); University of Hawaii release 16 Dec 2026 (second); facts as of 16 Dec 2026 IST",
+   "body": "Two corals build two very different mucus coats, and that may matter for how reefs cope with stress. Researchers at the University of Hawaii at Manoa, with Hainan University, stretched and squeezed mucus taken from a stony coral and a soft coral, and looked at it under the microscope. The stony coral's mucus formed a tightly connected film that resisted compression better. The soft coral's mucus was looser, more like a gel. Mucus is a reef's first line of defence, so its structure may help explain which corals survive when conditions get hard. That link is still untested, and the study covered only two species, with no sample sizes given. The work appeared in the Journal of Colloid and Interface Science. It is a neat reminder that even slime has engineering in it.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two corals build two very",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
+    },
+    {
+     "line": "The soft coral's mucus was",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
+    },
+    {
+     "line": "That link is still untested,",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
     }
    ],
    "strips": [],
-   "visual_check": "The photograph of Professor VijayRaghavan at the Royal Society, supplied on the NCBS news page (credit NCBS; confirm licence), shown as a landscape crop with a second crop showing the Presidents of the Royal Society board. No outlet pictures. Portrait is the named person."
+   "visual_check": "University of Hawaii at Manoa's own photo showing the soft coral and the stony coral from the study side by side (the exact two species)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Kumamoto, Japan",
+   "headline": "A security camera filmed an earthquake fault tearing, and a parked car became a seismometer",
+   "headline_spoken": "A security camera filmed an earthquake fault tearing, and a parked car turned into a seismometer.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Tokyo (Ryosuke Ando, Motomasa Murata), Geophysical Research Letters, 18 Dec 2026",
+    "Only the second known recording of this kind",
+    "Gives slip speed, duration and shaking strength near the fault"
+   ],
+   "sources_checked": "Geophysical Research Letters DOI 10.1029/2026GL126638 (primary); University of Tokyo release 18 Dec 2026 (second); facts as of 18 Dec 2026 IST",
+   "body": "A security camera has filmed the ground tearing along an earthquake fault, and a parked car turned into a seismometer. Researchers at the University of Tokyo tracked markers on objects in video from the July twenty twenty-six Kumamoto earthquake in Japan, and used the movement of a parked car to follow how the ground itself moved. Combined with seismic and field data, this gives how fast the fault slipped, for how long, and how strong the shaking was close to it. It is only the second recording of this kind ever known. It matters because engineers and building codes depend on assumptions about shaking right next to a fault, and real measurements are rare. The dataset is tiny, other cameras lost power, and how well a car stands in for the ground is not stated. The study is in Geophysical Research Letters.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A security camera has filmed",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    },
+    {
+     "line": "Combined with seismic and field",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "It matters because engineers and",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    },
+    {
+     "line": "The dataset is tiny, other",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "The study is in Geophysical",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "It is only the second",
+     "title": "Recordings of this kind",
+     "items": [
+      [
+       "2nd",
+       "ever known",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Tokyo's own figures from the release: the frame sequence of the CCTV video of the rupture, and the graph of car motion against fault slip. Japanese labels are in the original; no outlet footage used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "New Jersey, United States",
+   "headline": "Catching forever chemicals mid-collapse: researchers see how PFAS break down in a flame",
+   "headline_spoken": "Researchers have caught forever chemicals in the middle of breaking down, and seen the hidden steps.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "New Jersey Institute of Technology (Hao Chen) with University of Missouri; Nature Communications, 12 Dec 2026",
+    "Mass spectrometer beside a flame catches short-lived fragments",
+    "Shows early steps, not complete destruction"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-80229-w (primary); NJIT release 16 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Researchers have caught so-called forever chemicals in the middle of breaking down. P F A S, as these chemicals are known, linger in water and soil for decades. A team at the New Jersey Institute of Technology, with the University of Missouri, placed a high-resolution mass spectrometer right beside a flame, so it could grab fragments that exist for only moments. Isotope labels and chemical traps confirmed how the fragments form. The results support a chain-shortening process in which carbon-carbon, carbon-fluorine and carbon-sulfur bonds break, and adding hydrogen peroxide helped parts of it. Knowing the steps is the first requirement for destroying these chemicals completely. But this shows early steps only, not that P F A S vanish or that no harmful by-products remain, and only two families were studied. Next, the team will track where the released fluorine ends up.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Researchers have caught so-called forever",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "P F A S, as",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    },
+    {
+     "line": "Isotope labels and chemical traps",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "The results support a chain-shortening",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    },
+    {
+     "line": "Knowing the steps is the",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "Next, the team will track",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Knowing the steps is the",
+     "title": "Families of PFAS studied",
+     "items": [
+      [
+       "2",
+       "in this study",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NJIT's release photo of the Hao Chen lab with a flame beside the mass spectrometer (the exact method) and an NJIT PFAS team photo from the same institute, labelled File footage."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Saturn's moon Titan",
+   "headline": "Dragonfly's element reader for Titan is bolted on, and brings its own neutron source",
+   "headline_spoken": "Dragonfly's element reader for Titan is now bolted on, and it brings its own neutron source.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Johns Hopkins APL with Lawrence Livermore; fitted in late November 2026",
+    "Launch July 2028, arrival late 2034; Titan surface about minus 179 C",
+    "Instrument not yet flown; no performance figures published"
+   ],
+   "sources_checked": "NASA release 18 Dec 2026 (primary, opened); Johns Hopkins APL release 18 Dec 2026 (second, opened); facts as of 18 Dec 2026 IST",
+   "body": "NASA's Dragonfly, a rotorcraft that will fly on Saturn's moon Titan, now has its element reader fitted. The instrument, called Drag-niss, was built by the Johns Hopkins Applied Physics Laboratory with Lawrence Livermore National Laboratory. A gamma-ray sensor on a landing skid reads the ground at each landing site, while a neutron sensor inside the craft catches neutrons bouncing back. Titan's thick air blocks the cosmic rays that normally help, so the instrument carries its own small neutron source, to be fitted in spring twenty twenty-seven. And at about minus one hundred and seventy-nine degrees Celsius, Titan's cold keeps the germanium detectors cool, so no cryocooler is needed. Dragonfly launches in July twenty twenty-eight and arrives in late twenty thirty-four. The instrument has not flown yet, and no performance figures are published.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "NASA's Dragonfly, a rotorcraft that",
+     "image": "pictures/sci22p1_dragon_1.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "The instrument, called Drag-niss, was",
+     "image": "pictures/sci22p1_dragon_2.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "A gamma-ray sensor on a",
+     "image": "pictures/sci22p1_dragon_v1.mp4",
+     "credit": "NASA/Johns Hopkins APL • File footage (Dragonfly animation)",
+     "start": 0.0
+    },
+    {
+     "line": "And at about minus one",
+     "image": "pictures/sci22p1_dragon_v2.mp4",
+     "credit": "NASA/Johns Hopkins APL • File footage (Dragonfly animation)",
+     "start": 0.0
+    },
+    {
+     "line": "Dragonfly launches in July twenty",
+     "image": "pictures/sci22p1_dragon_1.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "The instrument has not flown",
+     "image": "pictures/sci22p1_dragon_2.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "And at about minus one",
+     "title": "Titan surface",
+     "items": [
+      [
+       "-179 C",
+       "Titan surface",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The instrument has not flown",
+     "title": "Dragonfly timeline",
+     "items": [
+      [
+       "July 2028",
+       "launch",
+       "gold"
+      ],
+      [
+       "late 2034",
+       "arrival",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NASA/APL cleanroom photos of the DraGNS fitting on Dragonfly (exact subject) and NASA's own Dragonfly animations of the rotorcraft on Titan, labelled File footage. The artist concept still was left out."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "San Francisco, United States",
+   "headline": "Engineered immune cells settle in the mouse brain for 90 days and clear Alzheimer's-type plaques",
+   "headline_spoken": "Engineered immune cells settled in the mouse brain for ninety days and cleared Alzheimer's-type plaques.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Gladstone Institutes and UCSF; Cell, 7 Dec 2026",
+    "Under 100 ordinary CAR T cells vs hundreds of thousands engineered cells in the brain at day 10",
+    "Still present at day 90; mice only"
+   ],
+   "sources_checked": "Cell DOI 10.1016/j.cell.2026.11.019 (primary); Gladstone Institutes release 7 Dec 2026 (second); facts as of 7 Dec 2026 IST",
+   "body": "Engineered immune cells have been made to settle in the brain of mice and clear plaques linked to Alzheimer's disease. Researchers at the Gladstone Institutes and the University of California, San Francisco, tuned car-tee cells with carefully calibrated signalling so that they survive in healthy brain tissue. After an injection into the blood, fewer than a hundred ordinary cells reached the brain, against hundreds of thousands of the engineered ones by day ten. They were still there on day ninety, with no change in behaviour. For plaques, the cells were swapped to recognise amyloid and release a protein that links plaques to the brain's own clean-up cells. This opens a route to putting living medicine into the brain. But it is mice only, and safety, the mechanism and relevance to people are unproven. There is no human trial yet.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Engineered immune cells have been",
+     "image": "pictures/sci22p1_tcell_1.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "Researchers at the Gladstone Institutes",
+     "image": "pictures/sci22p1_tcell_2.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "After an injection into the",
+     "image": "pictures/sci22p1_tcell_3.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "They were still there on",
+     "image": "pictures/sci22p1_tcell_4.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "This opens a route to",
+     "image": "pictures/sci22p1_tcell_1.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "But it is mice only,",
+     "image": "pictures/sci22p1_tcell_2.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "There is no human trial",
+     "image": "pictures/sci22p1_tcell_3.jpg",
+     "credit": "Gladstone Institutes"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They were still there on",
+     "title": "Cells in the brain at day ten",
+     "items": [
+      [
+       "<100",
+       "ordinary cells",
+       "white"
+      ],
+      [
+       "100,000s",
+       "engineered cells",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "For plaques, the cells were",
+     "title": "Staying power",
+     "items": [
+      [
+       "90 days",
+       "still present",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Gladstone Institutes' own photos from its release: the mouse brain section with engineered T cells in green, and the study team at work. Exact subject and institution."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Houston, United States",
+   "headline": "Swapping one spacer molecule makes solar perovskite layers degrade six times slower in damp air",
+   "headline_spoken": "Swapping one molecule makes a promising solar material degrade six times slower in damp air.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Rice University (Aditya Mohite), Nature Communications, release 14-15 Dec 2026",
+    "Straight-chain spacer replaced by a branched one",
+    "6x slower degradation at 100% humidity; powders and films only"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-78054-2 (primary); Rice University release Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "A single swapped molecule has made a promising solar material last six times longer in damp air. Perovskites are a family of crystals that could make cheap, flexible solar cells, but moisture quickly damages them. Researchers at Rice University replaced a straight-chain spacer molecule with a branched one. The branched shape makes the water-containing damaged phases harder to form, a bit like a sloped roof that lets rain slide off instead of a flat one. At one hundred per cent humidity, the material broke down six times more slowly. But the tests were on powders and thin films, not finished solar cells, so efficiency and lifetime are unknown, and heat and light stability are separate problems. The work appears in the journal Nature Communications.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A single swapped molecule has",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    },
+    {
+     "line": "Researchers at Rice University replaced",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    },
+    {
+     "line": "But the tests were on",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    }
+   ],
+   "strips": [
+    {
+     "line": "At one hundred per cent",
+     "title": "At 100% humidity",
+     "items": [
+      [
+       "6x slower",
+       "degradation",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Rice University's own photo of the lead researcher in his lab, from the university release. No picture of the crystals themselves was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Atlantic Forest, Brazil",
+   "headline": "A hidden fourth dog-faced bat species in Brazil was hiding in museum drawers",
+   "headline_spoken": "A hidden fourth species of dog-faced bat in Brazil was hiding in museum drawers.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Federal University of Lavras and seven institutions; Zoosystematics and Evolution, 3 Dec 2026",
+    "54 specimens: 22 north, 32 south; genus rises from three to four species",
+    "Roosting, breeding and conservation status unknown"
+   ],
+   "sources_checked": "Zoosystematics and Evolution DOI 10.3897/zse.102.212011 (primary); Pensoft release 3 Dec 2026 (second); facts as of 3 Dec 2026 IST",
+   "body": "A hidden fourth species of dog-faced bat was sitting in museum drawers in Brazil. Researchers at the Federal University of Lavras and seven other institutions, including the Royal Ontario Museum, studied fifty-four specimens of what had been called a single species. They used two genes from the cell's mitochondria, and measurements of skulls, teeth and forearms. The result is a new species, which raises the genus from three species to four. Twenty-two specimens came from the north of the range and thirty-two from the south. It matters because when one species turns out to be two, each has a smaller range, and that changes the conservation arithmetic. How it roosts and breeds is still unknown, and nobody has yet assessed its conservation status. The bat lives in the Atlantic Forest of Brazil.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A hidden fourth species of",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    },
+    {
+     "line": "The result is a new",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    },
+    {
+     "line": "It matters because when one",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The result is a new",
+     "title": "Species in the genus",
+     "items": [
+      [
+       "3 to 4",
+       "new species added",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Twenty-two specimens came from the",
+     "title": "Specimens studied",
+     "items": [
+      [
+       "54",
+       "22 north, 32 south",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Wikimedia Commons photograph (CC0) of an adult female of the new species, taken at Vicosa, credited to the study's co-author. Exact subject."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "London, United Kingdom",
+   "headline": "Young mice switch on caregiving overnight as brain wiring is trimmed",
+   "headline_spoken": "Young mice switch on caregiving overnight, as their brain wiring is trimmed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Francis Crick Institute, Nature Neuroscience, 10 Dec 2026",
+    "Microglia prune connections onto medial preoptic neurons",
+    "Mice ignore pups at 14 days, carry them to the nest at 15 days"
+   ],
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02522-7 (primary); Francis Crick Institute release 10 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Young mice switch on caring behaviour overnight, and the reason lies in how the brain is trimmed. At fourteen days old, young mice ignore pups. A day later, at fifteen days, they carry pups back to the nest, even though they have never had any experience with pups. Researchers at the Francis Crick Institute in London found that microglia, the brain's clean-up cells, prune connections onto neurons in a region called the medial preoptic area. Silencing those neurons stopped the caring, and removing the microglia delayed it. So the brain rewires itself for social behaviour before puberty. It is a one-day switch, which makes it striking. But this is a mouse study, and what it means for humans is unknown. The work was published in Nature Neuroscience.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Young mice switch on caring",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    },
+    {
+     "line": "Researchers at the Francis Crick",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    },
+    {
+     "line": "It is a one-day switch,",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A day later, at fifteen",
+     "title": "The switch",
+     "items": [
+      [
+       "14 days",
+       "ignore pups",
+       "white"
+      ],
+      [
+       "15 days",
+       "carry pups",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The study's own brain-imaging figure, as shown on the Francis Crick Institute page. The Crick posted no photograph or video of this study."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Sabah, Borneo",
+   "headline": "Planted and vine-cut Borneo forest left sensitive birds worse off than forest left alone",
+   "headline_spoken": "Planted and vine-cut Borneo forest left sensitive birds worse off than forest that was left alone.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "University of Cambridge (Gianluca Cerullo), Journal of Applied Ecology",
+    "20 years of bird records, 171 species, 25,000-hectare Sabah site",
+    "28-64% of forest-dependent species below primary levels in actively restored areas vs 0-6% in natural regrowth"
+   ],
+   "sources_checked": "Journal of Applied Ecology 63(11) e70607 (primary, repository copy opened); Mongabay report 17 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Planting and cutting vines in a logged Borneo forest left sensitive birds worse off than leaving the forest alone. Researchers at the University of Cambridge analysed twenty years of bird records from a twenty-five thousand hectare site in Sabah, where active restoration has gone on for thirty-four years, and compared it with untouched primary forest. They recorded a hundred and seventy-one species. Fifty years after logging, between twenty-eight and sixty-four per cent of highly forest-dependent species were still below primary-forest levels in actively restored areas, against zero to six per cent where the forest regrew naturally. The lesson is that carbon gains do not guarantee gains for wildlife. The study covers birds only, is observational, and the cause is unconfirmed. The authors say active restoration may still help where forest would otherwise be converted to other uses.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Planting and cutting vines in",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "They recorded a hundred and",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The lesson is that carbon",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The study covers birds only,",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The authors say active restoration",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Fifty years after logging, between",
+     "title": "Forest-dependent species below primary levels",
+     "items": [
+      [
+       "28-64%",
+       "actively restored",
+       "gold"
+      ],
+      [
+       "0-6%",
+       "natural regrowth",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Wikimedia Commons (CC BY 2.0) photographs of the dipterocarp rainforest at Danum Valley, Sabah, the same region, labelled File footage. The study site itself has no published picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Daejeon, South Korea",
+   "headline": "Brain cells of one particular young age sharpen social memory in mice",
+   "headline_spoken": "Brain cells of one particular young age sharpen social memory in mice.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "KAIST with Mass General and Harvard Medical School; Nature Neuroscience, Dec 2026",
+    "4-week-old new neurons improved social memory; 8-week-old did not",
+    "Mice only, basic science"
+   ],
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02503-w (primary); KAIST release 16 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Brain cells of one particular young age sharpen social memory in mice. Researchers at Kaye-ist in South Korea, with Massachusetts General Hospital and Harvard Medical School, boosted newly born neurons in the hippocampus, the brain's memory centre. They compared cells about four weeks old with cells about eight weeks old. Only the four-week-old cells improved social memory, which is the ability to recognise another animal. The eight-week-old cells did not. So it is the same type of cell, but only the teenage ones help. The finding gives a clue to how new neurons support memory, and why the age of a cell may matter. It is basic science in mice, not a treatment, and the sources do not give sample sizes. The study was published in Nature Neuroscience.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Brain cells of one particular",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    },
+    {
+     "line": "Only the four-week-old cells improved",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    },
+    {
+     "line": "The finding gives a clue",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Only the four-week-old cells improved",
+     "title": "Age of the new neurons",
+     "items": [
+      [
+       "4 weeks",
+       "improved memory",
+       "gold"
+      ],
+      [
+       "8 weeks",
+       "no effect",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "KAIST's own infographic posted on its official X account for this study. No photograph or video of the experiment was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Colorado, United States",
+   "headline": "Colorado's tiny mountain shrew is the first new US land mammal found in 88 years",
+   "headline_spoken": "Colorado's tiny mountain shrew is the first new land mammal found in the United States in eighty-eight years.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "University of Colorado Boulder (Christy McCain), Journal of Mammalogy, 14 Dec 2026",
+    "Only 9 individuals ever found after about 125,000 trap attempts",
+    "Previous new US land mammal: Texas pocket mouse, 1938"
+   ],
+   "sources_checked": "Journal of Mammalogy DOI 10.1093/jmammal/gyag112 (primary); University of Colorado Boulder release 15 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Our last story is a very small mammal with a very big message. A new species of shrew has been found in Colorado, the first new land mammal discovered in the United States in eighty-eight years. Researchers at the University of Colorado Boulder named it with a Ute word that means tiny. Only nine individuals have ever been found, seven in museum collections and two caught in twenty twenty-four, after about a hundred and twenty-five thousand trap attempts. Its skull is about one point three centimetres long, and it lives between twenty-three hundred and twenty-six hundred metres up. The last new American land mammal was a Texas pocket mouse, in nineteen thirty-eight. So even well-surveyed countries hold mammals nobody has described, and warming, grazing and wildfire put their mountain habitat at risk. The sample is tiny, and its range and population are unknown.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Our last story is a",
+     "image": "pictures/sci22p1_shrew_habitat.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "A new species of shrew",
+     "image": "pictures/sci22p1_shrew_museum.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_shrew_skull_coin.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "Only nine individuals have ever",
+     "image": "pictures/sci22p1_shrew_jaw_microct.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "The last new American land",
+     "image": "pictures/sci22p1_shrew_mccain.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "So even well-surveyed countries hold",
+     "image": "pictures/sci22p1_shrew_habitat.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "The sample is tiny, and",
+     "image": "pictures/sci22p1_shrew_museum.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Ever found",
+     "items": [
+      [
+       "9",
+       "individuals",
+       "gold"
+      ],
+      [
+       "125,000",
+       "trap attempts",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The last new American land",
+     "title": "Since the last new US land mammal",
+     "items": [
+      [
+       "88 years",
+       "Texas pocket mouse, 1938",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CU Boulder's own videos from its official account: the researcher at the forest habitat, the museum collection, the skull beside a coin, the microCT scan of the jaw and the interview. Exact subject and institution."
   }
  ]
 }

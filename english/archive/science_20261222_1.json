@@ -1,0 +1,1651 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Tuesday, 22 December 2026",
+ "segment": "national_international",
+ "segment_part": 1,
+ "segment_parts": 1,
+ "intro": "Hello and welcome to VNN English. This is National and International News, part one: today's research, innovation, science and technology from India and around the world.",
+ "outro": "That was National and International News from VNN. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Early universe",
+   "headline": "Webb may have seen the first stars ever, in a tiny galaxy called Hebe",
+   "headline_spoken": "The James Webb Space Telescope may have spotted the very first stars, in a tiny galaxy called Hebe.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Seen about 440 million years after the Big Bang, beside the galaxy GN-z11",
+    "Pristine-star models fit best; black holes and Wolf-Rayet stars ruled out",
+    "Stars may average over 100 Suns; two clusters each about half or more first-generation stars"
+   ],
+   "sources_checked": "NASA Webb release 18 Dec 2026 (primary, opened); papers in A&A Letters, MNRAS and ApJL (DOIs checked); second report 18 Dec 2026; facts as of 18 Dec 2026 IST",
+   "body": "Astronomers may have caught the first stars that ever lit up the universe. The James Webb Space Telescope studied a tiny galaxy called Hebe, seen as it was about four hundred and forty million years after the Big Bang. Its light carries a strong glow of helium and hydrogen. Three separate research teams compared that glow with computer models, and ruled out black holes and a rare kind of hot, massive star. What fitted best were pristine stars, made almost purely of hydrogen and helium, with almost no heavier elements. Those stars may weigh more than a hundred Suns on average, and sit in two clusters. Hebe is a faint match next to the bonfire of a much brighter neighbour, so the signal is delicate. The teams say they may have found these stars, not that it is proven. A similar claim in this region, made in twenty twenty-three, stayed inconclusive. More Webb observations will test it.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Astronomers may have caught the",
+     "image": "pictures/sci22p1_webb_1.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS (processing A. Pagan, STScI)"
+    },
+    {
+     "line": "The James Webb Space Telescope",
+     "image": "pictures/sci22p1_webb_2.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
+    },
+    {
+     "line": "Its light carries a strong",
+     "image": "pictures/sci22p1_webb_4.mp4",
+     "credit": "NASA/ESA/CSA/STScI/JADES • File footage (JADES deep-field survey)",
+     "start": 0.0
+    },
+    {
+     "line": "What fitted best were pristine",
+     "image": "pictures/sci22p1_webb_3.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
+    },
+    {
+     "line": "Those stars may weigh more",
+     "image": "pictures/sci22p1_webb_1.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS (processing A. Pagan, STScI)"
+    },
+    {
+     "line": "Hebe is a faint match",
+     "image": "pictures/sci22p1_webb_2.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
+    },
+    {
+     "line": "A similar claim in this",
+     "image": "pictures/sci22p1_webb_4.mp4",
+     "credit": "NASA/ESA/CSA/STScI/JADES • File footage (JADES deep-field survey)",
+     "start": 0.0
+    },
+    {
+     "line": "More Webb observations will test",
+     "image": "pictures/sci22p1_webb_3.jpg",
+     "credit": "NASA/ESA/CSA/STScI/JADES/GA-NIFS"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The James Webb Space Telescope",
+     "title": "Hebe seen at",
+     "items": [
+      [
+       "440 million",
+       "years after Big Bang",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Those stars may weigh more",
+     "title": "Model estimate",
+     "items": [
+      [
+       "100+ Suns",
+       "average star mass",
+       "gold"
+      ],
+      [
+       "2",
+       "clusters",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NASA/STScI release images: Hebe in the NIRCam field beside GN-z11, the context graphic and the NIRSpec spectrum of the exact galaxy. The 3D fly-through of the JADES deep field is survey footage of the same programme, labelled File footage."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Saskatchewan, Canada and Hamilton, Canada",
+   "headline": "Farm-soil antibiotic jams tuberculosis bacteria's protein factory",
+   "headline_spoken": "An antibiotic found in a clump of Canadian farm soil jams the protein factory of tuberculosis bacteria.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Saskemycin from Streptomyces WAC00040, soil near Regina; Nature, 17 Dec 2026",
+    "Picked from about 4,000 extracts; fewer than 1 in a billion TB cells resisted at high doses",
+    "TB killed 1.13 million people in 2025 (WHO); lab work only, mice given it died"
+   ],
+   "sources_checked": "Nature paper 17 Dec 2026, DOI 10.1038/s41586-026-11422-6 (primary, open access, figures opened); McMaster University release 17 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "A clump of ordinary farm soil near Regina, in Canada, has handed researchers a new antibiotic against tuberculosis bacteria. Scientists at Mac-Master University, with the Broad Institute and the University of Hamburg, screened about four thousand extracts and picked one soil microbe's compound, called saskemycin. It works by sitting in a pocket of the bacterial ribosome, the cell's protein factory, and jamming it. Most bacteria carry a tiny chemical tag at that spot that keeps such drugs out, but tuberculosis bacteria lack the enzyme that adds it. In the lab it killed tuberculosis strains at very low doses, and fewer than one in a billion cells became resistant. Tuberculosis killed about one point one three million people in twenty twenty-five, says the World Health Organization. But this is not a medicine yet. Mice given the natural compound died, so the team is redesigning it into safer versions.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A clump of ordinary farm",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
+    },
+    {
+     "line": "Scientists at Mac-Master University, with",
+     "image": "pictures/sci22p1_saske_2.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "It works by sitting in",
+     "image": "pictures/sci22p1_saske_3.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "Most bacteria carry a tiny",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
+    },
+    {
+     "line": "Tuberculosis killed about one point",
+     "image": "pictures/sci22p1_saske_2.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "But this is not a",
+     "image": "pictures/sci22p1_saske_3.jpg",
+     "credit": "Wright et al., Nature 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "Mice given the natural compound",
+     "image": "pictures/sci22p1_saske_1.jpg",
+     "credit": "McMaster University"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Tuberculosis killed about one point",
+     "title": "Tuberculosis deaths in 2025",
+     "items": [
+      [
+       "1.13 million",
+       "people (WHO)",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "In the lab it killed",
+     "title": "Resistance at high dose",
+     "items": [
+      [
+       "<1 in 1 billion",
+       "cells became resistant",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "McMaster University's own photo of the lead researcher in the lab, and Figures 1 and 2 of the open-access Nature paper (CC BY 4.0) showing the exact compound and its killing curves. TB stock illustration not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Bengaluru and Guwahati, India",
+   "headline": "Indian-made window coating cuts indoor heat by up to 14.5 degrees and cleans itself",
+   "headline_spoken": "Indian scientists have made a window coating that cuts indoor heat by up to fourteen point five degrees, and cleans itself.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "CeNS Bengaluru with IIT Guwahati; about 15 nanoscale layers of titanium dioxide and silicon dioxide",
+    "77.8% visible light passes; 96.2% UV and 76.3% infrared blocked",
+    "Room 14.5 C cooler in a solar simulator, 11 C outdoors; patent filed Sept 2025"
+   ],
+   "sources_checked": "PIB / Ministry of Science and Technology release 17 Dec 2026, PRID 2350771 (primary); Advanced Functional Materials paper as reported by two Indian science desks 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Scientists in India have made a window coating that keeps rooms cooler and cleans itself in the rain. A team at the Centre for Nano and Soft Matter Sciences in Bengaluru, working with IIT Guwahati, stacked about fifteen ultra-thin layers of titanium dioxide and silicon dioxide on glass. These layers have no metal and no tint, yet they decide which sunlight gets through. About seventy-eight per cent of visible light passes, while about ninety-six per cent of ultraviolet and seventy-six per cent of infrared are blocked. In a solar simulator, the room stayed up to fourteen point five degrees Celsius cooler than behind ordinary glass, and eleven degrees cooler outdoors. Water also spreads flat on the surface and carries dust away. Windows can account for up to half of a building's energy loss. The fourteen point five is a laboratory best case. Cost, durability and a commercial date are not yet reported, and the patent is filed, not granted.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Scientists in India have made",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
+    },
+    {
+     "line": "These layers have no metal",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
+    },
+    {
+     "line": "About seventy-eight per cent of",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
+    },
+    {
+     "line": "In a solar simulator, the",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
+    },
+    {
+     "line": "Windows can account for up",
+     "image": "pictures/sci22p1_glass_1.jpg",
+     "credit": "PIB India"
+    },
+    {
+     "line": "Cost, durability and a commercial",
+     "image": "pictures/sci22p1_glass_2.jpg",
+     "credit": "CeNS Bengaluru • File footage (institute thin-film laboratory)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "About seventy-eight per cent of",
+     "title": "Light blocked",
+     "items": [
+      [
+       "96%",
+       "ultraviolet",
+       "gold"
+      ],
+      [
+       "76%",
+       "infrared",
+       "white"
+      ],
+      [
+       "78%",
+       "visible light passes",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "In a solar simulator, the",
+     "title": "Cooler than ordinary glass",
+     "items": [
+      [
+       "14.5 C",
+       "lab best case",
+       "gold"
+      ],
+      [
+       "11 C",
+       "outdoors",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "PIB infographic of this exact coating (610 px, has text) and a CeNS thin-film laboratory photo from the institute's own site, labelled File footage. No exact lab or window photo was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Shanghai, China",
+   "headline": "Fusion machine in Shanghai holds plasma for 5 hours 30 minutes",
+   "headline_spoken": "A fusion machine in Shanghai has held its plasma for five hours and thirty minutes.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Energy Singularity HH70 tokamak, experiment 10,699 on 11 Dec 2026",
+    "Discharge lasted 19,835 seconds, up from 11,339 s in an earlier run",
+    "Company statement; a long discharge is not net energy gain"
+   ],
+   "sources_checked": "Energy Singularity company statement 11 Dec 2026 (primary, opened); second report 2026 (opened); facts as of 11 Dec 2026 IST",
+   "body": "A fusion machine in Shanghai has kept its plasma going for five hours and thirty minutes. A private company, Energy Singularity, ran its H H seventy tokamak, and in one experiment the plasma lasted nineteen thousand eight hundred and thirty-five seconds. The magnets are made from high-temperature superconductors, which carry current without loss, so they can hold a steady field for hours. Earlier runs on the same machine lasted one hundred and twenty seconds, three hundred and thirty-five, one thousand three hundred and thirty-seven, and over eleven thousand, as current and heating were raised step by step. It matters because a fusion power plant has to run for hours, not seconds. But this is the company's own statement, not yet independently reviewed, and a long discharge is not the same as producing more energy than the machine uses.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A fusion machine in Shanghai",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "A private company, Energy Singularity,",
+     "image": "pictures/sci22p1_hh70_2.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "The magnets are made from",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "It matters because a fusion",
+     "image": "pictures/sci22p1_hh70_2.jpg",
+     "credit": "Energy Singularity"
+    },
+    {
+     "line": "But this is the company's",
+     "image": "pictures/sci22p1_hh70_1.jpg",
+     "credit": "Energy Singularity"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A private company, Energy Singularity,",
+     "title": "Plasma discharge",
+     "items": [
+      [
+       "5 h 30 min",
+       "19,835 seconds",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Earlier runs on the same",
+     "title": "Earlier runs on the same machine",
+     "items": [
+      [
+       "120 s",
+       "first run",
+       "white"
+      ],
+      [
+       "335 s",
+       "second run",
+       "white"
+      ],
+      [
+       "1,337 s",
+       "third run",
+       "white"
+      ],
+      [
+       "11,339 s",
+       "",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Energy Singularity's own pictures from its release page: the control-room display showing this shot, number 10699, at 20004 seconds, and the data plot. No video found; the artist impression stock image was not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "California, United States",
+   "headline": "Honeybee seminal fluid carries natural acids that fight a gut parasite",
+   "headline_spoken": "Honeybee seminal fluid carries natural acids that can fight a gut parasite.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "UC Riverside (Boris Baer), PNAS, release 16 Dec 2026; 165 compounds found",
+    "Benzoic, citric and oxalic acids plus a protein cut Nosema infection by about 73%",
+    "Lab-scale bee trials, not field-tested"
+   ],
+   "sources_checked": "UC Riverside release 16 Dec 2026 and PNAS DOI 10.1073/pnas.2637573123 (primary, opened); second report 2026 (opened); facts as of 20 Dec 2026 IST",
+   "body": "Honeybee seminal fluid carries natural acids that fight a gut parasite. A team led by Boris Baer at the University of California, Riverside, analysed the fluid and found a hundred and sixty-five compounds. They tested three acids, benzoic, citric and oxalic, along with a protein, on bees infected with Nosema ceranae, a parasite that attacks the bee's gut. Infection fell by about seventy-three per cent compared with bees fed plain sugar water. Even food-grade acids mixed into sugar water helped. That matters because Nosema is one of the troubles hitting bee colonies, and a food-safe protection is an attractive idea. The result was published in a leading American science journal. For now, though, this is laboratory-scale work on small groups of bees. Nothing has been tested in real hives, so it is not yet a treatment.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Honeybee seminal fluid carries natural",
+     "image": "pictures/sci22p1_bee_1.jpg",
+     "credit": "Ruedi Wittwer (via UC Riverside)"
+    },
+    {
+     "line": "A team led by Boris",
+     "image": "pictures/sci22p1_bee_v1.mp4",
+     "credit": "NASA/Goddard • File footage (honeybees on the comb)",
+     "start": 0.0
+    },
+    {
+     "line": "They tested three acids, benzoic,",
+     "image": "pictures/sci22p1_bee_2.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
+    },
+    {
+     "line": "Infection fell by about seventy-three",
+     "image": "pictures/sci22p1_bee_3.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
+    },
+    {
+     "line": "Even food-grade acids mixed into",
+     "image": "pictures/sci22p1_bee_1.jpg",
+     "credit": "Ruedi Wittwer (via UC Riverside)"
+    },
+    {
+     "line": "The result was published in",
+     "image": "pictures/sci22p1_bee_v1.mp4",
+     "credit": "NASA/Goddard • File footage (honeybees on the comb)",
+     "start": 0.0
+    },
+    {
+     "line": "For now, though, this is",
+     "image": "pictures/sci22p1_bee_2.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
+    },
+    {
+     "line": "Nothing has been tested in",
+     "image": "pictures/sci22p1_bee_3.jpg",
+     "credit": "Imelda Larreta/UC Riverside"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Infection fell by about seventy-three",
+     "title": "Nosema infection",
+     "items": [
+      [
+       "73% less",
+       "with the acids vs plain sugar water",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "They tested three acids, benzoic,",
+     "title": "Compounds found",
+     "items": [
+      [
+       "165",
+       "in the fluid",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "UC Riverside's release photos: a honeybee on a flower and the microscope work counting Nosema spores in the lab. The comb clip is NASA's own honeybee footage of the same species, labelled File footage."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Lucknow and Bengaluru, India",
+   "headline": "A cell-surface receptor also works inside aggressive breast cancer cells",
+   "headline_spoken": "Indian researchers have found that a cell-surface receptor also works inside aggressive breast cancer cells.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "CSIR-CDRI Lucknow with IISc Bengaluru; Journal of Clinical Investigation, Dec 2026",
+    "CXCR4 inside the cell grips RPL35A and protects it from breakdown",
+    "A six-amino-acid stretch is the contact point; cell and lab-model work only"
+   ],
+   "sources_checked": "Journal of Clinical Investigation DOI 10.1172/JCI202631, in press 9 Dec 2026 (primary, opened); research news desk report Dec 2026 (second); facts as of 21 Dec 2026 IST",
+   "body": "Indian researchers have found a hidden job for a protein that sits on cancer cells. The protein, called C X C R four, is usually known as a receptor on the cell surface. A team from the C S I R Central Drug Research Institute in Lucknow and the Indian Institute of Science in Bengaluru found that in aggressive triple-negative breast cancer cells it also works inside the cell. There it grips a ribosomal protein, R P L thirty-five A, and protects it from being broken down, so the cells make more protein and grow faster. A stretch of just six amino acids on the receptor is the contact point, which makes it a possible handle for a future drug. The work, in the Journal of Clinical Investigation, is on cells and laboratory models. There is no drug and no trial yet, and this is not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Indian researchers have found a",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "A team from the C",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
+    },
+    {
+     "line": "The work, in the Journal",
+     "image": "pictures/sci22p1_cxcr4_1.jpg",
+     "credit": "J Clin Invest 2026 (CC BY 4.0)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The work, in the Journal",
+     "title": "Contact point on the receptor",
+     "items": [
+      [
+       "6",
+       "amino acids",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The graphical abstract of the paper itself (CC BY 4.0), showing intracellular CXCR4 and RPL35A in triple-negative breast cancer cells. No CDRI or IISc picture was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "AI",
+   "place": "Cambridge, United States",
+   "headline": "AI draft cuts time to describe space images by 96 percent, with people checking every word",
+   "headline_spoken": "An A I draft cuts the time to describe space pictures by ninety-six per cent, with people checking every word.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "NASA Chandra X-ray Center, release 3 Dec 2026; 645 Chandra images",
+    "One model drafts, a second picks the best, human experts edit",
+    "About 96% faster; few drafts were perfect"
+   ],
+   "sources_checked": "NASA Chandra X-ray Center release 3 Dec 2026 (primary); Frontiers in Artificial Intelligence paper DOI 10.3389/frai.2026.1740372 (second); facts as of 3 Dec 2026 IST",
+   "body": "Artificial intelligence is helping describe space pictures for people who cannot see them, with humans checking every word. NASA's Chandra X-ray Center in the United States tried a two-step method on six hundred and forty-five Chandra images. One language model writes several descriptions of an image, a second model picks the best, and then human experts edit it. The method made the work about ninety-six per cent faster, cutting preparation from about an hour to a few minutes. The point is access, so that blind and low-vision readers can explore astronomy pictures at scale. There is a caution, though. Few AI drafts were perfect, and an outside researcher warns that a convincing description is not always an accurate one. That is why people still edit every description. The study treats AI as a first draft, not the last word.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Artificial intelligence is helping describe",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "NASA's Chandra X-ray Center in",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
+    },
+    {
+     "line": "One language model writes several",
+     "image": "pictures/sci22p1_chandra_2.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "The method made the work",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "The point is access, so",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
+    },
+    {
+     "line": "Few AI drafts were perfect,",
+     "image": "pictures/sci22p1_chandra_2.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "That is why people still",
+     "image": "pictures/sci22p1_chandra_1.jpg",
+     "credit": "NASA/CXC/SAO"
+    },
+    {
+     "line": "The study treats AI as",
+     "image": "pictures/sci22p1_chandra_3.mp4",
+     "credit": "NASA/CXC/SAO • File footage (Chandra 3D model of Cassiopeia A)",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "NASA's Chandra X-ray Center in",
+     "title": "Chandra images described",
+     "items": [
+      [
+       "645",
+       "images",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The method made the work",
+     "title": "Time to write a description",
+     "items": [
+      [
+       "96% faster",
+       "about an hour to minutes",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Chandra X-ray Center's own pictures from its AI project page, and its own 3D model clip of a supernova remnant, labelled File footage. All NASA/CXC/SAO credit."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "South-western France",
+   "headline": "Six Ice Age genomes show hunter-gatherers in France were linked from Spain to Siberia",
+   "headline_spoken": "Six Ice Age genomes show that hunter-gatherers in France were linked to people from Spain to Siberia.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Trinity College Dublin with Cambridge and CNRS/Bordeaux; Nature, 2 Dec 2026",
+    "Six people who lived 23,000 to 13,000 years ago",
+    "A larger migration about 14,200 years ago as the climate warmed"
+   ],
+   "sources_checked": "Nature DOI 10.1038/s41586-026-11193-0 (primary); Trinity College Dublin release 2 Dec 2026 (second); facts as of 2 Dec 2026 IST",
+   "body": "Ice Age hunter-gatherers in France were part of a wide network, not isolated groups. Researchers at Trinity College Dublin, with colleagues at Cambridge and in Bordeaux, read ancient DNA from six people who lived in south-western France between twenty-three thousand and thirteen thousand years ago. One woman, who lived about twenty-three thousand years ago, carried ancestry from three regions, with links reaching as far as Siberia. The genomes also show a movement of people about nineteen thousand years ago, and a much larger migration about fourteen thousand two hundred years ago, as the climate warmed. So Ice Age Europe looks less like separate pockets and more like a connected web. The study has only six genomes, and the movement nineteen thousand years ago left little trace in culture, so the picture will sharpen as more ancient DNA is read.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ice Age hunter-gatherers in France",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    },
+    {
+     "line": "Researchers at Trinity College Dublin,",
+     "image": "pictures/sci22p1_icedna_2.jpg",
+     "credit": "Nature 2026 (open access)"
+    },
+    {
+     "line": "One woman, who lived about",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    },
+    {
+     "line": "So Ice Age Europe looks",
+     "image": "pictures/sci22p1_icedna_2.jpg",
+     "credit": "Nature 2026 (open access)"
+    },
+    {
+     "line": "The study has only six",
+     "image": "pictures/sci22p1_icedna_1.jpg",
+     "credit": "Trinity College Dublin"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at Trinity College Dublin,",
+     "title": "Ancient genomes",
+     "items": [
+      [
+       "6",
+       "people",
+       "gold"
+      ],
+      [
+       "23,000-13,000",
+       "years ago",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The genomes also show a",
+     "title": "Larger migration",
+     "items": [
+      [
+       "14,200",
+       "years ago",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Trinity College Dublin's release image of the cave burial context and Figure 1 of the Nature paper (ancestry maps). Neither is a stock picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "The Moon",
+   "headline": "Japan's Slim lander photographed what may be a rock from the Moon's mantle",
+   "headline_spoken": "Japan's Slim lander has photographed what may be a rock from the Moon's mantle.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Rock nicknamed Dalmatian with olivine crystals; ten rocks studied together, a first",
+    "Papers in Science and Science Advances, release 17 Dec 2026",
+    "Origin called most likely the mantle, thrown up by an impact; one landing site"
+   ],
+   "sources_checked": "Science DOI 10.1126/science.ads9600 and Science Advances DOI 10.1126/sciadv.aef2247 (primary, from release); university release 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Japan's Slim lander has photographed what may be a piece of the Moon's mantle lying on the surface. Slim, the Smart Lander for Investigating Moon, used its camera and spectral instruments on a rock nicknamed Dalmatian, which holds olivine crystals several centimetres across. Two Japanese research teams compared the rocks with orbiter data, and one of them studied ten rocks together, which is a first. Olivine rich in magnesium is what the mantle should be made of. If it really is mantle, it supports the idea that the young Moon was covered by a magma ocean that separated into layers. The origin is called most likely, not certain. An impact probably threw the rock up, and the study covers a single landing site. Next, scientists will compare these results with lunar samples. The papers appear in Science and Science Advances.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Japan's Slim lander has photographed",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
+    },
+    {
+     "line": "Slim, the Smart Lander for",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
+    },
+    {
+     "line": "Two Japanese research teams compared",
+     "image": "pictures/sci22p1_slim_2.jpg",
+     "credit": "JAXA • File footage (landing-site map)"
+    },
+    {
+     "line": "Olivine rich in magnesium is",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
+    },
+    {
+     "line": "If it really is mantle,",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
+    },
+    {
+     "line": "An impact probably threw the",
+     "image": "pictures/sci22p1_slim_2.jpg",
+     "credit": "JAXA • File footage (landing-site map)"
+    },
+    {
+     "line": "Next, scientists will compare these",
+     "image": "pictures/sci22p1_slim_1.jpg",
+     "credit": "JAXA / Ritsumeikan University (Saiki et al.)"
+    },
+    {
+     "line": "The papers appear in Science",
+     "image": "pictures/sci22p1_slim_v1.mp4",
+     "credit": "JAXA/ISAS • File footage (Slim landing animation)",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "Two Japanese research teams compared",
+     "title": "Studied together",
+     "items": [
+      [
+       "10",
+       "lunar rocks, a first",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "JAXA and Ritsumeikan University's mosaic with the ten studied rocks numbered, JAXA's landing-site map and JAXA's own Slim landing animation (CG), the last two labelled File footage. No picture of the Dalmatian rock itself was published at usable size."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Houston, United States",
+   "headline": "Pill for a rare lung cancer shrinks tumours in 75 percent of untreated patients in early trial",
+   "headline_spoken": "A pill for a rare type of lung cancer shrank tumours in three out of four untreated patients in an early trial.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Sevabertinib, SOHO-01 trial, MD Anderson; New England Journal of Medicine, 16 Dec 2026",
+    "73 untreated patients: 75% responded, median response 15.1 months",
+    "Phase 1/2, company-funded; resistance in about a third; phase 3 planned"
+   ],
+   "sources_checked": "New England Journal of Medicine 16 Dec 2026 (primary); MD Anderson Cancer Center release 16 Dec 2026 (second); facts as of 16 Dec 2026 IST",
+   "body": "A pill has shrunk tumours in three out of four patients with a rare type of lung cancer, in an early trial. The drug, sevabertinib, blocks a mutated H E R two protein that drives the cancer. In the trial, run at M D Anderson Cancer Center and published in the New England Journal of Medicine, seventy-three patients who had not been treated before took it, and seventy-five per cent responded. The response lasted a median of fifteen months, and the cancer stayed under control for a median of thirteen and a half months. Among thirty-one patients whose cancer had spread to the brain, twenty-six per cent saw tumours in the brain respond. Diarrhoea was the most common side effect, and in about a third the cancer later found a way around the drug. It was a small, early, company-funded trial, so a larger phase three study will compare it with standard treatment. This is research, not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A pill has shrunk tumours",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
+    },
+    {
+     "line": "The response lasted a median",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
+    },
+    {
+     "line": "Diarrhoea was the most common",
+     "image": "pictures/sci22p1_sevab_1.jpg",
+     "credit": "MD Anderson Cancer Center • File footage (release illustration)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In the trial, run at",
+     "title": "Untreated patients in the trial",
+     "items": [
+      [
+       "75%",
+       "responded",
+       "gold"
+      ],
+      [
+       "73",
+       "patients",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Among thirty-one patients whose cancer",
+     "title": "Brain spread",
+     "items": [
+      [
+       "26%",
+       "brain tumours responded",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "MD Anderson's own illustration from the SOHO-01 release, labelled File footage; no photograph of the drug or trial was published. The conference-abstract card was not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Rochester, United States",
+   "headline": "Timed electrical pulses line up thousands of atomic magnets in a silicon chip",
+   "headline_spoken": "Timed electrical pulses can line up thousands of atomic magnets inside a silicon chip, with no big magnet needed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Rochester (John Nichol), Science, 17 Dec 2026",
+    "Spin-orbit coupling makes moving electrons lock nuclear spins together",
+    "No measured gain in qubit reliability yet"
+   ],
+   "sources_checked": "Science DOI 10.1126/science.aek1747 (primary); University of Rochester release 17 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Engineers have found a way to line up thousands of atomic magnets inside a silicon chip using only electrical pulses. Researchers at the University of Rochester in the United States moved electrons with carefully timed pulses. Through a property called spin-orbit coupling, the moving electrons nudged the nuclei of silicon atoms so that their tiny magnetic spins fell into step, a process called phase locking. Normally this needs a large external magnet. Why care? Nuclear spins hold their state for a long time, so they are candidates for the memory of future quantum computers. The study, in the journal Science, confirms a theory in a real chip. It was funded by the United States Army Research Office. But it has not yet shown any improvement in how reliable a quantum bit is, so that remains the next test.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Engineers have found a way",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "Through a property called spin-orbit",
+     "image": "pictures/sci22p1_silicon_3.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "Normally this needs a large",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "Why care?",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "The study, in the journal",
+     "image": "pictures/sci22p1_silicon_3.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "It was funded by the",
+     "image": "pictures/sci22p1_silicon_1.jpg",
+     "credit": "University of Rochester"
+    },
+    {
+     "line": "But it has not yet",
+     "image": "pictures/sci22p1_silicon_2.jpg",
+     "credit": "University of Rochester"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Locked together",
+     "items": [
+      [
+       "1000s",
+       "nuclear spins in one chip",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Rochester's own release photos of the Nichol lab's silicon quantum device, the researcher holding the chip and the dilution refrigerator it is cooled in."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Hawaii, United States",
+   "headline": "Two corals build two very different mucus coats: one a tight mesh, one a loose gel",
+   "headline_spoken": "Two corals build two very different mucus coats, one a tight mesh and the other a loose gel.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Hawaii at Manoa with Hainan University; Journal of Colloid and Interface Science",
+    "Stony coral Favites pentagona vs soft coral Xenia umbellata",
+    "Stony coral mucus resisted compression more; two species only"
+   ],
+   "sources_checked": "Journal of Colloid and Interface Science DOI 10.1016/j.jcis.2026.142128 (primary); University of Hawaii release 16 Dec 2026 (second); facts as of 16 Dec 2026 IST",
+   "body": "Two corals build two very different mucus coats, and that may matter for how reefs cope with stress. Researchers at the University of Hawaii at Manoa, with Hainan University, stretched and squeezed mucus taken from a stony coral and a soft coral, and looked at it under the microscope. The stony coral's mucus formed a tightly connected film that resisted compression better. The soft coral's mucus was looser, more like a gel. Mucus is a reef's first line of defence, so its structure may help explain which corals survive when conditions get hard. That link is still untested, and the study covered only two species, with no sample sizes given. The work appeared in the Journal of Colloid and Interface Science. It is a neat reminder that even slime has engineering in it.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two corals build two very",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
+    },
+    {
+     "line": "The soft coral's mucus was",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
+    },
+    {
+     "line": "That link is still untested,",
+     "image": "pictures/sci22p1_coral_1.jpg",
+     "credit": "Hongwei Zhao, courtesy University of Hawaii at Manoa"
+    }
+   ],
+   "strips": [],
+   "visual_check": "University of Hawaii at Manoa's own photo showing the soft coral and the stony coral from the study side by side (the exact two species)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Kumamoto, Japan",
+   "headline": "A security camera filmed an earthquake fault tearing, and a parked car became a seismometer",
+   "headline_spoken": "A security camera filmed an earthquake fault tearing, and a parked car turned into a seismometer.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Tokyo (Ryosuke Ando, Motomasa Murata), Geophysical Research Letters, 18 Dec 2026",
+    "Only the second known recording of this kind",
+    "Gives slip speed, duration and shaking strength near the fault"
+   ],
+   "sources_checked": "Geophysical Research Letters DOI 10.1029/2026GL126638 (primary); University of Tokyo release 18 Dec 2026 (second); facts as of 18 Dec 2026 IST",
+   "body": "A security camera has filmed the ground tearing along an earthquake fault, and a parked car turned into a seismometer. Researchers at the University of Tokyo tracked markers on objects in video from the July twenty twenty-six Kumamoto earthquake in Japan, and used the movement of a parked car to follow how the ground itself moved. Combined with seismic and field data, this gives how fast the fault slipped, for how long, and how strong the shaking was close to it. It is only the second recording of this kind ever known. It matters because engineers and building codes depend on assumptions about shaking right next to a fault, and real measurements are rare. The dataset is tiny, other cameras lost power, and how well a car stands in for the ground is not stated. The study is in Geophysical Research Letters.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A security camera has filmed",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    },
+    {
+     "line": "Combined with seismic and field",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "It matters because engineers and",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    },
+    {
+     "line": "The dataset is tiny, other",
+     "image": "pictures/sci22p1_kumamoto_1.jpg",
+     "credit": "University of Tokyo"
+    },
+    {
+     "line": "The study is in Geophysical",
+     "image": "pictures/sci22p1_kumamoto_2.jpg",
+     "credit": "University of Tokyo (Ando and Murata)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "It is only the second",
+     "title": "Recordings of this kind",
+     "items": [
+      [
+       "2nd",
+       "ever known",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Tokyo's own figures from the release: the frame sequence of the CCTV video of the rupture, and the graph of car motion against fault slip. Japanese labels are in the original; no outlet footage used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "New Jersey, United States",
+   "headline": "Catching forever chemicals mid-collapse: researchers see how PFAS break down in a flame",
+   "headline_spoken": "Researchers have caught forever chemicals in the middle of breaking down, and seen the hidden steps.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "New Jersey Institute of Technology (Hao Chen) with University of Missouri; Nature Communications, 12 Dec 2026",
+    "Mass spectrometer beside a flame catches short-lived fragments",
+    "Shows early steps, not complete destruction"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-80229-w (primary); NJIT release 16 Dec 2026 (second); facts as of 17 Dec 2026 IST",
+   "body": "Researchers have caught so-called forever chemicals in the middle of breaking down. P F A S, as these chemicals are known, linger in water and soil for decades. A team at the New Jersey Institute of Technology, with the University of Missouri, placed a high-resolution mass spectrometer right beside a flame, so it could grab fragments that exist for only moments. Isotope labels and chemical traps confirmed how the fragments form. The results support a chain-shortening process in which carbon-carbon, carbon-fluorine and carbon-sulfur bonds break, and adding hydrogen peroxide helped parts of it. Knowing the steps is the first requirement for destroying these chemicals completely. But this shows early steps only, not that P F A S vanish or that no harmful by-products remain, and only two families were studied. Next, the team will track where the released fluorine ends up.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Researchers have caught so-called forever",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "P F A S, as",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    },
+    {
+     "line": "Isotope labels and chemical traps",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "The results support a chain-shortening",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    },
+    {
+     "line": "Knowing the steps is the",
+     "image": "pictures/sci22p1_pfas_1.jpg",
+     "credit": "NJIT (Hao Chen lab)"
+    },
+    {
+     "line": "Next, the team will track",
+     "image": "pictures/sci22p1_pfas_2.jpg",
+     "credit": "NJIT • File footage (NJIT PFAS research team)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Knowing the steps is the",
+     "title": "Families of PFAS studied",
+     "items": [
+      [
+       "2",
+       "in this study",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NJIT's release photo of the Hao Chen lab with a flame beside the mass spectrometer (the exact method) and an NJIT PFAS team photo from the same institute, labelled File footage."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Saturn's moon Titan",
+   "headline": "Dragonfly's element reader for Titan is bolted on, and brings its own neutron source",
+   "headline_spoken": "Dragonfly's element reader for Titan is now bolted on, and it brings its own neutron source.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Johns Hopkins APL with Lawrence Livermore; fitted in late November 2026",
+    "Launch July 2028, arrival late 2034; Titan surface about minus 179 C",
+    "Instrument not yet flown; no performance figures published"
+   ],
+   "sources_checked": "NASA release 18 Dec 2026 (primary, opened); Johns Hopkins APL release 18 Dec 2026 (second, opened); facts as of 18 Dec 2026 IST",
+   "body": "NASA's Dragonfly, a rotorcraft that will fly on Saturn's moon Titan, now has its element reader fitted. The instrument, called Drag-niss, was built by the Johns Hopkins Applied Physics Laboratory with Lawrence Livermore National Laboratory. A gamma-ray sensor on a landing skid reads the ground at each landing site, while a neutron sensor inside the craft catches neutrons bouncing back. Titan's thick air blocks the cosmic rays that normally help, so the instrument carries its own small neutron source, to be fitted in spring twenty twenty-seven. And at about minus one hundred and seventy-nine degrees Celsius, Titan's cold keeps the germanium detectors cool, so no cryocooler is needed. Dragonfly launches in July twenty twenty-eight and arrives in late twenty thirty-four. The instrument has not flown yet, and no performance figures are published.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "NASA's Dragonfly, a rotorcraft that",
+     "image": "pictures/sci22p1_dragon_1.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "The instrument, called Drag-niss, was",
+     "image": "pictures/sci22p1_dragon_2.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "A gamma-ray sensor on a",
+     "image": "pictures/sci22p1_dragon_v1.mp4",
+     "credit": "NASA/Johns Hopkins APL • File footage (Dragonfly animation)",
+     "start": 0.0
+    },
+    {
+     "line": "And at about minus one",
+     "image": "pictures/sci22p1_dragon_v2.mp4",
+     "credit": "NASA/Johns Hopkins APL • File footage (Dragonfly animation)",
+     "start": 0.0
+    },
+    {
+     "line": "Dragonfly launches in July twenty",
+     "image": "pictures/sci22p1_dragon_1.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    },
+    {
+     "line": "The instrument has not flown",
+     "image": "pictures/sci22p1_dragon_2.jpg",
+     "credit": "NASA/Johns Hopkins APL (photo: Ed Whitman)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "And at about minus one",
+     "title": "Titan surface",
+     "items": [
+      [
+       "-179 C",
+       "Titan surface",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The instrument has not flown",
+     "title": "Dragonfly timeline",
+     "items": [
+      [
+       "July 2028",
+       "launch",
+       "gold"
+      ],
+      [
+       "late 2034",
+       "arrival",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NASA/APL cleanroom photos of the DraGNS fitting on Dragonfly (exact subject) and NASA's own Dragonfly animations of the rotorcraft on Titan, labelled File footage. The artist concept still was left out."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "San Francisco, United States",
+   "headline": "Engineered immune cells settle in the mouse brain for 90 days and clear Alzheimer's-type plaques",
+   "headline_spoken": "Engineered immune cells settled in the mouse brain for ninety days and cleared Alzheimer's-type plaques.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Gladstone Institutes and UCSF; Cell, 7 Dec 2026",
+    "Under 100 ordinary CAR T cells vs hundreds of thousands engineered cells in the brain at day 10",
+    "Still present at day 90; mice only"
+   ],
+   "sources_checked": "Cell DOI 10.1016/j.cell.2026.11.019 (primary); Gladstone Institutes release 7 Dec 2026 (second); facts as of 7 Dec 2026 IST",
+   "body": "Engineered immune cells have been made to settle in the brain of mice and clear plaques linked to Alzheimer's disease. Researchers at the Gladstone Institutes and the University of California, San Francisco, tuned car-tee cells with carefully calibrated signalling so that they survive in healthy brain tissue. After an injection into the blood, fewer than a hundred ordinary cells reached the brain, against hundreds of thousands of the engineered ones by day ten. They were still there on day ninety, with no change in behaviour. For plaques, the cells were swapped to recognise amyloid and release a protein that links plaques to the brain's own clean-up cells. This opens a route to putting living medicine into the brain. But it is mice only, and safety, the mechanism and relevance to people are unproven. There is no human trial yet.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Engineered immune cells have been",
+     "image": "pictures/sci22p1_tcell_1.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "Researchers at the Gladstone Institutes",
+     "image": "pictures/sci22p1_tcell_2.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "After an injection into the",
+     "image": "pictures/sci22p1_tcell_3.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "They were still there on",
+     "image": "pictures/sci22p1_tcell_4.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "This opens a route to",
+     "image": "pictures/sci22p1_tcell_1.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "But it is mice only,",
+     "image": "pictures/sci22p1_tcell_2.jpg",
+     "credit": "Gladstone Institutes"
+    },
+    {
+     "line": "There is no human trial",
+     "image": "pictures/sci22p1_tcell_3.jpg",
+     "credit": "Gladstone Institutes"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They were still there on",
+     "title": "Cells in the brain at day ten",
+     "items": [
+      [
+       "<100",
+       "ordinary cells",
+       "white"
+      ],
+      [
+       "100,000s",
+       "engineered cells",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "For plaques, the cells were",
+     "title": "Staying power",
+     "items": [
+      [
+       "90 days",
+       "still present",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Gladstone Institutes' own photos from its release: the mouse brain section with engineered T cells in green, and the study team at work. Exact subject and institution."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Houston, United States",
+   "headline": "Swapping one spacer molecule makes solar perovskite layers degrade six times slower in damp air",
+   "headline_spoken": "Swapping one molecule makes a promising solar material degrade six times slower in damp air.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Rice University (Aditya Mohite), Nature Communications, release 14-15 Dec 2026",
+    "Straight-chain spacer replaced by a branched one",
+    "6x slower degradation at 100% humidity; powders and films only"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-78054-2 (primary); Rice University release Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "A single swapped molecule has made a promising solar material last six times longer in damp air. Perovskites are a family of crystals that could make cheap, flexible solar cells, but moisture quickly damages them. Researchers at Rice University replaced a straight-chain spacer molecule with a branched one. The branched shape makes the water-containing damaged phases harder to form, a bit like a sloped roof that lets rain slide off instead of a flat one. At one hundred per cent humidity, the material broke down six times more slowly. But the tests were on powders and thin films, not finished solar cells, so efficiency and lifetime are unknown, and heat and light stability are separate problems. The work appears in the journal Nature Communications.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A single swapped molecule has",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    },
+    {
+     "line": "Researchers at Rice University replaced",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    },
+    {
+     "line": "But the tests were on",
+     "image": "pictures/sci22p1_perov_1.jpg",
+     "credit": "Jeff Fitlow/Rice University"
+    }
+   ],
+   "strips": [
+    {
+     "line": "At one hundred per cent",
+     "title": "At 100% humidity",
+     "items": [
+      [
+       "6x slower",
+       "degradation",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Rice University's own photo of the lead researcher in his lab, from the university release. No picture of the crystals themselves was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Atlantic Forest, Brazil",
+   "headline": "A hidden fourth dog-faced bat species in Brazil was hiding in museum drawers",
+   "headline_spoken": "A hidden fourth species of dog-faced bat in Brazil was hiding in museum drawers.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Federal University of Lavras and seven institutions; Zoosystematics and Evolution, 3 Dec 2026",
+    "54 specimens: 22 north, 32 south; genus rises from three to four species",
+    "Roosting, breeding and conservation status unknown"
+   ],
+   "sources_checked": "Zoosystematics and Evolution DOI 10.3897/zse.102.212011 (primary); Pensoft release 3 Dec 2026 (second); facts as of 3 Dec 2026 IST",
+   "body": "A hidden fourth species of dog-faced bat was sitting in museum drawers in Brazil. Researchers at the Federal University of Lavras and seven other institutions, including the Royal Ontario Museum, studied fifty-four specimens of what had been called a single species. They used two genes from the cell's mitochondria, and measurements of skulls, teeth and forearms. The result is a new species, which raises the genus from three species to four. Twenty-two specimens came from the north of the range and thirty-two from the south. It matters because when one species turns out to be two, each has a smaller range, and that changes the conservation arithmetic. How it roosts and breeds is still unknown, and nobody has yet assessed its conservation status. The bat lives in the Atlantic Forest of Brazil.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A hidden fourth species of",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    },
+    {
+     "line": "The result is a new",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    },
+    {
+     "line": "It matters because when one",
+     "image": "pictures/sci22p1_bat_1.jpg",
+     "credit": "Guilherme Garbino / Wikimedia Commons (CC0)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The result is a new",
+     "title": "Species in the genus",
+     "items": [
+      [
+       "3 to 4",
+       "new species added",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Twenty-two specimens came from the",
+     "title": "Specimens studied",
+     "items": [
+      [
+       "54",
+       "22 north, 32 south",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Wikimedia Commons photograph (CC0) of an adult female of the new species, taken at Vicosa, credited to the study's co-author. Exact subject."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "London, United Kingdom",
+   "headline": "Young mice switch on caregiving overnight as brain wiring is trimmed",
+   "headline_spoken": "Young mice switch on caregiving overnight, as their brain wiring is trimmed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Francis Crick Institute, Nature Neuroscience, 10 Dec 2026",
+    "Microglia prune connections onto medial preoptic neurons",
+    "Mice ignore pups at 14 days, carry them to the nest at 15 days"
+   ],
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02522-7 (primary); Francis Crick Institute release 10 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Young mice switch on caring behaviour overnight, and the reason lies in how the brain is trimmed. At fourteen days old, young mice ignore pups. A day later, at fifteen days, they carry pups back to the nest, even though they have never had any experience with pups. Researchers at the Francis Crick Institute in London found that microglia, the brain's clean-up cells, prune connections onto neurons in a region called the medial preoptic area. Silencing those neurons stopped the caring, and removing the microglia delayed it. So the brain rewires itself for social behaviour before puberty. It is a one-day switch, which makes it striking. But this is a mouse study, and what it means for humans is unknown. The work was published in Nature Neuroscience.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Young mice switch on caring",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    },
+    {
+     "line": "Researchers at the Francis Crick",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    },
+    {
+     "line": "It is a one-day switch,",
+     "image": "pictures/sci22p1_mice_1.jpg",
+     "credit": "Bradley Jamieson / Nature Neuroscience (2026)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A day later, at fifteen",
+     "title": "The switch",
+     "items": [
+      [
+       "14 days",
+       "ignore pups",
+       "white"
+      ],
+      [
+       "15 days",
+       "carry pups",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The study's own brain-imaging figure, as shown on the Francis Crick Institute page. The Crick posted no photograph or video of this study."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Sabah, Borneo",
+   "headline": "Planted and vine-cut Borneo forest left sensitive birds worse off than forest left alone",
+   "headline_spoken": "Planted and vine-cut Borneo forest left sensitive birds worse off than forest that was left alone.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "University of Cambridge (Gianluca Cerullo), Journal of Applied Ecology",
+    "20 years of bird records, 171 species, 25,000-hectare Sabah site",
+    "28-64% of forest-dependent species below primary levels in actively restored areas vs 0-6% in natural regrowth"
+   ],
+   "sources_checked": "Journal of Applied Ecology 63(11) e70607 (primary, repository copy opened); Mongabay report 17 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Planting and cutting vines in a logged Borneo forest left sensitive birds worse off than leaving the forest alone. Researchers at the University of Cambridge analysed twenty years of bird records from a twenty-five thousand hectare site in Sabah, where active restoration has gone on for thirty-four years, and compared it with untouched primary forest. They recorded a hundred and seventy-one species. Fifty years after logging, between twenty-eight and sixty-four per cent of highly forest-dependent species were still below primary-forest levels in actively restored areas, against zero to six per cent where the forest regrew naturally. The lesson is that carbon gains do not guarantee gains for wildlife. The study covers birds only, is observational, and the cause is unconfirmed. The authors say active restoration may still help where forest would otherwise be converted to other uses.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Planting and cutting vines in",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "They recorded a hundred and",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The lesson is that carbon",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The study covers birds only,",
+     "image": "pictures/sci22p1_borneo_1.jpg",
+     "credit": "Mike Prince / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    },
+    {
+     "line": "The authors say active restoration",
+     "image": "pictures/sci22p1_borneo_2.jpg",
+     "credit": "Rob and Stephanie Levy / Wikimedia Commons (CC BY 2.0) • File footage (Danum Valley, Sabah)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Fifty years after logging, between",
+     "title": "Forest-dependent species below primary levels",
+     "items": [
+      [
+       "28-64%",
+       "actively restored",
+       "gold"
+      ],
+      [
+       "0-6%",
+       "natural regrowth",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Wikimedia Commons (CC BY 2.0) photographs of the dipterocarp rainforest at Danum Valley, Sabah, the same region, labelled File footage. The study site itself has no published picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Daejeon, South Korea",
+   "headline": "Brain cells of one particular young age sharpen social memory in mice",
+   "headline_spoken": "Brain cells of one particular young age sharpen social memory in mice.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "KAIST with Mass General and Harvard Medical School; Nature Neuroscience, Dec 2026",
+    "4-week-old new neurons improved social memory; 8-week-old did not",
+    "Mice only, basic science"
+   ],
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02503-w (primary); KAIST release 16 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Brain cells of one particular young age sharpen social memory in mice. Researchers at Kaye-ist in South Korea, with Massachusetts General Hospital and Harvard Medical School, boosted newly born neurons in the hippocampus, the brain's memory centre. They compared cells about four weeks old with cells about eight weeks old. Only the four-week-old cells improved social memory, which is the ability to recognise another animal. The eight-week-old cells did not. So it is the same type of cell, but only the teenage ones help. The finding gives a clue to how new neurons support memory, and why the age of a cell may matter. It is basic science in mice, not a treatment, and the sources do not give sample sizes. The study was published in Nature Neuroscience.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Brain cells of one particular",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    },
+    {
+     "line": "Only the four-week-old cells improved",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    },
+    {
+     "line": "The finding gives a clue",
+     "image": "pictures/sci22p1_neurons_1.jpg",
+     "credit": "KAIST / @kaistpr"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Only the four-week-old cells improved",
+     "title": "Age of the new neurons",
+     "items": [
+      [
+       "4 weeks",
+       "improved memory",
+       "gold"
+      ],
+      [
+       "8 weeks",
+       "no effect",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "KAIST's own infographic posted on its official X account for this study. No photograph or video of the experiment was published."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Colorado, United States",
+   "headline": "Colorado's tiny mountain shrew is the first new US land mammal found in 88 years",
+   "headline_spoken": "Colorado's tiny mountain shrew is the first new land mammal found in the United States in eighty-eight years.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "University of Colorado Boulder (Christy McCain), Journal of Mammalogy, 14 Dec 2026",
+    "Only 9 individuals ever found after about 125,000 trap attempts",
+    "Previous new US land mammal: Texas pocket mouse, 1938"
+   ],
+   "sources_checked": "Journal of Mammalogy DOI 10.1093/jmammal/gyag112 (primary); University of Colorado Boulder release 15 Dec 2026 (second); facts as of 19 Dec 2026 IST",
+   "body": "Our last story is a very small mammal with a very big message. A new species of shrew has been found in Colorado, the first new land mammal discovered in the United States in eighty-eight years. Researchers at the University of Colorado Boulder named it with a Ute word that means tiny. Only nine individuals have ever been found, seven in museum collections and two caught in twenty twenty-four, after about a hundred and twenty-five thousand trap attempts. Its skull is about one point three centimetres long, and it lives between twenty-three hundred and twenty-six hundred metres up. The last new American land mammal was a Texas pocket mouse, in nineteen thirty-eight. So even well-surveyed countries hold mammals nobody has described, and warming, grazing and wildfire put their mountain habitat at risk. The sample is tiny, and its range and population are unknown.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Our last story is a",
+     "image": "pictures/sci22p1_shrew_habitat.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "A new species of shrew",
+     "image": "pictures/sci22p1_shrew_museum.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci22p1_shrew_skull_coin.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "Only nine individuals have ever",
+     "image": "pictures/sci22p1_shrew_jaw_microct.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "The last new American land",
+     "image": "pictures/sci22p1_shrew_mccain.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "So even well-surveyed countries hold",
+     "image": "pictures/sci22p1_shrew_habitat.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    },
+    {
+     "line": "The sample is tiny, and",
+     "image": "pictures/sci22p1_shrew_museum.mp4",
+     "credit": "CU Boulder / @CUBoulder",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Ever found",
+     "items": [
+      [
+       "9",
+       "individuals",
+       "gold"
+      ],
+      [
+       "125,000",
+       "trap attempts",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The last new American land",
+     "title": "Since the last new US land mammal",
+     "items": [
+      [
+       "88 years",
+       "Texas pocket mouse, 1938",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "CU Boulder's own videos from its official account: the researcher at the forest habitat, the museum collection, the skull beside a coin, the microCT scan of the jaw and the interview. Exact subject and institution."
+  }
+ ]
+}

@@ -62,6 +62,14 @@ PRON = [
     (r"\bSargassum\b", "Sar-gas-um"), (r"\bMio\b", "Mee-oh"), (r"\bapoptosis\b", "ap-uh-toe-sis"),
     (r"\bMacquarie\b", "Mac-quarry"), (r"\bYucatan\b", "Yoo-ka-tahn"), (r"\bAries\b", "Aries"),
 ]
+# science, 22 Dec 2026: new names/terms (screen text unchanged)
+PRON += [
+    (r"(?i)\bsaskemycin\b", "sass-kuh-my-sin"), (r"\bMcMaster\b", "Mac-master"), (r"\bNosema\b", "No-see-muh"), (r"\bceranae\b", "sir-ay-nee"),
+    (r"\bHebe\b", "Hee-bee"), (r"\btokamak\b", "toe-kuh-mak"), (r"\bperovskites?\b", "puh-rov-skite"), (r"\bolivine\b", "ol-ih-veen"),
+    (r"\bsevabertinib\b", "seh-vah-ber-tin-ib"), (r"\bKumamoto\b", "Koo-mah-moh-toh"), (r"\bmicroglia\b", "my-krog-lee-uh"),
+    (r"\bHainan\b", "Hy-nahn"), (r"\bSabah\b", "Sah-bah"), (r"\bgermanium\b", "jer-may-nee-um"), (r"\bcryocooler\b", "cry-oh-cooler"),
+    (r"\bUte\b", "Yoot"), (r"\bGuwahati\b", "Gu-wah-hah-tee"), (r"\bBaer\b", "Bear"), (r"\bphase locking\b", "phase locking"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}
