@@ -25,3 +25,6 @@ facts_as_of: 2026-12-21 16:55 IST    owner: kn (desk draft)
 - DKShivakumar (X) 2134936704935236014: HaDRnLMa0AAJjBv (CM holding the new flag in the House), HaDRnLgaoAAaUEV (CM with ministers/MLAs holding the flag, Assembly). CMofKarnataka (X) 2134938447169380368 same two frames (HaDTMJlaUAAmwvh, HaDTMJnbMAAZ6S0).
 - CMofKarnataka (X) 2134985789184586029: Kannada-text posters of the CM (HaD-QURb0AAVlhR CM with flag).
 - Videos (unveiling 2134979573498757583, debate 2135002606091346055, DKS 2135004104099598640/2134978882352861532) are all PORTRAIT 1080x1920 - not usable as bulletin video (rule 15 Dec).
+
+## UPDATE 22 Dec 07:15 IST (desk)
+- @CMofKarnataka (7 h): "Unanimous approval for two bills in both Houses" (2135065298818756982); CM quote video 2:44, flag/anthem/cultural symbols + legal protection for eminent personalities and memorials (2135062633233646026); poster "Let us together secure recognition for our state" (2135065591438524458). Check video aspect before use.
