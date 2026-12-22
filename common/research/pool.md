@@ -1,3 +1,11 @@
+# UPDATE Research Desk 22 Dec 12:10 IST (Chrome OK X News; Grok skipped; WebSearch stale)
+X NEWS 12:00: Bengaluru Police 125 FIRs dangerous-driving crackdown (123), Kashmir Chillai Kalan snowfall (4.4K), Gurugram high-rise fire death (27K), Sabarimala Mandala rush (38K), Delhi e-bus crash 8 dead (6.9K). Trending: Annamalai, Delhi Police, Ted Cruz, Red Cross.
+## NEW AT 12:10
+- 2026-12-21-gurugram-high-rise-fire-sector37 | India/Haryana | UPDATE: fire on 16th floor of ILD Grand, Sector 37C on Mon 21 Dec; 42-year-old woman resident died; fire dept 42 m platform reaches only 14th floor, DLF platform called in | 1 source only (@KalpvrikshaGuru realty post) + X News 27K; need PTI/ANI/Gurugram Police 2nd source | facts_as_of 22 Dec 12:05 | importance 4 | KN n | NO media (no victim footage) | scope common
+- 2026-12-22-bengaluru-police-125-fir-dangerous-driving | state/Karnataka | 125 FIRs in week-long dangerous-driving crackdown (X News headline) | UNVERIFIED - check @blrcitypolice | importance 3 | KN y | media none yet | scope own-kn
+- 2026-12-22-kashmir-chillai-kalan-snowfall | India/J&K | Chillai Kalan begins with heavy snowfall (X News 4.4K) | UNVERIFIED | importance 2 | KN n | scope own-en
+## SCIENCE media 12:05: item 11 SLIM - @JAXA_en X search empty; no new official media for other items; no asset added.
+(07:20 run follows)
 # Shared news pool - Research Desk run 2026-12-22 07:20 IST (Chrome: OK - X News/trending, @PIB_India, @CMofKarnataka; Grok: skipped (time-box; no official media found via X search for Dragonfly DraGNS); WebSearch mostly stale except ANI/DH/ETV on Karnataka flag)
 X NEWS 07:00 IST: Sabarimala pilgrim conditions (32K, 1 d), BJP MP one-click subscription cancellation in Parliament (10K, 17 h), Karnataka Assembly passes Kannada flag bill (13K, 17 h), Goa beaches overcharging (13K), Agni-Prime rail-launch revival (2K, 11 h). Trending: Sonia Gandhi (7.7K), Parliament (53.8K), Discovery, Abdul, Ted Cruz, Iraq.
 ## NEW THIS RUN
