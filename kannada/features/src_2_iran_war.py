@@ -403,6 +403,23 @@ for _k, _subs in _SUB.items():
             if _key(_sp) == _k and _cnt[_k] > 6:
                 _n = _subs[_i % len(_subs)]; _i += 1; c['sentences'][j] = (_t, _n); _cnt[_k] -= 1; _cnt[_n] += 1
 
+# 22 Dec: video-proof gate (20/22 Dec rule) - every chapter needs a real official video shot; reuse the existing official clips where relevant.
+_VID = {'ಪರಮಾಣು ವಿವಾದ': 'WH_EPIC_OBJ', 'ಕದನ ವಿರಾಮ': 'WH_APRIL', 'ದಿಗ್ಬಂಧನದ ಪರಿಣಾಮ': 'BLOCKADE_JUL',
+        'ಭಾರತದ ನಿಲುವು': 'PIB_SUPPLY1', 'ಬಡ್ಡಿ ಮತ್ತು ಬೆಲೆ': 'RBI_MPC', 'ಸಾರಾಂಶ': 'EPIC_24H'}
+for _c in CH:
+    _v = _VID.get(_c['tag'])
+    if _v and len(_c['sentences']) > 1:
+        _c['sentences'][1] = (_c['sentences'][1][0], _v)
+
+def _isvid(k): return k in {'WH_EPIC_OBJ','WH_APRIL','BLOCKADE_JUL','PIB_SUPPLY1','PIB_SUPPLY2','PIB_SUPPLY3','RBI_MPC','EPIC_24H','EPIC_WARNED','EPIC_B2','PRSM','MINELAYERS_MAR10','NAVAL_TARGETS','SHIPS_SUNK','SEADRONE_NOV30','SEADRONE_DEC3','TANKER_DEC6','VESSEL_NOV26','PEZ_VID'}
+_cnt = _col.Counter(_key(sp) for c in CH for _, sp in c['sentences'])
+for _c in CH:   # fix pass: a key used > 6x is swapped out only where the chapter keeps another video
+    for _j, (_t, _sp) in enumerate(_c['sentences']):
+        _k = _key(_sp)
+        if _cnt[_k] > 6 and sum(1 for _, s2 in _c['sentences'] if _isvid(_key(s2))) >= 2:
+            _n = next((s for s in ['JAISH_A', 'MODI', 'HORMUZ_ISS', 'ALI_K', 'TRUMP'] if _cnt[s] < 5), 'JAISH_A')
+            _c['sentences'][_j] = (_t, _n); _cnt[_k] -= 1; _cnt[_n] += 1
+
 
 YT = dict(
  title='ಇರಾನ್ ಯುದ್ಧ ಮತ್ತು ಹೋರ್ಮುಜ್: ಪೂರ್ಣ ಕಥೆ | Iran War & Strait of Hormuz Explained in Kannada | VNN Kannada',
