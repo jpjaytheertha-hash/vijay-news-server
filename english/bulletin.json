@@ -292,37 +292,94 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi, India",
+   "icon": "globe",
+   "headline": "Rajnath holds talks with Egypt's defence minister",
+   "headline_spoken": "Defence Minister Rajnath Singh has held talks with Egypt's defence minister in New Delhi.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-20-egypt-defence-minister-india-visit",
+   "sources_checked": "https://x.com/rajnathsingh/status/2135010556881031227 (Rajnath Singh, 21 Dec); https://x.com/PIB_India/status/2135234519347392704 (PIB, 22 Dec); https://www.freepressjournal.in/business/dm-rajnath-singh-holds-talks-with-egyptian-defence-minister-emphasises-joint-production-indian-ocean-stability (21 Dec); https://www.deccanchronicle.com/nation/rajnath-to-hold-defence-talks-with-egyptian-counterpart-2015811 (preview); common/research/2026-12-20-egypt-defence-minister-india-visit.md",
+   "body": "Defence Minister Rajnath Singh has held talks in New Delhi with Egypt's defence minister, Lieutenant General Ashraf Salem Zaher, on his first visit to India. They discussed making defence equipment together through joint ventures and shared technology. Rajnath Singh called Egypt an important strategic partner, and said peace in the Indian Ocean serves both nations. The Egyptian minister, who also commands his country's armed forces, received a guard of honour. The two countries became strategic partners three years ago, and their special forces train together in an exercise called Cyclone. Rajnath Singh also recalled the defence pact signed in Egypt four years ago.",
+   "image_query": "india egypt defence talks",
+   "image_queries": [
+    "india egypt defence talks",
+    "indian army guard of honour"
+   ],
+   "place_query": "",
+   "video_checked": "X search in Chrome, 22 Dec 10:30 IST: (Egypt OR Zaher) from:@rajnathsingh, @DefenceMinIndia, @adgpi, @PIB_India, @IndiaInEgypt, @EgyptinIndia since 20 Dec – meeting posted as photos only; ADG PI Indian Army (X) Exercise Cyclone video used as file video for the exercise line.",
+   "visual_check": "S1 Rajnath Singh (X): Rajnath and Lt Gen Zaher shaking hands at South Block. S2 PIB: both delegations at the table under the 'Bilateral Meeting on Defence Cooperation' screen. S3 PIB: Rajnath Singh speaking at the table. S4 PIB: Zaher inspecting the tri-service guard of honour. S5 ADG PI file video at 46 s: Egyptian Sea King helicopter with a commando rappelling (Exercise Cyclone montage). S6 PIB: Egyptian delegation in uniform at the talks. All six looked at, 22 Dec 10:30.",
+   "shots": [
+    {
+     "line": "Defence Minister Rajnath Singh has held",
+     "image": "https://pbs.twimg.com/media/HaETgQQbEAAdxK8?format=jpg&name=large",
+     "credit": "Rajnath Singh (X)"
+    },
+    {
+     "line": "They discussed making defence",
+     "image": "https://pbs.twimg.com/media/HaHe0MebEAA3F1d?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Rajnath Singh called Egypt",
+     "image": "https://pbs.twimg.com/media/HaHe3RqbMAAksNp?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The Egyptian minister, who also",
+     "image": "https://pbs.twimg.com/media/HaHe_gbbIAApYDy?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The two countries became strategic",
+     "image": "https://video.twimg.com/ext_tw_video/2041788945261019136/pu/vid/avc1/1920x1080/K8MyqsTxCyba1sRV.mp4",
+     "credit": "ADG PI - Indian Army (X) • File video",
+     "start": 46
+    },
+    {
+     "line": "Rajnath Singh also recalled",
+     "image": "https://pbs.twimg.com/media/HaHe6OxbAAAhbtr?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, India",
    "icon": "calendar",
-   "headline": "Supreme Court to hit full strength of 38 judges today",
-   "headline_spoken": "The Supreme Court reaches its full strength of thirty-eight judges today.",
+   "headline": "Supreme Court at full strength as two judges take oath",
+   "headline_spoken": "Two new judges are taking oath, bringing the Supreme Court to its full strength of thirty-eight.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "scope": "own",
    "topic_id": "2026-12-22-supreme-court-full-strength-38",
-   "sources_checked": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece (The Hindu, 21 Dec); News On AIR 21 Dec 'Supreme Court will tomorrow reach its full sanctioned strength of 38 judges': https://news.google.com/rss/articles/CBMiowFBVV95cUxOTW5HdWtQdloxWmI3UFkzWVdxOHRTX3RiRk95U1diSUNlZjJWZGswMXNYQzIyZkdFRFNiV2NDM3ZzMXdWUEpxM2ZOSUNIZGpJRC1Hd0ZkNW9Xc2twc3N5STVlRGhzdi1KU3pQUkhKaEw5cDhXYzNJOFBjYzV2X0JlMmlFWWFKMEJUbFVETFB3R2M1OUtYc0JfcUFlSi13c2hHcGxZ?oc=5 ; also Bar and Bench, Live Law, Hindustan Times (21 Dec: oath Tuesday); collegium background in common/research/2026-12-17 and 2026-12-18 notes",
-   "body": "The Supreme Court will reach its full sanctioned strength of thirty-eight judges today. Two new judges, Justice Ashwani Kumar Mishra and senior advocate K M Nataraj, are set to take oath. The Centre notified their appointments yesterday, days after the Supreme Court Collegium recommended them. Justice Mishra is the Chief Justice of the Punjab and Haryana High Court. Mr Nataraj, an Additional Solicitor General, is being elevated directly from the Bar.",
+   "sources_checked": "https://www.thehindu.com/news/national/president-appoints-j-mishra-nataraj-as-supreme-court-judges/article71841296.ece (The Hindu, 21 Dec); News On AIR 21 Dec 'Supreme Court will tomorrow reach its full sanctioned strength of 38 judges': https://news.google.com/rss/articles/CBMiowFBVV95cUxOTW5HdWtQdloxWmI3UFkzWVdxOHRTX3RiRk95U1diSUNlZjJWZGswMXNYQzIyZkdFRFNiV2NDM3ZzMXdWUEpxM2ZOSUNIZGpJRC1Hd0ZkNW9Xc2twc3N5STVlRGhzdi1KU3pQUkhKaEw5cDhXYzNJOFBjYzV2X0JlMmlFWWFKMEJUbFVETFB3R2M1OUtYc0JfcUFlSi13c2hHcGxZ?oc=5 ; also Bar and Bench, Live Law, Hindustan Times (21 Dec: oath Tuesday); collegium background in common/research/2026-12-17 and 2026-12-18 notes ; 22 Dec 11:05 update: https://kashmirreader.com/2026/12/22/sc-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/ (oath 11 am Tuesday), https://english.punjabkesari.com/india/cji-kant-to-administer-oath-to-justice-mishra-km-nataraj-as-sc-judges (CJI Surya Kant administers), https://www.airnews.in/articles/2690cd303c-supreme-court-hits-full-strength-of-38-judges-as-justice-ashwani-kumar-mishra-and-k-m-nataraj-take-oath?feed=india (12th lawyer from the Bar, dockets from Wednesday)",
+   "body": "Two new judges take oath this morning before Chief Justice Surya Kant, bringing the Supreme Court to its full sanctioned strength of thirty-eight. They are Justice Ashwani Kumar Mishra and senior advocate K M Nataraj. The Centre notified their appointments yesterday, days after the Supreme Court Collegium recommended them. Justice Mishra was the Chief Justice of the Punjab and Haryana High Court. Mr Nataraj, an Additional Solicitor General, is the twelfth lawyer to be raised directly from the Bar to the Supreme Court. Both begin hearing cases from tomorrow.",
    "image_query": "Supreme Court of India",
    "image_queries": [
     "Supreme Court of India",
     "Supreme Court judges oath"
    ],
    "place_query": "",
-   "visual_check": "1: Information and Broadcasting Ministry file video of lawyers outside the Supreme Court with its dome – fits full strength line. 2: VNN card naming the two judges. 3: Supreme Court of India official banner of the court building (file). 4-5: VNN cards. 6: Wikimedia photo of the Supreme Court building front (file).",
+   "visual_check": "1: Information and Broadcasting Ministry file video of lawyers outside the Supreme Court with its dome – fits full strength line. 2: VNN card naming the two judges. 3: Supreme Court of India official banner of the court building (file). 4-5: VNN cards. 6: Wikimedia photo of the Supreme Court building front (file). | 22 Dec 11:05: S6 VNN card (no repeat of the I&B clip).",
    "shots": [
     {
-     "line": "The Supreme Court will reach",
+     "line": "Two new judges take oath",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/kannada/pictures/sc_exterior_ib_a_14dec.mp4",
      "credit": "Ministry of I&B (X) • File video",
      "start": 0
     },
     {
-     "line": "Two new judges, Justice Ashwani",
+     "line": "They are Justice Ashwani",
      "card": {
       "label": "NEW JUDGES",
       "title": "Ashwani Kumar Mishra, K M Nataraj",
-      "sub": "Set to take oath today",
+      "sub": "Oath before Chief Justice Surya Kant",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -333,7 +390,7 @@
      "credit": "Supreme Court of India • File photo"
     },
     {
-     "line": "Justice Mishra is the Chief",
+     "line": "Justice Mishra was the Chief",
      "card": {
       "label": "JUSTICE MISHRA",
       "title": "Ashwani Kumar Mishra",
@@ -347,7 +404,17 @@
      "card": {
       "label": "K M NATARAJ",
       "title": "Elevated directly from the Bar",
-      "sub": "Additional Solicitor General",
+      "sub": "12th lawyer raised directly from the Bar",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Both begin hearing cases",
+     "card": {
+      "label": "FULL STRENGTH",
+      "title": "38 judges",
+      "sub": "New judges hear cases from tomorrow",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -1473,6 +1540,77 @@
      "image": "https://www.kkr.in/static-assets/waf-images/27/20/43/0/SvEprLZWcW.jpg",
      "credit": "Kolkata Knight Riders",
      "textimg": true
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Thrissur, Kerala",
+   "icon": "pin",
+   "headline": "Nihal Sarin knocks Nakamura out of Speed Chess event",
+   "headline_spoken": "Indian Grandmaster Nihal Sarin has knocked five-time champion Hikaru Nakamura out of the Speed Chess Championship.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-22-nihal-sarin-beats-nakamura-speed-chess",
+   "sources_checked": "Chess.com (X) post 2135077426954993707, 21 Dec; https://www.chess.com/news/view/2026-speed-chess-championship-qf-nakamura-nihal-firouzja-sindarov (organiser report, 21 Dec); https://inshorts.com/en/news/nihal-sarin-beats-5-time-champion-hikaru-to-reach-speed-chess-championship-semi-final-1797910106103 (22 Dec); The Bridge",
+   "body": "Indian Grandmaster Nihal Sarin has knocked five-time champion Hikaru Nakamura out of the Speed Chess Championship. Nihal won the online quarter-final eleven and a half points to nine and a half, taking the five-minute and three-minute rounds before Nakamura hit back in the one-minute games. It is the first time the American star has missed the semi-finals of this event. Nihal, from Thrissur in Kerala, is the only Indian left and will now face world number one Magnus Carlsen. The semi-finals and the final will be played live in London in early February.",
+   "image_query": "chess grandmaster online match",
+   "image_queries": [
+    "chess grandmaster online match",
+    "chess board pieces"
+   ],
+   "place_query": "",
+   "no_official": "Photo: Chess.com (X) post 2135077426954993707 (organiser). X search in Chrome, 22 Dec 10:33 IST: (Nihal OR Nakamura) from:@chesscom OR @NihalSarin OR @GMHikaru OR @aicfchess OR @FIDE_chess since 20 Dec filter:videos – no video posts listed; the organiser's result post is a photo. Other lines are VNN score cards (no stock on sports).",
+   "visual_check": "S1 Chess.com (X): Nihal Sarin in red shirt at the board, hand on chin – the winner himself. S2-S5 VNN cards with the score, the record, the Carlsen semi-final and London dates (text from the body only).",
+   "shots": [
+    {
+     "line": "Indian Grandmaster Nihal Sarin has",
+     "image": "https://pbs.twimg.com/media/HaFRmtLXYAA_eUN?format=jpg&name=large",
+     "credit": "Chess.com (X)"
+    },
+    {
+     "line": "Nihal won the online quarter-final",
+     "card": {
+      "label": "QUARTER-FINAL",
+      "title": "Nihal 11.5 – Nakamura 9.5",
+      "sub": "Nihal won the 5-minute and 3-minute rounds",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the first time",
+     "card": {
+      "label": "FIRST TIME",
+      "title": "Nakamura misses the semi-finals",
+      "sub": "Five-time Speed Chess champion",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Nihal, from Thrissur in Kerala",
+     "card": {
+      "label": "SEMI-FINAL",
+      "title": "Nihal Sarin vs Magnus Carlsen",
+      "sub": "Only Indian left in the field",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The semi-finals and the final",
+     "card": {
+      "label": "LIVE FINALS",
+      "title": "London, early February",
+      "sub": "Semi-finals and final played in person",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     }
    ]
   },
