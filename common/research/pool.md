@@ -1,11 +1,19 @@
-# UPDATE Research Desk 22 Dec 12:10 IST (Chrome OK X News; Grok skipped; WebSearch stale)
-X NEWS 12:00: Bengaluru Police 125 FIRs dangerous-driving crackdown (123), Kashmir Chillai Kalan snowfall (4.4K), Gurugram high-rise fire death (27K), Sabarimala Mandala rush (38K), Delhi e-bus crash 8 dead (6.9K). Trending: Annamalai, Delhi Police, Ted Cruz, Red Cross.
-## NEW AT 12:10
-- 2026-12-21-gurugram-high-rise-fire-sector37 | India/Haryana | UPDATE: fire on 16th floor of ILD Grand, Sector 37C on Mon 21 Dec; 42-year-old woman resident died; fire dept 42 m platform reaches only 14th floor, DLF platform called in | 1 source only (@KalpvrikshaGuru realty post) + X News 27K; need PTI/ANI/Gurugram Police 2nd source | facts_as_of 22 Dec 12:05 | importance 4 | KN n | NO media (no victim footage) | scope common
-- 2026-12-22-bengaluru-police-125-fir-dangerous-driving | state/Karnataka | 125 FIRs in week-long dangerous-driving crackdown (X News headline) | UNVERIFIED - check @blrcitypolice | importance 3 | KN y | media none yet | scope own-kn
-- 2026-12-22-kashmir-chillai-kalan-snowfall | India/J&K | Chillai Kalan begins with heavy snowfall (X News 4.4K) | UNVERIFIED | importance 2 | KN n | scope own-en
-## SCIENCE media 12:05: item 11 SLIM - @JAXA_en X search empty; no new official media for other items; no asset added.
-(07:20 run follows)
+# Shared news pool - Research Desk run 2026-12-22 16:50 IST (Chrome OK: X News, @BlrCityPolice, @PIB_India; Grok skipped - time-box; WebSearch returned stale/irrelevant results, so no new second sources)
+X NEWS 16:50: Tirumala Vaikunta Ekadashi queue complaints (21K, 1 d), Chandigarh-Manali highway dashcam lane narrowing (517, 4 h), Bengaluru Police 125 FIRs dangerous-driving crackdown (229, 6 h), Kashmir snow + Vande Bharat (8.5K, 1 d), Astrotalk birth-chart hiring (1.7K). Trending: #MSME, Annamalai (3.8K), Samajwadi Party, #StockMarket, Red Cross (32.8K).
+## NEW AT 16:50
+- 2026-12-22-bengaluru-city-police-drugs-2-96-crore | state/Karnataka | @BlrCityPolice (3 h ago, translated from Kannada): drugs worth Rs 2.96 crore seized in a series of anti-narcotics operations; Nandini Layout, Vidyaranyapura, Amruthahalli, Hennur police + Narcotics Control Unit; seven accused arrested (post text truncated - open post for full list) | facts_as_of 22 Dec 16:50 | sources: @BlrCityPolice post only (official); 2nd source NOT yet found | importance 3 | KN y | media: none taken (no seized-person images; check poster/video before use) | scope own-kn
+- 2026-12-22-bengaluru-police-125-fir-dangerous-driving | state/Karnataka | 125 FIRs in week-long dangerous-driving crackdown (X News 229 posts, 6 h) | UNVERIFIED - no official post or news source found; do not air | importance 3 | KN y | scope own-kn
+- 2026-12-22-pib-capf-recruitment-vacancies | India/home | PIB (MHA, Parliament reply): directions to all CAPFs and Assam Rifles to recruit against vacant Non-General Duty posts in a time-bound manner; numbers not read - open PIB release | facts_as_of 22 Dec 16:50 | sources: @PIB_India only | importance 2 | KN n | scope own-en
+- 2026-12-21-tirumala-vaikunta-ekadashi-queue-complaints | India/AP | 21K posts about queue complaints in Vaikunta Ekadashi rush; no official TTD statement seen | UNVERIFIED | importance 2-3 | KN y (devotees) | scope own-kn
+- 2026-12-22-kashmir-snow-vande-bharat | India/J&K | viral snow + Vande Bharat visuals (8.5K) - fan/viral clips, no official media taken; Chillai Kalan lead from 12:10 still unverified | importance 2 | scope own-en
+## CARRIED FROM 12:10 (unchanged, not re-verified)
+- 2026-12-21-gurugram-high-rise-fire-sector37: single-source (@KalpvrikshaGuru + X News); needs PTI/ANI/Gurugram Police; no victim media | importance 4 if confirmed | scope common
+- 2026-12-22-kashmir-chillai-kalan-snowfall: unverified | scope own-en
+## SCIENCE media 16:50: no new official picture/clip search done this run (Grok skipped, time-box); science-2026-12-22.md unchanged, no asset added.
+## SPECIAL QUEUE (registry gaps special, 22 Dec 16:50 IST, unchanged)
+KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
+EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
+---
 # Shared news pool - Research Desk run 2026-12-22 07:20 IST (Chrome: OK - X News/trending, @PIB_India, @CMofKarnataka; Grok: skipped (time-box; no official media found via X search for Dragonfly DraGNS); WebSearch mostly stale except ANI/DH/ETV on Karnataka flag)
 X NEWS 07:00 IST: Sabarimala pilgrim conditions (32K, 1 d), BJP MP one-click subscription cancellation in Parliament (10K, 17 h), Karnataka Assembly passes Kannada flag bill (13K, 17 h), Goa beaches overcharging (13K), Agni-Prime rail-launch revival (2K, 11 h). Trending: Sonia Gandhi (7.7K), Parliament (53.8K), Discovery, Abdul, Ted Cruz, Iraq.
 ## NEW THIS RUN
