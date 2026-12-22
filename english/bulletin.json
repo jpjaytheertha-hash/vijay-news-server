@@ -87,6 +87,88 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Varanasi, Uttar Pradesh",
+   "icon": "pin",
+   "headline": "PM Modi opens 100-bed eye hospital in Varanasi",
+   "headline_spoken": "Prime Minister Narendra Modi opens a hundred-bed eye hospital in Varanasi.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "topic_id": "2026-12-21-pm-varanasi-visit-women-schemes",
+   "sources_checked": "Narendra Modi (X) 22 Dec posts 2135216290608628021 (programmes) and 2135262480402424063 (speech video); PIB India (X) 2135282159330213974 (3 crore patients, 36 lakh surgeries quote) and 2135255440816791976; PIB release PRID 2352319 (21 Dec, hospital details, Kamal Yojana, scooties); https://www.deccanherald.com/india/uttar-pradesh/pm-modi-inaugurates-eye-hospital-in-varanasi-2-4263289 (22 Dec 13:00); https://newsable.asianetnews.com/india/pm-modi-inaugurates-modern-eye-hospital-and-women-empowerment-schemes-articleshow-utsitof (22 Dec); ANI 22 Dec",
+   "body": "Prime Minister Narendra Modi was back in his constituency, Varanasi, today. He opened Sadguru Netra Chikitsalaya, a new hundred-bed eye hospital. It brings cataract, retina, cornea, glaucoma and children's eye care under one roof, with an eye bank. The hospital plans fifteen thousand surgeries in its first year, rising to one lakh a year. The Prime Minister said free eye camps behind this mission have helped over three crore patients, with thirty six lakh surgeries. At a women's programme in the city, women get a first state instalment of ten thousand rupees, and about two thousand five hundred top girl students get scooties.",
+   "image_query": "varanasi ghats city",
+   "image_queries": [
+    "varanasi ghats city",
+    "indian eye hospital doctor"
+   ],
+   "place_query": "Varanasi ghats",
+   "no_official": "",
+   "video_checked": "X search 22 Dec (from:narendramodi OR from:PMOIndia OR from:PIB_India OR from:CMOfficeUP) Varanasi since:2026-12-22 – today's speech videos exist (@narendramodi 2135262480402424063, @PIB_India 2135255440816791976) but their mp4 could not be taken in this run, so the official Narendra Modi (X) Varanasi file video (25 Oct) plus today's PIB India (X) frames are used.",
+   "visual_check": "S1 Narendra Modi (X) file video (25 Oct): PM waving from his car to crowds in Varanasi, start 15 s – he is back in his constituency. S2 PIB India (X) frame of today's video: reception hall of Sadguru Netra Chikitsalaya with the hospital's name. S3 VNN card listing the services from the body. S4 VNN card with the surgery targets. S5 PIB India (X) frame of today's video: PM Modi speaking at the inauguration, stage dated 22 December 2026 – the line quoting him. S6 VNN card for the women's programme. No stock.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi was back",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/narendramodi_varanasi_roadshow_25oct.mp4",
+     "credit": "Narendra Modi (X) • File video",
+     "start": 15
+    },
+    {
+     "line": "He opened Sadguru Netra Chikitsalaya",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2135278569857363968/img/MU93VvH8gZJtnhlv.jpg",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "It brings cataract, retina, cornea",
+     "card": {
+      "label": "UNDER ONE ROOF",
+      "title": "Sadguru Netra Chikitsalaya",
+      "sub": "Cataract, retina, cornea, glaucoma, children's eye care, eye bank",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The hospital plans fifteen thousand",
+     "card": {
+      "label": "EYE CARE",
+      "title": "1 lakh surgeries a year",
+      "sub": "15,000 in the first year, the long-term goal one lakh",
+      "facts": [
+       [
+        "100",
+        "beds"
+       ],
+       [
+        "15,000",
+        "surgeries, year one"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Prime Minister said free",
+     "image": "https://pbs.twimg.com/amplify_video_thumb/2135254412629315584/img/Dv8kRZevRUw30Xb0.jpg",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "At a women's programme in",
+     "card": {
+      "label": "WOMEN'S PROGRAMME",
+      "title": "10,000 rupees first instalment",
+      "sub": "About 2,500 top girl students get scooties",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, India",
    "icon": "calendar",
    "headline": "Parliament resumes after GST bills tabled amid uproar",
