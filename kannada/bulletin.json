@@ -7,6 +7,71 @@
  "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
  "stories": [
   {
+   "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
+   "tag": "ಭೂಕಂಪ",
+   "place": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+   "icon": "alert",
+   "headline": "ದಕ್ಷಿಣ ಕನ್ನಡದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ",
+   "headline_spoken": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದ್ದು, ಯಾವುದೇ ಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
+   "data_story": true,
+   "stat": "",
+   "stat_label": "",
+   "facts": [
+    "4.0 ತೀವ್ರತೆ, 5 ಕಿ.ಮೀ ಆಳ",
+    "ಹಾಸನದಲ್ಲೂ ಕಂಪನ, ಹಾನಿ ಇಲ್ಲ",
+    "ದಕ್ಷಿಣ ಕನ್ನಡ"
+   ],
+   "source": "breaking desk 22 Dec 11:40 IST: @NCS_Earthquake X post 07:33 IST (M4.0, 07:20:21 IST, 12.926N 75.550E, depth 5 km, Dakshina Kannada) + riseq.seismo.gov.in event page (75 km E of Mangalore, Reviewed); PTI via ThePrint 22 Dec (felt in Hassan/Kodagu, panic, no damage); India TV 22 Dec (felt in Hassan, Chikkamagaluru)",
+   "body": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು 7 ಗಂಟೆ 20 ನಿಮಿಷಕ್ಕೆ ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 4.0 ತೀವ್ರತೆಯ ಭೂಕಂಪ ಸಂಭವಿಸಿದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ ತಿಳಿಸಿದೆ. ಮಂಗಳೂರಿನಿಂದ ಸುಮಾರು 75 ಕಿಲೋಮೀಟರ್ ಪೂರ್ವಕ್ಕೆ, ಭೂಮಿಯ ಐದು ಕಿಲೋಮೀಟರ್ ಆಳದಲ್ಲಿ ಕಂಪನದ ಕೇಂದ್ರಬಿಂದು ಇತ್ತು ಎಂದು ಕೇಂದ್ರ ಹೇಳಿದೆ. ದಕ್ಷಿಣ ಕನ್ನಡದ ಜೊತೆಗೆ ಹಾಸನ ಜಿಲ್ಲೆಯ ಹಳ್ಳಿಗಳಲ್ಲೂ ಕಂಪನದ ಅನುಭವವಾಗಿದ್ದು ಆತಂಕಗೊಂಡ ಜನರು ಮನೆಯಿಂದ ಹೊರಗೆ ಓಡಿ ಬಂದರು; ಈವರೆಗೆ ಯಾವುದೇ ಪ್ರಾಣಹಾನಿ ಅಥವಾ ಆಸ್ತಿಹಾನಿ ವರದಿಯಾಗಿಲ್ಲ.",
+   "shots": [
+    {
+     "image": "pictures/ncs_dkquake_22dec.jpg",
+     "credit": "ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ (ಎಕ್ಸ್)",
+     "line": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇಂದು 7 ಗಂಟೆ",
+     "textimg": true
+    },
+    {
+     "image": "pictures/ncs_dkquake_map_22dec.jpg",
+     "credit": "ರಾಷ್ಟ್ರೀಯ ಭೂಕಂಪಶಾಸ್ತ್ರ ಕೇಂದ್ರ (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
+     "line": "ಮಂಗಳೂರಿನಿಂದ ಸುಮಾರು 75 ಕಿಲೋಮೀಟರ್",
+     "textimg": true
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಮಂಗಳೂರಿನಿಂದ ಸುಮಾರು 75 ಕಿಲೋಮೀಟರ್",
+     "title": "ಭೂಕಂಪದ ವಿವರ",
+     "items": [
+      [
+       "4.0",
+       "ತೀವ್ರತೆ",
+       "red"
+      ],
+      [
+       "5 ಕಿ.ಮೀ",
+       "ಆಳ",
+       "gold"
+      ],
+      [
+       "75 ಕಿ.ಮೀ",
+       "ಮಂಗಳೂರಿನ ಪೂರ್ವಕ್ಕೆ",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "image_query": "",
+   "place_query": "",
+   "topic_id": "2026-12-22-dakshina-kannada-earthquake-m4",
+   "scope": "own",
+   "video_checked": [
+    "@NCS_Earthquake X profile (22 Dec 11:30 IST): image post only, no video",
+    "X Latest search (earthquake OR ಭೂಕಂಪ OR ಕಂಪನ) (Karnataka OR Hassan OR Kodagu OR Mangaluru OR Dakshina OR Sullia OR KSNDMC) since:2026-12-22: no official video, only one news-site post",
+    "riseq.seismo.gov.in event page: map only",
+    "USGS FDSN query: event not listed"
+   ]
+  },
+  {
    "section": "ರಾಜ್ಯ ಸುದ್ದಿ",
    "tag": "ನಾಡಧ್ವಜ",
    "place": "ಬೆಂಗಳೂರು",
@@ -334,6 +399,12 @@
      "line": "ತಿರುಮಲದಲ್ಲಿ ವೈಕುಂಠ ಏಕಾದಶಿಯ ಅಂಗವಾಗಿ"
     },
     {
+     "image": "pictures/ttd_vaikunta_darshan_22dec.mp4",
+     "credit": "ತಿರುಮಲ ತಿರುಪತಿ ದೇವಸ್ಥಾನಂ (ಎಕ್ಸ್)",
+     "line": "ಇಂದಿನಿಂದ ಟೋಕನ್ ಇಲ್ಲದ ಸಾಮಾನ್ಯ",
+     "start": 0
+    },
+    {
      "image": "https://pbs.twimg.com/media/HZ6q7B1bsAA-S3d?format=jpg&name=large",
      "credit": "ಟಿಟಿಡಿ (ಎಕ್ಸ್)",
      "line": "ಏಕಾದಶಿ ಹಾಗೂ ದ್ವಾದಶಿಯ ದರ್ಶನಕ್ಕಾಗಿ"
@@ -359,7 +430,7 @@
    "topic_id": "2026-12-20-vaikunta-ekadasi-tirumala-srirangam",
    "scope": "common",
    "video_checked": [
-    "Shared desk check (common/research/2026-12-20-vaikunta-ekadasi-tirumala-srirangam.md, 20 Dec): TTD (X) videos of 20 Dec looked at - all portrait 1080x1920, no landscape original; official TTD (X) photos used."
+    "@TTDevasthanams X search filter:videos since 19 Dec (breaking desk 22 Dec 11:40 IST): Vaikuntha Dwara Darshan devotee clip x.com/TTDevasthanams/status/2135216257892839869 (portrait 1080x1920, used whole over blurred fill)"
    ]
   },
   {
@@ -748,9 +819,15 @@
      "line": "ಇಂಗ್ಲಿಷ್ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಫುಟ್‌ಬಾಲ್‌ನಲ್ಲಿ"
     },
     {
+     "image": "pictures/arsenal_mufc_highlights_21dec.mp4",
+     "credit": "ಆರ್ಸೆನಲ್ (ಎಕ್ಸ್)",
+     "line": "ಕ್ರಿಸ್ಟೋಸ್ ಸೋಲಿಸ್, ಪಿಯೆರೊ ಹಿಂಕಾಪಿ",
+     "start": 0
+    },
+    {
      "image": "https://dynamic-crop-cdn.scoreplay.io/472/8442612/media_140419583_140087708.jpg",
      "credit": "ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ (ಜಾಲತಾಣ)",
-     "line": "ಕ್ರಿಸ್ಟೋಸ್ ಸೋಲಿಸ್, ಪಿಯೆರೊ ಹಿಂಕಾಪಿ"
+     "line": "ಈ ಸೋಲಿನೊಂದಿಗೆ ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್"
     }
    ],
    "image_query": "",
@@ -777,7 +854,7 @@
     }
    ],
    "video_checked": [
-    "VNN English desk X search 21 Dec (shared, not repeated): X search (from:@Arsenal OR @ManUtd) since 20 Dec filter:videos: highlights posted only as a square 1080x1080 clip (@Arsenal) and a portrait 1080x1920 clip (@ManUtd), both watched; no landscape video, photos used."
+    "@Arsenal X search filter:videos since 20 Dec (breaking desk 22 Dec 11:40 IST): match highlights x.com/Arsenal/status/2134770825542942769 (square 1080x1080, used whole over blurred fill)"
    ]
   },
   {
