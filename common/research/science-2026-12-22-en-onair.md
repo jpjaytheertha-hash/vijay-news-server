@@ -1,0 +1,2 @@
+# English science 22 Dec 2026 - on-air facts
+Part 1: NOT ON AIR. Render 23.3 min passed length, but qc.py HOLD (see science-2026-12-22-en-qc.md). Gate results: science_gate PASS; qc.py FAIL (video zero-exceptions 16/22, shots-per-sentence 9 stories, 'reported', sources_checked story 10, stale shrew). The 17 Dec parts are older than 36 h, so no science part is currently released. No YouTube upload possible. science_2/3.json removed (only 24 verified items = 1 part).
