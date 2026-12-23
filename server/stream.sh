@@ -651,7 +651,7 @@ while true; do
   fi
   if gl_on && gl_enc_alive && [ -n "$FPID" ] && ! kill -0 "$FPID" 2>/dev/null; then echo "$(date '+%F %H:%M') gapless: feeder ended – restarting the feeder only"; gl_feeder; fi
   if [ -z "$PID" ] || ! kill -0 "$PID" 2>/dev/null; then
-    [ -n "$PID" ] && { echo "$(date '+%F %H:%M') stream dropped – restarting in ${VN_DROP_GAP:-45} s (a shorter gap left YouTube stuck on Preparing stream, 18 Dec)"; sleep ${VN_DROP_GAP:-45}; }
+    [ -n "$PID" ] && { if [ "$CH" = english ]; then echo "$(date '+%F %H:%M') stream dropped – FULL service restart (180 s quiet, then systemd starts a fresh process; 22 Dec 20:42 a 45 s in-process restart left YouTube stuck for 12 h)"; PID=""; sleep ${VN_YT_RECONNECT_GAP:-180}; exit 0; fi; echo "$(date '+%F %H:%M') stream dropped – restarting in ${VN_DROP_GAP:-45} s (a shorter gap left YouTube stuck on Preparing stream, 18 Dec)"; sleep ${VN_DROP_GAP:-45}; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
@@ -695,7 +695,7 @@ while true; do
   elif [ "$CH" != kannada ] && [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then
     # Vijay, 18 Dec 2026 18:15: YouTube buffered for 18 min. ffmpeg was alive and its progress file fresh, but the RTMP connection was hung:
     # 2 min 17 s of video in 17 min (speed 0.14x, ~1 KB sent in 10 s). The old watchdog only noticed a progress file older than 60 s.
-    echo "$(date '+%F %H:%M') WATCHDOG: sending video at under half real time for ${WD_SLOW_SECS:-90}+ s (hung connection) – reconnecting"; WD_T0=""; stop_stream; sleep ${VN_DROP_GAP:-45}; start_stream
+    echo "$(date '+%F %H:%M') WATCHDOG: sending video at under half real time for ${WD_SLOW_SECS:-90}+ s (hung connection) – reconnecting"; WD_T0=""; stop_stream; if [ "$CH" = english ]; then echo "$(date '+%F %H:%M') WATCHDOG: full service restart"; sleep ${VN_YT_RECONNECT_GAP:-180}; exit 0; fi; sleep ${VN_DROP_GAP:-45}; start_stream
   fi
   scroller_update; score_update; sleep ${NAP:-20}; NAP=20
 done
