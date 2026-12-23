@@ -1,3 +1,24 @@
+# Shared news pool - Research Desk run 2026-12-23 07:05 IST (Chrome OK: X News/trending, @NASAWebb, @iiscbangalore, @iitmadras; Grok opened, query sent, answer still "thinking" after ~10 s - time-box, real accounts opened directly; WebSearch returned only stale pages, so no new 2nd sources)
+X NEWS 07:00 IST: Bengaluru Police 125 FIRs dangerous-driving crackdown (277, 20 h), Hosur Highway 4 km daily jams from construction (952, 19 h), Chandigarh-Manali dashcam lane narrowing (1K, 18 h), Manipal Hospital Rs 1,870 cold-treatment bill (1.1K, 12 h), Sabarimala record rush/shortages (7.5K, 18 h). Trending: Karnataka (17.8K), Red Cross (70K), Trump (88K), Kushner (23K), Greenland (8.4K), Abdul (71K), DeSantis (23K), Eisenkot (41.8K).
+## NEW THIS RUN (nothing newly verified; all single-source X News summaries, do not air without an official/news 2nd source)
+- 2026-12-21-sabarimala-queues-shortages | state/Kerala-Karnataka devotees | record rush, crowds and shortages (X 7.5K, 18 h) | UNVERIFIED, no official (Kerala Police/TDB) post seen | importance 3 | KN y | scope own-kn
+- 2026-12-22-bengaluru-police-125-fir-dangerous-driving | state/Karnataka | 125 FIRs in week-long crackdown (277 posts, 20 h) | still UNVERIFIED (no @BlrCityPolice/news source) | importance 3 | KN y | scope own-kn
+- 2026-12-23-bengaluru-hosur-highway-jams | state/Karnataka | daily ~4 km jams from construction on Bengaluru-Hosur highway (952, 19 h) | UNVERIFIED | importance 2 | KN y | scope own-kn
+- 2026-12-23-trump-eisenkot | world | trending Trump/Kushner/Eisenkot/Greenland; EN 06:00 edition already has Trump-Eisenkot (White House video) - registry topic exists, reuse its research | scope common (covered by EN)
+## CARRIED (unchanged, not re-verified)
+- 2026-12-22-pib-capf-recruitment-vacancies | India/home | PIB: CAPFs told to recruit against vacant non-GD posts | importance 2 | scope own-en
+- 2026-12-22-bengaluru-city-police-drugs-2-96-crore | state | @BlrCityPolice: Rs 2.96 crore drugs seized, 7 arrested; single-source | importance 3 | scope own-kn
+Dropped (>24 h): Tirumala queue complaints, Kashmir snow/Vande Bharat, Agni-Prime rail revival, Chandigarh-Manali dashcam (viral, unofficial), Manipal hospital bill (viral, private person).
+## COVERED BY CHANNELS 23 Dec: EN 06:00 edition 21 stories (BREAKING Starship ship catch, Chinakuri/Parliament, Madras HC, Navy Shakti, Trump-Eisenkot, Zelensky, Hormuz, Sensex, India women 3-0, Doomsday, Kaiser, MeitY-Meta, HCLTech-AMD, Delhi private universities bill, Voyager 1). KN 06:00: 14 stories. Inbox note 22 Dec: KN made 19 EN topics scope=common (EN to flip scope in english/bulletin.json; not a desk job).
+## SCIENCE: science-2026-12-23.md (34 items). Media added 07:00 (verified on real accounts):
+- item 9 iitm-compact-desalination: @iitmadras 21 Dec post https://x.com/iitmadras/status/2134990472544501974, 2 images (pbs.twimg.com/media/HaEA3VSaIAAusJT, HaEA3_oakAATRVb ?format=jpg&name=large). Credit IIT Madras. Asset registered.
+- item 11 little-red-dots: no official post on the paper; @NASAWebb pinned video 21 Dec (earliest galaxies) https://x.com/NASAWebb/status/2135027735206519055 usable only as labelled File footage. Asset registered.
+- item 3 IISc PRMT1 Parkinson's: @iiscbangalore latest 6 posts (10-17 Dec) do not cover it - no official media yet.
+- other items: not searched this run (time-box).
+## SPECIAL QUEUE (registry gaps special, 23 Dec 07:05 IST, unchanged)
+KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
+EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
+---
 # Shared news pool - Research Desk run 2026-12-22 16:50 IST (Chrome OK: X News, @BlrCityPolice, @PIB_India; Grok skipped - time-box; WebSearch returned stale/irrelevant results, so no new second sources)
 X NEWS 16:50: Tirumala Vaikunta Ekadashi queue complaints (21K, 1 d), Chandigarh-Manali highway dashcam lane narrowing (517, 4 h), Bengaluru Police 125 FIRs dangerous-driving crackdown (229, 6 h), Kashmir snow + Vande Bharat (8.5K, 1 d), Astrotalk birth-chart hiring (1.7K). Trending: #MSME, Annamalai (3.8K), Samajwadi Party, #StockMarket, Red Cross (32.8K).
 ## NEW AT 16:50
