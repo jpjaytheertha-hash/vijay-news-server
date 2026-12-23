@@ -1523,6 +1523,13 @@ def main(cfg_path, out_mp4):
         lines = ["0:00 ಈ ವಿಶೇಷದಲ್ಲಿ"] + [f"{fm(st_ + sh_)} {h_}" for st_, h_ in ch_]
         open(os.path.splitext(out_mp4)[0] + "_chapters.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")
         print("YouTube chapters:", len(lines), flush=True)
+    try:   # story start/end times in the final video (Reel cutting needs them; Vijay 23 Dec 2026)
+        try: sh2_ = float(open(os.path.join(work, "opener_shift.txt")).read())
+        except Exception: sh2_ = 0.0
+        _st = [(k_, st_, ln_, d_) for k_, st_, ln_, d_ in tl if k_ == "story"]
+        open(os.path.splitext(out_mp4)[0] + "_story_times.txt", "w", encoding="utf-8").write("\n".join(
+            f"{d_ + 1}\t{st_ + sh2_:.2f}\t{st_ + ln_ + sh2_:.2f}\t{cfg['stories'][d_].get('headline', '')}" for k_, st_, ln_, d_ in _st) + "\n")
+    except Exception as e_: print("story_times skipped:", e_)
     if os.environ.get("VN_SHORTS", "1") == "0":
         print("done", out_mp4, f"{total:.1f}s"); return
     try:   # vertical YouTube Short of the top stories (uploaded by the scheduled task)

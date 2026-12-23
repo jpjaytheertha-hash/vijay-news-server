@@ -225,5 +225,5 @@ jobs:
           # "kannada-qc" only. It reaches the live stream (release kannada-live) only when the
           # "Kannada promote to live" workflow is run after the frame + intro QC has passed.
           gh release view "$QC_REL" > /dev/null 2>&1 || gh release create "$QC_REL" --title "VNN Kannada – waiting for QC" --notes "New render waiting for QC. NOT on air. Run the 'Kannada promote to live' workflow after QC passes." --latest=false
-          gh release upload "$QC_REL" bulletin.mp4 status.txt $(ls short_*.mp4 2>/dev/null) --clobber
+          gh release upload "$QC_REL" bulletin.mp4 status.txt $(ls bulletin_story_times.txt 2>/dev/null) $(ls short_*.mp4 2>/dev/null) --clobber
           echo "### Rendered – waiting for QC (release kannada-qc, NOT on air yet)" >> $GITHUB_STEP_SUMMARY; cat status.txt >> $GITHUB_STEP_SUMMARY
