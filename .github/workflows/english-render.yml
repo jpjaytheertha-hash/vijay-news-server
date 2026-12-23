@@ -18,9 +18,9 @@ on:
         type: boolean
         default: false
       voice:
-        description: 'puck (Google voice VN_GEMINI_VOICE – Kore, default; backup Sarvam Ritu, then Neerja), sarvam (Ritu; backup Google), gemini or edge'
+        description: 'edge = Microsoft Prabhat (male en-IN), DEFAULT since 23 Dec 2026 (Vijay chose it); puck / gemini = Google Gemini (blocked while the AI Studio spend cap is reached); sarvam'
         type: string
-        default: 'puck'
+        default: 'edge'
 concurrency:
   group: english-render-${{ github.ref_name }}   # a branch test render never holds up the live renders
   cancel-in-progress: false
