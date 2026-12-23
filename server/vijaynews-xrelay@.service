@@ -1,0 +1,13 @@
+[Unit]
+Description=Vijay News %i - X livestream relay (copies the encoder feed to X, isolated from YouTube)
+After=network-online.target vijaynews-stream@%i.service
+
+[Service]
+User=ubuntu
+ExecStart=/home/ubuntu/vijay-news-server/server/x_local_relay.sh %i
+Restart=always
+RestartSec=10
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

@@ -54,9 +54,15 @@ SIDES=""
 for SF in "$XFILE" "$FBFILE"; do
   if [ -s "$SF" ]; then
     SU="$(sed -n 1p "$SF" | tr -d '\r')"; SK="$(sed -n 2p "$SF" | tr -d '\r')"
-    SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore:use_fifo=1:fifo_options=drop_pkts_on_overflow=1\\:attempt_recovery=1\\:recovery_wait_time=5]${SU%/}/$SK"   # 21 Dec: own FIFO thread, so a hung X/Facebook connection can never stall the YouTube output
+    SIDES+="|[f=flv:flvflags=no_duration_filesize:onfail=ignore:use_fifo=1:fifo_options=drop_pkts_on_overflow=1\\\\:attempt_recovery=1\\\\:recovery_wait_time=5]${SU%/}/$SK"   # 21 Dec: own FIFO thread, so a hung X/Facebook connection can never stall the YouTube output
   fi
 done
+# Vijay, 23 Dec 2026 16:09 ("any alternative so that youtube live doesn't get affected"): X via a LOCAL RELAY. When ~/.vijaynews_<ch>_x_relay exists,
+# the encoder only adds ONE extra output: an MPEG-TS copy on 127.0.0.1 (UDP, own fifo thread, onfail=ignore, drops when nobody reads). A separate service
+# (server/x_local_relay.sh, vijaynews-xrelay@.service) copies that to X WITHOUT re-encoding. If X hangs, only the relay suffers - YouTube never notices.
+# This file is only TESTED FOR EXISTENCE here; the X key inside is read by the relay alone. (Escaping: tee needs \\: twice - tested 23 Dec.)
+XRELAY="$HOME/.vijaynews_${CH:0:2}_x_relay"
+[ -s "$XRELAY" ] && SIDES+="|[f=mpegts:onfail=ignore:use_fifo=1:fifo_options=drop_pkts_on_overflow=1\\\\:attempt_recovery=1\\\\:recovery_wait_time=1]udp://127.0.0.1:${VN_XRELAY_PORT:-23456}?pkt_size=1316"
 set_out() {
   [ "$ING" = backup ] && URL="$URL_B" || URL="$URL_A"
   OUT=(-f flv "$URL")
