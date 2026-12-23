@@ -806,6 +806,65 @@
    ]
   },
   {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Geneva, Switzerland",
+   "icon": "globe",
+   "headline": "UN weather body: record El Niño to peak in January",
+   "headline_spoken": "The UN weather agency says this year's record El Niño will peak in January and stay strong until March.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-23-wmo-el-nino-peak-january",
+   "scope": "common",
+   "sources_checked": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027 (22 Dec); https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong (23 Dec); https://x.com/WMO/status/2135308508992098504 (22 Dec); IMD/PIB 15 Dec (common/research/2026-12-16-imd-el-nino-strongest-1950.md)",
+   "body": "The World Meteorological Organization says this year's exceptional El Niño is likely to peak around January, and stay very strong until March. It is the strongest such event since modern records began in nineteen fifty, with Pacific waters in November more than three degrees above normal. The agency's chief, Celeste Saulo, says twenty twenty-seven is expected to be even warmer than this year, already among the warmest on record. For the Indian subcontinent, above-normal temperatures are forecast from January to March, echoing the India Meteorological Department's warm-winter warning. The agency warns that floods, storms and heat could hit food, water and health well into next year.",
+   "image_query": "El Nino Pacific ocean warming",
+   "image_queries": [
+    "El Nino Pacific ocean warming",
+    "dry cracked land drought"
+   ],
+   "place_query": "",
+   "visual_check": "1 WMO's own animated forecast chart of the El Nino peak (text graphic, textimg). 2 VNN card on the record strength. 3 Celeste Saulo speaking at COP31, WMO's own clip (file video, burned subtitles) on her line. 4 IMD's El Nino media workshop in New Delhi, 15 Dec (file photo) on the India / IMD line. 5 WMO's own drought photo from its El Nino release on the impacts line.",
+   "shots": [
+    {
+     "line": "The World Meteorological Organization says",
+     "image": "https://video.twimg.com/ext_tw_video/2135308495364730881/pu/vid/avc1/720x720/aAQI7dirTllDFYUD.mp4",
+     "credit": "WMO (X)",
+     "start": 0,
+     "textimg": true
+    },
+    {
+     "line": "It is the strongest such",
+     "card": {
+      "label": "RECORD EL NIÑO",
+      "title": "Strongest in modern records",
+      "sub": "Pacific waters in November more than three degrees above normal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The agency's chief, Celeste Saulo,",
+     "image": "https://video.twimg.com/amplify_video/2120884184965099520/vid/avc1/1080x1350/_fK17FsE7HpiqbTy.mp4",
+     "credit": "WMO (X) • File video",
+     "start": 2,
+     "textimg": true
+    },
+    {
+     "line": "For the Indian subcontinent, above-normal",
+     "image": "https://pbs.twimg.com/media/HZomp5jaYAAY0TW?format=jpg&name=large",
+     "credit": "India Meteorological Department (X) • File photo"
+    },
+    {
+     "line": "The agency warns that floods,",
+     "image": "https://wmo.int/sites/default/files/2026-12/Thumbnails%20drought%202026.jpg",
+     "credit": "WMO (official website)"
+    }
+   ]
+  },
+  {
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
@@ -953,6 +1012,64 @@
       "label": "NEXT UP",
       "title": "T20 series in Benoni",
       "sub": "Three matches, starting on Boxing Day",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Mumbai, Maharashtra",
+   "icon": "pin",
+   "headline": "Shreyas Iyer to lead India in Zimbabwe ODIs",
+   "headline_spoken": "Shreyas Iyer will captain India in next month's one-day series against Zimbabwe.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-23-india-odi-squad-zimbabwe-iyer",
+   "scope": "common",
+   "sources_checked": "https://x.com/BCCI/status/2135579187776020948 (23 Dec); https://www.icc-cricket.com/news/india-announce-strong-squad-for-home-zimbabwe-odi-series (23 Dec); https://www.newsbytesapp.com/news/sports/bcci-announces-india-s-squad-for-zimbabwe-odis/story (23 Dec)",
+   "body": "Shreyas Iyer will lead India in a three-match one-day series against Zimbabwe next month, with Ishan Kishan as his deputy. Kishan's pick comes a day after his quick-fire forty-one helped India beat Sri Lanka in the first T-twenty in Rajkot. Rohit Sharma and Virat Kohli are in the fifteen-member squad, days after starring in the one-day series win over Sri Lanka. The series opens in Kolkata on the third of January, moves to Hyderabad on the sixth, and ends in Mumbai on the ninth. Mohammed Siraj and Kuldeep Yadav will play only the first two games before joining the Border-Gavaskar Trophy camp in Bengaluru, with Harsh Dubey and Anshul Kamboj coming in.",
+   "image_query": "India cricket team ODI squad",
+   "image_queries": [
+    "India cricket team ODI squad",
+    "Indian cricket stadium crowd"
+   ],
+   "place_query": "",
+   "visual_check": "1 BCCI squad poster with Shreyas Iyer (textimg) on the captaincy line. 2 BCCI photo of Ishan Kishan batting in Rajkot, 22 Dec, on his line. 3 BCCI clip of Rohit Sharma at the Player of the Series presentation, 19 Dec, on the Rohit-Kohli line. 4 BCCI clip of Virat Kohli raising his bat to the Ahmedabad crowd after his hundred, 19 Dec, on the schedule line (Kohli named in the sentence before). 5 VNN card on the Siraj/Kuldeep change for the third match.",
+   "shots": [
+    {
+     "line": "Shreyas Iyer will lead India",
+     "image": "https://pbs.twimg.com/media/HaMZqv2a8AAIh8n?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
+    },
+    {
+     "line": "Kishan's pick comes a day",
+     "image": "https://pbs.twimg.com/media/HaJ71HLbkAACgJZ?format=jpg&name=large",
+     "credit": "BCCI (X)"
+    },
+    {
+     "line": "Rohit Sharma and Virat Kohli",
+     "image": "https://video.twimg.com/amplify_video/2134330776821039104/vid/avc1/1920x1080/z9Oa0xnijMyqJhax.mp4",
+     "credit": "BCCI (X)",
+     "start": 15
+    },
+    {
+     "line": "The series opens in Kolkata",
+     "image": "https://video.twimg.com/amplify_video/2134316599687753728/vid/avc1/1920x1080/m-T2W4eMAnTXRd3y.mp4",
+     "credit": "BCCI (X)",
+     "start": 0
+    },
+    {
+     "line": "Mohammed Siraj and Kuldeep Yadav",
+     "card": {
+      "label": "THIRD ODI CHANGE",
+      "title": "Harsh Dubey, Anshul Kamboj in",
+      "sub": "Siraj and Kuldeep join the Border-Gavaskar Trophy camp in Bengaluru",
       "facts": []
      },
      "credit": "VNN Graphics"
