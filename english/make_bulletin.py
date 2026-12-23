@@ -854,16 +854,15 @@ def main(cfg_path, out_mp4):
             put(reps * fade, st + _ld, float(os.environ.get("VN_BED", "0.18")))
         if kind == "story" and cfg["stories"][d].get("_lead_audio") is not None:
             put(cfg["stories"][d]["_lead_audio"], st + 0.1, float(os.environ.get("VN_LEAD_GAIN", "1.0")))
-    # Vijay, 19 Dec 2026 15:16: "the background BGM music is not coming from bulletin pointers, when 1 by 1 comes during the
-    # headline callouts" – every headline used to restart its own bed (0.4 s fade in/out each, 0.18 gain = 20 dB under the
-    # voice), so the music pulsed off between pointers and was barely audible. Now ONE continuous bed runs under the whole
-    # headline block (intro line + every pointer), at VN_BED_ROLL (default 0.85 – the 0.32 render of 19 Dec 16:45 measured -36 dB under the voice, still inaudible), fading only at its two ends.
-    _hb = [(st, ln) for k, st, ln, d in tl if k in ("list", "roll")]
-    if _hb:
-        _h0 = _hb[0][0]; _h1 = max(a + b for a, b in _hb); n = int((_h1 - _h0) * SR)
-        reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
-        fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.8 * SR))[:, None]
-        put(reps * fade, _h0, float(os.environ.get("VN_BED_ROLL", "0.85")))
+    # Vijay, 23 Dec 2026 10:17: "background music during bulletin highlights error - check how kannada channel does this and do
+    # the same way". The 19 Dec "one continuous bed at 0.85" experiment is gone. Headline block = EXACTLY the Kannada channel's
+    # way (kannada/make_bulletin.py): every list card and every headline pointer carries its OWN looped bed, 0.4 s fades at both
+    # ends, gain VN_BED_HL (default 0.24, same as Kannada's VN_BED) and x0.7 under a headline pointer ("roll").
+    for kind, st, ln, d in tl:
+        if kind in ("list", "roll"):
+            n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
+            fade = np.minimum(1, np.minimum(np.arange(n), n - np.arange(n)) / (0.4 * SR))[:, None]
+            put(reps * fade, st, float(os.environ.get("VN_BED_HL", "0.24")) * (0.7 if kind == "roll" else 1.0))
     # the outro (7.5 s) ends exactly where the end card's signature starts – it used to run 0.5 s into it (overlap)
     put(outro_m, CLOSE[1] + CLOSE[2] - len(outro_m) / SR, 0.9)
     for kind, st, ln, d in tl:

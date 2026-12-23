@@ -349,3 +349,8 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 
 ## 23 Dec 2026 - NO OUTLET NAMES IN ANY CAPTION (Vijay, 5th complaint) - MECHANICAL CHECK
 No caption, description, card text or credit line (YouTube, Facebook, Instagram, X) may name any TV channel, newspaper, agency or news/entertainment site (TV9, Vishwavani, ANI, PTI ...). Only exception: for Bigg Boss / Colors Kannada show content the show's own channel "Colors Kannada" may be named as the programme source ("ಮಾಹಿತಿ: ಕಲರ್ಸ್ ಕನ್ನಡ"). Never write any other "ಮಾಹಿತಿ/ಮೂಲ/Source/Info/Via" line. Before EVERY post run `python3 common/caption_guard.py -f <caption file>`; post only if it prints CAPTION GUARD OK.
+
+## Headline-block BGM = the KANNADA way (Vijay, 23 Dec 2026 10:17: "background music during bulletin highlights error - check how kannada channel does this and do the same way")
+- English now mixes the headline block exactly like kannada/make_bulletin.py: every "Top Stories" list card and every headline pointer carries its OWN looped brand bed (audio2/bed.wav), 0.4 s fades at both ends, gain 0.24 (`VN_BED_HL`) and x0.7 under a pointer. The 19 Dec "one continuous bed at 0.85 (VN_BED_ROLL)" experiment is removed.
+- Unchanged on purpose: the pointer gets only the short sting whoosh (roll_m), not the full sting (3 Dec "cool" glitch rule). If Vijay wants the full sting like Kannada, change `put(roll_m, st - 0.3, 0.5)` to `put(sting_m, st - 0.62, 0.55)`.
+- Check after the next render: headline block music audible under the voice, no pulsing/click at pointer joins.
