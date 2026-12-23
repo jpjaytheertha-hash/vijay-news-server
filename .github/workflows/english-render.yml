@@ -47,7 +47,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0 libfribidi0 > /dev/null && pip install -q -r requirements.txt
       - id: v
         run: |
-          if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'gemini' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
+          if [ ! -s bulletin.json ] || [ "${{ inputs.voice || 'edge' }}" != "puck" ]; then echo "chunks=[]" >> $GITHUB_OUTPUT; exit 0; fi
           gh release view english-f5-voice >/dev/null 2>&1 || gh release create english-f5-voice --title "VNN free voice clips" --notes "F5-TTS clips (md5 of text).wav, made by english-features and english-render"
           gh release view english-f5-voice-2 >/dev/null 2>&1 || gh release create english-f5-voice-2 --title "VNN free voice clips 2" --notes "Clips continue here: english-f5-voice reached GitHub's 1000-asset limit (8 Dec 2026)." --latest=false; { gh release view english-f5-voice --json assets -q '.assets[].name'; gh release view english-f5-voice-2 --json assets -q '.assets[].name'; } > have.txt
           C=$(python3 features/f5_voice.py plan have.txt 16 bulletin.json)
@@ -113,7 +113,7 @@ jobs:
       # (paid AI Studio), and only if that fails too by Microsoft Neerja – never two voices in one bulletin.
       # Vijay, 29 Nov 10:30: "try puck first" – Google Puck (paid AI Studio) reads the whole bulletin; if Google fails,
       # the WHOLE bulletin is read by Sarvam Ritu, then Microsoft Neerja.
-      VN_TTS: ${{ inputs.voice || 'gemini' }}
+      VN_TTS: ${{ inputs.voice || 'edge' }}
       VN_SARVAM_MODEL: bulbul:v3
       VN_SARVAM_VOICE: ritu   # Vijay, 29 Nov 10:20: "go with ritu" (female – matches the female AI presenter)
       VN_SARVAM_PACE: '1.05'   # same pace as the sample Vijay chose
@@ -124,7 +124,11 @@ jobs:
       # on its own (best, most natural – no 8-story batches cut apart at pauses) with no free-tier waits.
       VN_BODY_GROUP: '1'
       VN_GEMINI_SLEEP: '2'
-      VN_VOICE: en-IN-NeerjaExpressiveNeural   # Vijay, 28 Nov: chose sample 3
+      # Vijay, 23 Dec 2026 18:31: Gemini was blocked by the project's monthly spend cap (the bulletin kept falling back to Neerja = "AI voice"). Vijay listened to four Indian-English samples and
+      # chose no. 2 = Microsoft Prabhat (male), rate +8%, pitch -2 Hz. It needs no key and has no spend cap. To go back to Gemini Fenrir: run the render with voice=gemini (after the cap is lifted).
+      VN_VOICE: en-IN-PrabhatNeural
+      VN_RATE: '+8%'
+      VN_PITCH: '-2Hz'
       VN_VBITRATE: '8000'   # 29 Nov: 12 Mbps made a 26-min bulletin 2.3 GB – over GitHub's 2 GB release limit, so it was not published. 8 Mbps: 30 min = 1.8 GB
       GH_TOKEN: ${{ github.token }}
       # Any branch other than main renders into the private test release vnn-test-english – never on air.
@@ -177,7 +181,7 @@ jobs:
           if [ "${{ inputs.promo }}" != "true" ] && [ -z "$OLD" ] && gh release download english-promos-locked -p promo.mp4 -O promo.mp4 2>/dev/null && [ -s promo.mp4 ]; then
             echo "promo: restored the LOCKED copy (not re-made)"; echo locked > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
           elif [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
-            VN_TTS=gemini python3 promo.py promo.mp4 2>&1 | tail -3
+            VN_TTS=edge python3 promo.py promo.mp4 2>&1 | tail -3
             # a promo that cannot be voiced must never hold up the bulletin: the last good promo stays on air
             if [ -s promo.mp4 ]; then echo "$STAMP" > promo_stamp.txt; gh release upload "$REL" promo.mp4 promo_stamp.txt --clobber
             else echo "::warning::promo not re-made (voice unavailable) – the previous promo stays on air"; fi
@@ -191,7 +195,7 @@ jobs:
           if [ "${{ inputs.promo }}" != "true" ] && [ -z "$OLD" ] && gh release download english-promos-locked -p promo2.mp4 -O promo2.mp4 2>/dev/null && [ -s promo2.mp4 ]; then
             echo "promo2: restored the LOCKED copy (not re-made)"; echo locked > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber
           elif [ "${{ inputs.promo }}" = "true" ] || [ -z "$OLD" ]; then
-            VN_TTS=gemini python3 promo2.py promo2.mp4 2>&1 | tail -4
+            VN_TTS=edge python3 promo2.py promo2.mp4 2>&1 | tail -4
             if [ -s promo2.mp4 ]; then echo "$STAMP" > promo2_stamp.txt; gh release upload "$REL" promo2.mp4 promo2_stamp.txt --clobber; fi
           else echo "promo2 unchanged"; fi
       - name: Earthen Hues wish card clip (played once per ~30-min cycle by the stream server)
@@ -206,7 +210,7 @@ jobs:
       - name: Free human voice clips (F5 clone of the English Puck) – used only when ALL are there
         run: |
           [ -s bulletin.json ] || exit 0
-          if [ "${{ inputs.voice || 'gemini' }}" = "puck" ]; then
+          if [ "${{ inputs.voice || 'edge' }}" = "puck" ]; then
             mkdir -p features/prevoiced
             python3 features/f5_voice.py need bulletin.json > need.txt
             { gh release download english-f5-voice -p '*.wav' -D features/prevoiced --skip-existing; gh release download english-f5-voice-2 -p '*.wav' -D features/prevoiced --skip-existing; } || true

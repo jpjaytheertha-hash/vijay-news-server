@@ -363,3 +363,9 @@ Common sense first: if a story says Stalin called a meeting, Stalin must appear 
 - Cause: `english/vertical.py story` replaced the bulletin's own headline overlay for the first 4.3 s (`VNN_HEADLINE_SECS`) with ONE frozen frame, so every reel began as a still photo and the video only started at 4.3 s.
 - Fix: the opening is now the same story's footage PLAYING (the clean stretch from t0+4.5 s, cropped like before) under the headline text; `VNN_OPEN_VIDEO=0` = old frozen frame. Tested on a moving test source: frames at 0.4 / 2.0 / 3.8 s all differ (old mode: identical).
 - Every reel/Short/FB reel must show moving video from frame 1; check frames at 0.5 s and 2 s before posting. A story whose only picture is a still photo can't move - use its official video if any exists.
+
+## NEWS VOICE CHANGED: Microsoft Prabhat (male, Indian English), rate +8%, pitch -2 Hz (Vijay, 23 Dec 2026 18:31 - he listened to 4 samples and chose no. 2)
+- Why: from the 13:53 render the bulletin was read by the Microsoft FALLBACK voice (Neerja) because the Gemini project (gen-lang-client-0685063841, shared with Kannada) hit its AI Studio MONTHLY SPEND CAP (Rs 2,513.95 / 2,500 - all cost is Audio/TTS, about Rs 110/day) - "sounds like AI is reading". All four English Gemini keys are in that one project, so extra keys never helped.
+- Now: `english-render.yml` defaults to VN_TTS=edge, VN_VOICE=en-IN-PrabhatNeural, VN_RATE=+8%, VN_PITCH=-2Hz for the whole bulletin, headlines, wishes and both promos. No key, no cap, no quota. Specials keep their own narrator (Google Puck, `specials_voice.py`) and are blocked by the same cap until it is raised or a new project is used.
+- Go back to Gemini Fenrir only when Vijay asks (cap raised / English in its own project): run the render with voice=gemini, and re-set the promo lines to VN_TTS=gemini.
+- This replaces the 9 Dec "bulletin voice = Gemini Fenrir" rule for as long as Gemini is blocked; ask Vijay before changing the voice again.
