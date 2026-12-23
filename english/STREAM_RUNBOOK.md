@@ -52,3 +52,9 @@ Symptom: the LIVE | date | time strip disappears and comes back (09:16 gone, 12:
 - Back live after: X side output switched off (`mv ~/.vijaynews_en_x_stream{,.off}`) + 180 s gap restart. Two changes at once, so the exact cause is unproven; both are now hardened.
 - Hardening (commit after e3ac3b7): side outputs (X / Facebook) now run through their own FIFO thread (`use_fifo=1`, drop on overflow, auto-recover) so a hung side connection cannot stall YouTube; English watchdog reconnect gap default 90 s -> 180 s (`VN_YT_RECONNECT_GAP`).
 - To re-enable X later: `mv ~/.vijaynews_en_x_stream.off ~/.vijaynews_en_x_stream`, then the safe restart (stop; sleep 180; start). Watch YouTube for an hour.
+
+## 23 Dec 2026 – third offline-with-healthy-encoder day; watchdog now does a FULL service restart (English)
+- Outages with ffmpeg healthy at 1x and YouTube OFFLINE: 21 Dec 02:54 IST, 22 Dec ~09:00 IST, 22 Dec ~23:15 IST. X side output was OFF for the last one, so X is not the only cause.
+- Pattern: the in-process watchdog reconnect (stop ffmpeg, sleep, start ffmpeg inside the same stream.sh) never recovered it (reconnects every ~20 min for hours). Every manual FULL restart (`systemctl stop; sleep 180; systemctl start`) recovered it within ~5 min.
+- Change: for English the watchdog now does stop_stream, sleeps 180 s, then `exit 0`; systemd (Restart=always, RestartSec=15) starts a fresh stream.sh. Log line: "WATCHDOG: full service restart". Expected outage per incident: ~10 min instead of hours.
+- Root cause still unproven (YouTube-side "Preparing stream"/no broadcast state suspected). Next time, BEFORE restarting: YouTube Studio > Go live > Stream: note the status/health text; and grab `grep -E "^2026-12-DD HH" ~/vn-stream/english/stream.log` for the hour before onset.

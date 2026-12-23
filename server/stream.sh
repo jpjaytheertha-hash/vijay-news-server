@@ -682,7 +682,14 @@ while true; do
   elif [ -s "$FBFILE" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt $FB_MAX ]; then
     echo "$(date '+%F %H:%M') 7 h 40 min on air – reconnecting before Facebook's 8-hour limit"; stop_stream; sleep 0.3; start_stream
   elif [ -n "$YT_CH" ] && [ -n "$PID" ] && [ $(( $(date +%s) - ${STARTED:-0} )) -gt "$YT_GRACE" ] && [ $(( $(date +%s) - YT_LAST )) -ge 55 ] && { YT_LAST=$(date +%s); if yt_offline; then YT_BAD=$((YT_BAD+1)); else YT_BAD=0; fi; [ "$YT_BAD" -ge 3 ]; }; then
-    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream; sleep ${VN_YT_RECONNECT_GAP:-$([ "$CH" = english ] && echo 180 || echo 90)}; start_stream
+    echo "$(date '+%F %H:%M') WATCHDOG: ffmpeg is running but YouTube shows the channel OFFLINE for $YT_BAD checks – reconnecting"; YT_BAD=0; stop_stream
+    if [ "$CH" = english ]; then
+      # Vijay, 23 Dec 2026 ("stopping very often, your failure"): English went offline with a healthy encoder on 21, 22 (twice) and 23 Dec. In-process reconnects
+      # (stop_stream; sleep; start_stream) NEVER recovered it (reconnecting every ~20 min for 6-9 h), while a FULL service restart (systemctl stop; 180 s; start) recovered it every
+      # time. So the watchdog now does the full restart itself: stop, 180 s quiet, then EXIT - systemd (Restart=always, RestartSec=15, ExecStartPre git pull) starts a fresh process.
+      echo "$(date '+%F %H:%M') WATCHDOG: full service restart (180 s quiet, then systemd starts a fresh process)"; sleep ${VN_YT_RECONNECT_GAP:-180}; exit 0
+    fi
+    sleep ${VN_YT_RECONNECT_GAP:-90}; start_stream
   elif [ -f "$PROG" ] && [ $(( $(date +%s) - $(stat -c %Y "$PROG") )) -gt 60 ]; then
     echo "$(date '+%F %H:%M') stream stalled – reconnecting"; stop_stream; sleep 2; start_stream
   elif [ "$CH" != kannada ] && [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ -f "$PROG" ] && wd_slow; then
