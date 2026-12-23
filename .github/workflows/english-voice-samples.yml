@@ -26,7 +26,7 @@ jobs:
       ONLY: ${{ inputs.only }}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy edge-tts
       - name: Keys (repository secrets SARVAM_KEY / GEMINI_EN_KEY)
         env:
           SARVAM: ${{ secrets.SARVAM_KEY }}
@@ -40,7 +40,7 @@ jobs:
           if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
           for n in 2 3 4; do v="GEMINI_EN$n"; if [ -n "${!v}" ]; then printf %s "${!v}" > ~/.vijaynews_en_gemini_key$n; fi; done
       - run: |
-          if [ "${{ inputs.engine }}" = "gcloud" ]; then python3 gcloud_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "probe" ]; then python3 tts_probe.py; elif [ "${{ inputs.engine }}" = "anchor" ]; then python3 anchor_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "google" ]; then python3 gemini_samples.py bulletin.json; else python3 sarvam_samples.py bulletin.json; fi
+          if [ "${{ inputs.engine }}" = "edge" ]; then python3 edge_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "gcloud" ]; then python3 gcloud_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "probe" ]; then python3 tts_probe.py; elif [ "${{ inputs.engine }}" = "anchor" ]; then python3 anchor_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "google" ]; then python3 gemini_samples.py bulletin.json; else python3 sarvam_samples.py bulletin.json; fi
       - name: Publish
         run: |
           gh release view english-voice-samples >/dev/null 2>&1 || gh release create english-voice-samples --title "English voice samples (Sarvam)" --notes "Same news text in each candidate voice." --latest=false
