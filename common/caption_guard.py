@@ -27,6 +27,7 @@ OUTLETS_CI = [
 OUTLETS_CS = ["ANI", "PTI", "IANS", "UNI", "AP", "AFP", "TOI", "HT"]   # short acronyms: case-sensitive whole words only
 SOURCE_LINE = re.compile(r"(?im)(?:^|[.!?।\n]|\s[-–—|•·]\s)\s*[\W_]*(ಮಾಹಿತಿ|ಮೂಲ|ಆಧಾರ|ವರದಿ ಕೃಪೆ|ಸುದ್ದಿ ಕೃಪೆ|source|sources|info|information|via|courtesy|credit|credits|reported by|according to|h/t)\s*[:：\-–—]")
 CREDIT_OK = re.compile(r"(?im)^\s*[\W_]*(ಚಿತ್ರ ಕೃಪೆ|ವಿಡಿಯೋ ಕೃಪೆ|photo|video|image|graphics?|ಗ್ರಾಫಿಕ್ಸ್)\s*[:：]")
+COLORS_ONLY = re.compile(r"(?i)\s*(colors\s*kannada|ಕಲರ್ಸ್\s*ಕನ್ನಡ)\s*")
 def check(text):
     bad = []
     low = text.lower()
@@ -36,7 +37,11 @@ def check(text):
         if re.search(rf"(?<![A-Za-z0-9]){o}(?![A-Za-z0-9])", text): bad.append(f"agency/outlet acronym '{o}'")
     for m in SOURCE_LINE.finditer(text):
         st = m.start(1); en = text.find("\n", st); ln = text[st: en if en != -1 else len(text)].strip()
-        bad.append(f"information/source line is not allowed: '{ln[:80]}'")
+        body = ln.split(":",1)[-1] if ":" in ln else ln
+        body = re.sub(r"#\S+|@\S+","",body)
+        if COLORS_ONLY.fullmatch(body.strip(" .,।-–—|")):  # Vijay 23 Dec: only the show's own channel may be named
+            continue
+        bad.append(f"information/source line may name ONLY Colors Kannada (never any TV/news outlet): '{ln[:80]}'")
     return sorted(set(bad))
 if __name__ == "__main__":
     a = sys.argv[1:]
