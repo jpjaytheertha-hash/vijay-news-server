@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       engine:
-        description: 'sarvam or google'
+        description: 'sarvam, google or anchor (4 human-anchor samples)'
         type: string
         default: 'sarvam'
       only:
@@ -36,7 +36,7 @@ jobs:
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; fi
           if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
       - run: |
-          if [ "${{ inputs.engine }}" = "google" ]; then python3 gemini_samples.py bulletin.json; else python3 sarvam_samples.py bulletin.json; fi
+          if [ "${{ inputs.engine }}" = "anchor" ]; then python3 anchor_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "google" ]; then python3 gemini_samples.py bulletin.json; else python3 sarvam_samples.py bulletin.json; fi
       - name: Publish
         run: |
           gh release view english-voice-samples >/dev/null 2>&1 || gh release create english-voice-samples --title "English voice samples (Sarvam)" --notes "Same news text in each candidate voice." --latest=false
