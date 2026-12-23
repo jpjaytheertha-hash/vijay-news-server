@@ -430,7 +430,7 @@ def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, p
             fc = [f"color=c=0x0a1634:s={W}x{H}:r=25[base];[base][0:v]overlay=0:{WIN_Y}:shortest=1[v0]"]
             last = "v0"
             if still:
-                inputs += ["-loop", "1", "-i", still]
+                inputs += (["-i", still] if still.endswith(".mp4") else ["-loop", "1", "-i", still])
                 fc.append(f"[{last}][{n}:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[vs]"); last = "vs"; n += 1; still = None
             zs = zones or []
             low_expr = "+".join(f"between(t,{a:.2f},{b:.2f})" for (a, b), z in zs if z == "low") or "0"
@@ -450,7 +450,7 @@ def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, p
               "[v0][1:v]overlay=0:0:shortest=1[v1]"]
         amap, last, n = "0:a?", "v1", 2
     if still:
-        inputs += ["-loop", "1", "-i", still]
+        inputs += (["-i", still] if still.endswith(".mp4") else ["-loop", "1", "-i", still])
         fc.append(f"[{last}][{n}:v]overlay=0:{WIN_Y}:enable='lt(t,{HEADLINE_SECS})'[v{n}]"); last = f"v{n}"; n += 1
     for (a, b, png) in caps + creds:
         inputs += ["-i", png]
@@ -562,9 +562,19 @@ def main():
         if t1 - t0 > HEADLINE_SECS + 1:          # clean frame instead of the bulletin's own headline overlay
             ts = t0 + HEADLINE_SECS + 0.2; img = _frame(a.src, ts)
             cw, x, _, _, masks, y0 = plan(img) if img is not None else (1920, 0, "", (0, 0), [], 0)
-            still = os.path.join(tdir, "still.png")
-            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ts:.3f}", "-i", a.src, "-frames:v", "1",
-                 "-filter_complex", f"[0:v]{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]", still])
+            # Vijay, 23 Dec 2026 14:46: "in the instagram and facebook reels no video shown ... in the first few seconds it should start with
+            # video playing" - the opening used to be ONE FROZEN FRAME (the headline-free frame at ts) for HEADLINE_SECS, so every reel began
+            # as a still photo. Now the opening is the same story's footage PLAYING: the clean (overlay-free) stretch that starts at ts,
+            # cropped like the still was, shown under the headline template for the first HEADLINE_SECS. (VNN_OPEN_VIDEO=0 = old frozen frame.)
+            if os.environ.get("VNN_OPEN_VIDEO", "1") == "1":
+                still = os.path.join(tdir, "still.mp4")
+                run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ts:.3f}", "-t", f"{HEADLINE_SECS:.2f}", "-i", a.src,
+                     "-filter_complex", f"[0:v]{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]", "-an", "-r", "25",
+                     "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", still])
+            else:
+                still = os.path.join(tdir, "still.png")
+                run(["ffmpeg", "-v", "error", "-y", "-ss", f"{ts:.3f}", "-i", a.src, "-frames:v", "1",
+                     "-filter_complex", f"[0:v]{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]", still])
     else:
         template(a.title, a.chip, a.place, tmpl)
     build(a.src, a.out, tmpl, caps, creds, t0, t1, a.mode, a.endcard, a.cover, pic, still, tmpl_low, zones)
