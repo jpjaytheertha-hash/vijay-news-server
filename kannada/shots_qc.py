@@ -54,4 +54,9 @@ if stories:
         vid_fail = True
     else:
         print(f"OK: every story has either a real video ({nvid}/{len(stories)}) or documented proof none exists")
-sys.exit(1 if (bad or vid_fail) else 0)
+# SUBJECT-COVER (Vijay, 23 Dec 2026 11:55): every named person must be shown - common/subject_cover.py
+import subject_cover as _sc
+_sub = _sc.check(stories)
+for _n, _k, _h in _sub:
+    print(f"FAIL story {_n}: {_k} is named in the headline/first sentences but no shot shows them - add that person's own official photo/video (credit = their account) or declare it with shots[].shows = [\"{_k}\"] when they really are on screen  [{_h}]")
+sys.exit(1 if (bad or vid_fail or _sub) else 0)

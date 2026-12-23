@@ -417,6 +417,11 @@ if _vis:
     open("story_audit.md", "w").write("\n".join(["# Story audit", ""] + _rows) + "\n")
 else: Wn("AUDIT: no LINEVIS lines in the render log – per-line picture sources not audited")
 
+# SUBJECT-COVER (Vijay, 23 Dec 2026 11:55): every named person must be shown - common/subject_cover.py
+import subject_cover as _sc
+for _n, _k, _h in _sc.check(stories):
+    F(f"story {_n}: {_k} is named in the headline/first sentences but no shot shows them - add that person's own official photo/video (credit = their account) or declare shots[].shows=[\"{_k}\"] when they really are on screen [{_h}]")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]
