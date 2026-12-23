@@ -86,7 +86,7 @@
     "Rahul Gandhi Asansol"
    ],
    "place_query": "",
-   "visual_check": "1: Union Minister G Kishan Reddy's own clip of his Rajya Sabha statement on the Chinakuri accident – fits the Centre promising action; 2: Kishan Reddy at his desk in an online review with West Bengal officials during the session – fits his statement line; 3-6: VNN cards with body facts (Rahul Gandhi's claims, visit, aid, rescue).",
+   "visual_check": "1: Union Minister G Kishan Reddy's own clip of his Rajya Sabha statement on the Chinakuri accident – fits the Centre promising action; 2: Kishan Reddy at his desk in an online review with West Bengal officials during the session – fits his statement line; 3-6: VNN cards with body facts (Rahul Gandhi's claims, visit, aid, rescue). Rahul Gandhi line: his own X video (17 Dec file, speaking to camera) replaces the card.",
    "shots": [
     {
      "line": "The Centre has promised",
@@ -101,13 +101,12 @@
     },
     {
      "line": "Rahul Gandhi says forty-two",
-     "card": {
-      "label": "RAHUL GANDHI",
-      "title": "'Not just an accident'",
-      "sub": "Says forty-two dead and twenty still missing",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-23/rahulgandhi_x_file_17dec.mp4",
+     "credit": "Rahul Gandhi (X) • File video",
+     "start": 0,
+     "shows": [
+      "Rahul Gandhi"
+     ]
     },
     {
      "line": "He is due in",
@@ -452,6 +451,65 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Tambaram, Tamil Nadu",
+   "icon": "pin",
+   "headline": "IAF inducts home-made Ankur trainer aircraft",
+   "headline_spoken": "The Indian Air Force has inducted Ankur, its new home-made trainer aircraft.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-20-iaf-htt40-ankur-induction",
+   "scope": "common",
+   "sources_checked": "https://www.deccanherald.com/india/iaf-inducts-indigenous-htt-40-basic-trainer-aircraft-named-ankur-4263454 (22 Dec); https://www.ssbcrack.com/2026/12/air-chief-marshal-ashutosh-dixit-inducts-indigenous-htt-40-ankur-basic-trainer-aircraft-at-tambaram.html (22 Dec); https://x.com/IAF_MCC/status/2135355413143101682; https://x.com/PIB_India/status/2135343746363666789",
+   "body": "The Indian Air Force has inducted its new home-made basic trainer, the H T T forty named Ankur, at Air Force Station Tambaram near Chennai. Chief of the Air Staff, Air Chief Marshal Ashutosh Dixit, led the induction ceremony. He said combat readiness begins in basic flying training. Built by Hindustan Aeronautics Limited, the trainer has a glass cockpit and a top speed of about four hundred and fifty kilometres an hour. The Air Force has ordered seventy for about six thousand eight hundred crore rupees, and around sixty per cent of each plane is made in India. Ankur will replace the Swiss-made Pilatus trainers for young pilots.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "visual_check": "1 Ministry of Defence file video of the HTT-40 flying (HAL watermark in part) on the induction line. 2 IAF photo of the Chief of the Air Staff at the lectern on his line. 3 IAF photo of a pilot in the Ankur cockpit on the training line. 4 IAF photo of a pilot boarding the red-and-white HTT-40 on the features line. 5 HAL photo of two Ankurs with officials on the tarmac on the order line. 6 IAF photo of three Ankurs flying past over a water salute on the replacement line. No stock.",
+   "shots": [
+    {
+     "line": "The Indian Air Force",
+     "image": "https://video.twimg.com/ext_tw_video/1588887721107283968/pu/vid/1280x720/VYtKBbQK3tQ64apI.mp4",
+     "credit": "Ministry of Defence (X) • File video",
+     "start": 14
+    },
+    {
+     "line": "Chief of the Air",
+     "image": "https://pbs.twimg.com/media/HaJOYHpbwAEJQx_?format=jpg&name=large",
+     "credit": "Indian Air Force (X)",
+     "shows": [
+      "Ashutosh Dixit"
+     ]
+    },
+    {
+     "line": "He said combat readiness",
+     "image": "https://pbs.twimg.com/media/HaJOahYaQAAhNgy?format=jpg&name=large",
+     "credit": "Indian Air Force (X)"
+    },
+    {
+     "line": "Built by Hindustan Aeronautics",
+     "image": "https://pbs.twimg.com/media/HaJOZs0b0AAHkvQ?format=jpg&name=large",
+     "credit": "Indian Air Force (X)"
+    },
+    {
+     "line": "The Air Force has",
+     "image": "https://pbs.twimg.com/media/HaJWsU2acAA4XGB?format=jpg&name=large",
+     "credit": "HAL (X)"
+    },
+    {
+     "line": "Ankur will replace the",
+     "image": "https://pbs.twimg.com/media/HaJObXPb0AAeMe4?format=jpg&name=large",
+     "credit": "Indian Air Force (X)"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
    "icon": "thermo",
    "headline": "Rain, snow by Christmas as fresh weather system nears",
@@ -530,75 +588,54 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
-   "icon": "pin",
-   "headline": "Azim Premji wins 2026 Indira Gandhi Peace Prize",
-   "headline_spoken": "Wipro founder Azim Premji has been chosen for the Indira Gandhi Prize for Peace, Disarmament and Development.",
+   "icon": "thermo",
+   "headline": "Dense fog delays 150 flights at Delhi airport",
+   "headline_spoken": "Thick fog has delayed more than one hundred and fifty flights at Delhi airport.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "topic_id": "2026-12-22-azim-premji-indira-gandhi-prize",
+   "topic_id": "2026-12-23-delhi-fog-flights-disrupted",
    "scope": "common",
-   "sources_checked": "https://www.uniindia.com/national/award-azim-premji-indira-gandhi/285871 (UNI, 22 Dec); https://indianopinion.org/azim-premji-named-recipient-of-2026-indira-gandhi-prize (22 Dec); ANI headline 22 Dec (aninews.in, Azim Premji awarded Indira Gandhi Prize 2026)",
-   "body": "Wipro founder Azim Premji has been chosen for the Indira Gandhi Prize for Peace, Disarmament and Development for twenty twenty-six. The Indira Gandhi Memorial Trust announced the award in New Delhi yesterday. An international jury chaired by former National Security Adviser Shivshankar Menon picked him for his work in ethical business, philanthropy and nation-building. Mr Premji took over Wipro in the late nineteen-sixties and turned a cooking oil company into a global information technology firm. In two thousand one he set up the Azim Premji Foundation, which works with government schools and on health and livelihoods across India. The prize carries one crore rupees and a citation.",
-   "image_query": "Azim Premji",
+   "sources_checked": "https://ianslive.in/poor-visibility-disrupts-delhi-airport-operations-airlines-issue-advisories--20261223122053 (23 Dec); https://www.oneindia.com/new-delhi/flight-operations-hit-due-to-low-visibility-in-delhi-over-150-flights-delayed-20-cancelled-airlin-8297653.html (23 Dec); https://x.com/DelhiAirport/status/2135572102657007970; https://x.com/airindia/status/2135576600301425043; https://x.com/Indiametdept/status/2135612204313706785",
+   "body": "Thick fog disrupted flights at Delhi's Indira Gandhi International Airport this morning, with more than one hundred and fifty flights delayed and over twenty cancelled. The airport switched to low-visibility procedures and asked travellers to check with their airlines before setting out. Air India said the poor visibility had hit operations for all airlines, while IndiGo and Akasa Air also warned of delays across their networks. The weather office recorded zero visibility at Amritsar, Ludhiana, Moradabad, Ayodhya and Gorakhpur early in the day. For Delhi, it expects moderate fog in many places and dense fog in isolated pockets in the mornings, with day temperatures of twenty-one to twenty-three degrees.",
+   "image_query": "dense fog highway india",
    "image_queries": [
-    "Azim Premji",
-    "Azim Premji Foundation school"
+    "dense fog highway india",
+    "delhi airport terminal"
    ],
    "place_query": "",
-   "no_official": "X search since 21 Dec: @AzimPremjiFdn, @Wipro, @azimpremjiuniv - no post on the prize and no video of any orientation of Azim Premji or the award; Indira Gandhi Memorial Trust has no X account. Foundation's own Social Startups clips carry ad text (apply now, phone number) so they are not used. Photos: Wikimedia Commons (World Economic Forum, CC BY-SA; PIB/PMO GODL) as file photos.",
-   "visual_check": "1 Commons/WEF file photo: Azim Premji speaking at the World Economic Forum (named person on his line); 2-3 VNN cards (trust announcement, jury); 4 PIB file photo via Commons: Azim Premji in a meeting in New Delhi (Premji's career line); 5-6 VNN cards (foundation, prize).",
+   "visual_check": "1 IMD fog alert video (vehicles in thick fog on a road, IMD warning band, 18 Dec file) on the fog line. 2 Delhi Airport advisory card 08:15 (low-visibility procedures) on the airport line. 3 Delhi Airport advisory card 08:30 (operations may be disrupted) on the airlines line. 4 IMD visibility map 23 Dec listing Amritsar, Ludhiana, Moradabad, Ayodhya, Gorakhpur 0 m on that line. 5 IMD Delhi district nowcast 23 Dec on the Delhi forecast line. No stock.",
    "shots": [
     {
-     "line": "Wipro founder Azim Premji",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg/1280px-Azim_H._Premji_World_Economic_Forum_2013.jpg",
-     "credit": "World Economic Forum via Wikimedia Commons • File photo"
+     "line": "Thick fog disrupted flights",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-23/imd_dense_fog_alert_18dec.mp4",
+     "credit": "India Meteorological Department (X) • File video",
+     "start": 0
     },
     {
-     "line": "The Indira Gandhi Memorial",
-     "card": {
-      "label": "ANNOUNCED IN NEW DELHI",
-      "title": "Indira Gandhi Prize 2026",
-      "sub": "For Peace, Disarmament and Development",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "The airport switched to",
+     "image": "https://pbs.twimg.com/media/HaMPRKqasAAkk6S?format=jpg&name=large",
+     "credit": "Delhi Airport (X)",
+     "textimg": true
     },
     {
-     "line": "An international jury chaired",
-     "card": {
-      "label": "JURY CHAIR: SHIVSHANKAR MENON",
-      "title": "Ethical business and philanthropy",
-      "sub": "Cited for work in nation-building",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Air India said the",
+     "image": "https://pbs.twimg.com/media/HaMTgQ7a0AAIGIP?format=jpg&name=large",
+     "credit": "Delhi Airport (X)",
+     "textimg": true
     },
     {
-     "line": "Mr Premji took over",
-     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Wipro_Chairman_Azim_Premji_meets_Prime_Minister_Modi.jpg/1280px-Wipro_Chairman_Azim_Premji_meets_Prime_Minister_Modi.jpg",
-     "credit": "PIB via Wikimedia Commons • File photo"
+     "line": "The weather office recorded",
+     "image": "https://pbs.twimg.com/media/HaM3lmNbUAA9Lyg?format=jpg&name=large",
+     "credit": "India Meteorological Department (X)",
+     "textimg": true
     },
     {
-     "line": "In two thousand one",
-     "card": {
-      "label": "SINCE 2001",
-      "title": "Azim Premji Foundation",
-      "sub": "Government schools, health and livelihoods across India",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The prize carries one",
-     "card": {
-      "label": "THE PRIZE",
-      "title": "One crore rupees",
-      "sub": "And a citation",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "For Delhi, it expects",
+     "image": "https://pbs.twimg.com/media/HaMD3D8bsAACS-G?format=jpg&name=large",
+     "credit": "India Meteorological Department (X)",
+     "textimg": true
     }
    ]
   },
@@ -690,7 +727,7 @@
     "Ukraine holiday ceasefire"
    ],
    "place_query": "",
-   "visual_check": "1: Zelensky's own clip thanking negotiators for the prisoner exchange – fits the call/truce opener. 2: Zelensky at his desk, photo posted with his note on the Trump call – fits the prisoner-exchange hope. 3: Zelensky addressing ambassadors on Diplomatic Service Day (same day) – fits his thanks to negotiating teams. 4: Zelensky at podium, photo from his air-defence priorities post – fits interceptor line. 5: VNN card on the missile. 6: Zelensky's ambassadors-meeting video – general closing shot of the president.",
+   "visual_check": "1: Zelensky's own clip thanking negotiators for the prisoner exchange – fits the call/truce opener. 2: Zelensky at his desk, photo posted with his note on the Trump call – fits the prisoner-exchange hope. 3: Zelensky addressing ambassadors on Diplomatic Service Day (same day) – fits his thanks to negotiating teams. 4: Zelensky at podium, photo from his air-defence priorities post – fits interceptor line. 5: VNN card on the missile. 6: Zelensky's ambassadors-meeting video – general closing shot of the president. Negotiators line: White House clip of President Trump at Mar-a-Lago (from 20 s, Trump on screen) so the person he spoke to is shown.",
    "shots": [
     {
      "line": "Ukraine's President Volodymyr Zelensky has",
@@ -705,8 +742,12 @@
     },
     {
      "line": "He thanked the American and",
-     "image": "https://pbs.twimg.com/media/HaJgc37WAAAFPd7.jpg?name=large",
-     "credit": "Volodymyr Zelenskyy (X)"
+     "image": "https://video.twimg.com/amplify_video/2135497339443851264/vid/avc1/1280x720/WXGnn1YlAqTPAuNq.mp4",
+     "credit": "The White House (X) • File video",
+     "start": 20,
+     "shows": [
+      "Donald Trump"
+     ]
     },
     {
      "line": "He also says a new",
@@ -1208,6 +1249,81 @@
   {
    "section": "Cinema News",
    "tag": "CINEMA",
+   "place": "Carmel, California, USA",
+   "icon": "globe",
+   "headline": "Hollywood legend Clint Eastwood dies at 96",
+   "headline_spoken": "Hollywood legend Clint Eastwood has died at the age of ninety-six.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-23-clint-eastwood-dies-96",
+   "scope": "common",
+   "sources_checked": "https://abc7news.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/ (23 Dec); https://screenrant.com/clint-eastwood-death-obituary/ (23 Dec); https://x.com/warnerbros/status/2135567822252302664; https://x.com/TheAcademy/status/2135626586686640351",
+   "body": "Hollywood legend Clint Eastwood has died at the age of ninety-six. A family spokesperson said he passed away at his home in Carmel, California. He rose to fame in Westerns and as the tough detective Dirty Harry, before becoming one of cinema's most respected directors. His films Unforgiven and Million Dollar Baby each won the Oscars for best picture and best director. He kept working well into his nineties, directing forty films, the last of them the courtroom drama Juror Number Two. Warner Bros., his studio home for more than half a century, said its lot would never be the same without him.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "visual_check": "Obituary: official pictures only, no stock. 1 Warner Bros Cry Macho featurette (2021 file) from Eastwood speaking on set on the death line. 2 Warner Bros tribute portrait 'Clint Eastwood 1930-2026' on the spokesperson line. 3 Warner Bros card with his early roles incl. Dirty Harry on the fame line. 4 The Academy photo of Eastwood holding two Oscars on the Oscars line. 5 Warner Bros card of his 2014-2024 films incl. Juror #2 on the forty-films line. 6 Warner Bros 'The man with many names' tribute card on the studio line.",
+   "shots": [
+    {
+     "line": "Hollywood legend Clint Eastwood",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-23/warnerbros_crymacho_eastwood_file2021.mp4",
+     "credit": "Warner Bros. (X) • File video",
+     "start": 19,
+     "shows": [
+      "Clint Eastwood"
+     ]
+    },
+    {
+     "line": "A family spokesperson said",
+     "image": "https://pbs.twimg.com/media/HaMO-yuaQAAwaBs?format=jpg&name=large",
+     "credit": "Warner Bros. (X)",
+     "textimg": true,
+     "shows": [
+      "Clint Eastwood"
+     ]
+    },
+    {
+     "line": "He rose to fame",
+     "image": "https://pbs.twimg.com/media/HaMNjpsasAAUUKG?format=jpg&name=large",
+     "credit": "Warner Bros. (X)",
+     "textimg": true,
+     "shows": [
+      "Clint Eastwood"
+     ]
+    },
+    {
+     "line": "His films Unforgiven and",
+     "image": "https://pbs.twimg.com/media/HaNFD2QXcAA2MuR?format=jpg&name=large",
+     "credit": "The Academy (X) • File photo",
+     "shows": [
+      "Clint Eastwood"
+     ]
+    },
+    {
+     "line": "He kept working well",
+     "image": "https://pbs.twimg.com/media/HaMNjpnbcAAv2Iz?format=jpg&name=large",
+     "credit": "Warner Bros. (X)",
+     "textimg": true
+    },
+    {
+     "line": "Warner Bros., his studio",
+     "image": "https://pbs.twimg.com/media/HaMNjphbsAEXqdB?format=jpg&name=large",
+     "credit": "Warner Bros. (X)",
+     "textimg": true,
+     "shows": [
+      "Clint Eastwood"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
    "place": "Los Angeles, United States",
    "icon": "globe",
    "headline": "Avengers: Doomsday crosses one billion dollars in six days",
@@ -1581,82 +1697,6 @@
       "label": "HCLTECH",
       "title": "Raghu Kidambi, HCLTech",
       "sub": "From AI experiments to production",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
-   "place": "New Delhi",
-   "icon": "pin",
-   "headline": "CERT-In flags high-risk flaws in iPhones, Macs",
-   "headline_spoken": "India's cyber security agency, CERT-In, has warned Apple users about high-risk flaws in iPhones, iPads and Macs.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-22-cert-in-apple-high-severity-advisory",
-   "scope": "common",
-   "sources_checked": "https://ianslive.in/apple-iphone-ipad-mac-users-at-risk-as-cert-in-flags-security-flaws--20261222162240 (IANS, 22 Dec); https://cyberupdates365.com/cert-in-iphone-security-warning-2026/ (22 Dec, advisory CIAD-2026-0067 dated 21 Dec); https://www.socialnews.xyz/2026/12/22/apple-iphone-ipad-mac-users-at-risk-as-cert-in-flags-security-flaws/ (22 Dec); Apple Newsroom 27.3 software updates page",
-   "body": "India's cyber security agency, CERT-In, has issued a high-severity warning for users of Apple devices. It says flaws in older software on iPhones, iPads, Macs, Apple Watch, Apple TV and the Vision Pro headset could let attackers take control of a device. Hackers could run their own code, steal personal data or get around security protections, the agency said. The warning covers iPhone and iPad software older than version twenty-seven point three, and older versions of Safari and the Mac systems. Apple has already released fixes. CERT-In has asked users to check their software version and install the latest update right away.",
-   "image_query": "iphone software update",
-   "image_queries": [
-    "iphone software update",
-    "person updating smartphone india"
-   ],
-   "place_query": "",
-   "no_official": "X search since 18 Dec: @IndianCERT, @GoI_MeitY, @Cyberdost, @Apple, @AppleSupport - no post with a video of any orientation about this Apple advisory (CERT-In posted only training and best-practice posters). Apple Newsroom (27.3 software updates page) photos used.",
-   "visual_check": "1 VNN card: CERT-In high-severity warning; 2 Apple Newsroom photo: MacBook, iPhone and Apple Watch on the 27.3 software (the devices named); 3 VNN card on the risks; 4 Apple Newsroom photo: iPhone screen on the new software (versions line); 5-6 VNN cards (fix out, update now).",
-   "shots": [
-    {
-     "line": "India's cyber security agency",
-     "card": {
-      "label": "CERT-IN ADVISORY",
-      "title": "High-severity warning",
-      "sub": "Flaws in several Apple products",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "It says flaws in",
-     "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-hero_big.jpg.large.jpg",
-     "credit": "Apple (official website)"
-    },
-    {
-     "line": "Hackers could run their",
-     "card": {
-      "label": "THE RISK",
-      "title": "Code, data, security",
-      "sub": "Attackers could run code and steal personal data",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The warning covers iPhone",
-     "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-app-intents_inline.jpg.large.jpg",
-     "credit": "Apple (official website)"
-    },
-    {
-     "line": "Apple has already released",
-     "card": {
-      "label": "FIX AVAILABLE",
-      "title": "Apple updates out",
-      "sub": "Latest iPhone, iPad and Mac software",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "CERT-In has asked users",
-     "card": {
-      "label": "WHAT TO DO",
-      "title": "Update now",
-      "sub": "Check your software version and install the latest update",
       "facts": []
      },
      "credit": "VNN Graphics"

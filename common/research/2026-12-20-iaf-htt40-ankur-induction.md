@@ -16,3 +16,10 @@ PIB India (X) post 2134510429569491408, 20 Dec 2026; The Tribune 15 Dec 2026 'In
 - photo https://pbs.twimg.com/media/HSgacMga8AAMnnO?format=jpg&name=large - Rajnath Singh (X), File photo 18 Sep 2026: Rajnath Singh with IAF/HAL officials beside HTT-40 'ANKUR'.
 - photo https://pbs.twimg.com/media/HSgU2F2aoAA8pRD?format=jpg&name=large - SpokespersonMoD (X), File photo 18 Sep: handover certificate ceremony.
 - poster https://pbs.twimg.com/media/HZ9NmdJbkAEuxwA?format=jpg&name=large - PIB India (X), 20 Dec: text card (textimg).
+
+## UPDATE 22 Dec 2026 - INDUCTED (EN 13:21 edition, 23 Dec)
+- 22 Dec: Air Chief Marshal Ashutosh Dixit (CAS) formally inducted the HTT-40 'Ankur' at AFS Tambaram with Air Marshal S Shrinivas, AOC-in-C Training Command; CAS also inaugurated the HTT-40 simulator (Cockpit Procedure Trainer) (Deccan Herald; SSBCrack; IAF X).
+- CAS: operational readiness is built during basic flying training; expects deliveries on schedule, spares/product support with the aircraft, indigenous content rising with each batch (Deccan Herald).
+- Rs 6,828.36 crore contract for 70 aircraft; ~60% indigenous (engine imported); replaces Pilatus PC-7 MkII in Stage-1 training at the Air Force Academy; glass cockpit, zero-zero ejection seats, ~450 km/h, 3+ h endurance (Deccan Herald).
+- Sources: deccanherald.com 22 Dec; ssbcrack.com 22 Dec; IAF (X) 2135355413143101682; PIB India (X) 2135343746363666789; HAL (X) 2135365000713646308.
+- Media 22 Dec (looked at): IAF (X) HaJOYHpbwAEJQx_ (CAS at lectern), HaJOahYaQAAhNgy (pilot in Ankur cockpit), HaJOZs0b0AAHkvQ (pilot boarding Ankur), HaJObXPb0AAeMe4 (three-aircraft flypast over water salute); HAL (X) HaJWsU2acAA4XGB (two Ankurs, officials on tarmac).
