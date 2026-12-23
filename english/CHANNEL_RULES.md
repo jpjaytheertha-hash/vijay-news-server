@@ -346,3 +346,6 @@ No video/clip/frame/audio from a news channel, agency, paper or media account (A
 - Alternative that also works: attach the story's own picture/video natively to the post (X then shows that media, no link card).
 - QC: before pressing Post, look at the composer's card preview: it must show the story's own video/picture, never the vnn.media card. If it shows the vnn.media card, reorder the lines.
 - No change to the vnn.media site is needed for this (its 14 story pages are old static pages and are not what the posts link to).
+
+## 23 Dec 2026 - NO OUTLET NAMES IN ANY CAPTION (Vijay, 5th complaint) - MECHANICAL CHECK
+No caption, description, card text or credit line (YouTube, Facebook, Instagram, X) may name any TV channel, newspaper, agency or news/entertainment site (TV9, Vishwavani, ANI, PTI ...). Only exception: for Bigg Boss / Colors Kannada show content the show's own channel "Colors Kannada" may be named as the programme source ("ಮಾಹಿತಿ: ಕಲರ್ಸ್ ಕನ್ನಡ"). Never write any other "ಮಾಹಿತಿ/ಮೂಲ/Source/Info/Via" line. Before EVERY post run `python3 common/caption_guard.py -f <caption file>`; post only if it prints CAPTION GUARD OK.
