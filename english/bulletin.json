@@ -527,74 +527,145 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Azim Premji wins 2026 Indira Gandhi Peace Prize",
+   "headline_spoken": "Wipro founder Azim Premji has been chosen for the Indira Gandhi Prize for Peace, Disarmament and Development.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-22-azim-premji-indira-gandhi-prize",
+   "scope": "common",
+   "sources_checked": "https://www.uniindia.com/national/award-azim-premji-indira-gandhi/285871 (UNI, 22 Dec); https://indianopinion.org/azim-premji-named-recipient-of-2026-indira-gandhi-prize (22 Dec); ANI headline 22 Dec (aninews.in, Azim Premji awarded Indira Gandhi Prize 2026)",
+   "body": "Wipro founder Azim Premji has been chosen for the Indira Gandhi Prize for Peace, Disarmament and Development for twenty twenty-six. The Indira Gandhi Memorial Trust announced the award in New Delhi yesterday. An international jury chaired by former National Security Adviser Shivshankar Menon picked him for his work in ethical business, philanthropy and nation-building. Mr Premji took over Wipro in the late nineteen-sixties and turned a cooking oil company into a global information technology firm. In two thousand one he set up the Azim Premji Foundation, which works with government schools and on health and livelihoods across India. The prize carries one crore rupees and a citation.",
+   "image_query": "Azim Premji",
+   "image_queries": [
+    "Azim Premji",
+    "Azim Premji Foundation school"
+   ],
+   "place_query": "",
+   "no_official": "X search since 21 Dec: @AzimPremjiFdn, @Wipro, @azimpremjiuniv - no post on the prize and no video of any orientation of Azim Premji or the award; Indira Gandhi Memorial Trust has no X account. Foundation's own Social Startups clips carry ad text (apply now, phone number) so they are not used. Photos: Wikimedia Commons (World Economic Forum, CC BY-SA; PIB/PMO GODL) as file photos.",
+   "visual_check": "1 Commons/WEF file photo: Azim Premji speaking at the World Economic Forum (named person on his line); 2-3 VNN cards (trust announcement, jury); 4 PIB file photo via Commons: Azim Premji in a meeting in New Delhi (Premji's career line); 5-6 VNN cards (foundation, prize).",
+   "shots": [
+    {
+     "line": "Wipro founder Azim Premji",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Azim_H._Premji_World_Economic_Forum_2013.jpg/1280px-Azim_H._Premji_World_Economic_Forum_2013.jpg",
+     "credit": "World Economic Forum via Wikimedia Commons • File photo"
+    },
+    {
+     "line": "The Indira Gandhi Memorial",
+     "card": {
+      "label": "ANNOUNCED IN NEW DELHI",
+      "title": "Indira Gandhi Prize 2026",
+      "sub": "For Peace, Disarmament and Development",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "An international jury chaired",
+     "card": {
+      "label": "JURY CHAIR: SHIVSHANKAR MENON",
+      "title": "Ethical business and philanthropy",
+      "sub": "Cited for work in nation-building",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Mr Premji took over",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Wipro_Chairman_Azim_Premji_meets_Prime_Minister_Modi.jpg/1280px-Wipro_Chairman_Azim_Premji_meets_Prime_Minister_Modi.jpg",
+     "credit": "PIB via Wikimedia Commons • File photo"
+    },
+    {
+     "line": "In two thousand one",
+     "card": {
+      "label": "SINCE 2001",
+      "title": "Azim Premji Foundation",
+      "sub": "Government schools, health and livelihoods across India",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The prize carries one",
+     "card": {
+      "label": "THE PRIZE",
+      "title": "One crore rupees",
+      "sub": "And a citation",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "West Palm Beach, United States",
    "icon": "globe",
-   "headline": "Trump welcomes Israel's new PM Eisenkot at Mar-a-Lago",
-   "headline_spoken": "President Donald Trump has welcomed Israel's new Prime Minister Gadi Eisenkot for their first talks.",
+   "headline": "Trump: no immediate plan for new strikes on Iran",
+   "headline_spoken": "After his first talks with Israel's new Prime Minister Gadi Eisenkot, President Donald Trump says there is no immediate plan for new military action against Iran.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-23-trump-eisenkot-first-talks",
    "scope": "own",
-   "sources_checked": "https://www.i24news.tv/en/news/israel/diplomacy/artc-trump-eisenkot-meeting-set-for-5pm-pn-tuesday-in-mar-a-lago (22 Dec); https://www.timesofisrael.com/liveblog-december-22-2026/ (22 Dec, liveblog: Eisenkot arriving at Mar-a-Lago); https://mymotherlode.com/news/world/11409065/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news.html (AP, 22 Dec); The White House (X) repost 2135498728924660043 (23 Dec 03:42 IST, Trump welcomes Eisenkot); Israeli PM (X) 2135384742757298641 (landing in Florida)",
-   "body": "President Donald Trump has welcomed Israel's new Prime Minister Gadi Eisenkot to his Mar-a-Lago resort in Florida for their first face-to-face talks. The closed-door meeting was expected to last about ninety minutes. Israeli officials say Iran tops the agenda, with Mr Eisenkot seeking a common strategy to stop Tehran from gaining nuclear weapons capability. He is also expected to push for faster progress on Mr Trump's twenty-point Gaza peace plan, warning that delays let Hamas regroup. Talks with Lebanon, Syria and Saudi Arabia are also likely to come up. The meeting comes as Iran says it targeted air defence sites in Kuwait, and the Gaza ceasefire remains under strain.",
-   "image_query": "Eisenkot Trump Mar-a-Lago",
+   "sources_checked": "https://www.courthousenews.com/trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new-military-action-against-iran (AP, 23 Dec); https://www.irishexaminer.com/world/arid-41953972.html (23 Dec); https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot (headline); X @IsraeliPM 2135508267669291066 (GPO photos, Mar-a-Lago welcome); X @RapidResponse47 2135520835309809904 (Trump quote; clip is a TV-channel feed, NOT used); The White House (X) 2135498728924660043",
+   "body": "President Donald Trump says there is no immediate plan for new military action against Iran, after his first face-to-face talks with Israel's new Prime Minister Gadi Eisenkot. The two leaders met at Mr Trump's Mar-a-Lago resort in Florida. Mr Trump told reporters they were not looking for anything immediate, and said Iran was doing very poorly, both militarily and economically. He said they also discussed Hamas, Hezbollah, and American plans to move from giving Israel military aid to selling it arms. Mr Eisenkot thanked the President for standing with Israel in war and in peace, and took no questions. The talks come as the Gaza ceasefire remains under strain.",
+   "image_query": "Trump Eisenkot Mar-a-Lago",
    "image_queries": [
-    "Eisenkot Trump Mar-a-Lago",
-    "Gadi Eisenkot Florida"
+    "Trump Eisenkot Mar-a-Lago",
+    "Eisenkot Trump meeting Florida"
    ],
    "place_query": "",
-   "visual_check": "S1 White House (X) video: Trump greets Eisenkot at Mar-a-Lago. S2 Israeli PMO (X) photo: Eisenkot landing in Florida, welcomed by consul. S3 card agenda Iran. S4 Israeli PMO file video: Eisenkot's departure statement. S5-S6 VNN cards from the body.",
+   "visual_check": "1 White House video: Trump welcomes Eisenkot at Mar-a-Lago (fits the talks line); 2 GPO photo via Israeli PM: Trump and Eisenkot on the Mar-a-Lago steps (meeting place); 3-4 VNN cards with Trump's quotes from body; 5 GPO photo: Eisenkot and Trump handshake close-up (Eisenkot thanks the President); 6 Israeli PM file video (Gaza/regional context).",
    "shots": [
     {
-     "line": "President Donald Trump has welcomed",
+     "line": "President Donald Trump says",
      "image": "https://video.twimg.com/amplify_video/2135497339443851264/vid/avc1/1280x720/WXGnn1YlAqTPAuNq.mp4",
      "credit": "The White House (X)",
      "start": 0
     },
     {
-     "line": "The closed-door meeting was expected",
-     "image": "https://pbs.twimg.com/media/HaJpFg3WAAAyG9Z.jpg?name=large",
+     "line": "The two leaders met",
+     "image": "https://pbs.twimg.com/media/HaLZcXxWgAAOA36?format=jpg&name=large",
      "credit": "Israel Prime Minister's Office (X)"
     },
     {
-     "line": "Israeli officials say Iran tops",
+     "line": "Mr Trump told reporters",
      "card": {
-      "label": "TOP AGENDA",
-      "title": "Iran first",
-      "sub": "Common strategy to stop Iran's nuclear weapons capability",
+      "label": "PRESIDENT TRUMP",
+      "title": "'Not looking for anything immediate'",
+      "sub": "Says Iran is doing very poorly, militarily and economically",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "He is also expected to",
+     "line": "He said they also",
+     "card": {
+      "label": "ALSO DISCUSSED",
+      "title": "Hamas, Hezbollah, arms",
+      "sub": "US plan to move from military aid to arms sales for Israel",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Mr Eisenkot thanked the",
+     "image": "https://pbs.twimg.com/media/HaLZctkWwAA2P_n?format=jpg&name=large",
+     "credit": "Israel Prime Minister's Office (X)"
+    },
+    {
+     "line": "The talks come as",
      "image": "https://video.twimg.com/amplify_video/2135161635429826560/vid/avc1/1874x1054/r-jSxOSku3NuVHM5.mp4",
      "credit": "Israel Prime Minister's Office (X) • File video",
      "start": 2
-    },
-    {
-     "line": "Talks with Lebanon, Syria and",
-     "card": {
-      "label": "REGION",
-      "title": "Lebanon, Syria, Saudi Arabia",
-      "sub": "Regional talks also likely to come up",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The meeting comes as Iran",
-     "card": {
-      "label": "BACKDROP",
-      "title": "Gulf tensions",
-      "sub": "Iran says it targeted air defence sites in Kuwait",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
     }
    ]
   },
@@ -1393,6 +1464,82 @@
       "label": "HCLTECH",
       "title": "Raghu Kidambi, HCLTech",
       "sub": "From AI experiments to production",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "CERT-In flags high-risk flaws in iPhones, Macs",
+   "headline_spoken": "India's cyber security agency, CERT-In, has warned Apple users about high-risk flaws in iPhones, iPads and Macs.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-22-cert-in-apple-high-severity-advisory",
+   "scope": "common",
+   "sources_checked": "https://ianslive.in/apple-iphone-ipad-mac-users-at-risk-as-cert-in-flags-security-flaws--20261222162240 (IANS, 22 Dec); https://cyberupdates365.com/cert-in-iphone-security-warning-2026/ (22 Dec, advisory CIAD-2026-0067 dated 21 Dec); https://www.socialnews.xyz/2026/12/22/apple-iphone-ipad-mac-users-at-risk-as-cert-in-flags-security-flaws/ (22 Dec); Apple Newsroom 27.3 software updates page",
+   "body": "India's cyber security agency, CERT-In, has issued a high-severity warning for users of Apple devices. It says flaws in older software on iPhones, iPads, Macs, Apple Watch, Apple TV and the Vision Pro headset could let attackers take control of a device. Hackers could run their own code, steal personal data or get around security protections, the agency said. The warning covers iPhone and iPad software older than version twenty-seven point three, and older versions of Safari and the Mac systems. Apple has already released fixes. CERT-In has asked users to check their software version and install the latest update right away.",
+   "image_query": "iphone software update",
+   "image_queries": [
+    "iphone software update",
+    "person updating smartphone india"
+   ],
+   "place_query": "",
+   "no_official": "X search since 18 Dec: @IndianCERT, @GoI_MeitY, @Cyberdost, @Apple, @AppleSupport - no post with a video of any orientation about this Apple advisory (CERT-In posted only training and best-practice posters). Apple Newsroom (27.3 software updates page) photos used.",
+   "visual_check": "1 VNN card: CERT-In high-severity warning; 2 Apple Newsroom photo: MacBook, iPhone and Apple Watch on the 27.3 software (the devices named); 3 VNN card on the risks; 4 Apple Newsroom photo: iPhone screen on the new software (versions line); 5-6 VNN cards (fix out, update now).",
+   "shots": [
+    {
+     "line": "India's cyber security agency",
+     "card": {
+      "label": "CERT-IN ADVISORY",
+      "title": "High-severity warning",
+      "sub": "Flaws in several Apple products",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It says flaws in",
+     "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-hero_big.jpg.large.jpg",
+     "credit": "Apple (official website)"
+    },
+    {
+     "line": "Hackers could run their",
+     "card": {
+      "label": "THE RISK",
+      "title": "Code, data, security",
+      "sub": "Attackers could run code and steal personal data",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The warning covers iPhone",
+     "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-app-intents_inline.jpg.large.jpg",
+     "credit": "Apple (official website)"
+    },
+    {
+     "line": "Apple has already released",
+     "card": {
+      "label": "FIX AVAILABLE",
+      "title": "Apple updates out",
+      "sub": "Latest iPhone, iPad and Mac software",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "CERT-In has asked users",
+     "card": {
+      "label": "WHAT TO DO",
+      "title": "Update now",
+      "sub": "Check your software version and install the latest update",
       "facts": []
      },
      "credit": "VNN Graphics"
