@@ -31,10 +31,14 @@ jobs:
         env:
           SARVAM: ${{ secrets.SARVAM_KEY }}
           GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          GEMINI_EN2: ${{ secrets.GEMINI_EN_KEY2 }}
+          GEMINI_EN3: ${{ secrets.GEMINI_EN_KEY3 }}
+          GEMINI_EN4: ${{ secrets.GEMINI_EN_KEY4 }}
         run: |
           umask 077
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; fi
           if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
+          for n in 2 3 4; do v="GEMINI_EN$n"; if [ -n "${!v}" ]; then printf %s "${!v}" > ~/.vijaynews_en_gemini_key$n; fi; done
       - run: |
           if [ "${{ inputs.engine }}" = "anchor" ]; then python3 anchor_samples.py bulletin.json; elif [ "${{ inputs.engine }}" = "google" ]; then python3 gemini_samples.py bulletin.json; else python3 sarvam_samples.py bulletin.json; fi
       - name: Publish
