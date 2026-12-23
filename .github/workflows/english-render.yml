@@ -152,12 +152,16 @@ jobs:
           PIXABAY: ${{ secrets.PIXABAY_KEY }}
           GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
           GEMINI_EN2: ${{ secrets.GEMINI_EN_KEY2 }}
+          GEMINI_EN3: ${{ secrets.GEMINI_EN_KEY3 }}
+          GEMINI_EN4: ${{ secrets.GEMINI_EN_KEY4 }}
           SARVAM: ${{ secrets.SARVAM_KEY }}
         run: |
           umask 077
           if [ -n "$PIXABAY" ]; then printf %s "$PIXABAY" > ~/.vijaynews_pixabay_key; else echo "::warning::PIXABAY_KEY secret missing – stories get plain graphics"; fi
           if [ -n "$GEMINI_EN" ]; then printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key; fi
           if [ -n "$GEMINI_EN2" ]; then printf %s "$GEMINI_EN2" > ~/.vijaynews_en_gemini_key2; fi
+          if [ -n "$GEMINI_EN3" ]; then printf %s "$GEMINI_EN3" > ~/.vijaynews_en_gemini_key3; fi
+          if [ -n "$GEMINI_EN4" ]; then printf %s "$GEMINI_EN4" > ~/.vijaynews_en_gemini_key4; fi
           if [ -n "$SARVAM" ]; then printf %s "$SARVAM" > ~/.vijaynews_en_sarvam_key; else echo "::warning::SARVAM_KEY secret missing – Microsoft backup voice"; fi
           find broll -type f -mtime +3 -delete 2>/dev/null || true
       - name: Release for the live files

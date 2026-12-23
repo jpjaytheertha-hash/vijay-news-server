@@ -103,7 +103,10 @@ GEMINI_KEYFILE = os.path.expanduser("~/.vijaynews_en_gemini_key")
 # Vijay, 19 Dec 2026 20:54: "you can use google AI studio also" – a SECOND English AI Studio key (own Google Cloud project, own daily
 # quota; GitHub secret GEMINI_EN_KEY2 -> ~/.vijaynews_en_gemini_key2, pasted by Vijay) is used when every model of the first key hit its
 # daily limit, so the bulletin stays in Fenrir instead of dropping to the Microsoft backup voice (16:45 render of 19 Dec).
-GEMINI_KEYFILES = [GEMINI_KEYFILE, os.path.expanduser("~/.vijaynews_en_gemini_key2")]
+# Vijay, 23 Dec 2026 16:45 ("sounds like AI is reading ... use google AI studio if required"): the 14:53 render fell back to the Microsoft voice for the WHOLE bulletin
+# ("only 0 stories in Puck") because every Gemini TTS model of every key was out of its free daily quota. Up to FOUR keys are used now (secrets GEMINI_EN_KEY ..4, each from its
+# OWN Google AI Studio project = its own daily quota).
+GEMINI_KEYFILES = [GEMINI_KEYFILE] + [os.path.expanduser(f"~/.vijaynews_en_gemini_key{n}") for n in (2, 3, 4)]
 # Vijay, 25 Nov 2026: "the news read for Rahul Gandhi section voice is good. Try retaining that for all."
 # That clip was a single-story request on gemini-2.5-flash-preview-tts (Puck) -> make that the standard.
 GEMINI_MODEL = os.environ.get("VN_GEMINI_MODEL", "gemini-2.5-flash-preview-tts")
