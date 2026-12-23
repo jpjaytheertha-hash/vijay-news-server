@@ -841,7 +841,10 @@ def main(cfg_path, out_mp4):
         # full sting's tom + brass stab landed 0.15 s before each headline voice and read as a spoken "cool". The headline
         # roll now gets only the start of the sting's whoosh (first 0.3 s, before the toms, faded out), ending as the card
         # slides in – nothing musical sits under the first word.
-        if kind == "roll": put(roll_m, st - 0.3, 0.5)
+        # Vijay, 23 Dec 2026 13:50: "each news point there is a background music n a beat comes. Use the same what Kannada channel does"
+        # -> the FULL sting under every headline pointer, exactly like kannada/make_bulletin.py (st - 0.62, gain 0.55). This replaces the
+        # 3 Dec short-whoosh-only rule (roll_m); if the "cool" sound before the first word returns, tell Vijay before changing it back.
+        if kind == "roll": put(sting_m, st - 0.62, 0.55)
         if kind == "wish":
             put(sting_m, st - 0.6, 0.55)
             n = int(ln * SR); reps = np.tile(bed_m, (n // len(bed_m) + 1, 1))[:n]
