@@ -147,6 +147,11 @@
      "credit": "National Cancer Institute (public domain) • File picture (leukaemia cells)"
     },
     {
+     "line": "Half received chemotherapy plus ivosidenib,",
+     "image": "pictures/sci24_02_1_z1.jpg",
+     "credit": "Prof Osaro Erhabor / Wikimedia Commons (CC BY-SA 4.0) • File picture (acute myeloid leukaemia cells)"
+    },
+    {
      "line": "After two years, seventy-four percent",
      "card": {
       "label": "TWO-YEAR EVENT-FREE SURVIVAL",
@@ -164,6 +169,11 @@
      "line": "Serious side effects were somewhat",
      "image": "pictures/sci24_02_3.jpg",
      "credit": "National Cancer Institute (public domain) • File picture (leukaemia cells)"
+    },
+    {
+     "line": "Patients who also carried an",
+     "image": "pictures/sci24_02_1_z1.jpg",
+     "credit": "Prof Osaro Erhabor / Wikimedia Commons (CC BY-SA 4.0) • File picture (acute myeloid leukaemia cells)"
     },
     {
      "line": "It is not yet approved",
@@ -210,7 +220,8 @@
      ]
     }
    ],
-   "visual_check": "No press picture from the trial (the release has only a logo; the Ulm photo is a portrait). Two real file pictures of leukaemia cells, labelled; one VNN card for the headline result."
+   "visual_check": "No press picture from the trial (the release has only a logo; the Ulm photo is a portrait). Two real file pictures of leukaemia cells, labelled; one VNN card for the headline result.",
+   "video_checked": "YouTube search 'ivosidenib newly diagnosed IDH1 AML ASH 2026 Ulm Doehner' (youtube.com, 24 Dec 2026): the only result is a third-party channel (Audio Journal of Oncology); no clip of this trial from Ulm University Hospital or the journal."
   },
   {
    "section": "National and International News",
@@ -315,114 +326,6 @@
     }
    ],
    "visual_check": "The first picture is the study's own subject, a bullhead with a tumour (credited to Vermont Fish & Wildlife as on the university page). Lake picture is the real lake (file); lab picture from the university, labelled."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Madhya Pradesh and Kerala",
-   "headline": "India tests a two-stage parachute and self-righting floats to bring Gaganyaan astronauts home",
-   "headline_spoken": "India tests a two-stage parachute and self-righting floats to bring Gaganyaan astronauts home safely.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "15 December, Sheopur: a 5.25-tonne platform dropped from 2.5 km; main parachutes opened at 1 km in two stages",
-    "18 December, Thiruvananthapuram: three 400-litre floats inflated together within design time",
-    "ISRO calls these steps towards qualification, not its completion"
-   ],
-   "sources_checked": "ISRO official pages and videos (primary, opened 23 Dec 2026); second report 20 Dec 2026; facts as of 20 Dec 2026",
-   "body": "India has tested two safety systems that will bring Gaganyaan astronauts home. On the fifteenth of December, near Sheopur in Madhya Pradesh, an Air Force transport aircraft dropped a platform of about five point two five tonnes, carrying instrumented parachutes, from two and a half kilometres. A small drogue parachute steadied it, and the main parachutes opened at one kilometre, in two stages. Staged opening, called reefing, keeps the canopy partly closed so the jolt is gentler, like braking a car in two squeezes instead of one stamp. Three days later, at a propulsion centre in Thiruvananthapuram, three floats of four hundred litres each inflated together within the design time, to flip a capsule that lands upside down. ISRO calls these steps towards qualification, not the end of it. More tests will follow before the flights.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "India has tested two safety",
-     "image": "pictures/sci24_04_v1.mp4",
-     "credit": "ISRO",
-     "start": 0.0
-    },
-    {
-     "line": "On the fifteenth of December,",
-     "image": "pictures/sci24_04_2.jpg",
-     "credit": "ISRO"
-    },
-    {
-     "line": "A small drogue parachute steadied",
-     "image": "pictures/sci24_04_v2.mp4",
-     "credit": "ISRO",
-     "start": 0.0
-    },
-    {
-     "line": "Staged opening, called reefing, keeps",
-     "image": "pictures/sci24_04_v3.mp4",
-     "credit": "ISRO",
-     "start": 0.0
-    },
-    {
-     "line": "Three days later, at a",
-     "image": "pictures/sci24_04_3.jpg",
-     "credit": "ISRO"
-    },
-    {
-     "line": "ISRO calls these steps towards",
-     "image": "pictures/sci24_04_v1.mp4",
-     "credit": "ISRO",
-     "start": 0.0
-    },
-    {
-     "line": "More tests will follow before",
-     "image": "pictures/sci24_04_2.jpg",
-     "credit": "ISRO"
-    }
-   ],
-   "strips": [
-    {
-     "line": "On the fifteenth of December,",
-     "title": "Parachute drop test",
-     "items": [
-      [
-       "5.25 t",
-       "platform",
-       "white"
-      ],
-      [
-       "2.5 km",
-       "drop height",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "A small drogue parachute steadied",
-     "title": "Main parachutes",
-     "items": [
-      [
-       "1 km",
-       "opened in 2 stages",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "Three days later, at a",
-     "title": "Uprighting floats",
-     "items": [
-      [
-       "3",
-       "floats",
-       "white"
-      ],
-      [
-       "400 L",
-       "each",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "All pictures and clips are ISRO's own, from the test (parachute drop, descent, floats). Source quality is low (stills upscaled), so video leads."
   },
   {
    "section": "National and International News",
@@ -873,7 +776,8 @@
     }
    ],
    "visual_check": "No real picture of the trial is available; four text-light VNN cards carry the numbers. No stock or generic classroom photo used.",
-   "no_official": "No photograph of this trial exists (the release has only a journal graphic) and no licensed classroom purifier picture could be obtained; VNN data cards are used instead of a wrong picture."
+   "no_official": "No photograph of this trial exists (the release has only a journal graphic) and no licensed classroom purifier picture could be obtained; VNN data cards are used instead of a wrong picture.",
+   "video_checked": "YouTube searches 'air purifier classroom children cognitive trial China Fudan' and 'Chinese Center for Disease Control and Prevention' (youtube.com, 24 Dec 2026): no clip of this trial from Fudan University or China CDC; results are unrelated or third-party."
   },
   {
    "section": "National and International News",
@@ -1414,6 +1318,11 @@
      "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
     },
     {
+     "line": "Doctors at the University of",
+     "image": "pictures/sci24_16_2_z1.jpg",
+     "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
+    },
+    {
      "line": "Of thirty-five patients who had",
      "card": {
       "label": "REMISSION AT DAY 28",
@@ -1425,6 +1334,11 @@
     {
      "line": "At twenty months, sixty-nine percent",
      "image": "pictures/sci24_16_2.jpg",
+     "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
+    },
+    {
+     "line": "Cytokine release, a fever-like immune",
+     "image": "pictures/sci24_16_2_z1.jpg",
      "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
     },
     {
@@ -1484,12 +1398,12 @@
    "stat_label": "",
    "icon": "pin",
    "facts": [
-    "TIFR Mumbai, IISER Pune, NCBS Bengaluru and Ashoka University with partners abroad; Communications Biology",
+    "TIFR Mumbai, IISER Pune and NCBS Bengaluru with partners abroad; Communications Biology",
     "Skin cells take in liquid by 'cell drinking', driven by mTOR, and make cholesterol and fats",
     "Feeding peaks about 3 days after fertilisation; bubbles up to 10 times bigger than ordinary vesicles"
    ],
    "sources_checked": "Research Matters 22 Dec 2026 (primary, opened); Communications Biology DOI 10.1038/s42003-026-11398-z (named); facts as of 22 Dec 2026",
-   "body": "Zebrafish embryos sip food through their skin to survive the first days of life. A team from the Tata Institute of Fundamental Research in Mumbai, I I S E R Pune, the National Centre for Biological Sciences in Bengaluru and Ashoka University, with partners abroad, exposed embryos to nutrient broths and found skin cells taking in liquid by a process called cell drinking. It is driven by a signalling pathway called mTOR, and the cells turn the liquid into cholesterol and fats. Feeding peaks about three days after fertilisation, and the drinking bubbles are up to ten times bigger than ordinary transport vesicles. Similar bubbles were seen in Hydra and in mouse embryos. It is only a temporary boost, it cannot replace a working gut, and the work is mainly in zebrafish. Next, researchers will check how widely other animals use this route.",
+   "body": "Zebrafish embryos sip food through their skin to survive the first days of life. A team from the Tata Institute of Fundamental Research in Mumbai, I I S E R Pune and the National Centre for Biological Sciences in Bengaluru, with partners abroad, exposed embryos to nutrient broths and found skin cells taking in liquid by a process called cell drinking. It is driven by a signalling pathway called mTOR, and the cells turn the liquid into cholesterol and fats. Feeding peaks about three days after fertilisation, and the drinking bubbles are up to ten times bigger than ordinary transport vesicles. Similar bubbles were seen in Hydra and in mouse embryos. It is only a temporary boost, it cannot replace a working gut, and the work is mainly in zebrafish. Next, researchers will check how widely other animals use this route.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
@@ -2139,6 +2053,11 @@
     },
     {
      "line": "It was collected from decaying",
+     "image": "pictures/sci24_24_1_z1.jpg",
+     "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
+    },
+    {
+     "line": "It is about two millimetres",
      "image": "pictures/sci24_24_1.jpg",
      "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
     },
@@ -2158,13 +2077,13 @@
     },
     {
      "line": "The summary gives no collection",
-     "image": "pictures/sci24_24_1.jpg",
+     "image": "pictures/sci24_24_1_z1.jpg",
      "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
     },
     {
      "line": "Surveys at other sites are",
-     "image": "pictures/sci24_24_2.jpg",
-     "credit": "Dhrubazaanphotography / Wikimedia Commons (CC BY-SA 4.0) • File picture (Tawang)"
+     "image": "pictures/sci24_24_1.jpg",
+     "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
     }
    ],
    "strips": [
@@ -2191,7 +2110,8 @@
      ]
     }
    ],
-   "visual_check": "No picture of Willowsia jaswanti itself was available. A real springtail of another species and a real view of Tawang, each labelled file picture, plus one VNN size card."
+   "visual_check": "No picture of Willowsia jaswanti itself was available. A real springtail of another species and a real view of Tawang, each labelled file picture, plus one VNN size card.",
+   "video_checked": "YouTube search 'Zoological Survey of India new species springtail Arunachal' (youtube.com, 24 Dec 2026): the only clips are by third-party channels (Selva Tech Daily, Animals Vlog); ZSI has posted no clip of this species."
   }
  ]
 }
