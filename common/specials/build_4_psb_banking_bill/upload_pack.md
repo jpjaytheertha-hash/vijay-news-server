@@ -29,3 +29,29 @@ Thumbnail: thumb169.jpg (official photo of Finance Minister at PSB Confluence 20
 EN title: Banking Reforms Bill 2026 Explained: 49% Foreign Investment in Government Banks | VNN Kannada
 EN description: The Banking Corporate Governance Reforms Bill 2026 would let the Centre raise the foreign investment limit in public sector banks from 20% to 49%, with the government keeping at least 51%. Explained in Kannada: the board changes, the privatisation objections, the three 'locks', Karnataka's banking history and what it means for your deposits. Fully AI-made explainer from official sources; not investment advice.
 Settings: category News & Politics, language Kannada, altered/synthetic content Yes, not made for kids, public 18:00-20:00 IST. Replace {CHAPTERS} with chapter timestamps from the release asset feature4_chapters.txt.
+
+## Chapters (render 28:19)
+0:00 ಈ ವಿಶೇಷದಲ್ಲಿ
+1:06 ಕಾರ್ಯಸೂಚಿಯಲ್ಲಿ ಒಂದೇ ಸಾಲು
+2:44 ಈ ವಿಶೇಷದಲ್ಲಿ ಆರು ಪ್ರಶ್ನೆಗಳು
+3:33 ವಿದೇಶಿ ಹೂಡಿಕೆಯ ಮಿತಿ ಎಂದರೇನು?
+4:31 ಒಂಬೈನೂರ ಅರವತ್ತೊಂಬತ್ತರ ರಾತ್ರಿ
+6:05 ಹೊಲದವರೆಗೆ ತಲುಪುವ ಬ್ಯಾಂಕುಗಳು
+7:28 ಬ್ಯಾಂಕಿಂಗ್‌ನ ತೊಟ್ಟಿಲು: ಕರಾವಳಿ ಕರ್ನಾಟಕ
+8:42 ಹದಿನಾಲ್ಕರಿಂದ ಎರಡಕ್ಕಿಂತ ಕಡಿಮೆ
+10:06 ಅತ್ಯಂತ ಆರೋಗ್ಯವಂತ ಸ್ಥಿತಿ
+11:13 ಅಂಕಿಗಳ ಹಿಂದಿನ ಸರಳ ಲೆಕ್ಕ
+12:32 ಬಾಗಿಲನ್ನು ಏಕೆ ತೆರೆಯಬೇಕು?
+14:09 ಜಗತ್ತಿನ ಬ್ಯಾಂಕುಗಳ ಮುಂದೆ ನಮ್ಮ ಬ್ಯಾಂಕುಗಳು
+15:17 ಬ್ಯಾಂಕಿಗೆ ಬಂಡವಾಳ ಏಕೆ ಬೇಕು?
+16:23 ತೆರೆದ ಆಹ್ವಾನ
+17:12 ಮಂಡಳಿಯ ಕೋಣೆಯೊಳಗೆ
+18:48 ಇತರರು ನಕಲು ಮಾಡಲಾಗದ ಬಲ
+19:45 ಇನ್ನೊಂದು ಬದಿ
+21:21 ಎರಡೂ ಕಡೆಯ ವಾದ ಒಟ್ಟಿಗೆ
+22:16 ವಿಧೇಯಕ ಕಾನೂನಾಗುವ ದಾರಿ
+23:05 ನಿಮ್ಮ ಹಣಕ್ಕೆ ಇದರ ಅರ್ಥ
+24:34 ಮೂರು ತಪ್ಪು ತಿಳುವಳಿಕೆಗಳು
+25:28 ಮುಂದೆ ಏನನ್ನು ಗಮನಿಸಬೇಕು
+26:10 ಮುಂದಿನ ಹಂತ
+27:08 ಐದು ಅಂಶಗಳ ಸಾರಾಂಶ
