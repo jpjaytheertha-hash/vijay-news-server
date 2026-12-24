@@ -373,6 +373,95 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Train accidents down 88% in 11 years, Centre tells Lok Sabha",
+   "headline_spoken": "Serious train accidents have fallen by eighty-eight per cent in eleven years, the government has told the Lok Sabha.",
+   "data_card": true,
+   "stat": "88%",
+   "stat_label": "Fall in serious train accidents",
+   "facts": [
+    "Serious accidents fell from 135 in 2014-15 to 16 in 2025-26",
+    "Seven such accidents in 2026-27, up to November",
+    "Kavach now covers 4,309 route km of railway lines"
+   ],
+   "topic_id": "2026-12-24-rail-accidents-kavach-lok-sabha",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2135978964367900708 (24 Dec 06:00 IST: 135 in 2014-15 to 7 in 2026-27 so far, Kavach 4.0 on 3,085 route km); https://bilkulonline.com/2026/12/24/train-accidents-decline-88-pc-over-11-years-govt/ (24 Dec, Vaishnaw written reply Lok Sabha: 135 FY15 -> 16 FY26, 7 in FY27 till Nov, index 0.11 -> 0.01, safety spend Rs 39,200 cr FY14 -> Rs 1,20,389 cr FY27, Kavach 3,085 route km, cumulative 4,309); https://www.nationpress.com/national/train-accidents-down-88percent-in-11-years ; https://www.thehawk.in/news/india/train-accidents-decline-88-pc-over-11-years-govt",
+   "body": "Train journeys in India have become much safer over the past decade. In a written reply in the Lok Sabha, Railway Minister Ashwini Vaishnaw said serious train accidents fell from one hundred and thirty-five in 2014-15 to sixteen last year. There have been seven such accidents so far this financial year, up to November. Spending on rail safety has gone up about three times since 2013-14. The home-grown Kavach system, which brakes a train by itself to prevent collisions, was switched on along three thousand and eighty-five route kilometres, including the Delhi to Mumbai and Delhi to Howrah lines. In all, Kavach now covers four thousand three hundred and nine route kilometres.",
+   "image_query": "indian railway train track",
+   "image_queries": [
+    "indian railway train track",
+    "indian locomotive cab driver"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Train journeys in India have",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/railmin_kavach40_cab_telangana_file.mp4",
+     "credit": "Ministry of Railways (X) • File video",
+     "start": 0
+    },
+    {
+     "line": "In a written reply in",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/railmin_vaishnaw_kavach_rs_file.mp4",
+     "credit": "Ministry of Railways (X) • File video",
+     "start": 1,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "There have been seven such",
+     "card": {
+      "label": "RAIL SAFETY",
+      "title": "Serious accidents: 135 to 16",
+      "sub": "2014-15 to 2025-26; seven so far in 2026-27",
+      "facts": [
+       [
+        "135",
+        "in 2014-15"
+       ],
+       [
+        "16",
+        "last year"
+       ],
+       [
+        "7",
+        "this year, to November"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Spending on rail safety has",
+     "image": "https://pbs.twimg.com/media/HaSFgoabEAEvjFC?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The home-grown Kavach system, which",
+     "image": "https://pbs.twimg.com/media/HPDY3IjbUAATyeW?format=jpg&name=large",
+     "credit": "Ministry of Railways (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "In all, Kavach now covers",
+     "card": {
+      "label": "KAVACH",
+      "title": "4,309 route km covered",
+      "sub": "3,085 route km on the new Kavach 4.0",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. 1 Ministry of Railways video (Sep 2026, file): Kavach 4.0 screen in a loco cab, Telangana - safer journeys line\n2 Ministry of Railways video of Ashwini Vaishnaw speaking on Kavach in Parliament (Dec 2025, file) - minister named\n3 VNN card with the accident numbers from the body\n4 PIB Parliament updates card posted with today's rail safety figures - spending/Parliament reply line\n5 Ministry of Railways Kavach 4.0 graphic over a railway track - Kavach line\n6 VNN card with route km from the body"
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Kyiv, Ukraine",
@@ -1421,6 +1510,75 @@
     }
    ],
    "visual_check": "1 OpenAI's own DevDay keynote film - Sam Altman on stage (file)\n2 still of Altman from the same official keynote\n3-5 VNN cards on his proposal\n6 stock: US Capitol in Washington for the national rule-book line (US story, place matches)"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi",
+   "icon": "globe",
+   "headline": "India now has 43 home-built supercomputers, 100 petaflops",
+   "headline_spoken": "India has deployed forty-three supercomputers with a combined power of about one hundred petaflops under its national mission.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-nsm-43-supercomputers-100-pf",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2135966387726426398 (24 Dec 05:10 IST); https://ddindia.co.in/2026/12/43-supercomputers-deployed-under-national-supercomputing-mission-jitin-prasada/ (23 Dec, written reply in Lok Sabha by MoS Jitin Prasada, PIB text); https://ianslive.in/43-indigenous-supercomputers-deployed-in-india-with-100-petaflop-capacity--20261224090901 (24 Dec: 43 systems ~100 PF, 7 more -> 125 PF+, 11 PARAM Rudra ~64 PF, Rudra board made by six EMS partners, 19,000+ researchers, 400+ institutions, Rs 4,500 cr, April 2015); https://www.freepressjournal.in/business/indias-supercomputing-leap-hits-100-petaflops-43-indigenous-systems-fuel-ai-research-ambitions",
+   "body": "India now has forty-three supercomputers built under a national mission, with a combined power of about one hundred petaflops. Seven more are being installed, the government told the Lok Sabha, which will take the total beyond one hundred and twenty-five petaflops. One petaflop means a thousand trillion calculations every second. Eleven PARAM Rudra machines alone give about sixty-four petaflops, running on a server board designed in India. More than nineteen thousand researchers from over four hundred institutions use them for weather and flood forecasting, drug discovery and disaster planning. The mission began in 2015 with a budget of four thousand five hundred crore rupees.",
+   "image_query": "supercomputer data centre servers",
+   "image_queries": [
+    "supercomputer data centre servers",
+    "indian scientists computer lab"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India now has forty-three supercomputers",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/dst_param_rudra_iuac_file.mp4",
+     "credit": "Department of Science & Technology (X) • File video",
+     "start": 5
+    },
+    {
+     "line": "Seven more are being installed,",
+     "image": "https://pbs.twimg.com/media/HaR6DX3aQAAb-oP?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "One petaflop means a thousand",
+     "card": {
+      "label": "SUPERCOMPUTING",
+      "title": "1 petaflop = 1,000 trillion calculations a second",
+      "sub": "43 systems, about 100 petaflops",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eleven PARAM Rudra machines alone",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/cdac_param_rudra_explainer_file.mp4",
+     "credit": "C-DAC (X) • File video",
+     "start": 29
+    },
+    {
+     "line": "More than nineteen thousand researchers",
+     "image": "https://pbs.twimg.com/media/HaNcLrpakAAwIjw?format=jpg&name=large",
+     "credit": "C-DAC (X)",
+     "textimg": true
+    },
+    {
+     "line": "The mission began in 2015",
+     "card": {
+      "label": "NATIONAL SUPERCOMPUTING MISSION",
+      "title": "Started 2015, ₹4,500 crore",
+      "sub": "7 more systems: over 125 petaflops",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. 1 DST video (2 Dec, file): PARAM Rudra Prabha supercomputing facility sign at IUAC New Delhi, students touring - supercomputers line\n2 PIB Parliament updates card posted with today's supercomputer figures - Lok Sabha line\n3 VNN card explaining a petaflop (from body)\n4 C-DAC video (21 Dec): scientist explaining PARAM Rudra with the machine shown - PARAM Rudra line\n5 C-DAC photos (23 Dec): visitors at C-DAC data centre and labs - researchers line\n6 VNN card with mission start and budget from body"
   },
   {
    "section": "Science News",
