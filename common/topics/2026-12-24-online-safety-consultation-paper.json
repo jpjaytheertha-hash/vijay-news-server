@@ -1,7 +1,29 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-24 19:32 IST",
+   "kind": "video",
+   "note": "from 76s of original",
+   "path": "common/media/2026-12-24/pib_vaishnaw_online_safety_digital_arrest.mp4",
+   "source": "PIB India (X)"
+  },
+  {
+   "added": "2026-12-24 19:32 IST",
+   "kind": "image",
+   "note": "Vaishnaw at mic",
+   "path": "common/media/2026-12-24/pib_vaishnaw_online_safety_paper.jpg",
+   "source": "PIB India (X)"
+  }
+ ],
  "created": "2026-12-24 19:32 IST",
- "jobs": {},
+ "jobs": {
+  "research:shared": {
+   "at": "2026-12-24 19:32 IST",
+   "by": "en",
+   "ref": "common/research/2026-12-24-online-safety-consultation-paper.md",
+   "state": "done"
+  }
+ },
  "scope": "common",
  "title": "Centre releases online safety consultation paper, comments till 31 Jan"
 }

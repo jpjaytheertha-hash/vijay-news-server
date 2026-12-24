@@ -18,7 +18,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-hasina-return-bangladesh",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.thedailyjagran.com/world/news/sheikh-hasina-to-return-to-bangladesh-on-saturday-from-india-by-land-says-political-aide-10341078 (23 Dec 23:55 IST, aide Abu Obaidha Arin + PM Tarique Rahman's aide Rashed Khan); https://www.newsobserver.com/news/nation-world/world/article318703809.html (AFP, 23 Dec); https://www.moneycontrol.com/world/sheikh-hasina-to-return-to-bangladesh-on-saturday-will-travel-by-land-aide-article-14110389.html; Google News India top story 23 Dec 16:58-19:34 IST (Reuters/AFP, NIE, SCMP, DW)",
    "body": "Former Bangladesh Prime Minister Sheikh Hasina says she will return home from India within days, after more than two years in exile. Her aide says she plans to cross the border by road at the Benapole-Petrapole land crossing, and the Awami League expects millions of supporters to receive her. Bangladesh's government says her return is not possible, because she holds no valid travel documents. Dhaka also wants India to hand her over under the extradition treaty between the two countries. Hasina was sentenced to death in her absence by a Dhaka court last year, over the deadly crackdown on student protests. Her plan could test ties with India.",
    "image_query": "Bangladesh India border land crossing",
@@ -94,30 +94,30 @@
    "tag": "NATIONAL",
    "place": "New Delhi",
    "icon": "pin",
-   "headline": "GST officers to lose custody powers under new bills",
-   "headline_spoken": "GST officers will lose the power to take traders into custody under three new bills in the Lok Sabha.",
+   "headline": "Lok Sabha passes GST bills ending officers' arrest powers",
+   "headline_spoken": "The Lok Sabha has passed three GST bills that take away tax officers' power to arrest taxpayers.",
    "data_card": true,
    "stat": "₹5 cr",
    "stat_label": "New threshold for prosecution",
    "facts": [
-    "GST officers lose custody powers under new bills",
-    "Prosecution threshold raised to Rs 5 crore",
+    "Lok Sabha passes three GST amendment bills",
+    "Prosecution threshold up to Rs 5 crore from Rs 1 crore",
     "General GST penalty cut to Rs 10,000 from Rs 25,000"
    ],
    "topic_id": "2026-12-24-gst-arrest-powers-removed",
-   "scope": "own",
-   "sources_checked": "https://economictimes.indiatimes.com/news/economy/policy/gst-officers-to-lose-arrest-powers-says-nirmala-sitharaman-cites-ease-of-doing-business/articleshow/136984064.cms (23 Dec 18:02 IST); https://www.timesnownews.com/india/gst-officers-arrest-powers-to-go-sitharaman-says-law-changes-will-reduce-disputes-article-156717069 (23 Dec); Sansad TV YouTube 'LS | Finance Minister Moves CCGST (Amendment) Bill, 2026, IGST Bill, 2026 & UTGST (Amend.) Bill, 2026' (23 Dec)",
-   "body": "GST officers will no longer be able to take traders into custody, under three bills now before the Lok Sabha. Finance Minister Nirmala Sitharaman said tax officers should focus on raising revenue, and custody should be left to law-enforcement agencies. The bills raise the threshold for prosecution to five crore rupees, and cut the general penalty to ten thousand rupees from twenty-five thousand. No notice will be sent for amounts below ten thousand rupees, and genuine mismatches in input tax credit will no longer be treated as crimes. Once passed, the integrated GST change applies from the new year, and the others from the next financial year.",
+   "scope": "common",
+   "sources_checked": "https://english.punjabkesari.com/india/lok-sabha-approves-3-gst-bills-officials-lose-power-to-arrest-taxpayers (IANS, 24 Dec); https://dailypioneer.com/india/lok-sabha-passes-three-gst-amendment-bills-arrest-powers (24 Dec, voice vote); https://www.deccanchronicle.com/nation/cabinet-clears-rs-10287-cr-six-laning-of-hyderabad-vijayawada-highway-2017075 (Sitharaman reply, 24 Dec); Outlook live 24 Dec (Rajya Sabha adjourned to Monday)",
+   "body": "The Lok Sabha has passed three bills that take away the power of GST officers to arrest taxpayers. The bills were cleared by voice vote after Finance Minister Nirmala Sitharaman replied to the debate. She said removing arrest powers would build trust, and criminal cases would be left to law-enforcement agencies. Prosecution will now begin only above five crore rupees, up from one crore, and the general penalty falls to ten thousand rupees from twenty-five thousand. No show-cause notice will be issued for amounts below ten thousand rupees. The bills now go to the Rajya Sabha, which meets again on Monday.",
    "image_query": "indian traders shop gst bill",
    "image_queries": [
     "indian traders shop gst bill",
     "indian market shop counter"
    ],
    "place_query": "",
-   "visual_check": "1 Sansad TV file video (21 Dec): Nirmala Sitharaman in the Lok Sabha - the Lok Sabha and the minister on the opening line\n2 Sansad TV still (23 Dec): Sitharaman moving the three GST bills in the Lok Sabha, name strap on screen - on her quote\n3-5 VNN cards with the numbers from the bills",
+   "visual_check": "No stock. 1 Sansad TV file video of Nirmala Sitharaman in the Lok Sabha\n2 Sansad TV still of Sitharaman moving the GST bills - on the line naming her\n3-6 VNN cards with the bills' figures and next step",
    "shots": [
     {
-     "line": "GST officers will no longer",
+     "line": "The Lok Sabha has passed",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/sansadtv_sitharaman_question_hour_21dec.mp4",
      "credit": "Sansad TV (YouTube) • File video",
      "start": 0,
@@ -126,7 +126,7 @@
      ]
     },
     {
-     "line": "Finance Minister Nirmala Sitharaman said",
+     "line": "The bills were cleared by",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/sansadtv_sitharaman_gst_bills_23dec.jpg",
      "credit": "Sansad TV (YouTube)",
      "shows": [
@@ -134,7 +134,17 @@
      ]
     },
     {
-     "line": "The bills raise the threshold",
+     "line": "She said removing arrest powers",
+     "card": {
+      "label": "FINANCE MINISTER",
+      "title": "Arrest powers go to build trust",
+      "sub": "Criminal cases left to law-enforcement agencies",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prosecution will now begin only",
      "card": {
       "label": "GST BILLS",
       "title": "Prosecution only above ₹5 crore",
@@ -144,21 +154,21 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "No notice will be sent",
+     "line": "No show-cause notice will be",
      "card": {
       "label": "LESS LITIGATION",
       "title": "No notices below ₹10,000",
-      "sub": "Honest credit mismatches not crimes",
+      "sub": "Passed by the Lok Sabha",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Once passed, the integrated GST",
+     "line": "The bills now go to",
      "card": {
-      "label": "WHEN IT APPLIES",
-      "title": "IGST change first",
-      "sub": "CGST and UTGST from next financial year",
+      "label": "NEXT STEP",
+      "title": "Rajya Sabha meets on Monday",
+      "sub": "Three GST amendment bills",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -177,7 +187,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-anti-doping-bill-rajya-sabha",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://ianslive.in/bill-amending-national-anti-doping-act-passed-in-rajya-sabha--20261223214232 (23 Dec); https://www.thehindu.com/news/national/rajya-sabha-clears-amendments-to-anti-doping-bill/article71850150.ece (23 Dec); Economic Times headline 'Rajya Sabha passes anti-doping Bill; athletes exempt from criminal prosecution, traffickers face 10 years' (23 Dec); Sansad TV YouTube 'Voting & Passing of The National Anti Doping (Amendment) Bill, 2026' and 'Minister's Reply' (23 Dec)",
    "body": "The Rajya Sabha has passed changes to the National Anti-Doping Act, bringing criminal penalties for those who supply banned drugs to athletes. Sports Minister Mansukh Mandaviya said athletes themselves will not face criminal action, and the target is the network that makes and sells the drugs. People who traffic banned substances could face up to ten years in jail. A doctor who prescribes a medicine with a banned substance for genuine treatment will not be held guilty for that alone. Mandaviya said a clean sporting system matters as India bids to host the twenty thirty-six Olympic Games.",
    "image_query": "indian athletes training stadium track",
@@ -244,7 +254,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-chinakuri-hc-nhrc",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.nationalheraldindia.com/national/calcutta-high-court-chinakuri-blast-imppl-directors-bail-eastern-coalfields (23 Dec 19:44 IST, Justice Chaitali Chatterjee Das); https://www.livelaw.in/high-court/calcutta-high-court/chinakuri-mine-blast-mining-company-directors-tell-calcutta-high-court-they-are-being-made-scapegoats-point-to-ecls-role-in-management-563827; PIB/NHRC release PRID 2354314 (23 Dec 20:26 IST: notices, report in one week, 42 dead, 15-20 missing); G Kishan Reddy (X) Rajya Sabha statement video 22 Dec; ARREST UPDATE 24 Dec: https://www.thehawk.in/news/states-and-uts/west-bengal/bengal-mine-disaster-mining-company-director-arrested-at-kolkata-airport-total-arrests-reach-12 ; https://www.nationpress.com/national/chinakuri-mine-blast-director-held-12-arrested ; Indian Express live 24 Dec (owner arrested at Kolkata airport); West Bengal CMO statement 23 Dec night (12 held)",
    "body": "Police have arrested Alok Agarwal, a director of the firm that ran the Chinakuri coal mine in West Bengal, at Kolkata airport. The company's general manager was also picked up in Kolkata, after both had been on the run since the blast that killed forty-two workers. Twelve people are now in custody, including nine directors and senior officials of the Jharkhand-based Innovative Mining Projects. Hearing a bail plea, the Calcutta High Court had asked the firm's directors how anyone could escape blame. The National Human Rights Commission has sought a report within a week from the Coal Ministry and the state. Coal Minister G Kishan Reddy has told Parliament the guilty will be punished.",
    "image_query": "coal mine west bengal",
@@ -462,6 +472,79 @@
    "visual_check": "No stock. 1 Ministry of Railways video (Sep 2026, file): Kavach 4.0 screen in a loco cab, Telangana - safer journeys line\n2 Ministry of Railways video of Ashwini Vaishnaw speaking on Kavach in Parliament (Dec 2025, file) - minister named\n3 VNN card with the accident numbers from the body\n4 PIB Parliament updates card posted with today's rail safety figures - spending/Parliament reply line\n5 Ministry of Railways Kavach 4.0 graphic over a railway track - Kavach line\n6 VNN card with route km from the body"
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Telangana and Andhra Pradesh",
+   "icon": "pin",
+   "headline": "Cabinet clears ₹10,287 crore Hyderabad-Vijayawada six-lane",
+   "headline_spoken": "The Union Cabinet has cleared a ten thousand crore rupee plan to widen the Hyderabad to Vijayawada highway to six lanes.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-nh65-hyderabad-vijayawada-six-lane",
+   "scope": "common",
+   "sources_checked": "PIB India (X) post 2136041701927976997 (Cabinet briefing, 24 Dec 15:40 IST); MIB India (X) 2136088333029679309; https://telanganatoday.com/cabinet-clears-nh-65-six-laning; https://www.thehansindia.com/business/cabinet-okays-6-laning-of-hyderabad-vijayawada-section-of-nh-65-at-total-outlay-of-rs-10287-cr-1155285; https://www.deccanchronicle.com/nation/cabinet-clears-rs-10287-cr-six-laning-of-hyderabad-vijayawada-highway-2017075",
+   "body": "The Union Cabinet has approved widening the Hyderabad to Vijayawada stretch of National Highway sixty-five to six lanes, at a cost of over ten thousand crore rupees. The two hundred and twenty-six kilometre corridor runs through Telangana and Andhra Pradesh, and will cut travel time between the two cities from about four and a half hours to three. It will be built in two and a half years, with a twenty-year toll concession. The access-controlled road will have service lanes, eight major bridges and two new bypasses. Drivers will pay only for the distance they travel, through a free-flow tolling system. It should create about fifty lakh person-days of direct jobs and improve links to the planned Machilipatnam port.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Union Cabinet has approved",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_cabinet_nh65_hyd_vijayawada_briefing.mp4",
+     "credit": "PIB India (X)",
+     "start": 0
+    },
+    {
+     "line": "The two hundred and twenty-six",
+     "image": "https://pbs.twimg.com/media/HaToYvCbMAA1zNc?format=jpg&name=large",
+     "credit": "MIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "It will be built in",
+     "card": {
+      "label": "BUILD, OPERATE, TRANSFER",
+      "title": "Ready in two and a half years",
+      "sub": "20-year toll concession",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The access-controlled road will",
+     "card": {
+      "label": "NH-65 CORRIDOR",
+      "title": "Access-controlled six lanes",
+      "sub": "8 major bridges, 2 bypasses near Vijayawada",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Drivers will pay only for",
+     "card": {
+      "label": "FREE-FLOW TOLLING",
+      "title": "Pay only for distance travelled",
+      "sub": "Gantry-based toll system",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It should create about",
+     "image": "https://pbs.twimg.com/media/HaToawKa4AEj0Ra?format=jpg&name=large",
+     "credit": "MIB India (X)",
+     "textimg": true
+    }
+   ],
+   "visual_check": "No stock. 1 PIB Cabinet briefing video: aerial of a six-lane highway with the NH-65 title and the minister's inset, then the project slides\n2 MIB card: 226.30 km, Rs 10,287 crore (textimg)\n3-5 VNN cards with the build model, corridor and tolling facts\n6 MIB impact card: 3 hours, nodes, Machilipatnam port (textimg)"
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Kyiv, Ukraine",
@@ -473,7 +556,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-kyiv-strikes-christmas-truce-pope",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.bbc.co.uk/news/articles/cqgkk722013zo (23 Dec 18:43 GMT); https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire (23 Dec); https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193 (three 48-h pauses); https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html (Vatican News, 23 Dec 18:30 CET, Pope-Zelensky call); Vatican News YouTube 0ukHLEZJO1A (General Audience 23 Dec); UPDATE 24 Dec 07:40 IST: The White House (X) 2135882126146855052 ('Christmas Ceasefire ... in effect NOW ... through December 26th'); Volodymyr Zelenskyy (X) 2135828517015241108 (video address: 11 p.m. Kyiv time, three 48-hour periods, will respond in kind); https://gsmglobalnews.com/article/d20261223-trumpwatch-ceasefire1.html (start 11 p.m. Kyiv / 00:01 Moscow 24 Dec, Peskov: Russian forces will observe); https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217 (headline); ANI 24 Dec 05:50 (headline: takes effect till 26 Dec)",
    "body": "Russia and Ukraine have begun a forty-eight-hour Christmas truce, a rare pause in a war now close to five years old. The United States, which brokered the plan, says it runs until the twenty-sixth, with two more pauses at New Year and Orthodox Christmas. Hours earlier, Russia launched one of its heaviest attacks on Kyiv, and officials say at least fourteen people were killed. Three hundred and sixty thousand Kyiv families lost power. President Volodymyr Zelensky says Ukraine will keep the silence, and Moscow says its troops will too, but both warn of a response to any violation. Pope Leo the Fourteenth, who spoke to Mr Zelensky by phone, prayed for a lasting peace.",
    "image_query": "Kyiv Ukraine winter city",
@@ -625,7 +708,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-finland-shoots-down-object-russia-border",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.bbc.co.uk/news/articles/cw200m0pekdro (23 Dec 16:54 GMT); https://theaviationist.com/2026/12/23/finnish-f-a-18-hornets-shoot-down-threat/ (23 Dec); Finnish Border Guard @rajavartijat X post 2135718692788871513 (23 Dec 12:46 UTC: pre-trial investigation opened, contact with Russian border service)",
    "body": "Finland's Air Force has shot down an unmanned flying object that crossed its eastern border with Russia. Hornet fighter jets tracked it for a long time before downing it over a forest in central Finland. Officials said it was most likely a drone or a missile, and that nobody was hurt. It is believed to be the first time an aerial target has been shot down over Finland since the Second World War. President Alexander Stubb praised their swift, decisive action, saying war is being waged close to Finland's borders. The Finnish Border Guard has opened an investigation and is in touch with its Russian counterparts.",
    "image_query": "Finnish Air Force Hornet jet",
@@ -702,7 +785,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-kenya-ebola-free",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.bbc.co.uk/news/articles/cqm22902kn23o (23 Dec 11:09 GMT); https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318 (23 Dec); https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case (23 Dec)",
    "body": "Kenya has declared its Ebola outbreak over, after forty-two days in a row without a new case. The country confirmed nine cases and two deaths, all linked to one traveller who arrived from the Democratic Republic of Congo. The countdown began when the last patient left hospital six weeks ago. Health Minister Aden Duale credited health workers, laboratories and the teams screening travellers at the border. This outbreak is caused by the rare Bundibugyo strain of Ebola, which has no approved vaccine or treatment yet. The virus is still spreading in Congo, where more than six thousand eight hundred people have died since the outbreak began.",
    "image_query": "Nairobi Kenya city hospital",
@@ -1262,20 +1345,20 @@
    "tag": "SPORTS",
    "place": "Cuttack, Odisha",
    "icon": "pin",
-   "headline": "India eye T20 series win over Sri Lanka in Cuttack",
-   "headline_spoken": "India can wrap up the T-twenty series against Sri Lanka tonight in Cuttack.",
+   "headline": "Live: India 52 for 3 against Sri Lanka in Cuttack T20I",
+   "headline_spoken": "India have lost three early wickets against Sri Lanka in the second T-twenty in Cuttack.",
    "data_card": true,
-   "stat": "1-0",
-   "stat_label": "India lead the T20 series",
+   "stat": "52/3",
+   "stat_label": "India after 5.3 overs (live)",
    "facts": [
-    "India beat Sri Lanka by 5 wickets in Rajkot",
-    "Axar Patel took career-best 4 for 26",
-    "2nd T20I at Barabati, Cuttack, at 7 pm IST"
+    "Sri Lanka won the toss and chose to field",
+    "Chameera removed Abhishek and Iyer cheaply",
+    "India lead the three-match series 1-0"
    ],
    "topic_id": "2026-12-24-ind-vs-sl-2nd-t20i-cuttack",
-   "scope": "own",
-   "sources_checked": "https://www.nationpress.com/sports/india-eye-series-win-in-cuttack-2nd-t20i (23 Dec); https://www.crictracker.com/cricket-previews/india-vs-sri-lanka-2026-2nd-t20i-preview-4841/ (23 Dec); BCCI (bcci.tv) match videos 22 Dec: '32-run Over! Abhishek Sharma takes on Maheesh Theekshana', 'Naman Dhir seals the chase in style'",
-   "body": "India can seal the three-match T-twenty series against Sri Lanka tonight at the Barabati Stadium in Cuttack, with play starting at seven in the evening. Shreyas Iyer's side won the opener in Rajkot by five wickets, chasing one hundred and sixty-nine with twenty-one balls to spare. Axar Patel set it up with career-best figures of four for twenty-six. Abhishek Sharma then smashed forty-eight off nineteen balls, including a thirty-two run over. Naman Dhir finished the chase in style, after fifteen-year-old Vaibhav Sooryavanshi made twenty-three off nine balls on debut. Sri Lanka, led by Kusal Mendis, must win to keep the series alive for the final match in Pune.",
+   "scope": "common",
+   "sources_checked": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-cricket-score (IND 52/3, 5.3 ov, 19:50 IST); https://thesportstak.com/cricket/match/ind-vs-sl-2nd-t20i-sri-lanka-tour-of-india-24-december-2026-270285/live (IND 46/3, 5.1 ov); BCCI (X) toss update 2136086480263299389 and Playing XI 2136086627583996105",
+   "body": "India were fifty-two for three after five and a half overs at the last update, in the second T-twenty against Sri Lanka at the Barabati Stadium in Cuttack. Sri Lanka chose to field, and Dushmantha Chameera struck twice with short balls, removing Abhishek Sharma and captain Shreyas Iyer for a duck. Fifteen-year-old Vaibhav Sooryavanshi raced to twenty-six off eleven balls before he fell. Tilak Varma and Ishan Kishan are now rebuilding the innings. India won the opener in Rajkot by five wickets, so a win tonight would seal the three-match series. Sri Lanka must win to keep it alive for the final match in Pune.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1284,17 +1367,13 @@
    "place_query": "",
    "shots": [
     {
-     "line": "India can seal the three-match",
-     "card": {
-      "label": "TONIGHT, 7 PM",
-      "title": "India v Sri Lanka, 2nd T20I",
-      "sub": "Barabati Stadium, Cuttack",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "India were fifty-two for three",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i2_cuttack_toss.mp4",
+     "credit": "BCCI (X)",
+     "start": 2
     },
     {
-     "line": "Shreyas Iyer's side won the",
+     "line": "Sri Lanka chose to field,",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_2026_squads_poster.jpg",
      "credit": "BCCI (official website)",
      "textimg": true,
@@ -1303,25 +1382,28 @@
      ]
     },
     {
-     "line": "Axar Patel set it up",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_axar_abhishek_rajkot_chat.mp4",
-     "credit": "BCCI (official website)",
-     "start": 14
+     "line": "Fifteen-year-old Vaibhav Sooryavanshi raced",
+     "image": "https://pbs.twimg.com/media/HaTndaabkAAXrT4?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
     },
     {
-     "line": "Abhishek Sharma then smashed forty-eight",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i1_abhishek_32run_over.mp4",
-     "credit": "BCCI (official website)",
-     "start": 2
+     "line": "Tilak Varma and Ishan Kishan",
+     "image": "https://pbs.twimg.com/media/HaTQwa8aMAIsIrR?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true,
+     "shows": [
+      "Ishan Kishan"
+     ]
     },
     {
-     "line": "Naman Dhir finished the chase",
+     "line": "India won the opener in",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i1_naman_dhir_winning_runs.mp4",
-     "credit": "BCCI (official website)",
+     "credit": "BCCI (official website) • File video",
      "start": 20
     },
     {
-     "line": "Sri Lanka, led by Kusal",
+     "line": "Sri Lanka must win to",
      "card": {
       "label": "MUST WIN",
       "title": "Sri Lanka need a win",
@@ -1331,7 +1413,8 @@
      "credit": "VNN Graphics"
     }
    ],
-   "visual_check": "No stock. 1 VNN card for tonight's match\n2 BCCI squads poster with captain Shreyas Iyer (textimg)\n3 BCCI film from Rajkot: Axar Patel and Abhishek Sharma, Axar celebrating\n4 BCCI film of Abhishek Sharma's 32-run over\n5 BCCI film of Naman Dhir sealing the chase\n6 VNN card on what Sri Lanka need"
+   "visual_check": "No stock. 1 BCCI toss video from Barabati tonight: captains at the toss in the middle\n2 BCCI squads poster with captain Shreyas Iyer (textimg)\n3 BCCI Playing XI card for tonight listing Abhishek Sharma and Vaibhav Sooryavanshi (textimg)\n4 BCCI Matchday card for tonight, Ishan Kishan, Barabati Stadium (textimg)\n5 BCCI film of the Rajkot winning runs - on the opener line\n6 VNN card on what Sri Lanka need",
+   "live_as_of": "19:50 IST, IND 52/3 (5.3 ov)"
   },
   {
    "section": "Sports News",
@@ -1345,7 +1428,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-total-chess-tour-chennai",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/ (FIDE, 23 Dec); https://www.aninews.in/news/sports/others/total-chess-world-championship-tour-to-begin-in-chennai-in-march-202720261223134524/ (23 Dec); The Hindu / ChessBase India headlines 23 Dec",
    "body": "Chennai will host the opening round of the new Total Chess World Championship Tour early next year. The city has a three-year deal with the Tamil Nadu government and its sports authority to stage one round every season. The tour, backed by the world chess body FIDE and run by Norway Chess, mixes fast classical, rapid and blitz games to crown a combined world champion. Five-time world champion Viswanathan Anand said it is particularly special that the first season begins in his home city. Anand also thanked Chief Minister Vijay for the state's support. Chennai is also home to twenty twenty-four world champion D Gukesh.",
    "image_query": "",
@@ -1428,7 +1511,7 @@
     "Released in Hindi, Tamil and Telugu on 16,000+ shows"
    ],
    "topic_id": "2026-12-24-king-srk-release",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.sacnilk.com/quicknews/King_2026_Overall_Advance_Booking_Report (23 Dec 18:21 IST: Rs 24.37 cr net excl. block seats, 7.16 lakh tickets, 16,216 shows; 7 PM: Rs 24.85 cr, 7.33 lakh, 16,402 shows); https://www.thedailyjagran.com/lite/entertainment/news/king-advance-booking-rs-25-crore-in-ticket-sales-to-5-30-am-shows-at-gaiety-galaxy-shah-rukh-khan-box-office-takeover-begins-10340739 (Rs 25 crore, 5:30 am shows); https://www.sacnilk.com/news/king-box-office-will-shah-rukh-khan-bring-an-end-to-aamir-khans-decade-old-christmas-record (release 24 Dec, no Christmas release has crossed Rs 400 cr net); Red Chillies Entertainment (YouTube) 'In Cinemas Tomorrow' promo 23 Dec",
    "body": "Shah Rukh Khan's action thriller King opens in cinemas across India today, with shows from the early hours. Directed by Siddharth Anand, it is also his daughter Suhana Khan's first film made for the big screen. Advance bookings for the opening day crossed about twenty-four crore rupees on the eve of release, with more than seven lakh tickets sold. The film is playing in over sixteen thousand shows, in Hindi, Tamil and Telugu. Deepika Padukone, Rani Mukerji and Abhishek Bachchan lead a large supporting cast. With Christmas falling on its second day, the trade is watching whether King becomes the first Christmas release to cross four hundred crore rupees.",
    "image_query": "cinema hall audience india",
@@ -1494,7 +1577,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-hbo-harry-potter-series-india",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.thehansindia.com/cinema/harry-potter-returns-to-hogwarts-on-christmas-day-when-and-where-to-watch-in-india-1150100 (25 Dec, 1:30 pm IST, first 2 episodes, 8 episodes, 6 languages, cast); https://bestmediainfo.com/mediainfo/ott/harry-potter-series-to-debut-on-hbo-max-on-jiohotstar-on-christmas-day-12879116 ; https://www.sacnilk.com/news/new-ott-releases-this-week-december-21-to-27-2026-adhure-hum-adhure-tum-pehla-pyaar-doosri-baar-vrushakarma-and-more (HBO Max on JioHotstar, 25 Dec, English/Hindi/Tamil/Telugu/Kannada/Malayalam); HBO Max + Harry Potter official YouTube clips",
    "body": "HBO's new Harry Potter television series arrives in India on Christmas Day, streaming on HBO Max on JioHotstar. The first season retells Harry Potter and the Philosopher's Stone over eight episodes, with the first two released together in the afternoon. It will stream in English, Hindi, Tamil, Telugu, Kannada and Malayalam. Newcomer Dominic McLaughlin plays Harry, with Arabella Stanton as Hermione and Alastair Stout as Ron. John Lithgow plays Albus Dumbledore and Paapa Essiedu is Severus Snape. After the opening, new episodes will arrive once a week until the season finale.",
    "image_query": "family watching television living room",
@@ -1548,6 +1631,88 @@
   {
    "section": "Tech News",
    "tag": "TECH",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Centre seeks views on online safety rules for platforms",
+   "headline_spoken": "The Centre has released a draft plan to make online platforms safer, and wants to hear from citizens.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-online-safety-consultation-paper",
+   "scope": "common",
+   "sources_checked": "PIB India (X) posts 2136094696443363344 and 2136072698942153127 (24 Dec); https://www.indiatvnews.com/news/india/from-deepfakes-to-digital-arrest-india-proposes-sweeping-online-safety-framework-to-regulate-internet-platforms-2026-12-24-1062759; https://www.tribuneindia.com/news/india/indian-government-proposes-criminal-proceedings-for-online-sexual-and-other-harms-invites-public-opinion/ (24 Dec); ANI 24 Dec",
+   "body": "The Centre has released a draft framework to protect people from online harms, and wants the public's views by the end of January. Releasing the consultation paper in New Delhi, IT Minister Ashwini Vaishnaw said children and women are the worst hit, but senior citizens and small businesses also face serious risks. Crime records show over sixty-six lakh complaints of digital arrest and cyber fraud in five years, with losses of about fifty-five thousand crore rupees. The paper proposes making platforms accountable, with immediate takedown of serious unlawful content and easier ways to complain. For children, platforms would have to offer parental controls and stop tracking them for advertising. People can send suggestions on the MyGov portal.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Centre has released a",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_vaishnaw_online_safety_digital_arrest.mp4",
+     "credit": "PIB India (X)",
+     "start": 0,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "Releasing the consultation paper in",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_vaishnaw_online_safety_paper.jpg",
+     "credit": "PIB India (X)",
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "Crime records show over sixty-six",
+     "card": {
+      "label": "DIGITAL ARREST & CYBER FRAUD",
+      "title": "Over 66 lakh complaints in 5 years",
+      "sub": "Losses of about ₹55,000 crore",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The paper proposes making platforms",
+     "card": {
+      "label": "PLATFORM ACCOUNTABILITY",
+      "title": "Immediate takedown of serious unlawful content",
+      "sub": "Easier grievance redressal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For children, platforms would have",
+     "card": {
+      "label": "CHILDREN ONLINE",
+      "title": "Parental controls, no ad tracking",
+      "sub": "Safer design for young users",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "People can send suggestions",
+     "card": {
+      "label": "HAVE YOUR SAY",
+      "title": "Suggestions till 31 January 2027",
+      "sub": "innovateindia.mygov.in/online-safety",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. 1 PIB video of the minister's presentation: digital arrest slide with Ashwini Vaishnaw speaking in the inset (from 76 s of the original, newspaper-clipping part skipped)\n2 PIB photo: Ashwini Vaishnaw at the microphone at today's release - on the line naming him\n3-6 VNN cards with the paper's figures and proposals"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
    "place": "Bengaluru, Karnataka",
    "icon": "pin",
    "headline": "Eicher backs EV startup Bounce in ₹250 crore round",
@@ -1561,7 +1726,7 @@
     "Fleet to grow from 15,000 to 1 lakh e-scooters"
    ],
    "topic_id": "2026-12-24-bounce-eicher-funding",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/ (23 Dec); https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411 (23 Dec 20:15, up to Rs 43 cr for up to 4.8%, quotes Hallekere/Govindarajan); https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others",
    "body": "Bengaluru electric scooter company Bounce has raised about two hundred and fifty crore rupees, with Royal Enfield's parent Eicher Motors joining in. Belgium's Sofina led the round, with Accel and B Capital. Eicher will put in up to forty-three crore rupees for a stake of up to four point eight per cent. Bounce rents out about fifteen thousand e-scooters, mostly to gig workers, in Bengaluru, Delhi NCR, Hyderabad and Mumbai. It plans to grow that fleet to one lakh scooters over the next two years, using swappable batteries. Chief executive Vivekananda Hallekere says a gig worker's scooter is a livelihood, so it must be reliable and cheap.",
    "image_query": "delivery rider electric scooter india",
@@ -1628,7 +1793,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-altman-federal-ai-agency",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://x.com/sama/status/2135841878721589325 (Sam Altman's own post, 23 Dec); https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/ (23 Dec, five principles); https://mlq.ai/news/sam-altman-proposes-federal-ai-agency-to-cap-model-intelligence-and-inspect-frontier-labs/ ; OpenAI (YouTube) checked for video",
    "body": "OpenAI chief executive Sam Altman has called for a United States federal agency to oversee the most powerful artificial intelligence. He says AI models are now smarter than people in some important ways, calling this an urgent moment. His plan would cover only the few companies building the most advanced systems, not startups. Those labs would have to prove safety before passing agreed limits, and could be inspected. In the long run, Altman wants a cap on how smart AI can be compared to people, so that humans stay in control. He also wants one national rule book instead of state laws.",
    "image_query": "artificial intelligence data center servers",
@@ -1771,7 +1936,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-jncasr-odd-crystal-spinners",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "PIB / Ministry of Science & Technology release PRID 2354127, 23 Dec 2026 https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354127 ; Nature Communications paper 'Reentrant melting of scarred odd crystals by self-shear' (Tiwari, Arora, Sood, Ramaswamy, Mandal, Ganapathy) https://www.nature.com/articles/s41467-026-68510-4",
    "body": "Scientists in Bengaluru have found a new way to turn a solid into a liquid, without heating or squeezing it. A team from the Jawaharlal Nehru Centre for Advanced Scientific Research and the Raman Research Institute 3D-printed four thousand tiny particles that spin on a shaking plate. By changing how many spun clockwise or anticlockwise, the packed particles went from liquid to solid and back again. PhD scholar Uttam Tiwari, the lead author, says the result was completely unexpected. The idea could one day help design venues that keep big crowds moving safely. For students, it shows how a simple tabletop test can open up new physics.",
    "image_query": "science laboratory experiment india",
@@ -1848,7 +2013,7 @@
     "Rover still climbing Mount Sharp in Gale Crater"
    ],
    "topic_id": "2026-12-24-curiosity-longest-mars-mission",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "NASA/JPL release 23 Dec 2026 https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/ ; https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html ; NASA news feed entry 23 Dec 16:02 UTC",
    "body": "NASA's Curiosity rover has become the longest-working mission ever on the surface of Mars. The rover has now spent five thousand one hundred and twelve Martian days at work since landing in two thousand and twelve, one more than the Opportunity rover. To mark the record, Curiosity took a new selfie, stitched from fifty-seven pictures taken by a camera on its robotic arm. The car-sized rover is still climbing Mount Sharp, and recently drilled a new rock sample. Engineers now save the arm mainly for science, to spare its brakes. For students, it is a lesson in careful engineering: a two-year mission still working after fourteen.",
    "image_query": "mars rover surface",
@@ -1993,16 +2158,16 @@
    "tag": "VIRAL",
    "place": "International Space Station",
    "icon": "globe",
-   "headline": "Anil Menon to spacewalk on Christmas Eve to fix ISS cooling",
-   "headline_spoken": "Indian-American astronaut Anil Menon will step out of the space station on Christmas Eve to fix its cooling system.",
+   "headline": "Anil Menon steps out on Christmas Eve spacewalk",
+   "headline_spoken": "Indian-American astronaut Anil Menon has stepped out of the space station on a Christmas Eve spacewalk to fix its cooling system.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-anil-menon-christmas-eve-spacewalk",
-   "scope": "own",
-   "sources_checked": "NASA media advisory M26-098 (updated 22 Dec) https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/ ; NASA space station blog 23 Dec https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/ ; https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair ; https://ommcomnews.com/world-news/us-anil-menon-set-for-christmas-eve-spacewalk/ ; NASA image article 'Christmas in Low Earth Orbit' 23 Dec",
-   "body": "Indian-American astronaut Anil Menon will step outside the International Space Station on Christmas Eve, for a seven-hour repair job. One of the station's two cooling loops shut down after a voltage spike, and restart attempts failed. Menon and Canadian astronaut Joshua Kutryk will disconnect the failed ammonia pump and get a spare ready to fit. It will be the sixth spacewalk for Menon, a doctor who once spent a year in India helping with polio vaccination. The walk is due to begin at six in the evening, India time, with another two days later. NASA says the crew is safe, and the other cooling loop works normally.",
+   "scope": "common",
+   "sources_checked": "NASA media advisory M26-098 (updated 22 Dec) https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/ ; NASA space station blog 23 Dec https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/ ; https://thenextweb.com/news/christmas-eve-spacewalk-space-station-cooling-loop-repair ; https://ommcomnews.com/world-news/us-anil-menon-set-for-christmas-eve-spacewalk/ ; NASA image article 'Christmas in Low Earth Orbit' 23 Dec; https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/ (began 12:22 UTC); https://spaceandsky.com/iss-christmas-eve-spacewalk-coolant-pump-repair/",
+   "body": "Indian-American astronaut Anil Menon has stepped outside the International Space Station on Christmas Eve, for a seven-hour repair job. One of the station's two cooling loops shut down after a voltage spike, and restart attempts failed. Menon and Canadian astronaut Joshua Kutryk are disconnecting the failed ammonia pump and getting a spare ready to fit. It is the sixth spacewalk for Menon, a doctor who once spent a year in India helping with polio vaccination. The walk began at about ten minutes to six in the evening, India time, and the swap itself is planned for a second spacewalk two days later. NASA says the crew is safe, and the other cooling loop works normally.",
    "image_query": "astronaut spacewalk space station",
    "image_queries": [
     "astronaut spacewalk space station",
@@ -2012,7 +2177,7 @@
    "visual_check": "1 NASA official video: Expedition 75 crew incl. Anil Menon speaking aboard the ISS (Nov message, file) for the Menon line\n2 VNN card on the failed cooling loop\n3 NASA holiday portrait of Watkins, Delaney, Kutryk and Menon in Santa hats for the Menon-Kutryk line\n4 NASA image Menon posted of the crew in festive hats for the sixth-spacewalk line\n5-6 VNN cards: start time in IST, crew safe",
    "shots": [
     {
-     "line": "Indian-American astronaut Anil Menon will",
+     "line": "Indian-American astronaut Anil Menon has",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/nasa_iss_crew_message_nov_file.mp4",
      "credit": "NASA (YouTube) • File video",
      "start": 0,
@@ -2040,7 +2205,7 @@
      ]
     },
     {
-     "line": "It will be the sixth",
+     "line": "It is the sixth",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/nasa_menon_iss_christmas_post.jpg",
      "credit": "NASA • Anil Menon (X)",
      "shows": [
@@ -2048,11 +2213,11 @@
      ]
     },
     {
-     "line": "The walk is due to",
+     "line": "The walk began at about",
      "card": {
-      "label": "SPACEWALK",
-      "title": "Starts 6 PM India time",
-      "sub": "Second spacewalk two days later",
+      "label": "SPACEWALK UNDER WAY",
+      "title": "Began 5:52 PM India time",
+      "sub": "Pump swap on a second spacewalk",
       "facts": []
      },
      "credit": "VNN Graphics"

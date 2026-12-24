@@ -1,7 +1,22 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-24 19:32 IST",
+   "kind": "video",
+   "note": "cabinet briefing",
+   "path": "common/media/2026-12-24/pib_cabinet_nh65_hyd_vijayawada_briefing.mp4",
+   "source": "PIB India (X)"
+  }
+ ],
  "created": "2026-12-24 19:32 IST",
- "jobs": {},
+ "jobs": {
+  "research:shared": {
+   "at": "2026-12-24 19:32 IST",
+   "by": "en",
+   "ref": "common/research/2026-12-24-nh65-hyderabad-vijayawada-six-lane.md",
+   "state": "done"
+  }
+ },
  "scope": "common",
  "title": "Cabinet clears Rs 10,287 cr six-laning of Hyderabad-Vijayawada NH-65"
 }
