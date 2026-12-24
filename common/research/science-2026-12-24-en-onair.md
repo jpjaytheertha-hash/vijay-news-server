@@ -1,0 +1,3 @@
+# English science 24 Dec 2026 - ON AIR: NOTHING NEW (QC HOLD)
+Part 1 (24 stories, science1.mp4, 1493 s = 25.1 min) rendered but qc.py HOLD: not published, not on english-live, not for the YouTube uploader today. The previous science set stays on air until its 36 h expire. Gate results: gate1 PASS(1 warn: story 9 cards); gate2 LIMIT (11 stories without video, story 9 without real picture); gate3 not checked (not published); gate4 LIMIT (Neerja fallback: F5 releases full); gate5 n/a.
+Fixed JSON (23 stories) is on branch science-24dec-fixes; merge it to main after the 11 clips are added (see science-2026-12-24-en-qc.md).
