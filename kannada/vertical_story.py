@@ -76,10 +76,25 @@ def fetch_image(sh, images_dir):
         if not os.path.exists(f):
             req = urllib.request.Request(p, headers={"User-Agent": "Mozilla/5.0"})
             open(f, "wb").write(urllib.request.urlopen(req, timeout=60).read())
-        return f
+        return _still(f)
     for base in (p, os.path.join(HERE, p), os.path.join(HERE, "pictures", os.path.basename(p))):
-        if p and os.path.exists(base): return base
+        if p and os.path.exists(base): return _still(base)
     return None
+
+
+def _still(f):
+    """A video clip (mp4/mov/webm, found by its header) is turned into a still frame so the vertical build can use it
+    (Vijay 24 Dec 2026: the builder stopped on video shots). The frame is taken about 1.5 s in (or the middle of a shorter clip)."""
+    try: head = open(f, "rb").read(12)
+    except Exception: return f
+    if not (head[4:8] == b"ftyp" or head[:4] == b"\x1aE\xdf\xa3"): return f
+    out = f + ".frame.jpg"
+    if not os.path.exists(out):
+        try: dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout.strip() or 0)
+        except Exception: dur = 0
+        t = min(1.5, dur / 2) if dur else 0
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", f, "-frames:v", "1", "-q:v", "2", out])
+    return out if os.path.exists(out) else f
 
 
 def vcard(story):
