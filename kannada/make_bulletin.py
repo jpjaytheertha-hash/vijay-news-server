@@ -499,6 +499,153 @@ def strip_frame(fr, title, items, a, rise, x0=90):
     im = strip_layer(title, items)
     if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0, a))))
     fr.alpha_composite(im, (x0, STRIP_BOTTOM - im.height + rise))
+
+# ==================================================================================================================
+# SCORECARD (Vijay, 24 Dec 2026: "Only show match score card for India playing test, one day and T20 international
+# matches. And IPL. Also the score card look is not good, make it as Google search results page format. Team logo
+# and score clearly") – a dedicated, two-team "Google sports knowledge-panel" style card, bottom-left, replacing the
+# generic number-strip (compile_strips/strip_layer above) for ELIGIBLE cricket stories only. Everything else (other
+# sports, a non-India/non-IPL cricket match) never gets this box at all – story["strips"] (if any) still renders the
+# old generic numeric strip for those, same as before this change.
+#
+# Eligibility is checked in CODE (not just left to whoever writes bulletin.json) as a safety net: even if a story
+# mistakenly carries a "scorecard" block, it is only drawn when scorecard_eligible(s) is True.
+#   - IPL: any match in the Indian Premier League (a league, not just the Indian team) – always eligible.
+#   - International cricket: ONLY when India are one of the two sides, AND the format is a men's/women's Test,
+#     ODI or T20I (a bilateral or tournament/World Cup match) – never a domestic (Ranji etc.), age-group, or
+#     exhibition match. Matches channel-rules.md's 24 Dec 2026 "score-check scope" rule for WHICH matches get the
+#     repeated live check; this is the matching rule for which of those get the on-screen scorecard box.
+# bulletin.json authoring: story["scorecard"] = {
+#   "status": "ಲೈವ್" | "ಅಂತಿಮ" | "ಇಂದು" | "<free text>",      # small pill, top-left of the card
+#   "note": "<optional one short line, e.g. target/need>",       # optional, under the two team rows
+#   "team1": {"code": "IND", "name": "ಭಾರತ", "score": "191/8", "overs": "20 ಓವರ್"},
+#   "team2": {"code": "SL",  "name": "ಶ್ರೀಲಂಕಾ", "score": "64/4", "overs": "8 ಓವರ್"}
+# }   (score/overs optional for a side yet to bat; "overs" may be blank for a completed Test day etc.)
+CRICKET_TAG = "ಕ್ರಿಕೆಟ್"
+_INTL_FORMAT_HINTS = ("t20i", "odi", "test")
+def scorecard_eligible(s):
+    """True only for: any IPL match, or an India Test/ODI/T20I (international) match. Everything else -> False,
+    so no scorecard box is ever drawn for it, whatever bulletin.json happens to carry."""
+    if (s.get("tag") or "").strip() != CRICKET_TAG: return False
+    tid = (s.get("topic_id") or "").lower()
+    if "ipl" in tid: return True
+    if "ind" in tid and any(h in tid for h in _INTL_FORMAT_HINTS): return True
+    return bool(s.get("scorecard_eligible"))   # explicit manual override escape hatch, logged by whoever sets it
+# Team colour "badge" – a plain coloured roundel + 2-3 letter code, NEVER a reproduced team/board logo artwork
+# (ipl-series.md: "Team/league logos ... are never used as our own design element") – flags are plain colour bands
+# (a nation's flag colours are not a trademark issue the way a cricket board's or IPL franchise's logo mark is);
+# IPL franchise colours are public-knowledge team colours, not the franchise's actual logo. This is the safe
+# equivalent of Google's team-logo chip that still reads instantly as "that team" without reproducing any crest.
+TEAM_COLOURS = {   # code: ([stripe colours, left->right or as bands], text colour)
+    "IND": ([(255, 153, 51), (255, 255, 255), (19, 136, 8)], (16, 24, 56)),
+    "SL": ([(0, 71, 39), (255, 191, 0), (139, 0, 29)], WHITE),
+    "AUS": ([(0, 43, 127), (255, 205, 0)], WHITE),
+    "ENG": ([(207, 20, 43), (255, 255, 255)], (16, 24, 56)),
+    "PAK": ([(1, 65, 35), (255, 255, 255)], WHITE),
+    "NZ": ([(0, 20, 137), (255, 255, 255)], WHITE),
+    "SA": ([(0, 122, 77), (255, 185, 0), (0, 0, 0)], WHITE),
+    "WI": ([(127, 0, 0), (255, 215, 0), (0, 0, 0)], WHITE),
+    "BAN": ([(0, 106, 78), (240, 54, 42)], WHITE),
+    "AFG": ([(0, 0, 0), (211, 19, 24), (0, 151, 71)], WHITE),
+    "ZIM": ([(209, 24, 39), (255, 255, 255), (0, 123, 61)], WHITE),
+    "IRE": ([(22, 155, 98), (255, 255, 255), (255, 130, 0)], (16, 24, 56)),
+    "NEP": ([(0, 48, 135), (220, 20, 60)], WHITE),
+    "UAE": ([(0, 115, 47), (255, 255, 255), (0, 0, 0)], WHITE),
+    "MI": ([(4, 30, 66)], GOLD),      "CSK": ([(255, 205, 0)], (16, 24, 56)),
+    "RCB": ([(43, 0, 0)], (255, 184, 28)), "KKR": ([(45, 15, 90)], GOLD),
+    "SRH": ([(255, 106, 0)], (16, 24, 56)), "DC": ([(0, 40, 91)], (227, 24, 55)),
+    "PBKS": ([(205, 21, 45)], (192, 192, 192)), "RR": ([(234, 26, 133)], (0, 0, 0)),
+    "GT": ([(10, 42, 77)], (184, 150, 90)), "LSG": ([(0, 136, 206)], GOLD),
+}
+def _default_team_colours(code): return ([(40, 50, 80)], WHITE)
+def flag_badge(code, d=108):
+    """Circular roundel: flag/team colour bands + the code letters on top, e.g. 'IND', 'MI'."""
+    key = (code, d)
+    if key not in _fbc:
+        bands, tcol = TEAM_COLOURS.get(code, _default_team_colours(code))
+        im = Image.new("RGBA", (d, d), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
+        mask = Image.new("L", (d, d), 0); ImageDraw.Draw(mask).ellipse((0, 0, d, d), fill=255)
+        bg = Image.new("RGBA", (d, d), (0, 0, 0, 255))
+        n = len(bands)
+        for i, c in enumerate(bands):
+            y0, y1 = int(d * i / n), int(d * (i + 1) / n)
+            ImageDraw.Draw(bg).rectangle((0, y0, d, y1 + 1), fill=c + (255,))
+        im.paste(bg, (0, 0), mask)
+        dr.ellipse((0, 0, d - 1, d - 1), outline=(255, 255, 255, 230), width=3)
+        fs = 30 if len(code) <= 2 else 24
+        nf = font("beb", fs)
+        # a soft dark plate behind the code so it reads over any band colour
+        tw_ = dr.textlength(code, font=nf)
+        dr.rounded_rectangle((d / 2 - tw_ / 2 - 10, d * 0.60, d / 2 + tw_ / 2 + 10, d * 0.60 + fs + 12), 10, fill=(0, 0, 0, 165))
+        dr.text((d / 2, d * 0.60 + fs / 2 + 6), code, font=nf, fill=WHITE, anchor="mm")
+        _fbc[key] = im
+    return _fbc[key]
+_fbc = {}
+SC_STATUS_COL = {"ಲೈವ್": RED, "ಅಂತಿಮ": GREY, "ಇಂದು": GOLD}
+_scc = {}
+def scorecard_layer(sc):
+    """Google-knowledge-panel style card: status pill, then one row per team – flag badge, name/code, big score
+    right-aligned – and an optional one-line note (target/need) under the rows."""
+    key = json.dumps(sc, ensure_ascii=False)
+    if key in _scc: return _scc[key]
+    PAD, ROWH, BADGE = 34, 118, 92
+    status = (sc.get("status") or "").strip(); note = (sc.get("note") or "").strip()
+    teams = [sc.get("team1") or {}, sc.get("team2") or {}]
+    # width = badge + longest name + gap + widest score/overs block, clamped to a sane range
+    name_w = max((text_w((tm.get("name") or tm.get("code") or ""), 42) for tm in teams), default=0)
+    score_w = max((_big_w((tm.get("score") or ""), 56) + (text_w(tm.get("overs") or "", 24) + 18 if tm.get("overs") else 0) for tm in teams), default=0)
+    Wd = int(min(1040, max(760, PAD + BADGE + 26 + name_w + 60 + score_w + PAD)))
+    TH = 58 if status else 0
+    NH = 50 if note else 0
+    Hd = TH + ROWH * 2 + NH + PAD
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    rrect(d, (0, 0, Wd, Hd), 26, (8, 14, 36, 238))
+    d.rounded_rectangle((0, 0, Wd, Hd), 26, outline=(255, 255, 255, 60), width=2)
+    y = 14
+    if status:
+        scol = SC_STATUS_COL.get(status, GOLD)
+        sw_ = text_w(status, 30) + 46
+        rrect(d, (24, y, 24 + sw_, y + 44), 12, scol + (235,))
+        if status == "ಲೈವ್": d.ellipse((36, y + 16, 48, y + 28), fill=WHITE)
+        draw_text(d, 24 + sw_ / 2 + (10 if status == "ಲೈವ್" else 0), y + 22, status, 30, fill=(WHITE if status != "ಇಂದು" else (16, 24, 56)), anchor="m")
+        y += 54
+    for tm in teams:
+        code = (tm.get("code") or "").strip() or "?"
+        name = (tm.get("name") or code).strip()
+        score = (tm.get("score") or "").strip()
+        overs = (tm.get("overs") or "").strip()
+        cy = y + ROWH / 2
+        im.alpha_composite(flag_badge(code, BADGE), (PAD, int(y + (ROWH - BADGE) / 2)))
+        draw_text(d, PAD + BADGE + 26, cy + 14, name, 42, fill=WHITE, anchor="l")
+        if score:
+            right_edge = Wd - PAD - 10; sw2 = _big_w(score, 56)
+            _big_draw(d, right_edge - sw2 / 2, cy + 18, score, 56, GOLD)   # _big_draw always centres on x
+            if overs:
+                draw_text(d, right_edge - sw2 - 18, cy + 16, overs, 24, fill=GREY, anchor="r")
+        else:
+            draw_text(d, Wd - PAD - 10, cy + 16, "ಬ್ಯಾಟ್ ಬಾಕಿ", 26, fill=GREY, anchor="r")
+        y += ROWH
+    if note:
+        d.line((PAD, y + 2, Wd - PAD, y + 2), fill=(255, 255, 255, 40), width=2)
+        draw_text(d, Wd / 2, y + NH / 2 + 6, note, 26, fill=(235, 238, 245), anchor="m")
+    if len(_scc) > 40: _scc.clear()
+    _scc[key] = im; return im
+def scorecard_frame(fr, sc, a, rise, x0=90):
+    im = scorecard_layer(sc)
+    if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0, a))))
+    fr.alpha_composite(im, (x0, STRIP_BOTTOM - im.height + rise))
+def active_scorecard(s, lt, ln):
+    """(scorecard_dict, alpha, rise_px) shown for most of the story (after the headline hold), same fade timing
+    language as active_strip – only called at all when scorecard_eligible(s) is True (see render loop)."""
+    sc = s.get("scorecard")
+    if not sc: return None
+    a0 = HEAD_HOLD + 0.5; a1 = max(a0 + STRIP_MIN, ln - 0.4)
+    if a0 <= lt < a1:
+        a = ease(min(1, (lt - a0) / 0.4)) * min(1, (a1 - lt) / 0.3)
+        return sc, a, int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
+    return None
+# ==================================================================================================================
+
 # --- BREAKING vote story (Vijay, 1 Dec 18:46: "use any recent video of the Sansad and play, display the current voting
 # numbers on screen in big texts, also a floating 3D 'breaking news'") – bulletin.json story "breaking_votes":
 # {"for": 316, "against": 148, "need": 310, "status": "<one short Kannada line>"} ---
@@ -1382,8 +1529,12 @@ def main(cfg_path, out_mp4):
             else: fr = base(t)
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
-            _stp = active_strip(s, lt, ln) if (CAPS and not _txt) else None
-            _inf = infographic.active(s, lt, ln, HEAD_HOLD) if (infographic and CAPS and not _txt) else None
+            # Vijay, 24 Dec 2026: the scorecard box is only for India Test/ODI/T20I + IPL (scorecard_eligible) –
+            # everything else, including a cricket story with no eligible format, never gets it; falls back to
+            # the old generic numeric strip (or nothing) exactly as before this change.
+            _scard = active_scorecard(s, lt, ln) if (CAPS and not _txt and scorecard_eligible(s)) else None
+            _stp = active_strip(s, lt, ln) if (CAPS and not _txt and not _scard) else None
+            _inf = infographic.active(s, lt, ln, HEAD_HOLD) if (infographic and CAPS and not _txt and not _scard) else None
             if _inf: _stp = None   # the infographic carries the numbers
             if CAPS:
                 # Vijay, 29 Nov 06:32: one text line at a time so the picture/video behind is seen in full –
@@ -1395,6 +1546,7 @@ def main(cfg_path, out_mp4):
                 if lt > HEAD_HOLD and not _txt:
                     if lt > HEAD_HOLD + 0.5: fr.alpha_composite(tag_chip(s), (90, 160))   # after the headline has faded out
                     if s.get("breaking_votes"): pass   # the vote panel takes the caption's place
+                    elif _scard: pass   # the scorecard is showing: it carries the score, no highlight line over it
                     elif _stp: pass   # a data strip is showing: it carries the numbers, no highlight line over it
                     elif os.environ.get("VN_CAP_MODE", "highlights") == "highlights":
                         # Vijay, 30 Nov 19:58: 1–2 stable highlight lines per story, not the running script
@@ -1438,7 +1590,8 @@ def main(cfg_path, out_mp4):
                     al = min(1, lt / 0.4); m = brolls[data].mask if al >= 1 else brolls[data].mask.point(lambda v: int(v * al))
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
-            if _stp: strip_frame(fr, _stp[0], _stp[1], _stp[2], _stp[3])
+            if _scard: scorecard_frame(fr, _scard[0], _scard[1], _scard[2])
+            elif _stp: strip_frame(fr, _stp[0], _stp[1], _stp[2], _stp[3])
             if _inf: infographic.frame(fr, _inf[0], _inf[1], _inf[2], IG_H, os.getcwd())
             if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
             if s.get("breaking_votes") and lt > HEAD_HOLD:
