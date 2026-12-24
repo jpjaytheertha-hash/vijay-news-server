@@ -1,11 +1,26 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-24 06:36 IST",
+   "kind": "image",
+   "note": "",
+   "path": "https://www.isro.gov.in/media_isro/image/index/Latest/New_Parachute_Gaganyaan_Mission.webp",
+   "source": "ISRO official"
+  },
+  {
+   "added": "2026-12-24 06:36 IST",
+   "kind": "video",
+   "note": "",
+   "path": "https://www.isro.gov.in/media_isro/video/VID_20261215_WA0037.webm",
+   "source": "ISRO official, 1:52"
+  }
+ ],
  "created": "2026-12-16 03:44 IST",
  "jobs": {
   "research:shared": {
-   "at": "2026-12-16 17:12 IST",
+   "at": "2026-12-24 06:36 IST",
    "by": "en",
-   "ref": "common/research/2026-12-16-gaganyaan-two-stage-parachute-test.md",
+   "ref": "common/research/science-2026-12-24.md",
    "state": "done"
   }
  },

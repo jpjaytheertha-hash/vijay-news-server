@@ -1,7 +1,22 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-24 06:36 IST",
+   "kind": "image",
+   "note": "",
+   "path": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/images/1_Voyager_artist_concept.jpg?w=1024&h=576&fit=clip",
+   "source": "NASA/JPL-Caltech artist's concept (NASA media, credit required)"
+  }
+ ],
  "created": "2026-12-23 03:59 IST",
- "jobs": {},
+ "jobs": {
+  "research:shared": {
+   "at": "2026-12-24 06:36 IST",
+   "by": "en",
+   "ref": "common/research/science-2026-12-24.md",
+   "state": "done"
+  }
+ },
  "scope": "common",
  "title": "Voyager 1 sends science data home again after a month"
 }
