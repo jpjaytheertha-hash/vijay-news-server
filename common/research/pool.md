@@ -1,3 +1,18 @@
+# Shared news pool - Research Desk run 2026-12-24 16:50 IST (Chrome OK: X News/trending; Grok skipped - time-box; WebSearch returned only stale/irrelevant results)
+X NEWS 16:50 IST: Pre-murder party videos shown in Renukaswamy trial (2K, 16 h), India 2nd in rail freight (9.2K, 1 d), Goa orders X to block accounts criticising tourism issues (4.3K, 5 h; UNVERIFIED, no news source found), BJP MP on Zomato/Swiggy hidden fees (6.9K, 1 d), Punjab 8-year-old boy guards mother's body after suspected overdose (1.3K; sensitive, minor - skip). Trending: #StockMarketIndia, Sheikh Hasina (5.7K), Carlsberg India, Kushner (14.7K), Belgium (16.1K), NATO (57.1K).
+## NEW / UPDATED THIS RUN
+- 2026-12-24-goa-x-block-order-tourism | state/Goa-India | Goa government reportedly ordered X to block accounts criticising tourism issues (X News 4.3K, 5 h) | UNVERIFIED, single X summary; needs PTI/The Hindu | facts_as_of 24 Dec 16:50 | importance 3 | KN y (tourism/free speech, neutral) | media none | scope own-en (check before use)
+- 2026-12-24-darshan-pavithra-video-trial | still trending 2K; still no news/court 2nd source opened | importance 3 | scope own-kn
+- 2026-12-23-railways-36000km-freight-lok-sabha | trend now 9.2K; research file exists, reuse | importance 3
+- 2026-12-24-zomato-swiggy-hidden-fees-parliament | trend 6.9K; still UNVERIFIED | importance 2 | scope own-en
+- 2026-12-24-hasina-return-bangladesh | still trending (5.7K); reuse existing research
+- Kushner / NATO / Belgium trending: no verified angle found this run.
+## CARRIED from 11:50 and 06:45 runs below (not re-verified).
+## SCIENCE: science-2026-12-24.md exists; media search not done this run (Grok skipped, time-box); no asset added.
+## SPECIAL QUEUE (registry gaps special, 24 Dec 16:50 IST, unchanged)
+KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
+EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
+---
 # Shared news pool - Research Desk run 2026-12-24 11:50 IST (Chrome OK: X News/trending, @narendramodi search; Grok skipped - time-box; WebSearch stale)
 X NEWS 11:50 IST: Sabarimala overcrowding/shortages (23K, 1 d; still no official Kerala Police/TDB post), Darshan-Pavithra old party video played in Renukaswamy trial (1.5K, 11 h; UNVERIFIED), BJP MP on Zomato/Swiggy hidden fees in Parliament (4.2K, 22 h), Modi meets Capt Smit Machchhar and family (21K, 15 h), Pakistan airstrikes on Afghan civilians + condemnations (40K, 21 h). Trending: #Sensex, #StockMarketIndia, #SheikhHasina, Air India (1.3K), #Bangladesh, GIFT Nifty.
 ## NEW / UPDATED THIS RUN
