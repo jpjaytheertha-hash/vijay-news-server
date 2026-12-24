@@ -237,50 +237,60 @@
    "tag": "NATIONAL",
    "place": "Kolkata, West Bengal",
    "icon": "pin",
-   "headline": "High Court grills Chinakuri mine firm, NHRC seeks report",
-   "headline_spoken": "The Calcutta High Court has grilled the firm that ran the Chinakuri mine, and the Human Rights Commission wants a report within a week.",
+   "headline": "Chinakuri mine firm's director held at Kolkata airport",
+   "headline_spoken": "Police have arrested a director of the firm that ran the Chinakuri coal mine, at Kolkata airport.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-chinakuri-hc-nhrc",
    "scope": "own",
-   "sources_checked": "https://www.nationalheraldindia.com/national/calcutta-high-court-chinakuri-blast-imppl-directors-bail-eastern-coalfields (23 Dec 19:44 IST, Justice Chaitali Chatterjee Das); https://www.livelaw.in/high-court/calcutta-high-court/chinakuri-mine-blast-mining-company-directors-tell-calcutta-high-court-they-are-being-made-scapegoats-point-to-ecls-role-in-management-563827; PIB/NHRC release PRID 2354314 (23 Dec 20:26 IST: notices, report in one week, 42 dead, 15-20 missing); G Kishan Reddy (X) Rajya Sabha statement video 22 Dec",
-   "body": "The Calcutta High Court has asked the directors of the firm that ran the Chinakuri coal mine how anyone could escape blame for the blast that killed forty-two workers. Hearing their bail plea, the court asked whether they could deny their firm's role. The directors argued that Eastern Coalfields, which owns the mine, was meant to supervise the work, yet none of its officials has been named as an accused. The National Human Rights Commission has issued notices to the Coal Ministry, the West Bengal government and the mine safety regulator, seeking a report within a week. Coal Minister G Kishan Reddy has told Parliament the guilty will be punished.",
+   "sources_checked": "https://www.nationalheraldindia.com/national/calcutta-high-court-chinakuri-blast-imppl-directors-bail-eastern-coalfields (23 Dec 19:44 IST, Justice Chaitali Chatterjee Das); https://www.livelaw.in/high-court/calcutta-high-court/chinakuri-mine-blast-mining-company-directors-tell-calcutta-high-court-they-are-being-made-scapegoats-point-to-ecls-role-in-management-563827; PIB/NHRC release PRID 2354314 (23 Dec 20:26 IST: notices, report in one week, 42 dead, 15-20 missing); G Kishan Reddy (X) Rajya Sabha statement video 22 Dec; ARREST UPDATE 24 Dec: https://www.thehawk.in/news/states-and-uts/west-bengal/bengal-mine-disaster-mining-company-director-arrested-at-kolkata-airport-total-arrests-reach-12 ; https://www.nationpress.com/national/chinakuri-mine-blast-director-held-12-arrested ; Indian Express live 24 Dec (owner arrested at Kolkata airport); West Bengal CMO statement 23 Dec night (12 held)",
+   "body": "Police have arrested Alok Agarwal, a director of the firm that ran the Chinakuri coal mine in West Bengal, at Kolkata airport. The company's general manager was also picked up in Kolkata, after both had been on the run since the blast that killed forty-two workers. Twelve people are now in custody, including nine directors and senior officials of the Jharkhand-based Innovative Mining Projects. Hearing a bail plea, the Calcutta High Court had asked the firm's directors how anyone could escape blame. The National Human Rights Commission has sought a report within a week from the Coal Ministry and the state. Coal Minister G Kishan Reddy has told Parliament the guilty will be punished.",
    "image_query": "coal mine west bengal",
    "image_queries": [
     "coal mine west bengal",
     "calcutta high court building"
    ],
    "place_query": "",
-   "visual_check": "Sensitive story (deaths): no stock. 1-3 VNN cards on the court hearing (no faces of the accused)\n4 G Kishan Reddy (X) file photo: Coal Ministry officials monitoring the rescue on screens - for the NHRC notice to the Coal Ministry\n5 G Kishan Reddy (X) file video (22 Dec): the Coal Minister's statement in the Rajya Sabha - shows him on the line naming him",
+   "visual_check": "Sensitive story (deaths, accused): no stock, no faces of the accused. 1-4 VNN cards on the arrests and the court hearing\n5 G Kishan Reddy (X) file photo: Coal Ministry officials monitoring the rescue on screens - for the NHRC notice to the Coal Ministry\n6 G Kishan Reddy (X) file video (22 Dec): the Coal Minister's statement in the Rajya Sabha - shows him on the line naming him",
    "shots": [
     {
-     "line": "The Calcutta High Court has",
+     "line": "Police have arrested Alok Agarwal,",
+     "card": {
+      "label": "ARRESTED",
+      "title": "Mine firm director held at Kolkata airport",
+      "sub": "Chinakuri blast: 42 workers killed",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The company's general manager was",
+     "card": {
+      "label": "ON THE RUN SINCE THE BLAST",
+      "title": "General manager also arrested",
+      "sub": "Picked up in Kolkata",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Twelve people are now in",
+     "card": {
+      "label": "IN CUSTODY",
+      "title": "12 held in the Chinakuri case",
+      "sub": "Nine are directors or senior officials of the firm",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hearing a bail plea, the",
      "card": {
       "label": "CALCUTTA HIGH COURT",
       "title": "'How can anyone not be held liable?'",
       "sub": "Chinakuri mine blast: 42 workers killed",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Hearing their bail plea, the",
-     "card": {
-      "label": "BAIL PLEA",
-      "title": "Mine firm's directors questioned",
-      "sub": "Court asks about the firm's role",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The directors argued that Eastern",
-     "card": {
-      "label": "WHO IS ACCOUNTABLE",
-      "title": "Directors point to Eastern Coalfields",
-      "sub": "No ECL official named as accused",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -667,6 +677,77 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai, India",
+   "icon": "globe",
+   "headline": "Carlsberg India lists at 20% premium on market debut",
+   "headline_spoken": "Shares of Tuborg maker Carlsberg India have opened about twenty per cent above their issue price on their market debut.",
+   "data_card": true,
+   "stat": "20%",
+   "stat_label": "Listing gain over issue price",
+   "facts": [
+    "Carlsberg India opens at ₹509 on NSE, issue price ₹425",
+    "₹3,673 crore IPO drew bids 64.75 times the offer",
+    "Entire IPO was an offer for sale; promoter keeps 85%"
+   ],
+   "topic_id": "2026-12-24-carlsberg-india-listing",
+   "scope": "common",
+   "sources_checked": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html (24 Dec: NSE 509, 19.76%; BSE 510, 20%); https://www.businesstoday.in/markets/trending-stocks/story/carlsberg-india-make-strong-stock-market-debut-shares-list-at-20-premium-check-fresh-targets-575435-2026-12-24 ; https://www.reputetoday.com/business/seven-stocks-in-focus-today-carlsberg-india-listing-bel-orders-and-major-corporate-developments-drive-market-action/14060/ (issue 425, Rs 3,672.80 cr OFS by South Asian Breweries, bids 64.75x, QIB 178x, promoter 100->85%); NSE India (X) 2135960372993826824 listing ceremony photos; X trending 'Carlsberg India' 10:25 IST",
+   "body": "Brewer Carlsberg India, the maker of Tuborg beer, has made a strong start on the stock market. Its shares opened at five hundred and nine rupees on the National Stock Exchange, nearly twenty per cent above the issue price of four hundred and twenty-five rupees. On the Bombay Stock Exchange, the stock opened at five hundred and ten rupees. Its three thousand six hundred and seventy-three crore rupee share sale drew bids for almost sixty-five times the shares on offer. The whole issue was a sale of shares by the Danish brewer's own arm, so the company itself raises no new money. That arm still holds eighty-five per cent of Carlsberg India.",
+   "image_query": "stock exchange listing ceremony",
+   "image_queries": [
+    "stock exchange listing ceremony",
+    "mumbai stock exchange building"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Brewer Carlsberg India, the maker",
+     "image": "https://pbs.twimg.com/media/HaR0mBObgAAupwX?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "Its shares opened at five",
+     "image": "https://pbs.twimg.com/media/HaR0nF9bMAA_btn?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    },
+    {
+     "line": "On the Bombay Stock Exchange,",
+     "card": {
+      "label": "BSE DEBUT",
+      "title": "Opens at ₹510",
+      "sub": "20% above the ₹425 issue price",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its three thousand six hundred",
+     "card": {
+      "label": "IPO DEMAND",
+      "title": "Bids for 64.75 times the offer",
+      "sub": "₹3,673 crore offer for sale",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The whole issue was a",
+     "image": "https://pbs.twimg.com/media/HaR0k1NaYAAT-Mw?format=jpg&name=large",
+     "credit": "NSE India (X)",
+     "textimg": true
+    },
+    {
+     "line": "That arm still holds eighty-five",
+     "image": "https://pbs.twimg.com/media/HaR0oOFaAAAH_yw?format=jpg&name=large",
+     "credit": "NSE India (X)"
+    }
+   ],
+   "no_official": "Video searched: X search (from:NSEIndia OR from:BSEIndia) since 23 Dec filter:videos - only Svatantra Microfin listing clips, no Carlsberg India video yet; @CarlsbergGroup and Carlsberg India on X - no listing video or post. NSE India (X) listing-ceremony photos used on 4 lines.",
+   "visual_check": "No stock. 1 NSE India photo: Carlsberg India executive speaking at the NSE podium with Carlsberg/Tuborg/1664 logos\n2 NSE India photo: bell-ringing at the NSE listing ceremony\n3-4 VNN cards: BSE opening price, IPO demand\n5 NSE India photo: Carlsberg India team on the NSE stage under 'Proud to be Listed' (textimg)\n6 NSE India photo: the team outside the NSE building with the bull statue"
   },
   {
    "section": "Business News",
@@ -1493,6 +1574,82 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "section": "Education News",
+   "tag": "EDUCATION",
+   "place": "Indore, Madhya Pradesh",
+   "icon": "pin",
+   "headline": "CAT 2026 results out: 12 candidates score 100 percentile",
+   "headline_spoken": "Results of the Common Admission Test for the IIMs are out, and twelve candidates have scored a perfect hundred percentile.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-cat-2026-results",
+   "scope": "common",
+   "sources_checked": "https://news.aglasem.com/cat-2026-result-out-100-percentile-scorecard/ (IIM Indore release 23 Dec: 2.84 lakh registered, 2.44 lakh appeared, 12 at 100 percentile - 9 men, 3 women, 8 engineers, 4 non-engineers, Haryana 3, Maharashtra 3; scorecard valid till 31 Dec 2027); https://digitallearning.eletsonline.com/2026/12/cat-2026-result-iim-indore/ (exam 29 Nov, 170 cities, 307 centres, earlier than January timeline); https://www.careerindia.com/news/school-assembly-news-headlines-today-december-24-2026-national-international-sports-news-070603.html",
+   "body": "The Indian Institute of Management Indore has declared the results of the Common Admission Test, the entrance exam for the IIMs, earlier than planned. Twelve candidates have scored a perfect hundred percentile, nine men and three women. Eight of the toppers are engineers and four come from other streams, with Haryana and Maharashtra producing three each. About two lakh forty-four thousand students took the test late last month, at centres in one hundred and seventy cities. Scorecards can be downloaded only from the official CAT website, and they stay valid through next year. Each IIM will now draw up its own shortlist for group discussions and interviews.",
+   "image_query": "indian students exam hall",
+   "image_queries": [
+    "indian students exam hall",
+    "indian college campus students"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Indian Institute of Management",
+     "image": "https://pbs.twimg.com/media/HZ0vIKrb0AE7XGy?format=jpg&name=large",
+     "credit": "IIM Indore (X) • File photo"
+    },
+    {
+     "line": "Twelve candidates have scored a",
+     "card": {
+      "label": "100 PERCENTILE",
+      "title": "12 perfect scores in CAT 2026",
+      "sub": "Nine men, three women",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eight of the toppers are",
+     "card": {
+      "label": "THE TOPPERS",
+      "title": "8 engineers, 4 from other streams",
+      "sub": "Haryana and Maharashtra: three each",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "About two lakh forty-four thousand",
+     "card": {
+      "label": "WHO TOOK IT",
+      "title": "About 2.44 lakh candidates",
+      "sub": "Centres in 170 cities",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Scorecards can be downloaded only",
+     "card": {
+      "label": "SCORECARD",
+      "title": "Download only from iimcat.ac.in",
+      "sub": "Valid until 31 December 2027",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Each IIM will now draw",
+     "image": "https://pbs.twimg.com/media/HZ0vIKnbUAAdGc_?format=jpg&name=large",
+     "credit": "IIM Indore (X) • File photo"
+    }
+   ],
+   "no_official": "Video searched: @IIM_I (IIM Indore, official) X posts since 20 Nov with media - no CAT 2026 result post, photo or video (only seminars, a visiting delegation and a recital); X search 'CAT 2026 result' from:IIM_I none; iimcat.ac.in carries a text notice only. Campus file photos from @IIM_I used for the IIM lines.",
+   "visual_check": "No stock. 1 IIM Indore (X) file photo: the IIM Indore main gate with its name, a visiting group in front - for the line naming IIM Indore\n2-5 VNN cards: toppers, profile, number of candidates, scorecard\n6 IIM Indore (X) file photo: the IIM Indore Learning Centre - for the IIM shortlist line"
   },
   {
    "section": "Viral",
