@@ -27,7 +27,7 @@ OUTLETS_CI = [
 OUTLETS_CS = ["ANI", "PTI", "IANS", "UNI", "AP", "AFP", "TOI", "HT"]   # short acronyms: case-sensitive whole words only
 SOURCE_LINE = re.compile(r"(?im)(?:^|[.!?।\n]|\s[-–—|•·]\s)\s*[\W_]*(ಮಾಹಿತಿ|ಮೂಲ|ಆಧಾರ|ವರದಿ ಕೃಪೆ|ಸುದ್ದಿ ಕೃಪೆ|source|sources|info|information|via|courtesy|credit|credits|reported by|according to|h/t)\s*[:：\-–—]")
 CREDIT_OK = re.compile(r"(?im)^\s*[\W_]*(ಚಿತ್ರ ಕೃಪೆ|ವಿಡಿಯೋ ಕೃಪೆ|photo|video|image|graphics?|ಗ್ರಾಫಿಕ್ಸ್)\s*[:：]")
-COLORS_ONLY = re.compile(r"(?i)\s*(colors\s*kannada|ಕಲರ್ಸ್\s*ಕನ್ನಡ)\s*")
+COLORS_ONLY = re.compile(r"(?i)\s*(colors\s*kannada|ಕಲರ್ಸ್\s*ಕನ್ನಡ|iplt20\.com)\s*")   # Vijay 23-24 Dec: show channel for Bigg Boss; iplt20.com (IPL official site) is the root source for IPL stats
 def check(text):
     bad = []
     low = text.lower()
