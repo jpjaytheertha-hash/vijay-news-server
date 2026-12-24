@@ -1,3 +1,15 @@
+# Shared news pool - Research Desk run 2026-12-24 11:50 IST (Chrome OK: X News/trending, @narendramodi search; Grok skipped - time-box; WebSearch stale)
+X NEWS 11:50 IST: Sabarimala overcrowding/shortages (23K, 1 d; still no official Kerala Police/TDB post), Darshan-Pavithra old party video played in Renukaswamy trial (1.5K, 11 h; UNVERIFIED), BJP MP on Zomato/Swiggy hidden fees in Parliament (4.2K, 22 h), Modi meets Capt Smit Machchhar and family (21K, 15 h), Pakistan airstrikes on Afghan civilians + condemnations (40K, 21 h). Trending: #Sensex, #StockMarketIndia, #SheikhHasina, Air India (1.3K), #Bangladesh, GIFT Nifty.
+## NEW / UPDATED THIS RUN
+- 2026-12-23-pm-modi-meets-capt-smit-machchhar | India/aviation | PM Modi met Flydubai hero pilot Capt Smit Machchhar and family; Civil Aviation Minister Ram Mohan Naidu: "proud moment for aviation fraternity" (Public TV English 25 min ago; X News 21K) | facts_as_of 24 Dec 11:50 | 2nd source/official @narendramodi post on the meeting NOT found (latest PM post on him is 1 Oct) | importance 3 | KN y | scope common (registry topic + research + 1 asset exist; reuse)
+- 2026-12-23-india-condemns-pakistan-strikes-afghanistan | importance 4 | still trending (40K); research file + asset exist, reuse
+- 2026-12-24-zomato-swiggy-hidden-fees-parliament | India/consumer | BJP MP raised hidden fees of Zomato/Swiggy in Parliament (4.2K, 22 h) | UNVERIFIED single X News summary; needs PTI/Sansad TV | importance 2 | KN y | scope own-en
+## CARRIED (unchanged, not re-verified): 06:45 list below (Hasina return, railways freight, Darshan trial, Sabarimala, Bengaluru police items).
+## SCIENCE: science-2026-12-24.md exists; media search not done this run (Grok skipped, time-box); no asset added.
+## SPECIAL QUEUE (registry gaps special, 24 Dec 11:50 IST, unchanged)
+KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
+EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
+---
 # Shared news pool - Research Desk run 2026-12-24 06:45 IST (Chrome OK: X News/trending, @MEAIndia, trending story page; Grok skipped - time-box; WebSearch OK for the Afghanistan lead)
 X NEWS 06:50 IST: Darshan-Pavithra party video played in Renukaswamy murder trial (999, 6 h; court case, KN y, own-kn, needs news 2nd source), Karnataka flag bill + local IT hiring calls (4.8K, 19 h; flag bill already covered 22 Dec), Sabarimala record crowds/shortages (20K, 1 d; still no official post), India condemns Pakistan airstrikes on Afghan civilians (33K, 16 h), Indian Railways second-largest global cargo carrier (5.5K, 19 h). Trending: Sheikh Hasina (6.7K), #Bangladesh, Captain Smit Machchhar (11.6K; Oct 2026 pilot story, no new verified angle), Belgium, Somali.
 ## NEW / UPDATED THIS RUN
