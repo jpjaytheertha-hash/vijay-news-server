@@ -9,6 +9,88 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Gulf of Oman, off Shinas",
+   "icon": "globe",
+   "headline": "Tanker with 13 Indian crew hit off Oman, two missing",
+   "headline_spoken": "Two Indian sailors are missing after an oil tanker with thirteen Indian crew was hit off the coast of Oman.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-mt-al-tarf-oman-tanker-attack",
+   "scope": "common",
+   "sources_checked": "MEA India (X) 2136086537066754174 statement 24 Dec; Sarbananda Sonowal (X) 2136073252909015078 incident update; https://www.deccanherald.com/world/west-asia/grave-concern-two-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-coast-4266576 ; https://news24online.com/india/mt-al-tarf-attack-gulf-of-oman-tanker-with-13-indian-crew-targeted-near-strait-of-hormuz-2-indian-sailors-missing-india-condemns-strike-says-these-attacks-must-end/965955 ; https://dailypioneer.com/world/2-indian-seafarers-missing-after-oil-tanker-hit-by-projectile-off-oman-coast",
+   "body": "Two Indian sailors are missing after an oil tanker was hit by a projectile off the coast of Oman. India has condemned the attack on the Nicaragua-flagged tanker, the M T Al Tarf, which was anchored off Shinas in the Gulf of Oman. Thirteen Indians were on board. Eight have been brought safely ashore, and three injured sailors are being treated in hospitals in Oman. The Omani coast guard is searching for the two missing crew members, while the Indian Embassy in Oman looks after the rescued sailors. The external affairs ministry called the repeated attacks on merchant ships a matter of grave concern, and said safe passage through international waters must be restored.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two Indian sailors are missing",
+     "card": {
+      "label": "GULF OF OMAN",
+      "title": "Tanker hit by a projectile",
+      "sub": "Two Indian sailors missing",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "India has condemned the attack",
+     "image": "https://pbs.twimg.com/media/HaTnYDUagAAAXT_?format=jpg&name=large",
+     "credit": "MEA India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Thirteen Indians were on board.",
+     "card": {
+      "label": "MT AL TARF",
+      "title": "13 Indian crew on board",
+      "sub": "Nicaragua-flagged tanker off Shinas, Oman",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eight have been brought safely",
+     "card": {
+      "label": "CREW",
+      "title": "8 safe ashore, 3 injured",
+      "sub": "Injured treated in hospitals in Oman",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Omani coast guard is",
+     "card": {
+      "label": "SEARCH AND RESCUE",
+      "title": "Omani coast guard searching",
+      "sub": "Indian Embassy in Oman helping rescued sailors",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The external affairs ministry called",
+     "card": {
+      "label": "INDIA",
+      "title": "Attacks on ships must end",
+      "sub": "Ministry of External Affairs",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock (attack with missing crew: sensitive). Line 2 MEA X statement card naming MT AL TARF, 13 Indians, 8 evacuated, 3 injured, 2 missing (text, textimg). Other lines VNN cards with facts from the body only.",
+   "no_official": "Video/photo of the ship or rescue: MEAIndia, sarbanandsonwal, shipmin_india, DGShipping, IndiainOman and an X search for 'AL TARF' checked 24 Dec 22:30 IST - only the MEA statement card; Sonowal's post is text only; other posts are news/OSINT accounts (not used)."
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
    "place": "Dhaka, Bangladesh",
    "icon": "globe",
    "headline": "Sheikh Hasina says she will return to Bangladesh by road",
@@ -543,6 +625,73 @@
     }
    ],
    "visual_check": "No stock. 1 PIB Cabinet briefing video: aerial of a six-lane highway with the NH-65 title and the minister's inset, then the project slides\n2 MIB card: 226.30 km, Rs 10,287 crore (textimg)\n3-5 VNN cards with the build model, corridor and tolling facts\n6 MIB impact card: 3 hours, nodes, Machilipatnam port (textimg)"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Angul, Odisha",
+   "icon": "pin",
+   "headline": "Cabinet clears two Odisha rail lines worth ₹11,220 crore",
+   "headline_spoken": "The Union Cabinet has cleared two new railway lines in Odisha worth over eleven thousand crore rupees.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-odisha-two-rail-lines-ham",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2136039705128865886 (Cabinet decision 24 Dec); Ministry of Railways (X) 2136096869382308045 (Vaishnaw video); MIB India (X) 2136086456506658823 cards; https://www.business-standard.com/industry/news/cabinet-odisha-railway-projects-ppp-model-budhapank-luburi-balaram-putagadia-126122400687_1.html ; https://www.zeebiz.com/india/news-cabinet-approves-two-new-railway-lines-in-odisha-worth-rs-11220-crore-under-ppp-model-163-km-network-to-be-added-407647",
+   "body": "Railway Minister Ashwini Vaishnaw says two new lines cleared by the Union Cabinet will open up the Talcher coalfields in central Odisha. The one hundred and thirteen kilometre Budhapank to Luburi line will run through Angul, Deogarh and Sambalpur districts, while the fifty kilometre Balaram to Tentuloi line stays within Angul. Together they will cost about eleven thousand two hundred crore rupees, link thirty-two coal blocks and carry some fifty-two million tonnes of extra freight a year. They are the first railway lines under a hybrid annuity model, with a private partner funding sixty percent. The work should create about fifty-five lakh person-days of jobs. Prime Minister Narendra Modi chaired the Cabinet meeting that cleared the plan.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Railway Minister Ashwini Vaishnaw says",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/railmin_vaishnaw_odisha_two_lines.mp4",
+     "credit": "Ministry of Railways (X)",
+     "start": 0,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "The one hundred and thirteen",
+     "image": "https://pbs.twimg.com/media/HaTmvJDbMAA0wS0?format=jpg&name=large",
+     "credit": "MIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Together they will cost about",
+     "image": "https://pbs.twimg.com/media/HaTmtlMaoAAHI8J?format=jpg&name=large",
+     "credit": "MIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "They are the first railway",
+     "image": "https://pbs.twimg.com/media/HaTZR7da8AEs_gV?format=jpg&name=large",
+     "credit": "Ministry of Railways (X)",
+     "textimg": true
+    },
+    {
+     "line": "The work should create about",
+     "image": "https://pbs.twimg.com/media/HaTmwkKaMAAWMaX?format=jpg&name=large",
+     "credit": "MIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Prime Minister Narendra Modi chaired",
+     "image": "https://pbs.twimg.com/media/HaS8aqybMAA0KPH?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true,
+     "shows": [
+      "Narendra Modi"
+     ]
+    }
+   ],
+   "visual_check": "No stock. 1 Ministry of Railways video: Ashwini Vaishnaw speaking on the two Odisha lines at the briefing (landscape, own sound)\n2 MIB card: 113 km Budhapank-Luburi and 50 km Balaram-Putagadia-Tentuloi (textimg)\n3 MIB card: 2 new lines, Rs 11,220 crore (textimg)\n4 Railways card: two lines, cost, 163 km, PPP model (textimg)\n5 MIB card: 32 coal blocks, 52 MTPA, 55 lakh human-days (textimg)\n6 PIB Cabinet decision card with PM Modi's photo for the line naming him (textimg). MIB's video was skipped: AI-generated visuals."
   },
   {
    "section": "International News",
@@ -1345,20 +1494,20 @@
    "tag": "SPORTS",
    "place": "Cuttack, Odisha",
    "icon": "pin",
-   "headline": "Live: India 52 for 3 against Sri Lanka in Cuttack T20I",
-   "headline_spoken": "India have lost three early wickets against Sri Lanka in the second T-twenty in Cuttack.",
+   "headline": "India beat Sri Lanka by 30 runs, clinch T20I series",
+   "headline_spoken": "India have beaten Sri Lanka by thirty runs in Cuttack to win the T-twenty series.",
    "data_card": true,
-   "stat": "52/3",
-   "stat_label": "India after 5.3 overs (live)",
+   "stat": "30",
+   "stat_label": "India's winning margin in runs",
    "facts": [
-    "Sri Lanka won the toss and chose to field",
-    "Chameera removed Abhishek and Iyer cheaply",
-    "India lead the three-match series 1-0"
+    "India beat Sri Lanka by 30 runs in Cuttack",
+    "Ishan Kishan top-scored with 82 off 54 balls",
+    "India take an unbeatable 2-0 series lead"
    ],
    "topic_id": "2026-12-24-ind-vs-sl-2nd-t20i-cuttack",
    "scope": "common",
-   "sources_checked": "https://www.espncricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-cricket-score (IND 52/3, 5.3 ov, 19:50 IST); https://thesportstak.com/cricket/match/ind-vs-sl-2nd-t20i-sri-lanka-tour-of-india-24-december-2026-270285/live (IND 46/3, 5.1 ov); BCCI (X) toss update 2136086480263299389 and Playing XI 2136086627583996105",
-   "body": "India were fifty-two for three after five and a half overs at the last update, in the second T-twenty against Sri Lanka at the Barabati Stadium in Cuttack. Sri Lanka chose to field, and Dushmantha Chameera struck twice with short balls, removing Abhishek Sharma and captain Shreyas Iyer for a duck. Fifteen-year-old Vaibhav Sooryavanshi raced to twenty-six off eleven balls before he fell. Tilak Varma and Ishan Kishan are now rebuilding the innings. India won the opener in Rajkot by five wickets, so a win tonight would seal the three-match series. Sri Lanka must win to keep it alive for the final match in Pune.",
+   "sources_checked": "https://www.icc-cricket.com/matches/270285/india-vs-sri-lanka (India 191/8, Sri Lanka 161/7, India beat Sri Lanka by 30 runs); https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-cricket-score (India won by 30 runs, Ratnayake 50* off 32, Arshdeep 2/26, Dube 2); BCCI (X) innings break 2136120949565186136 (Kishan 82 off 54, Tilak 30), record 2136123459965247688 (1343 runs), wickets/run-out posts 2136131959944569279, 2136136993813975243, 2136146466674811317; https://www.thehawk.in/news/sports/cricket/2nd-t20i-ishan-kishan-breaks-rizwans-calendar-year-scoring-record-to-power-india-to-1918-in-cuttack",
+   "body": "India have beaten Sri Lanka by thirty runs in the second T-twenty in Cuttack, to take an unbeatable two-nil lead in the three-match series. Ishan Kishan top-scored with eighty-two off fifty-four balls, as India posted one hundred and ninety-one for eight. His knock took him to one thousand three hundred and forty-three T-twenty runs this year, the most by any batter from a full member nation in a calendar year. In the chase, vice-captain Tilak Varma ran out a batter with a direct hit, while Arshdeep Singh and Shivam Dube took two wickets each. Tharindu Ratnayake's unbeaten fifty was not enough, as Sri Lanka finished on one hundred and sixty-one for seven. The final match of the series is in Pune.",
    "image_query": "",
    "image_queries": [
     "",
@@ -1367,29 +1516,24 @@
    "place_query": "",
    "shots": [
     {
-     "line": "India were fifty-two for three",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i2_cuttack_toss.mp4",
+     "line": "India have beaten Sri Lanka",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i2_fielding_wickets.mp4",
      "credit": "BCCI (X)",
-     "start": 2
+     "start": 0
     },
     {
-     "line": "Sri Lanka chose to field,",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_2026_squads_poster.jpg",
-     "credit": "BCCI (official website)",
+     "line": "Ishan Kishan top-scored with",
+     "image": "https://pbs.twimg.com/media/HaUGq1TaQAAcJR1?format=jpg&name=large",
+     "credit": "BCCI (X)",
      "textimg": true,
      "shows": [
-      "Shreyas Iyer"
+      "Ishan Kishan",
+      "Tilak Varma"
      ]
     },
     {
-     "line": "Fifteen-year-old Vaibhav Sooryavanshi raced",
-     "image": "https://pbs.twimg.com/media/HaTndaabkAAXrT4?format=jpg&name=large",
-     "credit": "BCCI (X)",
-     "textimg": true
-    },
-    {
-     "line": "Tilak Varma and Ishan Kishan",
-     "image": "https://pbs.twimg.com/media/HaTQwa8aMAIsIrR?format=jpg&name=large",
+     "line": "His knock took him to",
+     "image": "https://pbs.twimg.com/media/HaUI7paaAAAXIzO?format=jpg&name=large",
      "credit": "BCCI (X)",
      "textimg": true,
      "shows": [
@@ -1397,24 +1541,30 @@
      ]
     },
     {
-     "line": "India won the opener in",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i1_naman_dhir_winning_runs.mp4",
-     "credit": "BCCI (official website) • File video",
-     "start": 20
+     "line": "In the chase, vice-captain Tilak",
+     "image": "https://pbs.twimg.com/media/HaUQpzkaYAAxZBo?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "shows": [
+      "Tilak Varma"
+     ]
     },
     {
-     "line": "Sri Lanka must win to",
-     "card": {
-      "label": "MUST WIN",
-      "title": "Sri Lanka need a win",
-      "sub": "Series decider would be in Pune",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Tharindu Ratnayake's unbeaten fifty was",
+     "image": "https://pbs.twimg.com/media/HaUVOZhbMAA2Sag?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "shows": [
+      "Shreyas Iyer",
+      "Shivam Dube"
+     ]
+    },
+    {
+     "line": "The final match of the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/bcci_indsl_t20i2_cuttack_toss.mp4",
+     "credit": "BCCI (X)",
+     "start": 2
     }
    ],
-   "visual_check": "No stock. 1 BCCI toss video from Barabati tonight: captains at the toss in the middle\n2 BCCI squads poster with captain Shreyas Iyer (textimg)\n3 BCCI Playing XI card for tonight listing Abhishek Sharma and Vaibhav Sooryavanshi (textimg)\n4 BCCI Matchday card for tonight, Ishan Kishan, Barabati Stadium (textimg)\n5 BCCI film of the Rajkot winning runs - on the opener line\n6 VNN card on what Sri Lanka need",
-   "live_as_of": "19:50 IST, IND 52/3 (5.3 ov)"
+   "visual_check": "No stock. 1 BCCI video from tonight's chase: Tilak Varma's direct-hit run-out, Arshdeep's wicket, boundary catch (scorebug SL 14-0 / 27-3, landscape)\n2 BCCI innings-break card: India 191/8, Kishan 82 (54), Tilak 30 (21) (textimg)\n3 BCCI record card: Ishan Kishan 1343 most T20I runs in a calendar year (textimg)\n4 BCCI photo: Tilak Varma's direct hit at the stumps tonight\n5 BCCI photo: captain Shreyas Iyer and Shivam Dube celebrating a wicket tonight\n6 BCCI toss video from Barabati tonight: the two captains, for the series line"
   },
   {
    "section": "Sports News",
