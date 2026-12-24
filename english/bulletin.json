@@ -302,81 +302,214 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Ladakh",
+   "icon": "pin",
+   "headline": "Ladakh's Nubra Valley to get civil airport terminal",
+   "headline_spoken": "Ladakh's Nubra Valley is set to get a civilian airport terminal at the Air Force station in Thoise.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-ladakh-thoise-civil-airport-mou",
+   "scope": "common",
+   "sources_checked": "LG Ladakh (X) 2135700257522471248 (23 Dec 17:03 IST); https://www.millenniumpost.in/business/ladakh-signs-quadripartite-mou-for-civil-airport-terminal-at-thoise-688075 ; https://voiceofladakh.in/2026/12/lg-ladakh-signs-landmark-mou-for-development-of-civil-airport-terminal-at-thoise-paving-way-for-domestic-flights-in-nubra-valley/ ; https://thekashmirhorizon.com/2026/12/24/mou-signed-for-civil-airport-terminal-at-thoise-in-ladakh/ ; airlift: Airports Authority of India (X) 2135718239917441329 + Srinagar Airport (X) 2135679457281331514 (27 passengers, two AN-32 sorties Kargil-Srinagar)",
+   "body": "Ladakh's Nubra Valley is set to get its own civilian airport terminal, at the Indian Air Force station in Thoise. The Ladakh administration, the Air Force and the Airports Authority of India have signed an agreement to hand over one and a half acres of defence land for it. The terminal will open the way for regular domestic flights into the remote valley. The Lieutenant Governor said strong air links are vital in Ladakh's harsh terrain and weather, and will boost tourism and jobs. The need was clear this week, when heavy snow shut the Zojila Pass and the Air Force flew twenty-seven stranded people from Kargil to Srinagar.",
+   "image_query": "Ladakh mountain airport",
+   "image_queries": [
+    "Ladakh mountain airport",
+    "Nubra valley Ladakh"
+   ],
+   "place_query": "",
+   "visual_check": "1 Ministry of Civil Aviation video (21 Nov, file): plane over Ladakh, Diskit Buddha and Nubra valley, Leh airport - terminal/Nubra line\n2 LG Ladakh photo: officials signing the MoU 23 Dec - agreement line\n3 VNN card: Thoise civil terminal, domestic flights - flights line\n4 VNN card with the LG's point - quote line\n5 Airports Authority of India photo: passengers boarding the IAF AN-32 on the Kargil-Srinagar airlift - Zojila line",
+   "shots": [
+    {
+     "line": "Ladakh's Nubra Valley is set",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/moca_leh_airport_ladakh_file.mp4",
+     "credit": "Ministry of Civil Aviation (X) • File video",
+     "start": 3
+    },
+    {
+     "line": "The Ladakh administration, the Air",
+     "image": "https://pbs.twimg.com/media/HaOID0GaoAACyN-?format=jpg&name=large",
+     "credit": "LG Ladakh (X)"
+    },
+    {
+     "line": "The terminal will open the",
+     "card": {
+      "label": "THOISE, NUBRA VALLEY",
+      "title": "Civil terminal for domestic flights",
+      "sub": "1.5 acres of Air Force land handed over",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Lieutenant Governor said strong",
+     "card": {
+      "label": "LADAKH",
+      "title": "Air links vital in harsh terrain",
+      "sub": "Boost for tourism and local jobs",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The need was clear this",
+     "image": "https://pbs.twimg.com/media/HaOXxJtawAERRX8?format=jpg&name=large",
+     "credit": "Airports Authority of India (X)"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Kyiv, Ukraine",
    "icon": "globe",
-   "headline": "Russia pounds Kyiv hours before Christmas truce",
-   "headline_spoken": "Russia has pounded Kyiv just hours before a Christmas truce, and Pope Leo has called for lasting peace.",
+   "headline": "Christmas truce in force after Russia's heavy Kyiv strikes",
+   "headline_spoken": "A Christmas truce between Russia and Ukraine is now in force, after one of Russia's heaviest attacks on Kyiv.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-24-kyiv-strikes-christmas-truce-pope",
    "scope": "own",
-   "sources_checked": "https://www.bbc.co.uk/news/articles/cqgkk722013zo (23 Dec 18:43 GMT); https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire (23 Dec); https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193 (three 48-h pauses); https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html (Vatican News, 23 Dec 18:30 CET, Pope-Zelensky call); Vatican News YouTube 0ukHLEZJO1A (General Audience 23 Dec)",
-   "body": "Russia has launched one of its heaviest attacks on Kyiv, hours before a Christmas truce was due to begin. Officials say at least fourteen people were killed in Kyiv, Zaporizhzhia and Dnipro, and three hundred and sixty thousand Kyiv families lost power. A drone also hit the Kyiv office of the International Committee of the Red Cross, which strongly condemned the strike. The plan, brokered by the United States, sets three forty-eight-hour pauses over Christmas, New Year and Orthodox Christmas. Pope Leo the Fourteenth prayed for peace at his last general audience before Christmas. In a call with President Volodymyr Zelensky, the Pope hoped the truce would lead to a lasting ceasefire.",
+   "sources_checked": "https://www.bbc.co.uk/news/articles/cqgkk722013zo (23 Dec 18:43 GMT); https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire (23 Dec); https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193 (three 48-h pauses); https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html (Vatican News, 23 Dec 18:30 CET, Pope-Zelensky call); Vatican News YouTube 0ukHLEZJO1A (General Audience 23 Dec); UPDATE 24 Dec 07:40 IST: The White House (X) 2135882126146855052 ('Christmas Ceasefire ... in effect NOW ... through December 26th'); Volodymyr Zelenskyy (X) 2135828517015241108 (video address: 11 p.m. Kyiv time, three 48-hour periods, will respond in kind); https://gsmglobalnews.com/article/d20261223-trumpwatch-ceasefire1.html (start 11 p.m. Kyiv / 00:01 Moscow 24 Dec, Peskov: Russian forces will observe); https://aa.com.tr/en/russia-ukraine-war/christmas-ceasefire-between-russia-ukraine-goes-into-effect/4169217 (headline); ANI 24 Dec 05:50 (headline: takes effect till 26 Dec)",
+   "body": "Russia and Ukraine have begun a forty-eight-hour Christmas truce, a rare pause in a war now close to five years old. The United States, which brokered the plan, says it runs until the twenty-sixth, with two more pauses at New Year and Orthodox Christmas. Hours earlier, Russia launched one of its heaviest attacks on Kyiv, and officials say at least fourteen people were killed. Three hundred and sixty thousand Kyiv families lost power. President Volodymyr Zelensky says Ukraine will keep the silence, and Moscow says its troops will too, but both warn of a response to any violation. Pope Leo the Fourteenth, who spoke to Mr Zelensky by phone, prayed for a lasting peace.",
    "image_query": "Kyiv Ukraine winter city",
    "image_queries": [
     "Kyiv Ukraine winter city",
     "Vatican St Peter's audience hall"
    ],
    "place_query": "",
-   "no_official": "Sensitive story (deaths): no stock. Official video = Vatican News YouTube (Pope Leo General Audience 23 Dec). Zelensky/President of Ukraine site president.gov.ua refused access (403); Zelensky official YouTube @ZelenskyyUa has no videos tab; ICRC YouTube (@ICRC) has no clip of the Kyiv office strike - strike lines carry VNN cards.",
-   "visual_check": "1-4 VNN cards (sensitive: deaths) with the strike, toll, Red Cross office and truce facts from the body\n5 Vatican News video: Pope Leo XIV reading at the 23 Dec General Audience, Paul VI Hall - the 'Pope Leo ... general audience' line\n6 Vatican News frame: Pope Leo XIV at the same audience - the Pope's phone-call line",
+   "no_official": "Sensitive story (deaths): no stock. Strike lines carry VNN cards (no official strike-site footage used; victims never shown). Official: Zelensky video address (X), White House statement (X), Zelensky photo (X), Vatican News (YouTube).",
+   "visual_check": "1 Zelensky's own video address 23 Dec (X), from the moment he says the first phase starts at 11 p.m. - truce line\n2 White House post image of the President's truce statement (textimg) - US brokered plan / dates line\n3-4 VNN cards (sensitive: deaths) - toll and power lines\n5 Zelensky at the table in his own 23 Dec photo - his statement line\n6 Vatican News video of Pope Leo XIV at the 23 Dec audience - Pope line",
    "shots": [
     {
-     "line": "Russia has launched one of",
+     "line": "Russia and Ukraine have begun",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/zelensky_truce_address_23dec.mp4",
+     "credit": "Volodymyr Zelenskyy (X)",
+     "start": 0,
+     "shows": [
+      "Volodymyr Zelensky"
+     ]
+    },
+    {
+     "line": "The United States, which brokered",
+     "image": "https://pbs.twimg.com/media/HaQteYDWsAAY-1Q?format=jpg&name=large",
+     "credit": "The White House (X)",
+     "textimg": true
+    },
+    {
+     "line": "Hours earlier, Russia launched one",
      "card": {
       "label": "UKRAINE",
-      "title": "Heavy strikes on Kyiv",
-      "sub": "Hours before a Christmas truce",
+      "title": "Heavy strikes before the truce",
+      "sub": "At least 14 killed in Kyiv, Zaporizhzhia and Dnipro",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Officials say at least fourteen",
+     "line": "Three hundred and sixty thousand",
      "card": {
-      "label": "TOLL",
-      "title": "At least 14 killed",
-      "sub": "Kyiv, Zaporizhzhia and Dnipro hit; 360,000 families lost power",
+      "label": "KYIV",
+      "title": "360,000 families lost power",
+      "sub": "Power cut after the strikes",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "A drone also hit the",
-     "card": {
-      "label": "RED CROSS",
-      "title": "ICRC office in Kyiv hit",
-      "sub": "The Red Cross strongly condemned the strike",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "President Volodymyr Zelensky says",
+     "image": "https://pbs.twimg.com/media/HaP5_VqWMAAdSAU?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X)",
+     "shows": [
+      "Volodymyr Zelensky"
+     ]
     },
     {
-     "line": "The plan, brokered by the",
-     "card": {
-      "label": "TRUCE PLAN",
-      "title": "Three 48-hour pauses",
-      "sub": "Christmas, New Year and Orthodox Christmas",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Pope Leo the Fourteenth prayed",
+     "line": "Pope Leo the Fourteenth, who",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/vatican_pope_leo_audience_23dec.mp4",
      "credit": "Vatican News (YouTube)",
-     "start": 0
-    },
-    {
-     "line": "In a call with President",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/vatican_pope_leo_audience_23dec.jpg",
-     "credit": "Vatican News (YouTube)",
+     "start": 0,
      "shows": [
       "Pope Leo XIV"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "New York, United States",
+   "icon": "globe",
+   "headline": "Catherine Pollard to be first woman to lead the UN",
+   "headline_spoken": "Catherine Pollard of Guyana will become the first woman to lead the United Nations, as its caretaker Secretary-General.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-catherine-pollard-un-caretaker-sg",
+   "scope": "common",
+   "sources_checked": "United Nations (X) 2135873099211972746 (oath video); UN News (X) 2135870964877471913 + UN News 'first woman to lead the Organisation, two months from 1 Jan 2027'; António Guterres (X) 2135862949679890564; UN_PGA (X) 2135858787655315719; https://www.thenationalnews.com/news/2026/12/23/catherine-pollard-sworn-in-as-uns-interim-secretary-leader/ (11th informal round failed; Grynspan, Nusseibeh, Grossi; 1 Jan-28 Feb; not eligible); https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general ; https://www.arabnews.com/world/catherine-pollard-sworn-in-as-un-interim-leader-3017574",
+   "body": "Catherine Pollard of Guyana will become the first woman to lead the United Nations, as caretaker Secretary-General. She takes charge on the first of January for two months, when Antonio Guterres steps down. The Security Council has failed to agree on a full-term successor even after eleven rounds of informal voting, with the big powers split. Costa Rica's Rebeca Grynspan has led most rounds, ahead of Lana Nusseibeh and Rafael Grossi. Ms Pollard, a veteran United Nations manager, cannot run for the full term herself. Taking her oath, she said this cannot be a period of interruption in the organisation's work.",
+   "image_query": "United Nations General Assembly hall",
+   "image_queries": [
+    "United Nations General Assembly hall",
+    "United Nations headquarters New York"
+   ],
+   "place_query": "",
+   "visual_check": "1 UN video: Pollard taking the oath at the General Assembly 23 Dec - first woman line\n2 Guterres photo: Guterres shaking hands with Pollard - takes charge / Guterres line\n3 Guterres photo: General Assembly hall during the vote - Security Council deadlock line\n4 VNN card with the three named contenders (no official photo of them today) - candidates line\n5 UN News photo: Pollard speaking to the media at UN HQ - her profile line\n6 PGA photo: Pollard and the General Assembly President on the podium - oath line",
+   "shots": [
+    {
+     "line": "Catherine Pollard of Guyana will",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/un_pollard_oath_23dec.mp4",
+     "credit": "United Nations (X)",
+     "start": 0,
+     "shows": [
+      "Catherine Pollard"
+     ]
+    },
+    {
+     "line": "She takes charge on the",
+     "image": "https://pbs.twimg.com/media/HaQadEBXcAAtXkd?format=jpg&name=large",
+     "credit": "António Guterres (X)",
+     "shows": [
+      "Antonio Guterres",
+      "Catherine Pollard"
+     ]
+    },
+    {
+     "line": "The Security Council has failed",
+     "image": "https://pbs.twimg.com/media/HaQaglNWIAAXcHt?format=jpg&name=large",
+     "credit": "António Guterres (X)"
+    },
+    {
+     "line": "Costa Rica's Rebeca Grynspan has",
+     "card": {
+      "label": "UN TOP JOB",
+      "title": "Race for the full term",
+      "sub": "Rebeca Grynspan, Lana Nusseibeh, Rafael Grossi",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ms Pollard, a veteran United",
+     "image": "https://pbs.twimg.com/media/HaQhu3wXIAAwwoP?format=jpg&name=large",
+     "credit": "UN News (X)",
+     "shows": [
+      "Catherine Pollard"
+     ]
+    },
+    {
+     "line": "Taking her oath, she said",
+     "image": "https://pbs.twimg.com/media/HaQYNSjXYAAcue9?format=jpg&name=large",
+     "credit": "UN General Assembly President (X)",
+     "shows": [
+      "Catherine Pollard"
      ]
     }
    ]
