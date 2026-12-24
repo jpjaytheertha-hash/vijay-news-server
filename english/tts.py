@@ -70,6 +70,20 @@ PRON += [
     (r"\bHainan\b", "Hy-nahn"), (r"\bSabah\b", "Sah-bah"), (r"\bgermanium\b", "jer-may-nee-um"), (r"\bcryocooler\b", "cry-oh-cooler"),
     (r"\bUte\b", "Yoot"), (r"\bGuwahati\b", "Gu-wah-hah-tee"), (r"\bBaer\b", "Bear"), (r"\bphase locking\b", "phase locking"),
 ]
+# science 24 Dec 2026 (spoken forms)
+PRON += [
+    (r"(?i)\bivosidenib\b", "eye-voh-sid-eh-nib"), (r"\bMemphremagog\b", "Mem-fruh-may-gog"), (r"\blanthanum\b", "lan-thuh-num"),
+    (r"\bscandium\b", "scan-dee-um"), (r"\bSubathu\b", "Soo-bah-too"), (r"\bKalakot\b", "Kaa-laa-kot"), (r"\bRajouri\b", "Raa-jow-ree"),
+    (r"\bLilliputia\b", "Lil-ih-pew-shuh"), (r"\bgujjarorum\b", "goo-jah-roar-um"), (r"\bGujjar\b", "Goo-jar"),
+    (r"\bSch\u00f6ningen\b", "Shur-ning-en"), (r"\bT\u00fcbingen\b", "Tew-bing-en"), (r"\bSenckenberg\b", "Zenk-en-berg"),
+    (r"\bmTOR\b", "M tor"), (r"\bmoir\u00e9\b|\bmoire\b", "mwah-ray"), (r"\bWillowsia\b", "Wil-oh-see-uh"), (r"\bjaswanti\b", "jus-wun-tee"),
+    (r"\bKitpi\b", "Kit-pee"), (r"\bEl Ni\u00f1o\b", "El Neen-yo"), (r"\baurochs\b", "awe-rocks"), (r"\bMengzhou\b", "Mung-joe"),
+    (r"\bHenan\b", "Huh-nahn"), (r"\bFudan\b", "Foo-dahn"), (r"\bMukherjee\b", "Mookh-er-jee"), (r"\bEnceladus\b", "En-sell-ah-dus"),
+    (r"\bomega Centauri\b|\bOmega Centauri\b", "Oh-may-gah Sen-tor-ee"), (r"\bSagittarius\b", "Sadji-tair-ee-us"), (r"\bMesser\b", "Messier"),
+    (r"\bhertz\b", "hurts"), (r"\bkelvin\b", "kel-vin"), (r"\bHydra\b", "Hy-druh"), (r"\bcholesterol\b", "kuh-less-ter-ol"),
+    (r"\bPopes?\b(?= pit viper)", "Pope's"), (r"\bMizoram\b", "Mi-zo-rum"), (r"\bMeghalaya\b", "May-gaa-lie-uh"),
+    (r"\bSheopur\b", "Shay-oh-poor"), (r"\bTawang\b", "Tah-wung"), (r"\bArunachal\b", "Aru-nachal"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}

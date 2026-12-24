@@ -1,0 +1,2197 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Thursday, 24 December 2026",
+ "segment": "national_international",
+ "segment_part": 1,
+ "segment_parts": 1,
+ "intro": "Hello and welcome to VNN English. This is National and International News, part one: today's research, innovation, science and technology from India and around the world.",
+ "outro": "That was National and International News from VNN. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Interstellar space",
+   "headline": "Voyager 1, one light-day away, is sending science data again after five weeks of silence",
+   "headline_spoken": "Voyager One, one light-day away, is sending science data again after five weeks of silence.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Science and engineering data stopped on 14 November; engineering data returned on 8 December",
+    "Science instruments commanded on 17 December; first data reached Earth on 19 December",
+    "About 25.9 billion km away: every command and reply takes a day each way"
+   ],
+   "sources_checked": "NASA/JPL Voyager team blog 22 Dec 2026 (primary, opened); NASA Voyager blog 10 Dec 2026; facts as of 22 Dec 2026",
+   "body": "Voyager One, a probe more than sixteen billion miles from Earth, is sending science data again after five weeks of silence. On the fourteenth of November its science and engineering data stopped, though the carrier signal stayed alive. Engineers restored normal settings in the flight data subsystem, guided by a similar glitch from forty-five years ago. Engineering data came back on the eighth of December, and the science instruments were commanded on the seventeenth. Here is the catch. Voyager is just over one light-day away, so every command takes a day to arrive and every reply a day to return. Each fix is a two-day round trip, like a conversation where answers take two days. Next come memory readouts of its three computers and a clock fix in early twenty twenty-seven. It is not yet declared fully healthy, and the power from its plutonium source keeps falling.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Voyager One, a probe more",
+     "image": "pictures/sci24_01_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    },
+    {
+     "line": "On the fourteenth of November",
+     "image": "pictures/sci24_01_v1.mp4",
+     "credit": "NASA/JPL-Caltech • File footage (Voyager team, 2024)",
+     "start": 0.0
+    },
+    {
+     "line": "Engineers restored normal settings in",
+     "image": "pictures/sci24_01_2.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    },
+    {
+     "line": "Engineering data came back on",
+     "image": "pictures/sci24_01_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    },
+    {
+     "line": "Here is the catch.",
+     "image": "pictures/sci24_01_v1.mp4",
+     "credit": "NASA/JPL-Caltech • File footage (Voyager team, 2024)",
+     "start": 0.0
+    },
+    {
+     "line": "Voyager is just over one",
+     "image": "pictures/sci24_01_2.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    },
+    {
+     "line": "Each fix is a two-day",
+     "image": "pictures/sci24_01_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    },
+    {
+     "line": "Next come memory readouts of",
+     "image": "pictures/sci24_01_v1.mp4",
+     "credit": "NASA/JPL-Caltech • File footage (Voyager team, 2024)",
+     "start": 0.0
+    },
+    {
+     "line": "It is not yet declared",
+     "image": "pictures/sci24_01_2.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Voyager One, a probe more",
+     "title": "Distance from Earth",
+     "items": [
+      [
+       "16.1 billion mi",
+       "25.9 billion km",
+       "gold"
+      ],
+      [
+       "1 light-day",
+       "each way",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Engineering data came back on",
+     "title": "Data back",
+     "items": [
+      [
+       "8 Dec",
+       "engineering",
+       "white"
+      ],
+      [
+       "19 Dec",
+       "science",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NASA/JPL-Caltech artist's concepts of Voyager 1 (labelled) and NASA/JPL's own clip of the flight team reacting to data (labelled file footage, 2024). No stock or AI picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Leukaemia trial",
+   "headline": "One extra pill with chemotherapy lifted two-year event-free survival in a leukaemia from 35% to 74%",
+   "headline_spoken": "One extra pill with standard chemotherapy lifted two-year event-free survival in one leukaemia from thirty-five to seventy-four percent.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "487 adults with IDH1-mutated acute myeloid leukaemia, 191 centres in Europe and Australia",
+    "Two-year event-free survival 74% vs 35%; three-year overall survival 76.8% vs 56.8%",
+    "Serious side effects 62% vs 51%; patients with a FLT3 mutation excluded"
+   ],
+   "sources_checked": "Ulm University Hospital release via EurekAlert 13 Dec 2026 (primary, opened); New England Journal of Medicine paper named in release (not opened); presented at ASH 13 Dec 2026",
+   "body": "One extra pill, added to standard chemotherapy, nearly doubled the chance of staying free of relapse in one genetic type of blood cancer. Doctors at Ulm University Hospital in Germany led a phase three trial of four hundred and eighty-seven adults with newly diagnosed acute myeloid leukaemia that carries an I D H one mutation. Half received chemotherapy plus ivosidenib, a drug that blocks the faulty enzyme, and half received a dummy pill. After two years, seventy-four percent of the first group had no relapse or treatment failure, against thirty-five percent. Three-year survival was seventy-six point eight percent against fifty-six point eight. Serious side effects were somewhat more common, sixty-two percent against fifty-one. Patients who also carried an F L T three mutation were excluded, and the drug maker helped fund the work. It is not yet approved with intensive chemotherapy. This is research news, not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "One extra pill, added to",
+     "image": "pictures/sci24_02_1.jpg",
+     "credit": "Prof Osaro Erhabor / Wikimedia Commons (CC BY-SA 4.0) • File picture (acute myeloid leukaemia cells)"
+    },
+    {
+     "line": "Doctors at Ulm University Hospital",
+     "image": "pictures/sci24_02_3.jpg",
+     "credit": "National Cancer Institute (public domain) • File picture (leukaemia cells)"
+    },
+    {
+     "line": "After two years, seventy-four percent",
+     "card": {
+      "label": "TWO-YEAR EVENT-FREE SURVIVAL",
+      "title": "74% with the pill, 35% without",
+      "sub": "Phase 3 trial, 487 adults, 191 centres"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Three-year survival was seventy-six point",
+     "image": "pictures/sci24_02_1.jpg",
+     "credit": "Prof Osaro Erhabor / Wikimedia Commons (CC BY-SA 4.0) • File picture (acute myeloid leukaemia cells)"
+    },
+    {
+     "line": "Serious side effects were somewhat",
+     "image": "pictures/sci24_02_3.jpg",
+     "credit": "National Cancer Institute (public domain) • File picture (leukaemia cells)"
+    },
+    {
+     "line": "It is not yet approved",
+     "image": "pictures/sci24_02_1.jpg",
+     "credit": "Prof Osaro Erhabor / Wikimedia Commons (CC BY-SA 4.0) • File picture (acute myeloid leukaemia cells)"
+    },
+    {
+     "line": "This is research news, not",
+     "image": "pictures/sci24_02_3.jpg",
+     "credit": "National Cancer Institute (public domain) • File picture (leukaemia cells)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "After two years, seventy-four percent",
+     "title": "Two-year event-free survival",
+     "items": [
+      [
+       "74%",
+       "with ivosidenib",
+       "gold"
+      ],
+      [
+       "35%",
+       "dummy pill",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Three-year survival was seventy-six point",
+     "title": "Three-year survival",
+     "items": [
+      [
+       "76.8%",
+       "with ivosidenib",
+       "gold"
+      ],
+      [
+       "56.8%",
+       "dummy pill",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No press picture from the trial (the release has only a logo; the Ulm photo is a portrait). Two real file pictures of leukaemia cells, labelled; one VNN card for the headline result."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Lake Memphremagog",
+   "headline": "A cancer that spreads from fish to fish, the first found in freshwater",
+   "headline_spoken": "A cancer that spreads from fish to fish, the first one found in freshwater.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Brown bullhead catfish, Lake Memphremagog (Vermont and Quebec); Nature 2026",
+    "Tumours from different fish more alike than their hosts: one lineage passing between animals",
+    "Only the fourth transmissible cancer known in animals; no known danger to people"
+   ],
+   "sources_checked": "University of Vermont release 22 Dec 2026 via ScienceDaily (primary, opened); Nature paper DOI 10.1038/s41586-026-10828-6 (named, not opened); facts as of 22 Dec 2026",
+   "body": "Scientists have found a cancer that spreads from fish to fish, the first of its kind in freshwater. University of Vermont researchers sequenced the genomes of tumours and healthy tissue from brown bullhead catfish in Lake Memphremagog, on the Vermont and Quebec border. Tumours from different fish were more alike one another than their own hosts, which means one cancer lineage is passing between animals. By twenty fourteen, about a third of the fish had lesions, and roughly thirty percent of the lake's bullheads are affected now. Only three other transmissible cancers are known in animals. How it spreads is not known; contact during spawning and lake sediment are only guesses. Arsenic is a clue, not a proven cause. The lake supplies drinking water to more than one hundred and seventy-five thousand people, but the team says there is no known danger to humans.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Scientists have found a cancer",
+     "image": "pictures/sci24_03_1.jpg",
+     "credit": "Vermont Fish & Wildlife (courtesy of University of Vermont)"
+    },
+    {
+     "line": "University of Vermont researchers sequenced",
+     "image": "pictures/sci24_03_3.jpg",
+     "credit": "Wikimedia Commons (CC BY 3.0) • File picture (Lake Memphremagog)"
+    },
+    {
+     "line": "Tumours from different fish were",
+     "image": "pictures/sci24_03_2.jpg",
+     "credit": "University of Vermont • File picture (lab work)"
+    },
+    {
+     "line": "By twenty fourteen, about a",
+     "image": "pictures/sci24_03_1.jpg",
+     "credit": "Vermont Fish & Wildlife (courtesy of University of Vermont)"
+    },
+    {
+     "line": "Only three other transmissible cancers",
+     "image": "pictures/sci24_03_3.jpg",
+     "credit": "Wikimedia Commons (CC BY 3.0) • File picture (Lake Memphremagog)"
+    },
+    {
+     "line": "How it spreads is not",
+     "image": "pictures/sci24_03_2.jpg",
+     "credit": "University of Vermont • File picture (lab work)"
+    },
+    {
+     "line": "Arsenic is a clue, not",
+     "image": "pictures/sci24_03_1.jpg",
+     "credit": "Vermont Fish & Wildlife (courtesy of University of Vermont)"
+    },
+    {
+     "line": "The lake supplies drinking water",
+     "image": "pictures/sci24_03_3.jpg",
+     "credit": "Wikimedia Commons (CC BY 3.0) • File picture (Lake Memphremagog)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "By twenty fourteen, about a",
+     "title": "Affected fish",
+     "items": [
+      [
+       "1 in 3",
+       "fish with lesions by 2014",
+       "white"
+      ],
+      [
+       "~30%",
+       "of the lake's bullheads now",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Only three other transmissible cancers",
+     "title": "Transmissible cancers known in animals",
+     "items": [
+      [
+       "4th",
+       "this is the fourth",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The lake supplies drinking water",
+     "title": "Drinking water supplied",
+     "items": [
+      [
+       "175,000+",
+       "people",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The first picture is the study's own subject, a bullhead with a tumour (credited to Vermont Fish & Wildlife as on the university page). Lake picture is the real lake (file); lab picture from the university, labelled."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Madhya Pradesh and Kerala",
+   "headline": "India tests a two-stage parachute and self-righting floats to bring Gaganyaan astronauts home",
+   "headline_spoken": "India tests a two-stage parachute and self-righting floats to bring Gaganyaan astronauts home safely.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "15 December, Sheopur: a 5.25-tonne platform dropped from 2.5 km; main parachutes opened at 1 km in two stages",
+    "18 December, Thiruvananthapuram: three 400-litre floats inflated together within design time",
+    "ISRO calls these steps towards qualification, not its completion"
+   ],
+   "sources_checked": "ISRO official pages and videos (primary, opened 23 Dec 2026); second report 20 Dec 2026; facts as of 20 Dec 2026",
+   "body": "India has tested two safety systems that will bring Gaganyaan astronauts home. On the fifteenth of December, near Sheopur in Madhya Pradesh, an Air Force transport aircraft dropped a platform of about five point two five tonnes, carrying instrumented parachutes, from two and a half kilometres. A small drogue parachute steadied it, and the main parachutes opened at one kilometre, in two stages. Staged opening, called reefing, keeps the canopy partly closed so the jolt is gentler, like braking a car in two squeezes instead of one stamp. Three days later, at a propulsion centre in Thiruvananthapuram, three floats of four hundred litres each inflated together within the design time, to flip a capsule that lands upside down. ISRO calls these steps towards qualification, not the end of it. More tests will follow before the flights.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India has tested two safety",
+     "image": "pictures/sci24_04_v1.mp4",
+     "credit": "ISRO",
+     "start": 0.0
+    },
+    {
+     "line": "On the fifteenth of December,",
+     "image": "pictures/sci24_04_2.jpg",
+     "credit": "ISRO"
+    },
+    {
+     "line": "A small drogue parachute steadied",
+     "image": "pictures/sci24_04_v2.mp4",
+     "credit": "ISRO",
+     "start": 0.0
+    },
+    {
+     "line": "Staged opening, called reefing, keeps",
+     "image": "pictures/sci24_04_v3.mp4",
+     "credit": "ISRO",
+     "start": 0.0
+    },
+    {
+     "line": "Three days later, at a",
+     "image": "pictures/sci24_04_3.jpg",
+     "credit": "ISRO"
+    },
+    {
+     "line": "ISRO calls these steps towards",
+     "image": "pictures/sci24_04_v1.mp4",
+     "credit": "ISRO",
+     "start": 0.0
+    },
+    {
+     "line": "More tests will follow before",
+     "image": "pictures/sci24_04_2.jpg",
+     "credit": "ISRO"
+    }
+   ],
+   "strips": [
+    {
+     "line": "On the fifteenth of December,",
+     "title": "Parachute drop test",
+     "items": [
+      [
+       "5.25 t",
+       "platform",
+       "white"
+      ],
+      [
+       "2.5 km",
+       "drop height",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "A small drogue parachute steadied",
+     "title": "Main parachutes",
+     "items": [
+      [
+       "1 km",
+       "opened in 2 stages",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Three days later, at a",
+     "title": "Uprighting floats",
+     "items": [
+      [
+       "3",
+       "floats",
+       "white"
+      ],
+      [
+       "400 L",
+       "each",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "All pictures and clips are ISRO's own, from the test (parachute drop, descent, floats). Source quality is low (stills upscaled), so video leads."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Mainz, Germany",
+   "headline": "A hydrogen-rich alloy turns superconducting near 0 degrees C, but only under crushing pressure",
+   "headline_spoken": "A hydrogen-rich alloy turns superconducting near zero degrees Celsius, but only under crushing pressure.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Lanthanum-scandium-hydrogen: four samples superconducting at 258 to 267 K",
+    "About 250 gigapascals, roughly 2.5 million atmospheres",
+    "Mixed crystal phases; far too much pressure for any device"
+   ],
+   "sources_checked": "Max Planck Institute for Chemistry release 16 Dec 2026 via EurekAlert (primary, opened); Nature DOI 10.1038/s41586-026-11367-w (named); facts as of 16 Dec 2026",
+   "body": "Physicists have pushed a superconductor close to the freezing point of water, but only under crushing pressure. A team at the Max Planck Institute for Chemistry in Mainz placed a tiny piece of a lanthanum and scandium alloy between two diamonds, then used laser heating to load it with hydrogen. Four samples became superconducting, carrying current with no loss, between two hundred and fifty-eight and two hundred and sixty-seven kelvin, near zero degrees Celsius. The pressure was about two hundred and fifty gigapascals, roughly two and a half million times atmospheric pressure. Samples without scandium worked only below two hundred and fifty kelvin. The crystal is a mix of phases, so it is unclear which one superconducts, and no device could survive such pressure. The next goal is purer samples at lower pressure.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Physicists have pushed a superconductor",
+     "image": "pictures/sci24_05_1.jpg",
+     "credit": "Jan Hosan / Max Planck Institute for Chemistry • File picture (diamond-anvil cell)"
+    },
+    {
+     "line": "A team at the Max",
+     "image": "pictures/sci24_05_2.jpg",
+     "credit": "Feng Du / Max Planck Institute for Chemistry • Schematic"
+    },
+    {
+     "line": "Four samples became superconducting, carrying",
+     "image": "pictures/sci24_05_3.jpg",
+     "credit": "Jim Gensheimer / Stanford University • File picture (diamond-anvil cell, a different laboratory)"
+    },
+    {
+     "line": "The pressure was about two",
+     "image": "pictures/sci24_05_1.jpg",
+     "credit": "Jan Hosan / Max Planck Institute for Chemistry • File picture (diamond-anvil cell)"
+    },
+    {
+     "line": "Samples without scandium worked only",
+     "image": "pictures/sci24_05_2.jpg",
+     "credit": "Feng Du / Max Planck Institute for Chemistry • Schematic"
+    },
+    {
+     "line": "The crystal is a mix",
+     "image": "pictures/sci24_05_3.jpg",
+     "credit": "Jim Gensheimer / Stanford University • File picture (diamond-anvil cell, a different laboratory)"
+    },
+    {
+     "line": "The next goal is purer",
+     "image": "pictures/sci24_05_1.jpg",
+     "credit": "Jan Hosan / Max Planck Institute for Chemistry • File picture (diamond-anvil cell)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Four samples became superconducting, carrying",
+     "title": "Superconducting at",
+     "items": [
+      [
+       "258-267 K",
+       "near 0 °C",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The pressure was about two",
+     "title": "Pressure",
+     "items": [
+      [
+       "250 GPa",
+       "~2.5 million atm",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "MPIC's own diamond-anvil photo and schematic. The third is a diamond-anvil cell from a Stanford lab, labelled as a different laboratory. No video found."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Galactic centre",
+   "headline": "A star that loops the Milky Way's black hole every 8.7 years could one day test Einstein",
+   "headline_spoken": "A star that loops the Milky Way's black hole every eight point seven years could one day test Einstein.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "S301: shortest known orbit of any S-star, 8.7 years",
+    "Closest approach about 24 AU at over 8% of light speed",
+    "Orbit turns about 2 degrees per lap, far more than Mercury's"
+   ],
+   "sources_checked": "Nature paper DOI 10.1038/s41586-026-10894-w via ScienceDaily 22 Dec 2026 (opened; paper named, not opened); second report: release only; facts as of 22 Dec 2026",
+   "body": "A star that circles the black hole at the heart of our galaxy in only eight point seven years could one day test Einstein's theory of gravity. Astronomers tracked the star, called S three-oh-one, in infrared light and measured how its closest point to the black hole shifts on each lap. At its nearest it passes about twenty-four astronomical units from the black hole, moving at over eight percent of the speed of light. Its orbit turns by around two degrees per lap, far more than Mercury's. That motion is sensitive to the black hole's spin. The star is faint behind dust, so today's telescopes can follow its path but cannot yet take the detailed spectra needed. Future giant telescopes, such as the Giant Magellan Telescope, may do it. The study does not say Einstein's theory fails.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A star that circles the",
+     "image": "pictures/sci24_06_v2.mp4",
+     "credit": "ESO/MPE • File footage (stars orbiting the same black hole)",
+     "start": 0.0
+    },
+    {
+     "line": "Astronomers tracked the star, called",
+     "image": "pictures/sci24_06_1.jpg",
+     "credit": "ESO/M. Kornmesser • Artist's impression (star S2, same black hole)"
+    },
+    {
+     "line": "At its nearest it passes",
+     "image": "pictures/sci24_06_v3.mp4",
+     "credit": "ESO/L. Calcada • Artist's impression (orbit of star S2)",
+     "start": 0.0
+    },
+    {
+     "line": "Its orbit turns by around",
+     "image": "pictures/sci24_06_2.jpg",
+     "credit": "ESO/L. Calcada • Artist's impression (orbit of star S2)"
+    },
+    {
+     "line": "That motion is sensitive to",
+     "image": "pictures/sci24_06_v2.mp4",
+     "credit": "ESO/MPE • File footage (stars orbiting the same black hole)",
+     "start": 0.0
+    },
+    {
+     "line": "The star is faint behind",
+     "image": "pictures/sci24_06_1.jpg",
+     "credit": "ESO/M. Kornmesser • Artist's impression (star S2, same black hole)"
+    },
+    {
+     "line": "Future giant telescopes, such as",
+     "image": "pictures/sci24_06_v3.mp4",
+     "credit": "ESO/L. Calcada • Artist's impression (orbit of star S2)",
+     "start": 0.0
+    },
+    {
+     "line": "The study does not say",
+     "image": "pictures/sci24_06_2.jpg",
+     "credit": "ESO/L. Calcada • Artist's impression (orbit of star S2)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A star that circles the",
+     "title": "Orbit of S301",
+     "items": [
+      [
+       "8.7 years",
+       "one lap",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "At its nearest it passes",
+     "title": "At closest approach",
+     "items": [
+      [
+       "24 AU",
+       "from the black hole",
+       "white"
+      ],
+      [
+       ">8%",
+       "of light speed",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Its orbit turns by around",
+     "title": "Orbit turns",
+     "items": [
+      [
+       "~2°",
+       "per lap",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "S301 has no picture of its own. ESO's real infrared footage and artist's impressions show the same black hole and the star S2; every credit says so. No claim that they show S301."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Rajouri, Jammu and Kashmir",
+   "headline": "A 45-million-year-old pocket-sized hoofed mammal found in Jammu and Kashmir",
+   "headline_spoken": "A forty-five-million-year-old, pocket-sized hoofed mammal has been found in Jammu and Kashmir.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "New species Lilliputia gujjarorum, Subathu Formation near Kalakot, Rajouri; 45 to 48 million years old",
+    "Estimated 300 to 500 grams, at least three times lighter than the mouse-deer",
+    "Proceedings of the Royal Society B; Belgian institute with Garhwal and Panjab universities"
+   ],
+   "sources_checked": "Research Matters 18 Dec 2026 (opened); Proceedings of the Royal Society B DOI 10.1098/rspb.2026.2269 (named, not opened); facts as of 18 Dec 2026",
+   "body": "A hoofed mammal about the size of a hamster once lived in what is now Jammu and Kashmir. Researchers from Belgium, with Garhwal University and Panjab University, studied tiny jaws from the Subathu Formation near Kalakot in Rajouri, about forty-five to forty-eight million years old. They named the new species Lilliputia gujjarorum, after the Gujjar community. Using microscopes and three-dimensional scans, they estimate it weighed between three hundred and five hundred grams, at least three times lighter than the mouse-deer, the smallest hoofed mammal alive today. That pushes down the known lower size limit of the group of hoofed mammals that today includes giraffes and hippos. The weight, and a diet of insects and seeds, are inferences from the teeth alone. More fossils from the same rock layers are the next step.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A hoofed mammal about the",
+     "image": "pictures/sci24_07_1.jpg",
+     "credit": "awayk3n / iNaturalist (CC BY) • File picture (Indian mouse-deer, smallest living hoofed mammal)"
+    },
+    {
+     "line": "Researchers from Belgium, with Garhwal",
+     "image": "pictures/sci24_07_2.jpg",
+     "credit": "dhfischer / iNaturalist (CC BY) • File picture (lesser mouse-deer)"
+    },
+    {
+     "line": "They named the new species",
+     "image": "pictures/sci24_07_1.jpg",
+     "credit": "awayk3n / iNaturalist (CC BY) • File picture (Indian mouse-deer, smallest living hoofed mammal)"
+    },
+    {
+     "line": "Using microscopes and three-dimensional scans,",
+     "image": "pictures/sci24_07_2.jpg",
+     "credit": "dhfischer / iNaturalist (CC BY) • File picture (lesser mouse-deer)"
+    },
+    {
+     "line": "That pushes down the known",
+     "card": {
+      "label": "ESTIMATED WEIGHT",
+      "title": "300 to 500 grams",
+      "sub": "At least 3 times lighter than a mouse-deer"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The weight, and a diet",
+     "image": "pictures/sci24_07_1.jpg",
+     "credit": "awayk3n / iNaturalist (CC BY) • File picture (Indian mouse-deer, smallest living hoofed mammal)"
+    },
+    {
+     "line": "More fossils from the same",
+     "image": "pictures/sci24_07_2.jpg",
+     "credit": "dhfischer / iNaturalist (CC BY) • File picture (lesser mouse-deer)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A hoofed mammal about the",
+     "title": "Age of the fossils",
+     "items": [
+      [
+       "45-48 million",
+       "years",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "That pushes down the known",
+     "title": "Estimated weight",
+     "items": [
+      [
+       "300-500 g",
+       "about a hamster",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No fossil or reconstruction image is licensed for use, so the pictures show the living mouse-deer used for comparison, each labelled file picture, plus one VNN data card."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "Massachusetts, USA",
+   "headline": "AI schedules green-hydrogen cells so they wear about 60% less",
+   "headline_spoken": "A I schedules green-hydrogen cells so they wear about sixty percent less.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "MIT, Nature Chemical Engineering, 22 December 2026",
+    "After 200 hours the rise in cell voltage, a measure of wear, was about 60% lower",
+    "One electrolyzer type, 200 hours; lead author says it may not alone make green hydrogen scalable"
+   ],
+   "sources_checked": "MIT release 22 Dec 2026 via EurekAlert (primary, opened); Nature Chemical Engineering DOI 10.1038/s44286-026-00478-w (named); facts as of 22 Dec 2026",
+   "body": "Green hydrogen plants run on wind and solar power that rises and falls, and that swinging power wears out their cells. MIT engineers trained a physics-informed neural network to learn how a water electrolyzer's voltage creeps up with current and history. A second A I method, reinforcement learning, then picks an operating plan every fifteen minutes to follow changing electricity prices, using Texas grid data. After two hundred hours, the average rise in cell voltage, a measure of wear, was about sixty percent lower than with a plan that only chased cost, with similar hydrogen output. Think of how driving style decides tyre wear. The test ran two hundred hours on one type of electrolyzer, and the lead author says this alone may not make green hydrogen scalable. Other cell types and longer tests come next.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Green hydrogen plants run on",
+     "image": "pictures/sci24_08_1.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (electrolyzer stack, not from this study)"
+    },
+    {
+     "line": "MIT engineers trained a physics-informed",
+     "image": "pictures/sci24_08_2.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (hydrogen test bay)"
+    },
+    {
+     "line": "A second A I method,",
+     "image": "pictures/sci24_08_3.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (hydrogen research site)"
+    },
+    {
+     "line": "After two hundred hours, the",
+     "image": "pictures/sci24_08_1.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (electrolyzer stack, not from this study)"
+    },
+    {
+     "line": "Think of how driving style",
+     "image": "pictures/sci24_08_2.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (hydrogen test bay)"
+    },
+    {
+     "line": "The test ran two hundred",
+     "image": "pictures/sci24_08_3.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (hydrogen research site)"
+    },
+    {
+     "line": "Other cell types and longer",
+     "image": "pictures/sci24_08_1.jpg",
+     "credit": "NREL / U.S. Department of Energy • File picture (electrolyzer stack, not from this study)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "After two hundred hours, the",
+     "title": "Cell wear after 200 hours",
+     "items": [
+      [
+       "~60%",
+       "lower than a cost-only plan",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "A second A I method,",
+     "title": "Plan updated",
+     "items": [
+      [
+       "every 15 min",
+       "",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No MIT picture could be reached. The pictures are US Department of Energy laboratory file pictures of electrolyzers, each labelled as not from this study."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Henan, China",
+   "headline": "Real air purifiers in children's classrooms and bedrooms lifted Chinese-language scores in a blind trial",
+   "headline_spoken": "Real air purifiers in children's classrooms and bedrooms lifted Chinese-language scores in a blind trial.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "57 fourth-graders in Mengzhou, Henan; double-blind crossover, two 76-day phases",
+    "Personal fine dust fell from 35.13 to 18.19 micrograms per cubic metre",
+    "Class rank up about 5 places; maths gain not significant"
+   ],
+   "sources_checked": "Chinese Center for Disease Control and Prevention and Fudan University release 23 Dec 2026 via EurekAlert (primary, opened); The Innovation DOI 10.1016/j.xinn.2026.101304 (named); facts as of 23 Dec 2026",
+   "body": "Real air purifiers placed in children's classrooms and bedrooms lifted their Chinese-language scores in a blind trial. Researchers at the Chinese Center for Disease Control and Prevention and Fudan University studied fifty-seven fourth-graders in Mengzhou, in Henan. Neither the children nor the researchers knew whether a purifier was real or a sham, and each child used both, in two phases of seventy-six days. With real purifiers, personal fine-dust exposure fell from thirty-five to eighteen micrograms per cubic metre. Chinese scores rose, class rank improved by about five places, and the children made fewer errors in a card-sorting test. Maths scores did not change significantly. It was one city, only fifty-seven pupils, and the purifiers also ran in bedrooms. Bigger, multi-city trials are next, and the finding is worth watching for India's polluted cities.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Real air purifiers placed in",
+     "card": {
+      "label": "BLIND TRIAL",
+      "title": "Real vs sham air purifier",
+      "sub": "57 children, two phases of 76 days"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Neither the children nor the",
+     "card": {
+      "label": "CHILDREN'S FINE-DUST EXPOSURE",
+      "title": "35 down to 18 micrograms per cubic metre",
+      "sub": "PM2.5, personal monitors"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chinese scores rose, class rank",
+     "card": {
+      "label": "MATHS SCORES",
+      "title": "No significant change",
+      "sub": "Chinese-language scores rose"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It was one city, only",
+     "card": {
+      "label": "LIMITS",
+      "title": "One city, 57 pupils",
+      "sub": "Bigger trials are next"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Neither the children nor the",
+     "title": "Personal fine dust (PM2.5)",
+     "items": [
+      [
+       "35",
+       "before",
+       "white"
+      ],
+      [
+       "18",
+       "with real purifier",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "With real purifiers, personal fine-dust",
+     "title": "Class rank",
+     "items": [
+      [
+       "+5",
+       "places",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No real picture of the trial is available; four text-light VNN cards carry the numbers. No stock or generic classroom photo used.",
+   "no_official": "No photograph of this trial exists (the release has only a journal graphic) and no licensed classroom purifier picture could be obtained; VNN data cards are used instead of a wrong picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Holocene climate",
+   "headline": "Big volcanic eruptions lined up with the cold spells that pushed glaciers forward over 12,000 years",
+   "headline_spoken": "Big volcanic eruptions lined up with the cold spells that pushed glaciers forward over twelve thousand years.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "51 major eruptions in the Holocene and about 22 abrupt cooling episodes",
+    "Over 80% of glacier advances coincided with at least one major eruption",
+    "University of Basel, Nature Communications; statistical link"
+   ],
+   "sources_checked": "University of Basel release via ScienceDaily 19 Dec 2026 (primary, opened); Nature Communications DOI 10.1038/s41467-026-73492-4 (named); facts as of 19 Dec 2026",
+   "body": "Big volcanic eruptions line up with the cold spells that pushed glaciers forward over the last twelve thousand years. Researchers at the University of Basel compared eruption dates from Arctic and Antarctic ice cores, ash layers and volcanic rocks with the timing of glacier advances, marked by moraines. They counted fifty-one major eruptions in this period and about twenty-two abrupt cooling episodes. More than eighty percent of glacier advances coincided with at least one major eruption. One eruption can set off a chain, changing sea ice and ocean currents, with cooling that lasts for centuries. This is a statistical link, not proof, and eruptions that are too weak or too strong may not behave the same way. The next step is to test the mechanism in climate models.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Big volcanic eruptions line up",
+     "image": "pictures/sci24_10_1.jpg",
+     "credit": "NASA (ISS crew) • File picture (volcanic eruption, 2009)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci24_10_3.jpg",
+     "credit": "NSF Ice Core Facility • File picture (ice-core storage)"
+    },
+    {
+     "line": "They counted fifty-one major eruptions",
+     "image": "pictures/sci24_10_2.jpg",
+     "credit": "NASA (Landsat) • File picture (glacier with moraine loops)"
+    },
+    {
+     "line": "More than eighty percent of",
+     "image": "pictures/sci24_10_1.jpg",
+     "credit": "NASA (ISS crew) • File picture (volcanic eruption, 2009)"
+    },
+    {
+     "line": "One eruption can set off",
+     "image": "pictures/sci24_10_3.jpg",
+     "credit": "NSF Ice Core Facility • File picture (ice-core storage)"
+    },
+    {
+     "line": "This is a statistical link,",
+     "image": "pictures/sci24_10_2.jpg",
+     "credit": "NASA (Landsat) • File picture (glacier with moraine loops)"
+    },
+    {
+     "line": "The next step is to",
+     "image": "pictures/sci24_10_1.jpg",
+     "credit": "NASA (ISS crew) • File picture (volcanic eruption, 2009)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They counted fifty-one major eruptions",
+     "title": "In the last 12,000 years",
+     "items": [
+      [
+       "51",
+       "major eruptions",
+       "white"
+      ],
+      [
+       "~22",
+       "cooling episodes",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "More than eighty percent of",
+     "title": "Glacier advances",
+     "items": [
+      [
+       ">80%",
+       "matched an eruption",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The page's own picture is AI-generated and was not used. Real NASA photographs of an eruption and a glacier, and an ice-core store, all labelled file pictures."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Guwahati, Assam",
+   "headline": "Northeast India gets a first antivenom made for two local pit vipers",
+   "headline_spoken": "Northeast India may get its first antivenom made for two local pit vipers.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Standard Indian antivenom covers four snakes; not Pope's pit viper or the red-tailed bamboo pit viper",
+    "Horses immunised with venom from Mizoram and Meghalaya; two-species product",
+    "Preclinical only: neutralised venom better in lab and animal tests"
+   ],
+   "sources_checked": "PIB DST Year-End Review 16 Dec 2026 (primary, opened 23 Dec); DST release 25 Nov 2026; second regional report 26 Nov 2026; facts as of 16 Dec 2026",
+   "body": "Northeast India may get its first antivenom made for two local pit vipers. India's standard antivenom covers four snakes: Russell's viper, the spectacled cobra, the common krait and the saw-scaled viper. It does not cover Pope's pit viper or the red-tailed bamboo pit viper, whose bites cause clotting problems and tissue damage. Scientists at the Institute of Advanced Study in Science and Technology in Guwahati, led by Professor Ashis Mukherjee, immunised horses with venom collected in Mizoram and Meghalaya, then purified the antibody fragments into a two-species antivenom. In lab and animal tests it neutralised the venom better than the standard product. It is preclinical only, not yet for treatment, and clinical and regulatory checks come next. This is research news, not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Northeast India may get its",
+     "image": "pictures/sci24_11_1.jpg",
+     "credit": "Brodie Cass Talbott / iNaturalist (CC BY) • File picture (Pope's pit viper)"
+    },
+    {
+     "line": "India's standard antivenom covers four",
+     "image": "pictures/sci24_11_2.jpg",
+     "credit": "Ashwin Viswanathan / iNaturalist (CC BY) • File picture (red-tailed bamboo pit viper)"
+    },
+    {
+     "line": "It does not cover Pope's",
+     "image": "pictures/sci24_11_4.jpg",
+     "credit": "dhfischer / iNaturalist (CC BY) • File picture (Pope's pit viper)"
+    },
+    {
+     "line": "Scientists at the Institute of",
+     "image": "pictures/sci24_11_1.jpg",
+     "credit": "Brodie Cass Talbott / iNaturalist (CC BY) • File picture (Pope's pit viper)"
+    },
+    {
+     "line": "In lab and animal tests",
+     "image": "pictures/sci24_11_2.jpg",
+     "credit": "Ashwin Viswanathan / iNaturalist (CC BY) • File picture (red-tailed bamboo pit viper)"
+    },
+    {
+     "line": "It is preclinical only, not",
+     "image": "pictures/sci24_11_4.jpg",
+     "credit": "dhfischer / iNaturalist (CC BY) • File picture (Pope's pit viper)"
+    },
+    {
+     "line": "This is research news, not",
+     "image": "pictures/sci24_11_1.jpg",
+     "credit": "Brodie Cass Talbott / iNaturalist (CC BY) • File picture (Pope's pit viper)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "India's standard antivenom covers four",
+     "title": "Standard antivenom covers",
+     "items": [
+      [
+       "4",
+       "snakes",
+       "white"
+      ],
+      [
+       "0",
+       "of these 2 pit vipers",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No official IASST picture was reachable. Photographs of the two named species by research-grade observers, labelled file pictures; no stock snake."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Milky Way",
+   "headline": "The Milky Way's biggest collision may have set off a burst of star-making about 11 billion years ago",
+   "headline_spoken": "The Milky Way's biggest collision may have set off a burst of star-making about eleven billion years ago.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "First close encounter with Gaia-Sausage-Enceladus about 11 billion years ago",
+    "Star-formation burst lasted only a few hundred million years",
+    "Omega Centauri linked to the merged galaxy's remnant; disc timing awaits confirmation"
+   ],
+   "sources_checked": "University of Barcelona release 16 Dec 2026 via EurekAlert (primary, opened); Monthly Notices DOI 10.1093/mnras/stag2079 (named); facts as of 16 Dec 2026",
+   "body": "The Milky Way's biggest collision may have set off a burst of star-making about eleven billion years ago. Astronomers at the University of Barcelona, with colleagues in Paris, combined the motions, chemistry and ages of stars from the Gaia satellite with data on globular clusters, to date a merger with a smaller galaxy called Gaia-Sausage-Enceladus. They find the first close encounter was about eleven billion years ago, and the burst of star formation lasted only a few hundred million years. The giant cluster Omega Centauri is linked to the remnant of that merged galaxy. The team suggests our galaxy's disc may have begun forming more than twelve billion years ago, though that still awaits confirmation. It is like reading a collision from the age stamps of stars. More modelling and data will test the idea.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Milky Way's biggest collision",
+     "image": "pictures/sci24_12_v1.mp4",
+     "credit": "NASA & ESA, N. Bartmann (ESA/Hubble) • File footage (Omega Centauri)",
+     "start": 0.0
+    },
+    {
+     "line": "Astronomers at the University of",
+     "image": "pictures/sci24_12_2.jpg",
+     "credit": "NASA, ESA and the Hubble Heritage Team • File picture (Omega Centauri)"
+    },
+    {
+     "line": "They find the first close",
+     "image": "pictures/sci24_12_4.jpg",
+     "credit": "ESA/Gaia/DPAC • File picture (Gaia map of the Milky Way)"
+    },
+    {
+     "line": "The giant cluster Omega Centauri",
+     "image": "pictures/sci24_12_v2.mp4",
+     "credit": "ESA/Hubble, NASA and the SM4 ERO Team • File footage (Omega Centauri)",
+     "start": 0.0
+    },
+    {
+     "line": "The team suggests our galaxy's",
+     "image": "pictures/sci24_12_v1.mp4",
+     "credit": "NASA & ESA, N. Bartmann (ESA/Hubble) • File footage (Omega Centauri)",
+     "start": 0.0
+    },
+    {
+     "line": "It is like reading a",
+     "image": "pictures/sci24_12_2.jpg",
+     "credit": "NASA, ESA and the Hubble Heritage Team • File picture (Omega Centauri)"
+    },
+    {
+     "line": "More modelling and data will",
+     "image": "pictures/sci24_12_4.jpg",
+     "credit": "ESA/Gaia/DPAC • File picture (Gaia map of the Milky Way)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They find the first close",
+     "title": "Merger timeline",
+     "items": [
+      [
+       "~11 billion yrs",
+       "first close encounter",
+       "gold"
+      ],
+      [
+       "few 100 million",
+       "years of starburst",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The team suggests our galaxy's",
+     "title": "Disc may have begun",
+     "items": [
+      [
+       ">12 billion yrs",
+       "ago",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Real Hubble pictures and clips of Omega Centauri and Gaia's map of the Milky Way, as file material. No merger animation was obtained, so none is shown."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Cambridge, UK",
+   "headline": "After a week with a robotic extra thumb, the brain treats it more like a real finger",
+   "headline_spoken": "After a week with a robotic extra thumb, the brain treats it more like a real finger.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Over 100 volunteers; 3D-printed Third Thumb steered by a pressure sensor under the big toe",
+    "Seven days of training vs a piano-learning control group; brain scans before and after",
+    "Brain pattern for the thumb became more like the real fingers; healthy volunteers, short training"
+   ],
+   "sources_checked": "University of Cambridge release 21 Dec 2026 via EurekAlert (primary, opened); Nature Communications DOI 10.1038/s41467-026-79436-2 (named); facts as of 21 Dec 2026",
+   "body": "After a week with a robotic extra thumb, the brain begins to treat it more like a real finger. Researchers at the University of Cambridge had more than one hundred volunteers wear a three-D-printed Third Thumb, steered by a pressure sensor under the big toe, with no touch sensors on the device. One group trained for seven days moving objects with it, while a control group learned the piano. Brain scans before and after showed that the pattern for the thumb became more like the pattern for the real fingers, and people quickly learned to read touch signals through the device. It shows how flexibly the brain adopts tools, which matters for prosthetics. The volunteers were healthy and trained only briefly. Researchers now want to know how the brain builds this new representation.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "After a week with a",
+     "image": "pictures/sci24_13_1.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci24_13_2.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    },
+    {
+     "line": "One group trained for seven",
+     "card": {
+      "label": "BRAIN SCANS BEFORE AND AFTER",
+      "title": "Thumb pattern moved closer to the real fingers",
+      "sub": "7 days of training, control group learned piano"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Brain scans before and after",
+     "image": "pictures/sci24_13_1.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    },
+    {
+     "line": "It shows how flexibly the",
+     "image": "pictures/sci24_13_2.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    },
+    {
+     "line": "The volunteers were healthy and",
+     "image": "pictures/sci24_13_1.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    },
+    {
+     "line": "Researchers now want to know",
+     "image": "pictures/sci24_13_2.jpg",
+     "credit": "D. Clode Design / University of Cambridge • File picture (the Third Thumb device)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "After a week with a",
+     "title": "Volunteers",
+     "items": [
+      [
+       "100+",
+       "",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "One group trained for seven",
+     "title": "Training",
+     "items": [
+      [
+       "7 days",
+       "",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The device photos come from the Cambridge release and show the Third Thumb, not shot during this study (labelled file picture). Brain-scan result carried by one VNN card."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Indian Institute of Science, Bengaluru",
+   "headline": "IISc physicists time how a quantum moire pattern slides, for the first time",
+   "headline_spoken": "I I S C physicists time how a quantum moire pattern slides, for the first time.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Ranju Dalal and Prof. Akshay Singh, Dept of Physics, IISc, with Manish Jain's group; calculations by UT Austin",
+    "Two laser flashes: the first creates charge pairs, the second checks after a set delay",
+    "Sliding at roughly 1 to 5 billion swings a second; needs pristine layers near absolute zero"
+   ],
+   "sources_checked": "IISc news page (primary, opened 23 Dec 2026); IISc post on X 16 Dec 2026; Nature Communications paper named; facts as of 16 Dec 2026",
+   "body": "Physicists at the Indian Institute of Science in Bengaluru have timed, for the first time, how a quantum moire pattern slides. Moire is what you see when two wire meshes are laid at a small angle: a bigger pattern appears, and it can itself drift. Ranju Dalal and Professor Akshay Singh used two laser flashes on two atom-thin semiconductor layers, twisted slightly. The first flash creates pairs of opposite charges, and the second checks after a set delay. Varying the delay builds a frame-by-frame movie of the layers sliding, at roughly one to five billion swings a second, hundreds of times slower than the trillionth-of-a-second life of the charge pairs. It helps in designing quantum materials. The layers must be pristine and kept just above absolute zero. Next, the team wants to learn when the signal vanishes.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Physicists at the Indian Institute",
+     "image": "pictures/sci24_14_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (IISc Bengaluru main building)"
+    },
+    {
+     "line": "Moire is what you see",
+     "image": "pictures/sci24_14_v1.mp4",
+     "credit": "Etan J. Tal / Wikimedia Commons (CC BY-SA 4.0) • File footage (moire pattern from two shade nets)",
+     "start": 0.0
+    },
+    {
+     "line": "Ranju Dalal and Professor Akshay",
+     "image": "pictures/sci24_14_2.jpg",
+     "credit": "Hidalgo944 / Wikimedia Commons (CC BY-SA 4.0) • File picture (moire pattern)"
+    },
+    {
+     "line": "The first flash creates pairs",
+     "image": "pictures/sci24_14_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (IISc Bengaluru main building)"
+    },
+    {
+     "line": "Varying the delay builds a",
+     "image": "pictures/sci24_14_v1.mp4",
+     "credit": "Etan J. Tal / Wikimedia Commons (CC BY-SA 4.0) • File footage (moire pattern from two shade nets)",
+     "start": 0.0
+    },
+    {
+     "line": "It helps in designing quantum",
+     "image": "pictures/sci24_14_2.jpg",
+     "credit": "Hidalgo944 / Wikimedia Commons (CC BY-SA 4.0) • File picture (moire pattern)"
+    },
+    {
+     "line": "The layers must be pristine",
+     "image": "pictures/sci24_14_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (IISc Bengaluru main building)"
+    },
+    {
+     "line": "Next, the team wants to",
+     "image": "pictures/sci24_14_v1.mp4",
+     "credit": "Etan J. Tal / Wikimedia Commons (CC BY-SA 4.0) • File footage (moire pattern from two shade nets)",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "It helps in designing quantum",
+     "title": "Sliding timed at",
+     "items": [
+      [
+       "1-5 billion",
+       "swings a second",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The IISc page picture is AI-generated and was not used. The real campus building and a real moire pattern (two nets drifting) are shown as file material, labelled as an everyday illustration of moire."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "California coast",
+   "headline": "Listening to the sea for 17 years: an unknown fish chorus moved north after a marine heat wave",
+   "headline_spoken": "Listening to the sea for seventeen years: an unknown fish chorus moved north after a marine heat wave.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Scripps recordings off California, 2008 to 2025, at 20 to 1,300 m, sorted by machine learning",
+    "UF440 chorus (440 Hz, loudest near 400 m) shifted north after the 2014-2016 Blob",
+    "About 1,000 of roughly 38,000 fish species can be identified by sound"
+   ],
+   "sources_checked": "Scripps Institution of Oceanography release 21 Dec 2026 via EurekAlert (primary, opened); Global Change Biology paper named; facts as of 21 Dec 2026",
+   "body": "Listening to the sea for seventeen years has revealed a fish chorus nobody has identified, and it moved north after a marine heat wave. Scientists at Scripps Institution of Oceanography used nearly two decades of underwater recordings off California, from two thousand and eight to twenty twenty-five, at depths from twenty to thirteen hundred metres, sorted by machine learning. A chorus called U F four forty, centred on a tone of four hundred and forty hertz and loudest near four hundred metres, shifted north and stayed there for years after the twenty fourteen to sixteen heat wave known as the Blob. Only about one thousand of roughly thirty-eight thousand fish species can be identified by sound. The species is unknown, perhaps a rockfish, and it is unclear whether the fish moved or simply called more. Next, the team will check whether the chorus returns in the current El Niño.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Listening to the sea for",
+     "image": "pictures/sci24_15_3.jpg",
+     "credit": "Mikebhuang / Wikimedia Commons (CC BY-SA 4.0) • File picture (Scripps Pier)"
+    },
+    {
+     "line": "Scientists at Scripps Institution of",
+     "image": "pictures/sci24_15_4.jpg",
+     "credit": "Dave Mellinger / Oregon State University (CC BY-SA 2.0) • File picture (a hydrophone being lowered)"
+    },
+    {
+     "line": "A chorus called U F",
+     "image": "pictures/sci24_15_2.jpg",
+     "credit": "NOAA National Ocean Service (CC BY 2.0) • File picture (rockfish off California)"
+    },
+    {
+     "line": "Only about one thousand of",
+     "image": "pictures/sci24_15_1.jpg",
+     "credit": "Dr John Butler / NOAA (public domain) • File picture (rockfish)"
+    },
+    {
+     "line": "The species is unknown, perhaps",
+     "image": "pictures/sci24_15_3.jpg",
+     "credit": "Mikebhuang / Wikimedia Commons (CC BY-SA 4.0) • File picture (Scripps Pier)"
+    },
+    {
+     "line": "Next, the team will check",
+     "image": "pictures/sci24_15_4.jpg",
+     "credit": "Dave Mellinger / Oregon State University (CC BY-SA 2.0) • File picture (a hydrophone being lowered)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Scientists at Scripps Institution of",
+     "title": "Recording period",
+     "items": [
+      [
+       "17 years",
+       "2008-2025",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "A chorus called U F",
+     "title": "Chorus tone",
+     "items": [
+      [
+       "440 Hz",
+       "loudest near 400 m",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Only about one thousand of",
+     "title": "Species identifiable by sound",
+     "items": [
+      [
+       "~1,000",
+       "of ~38,000",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Scripps' own release pictures were too small and unlicensed. The species is unknown, so pictures are file pictures: the pier, a hydrophone (not Scripps' own), and rockfish, all labelled."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Philadelphia, USA",
+   "headline": "Two CAR T cell types given together put most young leukaemia patients into remission, even after earlier CAR T failed",
+   "headline_spoken": "Two car-T cell types given together put most young leukaemia patients into remission, even after earlier car-T treatment failed.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "46 patients under 30 with relapsed B-cell acute lymphoblastic leukaemia; CD19 and CD22 targeted together",
+    "Remission with no measurable disease at day 28: 89% (35 after earlier CAR T) and 100% (11 CAR-T-naive)",
+    "At 20 months, 69% of the first group alive; 14 of 46 relapsed"
+   ],
+   "sources_checked": "University of Pennsylvania and Children's Hospital of Philadelphia release 13 Dec 2026 via EurekAlert (primary, opened); ASH 2026 abstract 559 (named); facts as of 13 Dec 2026",
+   "body": "Giving two kinds of car-T cells together put most young leukaemia patients into remission, even after earlier car-T treatment had failed. Doctors at the University of Pennsylvania and Children's Hospital of Philadelphia treated forty-six patients under thirty with relapsed B-cell acute lymphoblastic leukaemia, using cells that target two markers, C D nineteen and C D twenty-two. Of thirty-five patients who had relapsed after earlier car-T treatment, eighty-nine percent had no measurable disease at day twenty-eight, and so did all eleven who had never had it. At twenty months, sixty-nine percent of the first group were alive. Cytokine release, a fever-like immune reaction, occurred in sixty-five percent, mostly mild. It is a small early trial, fourteen of the forty-six relapsed, and one severe side effect was more common than expected. This is research news, not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Giving two kinds of car-T",
+     "image": "pictures/sci24_16_2.jpg",
+     "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
+    },
+    {
+     "line": "Of thirty-five patients who had",
+     "card": {
+      "label": "REMISSION AT DAY 28",
+      "title": "89% after earlier CAR T failed; 100% in 11 new to CAR T",
+      "sub": "46 patients, CD19 + CD22 CAR T cells"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At twenty months, sixty-nine percent",
+     "image": "pictures/sci24_16_2.jpg",
+     "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
+    },
+    {
+     "line": "It is a small early",
+     "card": {
+      "label": "EARLY TRIAL",
+      "title": "Small, short follow-up",
+      "sub": "14 of 46 relapsed"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "This is research news, not",
+     "image": "pictures/sci24_16_2.jpg",
+     "credit": "Animalculist / Wikimedia Commons (CC BY-SA 4.0) • File picture (leukaemia cells under the microscope)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Of thirty-five patients who had",
+     "title": "No measurable disease, day 28",
+     "items": [
+      [
+       "89%",
+       "after earlier CAR T",
+       "gold"
+      ],
+      [
+       "100%",
+       "new to CAR T",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "At twenty months, sixty-nine percent",
+     "title": "Alive at 20 months",
+     "items": [
+      [
+       "69%",
+       "",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The release has only a graphic and the NCI diagrams carry baked-in English labels, so only one real file picture of leukaemia cells is used, plus two VNN cards carrying the results."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Mumbai, Pune and Bengaluru",
+   "headline": "Zebrafish embryos sip food through their skin to survive the first days of life",
+   "headline_spoken": "Zebrafish embryos sip food through their skin to survive the first days of life.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "TIFR Mumbai, IISER Pune, NCBS Bengaluru and Ashoka University with partners abroad; Communications Biology",
+    "Skin cells take in liquid by 'cell drinking', driven by mTOR, and make cholesterol and fats",
+    "Feeding peaks about 3 days after fertilisation; bubbles up to 10 times bigger than ordinary vesicles"
+   ],
+   "sources_checked": "Research Matters 22 Dec 2026 (primary, opened); Communications Biology DOI 10.1038/s42003-026-11398-z (named); facts as of 22 Dec 2026",
+   "body": "Zebrafish embryos sip food through their skin to survive the first days of life. A team from the Tata Institute of Fundamental Research in Mumbai, I I S E R Pune, the National Centre for Biological Sciences in Bengaluru and Ashoka University, with partners abroad, exposed embryos to nutrient broths and found skin cells taking in liquid by a process called cell drinking. It is driven by a signalling pathway called mTOR, and the cells turn the liquid into cholesterol and fats. Feeding peaks about three days after fertilisation, and the drinking bubbles are up to ten times bigger than ordinary transport vesicles. Similar bubbles were seen in Hydra and in mouse embryos. It is only a temporary boost, it cannot replace a working gut, and the work is mainly in zebrafish. Next, researchers will check how widely other animals use this route.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Zebrafish embryos sip food through",
+     "image": "pictures/sci24_17_1.jpg",
+     "credit": "Nikita Tsyba / Wikimedia Commons (CC BY-SA 4.0) • File picture (zebrafish embryo)"
+    },
+    {
+     "line": "A team from the Tata",
+     "image": "pictures/sci24_17_3.jpg",
+     "credit": "Rohit Suratekar / Wikimedia Commons (CC BY-SA 4.0) • File picture (NCBS campus, Bengaluru)"
+    },
+    {
+     "line": "It is driven by a",
+     "image": "pictures/sci24_17_2.jpg",
+     "credit": "Giudicelli et al. / PLoS Biology (CC BY 2.5) • File picture (zebrafish embryos)"
+    },
+    {
+     "line": "Feeding peaks about three days",
+     "image": "pictures/sci24_17_1.jpg",
+     "credit": "Nikita Tsyba / Wikimedia Commons (CC BY-SA 4.0) • File picture (zebrafish embryo)"
+    },
+    {
+     "line": "Similar bubbles were seen in",
+     "image": "pictures/sci24_17_3.jpg",
+     "credit": "Rohit Suratekar / Wikimedia Commons (CC BY-SA 4.0) • File picture (NCBS campus, Bengaluru)"
+    },
+    {
+     "line": "It is only a temporary",
+     "image": "pictures/sci24_17_2.jpg",
+     "credit": "Giudicelli et al. / PLoS Biology (CC BY 2.5) • File picture (zebrafish embryos)"
+    },
+    {
+     "line": "Next, researchers will check how",
+     "image": "pictures/sci24_17_1.jpg",
+     "credit": "Nikita Tsyba / Wikimedia Commons (CC BY-SA 4.0) • File picture (zebrafish embryo)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Feeding peaks about three days",
+     "title": "Feeding peaks",
+     "items": [
+      [
+       "Day 3",
+       "after fertilisation",
+       "gold"
+      ],
+      [
+       "10x",
+       "bigger bubbles",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The institute page's own embryo photo has no stated licence and was not used. Real zebrafish embryo pictures and the NCBS campus, labelled file pictures."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Knoxville, USA",
+   "headline": "A neural network predicts city wind in 3 seconds so drones can fly cheaper routes",
+   "headline_spoken": "A neural network predicts city wind in three seconds so drones can fly cheaper routes.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "University of Tennessee, Knoxville; spotlight paper at a major AI conference",
+    "12.7% less energy per km in simulated headwind flights",
+    "Wind prediction about 3 seconds vs about 8 hours for a high-resolution simulation"
+   ],
+   "sources_checked": "University of Tennessee, Knoxville release 15 Dec 2026 via EurekAlert (primary, opened); NeurIPS 2026 paper named; facts as of 15 Dec 2026",
+   "body": "A neural network that predicts city wind in three seconds could let delivery drones fly cheaper routes. Researchers at the University of Tennessee in Knoxville trained a network on urban airflow simulations, so it can estimate wind around buildings, with the model turned so that wind always arrives from one side. An optimiser then plans three-dimensional routes and speeds using a drone energy model. In simulated headwind flights, drones used twelve point seven percent less energy per kilometre. The prediction takes about three seconds, while a high-resolution simulation needs about eight hours. That means longer delivery or survey range from the same battery. So far this is simulation only, on building layouts the model had not seen before. Wind-tunnel tests are next. The work was a spotlight paper at a major A I conference.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A neural network that predicts",
+     "image": "pictures/sci24_18_v1.mp4",
+     "credit": "NASA/Ames Research Center • File footage (drone flights over a city, NASA tests)",
+     "start": 0.0
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci24_18_5.jpg",
+     "credit": "Bubbahotepblues / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Tennessee, Knoxville)"
+    },
+    {
+     "line": "An optimiser then plans three-dimensional",
+     "image": "pictures/sci24_18_1.jpg",
+     "credit": "NASA/Ames Research Center • File picture (drone in flight)"
+    },
+    {
+     "line": "In simulated headwind flights, drones",
+     "image": "pictures/sci24_18_v1.mp4",
+     "credit": "NASA/Ames Research Center • File footage (drone flights over a city, NASA tests)",
+     "start": 0.0
+    },
+    {
+     "line": "The prediction takes about three",
+     "image": "pictures/sci24_18_5.jpg",
+     "credit": "Bubbahotepblues / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Tennessee, Knoxville)"
+    },
+    {
+     "line": "That means longer delivery or",
+     "image": "pictures/sci24_18_1.jpg",
+     "credit": "NASA/Ames Research Center • File picture (drone in flight)"
+    },
+    {
+     "line": "So far this is simulation",
+     "image": "pictures/sci24_18_v1.mp4",
+     "credit": "NASA/Ames Research Center • File footage (drone flights over a city, NASA tests)",
+     "start": 0.0
+    },
+    {
+     "line": "Wind-tunnel tests are next.",
+     "image": "pictures/sci24_18_5.jpg",
+     "credit": "Bubbahotepblues / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Tennessee, Knoxville)"
+    },
+    {
+     "line": "The work was a spotlight",
+     "image": "pictures/sci24_18_1.jpg",
+     "credit": "NASA/Ames Research Center • File picture (drone in flight)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In simulated headwind flights, drones",
+     "title": "Energy per km",
+     "items": [
+      [
+       "12.7%",
+       "less in headwind",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The prediction takes about three",
+     "title": "Wind prediction",
+     "items": [
+      [
+       "3 seconds",
+       "vs ~8 hours",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the study's own work exists. NASA's real drone footage and the university's campus, labelled file material, not the study's drones."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Lucknow, Uttar Pradesh",
+   "headline": "Monsoon humidity nearly doubled the bacteria floating in indoor air in a Lucknow study",
+   "headline_spoken": "Monsoon humidity nearly doubled the bacteria floating in indoor air in a Lucknow study.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "CSIR-Indian Institute of Toxicology Research; air sampled for 2 hours in four campus rooms",
+    "Bacteria on larger dust 95 to over 171 CFU per cubic metre; on finer dust 67 to about 124",
+    "Humidity 70 to 85%; all risk scores below 1; one campus"
+   ],
+   "sources_checked": "Research Matters 19 Dec 2026 (primary, opened); Aerobiologia DOI 10.1007/s10453-026-09960-7 (named); facts as of 19 Dec 2026",
+   "body": "Monsoon humidity nearly doubled the bacteria floating in indoor air in a Lucknow study. Scientists at the CSIR Indian Institute of Toxicology Research ran air samplers for two hours at breathing height in four campus rooms, and counted bacterial colonies grown from the filters, alongside dust particles. Bacteria carried on larger dust rose from ninety-five to more than one hundred and seventy-one colonies per cubic metre between summer and monsoon, and on finer dust from sixty-seven to about one hundred and twenty-four, even though the dust itself fell. Humidity was seventy to eighty-five percent. Rain clears dust but loads the air with microbes. All risk scores stayed below one, and the study covered four rooms on one campus, counting only bacteria that grow in a dish. There is no immediate threat to healthy adults. Larger buildings and more seasons come next.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Monsoon humidity nearly doubled the",
+     "image": "pictures/sci24_19_3.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (microbe colonies on a culture plate)"
+    },
+    {
+     "line": "Scientists at the CSIR Indian",
+     "image": "pictures/sci24_19_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (bacteria under the microscope)"
+    },
+    {
+     "line": "Bacteria carried on larger dust",
+     "image": "pictures/sci24_19_2.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (a dust particle, electron microscope)"
+    },
+    {
+     "line": "Humidity was seventy to eighty-five",
+     "image": "pictures/sci24_19_3.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (microbe colonies on a culture plate)"
+    },
+    {
+     "line": "Rain clears dust but loads",
+     "image": "pictures/sci24_19_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (bacteria under the microscope)"
+    },
+    {
+     "line": "All risk scores stayed below",
+     "image": "pictures/sci24_19_2.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (a dust particle, electron microscope)"
+    },
+    {
+     "line": "There is no immediate threat",
+     "image": "pictures/sci24_19_3.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (microbe colonies on a culture plate)"
+    },
+    {
+     "line": "Larger buildings and more seasons",
+     "image": "pictures/sci24_19_1.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA) • File picture (bacteria under the microscope)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Bacteria carried on larger dust",
+     "title": "Bacteria per cubic metre, summer to monsoon",
+     "items": [
+      [
+       "95 → 171+",
+       "larger dust",
+       "gold"
+      ],
+      [
+       "67 → 124",
+       "finer dust",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The page's own image is an illustration and was not used. Real laboratory file pictures of colonies, bacteria and a dust particle, labelled; none is from the Lucknow rooms."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Schöningen, Germany",
+   "headline": "300,000-year-old DNA from an open-air German site reshapes the family tree of wild cattle and deer",
+   "headline_spoken": "Three-hundred-thousand-year-old DNA from an open-air German site reshapes the family tree of wild cattle and deer.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Inner-ear bones of six animals from Schoningen: four nearly complete and two partial mitochondrial genomes",
+    "Aurochs-cattle common ancestor about 440,000 years ago, about 100,000 years earlier than thought",
+    "Red-deer DNA about 200,000 years older than before; only a little nuclear DNA"
+   ],
+   "sources_checked": "University of Tubingen and Senckenberg release 22 Dec 2026 via EurekAlert (primary, opened); Current Biology DOI 10.1016/j.cub.2026.11.065 (named); facts as of 22 Dec 2026",
+   "body": "Three-hundred-thousand-year-old DNA from an open-air German site is rewriting the family tree of wild cattle and deer. At Schöningen, researchers from the University of Tübingen and the Senckenberg institute sequenced DNA from the inner-ear bones of six animals: three bovines, a straight-tusked elephant and two deer, getting four nearly complete and two partial mitochondrial genomes. The common ancestor of the aurochs, the wild ancestor of cattle, and its relatives dates to about four hundred and forty thousand years ago, roughly one hundred thousand years earlier than thought. Red-deer DNA is about two hundred thousand years older than any before. It shows that ancient DNA can survive in open-air sites, not only in caves and permafrost. The DNA is badly degraded, and only a little nuclear DNA was recovered. More samples are the next step.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Three-hundred-thousand-year-old DNA from an open-air",
+     "image": "pictures/sci24_20_2.jpg",
+     "credit": "P. Pfarr, NLD / Wikimedia Commons (CC BY-SA 3.0 DE) • File picture (Schöningen excavation)"
+    },
+    {
+     "line": "At Schöningen, researchers from the",
+     "image": "pictures/sci24_20_3.jpg",
+     "credit": "Brennan Stokkermans / Wikimedia Commons (CC BY 4.0) • Artist's impression (aurochs)"
+    },
+    {
+     "line": "The common ancestor of the",
+     "image": "pictures/sci24_20_4.jpg",
+     "credit": "Wikimedia Commons (public domain) • File picture (straight-tusked elephant skeletons)"
+    },
+    {
+     "line": "Red-deer DNA is about two",
+     "image": "pictures/sci24_20_5.jpg",
+     "credit": "Luc Viatour / Wikimedia Commons (CC BY-SA 3.0) • File picture (red deer)"
+    },
+    {
+     "line": "It shows that ancient DNA",
+     "image": "pictures/sci24_20_2.jpg",
+     "credit": "P. Pfarr, NLD / Wikimedia Commons (CC BY-SA 3.0 DE) • File picture (Schöningen excavation)"
+    },
+    {
+     "line": "The DNA is badly degraded,",
+     "image": "pictures/sci24_20_3.jpg",
+     "credit": "Brennan Stokkermans / Wikimedia Commons (CC BY 4.0) • Artist's impression (aurochs)"
+    },
+    {
+     "line": "More samples are the next",
+     "image": "pictures/sci24_20_4.jpg",
+     "credit": "Wikimedia Commons (public domain) • File picture (straight-tusked elephant skeletons)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The common ancestor of the",
+     "title": "Aurochs-cattle ancestor",
+     "items": [
+      [
+       "440,000 yrs",
+       "100,000 earlier than thought",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Red-deer DNA is about two",
+     "title": "Red-deer DNA",
+     "items": [
+      [
+       "+200,000 yrs",
+       "older than before",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Real file pictures of the Schöningen dig, a museum elephant skeleton, a red deer, and one labelled artist's impression of an aurochs. The Tübingen artwork could not be reached."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Global health",
+   "headline": "A person in one country reaches the disease burden of a 65-year-old at 42; in another, at 77",
+   "headline_spoken": "A person in one country reaches the disease burden of a sixty-five-year-old at forty-two; in another, at seventy-seven.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "140 age-related diseases, 204 countries and 509 subnational areas, 1990 to 2023",
+    "Gap between best and worst countries widened from 25.4 to 35.4 years",
+    "Nauru at 42, San Marino at 77; women about 6.1 years later than men in 196 of 204 places"
+   ],
+   "sources_checked": "Institute for Health Metrics and Evaluation release 22 Dec 2026 via EurekAlert (primary, opened); The Lancet Public Health DOI 10.1016/S2468-2667(26)00253-7 (named); facts as of 22 Dec 2026",
+   "body": "Where you live decides how old your body behaves: one country reaches the disease burden of a sixty-five-year-old at forty-two, another only at seventy-seven. The Institute for Health Metrics and Evaluation in the United States studied one hundred and forty age-related diseases in two hundred and four countries and five hundred and nine subnational areas, from nineteen ninety to twenty twenty-three, and turned them into an equivalent age, published in The Lancet Public Health. Nauru reaches the global sixty-five-year-old burden at forty-two, San Marino at seventy-seven. The gap between the best and worst countries widened from twenty-five point four to thirty-five point four years. Years of life lost fell by thirty-four point three percent, but years lived with disability fell by only five point eight percent. Women reach it about six point one years later than men in one hundred and ninety-six of two hundred and four places. The numbers are modelled estimates. Living longer is not the same as living healthier.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Where you live decides how",
+     "card": {
+      "label": "EQUIVALENT AGE",
+      "title": "Disease burden of a 65-year-old reached at 42 in one country, 77 in another",
+      "sub": "140 diseases, 204 countries"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Institute for Health Metrics",
+     "image": "pictures/sci24_21_1.jpg",
+     "credit": "Vladimir Lysenko / Wikimedia Commons (CC BY-SA 4.0) • File picture (Nauru)"
+    },
+    {
+     "line": "Nauru reaches the global sixty-five-year-old",
+     "image": "pictures/sci24_21_3.jpg",
+     "credit": "NikonZ7II / Wikimedia Commons (CC BY-SA 4.0) • File picture (San Marino)"
+    },
+    {
+     "line": "The gap between the best",
+     "image": "pictures/sci24_21_2.jpg",
+     "credit": "Fiat 500e / Wikimedia Commons (CC BY 4.0) • File picture (San Marino)"
+    },
+    {
+     "line": "Years of life lost fell",
+     "image": "pictures/sci24_21_1.jpg",
+     "credit": "Vladimir Lysenko / Wikimedia Commons (CC BY-SA 4.0) • File picture (Nauru)"
+    },
+    {
+     "line": "Women reach it about six",
+     "image": "pictures/sci24_21_3.jpg",
+     "credit": "NikonZ7II / Wikimedia Commons (CC BY-SA 4.0) • File picture (San Marino)"
+    },
+    {
+     "line": "The numbers are modelled estimates.",
+     "image": "pictures/sci24_21_2.jpg",
+     "credit": "Fiat 500e / Wikimedia Commons (CC BY 4.0) • File picture (San Marino)"
+    },
+    {
+     "line": "Living longer is not the",
+     "image": "pictures/sci24_21_1.jpg",
+     "credit": "Vladimir Lysenko / Wikimedia Commons (CC BY-SA 4.0) • File picture (Nauru)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Nauru reaches the global sixty-five-year-old",
+     "title": "Reaches a 65-year-old's burden at",
+     "items": [
+      [
+       "42",
+       "Nauru",
+       "white"
+      ],
+      [
+       "77",
+       "San Marino",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The gap between the best",
+     "title": "Gap, best to worst",
+     "items": [
+      [
+       "25.4 → 35.4",
+       "years",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Years of life lost fell",
+     "title": "Since 1990",
+     "items": [
+      [
+       "-34.3%",
+       "years of life lost",
+       "white"
+      ],
+      [
+       "-5.8%",
+       "years with disability",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "IHME has no picture for this release. Real photographs of the two named countries, labelled file pictures, plus one VNN card. No India number added (not in the release)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Earth orbit",
+   "headline": "After 27 years on a six-year mission, NASA's Terra takes its last picture of Earth",
+   "headline_spoken": "After twenty-seven years on a six-year mission, NASA's Terra takes its last picture of Earth.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Terra launched 18 December 1999; stopped collecting science data on 1 December 2026",
+    "Final image of 30 November shows the US Gulf Coast beside a scene from 24 February 2000",
+    "Orbit lowered with the last fuel; power-off in January 2027; data stay free"
+   ],
+   "sources_checked": "NASA Earth Observatory 'Terra's parting shot' (primary, opened 23 Dec 2026); NASA Terra mission news; facts as of 1 Dec 2026",
+   "body": "After nearly twenty-seven years on a six-year mission, NASA's Terra satellite has taken its last picture of Earth. Launched in December nineteen ninety-nine, Terra stopped collecting science data on the first of December. Its final image, from the thirtieth of November, shows the United States Gulf Coast from Texas to the Mississippi Delta, beside one of its first scenes, from February two thousand. For years its instruments tracked fires, forests, ice, clouds and air pollution, giving India and the world a long baseline. Many of its instruments had already been switched off one by one to save power. NASA is lowering its orbit with the last fuel and will power it off in January twenty twenty-seven. Its data stay free for anyone to use.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "After nearly twenty-seven years on",
+     "image": "pictures/sci24_22_1.jpg",
+     "credit": "NASA Earth Observatory / Lauren Dauphin"
+    },
+    {
+     "line": "Launched in December nineteen ninety-nine,",
+     "image": "pictures/sci24_22_2.jpg",
+     "credit": "NASA Earth Observatory / Lauren Dauphin"
+    },
+    {
+     "line": "Its final image, from the",
+     "image": "pictures/sci24_22_v1.mp4",
+     "credit": "NASA/Goddard Scientific Visualization Studio • File footage (Terra MODIS Gulf Coast, 2010)",
+     "start": 0.0
+    },
+    {
+     "line": "For years its instruments tracked",
+     "image": "pictures/sci24_22_v2.mp4",
+     "credit": "NASA/Goddard (MODIS data) • File footage (MODIS aerosol animation)",
+     "start": 0.0
+    },
+    {
+     "line": "Many of its instruments had",
+     "image": "pictures/sci24_22_1.jpg",
+     "credit": "NASA Earth Observatory / Lauren Dauphin"
+    },
+    {
+     "line": "NASA is lowering its orbit",
+     "image": "pictures/sci24_22_2.jpg",
+     "credit": "NASA Earth Observatory / Lauren Dauphin"
+    },
+    {
+     "line": "Its data stay free for",
+     "image": "pictures/sci24_22_v1.mp4",
+     "credit": "NASA/Goddard Scientific Visualization Studio • File footage (Terra MODIS Gulf Coast, 2010)",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "After nearly twenty-seven years on",
+     "title": "Design life vs actual",
+     "items": [
+      [
+       "6 years",
+       "planned",
+       "white"
+      ],
+      [
+       "~27 years",
+       "flown",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Its final image, from the",
+     "title": "Final image",
+     "items": [
+      [
+       "30 Nov 2026",
+       "vs 24 Feb 2000",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The two stills are NASA's own final and first Terra images. The clips are NASA MODIS archive footage (2010 Gulf Coast, aerosol animation), labelled file footage, not the 2026 scene."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Las Campanas, Chile",
+   "headline": "A new map of the Lagoon Nebula settles an 80-year argument about weighing the elements in star nurseries",
+   "headline_spoken": "A new map of the Lagoon Nebula settles an eighty-year argument about how to weigh the elements in star nurseries.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Carnegie Institution for Science with Universidad de Chile; Astrophysical Journal",
+    "Local Volume Mapper, four telescopes at Las Campanas, mapped nebula M8",
+    "Small temperature swings in the gas make two abundance methods agree; cause unknown"
+   ],
+   "sources_checked": "Carnegie Institution for Science release 21 Dec 2026 via EurekAlert (primary, opened); Astrophysical Journal DOI 10.3847/1538-4357/aebb20 (named); facts as of 21 Dec 2026",
+   "body": "A new temperature map of the Lagoon Nebula may settle an eighty-year argument about how to weigh the elements in star nurseries. Astronomers at the Carnegie Institution for Science and the University of Chile used the Local Volume Mapper, four telescopes at Las Campanas in Chile, to map the nebula, also known as Messier eight, a glowing cloud in the constellation Sagittarius. They found small-scale temperature swings in its gas. Once those swings are accounted for, two methods of counting elements, which long disagreed, give matching answers. Reliable element counts matter, because they help trace how galaxies grow. The cause of the temperature swings is not known, and this is only one nebula. The next steps are to find that cause and to test other star nurseries. It is a thermometer map settling an argument about chemistry.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A new temperature map of",
+     "image": "pictures/sci24_23_v1.mp4",
+     "credit": "ESO/VPHAS+ team; Digitized Sky Survey 2; S. Guisard (ESO) • File footage (zoom to the Lagoon Nebula)",
+     "start": 0.0
+    },
+    {
+     "line": "Astronomers at the Carnegie Institution",
+     "image": "pictures/sci24_23_1.jpg",
+     "credit": "ESO/VPHAS+ team • File picture (Lagoon Nebula)"
+    },
+    {
+     "line": "They found small-scale temperature swings",
+     "image": "pictures/sci24_23_2.jpg",
+     "credit": "Cédric Foellmi / Wikimedia Commons (CC BY 2.5) • File picture (Las Campanas Observatory)"
+    },
+    {
+     "line": "Once those swings are accounted",
+     "image": "pictures/sci24_23_v1.mp4",
+     "credit": "ESO/VPHAS+ team; Digitized Sky Survey 2; S. Guisard (ESO) • File footage (zoom to the Lagoon Nebula)",
+     "start": 0.0
+    },
+    {
+     "line": "Reliable element counts matter, because",
+     "image": "pictures/sci24_23_1.jpg",
+     "credit": "ESO/VPHAS+ team • File picture (Lagoon Nebula)"
+    },
+    {
+     "line": "The cause of the temperature",
+     "image": "pictures/sci24_23_2.jpg",
+     "credit": "Cédric Foellmi / Wikimedia Commons (CC BY 2.5) • File picture (Las Campanas Observatory)"
+    },
+    {
+     "line": "The next steps are to",
+     "image": "pictures/sci24_23_v1.mp4",
+     "credit": "ESO/VPHAS+ team; Digitized Sky Survey 2; S. Guisard (ESO) • File footage (zoom to the Lagoon Nebula)",
+     "start": 0.0
+    },
+    {
+     "line": "It is a thermometer map",
+     "image": "pictures/sci24_23_1.jpg",
+     "credit": "ESO/VPHAS+ team • File picture (Lagoon Nebula)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A new temperature map of",
+     "title": "Argument running for",
+     "items": [
+      [
+       "80 years",
+       "",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Astronomers at the Carnegie Institution",
+     "title": "Local Volume Mapper",
+     "items": [
+      [
+       "4",
+       "telescopes",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "ESO's real Lagoon Nebula picture and zoom video and a photo of Las Campanas Observatory, all labelled file material. The study's own map is not licensed for use."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Tawang, Arunachal Pradesh",
+   "headline": "A 2-millimetre blue-patched springtail turns up in Arunachal's pine forests",
+   "headline_spoken": "A two-millimetre blue-patched springtail turns up in Arunachal's pine forests.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "New species Willowsia jaswanti, Zoological Survey of India, Kolkata",
+    "Collected from decaying pine needles at about 2,806 m, Kitpi village, Tawang district",
+    "About 2 mm long, blue patches on a pale-yellow body; named for Rifleman Jaswant Singh Rawat"
+   ],
+   "sources_checked": "Research Matters 22 Dec 2026 (primary, opened); journal DOI 10.26515/rzsi/v126/i1S/2026/173269 (named, not opened); facts as of 22 Dec 2026",
+   "body": "A tiny springtail with vivid blue patches has turned up in the pine forests of Arunachal Pradesh. Scientists at the Zoological Survey of India in Kolkata describe it as a new species, Willowsia jaswanti. It was collected from decaying pine needles at about two thousand eight hundred metres, near Kitpi village in Tawang district, using a mouth-operated aspirator, and identified from bristle patterns, leg scales and other microscopic features. It is about two millimetres long, smaller than a grain of rice, with blue patches on a pale yellow body. It is named after Rifleman Jaswant Singh Rawat. The find shows how much hidden life lives in Himalayan leaf litter. The summary gives no collection dates or specimen count. Surveys at other sites are the next step.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A tiny springtail with vivid",
+     "image": "pictures/sci24_24_1.jpg",
+     "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
+    },
+    {
+     "line": "Scientists at the Zoological Survey",
+     "image": "pictures/sci24_24_2.jpg",
+     "credit": "Dhrubazaanphotography / Wikimedia Commons (CC BY-SA 4.0) • File picture (Tawang)"
+    },
+    {
+     "line": "It was collected from decaying",
+     "image": "pictures/sci24_24_1.jpg",
+     "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
+    },
+    {
+     "line": "It is named after Rifleman",
+     "image": "pictures/sci24_24_2.jpg",
+     "credit": "Dhrubazaanphotography / Wikimedia Commons (CC BY-SA 4.0) • File picture (Tawang)"
+    },
+    {
+     "line": "The find shows how much",
+     "card": {
+      "label": "SIZE",
+      "title": "About 2 millimetres",
+      "sub": "Smaller than a grain of rice"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The summary gives no collection",
+     "image": "pictures/sci24_24_1.jpg",
+     "credit": "Tim Evison / Wikimedia Commons (CC BY-SA 3.0) • File picture (a springtail, not this species)"
+    },
+    {
+     "line": "Surveys at other sites are",
+     "image": "pictures/sci24_24_2.jpg",
+     "credit": "Dhrubazaanphotography / Wikimedia Commons (CC BY-SA 4.0) • File picture (Tawang)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "It was collected from decaying",
+     "title": "Found at",
+     "items": [
+      [
+       "~2,800 m",
+       "Tawang district",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "It is about two millimetres",
+     "title": "Length",
+     "items": [
+      [
+       "~2 mm",
+       "blue patches",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of Willowsia jaswanti itself was available. A real springtail of another species and a real view of Tawang, each labelled file picture, plus one VNN size card."
+  }
+ ]
+}
