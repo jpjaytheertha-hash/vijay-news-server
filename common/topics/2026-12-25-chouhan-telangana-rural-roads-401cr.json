@@ -1,12 +1,27 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-25 22:34 IST",
+   "kind": "video",
+   "note": "",
+   "path": "common/media/2026-12-25/chouhan_telangana_pmgsy_raykal_25dec.mp4",
+   "source": "Shivraj Singh Chouhan (X)"
+  },
+  {
+   "added": "2026-12-25 22:34 IST",
+   "kind": "video",
+   "note": "",
+   "path": "common/media/2026-12-25/mord_pmayg_bhoomipujan_telangana_25dec.mp4",
+   "source": "Ministry of Rural Development (X)"
+  }
+ ],
  "created": "2026-12-25 22:25 IST",
  "jobs": {
   "research:shared": {
-   "at": "2026-12-25 22:25 IST",
+   "at": "2026-12-25 22:34 IST",
    "by": "en",
-   "ref": "",
-   "state": "claimed"
+   "ref": "common/research/2026-12-25-chouhan-telangana-rural-roads-401cr.md",
+   "state": "done"
   }
  },
  "scope": "common",

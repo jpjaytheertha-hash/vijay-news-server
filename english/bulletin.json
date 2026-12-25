@@ -292,6 +292,74 @@
     ""
    ],
    "place_query": "",
+   "icon": "pin",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Ranga Reddy, Telangana",
+   "headline": "Chouhan gives Telangana ₹401 crore for village roads",
+   "headline_spoken": "Union Minister Shivraj Singh Chouhan has sanctioned four hundred and one crore rupees for village roads and bridges in Telangana.",
+   "topic_id": "2026-12-25-chouhan-telangana-rural-roads-401cr",
+   "sources_checked": "PIB India (X) 2136437602588746192 + PIB release; Ministry of Rural Development (X) 2136448323120689519, 2136411023363989849, 2136454777542255088; Shivraj Singh Chouhan (X) 2136452911467262106; https://ddindia.co.in/2026/12/shivraj-singh-chouhan-announces-rs-401-crore-for-77-rural-roads-and-43-bridges-in-telangana/ ; https://newsmeter.in/politics/treat-all-states-equally-sridhar-babus-message-to-centre-on-telanganas-development-782038 ; https://www.deccanchronicle.com/southern-states/telangana/centre-raises-telangana-rural-job-guarantee-days-to-175-amid-el-nio-2017435",
+   "body": "Union Rural Development Minister Shivraj Singh Chouhan has handed Telangana four hundred and one crore rupees for seventy-seven village roads and forty-three bridges. At a programme in Raykal village of Ranga Reddy district, he also laid the foundation for new rural homes and gave sanction letters to poor families. He asked the state to speed up the first two lakh houses, out of about ten lakh families found eligible. Chouhan said work days under the rural jobs scheme have gone up from one hundred and twenty-five to one hundred and seventy-five in drought-hit areas, with six thousand three hundred crore rupees set aside for Telangana. He also spoke of a plan worth over ten thousand crore rupees to widen the Hyderabad to Vijayawada highway to six lanes, and said development must stay above politics.",
+   "shots": [
+    {
+     "line": "Union Rural Development Minister Shivraj Singh Chouhan",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/chouhan_telangana_pmgsy_raykal_25dec.mp4",
+     "credit": "Shivraj Singh Chouhan (X)",
+     "start": 0,
+     "shows": [
+      "Shivraj Singh Chouhan"
+     ]
+    },
+    {
+     "line": "At a programme in Raykal village",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/mord_pmayg_bhoomipujan_telangana_25dec.mp4",
+     "credit": "Ministry of Rural Development (X)",
+     "start": 2,
+     "shows": [
+      "Shivraj Singh Chouhan"
+     ]
+    },
+    {
+     "line": "He asked the state to speed up",
+     "image": "https://pbs.twimg.com/media/HaYwNdrbAAAkNSp?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X)",
+     "shows": [
+      "Shivraj Singh Chouhan"
+     ]
+    },
+    {
+     "line": "Chouhan said work days",
+     "image": "https://pbs.twimg.com/media/HaY15P4awAATuc4?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X)",
+     "textimg": true,
+     "shows": [
+      "Shivraj Singh Chouhan"
+     ]
+    },
+    {
+     "line": "He also spoke of a plan",
+     "image": "https://pbs.twimg.com/media/HaYOSZkboAAv-aV?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X)",
+     "shows": [
+      "Shivraj Singh Chouhan"
+     ]
+    }
+   ],
+   "visual_check": "1 Chouhan's own video from Raykal (portrait, shown whole): stage, PMAY-G house plan, his speech, sanction letters\n2 MoRD video: bhoomi pujan at the house site with Chouhan\n3 MoRD photo: Chouhan and Telangana ministers at the foundation pit\n4 MoRD poster: 125 + 50 = 175 days of work, drought states incl. Telangana (textimg)\n5 MoRD photo: Chouhan addressing the Raykal meeting, arms raised"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
@@ -693,73 +761,6 @@
       "label": "TRAVEL ADVICE",
       "title": "Check with your airline",
       "sub": "Heavy snow likely for three more days",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "icon": "thermo",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "scope": "common",
-   "place_query": "India Gate Delhi fog",
-   "place": "New Delhi",
-   "headline": "Dense fog grounds flights as north India shivers",
-   "headline_spoken": "Dense fog is disrupting flights and trains across north India.",
-   "topic_id": "2026-12-25-north-india-fog-flights",
-   "sources_checked": "https://www.outlookindia.com/national/breaking-news-live-updates-parliament-winter-session-delhi-ncr-fog-smog-alert-up-election-2027-dec-24 (Civil Aviation Ministry update, 24 Dec 08:30); https://www.theweek.in/news/india/2026/12/23/imd-alert-severe-cold-wave-and-dense-fog-warning-issued-across-north-india.html (IMD forecast); IMD (X) fog warning",
-   "body": "Dense fog is again disrupting travel across north India, with flights and trains running late. At Delhi airport, about seventy domestic flights were cancelled in a single day, the Civil Aviation Ministry said, as visibility dropped sharply overnight. The India Meteorological Department has warned of dense fog over Delhi, Punjab, Haryana and Uttar Pradesh, with cold-wave conditions in many places. Western disturbances are bringing rain and snow to the hills, and light rain is possible in the plains through the weekend. Travellers are advised to check flight and train status before leaving home.",
-   "image_query": "dense fog indian highway morning",
-   "image_queries": [
-    "dense fog indian highway morning",
-    "foggy airport runway india"
-   ],
-   "visual_check": "1 VNN card on the flight cancellations\n2 IMD (X) fog warning video (square, file 18 Dec) on the IMD warning line\n3 IMD briefing (X, file 20 Dec): meteorologist with the satellite map of western disturbances on that line\n4-5 VNN cards",
-   "shots": [
-    {
-     "line": "Dense fog is again disrupting",
-     "card": {
-      "label": "NORTH INDIA FOG",
-      "title": "Flights and trains running late",
-      "sub": "",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "At Delhi airport, about seventy",
-     "card": {
-      "label": "DELHI AIRPORT",
-      "title": "About 70 domestic flights cancelled",
-      "sub": "Civil Aviation Ministry",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The India Meteorological Department has warned",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-23/imd_dense_fog_alert_18dec.mp4",
-     "credit": "India Meteorological Department (X) • File video",
-     "start": 0
-    },
-    {
-     "line": "Western disturbances are bringing",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-21/imd_briefing_satellite_20dec.mp4",
-     "credit": "India Meteorological Department (X) • File video",
-     "start": 3
-    },
-    {
-     "line": "Travellers are advised",
-     "card": {
-      "label": "TRAVEL ADVICE",
-      "title": "Check flight and train status",
-      "sub": "before leaving home",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -1282,91 +1283,6 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
-   "place": "Mumbai",
-   "icon": "pin",
-   "headline": "Sensex sinks 786 points as IT stocks drag on Christmas Eve",
-   "headline_spoken": "The Sensex sank seven hundred and eighty-six points on Christmas Eve, dragged down by IT stocks.",
-   "data_card": true,
-   "stat": "−786",
-   "stat_label": "Sensex points lost on 24 Dec",
-   "facts": [
-    "Sensex ends at 82,179, down 786 points",
-    "Nifty 50 slips 246 points to close at 25,280",
-    "Rupee weakens 21 paise to 93.00 per dollar"
-   ],
-   "topic_id": "2026-12-25-sensex-786-christmas-eve-fall",
-   "scope": "common",
-   "sources_checked": "newsdrum.in 'Christmas Eve sell-off erases Wednesday's gains, Sensex tumbles 786 points' (24 Dec 2026), multibagg.ai market pulse 'BSE Sensex drops 786 points as Nifty falls 0.96% on rate fears' (24 Dec 2026), kotakneo Closing Bell 24 Dec 2026 headline, rupee: freepresskashmir.news 24 Dec 2026 'rupee closes at 93' + khanlist 'Rupee falls 21 paise to close at 93.00' (PTI)",
-   "body": "Indian shares fell sharply on Christmas Eve, wiping out the previous day's gains. The Sensex lost seven hundred and eighty-six points to close at eighty-two thousand, one hundred and seventy-nine, while the Nifty fifty slipped two hundred and forty-six points to twenty-five thousand, two hundred and eighty. Technology stocks led the fall, with Tech Mahindra, Wipro, HCL Technologies and Infosys all down about two to three and a half percent. Traders worried that stubborn inflation in America could push its central bank to raise interest rates again. The rupee also weakened twenty-one paise to close at ninety-three to the dollar. Markets are shut today for Christmas and reopen on Monday.",
-   "image_query": "mumbai stock exchange building",
-   "image_queries": [
-    "mumbai stock exchange building",
-    "indian stock market trading screen"
-   ],
-   "place_query": "",
-   "visual_check": "1 NSE India YouTube file video (listing ceremony on the NSE stage, NSE logo and podium, from 10 s) - the exchange itself on the market-fall line\n2-5 VNN cards with the closing numbers, IT losers, rate worry and rupee - all from the body\n6 NSE India YouTube file video (NSE stage, later frame) held for the holiday line - different start",
-   "shots": [
-    {
-     "line": "Indian shares fell sharply",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/nse_listing_ceremony_file.mp4",
-     "credit": "NSE India (YouTube) • File video",
-     "start": 9
-    },
-    {
-     "line": "The Sensex lost seven hundred",
-     "card": {
-      "label": "SENSEX",
-      "title": "Down 786 points at 82,179",
-      "sub": "Nifty 50 down 246 points at 25,280",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Technology stocks led the fall",
-     "card": {
-      "label": "IT SELL-OFF",
-      "title": "Tech Mahindra, Wipro, HCLTech, Infosys",
-      "sub": "Down about 2% to 3.5%",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Traders worried that stubborn",
-     "card": {
-      "label": "US RATE FEARS",
-      "title": "Stubborn US inflation",
-      "sub": "Fear of another rate hike",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The rupee also weakened",
-     "card": {
-      "label": "RUPEE",
-      "title": "93.00 per dollar",
-      "sub": "Weaker by 21 paise",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Markets are shut today",
-     "card": {
-      "label": "CHRISTMAS",
-      "title": "Markets shut today",
-      "sub": "Trading resumes Monday",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
    "place": "New Delhi",
    "icon": "pin",
    "headline": "UPI merchant fee put on hold, no new start date",
@@ -1429,86 +1345,6 @@
       "label": "MARKET REACTION",
       "title": "Fintech shares fall up to 5%",
       "sub": "MobiKwik, Paytm, Pine Labs",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "icon": "pin",
-   "place": "Hyderabad",
-   "headline": "Dr Reddy's CEO Erez Israeli resigns, to leave in March",
-   "headline_spoken": "Dr Reddy's Laboratories chief executive Erez Israeli has resigned, and will leave the company at the end of March.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-dr-reddys-ceo-erez-israeli-resigns",
-   "scope": "common",
-   "sources_checked": "https://businessupturn.com/business/dr-reddys-laboratories-ceo-erez-israeli-resigns-effective-march-2027/ (exchange filing 24 Dec), https://www.newsbytesapp.com/news/business/dr-reddys-ceo-erez-israeli-to-step-down-in-2027/tldr, https://thereader.ai/news/technology/the-hindu-morning-digest-december-25-2026-6b2dcd73515c0f0a72871b84 (The Hindu digest 25 Dec)",
-   "body": "There is a leadership change at one of India's biggest drug makers. Erez Israeli, the chief executive of Hyderabad-based Dr Reddy's Laboratories, has resigned to pursue opportunities outside the company. He will stay until the thirty-first of March next year to ensure a smooth handover. Israeli joined Dr Reddy's in two thousand and eighteen and has led the company as chief executive since two thousand and nineteen. The board has thanked him, and a committee has started the search for his successor. Until then, co-chairman and managing director G V Prasad will oversee the leadership team.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "visual_check": "1 VNN card: leadership change at Dr Reddy's\n2 Dr Reddy's (X) file video Mar 2023 'Meet our CEO, Erez Israeli', from 7 s: Israeli speaking to camera with his name strap - on the line naming him\n3 VNN card: stays until 31 March\n4 VNN card: joined 2018, CEO since 2019\n5 Dr Reddy's (X) file photo Nov 2024: company townhall at its Bachupally campus, Hyderabad - on the board/successor line\n6 VNN card: G V Prasad oversees leadership",
-   "no_official": "@drreddys checked on X 25 Dec 10:35 IST: no post on the resignation (exchange filing only); file video of Israeli and campus photo from @drreddys used",
-   "shots": [
-    {
-     "line": "There is a leadership change",
-     "card": {
-      "label": "DR REDDY'S",
-      "title": "CEO Erez Israeli resigns",
-      "sub": "Exchange filing, 24 December",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Erez Israeli, the chief executive",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/drreddys_erez_israeli_ceo_file_2023.mp4",
-     "credit": "Dr. Reddy's (X) • File video",
-     "start": 7,
-     "shows": [
-      "Erez Israeli"
-     ]
-    },
-    {
-     "line": "He will stay until",
-     "card": {
-      "label": "HANDOVER",
-      "title": "Stays until 31 March 2027",
-      "sub": "Smooth transition, the company says",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Israeli joined Dr Reddy's",
-     "card": {
-      "label": "SINCE 2018",
-      "title": "CEO since 2019",
-      "sub": "Joined Dr Reddy's in 2018",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The board has thanked him",
-     "image": "https://pbs.twimg.com/media/GbyyscVXEAMXOZQ?format=jpg&name=large",
-     "credit": "Dr. Reddy's (X) • File photo"
-    },
-    {
-     "line": "Until then, co-chairman",
-     "card": {
-      "label": "INTERIM",
-      "title": "G V Prasad oversees leadership",
-      "sub": "Co-chairman and managing director",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -1734,6 +1570,130 @@
      "credit": "VNN Graphics"
     }
    ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "icon": "pin",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Kolkata, West Bengal",
+   "headline": "Punjab and Odisha reach women's hockey nationals final",
+   "headline_spoken": "Punjab and Odisha will play for the title at the senior women's national hockey championship in Kolkata.",
+   "topic_id": "2026-12-25-senior-women-hockey-nationals-final-punjab-odisha",
+   "sources_checked": "Hockey India (X) 2136446040517833025 (SF result cards); Odisha Sports (X) 2136478199030948233; https://ianslive.in/16th-hockey-india-sr-women-national-cship-2026-punjab-and-odisha-reach-final--20261225204122 ; https://www.indiasportshub.com/articles/odisha-eliminate-defending-champions-jharkhand-as-four-teams-reach-senior-women-s-hockey-national-semi-finals",
+   "body": "Punjab and Odisha will meet in the final of the sixteenth Hockey India Senior Women National Championship in Kolkata. Punjab beat Madhya Pradesh two-nil in the first semi-final, with field goals from Priyanka Dogra and Sukhveer Kaur in the second half. Odisha's semi-final against Maharashtra ended without a goal, and Odisha held their nerve to win the shoot-out two-nil, with Supriya Kujur named player of the match. Odisha had already knocked out defending champions Jharkhand three-two in the quarter-finals. Madhya Pradesh and Maharashtra will play for the bronze medal on the final day, as the twelve-day championship at the Salt Lake hockey stadium comes to a close.",
+   "shots": [
+    {
+     "line": "Punjab and Odisha will meet",
+     "image": "https://pbs.twimg.com/media/HaZLiMNbQAAHgVD?format=jpg&name=large",
+     "credit": "Odisha Sports (X)"
+    },
+    {
+     "line": "Punjab beat Madhya Pradesh",
+     "image": "https://pbs.twimg.com/media/HaYuWChaMAAvVND?format=jpg&name=large",
+     "credit": "Hockey India (X)",
+     "textimg": true
+    },
+    {
+     "line": "Odisha's semi-final against Maharashtra",
+     "image": "https://pbs.twimg.com/media/HaZLl5xaoAEveD0?format=jpg&name=large",
+     "credit": "Odisha Sports (X)",
+     "shows": [
+      "Supriya Kujur"
+     ]
+    },
+    {
+     "line": "Odisha had already knocked out",
+     "image": "https://pbs.twimg.com/media/HaTRyj3a4AAJtbU?format=jpg&name=large",
+     "credit": "Hockey India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Madhya Pradesh and Maharashtra will play",
+     "image": "https://pbs.twimg.com/media/HaTRyj8aQAA1P-8?format=jpg&name=large",
+     "credit": "Hockey India (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "visual_check": "1 Odisha Sports photo: Odisha squad celebrating on the Kolkata pitch after the semi-final\n2 Hockey India SF-1 result card, MP 0-2 Punjab with match photo (textimg)\n3 Odisha Sports photo: Supriya Kujur receiving the player-of-the-match award after the shoot-out win\n4 Hockey India QF-4 result card, Jharkhand 2-3 Odisha (24 Dec, textimg)\n5 Hockey India QF-3 result card with Maharashtra in action (bronze contender, textimg)",
+   "no_official": "Match video: X search from:TheHockeyIndia OR from:sports_odisha since 24 Dec (25 Dec 22:40 IST) - only result cards and photos posted, no video of the semi-finals"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "icon": "pin",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Melbourne, Australia",
+   "headline": "Boxing Day Tests: Cummins back as Australia trail NZ",
+   "headline_spoken": "Pat Cummins is back as captain as Australia, one-nil down to New Zealand, head into the Boxing Day Test in Melbourne.",
+   "topic_id": "2026-12-25-boxing-day-tests-aus-nz-sa-eng",
+   "sources_checked": "ICC (X) 2136439430512861280, 2136390054243434636, 2136454437657010564; England Cricket (X) 2136484637849608429 (via ICC) / 2136476315859440022; Proteas Men (X) 2136425488176255233; https://sports.yahoo.com/cricket/articles/aus-vs-nz-boxing-day-032556102.html ; https://thecsrjournal.in/boxing-day-tests-2026-scheduled-with-australia-vs-new-zealand-at-mcg-and-south-africa-vs-england-at-centurion-both-matches-crucial-for-world-test-championship-cycle ; https://www.stuff.co.nz/sport/361064951/black-caps-v-australia-all-you-need-know-about-boxing-day-test-mcg",
+   "body": "The traditional Boxing Day Tests start in Melbourne and Centurion, and both count for the World Test Championship. New Zealand lead Australia one-nil in the four-match series after a seventy-seven-run win in Adelaide, so Australia cannot afford to lose at the Melbourne Cricket Ground. Australia have made four changes, with Pat Cummins back as captain, Josh Hazlewood returning, and spinner Todd Murphy and opener Jake Weatherald coming in. Cummins called Murphy a great team man who can play the role of a frontline spinner. In Centurion, South Africa trail England one-nil in a three-match series. Joe Root's unbeaten hundred and forty-eight set up England's big win in Johannesburg. Play in Melbourne begins at five in the morning, Indian time.",
+   "shots": [
+    {
+     "line": "The traditional Boxing Day Tests",
+     "image": "https://pbs.twimg.com/media/HaYn3JnbkAAur4o?format=jpg&name=large",
+     "credit": "ICC (X)"
+    },
+    {
+     "line": "New Zealand lead Australia",
+     "image": "https://pbs.twimg.com/media/HaYn3JiaMAArbAV?format=jpg&name=large",
+     "credit": "ICC (X)"
+    },
+    {
+     "line": "Australia have made four changes",
+     "image": "https://pbs.twimg.com/media/HaX6Uz7bMAErAGH?format=jpg&name=large",
+     "credit": "ICC (X)",
+     "textimg": true,
+     "shows": [
+      "Pat Cummins"
+     ]
+    },
+    {
+     "line": "Cummins called Murphy",
+     "image": "https://pbs.twimg.com/media/HaY01uqa0AAYJRX?format=jpg&name=large",
+     "credit": "ICC (X)",
+     "textimg": true,
+     "shows": [
+      "Pat Cummins"
+     ]
+    },
+    {
+     "line": "In Centurion, South Africa trail",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/proteas_slip_cordon_centurion_25dec.mp4",
+     "credit": "Proteas Men (X)",
+     "start": 13
+    },
+    {
+     "line": "Joe Root's unbeaten hundred",
+     "image": "https://pbs.twimg.com/media/HaZRcWybAAAGzf-?format=jpg&name=large",
+     "credit": "England Cricket (X)",
+     "shows": [
+      "Joe Root"
+     ]
+    }
+   ],
+   "visual_check": "1 ICC photo: Australia nets at the MCG, coach and batter\n2 ICC photo: New Zealand players at training in blue kit\n3 ICC card: Australia XI with Cummins (textimg)\n4 ICC card: Cummins quote on Todd Murphy (textimg)\n5 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)\n6 England Cricket photo: Joe Root at training\n7 last line holds shot 6"
   },
   {
    "section": "Cinema News",
@@ -2044,63 +2004,58 @@
    "tag": "TECH",
    "place": "Tirupati, Andhra Pradesh",
    "icon": "pin",
-   "headline": "Tirupati Space City gets its first two rocket makers",
-   "headline_spoken": "Rocket makers Skyroot Aerospace and EtherealX get the foundation stones for their factories at Tirupati Space City today.",
+   "headline": "Naidu lays stone for Skyroot rocket factory in Tirupati",
+   "headline_spoken": "Chief Minister Chandrababu Naidu has laid the foundation stone for Skyroot Aerospace's rocket factory at Tirupati Space City.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-tirupati-space-city-skyroot-etherealx",
    "scope": "common",
-   "sources_checked": "Deccan Chronicle 22 Dec 2026 'CM to lay stones for Space City projects at Routhusuramala' (25 Dec; Skyroot 294.67 acres Rs 400 cr; EtherealX 142.3 acres Rs 78.39 cr; 4,918 acres, 8,300 jobs); The Hans India 25 Dec 03:09 IST 'CM Naidu to lay foundation stones for Skyroot and Ethereal industries today' (Thottambedu mandal, security review); The Hans India 'CM to lay stones for two industries on Dec 25'",
-   "body": "Two Indian private rocket companies get the foundation stones for their new factories today, at a new space city in Andhra Pradesh's Tirupati district. Skyroot Aerospace, whose Vikram-1 rocket reached orbit this year, plans to invest about four hundred crore rupees on nearly two hundred and ninety-five acres to build, test and store rockets. Bengaluru-based EtherealX will invest about seventy-eight crore rupees on a hundred and forty-two acres to make and test rocket engines. Chief Minister Chandrababu Naidu is to lay the stones at Routhusuramala, close to the Sriharikota spaceport. The space city covers about four thousand nine hundred acres, with room for some eight thousand three hundred jobs.",
+   "sources_checked": "Deccan Chronicle 22 Dec 2026 'CM to lay stones for Space City projects at Routhusuramala' (25 Dec; Skyroot 294.67 acres Rs 400 cr; EtherealX 142.3 acres Rs 78.39 cr; 4,918 acres, 8,300 jobs); The Hans India 25 Dec 03:09 IST 'CM Naidu to lay foundation stones for Skyroot and Ethereal industries today' (Thottambedu mandal, security review); The Hans India 'CM to lay stones for two industries on Dec 25'; N Chandrababu Naidu (X) 2136486511994618004 (25 Dec 21:07 IST: stone laid, 40 rockets a year, Pegasus static test facility opened, ~Rs 1,000 cr, 850+ jobs); CMO Andhra Pradesh (X) 2136496356042952968; X News 'Skyroot Aerospace Breaks Ground on Massive Xpanse Campus Near Sriharikota'",
+   "body": "Andhra Pradesh Chief Minister Chandrababu Naidu has laid the foundation stone for Skyroot Aerospace's rocket factory at the new Tirupati Space City, close to the Sriharikota spaceport. Skyroot, whose Vikram-1 rocket reached orbit this year, plans to invest about four hundred crore rupees on nearly two hundred and ninety-five acres, and the Chief Minister said the plant is designed to build forty rockets a year. He also opened a rocket engine test facility of Bengaluru-based EtherealX, which is working on reusable launch vehicles. Naidu said the two projects together bring nearly one thousand crore rupees and over eight hundred and fifty jobs. The space city covers about four thousand nine hundred acres, with room for some eight thousand three hundred jobs.",
    "image_query": "rocket factory engineers india",
    "image_queries": [
     "rocket factory engineers india",
     "rocket engine test fire"
    ],
    "place_query": "",
-   "visual_check": "1 Skyroot's own Vikram-1 render on the opening line about the two rocket companies\n2 Skyroot's official Vikram-1 orbital launch video/still on the Skyroot line\n3 EtherealX's own film: CEO Manu J. Nair in the company's engine workshop on the EtherealX line\n4-5 VNN cards: foundation stone site and space city size (no official picture of today's event yet)",
+   "visual_check": "1 Naidu's photo: groundbreaking with shovels at Skyroot's Space City site today\n2 Skyroot's official Vikram-1 orbit launch film (file)\n3 Naidu's photo: EtherealX Pegasus static test rig, technician in helmet\n4 Naidu's photo: Naidu speaking at the Skyroot Xpanse groundbreaking stage\n5 Naidu's photo: Naidu with EtherealX team at the facility",
    "shots": [
     {
-     "line": "Two Indian private rocket companies",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/skyroot_vikram1_unveil_thumb_file.jpg",
-     "credit": "Skyroot Aerospace (YouTube) • File photo"
+     "line": "Andhra Pradesh Chief Minister Chandrababu Naidu",
+     "image": "https://pbs.twimg.com/media/HaZTG6cakAAkPL6?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
+     "shows": [
+      "Chandrababu Naidu"
+     ]
     },
     {
-     "line": "Skyroot Aerospace, whose Vikram-1",
+     "line": "Skyroot, whose Vikram-1 rocket",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/skyroot_vikram1_orbit_file.mp4",
      "credit": "Skyroot Aerospace (YouTube) • File video",
      "start": 3
     },
     {
-     "line": "Bengaluru-based EtherealX will invest",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/etherealx_fscc_engine_file.mp4",
-     "credit": "EtherealX - Ethereal Exploration Guild (YouTube) • File video",
-     "start": 14,
+     "line": "He also opened a rocket engine test",
+     "image": "https://pbs.twimg.com/media/HaZTJZpbcAAm3Te?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)"
+    },
+    {
+     "line": "Naidu said the two projects",
+     "image": "https://pbs.twimg.com/media/HaZTF8MagAANbMB?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
      "shows": [
-      "Manu J. Nair"
+      "Chandrababu Naidu"
      ]
     },
     {
-     "line": "Chief Minister Chandrababu Naidu",
-     "card": {
-      "label": "FOUNDATION STONES",
-      "title": "Routhusuramala, Tirupati district",
-      "sub": "Close to the Sriharikota spaceport",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
      "line": "The space city covers",
-     "card": {
-      "label": "TIRUPATI SPACE CITY",
-      "title": "About 4,918 acres",
-      "sub": "Room for about 8,300 jobs",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "image": "https://pbs.twimg.com/media/HaZTIhbaEAAQK8I?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
+     "shows": [
+      "Chandrababu Naidu"
+     ]
     }
    ]
   },

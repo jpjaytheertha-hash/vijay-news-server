@@ -1,12 +1,20 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-25 22:34 IST",
+   "kind": "video",
+   "note": "",
+   "path": "common/media/2026-12-25/proteas_slip_cordon_centurion_25dec.mp4",
+   "source": "Proteas Men (X)"
+  }
+ ],
  "created": "2026-12-25 22:25 IST",
  "jobs": {
   "research:shared": {
-   "at": "2026-12-25 22:25 IST",
+   "at": "2026-12-25 22:34 IST",
    "by": "en",
-   "ref": "",
-   "state": "claimed"
+   "ref": "common/research/2026-12-25-boxing-day-tests-aus-nz-sa-eng.md",
+   "state": "done"
   }
  },
  "scope": "common",
