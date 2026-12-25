@@ -1,0 +1,20 @@
+# Vijay, 25 Dec 2026 16:09: English promo with the "fully managed by AI" clip replacing the "100% AI" slide.
+# Manual run only: puts english/promo_ai_clip.mp4 (from branch promo-install) on air as promo.mp4 and updates the locked copy.
+name: English promo install (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: promo-install }
+      - run: |
+          cp english/promo_ai_clip.mp4 promo.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 promo.mp4
+          gh release upload english-live promo.mp4 --clobber
+          gh release upload english-promos-locked promo.mp4 --clobber
+          gh release view english-live --json assets -q '.assets[]|select(.name=="promo.mp4")|"live promo \(.size) \(.updatedAt)"'
