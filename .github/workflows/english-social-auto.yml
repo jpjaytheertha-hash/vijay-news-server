@@ -1,0 +1,52 @@
+name: English – automatic Facebook + Instagram reels (Graph API)
+# Cuts every on-air story of the live bulletin into a full-bleed 9:16 reel and posts it to the VNN English Page and @vnnenglish.
+# Live only when english/social_auto.on exists (or a manual run with post=true); otherwise a dry run that posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      post: { description: "post for real (true/false)", default: "false" }
+      only: { description: "only story number N (optional)", default: "" }
+      max:  { description: "max stories this run", default: "6" }
+  schedule:
+    - cron: '47 0-17/2 * * *'    # every 2 h, 06:17-22:17 IST
+permissions:
+  contents: write
+concurrency:
+  group: english-social-auto
+  cancel-in-progress: false
+jobs:
+  social:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Tools
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 libfribidi0 > /dev/null
+          python -m pip install -q -r english/requirements.txt
+      - name: Decide live or dry
+        id: mode
+        run: |
+          LIVE=false
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then LIVE="${{ inputs.post }}"; elif [ -f english/social_auto.on ]; then LIVE=true; fi
+          echo "live=$LIVE" >> "$GITHUB_OUTPUT"; echo "live=$LIVE"
+      - name: Publish
+        run: |
+          ARGS="--max ${{ inputs.max || '6' }}"
+          [ "${{ inputs.only }}" != "" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ steps.mode.outputs.live }}" = "true" ] && ARGS="$ARGS --post"
+          python3 english/auto_social.py $ARGS
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "claude-bot"; git config user.email "noreply@anthropic.com"
+          git add english/social/cloud_posted.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "english social: cloud posted log"; git pull -q --rebase; git push -q; }
