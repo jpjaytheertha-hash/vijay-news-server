@@ -623,10 +623,11 @@ def scorecard_layer(sc):
     PAD, ROWH, BADGE = 34, 118, 92
     status = (sc.get("status") or "").strip(); note = (sc.get("note") or "").strip()
     teams = [sc.get("team1") or {}, sc.get("team2") or {}]
-    # width = badge + longest name + gap + widest score/overs block, clamped to a sane range
-    name_w = max((text_w((tm.get("name") or tm.get("code") or ""), 42) for tm in teams), default=0)
+    # width = badge + code + gap + widest score/overs block – the card is a fixed, compact size now that only
+    # the 2-3 letter code is shown next to the badge (not the full team name)
+    code_w = max((text_w((tm.get("code") or "?"), 48) for tm in teams), default=0)
     score_w = max((_big_w((tm.get("score") or ""), 56) + (text_w(tm.get("overs") or "", 24) + 18 if tm.get("overs") else 0) for tm in teams), default=0)
-    Wd = int(min(1040, max(760, PAD + BADGE + 26 + name_w + 60 + score_w + PAD)))
+    Wd = int(min(760, max(560, PAD + BADGE + 26 + code_w + 60 + score_w + PAD)))
     TH = 58 if status else 0
     NH = 50 if note else 0
     Hd = TH + ROWH * 2 + NH + PAD
@@ -643,12 +644,14 @@ def scorecard_layer(sc):
         y += 54
     for tm in teams:
         code = (tm.get("code") or "").strip() or "?"
-        name = (tm.get("name") or code).strip()
+        # Vijay, 24 Dec 2026 ~22:05 IST: "the team names should be 2 or 3 letter country short cut" - the panel
+        # shows only the code next to the badge, never the team's spelled-out name ("name" stays in the JSON for
+        # narration/our own record elsewhere, just not drawn here).
         score = (tm.get("score") or "").strip()
         overs = (tm.get("overs") or "").strip()
         cy = y + ROWH / 2
         im.alpha_composite(flag_badge(code, BADGE), (PAD, int(y + (ROWH - BADGE) / 2)))
-        draw_text(d, PAD + BADGE + 26, cy + 14, name, 42, fill=WHITE, anchor="l")
+        draw_text(d, PAD + BADGE + 26, cy + 16, code, 48, fill=WHITE, anchor="l")
         if score:
             right_edge = Wd - PAD - 10; sw2 = _big_w(score, 56)
             _big_draw(d, right_edge - sw2 / 2, cy + 18, score, 56, GOLD)   # _big_draw always centres on x
