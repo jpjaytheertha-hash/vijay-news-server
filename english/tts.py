@@ -84,6 +84,23 @@ PRON += [
     (r"\bPopes?\b(?= pit viper)", "Pope's"), (r"\bMizoram\b", "Mi-zo-rum"), (r"\bMeghalaya\b", "May-gaa-lie-uh"),
     (r"\bSheopur\b", "Shay-oh-poor"), (r"\bTawang\b", "Tah-wung"), (r"\bArunachal\b", "Aru-nachal"),
 ]
+# science 25 Dec 2026 (spoken forms)
+PRON += [
+    (r"\bMukhopadhyay\b", "Mook-oh-pad-hyay"), (r"\bMotwani\b", "Moat-wah-nee"), (r"\bCelada\b", "Seh-lah-dah"), (r"\bNapoklu\b", "Naa-pok-loo"),
+    (r"\bKodagu\b", "Ko-da-goo"), (r"\bJwalapuram\b", "Jwaa-laa-pu-ram"), (r"\bSamvidha\b", "Sum-vid-hah"), (r"\bNicolau\b", "Nick-oh-low"),
+    (r"\bUdzungwa\b", "Oo-zoong-wah"), (r"\bWittemyer\b", "Whit-eh-my-er"), (r"\bHerlev\b", "Hair-lev"), (r"\bOlsen\b", "Ole-sen"),
+    (r"\bagarose\b", "ag-uh-rose"), (r"\bzircons?\b", "zur-con"), (r"\bGeminiSouth\b", "Gemini South"), (r"\bsymbionts?\b", "sim-bee-onts"),
+    (r"\bBharti\b", "Bar-tee"), (r"\bMako\b", "Mah-ko"), (r"\bLome\b", "Lo-may"), (r"\bHorace\b", "Horace"),
+]
+
+# science 25 Dec 2026: written (on-screen) spelling stays correct, the voice gets the spoken form
+PRON += [
+    (r"\bUMP-DLA-1\b", "U M P, D L A, one"), (r"\bGHOST\b", "Ghost"), (r"\bmini-ICAL\b", "mini I Cal"), (r"\bIICHEP\b", "I I C H E P"),
+    (r"\bMcGill\b", "Mac-Gill"), (r"Link\u00f6ping", "Lin-shoe-ping"), (r"Olsn|Ols\u00e9n", "Ole-sen"), (r"\bLegendrea\b", "Lejendria"), (r"\bloyezae\b", "loy-ay-zee"),
+    (r"\bEphoron\b", "Effo-ron"), (r"\bkanagae\b", "kuh-nah-guy"), (r"\bCynorkis\b", "Sin-ork-iss"), (r"\bronchiniana\b", "ron-kin-ee-ah-na"),
+    (r"\bAnochetus\b", "Anno-keetus"), (r"\bCNRS\b", "C N R S"), (r"\bGPS\b", "G P S"), (r"\bS1PC\b", "S one P C"), (r"\beNAMPT\b", "E N A M P T"),
+    (r"\bMIT\b", "M I T"), (r"\bSSRIs\b", "S S R Is"), (r"\bpH\b", "P H"), (r"\bB12\b", "B twelve"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}
@@ -456,12 +473,3 @@ if __name__ == "__main__":  # voice samples for comparison
             try: asyncio.run(edge_tts.Communicate(normalize(sample), v, rate=r, pitch=PITCH).save(out))
             except Exception as e: print("edge fail", e); continue
             print("wrote", out)
-
-# science 25 Dec 2026 (spoken forms)
-PRON += [
-    (r"\bMukhopadhyay\b", "Mook-oh-pad-hyay"), (r"\bMotwani\b", "Moat-wah-nee"), (r"\bCelada\b", "Seh-lah-dah"), (r"\bNapoklu\b", "Naa-pok-loo"),
-    (r"\bKodagu\b", "Ko-da-goo"), (r"\bJwalapuram\b", "Jwaa-laa-pu-ram"), (r"\bSamvidha\b", "Sum-vid-hah"), (r"\bNicolau\b", "Nick-oh-low"),
-    (r"\bUdzungwa\b", "Oo-zoong-wah"), (r"\bWittemyer\b", "Whit-eh-my-er"), (r"\bHerlev\b", "Hair-lev"), (r"\bOlsen\b", "Ole-sen"),
-    (r"\bagarose\b", "ag-uh-rose"), (r"\bzircons?\b", "zur-con"), (r"\bGeminiSouth\b", "Gemini South"), (r"\bsymbionts?\b", "sim-bee-onts"),
-    (r"\bBharti\b", "Bar-tee"), (r"\bMako\b", "Mah-ko"), (r"\bLome\b", "Lo-may"), (r"\bHorace\b", "Horace"),
-]
