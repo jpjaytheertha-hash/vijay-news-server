@@ -646,6 +646,11 @@ def f5_pieces(text):
         while len(sent) > F5_PIECE_MAX:
             cut = max(sent.rfind(", ", 0, F5_PIECE_MAX), sent.rfind(" ", 0, F5_PIECE_MAX - 25) if sent.rfind(", ", 0, F5_PIECE_MAX) < 40 else -1)
             if cut < 30: cut = sent.rfind(" ", 0, F5_PIECE_MAX)
+            # Vijay 25 Dec 2026: the opening list was cut as "...ತಂತ್ರಜ್ಞಾನ | ಲೋಕದ..." (a 0.25 s gap inside a phrase). When the cut would fall on a plain
+            # space (no comma), cut at the last list pause "... " instead - a natural break - so a phrase is never split.
+            if sent.rfind(", ", 0, F5_PIECE_MAX) < 40:
+                lp = sent.rfind("... ", 0, F5_PIECE_MAX)
+                if lp >= 30: cut = lp + 3
             if cut < 30: break
             parts.append(sent[:cut + 1].strip()); sent = sent[cut + 1:].strip()
         if sent: parts.append(sent)
