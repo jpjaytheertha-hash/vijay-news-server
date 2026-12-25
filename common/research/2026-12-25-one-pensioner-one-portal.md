@@ -1,0 +1,8 @@
+# "One Pensioner, One Portal" - Rs 83 crore single digital pension platform (facts_as_of 25 Dec 2026 19:45 IST)
+- Announced by MoS (Personnel) Dr Jitendra Singh in New Delhi, 25 Dec 2026, Good Governance Day event of the Department of Pension & Pensioners' Welfare.
+- Central Sector Scheme, Rs 83 crore, 2026-27 to 2030-31. One user ID / single sign-on for pension records, grievances, Digital Life Certificates, bank details, pension revision; covers central ministries incl. Railways and Defence.
+- AI + Bhashini: all 22 scheduled languages, voice queries.
+- Timeline: Next-gen Bhavishya portal Mar 2027; CPENGRAMS integration Sep 2027; all 19 pension-disbursing banks Dec 2027; PFMS & PARAS 2028; AI "Anubhav" portal Jun 2029; SPARSH (Defence), IPAS (Railways), SAMPANN (Telecom) by Mar 2031.
+- Context: 5th Digital Life Certificate campaign Nov 2026 = 1.94 crore DLCs (1.54 crore in 2025, +25.82%); CPENGRAMS average grievance time down from 36 days (2019) to 26 days.
+Sources: PIB India (X) 2136436956536136094 + PIB release (Kashmir Despatch copy); Argus English 25 Dec; Jammu Links News; Dr Jitendra Singh (X) 2136385239832547573, 2136414272208965986.
+Media (official, checked): PIB photos HaYl9sKbAAA2Xim (Singh at podium, audience), HaYl6IWa8AAGXJI (wide: Singh speaking to hall), HaYmA4RbIAAOtBy (dais group, Good Governance Day backdrop); Dr Jitendra Singh (X) HaYRaC8bkAAQdhL (lamp lighting). Video: Dr Jitendra Singh (X) explainer (DoPPW, Hindi text) 1280x720, 24 s cut from 112 s (AI + 22 languages, pensioner using phone / life certificate, timeline) -> common/media/2026-12-25/dopw_one_pensioner_one_portal_explainer_25dec.mp4
