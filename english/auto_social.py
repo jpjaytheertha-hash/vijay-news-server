@@ -86,16 +86,14 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--post", action="store_true"); ap.add_argument("--max", type=int, default=6)
     ap.add_argument("--only", type=int); a = ap.parse_args()
     tok = os.environ.get("FB_PAGE_TOKEN", "").strip(); page = os.environ.get("FB_PAGE_ID", "").strip(); ig = os.environ.get("IG_USER_ID", "").strip()
-    if a.post and not (tok and page and ig): sys.exit("FB_PAGE_TOKEN / FB_PAGE_ID / IG_USER_ID missing")
-    if tok:   # who am I? (never print the token)
-        print("secret lengths: page_id", len(page), "ig_id", len(ig), "token", len(tok), flush=True)
-        try:
-            print("token user:", call("GET", f"{GRAPH}/me?fields=id,name&access_token={tok}"))
-            print("pages via token:", call("GET", f"{GRAPH}/me/accounts?fields=id,name,instagram_business_account&access_token={tok}"))
-        except Exception as e: print("token probe:", e)
-        me = call("GET", f"{GRAPH}/{page}?fields=id,name&access_token={tok}"); print("Facebook Page:", me.get("name"), me.get("id"))
-        mi = call("GET", f"{GRAPH}/{ig}?fields=id,username&access_token={tok}"); print("Instagram:", mi.get("username"))
-        if mi.get("username") != "vnnenglish" or page != "1366649706543039": sys.exit("wrong account – stopping")
+    if a.post and not tok: sys.exit("FB_PAGE_TOKEN missing")
+    if tok:   # resolve the Page + Instagram from the token itself (secrets FB_PAGE_ID / IG_USER_ID are not trusted); never print the token
+        acc = call("GET", f"{GRAPH}/me/accounts?fields=id,name,access_token,instagram_business_account&access_token={tok}").get("data", [])
+        pg = [x for x in acc if x.get("id") == "1366649706543039" and x.get("name") == "VNN English"]
+        if not pg or not pg[0].get("instagram_business_account"): sys.exit("VNN English Page / its Instagram not reachable with this token – stopping")
+        page = pg[0]["id"]; ig = pg[0]["instagram_business_account"]["id"]; tok = pg[0].get("access_token") or tok
+        mi = call("GET", f"{GRAPH}/{ig}?fields=id,username&access_token={tok}"); print("Facebook Page: VNN English", page, "| Instagram:", mi.get("username"))
+        if mi.get("username") != "vnnenglish": sys.exit("wrong Instagram account – stopping")
     done = json.load(open(STATE)) if os.path.exists(STATE) else {}
     os.makedirs(Y.WORK, exist_ok=True); os.chdir(Y.WORK)
     status = Y.fetch(Y.REL + "/status.txt"); qc = Y.fetch(Y.REL + "/qc_report.txt")
