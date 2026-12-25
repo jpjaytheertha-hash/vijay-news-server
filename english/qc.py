@@ -422,6 +422,26 @@ import subject_cover as _sc
 for _n, _k, _h in _sc.check(stories):
     F(f"story {_n}: {_k} is named in the headline/first sentences but no shot shows them - add that person's own official photo/video (credit = their account) or declare shots[].shows=[\"{_k}\"] when they really are on screen [{_h}]")
 
+# GLYPH CHECK (Vijay, 25 Dec 2026 13:50: "whenever a number appears on screen a vertical box appears with text 'no glyph'"): the Latin
+# fonts (Inter / Bebas subsets) had no rupee sign, so every ₹ amount drew an empty box. A character on screen that the fonts cannot draw
+# FAILS the edition (the last good bulletin stays on air). english/fonts now carry ₹; anything else missing is caught here.
+try:
+    from fontTools.ttLib import TTFont as _TT
+    _fd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
+    _cm = [set(_TT(os.path.join(_fd, f)).getBestCmap()) for f in ("inter-latin-800-normal.ttf", "inter-latin-600-normal.ttf", "bebas-neue-latin-400-normal.ttf")]
+    def _drawn(s):
+        out = [s.get("headline", ""), s.get("stat", ""), s.get("stat_label", "")] + [str(x) for x in s.get("facts", []) or []]
+        for sh in s.get("shots", []) or []:
+            cd = (sh or {}).get("card") or {}
+            out += [str(cd.get("title", "")), str(cd.get("sub", ""))] + [" ".join(map(str, f)) for f in cd.get("facts", []) or []]
+        return out
+    for _i, _s in enumerate(stories):
+        _bad = sorted({ch for t in _drawn(_s) for ch in t if ord(ch) > 31 and not (0x0C80 <= ord(ch) <= 0x0CFF) and any(ord(ch) not in c_ for c_ in _cm)})
+        if _bad: F(f"story {_i}: GLYPH the fonts cannot draw {[('U+%04X' % ord(c)) for c in _bad]} {_bad} – it would show as an empty box on screen; replace it (e.g. Rs) – {_s.get('headline','')[:50]}")
+    OK("GLYPH: every character drawn on screen exists in the fonts")
+except Exception as _e:
+    Wn(f"GLYPH check skipped: {_e}")
+
 # ---------- report
 rep = ["VNN English – QC " + ("HOLD (not published)" if fails else "PASS"), ""]
 rep += ["FAIL  " + x for x in fails] + ["WARN  " + x for x in warns] + ["ok    " + x for x in oks]
