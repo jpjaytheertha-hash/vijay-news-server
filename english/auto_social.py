@@ -88,6 +88,11 @@ def main():
     tok = os.environ.get("FB_PAGE_TOKEN", "").strip(); page = os.environ.get("FB_PAGE_ID", "").strip(); ig = os.environ.get("IG_USER_ID", "").strip()
     if a.post and not (tok and page and ig): sys.exit("FB_PAGE_TOKEN / FB_PAGE_ID / IG_USER_ID missing")
     if tok:   # who am I? (never print the token)
+        print("secret lengths: page_id", len(page), "ig_id", len(ig), "token", len(tok), flush=True)
+        try:
+            print("token user:", call("GET", f"{GRAPH}/me?fields=id,name&access_token={tok}"))
+            print("pages via token:", call("GET", f"{GRAPH}/me/accounts?fields=id,name,instagram_business_account&access_token={tok}"))
+        except Exception as e: print("token probe:", e)
         me = call("GET", f"{GRAPH}/{page}?fields=id,name&access_token={tok}"); print("Facebook Page:", me.get("name"), me.get("id"))
         mi = call("GET", f"{GRAPH}/{ig}?fields=id,username&access_token={tok}"); print("Instagram:", mi.get("username"))
         if mi.get("username") != "vnnenglish" or page != "1366649706543039": sys.exit("wrong account – stopping")
