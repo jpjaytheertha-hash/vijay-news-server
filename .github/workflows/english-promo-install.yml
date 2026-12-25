@@ -14,7 +14,6 @@ jobs:
         with: { ref: promo-install }
       - run: |
           cp english/promo_ai_clip.mp4 promo.mp4
-          ffprobe -v error -show_entries format=duration -of csv=p=0 promo.mp4
           gh release upload english-live promo.mp4 --clobber
           gh release upload english-promos-locked promo.mp4 --clobber
           gh release view english-live --json assets -q '.assets[]|select(.name=="promo.mp4")|"live promo \(.size) \(.updatedAt)"'
