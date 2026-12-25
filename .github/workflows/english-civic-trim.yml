@@ -1,0 +1,56 @@
+# Vijay, 25 Dec 2026 13:52 "a line repeats in the civic sense promo – fix it". Takes the civic.mp4 that is ON the english-live release,
+# removes the doubled "Even an ambulance cannot pass." (english/civic/trim_repeat.sh – audio + matching video, no re-voicing, nothing else
+# changes), keeps the old file as civic_untrimmed.mp4 and publishes the fixed civic.mp4. Manual run only (promos are locked, 17 Dec).
+# Safe to run twice: a civic_voice.txt that already says "trim-repeat applied" is left alone.
+name: English civic trim (repeated line)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: english-civic
+  cancel-in-progress: false
+jobs:
+  trim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Download the live civic.mp4
+        run: |
+          mkdir -p w && cd w
+          gh release download english-live -p civic.mp4 -p civic_voice.txt --clobber
+          if grep -q "trim-repeat applied" civic_voice.txt 2>/dev/null; then echo "Already trimmed – nothing to do"; echo SKIP=1 >> $GITHUB_ENV; fi
+          ls -la
+      - name: Trim
+        if: env.SKIP != '1'
+        run: |
+          cd w
+          cp civic.mp4 civic_untrimmed.mp4
+          bash ../english/civic/trim_repeat.sh civic_untrimmed.mp4 civic.mp4
+          a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 civic_untrimmed.mp4)
+          b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 civic.mp4)
+          s=$(ffprobe -v error -show_entries stream=width,height,r_frame_rate,sample_rate -of csv=p=0 civic.mp4 | tr '\n' ' ')
+          vd=$(ffprobe -v error -select_streams v:0 -show_entries stream=duration -of csv=p=0 civic.mp4)
+          ad=$(ffprobe -v error -select_streams a:0 -show_entries stream=duration -of csv=p=0 civic.mp4)
+          echo "before ${a}s after ${b}s (video ${vd}s audio ${ad}s) $s"
+          case "$s" in *"1920,1080,25/1"*"44100"*) ;; *) echo "::error::civic.mp4 does not match the stream format"; exit 1;; esac
+          python3 - "$a" "$b" "$vd" "$ad" <<'P'
+          import sys
+          a,b,vd,ad=map(float,sys.argv[1:5])
+          assert abs((a-b)-2.40)<0.15, f"expected 2.4 s shorter, got {a-b:.2f}"
+          assert abs(vd-ad)<0.1, f"audio/video length differ {vd} {ad}"
+          assert b>=120, "shorter than 2 minutes"
+          P
+          ffmpeg -v error -y -i civic.mp4 -vf "fps=1/6,scale=480:-1,tile=4x7" -frames:v 1 civic_qc_sheet.jpg
+          { cat civic_voice.txt; echo "trim-repeat applied 25 Dec 2026: removed 2nd 'Even an ambulance cannot pass.' (audio 22.24-24.64 s, video 23.04-25.44 s); original kept as civic_untrimmed.mp4"; } > civic_voice.new && mv civic_voice.new civic_voice.txt
+      - name: Publish
+        if: env.SKIP != '1'
+        run: |
+          cd w
+          gh release upload english-live civic_untrimmed.mp4 civic.mp4 civic_qc_sheet.jpg civic_voice.txt --clobber
+          echo "### civic.mp4 trimmed and published" >> $GITHUB_STEP_SUMMARY; tail -1 civic_voice.txt >> $GITHUB_STEP_SUMMARY
