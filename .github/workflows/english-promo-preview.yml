@@ -3,11 +3,16 @@
 name: English promo preview (not on air)
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Put the built promo on air (english-live) and lock it'
+        type: boolean
+        default: false
   push:
     branches: [promo-music-preview]
     paths: [".github/workflows/english-promo-preview.yml"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   preview:
     runs-on: ubuntu-24.04
@@ -24,3 +29,11 @@ jobs:
       - run: ffmpeg -v error -y -i promo_preview.mp4 -vf scale=640:-2 -c:v libx264 -crf 28 -c:a aac -b:a 128k promo_preview_small.mp4
       - uses: actions/upload-artifact@v4
         with: { name: promo-preview, path: "english/promo_preview.mp4" }
+      - name: Publish (only when asked)
+        if: github.event_name == 'workflow_dispatch' && inputs.publish
+        env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+        run: |
+          cp promo_preview.mp4 promo.mp4
+          gh release upload english-live promo.mp4 --clobber
+          gh release upload english-promos-locked promo.mp4 --clobber
+          gh release view english-live --json assets -q '.assets[]|select(.name=="promo.mp4")|"live promo \(.size) \(.updatedAt)"'
