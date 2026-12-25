@@ -36,11 +36,20 @@ def main():
         sys.exit(__doc__)
     c = json.load(open(sys.argv[1]))
     c = c.get("installed") or c.get("web") or c
-    dev = post("https://oauth2.googleapis.com/device/code", {"client_id": c["client_id"], "scope": SCOPES})
+    mode = sys.argv[2] if len(sys.argv) > 2 else "all"   # start | finish | all (start+finish in one run)
+    here0 = os.path.dirname(os.path.abspath(sys.argv[1])); st = os.path.join(here0, ".yt_en_device.json")
+    if mode == "finish":
+        dev = json.load(open(st))
+    else:
+        dev = post("https://oauth2.googleapis.com/device/code", {"client_id": c["client_id"], "scope": SCOPES})
+        if mode == "start":
+            with open(st, "w") as f: json.dump(dev, f)
     if "device_code" not in dev:
         sys.exit("Google refused the device login: %s\n(Use a client of type 'TV and limited-input devices'.)" % dev)
-    print("\n1) Open  %s\n2) Enter the code  %s\n3) Sign in, CHOOSE THE 'VNN English' CHANNEL, click Allow.\nWaiting..."
+    if mode == "finish": print("Checking for approval...", flush=True)
+    else: print("\n1) Open  %s\n2) Enter the code  %s\n3) Sign in, CHOOSE THE 'VNN English' CHANNEL, click Allow.\nWaiting..."
           % (dev["verification_url"], dev["user_code"]), flush=True)
+    if mode == "start": return
     end = time.time() + int(dev.get("expires_in", 900)); wait = int(dev.get("interval", 5)); tok = {}
     while time.time() < end:
         time.sleep(wait)
