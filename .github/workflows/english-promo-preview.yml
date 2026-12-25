@@ -3,6 +3,9 @@
 name: English promo preview (not on air)
 on:
   workflow_dispatch:
+  push:
+    branches: [promo-music-preview]
+    paths: [".github/workflows/english-promo-preview.yml"]
 permissions:
   contents: read
 jobs:
