@@ -531,12 +531,29 @@ def scorecard_eligible(s):
     if "ipl" in tid: return True
     if "ind" in tid and any(h in tid for h in _INTL_FORMAT_HINTS): return True
     return bool(s.get("scorecard_eligible"))   # explicit manual override escape hatch, logged by whoever sets it
-# Team colour "badge" – a plain coloured roundel + 2-3 letter code, NEVER a reproduced team/board logo artwork
-# (ipl-series.md: "Team/league logos ... are never used as our own design element") – flags are plain colour bands
-# (a nation's flag colours are not a trademark issue the way a cricket board's or IPL franchise's logo mark is);
-# IPL franchise colours are public-knowledge team colours, not the franchise's actual logo. This is the safe
-# equivalent of Google's team-logo chip that still reads instantly as "that team" without reproducing any crest.
-TEAM_COLOURS = {   # code: ([stripe colours, left->right or as bands], text colour)
+# Team badge – Vijay, 25 Dec 2026: "real team logos" (explicit decision, overriding the earlier flag/colour-only
+# default; this is a narrower, deliberate carve-out of ipl-series.md's general "team/league logos are never used
+# as our own design element" rule, for this one factual match-identification use only – NOT a licence to use team
+# logos decoratively elsewhere, e.g. the IPL auction/trade cards still follow ipl-series.md as written).
+# Real crests, one PNG per team code, downloaded from each team's/board's own official website (branding/team_logos/
+# <CODE>.png; see claude/scorecard-real-logos-25dec.md for the exact source URL and date for every file) and
+# auto-trimmed/backdropped once offline – NOT fetched live during a render. flag_badge() loads the real crest when
+# a file exists for that code; TEAM_COLOURS below becomes the fallback only (a team with no logo file yet, or a
+# code not in this list at all) – same plain-colour-roundel design as before, so an unknown team never breaks.
+TEAM_LOGO_DIR = os.path.join(HERE, "..", "branding", "team_logos")
+_team_logo_cache = {}
+def _team_logo(code):
+    if code not in _team_logo_cache:
+        path = os.path.join(TEAM_LOGO_DIR, f"{code}.png")
+        _team_logo_cache[code] = Image.open(path).convert("RGBA") if os.path.isfile(path) else None
+    return _team_logo_cache[code]
+def _logo_needs_dark_backdrop(im):
+    """Some official crests are published white-on-transparent (meant for a dark site background) – composited
+    straight onto our usual white chip they'd vanish, so detect that case and use a dark chip instead."""
+    arr = np.array(im); alpha = arr[..., 3]; opaque = alpha > 200
+    if opaque.sum() == 0: return False
+    return arr[..., :3][opaque].mean() > 225
+TEAM_COLOURS = {   # fallback only, for a team code with no file in branding/team_logos/
     "IND": ([(255, 153, 51), (255, 255, 255), (19, 136, 8)], (16, 24, 56)),
     "SL": ([(0, 71, 39), (255, 191, 0), (139, 0, 29)], WHITE),
     "AUS": ([(0, 43, 127), (255, 205, 0)], WHITE),
@@ -559,25 +576,40 @@ TEAM_COLOURS = {   # code: ([stripe colours, left->right or as bands], text colo
 }
 def _default_team_colours(code): return ([(40, 50, 80)], WHITE)
 def flag_badge(code, d=108):
-    """Circular roundel: flag/team colour bands + the code letters on top, e.g. 'IND', 'MI'."""
+    """Circular team badge. Real official crest (branding/team_logos/<code>.png) when we have one, contain-fit
+    on a white chip (or a dark chip if the crest itself is a white-on-transparent mark that would vanish on
+    white) – else the old flag/team-colour roundel as a fallback."""
     key = (code, d)
     if key not in _fbc:
-        bands, tcol = TEAM_COLOURS.get(code, _default_team_colours(code))
         im = Image.new("RGBA", (d, d), (0, 0, 0, 0)); dr = ImageDraw.Draw(im)
-        mask = Image.new("L", (d, d), 0); ImageDraw.Draw(mask).ellipse((0, 0, d, d), fill=255)
-        bg = Image.new("RGBA", (d, d), (0, 0, 0, 255))
-        n = len(bands)
-        for i, c in enumerate(bands):
-            y0, y1 = int(d * i / n), int(d * (i + 1) / n)
-            ImageDraw.Draw(bg).rectangle((0, y0, d, y1 + 1), fill=c + (255,))
-        im.paste(bg, (0, 0), mask)
+        logo = _team_logo(code)
+        if logo is not None and np.array(logo.getchannel("A")).min() > 250:
+            # a fully-opaque "photo-style" mark (its own background baked in, e.g. a wordmark tile) – cover-fill
+            # the whole circle with it rather than contain-fit on a white chip, so it isn't left looking tiny
+            lg = logo.resize((d, d), Image.LANCZOS)
+            mask = Image.new("L", (d, d), 0); ImageDraw.Draw(mask).ellipse((0, 0, d - 1, d - 1), fill=255)
+            im.paste(lg, (0, 0), mask)
+        elif logo is not None:
+            dark = _logo_needs_dark_backdrop(logo)
+            dr.ellipse((0, 0, d - 1, d - 1), fill=((16, 24, 56, 255) if dark else (255, 255, 255, 255)))
+            inner = int(d * 0.80)
+            lg = logo.copy(); lg.thumbnail((inner, inner), Image.LANCZOS)
+            im.alpha_composite(lg, ((d - lg.width) // 2, (d - lg.height) // 2))
+        else:
+            bands, tcol = TEAM_COLOURS.get(code, _default_team_colours(code))
+            mask = Image.new("L", (d, d), 0); ImageDraw.Draw(mask).ellipse((0, 0, d, d), fill=255)
+            bg = Image.new("RGBA", (d, d), (0, 0, 0, 255))
+            n = len(bands)
+            for i, c in enumerate(bands):
+                y0, y1 = int(d * i / n), int(d * (i + 1) / n)
+                ImageDraw.Draw(bg).rectangle((0, y0, d, y1 + 1), fill=c + (255,))
+            im.paste(bg, (0, 0), mask)
+            fs = 30 if len(code) <= 2 else 24
+            nf = font("beb", fs)
+            tw_ = dr.textlength(code, font=nf)   # a soft dark plate behind the code so it reads over any band colour
+            dr.rounded_rectangle((d / 2 - tw_ / 2 - 10, d * 0.60, d / 2 + tw_ / 2 + 10, d * 0.60 + fs + 12), 10, fill=(0, 0, 0, 165))
+            dr.text((d / 2, d * 0.60 + fs / 2 + 6), code, font=nf, fill=WHITE, anchor="mm")
         dr.ellipse((0, 0, d - 1, d - 1), outline=(255, 255, 255, 230), width=3)
-        fs = 30 if len(code) <= 2 else 24
-        nf = font("beb", fs)
-        # a soft dark plate behind the code so it reads over any band colour
-        tw_ = dr.textlength(code, font=nf)
-        dr.rounded_rectangle((d / 2 - tw_ / 2 - 10, d * 0.60, d / 2 + tw_ / 2 + 10, d * 0.60 + fs + 12), 10, fill=(0, 0, 0, 165))
-        dr.text((d / 2, d * 0.60 + fs / 2 + 6), code, font=nf, fill=WHITE, anchor="mm")
         _fbc[key] = im
     return _fbc[key]
 _fbc = {}
