@@ -1,0 +1,1923 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Friday, 25 December 2026",
+ "segment": "national_international",
+ "segment_part": 1,
+ "segment_parts": 1,
+ "intro": "Hello and welcome to VNN English. This is National and International News, part one: today's research, innovation, science and technology from India and around the world.",
+ "outro": "That was National and International News from VNN. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Gemini South, Chile",
+   "headline": "A galaxy with the least heavy elements ever measured, found only by the shadow it casts on a quasar",
+   "headline_spoken": "A galaxy with the least heavy elements ever measured, found only by the shadow it casts on a quasar.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "UMP-DLA-1, seen when the universe was 1.1 billion years old; Gemini South telescope with the GHOST spectrograph",
+    "Fewer than 10,000 stars (Milky Way: 100-400 billion); carbon about 11,000 times scarcer than in the Solar System",
+    "Too faint to see directly; the first-stars link is a possibility, not settled"
+   ],
+   "sources_checked": "Nature 2026 vol 660 p 677, DOI 10.1038/s41586-026-11349-y (primary, named); NOIRLab/AURA release via ScienceDaily 17 Dec 2026 (opened); facts as of 25 Dec 2026",
+   "body": "Astronomers have found the most chemically pure galaxy ever measured, and they found it only by its shadow. The galaxy, called U M P D L A one, is seen as the universe was just one point one billion years old. A team led from Heidelberg University and the Max Planck Institute for Astronomy used the Gemini South telescope in Chile. Light from a distant quasar passed through the galaxy, its gas absorbed part of that light, and a spectrograph called Ghost read the fingerprint. The galaxy has fewer than ten thousand stars, against hundreds of billions in the Milky Way, and its carbon is about eleven thousand times scarcer than in our Solar System. That makes it a window on the first generations of stars. It is too faint to see directly, so the first-stars link is still only a possibility.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Astronomers have found the most",
+     "image": "pictures/sci25_01_1.jpg",
+     "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick • Artist's concept"
+    },
+    {
+     "line": "The galaxy, called U M",
+     "image": "pictures/sci25_01_v1.mp4",
+     "credit": "NOIRLab/NSF/AURA • File footage (Gemini South telescope with laser guide star)",
+     "start": 0.0
+    },
+    {
+     "line": "A team led from Heidelberg",
+     "image": "pictures/sci25_01_2.jpg",
+     "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/P. Horalek • File picture (Gemini South)"
+    },
+    {
+     "line": "Light from a distant quasar",
+     "image": "pictures/sci25_01_3.jpg",
+     "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/P. Horalek • File picture (Gemini South)"
+    },
+    {
+     "line": "The galaxy has fewer than",
+     "image": "pictures/sci25_01_1.jpg",
+     "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick • Artist's concept"
+    },
+    {
+     "line": "That makes it a window",
+     "image": "pictures/sci25_01_v1.mp4",
+     "credit": "NOIRLab/NSF/AURA • File footage (Gemini South telescope with laser guide star)",
+     "start": 0.0
+    },
+    {
+     "line": "It is too faint to",
+     "image": "pictures/sci25_01_2.jpg",
+     "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/P. Horalek • File picture (Gemini South)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The galaxy has fewer than",
+     "title": "Carbon compared with the Solar System",
+     "items": [
+      [
+       "11,000x",
+       "scarcer",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The galaxy has fewer than",
+     "title": "Stars in this galaxy",
+     "items": [
+      [
+       "<10,000",
+       "stars",
+       "gold"
+      ],
+      [
+       "100-400 bn",
+       "Milky Way",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NOIRLab artist's concept of the galaxy (labelled, it is the release picture) plus NOIRLab's own pictures and clip of the Gemini South telescope named in the story (labelled file picture/footage). No picture of the galaxy itself exists. No stock or AI picture."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Copenhagen, Denmark",
+   "headline": "An AI reads one face photo at the emergency door and beats the hospital warning score by 34 percent",
+   "headline_spoken": "An A I reads one face photo at the emergency door and beats the hospital warning score by thirty-four percent.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "27,660 emergency-room photos, 14,127 deaths in follow-up (University of Copenhagen, Herlev Hospital)",
+    "34% better than the Early Warning Score; patients rated low-risk but flagged had over 13 times higher death risk",
+    "Not ready for clinical use; which facial features it reads is unknown"
+   ],
+   "sources_checked": "Nature Communications 2026, DOI 10.1038/s41467-026-79581-8 (primary, named); University of Copenhagen release via ScienceDaily 17 Dec 2026 (opened); facts as of 25 Dec 2026",
+   "body": "An artificial intelligence system can estimate whether an emergency patient is likely to die soon, using a single photograph of the face. Researchers at the University of Copenhagen and Herlev Hospital in Denmark trained it on routine photos taken as patients arrived, linked to national health records. In all there were twenty-seven thousand six hundred and sixty photos, and fourteen thousand one hundred and twenty-seven patients died during follow-up. The tool predicted death within a day, a week or a month, and it beat the hospital's own Early Warning Score by thirty-four percent. Patients rated low-risk by clinicians but flagged by the system were over thirteen times likelier to die. Nobody yet knows which facial features it reads, and it has not been tested on live wards. It is meant to support doctors, not replace them.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "An artificial intelligence system can",
+     "image": "pictures/sci25_02_1.jpg",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File picture (University of Copenhagen Faculty of Health lab)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci25_02_v1.mp4",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File footage (UCPH Health and Medical Sciences, lab)",
+     "start": 0.0
+    },
+    {
+     "line": "In all there were twenty-seven",
+     "image": "pictures/sci25_02_2.jpg",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File picture (University of Copenhagen Faculty of Health lab)"
+    },
+    {
+     "line": "The tool predicted death within",
+     "image": "pictures/sci25_02_3.jpg",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File picture (University of Copenhagen Faculty of Health lab)"
+    },
+    {
+     "line": "Patients rated low-risk by clinicians",
+     "image": "pictures/sci25_02_1.jpg",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File picture (University of Copenhagen Faculty of Health lab)"
+    },
+    {
+     "line": "Nobody yet knows which facial",
+     "image": "pictures/sci25_02_v1.mp4",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File footage (UCPH Health and Medical Sciences, lab)",
+     "start": 0.0
+    },
+    {
+     "line": "It is meant to support",
+     "image": "pictures/sci25_02_2.jpg",
+     "credit": "University of Copenhagen, Faculty of Health and Medical Sciences (YouTube) • File picture (University of Copenhagen Faculty of Health lab)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In all there were twenty-seven",
+     "title": "Photos and deaths in follow-up",
+     "items": [
+      [
+       "27,660",
+       "photos",
+       "white"
+      ],
+      [
+       "14,127",
+       "deaths",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The tool predicted death within",
+     "title": "Against the hospital warning score",
+     "items": [
+      [
+       "34%",
+       "better",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the study or of patients is public (the release shows only averaged face composites, under 1280 px); we do not show any patient face. Real University of Copenhagen Faculty of Health lab pictures and clip from the university's own channel, labelled file picture/footage."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "NCBS, Bengaluru",
+   "headline": "Bengaluru scientists make see-through 'glass soil' to watch a fungus attack a tomato root live",
+   "headline_spoken": "Bengaluru scientists make see-through glass soil to watch a fungus attack a tomato root, live.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Agarose gel beads behave like soil but let light through (NCBS, Bengaluru)",
+    "Fungal threads reached the root tip within 24 hours, stopping about 500 micrometres short",
+    "Genes the fungus switched off: 163 in broth, 423 in beads, 633 in solid gel"
+   ],
+   "sources_checked": "Nature Communications 2026, DOI 10.1038/s41467-026-79701-4 (primary, named); Research Matters 14 Dec 2026 (opened); facts as of 25 Dec 2026",
+   "body": "Scientists in Bengaluru have made a see-through soil, so they can watch a fungus attack a plant root live. Researchers at the National Centre for Biological Sciences packed tiny agarose gel beads together. Roots and fungal threads push the beads aside just as they do in real soil, yet light passes through. They used it to follow a wilt fungus invading a tomato root. Within twenty-four hours the threads reached the root tip, and stopped about five hundred micrometres short of it. The fungus switched off one hundred and sixty-three genes in liquid broth, four hundred and twenty-three in the beads, and six hundred and thirty-three in solid gel, which shows that its surroundings change its behaviour. Soil diseases hide underground and cost farmers crops. So far this is one fungus on one crop.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Scientists in Bengaluru have made",
+     "image": "pictures/sci25_03_v1.mp4",
+     "credit": "NCBS Communications (YouTube) • File footage (NCBS greenhouse, tomato plants)",
+     "start": 0.0
+    },
+    {
+     "line": "Researchers at the National Centre",
+     "image": "pictures/sci25_03_1.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS campus, Bengaluru)"
+    },
+    {
+     "line": "Roots and fungal threads push",
+     "image": "pictures/sci25_03_3.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS lab)"
+    },
+    {
+     "line": "They used it to follow",
+     "image": "pictures/sci25_03_2.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS campus, Bengaluru)"
+    },
+    {
+     "line": "Within twenty-four hours the threads",
+     "image": "pictures/sci25_03_v1.mp4",
+     "credit": "NCBS Communications (YouTube) • File footage (NCBS greenhouse, tomato plants)",
+     "start": 0.0
+    },
+    {
+     "line": "The fungus switched off one",
+     "image": "pictures/sci25_03_1.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS campus, Bengaluru)"
+    },
+    {
+     "line": "Soil diseases hide underground and",
+     "image": "pictures/sci25_03_3.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS lab)"
+    },
+    {
+     "line": "So far this is one",
+     "image": "pictures/sci25_03_2.jpg",
+     "credit": "NCBS (YouTube) • File picture (NCBS campus, Bengaluru)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Within twenty-four hours the threads",
+     "title": "Fungus reaches the root tip",
+     "items": [
+      [
+       "24 h",
+       "to reach the tip",
+       "gold"
+      ],
+      [
+       "500 um",
+       "stopped short",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The fungus switched off one",
+     "title": "Genes switched off",
+     "items": [
+      [
+       "163",
+       "liquid broth",
+       "white"
+      ],
+      [
+       "423",
+       "beads",
+       "white"
+      ],
+      [
+       "633",
+       "solid gel",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NCBS's own channel: greenhouse tomato footage (labelled file footage, not the glass-soil experiment) and campus/lab pictures of the named institute. The paper's figures are not open to reuse and the Research Matters picture has no credit, so neither is used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Antarctica",
+   "headline": "Antarctica's 2026 ozone hole is among the largest in 48 years, about eight times the size of India",
+   "headline_spoken": "Antarctica's twenty twenty-six ozone hole is among the largest in forty-eight years, about eight times the size of India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "27.3 million sq km on 20 September 2026, about 31% above the 20-year average for that date",
+    "A strong, long-lived polar vortex kept very cold air locked over the pole",
+    "Depth of ozone loss near average; long-term Montreal Protocol recovery on track"
+   ],
+   "sources_checked": "ESA / Copernicus Sentinel-5P ozone page and Copernicus Atmosphere Monitoring Service (primary, named); ESA release via ScienceDaily 20 Dec 2026 (opened); NASA Ozone Watch images; facts as of 20 Dec 2026",
+   "body": "Antarctica's ozone hole this year is among the biggest in forty-eight years of records. On the twentieth of September it covered twenty-seven point three million square kilometres, about thirty-one percent above the twenty-year average for that date. That is more than eight times the area of India. The European Space Agency's Sentinel Five P satellite measures ozone from orbit every day. This year a strong, long-lasting polar vortex kept very cold air locked over the pole, and cold air is what lets ozone-eating chemicals do their work. After the small hole of last year, the swing shows how weather can hide or magnify the slow healing under the Montreal Protocol. Scientists note the depth of the loss was near average, and long-term recovery remains on track.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Antarctica's ozone hole this year",
+     "image": "pictures/sci25_04_v2.mp4",
+     "credit": "ESA / DLR (Copernicus Sentinel-5P)",
+     "start": 0.0
+    },
+    {
+     "line": "On the twentieth of September",
+     "image": "pictures/sci25_04_1.jpg",
+     "credit": "ESA / DLR (Copernicus Sentinel-5P)"
+    },
+    {
+     "line": "That is more than eight",
+     "image": "pictures/sci25_04_v1.mp4",
+     "credit": "NASA Ozone Watch (NASA Goddard)",
+     "start": 0.0
+    },
+    {
+     "line": "The European Space Agency's Sentinel",
+     "image": "pictures/sci25_04_3.jpg",
+     "credit": "NASA Ozone Watch (NASA Goddard)"
+    },
+    {
+     "line": "This year a strong, long-lasting",
+     "image": "pictures/sci25_04_2.jpg",
+     "credit": "ESA / Copernicus Sentinel-5P • Chart (ozone mass deficit)"
+    },
+    {
+     "line": "After the small hole of",
+     "image": "pictures/sci25_04_v2.mp4",
+     "credit": "ESA / DLR (Copernicus Sentinel-5P)",
+     "start": 0.0
+    },
+    {
+     "line": "Scientists note the depth of",
+     "image": "pictures/sci25_04_1.jpg",
+     "credit": "ESA / DLR (Copernicus Sentinel-5P)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "On the twentieth of September",
+     "title": "Ozone hole, 20 September",
+     "items": [
+      [
+       "27.3 m km2",
+       "area",
+       "gold"
+      ],
+      [
+       "+31%",
+       "vs 20-year average",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "That is more than eight",
+     "title": "Compared with India",
+     "items": [
+      [
+       "8x",
+       "India's area",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "ESA Sentinel-5P ozone images and animation, NASA Ozone Watch (public domain) map and movie of the same 2026 hole, and ESA's own mass-deficit chart. All are the real data for this event; none is stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "IISc, Bengaluru",
+   "headline": "IISc nanoparticle carries a cancer drug 6.8 times better and helps the cell destroy itself",
+   "headline_spoken": "An I I Sc nanoparticle carries a cancer drug six point eight times better, and helps the cancer cell destroy itself.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Iron ions plus a small organic molecule form sponge-like particles (Samvidha Das, Prof Ashok Raichur, IISc)",
+    "Carries 6.8 times more camptothecin than traditional carriers; opens in tumour acid",
+    "Lab-dish cells only (in vitro); animal tests are next"
+   ],
+   "sources_checked": "IISc news page 3 Dec 2026 (primary, opened); journal Nanomedicine: Nanotechnology, Biology and Medicine 2026 (named); GKToday summary; facts as of 3 Dec 2026",
+   "body": "A drug carrier from the Indian Institute of Science in Bengaluru does two jobs at once: it delivers a cancer drug, and it helps kill the cell. Samvidha Das and Professor Ashok Raichur, in the Department of Materials Engineering, linked iron ions with a small organic molecule to form tiny sponge-like particles. The sponge holds the drug camptothecin, then opens up in the acid found around tumours. As the iron piles up inside the cancer cell, it stresses the cell into self-destruction. The particles carried six point eight times more drug than traditional carriers. Because normal cells took up little iron, a lower dose may be enough, sparing healthy tissue. So far the work is only in cells in a laboratory dish. The team plans to try other drugs, then animals.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A drug carrier from the",
+     "image": "pictures/sci25_05_1.jpg",
+     "credit": "IISc • File picture (Materials Engineering lab, IISc)"
+    },
+    {
+     "line": "Samvidha Das and Professor Ashok",
+     "image": "pictures/sci25_05_2.jpg",
+     "credit": "Samvidha Das / IISc • Figure (electron-microscope images of the nanoparticles)"
+    },
+    {
+     "line": "The sponge holds the drug",
+     "image": "pictures/sci25_05_1_z1.jpg",
+     "credit": "IISc • File picture (Materials Engineering lab, IISc)"
+    },
+    {
+     "line": "As the iron piles up",
+     "image": "pictures/sci25_05_1.jpg",
+     "credit": "IISc • File picture (Materials Engineering lab, IISc)"
+    },
+    {
+     "line": "The particles carried six point",
+     "image": "pictures/sci25_05_2.jpg",
+     "credit": "Samvidha Das / IISc • Figure (electron-microscope images of the nanoparticles)"
+    },
+    {
+     "line": "Because normal cells took up",
+     "image": "pictures/sci25_05_1_z1.jpg",
+     "credit": "IISc • File picture (Materials Engineering lab, IISc)"
+    },
+    {
+     "line": "So far the work is",
+     "image": "pictures/sci25_05_1.jpg",
+     "credit": "IISc • File picture (Materials Engineering lab, IISc)"
+    },
+    {
+     "line": "The team plans to try",
+     "image": "pictures/sci25_05_2.jpg",
+     "credit": "Samvidha Das / IISc • Figure (electron-microscope images of the nanoparticles)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The particles carried six point",
+     "title": "Drug loaded versus traditional carriers",
+     "items": [
+      [
+       "6.8x",
+       "more drug",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "IISc's own news-page pictures only: the lab photo (people shown are the researchers on the release) and the electron-microscope figure of these nanoparticles credited to Samvidha Das. IISc's channel has no video of this work (searched)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Linkoping, Sweden",
+   "headline": "Balsa wood turned into a clear, bendable film as strong as aluminium for its weight",
+   "headline_spoken": "Balsa wood turned into a clear, bendable film, as strong as aluminium for its weight.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Chemical baths remove lignin and hemicellulose, leaving cellulose; a further step closes the gaps with no pressing (Linkoping University, Sweden)",
+    "Strength for its weight comparable to aluminium and several times nylon or polypropylene",
+    "Lab stage: thicker and larger samples possible, not yet factory scale"
+   ],
+   "sources_checked": "Advanced Functional Materials 2026, DOI 10.1002/adfm.79780 (primary, named); Linkoping University release via ScienceDaily 19 Dec 2026 (opened); facts as of 25 Dec 2026",
+   "body": "A Swedish team has turned ordinary balsa wood into a clear, bendable and strong film. At Lin-shoe-ping University, Peter Olsen and Lukas Marcos Celada first strip lignin and hemicellulose out of the wood with chemical baths, leaving mostly cellulose. A further chemical step and slow drying then close the gaps, with no pressing needed. The result lets you read a newspaper through it. For its weight it is comparable in strength to aluminium, and several times stronger than nylon or polypropylene. The researchers see it as a plant-based alternative to plastic films and glass-like sheets. They can already make thicker and larger samples, and the next goal is a simpler, greener and scalable process. For now it is a laboratory material, not a factory product.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A Swedish team has turned",
+     "image": "pictures/sci25_06_1.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "At Lin-shoe-ping University, Peter Olsen",
+     "image": "pictures/sci25_06_2.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "A further chemical step and",
+     "image": "pictures/sci25_06_3.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "The result lets you read",
+     "image": "pictures/sci25_06_1.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "For its weight it is",
+     "image": "pictures/sci25_06_2.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "The researchers see it as",
+     "image": "pictures/sci25_06_3.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "They can already make thicker",
+     "image": "pictures/sci25_06_1.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    },
+    {
+     "line": "For now it is a",
+     "image": "pictures/sci25_06_2.jpg",
+     "credit": "Thor Balkhed / Linkoping University"
+    }
+   ],
+   "strips": [
+    {
+     "line": "For its weight it is",
+     "title": "Strength for its weight",
+     "items": [
+      [
+       "~ aluminium",
+       "comparable",
+       "gold"
+      ],
+      [
+       "several x",
+       "nylon, polypropylene",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Linkoping University's own press photographs (Thor Balkhed) of this exact film and process stages. The university channel has no video of this work (searched)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Okinawa, Japan",
+   "headline": "One single-celled predator carries four different microbes, nearly 5,000 of them, like a one-cell apartment block",
+   "headline_spoken": "One single-celled predator carries four different microbes, nearly five thousand of them, like a one-cell apartment block.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Legendrea loyezae: two archaea and two bacteria inside one host (OIST, Charles University, Max Planck Marine Microbiology)",
+    "Nearly 5,000 symbiont cells counted in ONE host cell; a new mitochondria-like organelle",
+    "Only 12 cells studied; cannot be grown in the lab; energy network predicted, not proven"
+   ],
+   "sources_checked": "Nature Communications 2026, DOI 10.1038/s41467-026-80193-5 (primary, named); OIST release via EurekAlert 14 Dec 2026 (opened); facts as of 14 Dec 2026",
+   "body": "One single-celled predator turns out to carry four different microbes inside it, like an apartment block in a single cell. The predator, Lejendria loyayzee, was studied by researchers at the Okinawa Institute of Science and Technology, Charles University in Prague and the Max Planck Institute for Marine Microbiology. From just twelve cells, they found two kinds of archaea and two kinds of bacteria living inside, apparently feeding on one another's waste. In one host cell they counted nearly five thousand symbiont cells, and found a new organelle that works somewhat like a mitochondrion. This matters because complex cooperation between cells is how our own cells began. The catch is that the organism cannot be grown in the lab, and the energy network is predicted, not yet proven.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "One single-celled predator turns out",
+     "image": "pictures/sci25_07_1.jpg",
+     "credit": "Pomahac et al., Nature Communications 2026 (via OIST) • Figure (fluorescence image of the cell)"
+    },
+    {
+     "line": "The predator, Lejendria loyayzee, was",
+     "image": "pictures/sci25_07_v1.mp4",
+     "credit": "Okinawa Institute of Science and Technology (YouTube) • File footage (OIST campus and labs)",
+     "start": 0.0
+    },
+    {
+     "line": "From just twelve cells, they",
+     "image": "pictures/sci25_07_2.jpg",
+     "credit": "Andrew Scott / OIST • Team microscopy (FIB-SEM)"
+    },
+    {
+     "line": "In one host cell they",
+     "image": "pictures/sci25_07_3.jpg",
+     "credit": "OIST • File picture (OIST campus, Okinawa)"
+    },
+    {
+     "line": "This matters because complex cooperation",
+     "image": "pictures/sci25_07_1.jpg",
+     "credit": "Pomahac et al., Nature Communications 2026 (via OIST) • Figure (fluorescence image of the cell)"
+    },
+    {
+     "line": "The catch is that the",
+     "image": "pictures/sci25_07_v1.mp4",
+     "credit": "Okinawa Institute of Science and Technology (YouTube) • File footage (OIST campus and labs)",
+     "start": 0.0
+    }
+   ],
+   "strips": [
+    {
+     "line": "In one host cell they",
+     "title": "Symbionts in one host cell",
+     "items": [
+      [
+       "~5,000",
+       "symbiont cells",
+       "gold"
+      ],
+      [
+       "4",
+       "species",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The paper's own fluorescence figure of this cell (low-resolution release copy), the OIST microscopy picture, and OIST channel/campus footage (labelled file). The EurekAlert swimming-cell video is behind a login and not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Madurai, Tamil Nadu",
+   "headline": "India's prototype neutrino detector finds fewer cosmic muons near the magnetic equator",
+   "headline_spoken": "India's prototype neutrino detector finds fewer cosmic muons near the magnetic equator.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "mini-ICAL: 85-tonne magnetised iron stack at IICHEP, Madurai (TIFR Mumbai with Polish Academy of Sciences)",
+    "About 58 muons per sq metre per second, 3-7% below leading model predictions",
+    "Small detector; uncertainties over 15% at energy extremes"
+   ],
+   "sources_checked": "Journal of Cosmology and Astroparticle Physics 2026, DOI 10.1088/1475-7516/2026/11/024 (primary, named); Research Matters 15 Dec 2026 (opened); INO Project video; facts as of 15 Dec 2026",
+   "body": "India's prototype neutrino detector has shown that fewer cosmic-ray muons reach the ground near the magnetic equator. Scientists at the Tata Institute of Fundamental Research, with the Polish Academy of Sciences, used mini I Cal, an eighty-five-tonne stack of magnetised iron and gas-gap sensors at the I I C H E P site in Madurai. The magnet bends each muon's path, which reveals its charge and energy. Vertically, about fifty-eight muons arrive per square metre every second, three to seven percent below leading model predictions. Cosmic rays read the Earth's magnetic field like a compass, and this sets a baseline the future India-based Neutrino Observatory needs to read its own signals correctly. It is a small detector, and the uncertainties exceed fifteen percent at the energy extremes.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "India's prototype neutrino detector has",
+     "image": "pictures/sci25_08_1.jpg",
+     "credit": "INO Project (YouTube) / India-based Neutrino Observatory"
+    },
+    {
+     "line": "Scientists at the Tata Institute",
+     "image": "pictures/sci25_08_v1.mp4",
+     "credit": "INO Project (YouTube)",
+     "start": 0.0
+    },
+    {
+     "line": "The magnet bends each muon's",
+     "image": "pictures/sci25_08_2.jpg",
+     "credit": "INO Project (YouTube) / India-based Neutrino Observatory"
+    },
+    {
+     "line": "Vertically, about fifty-eight muons arrive",
+     "image": "pictures/sci25_08_3.jpg",
+     "credit": "INO Project (YouTube) / India-based Neutrino Observatory"
+    },
+    {
+     "line": "Cosmic rays read the Earth's",
+     "image": "pictures/sci25_08_4.jpg",
+     "credit": "INO Project (YouTube) / India-based Neutrino Observatory"
+    },
+    {
+     "line": "It is a small detector,",
+     "image": "pictures/sci25_08_1.jpg",
+     "credit": "INO Project (YouTube) / India-based Neutrino Observatory"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Scientists at the Tata Institute",
+     "title": "mini-ICAL detector",
+     "items": [
+      [
+       "85 t",
+       "magnetised iron",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Vertically, about fifty-eight muons arrive",
+     "title": "Vertical muon rate",
+     "items": [
+      [
+       "58",
+       "per m2 per second",
+       "gold"
+      ],
+      [
+       "3-7%",
+       "below models",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The India-based Neutrino Observatory project's own video of the mini-ICAL detector (stack, readout layers, muon-track display), frames and clip. Exact subject; no stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "MIT, Cambridge, US",
+   "headline": "Tuned fat-bubble carriers deliver muscle medicine in mice, lifting strength to 93 percent of normal",
+   "headline_spoken": "Tuned fat-bubble carriers deliver muscle medicine in mice, lifting strength to ninety-three percent of normal.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Lipid nanoparticles tuned for size, fat density and charge (MIT Koch Institute: Langer, Anderson, Nguyen)",
+    "In mice, 70-90% of diseased muscle fibres made the delivered protein; strength up to 93% of normal",
+    "Mice only; the RNA fades, so repeat injections about every two weeks"
+   ],
+   "sources_checked": "PNAS 2026, DOI 10.1073/pnas.2626240123 (primary, named); MIT News 21 Dec 2026 (opened); facts as of 21 Dec 2026",
+   "body": "A fat-bubble carrier could help deliver gene medicine to diseased muscle, a major hurdle in Duchenne muscular dystrophy. Researchers at the Koch Institute at M I T, including Robert Langer and Daniel Anderson, tuned the size, fat density and charge of lipid nanoparticles so that they circulate longer. Blood-vessel cells swallow the particles and pass the cargo on to the muscle nearby. In mice, between seventy and ninety percent of diseased muscle fibres made the delivered protein, and strength and running speed rose to as much as ninety-three percent of normal. It is a route to treat muscle all over the body without a virus as the carrier. The limits are clear: mice only, and the R N A fades, so injections were needed about every two weeks. Next come other animals and better particles.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A fat-bubble carrier could help",
+     "image": "pictures/sci25_09_1.jpg",
+     "credit": "ajay_suresh / Koch Institute via Wikimedia Commons (CC BY 4.0) • File picture (Koch Institute building, MIT)"
+    },
+    {
+     "line": "Researchers at the Koch Institute",
+     "image": "pictures/sci25_09_v1.mp4",
+     "credit": "MIT (Elemental MIT, YouTube) • File footage (2011, Koch Institute building)",
+     "start": 0.0
+    },
+    {
+     "line": "Blood-vessel cells swallow the particles",
+     "image": "pictures/sci25_09_2.jpg",
+     "credit": "Either Ada / Wikimedia Commons (CC BY-SA 4.0) • File picture (Koch Institute building, MIT)"
+    },
+    {
+     "line": "In mice, between seventy and",
+     "image": "pictures/sci25_09_3.jpg",
+     "credit": "MIT (Elemental MIT, YouTube) • File footage (2011, Koch Institute entrance)"
+    },
+    {
+     "line": "It is a route to",
+     "image": "pictures/sci25_09_1.jpg",
+     "credit": "ajay_suresh / Koch Institute via Wikimedia Commons (CC BY 4.0) • File picture (Koch Institute building, MIT)"
+    },
+    {
+     "line": "The limits are clear: mice",
+     "image": "pictures/sci25_09_v1.mp4",
+     "credit": "MIT (Elemental MIT, YouTube) • File footage (2011, Koch Institute building)",
+     "start": 0.0
+    },
+    {
+     "line": "Next come other animals and",
+     "image": "pictures/sci25_09_2.jpg",
+     "credit": "Either Ada / Wikimedia Commons (CC BY-SA 4.0) • File picture (Koch Institute building, MIT)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "In mice, between seventy and",
+     "title": "Delivered protein in diseased fibres (mice)",
+     "items": [
+      [
+       "70-90%",
+       "of muscle fibres",
+       "gold"
+      ],
+      [
+       "93%",
+       "of normal strength",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No MIT picture of this study is cleared (the MIT News picture is Getty). Real pictures and old footage of the named Koch Institute building, all labelled file. No stock."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Penn State Altoona, US",
+   "headline": "A model says dried tardigrades could survive on Mars for over 1,000 years if shielded from UV",
+   "headline_spoken": "A model says dried tardigrades could survive on Mars for over a thousand years, if shielded from ultraviolet light.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "About 6,000 dried tardigrades, 28 days in Mars-soil simulant, UV and CO2 atmosphere (Penn State Altoona, partners in Germany, Italy, UK)",
+    "Highest dose 6,000 grays; half that dose takes about 39,000 years to build up on Mars",
+    "Simulant soil; the 1,000 years is a projection; dormant state only"
+   ],
+   "sources_checked": "Astrobiology 2026, DOI 10.1177/15311074261507683 (primary, named); Penn State release via ScienceDaily 15 Dec 2026 (opened); facts as of 15 Dec 2026",
+   "body": "Dried-out tardigrades, the tiny water bears, could survive on Mars for more than a thousand years, if shielded from ultraviolet light. Researchers at Penn State Altoona, with partners in Germany, Italy and Britain, exposed about six thousand dried tardigrades for twenty-eight days to Mars-like soil, ultraviolet light and a carbon dioxide atmosphere, then rehydrated them. The highest radiation dose tested was six thousand grays. Half that dose would take about thirty-nine thousand years to build up on Mars, so a model projects survival beyond a thousand years. It helps scientists plan how to avoid contaminating Mars, and where life might hide. The soil was a simulant, the thousand years is a projection, and it applies only to the dormant state.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Dried-out tardigrades, the tiny water",
+     "image": "pictures/sci25_10_1.jpg",
+     "credit": "NASA • File picture (Milnesium tardigrade, light micrograph)"
+    },
+    {
+     "line": "Researchers at Penn State Altoona,",
+     "image": "pictures/sci25_10_3.jpg",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS • File picture (Mars, Jezero Crater, Perseverance)"
+    },
+    {
+     "line": "The highest radiation dose tested",
+     "image": "pictures/sci25_10_v1.mp4",
+     "credit": "NASA's Ames Research Center (YouTube) • File footage (tardigrade under microscope)",
+     "start": 0.0
+    },
+    {
+     "line": "Half that dose would take",
+     "image": "pictures/sci25_10_2.jpg",
+     "credit": "NASA • File picture (marine tardigrade, light micrograph)"
+    },
+    {
+     "line": "It helps scientists plan how",
+     "image": "pictures/sci25_10_1.jpg",
+     "credit": "NASA • File picture (Milnesium tardigrade, light micrograph)"
+    },
+    {
+     "line": "The soil was a simulant,",
+     "image": "pictures/sci25_10_3.jpg",
+     "credit": "NASA/JPL-Caltech/ASU/MSSS • File picture (Mars, Jezero Crater, Perseverance)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The highest radiation dose tested",
+     "title": "Radiation dose tested",
+     "items": [
+      [
+       "6,000 Gy",
+       "highest dose",
+       "gold"
+      ],
+      [
+       "39,000 yr",
+       "for half on Mars",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Researchers at Penn State Altoona,",
+     "title": "Animals in the test",
+     "items": [
+      [
+       "~6,000",
+       "tardigrades",
+       "white"
+      ],
+      [
+       "28 days",
+       "exposure",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "NASA's own real tardigrade microscope pictures and Ames clip (labelled file, not Penn State's animals) and a real NASA Perseverance picture of the Martian surface. No stock; the ScienceDaily picture was stock and is not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "TECH",
+   "place": "Montreal, Canada",
+   "headline": "A 'living computer' solves puzzles with growing bacteria, about a million slow processors working together",
+   "headline_spoken": "A living computer solves puzzles with growing bacteria, about a million slow processors working together.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Problem drawn as a maze of tiny channels; bacteria spread through all paths; image analysis picks the valid ones (McGill University, Dan Nicolau)",
+    "Bacterial division acts like about a million slow processors",
+    "No speed benchmark or named solved problem published; complements silicon"
+   ],
+   "sources_checked": "Journal paper DOI 10.1038/s41378-026-01341-x (primary, named, journal name to be confirmed); McGill release via ScienceDaily 18 Dec 2026 (opened); facts as of 18 Dec 2026",
+   "body": "Researchers have built a living computer that solves puzzles with growing bacteria. A team at Mac-Gill University led by Dan Nicolau, with partners in Canada, Europe, Britain and Australia, drew a hard problem as a maze of tiny channels. Bacteria multiply and spread through all the paths at once, and image analysis then picks out the paths that follow the rules. Think of it as computing by crowd growth. Bacterial division acts like about a million slow processors working together, using little memory and energy for certain kinds of puzzle. The honest limit is that the release gives no speed test and names no solved problem. Uses in encryption or artificial intelligence remain hopes. It would complement silicon chips, not replace them.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Researchers have built a living",
+     "image": "pictures/sci25_11_1.jpg",
+     "credit": "D. Benjamin Miller / Wikimedia Commons (CC0) • File picture (McGill University, Arts Building)"
+    },
+    {
+     "line": "A team at Mac-Gill University",
+     "image": "pictures/sci25_11_2.jpg",
+     "credit": "National Institute of Standards and Technology (public domain) • File picture (microfluidic chip being loaded with a pipette)"
+    },
+    {
+     "line": "Bacteria multiply and spread through",
+     "image": "pictures/sci25_11_v1.mp4",
+     "credit": "McGill BUSS, McGill Bioengineering Undergraduate Student Society (YouTube) • File footage (McGill bioengineering lab tour, microfabrication)",
+     "start": 0.0
+    },
+    {
+     "line": "Think of it as computing",
+     "image": "pictures/sci25_11_3.jpg",
+     "credit": "IlaAdin / Wikimedia Commons (CC BY-SA 4.0) • File picture (bacteria in microfluidic chips, University of Cambridge)"
+    },
+    {
+     "line": "Bacterial division acts like about",
+     "image": "pictures/sci25_11_1.jpg",
+     "credit": "D. Benjamin Miller / Wikimedia Commons (CC0) • File picture (McGill University, Arts Building)"
+    },
+    {
+     "line": "The honest limit is that",
+     "image": "pictures/sci25_11_2.jpg",
+     "credit": "National Institute of Standards and Technology (public domain) • File picture (microfluidic chip being loaded with a pipette)"
+    },
+    {
+     "line": "Uses in encryption or artificial",
+     "image": "pictures/sci25_11_v1.mp4",
+     "credit": "McGill BUSS, McGill Bioengineering Undergraduate Student Society (YouTube) • File footage (McGill bioengineering lab tour, microfabrication)",
+     "start": 0.0
+    },
+    {
+     "line": "It would complement silicon chips,",
+     "image": "pictures/sci25_11_3.jpg",
+     "credit": "IlaAdin / Wikimedia Commons (CC BY-SA 4.0) • File picture (bacteria in microfluidic chips, University of Cambridge)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Bacterial division acts like about",
+     "title": "Bacteria as processors",
+     "items": [
+      [
+       "~1 million",
+       "slow processors",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the Nicolau experiment is open (the McGill release picture is an illustration, the ScienceDaily picture is AI-made: both rejected). Real McGill building, a student-society lab tour clip and microfluidic chip pictures, all labelled file. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Kodagu, Karnataka",
+   "headline": "A new burrowing mayfly from the River Cauvery, the first of its group's young stage described in India",
+   "headline_spoken": "A new burrowing mayfly from the River Cauvery, the first of its group's young stage described in India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Ephoron kanagae, nymphs netted from sand at about 871 m near Napoklu, Kodagu (Zoological Survey of India, Thiagarajar College)",
+    "Nymph 16-18 mm; jaw tusks with 30-37 small bumps; 3 other Indian species known only as adults",
+    "Specimen count and journal not stated on the summary"
+   ],
+   "sources_checked": "Records of the Zoological Survey of India, DOI 10.26515/rzsi/v126/i1S/2026/173268 (primary, named); Research Matters 12 Dec 2026 (opened); facts as of 12 Dec 2026",
+   "body": "A new burrowing mayfly has been found in the River Cauvery, and it is the first time this group's young stage has been described in India. The Zoological Survey of India, with Thiagarajar College, netted the nymphs from sand at about eight hundred and seventy-one metres near Napoklu in Kodagu. Under the microscope they compared them with relatives from Thailand and Japan. The nymph is sixteen to eighteen millimetres long, and its jaw tusks carry thirty to thirty-seven small bumps. Three other Indian species of this genus were known only as adults. The new species, Efforon kanaggay, is named after a supporter of the team's Western Ghats fieldwork. Mayfly nymphs signal clean river water, which makes this find a good sign. The summary does not give the specimen count.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A new burrowing mayfly has",
+     "image": "pictures/sci25_12_1.jpg",
+     "credit": "Dick Belgers / Waarneming.nl via Wikimedia Commons (CC BY 3.0) • File picture (Ephoron virgo, same genus)"
+    },
+    {
+     "line": "The Zoological Survey of India,",
+     "image": "pictures/sci25_12_3.jpg",
+     "credit": "Timothy A. Gonsalves / Wikimedia Commons (CC BY-SA 4.0) • File picture (River Cauvery near Srirangapatna, Karnataka)"
+    },
+    {
+     "line": "Under the microscope they compared",
+     "image": "pictures/sci25_12_5.jpg",
+     "credit": "Pierebean / Wikimedia Commons (CC BY-SA 4.0) • File picture (Ephoron virgo, same genus, shed skin)"
+    },
+    {
+     "line": "The nymph is sixteen to",
+     "image": "pictures/sci25_12_4.jpg",
+     "credit": "Magentic Manifestations / Wikimedia Commons (CC BY-SA 4.0) • File picture (Shivanasamudra Falls on the River Cauvery)"
+    },
+    {
+     "line": "Three other Indian species of",
+     "image": "pictures/sci25_12_1.jpg",
+     "credit": "Dick Belgers / Waarneming.nl via Wikimedia Commons (CC BY 3.0) • File picture (Ephoron virgo, same genus)"
+    },
+    {
+     "line": "The new species, Efforon kanaggay,",
+     "image": "pictures/sci25_12_3.jpg",
+     "credit": "Timothy A. Gonsalves / Wikimedia Commons (CC BY-SA 4.0) • File picture (River Cauvery near Srirangapatna, Karnataka)"
+    },
+    {
+     "line": "Mayfly nymphs signal clean river",
+     "image": "pictures/sci25_12_5.jpg",
+     "credit": "Pierebean / Wikimedia Commons (CC BY-SA 4.0) • File picture (Ephoron virgo, same genus, shed skin)"
+    },
+    {
+     "line": "The summary does not give",
+     "image": "pictures/sci25_12_4.jpg",
+     "credit": "Magentic Manifestations / Wikimedia Commons (CC BY-SA 4.0) • File picture (Shivanasamudra Falls on the River Cauvery)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The nymph is sixteen to",
+     "title": "Nymph size",
+     "items": [
+      [
+       "16-18 mm",
+       "long",
+       "white"
+      ],
+      [
+       "30-37",
+       "bumps on jaw tusks",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "The Zoological Survey of India,",
+     "title": "Where it was netted",
+     "items": [
+      [
+       "871 m",
+       "Napoklu, Kodagu",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of Ephoron kanagae is open-licensed (the authors' images sit only on another outlet's page). Real pictures of the same genus (Ephoron virgo) and of the River Cauvery, all labelled file. No video exists under an open licence. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Jack Hills, Western Australia",
+   "headline": "Crystals over four billion years old hint that early Earth had moving plates and continents",
+   "headline_spoken": "Crystals over four billion years old hint that early Earth had moving plates and continents.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Zircon grains from Jack Hills, read by ion microprobe (John Valley, University of Wisconsin-Madison)",
+    "Grains record Earth's first 500 million years; about 800 million years of habitable surface proposed before the oldest accepted microfossils (3.5 billion years)",
+    "Says nothing on when life began; early subduction differed from today's"
+   ],
+   "sources_checked": "Nature 2026 vol 650 p 636, DOI 10.1038/s41586-025-10066-2 (primary, named); University of Wisconsin-Madison release via ScienceDaily 12 Dec 2026 (opened); facts as of 12 Dec 2026",
+   "body": "Tiny crystals older than four billion years suggest that the early Earth had moving plates and continents in some places, and a rigid lid in others. John Valley of the University of Wisconsin-Madison read single zircon grains from Jack Hills in Western Australia, using an ion microprobe that samples spots about a tenth of a hair's width. The grains record Earth's first five hundred million years. Valley proposes the surface may have been habitable for about eight hundred million years before the oldest accepted microfossils, at three and a half billion years. That pushes back the time when Earth could have been welcoming to life. It says nothing about when life actually began, and the way plates sank then differed from today, so the wording stays careful: may have.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Tiny crystals older than four",
+     "image": "pictures/sci25_13_1.jpg",
+     "credit": "John Valley / University of Wisconsin-Madison • File picture (Jack Hills, Western Australia)"
+    },
+    {
+     "line": "John Valley of the University",
+     "image": "pictures/sci25_13_2.jpg",
+     "credit": "Jeff Miller / University of Wisconsin-Madison"
+    },
+    {
+     "line": "The grains record Earth's first",
+     "image": "pictures/sci25_13_1.jpg",
+     "credit": "John Valley / University of Wisconsin-Madison • File picture (Jack Hills, Western Australia)"
+    },
+    {
+     "line": "Valley proposes the surface may",
+     "image": "pictures/sci25_13_2.jpg",
+     "credit": "Jeff Miller / University of Wisconsin-Madison"
+    },
+    {
+     "line": "That pushes back the time",
+     "image": "pictures/sci25_13_1.jpg",
+     "credit": "John Valley / University of Wisconsin-Madison • File picture (Jack Hills, Western Australia)"
+    },
+    {
+     "line": "It says nothing about when",
+     "image": "pictures/sci25_13_2.jpg",
+     "credit": "Jeff Miller / University of Wisconsin-Madison"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The grains record Earth's first",
+     "title": "Earth's first years recorded",
+     "items": [
+      [
+       "500 m yr",
+       "in the grains",
+       "white"
+      ],
+      [
+       "800 m yr",
+       "habitable surface",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "University of Wisconsin-Madison's own pictures: John Valley's Jack Hills photograph, Valley at the WiscSIMS ion microprobe. No video from the university (searched)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Hong Kong",
+   "headline": "Young high-risk adults who kept taking statins had fewer heart attacks and strokes in a Hong Kong study",
+   "headline_spoken": "Young high-risk adults who kept taking statins had fewer heart attacks and strokes, a Hong Kong study finds.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "19,900 adults aged 18-39, 351,994 person-trials, follow-up to December 2022 (University of Hong Kong)",
+    "'Target trial emulation' from health records; slight rise in muscle ache and weakness",
+    "Observational: cannot prove cause; talk to a doctor"
+   ],
+   "sources_checked": "Annals of Internal Medicine, DOI 10.7326/ANNALS-26-00190 (primary, named); American College of Physicians release via ScienceDaily 23 Dec 2026 (opened); facts as of 23 Dec 2026",
+   "body": "A study of young adults at high risk of heart disease found fewer heart attacks and strokes among those who kept taking statins. Researchers at the University of Hong Kong studied the health records of nineteen thousand nine hundred adults aged eighteen to thirty-nine, using a method called target trial emulation, which mimics a randomised trial from records. Over five years, those who continued the medicine had fewer heart attacks and strokes, with a slight rise in muscle ache and weakness. In all there were three hundred and fifty-one thousand, nine hundred and ninety-four person-trials, followed up to December twenty twenty-two. Because it only observes patients, it cannot prove cause, and the signal for deaths from any cause is just a trend. It puts a spotlight on risk at young ages. Anyone concerned should talk to a doctor.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A study of young adults",
+     "image": "pictures/sci25_14_1.jpg",
+     "credit": "Minghong / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Hong Kong, Li Ka Shing Faculty of Medicine)"
+    },
+    {
+     "line": "Researchers at the University of",
+     "image": "pictures/sci25_14_2.jpg",
+     "credit": "Adon3465 / Wikimedia Commons (CC BY-SA 3.0) • File picture (University of Hong Kong main building)"
+    },
+    {
+     "line": "Over five years, those who",
+     "image": "pictures/sci25_14_1_z1.jpg",
+     "credit": "Minghong / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Hong Kong, Li Ka Shing Faculty of Medicine)"
+    },
+    {
+     "line": "In all there were three",
+     "image": "pictures/sci25_14_1.jpg",
+     "credit": "Minghong / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Hong Kong, Li Ka Shing Faculty of Medicine)"
+    },
+    {
+     "line": "Because it only observes patients,",
+     "image": "pictures/sci25_14_2.jpg",
+     "credit": "Adon3465 / Wikimedia Commons (CC BY-SA 3.0) • File picture (University of Hong Kong main building)"
+    },
+    {
+     "line": "It puts a spotlight on",
+     "image": "pictures/sci25_14_1_z1.jpg",
+     "credit": "Minghong / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Hong Kong, Li Ka Shing Faculty of Medicine)"
+    },
+    {
+     "line": "Anyone concerned should talk to",
+     "image": "pictures/sci25_14_1.jpg",
+     "credit": "Minghong / Wikimedia Commons (CC BY-SA 4.0) • File picture (University of Hong Kong, Li Ka Shing Faculty of Medicine)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Adults studied",
+     "items": [
+      [
+       "19,900",
+       "adults, aged 18-39",
+       "gold"
+      ],
+      [
+       "5 years",
+       "follow-up",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The release pictures are stock and not used. Real pictures of the named University of Hong Kong (medical faculty building and main building), labelled file. No owner video on this study (searched). Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "Kanpur Dehat, Uttar Pradesh",
+   "headline": "Farm soil near old chromium dumps in Kanpur Dehat holds the metal, but could release it again",
+   "headline_spoken": "Farm soil near old chromium dumps in Kanpur Dehat holds the metal, but could release it again.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Local soil tested in bottles at different acidity, temperature and water content (IIT Delhi with University of Waterloo)",
+    "Groundwater near Rania: 40 mg/L chromium against a 0.05 mg/L limit",
+    "Ultrapure-water bottle tests; no microbes or flow yet"
+   ],
+   "sources_checked": "Earth Systems and Environment 2026, DOI 10.1007/s41748-026-01280-7 (primary, named); Research Matters 19 Dec 2026 (opened); facts as of 19 Dec 2026",
+   "body": "Farm soil near old chromium-waste dumps in Kanpur Dehat soaks up chromium, but could release it again if conditions change. Researchers at the Indian Institute of Technology Delhi and the University of Waterloo shook local soil with chromium in bottles, changing the acidity, temperature and water content. Groundwater near Rania had forty milligrams per litre of chromium, against a limit of point oh five. The soil held most chromium at P H four and least at P H eleven, and warmer water increased the uptake. So the soil is a store that could turn into a source, which guides how the legacy of decades-old industrial waste is cleaned up. The tests used ultrapure water, without microbes or flowing water, so column and tank tests come next.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Farm soil near old chromium-waste",
+     "image": "pictures/sci25_15_2.jpg",
+     "credit": "Iitduser / Wikimedia Commons (CC BY-SA 4.0) • File picture (IIT Delhi main building)"
+    },
+    {
+     "line": "Researchers at the Indian Institute",
+     "image": "pictures/sci25_15_1.jpg",
+     "credit": "Victor Vucicevich / Wikimedia Commons (CC BY-SA 3.0) • File picture (University of Waterloo)"
+    },
+    {
+     "line": "Groundwater near Rania had forty",
+     "image": "pictures/sci25_15_2.jpg",
+     "credit": "Iitduser / Wikimedia Commons (CC BY-SA 4.0) • File picture (IIT Delhi main building)"
+    },
+    {
+     "line": "The soil held most chromium",
+     "image": "pictures/sci25_15_1.jpg",
+     "credit": "Victor Vucicevich / Wikimedia Commons (CC BY-SA 3.0) • File picture (University of Waterloo)"
+    },
+    {
+     "line": "So the soil is a",
+     "image": "pictures/sci25_15_2.jpg",
+     "credit": "Iitduser / Wikimedia Commons (CC BY-SA 4.0) • File picture (IIT Delhi main building)"
+    },
+    {
+     "line": "The tests used ultrapure water,",
+     "image": "pictures/sci25_15_1.jpg",
+     "credit": "Victor Vucicevich / Wikimedia Commons (CC BY-SA 3.0) • File picture (University of Waterloo)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Groundwater near Rania had forty",
+     "title": "Chromium in groundwater near Rania",
+     "items": [
+      [
+       "40 mg/L",
+       "measured",
+       "gold"
+      ],
+      [
+       "0.05 mg/L",
+       "limit",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No credited picture of the study or the dump sites exists. Real pictures of the two named institutions (IIT Delhi, University of Waterloo), labelled file. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Klosterneuburg, Austria",
+   "headline": "An invisible film of carbon decides which of two identical grains gains electric charge",
+   "headline_spoken": "An invisible film of carbon decides which of two identical grains gains electric charge.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Quartz grains held in mid-air by sound waves, charge measured to about 500 electrons (ISTA, Austria)",
+    "Heating or plasma removed the carbon and reversed the charging order; the coat returns in about a day",
+    "Lab oxide samples; polymers follow other rules; link to origin of life is open"
+   ],
+   "sources_checked": "Nature 2026 vol 651 p 626, DOI 10.1038/s41586-025-10088-w (primary, named); ISTA release via ScienceDaily 17 Dec 2026 (opened); facts as of 17 Dec 2026",
+   "body": "Why can two identical grains still swap electric charge? A team at the Institute of Science and Technology Austria found that a thin, invisible coat of carbon decides the direction. They held single quartz grains in mid-air with sound waves, bounced them off a plate, and counted the charge, to about five hundred electrons. Heating or plasma removed the carbon and reversed the charging order. The carbon coat returns in roughly a day. This matters because static charge sparks dust explosions, and it may help planet-forming dust to clump together. These were laboratory samples of oxides, polymers follow other rules, and a link to the origin of life remains an open question.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Why can two identical grains",
+     "image": "pictures/sci25_16_1.jpg",
+     "credit": "Thomas Zauner / ISTA"
+    },
+    {
+     "line": "A team at the Institute",
+     "image": "pictures/sci25_16_v1.mp4",
+     "credit": "ISTA (YouTube) • File footage (2025, ISTA contact-charging experiments)",
+     "start": 0.0
+    },
+    {
+     "line": "They held single quartz grains",
+     "image": "pictures/sci25_16_2.jpg",
+     "credit": "ISTA • File picture (ISTA contact-charging experiment, 2025)"
+    },
+    {
+     "line": "Heating or plasma removed the",
+     "image": "pictures/sci25_16_3.jpg",
+     "credit": "ISTA • File picture (ISTA contact-charging experiment, 2025)"
+    },
+    {
+     "line": "The carbon coat returns in",
+     "image": "pictures/sci25_16_1.jpg",
+     "credit": "Thomas Zauner / ISTA"
+    },
+    {
+     "line": "This matters because static charge",
+     "image": "pictures/sci25_16_v1.mp4",
+     "credit": "ISTA (YouTube) • File footage (2025, ISTA contact-charging experiments)",
+     "start": 0.0
+    },
+    {
+     "line": "These were laboratory samples of",
+     "image": "pictures/sci25_16_2.jpg",
+     "credit": "ISTA • File picture (ISTA contact-charging experiment, 2025)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They held single quartz grains",
+     "title": "Charge measured to about",
+     "items": [
+      [
+       "~500",
+       "electrons",
+       "gold"
+      ],
+      [
+       "~1 day",
+       "carbon returns",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "ISTA's own picture of a silica particle levitated by sound in this experiment, plus ISTA pictures and channel clip of the earlier 2025 experiments by the same group (labelled file)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "AI",
+   "place": "MIT CSAIL, US",
+   "headline": "A bedroom radio sensor with AI can tell from one night's breathing if someone took an antidepressant",
+   "headline_spoken": "A bedroom radio sensor with A I can tell, from one night's breathing, if someone took an antidepressant.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "62,606 nights from 20,552 people (MIT CSAIL, Dina Katabi, Ali Mirzazadeh, with Mass General Brigham)",
+    "About 84% accurate (87% on unseen data); about 90% for SSRIs, 95% for SNRIs",
+    "Retrospective, mostly self-reported drug use; needs consent; not a diagnosis"
+   ],
+   "sources_checked": "Nature Biomedical Engineering 2026, DOI 10.1038/s41551-026-01830-4 (primary, named); MIT News 9 Dec 2026 (opened); facts as of 9 Dec 2026",
+   "body": "A radio sensor by the bedside, plus A I, can tell from one night of breathing whether someone took an antidepressant. At the computer science lab at M I T, Dina Katabi and Ali Mirzazadeh worked with Mass General Brigham. The device bounces radio waves off the sleeper, and the A I learned to read brain-activity patterns from breathing and spot drug effects. It used sixty-two thousand six hundred and six nights from twenty thousand five hundred and fifty-two people, and was about eighty-four percent accurate, eighty-seven on unseen data. For one common drug type it reached about ninety percent. It could flag missed doses without blood tests. But the study looked back at mostly self-reported drug use, is weaker for rarer drugs, needs explicit consent, and is a supporting signal, not a diagnosis.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A radio sensor by the",
+     "image": "pictures/sci25_17_1.jpg",
+     "credit": "Courtesy of the researchers / MIT News • File picture (MIT CSAIL wall-mounted breathing-sensor device, 2022)"
+    },
+    {
+     "line": "At the computer science lab",
+     "image": "pictures/sci25_17_v1.mp4",
+     "credit": "MIT Jameel Clinic (YouTube) • File footage (2020, MIT radio sensor monitoring people in a living room)",
+     "start": 0.0
+    },
+    {
+     "line": "The device bounces radio waves",
+     "image": "pictures/sci25_17_2.jpg",
+     "credit": "Photo courtesy of the MacArthur Foundation (via MIT News) • File picture (Dina Katabi in her MIT CSAIL lab)"
+    },
+    {
+     "line": "It used sixty-two thousand six",
+     "image": "pictures/sci25_17_1.jpg",
+     "credit": "Courtesy of the researchers / MIT News • File picture (MIT CSAIL wall-mounted breathing-sensor device, 2022)"
+    },
+    {
+     "line": "For one common drug type",
+     "image": "pictures/sci25_17_v1.mp4",
+     "credit": "MIT Jameel Clinic (YouTube) • File footage (2020, MIT radio sensor monitoring people in a living room)",
+     "start": 0.0
+    },
+    {
+     "line": "It could flag missed doses",
+     "image": "pictures/sci25_17_2.jpg",
+     "credit": "Photo courtesy of the MacArthur Foundation (via MIT News) • File picture (Dina Katabi in her MIT CSAIL lab)"
+    },
+    {
+     "line": "But the study looked back",
+     "image": "pictures/sci25_17_1.jpg",
+     "credit": "Courtesy of the researchers / MIT News • File picture (MIT CSAIL wall-mounted breathing-sensor device, 2022)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "It used sixty-two thousand six",
+     "title": "Nights and people studied",
+     "items": [
+      [
+       "62,606",
+       "nights",
+       "white"
+      ],
+      [
+       "20,552",
+       "people",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "It used sixty-two thousand six",
+     "title": "Accuracy",
+     "items": [
+      [
+       "84%",
+       "accuracy",
+       "gold"
+      ],
+      [
+       "87%",
+       "unseen data",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The 2026 story picture is Getty and not used. Real MIT pictures of the same type of Katabi-lab radio sensor and of Katabi in her lab, and the MIT Jameel Clinic clip of the sensor (2020, labelled file). Not a picture of this study's data."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Jwalapuram, Andhra Pradesh",
+   "headline": "Fossil insect nests in Andhra Pradesh show an open savannah more than 80,000 years ago",
+   "headline_spoken": "Fossil insect nests in Andhra Pradesh show an open, savannah-like land more than eighty thousand years ago.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "87 nest and burrow fossils: 44 termite structures, 30 dung-beetle brood balls, 13 ant chambers (Borehole Geophysics Research Laboratory, Karad; Manipal Academy)",
+    "Optical dating of the soil layer: about 83-87 thousand years, before the Toba eruption",
+    "Nest-makers inferred by comparison with African and South American fossils"
+   ],
+   "sources_checked": "Catena 2026, DOI 10.1016/j.catena.2026.110542 (primary, named); Research Matters 24 Dec 2026 (opened); facts as of 24 Dec 2026",
+   "body": "Fossil nests of termites, dung beetles and ants in Andhra Pradesh show that the land at Jwalapuram was open and savannah-like more than eighty thousand years ago. Researchers at the Borehole Geophysics Research Laboratory in Karad and the Manipal Academy of Higher Education sorted eighty-seven nest and burrow fossils by shape. They counted forty-four termite structures, thirty dung-beetle brood balls and thirteen ant chambers. Optical dating placed the soil layer at about eighty-three to eighty-seven thousand years, before the Toba eruption. That shows what landscape early humans in India saw. The nest-makers are inferred by comparison with similar fossils from Africa and South America, so the picture is a careful reconstruction.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Fossil nests of termites, dung",
+     "image": "pictures/sci25_18_1.jpg",
+     "credit": "Olga Ernst / Wikimedia Commons (CC BY-SA 4.0) • File picture (termite mound, Namibia, not Jwalapuram)"
+    },
+    {
+     "line": "Researchers at the Borehole Geophysics",
+     "image": "pictures/sci25_18_2.jpg",
+     "credit": "NASA Landsat • File picture (Lake Toba, Sumatra, from space)"
+    },
+    {
+     "line": "They counted forty-four termite structures,",
+     "image": "pictures/sci25_18_3.jpg",
+     "credit": "MrActiniuM / Wikimedia Commons (CC BY-SA 4.0) • File picture (termite mound, not Jwalapuram)"
+    },
+    {
+     "line": "Optical dating placed the soil",
+     "image": "pictures/sci25_18_1.jpg",
+     "credit": "Olga Ernst / Wikimedia Commons (CC BY-SA 4.0) • File picture (termite mound, Namibia, not Jwalapuram)"
+    },
+    {
+     "line": "That shows what landscape early",
+     "image": "pictures/sci25_18_2.jpg",
+     "credit": "NASA Landsat • File picture (Lake Toba, Sumatra, from space)"
+    },
+    {
+     "line": "The nest-makers are inferred by",
+     "image": "pictures/sci25_18_3.jpg",
+     "credit": "MrActiniuM / Wikimedia Commons (CC BY-SA 4.0) • File picture (termite mound, not Jwalapuram)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the Borehole Geophysics",
+     "title": "Fossils sorted",
+     "items": [
+      [
+       "44",
+       "termite",
+       "white"
+      ],
+      [
+       "30",
+       "dung-beetle",
+       "white"
+      ],
+      [
+       "13",
+       "ant",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the fossils or the Jwalapuram site is open-licensed and no owner video exists (all clips are other outlets'). Real termite mound pictures and the NASA Landsat picture of Lake Toba, each labelled file and saying it is not the site. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Tokyo, Japan",
+   "headline": "A compound from aged garlic made old mice stronger, but a human benefit is not shown",
+   "headline_spoken": "A compound from aged garlic made old mice stronger, but a human benefit is not shown.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Compound S1PC switches on fat tissue to release vesicles carrying eNAMPT to the hypothalamus (Institute for Research on Productive Aging, Tokyo, with Wakunaga Pharmaceutical)",
+    "A human check found circulating eNAMPT rose, mainly in people with more body fat",
+    "Mouse and cell work; human muscle benefit not shown"
+   ],
+   "sources_checked": "Cell Metabolism 2026, DOI 10.1016/j.cmet.2026.04.006 (primary, named); ScienceDaily summary 18 Dec 2026 (opened); facts as of 18 Dec 2026",
+   "body": "A compound from aged garlic extract made old mice stronger and less frail. The Institute for Research on Productive Aging in Tokyo, with Wakunaga Pharmaceutical, studied the compound S one P C. It switches on fat tissue to release tiny vesicles that carry a signal protein, E N A M P T, to the hypothalamus in the brain, which boosts nerve drive to muscle. A check in people found that circulating E N A M P T rose, mainly in those with more body fat. It is a lead for understanding age-related muscle weakness. But this is mouse and cell work, a human muscle benefit is not shown, and it does not mean that eating garlic prevents ageing.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A compound from aged garlic",
+     "image": "pictures/sci25_19_1.jpg",
+     "credit": "Mokkie / Wikimedia Commons (CC BY-SA 4.0) • File picture (black garlic, aged garlic)"
+    },
+    {
+     "line": "The Institute for Research on",
+     "image": "pictures/sci25_19_3.jpg",
+     "credit": "Understanding Animal Research / Wikimedia Commons (CC BY-SA 4.0) • File picture (laboratory mouse)"
+    },
+    {
+     "line": "It switches on fat tissue",
+     "image": "pictures/sci25_19_2.jpg",
+     "credit": "Naga / Wikimedia Commons (CC BY-SA 4.0) • File picture (black garlic, aged garlic)"
+    },
+    {
+     "line": "A check in people found",
+     "image": "pictures/sci25_19_1.jpg",
+     "credit": "Mokkie / Wikimedia Commons (CC BY-SA 4.0) • File picture (black garlic, aged garlic)"
+    },
+    {
+     "line": "It is a lead for",
+     "image": "pictures/sci25_19_3.jpg",
+     "credit": "Understanding Animal Research / Wikimedia Commons (CC BY-SA 4.0) • File picture (laboratory mouse)"
+    },
+    {
+     "line": "But this is mouse and",
+     "image": "pictures/sci25_19_2.jpg",
+     "credit": "Naga / Wikimedia Commons (CC BY-SA 4.0) • File picture (black garlic, aged garlic)"
+    }
+   ],
+   "strips": [],
+   "visual_check": "No lab or institute picture and no clip of this study exists (the company clips are cartoon slides and stock-like footage, rejected). Real pictures of aged garlic and a laboratory mouse, each labelled file. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Sikkim and Mizoram",
+   "headline": "Two new trap-jaw ant species named from Sikkim and Mizoram, and one more recorded for India",
+   "headline_spoken": "Two new trap-jaw ant species named from Sikkim and Mizoram, and one more recorded for India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Anochetus mizoramensis (up to 8 mm) and A. edentulus (smooth, tooth-free inner jaw edges); A. risii new for India",
+    "Hand collection and buried pitfall traps, then ultra-macro photos (Punjabi University Patiala, Himachal Pradesh University, Nagaland University)",
+    "Specimen counts not given; DNA barcoding and deeper surveys needed"
+   ],
+   "sources_checked": "European Journal of Taxonomy 1126, DOI 10.5852/ejt.2026.1126.3361 (primary, named, open access); Research Matters 15 Dec 2026 (opened); facts as of 15 Dec 2026",
+   "body": "Scientists have named two new trap-jaw ant species from Sikkim and Mizoram, and recorded a third for India for the first time. Teams from Punjabi University Patiala, Himachal Pradesh University and Nagaland University collected ants by hand and in buried pitfall traps, then compared jaws and body traits in ultra-macro photographs. Anokeetus mizoramensis grows up to eight millimetres. Anokeetus edentulus is named for the smooth, tooth-free inner edges of its jaws. A third, Anokeetus risii, is new to India. It shows how much of the forest life of the North-East is still unnamed. Specimen counts are not given in the summary, and DNA barcoding and deeper surveys are still needed.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Scientists have named two new",
+     "image": "pictures/sci25_20_1.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    },
+    {
+     "line": "Teams from Punjabi University Patiala,",
+     "image": "pictures/sci25_20_2.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    },
+    {
+     "line": "Anokeetus mizoramensis grows up to",
+     "image": "pictures/sci25_20_3.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    },
+    {
+     "line": "Anokeetus edentulus is named for",
+     "image": "pictures/sci25_20_4.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0) • Map (from the paper)"
+    },
+    {
+     "line": "A third, Anokeetus risii, is",
+     "image": "pictures/sci25_20_1.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    },
+    {
+     "line": "It shows how much of",
+     "image": "pictures/sci25_20_2.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    },
+    {
+     "line": "Specimen counts are not given",
+     "image": "pictures/sci25_20_3.jpg",
+     "credit": "Kapoor R., Bharti H. et al. / European Journal of Taxonomy (CC BY 4.0)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Anokeetus mizoramensis grows up to",
+     "title": "Anochetus mizoramensis",
+     "items": [
+      [
+       "8 mm",
+       "up to",
+       "gold"
+      ],
+      [
+       "3",
+       "species: 2 new, 1 new for India",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The paper's own open-access (CC BY 4.0) figures: live photo and holotype photographs of these exact ants and the collection map. No video exists."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Rousset, France",
+   "headline": "Two baboons out of 22 kept choosing harder puzzles even when easy ones paid the same food",
+   "headline_spoken": "Two baboons out of twenty-two kept choosing harder puzzles, even when easy ones paid the same food.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "22 baboons, touchscreen symbol tasks with 0-3 wrong symbols, about 1,500 trials each (PSL University, CNRS primate station)",
+    "Most picked the easiest task about two-thirds of the time; two animals did not",
+    "Small captive group; human comparisons premature"
+   ],
+   "sources_checked": "PLOS One 2026, DOI 10.1371/journal.pone.0362752 (primary, named, open access); ScienceDaily summary 22 Dec 2026 (opened); facts as of 22 Dec 2026",
+   "body": "Two baboons out of twenty-two kept choosing harder puzzles even when easy ones paid the same food. Researchers at Paris Sciences et Lettres University and the C N R S primate station in France let the baboons pick freely on touchscreens, with zero to three wrong symbols in each task. Each animal made about fifteen hundred trials, and a model analysed the choices. Most animals picked the easiest task about two-thirds of the time, but two, called Mako and Lome, did not. It hints at curiosity, learning for learning's sake. The group is small and captive, the study cannot show that the animals track their own progress, and comparisons with humans would be premature.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Two baboons out of twenty-two",
+     "image": "pictures/sci25_21_1.jpg",
+     "credit": "Joselodos / Wikimedia Commons (CC0) • File picture (Guinea baboon)"
+    },
+    {
+     "line": "Researchers at Paris Sciences et",
+     "image": "pictures/sci25_21_3.jpg",
+     "credit": "PLOS One / Baudouin et al. (CC BY 4.0) • Schematic (task design, from the paper)"
+    },
+    {
+     "line": "Each animal made about fifteen",
+     "image": "pictures/sci25_21_2.jpg",
+     "credit": "Dr. Jamfish / Wikimedia Commons (CC BY-SA 4.0) • File picture (Guinea baboons, zoo)"
+    },
+    {
+     "line": "Most animals picked the easiest",
+     "image": "pictures/sci25_21_1.jpg",
+     "credit": "Joselodos / Wikimedia Commons (CC0) • File picture (Guinea baboon)"
+    },
+    {
+     "line": "It hints at curiosity, learning",
+     "image": "pictures/sci25_21_3.jpg",
+     "credit": "PLOS One / Baudouin et al. (CC BY 4.0) • Schematic (task design, from the paper)"
+    },
+    {
+     "line": "The group is small and",
+     "image": "pictures/sci25_21_2.jpg",
+     "credit": "Dr. Jamfish / Wikimedia Commons (CC BY-SA 4.0) • File picture (Guinea baboons, zoo)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Two baboons out of twenty-two",
+     "title": "Baboons in the test",
+     "items": [
+      [
+       "22",
+       "baboons",
+       "white"
+      ],
+      [
+       "2",
+       "kept choosing harder",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The paper's own CC BY task schematic and real Guinea baboon pictures (labelled file; the animals studied are in Rousset). The only CNRS clip shows wild baboons in Namibia with a media watermark and is not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "New Delhi",
+   "headline": "How a vitamin B12 diet helps worms live longer, found by a Delhi lab",
+   "headline_spoken": "How a vitamin B twelve diet helps worms live longer, found by a Delhi lab.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "B12-dependent enzymes raise succinate, which makes mitochondria split and be recycled (Arnab Mukhopadhyay's lab, Simran Motwani, BRIC-National Institute of Immunology)",
+    "Longer lifespan and stronger stress resistance in C. elegans worms",
+    "Worms only; therapy ideas are speculative"
+   ],
+   "sources_checked": "Nature Communications 2026, DOI 10.1038/s41467-026-77722-7 (primary, named); IndiaBioscience 7 Dec 2026 (opened); facts as of 7 Dec 2026",
+   "body": "How does a bacterial diet rich in vitamin B twelve help worms live longer? Arnab Mukhopadhyay's lab at the National Institute of Immunology in New Delhi, with first author Simran Motwani, found that B twelve dependent enzymes raise a molecule called succinate. That makes the cell's power plants, the mitochondria, split and be recycled, a process called mitophagy, which keeps the cell fit. The worms lived longer and handled stress better. The work reveals how food signals from gut microbes reach the mitochondria. It was done only in a tiny roundworm, no lifespan numbers appear in the summary, and any idea of a therapy for people is speculative.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "How does a bacterial diet",
+     "image": "pictures/sci25_22_1.jpg",
+     "credit": "Golnur / Wikimedia Commons (CC BY-SA 4.0) • File picture (C. elegans, fluorescence microscope)"
+    },
+    {
+     "line": "Arnab Mukhopadhyay's lab at the",
+     "image": "pictures/sci25_22_2.jpg",
+     "credit": "Jan Polednak / Wikimedia Commons (CC BY-SA 3.0) • File picture (C. elegans, stained)"
+    },
+    {
+     "line": "That makes the cell's power",
+     "image": "pictures/sci25_22_3.jpg",
+     "credit": "Woodruff, Knauss, Maugel, Haag / Wikimedia Commons (CC BY 4.0) • File picture (C. elegans, electron micrograph)"
+    },
+    {
+     "line": "The worms lived longer and",
+     "image": "pictures/sci25_22_1.jpg",
+     "credit": "Golnur / Wikimedia Commons (CC BY-SA 4.0) • File picture (C. elegans, fluorescence microscope)"
+    },
+    {
+     "line": "The work reveals how food",
+     "image": "pictures/sci25_22_2.jpg",
+     "credit": "Jan Polednak / Wikimedia Commons (CC BY-SA 3.0) • File picture (C. elegans, stained)"
+    },
+    {
+     "line": "It was done only in",
+     "image": "pictures/sci25_22_3.jpg",
+     "credit": "Woodruff, Knauss, Maugel, Haag / Wikimedia Commons (CC BY 4.0) • File picture (C. elegans, electron micrograph)"
+    }
+   ],
+   "strips": [],
+   "visual_check": "No picture of the NII lab or its results is open (the paper is CC BY-NC-ND, NII's channel has only staff photos). Real C. elegans microscope pictures, each labelled file. Weak spot, stated."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Udzungwa Mountains, Tanzania",
+   "headline": "A new magenta orchid found in the spray of waterfalls in Tanzania's Udzungwa Mountains",
+   "headline_spoken": "A new magenta orchid found in the spray of waterfalls in Tanzania's Udzungwa Mountains.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Cynorkis ronchiniana grows in waterfall spray zones at 900-1,500 m in two valleys",
+    "About 1,000 plants in a few isolated patches",
+    "A 10,000-hectare rewilding corridor has had over 5 million trees planted; no formal IUCN status yet"
+   ],
+   "sources_checked": "Phytotaxa 789(3):283-291, DOI 10.11646/phytotaxa.789.3.7 (primary, named); Mongabay 24 Dec 2026 (opened); facts as of 24 Dec 2026",
+   "body": "Botanists have described a new magenta orchid in Tanzania's Udzungwa Mountains. Named Sinorkis ronkineeana, it grows in the spray zone of waterfalls, between nine hundred and fifteen hundred metres, in two valleys. Only about one thousand plants are known, in a few isolated patches. The find sits near a ten-thousand-hectare rewilding corridor where more than five million trees have been planted, which shows what regrown forest can protect. The orchid has no formal conservation status yet, and its safety depends on that project continuing. The paper's authors are Bianchi, Orsenigo, Prehsler, Mollel and Robinson.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Botanists have described a new",
+     "image": "pictures/sci25_23_1.jpg",
+     "credit": "Marc Veraart / Wikimedia Commons (CC BY 2.0) • File picture (Udzungwa Mountains, Tanzania)"
+    },
+    {
+     "line": "Named Sinorkis ronkineeana, it grows",
+     "image": "pictures/sci25_23_2.jpg",
+     "credit": "Remih / Wikimedia Commons (CC BY-SA 4.0) • File picture (a related Cynorkis orchid, Madagascar)"
+    },
+    {
+     "line": "Only about one thousand plants",
+     "image": "pictures/sci25_23_3.jpg",
+     "credit": "Josefito123 / Wikimedia Commons (CC BY 4.0) • File picture (Udzungwa Scarp Forest, Tanzania)"
+    },
+    {
+     "line": "The find sits near a",
+     "image": "pictures/sci25_23_1.jpg",
+     "credit": "Marc Veraart / Wikimedia Commons (CC BY 2.0) • File picture (Udzungwa Mountains, Tanzania)"
+    },
+    {
+     "line": "The orchid has no formal",
+     "image": "pictures/sci25_23_2.jpg",
+     "credit": "Remih / Wikimedia Commons (CC BY-SA 4.0) • File picture (a related Cynorkis orchid, Madagascar)"
+    },
+    {
+     "line": "The paper's authors are Bianchi,",
+     "image": "pictures/sci25_23_3.jpg",
+     "credit": "Josefito123 / Wikimedia Commons (CC BY 4.0) • File picture (Udzungwa Scarp Forest, Tanzania)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Only about one thousand plants",
+     "title": "Plants known",
+     "items": [
+      [
+       "~1,000",
+       "plants",
+       "gold"
+      ],
+      [
+       "5 m+",
+       "trees planted nearby",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No open picture of the orchid itself (the paper is not open, the news cover picture is uncredited). A real picture of a related Cynorkis orchid and real Udzungwa landscape pictures, labelled file and saying what they are."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Samburu, Kenya",
+   "headline": "An orphaned elephant calf, four months old, is reunited with her own family, who then rescue her",
+   "headline_spoken": "An orphaned elephant calf, four months old, is reunited with her own family, who then rescue her.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Researchers searched about 40 elephant families to find which had lost a calf, then confirmed the match with the family's greeting calls (Colorado State University, Save the Elephants)",
+    "Aunts Adelaide and Markle took over her care",
+    "30 years of local records; a news summary, no measured results; the mother's death is thought natural but unconfirmed"
+   ],
+   "sources_checked": "Colorado State University release via ScienceDaily 12 Dec 2026 (primary, opened); Save the Elephants (named, not opened); facts as of 12 Dec 2026",
+   "body": "A four-month-old orphaned elephant calf was returned to her own family, and the family then rescued her. At Samburu in Kenya, researchers led by George Wittemyer of Colorado State University, with Save the Elephants, searched the reserve to find which of its roughly forty families had lost a calf. They used the family's greeting calls to confirm the match, and aunts Adelaide and Markle took over her care. The work draws on thirty years of local records and a four-and-a-half-year project with G P S collars. It shows the strength of elephant family bonds and a careful way to help. This is a summary without measured results, and the mother's death is thought natural but is not confirmed.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A four-month-old orphaned elephant calf",
+     "image": "pictures/sci25_24_v1.mp4",
+     "credit": "Save the Elephants (YouTube) • File footage (earlier calf-reunion clip)",
+     "start": 0.0
+    },
+    {
+     "line": "At Samburu in Kenya, researchers",
+     "image": "pictures/sci25_24_1.jpg",
+     "credit": "Panegyrics of Granovetter / Wikimedia Commons (CC BY-SA 2.0) • File picture (African elephant, Samburu National Reserve)"
+    },
+    {
+     "line": "They used the family's greeting",
+     "image": "pictures/sci25_24_2.jpg",
+     "credit": "Panegyrics of Granovetter / Wikimedia Commons (CC BY-SA 2.0) • File picture (African elephants, Samburu National Reserve)"
+    },
+    {
+     "line": "The work draws on thirty",
+     "image": "pictures/sci25_24_3.jpg",
+     "credit": "Panegyrics of Granovetter / Wikimedia Commons (CC BY-SA 2.0) • File picture (African elephants, Samburu National Reserve)"
+    },
+    {
+     "line": "It shows the strength of",
+     "image": "pictures/sci25_24_v1.mp4",
+     "credit": "Save the Elephants (YouTube) • File footage (earlier calf-reunion clip)",
+     "start": 0.0
+    },
+    {
+     "line": "This is a summary without",
+     "image": "pictures/sci25_24_1.jpg",
+     "credit": "Panegyrics of Granovetter / Wikimedia Commons (CC BY-SA 2.0) • File picture (African elephant, Samburu National Reserve)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The work draws on thirty",
+     "title": "Local records",
+     "items": [
+      [
+       "30 years",
+       "of records",
+       "white"
+      ],
+      [
+       "~40",
+       "elephant families",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Save the Elephants' own earlier calf-reunion clip (labelled file footage, not the 2026 calf) and real elephant pictures from Samburu National Reserve (labelled file). Nothing from the 2026 event is public."
+  }
+ ]
+}

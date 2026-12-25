@@ -456,3 +456,12 @@ if __name__ == "__main__":  # voice samples for comparison
             try: asyncio.run(edge_tts.Communicate(normalize(sample), v, rate=r, pitch=PITCH).save(out))
             except Exception as e: print("edge fail", e); continue
             print("wrote", out)
+
+# science 25 Dec 2026 (spoken forms)
+PRON += [
+    (r"\bMukhopadhyay\b", "Mook-oh-pad-hyay"), (r"\bMotwani\b", "Moat-wah-nee"), (r"\bCelada\b", "Seh-lah-dah"), (r"\bNapoklu\b", "Naa-pok-loo"),
+    (r"\bKodagu\b", "Ko-da-goo"), (r"\bJwalapuram\b", "Jwaa-laa-pu-ram"), (r"\bSamvidha\b", "Sum-vid-hah"), (r"\bNicolau\b", "Nick-oh-low"),
+    (r"\bUdzungwa\b", "Oo-zoong-wah"), (r"\bWittemyer\b", "Whit-eh-my-er"), (r"\bHerlev\b", "Hair-lev"), (r"\bOlsen\b", "Ole-sen"),
+    (r"\bagarose\b", "ag-uh-rose"), (r"\bzircons?\b", "zur-con"), (r"\bGeminiSouth\b", "Gemini South"), (r"\bsymbionts?\b", "sim-bee-onts"),
+    (r"\bBharti\b", "Bar-tee"), (r"\bMako\b", "Mah-ko"), (r"\bLome\b", "Lo-may"), (r"\bHorace\b", "Horace"),
+]
