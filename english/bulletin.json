@@ -18,7 +18,7 @@
     "Up to five independent directors on bank boards",
     "Bill sent to Standing Committee on Finance"
    ],
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "New Delhi",
    "headline": "Bill to let foreigners own 49% of state-run banks",
@@ -153,12 +153,70 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Karnataka, Andhra Pradesh, Telangana, Rajasthan, Maharashtra",
+   "icon": "pin",
+   "headline": "Drought-hit villages in five states get 175 days of work",
+   "headline_spoken": "Rural families in drought-hit areas of five states will now get one hundred and seventy-five days of guaranteed work.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-vbgramg-175-days-drought-five-states",
+   "scope": "common",
+   "sources_checked": "Ministry of Rural Development (X) posts 2136117638656897276 and 2136119249949315356, 24 Dec 2026 (approval of 50 extra days, 125 + 50); News On AIR 24 Dec 18:55 'Drought-affected areas of five states get additional 50 days of guaranteed employment under VB-G RAM G'; The Hindu 24 Dec; Indian Express 25 Dec; Business Standard 24 Dec (Karnataka, AP, Rajasthan, Telangana, Maharashtra)",
+   "body": "Rural families hit by drought in five states will get more paid work this year. The Ministry of Rural Development has approved fifty extra days of guaranteed work under the Viksit Bharat G RAM G scheme, on top of the usual one hundred and twenty-five days. The extra days cover the notified drought-affected areas of Karnataka, Andhra Pradesh, Telangana, Rajasthan and Maharashtra. Each household there can now get up to one hundred and seventy-five days of unskilled wage work in this financial year. The ministry says the work will also build water and village assets, and that about six crore workers have found work since the scheme began.",
+   "image_query": "indian village workers digging pond",
+   "image_queries": [
+    "indian village workers digging pond",
+    "indian rural women work site"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Rural families hit by drought",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/mord_vbgramg_rural_workers_file.mp4",
+     "credit": "Ministry of Rural Development (X) • File video",
+     "start": 2
+    },
+    {
+     "line": "The Ministry of Rural Development has approved",
+     "image": "https://pbs.twimg.com/media/HaT__Q2aYAARmDU?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X)",
+     "textimg": true
+    },
+    {
+     "line": "The extra days cover",
+     "card": {
+      "label": "DROUGHT RELIEF",
+      "title": "Five states, 50 extra days",
+      "sub": "Karnataka, Andhra Pradesh, Telangana, Rajasthan, Maharashtra",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Each household there",
+     "image": "https://pbs.twimg.com/media/HaSIi3ubIAAqNMI?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X) • File photo"
+    },
+    {
+     "line": "The ministry says the work",
+     "image": "https://pbs.twimg.com/media/HaSIj6la4AAigOR?format=jpg&name=large",
+     "credit": "Ministry of Rural Development (X) • File photo"
+    }
+   ],
+   "visual_check": "1 MoRD (X) VB-G RAM G film (26 Aug 2026), from 2 s: villagers at a rural work site digging, own sound - on the opening line about rural families\n2 MoRD (X) 24 Dec poster: drought areas of the five states, 175 days (textimg) on the approval line\n3 VNN card: the five states\n4 MoRD (X) 24 Dec photo: women workers digging at a VB-G RAM G water work site\n5 MoRD (X) 24 Dec photo: workers levelling soil at the same site, for the assets/six crore workers line",
+   "no_official": "Video: @MoRD_GoI and @ChouhanShivraj X timelines (filter:videos since 15 Dec) checked 25 Dec 07:30 IST - no video of the 24 Dec drought decision; MoRD's own scheme film used as file video"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "icon": "pin",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "New Delhi",
    "headline": "Election Commission strikes over 800 parties off its list",
@@ -224,7 +282,7 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
+   "scope": "common",
    "place_query": "Kolkata howrah bridge",
    "place": "Kolkata, West Bengal",
    "headline": "First World Girmitiya Games launched in Kolkata",
@@ -288,7 +346,7 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
+   "scope": "common",
    "place_query": "India Gate Delhi fog",
    "place": "New Delhi",
    "headline": "Dense fog grounds flights as north India shivers",
@@ -355,7 +413,7 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "New Delhi",
    "headline": "India celebrates Christmas, President calls for service",
@@ -427,7 +485,7 @@
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "scope": "own",
+   "scope": "common",
    "place_query": "",
    "place": "New Delhi",
    "headline": "Good Governance Day marks Vajpayee's birth anniversary",
@@ -501,7 +559,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-ukraine-truce-holds-no-extension",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "Al Jazeera 24 Dec (Russia-Ukraine begin Christmas ceasefire; Peskov: no talk of extension; Russian MoD violation list); LBC 24 Dec 19:10 (Putin: generally observed, minor violations; Russia 346 / Ukraine 100+ violations; allies want ceasefire to 8 Jan); AFP via Courthouse News 24 Dec; @ZelenskyyUa X posts 24 Dec 12:14 UTC and 15:01 UTC (video)",
    "body": "A short Christmas truce between Russia and Ukraine has largely held through its first day, after one of the heaviest Russian attacks of the year. President Volodymyr Zelensky said no Russian missile strikes, aerial bombs or mass drone attacks were recorded, though front-line areas still saw drone strikes and shelling. Moscow said the truce was generally being observed, with only minor violations. Both sides accuse each other of breaches, with Russia counting three hundred and forty-six and Ukraine more than a hundred. Ukraine and its European allies want a full ceasefire until the eighth of January, but the Kremlin says there has been no talk of extending it.",
    "image_query": "ukraine christmas candles church",
@@ -575,7 +633,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-trump-offshoring-white-collar-memo",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "whitehouse.gov fact sheet 24 Dec 2026 (Protects American Workers from the Corporate Offshoring of White-Collar Jobs); Reuters via Yahoo/Investing.com 24 Dec (memo, 45-day assessment, 90-day recommendations, federal contractors); ANI 24 Dec; @USDOL and @WhiteHouse X posts 24 Dec",
    "body": "US President Donald Trump has signed a memorandum targeting the offshoring of white-collar jobs by American companies. His economic advisers, with the Labour and Commerce departments, must study which industries and jobs are moving abroad and what it costs American workers. A second review will look at whether federal contractors can be discouraged or barred from sending such work overseas. The White House named Microsoft and Kroger, and pointed to about eighteen hundred overseas capability centres run by American firms. The study is due in forty-five days, and the move is being watched closely in India, home to many such centres.",
    "image_query": "office workers computers call centre",
@@ -645,7 +703,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-trump-signs-farm-bill",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "@WhiteHouse X video 24 Dec 21:07 UTC ('The 2026 Farm Bill is law'); @USDA X post 24 Dec (POTUS signed five-year Farm Bill); CBS News 22 Dec (signing planned Wednesday at Mar-a-Lago; ~$1.4 trillion over 10 years, nutrition 72%, year-round E15, Rollins quote); Euronews bulletin 24 Dec (Trump signs five-year farm bill)",
    "body": "President Donald Trump has signed a five-year farm bill into law, at his Mar-a-Lago club in Florida on Christmas Eve. The law sets a safety net for farmers against steep falls in crop prices, along with loans and rural development support. Its programmes are expected to cost nearly one point four trillion dollars over ten years, with food aid for poor families making up about seventy-two percent. It also allows year-round sale of petrol blended with fifteen percent ethanol across the country. Agriculture Secretary Brooke Rollins said the law will help propel rural America forward.",
    "image_query": "american farmer tractor field",
@@ -717,7 +775,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-jaishankar-visa-access-rajya-sabha",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "ANI 24 Dec 13:51 IST (Jaishankar says India constantly engages US, UK on visa access); The Tribune 24 Dec (Question Hour, no MMPA with US, legal limits on income for parents); Business Today 24 Dec 21:25 IST (34 MMPAs with 30 countries, UK YPS 3,000 a year); Sansad TV YouTube 'Question Hour | 24 December, 2026'",
    "body": "India has no migration and mobility agreement with the United States, External Affairs Minister Jaishankar told the Rajya Sabha. He said America issues student and work visas on its own terms, and that its rule changes over the last two years have affected visa numbers. Fair visa access for Indian students and professionals is a constant issue in talks with America and Britain. India has thirty-four such agreements with thirty countries and regions, including one with Britain that offers three thousand young professional visas a year. Jaishankar added that the government has no legal power to direct Indians abroad to set aside income for their parents.",
    "image_query": "indian students visa office queue",
@@ -791,7 +849,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-india-qatar-prisoner-transfer-pact",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "@MEAIndia X post 24 Dec 13:28 UTC (instruments of ratification exchanged, in force today); DD India 24 Dec (exchange in presence of Secretary Sripriya Ranganathan; about 8.3 lakh Indians in Qatar); ANI 24 Dec 23:10 IST; IANS/Asianet Newsable 24 Dec",
    "body": "Indians serving prison sentences in Qatar can now ask to complete the rest of their term in India. The two countries exchanged the ratification papers of their agreement on the transfer of sentenced persons in New Delhi, and it came into force the same day. The External Affairs Ministry said the pact, subject to certain conditions, will let prisoners be closer to their families and help them rebuild their lives. About eight lakh thirty thousand Indians live and work in Qatar. The ministry said the welfare of Indians abroad remains a high priority for the government.",
    "image_query": "indian families airport arrival",
@@ -855,38 +913,48 @@
    "tag": "INTERNATIONAL",
    "place": "Vatican City",
    "icon": "globe",
-   "headline": "Pope Leo leads Christmas Mass, Urbi et Orbi blessing today",
-   "headline_spoken": "Pope Leo the Fourteenth has celebrated Christmas night Mass, and gives his Urbi et Orbi blessing today.",
+   "headline": "Pope Leo calls for unity, Urbi et Orbi blessing today",
+   "headline_spoken": "Pope Leo the Fourteenth has called for unity in a complicated world, and gives his Urbi et Orbi blessing today.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-pope-leo-christmas-urbi-et-orbi",
-   "scope": "own",
-   "sources_checked": "Vatican News (24 Nov 2026 schedule: night Mass 24 Dec 10 pm, Christmas Day Mass 10 am, Urbi et Orbi noon); Vatican News YouTube live 'Santa Messa della Notte di Natale 24 dicembre 2026 - Papa Leone XIV'; The Catholic Sun 30 Nov 2026 (Christmas liturgy schedule); @Pontifex X 20 Dec (welcomed cessation of hostilities)",
-   "body": "Pope Leo the Fourteenth has celebrated Christmas night Mass in Saint Peter's Basilica, the second Christmas of his papacy. Today he returns to the basilica for the Christmas Day Mass. At noon Rome time, half past four in the evening in India, he will give the traditional Urbi et Orbi message and blessing, to the city and to the world. The message is closely followed for the Pope's appeals on wars and suffering around the globe. Earlier this week, he welcomed the announced pause in fighting between Russia and Ukraine for the holidays.",
+   "scope": "common",
+   "sources_checked": "Vatican News (24 Nov 2026 schedule: night Mass 24 Dec 10 pm, Christmas Day Mass 10 am, Urbi et Orbi noon); Vatican News YouTube live 'Santa Messa della Notte di Natale 24 dicembre 2026 - Papa Leone XIV'; The Catholic Sun 30 Nov 2026 (Christmas liturgy schedule); @Pontifex X 20 Dec (welcomed cessation of hostilities); Christmas Eve homily: The Straits Times / BreakingNews.ie 25 Dec ('appeals for unity in complicated world', compares tensions to the 1960s), Firstpost 25 Dec ('You are all brothers', about 6,000 worshippers), OSV News 25 Dec",
+   "body": "Pope Leo the Fourteenth has called for unity in what he described as a complicated world. At Christmas night Mass in Saint Peter's Basilica, before about six thousand worshippers, he urged charity, humility and giving of oneself, and reminded people that they are all brothers and sisters. He compared today's tensions with those of the nineteen sixties, recalling a Christmas message from that time. At noon Rome time, half past four in the evening in India, he will give the traditional Urbi et Orbi message and blessing, to the city and to the world. Earlier this week, he welcomed the announced pause in fighting between Russia and Ukraine for the holidays.",
    "image_query": "st peters basilica vatican night",
    "image_queries": [
     "st peters basilica vatican night",
     "christmas mass church candles"
    ],
    "place_query": "Vatican St Peter's Square",
-   "visual_check": "1 Vatican News YouTube frame of the 24 Dec Christmas night Mass broadcast (textimg: its own title band)\n2 Vatican News file video (23 Dec audience): Pope Leo on screen for the Christmas Day Mass line\n3 VNN card: Urbi et Orbi time\n4 Vatican News file photo of Pope Leo (23 Dec)\n5 VNN card: his welcome of the holiday pause",
+   "visual_check": "1 Vatican News YouTube frame of the 24 Dec Christmas night Mass broadcast (textimg) on the opening line\n2 Vatican News file video (23 Dec audience): Pope Leo on screen for the night Mass line\n3 VNN card: call for unity\n4 VNN card: Urbi et Orbi time\n5 VNN card: his welcome of the holiday pause",
    "shots": [
     {
-     "line": "Pope Leo the Fourteenth has celebrated",
+     "line": "Pope Leo the Fourteenth has called",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/vatican_christmas_night_mass_24dec_thumb.jpg",
      "credit": "Vatican News (YouTube)",
      "textimg": true
     },
     {
-     "line": "Today he returns",
+     "line": "At Christmas night Mass",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/vatican_pope_leo_audience_23dec.mp4",
      "credit": "Vatican News (YouTube) • File video",
      "start": 0,
      "shows": [
       "Pope Leo XIV"
      ]
+    },
+    {
+     "line": "He compared today's tensions",
+     "card": {
+      "label": "CHRISTMAS NIGHT",
+      "title": "A call for unity",
+      "sub": "Charity and humility, all brothers and sisters",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "At noon Rome time",
@@ -897,14 +965,6 @@
       "facts": []
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "The message is closely followed",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/vatican_pope_leo_audience_23dec.jpg",
-     "credit": "Vatican News • File photo",
-     "shows": [
-      "Pope Leo XIV"
-     ]
     },
     {
      "line": "Earlier this week",
@@ -934,7 +994,7 @@
     "Rupee weakens 21 paise to 93.00 per dollar"
    ],
    "topic_id": "2026-12-25-sensex-786-christmas-eve-fall",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "newsdrum.in 'Christmas Eve sell-off erases Wednesday's gains, Sensex tumbles 786 points' (24 Dec 2026), multibagg.ai market pulse 'BSE Sensex drops 786 points as Nifty falls 0.96% on rate fears' (24 Dec 2026), kotakneo Closing Bell 24 Dec 2026 headline, rupee: freepresskashmir.news 24 Dec 2026 'rupee closes at 93' + khanlist 'Rupee falls 21 paise to close at 93.00' (PTI)",
    "body": "Indian shares fell sharply on Christmas Eve, wiping out the previous day's gains. The Sensex lost seven hundred and eighty-six points to close at eighty-two thousand, one hundred and seventy-nine, while the Nifty fifty slipped two hundred and forty-six points to twenty-five thousand, two hundred and eighty. Technology stocks led the fall, with Tech Mahindra, Wipro, HCL Technologies and Infosys all down about two to three and a half percent. Traders worried that stubborn inflation in America could push its central bank to raise interest rates again. The rupee also weakened twenty-one paise to close at ninety-three to the dollar. Markets are shut today for Christmas and reopen on Monday.",
    "image_query": "mumbai stock exchange building",
@@ -1019,7 +1079,7 @@
     "Person-to-person UPI transfers stay free"
    ],
    "topic_id": "2026-12-25-upi-mdr-deferred",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "ANI via The Tribune 'Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred' (24 Dec 2026); nationpress.com 'UPI MDR framework deferred, no new rollout date: Centre' (23-24 Dec 2026); India TV business 24 Dec 2026 (headline)",
    "body": "Paying a shop by UPI will stay free for now. The Finance Ministry told the Rajya Sabha that a planned merchant fee on bigger UPI payments has been deferred, and no new date has been fixed. The plan would have charged large merchants zero point four percent on payments above two thousand rupees, capped at three hundred rupees, and a flat five rupees for railway, telecom, insurance and fuel payments. Person-to-person transfers and small merchants were always meant to stay free. Shares of payment companies such as MobiKwik, Paytm and Pine Labs fell up to five percent after the news.",
    "image_query": "indian customer upi payment phone",
@@ -1153,7 +1213,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-ishan-kishan-back-spasm",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "IANS via ianslive.in '2nd T20I: Injured Ishan Kishan not to field against Sri Lanka; Prabhsimran keeps wickets' (24 Dec 2026 21:35); nationpress.com 'Ishan Kishan back spasm after record 82 vs SL in Cuttack T20I' (24 Dec 2026); BCCI X post quoted in both; fixture: Al Jazeera schedule 21 Dec 2026 (3rd T20I Pune, Sun 27 Dec)",
    "body": "India's top scorer in Cuttack is now an injury worry. Ishan Kishan hurt his back while making eighty-two off fifty-four balls in the second T20 International against Sri Lanka, and did not field in the second innings. Prabhsimran Singh took the gloves in his place, and the board said its medical team is watching his progress. Kishan's innings took him to one thousand three hundred and forty-three T20 International runs this year, the most by a batter from a full-member nation in a calendar year. India lead the series two-nil, and the final match is in Pune on Sunday.",
    "image_query": "",
@@ -1226,7 +1286,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-world-rapid-blitz-istanbul-preview",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "FIDE 'Istanbul prepares for a spectacular end to the chess year' (fide.com, 14 Dec 2026); Chess.com '2026 World Rapid & Blitz Championships: Carlsen fields' (updated 15 Dec 2026); Gulf Times / FIDE 2025 results for last year's medals",
    "body": "India's chess stars are heading for the last big event of the year. The world rapid and blitz championships begin in Istanbul on Saturday, the twenty-sixth, with more than one million euros in prize money across four world titles. Arjun Erigaisi is seeded second in both open events, after winning two bronze medals last year, and Praggnanandhaa is fourth in the rapid. Two-time world rapid champion Koneru Humpy leads the Indian challenge in the women's section. World champion Gukesh is not playing, while Magnus Carlsen defends both his open titles.",
    "image_query": "",
@@ -1300,7 +1360,7 @@
     "Mumbai top Elite Group B with five wins from five"
    ],
    "topic_id": "2026-12-25-jaiswal-third-ton-vijay-hazare-mumbai-hyderabad",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-yashasvi-jaiswal-century-mumbai-hyderabad-report (24 Dec), https://goachronicle.com/jaiswals-third-straight-unbeaten-ton-powers-mumbai-to-fifth-win-in-a-row-in-vijay-hazare-trophy/ (24 Dec), https://telanganatoday.com/jaiswal-ton-helps-mumbai-beat-hyderabad",
    "body": "Yashasvi Jaiswal has hit his third century in a row in the Vijay Hazare Trophy, as Mumbai beat Hyderabad by seven wickets in Bengaluru. Chasing two hundred and thirty-one, the left-handed opener made an unbeaten one hundred and thirty-three from one hundred and six balls, with eleven fours and five sixes. Earlier, Hyderabad were bowled out for two hundred and thirty, with Suryansh Shedge taking four wickets. Musheer Khan took two wickets and then made fifty, sharing a stand of one hundred and forty-five with Jaiswal. Jaiswal now has five hundred and eleven runs from five innings this season, and Mumbai lead Elite Group B with five wins from five.",
    "image_query": "indian batsman century celebration",
@@ -1377,7 +1437,7 @@
     "Suhana Khan makes her big-screen debut in King"
    ],
    "topic_id": "2026-12-25-king-day-one-box-office",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "Sacnilk King Box Office Collection Day 1 (updated 24 Dec 2026 22:03 IST: India net ₹48.50 cr, gross ₹58.15 cr, overseas ₹40 cr, worldwide ₹98.15 cr); The Week 'King Day 1 Box Office Collection: … nears ₹100-crore club worldwide' (24 Dec 2026 22:56); Business Standard King day 1 (24 Dec 2026 17:05, director/cast)",
    "body": "Shah Rukh Khan's King has made a strong start at the box office. Early trade estimates put its first-day earnings in India at about forty-eight and a half crore rupees net, with nearly all of it from the Hindi version. Overseas markets added around forty crore, taking the worldwide gross close to ninety-eight crore rupees. Directed by Siddharth Anand, the action thriller also marks Suhana Khan's debut on the big screen. With Christmas a holiday across India, the film is expected to grow further today. Official figures from the makers are still awaited.",
    "image_query": "",
@@ -1461,7 +1521,7 @@
     "Mohanlal reunites with director Tharun Moorthy"
    ],
    "topic_id": "2026-12-25-athimanoharam-day-one",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "Sacnilk Athimanoharam day-wise worldwide (updated 25 Dec 2026 01:29 IST: India net ₹9.25 cr, gross ₹10.85 cr); TrackTollywood Athimanoharam (24 Dec 2026 23:54: Kerala gross ₹8.59 cr, 5,00,077 tickets); Esquire India Christmas releases (24 Dec 2026: director, cast, plot)",
    "body": "Malayalam cinema's Christmas has begun with a full house for Mohanlal. His new film Athimanoharam sold about five lakh tickets in Kerala on its first day, according to trade trackers. Early estimates put its opening in India at around nine crore rupees net, among the strongest starts of his career. Directed by Tharun Moorthy, it reunites the pair after their earlier hit Thudarum. Mohanlal plays an easy-going police sub-inspector who must prove his own innocence, with Meera Jasmine in the lead opposite him.",
    "image_query": "",
@@ -1654,7 +1714,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Meta says it will appeal",
+     "line": "Meta says it disagrees",
      "card": {
       "label": "META'S RESPONSE",
       "title": "Will appeal the ruling",
@@ -1677,7 +1737,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-tirupati-space-city-skyroot-etherealx",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "Deccan Chronicle 22 Dec 2026 'CM to lay stones for Space City projects at Routhusuramala' (25 Dec; Skyroot 294.67 acres Rs 400 cr; EtherealX 142.3 acres Rs 78.39 cr; 4,918 acres, 8,300 jobs); The Hans India 25 Dec 03:09 IST 'CM Naidu to lay foundation stones for Skyroot and Ethereal industries today' (Thottambedu mandal, security review); The Hans India 'CM to lay stones for two industries on Dec 25'",
    "body": "Two Indian private rocket companies get the foundation stones for their new factories today, at a new space city in Andhra Pradesh's Tirupati district. Skyroot Aerospace, whose Vikram-1 rocket reached orbit this year, plans to invest about four hundred crore rupees on nearly two hundred and ninety-five acres to build, test and store rockets. Bengaluru-based EtherealX will invest about seventy-eight crore rupees on a hundred and forty-two acres to make and test rocket engines. Chief Minister Chandrababu Naidu is to lay the stones at Routhusuramala, close to the Sriharikota spaceport. The space city covers about four thousand nine hundred acres, with room for some eight thousand three hundred jobs.",
    "image_query": "rocket factory engineers india",
@@ -1709,7 +1769,7 @@
      ]
     },
     {
-     "line": "Chief Minister N. Chandrababu Naidu",
+     "line": "Chief Minister Chandrababu Naidu",
      "card": {
       "label": "FOUNDATION STONES",
       "title": "Routhusuramala, Tirupati district",
@@ -1809,7 +1869,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-christmas-supermoon-closest-since-2018",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "BBC Sky at Night Magazine 'Christmas Eve supermoon 2026' (full moon 01:28 UTC 24 Dec, perigee 08:30 UTC, closest full Moon since January 2018, Cold Moon); Farmers' Almanac 'December 2026 Cold Supermoon' (356,740 km, closest since 2 Jan 2018, next closer Feb 2028, NASA: up to 14% larger, 30% brighter); NASA JPL YouTube 'What's Up: December 2026' (perigee/apogee explainer)",
    "body": "If the moon has looked unusually big and bright this week, there is a reason. December's full moon came at its closest to Earth since January twenty eighteen, just about three lakh fifty-seven thousand kilometres away. A supermoon happens when a full moon lines up with perigee, the point where the moon's oval orbit brings it nearest to our planet. It can look up to fourteen per cent bigger and thirty per cent brighter than a full moon at its farthest point. The next full moon this close will not come until February twenty twenty-eight, so step out tonight and look up.",
    "image_query": "full moon rising night sky",
@@ -1821,7 +1881,7 @@
    "visual_check": "1 NASA JPL's official December skywatching title still (supermoon) on the opening line (text image)\n2 VNN card: distance and 'closest since 2018'\n3 NASA JPL's own animation of the moon's oval orbit, perigee and apogee, on the line explaining perigee\n4-5 VNN cards: size/brightness and next time",
    "shots": [
     {
-     "line": "If the moon looked unusually big",
+     "line": "If the moon has looked unusually big",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/nasajpl_whatsup_dec2026_thumb.jpg",
      "credit": "NASA JPL (YouTube)",
      "textimg": true
@@ -1865,6 +1925,71 @@
    ]
   },
   {
+   "section": "Science News",
+   "tag": "SCIENCE",
+   "place": "Mumbai and Visakhapatnam",
+   "icon": "globe",
+   "headline": "India now makes most of its own cancer-fighting isotope",
+   "headline_spoken": "India now makes more than ninety per cent of the Lutetium one seventy-seven it needs to treat cancer.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-lu177-90pc-indigenous-vizag-isotope-reactor",
+   "scope": "common",
+   "sources_checked": "PIB release PRID 2354692 (DAE, 24 Dec 2026 16:30, Dr Jitendra Singh written reply in Rajya Sabha); PIB India (X) 2136068738072154572; India Today 24 Dec 'India meets 90% of key cancer drug demand, okays new isotope reactor at Vizag'; DD India 24 Dec",
+   "body": "Here is a science story that matters to cancer patients. India now makes more than ninety per cent of the Lutetium one seventy-seven it needs, a radioactive medicine used to target prostate cancer and some rare tumours. The Bhabha Atomic Research Centre produces about fourteen hundred to fifteen hundred curies of it every year, Minister Jitendra Singh told the Rajya Sabha. The Department of Atomic Energy has also approved a dedicated isotope production reactor at Visakhapatnam to make even more. For students, this is nuclear science saving lives: the isotope travels to the cancer cells and attacks them from inside.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Here is a science story",
+     "image": "https://pbs.twimg.com/media/HaTWZqbaEAAXSRz?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "India now makes more than ninety",
+     "card": {
+      "label": "LUTETIUM-177",
+      "title": "Over 90% made in India",
+      "sub": "Used to target prostate cancer and rare tumours",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Bhabha Atomic Research Centre",
+     "image": "https://pbs.twimg.com/media/HaEI1RhbgAALeMG?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X) • File photo",
+     "shows": [
+      "Jitendra Singh"
+     ]
+    },
+    {
+     "line": "The Department of Atomic Energy",
+     "card": {
+      "label": "NEW REACTOR",
+      "title": "Isotope reactor at Visakhapatnam",
+      "sub": "Approved by the Department of Atomic Energy",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For students, this is nuclear science",
+     "image": "https://pbs.twimg.com/media/HMJEBCqagAEkUKR?format=jpg&name=large",
+     "credit": "DAE India (X) • File photo"
+    }
+   ],
+   "visual_check": "1 PIB 'Parliament Updates' card (Rajya Sabha chamber) from the 24 Dec post on this reply (textimg)\n2 VNN card: over 90% made in India\n3 Dr Jitendra Singh at the 21 Dec PIB National Media Centre briefing (his own X post) on the line that names him\n4 VNN card: Visakhapatnam reactor\n5 DAE (X) file photo of a DAE accelerator laboratory (VECC) for the nuclear-science line",
+   "no_official": "Video: @DAEIndia, @DrJitendraSingh, @PIB_India X searched 25 Dec 07:35 IST - no video of the Lu-177 reply; BARC has no isotope video posted"
+  },
+  {
    "section": "Education News",
    "tag": "EDUCATION",
    "place": "New Delhi",
@@ -1880,7 +2005,7 @@
     "Only 169 of 4,509 campus patents commercialised"
    ],
    "topic_id": "2026-12-25-niti-irts-research-translation-score",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "https://www.etvbharat.com/en/bharat/iit-bombay-iisc-top-niti-aayog-research-translation-assessment-low-patent-commercialisation-flagged-enn26122305100 (23 Dec 17:19 IST), https://www.financialstandard.com/economy/4509-patents-filed-in-two-years-only-169-commercialised-niti-aayog-flags-weak-lab-to-market-record (23 Dec), https://x.com/NITIAayog/status/2135737599725904348 (NITI Aayog X, release photos 23 Dec)",
    "body": "India's top campuses file thousands of patents, but very few of them become real products, a new NITI Aayog score shows. The Institutional Research Translation Score rated thirty-one institutions, including seventeen government research labs. The Indian Institute of Technology Bombay came first among the campuses, followed by the Indian Institute of Science in Bengaluru. Together, the fourteen campuses filed four thousand five hundred and nine patents in two years, but only one hundred and sixty-nine were commercialised, fewer than four in every hundred. They did start two hundred and fifty-eight spin-off companies. For students, the message is that research will be judged on what reaches people, not on patent counts.",
    "image_query": "indian university research laboratory students",
@@ -1954,7 +2079,7 @@
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-anil-menon-spacewalk-completed",
-   "scope": "own",
+   "scope": "common",
    "sources_checked": "@NASA X posts 24 Dec 18:02, 18:47, 19:20 UTC (videos; ended 1:42 pm ET, remaining work on future spacewalks); @Space_Station X 24 Dec 19:02 UTC (completed 1:42 pm EST) and 12:26 UTC (started 7:22 am); CBS News 24 Dec (Menon NASA, Joshua Kutryk CSA, pump module, next spacewalk Saturday; headline: disrupted by jammed connector); Space.com 24 Dec (thwarted by stuck fluid line)",
    "body": "Indian-American astronaut Anil Menon spent his Christmas Eve outside the International Space Station. Menon and Canadian astronaut Joshua Kutryk worked for six hours and twenty minutes on the station's failed cooling pump. They disconnected lines and readied the faulty unit for removal and a spare for installation, though a stuck fluid line slowed part of the job. The swap will be finished on one or more spacewalks, with the next one planned for Saturday. The pumps carry heat away from the station's equipment, so the repair keeps the orbiting laboratory running safely.",
    "image_query": "astronaut spacewalk space station",

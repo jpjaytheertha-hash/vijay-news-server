@@ -12,3 +12,4 @@ facts_as_of: 2026-12-25 06:00 IST    owner: en (copied by desk from EN 25 Dec ed
 - see common/media or EN bulletin shots for this id
 ## Open questions
 - none recorded
+- UPDATE 25 Dec 07:40 IST: Christmas night Mass homily - appealed for unity in a 'complicated' world, charity/humility/self-giving, 'all brothers and sisters' (Paul VI), compared tensions to the 1960s; about 6,000 worshippers (Straits Times/BreakingNews.ie, Firstpost, OSV News).
