@@ -23,4 +23,4 @@ jobs:
       - run: python3 promo.py promo_preview.mp4 2>&1 | tail -5
       - run: ffmpeg -v error -y -i promo_preview.mp4 -vf scale=640:-2 -c:v libx264 -crf 28 -c:a aac -b:a 128k promo_preview_small.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: promo-preview, path: "english/promo_preview_small.mp4" }
+        with: { name: promo-preview, path: "english/promo_preview.mp4" }
