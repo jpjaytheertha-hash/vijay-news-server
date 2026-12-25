@@ -30,8 +30,8 @@ jobs:
         with: { python-version: '3.11' }
       - name: Tools
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
-          python -m pip install -q numpy scipy pillow opencv-python-headless faster-whisper
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 libfribidi0 > /dev/null
+          python -m pip install -q -r english/requirements.txt
       - name: Decide live or dry
         id: mode
         run: |
