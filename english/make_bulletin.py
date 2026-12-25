@@ -1649,7 +1649,7 @@ def main(cfg_path, out_mp4):
                 _kd = _b.kinds[_seg] if getattr(_b, "kinds", None) else None
                 _ct = sanitize_credit((getattr(_b, "credits", None) or [None] * (_seg + 1))[_seg] or stories[data].get("credit"))
                 if _kd == "official" and _ct:
-                    _cl_ = credit_label(_ct); _cy_ = H - 156 - _cl_.height   # bottom-right, a little above the ticker so it never covers text (Vijay 5 Dec; raised 18 Dec 21:08)
+                    _cl_ = credit_label(_ct); _cy_ = H - 110 - _cl_.height   # bottom-right, sitting on the ticker's top line (H-110) so it never covers the caption (Vijay 25 Dec 14:38: lowered from H-156)
                     if SPEC: _cy_ = 50   # top-right; the top-left is empty in a Special since 8 Dec 2026
                     fr.alpha_composite(_cl_, (W - 60 - _cl_.width, _cy_))
                 elif _kd: _lb = PLABEL if _kd == "pixabay" else BLABEL; fr.alpha_composite(_lb, _lab_pos(_lb))
