@@ -1,0 +1,54 @@
+name: English – automatic YouTube story videos + Shorts
+# Cuts every on-air story of the live English bulletin and publishes it (video + Short) to VNN English through the
+# YouTube API – no Mac, no folders. Runs hourly 06:xx–23:xx IST, but only goes live when the file english/yt_auto.on exists
+# (until then every run is a dry run: it builds and checks everything and uploads nothing).
+on:
+  workflow_dispatch:
+    inputs:
+      upload: { description: "upload for real (true/false)", default: "false" }
+      only:   { description: "only story number N (optional)", default: "" }
+      max:    { description: "max stories this run", default: "6" }
+  schedule:
+    - cron: '33 0-17 * * *'    # 06:03–23:03 IST
+permissions:
+  contents: write
+concurrency:
+  group: english-yt-auto
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_EN_CLIENT_JSON: ${{ secrets.YT_EN_CLIENT_JSON }}
+      YT_EN_REFRESH_TOKEN: ${{ secrets.YT_EN_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Tools
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          python -m pip install -q numpy scipy pillow opencv-python-headless faster-whisper
+      - name: Decide live or dry
+        id: mode
+        run: |
+          LIVE=false
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then LIVE="${{ inputs.upload }}"; elif [ -f english/yt_auto.on ]; then LIVE=true; fi
+          echo "live=$LIVE" >> "$GITHUB_OUTPUT"; echo "live=$LIVE"
+      - name: Publish
+        run: |
+          ARGS="--max ${{ inputs.max || '6' }}"
+          [ "${{ inputs.only }}" != "" ] && ARGS="$ARGS --only ${{ inputs.only }}"
+          [ "${{ steps.mode.outputs.live }}" = "true" ] && ARGS="$ARGS --upload"
+          python3 english/auto_yt.py $ARGS
+      - name: Keep outputs of dry runs
+        if: always() && steps.mode.outputs.live != 'true'
+        run: |
+          mkdir -p out && cp /tmp/autoyt/*_thumb.jpg /tmp/autoyt/auto_yt_log.json out/ 2>/dev/null || true
+          cp /tmp/autoyt/*_short.mp4 /tmp/autoyt/s01_full.mp4 out/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.mode.outputs.live != 'true'
+        with: { name: dry-run-output, path: out, retention-days: 3 }
