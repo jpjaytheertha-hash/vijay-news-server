@@ -13,3 +13,8 @@ facts_as_of: 2026-12-25 06:00 IST    owner: en (copied by desk from EN 25 Dec ed
 ## Open questions
 - none recorded
 - UPDATE 25 Dec 07:40 IST: Christmas night Mass homily - appealed for unity in a 'complicated' world, charity/humility/self-giving, 'all brothers and sisters' (Paul VI), compared tensions to the 1960s; about 6,000 worshippers (Straits Times/BreakingNews.ie, Firstpost, OSV News).
+
+## UPDATE 25 Dec 16:50 IST (EN): Christmas Day Mass homily (10 am Rome)
+- Pope Leo XIV warned against putting economic interests and power ahead of human dignity; said AI and technological progress pose "increasingly complex and urgent" challenges; contrasted the vulnerable infant Jesus with a culture that exalts efficiency and individual success; wars, injustice against the poor and violence against the weakest have roots in the denial of human dignity. Sources: AP (Yahoo/ABC 25 Dec 10:20 UTC), The Irish Times 25 Dec, Vatican News (X, Italian) homily video.
+- Urbi et Orbi given at noon from the loggia; its text not yet reported at 16:50 IST.
+- Media: common/media/2026-12-25/vatican_pope_leo_christmas_day_homily_25dec.mp4 (Vatican News X @vaticannews_it 2136410675450966414, 1280x720, 42 s, Italian subtitles burnt in).
