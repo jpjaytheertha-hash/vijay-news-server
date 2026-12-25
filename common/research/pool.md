@@ -1,3 +1,13 @@
+# Shared news pool - Research Desk run 2026-12-25 11:45 IST (Chrome OK: X News/trending only; Grok skipped - time-box; WebSearch returned only stale 2025 results)
+X NEWS 11:50 IST: Bengaluru traffic jams hit hard on Christmas Day (73 posts, now; UNVERIFIED, no official @blrcitytraffic post opened), Goa Police orders X to block accounts criticising tourism issues (18K, 1 d; STILL UNVERIFIED, no news/official source), Bhopal girls fight back after chase (3K; unofficial viral, skip), teacher drives school bus after driver falls ill (906; skip, minors), Bengaluru Rs 6,070 cr road projects (343, 14 h; already in 06:45 lead). Trending: Prime Minister (40.7K), Raj Thackeray (7.3K), Gaddar (16.3K, reason not verified), Sheikh Hasina (4.4K).
+## NEW / UPDATED THIS RUN
+- 2026-12-25-bengaluru-christmas-traffic-jams | state/Karnataka | Christmas Day traffic jams across Bengaluru (X News, 73 posts) | UNVERIFIED, no news/police source found | facts_as_of 25 Dec 11:50 | importance 2 | KN y | scope own-kn | media none
+- No new verified importance>=4 lead this run; no new research files written.
+## SCIENCE: science-2026-12-25.md exists (26 items). Media check not done this run (Grok skipped, time-box); no asset added.
+## SPECIAL QUEUE (registry gaps special, 25 Dec 11:45 IST, unchanged)
+KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
+EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
+## CARRIED from 06:45 run below (not re-verified); 24 Dec 06:45 and 11:50 blocks dropped (>24 h).
 # Shared news pool - Research Desk run 2026-12-25 06:45 IST (Chrome OK: X News/trending, @krishnabgowda, @iiscbangalore; Grok skipped - time-box; WebSearch stale/irrelevant)
 X NEWS 06:50 IST: Goa Police orders X to block accounts criticising tourism scams (11K, 19 h; still UNVERIFIED, only fan/aggregator posts, no news/official), Bengaluru Rs 6,070 cr road works (259, 9 h), India 2nd-largest cargo railway (18K, 1 d), Sabarimala overcrowding (28K, 2 d; no official post), Bhopal girls fight back (2.7K; unofficial viral, skip). Trending: Rahul Gandhi (31.6K, reason not verified), Sheikh Hasina (4.6K), Raj Thackeray (6.4K), Afghanistan (23.6K).
 ## NEW / UPDATED THIS RUN
@@ -26,36 +36,6 @@ X NEWS 16:50 IST: Pre-murder party videos shown in Renukaswamy trial (2K, 16 h),
 ## CARRIED from 11:50 and 06:45 runs below (not re-verified).
 ## SCIENCE: science-2026-12-24.md exists; media search not done this run (Grok skipped, time-box); no asset added.
 ## SPECIAL QUEUE (registry gaps special, 24 Dec 16:50 IST, unchanged)
-KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
-EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
----
-# Shared news pool - Research Desk run 2026-12-24 11:50 IST (Chrome OK: X News/trending, @narendramodi search; Grok skipped - time-box; WebSearch stale)
-X NEWS 11:50 IST: Sabarimala overcrowding/shortages (23K, 1 d; still no official Kerala Police/TDB post), Darshan-Pavithra old party video played in Renukaswamy trial (1.5K, 11 h; UNVERIFIED), BJP MP on Zomato/Swiggy hidden fees in Parliament (4.2K, 22 h), Modi meets Capt Smit Machchhar and family (21K, 15 h), Pakistan airstrikes on Afghan civilians + condemnations (40K, 21 h). Trending: #Sensex, #StockMarketIndia, #SheikhHasina, Air India (1.3K), #Bangladesh, GIFT Nifty.
-## NEW / UPDATED THIS RUN
-- 2026-12-23-pm-modi-meets-capt-smit-machchhar | India/aviation | PM Modi met Flydubai hero pilot Capt Smit Machchhar and family; Civil Aviation Minister Ram Mohan Naidu: "proud moment for aviation fraternity" (Public TV English 25 min ago; X News 21K) | facts_as_of 24 Dec 11:50 | 2nd source/official @narendramodi post on the meeting NOT found (latest PM post on him is 1 Oct) | importance 3 | KN y | scope common (registry topic + research + 1 asset exist; reuse)
-- 2026-12-23-india-condemns-pakistan-strikes-afghanistan | importance 4 | still trending (40K); research file + asset exist, reuse
-- 2026-12-24-zomato-swiggy-hidden-fees-parliament | India/consumer | BJP MP raised hidden fees of Zomato/Swiggy in Parliament (4.2K, 22 h) | UNVERIFIED single X News summary; needs PTI/Sansad TV | importance 2 | KN y | scope own-en
-## CARRIED (unchanged, not re-verified): 06:45 list below (Hasina return, railways freight, Darshan trial, Sabarimala, Bengaluru police items).
-## SCIENCE: science-2026-12-24.md exists; media search not done this run (Grok skipped, time-box); no asset added.
-## SPECIAL QUEUE (registry gaps special, 24 Dec 11:50 IST, unchanged)
-KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
-EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
----
-# Shared news pool - Research Desk run 2026-12-24 06:45 IST (Chrome OK: X News/trending, @MEAIndia, trending story page; Grok skipped - time-box; WebSearch OK for the Afghanistan lead)
-X NEWS 06:50 IST: Darshan-Pavithra party video played in Renukaswamy murder trial (999, 6 h; court case, KN y, own-kn, needs news 2nd source), Karnataka flag bill + local IT hiring calls (4.8K, 19 h; flag bill already covered 22 Dec), Sabarimala record crowds/shortages (20K, 1 d; still no official post), India condemns Pakistan airstrikes on Afghan civilians (33K, 16 h), Indian Railways second-largest global cargo carrier (5.5K, 19 h). Trending: Sheikh Hasina (6.7K), #Bangladesh, Captain Smit Machchhar (11.6K; Oct 2026 pilot story, no new verified angle), Belgium, Somali.
-## NEW / UPDATED THIS RUN
-- 2026-12-23-india-condemns-pakistan-strikes-afghanistan | world/India MEA | VERIFIED: MEA condemns Pakistan's 23 Dec airstrikes on Afghan residential areas (civilians incl. women, children reported killed), "persistent series of heinous acts of aggression", calls it violation of international law | facts_as_of 24 Dec 06:55 | sources (private): ANI 23 Dec 20:26, India TV 23 Dec, The Statesman, Tribune; X post @AdityaRajKaul quoting MEA | importance 4 | KN y (neutral) | media: none official taken (no victim images; MEA statement text only, @MEAIndia not posted on timeline top) | scope common (research file exists, registry done en)
-- 2026-12-24-hasina-return-bangladesh | world/Bangladesh | trending Hasina 6.7K/#Bangladesh; EN 06:00 edition carries it as BREAKING (registry topic exists) | importance 3-4 | KN y | scope common (reuse EN research; desk did not re-verify)
-- 2026-12-23-railways-36000km-freight-lok-sabha | India/rail | Railways 2nd-largest freight carrier trend (5.5K) matches existing topic (36,000 km track in a decade, 1,670 MT freight FY26, Lok Sabha) | importance 3 | KN y | scope common (research file exists)
-- 2026-12-24-darshan-pavithra-video-trial | state/Karnataka | court played a party video of Darshan and Pavithra in the Renukaswamy murder trial (X News 999, 6 h) | UNVERIFIED, no news/court source opened; victim-linked criminal case, handle carefully | importance 3 | KN y | scope own-kn
-- 2026-12-21-sabarimala-queues-shortages | state/Kerala-Karnataka devotees | 20K, 1 d; still no Kerala Police/TDB post | UNVERIFIED | importance 3 | KN y | scope own-kn
-## CARRIED (unchanged, not re-verified)
-- 2026-12-22-bengaluru-city-police-drugs-2-96-crore | state | @BlrCityPolice Rs 2.96 crore drugs, 7 arrested; single-source | importance 3 | scope own-kn
-- 2026-12-22-bengaluru-police-125-fir-dangerous-driving | UNVERIFIED | scope own-kn
-Dropped (>24 h): Hosur highway jams, PIB CAPF recruitment, Trump-Eisenkot (covered), Manali dashcam, Gurugram fire, Sabarimala earlier variants merged.
-## COVERED BY CHANNELS: EN 06:00 24 Dec edition 19 stories (BREAKING Hasina return, GST bills, Sansad TV/PIB/BCCI/Vatican/NASA/HBO media saved to common/media/2026-12-24). KN 06:00 22-23 Dec editions: see registry.
-## SCIENCE: science-2026-12-24.md (33 items) exists. Media check this run: not searched (Grok skipped, time-box); item 1 Voyager has NASA/JPL official artist concept already listed; other items still text-free card per file. No asset added.
-## SPECIAL QUEUE (registry gaps special, 24 Dec 06:55 IST, unchanged)
 KN must translate from English: 2026-12-02-labour-codes | 2026-12-02-rbi-repo-emi | 2026-12-03-navy-day | 2026-12-04-rail-revolution | 2026-12-05-gdp-growth | 2026-12-06-brahmos-exports | 2026-12-06-delimitation | 2026-12-07-plastic-notes | 2026-12-09-pay-commission | 2026-12-10-india-canada
 EN must translate from Kannada: 2026-12-08-iran-war-hormuz | 2026-12-10-sagarmala-2
 ---
