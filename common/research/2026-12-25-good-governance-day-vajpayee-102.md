@@ -12,3 +12,4 @@ facts_as_of: 2026-12-25 06:00 IST    owner: en (copied by desk from EN 25 Dec ed
 - see common/media or EN bulletin shots for this id
 ## Open questions
 - none recorded
+- 25 Dec 10:45 update: President Murmu, PM Modi, VP Radhakrishnan paid floral tributes at Sadaiv Atal this morning (President of India X live 2136311775251583487; AIR News, The Hindu X). Clips: common/media/2026-12-25/president_murmu_sadaiv_atal_tribute_25dec.mp4, pm_modi_sadaiv_atal_tribute_25dec.mp4, pm_modi_sadaiv_atal_seated_25dec.mp4
