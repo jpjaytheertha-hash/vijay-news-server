@@ -136,7 +136,7 @@ def main(out):
     base_total = total; total = base_total + CR
     credit_frame = mb.build_credit() if CR else None
     # ---- audio
-    music = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2"))
+    music = os.path.join(HERE, os.environ.get("VN_MUSIC", "audio2_promo"))   # Vijay 25 Dec 2026: promo keeps the rich 27 Nov music (with drums); bulletins keep audio2/
     intro, bed, sting, outro = (load(os.path.join(music, n)) for n in ("intro.wav", "bed.wav", "sting.wav", "outro.wav"))
     mix = np.zeros((int((total + 1) * SR), 2), np.float32)
     def put(sig, at, g):
