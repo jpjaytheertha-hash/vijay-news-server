@@ -12,9 +12,12 @@ LABEL = "ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ
 S = d.get("stories", [])
 if d.get("segment") != "national_international": F("top-level segment != national_international")
 if not isinstance(d.get("segment_part"), int) or not isinstance(d.get("segment_parts"), int): F("segment_part / segment_parts missing")
-if not (18 <= len(S) <= 30): F(f"{len(S)} stories (need 18-30 for 20-30 min)")
+# FEATURE stories (Vijay 25 Dec 2026): a story with "feature": true plays an original official video up to 2-5 min with its own sound;
+# it counts as 4 normal stories for length and as 400 spoken words. Fewer, more detailed stories are fine.
+FEAT = sum(1 for s in S if s.get("feature"))
+if not (10 <= len(S) <= 30) or len(S) + 3 * FEAT < 18 or len(S) > 30: F(f"{len(S)} stories + {FEAT} feature(s) (need 18-30 story-equivalents, a feature = 4, for 20-30 min)")
 words = sum(len((s.get("body") or "").split()) for s in S)
-if words < (1900 if KN else 2900): F(f"only {words} spoken words: too short for 20 min (need >= {1900 if KN else 2900})")
+if words + 400 * FEAT < (1900 if KN else 2900): F(f"only {words} spoken words (+{FEAT} feature(s)): too short for 20 min (need >= {1900 if KN else 2900})")
 if words > (3600 if KN else 4800): F(f"{words} spoken words: too long for 30 min")
 for k in ("intro", "outro"):
     t = d.get(k, "")
