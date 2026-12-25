@@ -236,7 +236,7 @@ def main():
         th = thumbnail("bulletin.mp4", t0 + 5.0, s, f"{tag}_thumb.jpg"); short = None
         if t1 - t0 - 3.75 <= 58:
             w = words_json(f"{tag}_body.mp4", f"{tag}_words.json")
-            cmd = [sys.executable, os.path.join(HERE, "vertical.py"), "story", f"{tag}_body.mp4", f"{tag}_short.mp4", "--index", str(i + 1),
+            cmd = [sys.executable, os.path.join(HERE, "vertical.py"), "story", f"{tag}_body.mp4", f"{tag}_short.mp4", "--index", str(i),
                    "--bulletin", os.path.join(WORK, "bulletin_render.json"), "--start", "3.75", "--endcard", ec]
             json.dump(bj, open("bulletin_render.json", "w"))
             if w: cmd += ["--words", w]
