@@ -52,7 +52,8 @@ def ensure_release():
 
 def publish_asset(path, name):
     ensure_release()
-    subprocess.run(["gh", "release", "upload", REL_TAG, f"{path}#{name}", "--clobber", "-R", REPO], check=True)
+    import shutil; dst = os.path.join(os.path.dirname(os.path.abspath(path)), name); shutil.copyfile(path, dst)   # asset name = file name
+    subprocess.run(["gh", "release", "upload", REL_TAG, dst, "--clobber", "-R", REPO], check=True)
     return f"https://github.com/{REPO}/releases/download/{REL_TAG}/{name}"
 
 
