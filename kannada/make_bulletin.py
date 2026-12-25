@@ -55,7 +55,7 @@ def draw_text(d, x, y, text, size, fill=WHITE, bold=True, anchor="l"):
 
 # Vijay, 29 Nov: numbers like "1100 ಕೋಟಿ", "12 ಲಕ್ಷ", "₹5,000" showed boxes – Bebas has no Kannada or ₹.
 # Latin digits/signs stay in Bebas; Kannada letters and ₹ use Noto Sans Kannada Bold (smaller, same baseline).
-_BEB_OK = set(" 0123456789.,:;%+-–/xX&ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'\"()#")
+_BEB_OK = set(" 0123456789.,:;%+-–/xX&ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'\"()#*")
 def stat_runs(text, size):
     out = []
     for ch in text:
@@ -519,8 +519,13 @@ def strip_frame(fr, title, items, a, rise, x0=90):
 #   "status": "ಲೈವ್" | "ಅಂತಿಮ" | "ಇಂದು" | "<free text>",      # small pill, top-left of the card
 #   "note": "<optional one short line, e.g. target/need>",       # optional, under the two team rows
 #   "team1": {"code": "IND", "name": "ಭಾರತ", "score": "191/8", "overs": "20 ಓವರ್"},
-#   "team2": {"code": "SL",  "name": "ಶ್ರೀಲಂಕಾ", "score": "64/4", "overs": "8 ಓವರ್"}
-# }   (score/overs optional for a side yet to bat; "overs" may be blank for a completed Test day etc.)
+#   "team2": {"code": "SL",  "name": "ಶ್ರೀಲಂಕಾ", "score": "64/4", "overs": "8 ಓವರ್"},
+#   "batters": [{"name": "ಟಿಲಕ್ ವರ್ಮಾ", "runs": "16", "balls": "10"}, {"name": "ಈಶಾನ್ ಕಿಶನ್", "runs": "8", "balls": "6"}],
+#   "bowler": {"name": "ಚಮೀರ", "wickets": "2", "runs": "26", "overs": "4"}
+# }   (score/overs optional for a side yet to bat; "overs" may be blank for a completed Test day etc. "batters"/
+#     "bowler" are optional – Vijay, 25 Dec 2026: "once in 10 seconds this card to flip and show who is batting and
+#     their scores and below bowler n wickets" – when present, the card flips every 10 s between the team-scores
+#     face and this batting/bowling face; when absent, only the team-scores face ever shows, same as before.)
 CRICKET_TAG = "ಕ್ರಿಕೆಟ್"
 _INTL_FORMAT_HINTS = ("t20i", "odi", "test")
 def scorecard_eligible(s):
@@ -615,33 +620,42 @@ def flag_badge(code, d=108):
 _fbc = {}
 SC_STATUS_COL = {"ಲೈವ್": RED, "ಅಂತಿಮ": GREY, "ಇಂದು": GOLD}
 _scc = {}
-def scorecard_layer(sc):
-    """Google-knowledge-panel style card: status pill, then one row per team – flag badge, name/code, big score
-    right-aligned – and an optional one-line note (target/need) under the rows."""
-    key = json.dumps(sc, ensure_ascii=False)
-    if key in _scc: return _scc[key]
-    PAD, ROWH, BADGE = 34, 118, 92
-    status = (sc.get("status") or "").strip(); note = (sc.get("note") or "").strip()
+SC_PAD, SC_ROWH, SC_BADGE = 34, 118, 92
+def _sc_card_width(sc):
+    """Shared width for BOTH faces (team-scores and batting/bowling), so a flip between them never jumps size."""
     teams = [sc.get("team1") or {}, sc.get("team2") or {}]
-    # width = badge + code + gap + widest score/overs block – the card is a fixed, compact size now that only
-    # the 2-3 letter code is shown next to the badge (not the full team name)
     code_w = max((text_w((tm.get("code") or "?"), 48) for tm in teams), default=0)
     score_w = max((_big_w((tm.get("score") or ""), 56) + (text_w(tm.get("overs") or "", 24) + 18 if tm.get("overs") else 0) for tm in teams), default=0)
-    Wd = int(min(760, max(560, PAD + BADGE + 26 + code_w + 60 + score_w + PAD)))
+    w1 = SC_PAD + SC_BADGE + 26 + code_w + 60 + score_w + SC_PAD
+    batters = sc.get("batters") or []; bowler = sc.get("bowler") or {}
+    name_w = max([text_w(b.get("name") or "", 34) for b in batters] + [text_w(bowler.get("name") or "", 34)], default=0)
+    w2 = SC_PAD * 2 + name_w + 260   # name + runs*(balls) / wkts-runs(overs) figure on the right
+    return int(min(760, max(560, w1, w2)))
+def _sc_status_pill(d, status, y):
+    """Draws the LIVE/FINAL/TODAY pill at (24, y); returns the y just below it (or y itself if no status)."""
+    if not status: return y
+    scol = SC_STATUS_COL.get(status, GOLD)
+    sw_ = text_w(status, 30) + 46
+    rrect(d, (24, y, 24 + sw_, y + 44), 12, scol + (235,))
+    if status == "ಲೈವ್": d.ellipse((36, y + 16, 48, y + 28), fill=WHITE)
+    draw_text(d, 24 + sw_ / 2 + (10 if status == "ಲೈವ್" else 0), y + 22, status, 30, fill=(WHITE if status != "ಇಂದು" else (16, 24, 56)), anchor="m")
+    return y + 54
+def scorecard_layer(sc):
+    """Face A – Google-knowledge-panel style card: status pill, then one row per team – flag badge, code, big
+    score right-aligned – and an optional one-line note (target/need) under the rows."""
+    key = ("A", json.dumps(sc, ensure_ascii=False))
+    if key in _scc: return _scc[key]
+    PAD, ROWH, BADGE = SC_PAD, SC_ROWH, SC_BADGE
+    status = (sc.get("status") or "").strip(); note = (sc.get("note") or "").strip()
+    teams = [sc.get("team1") or {}, sc.get("team2") or {}]
+    Wd = _sc_card_width(sc)
     TH = 58 if status else 0
     NH = 50 if note else 0
     Hd = TH + ROWH * 2 + NH + PAD
     im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     rrect(d, (0, 0, Wd, Hd), 26, (8, 14, 36, 238))
     d.rounded_rectangle((0, 0, Wd, Hd), 26, outline=(255, 255, 255, 60), width=2)
-    y = 14
-    if status:
-        scol = SC_STATUS_COL.get(status, GOLD)
-        sw_ = text_w(status, 30) + 46
-        rrect(d, (24, y, 24 + sw_, y + 44), 12, scol + (235,))
-        if status == "ಲೈವ್": d.ellipse((36, y + 16, 48, y + 28), fill=WHITE)
-        draw_text(d, 24 + sw_ / 2 + (10 if status == "ಲೈವ್" else 0), y + 22, status, 30, fill=(WHITE if status != "ಇಂದು" else (16, 24, 56)), anchor="m")
-        y += 54
+    y = _sc_status_pill(d, status, 14)
     for tm in teams:
         code = (tm.get("code") or "").strip() or "?"
         # Vijay, 24 Dec 2026 ~22:05 IST: "the team names should be 2 or 3 letter country short cut" - the panel
@@ -665,20 +679,91 @@ def scorecard_layer(sc):
         draw_text(d, Wd / 2, y + NH / 2 + 6, note, 26, fill=(235, 238, 245), anchor="m")
     if len(_scc) > 40: _scc.clear()
     _scc[key] = im; return im
-def scorecard_frame(fr, sc, a, rise, x0=90):
-    im = scorecard_layer(sc)
+def scorecard_layer_batting(sc):
+    """Face B (Vijay, 25 Dec 2026: "once in 10 seconds this card to flip and show who is batting and their scores
+    and below bowler n wickets") – same card, same width/status pill, but: up to 2 not-out batters (name, runs*
+    (balls)) then a divider then the current bowler (name, wkts/runs (overs)). Only built/shown when the story's
+    scorecard actually carries "batters" or "bowler" (active_scorecard below never flips to this face otherwise)."""
+    key = ("B", json.dumps(sc, ensure_ascii=False))
+    if key in _scc: return _scc[key]
+    PAD = SC_PAD
+    status = (sc.get("status") or "").strip()
+    batters = (sc.get("batters") or [])[:2]
+    bowler = sc.get("bowler") or {}
+    Wd = _sc_card_width(sc)
+    BROWH, DIV = 70, 24
+    TH = 58 if status else 0
+    LBLH = 34   # small "ಬ್ಯಾಟಿಂಗ್" / "ಬೌಲಿಂಗ್" section labels
+    Hd = TH + LBLH + BROWH * max(1, len(batters)) + DIV + LBLH + BROWH + PAD
+    im = Image.new("RGBA", (Wd, Hd), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    rrect(d, (0, 0, Wd, Hd), 26, (8, 14, 36, 238))
+    d.rounded_rectangle((0, 0, Wd, Hd), 26, outline=(255, 255, 255, 60), width=2)
+    y = _sc_status_pill(d, status, 14)
+    draw_text(d, PAD, y + 24, "ಬ್ಯಾಟಿಂಗ್", 26, fill=GOLD, anchor="l"); y += LBLH
+    if batters:
+        for b in batters:
+            name = (b.get("name") or "").strip(); runs = (b.get("runs") or "").strip(); balls = (b.get("balls") or "").strip()
+            cy = y + BROWH / 2
+            draw_text(d, PAD, cy + 10, name, 34, fill=WHITE, anchor="l")
+            fig = f"{runs}*" + (f" ({balls})" if balls else "") if runs else ""
+            if fig:
+                fw_ = _big_w(fig, 38)
+                _big_draw(d, Wd - PAD - fw_ / 2, cy + 12, fig, 38, GOLD)
+            y += BROWH
+    else:
+        draw_text(d, PAD, y + BROWH / 2 + 10, "—", 30, fill=GREY, anchor="l"); y += BROWH
+    d.line((PAD, y + DIV / 2, Wd - PAD, y + DIV / 2), fill=(255, 255, 255, 40), width=2); y += DIV
+    draw_text(d, PAD, y + 24, "ಬೌಲಿಂಗ್", 26, fill=GOLD, anchor="l"); y += LBLH
+    bname = (bowler.get("name") or "").strip()
+    cy = y + BROWH / 2
+    draw_text(d, PAD, cy + 10, bname or "—", 34, fill=WHITE, anchor="l")
+    if bname:
+        w_ = (bowler.get("wickets") or "").strip(); r_ = (bowler.get("runs") or "").strip(); o_ = (bowler.get("overs") or "").strip()
+        fig = f"{w_}/{r_}" + (f" ({o_} ov)" if o_ else "") if (w_ or r_) else ""
+        if fig:
+            fw_ = _big_w(fig, 38)
+            _big_draw(d, Wd - PAD - fw_ / 2, cy + 12, fig, 38, GOLD)
+    if len(_scc) > 40: _scc.clear()
+    _scc[key] = im; return im
+def scorecard_frame(fr, sc, a, rise, face=0, flip=1.0, x0=90):
+    """face 0 = team scores, 1 = batting/bowling; flip in (0,1] horizontally squashes the card around its own
+    centre (1 = full width, ->0 right at the swap instant) for the flip animation between faces."""
+    im = (scorecard_layer_batting(sc) if face else scorecard_layer(sc))
     if a < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0, a))))
-    fr.alpha_composite(im, (x0, STRIP_BOTTOM - im.height + rise))
+    y0 = STRIP_BOTTOM - im.height + rise
+    if flip < 0.999:
+        nw = max(1, int(im.width * max(0.02, flip)))
+        im = im.resize((nw, im.height), Image.BILINEAR)
+        fr.alpha_composite(im, (x0 + (scorecard_layer(sc).width - nw) // 2, y0))
+    else:
+        fr.alpha_composite(im, (x0, y0))
+_scc = {}
+SC_FLIP_CYCLE, SC_FLIP_DUR = 10.0, 0.36   # flip to the other face every 10 s (Vijay, 25 Dec 2026)
 def active_scorecard(s, lt, ln):
-    """(scorecard_dict, alpha, rise_px) shown for most of the story (after the headline hold), same fade timing
-    language as active_strip – only called at all when scorecard_eligible(s) is True (see render loop)."""
+    """(scorecard_dict, alpha, rise_px, face, flip) shown for most of the story (after the headline hold), same
+    fade timing language as active_strip – only called at all when scorecard_eligible(s) is True (see render
+    loop). face/flip drive scorecard_frame's flip animation; face never flips to 1 when there's no batters/bowler
+    data to show on that face."""
     sc = s.get("scorecard")
     if not sc: return None
     a0 = HEAD_HOLD + 0.5; a1 = max(a0 + STRIP_MIN, ln - 0.4)
-    if a0 <= lt < a1:
-        a = ease(min(1, (lt - a0) / 0.4)) * min(1, (a1 - lt) / 0.3)
-        return sc, a, int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
-    return None
+    if not (a0 <= lt < a1): return None
+    a = ease(min(1, (lt - a0) / 0.4)) * min(1, (a1 - lt) / 0.3)
+    rise = int((1 - ease(min(1, (lt - a0) / 0.4))) * 36)
+    has_b = bool(sc.get("batters") or sc.get("bowler"))
+    if not has_b:
+        return sc, a, rise, 0, 1.0
+    t_rel = lt - a0
+    boundary = round(t_rel / SC_FLIP_CYCLE) * SC_FLIP_CYCLE
+    local = t_rel - boundary   # -cycle/2 .. +cycle/2, 0 = exactly at a flip instant
+    face_before = int(max(0, boundary - SC_FLIP_CYCLE / 2) // SC_FLIP_CYCLE) % 2
+    if abs(local) < SC_FLIP_DUR / 2:
+        flip = max(0.02, abs(local) / (SC_FLIP_DUR / 2))
+        face = face_before if local < 0 else (face_before + 1) % 2
+    else:
+        flip = 1.0
+        face = int(t_rel // SC_FLIP_CYCLE) % 2
+    return sc, a, rise, face, flip
 # ==================================================================================================================
 
 # --- BREAKING vote story (Vijay, 1 Dec 18:46: "use any recent video of the Sansad and play, display the current voting
@@ -1625,7 +1710,7 @@ def main(cfg_path, out_mp4):
                     al = min(1, lt / 0.4); m = brolls[data].mask if al >= 1 else brolls[data].mask.point(lambda v: int(v * al))
                     fr.paste(bim, (90 + int((1 - a) * 260), 222), m)
                     if al >= 1: fr.alpha_composite(PLABEL if BSRC.get(data) == "pixabay" else BLABEL, (110, 222 + BRoll.BH - 54))
-            if _scard: scorecard_frame(fr, _scard[0], _scard[1], _scard[2])
+            if _scard: scorecard_frame(fr, _scard[0], _scard[1], _scard[2], _scard[3], _scard[4])
             elif _stp: strip_frame(fr, _stp[0], _stp[1], _stp[2], _stp[3])
             if _inf: infographic.frame(fr, _inf[0], _inf[1], _inf[2], IG_H, os.getcwd())
             if shown and not _txt: fr.alpha_composite(fact_layer(s, y0, shown, t_in, FXS.get(data)))
