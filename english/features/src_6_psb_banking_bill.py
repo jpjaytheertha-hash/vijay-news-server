@@ -104,7 +104,7 @@ S_BILL = ("Lok Sabha List of Business 24 Dec 2026 via Sansad TV (X) ('Bill for I
           "https://shoonya.com/blog/banking-corporate-governance-reforms-bill-2026-key-provisions-explained/ ; "
           "https://www.nationpress.com/national/banking-bill-heads-to-standing-committee ; "
           "https://dailyfinancial.in/rbi-proposes-%E2%82%B950-lakh-wilful-defaulter-threshold-who-drops-off-the-list-from-april-2027-and-what-stays-exactly-the-same/ ; "
-          "https://pbs.twimg.com/media/HaR8DDgaEAAdN2z?format=jpg&name=large")
+          "https://pbs.twimg.com/media/HaR8DDgaEAAdN2z?format=jpg&name=large ; Business Today 24 Dec 2026 (FM introduced the Bill; referred to the Standing Committee on Finance) ; AIR News 24 Dec 2026 (Bill sent to the Standing Committee) ; https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24 ; https://newsonair.gov.in/banking-corporate-governance-reform-bill-sent-to-the-parliamentary-standing-committee-for-further-scrutiny/")
 S_HIST = ("RBI history chronology 1968-1985 (19 Jul 1969: 14 major banks with deposits over Rs 50 crore nationalised; Banking Companies "
           "(Acquisition and Transfer of Undertakings) Act 1970; Lead Bank Scheme Dec 1969; 15 Apr 1980: six private banks nationalised) ; "
           "PIB 12 Dec 2024 (of 1,60,501 bank branches, 1,00,686 in rural and semi-urban areas) ; Nirmala Sitharaman Office (X) 18 Aug 2026 "
@@ -170,7 +170,7 @@ CH = [
    ("Anyone other than the government who wants five per cent or more of a bank would need the Reserve Bank's approval first.", FX(type="number", value=5, suffix="%", label="stake that needs RBI approval", sub="for any non-government investor", kicker="Gatekeeper")),
    ("Foreign voting rights are expected to stay capped at ten per cent.", FX(type="number", value=10, suffix="%", label="cap on foreign voting rights", sub="control stays with the government", kicker="Votes")),
    ("The opposition calls it a step toward privatisation, and bank unions have planned protests and called on members of Parliament to stop it.", FX(type="title", kicker="The pushback", text="'A prelude to privatisation'")),
-   ("The government has said the Bill will not be rushed through this short session, and will go to a parliamentary standing committee first.", "rs_chair"),
+   ("The Finance Minister introduced the Bill in the Lok Sabha, and it was sent straight to the Standing Committee on Finance.", "rs_chair"),
    ("Parliamentary Affairs Minister Kiren Rijiju told the Rajya Sabha the government will never do anything like bulldozing.", FX(type="quote", text="We are referring that to the standing committee and we will never do anything like bulldozing.", name="Kiren Rijiju", role="Parliamentary Affairs Minister • Rajya Sabha")),
    ("To understand why one number matters so much, go back more than half a century.", "ls_begins"),
  ]),
@@ -274,7 +274,7 @@ CH = [
     "Rs 5 LAKH", "deposit insurance", ["Savings insured", "Branch stays", "Watch the committee"], S_YOU, [
    ("So what changes for you, the next time you walk into your bank?", "pnb_branch"),
    ("For now, nothing at all: this is a Bill, not a law, and your account, your loan and your branch run exactly as before.", FX(type="title", kicker="Right now", text="A Bill, not yet a law")),
-   ("It must pass the committee, both Houses of Parliament, and get the President's assent.", FX(type="timeline", title="The road ahead", items=[["Bill", "listed"], ["Committee", "hearings"], ["Lok Sabha", "vote"], ["Rajya Sabha", "vote"], ["President", "assent"]], active=2)),
+   ("It must pass the committee, both Houses of Parliament, and get the President's assent.", FX(type="timeline", title="The road ahead", items=[["Bill", "introduced"], ["Committee", "hearings"], ["Lok Sabha", "vote"], ["Rajya Sabha", "vote"], ["President", "assent"]], active=2)),
    ("Your savings stay insured up to five lakh rupees per depositor in each bank, as they have been since twenty twenty.", FX(type="number", value=5, prefix="Rs ", suffix=" LAKH", label="deposit insurance per depositor, per bank", sub="DICGC • since 4 February 2020", kicker="Your savings")),
    ("The Reserve Bank still regulates every bank, whoever owns its shares, and sets the rules on interest, charges and safety.", "rbi"),
    ("Shareholders who own bank shares will watch for something else: whether foreign demand lifts these stocks.", "psb_hall"),
@@ -293,7 +293,7 @@ CH = [
 
 if __name__ == "__main__":
     d = feature(6, "psb_banking_bill", "49 per cent: who will own India's government banks?", "VNN Special",
-                "Twelve government banks hold more than half of India's banking business, and today foreign investors may own at most one-fifth of any of them. A Bill now before Parliament would let that rise to forty-nine per cent. In this VNN Special: what the Bill changes, why the government wants it and why its critics object, and what it means for your savings.",
+                "Twelve government banks hold more than half of India's banking business, and today foreign investors may own at most one-fifth of any of them. A Bill now before a parliamentary committee would let that rise to forty-nine per cent. In this VNN Special: what the Bill changes, why the government wants it and why its critics object, and what it means for your savings.",
                 CH, MEDIA, youtube={
                     'title': "Banking Reforms Bill 2026 Explained: 49% FDI in PSU Banks, SBI – What Changes for You | VNN Special",
                     'hook': 'WHO WILL OWN YOUR BANK?', 'hook2': '20% TO 49% FOREIGN',
@@ -303,5 +303,5 @@ if __name__ == "__main__":
                     'playlist': 'VNN Specials', 'playlist2': 'Business & Economy',
                     'trend_signal': "YouTube search, this week, by views (24 Dec 2026): PSU bank / banking reforms bill ≈ 3M – Apni Pathshala Winter Session bills 1.13M/2 d; UPSC Wallah 'Banking Reforms Bill Explained!' 668K/2 d; Ankit Avasthi Insights 'Big Banking Reform! PSU Banks, FDI Rules' 549K/1 d; Masth Magaa 265K/4 d; Clear Talks with Pinky 206K/6 d; Kumudam 164K/4 d; The Wire 142K/4 d; Current Affairs Funda 132K/6 d",
                 })
-    d["feature"].update(made="24 Dec 2026", facts_as_of="24 Dec 2026 (Bill listed for introduction in the Lok Sabha 24 Dec 2026; government said 23 Dec it will go to a standing committee; provisions as reported from the Bill; PSB data H1 2026-27 of 18 Nov 2026)", look="special-v3")
+    d["feature"].update(made="24 Dec 2026", facts_as_of="26 Dec 2026 (Bill introduced in the Lok Sabha 24 Dec 2026 and referred to the Standing Committee on Finance; provisions as reported from the Bill; PSB data H1 2026-27 of 18 Nov 2026)", look="special-v3")
     json.dump(d, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "6_psb_banking_bill.json"), "w"), ensure_ascii=False, indent=1)
