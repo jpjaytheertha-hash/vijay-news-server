@@ -1,0 +1,6 @@
+# Online safety + AI framework consultations, Vaishnaw appeal (facts as of 26 Dec 2026 19:45 IST)
+- 26 Dec PIB videos: Ashwini Vaishnaw: "digital arrest has practically become a pandemic"; senior citizens most vulnerable, life savings lost; platforms must take full responsibility for children's safety (avoid harmful design, safeguards, parental controls); transparency of policies.
+- Consultation Paper on Online Safety (released 24 Dec): digital fraud, protection of women/children/senior citizens, platform responsibilities, faster grievance redress. Earlier topic 2026-12-24-online-safety-consultation-paper.
+- Consultation Paper on Regulatory Framework for AI in India (MeitY, 24 Dec): lifecycle accountability, IndiaAI Safety Institute, safeguards for agentic AI (identity, revocable permissions, human confirmation, kill switch), deepfake labelling/watermarks. Comments for both till 31 Jan 2027 on innovateindia.mygov.in (AI: ai.regulation@meity.gov.in).
+- Sources (private): PIB India (X), MyGovIndia (X), egov.eletsonline.com, tribuneindia.com, indianbroadcastingworld.com.
+- Media: common/media/2026-12-26/pib_vaishnaw_digital_arrest_26dec.mp4, pib_vaishnaw_online_safety_children_26dec.mp4 (PIB India X); MyGov posters Had_bYIakAAY1lL (online safety), Hadt7pabsAAsVvH (AI).

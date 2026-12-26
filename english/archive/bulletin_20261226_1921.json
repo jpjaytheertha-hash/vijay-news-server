@@ -1,0 +1,1411 @@
+{
+ "channel": "VNN English",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "date_en": "Saturday, 26 December 2026",
+ "intro": "Hello and welcome to VNN English. It is Saturday, the twenty-sixth of December. Here are the top stories from India and around the world, with business, sports, cinema and technology.",
+ "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
+ "stories": [
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Srinagar, Jammu and Kashmir",
+   "icon": "thermo",
+   "headline": "Snow shuts Srinagar airport again, red alert in hills",
+   "headline_spoken": "Heavy snow has shut Srinagar airport for a second day, with a red alert for Jammu and Kashmir and Himachal Pradesh.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-kashmir-snow-srinagar-flights-cancelled",
+   "scope": "common",
+   "sources_checked": "Srinagar Airport (X) https://x.com/SrinagarAirport/status/2136671310793396624 (26 Dec 09:21 IST: all airlines suspend flights to and from Srinagar for 26 Dec, snow clearance on airside) + 2136645212533559373 (cancellation list); India Meteorological Department (X) 2136374629677838476 (WD warning: heavy to very heavy rain/snow J&K 25-27, HP 25-28 Dec, isolated heavy Uttarakhand 27-28, Punjab 25-27) and 2136683020715483224 (hills minimum temperatures 26 Dec: Leh -10.0, Gulmarg -3.8); MeT Centre Srinagar (X) 2136680736950538296 (Qazigund 118.8 mm on 25 Dec, highest ever for December, previous 104 mm in 1968; Gulmarg 47.5 cm snow); All India Radio News (X) 2136668305633276395 (IMD red warning J&K and HP till tomorrow); ANI (X) 2136676954896289800 (Srinagar flights suspended 26 Dec), 2136685939909066902 (Sissu about 2.6 ft fresh snow, roads closed); Himachal Pradesh Police (X) 2136356020805071040 (Sissu rescue at Pagal Nala); common/research/2026-12-25-kashmir-snow-srinagar-flights-cancelled.md (IAF airlift from Kargil)",
+   "body": "Heavy snow has shut Srinagar airport for a second straight day, with every airline suspending flights to and from the city today. Snow ploughs are working on the runway and taxiways to reopen it as soon as the weather allows. The weather office has issued a red warning for heavy rain and snow in Jammu and Kashmir and Himachal Pradesh until tomorrow. Qazigund in south Kashmir received nearly one hundred and nineteen millimetres of rain on Christmas Day, its highest ever for December. In Himachal's Lahaul-Spiti, police rescued people from vehicles stuck in snow near Sissu, where roads remain closed. Leh was the coldest place in the country, at minus ten degrees.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Heavy snow has shut Srinagar airport",
+     "image": "https://pbs.twimg.com/media/HabjfeEaAAEfopd?format=jpg&name=large",
+     "credit": "Srinagar Airport (X)",
+     "textimg": true
+    },
+    {
+     "line": "Snow ploughs are working on",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/srinagar_airport_snow_ploughs_26dec.mp4",
+     "credit": "Srinagar Airport (X)",
+     "start": 0
+    },
+    {
+     "line": "The weather office has issued",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/imd_wd_warning_satellite_25dec.mp4",
+     "credit": "India Meteorological Department (X)",
+     "textimg": true,
+     "start": 0
+    },
+    {
+     "line": "Qazigund in south Kashmir received",
+     "image": "https://pbs.twimg.com/media/HacDzU_aEAAp3qy?format=jpg&name=large",
+     "credit": "MeT Centre Srinagar (X)",
+     "textimg": true
+    },
+    {
+     "line": "In Himachal's Lahaul-Spiti, police rescued",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/hp_police_sissu_snow_rescue_25dec.mp4",
+     "credit": "Himachal Pradesh Police (X)",
+     "textimg": true,
+     "start": 0
+    },
+    {
+     "line": "Leh was the coldest place",
+     "image": "https://pbs.twimg.com/media/HacFXQbboAAmswp?format=jpg&name=large",
+     "credit": "India Meteorological Department (X)",
+     "textimg": true
+    }
+   ],
+   "visual_check": "1 Srinagar Airport flight cancellation advisory for 26 Dec (textimg)\n2 Srinagar Airport video 26 Dec: yellow snow ploughs clearing the snow-covered apron (portrait clip, shown whole)\n3 IMD video: satellite picture with western disturbance marks, 'IMD Weather Warning' text (textimg)\n4 MeT Centre Srinagar sheet 26 Dec: station table, 'Maximum rainfall Qazigund 118.8 mm' (textimg)\n5 Himachal Pradesh Police video: police jeeps and stranded cars in deep snow at Sissu, Hindi captions (textimg)\n6 IMD card 26 Dec: minimum temperatures in the hills, Leh -10.0 C first (textimg)",
+   "video_checked": "Videos used: @SrinagarAirport 2136671310793396624 (snow ploughs), @Indiametdept 2136374629677838476 (warning), @himachalpolice 2136356020805071040 (Sissu rescue)"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "icon": "pin",
+   "place": "New Delhi",
+   "headline": "Supreme Court uses special power to make woman a judge",
+   "headline_spoken": "The Supreme Court has used its special powers to order a Scheduled Caste woman's appointment as a Delhi district judge.",
+   "topic_id": "2026-12-26-sc-article-142-sc-woman-delhi-judge",
+   "sources_checked": "Deccan Herald 24 Dec 2026 'She chose judiciary over UPSC; Supreme Court invokes Article 142…'; LawBeat 24 Dec 2026 'Article 142: Supreme Court directs Delhi High Court to appoint SC woman as district judge, but without seniority'; ETV Bharat 25 Dec 2026",
+   "body": "The Supreme Court has used its rare special powers to give a Scheduled Caste woman the judge's post she had won in an exam. She cleared all three stages of the Delhi Higher Judicial Service exam of twenty twenty-two, after choosing the judiciary over a civil services selection. The Delhi High Court had turned her down, because her years as a trademark examiner did not count as seven years of legal practice. A bench of Justices M M Sundresh and Vijay Bishnoi agreed with that reading, but said the rule had a genuine grey area and a vacancy was available. Using Article one hundred and forty-two, it ordered her appointment as a district judge within four weeks, without back pay or seniority. The court said the order is not a precedent.",
+   "shots": [
+    {
+     "line": "The Supreme Court has used",
+     "image": "https://video.twimg.com/amplify_video/1995825561604947968/vid/avc1/1920x1080/YaTJesieAvhr4JWG.mp4",
+     "start": 3,
+     "credit": "Ministry of I&B (X) • File video"
+    },
+    {
+     "line": "She cleared all three stages",
+     "card": {
+      "label": "DELHI JUDICIAL SERVICE",
+      "title": "Cleared all three stages",
+      "sub": "Higher Judicial Service exam 2022",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Delhi High Court had",
+     "card": {
+      "label": "WHY SHE WAS REFUSED",
+      "title": "Seven years' practice rule",
+      "sub": "Trademark examiner years not counted",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A bench of Justices",
+     "image": "https://pbs.twimg.com/media/HRdIFGvaoAAxKlu?format=jpg&name=large",
+     "credit": "Sansad TV (X) • File photo"
+    },
+    {
+     "line": "Using Article one hundred",
+     "card": {
+      "label": "ARTICLE 142",
+      "title": "Appoint within four weeks",
+      "sub": "No back pay, no seniority",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The court said the order",
+     "card": {
+      "label": "SUPREME COURT",
+      "title": "Not to be treated as a precedent",
+      "sub": "Relief only for this case",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "1 MIB official video (institutions.json, checked 30 Nov): Supreme Court building, from 3 s\n2-3 VNN cards from the body (exam, refusal reason)\n4 Sansad TV file photo of the Supreme Court building (institutions.json)\n5-6 VNN cards: Article 142 order, not a precedent",
+   "no_official": "The candidate is a private person (not named, no picture). Supreme Court / Delhi High Court have no official X photo or video of this order; checked X search 'Article 142 district judge' for official handles - none. Court shown with the checked institutions.json official file video and photo."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "PM Modi chairs Chief Secretaries' conference in Delhi",
+   "headline_spoken": "Prime Minister Narendra Modi is chairing the national conference of Chief Secretaries in New Delhi.",
+   "topic_id": "2026-12-25-pm-sixth-chief-secretaries-conference",
+   "sources_checked": "PIB India (X) https://x.com/PIB_India/status/2136350372646236168 with the PIB release of 25 Dec 2026, All India Radio News (X) https://x.com/airnewsalerts 25 Dec, Hindustan Times (X) https://x.com/htTweets 25 Dec",
+   "body": "Prime Minister Narendra Modi chairs the sixth National Conference of Chief Secretaries in New Delhi, a two-day meeting that began today. The top officers of every state and Union Territory will sit with the Centre to plan how each state can grow towards a developed India by twenty forty-seven. Four main themes are on the table: developed states, mining for growth and stronger state finances, technology in governance, and faster road and rail projects. A special session will look at how states can make the most of India's free trade agreements. Fertiliser diversion, piped gas, fair competition between states and a second round of deregulation are also on the agenda.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi chairs",
+     "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "The top officers of every state",
+     "image": "https://pbs.twimg.com/media/G9MGOA1bcAAfZ0-?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Four main themes are on the table",
+     "card": {
+      "label": "CHIEF SECRETARIES' MEET",
+      "title": "Four main themes",
+      "sub": "Developed states • Mining and state finances • Technology in governance • Faster road and rail projects",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A special session will look",
+     "image": "https://pbs.twimg.com/media/G9MGwVnbwAAoJHU?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo"
+    },
+    {
+     "line": "Fertiliser diversion, piped gas",
+     "image": "https://pbs.twimg.com/media/HaXXJFDboAAPnfH?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    }
+   ],
+   "visual_check": "1 PM Modi speaking at the podium of the fifth conference (Dec 2025), his own X post, on the line that names him\n2 group photo of PM with Chief Secretaries at the fifth conference (file)\n3 VNN card: four themes from the PIB post\n4 conference dais and delegates, fifth conference (file)\n5 PIB announcement card of the sixth conference (text image)",
+   "no_official": "Video: X search (from:PMOIndia OR from:narendramodi) \"Chief Secretaries\" filter:videos, 25 Dec 13:35 IST - no video of any orientation; @PIB_India post of 25 Dec has only a text card"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "New safety standard for children's plastic plates, cups",
+   "headline_spoken": "India sets a new safety standard for the plastic plates, cups and spoons that children use.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-bis-child-plastic-feeding-standard",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2136712300501561734 (26 Dec), nationpress.com 'BIS norms for kids plastic cups, plates bar BPA and PVC' (IANS 25 Dec), tennews.in (IANS 25 Dec)",
+   "no_official": "Video searched on X: @PIB_India, @IndianStandards, @jagograhakjago, @Consumer_Affairs since 24 Dec filter:media - only the PIB release card, no video; BIS posts of the week are walkathons, not this standard.",
+   "body": "Parents buying plastic plates, cups and spoons for small children now have a clear safety benchmark. The Bureau of Indian Standards has issued a new Indian Standard for plastic feeding and drinking products made for children. It bans two chemicals, bisphenol A and polyvinyl chloride, and sets strict limits on lead, cadmium, mercury and other metals that could leak into food. Bowls, cups, sipping bottles, straws and spoons must have smooth edges and no small parts a child could swallow, and must pass drop, leak and durability tests. Feeding bottles and teats are not covered, as they already have standards of their own. Products that meet the new rules can carry the BIS mark, so it is worth checking the label.",
+   "image_query": "indian mother feeding child",
+   "image_queries": [
+    "indian mother feeding child",
+    "colourful plastic plates cups"
+   ],
+   "place_query": "",
+   "visual_check": "1 PIB India release card: BIS introduces IS 20326:2026 (textimg)\n2 VNN card: Bureau of Indian Standards, new standard\n3 VNN card: BPA and PVC banned\n4 stock: child eating from a small plastic bowl with a spoon - matches the line about bowls and spoons\n5 VNN card: not covered - feeding bottles and teats\n6 VNN card: look for the BIS mark",
+   "shots": [
+    {
+     "line": "Parents buying plastic plates",
+     "image": "https://pbs.twimg.com/media/HacewAsa8AAihGn?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Bureau of Indian Standards has issued",
+     "card": {
+      "label": "BUREAU OF INDIAN STANDARDS",
+      "title": "IS 20326:2026",
+      "sub": "Plastic feeding and drinking products for children",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It bans two chemicals",
+     "card": {
+      "label": "BANNED",
+      "title": "BPA and PVC",
+      "sub": "Strict limits on lead, cadmium, mercury",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bowls, cups, sipping bottles",
+     "query": "child eating with spoon from plastic bowl",
+     "need": [
+      "child",
+      "bowl",
+      "spoon"
+     ]
+    },
+    {
+     "line": "Feeding bottles and teats",
+     "card": {
+      "label": "NOT COVERED",
+      "title": "Feeding bottles and teats",
+      "sub": "They have standards of their own",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Products that meet the new rules",
+     "card": {
+      "label": "CHECK THE LABEL",
+      "title": "Look for the BIS mark",
+      "sub": "Certified products carry the standard mark",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "₹2,000 penalty for taking train linen in new bill",
+   "headline_spoken": "Taking a train blanket home could soon cost two thousand rupees, under a new railway bill.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-railways-amendment-bill-linen-bullet-train",
+   "scope": "common",
+   "sources_checked": "https://www.tribuneindia.com/news/india/govt-to-amend-law-empower-nia-to-probe-rail-sabotage/ ; https://deshgujarat.com/2026/12/26/taking-train-blanket-home-may-cost-rs-2000/ ; Indian Express headline (37-year-old law)",
+   "body": "Taking a train blanket or pillow cover home could soon cost you two thousand rupees. Railway Minister Ashwini Vaishnaw is expected to move the Railways Amendment Bill in Parliament next week, after the Union Cabinet cleared it. It lets the Railway Protection Force collect penalties on the spot: three thousand rupees for damaging seats or throwing stones at trains, and ten thousand rupees for using a kettle or stove on board. Cases of track sabotage could go straight to the National Investigation Agency, without waiting for the state. The bill also brings bullet trains under the thirty-seven-year-old railway law, with safety checks by the Chief Commissioner of Railway Safety. Until Parliament passes it, the present rules stay in force.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Taking a train blanket or pillow",
+     "card": {
+      "label": "RAILWAYS (AMENDMENT) BILL",
+      "title": "₹2,000 for taking linen home",
+      "sub": "Blanket, towel or pillow cover",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Railway Minister Ashwini Vaishnaw is",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/nhsrcl_bullet_train_vaishnaw_23dec.mp4",
+     "credit": "NHSRCL (X) • File video",
+     "start": 0,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "It lets the Railway Protection Force",
+     "image": "https://pbs.twimg.com/media/HadapATaEAAl-z_?format=jpg&name=large",
+     "credit": "Ministry of Railways (X)",
+     "textimg": true
+    },
+    {
+     "line": "Cases of track sabotage could",
+     "card": {
+      "label": "RAIL SABOTAGE",
+      "title": "NIA can take over probes",
+      "sub": "No wait for the state",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bill also brings bullet trains",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/nhsrcl_bullet_train_progress_15dec.mp4",
+     "credit": "NHSRCL (X) • File video",
+     "start": 0
+    },
+    {
+     "line": "Until Parliament passes it",
+     "card": {
+      "label": "NOT LAW YET",
+      "title": "Present rules stay until Parliament passes it",
+      "sub": "",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. Line 2: NHSRCL's own video, opens on Railway Minister Ashwini Vaishnaw speaking in the Lok Sabha (0-10 s). Line 3: Ministry of Railways RPF 2026 recap poster, RPF personnel lined up beside a train (text poster). Line 5: NHSRCL portrait progress video of the Mumbai-Ahmedabad bullet train viaduct and stations (first 18 s, no end card). Lines 1, 4, 6: VNN cards. All looked at.",
+   "no_official": "Video searched 26 Dec on X: from:RailMinIndia, from:AshwiniVaishnaw, from:RPF_INDIA since 24 Dec (no post on the bill), from:nhsrcl filter:videos (bullet train videos used)."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Jammu, Jammu and Kashmir",
+   "icon": "pin",
+   "headline": "J&K Special Police Officers get ₹3,000 more a month",
+   "headline_spoken": "Special Police Officers in Jammu and Kashmir will get three thousand rupees more every month.",
+   "topic_id": "2026-12-26-jk-spo-honorarium-hike",
+   "scope": "common",
+   "sources_checked": "https://www.dailyexcelsior.com/centre-approves-%E2%82%B93000-monthly-honorarium-hike-for-j-new-rates-to-take-effect-from-jan-1/ ; https://kashmirobserver.net/2026/12/25/centre-hikes-jk-spos-honorarium-by-rs-3000/ ; PIB India (X) 2136806593530564721 ; Dr Jitendra Singh (X) 2136494151126614305 (MHA order)",
+   "body": "Special Police Officers in Jammu and Kashmir will get three thousand rupees more every month from the first of January. Those with less than three years of service will now get nine thousand rupees, rising to twenty-one thousand after fifteen years. The Union Home Ministry's order covers all thirty-four thousand, six hundred and ninety-one sanctioned posts, with no arrears for earlier months. Union Minister Jitendra Singh, speaking in Jammu today, said the rise recognises the vital work these officers do in areas hit by militancy. He said it meets a long-standing demand of the region's elected representatives.",
+   "shots": [
+    {
+     "line": "Special Police Officers in Jammu",
+     "image": "https://pbs.twimg.com/media/HaZY5braMAECACF?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)",
+     "textimg": true
+    },
+    {
+     "line": "Those with less than three",
+     "card": {
+      "label": "SPO HONORARIUM",
+      "title": "₹9,000 to ₹21,000 a month",
+      "sub": "From the first of January",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Union Home Ministry's order",
+     "image": "https://pbs.twimg.com/media/HaTGKEJa0AE94vF?format=jpg&name=large",
+     "credit": "J&K Police (X) • File photo"
+    },
+    {
+     "line": "Union Minister Jitendra Singh, speaking",
+     "image": "https://pbs.twimg.com/media/Had2OmraMAACOWp?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "shows": [
+      "Jitendra Singh"
+     ]
+    },
+    {
+     "line": "He said it meets",
+     "image": "https://pbs.twimg.com/media/HadmYJVaUAA-ehs?format=jpg&name=large",
+     "credit": "Dr Jitendra Singh (X)",
+     "shows": [
+      "Jitendra Singh"
+     ]
+    }
+   ],
+   "visual_check": "No stock. Line 1: MHA order of 25 Dec with the new honorarium table (posted by Jitendra Singh), shown whole as text image. Line 2: VNN card with the slab range from the script. Line 3: J&K Police personnel on duty in Poonch district (file, 24 Dec), faces masked by the force itself. Line 4: Jitendra Singh at the Jammu alumni meet today (PIB). Line 5: Jitendra Singh arriving at the Jammu event today. All looked at.",
+   "no_official": "Video: Dr Jitendra Singh (X) posted two clips today - one is a news outlet's report (Jammu Links News branding), the other a media scrum with PTI/IANS/ANI microphone logos, both skipped under the no-outlet rule; PIB India, HMOIndia, OfficeOfLGJandK, JmuKmrPolice checked since 25 Dec - no other video of the decision. Photos used."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Dhaka, Bangladesh",
+   "icon": "globe",
+   "headline": "Hasina's party sets 28 December for her return home",
+   "headline_spoken": "Sheikh Hasina's party says she will cross back into Bangladesh from India on the twenty-eighth of December.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-24-hasina-return-bangladesh",
+   "scope": "common",
+   "sources_checked": "https://www.tribuneindia.com/news/world/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league/ (ANI, Dhaka 25 Dec: Awami League statement, morning of 28 Dec via Benapole, supporters to gather at Sharsha, Jashore; government says she will be arrested); https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508 (IANS 25 Dec: 48-hour nationwide lockdown with rallies 26-27 Dec); https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html; ANI (X) 2136676536057245723 (26 Dec, North 24 Parganas); india.com 26 Dec (BGB patrols at Benapole, Dhaka airport security, 135 BGB platoons); Bangladesh fortifies Benapole (wire report via Yahoo, 26 Dec)",
+   "body": "Former Bangladesh Prime Minister Sheikh Hasina's party has named the day she plans to go home. The Awami League says she will cross from India into Bangladesh on the morning of the twenty-eighth of December, through the Benapole land port, and has asked supporters to gather in Jashore district. The party has also called a two-day nationwide shutdown with rallies, today and tomorrow. Bangladesh has tightened security at the Benapole crossing and Dhaka airport, and its government says she will be arrested if she enters, as a Dhaka court sentenced her to death in her absence last year. Hasina has lived in India since she was forced from power in twenty twenty-four, and her move puts the spotlight on the border crossing at Petrapole in West Bengal.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Former Bangladesh Prime Minister Sheikh",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_hasina_delhi_file.mp4",
+     "credit": "PIB India (YouTube) • File video",
+     "start": 0,
+     "shows": [
+      "Sheikh Hasina"
+     ]
+    },
+    {
+     "line": "The Awami League says she",
+     "card": {
+      "label": "RETURN DATE",
+      "title": "28 December, via Benapole",
+      "sub": "Supporters asked to gather in Jashore",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The party has also called",
+     "card": {
+      "label": "AWAMI LEAGUE",
+      "title": "Two-day shutdown call",
+      "sub": "Rallies on 26 and 27 December",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bangladesh has tightened security",
+     "card": {
+      "label": "DHAKA ON ALERT",
+      "title": "Benapole and Dhaka airport secured",
+      "sub": "Arrest on entry, says government",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hasina has lived in India",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pmo_hasina_bilateral_file.jpg",
+     "credit": "Narendra Modi (YouTube) • File photo",
+     "textimg": true,
+     "shows": [
+      "Sheikh Hasina"
+     ]
+    }
+   ],
+   "visual_check": "1 PIB India file video: Sheikh Hasina speaking at the podium in New Delhi - shows her on the line that names her\n2 VNN card: return date and route\n3 VNN card: shutdown call\n4 VNN card: arrest warning\n5 Narendra Modi (YouTube) file photo of Hasina with PM Modi (textimg)",
+   "no_official": "Video searched: @MEAIndia since 25 Dec (no post on Hasina), X search 'Hasina Benapole' (only news-channel and party clips, not usable); file video PIB India (YouTube) used"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Persian Gulf",
+   "icon": "globe",
+   "headline": "Tanker hit off Saudi coast as Gulf shipping attacks spread",
+   "headline_spoken": "An oil tanker has been hit off the coast of Saudi Arabia, as attacks on shipping in the Gulf spread.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-tanker-hit-off-al-jubail-saudi",
+   "scope": "common",
+   "sources_checked": "UKMTO (X) https://x.com/UK_MTO/status/2136479080287490282 (warning 270-26, 25 Dec 12:30 UTC: tanker struck by unknown projectile 66 NM north-east of Al Jubail, Saudi Arabia, fire extinguished, all crew safe); https://www.tribuneindia.com/news/world/irgc-claims-two-more-oil-tankers-explode-west-of-strait-of-hormuz (ANI, Tehran 26 Dec: IRGC says tankers hit east and west of the Strait on Friday, not independently confirmed); https://www.asianage.com/west-asia/iran-claims-two-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz-2017517; All India Radio News (X) 2136680908203954456 (IRGC claims 2 more tankers exploded after striking mines)",
+   "body": "An oil tanker has been hit off the coast of Saudi Arabia, as attacks on shipping in the Gulf spread further from the Strait of Hormuz. Britain's maritime security agency says the ship was struck by an unknown projectile about sixty-six nautical miles north-east of Al Jubail, on Friday evening, Indian time. The fire on board was put out, and all crew are safe. Separately, Iran's Revolutionary Guards claim that more tankers exploded after hitting naval mines near the Strait of Hormuz, and warn ships against using routes they have not approved. Those claims have not been independently confirmed. India brings in much of its oil and gas through these waters, so every attack is watched closely for its effect on fuel supplies and prices.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "An oil tanker has been hit",
+     "image": "https://pbs.twimg.com/media/HaZMDtPXwAAuK2u?format=jpg&name=large",
+     "credit": "UKMTO (X)",
+     "textimg": true
+    },
+    {
+     "line": "Britain's maritime security agency says",
+     "card": {
+      "label": "UKMTO WARNING",
+      "title": "66 nautical miles off Al Jubail",
+      "sub": "Unknown projectile hits a tanker",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The fire on board was",
+     "query": "oil tanker ship at sea",
+     "need": [
+      "tanker",
+      "sea"
+     ]
+    },
+    {
+     "line": "Separately, Iran's Revolutionary Guards claim",
+     "card": {
+      "label": "IRAN'S CLAIM",
+      "title": "More tankers hit mines",
+      "sub": "Warning on unapproved routes",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Those claims have not been",
+     "image": "https://pbs.twimg.com/media/HaIbgO6XkAAjKlo.png?name=orig",
+     "credit": "UKMTO (X) • File",
+     "textimg": true
+    },
+    {
+     "line": "India brings in much of",
+     "query": "indian oil refinery storage tanks",
+     "need": [
+      "refinery",
+      "tank"
+     ]
+    }
+   ],
+   "visual_check": "1 UKMTO warning 270-26 sheet with map of the Gulf off Al Jubail (textimg)\n2 VNN card: location of the attack\n3 stock: oil tanker at sea (no damage shown)\n4 VNN card: Iran's claim\n5 UKMTO earlier warning map, 22 Dec (file, textimg)\n6 stock: Indian refinery storage tanks",
+   "no_official": "Video searched: @UK_MTO and @CENTCOM timelines since 25 Dec - only warning sheets, no video; @MEAIndia and @shipmin_india - no post on this attack. IRGC/Iranian state media footage not used (party to the conflict)."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Helsinki, Finland",
+   "icon": "globe",
+   "headline": "Finland says downed object was likely Russian missile",
+   "headline_spoken": "Finland says the object its jets shot down was very likely a Russian cruise missile.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-finland-russian-missile-nato",
+   "scope": "common",
+   "sources_checked": "business-standard.com 'Finland's airspace violated after it says Dec 23 missile was Russian' (26 Dec), rferl.org 33927967 (26 Dec), arabnews.com 3017763 NATO statement (25 Dec), Alexander Stubb (X) 2136441040236167500, NATO SG Mark Rutte post (X) 25 Dec",
+   "no_official": "Video searched on X: @DefenceFinland, @Puolustusvoimat, @Ilmavoimat, @rajavartijat, @alexstubb, @SecGenNATO, @NATO since 20 Dec filter:media - no video of the interception or of the new incident (NATO posted only Christmas clips); Finnish Defence Forces YouTube Hornet film used as file video, President Stubb's own X photo.",
+   "body": "Finland now says the flying object its fighter jets shot down earlier this week was very likely a Russian cruise missile carrying explosives. President Alexander Stubb said there was no reason to think it was aimed at Finland on purpose, but warned that the risk of unintended escalation is real. Officials said it was heading towards an area with a military explosives depot when Hornet jets brought it down over central Finland. A day later, Finland detected a likely new violation of its airspace over the Gulf of Finland, probably by a Russian military aircraft, and has opened an investigation. NATO said it stands in full solidarity with Finland and will keep strengthening its eastern flank. Finland shares a border of about one thousand three hundred and forty kilometres with Russia.",
+   "image_query": "fighter jet takeoff air base",
+   "image_queries": [
+    "fighter jet takeoff air base",
+    "helsinki city harbour winter"
+   ],
+   "place_query": "Helsinki cathedral",
+   "visual_check": "1 Finnish Defence Forces file video: Hornet jets (the aircraft that made the interception)\n2 Alexander Stubb (X) photo: Stubb at the press conference podium\n3 Finnish Defence Forces file photo: Hornet take-off\n4 VNN card: new airspace violation, Gulf of Finland\n5 VNN card: NATO full solidarity\n6 VNN card: 1,340 km border",
+   "shots": [
+    {
+     "line": "Finland now says the flying object",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/finnish_defence_hornet_file.mp4",
+     "credit": "Finnish Defence Forces (YouTube) • File video",
+     "start": 0
+    },
+    {
+     "line": "President Alexander Stubb said",
+     "image": "https://pbs.twimg.com/media/HaYpy92XkAAXwfU?format=jpg&name=large",
+     "credit": "Alexander Stubb (X)",
+     "shows": [
+      "Alexander Stubb"
+     ]
+    },
+    {
+     "line": "Officials said it was heading",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/finnish_defence_hornet_takeoff_file.jpg",
+     "credit": "Finnish Defence Forces (YouTube) • File photo"
+    },
+    {
+     "line": "A day later, Finland detected",
+     "card": {
+      "label": "NEW INCIDENT",
+      "title": "Airspace violation probe",
+      "sub": "Gulf of Finland, likely a Russian military aircraft",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "NATO said it stands",
+     "card": {
+      "label": "NATO",
+      "title": "Full solidarity with Finland",
+      "sub": "Eastern flank to be strengthened",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Finland shares a border",
+     "card": {
+      "label": "FINLAND - RUSSIA",
+      "title": "1,340 km shared border",
+      "sub": "Finland joined NATO in 2023",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Kyiv, Ukraine",
+   "icon": "globe",
+   "headline": "Russian missiles hit Kyiv as Christmas truce ends",
+   "headline_spoken": "Russian missiles have hit Kyiv, about an hour after the Christmas truce ended.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-kyiv-hit-after-christmas-truce",
+   "scope": "common",
+   "sources_checked": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor ; https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/ ; https://time.news/missile-strike-kills-christmas-truce-expires-kyiv/ ; Andrii Sybiha (X) 2136772585425686814",
+   "body": "Russia has struck Kyiv with ballistic missiles, about an hour after the forty-eight-hour Christmas truce ended at midnight. An energy site was hit, leaving several districts of the capital without power, heating or water, and more than ten people were wounded. Ukraine says ten regions came under attack overnight, including Dnipro, Lutsk, Ternopil and Vinnytsia. In Zaporizhzhia, a drone hit an apartment block, and an elderly woman was killed. Ukraine had asked for the pause to be extended, but Moscow refused, saying it hit a power plant that serves military factories. Two more forty-eight-hour pauses, brokered by the United States, are still planned for New Year and Orthodox Christmas.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Russia has struck Kyiv with ballistic",
+     "image": "https://pbs.twimg.com/media/HadXVplXwAA7oCf?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "An energy site was hit",
+     "card": {
+      "label": "KYIV",
+      "title": "Power, heating and water cut",
+      "sub": "More than ten people wounded",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ukraine says ten regions came",
+     "image": "https://pbs.twimg.com/media/HadXVpnW8AE91sQ?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "In Zaporizhzhia, a drone hit",
+     "image": "https://pbs.twimg.com/media/HadXVpjXcAAD9iP?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "Ukraine had asked for the pause",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/zelensky_truce_address_23dec.mp4",
+     "credit": "Volodymyr Zelenskyy (X) • File video",
+     "start": 0,
+     "shows": [
+      "Volodymyr Zelenskyy"
+     ]
+    },
+    {
+     "line": "Two more forty-eight-hour pauses",
+     "image": "https://pbs.twimg.com/media/HaQteYDWsAAY-1Q?format=jpg&name=large",
+     "credit": "The White House (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "visual_check": "No stock. Line 1: SES Kyiv night photo of crater beside apartment blocks (posted by Ukraine's foreign minister today). Line 2: VNN card. Line 3: SES Ternopil rescuers on a damaged roof. Line 4: Zaporizhzhia apartment block on fire. Line 5: Zelenskyy's own truce video address (file, 23 Dec). Line 6: White House Christmas ceasefire post (file, 24 Dec). All looked at; nothing graphic, no casualties shown.",
+   "no_official": "Video searched 26 Dec on X: from:ZelenskyyUa, from:andrii_sybiha, from:DefenceU, from:MFA_Ukraine, from:KyivCity since 26 Dec - no video of the overnight attack from official accounts (only news and OSINT accounts, not usable); official photos from Andrii Sybiha (X) and file video from Volodymyr Zelenskyy (X) used."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Esmeraldas, Ecuador",
+   "icon": "globe",
+   "headline": "Landslides kill at least 17 in Ecuador's Esmeraldas",
+   "headline_spoken": "Floods and landslides have killed at least seventeen people in Ecuador.",
+   "topic_id": "2026-12-26-ecuador-esmeraldas-landslides",
+   "scope": "common",
+   "sources_checked": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador ; https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead ; https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html ; Roberto Luque (X) 2136625217845768307 ; Fuerzas Armadas del Ecuador (X) 2136511198476607794, 2136802928451092724",
+   "body": "Floods and landslides have killed at least seventeen people in Ecuador's north-western province of Esmeraldas, after days of heavy rain linked to El Nino. Hillsides gave way in the towns of Esmeraldas and Atacames, sweeping away homes, the country's infrastructure minister said. Soldiers and navy teams are clearing mud and debris, three shelters have been opened, and heavy machinery is reopening blocked roads. The state oil company has halted its Esmeraldas refinery, the country's largest, to protect it from the floods. Ecuador's disaster agency says extreme weather has killed one hundred and one people since late August, and a ninety-day emergency is in force.",
+   "shots": [
+    {
+     "line": "Floods and landslides have killed",
+     "image": "https://pbs.twimg.com/media/HaZpfrvXIAEvJVR?format=jpg&name=large",
+     "credit": "Fuerzas Armadas del Ecuador (X)"
+    },
+    {
+     "line": "Hillsides gave way in the",
+     "image": "https://pbs.twimg.com/media/HaZpY0pXsAAum0p?format=jpg&name=large",
+     "credit": "Fuerzas Armadas del Ecuador (X)"
+    },
+    {
+     "line": "Soldiers and navy teams are",
+     "image": "https://pbs.twimg.com/media/HaZpWZCXkAIhGfr?format=jpg&name=large",
+     "credit": "Fuerzas Armadas del Ecuador (X)"
+    },
+    {
+     "line": "The state oil company has",
+     "card": {
+      "label": "ESMERALDAS",
+      "title": "Country's largest refinery halted",
+      "sub": "Shut to protect it from the floods",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ecuador's disaster agency says",
+     "image": "https://pbs.twimg.com/media/Hadyr80XMAAlDvy?format=jpg&name=large",
+     "credit": "Fuerzas Armadas del Ecuador (X)"
+    }
+   ],
+   "visual_check": "Sensitive story: no stock. Line 1: rescuers and police on wrecked houses after the landslide in Esmeraldas. Line 2: residents and workers on the mud-covered street at the slide. Line 3: Ecuadorian soldiers shovelling mud from a street. Line 4: VNN card (no official refinery picture). Line 5: Ecuador's emergency operations meeting with armed forces officers today. No bodies or injured shown; all looked at.",
+   "no_official": "Video: FFAAECUADOR, Riesgos_Ec, ComunicacionEc, RobertoLuqueN, PetroecuadorEP, PoliciaEcuador, DanielNoboaOk checked on X since 25 Dec - no video of the Esmeraldas landslides from official accounts (only a Guayaquil clip); official photos from Fuerzas Armadas del Ecuador (X) used."
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Cuttack",
+   "icon": "pin",
+   "headline": "Ishan Kishan's back spasm a worry before Pune T20I",
+   "headline_spoken": "Ishan Kishan's back spasm is a worry for India before tomorrow's final T20 match against Sri Lanka in Pune.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-ishan-kishan-back-spasm",
+   "scope": "common",
+   "sources_checked": "IANS via ianslive.in '2nd T20I: Injured Ishan Kishan not to field against Sri Lanka; Prabhsimran keeps wickets' (24 Dec 2026 21:35); nationpress.com 'Ishan Kishan back spasm after record 82 vs SL in Cuttack T20I' (24 Dec 2026); BCCI X post quoted in both; fixture: Al Jazeera schedule 21 Dec 2026 (3rd T20I Pune, Sun 27 Dec)",
+   "body": "India's top scorer in Cuttack is now an injury worry. Ishan Kishan hurt his back while making eighty-two off fifty-four balls in the second T20 International against Sri Lanka, and did not field in the second innings. Prabhsimran Singh took the gloves in his place, and the board said its medical team is watching his progress. Kishan's innings took him to one thousand three hundred and forty-three T20 International runs this year, the most by a batter from a full-member nation in a calendar year. India lead the series two-nil, and the final match is in Pune tomorrow.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "visual_check": "1 BCCI (bcci.tv) video 24 Dec: Ishan Kishan at the post-match press conference in India kit, from 6 s - Kishan himself on the opening line\n2 VNN card: 82 off 54, back spasm\n3 VNN card: Prabhsimran keeps wicket, medical team monitoring\n4 BCCI (X) poster 24 Dec: Kishan '1343 most T20I runs in a calendar year' (textimg) - on the record line\n5 VNN card: series 2-0, Pune Sunday",
+   "shots": [
+    {
+     "line": "India's top scorer in Cuttack",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/bcci_kishan_interview_24dec.mp4",
+     "credit": "BCCI (bcci.tv)",
+     "start": 6,
+     "shows": [
+      "Ishan Kishan"
+     ]
+    },
+    {
+     "line": "Ishan Kishan hurt his back",
+     "card": {
+      "label": "BACK SPASM",
+      "title": "82 off 54 balls, then off the field",
+      "sub": "Did not field in Sri Lanka's chase",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prabhsimran Singh took the gloves",
+     "card": {
+      "label": "INJURY UPDATE",
+      "title": "Prabhsimran kept wicket",
+      "sub": "BCCI medical team monitoring Kishan",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Kishan's innings took him",
+     "image": "https://pbs.twimg.com/media/HaUI7paaAAAXIzO?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true,
+     "shows": [
+      "Ishan Kishan"
+     ]
+    },
+    {
+     "line": "India lead the series",
+     "card": {
+      "label": "NEXT UP",
+      "title": "India lead 2-0",
+      "sub": "Third T20I in Pune tomorrow",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Istanbul, Türkiye",
+   "icon": "globe",
+   "headline": "Arjun, Pragg, Humpy chase world rapid titles in Istanbul",
+   "headline_spoken": "Arjun Erigaisi, Praggnanandhaa and Koneru Humpy are chasing world rapid titles in Istanbul.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-world-rapid-blitz-istanbul-preview",
+   "scope": "common",
+   "sources_checked": "FIDE 'Istanbul prepares for a spectacular end to the chess year' (fide.com, 14 Dec 2026); Chess.com '2026 World Rapid & Blitz Championships: Carlsen fields' (updated 15 Dec 2026); Gulf Times / FIDE 2025 results for last year's medals; FIDE (X) 2136463382089708017 (opening 26 Dec 13:00, play 14:00 GMT+3)",
+   "body": "India's chess stars are in action at the last big event of the year. The world rapid and blitz championships got under way in Istanbul today, with the first rapid rounds from half past four in the afternoon, Indian time, and more than one million euros in prize money across four world titles. Arjun Erigaisi is seeded second in both open events, after winning two bronze medals last year, and Praggnanandhaa is fourth in the rapid. Two-time world rapid champion Koneru Humpy leads the Indian challenge in the women's section. World champion Gukesh is not playing, while Magnus Carlsen defends both his open titles.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "visual_check": "1 FIDE official poster for Istanbul 2026 (textimg) - the event itself\n2 FIDE photo (file, Doha 2025): World Blitz podium with Carlsen and Arjun Erigaisi - on the prize/titles line\n3-4 VNN cards for Arjun/Pragg seeding and Humpy\n5 FIDE 2025 World Blitz video (YouTube, file): Carlsen at the board in Doha - on the Carlsen-defends line",
+   "shots": [
+    {
+     "line": "India's chess stars are in action",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/fide_wrb2026_preview.jpg",
+     "credit": "FIDE (official website)",
+     "textimg": true
+    },
+    {
+     "line": "The world rapid and blitz",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/fide_wrb2025_blitz_winners_file.jpg",
+     "credit": "FIDE (official website) • File photo",
+     "shows": [
+      "Magnus Carlsen",
+      "Arjun Erigaisi"
+     ],
+     "textimg": true
+    },
+    {
+     "line": "Arjun Erigaisi is seeded second",
+     "card": {
+      "label": "INDIA'S HOPES",
+      "title": "Arjun seeded 2nd in both open events",
+      "sub": "Praggnanandhaa 4th in rapid",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Two-time world rapid champion",
+     "card": {
+      "label": "WOMEN'S SECTION",
+      "title": "Koneru Humpy leads India",
+      "sub": "Two-time world rapid champion",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "World champion Gukesh is not",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/fide_world_blitz_2025_carlsen_file.mp4",
+     "credit": "FIDE (YouTube) • File video",
+     "start": 1,
+     "shows": [
+      "Magnus Carlsen"
+     ]
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "icon": "pin",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Melbourne, Australia",
+   "headline": "Rain ends MCG day early, Australia 81 for 3",
+   "headline_spoken": "Rain ends the first day of the Boxing Day Test early, with Australia on eighty-one for three.",
+   "topic_id": "2026-12-25-boxing-day-tests-aus-nz-sa-eng",
+   "sources_checked": "ESPNcricinfo live scores 26 Dec 10:55 IST (AUS 81/3 in 29 ov, match delayed by rain, session 3); cricket.com.au (X) 2136652975254978807 (Jamieson levels Hadlee record, quickest NZ man to 100); BLACKCAPS (X) 2136657460374929906 (100 Test wickets in 25 games), 2136681106917282138 (tea as rain continues), 2136598347116839039 (Latham 100th Test); ICC (X) 2136623074611167281; Proteas Men (X) 2136507261547659591 (Centurion); wionews.com 'Rain forces early stumps on Day 1 at MCG' (26 Dec: AUS 81/3, Head 48 c Latham b Jamieson); abc.net.au live blog day one (26 Dec)",
+   "body": "Rain has cut short the opening day of the Boxing Day Test in Melbourne. Leading the series one-nil, New Zealand won the toss and chose to bowl in captain Tom Latham's hundredth Test. They struck early when a towering catch at the Melbourne Cricket Ground removed Australia's new opener. Fast bowler Kyle Jamieson then took his hundredth Test wicket in only his twenty-fifth Test, equalling Sir Richard Hadlee's record as the quickest New Zealand man to the mark. That wicket was Travis Head, caught at first slip for forty-eight, while Matt Henry took the other two, before rain forced an early close with Australia on eighty-one for three. In Centurion, South Africa, one-nil down to England, began their Boxing Day Test at half past one, Indian time.",
+   "shots": [
+    {
+     "line": "Rain has cut short the opening",
+     "image": "https://pbs.twimg.com/media/HabPOUybYAEbSHG?format=jpg&name=large",
+     "credit": "ICC (X)"
+    },
+    {
+     "line": "Leading the series one-nil",
+     "image": "https://pbs.twimg.com/media/HabPOUaaUAAv7IA?format=jpg&name=large",
+     "credit": "ICC (X)",
+     "shows": [
+      "Tom Latham"
+     ]
+    },
+    {
+     "line": "They struck early when",
+     "image": "https://pbs.twimg.com/media/HabGaMVXoAAcb1n?format=jpg&name=large",
+     "credit": "cricket.com.au (X)"
+    },
+    {
+     "line": "Fast bowler Kyle Jamieson then",
+     "image": "https://pbs.twimg.com/media/HabuobdXIAAU91s?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)",
+     "shows": [
+      "Kyle Jamieson"
+     ]
+    },
+    {
+     "line": "That wicket was Travis Head",
+     "image": "https://pbs.twimg.com/media/HacEI2eWUAA3T5g?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)",
+     "textimg": true
+    },
+    {
+     "line": "In Centurion, South Africa",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/proteas_slip_cordon_centurion_25dec.mp4",
+     "credit": "Proteas Men (X)",
+     "start": 13
+    }
+   ],
+   "visual_check": "1 ICC photo 26 Dec: New Zealand players in whites on the MCG field\n2 ICC photo 26 Dec: Tom Latham carrying his children onto the MCG for his 100th Test\n3 cricket.com.au frame 26 Dec: New Zealand players celebrating the catch\n4 BLACKCAPS photo 26 Dec: Kyle Jamieson roaring after a wicket, Australian batter behind (line names him)\n5 BLACKCAPS card 26 Dec: MCG under grey skies, 'Day 1 Tea Break' (textimg)\n6 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)"
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "icon": "globe",
+   "place": "Benoni, South Africa",
+   "headline": "India women open T20 series in South Africa tonight",
+   "headline_spoken": "India's women begin a three-match T20 series against South Africa in Benoni tonight.",
+   "topic_id": "2026-12-26-india-women-sa-t20i-series-benoni",
+   "sources_checked": "BCCI Women (X) 2136070191562076445 (Benoni training) / 2135461825928183830 (3-0 ODI); Proteas Women (X) 2136097559462420632 (medical update); ICC (X) 2136608818419343803 'South Africa lose duo to injury on eve of India T20I series'; ESPNcricinfo match preview 25 Dec 2026",
+   "body": "After sweeping the one-day series three-nil, India's women now take on South Africa in a three-match T20 series. The first match is in Benoni tonight, starting at half past nine, Indian time. Captain Smriti Mandhana is in fine form, after scoring two hundred and forty-three runs in the three one-day games, including a century. South Africa have lost all-rounder Kayla Reyneke to a knee injury, and Eliz-Mari Marx is still recovering, so Sune Luus and Caitlin Wyngaard join the squad. Vice-captain Shafali Verma is nine runs away from a thousand T20 International runs this year. The series is part of India's build-up to the first women's Champions Trophy in February.",
+   "shots": [
+    {
+     "line": "After sweeping the one-day",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-22/bcciwomen_bloemfontein_matchday_22dec.mp4",
+     "credit": "BCCI Women (X) • File video",
+     "start": 12
+    },
+    {
+     "line": "The first match is in Benoni",
+     "image": "https://pbs.twimg.com/media/HaTYUkSbYAA3VZH?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    },
+    {
+     "line": "Captain Smriti Mandhana is",
+     "image": "https://pbs.twimg.com/media/HaTYMvjaYAACbMc?format=jpg&name=large",
+     "credit": "BCCI Women (X)",
+     "shows": [
+      "Smriti Mandhana"
+     ]
+    },
+    {
+     "line": "South Africa have lost",
+     "image": "https://pbs.twimg.com/media/HaTxYqrWcAAMDrb?format=jpg&name=large",
+     "credit": "Proteas Women (X)"
+    },
+    {
+     "line": "Vice-captain Shafali Verma is",
+     "image": "https://pbs.twimg.com/media/HaKlIEzb0AAf9BX?format=jpg&name=large",
+     "credit": "BCCI Women (X)",
+     "textimg": true,
+     "shows": [
+      "Shafali Verma"
+     ]
+    },
+    {
+     "line": "The series is part of",
+     "image": "https://pbs.twimg.com/media/HaTYN2XagAA22_8?format=jpg&name=large",
+     "credit": "BCCI Women (X)"
+    }
+   ],
+   "visual_check": "1 BCCI Women video 22 Dec (Bloemfontein ODI matchday, common/media): India batters in the nets, from 12 s (past the 'THIRD' title)\n2 BCCI Women photo 24 Dec: India player at Benoni training\n3 BCCI Women photo 24 Dec: Smriti Mandhana high-fives a team-mate at Benoni training\n4 Proteas Women photo (medical update post): South Africa bowler at training\n5 BCCI Women card: Shafali Verma player of the match (textimg)\n6 BCCI Women photo 24 Dec: Jemimah Rodrigues smiling at Benoni training"
+  },
+  {
+   "section": "Cinema News",
+   "tag": "CINEMA",
+   "place": "Mumbai",
+   "icon": "pin",
+   "headline": "King keeps up strong start over Christmas",
+   "headline_spoken": "Shah Rukh Khan's King has kept up its strong start over the Christmas holiday.",
+   "data_card": true,
+   "stat": "₹98cr",
+   "stat_label": "Day-one worldwide gross (est.)",
+   "facts": [
+    "King earns about ₹48.5 crore net in India",
+    "Around ₹40 crore more from overseas markets",
+    "Suhana Khan makes her big-screen debut in King"
+   ],
+   "topic_id": "2026-12-25-king-day-one-box-office",
+   "scope": "common",
+   "sources_checked": "Sacnilk King Box Office Collection Day 1 (updated 24 Dec 2026 22:03 IST: India net ₹48.50 cr, gross ₹58.15 cr, overseas ₹40 cr, worldwide ₹98.15 cr); The Week 'King Day 1 Box Office Collection: … nears ₹100-crore club worldwide' (24 Dec 2026 22:56); Business Standard King day 1 (24 Dec 2026 17:05, director/cast); ETV Bharat 25 Dec 2026 'King Box Office Day 2… crosses Rs 100 crore in India gross'; Flickonclick day 2 estimate",
+   "body": "Shah Rukh Khan's King has made a strong start at the box office. Early trade estimates put its first-day earnings in India at about forty-eight and a half crore rupees net, with nearly all of it from the Hindi version. Overseas markets added around forty crore, taking the worldwide gross close to ninety-eight crore rupees. Directed by Siddharth Anand, the action thriller also marks Suhana Khan's debut on the big screen. Early estimates suggest it crossed one hundred crore rupees gross in India in its first two days, helped by the Christmas holiday. Official figures from the makers are still awaited.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "visual_check": "1 Red Chillies official trailer clip (file, from 0): Shah Rukh Khan in King - the film on the opening line\n2-3 VNN cards with day-one India and worldwide estimates\n4 Red Chillies still (file): Suhana Khan - on the Siddharth Anand/Suhana line\n5 Red Chillies still (file): SRK - on the holiday line\n6 VNN card: official figures awaited",
+   "shots": [
+    {
+     "line": "Shah Rukh Khan's King has",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/king_trailer_srk.mp4",
+     "credit": "Red Chillies Entertainment (YouTube) • File video",
+     "start": 0,
+     "shows": [
+      "Shah Rukh Khan"
+     ]
+    },
+    {
+     "line": "Early trade estimates put",
+     "card": {
+      "label": "DAY ONE, INDIA",
+      "title": "About ₹48.5 crore net",
+      "sub": "Hindi version brings almost all of it",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Overseas markets added",
+     "card": {
+      "label": "WORLDWIDE",
+      "title": "Close to ₹98 crore gross",
+      "sub": "About ₹40 crore from overseas",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Directed by Siddharth Anand",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/king_suhana_still.jpg",
+     "credit": "Red Chillies Entertainment (YouTube) • File photo",
+     "shows": [
+      "Suhana Khan"
+     ]
+    },
+    {
+     "line": "Early estimates suggest",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/king_srk_still.jpg",
+     "credit": "Red Chillies Entertainment (YouTube) • File photo",
+     "shows": [
+      "Shah Rukh Khan"
+     ]
+    },
+    {
+     "line": "Official figures from the makers",
+     "card": {
+      "label": "ESTIMATES",
+      "title": "Trade estimates only",
+      "sub": "Makers' official figures awaited",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "Vaishnaw calls digital arrest a pandemic, seeks views",
+   "headline_spoken": "IT Minister Ashwini Vaishnaw has called digital arrest scams a pandemic, and asked citizens for their views on new online safety and AI rules.",
+   "topic_id": "2026-12-26-online-safety-ai-rules-public-views",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2136802423041892564, 2136798630476763278 ; MyGovIndia (X) 2136797434013491322, 2136816685223223506 ; https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/ ; https://www.tribuneindia.com/news/business/ashwini-vaishnaw-introduces-consultation-paper-on-deepfakes-cyber-harassment-calls-for-greater-big-tech-accountability ; https://www.indianbroadcastingworld.com/govt-seeks-suggestions-on-ai/",
+   "body": "Union Minister Ashwini Vaishnaw has called digital arrest scams a pandemic, and asked citizens to help shape new rules for a safer internet. He said senior citizens are the most vulnerable, and many elderly people have lost their life savings to such frauds. Online platforms must take full responsibility for keeping children safe, he said, from avoiding harmful design to offering parental controls. The government's consultation paper on online safety covers digital fraud and the protection of women, children and older people. A second paper, on rules for artificial intelligence, proposes an AI safety institute and safeguards for AI agents that can make payments. Comments on both can be sent on the MyGov portal till the thirty-first of January.",
+   "shots": [
+    {
+     "line": "Union Minister Ashwini Vaishnaw has",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/pib_vaishnaw_digital_arrest_26dec.mp4",
+     "credit": "PIB India (X)",
+     "start": 0,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "He said senior citizens are",
+     "card": {
+      "label": "DIGITAL ARREST",
+      "title": "Senior citizens most at risk",
+      "sub": "Life savings lost to fake calls and frauds",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Online platforms must take full",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/pib_vaishnaw_online_safety_children_26dec.mp4",
+     "credit": "PIB India (X)",
+     "start": 20,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "The government's consultation paper on",
+     "image": "https://pbs.twimg.com/media/Had_bYIakAAY1lL?format=jpg&name=large",
+     "credit": "MyGovIndia (X)",
+     "textimg": true
+    },
+    {
+     "line": "A second paper, on rules",
+     "image": "https://pbs.twimg.com/media/Hadt7pabsAAsVvH?format=jpg&name=large",
+     "credit": "MyGovIndia (X)",
+     "textimg": true
+    },
+    {
+     "line": "Comments on both can be",
+     "card": {
+      "label": "HAVE YOUR SAY",
+      "title": "Comments till 31 January",
+      "sub": "On the MyGov portal",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. Line 1: Ashwini Vaishnaw speaking at the consultation event (PIB video, today). Line 2: VNN card from the script. Line 3: Vaishnaw speaking, second PIB clip from today. Line 4: MeitY/MyGov poster for the online safety consultation (text image). Line 5: MeitY/MyGov poster for the AI regulatory framework paper (text image). Line 6: VNN card. All looked at."
+  },
+  {
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "scope": "common",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "section": "Tech News",
+   "tag": "TECH",
+   "icon": "globe",
+   "place": "New Delhi",
+   "headline": "Study tracks India's 25-year digital governance journey",
+   "headline_spoken": "A new international study traces how India built one of the world's largest digital governance systems.",
+   "topic_id": "2026-12-26-digital-governance-study-gujarat-to-india",
+   "sources_checked": "PMO India (X) 2136361266642031020 + PIB India (X) 2136407518280900671 / 2136411520766726274; Drexel LeBow news release 25 Dec 2026; IANS via ianslive.in 25 Dec 2026 'PM Modi highlights India's 25-year digital governance transformation'; Newsonair",
+   "body": "A new international study says India's digital public systems hold lessons for the world. The report, From Gujarat to India, was written by researchers linked to Drexel University's business school and backed by the Gates Foundation. It follows digital governance from Gujarat in two thousand one to the national level after twenty fourteen. Prime Minister Narendra Modi shared the study, saying it explains how India built one of the world's largest digital governance systems. It finds women with bank accounts rose from about twenty-six percent in twenty eleven to eighty-nine percent in twenty twenty-four. The average time to settle a public complaint fell from one hundred and fifty-seven days to just thirteen.",
+   "shots": [
+    {
+     "line": "A new international study",
+     "image": "https://pbs.twimg.com/media/HaYIbLlaEAA14L0?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "The report, From Gujarat",
+     "image": "https://pbs.twimg.com/media/HaYIcOSbcAAueRU?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "It follows digital governance",
+     "image": "https://pbs.twimg.com/media/HaYOvFdaUAEmXB_?format=jpg&name=large",
+     "credit": "PIB India (X)"
+    },
+    {
+     "line": "Prime Minister Narendra Modi shared",
+     "image": "https://pbs.twimg.com/media/HaXXB4aWwAAgmjj?format=jpg&name=large",
+     "credit": "PMO India (X)",
+     "textimg": true,
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "It finds women with bank accounts",
+     "card": {
+      "label": "FINANCIAL INCLUSION",
+      "title": "Women with accounts: 26.5% to 89.2%",
+      "sub": "2011 to 2024",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The average time to settle",
+     "card": {
+      "label": "PUBLIC GRIEVANCES",
+      "title": "157 days down to 13 days",
+      "sub": "Average time to resolve, 2014 to 2024",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "1 PIB photo 25 Dec: officials release the 'From Gujarat to India' report at IIPA, New Delhi\n2 PIB photo: panel on stage under the report title screen\n3 PIB photo: speaker addressing the hall at the release\n4 PMO card: report cover with PM Modi at a digital kiosk (shows Modi, textimg)\n5-6 VNN cards from the body: women's accounts; grievance days",
+   "no_official": "Video: X search from:PMOIndia OR from:PIB_India 'digital governance' since 25 Dec - photos and cover card only, no event video"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Tirupati, Andhra Pradesh",
+   "icon": "pin",
+   "headline": "Naidu lays stone for Skyroot rocket factory in Tirupati",
+   "headline_spoken": "Chief Minister Chandrababu Naidu has laid the foundation stone for Skyroot Aerospace's rocket factory at Tirupati Space City.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-tirupati-space-city-skyroot-etherealx",
+   "scope": "common",
+   "sources_checked": "Deccan Chronicle 22 Dec 2026 'CM to lay stones for Space City projects at Routhusuramala' (25 Dec; Skyroot 294.67 acres Rs 400 cr; EtherealX 142.3 acres Rs 78.39 cr; 4,918 acres, 8,300 jobs); The Hans India 25 Dec 03:09 IST 'CM Naidu to lay foundation stones for Skyroot and Ethereal industries today' (Thottambedu mandal, security review); The Hans India 'CM to lay stones for two industries on Dec 25'; N Chandrababu Naidu (X) 2136486511994618004 (25 Dec 21:07 IST: stone laid, 40 rockets a year, Pegasus static test facility opened, ~Rs 1,000 cr, 850+ jobs); CMO Andhra Pradesh (X) 2136496356042952968; X News 'Skyroot Aerospace Breaks Ground on Massive Xpanse Campus Near Sriharikota'",
+   "body": "Andhra Pradesh Chief Minister Chandrababu Naidu has laid the foundation stone for Skyroot Aerospace's rocket factory at the new Tirupati Space City, close to the Sriharikota spaceport. Skyroot, whose Vikram-1 rocket reached orbit this year, plans to invest about four hundred crore rupees on nearly two hundred and ninety-five acres, and the Chief Minister said the plant is designed to build forty rockets a year. He also opened a rocket engine test facility of Bengaluru-based EtherealX, which is working on reusable launch vehicles. Naidu said the two projects together bring nearly one thousand crore rupees and over eight hundred and fifty jobs. The space city covers about four thousand nine hundred acres, with room for some eight thousand three hundred jobs.",
+   "image_query": "rocket factory engineers india",
+   "image_queries": [
+    "rocket factory engineers india",
+    "rocket engine test fire"
+   ],
+   "place_query": "",
+   "visual_check": "1 Naidu's photo: groundbreaking with shovels at Skyroot's Space City site today\n2 Skyroot's official Vikram-1 orbit launch film (file)\n3 Naidu's photo: EtherealX Pegasus static test rig, technician in helmet\n4 Naidu's photo: Naidu speaking at the Skyroot Xpanse groundbreaking stage\n5 Naidu's photo: Naidu with EtherealX team at the facility",
+   "shots": [
+    {
+     "line": "Andhra Pradesh Chief Minister Chandrababu Naidu",
+     "image": "https://pbs.twimg.com/media/HaZTG6cakAAkPL6?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
+     "shows": [
+      "Chandrababu Naidu"
+     ]
+    },
+    {
+     "line": "Skyroot, whose Vikram-1 rocket",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/skyroot_vikram1_orbit_file.mp4",
+     "credit": "Skyroot Aerospace (YouTube) • File video",
+     "start": 3
+    },
+    {
+     "line": "He also opened a rocket engine test",
+     "image": "https://pbs.twimg.com/media/HaZTJZpbcAAm3Te?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)"
+    },
+    {
+     "line": "Naidu said the two projects",
+     "image": "https://pbs.twimg.com/media/HaZTF8MagAANbMB?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
+     "shows": [
+      "Chandrababu Naidu"
+     ]
+    },
+    {
+     "line": "The space city covers",
+     "image": "https://pbs.twimg.com/media/HaZTIhbaEAAQK8I?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X)",
+     "shows": [
+      "Chandrababu Naidu"
+     ]
+    }
+   ]
+  },
+  {
+   "section": "Education News",
+   "tag": "EDUCATION",
+   "place": "New Delhi",
+   "icon": "calendar",
+   "headline": "President honours 22 young achievers on Veer Baal Diwas",
+   "headline_spoken": "President Droupadi Murmu presents the Pradhan Mantri Rashtriya Bal Puraskar to twenty-two children.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-pm-rashtriya-bal-puraskar-22-children",
+   "scope": "common",
+   "sources_checked": "President of India (X) @rashtrapatibhvn live of the Vigyan Bhawan ceremony 26 Dec, PIB India (X) 2136726600041509064, 2136725405122105407, 2136723631338357007 (award videos 26 Dec), PIB release PRID 2276954 and thenewsmill.com (ANI) 25 Dec for the 22 children / 16 states / six fields",
+   "no_official": "",
+   "body": "President Droupadi Murmu has presented the country's top honour for young achievers to twenty-two children at Vigyan Bhawan in New Delhi. The Pradhan Mantri Rashtriya Bal Puraskar honours children aged five to eighteen in six fields, from bravery and sports to science and social service. Six children received the award for bravery, some of them posthumously, with their families accepting it on their behalf. Fourteen-year-old Harsita Priyadarshani Mohanty from Koraput in Odisha was honoured for her work for the environment. The ceremony was held on Veer Baal Diwas, which remembers the two youngest sons of Guru Gobind Singh. For students, it is a reminder that talent and courage are recognised at any age.",
+   "image_query": "indian school children award ceremony",
+   "image_queries": [
+    "indian school children award ceremony",
+    "indian students classroom achievement"
+   ],
+   "place_query": "",
+   "visual_check": "1 PIB video: President Murmu hands the award to a child artist on stage (Vigyan Bhawan, today)\n2 Ministry of WCD poster: six award categories (textimg)\n3 PIB video: bravery awards presented on stage\n4 PIB video: Harsita Priyadarshani Mohanty receives the award from the President\n5 VNN card: Veer Baal Diwas\n6 VNN card: talent and courage at any age",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has presented",
+     "image": "https://video.twimg.com/amplify_video/2136725123315171328/vid/avc1/1920x1080/auAr1_Ijy3gKOI0A.mp4",
+     "credit": "PIB India (X)",
+     "start": 24,
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "The Pradhan Mantri Rashtriya Bal Puraskar honours",
+     "image": "https://pbs.twimg.com/media/HaXQnMBaYAA7d2Z?format=jpg&name=large",
+     "credit": "Ministry of WCD (X)",
+     "textimg": true
+    },
+    {
+     "line": "Six children received the award",
+     "image": "https://video.twimg.com/amplify_video/2136722874623016960/vid/avc1/1920x1080/PsJSjUgJ4qBvB5PW.mp4",
+     "credit": "PIB India (X)",
+     "start": 4
+    },
+    {
+     "line": "Fourteen-year-old Harsita Priyadarshani Mohanty",
+     "image": "https://video.twimg.com/amplify_video/2136726412052893696/vid/avc1/1920x1080/9aZj37ebJmSrwsPK.mp4",
+     "credit": "PIB India (X)",
+     "start": 27,
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "The ceremony was held on Veer Baal Diwas",
+     "card": {
+      "label": "VEER BAAL DIWAS",
+      "title": "Honouring the young Sahibzadas",
+      "sub": "Sons of Guru Gobind Singh",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "For students, it is a reminder",
+     "card": {
+      "label": "BAL PURASKAR",
+      "title": "Talent and courage at any age",
+      "sub": "22 children, 16 states and UTs",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  }
+ ]
+}
