@@ -375,3 +375,7 @@ If anything stops the run that only Vijay can fix or approve - Mac folders/devic
 
 ## NO-GLYPH BOX ON EVERY ₹ NUMBER – FIXED (Vijay, 25 Dec 2026 13:50)
 Vijay: "whenever a number appears on screen a vertical box appears with text 'no glyph'". Cause: the Inter / Bebas / Cinzel "latin" subset fonts in english/fonts had no ₹ (U+20B9), so every rupee amount (stat box, headline, picture cards, reels) drew an empty box. Fix: a ₹ glyph was added to all English Latin fonts (scaled to each font's digit height). qc.py now has a GLYPH check: any character drawn on screen (headline, stat, stat_label, facts, shot cards) that the fonts cannot draw FAILS the edition. Kannada fonts untouched. Mac-side tasks that keep their own copy of the fonts (reels/IPL cards) need a `git pull` for english/fonts.
+
+## DAILY NEWS VIDEO – THUMBNAIL (Vijay, 26 Dec 2026)
+"The daily news publish on YouTube – the thumbnail needs to be any one of the top news of the day, with the date mentioned in big letters and fonts."
+- The thumbnail of the daily full-news video = a real frame of one of the day's TOP stories (default story 1) + that story's headline (max 2 lines) + the DATE (e.g. "26 DEC 2026") in very large gold Bebas Neue letters at the top + VNN bug. Generator: `python3 english/daily_thumb.py OUT.jpg [--story N]` (1280x720 JPEG). Use it for every daily full-bulletin upload; never a plain/generic thumbnail.
