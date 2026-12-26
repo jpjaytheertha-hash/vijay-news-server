@@ -332,6 +332,87 @@
    "visual_check": "1 DRDO video 25 Dec: orange HEAUV on the ship's deck, lifted by crane, scientists at the laptop, vehicle surfacing at sea (own sound)\n2 DRDO photo: NSTL team with the HEAUV on deck\n3 DRDO photo: HEAUV surfaced at sea during a dive\n4 DRDO photo: HEAUV lowered into the water at dusk\n5 DRDO photo: recovery boats beside the vehicle at sea"
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "New safety standard for children's plastic plates, cups",
+   "headline_spoken": "India sets a new safety standard for the plastic plates, cups and spoons that children use.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-bis-child-plastic-feeding-standard",
+   "scope": "common",
+   "sources_checked": "PIB India (X) 2136712300501561734 (26 Dec), nationpress.com 'BIS norms for kids plastic cups, plates bar BPA and PVC' (IANS 25 Dec), tennews.in (IANS 25 Dec)",
+   "no_official": "Video searched on X: @PIB_India, @IndianStandards, @jagograhakjago, @Consumer_Affairs since 24 Dec filter:media - only the PIB release card, no video; BIS posts of the week are walkathons, not this standard.",
+   "body": "Parents buying plastic plates, cups and spoons for small children now have a clear safety benchmark. The Bureau of Indian Standards has issued a new Indian Standard for plastic feeding and drinking products made for children. It bans two chemicals, bisphenol A and polyvinyl chloride, and sets strict limits on lead, cadmium, mercury and other metals that could leak into food. Bowls, cups, sipping bottles, straws and spoons must have smooth edges and no small parts a child could swallow, and must pass drop, leak and durability tests. Feeding bottles and teats are not covered, as they already have standards of their own. Products that meet the new rules can carry the BIS mark, so it is worth checking the label.",
+   "image_query": "indian mother feeding child",
+   "image_queries": [
+    "indian mother feeding child",
+    "colourful plastic plates cups"
+   ],
+   "place_query": "",
+   "visual_check": "1 PIB India release card: BIS introduces IS 20326:2026 (textimg)\n2 VNN card: Bureau of Indian Standards, new standard\n3 VNN card: BPA and PVC banned\n4 stock: child eating from a small plastic bowl with a spoon - matches the line about bowls and spoons\n5 VNN card: not covered - feeding bottles and teats\n6 VNN card: look for the BIS mark",
+   "shots": [
+    {
+     "line": "Parents buying plastic plates",
+     "image": "https://pbs.twimg.com/media/HacewAsa8AAihGn?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true
+    },
+    {
+     "line": "The Bureau of Indian Standards has issued",
+     "card": {
+      "label": "BUREAU OF INDIAN STANDARDS",
+      "title": "IS 20326:2026",
+      "sub": "Plastic feeding and drinking products for children",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It bans two chemicals",
+     "card": {
+      "label": "BANNED",
+      "title": "BPA and PVC",
+      "sub": "Strict limits on lead, cadmium, mercury",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bowls, cups, sipping bottles",
+     "query": "child eating with spoon from plastic bowl",
+     "need": [
+      "child",
+      "bowl",
+      "spoon"
+     ]
+    },
+    {
+     "line": "Feeding bottles and teats",
+     "card": {
+      "label": "NOT COVERED",
+      "title": "Feeding bottles and teats",
+      "sub": "They have standards of their own",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Products that meet the new rules",
+     "card": {
+      "label": "CHECK THE LABEL",
+      "title": "Look for the BIS mark",
+      "sub": "Certified products carry the standard mark",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Dhaka, Bangladesh",
@@ -478,6 +559,81 @@
    ],
    "visual_check": "1 UKMTO warning 270-26 sheet with map of the Gulf off Al Jubail (textimg)\n2 VNN card: location of the attack\n3 stock: oil tanker at sea (no damage shown)\n4 VNN card: Iran's claim\n5 UKMTO earlier warning map, 22 Dec (file, textimg)\n6 stock: Indian refinery storage tanks",
    "no_official": "Video searched: @UK_MTO and @CENTCOM timelines since 25 Dec - only warning sheets, no video; @MEAIndia and @shipmin_india - no post on this attack. IRGC/Iranian state media footage not used (party to the conflict)."
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Helsinki, Finland",
+   "icon": "globe",
+   "headline": "Finland says downed object was likely Russian missile",
+   "headline_spoken": "Finland says the object its jets shot down was very likely a Russian cruise missile.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-finland-russian-missile-nato",
+   "scope": "common",
+   "sources_checked": "business-standard.com 'Finland's airspace violated after it says Dec 23 missile was Russian' (26 Dec), rferl.org 33927967 (26 Dec), arabnews.com 3017763 NATO statement (25 Dec), Alexander Stubb (X) 2136441040236167500, NATO SG Mark Rutte post (X) 25 Dec",
+   "no_official": "Video searched on X: @DefenceFinland, @Puolustusvoimat, @Ilmavoimat, @rajavartijat, @alexstubb, @SecGenNATO, @NATO since 20 Dec filter:media - no video of the interception or of the new incident (NATO posted only Christmas clips); Finnish Defence Forces YouTube Hornet film used as file video, President Stubb's own X photo.",
+   "body": "Finland now says the flying object its fighter jets shot down earlier this week was very likely a Russian cruise missile carrying explosives. President Alexander Stubb said there was no reason to think it was aimed at Finland on purpose, but warned that the risk of unintended escalation is real. Officials said it was heading towards an area with a military explosives depot when Hornet jets brought it down over central Finland. A day later, Finland detected a likely new violation of its airspace over the Gulf of Finland, probably by a Russian military aircraft, and has opened an investigation. NATO said it stands in full solidarity with Finland and will keep strengthening its eastern flank. Finland shares a border of about one thousand three hundred and forty kilometres with Russia.",
+   "image_query": "fighter jet takeoff air base",
+   "image_queries": [
+    "fighter jet takeoff air base",
+    "helsinki city harbour winter"
+   ],
+   "place_query": "Helsinki cathedral",
+   "visual_check": "1 Finnish Defence Forces file video: Hornet jets (the aircraft that made the interception)\n2 Alexander Stubb (X) photo: Stubb at the press conference podium\n3 Finnish Defence Forces file photo: Hornet take-off\n4 VNN card: new airspace violation, Gulf of Finland\n5 VNN card: NATO full solidarity\n6 VNN card: 1,340 km border",
+   "shots": [
+    {
+     "line": "Finland now says the flying object",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/finnish_defence_hornet_file.mp4",
+     "credit": "Finnish Defence Forces (YouTube) • File video",
+     "start": 0
+    },
+    {
+     "line": "President Alexander Stubb said",
+     "image": "https://pbs.twimg.com/media/HaYpy92XkAAXwfU?format=jpg&name=large",
+     "credit": "Alexander Stubb (X)",
+     "shows": [
+      "Alexander Stubb"
+     ]
+    },
+    {
+     "line": "Officials said it was heading",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/finnish_defence_hornet_takeoff_file.jpg",
+     "credit": "Finnish Defence Forces (YouTube) • File photo"
+    },
+    {
+     "line": "A day later, Finland detected",
+     "card": {
+      "label": "NEW INCIDENT",
+      "title": "Airspace violation probe",
+      "sub": "Gulf of Finland, likely a Russian military aircraft",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "NATO said it stands",
+     "card": {
+      "label": "NATO",
+      "title": "Full solidarity with Finland",
+      "sub": "Eastern flank to be strengthened",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Finland shares a border",
+     "card": {
+      "label": "FINLAND - RUSSIA",
+      "title": "1,340 km shared border",
+      "sub": "Finland joined NATO in 2023",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ]
   },
   {
    "section": "Sports News",
@@ -695,14 +851,14 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Melbourne, Australia",
-   "headline": "Jamieson hits 100 Test wickets on rainy MCG day",
-   "headline_spoken": "Kyle Jamieson reached a hundred Test wickets as rain kept interrupting the Boxing Day Test in Melbourne.",
+   "headline": "Rain ends MCG day early, Australia 81 for 3",
+   "headline_spoken": "Rain ends the first day of the Boxing Day Test early, with Australia on eighty-one for three.",
    "topic_id": "2026-12-25-boxing-day-tests-aus-nz-sa-eng",
-   "sources_checked": "ESPNcricinfo live scores 26 Dec 10:55 IST (AUS 81/3 in 29 ov, match delayed by rain, session 3); cricket.com.au (X) 2136652975254978807 (Jamieson levels Hadlee record, quickest NZ man to 100); BLACKCAPS (X) 2136657460374929906 (100 Test wickets in 25 games), 2136681106917282138 (tea as rain continues), 2136598347116839039 (Latham 100th Test); ICC (X) 2136623074611167281; Proteas Men (X) 2136507261547659591 (Centurion)",
-   "body": "The Boxing Day Test in Melbourne has been a stop-start affair, with rain interrupting play again and again. Leading the series one-nil, New Zealand won the toss and chose to bowl in captain Tom Latham's hundredth Test. They struck early when a towering catch at the Melbourne Cricket Ground removed Australia's new opener. Fast bowler Kyle Jamieson then took his hundredth Test wicket in only his twenty-fifth Test, equalling Sir Richard Hadlee's record as the quickest New Zealand man to the mark. At the last update, Australia were eighty-one for three after twenty-nine overs, with rain holding up play after tea. In Centurion, South Africa, one-nil down to England, begin their Boxing Day Test at half past one, Indian time.",
+   "sources_checked": "ESPNcricinfo live scores 26 Dec 10:55 IST (AUS 81/3 in 29 ov, match delayed by rain, session 3); cricket.com.au (X) 2136652975254978807 (Jamieson levels Hadlee record, quickest NZ man to 100); BLACKCAPS (X) 2136657460374929906 (100 Test wickets in 25 games), 2136681106917282138 (tea as rain continues), 2136598347116839039 (Latham 100th Test); ICC (X) 2136623074611167281; Proteas Men (X) 2136507261547659591 (Centurion); wionews.com 'Rain forces early stumps on Day 1 at MCG' (26 Dec: AUS 81/3, Head 48 c Latham b Jamieson); abc.net.au live blog day one (26 Dec)",
+   "body": "Rain has cut short the opening day of the Boxing Day Test in Melbourne. Leading the series one-nil, New Zealand won the toss and chose to bowl in captain Tom Latham's hundredth Test. They struck early when a towering catch at the Melbourne Cricket Ground removed Australia's new opener. Fast bowler Kyle Jamieson then took his hundredth Test wicket in only his twenty-fifth Test, equalling Sir Richard Hadlee's record as the quickest New Zealand man to the mark. That wicket was Travis Head, caught at first slip for forty-eight, while Matt Henry took the other two, before rain forced an early close with Australia on eighty-one for three. In Centurion, South Africa, one-nil down to England, began their Boxing Day Test at half past one, Indian time.",
    "shots": [
     {
-     "line": "The Boxing Day Test in Melbourne",
+     "line": "Rain has cut short the opening",
      "image": "https://pbs.twimg.com/media/HabPOUybYAEbSHG?format=jpg&name=large",
      "credit": "ICC (X)"
     },
@@ -728,7 +884,7 @@
      ]
     },
     {
-     "line": "At the last update, Australia",
+     "line": "That wicket was Travis Head",
      "image": "https://pbs.twimg.com/media/HacEI2eWUAA3T5g?format=jpg&name=large",
      "credit": "BLACKCAPS (X)",
      "textimg": true
@@ -740,8 +896,7 @@
      "start": 13
     }
    ],
-   "visual_check": "1 ICC photo 26 Dec: New Zealand players in whites on the MCG field\n2 ICC photo 26 Dec: Tom Latham carrying his children onto the MCG for his 100th Test\n3 cricket.com.au frame 26 Dec: New Zealand players celebrating the catch\n4 BLACKCAPS photo 26 Dec: Kyle Jamieson roaring after a wicket, Australian batter behind (line names him)\n5 BLACKCAPS card 26 Dec: MCG under grey skies, 'Day 1 Tea Break' (textimg)\n6 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)",
-   "live_as_of": "26 Dec 10:55 IST - AUS 81/3 (29 ov), rain delay at tea; Jamieson 100th Test wicket"
+   "visual_check": "1 ICC photo 26 Dec: New Zealand players in whites on the MCG field\n2 ICC photo 26 Dec: Tom Latham carrying his children onto the MCG for his 100th Test\n3 cricket.com.au frame 26 Dec: New Zealand players celebrating the catch\n4 BLACKCAPS photo 26 Dec: Kyle Jamieson roaring after a wicket, Australian batter behind (line names him)\n5 BLACKCAPS card 26 Dec: MCG under grey skies, 'Day 1 Tea Break' (textimg)\n6 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)"
   },
   {
    "data_card": false,
@@ -1025,47 +1180,57 @@
    "tag": "EDUCATION",
    "place": "New Delhi",
    "icon": "calendar",
-   "headline": "22 young achievers get national award today",
-   "headline_spoken": "Twenty-two children receive the Pradhan Mantri Rashtriya Bal Puraskar today, on Veer Baal Diwas.",
+   "headline": "President honours 22 young achievers on Veer Baal Diwas",
+   "headline_spoken": "President Droupadi Murmu presents the Pradhan Mantri Rashtriya Bal Puraskar to twenty-two children.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "topic_id": "2026-12-25-pm-rashtriya-bal-puraskar-22-children",
    "scope": "common",
-   "sources_checked": "https://thenewsmill.com/2026/12/president-murmu-to-award-22-children-on-veer-baal-diwas/ (ANI), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2276954 (PMRBP explainer), PIB India (X) 25 Dec 13:02 IST release, Ministry of WCD (X) posts",
-   "no_official": "Video searched on X: @rashtrapatibhvn and @MinistryWCD for 'Bal Puraskar' / PMRBP filter:videos - only nomination promo clips of Aug 2026 made of text graphics, no ceremony video; this year's ceremony is tomorrow. Photos used: PIB, @MinistryWCD, @rashtrapatibhvn (2025 ceremony, file).",
-   "body": "Twenty-two children from sixteen states and union territories will receive the country's top honour for young achievers today. President Droupadi Murmu will present the Pradhan Mantri Rashtriya Bal Puraskar at Vigyan Bhawan in New Delhi, on Veer Baal Diwas. The award honours children aged five to eighteen in six fields, from bravery and sports to science and social service. Veer Baal Diwas remembers the two youngest sons of Guru Gobind Singh, who gave their lives as small children rather than give up their faith. A national programme for school students will follow at Bharat Mandapam. For students, it is a reminder that talent and courage are recognised at any age.",
+   "sources_checked": "President of India (X) @rashtrapatibhvn live of the Vigyan Bhawan ceremony 26 Dec, PIB India (X) 2136726600041509064, 2136725405122105407, 2136723631338357007 (award videos 26 Dec), PIB release PRID 2276954 and thenewsmill.com (ANI) 25 Dec for the 22 children / 16 states / six fields",
+   "no_official": "",
+   "body": "President Droupadi Murmu has presented the country's top honour for young achievers to twenty-two children at Vigyan Bhawan in New Delhi. The Pradhan Mantri Rashtriya Bal Puraskar honours children aged five to eighteen in six fields, from bravery and sports to science and social service. Six children received the award for bravery, some of them posthumously, with their families accepting it on their behalf. Fourteen-year-old Harsita Priyadarshani Mohanty from Koraput in Odisha was honoured for her work for the environment. The ceremony was held on Veer Baal Diwas, which remembers the two youngest sons of Guru Gobind Singh. For students, it is a reminder that talent and courage are recognised at any age.",
    "image_query": "indian school children award ceremony",
    "image_queries": [
     "indian school children award ceremony",
     "indian students classroom achievement"
    ],
    "place_query": "",
-   "visual_check": "1 Ministry of WCD (X) poster: PMRBP 2026, young achievers (textimg)\n2 President of India (X) file photo, 2025 ceremony: President hands the award to a child\n3 Ministry of WCD (X) poster: who can receive, six categories (textimg)\n4 VNN card: Veer Baal Diwas\n5 PIB release card (textimg)\n6 VNN card: talent and courage at any age",
+   "visual_check": "1 PIB video: President Murmu hands the award to a child artist on stage (Vigyan Bhawan, today)\n2 Ministry of WCD poster: six award categories (textimg)\n3 PIB video: bravery awards presented on stage\n4 PIB video: Harsita Priyadarshani Mohanty receives the award from the President\n5 VNN card: Veer Baal Diwas\n6 VNN card: talent and courage at any age",
    "shots": [
     {
-     "line": "Twenty-two children from sixteen states",
-     "image": "https://pbs.twimg.com/media/HaYE1TjbQAAkqpH?format=jpg&name=large",
-     "credit": "Ministry of WCD (X)",
-     "textimg": true
-    },
-    {
-     "line": "President Droupadi Murmu will present",
-     "image": "https://pbs.twimg.com/media/G9E1CjfbMAAnRqv?format=jpg&name=large",
-     "credit": "President of India (X) • File photo",
+     "line": "President Droupadi Murmu has presented",
+     "image": "https://video.twimg.com/amplify_video/2136725123315171328/vid/avc1/1920x1080/auAr1_Ijy3gKOI0A.mp4",
+     "credit": "PIB India (X)",
+     "start": 24,
      "shows": [
       "Droupadi Murmu"
      ]
     },
     {
-     "line": "The award honours children",
+     "line": "The Pradhan Mantri Rashtriya Bal Puraskar honours",
      "image": "https://pbs.twimg.com/media/HaXQnMBaYAA7d2Z?format=jpg&name=large",
      "credit": "Ministry of WCD (X)",
      "textimg": true
     },
     {
-     "line": "Veer Baal Diwas remembers",
+     "line": "Six children received the award",
+     "image": "https://video.twimg.com/amplify_video/2136722874623016960/vid/avc1/1920x1080/PsJSjUgJ4qBvB5PW.mp4",
+     "credit": "PIB India (X)",
+     "start": 4
+    },
+    {
+     "line": "Fourteen-year-old Harsita Priyadarshani Mohanty",
+     "image": "https://video.twimg.com/amplify_video/2136726412052893696/vid/avc1/1920x1080/9aZj37ebJmSrwsPK.mp4",
+     "credit": "PIB India (X)",
+     "start": 27,
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "The ceremony was held on Veer Baal Diwas",
      "card": {
       "label": "VEER BAAL DIWAS",
       "title": "Honouring the young Sahibzadas",
@@ -1073,12 +1238,6 @@
       "facts": []
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "A national programme for school students",
-     "image": "https://pbs.twimg.com/media/HaXkCFIa4AAeuwg?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
     },
     {
      "line": "For students, it is a reminder",
