@@ -101,6 +101,11 @@ PRON += [
     (r"\bAnochetus\b", "Anno-keetus"), (r"\bCNRS\b", "C N R S"), (r"\bGPS\b", "G P S"), (r"\bS1PC\b", "S one P C"), (r"\beNAMPT\b", "E N A M P T"),
     (r"\bMIT\b", "M I T"), (r"\bSSRIs\b", "S S R Is"), (r"\bpH\b", "P H"), (r"\bB12\b", "B twelve"),
 ]
+# science 26 Dec 2026
+PRON += [
+    (r"\bSLAC\b", "Slack"), (r"\bSPARC\b", "Spark"), (r"\bTESS\b", "Tess"), (r"\bMARUM\b", "Ma-room"), (r"\bpriapulids?\b", "pry-ah-pyoo-lids"),
+    (r"\bAlfven\b", "Alf-vain"), (r"\bBRP3\b", "B R P three"), (r"\bGPR65\b", "G P R sixty-five"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}
