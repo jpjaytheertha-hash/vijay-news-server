@@ -10,3 +10,6 @@ https://www.thedailyjagran.com/world/news/sheikh-hasina-to-return-to-bangladesh-
 ## Media used (see english/bulletin.json shots; text-free files in common/media/2026-12-24)
 - https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_hasina_delhi_file.mp4 | PIB India (YouTube) • File video
 - https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pmo_hasina_bilateral_file.jpg | Narendra Modi (YouTube) • File photo
+
+## UPDATE 26 Dec 2026 (VNN English 10:21 edition)
+Awami League statement 25 Dec: Hasina returns morning of 28 Dec via Benapole land port; supporters to gather at Sharsha upazila, Jashore; 48-hour nationwide lockdown with rallies 26-27 Dec. Bangladesh government: she will be arrested on entry (death sentence in absentia). Sources: tribuneindia.com (ANI), ianslive.in (IANS), business-standard.com. MEA (X) no post since 25 Dec.

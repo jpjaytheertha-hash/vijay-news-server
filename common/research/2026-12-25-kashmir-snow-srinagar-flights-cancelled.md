@@ -6,3 +6,10 @@
 - IAF (official X, 24 Dec): Srinagar-Leh road shut by snow, landslides and avalanches at Zojila; IAF evacuated over 200 stranded people in two days with AN-32, C-130J and C-17 aircraft from Kargil.
 Sources: @SrinagarAirport (X) posts 2136311816657780741, 2136286476111667697, 2136307478640087264; @metsrinagar (X) 2136350542473662778; @IAF_MCC (X) 2136086735088242968; Deccan Herald 25 Dec; Daily Jagran 25 Dec; Statesman 25 Dec.
 Media (official, checked): Srinagar Airport videos -> common/media/2026-12-25/srinagar_airport_snow_apron_25dec.mp4 (snow falling on apron, aerobridges; 478x850, 15.7 s) and srinagar_airport_snow_landside_25dec.mp4 (snow on airport approach road, cars; 478x850, 16.3 s); cancellation advisory sheet https://pbs.twimg.com/media/HaWwUvqaAAAyiSv (textimg); MeT poster HaXXfVDbAAAmLsS (textimg); IAF airlift photos HaTnUd1asAAlDbB (C-17 at snowy Kargil airfield), HaTnayPbMAE5eQf (people queuing into C-17).
+
+## UPDATE 26 Dec 2026 10:50 IST (VNN English 10:21 edition)
+- @SrinagarAirport 2136671310793396624 (09:21 IST): all airlines suspended flights to/from Srinagar for 26 Dec (second day); continuous snow clearance on airside. Video (snow ploughs on apron, 478x850, 22 s) -> common/media/2026-12-26/srinagar_airport_snow_ploughs_26dec.mp4
+- IMD red warning heavy-very heavy rain/snow J&K and HP till 27 Dec (AIR News X 2136668305633276395); IMD WD warning video 2136374629677838476 (1080x1080, 37 s) -> common/media/2026-12-26/imd_wd_warning_satellite_25dec.mp4
+- @metsrinagar 2136680736950538296: Qazigund 118.8 mm on 25 Dec = highest ever December rainfall (previous 104 mm, 1968); Pahalgam 81.8 mm 2nd highest; Gulmarg 47.5 cm snow depth.
+- @Indiametdept 2136683020715483224: hills minimum 26 Dec - Leh -10.0, Gulmarg -3.8, Pahalgam -0.3, Qazigund 0.0, Kukernag 0.0.
+- Himachal: Sissu ~2.6 ft fresh snow, all roads closed (ANI X 2136685939909066902); @himachalpolice 2136356020805071040 Sissu Pagal Nala rescue of 8-10 vehicles -> common/media/2026-12-26/hp_police_sissu_snow_rescue_25dec.mp4 (720x1280, Hindi captions, textimg)

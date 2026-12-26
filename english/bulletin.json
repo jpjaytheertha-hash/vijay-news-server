@@ -7,76 +7,68 @@
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "icon": "pin",
-   "data_card": true,
-   "stat": "49%",
-   "stat_label": "Foreign investment cap in PSBs",
-   "facts": [
-    "Foreign investment cap in state banks: 20% to 49%",
-    "Up to five independent directors on bank boards",
-    "Bill sent to Standing Committee on Finance"
-   ],
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "place": "Srinagar, Jammu and Kashmir",
+   "icon": "thermo",
+   "headline": "Snow shuts Srinagar airport again, red alert in hills",
+   "headline_spoken": "Heavy snow has shut Srinagar airport for a second day, with a red alert for Jammu and Kashmir and Himachal Pradesh.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-25-kashmir-snow-srinagar-flights-cancelled",
    "scope": "common",
-   "place_query": "",
-   "place": "New Delhi",
-   "headline": "Bill to let foreigners own 49% of state-run banks",
-   "headline_spoken": "A new bill would let foreign investors own up to forty-nine percent of India's public sector banks.",
-   "topic_id": "2026-12-25-psb-fdi-49-banking-governance-bill",
-   "sources_checked": "https://www.businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24 (24 Dec); https://m.thewire.in/article/banking/banking-corporate-governance-reforms-bill-sent-to-standing-committee-amid-opposition-concerns-of-monopoly (24 Dec); Sansad TV YouTube 'FM Nirmala Sitharaman introduces The Banking Corporate Governance Reforms Bill, 2026 | 24 Dec 2026'",
-   "body": "The Centre wants foreign investors to be able to own up to forty-nine percent of public sector banks, up from twenty percent today. Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill in the Lok Sabha, and it has been sent to Parliament's Standing Committee on Finance for a closer look. The bill also reshapes bank boards, with room for up to five independent directors, including at least one woman. Opposition members called it a step towards privatisation, and a major bank employees' union has opposed it too. The government says the aim is stronger governance and easier access to global capital for state-run banks.",
-   "image_query": "indian public sector bank branch",
+   "sources_checked": "Srinagar Airport (X) https://x.com/SrinagarAirport/status/2136671310793396624 (26 Dec 09:21 IST: all airlines suspend flights to and from Srinagar for 26 Dec, snow clearance on airside) + 2136645212533559373 (cancellation list); India Meteorological Department (X) 2136374629677838476 (WD warning: heavy to very heavy rain/snow J&K 25-27, HP 25-28 Dec, isolated heavy Uttarakhand 27-28, Punjab 25-27) and 2136683020715483224 (hills minimum temperatures 26 Dec: Leh -10.0, Gulmarg -3.8); MeT Centre Srinagar (X) 2136680736950538296 (Qazigund 118.8 mm on 25 Dec, highest ever for December, previous 104 mm in 1968; Gulmarg 47.5 cm snow); All India Radio News (X) 2136668305633276395 (IMD red warning J&K and HP till tomorrow); ANI (X) 2136676954896289800 (Srinagar flights suspended 26 Dec), 2136685939909066902 (Sissu about 2.6 ft fresh snow, roads closed); Himachal Pradesh Police (X) 2136356020805071040 (Sissu rescue at Pagal Nala); common/research/2026-12-25-kashmir-snow-srinagar-flights-cancelled.md (IAF airlift from Kargil)",
+   "body": "Heavy snow has shut Srinagar airport for a second straight day, with every airline suspending flights to and from the city today. Snow ploughs are working on the runway and taxiways to reopen it as soon as the weather allows. The weather office has issued a red warning for heavy rain and snow in Jammu and Kashmir and Himachal Pradesh until tomorrow. Qazigund in south Kashmir received nearly one hundred and nineteen millimetres of rain on Christmas Day, its highest ever for December. In Himachal's Lahaul-Spiti, police rescued people from vehicles stuck in snow near Sissu, where roads remain closed. Leh was the coldest place in the country, at minus ten degrees.",
+   "image_query": "",
    "image_queries": [
-    "indian public sector bank branch",
-    "indian bank customers counter"
+    "",
+    ""
    ],
-   "visual_check": "1 Sitharaman at the PSB Confluence (her office's X video, file) on the opening line about state-run banks\n2 Sansad TV still, 24 Dec: Sitharaman introducing the bill in the Lok Sabha (name strap on screen) on her line\n3-4 VNN cards from the bill's own figures and the objections\n5 PSB Confluence hall photo (her office, file) on the closing line about state-run banks",
+   "place_query": "",
    "shots": [
     {
-     "line": "The Centre wants foreign investors",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
-     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
-     "start": 2,
-     "shows": [
-      "Nirmala Sitharaman"
-     ]
+     "line": "Heavy snow has shut Srinagar airport",
+     "image": "https://pbs.twimg.com/media/HabjfeEaAAEfopd?format=jpg&name=large",
+     "credit": "Srinagar Airport (X)",
+     "textimg": true
     },
     {
-     "line": "Finance Minister Nirmala Sitharaman introduced",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/sansadtv_sitharaman_banking_bill_24dec.jpg",
-     "credit": "Sansad TV (YouTube)",
+     "line": "Snow ploughs are working on",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/srinagar_airport_snow_ploughs_26dec.mp4",
+     "credit": "Srinagar Airport (X)",
+     "start": 0
+    },
+    {
+     "line": "The weather office has issued",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/imd_wd_warning_satellite_25dec.mp4",
+     "credit": "India Meteorological Department (X)",
      "textimg": true,
-     "shows": [
-      "Nirmala Sitharaman"
-     ]
+     "start": 0
     },
     {
-     "line": "The bill also reshapes bank boards",
-     "card": {
-      "label": "BANK BOARDS",
-      "title": "Up to 5 independent directors",
-      "sub": "At least one woman independent director",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Qazigund in south Kashmir received",
+     "image": "https://pbs.twimg.com/media/HacDzU_aEAAp3qy?format=jpg&name=large",
+     "credit": "MeT Centre Srinagar (X)",
+     "textimg": true
     },
     {
-     "line": "Opposition members called it",
-     "card": {
-      "label": "OBJECTIONS",
-      "title": "Opposition: a step towards privatisation",
-      "sub": "Bank employees' union also opposes the bill",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "In Himachal's Lahaul-Spiti, police rescued",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/hp_police_sissu_snow_rescue_25dec.mp4",
+     "credit": "Himachal Pradesh Police (X)",
+     "textimg": true,
+     "start": 0
     },
     {
-     "line": "The government says the aim",
-     "image": "https://pbs.twimg.com/media/HP51TUlbIAAkYx2?format=jpg&name=large",
-     "credit": "Nirmala Sitharaman Office (X) • File photo • PSB Confluence 2026"
+     "line": "Leh was the coldest place",
+     "image": "https://pbs.twimg.com/media/HacFXQbboAAmswp?format=jpg&name=large",
+     "credit": "India Meteorological Department (X)",
+     "textimg": true
     }
-   ]
+   ],
+   "visual_check": "1 Srinagar Airport flight cancellation advisory for 26 Dec (textimg)\n2 Srinagar Airport video 26 Dec: yellow snow ploughs clearing the snow-covered apron (portrait clip, shown whole)\n3 IMD video: satellite picture with western disturbance marks, 'IMD Weather Warning' text (textimg)\n4 MeT Centre Srinagar sheet 26 Dec: station table, 'Maximum rainfall Qazigund 118.8 mm' (textimg)\n5 Himachal Pradesh Police video: police jeeps and stranded cars in deep snow at Sissu, Hindi captions (textimg)\n6 IMD card 26 Dec: minimum temperatures in the hills, Leh -10.0 C first (textimg)",
+   "video_checked": "Videos used: @SrinagarAirport 2136671310793396624 (snow ploughs), @Indiametdept 2136374629677838476 (warning), @himachalpolice 2136356020805071040 (Sissu rescue)"
   },
   {
    "section": "National News",
@@ -251,7 +243,7 @@
    "body": "Prime Minister Narendra Modi chairs the sixth National Conference of Chief Secretaries in New Delhi, a two-day meeting that begins today. The top officers of every state and Union Territory will sit with the Centre to plan how each state can grow towards a developed India by twenty forty-seven. Four main themes are on the table: developed states, mining for growth and stronger state finances, technology in governance, and faster road and rail projects. A special session will look at how states can make the most of India's free trade agreements. Fertiliser diversion, piped gas, fair competition between states and a second round of deregulation are also on the agenda.",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi will chair",
+     "line": "Prime Minister Narendra Modi chairs",
      "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
      "credit": "Narendra Modi (X) • File photo",
      "shows": [
@@ -340,274 +332,152 @@
    "visual_check": "1 DRDO video 25 Dec: orange HEAUV on the ship's deck, lifted by crane, scientists at the laptop, vehicle surfacing at sea (own sound)\n2 DRDO photo: NSTL team with the HEAUV on deck\n3 DRDO photo: HEAUV surfaced at sea during a dive\n4 DRDO photo: HEAUV lowered into the water at dusk\n5 DRDO photo: recovery boats beside the vehicle at sea"
   },
   {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Karnataka, Andhra Pradesh, Telangana, Rajasthan, Maharashtra",
-   "icon": "pin",
-   "headline": "Drought-hit villages in five states get 175 days of work",
-   "headline_spoken": "Rural families in drought-hit areas of five states will now get one hundred and seventy-five days of guaranteed work.",
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Dhaka, Bangladesh",
+   "icon": "globe",
+   "headline": "Hasina's party sets 28 December for her return home",
+   "headline_spoken": "Sheikh Hasina's party says she will cross back into Bangladesh from India on the twenty-eighth of December.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "topic_id": "2026-12-25-vbgramg-175-days-drought-five-states",
+   "topic_id": "2026-12-24-hasina-return-bangladesh",
    "scope": "common",
-   "sources_checked": "Ministry of Rural Development (X) posts 2136117638656897276 and 2136119249949315356, 24 Dec 2026 (approval of 50 extra days, 125 + 50); News On AIR 24 Dec 18:55 'Drought-affected areas of five states get additional 50 days of guaranteed employment under VB-G RAM G'; The Hindu 24 Dec; Indian Express 25 Dec; Business Standard 24 Dec (Karnataka, AP, Rajasthan, Telangana, Maharashtra)",
-   "body": "Rural families hit by drought in five states will get more paid work this year. The Ministry of Rural Development has approved fifty extra days of guaranteed work under the Viksit Bharat G RAM G scheme, on top of the usual one hundred and twenty-five days. The extra days cover the notified drought-affected areas of Karnataka, Andhra Pradesh, Telangana, Rajasthan and Maharashtra. Each household there can now get up to one hundred and seventy-five days of unskilled wage work in this financial year. The ministry says the work will also build water and village assets, and that about six crore workers have found work since the scheme began.",
-   "image_query": "indian village workers digging pond",
+   "sources_checked": "https://www.tribuneindia.com/news/world/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league/ (ANI, Dhaka 25 Dec: Awami League statement, morning of 28 Dec via Benapole, supporters to gather at Sharsha, Jashore; government says she will be arrested); https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508 (IANS 25 Dec: 48-hour nationwide lockdown with rallies 26-27 Dec); https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html; ANI (X) 2136676536057245723 (26 Dec, North 24 Parganas)",
+   "body": "Former Bangladesh Prime Minister Sheikh Hasina's party has named the day she plans to go home. The Awami League says she will cross from India into Bangladesh on the morning of the twenty-eighth of December, through the Benapole land port, and has asked supporters to gather in Jashore district. The party has also called a two-day nationwide shutdown with rallies, today and tomorrow. Bangladesh's government has warned that she will be arrested if she enters the country, as a Dhaka court sentenced her to death in her absence last year. Hasina has lived in India since she was forced from power in twenty twenty-four, and her move puts the spotlight on the border crossing at Petrapole in West Bengal.",
+   "image_query": "",
    "image_queries": [
-    "indian village workers digging pond",
-    "indian rural women work site"
+    "",
+    ""
    ],
    "place_query": "",
    "shots": [
     {
-     "line": "Rural families hit by drought",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/mord_vbgramg_rural_workers_file.mp4",
-     "credit": "Ministry of Rural Development (X) • File video",
-     "start": 2
-    },
-    {
-     "line": "The Ministry of Rural Development has approved",
-     "image": "https://pbs.twimg.com/media/HaT__Q2aYAARmDU?format=jpg&name=large",
-     "credit": "Ministry of Rural Development (X)",
-     "textimg": true
-    },
-    {
-     "line": "The extra days cover",
-     "card": {
-      "label": "DROUGHT RELIEF",
-      "title": "Five states, 50 extra days",
-      "sub": "Karnataka, Andhra Pradesh, Telangana, Rajasthan, Maharashtra",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Each household there",
-     "image": "https://pbs.twimg.com/media/HaSIi3ubIAAqNMI?format=jpg&name=large",
-     "credit": "Ministry of Rural Development (X) • File photo"
-    },
-    {
-     "line": "The ministry says the work",
-     "image": "https://pbs.twimg.com/media/HaSIj6la4AAigOR?format=jpg&name=large",
-     "credit": "Ministry of Rural Development (X) • File photo"
-    }
-   ],
-   "visual_check": "1 MoRD (X) VB-G RAM G film (26 Aug 2026), from 2 s: villagers at a rural work site digging, own sound - on the opening line about rural families\n2 MoRD (X) 24 Dec poster: drought areas of the five states, 175 days (textimg) on the approval line\n3 VNN card: the five states\n4 MoRD (X) 24 Dec photo: women workers digging at a VB-G RAM G water work site\n5 MoRD (X) 24 Dec photo: workers levelling soil at the same site, for the assets/six crore workers line",
-   "no_official": "Video: @MoRD_GoI and @ChouhanShivraj X timelines (filter:videos since 15 Dec) checked 25 Dec 07:30 IST - no video of the 24 Dec drought decision; MoRD's own scheme film used as file video"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "place": "Washington, USA",
-   "icon": "globe",
-   "headline": "Trump orders review of white-collar job offshoring",
-   "headline_spoken": "US President Donald Trump has ordered a review of American companies moving white-collar jobs abroad.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-trump-offshoring-white-collar-memo",
-   "scope": "common",
-   "sources_checked": "whitehouse.gov fact sheet 24 Dec 2026 (Protects American Workers from the Corporate Offshoring of White-Collar Jobs); Reuters via Yahoo/Investing.com 24 Dec (memo, 45-day assessment, 90-day recommendations, federal contractors); ANI 24 Dec; @USDOL and @WhiteHouse X posts 24 Dec",
-   "body": "US President Donald Trump has signed a memorandum targeting the offshoring of white-collar jobs by American companies. His economic advisers, with the Labour and Commerce departments, must study which industries and jobs are moving abroad and what it costs American workers. A second review will look at whether federal contractors can be discouraged or barred from sending such work overseas. The White House named Microsoft and Kroger, and pointed to about eighteen hundred overseas capability centres run by American firms. The study is due in forty-five days, and the move is being watched closely in India, home to many such centres.",
-   "image_query": "office workers computers call centre",
-   "image_queries": [
-    "office workers computers call centre",
-    "corporate office building usa"
-   ],
-   "place_query": "Washington capitol",
-   "visual_check": "1 White House photo of Trump at a podium (posted by @WhiteHouse 24 Dec, outlet banner cropped off) - Trump on his line, labelled file photo\n2-3 VNN cards: what the review studies, the contractor review (body facts)\n4 US Labor Department fact-sheet image (textimg) - on the line about the White House's named firms and 1,800 centres\n5 VNN card: 45-day deadline / India angle",
-   "shots": [
-    {
-     "line": "US President Donald Trump has signed",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/whitehouse_trump_podium_24dec.jpg",
-     "credit": "The White House (X) • File photo",
+     "line": "Former Bangladesh Prime Minister Sheikh",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pib_hasina_delhi_file.mp4",
+     "credit": "PIB India (YouTube) • File video",
+     "start": 0,
      "shows": [
-      "Donald Trump"
+      "Sheikh Hasina"
      ]
     },
     {
-     "line": "His economic advisers",
+     "line": "The Awami League says she",
      "card": {
-      "label": "THE REVIEW",
-      "title": "Which white-collar jobs move abroad",
-      "sub": "Labour and Commerce departments to study",
+      "label": "RETURN DATE",
+      "title": "28 December, via Benapole",
+      "sub": "Supporters asked to gather in Jashore",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "A second review will look",
+     "line": "The party has also called",
      "card": {
-      "label": "FEDERAL CONTRACTORS",
-      "title": "Curbs on offshoring under study",
-      "sub": "",
+      "label": "AWAMI LEAGUE",
+      "title": "Two-day shutdown call",
+      "sub": "Rallies on 26 and 27 December",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The White House named Microsoft",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/usdol_offshoring_factsheet_24dec.jpg",
-     "credit": "US Department of Labor (X)",
-     "textimg": true
-    },
-    {
-     "line": "The study is due",
+     "line": "Bangladesh's government has warned",
      "card": {
-      "label": "WHY IT MATTERS",
-      "title": "Study due in 45 days",
-      "sub": "Watched closely in India",
+      "label": "DHAKA'S WARNING",
+      "title": "Arrest on entry",
+      "sub": "Death sentence passed in her absence",
       "facts": []
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hasina has lived in India",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/pmo_hasina_bilateral_file.jpg",
+     "credit": "Narendra Modi (YouTube) • File photo",
+     "textimg": true,
+     "shows": [
+      "Sheikh Hasina"
+     ]
     }
    ],
-   "no_official": "Checked the @WhiteHouse X timeline and the @USDOL post of 24 Dec 2026 on the memorandum: both carry a photo graphic and a fact-sheet image, no video of the memorandum or its signing was posted."
+   "visual_check": "1 PIB India file video: Sheikh Hasina speaking at the podium in New Delhi - shows her on the line that names her\n2 VNN card: return date and route\n3 VNN card: shutdown call\n4 VNN card: arrest warning\n5 Narendra Modi (YouTube) file photo of Hasina with PM Modi (textimg)",
+   "no_official": "Video searched: @MEAIndia since 25 Dec (no post on Hasina), X search 'Hasina Benapole' (only news-channel and party clips, not usable); file video PIB India (YouTube) used"
   },
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
-   "place": "New Delhi / Doha, Qatar",
+   "place": "Persian Gulf",
    "icon": "globe",
-   "headline": "Indian prisoners in Qatar can now serve terms in India",
-   "headline_spoken": "Indians jailed in Qatar can now serve the rest of their sentences in India, after a new agreement came into force.",
+   "headline": "Tanker hit off Saudi coast as Gulf shipping attacks spread",
+   "headline_spoken": "An oil tanker has been hit off the coast of Saudi Arabia, as attacks on shipping in the Gulf spread.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "topic_id": "2026-12-25-india-qatar-prisoner-transfer-pact",
+   "topic_id": "2026-12-26-tanker-hit-off-al-jubail-saudi",
    "scope": "common",
-   "sources_checked": "@MEAIndia X post 24 Dec 13:28 UTC (instruments of ratification exchanged, in force today); DD India 24 Dec (exchange in presence of Secretary Sripriya Ranganathan; about 8.3 lakh Indians in Qatar); ANI 24 Dec 23:10 IST; IANS/Asianet Newsable 24 Dec",
-   "body": "Indians serving prison sentences in Qatar can now ask to complete the rest of their term in India. The two countries exchanged the ratification papers of their agreement on the transfer of sentenced persons in New Delhi, and it came into force the same day. The External Affairs Ministry said the pact, subject to certain conditions, will let prisoners be closer to their families and help them rebuild their lives. About eight lakh thirty thousand Indians live and work in Qatar. The ministry said the welfare of Indians abroad remains a high priority for the government.",
-   "image_query": "indian families airport arrival",
+   "sources_checked": "UKMTO (X) https://x.com/UK_MTO/status/2136479080287490282 (warning 270-26, 25 Dec 12:30 UTC: tanker struck by unknown projectile 66 NM north-east of Al Jubail, Saudi Arabia, fire extinguished, all crew safe); https://www.tribuneindia.com/news/world/irgc-claims-two-more-oil-tankers-explode-west-of-strait-of-hormuz (ANI, Tehran 26 Dec: IRGC says tankers hit east and west of the Strait on Friday, not independently confirmed); https://www.asianage.com/west-asia/iran-claims-two-oil-tankers-exploded-after-hitting-naval-mines-near-hormuz-2017517; All India Radio News (X) 2136680908203954456 (IRGC claims 2 more tankers exploded after striking mines)",
+   "body": "An oil tanker has been hit off the coast of Saudi Arabia, as attacks on shipping in the Gulf spread further from the Strait of Hormuz. Britain's maritime security agency says the ship was struck by an unknown projectile about sixty-six nautical miles north-east of Al Jubail, on Friday evening, Indian time. The fire on board was put out, and all crew are safe. Separately, Iran's Revolutionary Guards claim that more tankers exploded after hitting naval mines near the Strait of Hormuz, and warn ships against using routes they have not approved. Those claims have not been independently confirmed. India brings in much of its oil and gas through these waters, so every attack is watched closely for its effect on fuel supplies and prices.",
+   "image_query": "",
    "image_queries": [
-    "indian families airport arrival",
-    "doha qatar skyline"
-   ],
-   "place_query": "Doha Qatar skyline",
-   "visual_check": "1 VNN card: pact in force\n2 MEA photo of the ratification exchange at the Ministry of External Affairs, New Delhi (24 Dec) - on the exchange line\n3-5 VNN cards: what it means, Indians in Qatar, welfare priority",
-   "shots": [
-    {
-     "line": "Indians serving prison sentences",
-     "card": {
-      "label": "INDIA-QATAR PACT",
-      "title": "Serve the rest of the term in India",
-      "sub": "In force from 24 December",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The two countries exchanged",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/mea_india_qatar_ratification_24dec.jpg",
-     "credit": "MEA India (X)"
-    },
-    {
-     "line": "The External Affairs Ministry said",
-     "card": {
-      "label": "WHAT IT MEANS",
-      "title": "Closer to their families",
-      "sub": "Subject to certain conditions",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "About eight lakh thirty thousand",
-     "card": {
-      "label": "INDIANS IN QATAR",
-      "title": "About 8.3 lakh",
-      "sub": "",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The ministry said the welfare",
-     "card": {
-      "label": "PRIORITY",
-      "title": "Welfare of Indians abroad",
-      "sub": "",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "Checked the @MEAIndia X post of 24 Dec 2026 (2136091543673217226, photo only) and the @MEAIndia X timeline and MEA India YouTube (@MEAIndia) latest uploads: no video of the ratification exchange was posted."
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "New Delhi",
-   "icon": "pin",
-   "headline": "UPI merchant fee put on hold, no new start date",
-   "headline_spoken": "A planned fee on bigger UPI payments to merchants has been put on hold, with no new start date.",
-   "data_card": true,
-   "stat": "0.4%",
-   "stat_label": "Proposed fee above ₹2,000",
-   "facts": [
-    "UPI merchant fee plan deferred, no new date",
-    "Proposed 0.4% fee on payments above ₹2,000",
-    "Person-to-person UPI transfers stay free"
-   ],
-   "topic_id": "2026-12-25-upi-mdr-deferred",
-   "scope": "common",
-   "sources_checked": "ANI via The Tribune 'Fintech stocks decline as govt says proposed UPI MDR rollout remains deferred' (24 Dec 2026); nationpress.com 'UPI MDR framework deferred, no new rollout date: Centre' (23-24 Dec 2026); India TV business 24 Dec 2026 (headline)",
-   "body": "Paying a shop by UPI will stay free for now. The Finance Ministry told the Rajya Sabha that a planned merchant fee on bigger UPI payments has been deferred, and no new date has been fixed. The plan would have charged large merchants zero point four percent on payments above two thousand rupees, capped at three hundred rupees, and a flat five rupees for railway, telecom, insurance and fuel payments. Person-to-person transfers and small merchants were always meant to stay free. Shares of payment companies such as MobiKwik, Paytm and Pine Labs fell up to five percent after the news.",
-   "image_query": "indian customer upi payment phone",
-   "image_queries": [
-    "indian customer upi payment phone",
-    "indian shop qr code payment"
+    "",
+    ""
    ],
    "place_query": "",
-   "visual_check": "1 NPCI YouTube file video from 13 s: animated India map with UPI marks - UPI itself on the opening line\n2 Sansad TV (X) file video of the Rajya Sabha chamber (institutions library) - on the Rajya Sabha line\n3-5 VNN cards with the proposed fee, exemptions and share fall - from the body",
    "shots": [
     {
-     "line": "Paying a shop by UPI",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/npci_upi_lite_file.mp4",
-     "credit": "NPCI (YouTube) • File video",
-     "start": 13
+     "line": "An oil tanker has been hit",
+     "image": "https://pbs.twimg.com/media/HaZMDtPXwAAuK2u?format=jpg&name=large",
+     "credit": "UKMTO (X)",
+     "textimg": true
     },
     {
-     "line": "The Finance Ministry told",
-     "image": "https://video.twimg.com/amplify_video/2084921200200036352/vid/avc1/1920x1080/gy-3hndIYeEDpun-.mp4",
-     "credit": "Sansad TV (X) • File video",
-     "start": 0
-    },
-    {
-     "line": "The plan would have charged",
+     "line": "Britain's maritime security agency says",
      "card": {
-      "label": "THE PLAN",
-      "title": "0.4% above ₹2,000, max ₹300",
-      "sub": "Flat ₹5 for rail, telecom, insurance, fuel",
+      "label": "UKMTO WARNING",
+      "title": "66 nautical miles off Al Jubail",
+      "sub": "Unknown projectile hits a tanker",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Person-to-person transfers",
+     "line": "The fire on board was",
+     "query": "oil tanker ship at sea",
+     "need": [
+      "tanker",
+      "sea"
+     ]
+    },
+    {
+     "line": "Separately, Iran's Revolutionary Guards claim",
      "card": {
-      "label": "STAYS FREE",
-      "title": "Person-to-person transfers",
-      "sub": "Small merchants exempt",
+      "label": "IRAN'S CLAIM",
+      "title": "More tankers hit mines",
+      "sub": "Warning on unapproved routes",
       "facts": []
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Shares of payment companies",
-     "card": {
-      "label": "MARKET REACTION",
-      "title": "Fintech shares fall up to 5%",
-      "sub": "MobiKwik, Paytm, Pine Labs",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
+     "line": "Those claims have not been",
+     "image": "https://pbs.twimg.com/media/HaIbgO6XkAAjKlo.png?name=orig",
+     "credit": "UKMTO (X) • File",
+     "textimg": true
+    },
+    {
+     "line": "India brings in much of",
+     "query": "indian oil refinery storage tanks",
+     "need": [
+      "refinery",
+      "tank"
+     ]
     }
-   ]
+   ],
+   "visual_check": "1 UKMTO warning 270-26 sheet with map of the Gulf off Al Jubail (textimg)\n2 VNN card: location of the attack\n3 stock: oil tanker at sea (no damage shown)\n4 VNN card: Iran's claim\n5 UKMTO earlier warning map, 22 Dec (file, textimg)\n6 stock: Indian refinery storage tanks",
+   "no_official": "Video searched: @UK_MTO and @CENTCOM timelines since 25 Dec - only warning sheets, no video; @MEAIndia and @shipmin_india - no post on this attack. IRGC/Iranian state media footage not used (party to the conflict)."
   },
   {
    "section": "Sports News",
@@ -825,11 +695,11 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Melbourne, Australia",
-   "headline": "Boxing Day Test: NZ strike early before rain in Melbourne",
-   "headline_spoken": "New Zealand struck early on a rain-hit first morning of the Boxing Day Test in Melbourne.",
+   "headline": "Jamieson hits 100 Test wickets on rainy MCG day",
+   "headline_spoken": "Kyle Jamieson reached a hundred Test wickets as rain kept interrupting the Boxing Day Test in Melbourne.",
    "topic_id": "2026-12-25-boxing-day-tests-aus-nz-sa-eng",
-   "sources_checked": "ESPNcricinfo live score page 26 Dec 07:55 IST (AUS 50/2 in 15 ov, Head 35*, Smith 1*, Jamieson 1/25, lunch after rain); cricket.com.au (X) 2136598523466707349 (NZ won toss, bowl) / 2136613281548656861 (Rae catch removes Weatherald); BLACKCAPS (X) 2136598347116839039 (Latham 100th Test); ICC (X) 2136623074611167281; Proteas Men (X) 2136507261547659591 (Centurion)",
-   "body": "The Boxing Day Test in Melbourne began with rain and an early breakthrough for New Zealand. Leading the series one-nil, New Zealand won the toss and chose to bowl in captain Tom Latham's hundredth Test. They struck early when a towering catch at the Melbourne Cricket Ground removed Australia's new opener. At the last update, Australia were fifty for two after fifteen overs, with Travis Head on thirty-five, after rain forced an early lunch. In Centurion, South Africa, one-nil down to England, begin their Boxing Day Test at half past one, Indian time. Both matches count for the World Test Championship.",
+   "sources_checked": "ESPNcricinfo live scores 26 Dec 10:55 IST (AUS 81/3 in 29 ov, match delayed by rain, session 3); cricket.com.au (X) 2136652975254978807 (Jamieson levels Hadlee record, quickest NZ man to 100); BLACKCAPS (X) 2136657460374929906 (100 Test wickets in 25 games), 2136681106917282138 (tea as rain continues), 2136598347116839039 (Latham 100th Test); ICC (X) 2136623074611167281; Proteas Men (X) 2136507261547659591 (Centurion)",
+   "body": "The Boxing Day Test in Melbourne has been a stop-start affair, with rain interrupting play again and again. Leading the series one-nil, New Zealand won the toss and chose to bowl in captain Tom Latham's hundredth Test. They struck early when a towering catch at the Melbourne Cricket Ground removed Australia's new opener. Fast bowler Kyle Jamieson then took his hundredth Test wicket in only his twenty-fifth Test, equalling Sir Richard Hadlee's record as the quickest New Zealand man to the mark. At the last update, Australia were eighty-one for three after twenty-nine overs, with rain holding up play after tea. In Centurion, South Africa, one-nil down to England, begin their Boxing Day Test at half past one, Indian time.",
    "shots": [
     {
      "line": "The Boxing Day Test in Melbourne",
@@ -850,24 +720,28 @@
      "credit": "cricket.com.au (X)"
     },
     {
+     "line": "Fast bowler Kyle Jamieson then",
+     "image": "https://pbs.twimg.com/media/HabuobdXIAAU91s?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)",
+     "shows": [
+      "Kyle Jamieson"
+     ]
+    },
+    {
      "line": "At the last update, Australia",
-     "image": "https://pbs.twimg.com/media/HabPOUebMAAsrqG?format=jpg&name=large",
-     "credit": "ICC (X)"
+     "image": "https://pbs.twimg.com/media/HacEI2eWUAA3T5g?format=jpg&name=large",
+     "credit": "BLACKCAPS (X)",
+     "textimg": true
     },
     {
      "line": "In Centurion, South Africa",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/proteas_slip_cordon_centurion_25dec.mp4",
      "credit": "Proteas Men (X)",
      "start": 13
-    },
-    {
-     "line": "Both matches count for",
-     "image": "https://pbs.twimg.com/media/HaZJ4WlXEAAVAnK?format=jpg&name=large",
-     "credit": "England Cricket (X)"
     }
    ],
-   "visual_check": "1 ICC photo 26 Dec: New Zealand players in whites on the MCG field\n2 ICC photo 26 Dec: Tom Latham carrying his two children onto the MCG for his 100th Test\n3 cricket.com.au frame 26 Dec: New Zealand players celebrating the catch\n4 ICC photo 26 Dec: Australian batter playing a shot at the MCG\n5 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)\n6 England Cricket photo 25 Dec: England player in a Santa hat at Centurion fielding practice",
-   "live_as_of": "26 Dec 07:55 IST - AUS 50/2 (15 ov), lunch after rain break; Head 35*, Smith 1*"
+   "visual_check": "1 ICC photo 26 Dec: New Zealand players in whites on the MCG field\n2 ICC photo 26 Dec: Tom Latham carrying his children onto the MCG for his 100th Test\n3 cricket.com.au frame 26 Dec: New Zealand players celebrating the catch\n4 BLACKCAPS photo 26 Dec: Kyle Jamieson roaring after a wicket, Australian batter behind (line names him)\n5 BLACKCAPS card 26 Dec: MCG under grey skies, 'Day 1 Tea Break' (textimg)\n6 Proteas Men video: South Africa slip-catching drill at Centurion (start 13 s)",
+   "live_as_of": "26 Dec 10:55 IST - AUS 81/3 (29 ov), rain delay at tea; Jamieson 100th Test wicket"
   },
   {
    "data_card": false,
@@ -1089,150 +963,6 @@
   {
    "section": "Tech News",
    "tag": "TECH",
-   "place": "Mountain View, USA",
-   "icon": "globe",
-   "headline": "Google opens Gemini Helium AI to cyber defenders",
-   "headline_spoken": "Google has opened a new artificial intelligence model, Gemini Helium, to approved cyber security defenders.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-google-gemini-helium-cyber",
-   "scope": "own",
-   "sources_checked": "Google blog 'Introducing Gemini Helium' (blog.google, 24 Dec); The Decoder 24 Dec 11:46 UTC 'Gemini Helium for cyber is Google's latest AI model for cyber defense'; Trend and Ticker 24 Dec 17:45 UTC (CWE-bench 70.5% vs Neon 70.7%, Fairwind access)",
-   "body": "Google has released a new artificial intelligence model built to help security teams find and fix weaknesses in software. Called Gemini Helium for cyber, it is open only to approved defenders in Google's Fairwind programme. In Google's own tests, it wrote correct fixes for about seventy per cent of known software flaws, nearly matching its bigger Neon model at half the cost. Approved teams can use it to hunt for weak spots, draft patches and review security test results. Google says core safeguards against misuse stay in place, and every use is logged for thirty days to spot abuse.",
-   "image_query": "cyber security analyst computer screens",
-   "image_queries": [
-    "cyber security analyst computer screens",
-    "software code on monitor"
-   ],
-   "place_query": "",
-   "visual_check": "1 Google DeepMind official file video / Google's own Gemini Helium cover art on the opening line\n2 Google's official Gemini Helium / Fairwind programme artwork on the name line (text image)\n3-5 VNN cards with the test score, uses and safeguards from the body",
-   "shots": [
-    {
-     "line": "Google has released a new",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/google_gemini_helium_cover.jpg",
-     "credit": "Google (official blog)",
-     "textimg": true
-    },
-    {
-     "line": "Called Gemini Helium for cyber",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/google_fairwind_header_file.jpg",
-     "credit": "Google (official blog) • File photo",
-     "textimg": true
-    },
-    {
-     "line": "In Google's own tests",
-     "card": {
-      "label": "GOOGLE'S OWN TESTS",
-      "title": "70.5% of flaws patched",
-      "sub": "Near the bigger Neon model, at half the cost",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Approved teams can use it",
-     "card": {
-      "label": "WHAT IT DOES",
-      "title": "Finds flaws, drafts fixes",
-      "sub": "Reviews security test findings",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Google says core safeguards",
-     "card": {
-      "label": "SAFEGUARDS",
-      "title": "Use logged for 30 days",
-      "sub": "Only approved defenders get access",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "no_official": "YouTube @Google and @GoogleDeepMind checked 25 Dec 03:30 IST: latest uploads are '2026 Year in Search', 'A look back at AI in 2026', Lyria 4 how-tos - no video of Gemini Helium for cyber; Google DeepMind's podcast clip shows only presenters, so Google's own Gemini Helium and Fairwind artwork is used."
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
-   "place": "Amsterdam, Netherlands",
-   "icon": "globe",
-   "headline": "Dutch court halts sale of Meta's camera glasses",
-   "headline_spoken": "A Dutch court has ordered Meta to stop selling its camera smart glasses in the Netherlands over privacy fears.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-meta-smart-glasses-dutch-ban",
-   "scope": "own",
-   "sources_checked": "Al Jazeera 24 Dec 2026 'Dutch court orders Meta to halt sales of smart glasses over privacy fears' (Amsterdam District Court interim ruling; Consumentenbond, Offlimits, The Firewall; EUR 100,000/day from 18 Jan, cap EUR 10m; Meta to appeal); AP via Bay News 9 24 Dec (same facts, Offlimits quote, Meta appeal); TechCrunch/Engadget 24 Dec headlines",
-   "body": "A court in Amsterdam has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands, saying they put people's privacy at risk. The interim ruling came in a case brought by a Dutch consumer group and two digital rights groups. Judges found the glasses look like ordinary spectacles, and their small recording light does not clearly warn people that they are being filmed. Meta has also been barred from using recordings of Dutch residents to train its artificial intelligence. If it does not comply, it faces fines of one hundred thousand euros a day from the eighteenth of January. Meta says it disagrees and will appeal.",
-   "image_query": "smart glasses camera privacy",
-   "image_queries": [
-    "smart glasses camera privacy",
-    "amsterdam court building"
-   ],
-   "place_query": "Amsterdam canal city",
-   "visual_check": "1 Meta's own film of its Ray-Ban Meta glasses (file) / VNN card on the court order\n2 VNN card: who went to court\n3 Meta's official still: engineer holding the glasses, on the line about how the glasses look\n4-6 VNN cards: AI-training bar, fines, Meta's response",
-   "shots": [
-    {
-     "line": "A court in Amsterdam has ordered",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/meta_rayban_audio_film_file.mp4",
-     "credit": "Meta (YouTube) • File video",
-     "start": 7
-    },
-    {
-     "line": "The interim ruling came",
-     "card": {
-      "label": "WHO WENT TO COURT",
-      "title": "A consumer group + two digital rights groups",
-      "sub": "Privacy case against Meta",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Judges found the glasses",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/meta_rayban_audio_thumb_file.jpg",
-     "credit": "Meta (YouTube) • File photo"
-    },
-    {
-     "line": "Meta has also been barred",
-     "card": {
-      "label": "AI TRAINING",
-      "title": "No recordings of Dutch residents",
-      "sub": "Barred from training Meta's AI",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "If it does not comply",
-     "card": {
-      "label": "FINES",
-      "title": "€100,000 a day from 18 January",
-      "sub": "Capped at €10 million",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Meta says it disagrees",
-     "card": {
-      "label": "META'S RESPONSE",
-      "title": "Will appeal the ruling",
-      "sub": "Says its privacy protections are strong",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Tech News",
-   "tag": "TECH",
    "place": "Tirupati, Andhra Pradesh",
    "icon": "pin",
    "headline": "Naidu lays stone for Skyroot rocket factory in Tirupati",
@@ -1289,71 +1019,6 @@
      ]
     }
    ]
-  },
-  {
-   "section": "Science News",
-   "tag": "SCIENCE",
-   "place": "Mumbai and Visakhapatnam",
-   "icon": "globe",
-   "headline": "India now makes most of its own cancer-fighting isotope",
-   "headline_spoken": "India now makes more than ninety per cent of the Lutetium one seventy-seven it needs to treat cancer.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-lu177-90pc-indigenous-vizag-isotope-reactor",
-   "scope": "common",
-   "sources_checked": "PIB release PRID 2354692 (DAE, 24 Dec 2026 16:30, Dr Jitendra Singh written reply in Rajya Sabha); PIB India (X) 2136068738072154572; India Today 24 Dec 'India meets 90% of key cancer drug demand, okays new isotope reactor at Vizag'; DD India 24 Dec",
-   "body": "Here is a science story that matters to cancer patients. India now makes more than ninety per cent of the Lutetium one seventy-seven it needs, a radioactive medicine used to target prostate cancer and some rare tumours. The Bhabha Atomic Research Centre produces about fourteen hundred to fifteen hundred curies of it every year, Minister Jitendra Singh told the Rajya Sabha. The Department of Atomic Energy has also approved a dedicated isotope production reactor at Visakhapatnam to make even more. For students, this is nuclear science saving lives: the isotope travels to the cancer cells and attacks them from inside.",
-   "image_query": "",
-   "image_queries": [
-    "",
-    ""
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Here is a science story",
-     "image": "https://pbs.twimg.com/media/HaTWZqbaEAAXSRz?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
-    },
-    {
-     "line": "India now makes more than ninety",
-     "card": {
-      "label": "LUTETIUM-177",
-      "title": "Over 90% made in India",
-      "sub": "Used to target prostate cancer and rare tumours",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Bhabha Atomic Research Centre",
-     "image": "https://pbs.twimg.com/media/HaEI1RhbgAALeMG?format=jpg&name=large",
-     "credit": "Dr Jitendra Singh (X) • File photo",
-     "shows": [
-      "Jitendra Singh"
-     ]
-    },
-    {
-     "line": "The Department of Atomic Energy",
-     "card": {
-      "label": "NEW REACTOR",
-      "title": "Isotope reactor at Visakhapatnam",
-      "sub": "Approved by the Department of Atomic Energy",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "For students, this is nuclear science",
-     "image": "https://pbs.twimg.com/media/HMJEBCqagAEkUKR?format=jpg&name=large",
-     "credit": "DAE India (X) • File photo"
-    }
-   ],
-   "visual_check": "1 PIB 'Parliament Updates' card (Rajya Sabha chamber) from the 24 Dec post on this reply (textimg)\n2 VNN card: over 90% made in India\n3 Dr Jitendra Singh at the 21 Dec PIB National Media Centre briefing (his own X post) on the line that names him\n4 VNN card: Visakhapatnam reactor\n5 DAE (X) file photo of a DAE accelerator laboratory (VECC) for the nuclear-science line",
-   "no_official": "Video: @DAEIndia, @DrJitendraSingh, @PIB_India X searched 25 Dec 07:35 IST - no video of the Lu-177 reply; BARC has no isotope video posted"
   },
   {
    "section": "Education News",
@@ -1421,153 +1086,6 @@
       "label": "BAL PURASKAR",
       "title": "Talent and courage at any age",
       "sub": "22 children, 16 states and UTs",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "Education News",
-   "tag": "EDUCATION",
-   "place": "New Delhi",
-   "icon": "pin",
-   "headline": "IIT Bombay, IISc top first research-to-market score",
-   "headline_spoken": "IIT Bombay and the Indian Institute of Science top a new national score of how well research reaches the market.",
-   "data_card": true,
-   "stat": "3.7%",
-   "stat_label": "Patents turned into products",
-   "facts": [
-    "NITI Aayog scores 31 institutes on research use",
-    "IIT Bombay first, IISc second among campuses",
-    "Only 169 of 4,509 campus patents commercialised"
-   ],
-   "topic_id": "2026-12-25-niti-irts-research-translation-score",
-   "scope": "common",
-   "sources_checked": "https://www.etvbharat.com/en/bharat/iit-bombay-iisc-top-niti-aayog-research-translation-assessment-low-patent-commercialisation-flagged-enn26122305100 (23 Dec 17:19 IST), https://www.financialstandard.com/economy/4509-patents-filed-in-two-years-only-169-commercialised-niti-aayog-flags-weak-lab-to-market-record (23 Dec), https://x.com/NITIAayog/status/2135737599725904348 (NITI Aayog X, release photos 23 Dec)",
-   "body": "India's top campuses file thousands of patents, but very few of them become real products, a new NITI Aayog score shows. The Institutional Research Translation Score rated thirty-one institutions, including seventeen government research labs. The Indian Institute of Technology Bombay came first among the campuses, followed by the Indian Institute of Science in Bengaluru. Together, the fourteen campuses filed four thousand five hundred and nine patents in two years, but only one hundred and sixty-nine were commercialised, fewer than four in every hundred. They did start two hundred and fifty-eight spin-off companies. For students, the message is that research will be judged on what reaches people, not on patent counts.",
-   "image_query": "indian university research laboratory students",
-   "image_queries": [
-    "indian university research laboratory students",
-    "indian students science lab"
-   ],
-   "place_query": "",
-   "no_official": "Video searched: @NITIAayog X timeline 22-24 Dec (the IRTS release post of 23 Dec 14:01 UTC has 4 photos and no video); YouTube @NITIAayogOfficial latest uploads (no IRTS release video, only Divya Bharat and a fireside chat).",
-   "visual_check": "1 NITI Aayog (X) 23 Dec: officials holding up the IRTS report at the release - on the opening line about the new score\n2 NITI Aayog (X) 23 Dec: group photo at the release meeting - on the line about the 31 institutions\n3 VNN card ranking (IIT Bombay, IISc)\n4 VNN card patents 4,509 vs 169\n5 NITI Aayog (X) 23 Dec: Vice Chairman speaking at the release table - on the spin-off line (report discussion)\n6 VNN card on what the report asks; NITI photos carry NITI's own social-handle strip at the bottom",
-   "shots": [
-    {
-     "line": "India's top campuses",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/niti_irts_release_23dec_1.jpg",
-     "credit": "NITI Aayog (X)",
-     "textimg": true
-    },
-    {
-     "line": "The Institutional Research Translation Score",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/niti_irts_release_23dec_4.jpg",
-     "credit": "NITI Aayog (X)",
-     "textimg": true
-    },
-    {
-     "line": "The Indian Institute of Technology Bombay",
-     "card": {
-      "label": "TOP CAMPUSES",
-      "title": "IIT Bombay 70.3, IISc 67.0",
-      "sub": "First Institutional Research Translation Score",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Together, the fourteen campuses",
-     "card": {
-      "label": "LAB TO MARKET",
-      "title": "169 of 4,509 patents used",
-      "sub": "Fewer than 4 in every 100",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "They did start two hundred",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/niti_irts_release_23dec_3.jpg",
-     "credit": "NITI Aayog (X)",
-     "textimg": true
-    },
-    {
-     "line": "For students, the message",
-     "card": {
-      "label": "WHAT CHANGES",
-      "title": "Judged on use, not patent counts",
-      "sub": "Yearly public disclosure of results",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    }
-   ]
-  },
-  {
-   "section": "International News",
-   "tag": "VIRAL",
-   "place": "International Space Station",
-   "icon": "globe",
-   "headline": "Anil Menon completes Christmas Eve spacewalk outside ISS",
-   "headline_spoken": "Indian-American astronaut Anil Menon has completed a Christmas Eve spacewalk outside the International Space Station.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "topic_id": "2026-12-25-anil-menon-spacewalk-completed",
-   "scope": "common",
-   "sources_checked": "@NASA X posts 24 Dec 18:02, 18:47, 19:20 UTC (videos; ended 1:42 pm ET, remaining work on future spacewalks); @Space_Station X 24 Dec 19:02 UTC (completed 1:42 pm EST) and 12:26 UTC (started 7:22 am); CBS News 24 Dec (Menon NASA, Joshua Kutryk CSA, pump module, next spacewalk Saturday; headline: disrupted by jammed connector); Space.com 24 Dec (thwarted by stuck fluid line)",
-   "body": "Indian-American astronaut Anil Menon spent his Christmas Eve outside the International Space Station. Menon and Canadian astronaut Joshua Kutryk worked for six hours and twenty minutes on the station's failed cooling pump. They disconnected lines and readied the faulty unit for removal and a spare for installation, though a stuck fluid line slowed part of the job. The swap will be finished on one or more spacewalks, with the next one planned for Saturday. The pumps carry heat away from the station's equipment, so the repair keeps the orbiting laboratory running safely.",
-   "image_query": "astronaut spacewalk space station",
-   "image_queries": [
-    "astronaut spacewalk space station",
-    "earth from space orbit"
-   ],
-   "place_query": "",
-   "visual_check": "1 NASA spacewalk video (24 Dec): Menon and Kutryk at work outside the station - own sound lead\n2 NASA/@Space_Station photo of both spacewalkers at the truss (24 Dec)\n3 VNN card: what they did\n4 NASA video: crew back in the Quest airlock, spacewalk ends (24 Dec)\n5 VNN card: why the pumps matter",
-   "shots": [
-    {
-     "line": "Indian-American astronaut Anil Menon",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/nasa_menon_kutryk_spacewalk_24dec.mp4",
-     "credit": "NASA (X)",
-     "start": 0,
-     "shows": [
-      "Anil Menon"
-     ]
-    },
-    {
-     "line": "Menon and Canadian astronaut",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/iss_menon_kutryk_spacewalk_24dec.jpg",
-     "credit": "NASA Space Station (X)",
-     "shows": [
-      "Anil Menon",
-      "Joshua Kutryk"
-     ]
-    },
-    {
-     "line": "They disconnected lines",
-     "card": {
-      "label": "THE REPAIR",
-      "title": "Failed pump readied for removal",
-      "sub": "Stuck fluid line slowed the job",
-      "facts": []
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The swap will be finished",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/nasa_spacewalk_airlock_end_24dec.mp4",
-     "credit": "NASA (X)",
-     "start": 0
-    },
-    {
-     "line": "The pumps carry heat",
-     "card": {
-      "label": "WHY IT MATTERS",
-      "title": "Pumps keep the station cool",
-      "sub": "6 h 20 min spacewalk",
       "facts": []
      },
      "credit": "VNN Graphics"
