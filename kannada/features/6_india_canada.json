@@ -1,0 +1,1423 @@
+{
+ "feature": {
+  "slot": 6,
+  "name": "india_canada",
+  "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+  "active": false,
+  "made": "26 Dec 2026",
+  "facts_as_of": "26 Dec 2026 (CEPA negotiations concluded in Ottawa 12 Dec 2026 after seven rounds; signing to be worked towards in 2027; >95% of trade; C$70 bn by 2030; joint security task force, defence cooperation arrangement, mobility partnership; Cameco C$2.6 bn uranium 2027-2035; figures per the 12 Dec joint statement and Canadian PMO release)",
+  "look": "special-v3",
+  "status": "built from the EN master english/features/14_india_canada.json via common/special_adapt.py (same research, same media, own language) + 12 Kannada-only explainer chapters (map, what a CEPA is, uranium/energy arithmetic, students, Canada's reasons, India's reasons, security, Karnataka/you, both sides, myth vs fact, what next, recap) | DRAFT active=false 26 Dec 2026: pre-render QC fails the video rule (chapters 10,13,19-23 have no original video; only 3 official videos exist in the master and all are at the 6-use cap). Needs 2+ more official Ottawa-visit videos (PMOIndia/narendramodi/MarkJCarney/MEAIndia/PMO Canada) then re-run tr_14_canada.py + extra_6_canada.py, set active true, qc_pre.py.",
+  "title_kn": "ಭಾರತ-ಕೆನಡಾ: ಬಿರುಕಿನಿಂದ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದವರೆಗೆ – ಒಟ್ಟಾವದಲ್ಲಿ ಮೋದಿ, ಸೆಪಾ ಪೂರ್ಣ ಕಥೆ",
+  "youtube": {
+   "title": "ಭಾರತ-ಕೆನಡಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಸೆಪಾ: ಮೋದಿ ಒಟ್ಟಾವದಲ್ಲಿ, ಬಿರುಕಿನಿಂದ ಮರುಹೊಂದಾಣಿಕೆವರೆಗೆ ಪೂರ್ಣ ಕಥೆ | India Canada CEPA Explained in Kannada | VNN Kannada",
+   "title_alt": "ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರ ಮೋದಿ ಕೆನಡಾದಲ್ಲಿ: ಶೇ 95 ವ್ಯಾಪಾರ, 70 ಶತಕೋಟಿ ಡಾಲರ್ ಗುರಿ | Modi Canada Visit Explained in Kannada | VNN Kannada",
+   "title_alt2": "ಭಾರತ ಕೆನಡಾ ಸಂಬಂಧ ಹೇಗೆ ಮುರಿಯಿತು, ಹೇಗೆ ಮರಳಿತು? ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಏನು | India Canada Relations Explained in Kannada | VNN Kannada",
+   "description": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರ ಕೆನಡಾ ಭೇಟಿ, ಟೊರೊಂಟೊ ಡಿಸೆಂಬರ್ 11 ಮತ್ತು ಒಟ್ಟಾವ ಡಿಸೆಂಬರ್ 12, ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರದ ಮೊದಲ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರು-ಇಪ್ಪತ್ತನಾಲ್ಕರ ರಾಜತಾಂತ್ರಿಕ ಬಿರುಕು ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರೊಂದಿಗೆ ಹೇಗೆ ಸರಿಯಾಯಿತು, ಸೆಪಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಹೇಗೆ ಮುಗಿಯಿತು, ಯುರೇನಿಯಂ, ವಿದ್ಯಾರ್ಥಿಗಳು, ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ ಮತ್ತು ಕರ್ನಾಟಕಕ್ಕೆ ಏನು ಎಂಬುದನ್ನು ಕನ್ನಡದಲ್ಲಿ ವಿವರಿಸುತ್ತೇವೆ.\n\nIndia-Canada CEPA explained in Kannada: PM Modi's Canada visit (Toronto 11 Dec, Ottawa 12 Dec 2026), the first bilateral visit in 11 years, ended with trade talks concluded - over 95% of trade covered, C$70 billion target by 2030 - after the 2023-24 rupture was repaired with Mark Carney.\n\n{CHAPTERS}\n\nಈ ವಿಡಿಯೋದಲ್ಲಿ ನೀವು ತಿಳಿಯುವುದು:\n• ಭಾರತ-ಕೆನಡಾ ಸಂಬಂಧ ಹೇಗೆ ಮುರಿಯಿತು, ಹೇಗೆ ಮರಳಿತು\n• ಸೆಪಾ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದಲ್ಲಿ ಏನಿದೆ, ಯಾರಿಗೆ ಲಾಭ\n• ವಿದ್ಯಾರ್ಥಿಗಳು, ಕರ್ನಾಟಕ ಮತ್ತು ನಿಮಗೆ ಇದರ ಅರ್ಥ\n\nಲೈವ್ ವೀಕ್ಷಿಸಿ: https://www.youtube.com/@VNNKannada/live\nಈ ವಿಡಿಯೋದ ಸ್ಕ್ರಿಪ್ಟ್, ಧ್ವನಿ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ತಯಾರಿಸಲ್ಪಟ್ಟಿವೆ. ಅಂಕಿಅಂಶಗಳು ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ.\n\n{CREDITS}\n\n#VNNKannada #IndiaCanada #CEPA #ಭಾರತಕೆನಡಾ",
+   "tags": [
+    "ಭಾರತ ಕೆನಡಾ ಒಪ್ಪಂದ",
+    "india canada cepa",
+    "india canada trade deal",
+    "modi canada visit",
+    "modi carney",
+    "mark carney india",
+    "ಮೋದಿ ಕೆನಡಾ ಭೇಟಿ",
+    "ಕೆನಡಾ ಭಾರತ ಸಂಬಂಧ",
+    "india canada relations",
+    "india canada reset",
+    "modi ottawa",
+    "modi toronto",
+    "cameco uranium india",
+    "ಯುರೇನಿಯಂ ಕೆನಡಾ",
+    "indian students in canada",
+    "ಕೆನಡಾದಲ್ಲಿ ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "canada study permit india",
+    "indian diaspora canada",
+    "joint security task force",
+    "vikram misri",
+    "anita anand",
+    "piyush goyal cepa",
+    "free trade agreement explained kannada",
+    "india canada explained in kannada",
+    "VNN Kannada",
+    "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+    "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ"
+   ],
+   "playlist": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ರಣತಂತ್ರ",
+   "category": "News & Politics",
+   "language": "kn",
+   "altered_content": true,
+   "made_for_kids": false,
+   "title_en": "India-Canada CEPA Explained: Modi in Ottawa, From Rupture to a Trade Deal | VNN Kannada",
+   "description_en": "India and Canada concluded negotiations on a trade deal (CEPA) in Ottawa on 12 December 2026 during PM Modi's first bilateral visit to Canada in 11 years: over 95% of trade covered, a C$70 billion target by 2030, signing aimed for 2027, plus a joint security task force and a defence cooperation arrangement. Explained in Kannada: how the 2023-24 rupture was repaired, uranium, students, diaspora and what it means for Karnataka. Fully AI-made explainer from official sources.",
+   "thumbnail": {
+    "hook": "ಮೋದಿ ಕೆನಡಾದಲ್ಲಿ",
+    "sub": "ಬಿರುಕಿನಿಂದ ಒಪ್ಪಂದ",
+    "color": "gold"
+   }
+  }
+ },
+ "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "intro": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಎರಡು ವರ್ಷಗಳ ಹಿಂದೆ ಭಾರತ ಮತ್ತು ಕೆನಡಾ ಪರಸ್ಪರರ ಹಿರಿಯ ರಾಜತಾಂತ್ರಿಕರನ್ನು ವಾಪಸ್ ಕಳುಹಿಸಿದ್ದವು. ಈಗ ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರದ ಮೊದಲ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿಯಲ್ಲಿ, ಎರಡೂ ದೇಶಗಳ ಪ್ರಧಾನಿಗಳು ಒಟ್ಟಾವದಲ್ಲಿ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಮುಗಿಸಿದ್ದಾರೆ. ಈ ವಿಶೇಷದಲ್ಲಿ: ಮುರಿದ ಸ್ನೇಹ ಮತ್ತೆ ಹೇಗೆ ಕಟ್ಟಲ್ಪಟ್ಟಿತು, ಒಟ್ಟಾವದಲ್ಲಿ ಏನು ಒಪ್ಪಿಗೆಯಾಯಿತು, ಇದು ಕೆನಡಾದಲ್ಲಿರುವ ಸುಮಾರು ಮೂವತ್ತು ಲಕ್ಷ ಭಾರತೀಯರಿಗೆ ಮತ್ತು ನಿಮಗೆ ಏನು ಅರ್ಥ.",
+ "outro": "ಇದು ಭಾರತ-ಕೆನಡಾ ಸಂಬಂಧದ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ, ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್.",
+ "stories": [
+  {
+   "section": "VNN Special",
+   "stat": "11 YEARS",
+   "sources_checked": "MEA special briefing 8 Dec 2026 (Foreign Secretary Vikram Misri: four-nation visit 10-17 Dec, 'With Canada, we have seen a reset in our ties'; Secretary (East) Rudrendra Tandon: Toronto 11 Dec – hackathon award ceremony, Indian community reception; Ottawa 12 Dec – talks with PM Carney, Governor General, dinner; 'in some sense a culmination'; 12-15 ministerial and ~12 senior official meetings since March; NSAs met three times) via DD News (X) video, IANS/Punjab Kesari 8 Dec, Daily Pioneer 8 Dec, pm.gc.ca 4 Dec 2026 (first bilateral visit by an Indian PM since 2015; goal: CEPA, two-way trade to C$70 bn by 2030), PIB 10 Dec 2026 (PM's departure statement), Al Jazeera / Archyde 9-10 Dec 2026 (Carney will not attend the Toronto rally: 'We have a full day of events here in Ottawa on Saturday, including a bilateral meeting')",
+   "headline": "ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರ",
+   "headline_spoken": "ಮೊದಲ ಭಾಗ. ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರ.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ನವದೆಹಲಿಯಿಂದ ಟೊರೊಂಟೊ",
+   "stat_label": "ಕೊನೆಯ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿಯ ನಂತರದ ವರ್ಷಗಳು",
+   "facts": [
+    "ಟೊರೊಂಟೊ ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದು",
+    "ಒಟ್ಟಾವ ಡಿಸೆಂಬರ್ ಹನ್ನೆರಡು",
+    "ಬಿರುಕಿನ ನಂತರ ಮರುಹೊಂದಾಣಿಕೆ"
+   ],
+   "highlights": [
+    "ಟೊರೊಂಟೊ ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದು",
+    "ಒಟ್ಟಾವ ಡಿಸೆಂಬರ್ ಹನ್ನೆರಡು",
+    "ಬಿರುಕಿನ ನಂತರ ಮರುಹೊಂದಾಣಿಕೆ"
+   ],
+   "body": "ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸದಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಕೆನಡಾವನ್ನು ತಮ್ಮ ಎರಡನೇ ನಿಲ್ದಾಣ ಮಾಡಿಕೊಂಡರು. ಡಿಸೆಂಬರ್ ಹನ್ನೊಂದರಂದು ಟೊರೊಂಟೊ, ಹನ್ನೆರಡರಂದು ಒಟ್ಟಾವ. ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರ ಭಾರತದ ಪ್ರಧಾನಿಯೊಬ್ಬರು ಕೆನಡಾಕ್ಕೆ ನೀಡಿದ ಮೊದಲ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿ ಇದು. ಕೇವಲ ಎರಡು ವರ್ಷಗಳ ಹಿಂದೆ ಇದು ಅಸಾಧ್ಯ ಎನ್ನಿಸುತ್ತಿತ್ತು. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತನಾಲ್ಕರ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಎರಡೂ ದೇಶಗಳು ಪರಸ್ಪರರ ಹಿರಿಯ ರಾಜತಾಂತ್ರಿಕರನ್ನು ವಾಪಸ್ ಕರೆಸಿದ್ದವು, ಇಲ್ಲವೇ ಹೊರಹಾಕಿದ್ದವು; ವೀಸಾ ಸೇವೆಯೂ ಒಮ್ಮೆ ನಿಂತಿತ್ತು. ಇಂದು ವಿದೇಶಾಂಗ ಕಾರ್ಯದರ್ಶಿ ವಿಕ್ರಂ ಮಿಸ್ರಿ ಅದನ್ನು ಒಂದೇ ಮಾತಿನಲ್ಲಿ ವಿವರಿಸುತ್ತಾರೆ. ಕೆನಡಾದ ಪ್ರಧಾನಿ ಮಾರ್ಚ್‌ನಲ್ಲಿ ದೆಹಲಿಗೆ ಬಂದ ನಂತರ ಮಂತ್ರಿಗಳು ಹನ್ನೆರಡರಿಂದ ಹದಿನೈದು ಬಾರಿ ಭೇಟಿಯಾಗಿದ್ದಾರೆ, ಭದ್ರತಾ ಸಲಹೆಗಾರರು ಮೂರು ಬಾರಿ. ಒಟ್ಟಾವದಲ್ಲಿ ಇಬ್ಬರು ನಾಯಕರು ದಶಕದ ಅಂತ್ಯಕ್ಕೆ ವ್ಯಾಪಾರವನ್ನು ಇಮ್ಮಡಿಗಿಂತ ಹೆಚ್ಚಿಸುವ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಮುಗಿಸಲು ಹೊರಟಿದ್ದರು. ಕೆನಡಾದ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರ ಆತಿಥೇಯರಾಗಿದ್ದರು. ಆದರೆ ಟೊರೊಂಟೊದ ಸಮುದಾಯ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ತಾವು ಬರುವುದಿಲ್ಲ, ಒಟ್ಟಾವದಲ್ಲಿ ಇಡೀ ದಿನ ಮಾತುಕತೆ ಇದೆ ಎಂದು ಕಾರ್ನಿ ಹೇಳಿದ್ದರು. ಹೊರಗೆ ಕೆಲವು ಗುಂಪುಗಳು ಪ್ರತಿಭಟನೆಯ ಎಚ್ಚರಿಕೆ ನೀಡಿದ್ದವು. ಹಾಗಾದರೆ ಲಕ್ಷಾಂತರ ಕುಟುಂಬಗಳ ನಂಟಿರುವ ಎರಡು ಪ್ರಜಾಪ್ರಭುತ್ವಗಳು ಅಷ್ಟು ದೂರ ಹೇಗೆ ಹೋದವು, ಅಷ್ಟು ಬೇಗ ಹೇಗೆ ಮರಳಿದವು? ಮೊದಲು, ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಸಿದ್ಧಪಡಿಸಿದ ಈ ಸಂಬಂಧದ ನೋಟವನ್ನು ನೋಡೋಣ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HK80MQ0aEAALuIA?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ನಾಲ್ಕು ದೇಶಗಳ ಪ್ರವಾಸದಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK9yqHzWwAAbCDI?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಕೆನಡಾದ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 16,
+     "line": "ಹಾಗಾದರೆ ಲಕ್ಷಾಂತರ ಕುಟುಂಬಗಳ ನಂಟಿರುವ ಎರಡು"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 20,
+     "line": "ಮೊದಲು, ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಸಿದ್ಧಪಡಿಸಿದ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಹನ್ನೊಂದು ವರ್ಷಗಳ ನಂತರ ಭಾರತದ ಪ್ರಧಾನಿಯೊಬ್ಬರು",
+     "title": "ಅಂತರ",
+     "items": [
+      [
+       "11 ವರ್ಷ",
+       "ಕೊನೆಯ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿಯ ನಂತರ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತನಾಲ್ಕರ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಎರಡೂ",
+     "title": "ಪರಸ್ಪರರ ರಾಜಧಾನಿಯಲ್ಲಿ ಹೈಕಮಿಷನರ್‌ಗಳು",
+     "items": [
+      [
+       "0",
+       "ಅಕ್ಟೋಬರ್ 2024",
+       "white"
+      ],
+      [
+       "2",
+       "ಸೆಪ್ಟೆಂಬರ್ 2025",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಕೆನಡಾದ ಪ್ರಧಾನಿ ಮಾರ್ಚ್‌ನಲ್ಲಿ ದೆಹಲಿಗೆ ಬಂದ",
+     "title": "ಚುರುಕಿನ ರಾಜತಾಂತ್ರಿಕತೆ",
+     "items": [
+      [
+       "15 ಸಭೆ",
+       "ಮಾರ್ಚ್ 2026ರಿಂದ ಮಂತ್ರಿ ಮಟ್ಟದ ಸಭೆಗಳು",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "6",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಈ ವಿಶೇಷದಲ್ಲಿ ಆರು ಪ್ರಶ್ನೆಗಳು",
+   "headline_spoken": "ಈ ವಿಶೇಷದಲ್ಲಿ ನಾವು ಉತ್ತರಿಸುವ ಪ್ರಶ್ನೆಗಳು.",
+   "tag": "ಈ ವಿಡಿಯೋದಲ್ಲಿ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಉತ್ತರಿಸುವ ಪ್ರಶ್ನೆಗಳು",
+   "facts": [
+    "ಬಿರುಕು ಹೇಗೆ ಮರಳಿತು",
+    "ಸೆಪಾ ಎಂದರೇನು",
+    "ನಿಮಗೇನು"
+   ],
+   "highlights": [
+    "ಬಿರುಕು ಹೇಗೆ ಮರಳಿತು",
+    "ಸೆಪಾ ಎಂದರೇನು",
+    "ನಿಮಗೇನು"
+   ],
+   "body": "ಈ ವಿಶೇಷದಲ್ಲಿ ನಾವು ಆರು ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರ ಹುಡುಕುತ್ತೇವೆ. ಒಂದು: ಎರಡು ವರ್ಷಗಳ ಹಿಂದೆ ಮುರಿದುಬಿದ್ದ ಸಂಬಂಧ ಇಷ್ಟು ಬೇಗ ಹೇಗೆ ಮರಳಿತು? ಎರಡು: ಸೆಪಾ ಎಂದರೇನು, ಮತ್ತು ಒಟ್ಟಾವದಲ್ಲಿ ಯಾವುದು ನಿರ್ಧಾರವಾಯಿತು? ಮೂರು: ಕೆನಡಾ ಮತ್ತು ಭಾರತ, ಇಬ್ಬರಿಗೂ ಈ ಒಪ್ಪಂದ ಏಕೆ ಬೇಕು? ನಾಲ್ಕು: ವಿದ್ಯಾರ್ಥಿಗಳು, ಯುರೇನಿಯಂ ಮತ್ತು ಭದ್ರತೆ ಇದರಲ್ಲಿ ಎಲ್ಲಿ ಬರುತ್ತವೆ? ಐದು: ಕರ್ನಾಟಕಕ್ಕೆ ಮತ್ತು ನಿಮಗೆ ಇದರ ಅರ್ಥವೇನು? ಆರು: ಟೀಕಾಕಾರರು ಏನು ಹೇಳುತ್ತಾರೆ, ಮತ್ತು ಮುಂದೆ ಏನನ್ನು ಗಮನಿಸಬೇಕು?",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/G6W_sdMa8AAYSVp?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಈ ವಿಶೇಷದಲ್ಲಿ ನಾವು ಆರು ಪ್ರಶ್ನೆಗಳಿಗೆ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು: ಸೆಪಾ ಎಂದರೇನು, ಮತ್ತು ಒಟ್ಟಾವದಲ್ಲಿ",
+     "start": 1
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HUmGjPnW8AAtwiw?format=jpg&name=large",
+     "credit": "ಅನಿತಾ ಆನಂದ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ನಾಲ್ಕು: ವಿದ್ಯಾರ್ಥಿಗಳು, ಯುರೇನಿಯಂ ಮತ್ತು ಭದ್ರತೆ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_tXyaAAAJsS0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಆರು: ಟೀಕಾಕಾರರು ಏನು ಹೇಳುತ್ತಾರೆ, ಮತ್ತು"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+    "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "start": 17,
+    "dur": 89
+   },
+   "speaker": {
+    "name": "Rudrendra Tandon",
+    "role": "Secretary (East), MEA • Special briefing, 8 December 2026"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "MEA special briefing 8 Dec 2026 (Foreign Secretary Vikram Misri: four-nation visit 10-17 Dec, 'With Canada, we have seen a reset in our ties'; Secretary (East) Rudrendra Tandon: Toronto 11 Dec – hackathon award ceremony, Indian community reception; Ottawa 12 Dec – talks with PM Carney, Governor General, dinner; 'in some sense a culmination'; 12-15 ministerial and ~12 senior official meetings since March; NSAs met three times) via DD News (X) video, IANS/Punjab Kesari 8 Dec, Daily Pioneer 8 Dec, pm.gc.ca 4 Dec 2026 (first bilateral visit by an Indian PM since 2015; goal: CEPA, two-way trade to C$70 bn by 2030), PIB 10 Dec 2026 (PM's departure statement), Al Jazeera / Archyde 9-10 Dec 2026 (Carney will not attend the Toronto rally: 'We have a full day of events here in Ottawa on Saturday, including a bilateral meeting')",
+   "headline": "ಒಂದೇ ವಿಡಿಯೋದಲ್ಲಿ ಸಂಬಂಧದ ಕಥೆ",
+   "headline_spoken": "ಅವರ ಮಾತಿನಲ್ಲೇ. ಪ್ರಧಾನಿಯ ಕೆನಡಾ ಕಾರ್ಯಕ್ರಮದ ಬಗ್ಗೆ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ.",
+   "tag": "ಅವರ ಮಾತಿನಲ್ಲೇ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಭಾರತ-ಕೆನಡಾ ಸಂಬಂಧಗಳ ಹಲವು ಮುಖಗಳನ್ನು ಹಿಂತಿರುಗಿ ನೋಡುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 17,
+     "dur": 89,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "42 YEARS",
+   "sources_checked": "canada.ca 15-16 Apr 2015 (joint statement: historic bilateral visit, first by an Indian PM in 42 years, Ottawa, Toronto, Vancouver 14-16 Apr 2015; first since 1973; Cameco: over 7 million pounds of uranium over five years, about C$350 million), CBC / Business Standard Apr 2015 (7.1 million pounds; Indira Gandhi hosted in 1973), VIF (Canada supplied the CIRUS reactor 1954), MEA India-Canada bilateral brief Jan 2026 (1.8 million Indo-Canadians + 1 million NRIs; 3,92,810 Indian students as of 31 Dec 2024; CAD 13.32 bn goods trade 2024), Global Affairs Canada (392,810 study permit holders 2024; 1.8 million Canadians of Indian origin, 2021 census)",
+   "headline": "ನಲವತ್ತೆರಡು ವರ್ಷಗಳ ಕಾಯುವಿಕೆ",
+   "headline_spoken": "ಎರಡನೇ ಭಾಗ. ನಲವತ್ತೆರಡು ವರ್ಷಗಳ ಕಾಯುವಿಕೆ.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ಒಟ್ಟಾವ",
+   "stat_label": "2015ರ ಭೇಟಿಯ ಹಿಂದಿನ ಅಂತರ",
+   "facts": [
+    "ಸಾವಿರದ ಒಂಬೈನೂರ ಎಪ್ಪತ್ತಮೂರರಿಂದ 2015",
+    "ಯುರೇನಿಯಂ ಮರಳಿತು",
+    "ಹದಿನೆಂಟು ಲಕ್ಷ ಇಂಡೋ-ಕೆನಡಿಯನ್ನರು"
+   ],
+   "highlights": [
+    "ಸಾವಿರದ ಒಂಬೈನೂರ ಎಪ್ಪತ್ತಮೂರರಿಂದ 2015",
+    "ಯುರೇನಿಯಂ ಮರಳಿತು",
+    "ಹದಿನೆಂಟು ಲಕ್ಷ ಇಂಡೋ-ಕೆನಡಿಯನ್ನರು"
+   ],
+   "body": "ಎರಡು ಸಾವಿರದ ಹದಿನೈದರ ಏಪ್ರಿಲ್, ಒಟ್ಟಾವ; ಒಬ್ಬ ಭಾರತೀಯ ಪ್ರಧಾನಿ ಒಂದು ತಲೆಮಾರಿನ ನಂತರ ಕೆನಡಾದ ಸಂಸತ್ತಿಗೆ ಕಾಲಿಡುತ್ತಾರೆ. ಮೋದಿಯವರಿಗಿಂತ ಮೊದಲು ಕೆನಡಾಕ್ಕೆ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿ ನೀಡಿದ್ದ ಕೊನೆಯ ಭಾರತೀಯ ಪ್ರಧಾನಿ ಇಂದಿರಾ ಗಾಂಧಿ, ಸಾವಿರದ ಒಂಬೈನೂರ ಎಪ್ಪತ್ತಮೂರರಲ್ಲಿ. ಅಂದರೆ ನಲವತ್ತೆರಡು ವರ್ಷಗಳ ಅಂತರ. ಈ ಶೀತಲತೆಗೆ ಇತಿಹಾಸ ಇತ್ತು: ಐವತ್ತರ ದಶಕದಲ್ಲಿ ಕೆನಡಾ ಭಾರತದ ಮೊದಲ ಸಂಶೋಧನಾ ರಿಯಾಕ್ಟರ್ ಸೈರಸ್ ನಿರ್ಮಿಸಲು ನೆರವಾಗಿತ್ತು, ಆದರೆ ಎಪ್ಪತ್ತನಾಲ್ಕರ ಭಾರತದ ಪರೀಕ್ಷೆಯ ನಂತರ ಅಣು ಸಹಕಾರ ನಿಲ್ಲಿಸಿತು. ಎರಡು ಸಾವಿರದ ಹದಿನೈದರಲ್ಲಿ ಆ ಗೋಡೆ ಕುಸಿಯಿತು; ಭಾರತದ ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳಿಗೆ ಕೆನಡಾದ ಯುರೇನಿಯಂ ಪೂರೈಸುವ ಒಪ್ಪಂದ ಆಯಿತು. ಆ ಭೇಟಿ ಟೊರೊಂಟೊ ಮತ್ತು ವ್ಯಾಂಕೂವರ್‌ಗೂ ಹೋಯಿತು; ಅಲ್ಲಿ ಭಾರತೀಯ ಸಮುದಾಯ ಕ್ರೀಡಾಂಗಣ ತುಂಬಿ ಅವರ ಮಾತು ಕೇಳಿತು. ಆ ಸಮುದಾಯವೇ ಎರಡು ದೇಶಗಳ ನಡುವಿನ ನಿಜವಾದ ಸೇತುವೆ. ಹದಿನೆಂಟು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಕೆನಡಿಯನ್ನರು ಭಾರತೀಯ ಮೂಲದವರು, ಇನ್ನೂ ಸುಮಾರು ಹತ್ತು ಲಕ್ಷ ಮಂದಿ ಅಲ್ಲಿರುವ ಭಾರತೀಯ ನಾಗರಿಕರು. ಅಂದರೆ ಕೆನಡಾದ ಹದಿನೈದು ಜನರಲ್ಲಿ ಸುಮಾರು ಒಬ್ಬರು. ಇಪ್ಪತ್ತನಾಲ್ಕರ ಕೊನೆಗೆ ಮೂರು ಲಕ್ಷದ ತೊಂಬತ್ತೆರಡು ಸಾವಿರದ ಎಂಟುನೂರ ಹತ್ತು ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಅಲ್ಲಿ ಓದುತ್ತಿದ್ದರು, ಇದು ಯಾವುದೇ ದೇಶದ ಅತಿದೊಡ್ಡ ಗುಂಪು. ಅದೇ ವರ್ಷ ಎರಡೂ ದೇಶಗಳು ಹದಿಮೂರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚು ಮೌಲ್ಯದ ಸರಕು ವ್ಯಾಪಾರ ಮಾಡಿದವು. ಕುಟುಂಬಗಳು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ಒಟ್ಟಿಗೇ ಬೆಳೆಯುತ್ತಿದ್ದವು. ಆಮೇಲೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರ ಸೆಪ್ಟೆಂಬರ್‌ನ ಒಂದು ಮಧ್ಯಾಹ್ನ ಎಲ್ಲವೂ ನಿಂತುಹೋಯಿತು.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು ಸಾವಿರದ ಹದಿನೈದರ ಏಪ್ರಿಲ್, ಒಟ್ಟಾವ;"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_sdMa8AAYSVp?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಕುಟುಂಬಗಳು, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ಒಟ್ಟಿಗೇ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಅಂದರೆ ನಲವತ್ತೆರಡು ವರ್ಷಗಳ ಅಂತರ.",
+     "title": "ದೀರ್ಘ ಮೌನ",
+     "items": [
+      [
+       "42 ವರ್ಷ",
+       "ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿ ಇಲ್ಲದೆ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಎರಡು ಸಾವಿರದ ಹದಿನೈದರಲ್ಲಿ ಆ ಗೋಡೆ",
+     "title": "2015",
+     "items": [
+      [
+       "7.1 ಮಿಲಿಯನ್ ಪೌಂಡ್",
+       "2015ರಿಂದ 2020ರವರೆಗೆ ಕೆನಡಾದ ಯುರೇನಿಯಂ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಹದಿನೆಂಟು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಕೆನಡಿಯನ್ನರು ಭಾರತೀಯ",
+     "title": "ವಲಸಿಗ ಸಮುದಾಯ",
+     "items": [
+      [
+       "2.8 ಮಿಲಿಯನ್",
+       "ಇಂಡೋ-ಕೆನಡಿಯನ್ನರು ಮತ್ತು ಕೆನಡಾದಲ್ಲಿರುವ ಭಾರತೀಯರು",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "41",
+   "sources_checked": "MEA bilateral brief Jan 2026 (18 Sep 2023 statement in the House of Commons, rejected by India 19 Sep; advisory 20 Sep; visa services suspended 21 Sep; resumed in part 26 Oct and e-visas 22 Nov 2023; 14 Oct 2024 India withdrew six diplomats, Canada expelled six), CNBC / CBC / ThePrint Oct 2023 (Canada pulled 41 of its 62 diplomats in India after India sought parity; India called the allegations 'absurd and motivated'), Al Jazeera 9 Dec 2026 (2023 allegations; India denied them; 2024 expulsions)",
+   "headline": "ಬಿರುಕು",
+   "headline_spoken": "ಮೂರನೇ ಭಾಗ. ಬಿರುಕು.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ಒಟ್ಟಾವ ಮತ್ತು ನವದೆಹಲಿ",
+   "stat_label": "ಕೆನಡಾದ ರಾಜತಾಂತ್ರಿಕರು ವಾಪಸ್",
+   "facts": [
+    "ವೀಸಾ ಸೇವೆ ಸ್ಥಗಿತ",
+    "ಆರೋಪಗಳ ತಿರಸ್ಕಾರ",
+    "ರಾಯಭಾರಿಗಳ ವಾಪಸಾತಿ"
+   ],
+   "highlights": [
+    "ವೀಸಾ ಸೇವೆ ಸ್ಥಗಿತ",
+    "ಆರೋಪಗಳ ತಿರಸ್ಕಾರ",
+    "ರಾಯಭಾರಿಗಳ ವಾಪಸಾತಿ"
+   ],
+   "body": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರ ಸೆಪ್ಟೆಂಬರ್ ಹದಿನೆಂಟು, ಕೆನಡಾದ ಹೌಸ್ ಆಫ್ ಕಾಮನ್ಸ್. ಆಗಿನ ಪ್ರಧಾನಿ ಜಸ್ಟಿನ್ ಟ್ರೂಡೊ, ಆ ವರ್ಷದ ಜೂನ್‌ನಲ್ಲಿ ಬ್ರಿಟಿಷ್ ಕೊಲಂಬಿಯಾದಲ್ಲಿ ಕೆನಡಾದ ಪ್ರಜೆಯೊಬ್ಬನ ಹತ್ಯೆಗೆ ಭಾರತ ಸರ್ಕಾರದ ಏಜೆಂಟರ ಸಂಭಾವ್ಯ ಸಂಬಂಧದ ಆರೋಪ ಮಾಡಿದರು. ಮರುದಿನವೇ ಭಾರತ ಅವನ್ನು ಅಸಂಬದ್ಧ ಮತ್ತು ಪ್ರೇರಿತ ಎಂದು ತಿರಸ್ಕರಿಸಿತು, ಕೆನಡಾ ಉಗ್ರವಾದಿಗಳಿಗೆ ಬಹಳ ಕಾಲದಿಂದ ಜಾಗ ನೀಡಿದೆ ಎಂದಿತು. ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಭಾರತ ಕೆನಡಾ ಪ್ರಜೆಗಳಿಗೆ ವೀಸಾ ಸೇವೆ ಸ್ಥಗಿತಗೊಳಿಸಿತು. ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಭಾರತ ರಾಜತಾಂತ್ರಿಕರ ಸಂಖ್ಯೆಯಲ್ಲಿ ಸಮಾನತೆ ಕೇಳಿತು, ಕೆನಡಾ ಭಾರತದಲ್ಲಿದ್ದ ತನ್ನ ಅರವತ್ತೆರಡು ರಾಜತಾಂತ್ರಿಕರಲ್ಲಿ ನಲವತ್ತೊಂದು ಮಂದಿಯನ್ನು ವಾಪಸ್ ಕರೆಸಿತು. ಮುಂದಿನ ಎರಡು ತಿಂಗಳಲ್ಲಿ ವೀಸಾ ಸೇವೆ ಹಂತಹಂತವಾಗಿ ಮರಳಿತು, ಆದರೆ ನಂಬಿಕೆ ಮರಳಲಿಲ್ಲ. ಯೋಜಿತ ವ್ಯಾಪಾರ ಮಾತುಕತೆ ನಿಂತಿತು, ಕೆನಡಾ ಭಾರತಕ್ಕೆ ಹೋಗಬೇಕಿದ್ದ ವ್ಯಾಪಾರ ನಿಯೋಗವನ್ನು ರದ್ದುಪಡಿಸಿತು. ಒಂದು ವರ್ಷದ ನಂತರ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತನಾಲ್ಕರ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ, ಪರಿಸ್ಥಿತಿ ಇನ್ನಷ್ಟು ಹದಗೆಟ್ಟಿತು. ಭದ್ರತೆಯ ಕಾರಣ ನೀಡಿ ಭಾರತ ತನ್ನ ಹೈಕಮಿಷನರ್ ಮತ್ತು ಐವರು ರಾಜತಾಂತ್ರಿಕರನ್ನು ವಾಪಸ್ ಕರೆಸಿತು; ಕೆನಡಾ ಅವರನ್ನು ಹೊರಹಾಕಲು ಮುಂದಾಗಿತ್ತು, ಭಾರತ ಪ್ರತಿಯಾಗಿ ಆರು ಕೆನಡಾ ರಾಜತಾಂತ್ರಿಕರನ್ನು ಹೊರಹಾಕಿತು. ದಶಕಗಳಲ್ಲಿ ಮೊದಲ ಬಾರಿಗೆ ಯಾವ ದೇಶಕ್ಕೂ ಇನ್ನೊಂದರ ರಾಜಧಾನಿಯಲ್ಲಿ ಪೂರ್ಣ ಹೈಕಮಿಷನರ್ ಇರಲಿಲ್ಲ. ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವೀಸಾ ಚಿಂತೆ, ಕುಟುಂಬಗಳಿಗೆ ಪ್ರಯಾಣದ ಚಿಂತೆ, ವ್ಯಾಪಾರಿಗಳಿಗೆ ಒಪ್ಪಂದಗಳ ಚಿಂತೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರಲ್ಲಿ ಕೆನಡಾದ ಹೊಸ ಅಧ್ಯಯನ ಪರವಾನಗಿಗಳಲ್ಲಿ ಭಾರತೀಯರ ಪಾಲು ಸುಮಾರು ನಲವತ್ತೊಂದು ಪ್ರತಿಶತ ಇತ್ತು; ಕೆನಡಾ ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಖ್ಯೆಗೆ ಮಿತಿ ಹಾಕಿದ ಮೇಲೆ ಅದು ಹತ್ತು ಪ್ರತಿಶತಕ್ಕಿಂತ ಕೆಳಗೆ ಇಳಿಯಿತು. ಇದು ಹಲವು ವರ್ಷ ಉಳಿಯುವ ಹಿಮಯುಗದಂತೆ ಕಾಣುತ್ತಿತ್ತು. ಆಮೇಲೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರ ಆರಂಭದಲ್ಲಿ ಕೆನಡಾ ತನ್ನ ಪ್ರಧಾನಿಯನ್ನು ಬದಲಿಸಿತು, ಮತ್ತು ಒಂದು ಫೋನ್ ಕರೆ ಸ್ವರವನ್ನೇ ಬದಲಿಸಿತು.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರ ಸೆಪ್ಟೆಂಬರ್ ಹದಿನೆಂಟು,"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCafszOWwAAxpRO?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಒಂದು ವರ್ಷದ ನಂತರ, ಎರಡು ಸಾವಿರದ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಭಾರತ ರಾಜತಾಂತ್ರಿಕರ ಸಂಖ್ಯೆಯಲ್ಲಿ ಸಮಾನತೆ",
+     "title": "ಭಾರತದಲ್ಲಿ ಕೆನಡಾದ ರಾಜತಾಂತ್ರಿಕರು",
+     "items": [
+      [
+       "62",
+       "ಮೊದಲು",
+       "white"
+      ],
+      [
+       "21",
+       "ಅಕ್ಟೋ 2023ರ ನಂತರ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಭದ್ರತೆಯ ಕಾರಣ ನೀಡಿ ಭಾರತ ತನ್ನ",
+     "title": "ರಾಜತಾಂತ್ರಿಕರು ವಾಪಸ್, ಅಕ್ಟೋಬರ್ 2024",
+     "items": [
+      [
+       "6",
+       "ಭಾರತೀಯ",
+       "white"
+      ],
+      [
+       "6",
+       "ಕೆನಡಾದ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರಲ್ಲಿ ಕೆನಡಾದ ಹೊಸ",
+     "title": "ಕೆನಡಾದ ಹೊಸ ಅಧ್ಯಯನ ಪರವಾನಗಿಗಳಲ್ಲಿ ಭಾರತದ ಪಾಲು",
+     "items": [
+      [
+       "41%",
+       "2022",
+       "white"
+      ],
+      [
+       "<10%",
+       "2025",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "4",
+   "sources_checked": "MEA bilateral brief Jan 2026 (Carney congratulated 29 Apr 2025; call 6 Jun; G7 Kananaskis 16-17 Jun 2025, early return of High Commissioners, restart trade talks; Anand visit 12-14 Oct 2025, joint statement; G20 Johannesburg 23 Nov 2025: launch CEPA negotiations, USD 50 bn by 2030), Narendra Modi (X) 6 Jun 2025, Mark Carney (X) 17 Jun 2025 and 23 Nov 2025 ('could more than double our trade to $70 billion'), HCI Ottawa (X) 23 Nov 2025, The Wire / Business Today / Tribune 25-26 Feb 2026 (Canadian officials: India no longer linked to violent crimes in Canada), CTV News 2026 (RCMP Commissioner Mike Duheme: no current clandestine activities linked to the Government of India)",
+   "headline": "ಆ ಫೋನ್ ಕರೆ",
+   "headline_spoken": "ನಾಲ್ಕನೇ ಭಾಗ. ಆ ಫೋನ್ ಕರೆ.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ಕನನಾಸ್ಕಿಸ್",
+   "stat_label": "ಒಂದೇ ವರ್ಷದಲ್ಲಿ ಮೋದಿ–ಕಾರ್ನಿ ಭೇಟಿಗಳು",
+   "facts": [
+    "ಜಿ7 ಕನನಾಸ್ಕಿಸ್",
+    "ರಾಯಭಾರಿಗಳ ಮರಳುವಿಕೆ",
+    "ವ್ಯಾಪಾರ ಮಾತುಕತೆ ಮರು ಆರಂಭ"
+   ],
+   "highlights": [
+    "ಜಿ7 ಕನನಾಸ್ಕಿಸ್",
+    "ರಾಯಭಾರಿಗಳ ಮರಳುವಿಕೆ",
+    "ವ್ಯಾಪಾರ ಮಾತುಕತೆ ಮರು ಆರಂಭ"
+   ],
+   "body": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರ ಜೂನ್ ಆರು: ಎರಡು ದೇಶಗಳ ಕೇಂದ್ರ ಬ್ಯಾಂಕ್ ಮಾಜಿ ಗವರ್ನರ್ ಮತ್ತು ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಚುನಾವಣೆ ಗೆದ್ದ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಫೋನ್ ಎತ್ತಿಕೊಳ್ಳುತ್ತಾರೆ. ಅವರು ಪ್ರಧಾನಿ ಮೋದಿಯವರಿಗೆ ಕರೆ ಮಾಡಿ, ಕೆನಡಾದ ರಾಕಿ ಪರ್ವತಗಳಲ್ಲಿ ನಡೆಯುವ ಜಿ7 ಶೃಂಗಕ್ಕೆ ಆಹ್ವಾನಿಸುತ್ತಾರೆ. ಪ್ರಧಾನಿ ಮೋದಿ ಒಪ್ಪುತ್ತಾರೆ, ಜೂನ್ ಹದಿನಾರರಂದು ಕ್ಯಾಲ್ಗರಿಯಲ್ಲಿ ಇಳಿಯುತ್ತಾರೆ. ಮರುದಿನ ಕನನಾಸ್ಕಿಸ್‌ನಲ್ಲಿ ಇಬ್ಬರು ನಾಯಕರು ಹೈಕಮಿಷನರ್‌ಗಳ ಬೇಗನೆ ವಾಪಸಾತಿಯಿಂದ ಆರಂಭಿಸಿ ಅಳೆದು ತೂಗಿದ ಹೆಜ್ಜೆಗಳಿಗೆ ಒಪ್ಪಿದರು. ಸೆಪ್ಟೆಂಬರ್ ವೇಳೆಗೆ ಹೊಸ ಹೈಕಮಿಷನರ್‌ಗಳು ಅಧಿಕಾರ ವಹಿಸಿಕೊಂಡರು: ಒಟ್ಟಾವದಲ್ಲಿ ದಿನೇಶ್ ಕೆ ಪಟ್ನಾಯಕ್, ನವದೆಹಲಿಯಲ್ಲಿ ಕ್ರಿಸ್ಟೋಫರ್ ಕೂಟರ್. ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಕೆನಡಾದ ವಿದೇಶಾಂಗ ಸಚಿವೆ ಅನಿತಾ ಆನಂದ್ ದೆಹಲಿಗೆ ಬಂದರು, ಇಬ್ಬರೂ ಹೊಸ ಕಾರ್ಯಸೂಚಿ ಅಂಗೀಕರಿಸಿದರು. ನವೆಂಬರ್‌ನಲ್ಲಿ ಜೋಹಾನ್ಸ್‌ಬರ್ಗ್‌ನ ಜಿ20ಯಲ್ಲಿ ಮೋದಿ ಮತ್ತು ಕಾರ್ನಿ ಸೆಪಾ ಎಂಬ ಸಂಪೂರ್ಣ ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆ ಆರಂಭಿಸಿದರು. ಅವರ ಗುರಿ: ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ ವೇಳೆಗೆ ವ್ಯಾಪಾರವನ್ನು ಇಮ್ಮಡಿಗಿಂತ ಹೆಚ್ಚಿಸಿ ಐವತ್ತು ಶತಕೋಟಿ ಅಮೆರಿಕನ್ ಡಾಲರ್, ಅಂದರೆ ಸುಮಾರು ಎಪ್ಪತ್ತು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್ ತಲುಪುವುದು. ಆಮೇಲೆ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಫೆಬ್ರವರಿಯಲ್ಲಿ, ಅನೇಕರು ನಿರೀಕ್ಷಿಸದ ಹೇಳಿಕೆ ಬಂತು. ಕೆನಡಾದ ಹಿರಿಯ ಅಧಿಕಾರಿಗಳು, ಭಾರತಕ್ಕೆ ಕೆನಡಾದಲ್ಲಿನ ಹಿಂಸಾತ್ಮಕ ಅಪರಾಧಗಳ ಸಂಬಂಧ ಇದೆ ಎಂದು ತಾವು ಇನ್ನು ನಂಬುವುದಿಲ್ಲ ಎಂದರು. ಕೆನಡಾದ ಫೆಡರಲ್ ಪೊಲೀಸ್ ಮುಖ್ಯಸ್ಥರೂ, ಭಾರತ ಸರ್ಕಾರದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿದ ಯಾವುದೇ ರಹಸ್ಯ ಚಟುವಟಿಕೆ ಈಗ ಕೆನಡಾದಲ್ಲಿ ಇಲ್ಲ ಎಂದಿದ್ದಾರೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಜೂನ್‌ನಲ್ಲಿ ಇವಿಯಾನ್‌ನಲ್ಲಿ ಇಬ್ಬರು ನಾಯಕರು ಒಂದು ವರ್ಷದೊಳಗೆ ನಾಲ್ಕನೇ ಬಾರಿ ಭೇಟಿಯಾದರು. ಆದರೆ ನಿಜವಾದ ತಿರುವು ಅದಕ್ಕಿಂತ ಮೊದಲು ಬಂದಿತ್ತು, ಮಾರ್ಕ್ ಕಾರ್ನಿ ಭಾರತಕ್ಕೆ ಬಂದಾಗ. ಆ ಭೇಟಿ ಏನೆಂಬುದನ್ನು ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ವಿವರಿಸಿತು.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರ ಜೂನ್ ಆರು:"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HUmGjPnW8AAtwiw?format=jpg&name=large",
+     "credit": "ಅನಿತಾ ಆನಂದ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಕೆನಡಾದ ವಿದೇಶಾಂಗ ಸಚಿವೆ ಅನಿತಾ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK80MQ0aEAALuIA?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಜೂನ್‌ನಲ್ಲಿ ಇವಿಯಾನ್‌ನಲ್ಲಿ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 10,
+     "line": "ಆ ಭೇಟಿ ಏನೆಂಬುದನ್ನು ಭಾರತದ ವಿದೇಶಾಂಗ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಮರುದಿನ ಕನನಾಸ್ಕಿಸ್‌ನಲ್ಲಿ ಇಬ್ಬರು ನಾಯಕರು ಹೈಕಮಿಷನರ್‌ಗಳ",
+     "title": "ತಿರುವು",
+     "items": [
+      [
+       "ಜೂನ್ 2025",
+       "ಜಿ7 ಕನನಾಸ್ಕಿಸ್",
+       "gold"
+      ],
+      [
+       "ಸೆಪ್ಟೆಂ 2025",
+       "ರಾಯಭಾರಿಗಳು ಮರಳಿದರು",
+       "white"
+      ],
+      [
+       "ಅಕ್ಟೋ 2025",
+       "ಹೊಸ ಕಾರ್ಯಸೂಚಿ",
+       "white"
+      ],
+      [
+       "ನವೆಂ 2025",
+       "ವ್ಯಾಪಾರ ಮಾತುಕತೆ ಆರಂಭ",
+       "white"
+      ],
+      [
+       "ಫೆಬ್ರ 2026",
+       "ಭಾರತದಲ್ಲಿ ಕಾರ್ನಿ",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "ಅವರ ಗುರಿ: ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ",
+     "title": "ಎರಡು ಬದಿಯ ವ್ಯಾಪಾರ, ಸರಕು ಮತ್ತು ಸೇವೆ",
+     "items": [
+      [
+       "ಕೆ$30 ಶತಕೋಟಿ",
+       "2025",
+       "white"
+      ],
+      [
+       "ಕೆ$70 ಶತಕೋಟಿ",
+       "2030ರ ಗುರಿ",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+    "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "start": 0,
+    "dur": 64
+   },
+   "speaker": {
+    "name": "P Kumaran",
+    "role": "Secretary (East), MEA • Briefing, 2 March 2026"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "pm.gc.ca 2 Mar 2026 joint statement + factsheet (visit 27 Feb-2 Mar, first since 2018; CEPA terms of reference, conclude by end-2026; Cameco-DAE uranium supply C$2.6 bn), pm.gc.ca 4 Dec 2026 (about 22 million pounds of uranium 2027-2035; 13 new university partnerships; over $5.5 bn in commercial agreements), MyGovIndia (X) 2 Mar 2026 (PM: 'landmark deal for a long-term uranium supply'; India-Canada Defence Dialogue; terrorism, extremism and radicalisation shared challenges), The Diplomat 5 Mar 2026 (eight agreements; US$1.9 bn / C$2.6 bn), ANI (X) 2 Mar 2026 (P Kumaran briefing)",
+   "headline": "ಸಂಬಂಧಕ್ಕೆ ಹೊಸ ಆರಂಭ ನೀಡಿದ ಭೇಟಿ",
+   "headline_spoken": "ಅವರ ಮಾತಿನಲ್ಲೇ. ಪ್ರಧಾನಿ ಕಾರ್ನಿ ಅವರ ಭಾರತ ಭೇಟಿಯ ಬಗ್ಗೆ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ.",
+   "tag": "ಅವರ ಮಾತಿನಲ್ಲೇ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ, ಪ್ರಧಾನಿ ಕಾರ್ನಿ ಅವರ ಭೇಟಿ ಯಾವ ಸಂಬಂಧದ ಮೇಲೆ ನಿಂತಿದೆ ಎಂಬುದನ್ನು ವಿವರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 0,
+     "dur": 64,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ, ಪ್ರಧಾನಿ ಕಾರ್ನಿ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "C$2.6 BN",
+   "sources_checked": "pm.gc.ca 2 Mar 2026 joint statement + factsheet (visit 27 Feb-2 Mar, first since 2018; CEPA terms of reference, conclude by end-2026; Cameco-DAE uranium supply C$2.6 bn), pm.gc.ca 4 Dec 2026 (about 22 million pounds of uranium 2027-2035; 13 new university partnerships; over $5.5 bn in commercial agreements), MyGovIndia (X) 2 Mar 2026 (PM: 'landmark deal for a long-term uranium supply'; India-Canada Defence Dialogue; terrorism, extremism and radicalisation shared challenges), The Diplomat 5 Mar 2026 (eight agreements; US$1.9 bn / C$2.6 bn), ANI (X) 2 Mar 2026 (P Kumaran briefing)",
+   "headline": "ಯುರೇನಿಯಂ ಮತ್ತು ಹೊಸ ಯುಗ",
+   "headline_spoken": "ಐದನೇ ಭಾಗ. ಯುರೇನಿಯಂ ಮತ್ತು ಹೊಸ ಯುಗ.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಯುರೇನಿಯಂ ಒಪ್ಪಂದ",
+   "facts": [
+    "ಸೆಪಾ ಮಾತುಕತೆ ಆರಂಭ",
+    "ಎರಡೂವರೆ ಕೋಟಿ ಪೌಂಡ್",
+    "ರಕ್ಷಣಾ ಸಂವಾದ"
+   ],
+   "highlights": [
+    "ಸೆಪಾ ಮಾತುಕತೆ ಆರಂಭ",
+    "ಎರಡೂವರೆ ಕೋಟಿ ಪೌಂಡ್",
+    "ರಕ್ಷಣಾ ಸಂವಾದ"
+   ],
+   "body": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಮಾರ್ಚ್ ಎರಡು, ನವದೆಹಲಿಯ ಹೈದರಾಬಾದ್ ಹೌಸ್. ಪ್ರಧಾನಿ ಮೋದಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರೊಂದಿಗೆ ಹೊರಬರುತ್ತಾರೆ; ಎಂಟು ವರ್ಷಗಳ ನಂತರ ಭಾರತಕ್ಕೆ ದ್ವಿಪಕ್ಷೀಯ ಭೇಟಿ ನೀಡಿದ ಮೊದಲ ಕೆನಡಾ ಪ್ರಧಾನಿ ಇವರು. ಒಳಗೆ ಎಂಟು ಒಪ್ಪಂದಗಳು ಮತ್ತು ಇನ್ನೂ ಹಲವು ವ್ಯವಹಾರಗಳಿಗೆ ಸಹಿ ಬಿತ್ತು. ಅತಿದೊಡ್ಡದು ಮತ್ತೆ ಯುರೇನಿಯಂ, ಆದರೆ ಬೇರೆಯೇ ಪ್ರಮಾಣದಲ್ಲಿ. ಕೆನಡಾದ ಕ್ಯಾಮೆಕೊ ಕಂಪನಿ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಿಂದ ಮೂವತ್ತೈದರವರೆಗೆ ಭಾರತಕ್ಕೆ ಸುಮಾರು ಇಪ್ಪತ್ತೆರಡು ದಶಲಕ್ಷ ಪೌಂಡ್ ಯುರೇನಿಯಂ ಪೂರೈಸಲಿದೆ. ಈ ಗುತ್ತಿಗೆಯ ಮೌಲ್ಯ ಎರಡು ಪಾಯಿಂಟ್ ಆರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್. ಪ್ರಧಾನಿ ಮೋದಿ ಇದನ್ನು ದೀರ್ಘಕಾಲದ ಯುರೇನಿಯಂ ಪೂರೈಕೆಯ ಮೈಲಿಗಲ್ಲು ಎಂದರು, ಸಣ್ಣ ಮಾಡ್ಯುಲರ್ ರಿಯಾಕ್ಟರ್‌ಗಳಲ್ಲೂ ಜೊತೆಗೂಡಿ ಕೆಲಸ ಮಾಡುವುದಾಗಿ ಹೇಳಿದರು. ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆಯ ನಿಯಮಗಳಿಗೆ ಇಬ್ಬರೂ ಸಹಿ ಹಾಕಿದರು, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಅಂತ್ಯದೊಳಗೆ ಮಾತುಕತೆ ಮುಗಿಸುವ ಗುರಿ ಇಟ್ಟರು. ಭಾರತ-ಕೆನಡಾ ರಕ್ಷಣಾ ಸಂವಾದ ಸ್ಥಾಪಿಸಿದರು, ಮತ್ತು ಖನಿಜಗಳು, ಶುದ್ಧ ಇಂಧನ ಹಾಗೂ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಲ್ಲಿ ಸಹಕರಿಸಲು ಒಪ್ಪಿದರು. ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಸಂಶೋಧಕರಿಗಾಗಿ ಹದಿಮೂರು ಹೊಸ ವಿಶ್ವವಿದ್ಯಾಲಯ ಪಾಲುದಾರಿಕೆಗಳನ್ನು ಘೋಷಿಸಲಾಯಿತು. ಎರಡೂ ಕಡೆಯ ಕಂಪನಿಗಳು ಐದೂವರೆ ಶತಕೋಟಿ ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚು ಮೌಲ್ಯದ ವಾಣಿಜ್ಯ ಒಪ್ಪಂದಗಳಿಗೆ ಸಹಿ ಹಾಕಿದವು. ಕೆನಡಾದ ವಿದೇಶಾಂಗ ಸಚಿವೆ ಮತ್ತು ಭಾರತದ ವಿದೇಶಾಂಗ ಸಚಿವರು ವೇದಿಕೆಯ ಮೇಲೆ ದಾಖಲೆಗಳನ್ನು ವಿನಿಮಯ ಮಾಡಿಕೊಂಡರು. ನಂತರ ಇಬ್ಬರು ನಾಯಕರು ಮಾತನಾಡಿದರು; ಪ್ರಧಾನಿ ಮೋದಿ ನಂಬಿಕೆಯ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆಯಿಂದ ಮಾತು ಆರಿಸಿದರು.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCaEu2sbEAAXFz0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಮಾರ್ಚ್ ಎರಡು,"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQdetbkAAPkXT?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಒಳಗೆ ಎಂಟು ಒಪ್ಪಂದಗಳು ಮತ್ತು ಇನ್ನೂ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWoAALCot?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ವ್ಯಾಪಾರ ಒಪ್ಪಂದದ ಮಾತುಕತೆಯ ನಿಯಮಗಳಿಗೆ ಇಬ್ಬರೂ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 0,
+     "line": "ನಂತರ ಇಬ್ಬರು ನಾಯಕರು ಮಾತನಾಡಿದರು; ಪ್ರಧಾನಿ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಕೆನಡಾದ ಕ್ಯಾಮೆಕೊ ಕಂಪನಿ ಎರಡು ಸಾವಿರದ",
+     "title": "ಭಾರತಕ್ಕೆ ಕೆನಡಾದ ಯುರೇನಿಯಂ",
+     "items": [
+      [
+       "7.1",
+       "2015ರ ಒಪ್ಪಂದ",
+       "white"
+      ],
+      [
+       "22",
+       "2026ರ ಒಪ್ಪಂದ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಈ ಗುತ್ತಿಗೆಯ ಮೌಲ್ಯ ಎರಡು ಪಾಯಿಂಟ್",
+     "title": "ಯುರೇನಿಯಂ ಗುತ್ತಿಗೆಯ ಮೌಲ್ಯ",
+     "items": [
+      [
+       "ಕೆ$350 ದಶಲಕ್ಷ",
+       "2015",
+       "white"
+      ],
+      [
+       "ಕೆ$2.6 ಶತಕೋಟಿ",
+       "2026",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಸಂಶೋಧಕರಿಗಾಗಿ ಹದಿಮೂರು ಹೊಸ",
+     "title": "ಶಿಕ್ಷಣ",
+     "items": [
+      [
+       "13 ಪಾಲುದಾರಿಕೆ",
+       "ಹೊಸ ವಿಶ್ವವಿದ್ಯಾಲಯ ಪಾಲುದಾರಿಕೆಗಳು",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+    "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "start": 0,
+    "dur": 36
+   },
+   "speaker": {
+    "name": "Narendra Modi",
+    "role": "Prime Minister of India • Hyderabad House, 2 March 2026"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "pm.gc.ca 2 Mar 2026 joint statement + factsheet (visit 27 Feb-2 Mar, first since 2018; CEPA terms of reference, conclude by end-2026; Cameco-DAE uranium supply C$2.6 bn), pm.gc.ca 4 Dec 2026 (about 22 million pounds of uranium 2027-2035; 13 new university partnerships; over $5.5 bn in commercial agreements), MyGovIndia (X) 2 Mar 2026 (PM: 'landmark deal for a long-term uranium supply'; India-Canada Defence Dialogue; terrorism, extremism and radicalisation shared challenges), The Diplomat 5 Mar 2026 (eight agreements; US$1.9 bn / C$2.6 bn), ANI (X) 2 Mar 2026 (P Kumaran briefing)",
+   "headline": "ಹೊಸ ಇಂಧನ, ಪರಸ್ಪರ ನಂಬಿಕೆ",
+   "headline_spoken": "ಅವರ ಮಾತಿನಲ್ಲೇ. ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಪ್ರಧಾನಿ ಕಾರ್ನಿ ಅವರನ್ನು ಸ್ವಾಗತಿಸುತ್ತಾರೆ.",
+   "tag": "ಅವರ ಮಾತಿನಲ್ಲೇ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರ ಸ್ವಂತ ಖಾತೆಯ ಈ ವಿಡಿಯೋ ಅವರ ಭಾರತ ಭೇಟಿಯ ಸಾರವನ್ನು ಹೇಳುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "start": 0,
+     "dur": 77,
+     "line": "ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಅವರ ಸ್ವಂತ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "118",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಯುರೇನಿಯಂ ಮತ್ತು ಇಂಧನ: ಲೆಕ್ಕ ಮತ್ತು ಅರ್ಥ",
+   "headline_spoken": "ಯುರೇನಿಯಂ ಮತ್ತು ಇಂಧನ. ಲೆಕ್ಕ ಮತ್ತು ಅರ್ಥ.",
+   "tag": "ವಿವರಣೆ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಪೌಂಡ್‌ಗೆ ಸರಾಸರಿ ಕೆ$ (ವಿಎನ್‌ಎನ್ ಅಂದಾಜು)",
+   "facts": [
+    "ಇಪ್ಪತ್ತೆರಡು ದಶಲಕ್ಷ ಪೌಂಡ್",
+    "2027ರಿಂದ 2035",
+    "ಇಂಧನ ಪಾಲುದಾರಿಕೆ"
+   ],
+   "highlights": [
+    "ಇಪ್ಪತ್ತೆರಡು ದಶಲಕ್ಷ ಪೌಂಡ್",
+    "2027ರಿಂದ 2035",
+    "ಇಂಧನ ಪಾಲುದಾರಿಕೆ"
+   ],
+   "body": "ಯುರೇನಿಯಂ ಎಂದರೆ ಅಣು ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳ ಇಂಧನ. ಕೆನಡಾದ ಕ್ಯಾಮೆಕೊ ಕಂಪನಿ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಿಂದ ಮೂವತ್ತೈದರವರೆಗೆ ಸುಮಾರು ಇಪ್ಪತ್ತೆರಡು ದಶಲಕ್ಷ ಪೌಂಡ್ ಪೂರೈಸಲಿದೆ. ಗುತ್ತಿಗೆಯ ಮೌಲ್ಯ ಎರಡು ಪಾಯಿಂಟ್ ಆರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್. ಇದು ವಿಎನ್‌ಎನ್ ಅಂದಾಜು ಲೆಕ್ಕ: ಆ ಮೊತ್ತವನ್ನು ಪೌಂಡ್‌ಗಳಿಂದ ಭಾಗಿಸಿದರೆ ಪೌಂಡ್‌ಗೆ ಸುಮಾರು ನೂರಹದಿನೆಂಟು ಕೆನಡಾ ಡಾಲರ್ ಬರುತ್ತದೆ. ಸಣ್ಣ ಮಾಡ್ಯುಲರ್ ರಿಯಾಕ್ಟರ್ ಎಂದರೆ ಕಾರ್ಖಾನೆಯಲ್ಲೇ ತಯಾರಾಗಿ ಜಾಗಕ್ಕೆ ತರುವ ಸಣ್ಣ ಅಣು ಸ್ಥಾವರಗಳು; ಅವುಗಳಲ್ಲೂ ಜೊತೆಗೂಡಿ ಕೆಲಸ ಮಾಡುವುದಾಗಿ ಪ್ರಧಾನಿ ಮೋದಿ ಹೇಳಿದ್ದರು. ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಾರ ನವೀಕೃತ ಅಣು ಸಹಕಾರ ಕಾರ್ಯಕಾರಿ ಗುಂಪೂ ಈಗ ಕೆಲಸ ಮಾಡಲಿದೆ. ಕೆನಡಾ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸೌರ ಮೈತ್ರಿಯ ಚೌಕಟ್ಟು ಒಪ್ಪಂದವನ್ನು ತನ್ನ ಸಂಸತ್ತಿನ ಮುಂದೆ ಮಂಡಿಸಿದೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಕೆನಡಾ-ಭಾರತ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಮತ್ತು ಸಂಗ್ರಹ ಶೃಂಗ ನಡೆಯಲಿದೆ. ಅಂದರೆ ಯುರೇನಿಯಂ ಕೇವಲ ಒಂದು ಗುತ್ತಿಗೆಯಲ್ಲ, ಹೊಸ ಇಂಧನ ಪಾಲುದಾರಿಕೆಯ ಆರಂಭ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCafszOWwAAxpRO?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಯುರೇನಿಯಂ ಎಂದರೆ ಅಣು ವಿದ್ಯುತ್ ಸ್ಥಾವರಗಳ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQdetbkAAPkXT?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಗುತ್ತಿಗೆಯ ಮೌಲ್ಯ ಎರಡು ಪಾಯಿಂಟ್ ಆರು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-oWkAEzRG4?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಸಣ್ಣ ಮಾಡ್ಯುಲರ್ ರಿಯಾಕ್ಟರ್ ಎಂದರೆ ಕಾರ್ಖಾನೆಯಲ್ಲೇ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZgZeRaMAAtv7e?format=jpg&name=large",
+     "credit": "ಮೈಗವ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಕೆನಡಾ ಅಂತರರಾಷ್ಟ್ರೀಯ ಸೌರ ಮೈತ್ರಿಯ ಚೌಕಟ್ಟು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWoAALCot?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಅಂದರೆ ಯುರೇನಿಯಂ ಕೇವಲ ಒಂದು ಗುತ್ತಿಗೆಯಲ್ಲ,"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಕೆನಡಾದ ಕ್ಯಾಮೆಕೊ ಕಂಪನಿ ಎರಡು ಸಾವಿರದ",
+     "title": "ಯುರೇನಿಯಂ ಪೂರೈಕೆ",
+     "items": [
+      [
+       "22",
+       "ದಶಲಕ್ಷ ಪೌಂಡ್ • 2027ರಿಂದ 2035",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "ಇದು ವಿಎನ್‌ಎನ್ ಅಂದಾಜು ಲೆಕ್ಕ: ಆ",
+     "title": "ಪೌಂಡ್‌ಗೆ ಸರಾಸರಿ ಬೆಲೆ (ವಿಎನ್‌ಎನ್ ಅಂದಾಜು)",
+     "items": [
+      [
+       "≈118",
+       "ಕೆನಡಾ ಡಾಲರ್",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "C$30.4 BN",
+   "sources_checked": "Global Affairs Canada (2025 two-way goods and services trade C$30.4 bn incl. C$11.0 bn goods), Deccan Herald 2026 citing the Commerce Ministry, 29 Nov 2026 (India-Canada goods trade 2025-26 US$7,955.92 mn, -8.23%; exports US$4,671.11 mn, +10.63%; imports US$3,284.82 mn, -26.14%; surplus US$1,386.29 mn; Canada's services exports to India C$15.1 bn in 2025), MEA brief Jan 2026 (Canadian portfolio investment in India over CAD 100 bn; 3,92,810 students), Asia Pacific Foundation of Canada (Indians 41% of new study permits 2022), Business Standard Apr 2026 (Indian share of new permits below 10% in 2025), canada.ca 15-16 Apr 2015 (joint statement: historic bilateral visit, first by an Indian PM in 42 years, Ottawa, Toronto, Vancouver 14-16 Apr 2015; first since 1973; Cameco: over 7 million pounds of uranium over five years, about C$350 million), CBC / Business Standard Apr 2015 (7.1 million pounds; Indira Gandhi hosted in 1973), VIF (Canada supplied the CIRUS reactor 1954), MEA India-Canada bilateral brief Jan 2026 (1.8 million Indo-Canadians + 1 million NRIs; 3,92,810 Indian students as of 31 Dec 2024; CAD 13.32 bn goods trade 2024), Global Affairs Canada (392,810 study permit holders 2024; 1.8 million Canadians of Indian origin, 2021 census)",
+   "headline": "ಮರುಹೊಂದಾಣಿಕೆಯ ಹಿಂದಿನ ಅಂಕಿಗಳು",
+   "headline_spoken": "ಆರನೇ ಭಾಗ. ಮರುಹೊಂದಾಣಿಕೆಯ ಹಿಂದಿನ ಅಂಕಿಗಳು.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ಕೆನಡಾದಾದ್ಯಂತ",
+   "stat_label": "2025ರಲ್ಲಿ ಎರಡು ಬದಿಯ ವ್ಯಾಪಾರ",
+   "facts": [
+    "ವಿದ್ಯಾರ್ಥಿಗಳೇ ದೊಡ್ಡ ರಫ್ತು",
+    "ನೂರು ಶತಕೋಟಿ ಹೂಡಿಕೆ",
+    "ಸರಕು ವ್ಯಾಪಾರ ಇಳಿಕೆ"
+   ],
+   "highlights": [
+    "ವಿದ್ಯಾರ್ಥಿಗಳೇ ದೊಡ್ಡ ರಫ್ತು",
+    "ನೂರು ಶತಕೋಟಿ ಹೂಡಿಕೆ",
+    "ಸರಕು ವ್ಯಾಪಾರ ಇಳಿಕೆ"
+   ],
+   "body": "ಈಗ ಹಸ್ತಲಾಘವಗಳ ಆಚೆ ನೋಡೋಣ; ಎರಡು ದೇಶಗಳ ನಡುವೆ ನಿಜವಾಗಿ ಏನು ಚಲಿಸುತ್ತದೆ? ಕೆನಡಾ ಲೆಕ್ಕದಂತೆ ಭಾರತದೊಂದಿಗೆ ಸರಕು ಮತ್ತು ಸೇವೆಗಳ ವ್ಯಾಪಾರ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರಲ್ಲಿ ಮೂವತ್ತು ಪಾಯಿಂಟ್ ನಾಲ್ಕು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್. ಅತಿದೊಡ್ಡ ಒಂದೇ ಅಂಶ ತೈಲವೂ ಅಲ್ಲ, ಯಂತ್ರಗಳೂ ಅಲ್ಲ; ಅದು ಶಿಕ್ಷಣ. ಭಾರತಕ್ಕೆ ಕೆನಡಾದ ಸೇವಾ ಮಾರಾಟ, ಹೆಚ್ಚಾಗಿ ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಶುಲ್ಕ ಮತ್ತು ಖರ್ಚು, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರಲ್ಲಿ ಸುಮಾರು ಹದಿನೈದು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್ ತಲುಪಿತು. ಭಾರತದ ಸ್ವಂತ ಅಂಕಿಗಳ ಪ್ರಕಾರ ಕಳೆದ ಹಣಕಾಸು ವರ್ಷ ಸರಕು ವ್ಯಾಪಾರ ಸುಮಾರು ಶೇಕಡಾ ಎಂಟರಷ್ಟು ಇಳಿದು, ಎಂಟು ಶತಕೋಟಿ ಅಮೆರಿಕನ್ ಡಾಲರ್‌ಗಿಂತ ಕೊಂಚ ಕಡಿಮೆ ಆಯಿತು. ಆದರೆ ಕೆನಡಾಕ್ಕೆ ಭಾರತದ ರಫ್ತು ಶೇಕಡಾ ಹತ್ತಕ್ಕಿಂತ ಹೆಚ್ಚು ಏರಿತು, ಕೆನಡಾದಿಂದ ಆಮದು ಕಾಲು ಭಾಗಕ್ಕಿಂತ ಹೆಚ್ಚು ಕುಸಿಯಿತು. ಭಾರತ ಕೆನಡಾಕ್ಕೆ ಔಷಧ, ಬಟ್ಟೆ, ಆಭರಣ ಮತ್ತು ಯಂತ್ರೋಪಕರಣ ಮಾರುತ್ತದೆ. ಕೆನಡಾ ಭಾರತಕ್ಕೆ ಬೇಳೆಕಾಳು, ಪೊಟ್ಯಾಶ್ ಗೊಬ್ಬರ, ಕಾಗದ, ಖನಿಜ, ಮತ್ತು ಈಗ ಯುರೇನಿಯಂ ಮಾರುತ್ತದೆ. ಕೆನಡಾದ ಪಿಂಚಣಿ ನಿಧಿಗಳು ಮತ್ತು ಹೂಡಿಕೆದಾರರು ಭಾರತದ ಕಂಪನಿಗಳು ಮತ್ತು ಮೂಲಸೌಕರ್ಯದಲ್ಲಿ ನೂರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚು ತೊಡಗಿಸಿದ್ದಾರೆ. ಆ ಹಣದ ಒಂದು ಭಾಗ ಜನ ಪ್ರತಿದಿನ ಬಳಸುವ ಭಾರತದ ಹೆದ್ದಾರಿಗಳು ಮತ್ತು ಶುದ್ಧ ಇಂಧನ ಯೋಜನೆಗಳಲ್ಲಿದೆ. ಕುಟುಂಬಗಳಿಗೆ ಈ ಅಂಕಿಗಳು ವೈಯಕ್ತಿಕ: ಸುಮಾರು ನಾಲ್ಕು ಲಕ್ಷ ವಿದ್ಯಾರ್ಥಿಗಳು, ಮತ್ತು ಕೆನಡಾದಲ್ಲಿ ಮೂವತ್ತು ಲಕ್ಷದ ಹತ್ತಿರ ಭಾರತೀಯ ಮೂಲದವರು. ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಸುಂಕ ಕಡಿಮೆ ಮಾಡಬಹುದು, ಕೆಲಸದ ವೀಸಾ ಸುಲಭಗೊಳಿಸಬಹುದು, ಎರಡೂ ಕಡೆ ಸೇವಾ ಮಾರುಕಟ್ಟೆ ತೆರೆಯಬಹುದು. ಅದನ್ನು ಏಕೆ ಬಯಸುತ್ತಾರೆಂದು ಕೆನಡಾದ ಪ್ರಧಾನಿ ತಮ್ಮ ಮಾತಿನಲ್ಲೇ ವಿವರಿಸಿದರು.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCaEvoKbUAAuaQ3?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಈಗ ಹಸ್ತಲಾಘವಗಳ ಆಚೆ ನೋಡೋಣ; ಎರಡು"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2027269008928669697/vid/avc1/720x720/Iks1eSp4b4b2pUsz.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಅದನ್ನು ಏಕೆ ಬಯಸುತ್ತಾರೆಂದು ಕೆನಡಾದ ಪ್ರಧಾನಿ",
+     "start": 2
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಕೆನಡಾ ಲೆಕ್ಕದಂತೆ ಭಾರತದೊಂದಿಗೆ ಸರಕು ಮತ್ತು",
+     "title": "ಒಟ್ಟು",
+     "items": [
+      [
+       "ಕೆ$30.4 ಶತಕೋಟಿ",
+       "2025ರಲ್ಲಿ ಎರಡು ಬದಿಯ ವ್ಯಾಪಾರ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಭಾರತಕ್ಕೆ ಕೆನಡಾದ ಸೇವಾ ಮಾರಾಟ, ಹೆಚ್ಚಾಗಿ",
+     "title": "ಶಿಕ್ಷಣ",
+     "items": [
+      [
+       "ಕೆ$15.1 ಶತಕೋಟಿ",
+       "2025ರಲ್ಲಿ ಭಾರತಕ್ಕೆ ಕೆನಡಾದ ಸೇವಾ ರಫ್ತು",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಭಾರತದ ಸ್ವಂತ ಅಂಕಿಗಳ ಪ್ರಕಾರ ಕಳೆದ",
+     "title": "ಸರಕು",
+     "items": [
+      [
+       "$7.96 ಶತಕೋಟಿ",
+       "ಭಾರತ-ಕೆನಡಾ ಸರಕು ವ್ಯಾಪಾರ, 2025-26",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+    "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ",
+    "start": 0,
+    "dur": 37
+   },
+   "speaker": {
+    "name": "Mark Carney",
+    "role": "Prime Minister of Canada • 3 March 2026"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "pm.gc.ca 2 Mar 2026 joint statement + factsheet (visit 27 Feb-2 Mar, first since 2018; CEPA terms of reference, conclude by end-2026; Cameco-DAE uranium supply C$2.6 bn), pm.gc.ca 4 Dec 2026 (about 22 million pounds of uranium 2027-2035; 13 new university partnerships; over $5.5 bn in commercial agreements), MyGovIndia (X) 2 Mar 2026 (PM: 'landmark deal for a long-term uranium supply'; India-Canada Defence Dialogue; terrorism, extremism and radicalisation shared challenges), The Diplomat 5 Mar 2026 (eight agreements; US$1.9 bn / C$2.6 bn), ANI (X) 2 Mar 2026 (P Kumaran briefing)",
+   "headline": "ಹೊಸ ಯುಗ",
+   "headline_spoken": "ಅವರ ಮಾತಿನಲ್ಲೇ. ಕೆನಡಾ-ಭಾರತ ಪಾಲುದಾರಿಕೆಯ ಬಗ್ಗೆ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ.",
+   "tag": "ಅವರ ಮಾತಿನಲ್ಲೇ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ನವೀಕೃತ ಕೆನಡಾ-ಭಾರತ ಪಾಲುದಾರಿಕೆಯನ್ನು ವಿವರಿಸುತ್ತಾರೆ.",
+   "shots": [
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ",
+     "start": 0,
+     "dur": 37,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರಧಾನಿ ಮಾರ್ಕ್"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "3,92,810",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಕುಟುಂಬಗಳಿಗೆ ಏನು?",
+   "headline_spoken": "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಕುಟುಂಬಗಳಿಗೆ ಏನು?",
+   "tag": "ವಿವರಣೆ",
+   "place": "ಟೊರೊಂಟೊ",
+   "stat_label": "2024ರ ಕೊನೆಗೆ ಕೆನಡಾದಲ್ಲಿದ್ದ ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು",
+   "facts": [
+    "ಒಪ್ಪಂದ ಇನ್ನೂ ಸಹಿ ಆಗಿಲ್ಲ",
+    "ಅಧ್ಯಯನ ಪರವಾನಗಿ ಮಿತಿ ಕೆನಡಾದ್ದು",
+    "ಅಧಿಕೃತ ಪುಟಗಳನ್ನೇ ನೋಡಿ"
+   ],
+   "highlights": [
+    "ಒಪ್ಪಂದ ಇನ್ನೂ ಸಹಿ ಆಗಿಲ್ಲ",
+    "ಅಧ್ಯಯನ ಪರವಾನಗಿ ಮಿತಿ ಕೆನಡಾದ್ದು",
+    "ಅಧಿಕೃತ ಪುಟಗಳನ್ನೇ ನೋಡಿ"
+   ],
+   "body": "ಕೆನಡಾದಲ್ಲಿ ಓದುತ್ತಿರುವ ಅಥವಾ ಓದಲು ಹೋಗಬೇಕೆಂದಿರುವ ಕುಟುಂಬಗಳ ಪ್ರಶ್ನೆ: ವೀಸಾ ಈಗ ಸುಲಭವಾಗುತ್ತದೆಯೇ? ಮೊದಲು ಸತ್ಯ: ಒಪ್ಪಂದಕ್ಕೆ ಇನ್ನೂ ಸಹಿ ಬಿದ್ದಿಲ್ಲ, ಹಾಗಾಗಿ ಇಂದಿನ ವೀಸಾ ನಿಯಮಗಳು ಬದಲಾಗಿಲ್ಲ. ಅಧ್ಯಯನ ಪರವಾನಗಿಗಳ ಮೇಲೆ ಕೆನಡಾ ತನ್ನದೇ ಮಿತಿ ಹಾಕಿದೆ; ಅದು ಅಲ್ಲಿನ ಸ್ವಂತ ನೀತಿ. ವಲಸೆ ಮತ್ತು ಚಲನಶೀಲತೆ ಪಾಲುದಾರಿಕೆ ವ್ಯವಸ್ಥೆ, ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ನುರಿತ ಕೆಲಸಗಾರರ ಸಂಚಾರಕ್ಕೆ ಚೌಕಟ್ಟು ನಿರ್ಮಿಸುತ್ತದೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರಲ್ಲಿ ಹೊಸ ಅಧ್ಯಯನ ಪರವಾನಗಿಗಳ ಸುಮಾರು ನಲವತ್ತೊಂದು ಪ್ರತಿಶತ ಭಾರತೀಯರಿಗೆ ಹೋಗಿತ್ತು; ನಂತರ ಅದು ಹತ್ತಕ್ಕಿಂತ ಕೆಳಗೆ ಇಳಿಯಿತು. ಅಂದರೆ ಸಂಬಂಧದ ಬಿರುಕು ಮತ್ತು ಕೆನಡಾದ ಸ್ವಂತ ಮಿತಿ, ಎರಡೂ ಆ ಇಳಿಕೆಗೆ ಕಾರಣ. ವಿದ್ಯಾರ್ಥಿಗಳು ಈಗ ಮಾಡಬೇಕಾದದ್ದು: ಕಾಲೇಜು ಮತ್ತು ಕೆನಡಾ ವಲಸೆ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಪುಟಗಳನ್ನೇ ನೋಡುವುದು, ಏಜೆಂಟರ ಭರವಸೆಗಳನ್ನು ನಂಬದಿರುವುದು. ಸೇವಾ ವೃತ್ತಿಪರರ ತಾತ್ಕಾಲಿಕ ಸಂಚಾರಕ್ಕೆ ಒಪ್ಪಂದದಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಅಧ್ಯಾಯವಿದೆ, ಆದರೆ ವಿವರಗಳು ಪಠ್ಯ ಪ್ರಕಟವಾದ ಮೇಲೆ ತಿಳಿಯುತ್ತವೆ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/G6W_sdMa8AAYSVp?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಕೆನಡಾದಲ್ಲಿ ಓದುತ್ತಿರುವ ಅಥವಾ ಓದಲು ಹೋಗಬೇಕೆಂದಿರುವ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HUmGjPnW8AAtwiw?format=jpg&name=large",
+     "credit": "ಅನಿತಾ ಆನಂದ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಅಧ್ಯಯನ ಪರವಾನಗಿಗಳ ಮೇಲೆ ಕೆನಡಾ ತನ್ನದೇ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_tXyaAAAJsS0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರಲ್ಲಿ ಹೊಸ ಅಧ್ಯಯನ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQde2asAAT5Wc?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ವಿದ್ಯಾರ್ಥಿಗಳು ಈಗ ಮಾಡಬೇಕಾದದ್ದು: ಕಾಲೇಜು ಮತ್ತು"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರಲ್ಲಿ ಹೊಸ ಅಧ್ಯಯನ",
+     "title": "ಭಾರತದ ಪಾಲು, ಹೊಸ ಅಧ್ಯಯನ ಪರವಾನಗಿ",
+     "items": [
+      [
+       "41% → <10%",
+       "2022ರಿಂದ ನಂತರದ ವರ್ಷಗಳು",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "8",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಸೆಪಾ ಎಂದರೇನು? ಒಂದು ಸರಳ ಹೋಲಿಕೆ",
+   "headline_spoken": "ಸೆಪಾ ಎಂದರೇನು? ಒಂದು ಸರಳ ಹೋಲಿಕೆ.",
+   "tag": "ವಿವರಣೆ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಒಪ್ಪಂದದ ಅಧ್ಯಾಯಗಳು",
+   "facts": [
+    "ಸರಕು, ಸೇವೆ, ಹೂಡಿಕೆ",
+    "ಎಂಟು ಅಧ್ಯಾಯ",
+    "ಸಹಿ ಇನ್ನೂ ಆಗಿಲ್ಲ"
+   ],
+   "highlights": [
+    "ಸರಕು, ಸೇವೆ, ಹೂಡಿಕೆ",
+    "ಎಂಟು ಅಧ್ಯಾಯ",
+    "ಸಹಿ ಇನ್ನೂ ಆಗಿಲ್ಲ"
+   ],
+   "body": "ಸೆಪಾ ಎಂದರೆ ಸಮಗ್ರ ಆರ್ಥಿಕ ಪಾಲುದಾರಿಕೆ ಒಪ್ಪಂದ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಕಾಂಪ್ರಿಹೆನ್ಸಿವ್ ಎಕನಾಮಿಕ್ ಪಾರ್ಟ್‌ನರ್‌ಶಿಪ್ ಅಗ್ರಿಮೆಂಟ್. ಸರಳವಾಗಿ ಹೇಳಬೇಕೆಂದರೆ, ಎರಡು ಊರುಗಳ ನಡುವಿನ ರಸ್ತೆಯಲ್ಲಿ ಹಲವು ಸುಂಕದ ಗೇಟುಗಳಿವೆ ಎಂದುಕೊಳ್ಳಿ. ಸಾಮಾನ್ಯ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಸರಕುಗಳ ಗೇಟುಗಳನ್ನು ತೆರೆಯುತ್ತದೆ. ಆದರೆ ಸೆಪಾ ಸೇವೆಗಳು, ಕೆಲಸಗಾರರ ಸಂಚಾರ, ಡಿಜಿಟಲ್ ವ್ಯಾಪಾರ ಮತ್ತು ಹೂಡಿಕೆಯ ಗೇಟುಗಳನ್ನೂ ಮುಟ್ಟುತ್ತದೆ. ಜಂಟಿ ಹೇಳಿಕೆಯಲ್ಲಿ ಒಪ್ಪಂದದ ಎಂಟು ಅಧ್ಯಾಯಗಳ ಹೆಸರಿದೆ. ಸರಕು, ತಾಂತ್ರಿಕ ಅಡೆತಡೆಗಳು, ಆಹಾರ ಮತ್ತು ಸಸ್ಯ ಆರೋಗ್ಯದ ನಿಯಮಗಳು, ಹಾಗೂ ಸೇವೆಗಳು. ಜೊತೆಗೆ ವ್ಯಕ್ತಿಗಳ ತಾತ್ಕಾಲಿಕ ಸಂಚಾರ, ಡಿಜಿಟಲ್ ವ್ಯಾಪಾರ, ಹೂಡಿಕೆ ಉತ್ತೇಜನ, ಮತ್ತು ಆರ್ಥಿಕ-ತಾಂತ್ರಿಕ ಸಹಕಾರ. ಇದಕ್ಕೆ ಸಹಿ ಹಾಕಲಿರುವವರು ಕೆನಡಾದ ವ್ಯಾಪಾರ ಸಚಿವ ಮನಿಂದರ್ ಸಿಧು ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವ ಪಿಯೂಷ್ ಗೋಯಲ್. ಇಂತಹ ಒಪ್ಪಂದಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಸಹಿ ಬಿದ್ದ ಮೇಲೆ ಎರಡೂ ದೇಶಗಳ ಅಗತ್ಯ ಅನುಮೋದನೆ ಪಡೆದ ನಂತರವೇ ಜಾರಿಗೆ ಬರುತ್ತವೆ. ಒಂದು ಮುಖ್ಯ ವಿಷಯ: ಮಾತುಕತೆ ಮುಗಿದಿದೆ, ಆದರೆ ಒಪ್ಪಂದಕ್ಕೆ ಇನ್ನೂ ಸಹಿ ಬಿದ್ದಿಲ್ಲ, ಅದು ಜಾರಿಗೂ ಬಂದಿಲ್ಲ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCZQde2asAAT5Wc?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಸೆಪಾ ಎಂದರೆ ಸಮಗ್ರ ಆರ್ಥಿಕ ಪಾಲುದಾರಿಕೆ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಸಾಮಾನ್ಯ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಸರಕುಗಳ ಗೇಟುಗಳನ್ನು",
+     "start": 8
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCafszOWwAAxpRO?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಜಂಟಿ ಹೇಳಿಕೆಯಲ್ಲಿ ಒಪ್ಪಂದದ ಎಂಟು ಅಧ್ಯಾಯಗಳ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQdetbkAAPkXT?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಜೊತೆಗೆ ವ್ಯಕ್ತಿಗಳ ತಾತ್ಕಾಲಿಕ ಸಂಚಾರ, ಡಿಜಿಟಲ್"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-oWkAEzRG4?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಇಂತಹ ಒಪ್ಪಂದಗಳು ಸಾಮಾನ್ಯವಾಗಿ ಸಹಿ ಬಿದ್ದ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಜಂಟಿ ಹೇಳಿಕೆಯಲ್ಲಿ ಒಪ್ಪಂದದ ಎಂಟು ಅಧ್ಯಾಯಗಳ",
+     "title": "ಸೆಪಾದ ಅಧ್ಯಾಯಗಳು",
+     "items": [
+      [
+       "8",
+       "ಒಪ್ಪಂದದ ಅಧ್ಯಾಯಗಳು • ಜಂಟಿ ಹೇಳಿಕೆ",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "95%",
+   "sources_checked": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security (CEPA concluded; over 95% of trade; C$70 bn by 2030; Joint Security Task Force, Defence Cooperation Arrangement, GSOIA, CMAA, MMPA, civil aviation MOU), https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng (seven rounds, 2 Mar-12 Dec 2026; textiles, leather and footwear, gems and jewellery; India's agriculture and dairy protected; C$70 bn / Rs 4.65 lakh crore; signing in 2027), https://www.pm.gc.ca/en/news/statements/2026/12/12/joint-statement-prime-minister-carney-and-prime-minister-modi (joint statement 12 Dec 2026), https://www.aninews.in/news/world/us/pm-modi-holds-delegation-level-talks-with-canadian-counterpart-carney-in-ottawa20261213042530/ (talks in Ottawa after the conclusion), Al Jazeera 9 Dec 2026 (Sikhs for Justice protests; critics), MyGovIndia (X) 2 Mar 2026 (terrorism, extremism, radicalisation)",
+   "headline": "ಒಟ್ಟಾವದಲ್ಲಿ ಏನು ನಿರ್ಧಾರವಾಯಿತು",
+   "headline_spoken": "ಏಳನೇ ಭಾಗ. ಒಟ್ಟಾವದಲ್ಲಿ ಏನು ನಿರ್ಧಾರವಾಯಿತು.",
+   "tag": "ವಿಶ್ವ",
+   "place": "ಟೊರೊಂಟೊ ಮತ್ತು ಒಟ್ಟಾವ",
+   "stat_label": "ವ್ಯಾಪಾರ ಸೆಪಾ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ",
+   "facts": [
+    "ಸೆಪಾ ಮಾತುಕತೆ ಮುಕ್ತಾಯ",
+    "ಸಹಿ 2027ರಲ್ಲಿ",
+    "ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ"
+   ],
+   "highlights": [
+    "ಸೆಪಾ ಮಾತುಕತೆ ಮುಕ್ತಾಯ",
+    "ಸಹಿ 2027ರಲ್ಲಿ",
+    "ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ"
+   ],
+   "body": "ಟೊರೊಂಟೊದಲ್ಲಿ ಭಾರತೀಯ ಕುಟುಂಬಗಳು ತಮ್ಮ ಪ್ರಧಾನಿಯನ್ನು ಸ್ವಾಗತಿಸಲು ಸೇರಿದ್ದವು. ಹೊರಗೆ ಸಿಖ್ಸ್ ಫಾರ್ ಜಸ್ಟಿಸ್ ಸೇರಿದಂತೆ ಕೆಲವು ಗುಂಪುಗಳು ಪ್ರತಿಭಟನೆ ಘೋಷಿಸಿದ್ದವು, ಮತ್ತು ಈ ಮರುಹೊಂದಾಣಿಕೆ ವ್ಯಾಪಾರವನ್ನು ತಮ್ಮ ಆತಂಕಗಳ ಮುಂದೆ ಇಡುತ್ತದೆ ಎಂದು ಕೆನಡಾದ ಕೆಲವು ಟೀಕಾಕಾರರು ಹೇಳುತ್ತಾರೆ. ಭಾರತದ ನಿಲುವು ಬದಲಾಗಿಲ್ಲ: ಕೆನಡಾದ ನೆಲದಿಂದ ಭಾರತದ ವಿರುದ್ಧ ನಡೆಯುವ ಉಗ್ರವಾದ ಮತ್ತು ಹಿಂಸೆ ಅದರ ಆತಂಕ. ಆಮೇಲೆ ಒಟ್ಟಾವ ಬಂತು. ಅಲ್ಲಿ ಇಬ್ಬರು ಪ್ರಧಾನಿಗಳು, ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಸೆಪಾದ ಮಾತುಕತೆ ಅಧಿಕೃತವಾಗಿ ಆರಂಭವಾದ ಒಂದು ವರ್ಷದೊಳಗೇ ಮುಕ್ತಾಯವಾಗಿದೆ ಎಂದು ಘೋಷಿಸಿದರು. ಅದಕ್ಕೆ ಏಳು ಸುತ್ತಿನ ಮಾತುಕತೆ ಬೇಕಾಯಿತು. ಪೂರ್ಣವಾಗಿ ಜಾರಿಗೆ ಬಂದ ಮೇಲೆ, ಎರಡು ದೇಶಗಳ ನಡುವಿನ ಶೇಕಡಾ ತೊಂಬತ್ತೈದಕ್ಕಿಂತ ಹೆಚ್ಚು ವ್ಯಾಪಾರದ ಮೇಲಿನ ಸುಂಕ ಮತ್ತು ಇತರ ಅಡೆತಡೆಗಳು ತೆಗೆಯಲ್ಪಡುತ್ತವೆ ಅಥವಾ ಕಡಿಮೆಯಾಗುತ್ತವೆ. ಭಾರತದ ಜವಳಿ, ಚರ್ಮ, ಪಾದರಕ್ಷೆ, ರತ್ನ ಮತ್ತು ಆಭರಣ ಕ್ಷೇತ್ರಗಳಿಗೆ ಉತ್ತಮ ಪ್ರವೇಶ ಸಿಗುತ್ತದೆ; ಭಾರತದ ರೈತರು ಮತ್ತು ಹೈನುಗಾರಿಕೆ ರಕ್ಷಿತವಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ. ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ ವೇಳೆಗೆ ಎಪ್ಪತ್ತು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್ ವ್ಯಾಪಾರ ಗುರಿ, ಅಂದರೆ ಇಂದಿನ ಮಟ್ಟದ ಇಮ್ಮಡಿಗಿಂತ ಹೆಚ್ಚು. ಅಪರಾಧ, ಮಾದಕ ವಸ್ತು ಮತ್ತು ಸೈಬರ್ ಬೆದರಿಕೆಗಳ ವಿರುದ್ಧ ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ ರಚಿಸಿದರು, ರಕ್ಷಣಾ ಸಹಕಾರ ವ್ಯವಸ್ಥೆಗೂ ಸಹಿ ಹಾಕಿದರು. ಹೊಸ ವಲಸೆ ಮತ್ತು ಚಲನಶೀಲತೆ ಪಾಲುದಾರಿಕೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ನುರಿತ ಕೆಲಸಗಾರರನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ. ಒಪ್ಪಂದಕ್ಕೆ ಇನ್ನೂ ಸಹಿ ಬೀಳಬೇಕು; ಜಾರಿಗೆ ಬರುವ ಮೊದಲು ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಸಹಿ ಹಾಕುವ ಗುರಿ ಇಬ್ಬರದೂ. ದಶಕಗಳ ಕೆಳಮಟ್ಟದಿಂದ ಮುಗಿದ ವ್ಯಾಪಾರ ಮಾತುಕತೆಯವರೆಗೆ ಕೇವಲ ಎರಡು ವರ್ಷಕ್ಕೂ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಸಮಯ ಹಿಡಿಯಿತು. ಕೆನಡಾದ ಸುಮಾರು ಮೂವತ್ತು ಲಕ್ಷ ಭಾರತೀಯ ಮೂಲದವರಿಗೆ, ಎರಡೂ ಕಡೆಯ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಕಂಪನಿಗಳಿಗೆ ಇದೇ ಮರುಹೊಂದಾಣಿಕೆಯ ನಿಜರೂಪ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HK9yqHzWwAAbCDI?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಟೊರೊಂಟೊದಲ್ಲಿ ಭಾರತೀಯ ಕುಟುಂಬಗಳು ತಮ್ಮ ಪ್ರಧಾನಿಯನ್ನು"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಆಮೇಲೆ ಒಟ್ಟಾವ ಬಂತು.",
+     "start": 2
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaEu2sbEAAXFz0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಕೆನಡಾದ ಸುಮಾರು ಮೂವತ್ತು ಲಕ್ಷ ಭಾರತೀಯ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಅದಕ್ಕೆ ಏಳು ಸುತ್ತಿನ ಮಾತುಕತೆ ಬೇಕಾಯಿತು.",
+     "title": "ಒಪ್ಪಂದ",
+     "items": [
+      [
+       "7 ಸುತ್ತು",
+       "ಸೆಪಾ ಮಾತುಕತೆಗಳು",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ ವೇಳೆಗೆ ಎಪ್ಪತ್ತು",
+     "title": "ಎರಡು ಬದಿಯ ವ್ಯಾಪಾರ, ಸರಕು ಮತ್ತು ಸೇವೆ",
+     "items": [
+      [
+       "ಕೆ$30 ಶತಕೋಟಿ",
+       "2025",
+       "white"
+      ],
+      [
+       "ಕೆ$70 ಶತಕೋಟಿ",
+       "2030ರ ಗುರಿ",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "ದಶಕಗಳ ಕೆಳಮಟ್ಟದಿಂದ ಮುಗಿದ ವ್ಯಾಪಾರ ಮಾತುಕತೆಯವರೆಗೆ",
+     "title": "ಭಾರತ ಮತ್ತು ಕೆನಡಾ",
+     "items": [
+      [
+       "0",
+       "ರಾಯಭಾರಿಗಳು, 2024",
+       "white"
+      ],
+      [
+       "ಸೆಪಾ",
+       "ಡಿಸೆಂ 2026",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "5",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಭದ್ರತೆ: ಸಂಬಂಧದ ಮುಳ್ಳು, ಹೊಸ ವ್ಯವಸ್ಥೆಗಳು",
+   "headline_spoken": "ಭದ್ರತೆ. ಸಂಬಂಧದ ಮುಳ್ಳು ಮತ್ತು ಹೊಸ ವ್ಯವಸ್ಥೆಗಳು.",
+   "tag": "ವಿಶ್ಲೇಷಣೆ",
+   "place": "ಒಟ್ಟಾವ",
+   "stat_label": "ಹೊಸ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಗಳು",
+   "facts": [
+    "ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ",
+    "ರಕ್ಷಣಾ ಸಹಕಾರ ವ್ಯವಸ್ಥೆ",
+    "ಭಾರತದ ನಿಲುವು ಬದಲಾಗಿಲ್ಲ"
+   ],
+   "highlights": [
+    "ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ",
+    "ರಕ್ಷಣಾ ಸಹಕಾರ ವ್ಯವಸ್ಥೆ",
+    "ಭಾರತದ ನಿಲುವು ಬದಲಾಗಿಲ್ಲ"
+   ],
+   "body": "ವ್ಯಾಪಾರದಷ್ಟೇ ಮುಖ್ಯ ಭಾಗ ಭದ್ರತೆ, ಏಕೆಂದರೆ ಬಿರುಕು ಆರಂಭವಾದದ್ದೇ ಅಲ್ಲಿಂದ. ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪಟ್ಟಿಯ ಪ್ರಕಾರ ಈ ಭೇಟಿಯಲ್ಲಿ ಐದು ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಗಳು ಮೂಡಿವೆ. ಮೊದಲನೆಯದು, ಸಂಘಟಿತ ಅಪರಾಧ, ಮಾದಕ ವಸ್ತು ಮತ್ತು ಸೈಬರ್ ಬೆದರಿಕೆಗಳ ವಿರುದ್ಧ ಜಂಟಿ ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ. ಎರಡನೆಯದು, ರಹಸ್ಯ ಮಾಹಿತಿಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಹಂಚಿಕೊಳ್ಳುವ ಸಾಮಾನ್ಯ ಭದ್ರತಾ ಮಾಹಿತಿ ಒಪ್ಪಂದ. ಮೂರನೆಯದು ರಕ್ಷಣಾ ಸಹಕಾರ ವ್ಯವಸ್ಥೆ; ನಾಲ್ಕನೆಯದು ಕಸ್ಟಮ್ಸ್ ಪರಸ್ಪರ ನೆರವಿನ ಒಪ್ಪಂದ; ಐದನೆಯದು ವಿಶ್ವಾಸಾರ್ಹ ವ್ಯಾಪಾರಿಗಳ ಪರಸ್ಪರ ಮಾನ್ಯತೆ. ಇವು ಗಡಿ ವಂಚನೆ ಮತ್ತು ಮಾದಕ ವಸ್ತು ಸಾಗಣೆ ತಡೆಯಲು ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ಇದೇ ವೇಳೆ ಭಾರತದ ನಿಲುವು ಬದಲಾಗಿಲ್ಲ: ಕೆನಡಾದ ನೆಲದಿಂದ ಭಾರತದ ವಿರುದ್ಧ ನಡೆಯುವ ಉಗ್ರವಾದ ಮತ್ತು ಹಿಂಸೆ ಅದರ ಆತಂಕ. ಇನ್ನೊಂದು ಕಡೆ, ಕೆನಡಾದ ಕೆಲವು ಸಿಖ್ ಸಂಘಟನೆಗಳು ಮತ್ತು ವಿಶ್ಲೇಷಕರು, ಹಿಂದಿನ ಆರೋಪಗಳ ವಿಷಯದಲ್ಲಿ ಒಟ್ಟಾವ ತನ್ನ ಸಾರ್ವಜನಿಕ ಟೀಕೆ ಮೃದುಗೊಳಿಸಿದೆ ಎನ್ನುತ್ತಾರೆ. ಈ ವಿವಾದದ ಬಗ್ಗೆ ನಾವು ತೀರ್ಪು ಕೊಡುವುದಿಲ್ಲ; ಎರಡೂ ಕಡೆಯ ಹೇಳಿಕೆಗಳನ್ನು ಇದ್ದಂತೆಯೇ ಹೇಳುತ್ತೇವೆ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HUmGjPnW8AAtwiw?format=jpg&name=large",
+     "credit": "ಅನಿತಾ ಆನಂದ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ವ್ಯಾಪಾರದಷ್ಟೇ ಮುಖ್ಯ ಭಾಗ ಭದ್ರತೆ, ಏಕೆಂದರೆ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಮೊದಲನೆಯದು, ಸಂಘಟಿತ ಅಪರಾಧ, ಮಾದಕ ವಸ್ತು",
+     "start": 15
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_tXyaAAAJsS0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಮೂರನೆಯದು ರಕ್ಷಣಾ ಸಹಕಾರ ವ್ಯವಸ್ಥೆ; ನಾಲ್ಕನೆಯದು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQde2asAAT5Wc?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಇದೇ ವೇಳೆ ಭಾರತದ ನಿಲುವು ಬದಲಾಗಿಲ್ಲ:"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaEu2sbEAAXFz0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಈ ವಿವಾದದ ಬಗ್ಗೆ ನಾವು ತೀರ್ಪು"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "section": "VNN Special",
+   "stat": "150 ಕೋಟಿ",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಕೆನಡಾಕ್ಕೆ ಭಾರತ ಏಕೆ ಬೇಕು?",
+   "headline_spoken": "ಕೆನಡಾಕ್ಕೆ ಭಾರತ ಏಕೆ ಬೇಕು?",
+   "tag": "ವಿಶ್ಲೇಷಣೆ",
+   "place": "ಒಟ್ಟಾವ",
+   "stat_label": "ಕೆನಡಾದ ವ್ಯಾಪಾರ ಜಾಲಕ್ಕೆ ಸೇರುವ ಜನ",
+   "facts": [
+    "ಸುಮಾರು ನೂರೈವತ್ತು ಕೋಟಿ ಜನ",
+    "ಏಳನೇ ದೊಡ್ಡ ಪಾಲುದಾರ",
+    "ಒಂದೇ ದೇಶದ ಮೇಲೆ ಅವಲಂಬನೆ"
+   ],
+   "highlights": [
+    "ಸುಮಾರು ನೂರೈವತ್ತು ಕೋಟಿ ಜನ",
+    "ಏಳನೇ ದೊಡ್ಡ ಪಾಲುದಾರ",
+    "ಒಂದೇ ದೇಶದ ಮೇಲೆ ಅವಲಂಬನೆ"
+   ],
+   "body": "ಈಗ ಒಂದು ಮುಖ್ಯ ಪ್ರಶ್ನೆ: ಕೆನಡಾ ಈ ಒಪ್ಪಂದವನ್ನು ಏಕೆ ಬಯಸಿತು? ಅದರ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಹೇಳಿಕೆಯ ಪ್ರಕಾರ, ಈ ಒಪ್ಪಂದ ಕೆನಡಾದ ವ್ಯಾಪಾರ ಜಾಲಕ್ಕೆ ಸುಮಾರು ನೂರೈವತ್ತು ಕೋಟಿ ಜನರನ್ನು ಸೇರಿಸುತ್ತದೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರಲ್ಲಿ ಭಾರತ ಕೆನಡಾದ ಏಳನೇ ಅತಿದೊಡ್ಡ ಸರಕು ಮತ್ತು ಸೇವಾ ವ್ಯಾಪಾರ ಪಾಲುದಾರನಾಗಿತ್ತು. ಅಮೆರಿಕದ ಸುಂಕಗಳಿಂದ ಕೆನಡಾಕ್ಕೆ ಹೊಡೆತ ಬಿದ್ದಿದೆ; ಹಾಗಾಗಿ ಇದು ಒಂದೇ ದೇಶದ ಮೇಲಿನ ಅವಲಂಬನೆ ಕಡಿಮೆ ಮಾಡುವ ಹೆಜ್ಜೆ ಎಂದು ವಿಶ್ಲೇಷಕರು ಓದುತ್ತಾರೆ. ಕೆನಡಾ ತನ್ನ ಬೇಳೆಕಾಳು, ಪೊಟ್ಯಾಶ್, ಕಾಗದ, ಖನಿಜ ಮತ್ತು ಈಗ ಯುರೇನಿಯಂಗೆ ಹೊಸ ಖರೀದಿದಾರರನ್ನು ಹುಡುಕುತ್ತಿದೆ. ಇನ್ನೊಂದು ಲೆಕ್ಕ: ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳ ಶುಲ್ಕ ಮತ್ತು ಖರ್ಚೇ ಕೆನಡಾದ ಅತಿದೊಡ್ಡ ಸೇವಾ ಮಾರಾಟ, ಸುಮಾರು ಹದಿನೈದು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್. ಭಾರತದಲ್ಲಿ ನೂರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚು ಹೂಡಿರುವ ತನ್ನ ಪಿಂಚಣಿ ನಿಧಿಗಳು ಮತ್ತು ಹೂಡಿಕೆದಾರರ ಹಿತವನ್ನೂ ಕೆನಡಾ ನೋಡುತ್ತದೆ. ಸೆಪಾ ಮಾತುಕತೆ ಅಧಿಕೃತವಾಗಿ ಆರಂಭವಾದದ್ದು ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಮಾರ್ಚ್ ಎರಡರಂದು, ಮುಗಿದದ್ದು ಡಿಸೆಂಬರ್ ಹನ್ನೆರಡರಂದು. ಹೀಗೆ ಕೆನಡಾಕ್ಕೆ ಇದು ಭಾವನೆಯ ವಿಷಯಕ್ಕಿಂತ ಲೆಕ್ಕದ ವಿಷಯ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCZgZeRaMAAtv7e?format=jpg&name=large",
+     "credit": "ಮೈಗವ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಈಗ ಒಂದು ಮುಖ್ಯ ಪ್ರಶ್ನೆ: ಕೆನಡಾ"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/2028724869647794176/vid/avc1/1080x1920/7AlmzmAYGYka_Ztk.mp4",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರಲ್ಲಿ ಭಾರತ ಕೆನಡಾದ",
+     "start": 8
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWoAALCot?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಕೆನಡಾ ತನ್ನ ಬೇಳೆಕಾಳು, ಪೊಟ್ಯಾಶ್, ಕಾಗದ,"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWUAAl7rm?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಭಾರತದಲ್ಲಿ ನೂರು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್‌ಗಿಂತ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaEvoKbUAAuaQ3?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಹೀಗೆ ಕೆನಡಾಕ್ಕೆ ಇದು ಭಾವನೆಯ ವಿಷಯಕ್ಕಿಂತ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಅದರ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಹೇಳಿಕೆಯ ಪ್ರಕಾರ,",
+     "title": "ಕೆನಡಾದ ವ್ಯಾಪಾರ ಜಾಲಕ್ಕೆ ಸೇರುವ ಜನ",
+     "items": [
+      [
+       "150 ಕೋಟಿ",
+       "ಸುಮಾರು 1.5 ಶತಕೋಟಿ • ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "4",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಭಾರತದ ಲೆಕ್ಕ ಏನು?",
+   "headline_spoken": "ಭಾರತದ ಲೆಕ್ಕ ಏನು?",
+   "tag": "ವಿಶ್ಲೇಷಣೆ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಭಾರತಕ್ಕೆ ಲಾಭದ ಕ್ಷೇತ್ರಗಳು",
+   "facts": [
+    "ಹೆಚ್ಚು ಉದ್ಯೋಗದ ಕ್ಷೇತ್ರಗಳು",
+    "ಇಂಧನ ಮತ್ತು ಖನಿಜ",
+    "ರೈತರ ರಕ್ಷಣೆ"
+   ],
+   "highlights": [
+    "ಹೆಚ್ಚು ಉದ್ಯೋಗದ ಕ್ಷೇತ್ರಗಳು",
+    "ಇಂಧನ ಮತ್ತು ಖನಿಜ",
+    "ರೈತರ ರಕ್ಷಣೆ"
+   ],
+   "body": "ಭಾರತದ ಕಡೆಯಿಂದ ನೋಡಿದರೆ ಲೆಕ್ಕ ನಾಲ್ಕು ಭಾಗಗಳದು. ಒಂದು: ಜವಳಿ, ಚರ್ಮ, ಪಾದರಕ್ಷೆ, ರತ್ನ ಮತ್ತು ಆಭರಣದಂತಹ ಹೆಚ್ಚು ಉದ್ಯೋಗ ನೀಡುವ ಕ್ಷೇತ್ರಗಳಿಗೆ ಕೆನಡಾದ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಉತ್ತಮ ಪ್ರವೇಶ. ಎರಡು: ಅಣು ಇಂಧನಕ್ಕೆ ಯುರೇನಿಯಂ ಮತ್ತು ಶುದ್ಧ ಇಂಧನಕ್ಕೆ ಬೇಕಾದ ಖನಿಜಗಳ ಸ್ಥಿರ ಪೂರೈಕೆ. ಮೂರು: ಭಾರತೀಯ ವಿದ್ಯಾರ್ಥಿಗಳು, ನುರಿತ ಕೆಲಸಗಾರರು ಮತ್ತು ಸೇವಾ ಕಂಪನಿಗಳಿಗೆ ವಲಸೆ ಹಾಗೂ ಸಂಚಾರದ ಚೌಕಟ್ಟು. ನಾಲ್ಕು: ಹಲವು ದೇಶಗಳೊಂದಿಗೆ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ ಮಾಡಿಕೊಳ್ಳುವ ಭಾರತದ ಹಾದಿಯಲ್ಲಿ ಇದು ಇನ್ನೊಂದು ಹೆಜ್ಜೆ. ಈ ಗುರಿ ಸಾಧಿಸಿದರೆ, ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ ವೇಳೆಗೆ ಎರಡು ಬದಿಯ ವ್ಯಾಪಾರ ನಾಲ್ಕು ಪಾಯಿಂಟ್ ಆರು ಐದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ತಲುಪುತ್ತದೆ, ಅಂದರೆ ಇಂದಿನ ಮಟ್ಟದ ಇಮ್ಮಡಿಗಿಂತ ಹೆಚ್ಚು. ಇದರ ಬದಲಿಗೆ ಭಾರತ ತನ್ನ ಕೃಷಿ ಮತ್ತು ಹೈನುಗಾರಿಕೆಯನ್ನು ಸೂಕ್ಷ್ಮ ವಲಯವಾಗಿ ರಕ್ಷಿಸಿದೆ; ಕೆನಡಾ ತನ್ನ ಸರಬರಾಜು ನಿರ್ವಹಣೆ ವ್ಯವಸ್ಥೆಯನ್ನು ಉಳಿಸಿಕೊಂಡಿದೆ. ಒಂದು ಟಿಪ್ಪಣಿ: ಯಾವ ಉತ್ಪನ್ನಕ್ಕೆ ಎಷ್ಟು ಸುಂಕ ಕಡಿಮೆ ಎಂಬ ಪೂರ್ಣ ಪಟ್ಟಿ, ಒಪ್ಪಂದದ ಪಠ್ಯ ಪ್ರಕಟವಾದಾಗ ಮಾತ್ರ ಸಿಗುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCZ1m9HaAAA5ctM?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಭಾರತದ ಕಡೆಯಿಂದ ನೋಡಿದರೆ ಲೆಕ್ಕ ನಾಲ್ಕು"
+    },
+    {
+     "image": "https://video.twimg.com/amplify_video/1935128557455380480/vid/avc1/640x360/NXFB4ImsUxir9KAI.mp4",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "line": "ಎರಡು: ಅಣು ಇಂಧನಕ್ಕೆ ಯುರೇನಿಯಂ ಮತ್ತು",
+     "start": 15
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK9yqHzWwAAbCDI?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ನಾಲ್ಕು: ಹಲವು ದೇಶಗಳೊಂದಿಗೆ ವ್ಯಾಪಾರ ಒಪ್ಪಂದ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_sdMa8AAYSVp?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಇದರ ಬದಲಿಗೆ ಭಾರತ ತನ್ನ ಕೃಷಿ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಭಾರತದ ಕಡೆಯಿಂದ ನೋಡಿದರೆ ಲೆಕ್ಕ ನಾಲ್ಕು",
+     "title": "ಎರಡು ಸಾವಿರದ ಮೂವತ್ತರ ವ್ಯಾಪಾರ ಗುರಿ",
+     "items": [
+      [
+       "4.65 ಲಕ್ಷ ಕೋಟಿ ₹",
+       "ಕೆ$70 ಶತಕೋಟಿ • ಜಂಟಿ ಹೇಳಿಕೆ",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "4",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಕರ್ನಾಟಕಕ್ಕೆ ಮತ್ತು ನಿಮಗೆ ಏನು?",
+   "headline_spoken": "ಕರ್ನಾಟಕಕ್ಕೆ ಮತ್ತು ನಿಮಗೆ ಏನು?",
+   "tag": "ಕರ್ನಾಟಕ",
+   "place": "ಬೆಂಗಳೂರು",
+   "stat_label": "ಕರ್ನಾಟಕದ ಮೇಲಿನ ಪರಿಣಾಮ ನೋಡುವ ಕ್ಷೇತ್ರಗಳು",
+   "facts": [
+    "ಐಟಿ ಮತ್ತು ಸೇವೆಗಳು",
+    "ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "ಬೇಳೆ ಮತ್ತು ಜವಳಿ"
+   ],
+   "highlights": [
+    "ಐಟಿ ಮತ್ತು ಸೇವೆಗಳು",
+    "ವಿದ್ಯಾರ್ಥಿಗಳು",
+    "ಬೇಳೆ ಮತ್ತು ಜವಳಿ"
+   ],
+   "body": "ಈಗ ಹೆಚ್ಚು ಜನ ಕೇಳುವ ಪ್ರಶ್ನೆ: ಇದರಿಂದ ಕರ್ನಾಟಕಕ್ಕೆ ಏನು? ಮೊದಲನೆಯದು ಸೇವೆಗಳು: ಒಪ್ಪಂದದಲ್ಲಿ ಸೇವಾ ವ್ಯಾಪಾರ, ಕೆಲಸಗಾರರ ತಾತ್ಕಾಲಿಕ ಸಂಚಾರ ಮತ್ತು ಡಿಜಿಟಲ್ ವ್ಯಾಪಾರದ ಅಧ್ಯಾಯಗಳಿವೆ. ಬೆಂಗಳೂರಿನ ಐಟಿ ಮತ್ತು ಸೇವಾ ಕಂಪನಿಗಳು ಆ ಅಧ್ಯಾಯಗಳ ಅಂತಿಮ ಪಠ್ಯವನ್ನು ಹತ್ತಿರದಿಂದ ನೋಡುವುದು ಸಹಜ. ಎರಡನೆಯದು ವಿದ್ಯಾರ್ಥಿಗಳು: ಕನ್ನಡ ಕುಟುಂಬಗಳ ಮಕ್ಕಳೂ ಕೆನಡಾದ ಕಾಲೇಜುಗಳಲ್ಲಿ ಓದುತ್ತಿದ್ದಾರೆ, ವೀಸಾ ಸುದ್ದಿ ಅವರಿಗೆ ನೇರವಾಗಿ ಸಂಬಂಧಿಸಿದ್ದು. ಮೂರನೆಯದು ಬೇಳೆ ಮತ್ತು ರೈತರು: ಕೆನಡಾದ ಬೇಳೆಕಾಳು ರಫ್ತಿನಲ್ಲಿ ಮಸೂರ ಮತ್ತು ಒಣ ಬಟಾಣಿ ಪ್ರಮುಖ, ತೊಗರಿ ಅಲ್ಲ. ಆದರೂ ಕಲಬುರಗಿಯ ತೊಗರಿ ಬೆಳೆಗಾರರು ಬೇಳೆಕಾಳುಗಳ ಬೆಲೆಯ ದಿಕ್ಕನ್ನು ಗಮನಿಸುತ್ತಾರೆ, ಏಕೆಂದರೆ ಬೇಳೆಗಳ ಬೆಲೆಗಳು ಒಂದಕ್ಕೊಂದು ಸಂಬಂಧಿತ. ಭಾರತ ಎಷ್ಟು ಪ್ರಮಾಣದ ಮಸೂರಕ್ಕೆ ಸುಂಕ ರಹಿತ ಪ್ರವೇಶ ನೀಡುತ್ತದೆ ಎಂಬುದು ಸ್ಪಷ್ಟವಿಲ್ಲ ಎಂದು ಒಬ್ಬ ಆರ್ಥಿಕ ತಜ್ಞರು ಹೇಳಿದ್ದಾರೆ. ನಾಲ್ಕನೆಯದು ಸಿದ್ಧ ಉಡುಪು ಮತ್ತು ಜವಳಿ: ಕರ್ನಾಟಕದ ಘಟಕಗಳು ಕೆನಡಾದ ಹೊಸ ಅವಕಾಶವನ್ನು ಅಳೆಯಲಿವೆ. ಕರ್ನಾಟಕದ ಬಗ್ಗೆ ಜಂಟಿ ಹೇಳಿಕೆಯಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಉಲ್ಲೇಖವಿಲ್ಲ; ಈ ಪರಿಣಾಮಗಳು ವಿಎನ್‌ಎನ್ ವಿಶ್ಲೇಷಣೆ. ಇವೆಲ್ಲ ಒಪ್ಪಂದದ ಪಠ್ಯ ನೋಡಿದ ನಂತರವೇ ಖಚಿತವಾಗುವ ಸಂಗತಿಗಳು.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWUAAl7rm?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಈಗ ಹೆಚ್ಚು ಜನ ಕೇಳುವ ಪ್ರಶ್ನೆ:"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaEvoKbUAAuaQ3?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಬೆಂಗಳೂರಿನ ಐಟಿ ಮತ್ತು ಸೇವಾ ಕಂಪನಿಗಳು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZ1m9HaAAA5ctM?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಮೂರನೆಯದು ಬೇಳೆ ಮತ್ತು ರೈತರು: ಕೆನಡಾದ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK80MQ0aEAALuIA?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಭಾರತ ಎಷ್ಟು ಪ್ರಮಾಣದ ಮಸೂರಕ್ಕೆ ಸುಂಕ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK9yqHzWwAAbCDI?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಕರ್ನಾಟಕದ ಬಗ್ಗೆ ಜಂಟಿ ಹೇಳಿಕೆಯಲ್ಲಿ ಪ್ರತ್ಯೇಕ"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "section": "VNN Special",
+   "stat": "2",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಎರಡೂ ಕಡೆಯ ವಾದ ಒಟ್ಟಿಗೆ",
+   "headline_spoken": "ಎರಡೂ ಕಡೆಯ ವಾದ ಒಟ್ಟಿಗೆ.",
+   "tag": "ಸಮತೋಲನ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ವಾದದ ಎರಡು ಕಡೆ",
+   "facts": [
+    "ಸರ್ಕಾರಗಳ ವಾದ",
+    "ಟೀಕಾಕಾರರ ವಾದ",
+    "ಪಠ್ಯಕ್ಕಾಗಿ ಕಾಯಬೇಕು"
+   ],
+   "highlights": [
+    "ಸರ್ಕಾರಗಳ ವಾದ",
+    "ಟೀಕಾಕಾರರ ವಾದ",
+    "ಪಠ್ಯಕ್ಕಾಗಿ ಕಾಯಬೇಕು"
+   ],
+   "body": "ಈಗ ಎರಡೂ ಕಡೆಯ ವಾದಗಳನ್ನು ಒಟ್ಟಿಗೆ ನೋಡೋಣ. ಸರ್ಕಾರಗಳ ವಾದ: ವ್ಯಾಪಾರ ಇಮ್ಮಡಿಗಿಂತ ಹೆಚ್ಚಾಗುತ್ತದೆ, ಉದ್ಯೋಗ ಸೃಷ್ಟಿಯಾಗುತ್ತದೆ, ಭದ್ರತಾ ಸಹಕಾರ ಗಟ್ಟಿಯಾಗುತ್ತದೆ. ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ, ಇಪ್ಪತ್ತೇಳಕ್ಕೂ ಹೆಚ್ಚು ವಾಣಿಜ್ಯ ಒಪ್ಪಂದಗಳು ಹತ್ತು ಶತಕೋಟಿ ಡಾಲರ್‌ವರೆಗೆ ಮೌಲ್ಯದವು ಎನ್ನುತ್ತದೆ. ಆರ್ಥಿಕ ತಜ್ಞರ ಒಂದು ಟೀಕೆ: ಮಸೂರದ ಸುಂಕ ರಹಿತ ಪ್ರಮಾಣ ಸ್ಪಷ್ಟವಿಲ್ಲ, ಭಾರತೀಯ ರೈತ ಸಂಘಟನೆಗಳು ಆಕ್ಷೇಪಿಸುವ ಸಾಧ್ಯತೆ ಇದೆ. ಇನ್ನೊಂದು ಟೀಕೆ ಕೆನಡಾದ ಕೆಲವು ಸಿಖ್ ಗುಂಪುಗಳದು: ವ್ಯಾಪಾರವನ್ನು ತಮ್ಮ ಆತಂಕಗಳ ಮುಂದೆ ಇಡಲಾಗಿದೆ ಎಂದು ಅವರು ಹೇಳುತ್ತಾರೆ. ಭಾರತದ ನಿಲುವು: ಉಗ್ರವಾದ ಮತ್ತು ಹಿಂಸೆಯ ಬಗ್ಗೆ ಅದರ ಕಾಳಜಿ ಬದಲಾಗಿಲ್ಲ. ಅಂಕಿಗಳನ್ನು ಗಮನಿಸಿ: ಭಾರತ ವ್ಯಾಪಾರ ಗುರಿಯನ್ನು ಅಮೆರಿಕನ್ ಡಾಲರ್‌ನಲ್ಲಿ, ಕೆನಡಾ ತನ್ನ ಡಾಲರ್‌ನಲ್ಲಿ ಹೇಳುತ್ತದೆ, ಅದಕ್ಕೇ ಐವತ್ತು ಮತ್ತು ಎಪ್ಪತ್ತು ಎಂಬ ಎರಡು ಅಂಕಿಗಳು ಕಾಣುತ್ತವೆ. ಸರಳ ಸತ್ಯ: ಇದು ಅವಕಾಶವೂ ಹೌದು, ಎಚ್ಚರಿಕೆಯೂ ಹೌದು; ಪಠ್ಯ ಪ್ರಕಟವಾದ ಮೇಲೆ ಲೆಕ್ಕ ಹಾಕಬೇಕು.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCaEu2sbEAAXFz0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಈಗ ಎರಡೂ ಕಡೆಯ ವಾದಗಳನ್ನು ಒಟ್ಟಿಗೆ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCafszOWwAAxpRO?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯ, ಇಪ್ಪತ್ತೇಳಕ್ಕೂ ಹೆಚ್ಚು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQdetbkAAPkXT?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಇನ್ನೊಂದು ಟೀಕೆ ಕೆನಡಾದ ಕೆಲವು ಸಿಖ್"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-oWkAEzRG4?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಅಂಕಿಗಳನ್ನು ಗಮನಿಸಿ: ಭಾರತ ವ್ಯಾಪಾರ ಗುರಿಯನ್ನು"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "section": "VNN Special",
+   "stat": "3",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಮೂರು ತಪ್ಪು ತಿಳುವಳಿಕೆಗಳು",
+   "headline_spoken": "ಮೂರು ತಪ್ಪು ತಿಳುವಳಿಕೆಗಳನ್ನು ಪರಿಶೀಲಿಸೋಣ.",
+   "tag": "ಸತ್ಯ ಪರಿಶೀಲನೆ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಪರಿಶೀಲಿಸಿದ ಮಾತುಗಳು",
+   "facts": [
+    "ಒಪ್ಪಂದ ಜಾರಿಗೆ ಬಂದಿಲ್ಲ",
+    "ಕೃಷಿ ಮತ್ತು ಹೈನು ರಕ್ಷಿತ",
+    "ವೀಸಾ ಕೆನಡಾದ ಸ್ವಂತ ನೀತಿ"
+   ],
+   "highlights": [
+    "ಒಪ್ಪಂದ ಜಾರಿಗೆ ಬಂದಿಲ್ಲ",
+    "ಕೃಷಿ ಮತ್ತು ಹೈನು ರಕ್ಷಿತ",
+    "ವೀಸಾ ಕೆನಡಾದ ಸ್ವಂತ ನೀತಿ"
+   ],
+   "body": "ಈ ಒಪ್ಪಂದದ ಬಗ್ಗೆ ಹರಿದಾಡಬಹುದಾದ ಮೂರು ಮಾತುಗಳನ್ನು ಪರಿಶೀಲಿಸೋಣ. ಮೊದಲ ಮಾತು: ಒಪ್ಪಂದ ಈಗಲೇ ಜಾರಿಗೆ ಬಂದಿದೆ. ಸತ್ಯ: ಮಾತುಕತೆ ಮುಗಿದಿದೆ ಅಷ್ಟೇ; ಸಹಿ ಹಾಕುವ ಗುರಿ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳು. ಎರಡನೇ ಮಾತು: ಕೆನಡಾದ ಕೃಷಿ ಮತ್ತು ಹೈನು ಉತ್ಪನ್ನಗಳು ಭಾರತಕ್ಕೆ ಮುಕ್ತವಾಗಿ ಬರುತ್ತವೆ. ಸತ್ಯ: ಜಂಟಿ ಹೇಳಿಕೆಯ ಪ್ರಕಾರ ಭಾರತ ಕೃಷಿ ಮತ್ತು ಹೈನುಗಾರಿಕೆಯನ್ನು ಸೂಕ್ಷ್ಮ ವಲಯವಾಗಿ ರಕ್ಷಿಸಿದೆ. ಮೂರನೇ ಮಾತು: ಈ ಒಪ್ಪಂದದಿಂದ ಕೆನಡಾ ವೀಸಾ ತಕ್ಷಣ ಸಿಗುತ್ತದೆ. ಸತ್ಯ: ವೀಸಾ ಮತ್ತು ಅಧ್ಯಯನ ಪರವಾನಗಿ ನಿಯಮಗಳು ಕೆನಡಾದ ಸ್ವಂತ ನೀತಿ; ಒಪ್ಪಂದ ಮತ್ತು ಚಲನಶೀಲತೆ ಪಾಲುದಾರಿಕೆ ಚೌಕಟ್ಟು ಮಾತ್ರ ನೀಡುತ್ತವೆ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCZgZeRaMAAtv7e?format=jpg&name=large",
+     "credit": "ಮೈಗವ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಈ ಒಪ್ಪಂದದ ಬಗ್ಗೆ ಹರಿದಾಡಬಹುದಾದ ಮೂರು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWoAALCot?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಸತ್ಯ: ಮಾತುಕತೆ ಮುಗಿದಿದೆ ಅಷ್ಟೇ; ಸಹಿ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaKG-rWUAAl7rm?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಸತ್ಯ: ಜಂಟಿ ಹೇಳಿಕೆಯ ಪ್ರಕಾರ ಭಾರತ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCaEvoKbUAAuaQ3?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಸತ್ಯ: ವೀಸಾ ಮತ್ತು ಅಧ್ಯಯನ ಪರವಾನಗಿ"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "section": "VNN Special",
+   "stat": "5",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಮುಂದೆ ಏನನ್ನು ಗಮನಿಸಬೇಕು",
+   "headline_spoken": "ಮುಂದೆ ಏನನ್ನು ಗಮನಿಸಬೇಕು?",
+   "tag": "ಮುಂದೇನು",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಗಮನಿಸಬೇಕಾದ ಅಂಶಗಳು",
+   "facts": [
+    "ಸಹಿ 2027ರಲ್ಲಿ",
+    "ಸಂಸ್ಕೃತಿ ವರ್ಷ 2027",
+    "ಯುರೇನಿಯಂ ಪೂರೈಕೆ ಆರಂಭ"
+   ],
+   "highlights": [
+    "ಸಹಿ 2027ರಲ್ಲಿ",
+    "ಸಂಸ್ಕೃತಿ ವರ್ಷ 2027",
+    "ಯುರೇನಿಯಂ ಪೂರೈಕೆ ಆರಂಭ"
+   ],
+   "body": "ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಐದು ಸಂಗತಿಗಳನ್ನು ಗಮನಿಸಿ. ಒಂದು: ಒಪ್ಪಂದದ ಪಠ್ಯ, ಮತ್ತು ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಸಹಿ. ಎರಡು: ಅದೇ ವರ್ಷ ಕೆನಡಾ-ಭಾರತ ಸಂಸ್ಕೃತಿ ವರ್ಷ; ರಾಜತಾಂತ್ರಿಕ ಸಂಬಂಧಕ್ಕೆ ಎಂಬತ್ತು ವರ್ಷ ತುಂಬುವ ಹಂತ. ಮೂರು: ಅದೇ ವರ್ಷ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಮತ್ತು ಸಂಗ್ರಹ ಶೃಂಗ, ಮತ್ತು ಮೇ ತಿಂಗಳಲ್ಲಿ ರೈಸಿನಾ ಕೆನಡಾ ಸಂವಾದ. ನಾಲ್ಕು: ಕ್ಯಾಮೆಕೊ ಯುರೇನಿಯಂ ಪೂರೈಕೆ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಿಂದ ಆರಂಭ. ಐದು: ವರದಿಗಳ ಪ್ರಕಾರ ಇಬ್ಬರು ನಾಯಕರ ವಾರ್ಷಿಕ ಶೃಂಗ, ಒಂದೊಂದು ವರ್ಷ ಒಂದೊಂದು ದೇಶದಲ್ಲಿ. ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ವಿಳಂಬವಾದರೆ ಅಥವಾ ಬದಲಾದರೆ ನಾವು ಈ ವಿಶೇಷವನ್ನು ನವೀಕರಿಸುತ್ತೇವೆ.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HCZ1m9HaAAA5ctM?format=jpg&name=large",
+     "credit": "ಮಾರ್ಕ್ ಕಾರ್ನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಐದು ಸಂಗತಿಗಳನ್ನು ಗಮನಿಸಿ."
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK80MQ0aEAALuIA?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಎರಡು: ಅದೇ ವರ್ಷ ಕೆನಡಾ-ಭಾರತ ಸಂಸ್ಕೃತಿ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HK9yqHzWwAAbCDI?format=jpg&name=large",
+     "credit": "ಕೆನಡಾ ಪ್ರಧಾನಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ನಾಲ್ಕು: ಕ್ಯಾಮೆಕೊ ಯುರೇನಿಯಂ ಪೂರೈಕೆ ಎರಡು"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_sdMa8AAYSVp?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ವಿಳಂಬವಾದರೆ ಅಥವಾ ಬದಲಾದರೆ"
+    }
+   ],
+   "strips": []
+  },
+  {
+   "section": "VNN Special",
+   "stat": "5",
+   "sources_checked": "ಕೆನಡಾ ಗ್ಲೋಬಲ್ ಅಫೇರ್ಸ್ ಮತ್ತು ಭಾರತದ ವಾಣಿಜ್ಯ ಸಚಿವಾಲಯದ ಜಂಟಿ ಹೇಳಿಕೆ (12 ಡಿಸೆಂಬರ್ 2026); ಕೆನಡಾ ಪ್ರಧಾನಿ ಕಾರ್ಯಾಲಯದ ಪ್ರಕಟಣೆ (12 ಡಿಸೆಂಬರ್ 2026); ಭಾರತದ ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯದ ಮಾಹಿತಿ; ಕೆಲವು ಲೆಕ್ಕಗಳು ವಿಎನ್‌ಎನ್ ಸ್ವಂತ ಲೆಕ್ಕ, ಅದನ್ನು ಹೇಳಲಾಗಿದೆ.",
+   "headline": "ಐದು ಅಂಶಗಳ ಸಾರಾಂಶ",
+   "headline_spoken": "ಕೊನೆಯಲ್ಲಿ ಐದು ಅಂಶಗಳ ಸಾರಾಂಶ.",
+   "tag": "ಸಾರಾಂಶ",
+   "place": "ನವದೆಹಲಿ",
+   "stat_label": "ಅಂಶಗಳು",
+   "facts": [
+    "ಬಿರುಕು ಮತ್ತು ಮರುಹೊಂದಾಣಿಕೆ",
+    "ಸೆಪಾ ಮಾತುಕತೆ ಮುಗಿಯಿತು",
+    "ಸಹಿ ಇನ್ನೂ ಆಗಿಲ್ಲ"
+   ],
+   "highlights": [
+    "ಬಿರುಕು ಮತ್ತು ಮರುಹೊಂದಾಣಿಕೆ",
+    "ಸೆಪಾ ಮಾತುಕತೆ ಮುಗಿಯಿತು",
+    "ಸಹಿ ಇನ್ನೂ ಆಗಿಲ್ಲ"
+   ],
+   "body": "ಕೊನೆಯಲ್ಲಿ ಐದು ಅಂಶಗಳ ಸಾರಾಂಶ. ಒಂದು: ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರ ಆರೋಪ ಮತ್ತು ರಾಜತಾಂತ್ರಿಕರ ವಾಪಸಾತಿಗಳಿಂದ ಸಂಬಂಧ ಹಿಮಯುಗ ತಲುಪಿತ್ತು. ಎರಡು: ಇಪ್ಪತ್ತೈದರ ಫೋನ್ ಕರೆ, ಹೈಕಮಿಷನರ್‌ಗಳ ಮರುನೇಮಕ ಮತ್ತು ಯುರೇನಿಯಂ ಒಪ್ಪಂದ ಸಂಬಂಧವನ್ನು ಮರುಕಟ್ಟಿದವು. ಮೂರು: ಡಿಸೆಂಬರ್ ಹನ್ನೆರಡರಂದು ಒಟ್ಟಾವದಲ್ಲಿ ಸೆಪಾ ಮಾತುಕತೆ ಮುಗಿಯಿತು; ಶೇಕಡಾ ತೊಂಬತ್ತೈದಕ್ಕೂ ಹೆಚ್ಚು ವ್ಯಾಪಾರ, ಎಪ್ಪತ್ತು ಶತಕೋಟಿ ಕೆನಡಾ ಡಾಲರ್ ಗುರಿ. ನಾಲ್ಕು: ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ, ರಕ್ಷಣಾ ವ್ಯವಸ್ಥೆ ಮತ್ತು ವಲಸೆ ಪಾಲುದಾರಿಕೆ ಒಪ್ಪಂದದ ಜೊತೆಗೇ ಬಂದವು. ಐದು: ಸಹಿ ಇನ್ನೂ ಆಗಿಲ್ಲ; ಆರೋಪಗಳ ಪ್ರಶ್ನೆ, ರೈತರ ಆತಂಕ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳ ವೀಸಾ ಇನ್ನೂ ತೆರೆದ ವಿಷಯಗಳು.",
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HUmGjPnW8AAtwiw?format=jpg&name=large",
+     "credit": "ಅನಿತಾ ಆನಂದ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ಕೊನೆಯಲ್ಲಿ ಐದು ಅಂಶಗಳ ಸಾರಾಂಶ."
+    },
+    {
+     "image": "https://pbs.twimg.com/media/G6W_tXyaAAAJsS0?format=jpg&name=large",
+     "credit": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಎರಡು: ಇಪ್ಪತ್ತೈದರ ಫೋನ್ ಕರೆ, ಹೈಕಮಿಷನರ್‌ಗಳ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HCZQde2asAAT5Wc?format=jpg&name=large",
+     "credit": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ನರೇಂದ್ರ ಮೋದಿ",
+     "line": "ನಾಲ್ಕು: ಭದ್ರತಾ ಕಾರ್ಯಪಡೆ, ರಕ್ಷಣಾ ವ್ಯವಸ್ಥೆ"
+    }
+   ],
+   "strips": []
+  }
+ ],
+ "date_kn": ""
+}
