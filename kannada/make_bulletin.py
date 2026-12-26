@@ -1787,7 +1787,10 @@ def main(cfg_path, out_mp4):
     ff.stdin.close(); ff.wait()
     if os.environ.get("VN_COLD_OPEN") != "1": add_opener(out_mp4, work)   # Specials open cold: no presenter greeting
     elif os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_OPEN", "1") == "1":
-        add_special_open(out_mp4, work, cfg)   # Vijay, 9 Dec 2026: "the special segments start abruptly – a launch/opening for the story first"
+        if (cfg.get("feature") or {}).get("intro_video") and os.path.exists(os.path.join(HERE, cfg["feature"]["intro_video"])):
+            add_video_open(out_mp4, work, os.path.join(HERE, cfg["feature"]["intro_video"]))   # BENGALURU NEWS (Vijay, 26 Dec 2026): own trailer-style intro
+        else:
+            add_special_open(out_mp4, work, cfg)   # Vijay, 9 Dec 2026: "the special segments start abruptly – a launch/opening for the story first"
     if os.environ.get("VN_FEATURE") == "1":
         try: sh_ = float(open(os.path.join(work, "opener_shift.txt")).read())
         except Exception: sh_ = 0.0
@@ -1837,6 +1840,26 @@ def main(cfg_path, out_mp4):
 
 CREDIT_T = BIGCLOSE_T = None
 OPEN_SECS = 8.0
+def add_video_open(out_mp4, work, src):
+    """Programme intro from a finished 1920x1080 film (BENGALURU NEWS intro, kannada/bengaluru/intro.mp4): re-encoded to the Special's
+    exact format and joined in front without re-encoding the Special. The chapter list is shifted by its length (opener_shift.txt)."""
+    try:
+        enc = os.path.join(work, "video_open.mp4")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-vf", f"fps={FPS},scale={W}:{H},setsar=1,format=yuv420p",
+                        "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
+                        "-b:v", "4500k", "-maxrate", "4500k", "-bufsize", "9000k", "-r", str(FPS),
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-movflags", "+faststart", enc], check=True)
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", enc], capture_output=True, text=True).stdout.strip())
+        lst = os.path.join(work, "video_open_concat.txt"); joined = out_mp4 + ".join.mp4"
+        open(lst, "w").write(f"file '{os.path.abspath(enc)}'\nfile '{os.path.abspath(out_mp4)}'\n")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", joined], check=True)
+        os.replace(joined, out_mp4)
+        open(os.path.join(work, "opener_shift.txt"), "w").write(str(round(dur, 3)))
+        print("video opening added:", round(dur, 2), "s", flush=True)
+    except Exception as e:
+        print("video opening skipped:", e, flush=True)
+
+
 def add_special_open(out_mp4, work, cfg):
     """Programme opening for a Kannada Special (Vijay, 9 Dec 2026: "special segments start abruptly, add a launch / opening of the
     story and then start"): 8 s title card with the channel sting – VNN lockup, red 'ವಿಎನ್‌ಎನ್ ವಿಶೇಷ' band slamming in, the story's title,
