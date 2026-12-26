@@ -413,6 +413,83 @@
    ]
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi",
+   "icon": "pin",
+   "headline": "₹2,000 penalty for taking train linen in new bill",
+   "headline_spoken": "Taking a train blanket home could soon cost two thousand rupees, under a new railway bill.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-railways-amendment-bill-linen-bullet-train",
+   "scope": "common",
+   "sources_checked": "https://www.tribuneindia.com/news/india/govt-to-amend-law-empower-nia-to-probe-rail-sabotage/ ; https://deshgujarat.com/2026/12/26/taking-train-blanket-home-may-cost-rs-2000/ ; Indian Express headline (37-year-old law)",
+   "body": "Taking a train blanket or pillow cover home could soon cost you two thousand rupees. Railway Minister Ashwini Vaishnaw is expected to move the Railways Amendment Bill in Parliament next week, after the Union Cabinet cleared it. It lets the Railway Protection Force collect penalties on the spot: three thousand rupees for damaging seats or throwing stones at trains, and ten thousand rupees for using a kettle or stove on board. Cases of track sabotage could go straight to the National Investigation Agency, without waiting for the state. The bill also brings bullet trains under the thirty-seven-year-old railway law, with safety checks by the Chief Commissioner of Railway Safety. Until Parliament passes it, the present rules stay in force.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Taking a train blanket or pillow",
+     "card": {
+      "label": "RAILWAYS (AMENDMENT) BILL",
+      "title": "₹2,000 for taking linen home",
+      "sub": "Blanket, towel or pillow cover",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Railway Minister Ashwini Vaishnaw is",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/nhsrcl_bullet_train_vaishnaw_23dec.mp4",
+     "credit": "NHSRCL (X) • File video",
+     "start": 0,
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "It lets the Railway Protection Force",
+     "image": "https://pbs.twimg.com/media/HadapATaEAAl-z_?format=jpg&name=large",
+     "credit": "Ministry of Railways (X)",
+     "textimg": true
+    },
+    {
+     "line": "Cases of track sabotage could",
+     "card": {
+      "label": "RAIL SABOTAGE",
+      "title": "NIA can take over probes",
+      "sub": "No wait for the state",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bill also brings bullet trains",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-26/nhsrcl_bullet_train_progress_15dec.mp4",
+     "credit": "NHSRCL (X) • File video",
+     "start": 0
+    },
+    {
+     "line": "Until Parliament passes it",
+     "card": {
+      "label": "NOT LAW YET",
+      "title": "Present rules stay until Parliament passes it",
+      "sub": "",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "visual_check": "No stock. Line 2: NHSRCL's own video, opens on Railway Minister Ashwini Vaishnaw speaking in the Lok Sabha (0-10 s). Line 3: Ministry of Railways RPF 2026 recap poster, RPF personnel lined up beside a train (text poster). Line 5: NHSRCL portrait progress video of the Mumbai-Ahmedabad bullet train viaduct and stations (first 18 s, no end card). Lines 1, 4, 6: VNN cards. All looked at.",
+   "no_official": "Video searched 26 Dec on X: from:RailMinIndia, from:AshwiniVaishnaw, from:RPF_INDIA since 24 Dec (no post on the bill), from:nhsrcl filter:videos (bullet train videos used)."
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "place": "Dhaka, Bangladesh",
@@ -425,8 +502,8 @@
    "facts": [],
    "topic_id": "2026-12-24-hasina-return-bangladesh",
    "scope": "common",
-   "sources_checked": "https://www.tribuneindia.com/news/world/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league/ (ANI, Dhaka 25 Dec: Awami League statement, morning of 28 Dec via Benapole, supporters to gather at Sharsha, Jashore; government says she will be arrested); https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508 (IANS 25 Dec: 48-hour nationwide lockdown with rallies 26-27 Dec); https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html; ANI (X) 2136676536057245723 (26 Dec, North 24 Parganas)",
-   "body": "Former Bangladesh Prime Minister Sheikh Hasina's party has named the day she plans to go home. The Awami League says she will cross from India into Bangladesh on the morning of the twenty-eighth of December, through the Benapole land port, and has asked supporters to gather in Jashore district. The party has also called a two-day nationwide shutdown with rallies, today and tomorrow. Bangladesh's government has warned that she will be arrested if she enters the country, as a Dhaka court sentenced her to death in her absence last year. Hasina has lived in India since she was forced from power in twenty twenty-four, and her move puts the spotlight on the border crossing at Petrapole in West Bengal.",
+   "sources_checked": "https://www.tribuneindia.com/news/world/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-awami-league/ (ANI, Dhaka 25 Dec: Awami League statement, morning of 28 Dec via Benapole, supporters to gather at Sharsha, Jashore; government says she will be arrested); https://ianslive.in/sheikh-hasina-will-return-to-bangladesh-via-benapole-on-dec-28-awami-league--20261225190508 (IANS 25 Dec: 48-hour nationwide lockdown with rallies 26-27 Dec); https://www.business-standard.com/world-news/awami-league-announces-sheikh-hasina-s-return-to-bangladesh-on-dec-28-126122500631_1.html; ANI (X) 2136676536057245723 (26 Dec, North 24 Parganas); india.com 26 Dec (BGB patrols at Benapole, Dhaka airport security, 135 BGB platoons); Bangladesh fortifies Benapole (wire report via Yahoo, 26 Dec)",
+   "body": "Former Bangladesh Prime Minister Sheikh Hasina's party has named the day she plans to go home. The Awami League says she will cross from India into Bangladesh on the morning of the twenty-eighth of December, through the Benapole land port, and has asked supporters to gather in Jashore district. The party has also called a two-day nationwide shutdown with rallies, today and tomorrow. Bangladesh has tightened security at the Benapole crossing and Dhaka airport, and its government says she will be arrested if she enters, as a Dhaka court sentenced her to death in her absence last year. Hasina has lived in India since she was forced from power in twenty twenty-four, and her move puts the spotlight on the border crossing at Petrapole in West Bengal.",
    "image_query": "",
    "image_queries": [
     "",
@@ -464,11 +541,11 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Bangladesh's government has warned",
+     "line": "Bangladesh has tightened security",
      "card": {
-      "label": "DHAKA'S WARNING",
-      "title": "Arrest on entry",
-      "sub": "Death sentence passed in her absence",
+      "label": "DHAKA ON ALERT",
+      "title": "Benapole and Dhaka airport secured",
+      "sub": "Arrest on entry, says government",
       "facts": []
      },
      "credit": "VNN Graphics"
@@ -636,6 +713,72 @@
    ]
   },
   {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Kyiv, Ukraine",
+   "icon": "globe",
+   "headline": "Russian missiles hit Kyiv as Christmas truce ends",
+   "headline_spoken": "Russian missiles have hit Kyiv, about an hour after the Christmas truce ended.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "topic_id": "2026-12-26-kyiv-hit-after-christmas-truce",
+   "scope": "common",
+   "sources_checked": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor ; https://www.timesofisrael.com/russian-missiles-strike-kyiv-as-christmas-truce-ends/ ; https://time.news/missile-strike-kills-christmas-truce-expires-kyiv/ ; Andrii Sybiha (X) 2136772585425686814",
+   "body": "Russia has struck Kyiv with ballistic missiles, about an hour after the forty-eight-hour Christmas truce ended at midnight. An energy site was hit, leaving several districts of the capital without power, heating or water, and more than ten people were wounded. Ukraine says ten regions came under attack overnight, including Dnipro, Lutsk, Ternopil and Vinnytsia. In Zaporizhzhia, a drone hit an apartment block, and an elderly woman was killed. Ukraine had asked for the pause to be extended, but Moscow refused, saying it hit a power plant that serves military factories. Two more forty-eight-hour pauses, brokered by the United States, are still planned for New Year and Orthodox Christmas.",
+   "image_query": "",
+   "image_queries": [
+    "",
+    ""
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Russia has struck Kyiv with ballistic",
+     "image": "https://pbs.twimg.com/media/HadXVplXwAA7oCf?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "An energy site was hit",
+     "card": {
+      "label": "KYIV",
+      "title": "Power, heating and water cut",
+      "sub": "More than ten people wounded",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ukraine says ten regions came",
+     "image": "https://pbs.twimg.com/media/HadXVpnW8AE91sQ?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "In Zaporizhzhia, a drone hit",
+     "image": "https://pbs.twimg.com/media/HadXVpjXcAAD9iP?format=jpg&name=large",
+     "credit": "Andrii Sybiha (X)"
+    },
+    {
+     "line": "Ukraine had asked for the pause",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/zelensky_truce_address_23dec.mp4",
+     "credit": "Volodymyr Zelenskyy (X) • File video",
+     "start": 0,
+     "shows": [
+      "Volodymyr Zelenskyy"
+     ]
+    },
+    {
+     "line": "Two more forty-eight-hour pauses",
+     "image": "https://pbs.twimg.com/media/HaQteYDWsAAY-1Q?format=jpg&name=large",
+     "credit": "The White House (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "visual_check": "No stock. Line 1: SES Kyiv night photo of crater beside apartment blocks (posted by Ukraine's foreign minister today). Line 2: VNN card. Line 3: SES Ternopil rescuers on a damaged roof. Line 4: Zaporizhzhia apartment block on fire. Line 5: Zelenskyy's own truce video address (file, 23 Dec). Line 6: White House Christmas ceasefire post (file, 24 Dec). All looked at; nothing graphic, no casualties shown.",
+   "no_official": "Video searched 26 Dec on X: from:ZelenskyyUa, from:andrii_sybiha, from:DefenceU, from:MFA_Ukraine, from:KyivCity since 26 Dec - no video of the overnight attack from official accounts (only news and OSINT accounts, not usable); official photos from Andrii Sybiha (X) and file video from Volodymyr Zelenskyy (X) used."
+  },
+  {
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Cuttack",
@@ -713,8 +856,8 @@
    "tag": "SPORTS",
    "place": "Istanbul, Türkiye",
    "icon": "globe",
-   "headline": "Arjun, Pragg, Humpy chase world titles from today",
-   "headline_spoken": "Arjun Erigaisi, Praggnanandhaa and Koneru Humpy chase world rapid and blitz chess titles in Istanbul from today.",
+   "headline": "Arjun, Pragg, Humpy chase world rapid titles in Istanbul",
+   "headline_spoken": "Arjun Erigaisi, Praggnanandhaa and Koneru Humpy are chasing world rapid titles in Istanbul.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -722,7 +865,7 @@
    "topic_id": "2026-12-25-world-rapid-blitz-istanbul-preview",
    "scope": "common",
    "sources_checked": "FIDE 'Istanbul prepares for a spectacular end to the chess year' (fide.com, 14 Dec 2026); Chess.com '2026 World Rapid & Blitz Championships: Carlsen fields' (updated 15 Dec 2026); Gulf Times / FIDE 2025 results for last year's medals; FIDE (X) 2136463382089708017 (opening 26 Dec 13:00, play 14:00 GMT+3)",
-   "body": "India's chess stars are heading for the last big event of the year. The world rapid and blitz championships begin in Istanbul today, with play from half past four in the afternoon, Indian time, and more than one million euros in prize money across four world titles. Arjun Erigaisi is seeded second in both open events, after winning two bronze medals last year, and Praggnanandhaa is fourth in the rapid. Two-time world rapid champion Koneru Humpy leads the Indian challenge in the women's section. World champion Gukesh is not playing, while Magnus Carlsen defends both his open titles.",
+   "body": "India's chess stars are in action at the last big event of the year. The world rapid and blitz championships got under way in Istanbul today, with the first rapid rounds from half past four in the afternoon, Indian time, and more than one million euros in prize money across four world titles. Arjun Erigaisi is seeded second in both open events, after winning two bronze medals last year, and Praggnanandhaa is fourth in the rapid. Two-time world rapid champion Koneru Humpy leads the Indian challenge in the women's section. World champion Gukesh is not playing, while Magnus Carlsen defends both his open titles.",
    "image_query": "",
    "image_queries": [
     "",
@@ -732,7 +875,7 @@
    "visual_check": "1 FIDE official poster for Istanbul 2026 (textimg) - the event itself\n2 FIDE photo (file, Doha 2025): World Blitz podium with Carlsen and Arjun Erigaisi - on the prize/titles line\n3-4 VNN cards for Arjun/Pragg seeding and Humpy\n5 FIDE 2025 World Blitz video (YouTube, file): Carlsen at the board in Doha - on the Carlsen-defends line",
    "shots": [
     {
-     "line": "India's chess stars are heading",
+     "line": "India's chess stars are in action",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/fide_wrb2026_preview.jpg",
      "credit": "FIDE (official website)",
      "textimg": true
