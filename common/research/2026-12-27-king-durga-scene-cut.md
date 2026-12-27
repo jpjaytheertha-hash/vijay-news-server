@@ -1,0 +1,8 @@
+# 2026-12-27-king-durga-scene-cut
+- tag: Cinema/Religion-sensitive (neutral wording) | facts_as_of: 27 Dec 2026 17:30 IST
+- WHAT: Film King (SRK, dir. Siddharth Anand, released 24 Dec 2026): action sequence in a Durga Puja pandal setting (women in red-white saris, trishul, idol behind SRK in trailer shot) drew objections from some groups.
+- TIMELINE: 23 Dec SRK X video of the shot (idol not visible); 24 Dec release, theatrical cut hides idol (powder burst, 'Street Dance Festival' banner) per CBFC cut list (9-second action scene); 25 Dec legal notice by Supreme Court advocate Amita Sachdeva to SRK, Gauri Khan, Anand, Mamta Anand, Red Chillies (remove sequence + promos, public clarification, 7 days); 26 Dec director on X: never meant to hurt sentiments, heard fans, removed sequence; revised CBFC document: whole sequence (about 2:55) plus 7 other portions removed = 8 min 54 s.
+- VIEWS (both sides): VHP spokesperson questioned religious attire/symbols in violent scene; Shiv Sena leader backed protests; Maharashtra minister said sentiments hurt; Maharashtra Congress MLA said anything the board finds objectionable should be removed regardless of religion.
+- SOURCES: 2+ independent reports (ANI/Asianet 26 Dec, T2 26 Dec, Bollywood Hungama, Outlook, Free Press Journal). Not named on air (outlet-credit rule).
+- LIMIT: exact new runtime not given; cut figure is 'as reported' from CBFC revised document.
+- MEDIA: official clip = SRK own X post 17 Dec (https://x.com/iamsrk/status/2133571339231658329, 'Made with AI' label by SRK); first 4.2 s used (before the 'advance bookings' text). The contested scene itself is NOT shown.
