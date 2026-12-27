@@ -17,3 +17,10 @@ Tourist season: travellers from Karnataka to Kashmir/Gulmarg should check adviso
 - None verified this run (no victims). Use IMD / J&K Police official X posts already in 2026-12-27-north-india-wd-snow-then-cold-fog and 2026-12-27-kashmir-snow-rescues-police-army (snow rescue, no victims), or a map card.
 ## Open questions
 - Exact missing count (7 vs 9); Poonch Betaar Nalla 4 Army personnel trapped - outcome unknown.
+
+## UPDATE EN hourly BREAKING watch 27 Dec 12:10 IST (cloud run) - aired as EN BREAKING story 2
+- Badugam village (Tulail, Gurez): second avalanche ~19:25 IST 26 Dec, 6 trapped (4 women, 2 men), 1 rescued alive, SHO Tulail confirmed (theglobalkashmir.com, morningkashmir.com; gadyalkashmir.com: 5 missing, 1 rescued). Outcome of the 5 still unknown - check next run.
+- Gurez Angaikote: DC Indu Kanwal Chib: 3 bodies retrieved (Ashaya Begum 35, Nazeera Banoo 21, Azan Khan 5), girl (5 or 7) missing; 2 Army men incl. a JCO rescued at a Tulail camp (kimskashmir/PTI, siasat). Do not air minors' names.
+- Drass/Minamarg: 2 dead, 63 rescued, NDRF + SDRF sent, rescue paused overnight (freepressjournal.in, newsable.asianetnews.com). LG Ladakh X 2136710298681921685 (text only): on-ground rescue in full swing, helicopter ops near impossible.
+- Ramban: boulder hit Innova taxi at Roam Paddi near Banihal, 4 Odisha tourists killed (tribuneindia.com, kashmirobserver.net).
+- Official media: none found for the avalanches (searched @DrassPolice, @Ladakh_Police, @firefurycorps, @ChinarcorpsIA, @bandiporapolice, @dcbandipora, @SdmGurez, @CM_JnK, @OfficeOfLGJandK). AIR News (@airnewsalerts, @airnewskargil) have Drass videos - media accounts, NOT usable.
