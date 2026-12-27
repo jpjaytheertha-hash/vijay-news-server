@@ -497,10 +497,13 @@ start_stream() {
             # today's cap; if every active Special has already hit 3 today, skip the Special this slot (news only).
             local try=0 cand csn cc chosen="" bnf_="" bnj_ bnw_
             # Vijay, 27 Dec 2026 14:05: BENGALURU NEWS (Special slot 9) "should be aired once in 2-3 hrs": it takes the first Special
-            # opportunity in every 2.5 h window (9000 s) and is exempt from the 3-a-day cap; the other Specials rotate as before.
+            # opportunity in every window and is exempt from the 3-a-day cap; the other Specials rotate as before.
+            # Vijay, 28 Dec 2026 00:10: "run like regular news once after the regular news in a separate segment", every 2 hours:
+            # the Special slot sits right after a news slot (bulletin + promos), so it airs straight after the regular news;
+            # window = VN_BENGALURU_WINDOW seconds (default 7200 = 2 h; was 9000).
             if [ "${VN_BENGALURU_SLOT:-9}" != 0 ]; then
               for bnj_ in "${!FT[@]}"; do case "${FT[$bnj_]}" in feature${VN_BENGALURU_SLOT:-9}_*|feature${VN_BENGALURU_SLOT:-9}.mp4) bnf_="${FT[$bnj_]}"; break;; esac; done
-              bnw_=$(( (now + tot + cyc) / 9000 ))
+              bnw_=$(( (now + tot + cyc) / ${VN_BENGALURU_WINDOW:-7200} ))
               if [ -n "$bnf_" ] && [ "$bnw_" != "${BN_WIN:--1}" ]; then chosen="$bnf_"; BN_WIN=$bnw_; try=$fnum; fi
             fi
             while [ "$try" -lt "$fnum" ]; do
