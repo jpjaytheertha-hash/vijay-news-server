@@ -489,7 +489,14 @@ start_stream() {
           if [ "$CH" = kannada ]; then
             # Vijay, 15 Dec 2026: max 3 airings/day per Special. Walk forward from fi_ for a slot still under
             # today's cap; if every active Special has already hit 3 today, skip the Special this slot (news only).
-            local try=0 cand csn cc chosen=""
+            local try=0 cand csn cc chosen="" bnf_="" bnj_ bnw_
+            # Vijay, 27 Dec 2026 14:05: BENGALURU NEWS (Special slot 9) "should be aired once in 2-3 hrs": it takes the first Special
+            # opportunity in every 2.5 h window (9000 s) and is exempt from the 3-a-day cap; the other Specials rotate as before.
+            if [ "${VN_BENGALURU_SLOT:-9}" != 0 ]; then
+              for bnj_ in "${!FT[@]}"; do case "${FT[$bnj_]}" in feature${VN_BENGALURU_SLOT:-9}_*|feature${VN_BENGALURU_SLOT:-9}.mp4) bnf_="${FT[$bnj_]}"; break;; esac; done
+              bnw_=$(( (now + tot + cyc) / 9000 ))
+              if [ -n "$bnf_" ] && [ "$bnw_" != "${BN_WIN:--1}" ]; then chosen="$bnf_"; BN_WIN=$bnw_; try=$fnum; fi
+            fi
             while [ "$try" -lt "$fnum" ]; do
               cand="${FT[$(( (fi_ + try) % fnum ))]}"; csn=${cand#feature}; csn=${csn%%_*}
               cc=$(awk -v s="$csn" '$1==s{print $2}' "$DCF" 2>/dev/null); cc=${cc:-0}
@@ -497,7 +504,7 @@ start_stream() {
               try=$((try + 1))
             done
             if [ -n "$chosen" ]; then
-              a="$chosen"; echo "$(( now + tot + cyc )) $(( fi_ - 1 ))" >> "$DIR/feature_sched"
+              a="$chosen"; echo "$(( now + tot + cyc )) $([ "$chosen" = "$bnf_" ] && echo "$bnj_" || echo $(( fi_ - 1 )))" >> "$DIR/feature_sched"
               printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
             fi
           else
