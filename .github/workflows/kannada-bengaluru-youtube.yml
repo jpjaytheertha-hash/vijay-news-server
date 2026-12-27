@@ -1,11 +1,14 @@
 # BENGALURU NEWS -> YouTube (Vijay, 27 Dec 2026: "once the story goes on air, at the end of the day, upload on YouTube with good thumbnail and text").
+# Each edition is uploaded after it has aired as PRIVATE + scheduled to go public at 00:17 IST (end of the day, Vijay 27 Dec).
 # No Mac: runs here with the repo secrets YT_CLIENT_JSON / YT_REFRESH_TOKEN (same login the marketing agent uses).
 # Uploads feature20.mp4 from release kannada-live ONLY when that edition is on air (promoted >= 15 min ago, < 20 h old, not uploaded yet).
 name: Kannada - Bengaluru News YouTube upload
 on:
   schedule:
-    - cron: "17 18 * * *"   # 00:17 IST - after the day's live streaming is finished (Vijay, 27 Dec: upload at end of day / next day)
-    - cron: "17 2 * * *"    # 07:47 IST - catch-up if the midnight run missed (already-uploaded editions are skipped)
+    - cron: "47 2 * * *"    # 08:17 IST  (after the 06:17 edition has aired)
+    - cron: "47 8 * * *"    # 14:17 IST  (noon edition)
+    - cron: "47 14 * * *"   # 20:17 IST  (evening edition)
+    - cron: "17 19 * * *"   # 00:47 IST  (catch-up; scheduled videos turn public at 00:17 IST)
   workflow_dispatch:
     inputs:
       mode:

@@ -26,6 +26,11 @@ if age > 36 * 3600 and not FORCE: print(f"STALE edition {stamp:%d %b %H:%M} (>36
 ed = "ಬೆಳಗಿನ" if stamp.hour < 11 else ("ಮಧ್ಯಾಹ್ನದ" if stamp.hour < 16 else "ಸಂಜೆಯ"); ed_en = "MORNING" if stamp.hour < 11 else ("NOON" if stamp.hour < 16 else "EVENING")
 KN_M = ["ಜನವರಿ","ಫೆಬ್ರವರಿ","ಮಾರ್ಚ್","ಏಪ್ರಿಲ್","ಮೇ","ಜೂನ್","ಜುಲೈ","ಆಗಸ್ಟ್","ಸೆಪ್ಟೆಂಬರ್","ಅಕ್ಟೋಬರ್","ನವೆಂಬರ್","ಡಿಸೆಂಬರ್"]
 d = stamp
+# Vijay 27 Dec: upload at end of day / next day. Each edition is uploaded after it has aired, kept PRIVATE and scheduled to go public
+# together at 00:17 IST (the day's streaming is finished); if that time has passed it is published at once.
+_pub = (stamp + dt.timedelta(days=1)).replace(hour=0, minute=17, second=0, microsecond=0)
+PRIV = {"privacyStatus": "private", "publishAt": _pub.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")} if _pub > now + dt.timedelta(minutes=10) else {"privacyStatus": "public"}
+print("visibility:", PRIV)
 title = f"ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | {d.day} {KN_M[d.month-1]} {d.year} – {ed} ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada"[:100]
 chap = []
 if "feature20_chapters.txt" in assets:
@@ -64,7 +69,7 @@ sess_f = mp4 + ".session"
 if os.path.exists(sess_f): loc = open(sess_f).read().strip()
 else:
     body = {"snippet": {"title": title, "description": desc, "tags": ["VNN Kannada", "Bengaluru News", "ಬೆಂಗಳೂರು ನ್ಯೂಸ್", "Karnataka News", "ಕರ್ನಾಟಕ ಸುದ್ದಿ", d.strftime("%d %B %Y")], "categoryId": "25", "defaultLanguage": "kn", "defaultAudioLanguage": "kn"},
-            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
+            "status": {**PRIV, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
     req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(body).encode(), method="POST",
         headers={"Authorization": "Bearer " + at, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
     loc = urllib.request.urlopen(req, timeout=120).headers["Location"]; open(sess_f, "w").write(loc)
