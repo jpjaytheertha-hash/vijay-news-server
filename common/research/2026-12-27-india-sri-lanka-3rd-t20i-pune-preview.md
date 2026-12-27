@@ -19,3 +19,25 @@ ESPN preview https://www.espn.com/cricket/series/24286/preview/1529240/india-vs-
 
 ## Video check
 BCCI X posts from Cuttack: 2136152018612052337 (series-win celebration video, used), 2136122949166043526 (Kishan sixes, used). No Pune training video found in posts surfaced via site:x.com searches and pages embedding @BCCI posts. 
+
+
+## EN update 27 Dec 2026 ~19:35 IST (evening edition) - 19:35 IST - IND 84/2 (4.5 ov), Sooryavanshi 53* (18), Iyer 5*
+
+## Facts (as aired, EN wording)
+Teenage opener Vaibhav Sooryavanshi has raced to 53 off just 18 balls as India bat first against Sri Lanka in the final Twenty20 International in Pune. At the last update, India were 84 for two in the fifth over. India brought up fifty in only two and a half overs, before spinner Tharindu Ratnayake had Abhishek Sharma caught for six. Ishan Kishan hit 15 off seven balls before Eshan Malinga removed him, bringing captain Shreyas Iyer to the crease. India already lead the series two-nil and are chasing a record 29th Twenty20 win of the year, a first for any Full Member nation.
+
+## Sources checked (private)
+myKhel live scorecard/commentary https://www.mykhel.com/cricket/india-vs-sri-lanka-2026-3rd-t20i-live-score-m270286/ (IND 84/2 in 4.5 ov, 19:35 IST) ; Outlook India live blog https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-vs-sl-live-blog-playing-11-match-updates-latest-scorecard-commentary (India bat first; Abhishek out for 6 amid Sooryavanshi start) ; India.com live blog (Ratnayake strikes, Abhishek departs for 6) ; ESPN preview (29th win record)
+
+## Official media (credit)
+- Teenage opener Vaibhav Sooryavanshi has raced -> https://video.twimg.com/amplify_video/2136151907915952128/vid/avc1/1920x1080/7OVXIxjlr1pSis87.mp4?tag=29 (BCCI (X) • File video)
+- At the last update, India were -> https://pbs.twimg.com/media/HaUUUembIAI-nDx?format=jpg&name=large (BCCI (X) • File photo)
+- India brought up fifty in only -> VNN card India 84 for 2
+- Ishan Kishan hit 15 off seven -> https://video.twimg.com/amplify_video/2136122897219600384/vid/avc1/1920x1080/TmcrkTpPtqh0zeRv.mp4?tag=29 (BCCI (X) • File video)
+- India already lead the series two-nil -> https://pbs.twimg.com/media/HaUqvpbbcAAlQko?format=jpg&name=large (BCCI (X))
+
+## Visual check
+1 BCCI file clip ~30s: India fielders incl. Sooryavanshi high-fiving. 2 BCCI file photo card: India players on field v Sri Lanka. 3 VNN live-score card. 4 BCCI file clip from 2s: Kishan six into the stands. 5 BCCI 'Match in Numbers' card - series lead context.
+
+## Video check
+@BCCI posts for Pune surfaced via site:x.com searches: none with match video yet; used BCCI Cuttack clips (celebration incl. Sooryavanshi, Kishan sixes) marked File video; score shown on a VNN card.

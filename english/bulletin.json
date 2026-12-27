@@ -76,7 +76,7 @@
    "visual_check": "1,3,5: Kohli's own video - crowd of men on a town road seen through the car windscreen, mirror and dashboard in frame, no children. 2: same video - fans pressing at the rear window behind a mesh sunshade, no children. 4: VNN quote card. 6: BCCI file photo of Kohli in blazer and cap walking across the field at Eden Gardens.",
    "event_time_ist": "Kohli post 27 Dec 12:02 IST; incident during the family's Kabini trip",
    "scope": "common",
-   "topic_id": "2026-12-27-virat-kohli-kabini-fans-mob-car-privacy"
+   "topic_id": "2026-12-27-kohli-kabini-highway-fans"
   },
   {
    "section": "Breaking News",
@@ -508,15 +508,15 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi",
-   "headline": "PM Modi's last Mann Ki Baat of the year at 11 am",
-   "headline_spoken": "Prime Minister Narendra Modi's last Mann Ki Baat of the year airs at 11 this morning.",
+   "headline": "PM Modi's Mann Ki Baat looks back at 2026",
+   "headline_spoken": "Prime Minister Narendra Modi looked back at the year's achievements in the last Mann Ki Baat of 2026.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "icon": "calendar",
-   "sources_checked": "Mann Ki Baat Updates X 'Tomorrow at 11 AM' https://x.com/mannkibaat/status/2136816349905318259 (26 Dec 18:58 IST, poster '27th December 11AM') ; MyGov ideas page for 141st episode on 27 Dec 2026 https://www.mygov.in/group-issue/inviting-ideas-mann-ki-baat-prime-minister-narendra-modi-27th-december-2026 ; Nov episode content: PMIndia https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-140th-episode-of-mann-ki-baat/ and https://www.narendramodi.in/prime-minister-narendra-modi-s-mann-ki-baat-140th-episode-with-the-nation",
-   "body": "Prime Minister Narendra Modi speaks to the nation at 11 this morning in the 141st episode of his radio programme, Mann Ki Baat. It is the last episode of the year, live on All India Radio, national television and the Narendra Modi app. All India Radio will air the programme in regional languages right after the Hindi broadcast. Citizens sent in ideas through the MyGov portal and a toll-free phone line. Last month, he warned young people about drug abuse and urged people to use the Sanchar Saathi app against phone fraud. The monthly programme began in October 2014.",
+   "icon": "pin",
+   "sources_checked": "PMIndia text 'PM's address in the 141st Episode of Mann Ki Baat' https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat/ ; Punjab Kesari/IANS https://english.punjabkesari.com/india/pm-modi-hails-indias-2026-milestones-credits-youth-women-and-farmers ; First India https://firstindianews.com/news/pm-modi-mann-ki-baat-141st-episode-indian-economy-growth-agriculture-sector-2026-1798350446",
+   "body": "Prime Minister Narendra Modi looked back at the year in the last Mann Ki Baat of 2026, the programme's 141st episode. He said the economy grew at nearly eight per cent despite global challenges, and farm growth averaged four and a half per cent over the decade, the highest since Independence. He added that nearly fifty crore people have come out of poverty in the past ten to twelve years. The Prime Minister said the country has been freed from Naxal and Maoist violence, and that India now has more than sixty cheetahs and 103 Ramsar wetland sites. He also urged travellers to spend at least five per cent of their trip budget on local products.",
    "image_query": "Mann Ki Baat radio broadcast",
    "image_queries": [
     "Mann Ki Baat radio broadcast",
@@ -525,15 +525,25 @@
    "place_query": "New Delhi India",
    "shots": [
     {
-     "line": "Prime Minister Narendra Modi speaks to",
-     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/11/Thumbnail-Mann-Ki-Baat-English.jpg",
+     "line": "Prime Minister Narendra Modi looked back",
+     "image": "https://www.pmindia.gov.in/wp-content/uploads/2026/12/Thumbnail-Mann-Ki-Baat-English.jpg",
      "credit": "PMO India - pmindia.gov.in (official website)",
+     "textimg": true,
      "shows": [
       "Narendra Modi"
      ]
     },
     {
-     "line": "It is the last episode of",
+     "line": "He said the economy grew",
+     "image": "https://video.twimg.com/amplify_video/2081253088061804544/vid/avc1/1920x1080/IoBvde-guxIGopmQ.mp4?tag=29",
+     "credit": "Narendra Modi @narendramodi (X) • File video",
+     "start": 0,
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "He added that nearly fifty crore",
      "image": "https://pbs.twimg.com/media/Had_JIGaUAA4WSp?format=jpg&name=large",
      "credit": "Mann Ki Baat Updates (X)",
      "textimg": true,
@@ -542,35 +552,26 @@
      ]
     },
     {
-     "line": "All India Radio will air the",
-     "image": "https://video.twimg.com/amplify_video/2081253088061804544/vid/avc1/1920x1080/IoBvde-guxIGopmQ.mp4?tag=29",
-     "credit": "Narendra Modi @narendramodi (X)",
-     "start": 0
-    },
-    {
-     "line": "Citizens sent in ideas through the",
-     "query": "Indian man typing ideas on smartphone",
-     "need": [
-      "India",
-      "smartphone"
+     "line": "The Prime Minister said the country",
+     "image": "https://video.twimg.com/amplify_video/2126913317486874624/vid/avc1/1280x720/QD0CtA_kIcAFgMtv.mp4?tag=29",
+     "credit": "Mann Ki Baat Updates (X) • File video",
+     "start": 5,
+     "shows": [
+      "Narendra Modi"
      ]
     },
     {
-     "line": "Last month, he warned young people",
-     "image": "https://pbs.twimg.com/media/HYRPLA5awAAvtyR?format=jpg&name=large",
-     "credit": "PMO India (X)",
-     "textimg": true
-    },
-    {
-     "line": "The monthly programme began in October",
-     "image": "https://video.twimg.com/amplify_video/2126913317486874624/vid/avc1/1280x720/QD0CtA_kIcAFgMtv.mp4?tag=29",
-     "credit": "Mann Ki Baat Updates (X)",
-     "start": 5
+     "line": "He also urged travellers to spend",
+     "query": "tourists buying local handicrafts India market",
+     "need": [
+      "handicrafts",
+      "market"
+     ]
     }
    ],
-   "video_checked": "@narendramodi Mann Ki Baat highlight clips (136th ep, https://x.com/narendramodi/status/2081267886015082609 opens on All India Radio logo with PM speaking inset); @mannkibaat 140th ep clip https://x.com/mannkibaat/status/2126913525146939556 (audio card with PM photo and Mann Ki Baat logo); @PMOIndia 140th ep posts are photo cards only; no new video yet for 141st episode (airs 11 am).",
-   "visual_check": "1 PMIndia Mann Ki Baat thumbnail: PM Modi standing among students in classroom, 'Mann Ki Baat 29th November, 2026' banner. 2 poster: 'Mann Ki Baat 27th December 11AM, Hear Live on All India Radio, DD & Narendra Modi Mobile App', PM greeting young people. 3 video frame at 0 s: Akashvani (All India Radio) logo with PM Modi speaking in small inset. 5 PMO card: youngsters holding Nasha Mukt Bharat campaign placards, Hindi quote on drugs, 'Mann Ki Baat 29 November 2026'. 6 video: PM Modi photo in circle with MANN KI BAAT logo and audio waveform. 4 stock.",
-   "event_time_ist": "27 Dec 2026 11:00 IST (scheduled)",
+   "video_checked": "@narendramodi, @PMOIndia and @mannkibaat posts on the 141st episode searched (site:x.com searches) - none surfaced with video yet; used @narendramodi Mann Ki Baat clip (All India Radio logo with PM inset, file) and @mannkibaat 140th-episode audio clip (file); pmindia.gov.in 141st-episode page thumbnail.",
+   "visual_check": "1 pmindia.gov.in 141st-episode thumbnail: PM Modi greeting young women students, 'Mann Ki Baat 27th December, 2026' banner. 2 file clip at 0s: Akashvani logo with PM speaking inset. 3 poster 'Mann Ki Baat 27th December 11AM', PM greeting young people. 4 file clip: PM photo in circle with MANN KI BAAT logo and waveform. 5 stock: shoppers at an Indian handicrafts market stall - matches the line on buying local products.",
+   "event_time_ist": "27 Dec 2026 11:00 IST (aired)",
    "scope": "common",
    "topic_id": "2026-12-27-mann-ki-baat-141-dec-2026"
   },
@@ -648,15 +649,15 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Sri Vijaya Puram, Andaman and Nicobar Islands",
-   "headline": "Vice-President opens Andaman island festival today",
-   "headline_spoken": "Vice-President CP Radhakrishnan opens the Andaman Island Tourism Festival this morning.",
+   "headline": "Vice-President opens Andaman island festival",
+   "headline_spoken": "Vice-President CP Radhakrishnan opened the Andaman Island Tourism Festival this morning.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
    "sources_checked": "VPIndia X arrival post https://x.com/VPIndia/status/2136847447108567544 (26 Dec 21:01 IST: arrived INS Utkrosh, received by LG Dinesh Sharma, will inaugurate ITF 2026 tomorrow) ; Nicobar Times (IP&T press release: 10:30 AM at ITF Ground, five-day, Malini Awasthi, Rajpal Yadav, Hasya Kavi Sammelan) https://nicobartimes.com/local-news/vice-president-c-p-radhakrishnan-to-inaugurate-dweepotsav-2026-itf-on-december-27/ ; Dainik Jagran 27 Dec events page https://english.dainikjagranmpcg.com/top-stories/december-27-2026-national-and-international-news/article-54672 ; DD India tour (Karnataka, Keralam, TN, A&N, 25-27 Dec) https://ddindia.co.in/2026/12/vice-president-c-p-radhakrishnan-to-visit-karnataka-keralam-tamil-nadu-andaman-and-nicobar-islands-from-dec-25-27/",
-   "body": "Vice-President CP Radhakrishnan inaugurates the Island Tourism Festival, Dweepotsav 2026, in Sri Vijaya Puram this morning. He landed at the naval air station INS Utkrosh last night and was received by Andaman and Nicobar Lieutenant Governor Dinesh Sharma. The five-day festival is organised by the islands' tourism department, with events also planned in North and Middle Andaman and the Nicobar district. Folk singer Malini Awasthi and actor Rajpal Yadav are set to perform on the opening day. Visitors can also find island handicrafts, local food and evenings of comic poetry. The visit wraps up the Vice-President's three-day tour, which also took him to Karnataka, Keralam and Tamil Nadu.",
+   "body": "Vice-President CP Radhakrishnan inaugurated the Island Tourism Festival, Dweepotsav 2026, in Sri Vijaya Puram this morning. He landed at the naval air station INS Utkrosh last night and was received by Andaman and Nicobar Lieutenant Governor Dinesh Sharma. The five-day festival is organised by the islands' tourism department, with events also planned in North and Middle Andaman and the Nicobar district. Folk singer Malini Awasthi and actor Rajpal Yadav headline the opening day. Visitors can also find island handicrafts, local food and evenings of comic poetry. The visit wraps up the Vice-President's three-day tour, which also took him to Karnataka, Keralam and Tamil Nadu.",
    "image_query": "Andaman beach tourism festival",
    "image_queries": [
     "Andaman beach tourism festival",
@@ -665,7 +666,7 @@
    "place_query": "Sri Vijaya Puram Andaman",
    "shots": [
     {
-     "line": "Vice-President CP Radhakrishnan inaugurates the",
+     "line": "Vice-President CP Radhakrishnan inaugurated the",
      "image": "https://pbs.twimg.com/media/HaebZcBbIAA-XVq?format=jpg&name=large",
      "credit": "Vice-President of India (X)",
      "shows": [
@@ -796,15 +797,15 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "Sabarimala, Keralam",
-   "headline": "Sabarimala holds Mandala Puja as 41-day season ends",
-   "headline_spoken": "Sabarimala holds the Mandala Puja today, closing the forty-one-day Mandala pilgrimage season.",
+   "headline": "Sabarimala holds Mandala Puja, 41-day season ends",
+   "headline_spoken": "Sabarimala held the Mandala Puja today, closing the forty-one-day Mandala pilgrimage season.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
    "sources_checked": "News On AIR 26 Dec https://newsonair.gov.in/auspicious-mandala-puja-will-be-held-tomorrow-at-sabarimala-temple/ ; Onmanorama 26 Dec https://www.onmanorama.com/news/kerala/2026/12/26/sabarimala-mandala-puja.html ; The Hawk 26 Dec https://www.thehawk.in/news/states-and-uts/kerala/thanka-anki-procession-to-reach-sabarimala-today-mandala-puja-tomorrow ; ANI headline 26 Dec 21:55 (Thanka Anki adorned) ; official Sabarimala portal https://sabarimala.kerala.gov.in/",
-   "body": "The Lord Ayyappa temple at Sabarimala in Keralam holds the Mandala Puja today, marking the end of the forty-one-day Mandala season. Last evening, the deity was adorned with the Thanka Anki, a golden robe carried in procession from the Aranmula Parthasarathy Temple. The main puja is set for late morning, between half past eleven and half past twelve. Only thirty-five thousand pilgrims with online virtual queue bookings will be allowed in today, as spot booking has been stopped. The temple closes tonight after the Harivarasanam hymn. It reopens in three days for the Makaravilakku season, which peaks in mid-January.",
+   "body": "The Lord Ayyappa temple at Sabarimala in Keralam held the Mandala Puja today, marking the end of the forty-one-day Mandala season. Last evening, the deity was adorned with the Thanka Anki, a golden robe carried in procession from the Aranmula Parthasarathy Temple. The main puja was set for the late morning, between half past eleven and half past twelve. Only thirty-five thousand pilgrims with online virtual queue bookings were allowed in today, as spot booking has been stopped. The temple closes tonight after the Harivarasanam hymn. It reopens in three days for the Makaravilakku season, which peaks in mid-January.",
    "image_query": "Sabarimala temple pilgrims",
    "image_queries": [
     "Sabarimala temple pilgrims",
@@ -823,7 +824,7 @@
      "credit": "Sabarimala portal, Government of Keralam (official website)"
     },
     {
-     "line": "The main puja is set for",
+     "line": "The main puja was set for",
      "query": "Sabarimala temple puja priests Kerala",
      "need": [
       "Sabarimala",
@@ -861,148 +862,6 @@
    "event_time_ist": "27 Dec 2026, puja ~11:30-12:30 IST",
    "scope": "common",
    "topic_id": "2026-12-27-sabarimala-mandala-puja-2026"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "New Delhi",
-   "headline": "PM Modi chairs Chief Secretaries meet on Viksit Rajya",
-   "headline_spoken": "Prime Minister Narendra Modi is chairing the national conference of Chief Secretaries in New Delhi.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "pin",
-   "sources_checked": "PIB India (X) https://x.com/PIB_India/status/2136350372646236168 (25 Dec 12:06 IST) + PIB release ; ANI https://www.aninews.in/news/national/general-news/pm-modi-to-chair-sixth-national-conference-of-chief-secretaries-on-december-26-2720261225131726/ ; Telangana Today https://telanganatoday.com/pm-modi-to-chair-chief-secretaries-conference ; The Shillong Times 26 Dec ; pmindia.gov.in (fifth conference 2025: ten-year state action plans)",
-   "body": "Prime Minister Narendra Modi is chairing the sixth National Conference of Chief Secretaries in New Delhi, which concludes today. The two-day meeting brings the Centre and the states together under the theme of developed states for a developed India by 2047. Sessions cover mining for growth and stronger state finances, technology in governance, and faster road and rail projects. A special session looks at how states can make full use of India's free trade agreements. Other topics include the PM SETU scheme, piped natural gas, and stopping the diversion of fertilisers to non-farm use. Last year's meeting asked every state to draw up ten-year action plans.",
-   "image_query": "indian government conference hall",
-   "image_queries": [
-    "indian government conference hall",
-    "new delhi parliament street"
-   ],
-   "place_query": "India Gate Delhi",
-   "shots": [
-    {
-     "line": "Prime Minister Narendra Modi is chairing",
-     "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo",
-     "shows": [
-      "Narendra Modi"
-     ]
-    },
-    {
-     "line": "The two-day meeting brings the Centre",
-     "image": "https://pbs.twimg.com/media/G9MGOA1bcAAfZ0-?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo",
-     "shows": [
-      "Narendra Modi"
-     ]
-    },
-    {
-     "line": "Sessions cover mining for growth and",
-     "image": "https://pbs.twimg.com/media/G9MGwVnbwAAoJHU?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "A special session looks at how",
-     "image": "https://pbs.twimg.com/media/G9MGewSbcAIoVp0?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo"
-    },
-    {
-     "line": "Other topics include the PM SETU",
-     "image": "https://pbs.twimg.com/media/HaXXJFDboAAPnfH?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "textimg": true
-    },
-    {
-     "line": "Last year's meeting asked every state",
-     "image": "https://pbs.twimg.com/media/G9RD7KOaUAM4q3e?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • File photo",
-     "shows": [
-      "Narendra Modi"
-     ]
-    }
-   ],
-   "no_official": "@narendramodi and @PMOIndia: no post of the sixth conference found yet in site:x.com searches; @PIB_India posted only the announcement card (2136350372646236168). File photos from @narendramodi posts 2005302830488514815 and 2004953732547744169 (fifth conference, Dec 2025).",
-   "video_checked": "@narendramodi, @PMOIndia, @PIB_India X posts on the Chief Secretaries conference (site:x.com searches): photos and a text card only, no video of any orientation.",
-   "visual_check": "1 PM Modi speaking at podium, 'Fifth National Conference' backdrop (file). 2 group photo of PM with Chief Secretaries on stage (file). 3 dais with PM and officials, conference banner (file). 4 wide hall with delegates at tables (file). 5 PIB announcement card for the sixth conference (text). 6 PM seated in the hall listening (file).",
-   "event_time_ist": "26-27 Dec 2026, New Delhi",
-   "scope": "common",
-   "topic_id": "2026-12-25-pm-sixth-chief-secretaries-conference"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "place": "Jammu & Kashmir",
-   "headline": "Centre hikes J&K Special Police Officers' honorarium",
-   "headline_spoken": "The Centre has raised the monthly honorarium of Special Police Officers in Jammu and Kashmir.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "icon": "pin",
-   "sources_checked": "PIB India (X) https://x.com/PIB_India/status/2136806593530564721 + https://pib.gov.in/PressReleasePage.aspx?PRID=2355498 ; MHA order 25 Dec 2026 (posted by Dr Jitendra Singh X) ; Daily Excelsior https://www.dailyexcelsior.com ; Kashmir Observer https://kashmirobserver.net (common research 2026-12-26-jk-spo-honorarium-hike)",
-   "body": "Special Police Officers in Jammu and Kashmir will get three thousand rupees more every month from the start of the new year. The Union Home Ministry has approved the increase for up to 34,691 officers, as an honorarium and not a pay revision, with no arrears. The new monthly rate starts at 9,000 rupees and rises to 21,000 rupees after fifteen years of service. Union Minister Jitendra Singh said the decision shows continued concern for the people of Jammu and Kashmir. He said many of these officers serve in militancy-hit areas, and the raise was a long-standing local demand.",
-   "image_query": "indian police officers kashmir",
-   "image_queries": [
-    "indian police officers kashmir",
-    "jammu city street"
-   ],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Special Police Officers in Jammu and",
-     "image": "https://pbs.twimg.com/media/HaZY5braMAECACF?format=jpg&name=large",
-     "credit": "Dr Jitendra Singh (X)",
-     "textimg": true
-    },
-    {
-     "line": "The Union Home Ministry has approved",
-     "image": "https://pbs.twimg.com/media/HaTGKEJa0AE94vF?format=jpg&name=large",
-     "credit": "J&K Police (X) • File photo"
-    },
-    {
-     "line": "The new monthly rate starts at",
-     "card": {
-      "label": "NEW HONORARIUM",
-      "title": "J&K Special Police Officers",
-      "sub": "Monthly, by length of service",
-      "facts": [
-       [
-        "9,000",
-        "rupees to start"
-       ],
-       [
-        "21,000",
-        "rupees, longest service"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Union Minister Jitendra Singh said the",
-     "image": "https://pbs.twimg.com/media/Had2OmraMAACOWp?format=jpg&name=large",
-     "credit": "PIB India (X)",
-     "shows": [
-      "Jitendra Singh"
-     ]
-    },
-    {
-     "line": "He said many of these officers",
-     "image": "https://pbs.twimg.com/media/HadmYJVaUAA-ehs?format=jpg&name=large",
-     "credit": "Dr Jitendra Singh (X)",
-     "shows": [
-      "Jitendra Singh"
-     ]
-    }
-   ],
-   "no_official": "@DrJitendraSingh, @PIB_India and @JmuKmrPolice X posts on the SPO order checked: the order image and photos are official; Dr Jitendra Singh's two clips carry news-agency mic flags (outlet footage, not used).",
-   "video_checked": "@DrJitendraSingh X (2 clips with agency mic flags = outlet footage, rejected), @PIB_India post 2136806593530564721 (photo only), @JmuKmrPolice X (photos only): no clean official video.",
-   "visual_check": "1 MHA order letter with honorarium table (text). 2 J&K Police Poonch personnel on duty in a forest area (file). 3 VNN card with the two rates from the body. 4 Jitendra Singh walking in with officials at Model Academy alumni meet, Jammu. 5 Jitendra Singh greeting people outside the venue.",
-   "event_time_ist": "order 25 Dec 2026; minister 26 Dec 2026, Jammu",
-   "scope": "common",
-   "topic_id": "2026-12-26-jk-spo-honorarium-hike"
   },
   {
    "section": "International News",
@@ -1383,6 +1242,77 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
+   "place": "Belgrade, Serbia",
+   "headline": "Serbia votes for a new president after Vucic exit",
+   "headline_spoken": "Serbia is voting in an early presidential election after Aleksandar Vucic gave up the post.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "Government of Serbia https://www.srbija.gov.rs/vest/1015551/u-srbiji-danas-izbori-za-predsednika-republike.php (27 Dec: 6,448,150 voters, polls 7-20h, 8,307 polling stations, 3 candidates Karic, Dacic, Saicic) ; Qazinform https://qazinform.com/news/who-is-running-in-serbias-snap-presidential-election-on-december-27-35e92e (Vucic left office 27 Sep for PM bid; Student List won 25 Oct vote; Cupic speaker and acting head of state; absolute majority else runoff 10 Jan) ; Hurriyet Daily News/AP https://hurriyetdailynews.com/serbia-heads-into-presidential-election-231005 ; N1 https://n1info.rs/english/news/rik-sets-final-number-of-voters-for-december-27-presidential-election-at-6448150/",
+   "body": "Voters in Serbia are choosing a new president today, in an early election with nearly six and a half million people on the rolls. Aleksandar Vucic gave up the presidency to run for prime minister, but lost the parliamentary election to a movement born out of student-led anti-corruption protests. Parliament Speaker Aleksandar Cupic, now the acting head of state, called the vote. Three names are on the ballot: chemistry professor Radomir Saicic, backed by the students, outgoing interior minister Ivica Dacic, and businessman Bogoljub Karic. Polls close at half past midnight Indian time, and if no one wins more than half the votes, the top two will face a runoff in two weeks.",
+   "image_query": "Serbia election polling station",
+   "image_queries": [
+    "Serbia election polling station",
+    "Belgrade parliament building"
+   ],
+   "place_query": "Belgrade Serbia",
+   "shots": [
+    {
+     "line": "Voters in Serbia are choosing a",
+     "image": "../common/media/2026-12-27/serbia_polling_station_ballot_box.jpg",
+     "credit": "Government of Serbia - srbija.gov.rs (official website)"
+    },
+    {
+     "line": "Aleksandar Vucic gave up the presidency",
+     "image": "../common/media/2026-12-27/serbia_national_assembly_chamber.jpg",
+     "credit": "National Assembly of Serbia (official website) • File photo"
+    },
+    {
+     "line": "Parliament Speaker Aleksandar Cupic, now the",
+     "image": "../common/media/2026-12-27/serbia_speaker_cupic_parliament.jpg",
+     "credit": "National Assembly of Serbia (official website)",
+     "shows": [
+      "Aleksandar Cupic"
+     ]
+    },
+    {
+     "line": "Three names are on the ballot:",
+     "card": {
+      "label": "ON THE BALLOT",
+      "title": "Serbia presidential vote",
+      "sub": "Radomir Saicic • Ivica Dacic • Bogoljub Karic",
+      "facts": [
+       [
+        "3",
+        "candidates"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Polls close at half past midnight",
+     "card": {
+      "label": "RUNOFF RULE",
+      "title": "More than half the votes to win",
+      "sub": "Else the top two face a runoff in two weeks",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "Searched site:x.com and the web for election-day video from the Government of Serbia, the National Assembly (@ParlamentSrbije), the Republic Electoral Commission (RIK) and candidates Radomir Saicic and Ivica Dacic: no official video surfaced; used the Government of Serbia's polling-station photo of today and National Assembly website photos.",
+   "video_checked": "srbija.gov.rs election-day news page (photo only), parlament.gov.rs photo gallery (photos only), site:x.com searches for Serbian election posts by RIK, @ParlamentSrbije, Ivica Dacic and Radomir Saicic: no video of any orientation surfaced.",
+   "visual_check": "1 Government of Serbia photo of today: transparent ballot box with ballots at a polling station. 2 National Assembly photo (Nov 2026 session): wide view of the packed chamber - parliament line. 3 National Assembly photo 24 Dec: Speaker Aleksandar Cupic (bearded, red tie) shaking hands with Japan's envoy before Serbian flags. 4-5 VNN cards with ballot names and runoff rule from the script.",
+   "event_time_ist": "27 Dec 2026 11:30 IST - 00:30 IST (polls 7:00-20:00 CET)",
+   "scope": "common",
+   "topic_id": "2026-12-27-serbia-presidential-election-vote"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -1595,15 +1525,19 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Pune, Maharashtra",
-   "headline": "India eye record 29th T20I win of the year in Pune",
-   "headline_spoken": "India go for a series sweep and a record 29th Twenty20 win of the year against Sri Lanka in Pune tonight.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
+   "headline": "Sooryavanshi blitz lifts India to 94/2 in Pune",
+   "headline_spoken": "Vaibhav Sooryavanshi's blazing fifty has given India a flying start against Sri Lanka in Pune.",
+   "data_card": true,
+   "stat": "94/2",
+   "stat_label": "India after 5.3 overs, Pune",
+   "facts": [
+    "Vaibhav Sooryavanshi hits a fifty off 17 balls",
+    "Abhishek Sharma out for 6 to Tharindu Ratnayake",
+    "India lead the three-match series 2-0"
+   ],
    "icon": "calendar",
-   "sources_checked": "ESPN preview https://www.espn.com/cricket/series/24286/preview/1529240/india-vs-sri-lanka-3rd-t20i-24286 (28 wins in 42, 29th unprecedented for Full Member) ; News24 Hindi https://hindi.news24online.com/sports-news/ind-vs-sl-team-india-set-to-new-world-record-for-most-t20i-win-in-a-calendar-year-in-3rd-t20-against-sri-lanka/1879388 ; Yahoo preview https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-175127571.html (Kishan spasm) ; Al Jazeera 2nd T20I https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0 ; SportsAdda https://www.sportsadda.asia/cricket/news/sri-lankas-last-t20i-win-over-india-came-in-pune-and-the-dead-rubber-is-back-there-on-sunday/ ; BCCI posts https://x.com/BCCI/status/2136152018612052337 , https://x.com/BCCI/status/2136122949166043526",
-   "body": "India take on Sri Lanka in the third and final Twenty20 International in Pune tonight, aiming for a three-nil sweep. The hosts sealed the series in Cuttack with a 30-run win in their 2,000th international match. A victory tonight would be India's 29th in the format this year, a first for any Full Member nation. Opener Ishan Kishan, who smashed 82 off 54 balls and reached 100 sixes in Cuttack, had a back spasm, and his fitness will be watched. Sri Lanka will draw hope from Pune, where they last beat India in this format, back in 2023.",
+   "sources_checked": "myKhel live scorecard/commentary https://www.mykhel.com/cricket/india-vs-sri-lanka-2026-3rd-t20i-live-score-m270286/ (IND 94/2 in 5.3 ov at 19:31 IST; fifty off 17 balls) ; Outlook India live blog https://www.outlookindia.com/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-vs-sl-live-blog-playing-11-match-updates-latest-scorecard-commentary (India bat first; Abhishek out for 6 amid Sooryavanshi start) ; India.com live blog (Ratnayake strikes, Abhishek departs for 6) ; ESPN preview (29th win record)",
+   "body": "Teenage opener Vaibhav Sooryavanshi has smashed a fifty off just 17 balls as India bat first against Sri Lanka in the final Twenty20 International in Pune. At the last update, India were 94 for two after five and a half overs, with Sooryavanshi on 59. India brought up fifty in only two and a half overs, before spinner Tharindu Ratnayake had Abhishek Sharma caught for six. Ishan Kishan hit 15 off seven balls before Eshan Malinga removed him, bringing captain Shreyas Iyer to the crease. India already lead the series two-nil and are chasing a record 29th Twenty20 win of the year, a first for any Full Member nation.",
    "image_query": "India cricket team celebration stadium",
    "image_queries": [
     "India cricket team celebration stadium",
@@ -1612,42 +1546,58 @@
    "place_query": "Maharashtra Cricket Association Stadium Pune",
    "shots": [
     {
-     "line": "India take on Sri Lanka in",
+     "line": "Teenage opener Vaibhav Sooryavanshi has smashed",
      "image": "https://video.twimg.com/amplify_video/2136151907915952128/vid/avc1/1920x1080/7OVXIxjlr1pSis87.mp4?tag=29",
-     "credit": "BCCI (X)",
-     "start": 30
+     "credit": "BCCI (X) • File video",
+     "start": 30,
+     "shows": [
+      "Vaibhav Sooryavanshi"
+     ]
     },
     {
-     "line": "The hosts sealed the series in",
-     "image": "https://pbs.twimg.com/media/HaTp5tCacAE5Zv0?format=jpg&name=large",
-     "credit": "BCCI (X)",
-     "textimg": true
+     "line": "At the last update, India were",
+     "image": "https://pbs.twimg.com/media/HaUUUembIAI-nDx?format=jpg&name=large",
+     "credit": "BCCI (X) • File photo"
     },
     {
-     "line": "A victory tonight would be India's",
-     "image": "https://pbs.twimg.com/media/HaUqvpbbcAAlQko?format=jpg&name=large",
-     "credit": "BCCI (X)",
-     "textimg": true
+     "line": "India brought up fifty in only",
+     "card": {
+      "label": "LIVE",
+      "title": "India 94 for 2",
+      "sub": "Sooryavanshi 59 not out",
+      "facts": [
+       [
+        "94/2",
+        "India"
+       ],
+       [
+        "59",
+        "Sooryavanshi"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "Opener Ishan Kishan, who smashed 82",
+     "line": "Ishan Kishan hit 15 off seven",
      "image": "https://video.twimg.com/amplify_video/2136122897219600384/vid/avc1/1920x1080/TmcrkTpPtqh0zeRv.mp4?tag=29",
-     "credit": "BCCI (X)",
+     "credit": "BCCI (X) • File video",
      "start": 2,
      "shows": [
       "Ishan Kishan"
      ]
     },
     {
-     "line": "Sri Lanka will draw hope from",
-     "image": "https://pbs.twimg.com/media/HaUUUembIAI-nDx?format=jpg&name=large",
-     "credit": "BCCI (X)"
+     "line": "India already lead the series two-nil",
+     "image": "https://pbs.twimg.com/media/HaUqvpbbcAAlQko?format=jpg&name=large",
+     "credit": "BCCI (X)",
+     "textimg": true
     }
    ],
-   "video_checked": "BCCI X posts from Cuttack: 2136152018612052337 (series-win celebration video, used), 2136122949166043526 (Kishan sixes, used). No Pune training video found in posts surfaced via site:x.com searches and pages embedding @BCCI posts.",
-   "visual_check": "1: BCCI video at ~30s – India fielders Sooryavanshi, Tilak, Shreyas (96) high-fiving on field in Cuttack. 2: BCCI '2000 international matches' graphic with trophy cabinet and team photos. 3: BCCI 'Match in Numbers' card, India win by 30 runs. 4: Kishan sixes clip from 2s – broadcast wide shot, scoreboard KISHAN 47, ball going into stands. 5: BCCI card of Arshdeep's over with India players and a Sri Lanka batter (#26) on field.",
-   "event_time_ist": "27 Dec 2026, evening (7 PM IST start)",
-   "live_as_of": "Upcoming at 06:00 IST – match tonight",
+   "video_checked": "@BCCI posts for Pune surfaced via site:x.com searches: none with match video yet; used BCCI Cuttack clips (celebration incl. Sooryavanshi, Kishan sixes) marked File video; score shown on a VNN card.",
+   "visual_check": "1 BCCI file clip ~30s: India fielders incl. Sooryavanshi high-fiving. 2 BCCI file photo card: India players on field v Sri Lanka. 3 VNN live-score card. 4 BCCI file clip from 2s: Kishan six into the stands. 5 BCCI 'Match in Numbers' card - series lead context.",
+   "event_time_ist": "27 Dec 2026 19:00 IST (in progress)",
+   "live_as_of": "19:31 IST - IND 94/2 (5.3 ov), Sooryavanshi 59* (21), Iyer 9*",
    "scope": "common",
    "topic_id": "2026-12-27-india-sri-lanka-3rd-t20i-pune-preview"
   },
@@ -1655,19 +1605,19 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Istanbul, Turkey",
-   "headline": "Sarana sweeps day one at World Rapid, Indians chase",
-   "headline_spoken": "Alexey Sarana swept the opening day of the World Rapid Chess Championship, with Arjun Erigaisi and Praggnanandhaa a point behind.",
+   "headline": "Arjun, Praggnanandhaa share lead at World Rapid",
+   "headline_spoken": "India's Arjun Erigaisi and Rameshbabu Praggnanandhaa share the lead at the World Rapid Chess Championship.",
    "data_card": true,
-   "stat": "4/5",
-   "stat_label": "Arjun and Pragg after day one",
+   "stat": "6/7",
+   "stat_label": "Arjun and Pragg after 7 rounds",
    "facts": [
-    "Alexey Sarana leads the open section on 5 out of 5",
-    "Vaishali and Vantika are on 3.5 out of 4",
-    "Four more rounds in each section this evening"
+    "Arjun and Pragg lead the open section on 6 points",
+    "Carlsen, Caruana and Sarana half a point behind",
+    "Humpy and Vaishali on 4.5 in the women's event"
    ],
    "icon": "globe",
-   "sources_checked": "Official standings chess-results (FIDE) open after R5 https://s2.chess-results.com/tnr1562607.aspx?lan=1&art=1&rd=5 and women after R4 https://s2.chess-results.com/tnr1562611.aspx?lan=1&art=1&rd=4 ; Chess.com day 1 report https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1 ; Deccan Herald https://www.deccanherald.com/sports/other-sports/arjun-erigaisi-praggnanandhaa-endure-opening-day-blues-at-world-rapid-chess-4268712 ; schedule FIDE https://x.com/FIDE_chess/status/2131442347481133542",
-   "body": "India's Arjun Erigaisi and Rameshbabu Praggnanandhaa are a point off the lead after the opening day of the World Rapid Chess Championship in Istanbul. Serbia's Alexey Sarana leads the open section with a perfect five out of five, having beaten both Arjun and American Fabiano Caruana. Defending champion Magnus Carlsen is also on four points, along with Indians Aravindh Chithambaram and Raunak Sadhwani. In the women's event, R Vaishali and Vantika Agrawal are half a point behind four joint leaders, while former champion Koneru Humpy is on two and a half. Four more rounds in each section are lined up for this evening, from around half past four Indian time.",
+   "sources_checked": "Official FIDE results service chess-results: open ranking after Rd 7 https://s2.chess-results.com/tnr1562607.aspx?lan=1&art=1&rd=7 and Rd 8 pairings (art=2&rd=8), women ranking after Rd 6 https://s2.chess-results.com/tnr1562611.aspx?lan=1&art=1&rd=6 (read 19:25 IST) ; ANI / Tribune day-one report https://www.tribuneindia.com/news/sports/world-rapid-chess-championship-erigaisi-praggnanandhaa-stay-in-contention ; Deccan Chronicle day-one report",
+   "body": "India's Arjun Erigaisi and Rameshbabu Praggnanandhaa are joint leaders of the World Rapid Chess Championship in Istanbul, with six points from seven rounds at the last update. The two friends now face each other on one of the top boards in the eighth round. Defending champion Magnus Carlsen, America's Fabiano Caruana and day-one leader Alexey Sarana of Serbia are among a group half a point behind. In the women's event, Koneru Humpy and R Vaishali are on four and a half points after six rounds, one point behind the leaders from Georgia and Armenia. The final four rounds of the open section are played tomorrow, ahead of the World Blitz Championship.",
    "image_query": "chess tournament players hall",
    "image_queries": [
     "chess tournament players hall",
@@ -1685,12 +1635,12 @@
      ]
     },
     {
-     "line": "Serbia's Alexey Sarana leads the open",
+     "line": "The two friends now face each",
      "image": "https://static.tildacdn.net/tila3362-3139-4137-a263-643862666133/55729025285_d1b785ab.jpg",
      "credit": "FIDE World Rapid & Blitz Championships (official website)"
     },
     {
-     "line": "Defending champion Magnus Carlsen is also",
+     "line": "Defending champion Magnus Carlsen, America's Fabiano",
      "image": "https://video.twimg.com/ext_tw_video/2131878552412815360/pu/vid/avc1/406x720/ZxoW52spxq1aSwtg.mp4?tag=12",
      "credit": "International Chess Federation – FIDE (X)",
      "start": 5,
@@ -1699,24 +1649,24 @@
      ]
     },
     {
-     "line": "In the women's event, R Vaishali",
+     "line": "In the women's event, Koneru Humpy",
      "image": "https://pbs.twimg.com/media/HaT2-a5WUAANYk_?format=jpg&name=large",
      "credit": "International Chess Federation – FIDE (X)",
      "textimg": true
     },
     {
-     "line": "Four more rounds in each section",
+     "line": "The final four rounds of the",
      "image": "https://pbs.twimg.com/media/HZRnhQMXcAAQYgW?format=jpg&name=large",
      "credit": "International Chess Federation – FIDE (X)",
      "textimg": true
     }
    ],
    "video_checked": "@FIDE_chess X posts surfaced via site:x.com searches (2131878627692138781 Carlsen/Assaubayeva trophy selfie clip – used; countdown/schedule posters 2136103677672767895, 2135699938822529104, 2131442347481133542). No day-one game video from @FIDE_chess surfaced in searches; FIDE Flickr day-one album (photos by Michal Walusza) exists but its image server returned rate-limit errors, so not used.",
-   "visual_check": "1: FIDE '3 days to go' poster – Arjun Erigaisi centre with Aronian, Kosteniuk and others, event branding. 2: official event-site photo – two players (Aronian vs Lodici) at a board in the Istanbul playing hall, FREEDOM backdrop. 3: FIDE clip at ~5s – Magnus Carlsen in blue blazer holding a trophy while Assaubayeva takes a selfie (Doha 2025 title moment). 4: FIDE '2 days to go' poster – players incl. Harika Dronavalli, Kosteniuk, Aronian. 5: FIDE schedule poster – Dec 27 Open rounds 6-9, Women rounds 5-8, start 14:00 (UTC+3), with Caruana, Carlsen, Assaubayeva.",
-   "event_time_ist": "26 Dec 2026, 16:30–~22:00 IST (day one); day two from 16:30 IST",
-   "live_as_of": "Day 2 starts 16:30 IST today",
+   "visual_check": "1: FIDE poster - Arjun Erigaisi centre with other stars. 2: official event-site photo - players at a board in the Istanbul playing hall. 3: FIDE clip ~5s - Magnus Carlsen holding a trophy (2025 title). 4: FIDE poster with women stars incl. Harika Dronavalli. 5: FIDE schedule poster of the championship days.",
+   "event_time_ist": "27 Dec 2026, day two 16:30 IST onward",
+   "live_as_of": "19:25 IST - open after Rd 7 of 13 (Arjun, Pragg 6), women after Rd 6",
    "scope": "common",
-   "topic_id": "2026-12-27-world-rapid-chess-istanbul-day1-standings"
+   "topic_id": "2026-12-27-world-rapid-day2-arjun-pragg-joint-lead"
   },
   {
    "section": "Cinema News",
@@ -1843,15 +1793,15 @@
    "section": "Tech News",
    "tag": "TECH",
    "place": "Houston, United States",
-   "headline": "Anil Menon steps out again to fix space station pump",
-   "headline_spoken": "Indian-origin astronaut Anil Menon is set for another spacewalk to fix the space station's cooling system.",
+   "headline": "Anil Menon out on second spacewalk to fix ISS pump",
+   "headline_spoken": "Indian-origin astronaut Anil Menon is out on a second spacewalk to fix the space station's cooling system.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "globe",
-   "sources_checked": "NASA space station blog 24 Dec 'NASA Updates Spacewalk Dates' (https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/) - US spacewalk 103 no earlier than Sun 27 Dec, 7:30 a.m. EST (18:00 IST); NASA blog 'Astronauts Complete First Spacewalk' (6h20m, stuck spool positioning device); Starlust / Times of India 26 Dec on second spacewalk Sunday; NASA X posts 24-25 Dec.",
-   "body": "Indian-origin NASA astronaut Anil Menon is set for another spacewalk this evening, India time, to fix the space station's broken cooling system. He and Canadian astronaut Joshua Kutryk will try to remove a failed pump module and install a spare already on board. On Christmas Eve, the pair spent six hours and twenty minutes outside, but a stuck clamp held up the job. NASA says the crew is safe and the station is stable, with its second cooling loop working normally. Engineers on the ground are working out new steps to free the stuck fluid line. A third spacewalk could follow if needed.",
+   "sources_checked": "NASA space station blog 27 Dec 'Second Spacewalk Begins to Replace Failed Pump Module' https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/ (began 7:14 a.m. EST = 17:44 IST); NASA blog 24 Dec 'NASA Updates Spacewalk Dates'; https://thebayareabrief.com/articles/nasa-go-us-spacewalk-103-dec-27-2026-iss-cooling-pump-menon-kutryk-dec-2026 ; https://orbital-wire.com/launch-mission-tracking/nasa-clears-spacewalk-103-sunday-pump-replacement/; NASA blog 'Astronauts Complete First Spacewalk' (6h20m).",
+   "body": "Indian-origin NASA astronaut Anil Menon is out on his second spacewalk in four days, working to fix the space station's broken cooling system. He and Canadian astronaut Joshua Kutryk stepped outside at about a quarter to six this evening, India time. On Christmas Eve, the pair spent six hours and twenty minutes outside, but a stuck clamp held up the job. This time they plan to disconnect the last two fluid lines, pull out the failed pump module and, if time allows, install a spare. NASA says the station is stable, with its other cooling loop working normally. Menon wears the suit with red stripes, while Kutryk's suit is unmarked.",
    "image_query": "astronaut spacewalk space station",
    "image_queries": [
     "astronaut spacewalk space station",
@@ -1884,27 +1834,31 @@
      "start": 8
     },
     {
-     "line": "NASA says the crew is safe",
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
-     "credit": "NASA (official website)"
-    },
-    {
-     "line": "Engineers on the ground are working",
+     "line": "This time they plan to disconnect",
      "image": "https://images-assets.nasa.gov/video/jsc2026m000932_Spacewalk_101_AVAIL1080p/jsc2026m000932_Spacewalk_101_AVAIL1080p~medium.mp4",
      "credit": "NASA (official website)",
      "start": 4
     },
     {
-     "line": "A third spacewalk could follow if",
-     "image": "https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg",
+     "line": "NASA says the station is stable",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
      "credit": "NASA (official website)"
+    },
+    {
+     "line": "Menon wears the suit with red",
+     "image": "https://images-assets.nasa.gov/image/iss075e0041132/iss075e0041132~large.jpg",
+     "credit": "NASA (official website)",
+     "shows": [
+      "Anil Menon"
+     ]
     }
    ],
    "video_checked": "NASA X timeline 24-27 Dec (syndication): used 'Who's that astronaut?' clip (24 Dec 19:35 IST) and pump-disconnect clip (24 Dec 21:04 IST); NASA image library 'Spacewalk 101' video (Oct 2026).",
-   "visual_check": "S1 NASA X photo 25 Dec: astronaut in red-striped suit (Menon per NASA) upside down at ISS truss, NASA logo. S2 NASA clip: two suited astronauts working at station hardware against black space. S3 NASA live-feed clip: spacewalker moving along truss near a module, NASA bug. S4 NASA mosaic: whole ISS with solar arrays over Earth (2021 photo). S5 NASA video at ~4s: NASA Flight Director Mike Lammers on camera with spacewalker graphic (ground team). S6 NASA Aug 2026 photo: spacewalker Anil Menon exiting Quest airlock.",
+   "visual_check": "S1 NASA X photo 25 Dec: astronaut in red-striped suit (Menon per NASA) at ISS truss. S2 NASA clip: two suited astronauts at station hardware. S3 NASA live-feed clip: spacewalker along truss. S4 NASA 'Spacewalk 101' video at ~4s: flight director with spacewalk graphic - explains the planned task. S5 NASA mosaic: whole ISS over Earth (2021) - station stable line. S6 NASA Aug 2026 photo: Anil Menon exiting Quest airlock in his suit.",
    "event_time_ist": "Spacewalk scheduled no earlier than Sun 27 Dec 2026, 18:00 IST (7:30 a.m. EST)",
    "scope": "common",
-   "topic_id": "2026-12-27-iss-pump-spacewalk-menon-kutryk-second"
+   "topic_id": "2026-12-27-iss-pump-spacewalk-menon-kutryk-second",
+   "live_as_of": "19:35 IST - spacewalk under way since 17:44 IST"
   },
   {
    "section": "Tech News",
@@ -2099,6 +2053,80 @@
    "event_time_ist": "25 Dec 2026 (announced), covered 26 Dec",
    "scope": "common",
    "topic_id": "2026-12-27-japan-sakana-ai-self-improving-physical-ai"
+  },
+  {
+   "section": "Education News",
+   "tag": "EDUCATION",
+   "place": "New Delhi, India",
+   "headline": "CBSE Class 9 and 11 registration opens tomorrow",
+   "headline_spoken": "The CBSE opens registration for Class 9 and Class 11 students from tomorrow.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "calendar",
+   "sources_checked": "CBSE notification CBSE/COORD/REGN/2026-27 dated 24-12-2026 https://www.cbse.gov.in/cbsenew/documents/Notification_Class_IX_XI_Registration_26_24122026.pdf (28.12.2026 to 01.02.2027 without late fee, Rs 320 India; late fee Rs 2,320 till 13.02.2027; visually impaired exempt; only registered students sit 2027-28 boards; Pariksha Sangam portal) ; Amar Ujala https://www.amarujala.com/education/cbse-registration-2027-class-9-and-11-registrations-begin-on-december-28-check-fees-and-last-date-2026-12-25 ; StudyCaller https://studycaller.com/news/cbse-class-9-and-11-registration-2026-27-opens-28-december-fee-rs-320-last-date-1-february",
+   "body": "Schools affiliated to the Central Board of Secondary Education start registering their Class 9 and Class 11 students from tomorrow. Registration is the first step towards the Class 10 and Class 12 board exams, and only students registered now will be allowed to sit those exams next year. Schools upload the details on the board's Pariksha Sangam portal, and the fee is 320 rupees per student in India. The normal window runs for about five weeks, after which a late fee of two thousand rupees more applies, while visually impaired students pay nothing. The board has asked parents to check names, dates of birth and subjects carefully, as mistakes are hard to correct later.",
+   "image_query": "Indian school students classroom",
+   "image_queries": [
+    "Indian school students classroom",
+    "Indian parents school documents"
+   ],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Schools affiliated to the Central Board",
+     "image": "../common/media/2026-12-27/cbse_class9_11_registration_notice.jpg",
+     "credit": "CBSE (official website)",
+     "textimg": true
+    },
+    {
+     "line": "Registration is the first step towards",
+     "query": "Indian school students classroom uniform teacher",
+     "need": [
+      "India",
+      "classroom"
+     ]
+    },
+    {
+     "line": "Schools upload the details on the",
+     "image": "../common/media/2026-12-27/cbse_class9_11_registration_fees.jpg",
+     "credit": "CBSE (official website)",
+     "textimg": true
+    },
+    {
+     "line": "The normal window runs for about",
+     "card": {
+      "label": "CBSE REGISTRATION",
+      "title": "Class 9 and Class 11",
+      "sub": "Late fee: two thousand rupees more • Visually impaired students pay nothing",
+      "facts": [
+       [
+        "₹320",
+        "per student"
+       ],
+       [
+        "5",
+        "weeks, no late fee"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The board has asked parents to",
+     "query": "Indian parents checking school documents student",
+     "need": [
+      "India",
+      "documents"
+     ]
+    }
+   ],
+   "video_checked": "site:x.com searches for @cbseindia29 posts on Class 9/11 registration 2026-27: none surfaced, no video of any orientation; used the CBSE notification itself (cbse.gov.in) - first page and fee table.",
+   "visual_check": "1 CBSE notice 24-12-2026 (logo, subject line on Class IX/XI registration). 2 stock: Indian school students in uniform in a classroom - fits the board-exam line. 3 CBSE fee table: Rs 320 India, dates. 4 VNN card with fee figures from the script. 5 stock: Indian parent and student going through school papers - fits checking details.",
+   "event_time_ist": "28 Dec 2026 opening",
+   "scope": "common",
+   "topic_id": "2026-12-27-cbse-class9-11-registration-opens"
   },
   {
    "section": "Education News",
