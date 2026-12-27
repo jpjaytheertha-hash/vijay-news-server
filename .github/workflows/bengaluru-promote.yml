@@ -1,0 +1,65 @@
+# BENGALURU NEWS daily edition: auto-promote (Vijay, 28 Dec 2026 00:10: "make all the arrangements ... daily", "all tasks run on its own").
+# The cloud edition task builds kannada/features/20_bengaluru_news.json on branch bengaluru-test; "Kannada VNN Specials render" renders it
+# into release vnn-test-kannada (feature20.mp4 + feature20_qc_report.txt + feature20_stamp.txt). When that render is QC-PASS, >= 240 s,
+# its stamp matches the JSON and the caption guard is OK, this workflow copies the JSON to main as slot 9 (the slot stream.sh airs
+# every 2 h right after the regular news) and dispatches the Specials render on main (a push by GITHUB_TOKEN does not trigger it).
+name: Bengaluru News promote
+on:
+  workflow_run:
+    workflows: ["Kannada VNN Specials render"]
+    types: [completed]
+    branches: [bengaluru-test]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check = only print the decision, promote = do it'
+        type: choice
+        options: [check, promote]
+        default: check
+concurrency:
+  group: bengaluru-promote
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  promote:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MODE: ${{ inputs.mode || 'promote' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: bengaluru-test, path: test }
+      - uses: actions/checkout@v4
+        with: { ref: main, path: main }
+      - name: decide and promote
+        run: |
+          set -e
+          J=test/kannada/features/20_bengaluru_news.json
+          [ -s "$J" ] || { echo "no edition JSON on bengaluru-test - nothing to promote"; exit 0; }
+          R=vnn-test-kannada
+          qc=$(gh release download "$R" -R "$GITHUB_REPOSITORY" -p feature20_qc_report.txt -O - 2>/dev/null || true)
+          st=$(gh release download "$R" -R "$GITHUB_REPOSITORY" -p feature20_stamp.txt -O - 2>/dev/null || true)
+          want=$(jq -S -c 'del(.feature.youtube)|del(.feature.status)' "$J" | md5sum | cut -c1-12)
+          dur=$(echo "$qc" | sed -n 's/^duration \([0-9]*\)s.*/\1/p' | head -1)
+          echo "qc: $(echo "$qc" | tr '\n' '|')"; echo "stamp=$st want=$want dur=${dur:-none}"
+          echo "$qc" | tail -1 | grep -qx PASS || { echo "NOT promoted: QC is not PASS"; exit 0; }
+          [ "${dur:-0}" -ge 240 ] || { echo "NOT promoted: duration < 240 s"; exit 0; }
+          [ "$st" = "$want" ] || { echo "NOT promoted: render stamp does not match the JSON (render of an older version)"; exit 0; }
+          jq -r '.. | strings' "$J" > /tmp/bn_text.txt
+          python3 main/common/caption_guard.py -f /tmp/bn_text.txt || { echo "NOT promoted: caption guard"; exit 0; }
+          NEW=$(mktemp); jq '.feature.slot=9 | .feature.active=true' "$J" > "$NEW"
+          OLD=main/kannada/features/9_bengaluru_news.json
+          norm() { jq -S -c 'del(.feature.youtube)|del(.feature.status)|del(.feature.slot)' "$1" | md5sum; }
+          if [ -f "$OLD" ] && [ "$(norm "$NEW")" = "$(norm "$OLD")" ]; then echo "slot 9 already carries this edition"; exit 0; fi
+          [ "$MODE" = promote ] || { echo "CHECK ONLY: would promote this edition to slot 9"; exit 0; }
+          cp "$NEW" "$OLD"
+          cd main
+          git config user.name "VNN Bot"; git config user.email "bot@users.noreply.github.com"
+          git add kannada/features/9_bengaluru_news.json
+          git commit -m "Bengaluru News: auto-promote tested edition to slot 9 (QC PASS, ${dur}s, stamp $want)"
+          git push origin main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/kannada-features.yml/dispatches" -f ref=main -f 'inputs[force]=9'
+          echo "promoted and slot 9 render dispatched"
