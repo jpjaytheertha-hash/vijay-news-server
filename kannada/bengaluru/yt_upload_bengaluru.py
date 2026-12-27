@@ -22,7 +22,7 @@ key = f"{sc}@{stamp:%Y-%m-%d %H:%M}"; now = dt.datetime.now(IST)
 if key in done.get("bn", {}) and not FORCE: print("ALREADY UPLOADED", done["bn"][key]); sys.exit(0)
 age = (now - stamp).total_seconds()
 if age < 15 * 60 and not FORCE: print(f"NOT YET AIRED long enough (promoted {stamp:%H:%M}; wait 15 min)"); sys.exit(0)
-if age > 20 * 3600 and not FORCE: print(f"STALE edition {stamp:%d %b %H:%M} (>20 h) - not uploaded"); sys.exit(0)
+if age > 36 * 3600 and not FORCE: print(f"STALE edition {stamp:%d %b %H:%M} (>36 h) - not uploaded"); sys.exit(0)
 ed = "ಬೆಳಗಿನ" if stamp.hour < 11 else ("ಮಧ್ಯಾಹ್ನದ" if stamp.hour < 16 else "ಸಂಜೆಯ"); ed_en = "MORNING" if stamp.hour < 11 else ("NOON" if stamp.hour < 16 else "EVENING")
 KN_M = ["ಜನವರಿ","ಫೆಬ್ರವರಿ","ಮಾರ್ಚ್","ಏಪ್ರಿಲ್","ಮೇ","ಜೂನ್","ಜುಲೈ","ಆಗಸ್ಟ್","ಸೆಪ್ಟೆಂಬರ್","ಅಕ್ಟೋಬರ್","ನವೆಂಬರ್","ಡಿಸೆಂಬರ್"]
 d = stamp
