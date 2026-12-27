@@ -22,6 +22,5 @@ jobs:
           t=open('kannada/adhoc/voice_text.txt').read().strip()
           asyncio.run(edge_tts.Communicate(t,'kn-IN-GaganNeural',rate='+6%').save('adhoc_voice.mp3'))
           "
-          ffprobe -v error -show_entries format=duration -of csv=p=0 adhoc_voice.mp3
           gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "voice clips" --latest=false
           gh release upload kannada-voice adhoc_voice.mp3 --clobber
