@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""(GitHub Actions version, no Mac) Upload the BENGALURU NEWS edition that is ON AIR (feature20.mp4 in release kannada-live) to the VNN Kannada YouTube channel.
+"""(GitHub Actions version, no Mac) Upload the BENGALURU NEWS edition that is ON AIR (feature9.mp4 in release kannada-live) to the VNN Kannada YouTube channel.
 Usage: bengaluru_upload.py [--dry] [--force] [--budget=N]   (run again after exit code 10 = partial)
 Only an edition that is on air (present in kannada-live, promoted >= 15 min ago, <= 20 h old, not uploaded yet) is uploaded."""
 import json, os, re, sys, time, datetime as dt, subprocess, urllib.request, urllib.parse, urllib.error
@@ -14,10 +14,10 @@ def get(url, hdr=None, data=None, method=None, timeout=120):
 def log(m): print(time.strftime("%H:%M:%S"), m, flush=True)
 DONE = f"{HERE}/uploaded.json"; done = json.load(open(DONE)) if os.path.exists(DONE) else {}
 rel = json.loads(get(f"https://api.github.com/repos/{REPO}/releases/tags/kannada-live")); assets = {a["name"]: a for a in rel["assets"]}
-if "feature20.mp4" not in assets: print("NOT ON AIR: feature20.mp4 is not in kannada-live (edition still in test or not promoted) - nothing uploaded"); sys.exit(0)
-a = assets["feature20.mp4"]; size = a["size"]
+if "feature9.mp4" not in assets: print("NOT ON AIR: feature9.mp4 is not in kannada-live (edition still in test or not promoted) - nothing uploaded"); sys.exit(0)
+a = assets["feature9.mp4"]; size = a["size"]
 stamp = dt.datetime.fromisoformat(a["updated_at"].replace("Z", "+00:00")).astimezone(IST)
-sc = get(assets["feature20_stamp.txt"]["browser_download_url"]).decode().strip()[:12] if "feature20_stamp.txt" in assets else "x"
+sc = get(assets["feature9_stamp.txt"]["browser_download_url"]).decode().strip()[:12] if "feature9_stamp.txt" in assets else "x"
 key = f"{sc}@{stamp:%Y-%m-%d %H:%M}"; now = dt.datetime.now(IST)
 if key in done.get("bn", {}) and not FORCE: print("ALREADY UPLOADED", done["bn"][key]); sys.exit(0)
 age = (now - stamp).total_seconds()
@@ -33,8 +33,8 @@ PRIV = {"privacyStatus": "private", "publishAt": _pub.astimezone(dt.timezone.utc
 print("visibility:", PRIV)
 title = f"ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | {d.day} {KN_M[d.month-1]} {d.year} – {ed} ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada"[:100]
 chap = []
-if "feature20_chapters.txt" in assets:
-    chap = [ln.strip() for ln in get(assets["feature20_chapters.txt"]["browser_download_url"]).decode("utf-8").splitlines() if re.match(r"^\d+:\d\d", ln.strip())]
+if "feature9_chapters.txt" in assets:
+    chap = [ln.strip() for ln in get(assets["feature9_chapters.txt"]["browser_download_url"]).decode("utf-8").splitlines() if re.match(r"^\d+:\d\d", ln.strip())]
 head = (f"ವಿಎನ್‌ಎನ್ ಕನ್ನಡ – ಬೆಂಗಳೂರು ನ್ಯೂಸ್, {d.day} {KN_M[d.month-1]} {d.year}, {ed} ಆವೃತ್ತಿ. ಬೆಂಗಳೂರು ಮತ್ತು ಕರ್ನಾಟಕದ ಇಂದಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು – ಜಿಬಿಎ, ಪೊಲೀಸ್, ಜಿಲ್ಲೆಗಳು, ಸರ್ಕಾರ, ಖಾಸಗಿ ವಲಯ ಮತ್ತು ಟ್ರೆಂಡಿಂಗ್ ಸುದ್ದಿ.\n"
         "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ ಸಂಪೂರ್ಣ AI-ನಿರ್ಮಿತ ಸುದ್ದಿ ವಾಹಿನಿ (AI ನಿರೂಪಕ, AI ಧ್ವನಿ).")
 desc = head + ("\n\nಅಧ್ಯಾಯಗಳು:\n" + "\n".join(chap) if chap else "") + f"\n\n24x7 ಕನ್ನಡ ಸುದ್ದಿ ಲೈವ್: {LIVE}\n#BengaluruNews #KarnatakaNews #VNNKannada #KannadaNews #ಬೆಂಗಳೂರುನ್ಯೂಸ್"
