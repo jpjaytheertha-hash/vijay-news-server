@@ -380,3 +380,10 @@ Vijay: "whenever a number appears on screen a vertical box appears with text 'no
 ## DAILY NEWS VIDEO – THUMBNAIL (Vijay, 26 Dec 2026)
 "The daily news publish on YouTube – the thumbnail needs to be any one of the top news of the day, with the date mentioned in big letters and fonts."
 - The thumbnail of the daily full-news video = a real frame of one of the day's TOP stories (default story 1) + that story's headline (max 2 lines) + the DATE (e.g. "26 DEC 2026") in very large gold Bebas Neue letters at the top + VNN bug. Generator: `python3 english/daily_thumb.py OUT.jpg [--story N]` (1280x720 JPEG). Use it for every daily full-bulletin upload; never a plain/generic thumbnail.
+
+## FAST-TRACK: CONTROVERSIES, VIRAL CLIPS AND CELEBRITY ROWS (Vijay, 27 Dec 2026)
+"Be sensible and smart enough to identify such stories (Shah Rukh Khan / King row, Virat Kohli video) and publish at the earliest, across formats and live too."
+- Every breaking-watch / 3-hourly run must scan, besides hard news, for what is trending in India: celebrity statements and rows (film scenes, remarks, legal notices), sportspeople's posts and viral clips, big reactions on X – via WebSearch of the last hours plus the official posts (`python3 common/xpost.py`).
+- Such a story is BREAKING-class: put it at the TOP of bulletin.json (Breaking News or Cinema/Sports tag as fits), use the person's own official post/video as the visual (`video_checked` names what was used and skipped), neutral wording on religion/politics/communal angles, no child faces, no outlet names in captions.
+- Push at once. Then do not wait for the next hourly cron: after the render passes QC, run `gh workflow run english-social-auto.yml -f post=true -f only=<story no.>` (FB + IG reel) and `gh workflow run english-yt-auto.yml -f upload=true -f only=<story no.>` (YouTube video + Short), and the X post. The reels workflow already sends official-video stories first.
+- Target: story live on every format within ~1 hour of the story breaking. Never hold it for the daily edition.
