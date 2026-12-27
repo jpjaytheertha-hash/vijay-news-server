@@ -179,7 +179,8 @@ jobs:
           BADPIC=$(grep -c "SHOT MISSING\|pixabay video for\|pixabay photo for" render.log || true)
           echo "picture gate: missing/stock fallback lines: $BADPIC" | tee -a "feature${N}_qc_report.txt"
           if [ "$BADPIC" -gt 0 ]; then D=0; echo "FAIL pictures (missing or stock fallback)" >> "feature${N}_qc_report.txt"; fi
-          if [ "$D" -ge 900 ] && [ "$D" -le 1920 ]; then echo "pass=1" >> $GITHUB_OUTPUT; echo "PASS" >> "feature${N}_qc_report.txt"; else echo "pass=0" >> $GITHUB_OUTPUT; echo "FAIL length" >> "feature${N}_qc_report.txt"; fi
+          F="${{ matrix.feature }}"; F="${F#kannada/}"; MIN=900; [ "$(jq -r '.feature.short_ok // false' "$F" 2>/dev/null)" = "true" ] && MIN=240  # BENGALURU NEWS short editions (Vijay 27 Dec)
+          if [ "$D" -ge "$MIN" ] && [ "$D" -le 1920 ]; then echo "pass=1" >> $GITHUB_OUTPUT; echo "PASS" >> "feature${N}_qc_report.txt"; else echo "pass=0" >> $GITHUB_OUTPUT; echo "FAIL length" >> "feature${N}_qc_report.txt"; fi
           echo "### QC feature $N" >> $GITHUB_STEP_SUMMARY; cat "feature${N}_qc_report.txt" >> $GITHUB_STEP_SUMMARY
           gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "VNN Kannada – $REL" --notes "Kannada bulletin, Specials" --latest=false
           gh release upload "$REL" "feature${N}_qc_report.txt" --clobber
