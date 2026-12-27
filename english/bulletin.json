@@ -26,20 +26,22 @@
      "line": "Virat Kohli has spoken out",
      "image": "https://video.twimg.com/amplify_video/2137074123901947904/vid/avc1/464x832/qluIgkbj1Lj5n-tW.mp4?tag=29",
      "credit": "Virat Kohli (X)",
-     "start": 8
+     "start": 8.5,
+     "dur": 5.5
     },
     {
      "line": "He says people hung on",
      "image": "https://video.twimg.com/amplify_video/2137074123901947904/vid/avc1/464x832/qluIgkbj1Lj5n-tW.mp4?tag=29",
      "credit": "Virat Kohli (X)",
-     "start": 2,
-     "dur": 4
+     "start": 2.5,
+     "dur": 3
     },
     {
      "line": "His children were inside, and",
      "image": "https://video.twimg.com/amplify_video/2137074123901947904/vid/avc1/464x832/qluIgkbj1Lj5n-tW.mp4?tag=29",
      "credit": "Virat Kohli (X)",
-     "start": 10
+     "start": 9,
+     "dur": 5
     },
     {
      "line": "Kohli says he values the",
@@ -54,8 +56,8 @@
      "line": "He says the family had",
      "image": "https://video.twimg.com/amplify_video/2137074123901947904/vid/avc1/464x832/qluIgkbj1Lj5n-tW.mp4?tag=29",
      "credit": "Virat Kohli (X)",
-     "start": 12,
-     "dur": 3
+     "start": 10,
+     "dur": 4.5
     },
     {
      "line": "Kohli has asked people to",
@@ -68,7 +70,7 @@
    ],
    "sources_checked": "Virat Kohli X post https://x.com/imVkohli/status/2137074143153836140 (27 Dec 12:02 IST, read with common/xpost.py: Kabini trip, tigers, car stopped on highway to and from airport, people hung on and banged windows, kids scared and confused, 'calling it fandom doesn't make it acceptable', privacy request) ; news24online https://news24online.com/sports/virat-kohli-slams-fans-highway-incident-kabini-family-privacy/966408 (12:48 IST) ; connectedtoindia.com 'Crosses a line' report. No police complaint reported - not aired.",
    "video_checked": [
-    "@imVkohli 2137074143153836140: video 464x832 (18.5 s) - used ONLY the parts with no child visible: 2-5 s (fans at sunshaded rear window), 8-14 s (crowd on the road through the windscreen); the 6-7 s and 15-18 s parts and the post's photo show/near the children and are NOT used",
+    "@imVkohli 2137074143153836140: video 464x832 (18.5 s). A child's face is visible around 6-7.5 s and from ~14.8 s to the end, and in the post's photo - NOT used. Every video shot is cut with start+dur inside the safe parts only: 2.5-5.5 s (fans at the sunshaded rear window) and 8.5-14.5 s (crowd on the road through the windscreen). First render (707c725) let shot 1 run past 14.5 s and showed a child's profile - fixed by dur.",
     "BCCI website article 55556210 og:image (Kohli walking out at Eden Gardens) as file photo"
    ],
    "visual_check": "1,3,5: Kohli's own video - crowd of men on a town road seen through the car windscreen, mirror and dashboard in frame, no children. 2: same video - fans pressing at the rear window behind a mesh sunshade, no children. 4: VNN quote card. 6: BCCI file photo of Kohli in blazer and cap walking across the field at Eden Gardens.",
