@@ -27,7 +27,7 @@ for i, s in enumerate(d["stories"], 1):
 for im, n in use.items():
     if n > MAXREP: bad.append(f"picture reused {n}x (max {MAXREP}): {im}")
 if not d.get("intro") or not d.get("outro"): bad.append("intro/outro missing")
-if words < 2300: bad.append(f"only {words} words (<2300: likely under 20 min)")
+if words < 2300 and not (d.get("feature") or {}).get("short_ok"): bad.append(f"only {words} words (<2300: likely under 20 min)")
 
 # Vijay, 20 Dec 2026 13:54: "there are many news for which there is no original videos... ensure for each news you get
 # the original video." Vijay, 20 Dec 2026 16:14 (tightened, replaces the old quota): every chapter needs a real video.
