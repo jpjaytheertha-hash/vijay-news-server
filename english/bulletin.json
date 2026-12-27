@@ -9,6 +9,191 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "place": "Beirut, Lebanon",
+   "headline": "Israel kills Hezbollah military chief near Beirut",
+   "headline_spoken": "Hezbollah confirms its military chief has been killed in an Israeli air strike near Beirut, and Lebanon's President calls it a dangerous escalation.",
+   "sources_checked": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut ; https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/ (AFP, 27 Dec 06:32, Hezbollah confirms) ; https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874 ; https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa (toll 3, 2 hurt, Bekaa, Aoun) ; ANI 27 Dec 15:03 (Aoun 'dangerous escalation') ; research common/research/2026-12-27-israel-kills-hezbollah-military-chief-beirut.md",
+   "body": "Hezbollah has confirmed that its military chief, Mohammad Ali Sharaf, known as Abu Issa, has been killed in an Israeli air strike near Beirut. Israeli jets hit an apartment building in Dohat al-Hoss, in the Mount Lebanon area south of the capital, late last night. Lebanon's Health Ministry says three people were killed, and a mother and her child were injured. It is the first Israeli strike near Beirut since the ceasefire in June, and Israel says the commander was leading Hezbollah's effort to rebuild its forces. Today Israel also struck the Bekaa valley in the east, after its first evacuation warning in months. Lebanon's President Joseph Aoun has called the attacks an unacceptable violation and a dangerous escalation.",
+   "image_query": "Beirut skyline Lebanon",
+   "image_queries": [
+    "Beirut skyline Lebanon",
+    "Bekaa valley Lebanon"
+   ],
+   "place_query": "Beirut Lebanon",
+   "shots": [
+    {
+     "line": "Hezbollah has confirmed that its military",
+     "card": {
+      "label": "BREAKING",
+      "title": "Hezbollah military chief killed",
+      "sub": "Mohammad Ali Sharaf, known as Abu Issa"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israeli jets hit an apartment building",
+     "card": {
+      "label": "AIR STRIKE",
+      "title": "Dohat al-Hoss, Mount Lebanon",
+      "sub": "Apartment building south of Beirut"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Lebanon's Health Ministry says three people",
+     "card": {
+      "label": "TOLL",
+      "title": "Strike near Beirut",
+      "sub": "Lebanon's Health Ministry",
+      "facts": [
+       [
+        "3",
+        "killed"
+       ],
+       [
+        "2",
+        "injured"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the first Israeli strike",
+     "card": {
+      "label": "FIRST SINCE JUNE",
+      "title": "First strike near Beirut since the ceasefire",
+      "sub": "Israel says he led Hezbollah's rebuilding"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Today Israel also struck the Bekaa",
+     "card": {
+      "label": "NEW STRIKES",
+      "title": "Bekaa valley, eastern Lebanon",
+      "sub": "After the first evacuation warning in months"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Lebanon's President Joseph Aoun has called",
+     "image": "../common/media/2026-12-27/aoun_lebanon_presidency.jpg",
+     "credit": "Lebanese Presidency • file photo",
+     "shows": [
+      "Joseph Aoun"
+     ]
+    }
+   ],
+   "no_official": "No official photo/video of the strike: site:x.com searches for @IDF / @idfonline (Abu Issa strike), Avichay Adraee (Bekaa warning) and @LBpresidency (Aoun statement) found no post with media; posts embedded in Times of Israel coverage are media outlets (@lebanondebate 2136922873461985361, @GLZRadio 2137042987230302385). Aoun line uses presidency.gov.lb official photo.",
+   "video_checked": "site:x.com searches 'IDF Abu Issa Hezbollah chief of staff strike', 'LBpresidency Aoun Israeli strike December 2026', '\"x.com/IDF/status\" Hezbollah chief Abu Issa'; embedded posts in timesofisrael.com (only @lebanondebate 2136922873461985361, @GLZRadio 2137042987230302385 - media outlets).",
+   "visual_check": "1-5 = VNN information cards (no real picture of the strike exists from an official source). 6 = President Joseph Aoun standing in front of a Lebanese flag screen, dark suit (official photo from presidency.gov.lb, file), on the line that names him. No victims, no strike images.",
+   "event_time_ist": "strike 26 Dec ~late night Lebanon (27 Dec early IST); Hezbollah confirmed 27 Dec ~10:00 IST; Bekaa strike and Aoun 27 Dec",
+   "scope": "common",
+   "topic_id": "2026-12-27-israel-kills-hezbollah-military-chief-beirut"
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "place": "Riyadh, Saudi Arabia",
+   "headline": "Houthi missile debris kills 2, injures 24 in Riyadh",
+   "headline_spoken": "Two people are killed and twenty-four injured in Riyadh, after debris from a Houthi missile falls on homes in the Saudi capital.",
+   "sources_checked": "https://gulfnews.com/world/gulf/saudi/two-women-killed-24-injured-by-debris-from-intercepted-houthi-missile-in-riyadh-1.500796910 ; https://www.gmanetwork.com/news/topstories/world/1013827/2-dead-24-hurt-in-houthi-missile-attack-on-riyadh/story/ ; https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh ; https://www.aninews.in/news/world/asia/two-killed-24-injured-in-riyadh-after-houthi-missile-attack-says-saudis-dcd20261227044709/ ; https://www.nation.com.pk/27-Dec-2026/pakistan-strongly-condemns-houthi-missile-attack-riyadh ; research common/research/2026-12-27-houthi-missile-debris-kills-2-riyadh.md",
+   "body": "Two women have been killed and twenty-four people injured in Riyadh, the capital of Saudi Arabia, after debris from a missile fired by Yemen's Houthi rebels fell on homes. The Saudi-led coalition says its air defences shot down a cruise missile aimed at the Riyadh region. One of the women killed was from Egypt and the other from Syria, and sixteen of the injured are foreign nationals. The Houthis say they targeted power facilities in Riyadh and a military site in the south of the kingdom. In Yemen, a Houthi drone hit a school sheltering displaced families in Taiz, killing seven civilians. Pakistan and the United Arab Emirates have condemned the attack on Riyadh.",
+   "image_query": "Riyadh skyline Saudi Arabia",
+   "image_queries": [
+    "Riyadh skyline Saudi Arabia",
+    "Riyadh city night"
+   ],
+   "place_query": "Riyadh Saudi Arabia",
+   "shots": [
+    {
+     "line": "Two women have been killed and",
+     "image": "../common/media/2026-12-27/riyadh_kingdom_centre_2024.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA 4.0) • Riyadh, file picture"
+    },
+    {
+     "line": "The Saudi-led coalition says its air",
+     "card": {
+      "label": "INTERCEPTED",
+      "title": "Cruise missile aimed at Riyadh",
+      "sub": "Saudi-led coalition: shot down by air defences"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "One of the women killed was",
+     "card": {
+      "label": "TOLL",
+      "title": "Missile debris falls on homes in Riyadh",
+      "sub": "Two women, from Egypt and Syria",
+      "facts": [
+       [
+        "2",
+        "killed"
+       ],
+       [
+        "24",
+        "injured"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Houthis say they targeted power",
+     "card": {
+      "label": "HOUTHI CLAIM",
+      "title": "Power facilities and a military site",
+      "sub": "Riyadh and the south of Saudi Arabia"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In Yemen, a Houthi drone hit",
+     "card": {
+      "label": "YEMEN",
+      "title": "Drone hits school in Taiz",
+      "sub": "School was sheltering displaced families",
+      "facts": [
+       [
+        "7",
+        "civilians killed"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Pakistan and the United Arab Emirates",
+     "card": {
+      "label": "CONDEMNED",
+      "title": "Pakistan and UAE condemn attack on Riyadh",
+      "sub": "Saudi Arabia"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "No official photo/video: site:x.com search for Saudi Civil Defense (@SaudiDCD), coalition spokesman Turki Al Malki and SPA (@spagov) posts on the Riyadh debris found none with media; gulfnews.com, thenationalnews.com, gmanetwork.com pages have no embedded posts. Place picture of Riyadh + VNN cards used.",
+   "video_checked": "site:x.com search 'Saudi Civil Defense Riyadh Houthi missile debris'; gulfnews.com, thenationalnews.com, gmanetwork.com pages checked for embedded X posts (none).",
+   "visual_check": "1 = Kingdom Centre tower, Riyadh, at night with palm trees (Wikimedia Commons 2024, CC BY-SA 4.0) - place picture, no damage/victims. 2-6 = VNN information cards.",
+   "event_time_ist": "26 Dec 2026 (Saturday) Riyadh; Taiz drone strike same day",
+   "scope": "common",
+   "topic_id": "2026-12-27-houthi-missile-debris-kills-2-riyadh"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Bidadi, Karnataka",
    "headline": "Expressway crash toll rises to 10, PM announces aid",
    "headline_spoken": "The toll in the car crash on the Bengaluru-Mysuru Expressway near Bidadi has risen to ten, and the Prime Minister has announced aid for the families.",
@@ -70,8 +255,8 @@
    "topic_id": "2026-12-27-bengaluru-mysuru-expressway-crash-9-dead"
   },
   {
-   "section": "Breaking News",
-   "tag": "BREAKING",
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "Jammu and Kashmir and Ladakh",
    "headline": "Avalanches, boulder fall kill 9 in J&K and Ladakh",
    "headline_spoken": "At least nine people have died in avalanches and a boulder fall in Jammu and Kashmir and Ladakh, and several are still missing.",
