@@ -1188,6 +1188,7 @@ def main(cfg_path, out_mp4):
     stories = cfg["stories"]
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
+    TICK_PX = 4   # Vijay, 27 Dec: "scroll smooth, no cut cut n move, and a bit slow" - exactly 4 px every frame (100 px/s; was 140 px/s from float time = 5/6 px judder)
     tick = Image.new("RGB", (tw * 2 + 10, 64), (255, 255, 255)); td = ImageDraw.Draw(tick)
     for k in range(2): draw_text(td, k * tw, 46, tick_txt, 36, fill=NAVY)
 
@@ -1220,7 +1221,7 @@ def main(cfg_path, out_mp4):
         if with_chrome:
             fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
             if ticker:
-                o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
+                o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
         return fr
 
     IG_H = {"draw_text": draw_text, "text_w": text_w, "stat_draw": stat_draw, "stat_w": stat_w}
@@ -1583,7 +1584,7 @@ def main(cfg_path, out_mp4):
                 if v_ is not None:
                     fr = v_.convert("RGBA")   # Vijay, 1 Dec 08:33 "small glitch … another slide comes and disappears": straight cut, no fade from empty navy
                 fr.alpha_composite(ROLL_DIM); fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
-                o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
+                o_ = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             a = back(lt / 0.3)
@@ -1610,7 +1611,7 @@ def main(cfg_path, out_mp4):
                 _b0 = brolls[data].at(0)
                 if _b0 is not None:
                     fr = _b0.convert("RGBA"); fr.alpha_composite(GRAD); fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
-                    o_ = int((t * 140) % tw); fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
+                    o_ = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o_, 0, o_ + W - 300, 64)), (300, H - 110))
             p = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(p)
             if lt < 0.45: x = -W - 600 + (W + 600) * ease(lt / 0.45)
             elif lt < ln - 0.45: x = 0
@@ -1645,7 +1646,7 @@ def main(cfg_path, out_mp4):
                     fr = bim.convert("RGBA")   # full picture from frame 1 (the red card's wipe already revealed it)
                 if not _txt: fr.alpha_composite(GRAD)
                 fr.alpha_composite(chrome); fr.alpha_composite(BUG_AT(t), BUG_XY)
-                o = int((t * 140) % tw); fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
+                o = (int(round(t * FPS)) * TICK_PX) % tw; fr.paste(tick.crop((o, 0, o + W - 300, 64)), (300, H - 110))
             else: fr = base(t)
             a = back(lt / 0.45)
             CAPS = data in brolls and FULLB and os.environ.get("VN_CAPTIONS", "1") == "1"
