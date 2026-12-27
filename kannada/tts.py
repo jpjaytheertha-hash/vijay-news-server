@@ -606,6 +606,9 @@ def _pointer_pauses(t):
 
 def f5_text(text, lists=True):
     t = normalize(text, latin=False).replace("\u0cbc", "")
+    # Vijay, 28 Dec 2026 00:21 (Japan robot-AI story): "AI is pronounced wrong". normalize() spells it "ಎ, ಐ", but IndicF5 drops
+    # commas, so the two letters glide into one sound ("Aie"/"eye"). IndicF5 leaves a ~0.2 s gap at "...", so the letters get that.
+    t = re.sub(r"ಎ,\s*ಐ", "ಎ... ಐ", t)
     t = _pointer_pauses(t)
     for k, v in F5_WORDS.items():
         t = t.replace(k, v)
