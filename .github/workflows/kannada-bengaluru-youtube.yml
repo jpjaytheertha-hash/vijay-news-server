@@ -4,10 +4,8 @@
 name: Kannada - Bengaluru News YouTube upload
 on:
   schedule:
-    - cron: "17 6 * * *"    # 11:47 IST
-    - cron: "17 12 * * *"   # 17:47 IST
-    - cron: "47 17 * * *"   # 23:17 IST (end-of-day catch-up)
-    - cron: "17 1 * * *"    # 06:47 IST (next-morning catch-up)
+    - cron: "17 18 * * *"   # 00:17 IST - after the day's live streaming is finished (Vijay, 27 Dec: upload at end of day / next day)
+    - cron: "17 2 * * *"    # 07:47 IST - catch-up if the midnight run missed (already-uploaded editions are skipped)
   workflow_dispatch:
     inputs:
       mode:
