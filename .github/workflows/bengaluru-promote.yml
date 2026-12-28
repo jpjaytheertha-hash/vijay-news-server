@@ -56,10 +56,16 @@ jobs:
           if [ -f "$OLD" ] && [ "$(norm "$NEW")" = "$(norm "$OLD")" ]; then echo "slot 9 already carries this edition"; exit 0; fi
           [ "$MODE" = promote ] || { echo "CHECK ONLY: would promote this edition to slot 9"; exit 0; }
           cp "$NEW" "$OLD"
+          # the edition's own local pictures (../common/media/...) live on bengaluru-test: bring them to main too,
+          # or the slot-9 render fails its pre-render picture check (28 Dec 2026)
+          jq -r '.. | strings | select(startswith("../common/media/"))' "$J" | sort -u | while read -r m; do
+            src="test/kannada/${m}"; dst="main/kannada/${m}"; src="$(realpath -m "$src")"; dst="$(realpath -m "$dst")"
+            [ -f "$src" ] && [ ! -f "$dst" ] && mkdir -p "$(dirname "$dst")" && cp "$src" "$dst" || true
+          done
           cd main
           git config user.name "VNN Bot"; git config user.email "bot@users.noreply.github.com"
-          git add kannada/features/9_bengaluru_news.json
+          git add kannada/features/9_bengaluru_news.json common/media
           git commit -m "Bengaluru News: auto-promote tested edition to slot 9 (QC PASS, ${dur}s, stamp $want)"
-          git push origin main
+          git pull --rebase origin main && git push origin main
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/kannada-features.yml/dispatches" -f ref=main -f 'inputs[force]=9'
           echo "promoted and slot 9 render dispatched"
