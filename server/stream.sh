@@ -112,7 +112,7 @@ refresh() {
   curl -fsS --http1.1 --retry 3 -m 30 -H "Accept: application/vnd.github+json" "$API" -o release.json.new && mv release.json.new release.json
   ingest_flag
   B=$(fetch bulletin.mp4); P=$(fetch promo.mp4); P2=$(fetch promo2.mp4); WC=$(fetch wish.mp4); CV=$(fetch civic.mp4); C1=$(fetch civic1.mp4); C2=$(fetch civic2.mp4); C3=$(fetch civic3.mp4)
-  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4); SP=$(fetch specialpromo.mp4)
+  A1=$(fetch aipromo1.mp4); A2=$(fetch aipromo2.mp4); A3=$(fetch aipromo3.mp4); EH=$(fetch ehpromo.mp4); SP=$(fetch specialpromo.mp4); BNP=$(fetch bnpromo.mp4)
   # Vijay, 10 Dec 2026: "National and International News" = science1..3.mp4 (20-30 min each, no politics/state news), taking turns after EVERY regular
   # bulletin on both channels (round rotation: bulletin, part 1, bulletin, part 2 …). Daily edition: a part airs only while its release asset is
   # < 36 h old (VN_SCIENCE_MAX_AGE), so a stale part never airs; no part -> nothing changes.
@@ -479,6 +479,12 @@ start_stream() {
           [ $pset -eq 0 ] && { echo $(( now + tot + cyc )) > "$DIR/promo_next"; pset=1; }
           printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); pi_=$((pi_ + 1)); ps=0
         fi
+        # Vijay, 27 Dec 2026 14:58: the BENGALURU NEWS promo ("watch Bengaluru News on VNN Kannada", Kannada voice) plays "around 45-60 minutes once":
+        # first opportunity in every 55-minute window (3300 s), Kannada only; bnpromo.mp4 in the kannada-live release.
+        if [ "$CH" = kannada ] && [ -n "$BNP" ] && [ -s "$DIR/$BNP" ] && [ $(( (now + tot + cyc) / 3300 )) != "${BNP_WIN:--1}" ]; then
+          BNP_WIN=$(( (now + tot + cyc) / 3300 ))
+          printf "file '%s'\n" "$DIR/$BNP" >> playlist.txt; cyc=$((cyc + $(vdur "$BNP")))
+        fi
         if [ -n "$EH$WC" ] && [ $(( now + tot + cyc - ehl )) -ge "$EH_GAP" ]; then   # Earthen Hues slot: full promo once per EH_FULL, else the wish card
           eht_=$(( now + tot + cyc ))
           if [ -n "$EH" ] && { [ -z "$WC" ] || [ $(( eht_ - ehf )) -ge "$EH_FULL" ]; }; then a="$EH"; ehk_=full; ehf=$eht_; else a="$WC"; ehk_=wish; fi
@@ -489,7 +495,17 @@ start_stream() {
           if [ "$CH" = kannada ]; then
             # Vijay, 15 Dec 2026: max 3 airings/day per Special. Walk forward from fi_ for a slot still under
             # today's cap; if every active Special has already hit 3 today, skip the Special this slot (news only).
-            local try=0 cand csn cc chosen=""
+            local try=0 cand csn cc chosen="" bnf_="" bnj_ bnw_
+            # Vijay, 27 Dec 2026 14:05: BENGALURU NEWS (Special slot 9) "should be aired once in 2-3 hrs": it takes the first Special
+            # opportunity in every window and is exempt from the 3-a-day cap; the other Specials rotate as before.
+            # Vijay, 28 Dec 2026 00:10: "run like regular news once after the regular news in a separate segment", every 2 hours:
+            # the Special slot sits right after a news slot (bulletin + promos), so it airs straight after the regular news;
+            # window = VN_BENGALURU_WINDOW seconds (default 7200 = 2 h; was 9000).
+            if [ "${VN_BENGALURU_SLOT:-9}" != 0 ]; then
+              for bnj_ in "${!FT[@]}"; do case "${FT[$bnj_]}" in feature${VN_BENGALURU_SLOT:-9}_*|feature${VN_BENGALURU_SLOT:-9}.mp4) bnf_="${FT[$bnj_]}"; break;; esac; done
+              bnw_=$(( (now + tot + cyc) / ${VN_BENGALURU_WINDOW:-7200} ))
+              if [ -n "$bnf_" ] && [ "$bnw_" != "${BN_WIN:--1}" ]; then chosen="$bnf_"; BN_WIN=$bnw_; try=$fnum; fi
+            fi
             while [ "$try" -lt "$fnum" ]; do
               cand="${FT[$(( (fi_ + try) % fnum ))]}"; csn=${cand#feature}; csn=${csn%%_*}
               cc=$(awk -v s="$csn" '$1==s{print $2}' "$DCF" 2>/dev/null); cc=${cc:-0}
@@ -497,7 +513,7 @@ start_stream() {
               try=$((try + 1))
             done
             if [ -n "$chosen" ]; then
-              a="$chosen"; echo "$(( now + tot + cyc )) $(( fi_ - 1 ))" >> "$DIR/feature_sched"
+              a="$chosen"; echo "$(( now + tot + cyc )) $([ "$chosen" = "$bnf_" ] && echo "$bnj_" || echo $(( fi_ - 1 )))" >> "$DIR/feature_sched"
               printf "file '%s'\n" "$DIR/$a" >> playlist.txt; cyc=$((cyc + $(vdur "$a"))); ps=$((ps + $(vdur "$a")))
             fi
           else
@@ -527,7 +543,7 @@ start_stream() {
     break
   done
   slot_bounds_calc; FTCUR=("${FT[@]}"); scroller_update; score_update
-  CUR="$B|$P|$P2|$WC|$CV_IN|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}"; : > "$PROG"
+  CUR="$B|$P|$P2|$WC|$CV_IN|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$BNP|$SC1|$SC2|$SC3|${FT[*]}"; : > "$PROG"
   echo "$(date '+%F %H:%M') LIVE ($CH): $B + $P + $P2 + $WC + $CV_IN + civic parts: $C1 $C2 $C3 + AI promos: $A1 $A2 $A3 + Earthen Hues: $EH + VNN Specials (every $FE slots, first after slot $foff): ${FT[*]} (cycle ~$((tot/60)) min, $blk blocks)"
   if [ -f "$HOME/.vijaynews_clock_$CH" ]; then
     # Vijay, 29 Nov: LIVE | date | ticking time IST, drawn live over the strip (like the Kannada Mac).
@@ -615,7 +631,7 @@ gl_stop_feeder() { [ -n "$FPID" ] && kill "$FPID" 2>/dev/null; [ -n "$FPID" ] &&
 stop_stream() { gl_stop_feeder; [ -n "$PID" ] && kill "$PID" 2>/dev/null; local i_=0; while [ -n "$PID" ] && kill -0 "$PID" 2>/dev/null && [ $i_ -lt 20 ]; do sleep 0.1; i_=$((i_+1)); done; [ -n "$PID" ] && kill -9 "$PID" 2>/dev/null; wait "$PID" 2>/dev/null; PID=""; GL_ENC=""; exec 9>&- 2>/dev/null; }
 stop_for_switch() { if gl_on && gl_enc_alive; then gl_stop_feeder; else stop_stream; sleep 0.3; fi; }   # gapless: only the feeder changes
 cleanup_old() {   # keep only the files in use (saves disk on the 47 GB free server)
-  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 civic[123]_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 science[123]_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
+  for f in bulletin_*.mp4 promo_*.mp4 promo2_*.mp4 wish_*.mp4 civic_*.mp4 civic[123]_*.mp4 aipromo[123]_*.mp4 ehpromo_*.mp4 specialpromo_*.mp4 bnpromo_*.mp4 science[123]_*.mp4 feature[0-9]*_*.mp4; do [ -e "$f" ] || continue; [ "$f" = "$HELD" ] && continue; case "$CUR" in *"$f"*) ;; *) rm -f "$f";; esac; done
 }
 # wd_slow: 0 = the output has advanced < 50 % of real time over the last 90+ s (hung/starved connection). Baseline resets on any restart
 # (out_time goes backwards) so a programme switch or a new feeder never counts.
@@ -636,7 +652,7 @@ SELF_COPY="$HOME/vn-stream/.stream_sh_running_$CH"; cp "$0" "$SELF_COPY" 2>/dev/
 # then look for new ones while streaming.
 B=$(ls -t bulletin_*.mp4 2>/dev/null | head -1); P=$(ls -t promo_*.mp4 2>/dev/null | head -1); P2=$(ls -t promo2_*.mp4 2>/dev/null | head -1); WC=$(ls -t wish_*.mp4 2>/dev/null | head -1); CV=$(ls -t civic_*.mp4 2>/dev/null | head -1); C1=$(ls -t civic1_*.mp4 2>/dev/null | head -1); C2=$(ls -t civic2_*.mp4 2>/dev/null | head -1); C3=$(ls -t civic3_*.mp4 2>/dev/null | head -1)
 A1=$(ls -t aipromo1_*.mp4 2>/dev/null | head -1); A2=$(ls -t aipromo2_*.mp4 2>/dev/null | head -1); A3=$(ls -t aipromo3_*.mp4 2>/dev/null | head -1)
-EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1); SP=$(ls -t specialpromo_*.mp4 2>/dev/null | head -1); SC1=""; SC2=""; SC3=""   # set by refresh() only while fresh
+EH=$(ls -t ehpromo_*.mp4 2>/dev/null | head -1); SP=$(ls -t specialpromo_*.mp4 2>/dev/null | head -1); BNP=$(ls -t bnpromo_*.mp4 2>/dev/null | head -1); SC1=""; SC2=""; SC3=""   # set by refresh() only while fresh
 FT=(); for n_ in $(seq 1 14); do f_=$(ls -t feature${n_}_*.mp4 2>/dev/null | head -1); [ -n "$f_" ] && FT+=("$f_"); done
 T=0
 if [ -n "$B$P" ]; then sleep 2; start_stream; T=1; fi
@@ -660,7 +676,7 @@ while true; do
     [ -n "$PID" ] && { if [ "$CH" = english ]; then echo "$(date '+%F %H:%M') stream dropped – FULL service restart (180 s quiet, then systemd starts a fresh process; 22 Dec 20:42 a 45 s in-process restart left YouTube stuck for 12 h)"; PID=""; sleep ${VN_YT_RECONNECT_GAP:-180}; exit 0; fi; echo "$(date '+%F %H:%M') stream dropped – restarting in ${VN_DROP_GAP:-45} s (a shorter gap left YouTube stuck on Preparing stream, 18 Dec)"; sleep ${VN_DROP_GAP:-45}; }
     ING=$(ingest_now); set_out
     start_stream; cleanup_old
-  elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
+  elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$BNP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_for_switch; start_stream; cleanup_old
   elif [ "$CH" = kannada ] && [ -n "$KS_START_ACT" ] && [ "$(date +%s)" -ge "$KS_START_ACT" ]; then
     # Vijay, 15 Dec 22:00: the scroller was still announcing "at 7:47 PM" WHILE that very Special was airing. The PNG

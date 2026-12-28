@@ -574,8 +574,10 @@ def sarvam_all(items, work):
 # ---- Puck clone (IndicF5) text fixes – Vijay 3 Dec 10:20: "Nifty is pronounced as nifatty … footpath is said wrong as fatpath".
 # IndicF5 does not know the nukta (ಫ಼ = English f, which Edge/Gemini need): with it, the vowel / virama after ಫ is lost
 # (ನಿಫ಼್ಟಿ -> "ni-fa-tty", ಫ಼ುಟ್‌ಪಾತ್ -> "fat-path"). For F5 the nukta is removed; F5_WORDS respells words it still gets wrong.
-F5_WORDS = {"ಫುಟ್‌ಪಾತ್": "ಫುಟ್ ಪಾತ್", "ಫುಟ್‌ಬಾಲ್": "ಫುಟ್ ಬಾಲ್"}
-F5_TEXT_VERSION = 2   # bump when f5_text changes, so clips whose text changed are voiced again (others stay cached)
+# Vijay, 28 Dec 2026 11:37 (Bengaluru News): "ಸಾವಿರದ" was voiced without the 'ರ' and "ವಿಧಾನ ಮಂಡಲದ" without the 'ಲ' (most of the time).
+# IndicF5 swallows an inner ರ/ಲ before ದ. Same respelling idea as ಫುಟ್ ಪಾತ್: the swallowed letter starts its own word, so it is voiced.
+F5_WORDS = {"ಫುಟ್‌ಪಾತ್": "ಫುಟ್ ಪಾತ್", "ಫುಟ್‌ಬಾಲ್": "ಫುಟ್ ಬಾಲ್", "ಸಾವಿರ": "ಸಾವಿ ರ", "ಮಂಡಲ": "ಮಂಡ ಲ"}
+F5_TEXT_VERSION = 3   # bump when f5_text changes, so clips whose text changed are voiced again (others stay cached)
 
 
 _LIST = re.compile(rf"(?<![{KN}])([{KN}\u200c]{{2,14}}(?:, [{KN}\u200c]{{2,14}}){{3,}})(?![{KN}])")
@@ -606,6 +608,9 @@ def _pointer_pauses(t):
 
 def f5_text(text, lists=True):
     t = normalize(text, latin=False).replace("\u0cbc", "")
+    # Vijay, 28 Dec 2026 00:21 (Japan robot-AI story): "AI is pronounced wrong". normalize() spells it "ಎ, ಐ", but IndicF5 drops
+    # commas, so the two letters glide into one sound ("Aie"/"eye"). IndicF5 leaves a ~0.2 s gap at "...", so the letters get that.
+    t = re.sub(r"ಎ,\s*ಐ", "ಎ... ಐ", t)
     t = _pointer_pauses(t)
     for k, v in F5_WORDS.items():
         t = t.replace(k, v)

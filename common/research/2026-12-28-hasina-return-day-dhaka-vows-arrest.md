@@ -1,0 +1,28 @@
+# Hasina set to cross into Bangladesh, Dhaka vows arrest
+
+Place: Benapole, Bangladesh
+Tag: INTERNATIONAL
+
+## Facts (VNN English 6 AM edition, 28 Dec 2026)
+Former Bangladesh Prime Minister Sheikh Hasina is set to try to cross back into her country from India today, through the Petrapole-Benapole land border. Her Awami League party has shared a call in which she tells supporters to come towards Benapole. Dhaka says she has no valid travel documents, and the chief prosecutor of the International Crimes Tribunal said she must be arrested at once and taken to the capital, as she faces a death sentence. Border guards have stepped up patrols on highways and at the crossing after clashes in several districts. On the Indian side, the Border Security Force is on high alert.
+
+## Sources checked
+The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-for-bangla-entry-today-1156564 (Awami League video of her call 'everyone has to come towards Benapole'; 12-member ICT team inspected Benapole; chief prosecutor Aminul Islam: convicted person must be arrested immediately and taken to Dhaka; Dhaka says extradition only route) ; India Today via KhanList https://khanlist.com/story/cop-shot-dead-clashes-vehicles-torched-bangladesh-on-edge-b7e7c38f (27 Dec: DB SI killed in Jashore ~6 pm; due to leave Kolkata 6 AM with 600-800 supporters) ; ANI https://www.aninews.in/news/world/asia/bangladesh-steps-up-security-at-beenapole-border-crime-tribunal-prosecutors-to-seek-hasina-arrest-if-she-returns20261227083116/ ; Particle https://particle.news/story/hasina-says-she-will-cross-petrapolebenapole-on-december-28-as-dhaka-seeks-her-arrest (BSF high alert; India examining extradition request; BGB platoons, bunkers, drones) ; Awami League Telegram https://t.me/s/albd1949 posts 24742-24751 (27 Dec). NEW vs yesterday's Benapole-trade story: return day itself, ICT arrest team at border, Hasina's call to supporters.
+
+## Official media
+- https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sheikh_Hasina%2C_Honourable_Prime_Minister_of_Bangladesh_%28cropped%29.jpg/960px-Sheikh_Hasina%2C_Honourable_Prime_Minister_of_Bangladesh_%28cropped%29.jpg (UK Department for International Development (Wikimedia Commons) • File photo)
+- ../common/media/2026-12-28/awami_league_benapole_call_poster_tg24742.jpg (Bangladesh Awami League (Telegram))
+- ../common/media/2026-12-28/awami_league_hasina_father_grave_tg24746.mp4 (Bangladesh Awami League (Telegram) • File video)
+- https://pbs.twimg.com/media/HaYt5L9bUAAOEo0?format=jpg&name=large (Bangladesh Awami League (X))
+
+## Research Desk update 28 Dec 06:50 IST (no crossing reported yet)
+- Awami League leaders say she reached Kolkata from Delhi on 27 Dec; crossing times given vary (8 am / 11 am) – [TOB News](https://tob.news/hasina-in-kolkata-al-insists-on-monday-return/), [India.com](https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272)
+- Benapole virtually locked down; 43 police checkpoints on the highway; hundreds of AL supporters at Petrapole (WB) on Sunday; Dhaka sent a fresh extradition request, says extradition is "the only option"; India: request being examined legally; Bhomra land port operations suspended Monday – same two sources. India govt/BSF has NOT officially confirmed her travel.
+- DEVELOPING: next desk run must check whether she crossed / was stopped / arrested.
+
+## UPDATE 28 Dec 2026 10:10 IST (EN breaking watch)
+- Hasina in Kolkata since early Monday (AL leader Hasan Mahmud; The Week 08:01, ANI 07:42). Convoy of 10+ buses with hundreds of AL supporters and media left Akankha More, New Town ~6 AM; she was to join midway.
+- Petrapole: BSF barricades ~200 m before the border, shops closed, no vehicles, Beating Retreat cancelled (The Week 08:57; The Wire live: "virtual shutdown").
+- Dhaka: refused passport renewal; official told Reuters she'd be detained immediately if she crossed; extradition sought. WB CM: state police security up to zero point on Centre's instruction.
+- NOT crossed as of ~10:00 IST. AL claims (unverified): Army/BGB fired on marchers in Narail, 1 dead.
+- Sources: theweek.in (2 articles), thewire.in live, thefederal.com live, freepressjournal live.

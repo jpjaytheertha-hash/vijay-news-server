@@ -2,7 +2,7 @@
  "channel": "VNN English",
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
- "date_en": "Saturday, 26 December 2026",
+ "date_en": "Sunday, 27 December 2026",
  "segment": "national_international",
  "segment_part": 1,
  "segment_parts": 1,
@@ -12,1723 +12,1727 @@
   {
    "section": "National and International News",
    "tag": "SPACE",
-   "place": "Kavli IPMU, University of Tokyo",
-   "headline": "Webb finds the most distant 'Little Red Dot', a red speck seen as it was 450 million years after the Big Bang",
-   "headline_spoken": "Webb finds the most distant 'Little Red Dot', a red speck seen as it was 450 million years after the Big Bang.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "CW-LRD-z10: redshift 10.36, light left about 400-500 million years after the Big Bang; Kavli IPMU, University of Tokyo, Astrophysical Journal Letters",
-    "Earlier Little Red Dots were seen 600 million to 1.5 billion years after the Big Bang",
-    "Still a candidate: the black-hole signature in its hydrogen lines is not confirmed"
-   ],
-   "sources_checked": "Astrophysical Journal Letters 1012 L27 2026, DOI 10.3847/2041-8213/aebc8d (primary, journal page not opened); Kavli IPMU / University of Tokyo release (opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "Astronomers using the James Webb Space Telescope have found the most distant Little Red Dot yet, a tiny, very red speck whose light left it only about four hundred and fifty million years after the Big Bang. It is called C W L R D z ten, and a team at the Kavli institute of the University of Tokyo, led by Takumi Tanaka, spotted it. They first combined Webb's near and mid infrared pictures from a big survey of the sky, which picked out a compact, strongly red object. Then a spectrum, which splits light into colours, confirmed its distance, a redshift of ten point three six. At that moment, the universe was less than four percent of its present age. Earlier Little Red Dots were seen between six hundred million and one and a half billion years after the Big Bang, so this one pushes the record back. Many astronomers suspect these dots hide young black holes that grow very fast, which would help explain how giant black holes got so big so early. But the team calls it only a candidate, because the telltale broad hydrogen lines are not yet confirmed, and some line detections are weak. Next, they want to study those hydrogen lines, and search for more objects from this era.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Astronomers using the James Webb",
-     "image": "pictures/sci26_01_1.jpg",
-     "credit": "Kavli IPMU, University of Tokyo • Schematic marking CW-LRD-z10"
-    },
-    {
-     "line": "It is called C W",
-     "image": "pictures/sci26_01_v1.mp4",
-     "credit": "NASA • File footage (Webb telescope animation)",
-     "start": 0.0
-    },
-    {
-     "line": "They first combined Webb's near",
-     "image": "pictures/sci26_01_2.jpg",
-     "credit": "NASA, ESA, CSA, STScI, D. Kocevski (Colby College) • File picture (other Little Red Dots)"
-    },
-    {
-     "line": "Then a spectrum, which splits",
-     "image": "pictures/sci26_01_3.jpg",
-     "credit": "NASA, ESA, CSA, L. Furtak, R. Maiolino, F. D'Eugenio et al. • File picture (another Little Red Dot)"
-    },
-    {
-     "line": "At that moment, the universe",
-     "image": "pictures/sci26_01_1.jpg",
-     "credit": "Kavli IPMU, University of Tokyo • Schematic marking CW-LRD-z10"
-    },
-    {
-     "line": "Earlier Little Red Dots were",
-     "image": "pictures/sci26_01_2.jpg",
-     "credit": "NASA, ESA, CSA, STScI, D. Kocevski (Colby College) • File picture (other Little Red Dots)"
-    },
-    {
-     "line": "Many astronomers suspect these dots",
-     "image": "pictures/sci26_01_v1.mp4",
-     "credit": "NASA • File footage (Webb telescope animation)",
-     "start": 0.0
-    },
-    {
-     "line": "But the team calls it",
-     "image": "pictures/sci26_01_3.jpg",
-     "credit": "NASA, ESA, CSA, L. Furtak, R. Maiolino, F. D'Eugenio et al. • File picture (another Little Red Dot)"
-    },
-    {
-     "line": "Next, they want to study",
-     "image": "pictures/sci26_01_4.jpg",
-     "credit": "NASA/Goddard • File picture (Webb mirror assembly)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Earlier Little Red Dots were",
-     "title": "Distance record",
-     "items": [
-      [
-       "z = 10.36",
-       "redshift",
-       "gold"
-      ],
-      [
-       "<4%",
-       "of universe's age",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Webb/NASA pictures are of other Little Red Dots and are labelled File picture; the Kavli IPMU schematic is the only picture of this object; Webb animation labelled File footage. No stock."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "University of Copenhagen and Stanford Medicine",
-   "headline": "A small blood peptide called BRP3 made obese mice eat less and lose about a tenth of their weight",
-   "headline_spoken": "A small blood peptide called BRP3 made obese mice eat less and lose about a tenth of their weight.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "BRP3, cut from a protein made by the BRINP3 gene; Copenhagen and Stanford Medicine, Cell 2026",
-    "About ten percent body-weight loss in obese mice after fourteen days of daily injections",
-    "Mice only; receptor not yet identified; a patent has been filed"
-   ],
-   "sources_checked": "Cell 2026, DOI 10.1016/j.cell.2026.11.004 (primary, journal page not opened); University of Copenhagen release (opened); ScienceDaily summary; facts as of 26 Dec 2026 14:30 IST",
-   "body": "Researchers have found a small piece of a protein in the blood, called B R P three, that made mice eat less and lose weight. It comes from the B R I N P three gene, and the work was done at the University of Copenhagen and Stanford Medicine. The team injected the peptide every day into obese mice for two weeks. The mice lost about ten percent of their body weight, like a seventy kilogram person losing seven. Mice lacking the gene did the opposite: they overate and gained more weight on rich food. The peptide seems to work through different brain cells than the drug semaglutide, and the two together gave more weight loss than the peptide alone. That points to a possible second route to appetite control, which might suit people who cannot take current drugs. But this was only in mice, the receptor it acts on is still unknown, and safety work must come before any human test. A patent has also been filed.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Researchers have found a small",
-     "card": {
-      "label": "INSIGHT",
-      "title": "BRP3",
-      "sub": "A small blood peptide cut from a protein made by the BRINP3 gene",
-      "facts": [
-       [
-        "BRP3",
-        "peptide"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "It comes from the B",
-     "image": "pictures/sci26_02_1.jpg",
-     "credit": "University of Copenhagen • File picture (main building; photo Orf3us, Wikimedia Commons, CC BY 3.0)"
-    },
-    {
-     "line": "The team injected the peptide",
-     "card": {
-      "label": "EXPERIMENT",
-      "title": "Daily injections",
-      "sub": "Obese mice, fourteen days",
-      "facts": [
-       [
-        "14",
-        "days"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "The mice lost about ten",
-     "card": {
-      "label": "RESULT",
-      "title": "About 10% weight loss",
-      "sub": "In obese mice after 14 days",
-      "facts": [
-       [
-        "~10%",
-        "body weight"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "Mice lacking the gene did",
-     "card": {
-      "label": "CONTROL",
-      "title": "Gene removed",
-      "sub": "Mice without the gene overate and gained more",
-      "facts": [
-       [
-        "+",
-        "weight on rich food"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "The peptide seems to work",
-     "image": "pictures/sci26_02_2.jpg",
-     "credit": "Stanford Medicine • File picture (Li Ka Shing Center; photo LPS.1, Wikimedia Commons, CC0)"
-    },
-    {
-     "line": "That points to a possible",
-     "image": "pictures/sci26_02_1_z1.jpg",
-     "credit": "University of Copenhagen • File picture (main building; photo Orf3us, Wikimedia Commons, CC BY 3.0)"
-    },
-    {
-     "line": "But this was only in",
-     "image": "pictures/sci26_02_2_z1.jpg",
-     "credit": "Stanford Medicine • File picture (Li Ka Shing Center; photo LPS.1, Wikimedia Commons, CC0)"
-    }
-   ],
-   "strips": [],
-   "visual_check": "No usable official picture: Copenhagen header is Getty stock and the paper figure was too small; shown as VNN text-free information cards built only from the story's own words. No stock used.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'BRP3 peptide appetite weight loss mice University of Copenhagen Stanford' (youtube.com): results were explainer and commentary videos from other channels plus one short 'BRP3 and appetite in mice' from an unidentified channel; no video from the University of Copenhagen or Stanford Medicine channels appeared."
-  },
-  {
-   "section": "National and International News",
-   "tag": "TECH",
-   "place": "Stanford University, USA",
-   "headline": "Ultra-thin wires conduct better than copper: niobium phosphide ribbons only six nanometres wide",
-   "headline_spoken": "Ultra-thin wires conduct better than copper: niobium phosphide ribbons only six nanometres wide.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Niobium phosphide ribbons 5-6 nm wide and about 1.5 nm thick; Stanford with SLAC, Penn State, Weizmann Institute and TSMC; Nature 2026",
-    "Thinner ribbons conduct better, the opposite of copper; a stamp-size chip holds about 100 km of copper wire",
-    "Lab ribbons only; the team says it is not yet a copper replacement"
-   ],
-   "sources_checked": "Nature 659, 979, 2026, DOI 10.1038/s41586-026-11288-8 (primary, journal page not opened); Stanford Report 25 Nov 2026 (opened); facts as of 26 Dec 2026 12:00 IST",
-   "body": "Engineers at Stanford have found a material whose wires conduct electricity better as they get thinner, the opposite of copper. The material is niobium phosphide, a metal-like compound, and the team made ribbons of it only five to six nanometres wide and about one and a half nanometres thick. They cut thin films into tiny ribbons and measured how easily current flows at room temperature as the width shrank. Inside the compound, current runs along the surface and edges, which stay clean even when the ribbon is rough. Copper does the reverse, because in very narrow wires its electrons scatter, so chips lose energy as heat. To picture the problem, a chip the size of a postage stamp can hold about one hundred kilometres of copper wire. The work was done with colleagues at SLAC, Penn State, the Weizmann Institute and the chipmaker T S M C, and appears in Nature. The authors say this is not yet a better copper, since only the smallest ribbons win and some had flaws. Next, they will test durability, factory compatibility and temperature behaviour, and try similar materials.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Engineers at Stanford have found",
-     "image": "pictures/sci26_06_1.jpg",
-     "credit": "Il-Kwon Oh / Asir Khan, NSF-funded Stanford NbP work • File picture (niobium phosphide film on a chip)"
-    },
-    {
-     "line": "The material is niobium phosphide,",
-     "image": "pictures/sci26_06_2.jpg",
-     "credit": "NSF news page • Illustration of a niobium phosphide film"
-    },
-    {
-     "line": "They cut thin films into",
-     "image": "pictures/sci26_06_1_z1.jpg",
-     "credit": "Il-Kwon Oh / Asir Khan, NSF-funded Stanford NbP work • File picture (niobium phosphide film on a chip)"
-    },
-    {
-     "line": "Inside the compound, current runs",
-     "image": "pictures/sci26_06_2_z1.jpg",
-     "credit": "NSF news page • Illustration of a niobium phosphide film"
-    },
-    {
-     "line": "Copper does the reverse, because",
-     "image": "pictures/sci26_06_1_z2.jpg",
-     "credit": "Il-Kwon Oh / Asir Khan, NSF-funded Stanford NbP work • File picture (niobium phosphide film on a chip)"
-    },
-    {
-     "line": "To picture the problem, a",
-     "image": "pictures/sci26_06_2_z2.jpg",
-     "credit": "NSF news page • Illustration of a niobium phosphide film"
-    },
-    {
-     "line": "The work was done with",
-     "image": "pictures/sci26_06_1.jpg",
-     "credit": "Il-Kwon Oh / Asir Khan, NSF-funded Stanford NbP work • File picture (niobium phosphide film on a chip)"
-    },
-    {
-     "line": "The authors say this is",
-     "image": "pictures/sci26_06_2.jpg",
-     "credit": "NSF news page • Illustration of a niobium phosphide film"
-    },
-    {
-     "line": "Next, they will test durability,",
-     "image": "pictures/sci26_06_1_z1.jpg",
-     "credit": "Il-Kwon Oh / Asir Khan, NSF-funded Stanford NbP work • File picture (niobium phosphide film on a chip)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The material is niobium phosphide,",
-     "title": "Ribbon size",
-     "items": [
-      [
-       "5-6 nm",
-       "wide",
-       "gold"
-      ],
-      [
-       "1.5 nm",
-       "thick",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Stanford's own 2026 illustration could not be fetched (page blocked); pictures are a chip with a niobium phosphide film from the NSF-funded Stanford work on the same material and an illustration of the film, both labelled File picture / Illustration. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'niobium phosphide nanowires copper chips Stanford Eric Pop' (youtube.com): results were commentary and shorts from other channels, an Eric Pop channel page and an older energy tutorial; no Stanford clip of this 2026 study appeared in the result titles."
-  },
-  {
-   "section": "National and International News",
-   "tag": "NATURE",
-   "place": "Kodagu, Hassan and Nagarahole, Karnataka",
-   "headline": "Karnataka's collared elephants are changing their daily routines, and one herd roams nearly six hundred square kilometres",
-   "headline_spoken": "Karnataka's collared elephants are changing their daily routines, and one herd roams nearly six hundred square kilometres.",
+   "place": "IISc, Bengaluru",
+   "headline": "Bengaluru lab recreates a cosmic hammer blow that turns space dust into football-shaped carbon cages",
+   "headline_spoken": "Bengaluru lab recreates a cosmic hammer blow that turns space dust into football-shaped carbon cages.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "pin",
    "facts": [
-    "13 GPS-collared elephants: 9 in Kodagu and Hassan, 4 in Nagarahole Tiger Reserve",
-    "Some Hassan family herds ranged over nearly 600 sq km; Bengaluru city is about 700 sq km",
-    "Small sample; electric fences were not included in the models"
+    "Shock tube blast took grains to about 4,000 K for milliseconds; products: fullerenes C60/C70 and carbon onions 20-70 nm",
+    "Team: IISc Bengaluru with universities of Rennes, Toulouse, Paris-Saclay and Grenoble Alpes",
+    "Limit: polystyrene stand-in for dust; no claim about planets or life"
    ],
-   "sources_checked": "BMC Zoology 2026, DOI 10.1186/s40850-026-00304-z (primary, not opened); Research Matters 25 Dec 2026 (opened); Wildlife Institute of India study; facts as of 26 Dec 2026 12:15 IST",
-   "body": "In Karnataka's farming districts, wild Asian elephants are quietly changing their daily routines to share space with people. Scientists from the Wildlife Institute of India, with the University of Mysore, the Karnataka Forest Department and others, fitted satellite collars to thirteen elephants. Nine lived in Kodagu and Hassan, among coffee estates and farms, and four in Nagarahole Tiger Reserve, which served as the protected reference. The collars sent an hourly location for several years, so the team could see when and where each herd moved. Elephants outside the reserve adjusted their movement around human activity, and some Hassan family herds ranged over nearly six hundred square kilometres. That is close to the area of Bengaluru city, which is about seven hundred square kilometres. Knowing these routines can help plan land use and fencing, so crop raids and dangerous encounters become less frequent. But the sample is small, electric fences could not be included in the models, and GPS cannot show how herds communicate.",
+   "sources_checked": "IISc-linked science news page (opened 27 Dec 2026, 07:00 IST, primary report of the work); the paper DOI 10.1051/0004-6361/202662257 (second source, journal page not opened); facts as of 27 Dec 2026",
+   "body": "Scientists at the Indian Institute of Science in Bengaluru, with four French universities, recreated how shock waves from exploding stars could turn space dust into complex carbon molecules. Their tool was a shock tube, a long pipe where a sudden gas blast hits a sample at supersonic speed. Tiny polystyrene grains stood in for cosmic dust. For a few milliseconds they reached about four thousand kelvin. The soot held football-shaped carbon cages called fullerenes, and onion-like layers twenty to seventy nanometres across. Dust like this may hold up to forty percent of the carbon in space, so it could feed the chemistry of life between stars. The limit: polystyrene is a simplified stand-in, and the team claims nothing about planets or life.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "In Karnataka's farming districts, wild",
-     "image": "pictures/sci26_03_1.jpg",
-     "credit": "Wikimedia Commons / RAHULGANDHI90, CC BY-SA 4.0 • File picture (Bandipur, Karnataka)"
+     "line": "Scientists at the Indian Institute",
+     "image": "pictures/sci27_03_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA/GSFC • File footage (supernova shell animation)"
     },
     {
-     "line": "Scientists from the Wildlife Institute",
-     "image": "pictures/sci26_03_2.jpg",
-     "credit": "Wikimedia Commons / Namratha Aroor, CC BY-SA 4.0 • File picture (Kabini, Karnataka)"
+     "line": "Tiny polystyrene grains stood in",
+     "image": "pictures/sci27_03_3.jpg",
+     "credit": "NASA/JPL-Caltech • File picture (Cassiopeia A supernova remnant)"
     },
     {
-     "line": "Nine lived in Kodagu and",
-     "image": "pictures/sci26_03_1_z1.jpg",
-     "credit": "Wikimedia Commons / RAHULGANDHI90, CC BY-SA 4.0 • File picture (Bandipur, Karnataka)"
+     "line": "The soot held football-shaped carbon",
+     "image": "pictures/sci27_03_2.jpg",
+     "credit": "NASA/JPL-Caltech • Illustration, File picture (buckyball carbon cage)"
     },
     {
-     "line": "The collars sent an hourly",
-     "image": "pictures/sci26_03_2_z1.jpg",
-     "credit": "Wikimedia Commons / Namratha Aroor, CC BY-SA 4.0 • File picture (Kabini, Karnataka)"
+     "line": "Dust like this may hold",
+     "image": "pictures/sci27_03_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept, File picture (buckyballs in space)"
     },
     {
-     "line": "Elephants outside the reserve adjusted",
-     "image": "pictures/sci26_03_1_z2.jpg",
-     "credit": "Wikimedia Commons / RAHULGANDHI90, CC BY-SA 4.0 • File picture (Bandipur, Karnataka)"
-    },
-    {
-     "line": "That is close to the",
-     "image": "pictures/sci26_03_2_z2.jpg",
-     "credit": "Wikimedia Commons / Namratha Aroor, CC BY-SA 4.0 • File picture (Kabini, Karnataka)"
-    },
-    {
-     "line": "Knowing these routines can help",
-     "image": "pictures/sci26_03_1.jpg",
-     "credit": "Wikimedia Commons / RAHULGANDHI90, CC BY-SA 4.0 • File picture (Bandipur, Karnataka)"
-    },
-    {
-     "line": "But the sample is small,",
-     "image": "pictures/sci26_03_2.jpg",
-     "credit": "Wikimedia Commons / Namratha Aroor, CC BY-SA 4.0 • File picture (Kabini, Karnataka)"
+     "line": "The limit: polystyrene is a",
+     "image": "pictures/sci27_03_4.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept, File picture (buckyballs in space)"
     }
    ],
    "strips": [
     {
-     "line": "Nine lived in Kodagu and",
-     "title": "Collared elephants",
+     "line": "For a few milliseconds they",
+     "title": "Shock tube",
      "items": [
       [
-       "13",
-       "in the study",
+       "~4,000 K",
+       "grain temperature",
        "gold"
       ],
       [
-       "9 + 4",
-       "outside / inside reserve",
+       "20-70 nm",
+       "carbon onions",
        "white"
       ]
      ]
     },
     {
-     "line": "That is close to the",
-     "title": "Largest herd range",
+     "line": "Dust like this may hold",
+     "title": "Space carbon",
      "items": [
       [
-       "~600 km2",
-       "Hassan herd",
-       "gold"
-      ],
-      [
-       "~700 km2",
-       "Bengaluru city",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No study photo is licensed (the Research Matters photo belongs to a private photographer). Wikimedia pictures of elephants at Bandipur and Kabini in Karnataka, CC BY-SA 4.0, labelled File picture. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'Karnataka elephants GPS collar Wildlife Institute of India Kodagu Hassan' (youtube.com): results were Karnataka news clips and generic collaring videos; no video from the Wildlife Institute of India or the study authors appeared."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "NASA JPL, USA",
-   "headline": "Europa Clipper photographs Earth in infrared on a gravity-assist flyby, a rehearsal for hunting warm spots on Jupiter's icy moon",
-   "headline_spoken": "Europa Clipper photographs Earth in infrared on a gravity-assist flyby, a rehearsal for hunting warm spots on Jupiter's icy moon.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Earth flyby on 3 December 2026 for a gravity boost toward Jupiter; NASA JPL and Arizona State University",
-    "Infrared image about 25 km per pixel; Jupiter orbit planned for April 2030",
-    "Test images, not new science results"
-   ],
-   "sources_checked": "NASA Europa Clipper release 9 Dec 2026 (primary, opened); NASA Photojournal PIA26821 (opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "NASA's Europa Clipper has swung past Earth and taken pictures of our planet on its way to Jupiter. The flyby on the third of December gave the spacecraft a gravity boost, without burning fuel. A thermal camera called E T H E M I S, built with Arizona State University, scanned Earth every eight hours. In the infrared view, cold high clouds show up blue, and South America and the coast of Africa can be seen. A navigation star camera also took a picture of a crescent Earth, a test that such a camera can make science images. Each pixel of the infrared picture covers about twenty-five kilometres. The camera is a rehearsal for its real job, hunting for warm spots in the ice of Jupiter's moon Europa. These are test images, not new science results. The spacecraft reaches Jupiter in April twenty thirty, and will then make dozens of flybys of Europa.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "NASA's Europa Clipper has swung",
-     "image": "pictures/sci26_04_1.jpg",
-     "credit": "NASA/JPL-Caltech/ASU • Earth seen by Europa Clipper, visible and infrared"
-    },
-    {
-     "line": "The flyby on the third",
-     "image": "pictures/sci26_04_v1.mp4",
-     "credit": "NASA/JPL-Caltech • Animation of Europa Clipper",
-     "start": 0.0
-    },
-    {
-     "line": "A thermal camera called E",
-     "image": "pictures/sci26_04_1.jpg",
-     "credit": "NASA/JPL-Caltech/ASU • Earth seen by Europa Clipper, visible and infrared"
-    },
-    {
-     "line": "In the infrared view, cold",
-     "image": "pictures/sci26_04_2.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept of Europa Clipper"
-    },
-    {
-     "line": "A navigation star camera also",
-     "image": "pictures/sci26_04_3.jpg",
-     "credit": "NASA • File picture (Europa Clipper launch, 2024)"
-    },
-    {
-     "line": "Each pixel of the infrared",
-     "image": "pictures/sci26_04_1.jpg",
-     "credit": "NASA/JPL-Caltech/ASU • Earth seen by Europa Clipper, visible and infrared"
-    },
-    {
-     "line": "The camera is a rehearsal",
-     "image": "pictures/sci26_04_4.jpg",
-     "credit": "NASA • File picture (Jupiter's moon Europa)"
-    },
-    {
-     "line": "These are test images, not",
-     "image": "pictures/sci26_04_v1.mp4",
-     "credit": "NASA/JPL-Caltech • Animation of Europa Clipper",
-     "start": 0.0
-    },
-    {
-     "line": "The spacecraft reaches Jupiter in",
-     "image": "pictures/sci26_04_2.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept of Europa Clipper"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Each pixel of the infrared",
-     "title": "Infrared image",
-     "items": [
-      [
-       "25 km",
-       "per pixel",
+       "up to 40%",
+       "in this dust",
        "gold"
       ]
      ]
-    },
-    {
-     "line": "The spacecraft reaches Jupiter in",
-     "title": "Jupiter arrival",
-     "items": [
-      [
-       "Apr 2030",
-       "planned",
-       "white"
-      ]
-     ]
     }
    ],
-   "visual_check": "Earth flyby image from NASA/JPL-Caltech/ASU is the real image of this event; the animation, Europa and launch pictures are NASA mission material labelled Artist's concept / File picture. No stock."
+   "visual_check": "No IISc lab or campus picture could be fetched. All shots are labelled NASA File pictures/footage: supernova animation for the shock-wave line, remnant picture for dust, NASA buckyball illustrations for fullerenes (credited as artist's concepts). None claims to show the experiment."
   },
   {
    "section": "National and International News",
    "tag": "MEDICINE",
-   "place": "Monash University, Australia",
-   "headline": "Fibre makes the gut more acidic, and immune cells read that acidity to keep blood pressure lower, in animal tests",
-   "headline_spoken": "Fibre makes the gut more acidic, and immune cells read that acidity to keep blood pressure lower, in animal tests.",
+   "place": "Penn Medicine, Philadelphia",
+   "headline": "One eye injection kept dim-light vision about a hundred times better three years on, in an inherited childhood blindness",
+   "headline_spoken": "One eye injection kept dim-light vision about a hundred times better three years on, in an inherited childhood blindness.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "High-fibre diet raised gut acidity within one week in animal models; Monash University and Victorian Heart Institute",
-    "Immune killer T cells sense acidity through a protein called GPR65; without it, blood pressure rose",
-    "Preclinical; the human link is genetic association, not a trial"
+    "ATSN-101 gene therapy: about 100-fold better dim-light sensitivity at 3 years, 15 patients in the highest-dose group",
+    "Study from University of Pennsylvania with Atsena Therapeutics; JAMA Ophthalmology",
+    "About 20,000 people worldwide have LCA1; a 30-person phase 3 trial is expected within months"
    ],
-   "sources_checked": "Nature Cardiovascular Research 2026, DOI 10.1038/s44161-026-00914-3 (primary, journal page not opened); Monash release 30 Nov 2026 (opened); ScienceDaily; facts as of 26 Dec 2026 14:30 IST",
-   "body": "A new study explains one more reason why fibre is good for the heart: the acid in your gut. Researchers at Monash University and the Victorian Heart Institute in Australia, led by Professor Francine Marques, did the work in animals. When gut bacteria ferment fibre, the large intestine becomes more acidic, and one week of a high-fibre diet was enough to show this. Killer T cells carry a sensor protein, called G P R sixty-five, that reads this acidity. In animals without the sensor, inflammation rose, blood pressure went up, and the heart and kidneys enlarged and scarred. Moving sensor-less immune cells into animals with no immune system was enough to raise blood pressure. Human genetic data also link this gene to high blood pressure, which hints at a possible new drug target. But this is preclinical work, the human link is not a trial, and it is not advice to change anyone's diet.",
+   "sources_checked": "Penn Medicine release (opened 27 Dec 2026, 07:10 IST, primary); University press release via EurekAlert (opened); JAMA Ophthalmology, 17 Dec 2026; facts as of 27 Dec 2026",
+   "body": "A one-time gene therapy has kept dim-light vision about a hundred times better three years later, in people born with a rare inherited blindness called Leber congenital amaurosis, type one. Researchers at the University of Pennsylvania, with a company called Atsena Therapeutics, placed a working copy of the faulty gene under the retina in one operation. In the highest-dose group of fifteen patients, sensitivity to dim light stayed about a hundred times better on average. That is the gap between a dim room and a floodlit one. About twenty thousand people worldwide have this condition. A thirty-person randomised trial is expected to begin within months. The limits: only fifteen people, the hundredfold gain is a dim-flash test and not eye-chart reading, and the company funded the study.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A new study explains one",
-     "card": {
-      "label": "INSIGHT",
-      "title": "Fibre and acidity",
-      "sub": "Fermented fibre makes the large gut more acidic",
-      "facts": [
-       [
-        "1",
-        "week"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
+     "line": "A one-time gene therapy has",
+     "image": "pictures/sci27_16_2.jpg",
+     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
     },
     {
-     "line": "Researchers at Monash University and",
-     "image": "pictures/sci26_07_1.jpg",
-     "credit": "Monash University • File picture (Clayton campus; photo Donaldytong, Wikimedia Commons, public domain)"
+     "line": "Researchers at the University of",
+     "image": "pictures/sci27_16_5.jpg",
+     "credit": "Drmandar / Wikimedia Commons (CC BY-SA 3.0) • File picture, eye surgery (not this injection)"
     },
     {
-     "line": "When gut bacteria ferment fibre,",
-     "card": {
-      "label": "RESULT",
-      "title": "One week of fibre",
-      "sub": "Large intestine measurably more acidic",
-      "facts": [
-       [
-        "1",
-        "week"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
+     "line": "In the highest-dose group of",
+     "image": "pictures/sci27_16_1.jpg",
+     "credit": "Christian Hamel / Wikimedia Commons (CC BY 2.0) • File picture, inherited retinal degeneration, not a trial patient"
     },
     {
-     "line": "Killer T cells carry a",
-     "image": "pictures/sci26_07_1_z1.jpg",
-     "credit": "Monash University • File picture (Clayton campus; photo Donaldytong, Wikimedia Commons, public domain)"
+     "line": "About twenty thousand people worldwide",
+     "image": "pictures/sci27_16_3.jpg",
+     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
     },
     {
-     "line": "In animals without the sensor,",
-     "card": {
-      "label": "WITHOUT THE SENSOR",
-      "title": "Blood pressure rose",
-      "sub": "Inflammation, enlarged and scarred heart and kidneys",
-      "facts": [
-       [
-        "BP",
-        "up"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "Moving sensor-less immune cells into",
-     "image": "pictures/sci26_07_1_z2.jpg",
-     "credit": "Monash University • File picture (Clayton campus; photo Donaldytong, Wikimedia Commons, public domain)"
-    },
-    {
-     "line": "Human genetic data also link",
-     "card": {
-      "label": "HUMAN LINK",
-      "title": "A genetic association",
-      "sub": "The sensor gene is linked to hypertension in people",
-      "facts": [
-       [
-        "gene",
-        "link"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "But this is preclinical work,",
-     "image": "pictures/sci26_07_1.jpg",
-     "credit": "Monash University • File picture (Clayton campus; photo Donaldytong, Wikimedia Commons, public domain)"
-    }
-   ],
-   "strips": [],
-   "visual_check": "Monash and Nature pages blocked, release photos are stock or too small; shown as VNN text-free information cards from the story's own words. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'Monash Victorian Heart Institute fibre gut acidity blood pressure Francine Marques' (youtube.com): results were an older talk by Prof Marques on gut microbes and blood pressure, Victorian Heart Hospital videos and Monash diet channels; no video of this 2026 acidity study appeared."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ENERGY",
-   "place": "Swiss Plasma Center, EPFL, Switzerland",
-   "headline": "A theory predicts how much heating a fusion machine needs: ITER has room to spare, SPARC almost none",
-   "headline_spoken": "A theory predicts how much heating a fusion machine needs: ITER has room to spare, SPARC almost none.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "thermo",
-   "facts": [
-    "Swiss Plasma Center, EPFL: theory for the power needed to switch a tokamak into calm H mode; Physical Review Letters 2026",
-    "ITER needs at least about 43 megawatts and plans 73; SPARC needs about 26 and plans 25",
-    "Theory plus simulation, not a working reactor; the SPARC figure is uncertain"
-   ],
-   "sources_checked": "Physical Review Letters 137 issue 20 2026, DOI 10.1103/rw25-wy15 (primary, journal page not opened; arXiv version 2605.00624 opened); ANS Nuclear Newswire 23 Dec 2026; facts as of 26 Dec 2026 12:00 IST",
-   "body": "A fusion machine has to be heated hard enough before it settles into a calm, well-insulated state called H mode, and a new theory says how hard. The team is at the Swiss Plasma Center in Lausanne, part of E P F L, led by Brenno De Lucca with Paolo Ricci. They used supercomputer simulations of plasma turbulence, which showed flows that suppress the turbulence at the plasma edge. They turned this into formulas, and checked them against data from existing doughnut-shaped fusion machines called tokamaks. For the giant ITER machine in France, the theory says at least about forty-three megawatts of heating are needed, and ITER plans seventy-three. For SPARC, a compact machine being built in the United States, the need is about twenty-six megawatts, against a plan of twenty-five. So one machine has comfortable room to spare, while the other sits right at the edge. Designers can now size heating systems from physics, instead of guessing from past machines. But this is theory and simulation, not a working reactor, and the SPARC number is uncertain. The real test comes when these machines run.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A fusion machine has to",
-     "image": "pictures/sci26_10_1.jpg",
-     "credit": "EPFL Swiss Plasma Center / eM+ • File picture (inside the TCV tokamak)"
-    },
-    {
-     "line": "The team is at the",
-     "image": "pictures/sci26_10_2.jpg",
-     "credit": "Valentin Bansac, EPFL Swiss Plasma Center • File picture (TCV tokamak hardware)"
-    },
-    {
-     "line": "They used supercomputer simulations of",
-     "image": "pictures/sci26_10_3.jpg",
-     "credit": "EPFL Swiss Plasma Center • Illustration of plasma in the TCV tokamak"
-    },
-    {
-     "line": "They turned this into formulas,",
-     "image": "pictures/sci26_10_1.jpg",
-     "credit": "EPFL Swiss Plasma Center / eM+ • File picture (inside the TCV tokamak)"
-    },
-    {
-     "line": "For the giant ITER machine",
-     "image": "pictures/sci26_10_v1.mp4",
-     "credit": "ITER Organization • File footage (ITER tokamak pit assembly, a different machine from EPFL's TCV)",
-     "start": 0.0
-    },
-    {
-     "line": "For SPARC, a compact machine",
-     "image": "pictures/sci26_10_3.jpg",
-     "credit": "EPFL Swiss Plasma Center • Illustration of plasma in the TCV tokamak"
-    },
-    {
-     "line": "So one machine has comfortable",
-     "image": "pictures/sci26_10_v1.mp4",
-     "credit": "ITER Organization • File footage (ITER tokamak pit assembly, a different machine from EPFL's TCV)",
-     "start": 0.0
-    },
-    {
-     "line": "Designers can now size heating",
-     "image": "pictures/sci26_10_2.jpg",
-     "credit": "Valentin Bansac, EPFL Swiss Plasma Center • File picture (TCV tokamak hardware)"
-    },
-    {
-     "line": "But this is theory and",
-     "image": "pictures/sci26_10_3.jpg",
-     "credit": "EPFL Swiss Plasma Center • Illustration of plasma in the TCV tokamak"
+     "line": "The limits: only fifteen people",
+     "image": "pictures/sci27_16_2.jpg",
+     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
     }
    ],
    "strips": [
     {
-     "line": "For the giant ITER machine",
-     "title": "ITER heating (MW)",
+     "line": "In the highest-dose group of",
+     "title": "Dim-light vision",
      "items": [
       [
-       "43",
-       "needed",
-       "white"
+       "~100x",
+       "better at 3 years",
+       "gold"
       ],
       [
-       "73",
-       "planned",
-       "gold"
+       "15",
+       "patients, top dose",
+       "white"
       ]
      ]
     },
     {
-     "line": "For SPARC, a compact machine",
-     "title": "SPARC heating (MW)",
+     "line": "About twenty thousand people worldwide",
+     "title": "Condition",
      "items": [
       [
-       "26",
-       "needed",
+       "~20,000",
+       "people worldwide",
        "white"
-      ],
-      [
-       "25",
-       "planned",
-       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "EPFL Swiss Plasma Center pictures of its own TCV tokamak (hardware photo, 3D visualisation, rendered plasma), labelled File picture / Illustration because the study is theory. The ITER pit time-lapse (ITER Organization) is used only on the sentences about ITER and is labelled File footage (a different machine from EPFL TCV). No stock."
+   "visual_check": "Penn's own page picture is a close-up of a face, so it was not used. All five shots are open-licence File pictures of retina scans, an inherited-degeneration retina and eye surgery, each labelled; no trial patient is shown and the surgery picture says it is not this injection."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MANUFACTURING",
+   "place": "Pacific Northwest National Laboratory, USA",
+   "headline": "A waste heap treated as a mine: an American laboratory pulls rare earths and scandium out of aluminium's toxic red mud",
+   "headline_spoken": "A waste heap treated as a mine: an American laboratory pulls rare earths and scandium out of aluminium's toxic red mud.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Over 70% of rare earths recovered; three oxide streams each over 96% pure; about 68% of scandium as 99% pure oxide",
+    "PNNL (US Department of Energy), lead author Xiaoxu Li, published in Science",
+    "Limit: one red-mud sample in the lab; the import offset is a model of a 1-million-tonne-a-year plant"
+   ],
+   "sources_checked": "PNNL release via EurekAlert (opened 27 Dec 2026, 06:50 IST, primary; journal page not opened); trade report on the Science paper (opened); release 24 Dec 2026",
+   "body": "Red mud is the toxic waste left after aluminium is made, and India has large dumps of it in Odisha, Andhra Pradesh and Gujarat. Chemists at the Pacific Northwest National Laboratory in the United States have shown it can also be a source of rare earth metals. They first mapped, with X-ray and electron microscopes, where each element sits. Then step-by-step leaching targeted three groups of minerals. Over seventy percent of the rare earths were recovered, in three streams each more than ninety-six percent pure, plus about sixty-eight percent of the scandium. These metals go into magnets and electric motors. The limit: one lab sample, no cost data, and the import figure comes from a model of a plant not yet built.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Red mud is the toxic",
+     "image": "pictures/sci27_02_1.jpg",
+     "credit": "NASA/JPL • File picture (red-mud spill from an alumina plant, Ajka, Hungary, 2010)"
+    },
+    {
+     "line": "They first mapped, with X-ray",
+     "image": "pictures/sci27_02_2.jpg",
+     "credit": "NASA/JPL • File picture (bauxite mining area, Weipa, Australia)"
+    },
+    {
+     "line": "Over seventy percent of the",
+     "image": "pictures/sci27_02_1.jpg",
+     "credit": "NASA/JPL • File picture (red-mud spill from an alumina plant, Ajka, Hungary, 2010)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Over seventy percent of the",
+     "title": "Recovery",
+     "items": [
+      [
+       ">70%",
+       "rare earths",
+       "gold"
+      ],
+      [
+       ">96%",
+       "purity, 3 streams",
+       "white"
+      ],
+      [
+       "~68%",
+       "scandium",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No PNNL picture was available. Shots are NASA satellite File pictures of a red-mud spill and bauxite mining, labelled as such; they show the waste and ore the line speaks of, not the lab work."
   },
   {
    "section": "National and International News",
    "tag": "NATURE",
-   "place": "University of Illinois / Mexico",
-   "headline": "A snake that sat in a museum jar since 1965 turns out to be a new species, found because one student looked closely",
-   "headline_spoken": "A snake that sat in a museum jar since 1965 turns out to be a new species, found because one student looked closely.",
+   "place": "East Greenland",
+   "headline": "Humpback whales went from none to over a hundred and fifty as warming seas draw thousands of whales to East Greenland",
+   "headline_spoken": "Humpback whales went from none to over a hundred and fifty as warming seas draw thousands of whales to East Greenland.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "New garter snake Thamnophis citlaltepetl, named after Pico de Orizaba; cloud forests of Hidalgo and Veracruz, Mexico",
-    "Seven snakes known in all; about 5 percent DNA difference from its nearest relatives",
-    "Only two genes studied; threats are possible, not measured"
+    "About 16,000 whales visited East Greenland in summer 2024: at least 4,000 humpback, 6,000 fin, 6,000 minke",
+    "Humpbacks seen: none before 2006, 26 in 2015, over 150 in 2024; sea surface about 2 C warmer than the 1990s",
+    "Greenland Institute of Natural Resources, Frontiers in Marine Science; totals are estimates"
    ],
-   "sources_checked": "ZooKeys 1299, 4 Dec 2026, DOI 10.3897/zookeys.1299.200673 (primary, journal page not opened); University of Illinois release (opened); ScienceDaily; facts as of 26 Dec 2026 11:00 IST",
-   "body": "A garter snake that had sat in a museum jar since nineteen sixty-five has turned out to be a species new to science. A student, Nathan Kutok, noticed in early twenty twenty-two that it looked odd, and his team at the University of Illinois took a closer look. They measured about fifty body features on animals of five or six related species, and compared two genes. The snake's DNA differs by about five percent from its nearest relatives. A return trip to Mexico then found six more snakes that matched, so seven are now known. It lives in the cloud forests of Hidalgo and Veracruz, and is named after Pico de Orizaba, Mexico's tallest mountain. Cloud forest has lost over half of its original cover in Mexico, so the snake's home is under pressure. The team says the DNA gap alone is not proof, since only two genes were studied and only seven animals are known. Still, it shows that old museum shelves can hide animals nobody has named yet.",
+   "sources_checked": "Frontiers in Marine Science paper DOI 10.3389/fmars.2026.1839547 (primary, as cited; page not opened); institute release as reported 25 Dec 2026 (opened); facts as of 27 Dec 2026",
+   "body": "About sixteen thousand baleen whales, mainly fin, humpback and minke, fed along the coast of East Greenland in summer twenty twenty-four. Researchers at the Greenland Institute of Natural Resources counted them from aircraft, and tracked fifteen whales with satellite tags. Humpbacks tell the story: none were recorded before two thousand six, twenty-six were seen in twenty fifteen, and over a hundred and fifty in twenty twenty-four. The sea surface there is about two degrees Celsius warmer than in the nineteen nineties. That has drawn a small fish, the capelin, northward, and the whales follow their food. It shows how warming seas can move a whole food web. The limits: totals are estimates, the climate link is a correlation, and the effect on narwhals is still to be watched.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A garter snake that had",
-     "image": "pictures/sci26_05_1.jpg",
-     "credit": "Fred Zwicky, University of Illinois • The 1965 museum specimen"
+     "line": "About sixteen thousand baleen whales",
+     "image": "pictures/sci27_05_2.jpg",
+     "credit": "NOAA Fisheries • File picture (fin whale)"
     },
     {
-     "line": "A student, Nathan Kutok, noticed",
-     "image": "pictures/sci26_05_2.jpg",
-     "credit": "N. J. Kutok, ZooKeys (Pensoft) • The snake in life"
+     "line": "Researchers at the Greenland Institute",
+     "image": "pictures/sci27_05_4.jpg",
+     "credit": "Frontiers in Marine Science / Greenland Institute of Natural Resources • Figure 1 of the paper (CC BY), satellite-tag tracks",
+     "textimg": true
     },
     {
-     "line": "They measured about fifty body",
-     "image": "pictures/sci26_05_3.jpg",
-     "credit": "N. J. Kutok, ZooKeys (Pensoft) • The preserved specimen"
+     "line": "Humpbacks tell the story: none",
+     "image": "pictures/sci27_05_1.jpg",
+     "credit": "NOAA Fisheries • File picture (humpback whale, not in Greenland)"
     },
     {
-     "line": "The snake's DNA differs by",
-     "image": "pictures/sci26_05_1.jpg",
-     "credit": "Fred Zwicky, University of Illinois • The 1965 museum specimen"
+     "line": "The sea surface there is",
+     "image": "pictures/sci27_05_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (Greenland ice)"
     },
     {
-     "line": "A return trip to Mexico",
-     "image": "pictures/sci26_05_4.jpg",
-     "credit": "ZooKeys (Pensoft) • Cloud-forest stream where it lives"
+     "line": "It shows how warming seas",
+     "image": "pictures/sci27_05_6.jpg",
+     "credit": "NASA/JPL-Caltech • File picture (East Greenland glacier)"
     },
     {
-     "line": "It lives in the cloud",
-     "image": "pictures/sci26_05_2.jpg",
-     "credit": "N. J. Kutok, ZooKeys (Pensoft) • The snake in life"
-    },
-    {
-     "line": "Cloud forest has lost over",
-     "image": "pictures/sci26_05_4.jpg",
-     "credit": "ZooKeys (Pensoft) • Cloud-forest stream where it lives"
-    },
-    {
-     "line": "The team says the DNA",
-     "image": "pictures/sci26_05_3.jpg",
-     "credit": "N. J. Kutok, ZooKeys (Pensoft) • The preserved specimen"
-    },
-    {
-     "line": "Still, it shows that old",
-     "image": "pictures/sci26_05_1.jpg",
-     "credit": "Fred Zwicky, University of Illinois • The 1965 museum specimen"
+     "line": "The limits: totals are estimates",
+     "image": "pictures/sci27_05_3.jpg",
+     "credit": "NOAA Fisheries • File picture (minke whale)"
     }
    ],
    "strips": [
     {
-     "line": "A return trip to Mexico",
-     "title": "Known snakes",
+     "line": "About sixteen thousand baleen whales",
+     "title": "Whales, summer 2024",
      "items": [
       [
-       "7",
-       "in total",
+       "~16,000",
+       "baleen whales",
        "gold"
       ],
       [
-       "~5%",
-       "DNA difference",
+       "4,000 / 6,000 / 6,000",
+       "humpback / fin / minke",
        "white"
+      ]
+     ]
+    },
+    {
+     "line": "Humpbacks tell the story: none",
+     "title": "Humpbacks seen",
+     "items": [
+      [
+       "0",
+       "before 2006",
+       "white"
+      ],
+      [
+       "26",
+       "in 2015",
+       "white"
+      ],
+      [
+       ">150",
+       "in 2024",
+       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "Specimen photo by Fred Zwicky (University of Illinois) and journal figures of this exact snake, specimen and stream. Licence of journal figures assumed open (Pensoft). No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'Thamnophis citlaltepetl new garter snake species museum jar University of Illinois' (youtube.com): one short 'An undergraduate student discovers a new species of snake' appeared, but its uploader account has been closed and the video is gone from YouTube; other results were unrelated garter-snake videos."
+   "visual_check": "Exact-subject picture: the paper's own Figure 1 (tag tracks, credited, text on the map so no overlay). Whale pictures are NOAA File pictures of the same species, the humpback labelled as not from Greenland; Greenland ice footage and glacier picture are NASA File material."
   },
   {
    "section": "National and International News",
-   "tag": "SPACE",
-   "place": "UCLA, USA",
-   "headline": "A planet 1,000 light-years away has stopped crossing its star, not gone, but tilted out of our line of sight",
-   "headline_spoken": "A planet 1,000 light-years away has stopped crossing its star, not gone, but tilted out of our line of sight.",
+   "tag": "SCIENCE",
+   "place": "MIT, Cambridge, USA",
+   "headline": "Physicists read an atom's quantum state without shining light on it, a step towards faster quantum computers",
+   "headline_spoken": "Physicists read an atom's quantum state without shining light on it, a step towards faster quantum computers.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "TOI-2535 b, about 1,000 light-years away, 8.25-day orbit; UCLA (Samuel Yee, Erik Petigura), NASA's TESS",
-    "Transit times drifted by up to six hours, then the dips stopped; next transit expected in 30-50 years",
-    "The hidden neighbour is inferred from timing, not seen"
+    "Read-out in tens of microseconds, said to be over 100 times faster than usual",
+    "MIT Research Laboratory of Electronics with ETH Zurich, Purdue, Vienna and Harvard; Physical Review X",
+    "A useful quantum computer needs over 10,000 atoms; this is a one-atom demonstration"
    ],
-   "sources_checked": "Astrophysical Journal Letters 1011 L60 2026, DOI 10.3847/2041-8213/aeb4a4 (primary, journal page not opened; arXiv 2611.13343 abstract opened); UCLA Newsroom 9 Nov 2026 (opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "A giant planet about one thousand light-years away has stopped passing in front of its star as seen from Earth, the first known case of a planet disappearing this way. It has not gone anywhere. Astronomers at U C L A, Samuel Yee and Erik Petigura, say its orbit has tilted out of our line of sight. The planet, called T O I twenty-five thirty-five b, circles its star every eight and a quarter days. NASA's TESS telescope watched the star from April twenty nineteen to March twenty twenty-six. The planet's crossing times drifted by up to six hours, and then the dips stopped altogether. A telescope at Kitt Peak confirmed the change. The best explanation is a hidden neighbouring planet whose pull makes the orbit wobble like a spinning top. The next crossing is expected in thirty to fifty years. That neighbour has not been seen, and its mass is not pinned down, so astronomers will now check the star's motion to find it.",
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:00 IST, primary); Physical Review X DOI 10.1103/bm5h-5jpx (paper not opened); release 23 Dec 2026",
+   "body": "Physicists at MIT have found a way to read the quantum state of a single atom without shining light on it. Single photons pass through a cloud of Rydberg atoms, atoms with one electron pushed far from the nucleus. There, light and matter blend into particles called polaritons. How these polaritons interact with a nearby atom leaves an imprint on the photons that emerge. Reading that imprint takes only tens of microseconds, said to be over a hundred times faster than usual methods. Faster, gentler read-out matters because a useful quantum computer needs over ten thousand atoms, and errors must be corrected quickly. The limit: this is a one-atom lab demonstration, not a working machine.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A giant planet about one",
-     "image": "pictures/sci26_09_v1.mp4",
-     "credit": "UCLA / Samuel Yee • Press animation: tilting orbit of TOI-2535 b",
-     "start": 0.0
+     "line": "Physicists at MIT have found",
+     "image": "pictures/sci27_18_1.jpg",
+     "credit": "MIT • Illustration by Sampson Wilcox, RLE (artist's impression)"
     },
     {
-     "line": "It has not gone anywhere.",
-     "image": "pictures/sci26_09_2.jpg",
-     "credit": "UCLA / Samuel Yee • Press animation frame: transit curve of TOI-2535 b"
+     "line": "Single photons pass through a",
+     "image": "pictures/sci27_18_3.jpg",
+     "credit": "MIT • Illustration, File picture (atoms in an optical cavity, 2020 study)"
     },
     {
-     "line": "The planet, called T O",
-     "image": "pictures/sci26_09_1.jpg",
-     "credit": "NASA/ESA • Artist's concept of hot Jupiter planets (not this planet)"
+     "line": "There, light and matter blend",
+     "image": "pictures/sci27_18_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA/JPL • File footage (animated explainer on ultracold atoms)",
+     "textimg": true
     },
     {
-     "line": "NASA's TESS telescope watched the",
-     "image": "pictures/sci26_09_3.jpg",
-     "credit": "NASA/Tony Gray • File picture (TESS satellite launch, 2018)"
+     "line": "Reading that imprint takes only",
+     "image": "pictures/sci27_18_2.jpg",
+     "credit": "NIST/JILA • File picture (laser-cooled atoms in a vacuum chamber)"
     },
     {
-     "line": "The planet's crossing times drifted",
-     "image": "pictures/sci26_09_2.jpg",
-     "credit": "UCLA / Samuel Yee • Press animation frame: transit curve of TOI-2535 b"
-    },
-    {
-     "line": "A telescope at Kitt Peak",
-     "image": "pictures/sci26_09_v1.mp4",
-     "credit": "UCLA / Samuel Yee • Press animation: tilting orbit of TOI-2535 b",
-     "start": 0.0
-    },
-    {
-     "line": "The best explanation is a",
-     "image": "pictures/sci26_09_1.jpg",
-     "credit": "NASA/ESA • Artist's concept of hot Jupiter planets (not this planet)"
-    },
-    {
-     "line": "The next crossing is expected",
-     "image": "pictures/sci26_09_2.jpg",
-     "credit": "UCLA / Samuel Yee • Press animation frame: transit curve of TOI-2535 b"
-    },
-    {
-     "line": "That neighbour has not been",
-     "image": "pictures/sci26_09_3.jpg",
-     "credit": "NASA/Tony Gray • File picture (TESS satellite launch, 2018)"
+     "line": "Faster, gentler read-out matters because",
+     "image": "pictures/sci27_18_6.jpg",
+     "credit": "Stepschiller / Wikimedia Commons (CC BY-SA 4.0) • File picture, cold-atom laboratory"
     }
    ],
    "strips": [
     {
-     "line": "The planet's crossing times drifted",
-     "title": "Timing drift",
+     "line": "Reading that imprint takes only",
+     "title": "Read-out speed",
      "items": [
       [
-       "6 h",
-       "early or late",
+       "tens of µs",
+       "per read-out",
        "gold"
       ],
       [
-       "8.25 d",
-       "orbit",
+       ">100x",
+       "faster than usual",
        "white"
       ]
      ]
     },
     {
-     "line": "The next crossing is expected",
-     "title": "Next transit",
+     "line": "Faster, gentler read-out matters because",
+     "title": "Quantum computer",
      "items": [
       [
-       "30-50 yr",
-       "expected",
-       "gold"
+       ">10,000",
+       "atoms needed",
+       "white"
       ]
      ]
     }
    ],
-   "visual_check": "UCLA's official animation and frame of this planet (English captions burned in), NASA/ESA artist's concept of hot Jupiters labelled as not this planet, and NASA's TESS launch photo as File picture. No stock."
+   "visual_check": "MIT's own illustration is the first shot, credited and described as an artist's impression. The rest are labelled File material: MIT's earlier cavity illustration, a NASA animation of ultracold atoms (not real lab footage), a NIST cold-atom chamber photo and a cold-atom lab. No real footage of this experiment exists in the release."
   },
   {
    "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "Stanford Medicine and Arc Institute, USA",
-   "headline": "In ageing mice, a gut bacterium weakened the nerve signal to the brain and dulled memory, and restoring it helped",
-   "headline_spoken": "In ageing mice, a gut bacterium weakened the nerve signal to the brain and dulled memory, and restoring it helped.",
+   "tag": "ROBOTICS",
+   "place": "University of Michigan, USA",
+   "headline": "A soft robot fingertip that feels a touch lighter than a paperclip, yet can handle a strawberry",
+   "headline_spoken": "A soft robot fingertip that feels a touch lighter than a paperclip, yet can handle a strawberry.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Stanford Medicine and Arc Institute: mice aged 2 months compared with 18 months; one month of shared cages, two weeks of antibiotics",
-    "A gut bacterium that grows with age weakened the vagus-nerve signal to the brain; restoring the signal improved memory",
-    "Mice only; vagus stimulation is not approved for memory decline; study is from March 2026"
+    "Smallest force felt: 3.78 millinewtons (about 0.4 g); contact edge located to within 0.1 mm",
+    "University of Michigan Ambient Intelligence Lab (Ke Sun, Linzhen Zhu, Liuxi Xing); ACM MobiCom 2026",
+    "Limit: tested on a rig, a handheld gripper and a Lego arm; durability untested"
    ],
-   "sources_checked": "Nature, 11 Mar 2026, DOI 10.1038/s41586-026-10191-6 (primary, journal page not opened); Stanford Medicine release (opened); NIH Research Matters 28 Apr 2026; facts as of 26 Dec 2026 14:30 IST",
-   "body": "Part of age-related memory loss may begin in the gut, not the brain, according to experiments in mice. Scientists at Stanford Medicine and the Arc Institute, led by Christoph Thaiss and Maayan Levy, compared young mice, two months old, with old mice, eighteen months old. They found a gut bacterium that grows with age and sends the wrong chemical message, a fatty acid, along the vagus nerve, the long nerve between gut and brain. Young mice given an old gut microbiome, by sharing cages for a month or by transplant, did worse on memory tasks. Old mice improved after two weeks of antibiotics, after viruses that target bacteria, after blocking inflammation, or after stimulating the vagus nerve. So the weakened gut-to-brain signal looks like a cause of the memory slip, not just a side effect. The team is now checking whether the same pathway exists in people. But this is in mice only, and stimulating the vagus nerve is not an approved treatment for memory decline. It is a study from March, and it is a reminder that the gut and the brain talk to each other all the time.",
+   "sources_checked": "Michigan Engineering release (opened 27 Dec 2026, 07:20 IST, primary); ACM MobiCom paper DOI 10.1145/3795866.3844463 (not opened); release 23 Dec 2026",
+   "body": "Engineers at the University of Michigan have built a soft, inflatable robot fingertip that feels a touch lighter than a paperclip, yet can lift a strawberry. Two transparent layers carry fine stripes that form moiré ripples. A camera inside watches the ripples shift when the skin is pressed. Changing the air pressure changes how stiff the fingertip is. It detected a force of three point seven eight millinewtons, about four tenths of a gram, and located a contact edge to within a tenth of a millimetre. It even sensed a peanut weighing under a gram that a rival sensor missed. The limits: it was tried on a test rig and a handheld gripper, not a full robot, and durability is untested.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Part of age-related memory loss",
-     "image": "pictures/sci26_15_1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
+     "line": "Engineers at the University of",
+     "image": "pictures/sci27_07_1.jpg",
+     "credit": "University of Michigan • Linzhen Zhu, Ambient Intelligence Laboratory"
     },
     {
-     "line": "Scientists at Stanford Medicine and",
-     "image": "pictures/sci26_15_1_z1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
+     "line": "It detected a force of",
+     "card": {
+      "label": "ROBOT TOUCH",
+      "title": "Moiré fingertip",
+      "sub": "University of Michigan",
+      "facts": [
+       [
+        "3.78 mN",
+        "smallest force felt"
+       ],
+       [
+        "0.1 mm",
+        "edge location"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "They found a gut bacterium",
-     "image": "pictures/sci26_15_1_z2.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "Young mice given an old",
-     "image": "pictures/sci26_15_1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "Old mice improved after two",
-     "image": "pictures/sci26_15_1_z1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "So the weakened gut-to-brain signal",
-     "image": "pictures/sci26_15_1_z2.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "The team is now checking",
-     "image": "pictures/sci26_15_1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "But this is in mice",
-     "image": "pictures/sci26_15_1_z1.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
-    },
-    {
-     "line": "It is a study from",
-     "image": "pictures/sci26_15_1_z2.jpg",
-     "credit": "Arc Institute • Diagram of the gut-to-brain pathway in the study"
+     "line": "The limits: it was tried",
+     "image": "pictures/sci27_07_1.jpg",
+     "credit": "University of Michigan • Linzhen Zhu, Ambient Intelligence Laboratory"
     }
    ],
    "strips": [
     {
-     "line": "Scientists at Stanford Medicine and",
-     "title": "Mouse ages compared",
+     "line": "It detected a force of",
+     "title": "Touch sensitivity",
      "items": [
       [
-       "2 mo",
-       "young",
+       "3.78 mN",
+       "smallest force",
+       "gold"
+      ],
+      [
+       "~0.4 g",
+       "about",
        "white"
       ],
       [
-       "18 mo",
-       "old",
-       "gold"
+       "0.1 mm",
+       "edge accuracy",
+       "white"
       ]
      ]
     }
    ],
-   "visual_check": "Arc Institute's own diagram of this pathway (the Stanford header is stock and was not used); one picture, shown whole and in two zoomed crops, all labelled as a diagram. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'Stanford Arc Institute gut bacteria vagus nerve memory aging mice Thaiss Levy' (youtube.com): results were commentary videos from other channels and a lecture titled 'Interoceptive Dysfunction Drives Age-Associated Cognitive Decline'; no press video of this study from Stanford Medicine or the Arc Institute was identified."
+   "visual_check": "Only one picture exists (the lab's own, text-free, 672 px wide, shown whole). The middle shot is a VNN text card built only from numbers in the script. No video of the fingertip could be fetched."
   },
   {
    "section": "National and International News",
    "tag": "ENVIRONMENT",
-   "place": "University of Leeds, UK",
-   "headline": "Mossy temperate rainforest could cut a river's flood peak by up to forty percent, a model suggests",
-   "headline_spoken": "Mossy temperate rainforest could cut a river's flood peak by up to forty percent, a model suggests.",
+   "place": "IIT Guwahati, Assam",
+   "headline": "IIT Guwahati adds a third factor to a classic river model so it can count melting glaciers and pumped groundwater",
+   "headline_spoken": "IIT Guwahati adds a third factor to a classic river model so it can count melting glaciers and pumped groundwater.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "New 'openness' factor added to a classic river water-budget model; tested on 8 basins",
+    "IIT Guwahati: Prof Rajib Kumar Bhattacharjya and scholar Chandra Mohan Shakya; Journal of Hydrology, October 2026",
+    "Limit: no accuracy figures reported; paper not independently checked"
+   ],
+   "sources_checked": "Down To Earth report on the IIT Guwahati study (opened 27 Dec 2026, 07:15 IST; no institute page found, PROVISIONAL); regional report (not opened); Journal of Hydrology October 2026 (paper not opened)",
+   "body": "How much water will a river carry in future? Researchers at the Indian Institute of Technology Guwahati have improved the classic model used to answer that. The old model assumes underground water storage stays constant over long periods. That fails where glaciers melt, farmers pump groundwater, and dams and canals move water between basins. Professor Rajib Kumar Bhattacharjya and scholar Chandra Mohan Shakya added a third factor, called openness, which separates climate effects from changes in storage. They tested it on eight river basins, including the Brahmaputra in Assam. Next, they plan month-by-month tests against ground data near Kaziranga. The limit: the report gives no accuracy figures yet, and the paper's numbers are still to be checked independently.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "How much water will a",
+     "image": "pictures/sci27_15_6.jpg",
+     "credit": "Nilotpal Hazarika123 / Wikimedia Commons (CC BY-SA 4.0) • File picture, Brahmaputra at Guwahati"
+    },
+    {
+     "line": "That fails where glaciers melt",
+     "image": "pictures/sci27_15_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA Goddard • File footage (Asia's glaciers, 2019)"
+    },
+    {
+     "line": "Professor Rajib Kumar Bhattacharjya and",
+     "image": "pictures/sci27_15_5.jpg",
+     "credit": "Wikimedia Commons (public domain) • File picture, tube well in India, 1968"
+    },
+    {
+     "line": "They tested it on eight",
+     "image": "pictures/sci27_15_1.jpg",
+     "credit": "NASA Earth Observatory • File picture, Brahmaputra valley from space"
+    },
+    {
+     "line": "The limit: the report gives",
+     "image": "pictures/sci27_15_3.jpg",
+     "credit": "NASA Earth Observatory • File picture, Himalayan glaciers"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They tested it on eight",
+     "title": "Test basins",
+     "items": [
+      [
+       "8",
+       "river basins",
+       "gold"
+      ],
+      [
+       "Brahmaputra",
+       "+ 7 Irrawaddy-Chindwin",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "IIT Guwahati's own site gave only banners and portraits. Shots are File pictures: Brahmaputra at Guwahati, NASA glacier footage and Himalayan images for the melt line, and an old tube-well photo for the pumping line, all labelled. Note: single secondary source, desk marked it provisional."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "University of Maryland, USA",
+   "headline": "Monthly blood swaps cut emergencies in high-risk sickle cell patients, but need specialist machines and plenty of matched blood",
+   "headline_spoken": "Monthly blood swaps cut emergencies in high-risk sickle cell patients, but need specialist machines and plenty of matched blood.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Emergency encounters plus deaths: 2.09 vs 3.45 per patient-year (34% fewer); 46% vs 24% had no acute event",
+    "SCD-CARRE phase 3 trial, 173 adults at 23 centres in the US, France and Brazil; New England Journal of Medicine",
+    "Limits: no survival benefit; new antibodies 10 vs 3; needs specialist machines and matched blood"
+   ],
+   "sources_checked": "University of Maryland School of Medicine release (opened 27 Dec 2026, 06:45 IST, primary); University of Illinois Chicago release via EurekAlert (opened); NEJM 12 Dec 2026 (page not opened)",
+   "body": "A large trial reports that monthly machine-assisted blood swaps helped adults with severe sickle cell disease. Researchers from the University of Maryland and Pittsburgh enrolled one hundred seventy-three adults in the United States, France and Brazil. Half had their sickle cells exchanged for donor red cells every month for a year, along with usual care. Emergency visits plus deaths fell to two point oh nine per patient-year, from three point four five, about thirty-four percent fewer. And forty-six percent finished the year with no serious event, against twenty-four percent. Sickle cell is a major burden in India, especially among tribal communities. The limits: no survival benefit was shown, more patients developed antibodies to donor blood, and district hospitals rarely have such machines.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A large trial reports that",
+     "image": "pictures/sci27_01_1.jpg",
+     "credit": "University of Illinois Chicago • Jenny Fontaine/UIC, study doctors at a red-cell exchange unit (File picture)"
+    },
+    {
+     "line": "Emergency visits plus deaths fell",
+     "card": {
+      "label": "SICKLE CELL TRIAL",
+      "title": "Monthly red-cell exchange",
+      "sub": "173 adults, 23 centres",
+      "facts": [
+       [
+        "2.09 vs 3.45",
+        "events per patient-year"
+       ],
+       [
+        "46% vs 24%",
+        "no acute event"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Sickle cell is a major",
+     "image": "pictures/sci27_01_1.jpg",
+     "credit": "University of Illinois Chicago • Jenny Fontaine/UIC, study doctors at a red-cell exchange unit (File picture)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Emergency visits plus deaths fell",
+     "title": "Events per patient-year",
+     "items": [
+      [
+       "2.09",
+       "with exchange",
+       "gold"
+      ],
+      [
+       "3.45",
+       "usual care",
+       "white"
+      ],
+      [
+       "34%",
+       "fewer",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "And forty-six percent finished the",
+     "title": "No acute event",
+     "items": [
+      [
+       "46%",
+       "exchange",
+       "gold"
+      ],
+      [
+       "24%",
+       "usual care",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "One real picture: the UIC study doctors at a transfusion bay (no patient). UMSOM's own patient picture was rejected (masked face) and its B-roll was not downloadable. Second shot is a VNN card using only numbers from the script."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "NASA Glenn Research Center, USA",
+   "headline": "Scientists cook rocks for sixty days in a Venus-like chamber to find minerals that could hold water's ancient story",
+   "headline_spoken": "Scientists cook rocks for sixty days in a Venus-like chamber to find minerals that could hold water's ancient story.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "6 minerals, 60 days, 9 gases in NASA Glenn's 811-litre Venus chamber; Venus pressure is nearly 100 times Earth's",
+    "University of Texas at San Antonio with NASA Glenn and Arizona State; Planetary Science Journal",
+    "Limit: lab result; the minerals are not yet found on Venus"
+   ],
+   "sources_checked": "Planetary Science Journal DOI 10.3847/PSJ/aea909 (primary, not opened); university release as reported 11 Dec 2026 (opened); NASA Glenn chamber picture checked 27 Dec 2026 07:20 IST",
+   "body": "Venus is hot, with an atmosphere nearly a hundred times heavier than Earth's, so how do we read its past? Scientists at the University of Texas at San Antonio, with NASA and Arizona State University, tried a laboratory answer. They placed six common minerals in NASA's Venus test chamber, an eight-hundred-eleven-litre steel vessel. For sixty days the minerals sat in nine gases at Venus-like heat and pressure. New minerals formed on their surfaces. These could record how water and carbon dioxide once moved between rock and air. Future missions, including NASA's DAVINCI and VERITAS and the European Space Agency's EnVision, can look for them. The limit: it is a lab result, and these minerals have not yet been found on Venus.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Venus is hot, with an",
+     "image": "pictures/sci27_22_3.jpg",
+     "credit": "NASA/JPL • File picture (Magellan radar image of Venus)"
+    },
+    {
+     "line": "They placed six common minerals",
+     "image": "pictures/sci27_22_1.jpg",
+     "credit": "NASA Glenn • File picture (Glenn Extreme Environments Rig, Venus test chamber)"
+    },
+    {
+     "line": "For sixty days the minerals",
+     "image": "pictures/sci27_22_2.jpg",
+     "credit": "NASA Glenn • File picture (Glenn Extreme Environments Rig)"
+    },
+    {
+     "line": "These could record how water",
+     "image": "pictures/sci27_22_4.jpg",
+     "credit": "NASA/JPL • File picture (Magellan radar image, impact crater on Venus)"
+    },
+    {
+     "line": "Future missions, including NASA's DAVINCI",
+     "image": "pictures/sci27_22_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (mission animation 'Return to Venus')"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They placed six common minerals",
+     "title": "Venus test",
+     "items": [
+      [
+       "811 L",
+       "chamber",
+       "white"
+      ],
+      [
+       "6",
+       "minerals",
+       "gold"
+      ],
+      [
+       "60 days",
+       "9 gases",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The NASA Glenn chamber pictures are the same chamber family, labelled File picture. Magellan radar images show Venus itself. The mission animation is artwork and labelled File footage; it has NASA caption text so no overlay text sits on it."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MANUFACTURING",
+   "place": "Dalian Institute of Chemical Physics, China",
+   "headline": "Chinese chemists make a key nylon ingredient with water and electricity, avoiding a potent greenhouse gas",
+   "headline_spoken": "Chinese chemists make a key nylon ingredient with water and electricity, avoiding a potent greenhouse gas.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "thermo",
    "facts": [
-    "River Duddon catchment, Lake District: full rainforest restoration could lower peak flow by up to 40 percent",
-    "Each extra 10 percent of rainforest cover lowers peak flow by about 4.4 percent on average",
-    "Computer scenarios in one catchment; real effect not yet measured; funded by Aviva with The Wildlife Trusts"
+    "Tonne-scale pilot ran over 1,000 hours; yield above 99%; hydrogen purity up to 99.99%",
+    "Usual route releases about 300 kg of nitrous oxide per tonne, a gas 273 times CO2 over 100 years",
+    "Dalian Institute of Chemical Physics, Chinese Academy of Sciences; technical evaluation, not a journal paper"
    ],
-   "sources_checked": "Ecological Solutions and Evidence 7(4), 8 Dec 2026, DOI 10.1002/2688-8319.70326 (primary, journal page not opened); University of Leeds release (opened); ScienceDaily; facts as of 26 Dec 2026 11:00 IST",
-   "body": "Damp, mossy forests in Britain could act like a giant sponge, and a new model says they could cut a river's flood peak by up to forty percent. A team at the University of Leeds, led by George Porton and Dominick Spracklen, simulated the River Duddon in England's Lake District. They compared today's vegetation with scenarios that had more temperate rainforest, rich in mosses, ferns and lichens. Those plants soak up rain, and release it slowly. With full restoration, the peak flow dropped by up to forty percent. On average, every extra ten percent of rainforest cover lowered the peak flow by about four point four percent. Britain's temperate rainforest covers only about one percent of England, so restoring it is a big change. This is a computer model of one catchment, and the real effect has not yet been measured. The work was part-funded by a company that supports restoration. To find out, stream loggers are now being added in restoration areas, to measure the real effect.",
+   "sources_checked": "Chinese Academy of Sciences newsroom (opened 27 Dec 2026, 07:00 IST, primary; page of 25 Dec 2026); technical engineering report (opened); technical evaluation passed 24 Dec 2026",
+   "body": "Nylon starts with adipic acid, and the usual way of making it releases about three hundred kilograms of nitrous oxide for every tonne. Nitrous oxide warms the planet two hundred seventy-three times more than carbon dioxide over a hundred years. Chemists at the Dalian Institute of Chemical Physics in China have now made adipic acid by electrochemistry, using water. Cyclohexanone and water are turned into the acid, with pure hydrogen at the other electrode. A tonne-scale pilot ran for over a thousand hours, with yield above ninety-nine percent and hydrogen up to ninety-nine point nine nine percent pure. China alone makes about two point seven million tonnes of adipic acid a year. The limit: pilot scale only, with no cost data, and a technical evaluation is not a peer-reviewed paper.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Damp, mossy forests in Britain",
-     "image": "pictures/sci26_14_1.jpg",
-     "credit": "Caitlin Kennedy, The Wildlife Trusts • File picture (temperate rainforest woodland, Britain)"
+     "line": "Nylon starts with adipic acid",
+     "image": "pictures/sci27_13_1.jpg",
+     "credit": "MRousse / Wikimedia Commons (CC BY-SA 4.0) • File picture, nylon fibre bundles"
     },
     {
-     "line": "A team at the University",
-     "image": "pictures/sci26_14_2.jpg",
-     "credit": "University of Leeds • File picture (researcher sampling a moorland stream)"
+     "line": "Chemists at the Dalian Institute",
+     "image": "pictures/sci27_13_2.jpg",
+     "credit": "CSIRO / Wikimedia Commons (CC BY 3.0) • File picture, nylon fibre under an electron microscope"
     },
     {
-     "line": "They compared today's vegetation with",
-     "image": "pictures/sci26_14_1.jpg",
-     "credit": "Caitlin Kennedy, The Wildlife Trusts • File picture (temperate rainforest woodland, Britain)"
-    },
-    {
-     "line": "Those plants soak up rain,",
-     "image": "pictures/sci26_14_2.jpg",
-     "credit": "University of Leeds • File picture (researcher sampling a moorland stream)"
-    },
-    {
-     "line": "With full restoration, the peak",
-     "card": {
-      "label": "RESULT",
-      "title": "Up to 40% lower flood peak",
-      "sub": "Full rainforest restoration, River Duddon model",
-      "facts": [
-       [
-        "40%",
-        "lower peak flow"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "On average, every extra ten",
-     "card": {
-      "label": "RULE OF THUMB",
-      "title": "Each +10% forest cover",
-      "sub": "Lowers peak flow by about 4.4% on average",
-      "facts": [
-       [
-        "4.4%",
-        "per +10% cover"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    },
-    {
-     "line": "Britain's temperate rainforest covers only",
-     "image": "pictures/sci26_14_1.jpg",
-     "credit": "Caitlin Kennedy, The Wildlife Trusts • File picture (temperate rainforest woodland, Britain)"
-    },
-    {
-     "line": "This is a computer model",
-     "image": "pictures/sci26_14_2.jpg",
-     "credit": "University of Leeds • File picture (researcher sampling a moorland stream)"
-    },
-    {
-     "line": "To find out, stream loggers",
-     "card": {
-      "label": "NEXT STEP",
-      "title": "Stream loggers",
-      "sub": "Added in restoration areas to measure the real effect",
-      "facts": [
-       [
-        "next",
-        "measure it"
-       ]
-      ]
-     },
-     "credit": "VNN Graphics • Information card (text from this story)"
-    }
-   ],
-   "strips": [],
-   "visual_check": "Two pictures from the University of Leeds press page (woodland and stream sampling, both low resolution, labelled File picture); the numbers are shown as VNN information cards built from the story. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'University of Leeds temperate rainforest flood River Duddon Porton Spracklen' (youtube.com): results were Leeds flood news and other University of Leeds research videos; no video of this rainforest flood-peak model appeared."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "ESA and JAXA, at Mercury",
-   "headline": "BepiColombo reaches orbit at Mercury after eight years, with a short engine burn and a stuck sunshield",
-   "headline_spoken": "BepiColombo reaches orbit at Mercury after eight years, with a short engine burn and a stuck sunshield.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Launched 20 October 2018; about 10 billion km and nine flybys; entered orbit on 21 November 2026; science starts April 2027",
-    "Europe's ESA and Japan's JAXA: two orbiters to study Mercury together for the first time",
-    "Mixed news: a software glitch ended the burn early, and the sunshield did not separate on 16 December"
-   ],
-   "sources_checked": "ESA BepiColombo latest updates (primary, opened); DLR news 2 Dec 2026 (opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "Europe's and Japan's BepiColombo has reached orbit around Mercury, after about eight years of travel. It launched on the twentieth of October twenty eighteen, and flew about ten billion kilometres, with nine flybys on the way. It entered orbit on the twenty-first of November, using a fuel-saving method called weak stability capture, for the first time at a planet. There was a hiccup. A software glitch ended the engine burn early, so the craft settled into a longer orbit than planned. The two orbiters, one European and one Japanese, were to separate in December, and then study the planet together, a first for Mercury. Another problem followed, because the sunshield did not separate on the sixteenth of December. The space agency says an update is due by mid January, and the science plan may be affected. Mercury itself is only four thousand eight hundred and eighty kilometres wide, and the last visit by a spacecraft in orbit ended in twenty fifteen. Science observations are planned from April twenty twenty-seven, so it is a mixed picture, a big success with work still to do.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Europe's and Japan's BepiColombo has",
-     "image": "pictures/sci26_16_v1.mp4",
-     "credit": "ESA • Animation of the two BepiColombo orbiters at Mercury",
-     "start": 0.0
-    },
-    {
-     "line": "It launched on the twentieth",
-     "image": "pictures/sci26_16_2.jpg",
-     "credit": "ESA • Arrival at Mercury timeline"
-    },
-    {
-     "line": "It entered orbit on the",
-     "image": "pictures/sci26_16_v2.mp4",
-     "credit": "ESA • Animation of BepiColombo passing Mercury",
-     "start": 0.0
-    },
-    {
-     "line": "There was a hiccup. A",
-     "image": "pictures/sci26_16_1.jpg",
-     "credit": "ESA • Artist's impression of the two BepiColombo orbiters at Mercury"
-    },
-    {
-     "line": "The two orbiters, one European",
-     "image": "pictures/sci26_16_v1.mp4",
-     "credit": "ESA • Animation of the two BepiColombo orbiters at Mercury",
-     "start": 0.0
-    },
-    {
-     "line": "Another problem followed, because the",
-     "image": "pictures/sci26_16_1.jpg",
-     "credit": "ESA • Artist's impression of the two BepiColombo orbiters at Mercury"
-    },
-    {
-     "line": "The space agency says an",
-     "image": "pictures/sci26_16_2.jpg",
-     "credit": "ESA • Arrival at Mercury timeline"
-    },
-    {
-     "line": "Mercury itself is only four",
-     "image": "pictures/sci26_16_3.jpg",
-     "credit": "NASA/JHU-APL/Carnegie Institution • File picture (Mercury, from the MESSENGER mission)"
-    },
-    {
-     "line": "Science observations are planned from",
-     "image": "pictures/sci26_16_v2.mp4",
-     "credit": "ESA • Animation of BepiColombo passing Mercury",
-     "start": 0.0
+     "line": "China alone makes about two",
+     "image": "pictures/sci27_13_1.jpg",
+     "credit": "MRousse / Wikimedia Commons (CC BY-SA 4.0) • File picture, nylon fibre bundles"
     }
    ],
    "strips": [
     {
-     "line": "It launched on the twentieth",
-     "title": "BepiColombo journey",
+     "line": "A tonne-scale pilot ran for",
+     "title": "Pilot plant",
      "items": [
       [
-       "8 yr",
-       "of travel",
+       ">1,000 h",
+       "run time",
+       "gold"
+      ],
+      [
+       ">99%",
+       "yield",
        "white"
       ],
       [
-       "10 bn km",
-       "flown",
-       "gold"
+       "99.99%",
+       "hydrogen purity",
+       "white"
       ]
      ]
     },
     {
-     "line": "Mercury itself is only four",
-     "title": "Planet Mercury",
+     "line": "Nitrous oxide warms the planet",
+     "title": "Nitrous oxide",
      "items": [
       [
-       "4,880 km",
-       "wide",
+       "300 kg",
+       "per tonne of acid",
+       "white"
+      ],
+      [
+       "273x",
+       "CO2 warming",
        "gold"
       ]
      ]
     }
    ],
-   "visual_check": "ESA animations and artist's impression of the two orbiters at Mercury (ESA logo is the agency's own), ESA timeline graphic, and a Mercury picture from the earlier MESSENGER mission labelled File picture. No stock."
+   "visual_check": "No picture from the institute or the pilot plant was available (the CAS page photo showed an identifiable worker of unknown credit and was rejected). Both shots are open-licence File pictures of nylon fibre, labelled; they show the product, not the process."
   },
   {
    "section": "National and International News",
-   "tag": "SPACE",
-   "place": "NASA and ESA, Milky Way centre",
-   "headline": "Hubble's picture of hundreds of thousands of stars in the Milky Way's bulge is a practice run for NASA's Roman telescope",
-   "headline_spoken": "Hubble's picture of hundreds of thousands of stars in the Milky Way's bulge is a practice run for NASA's Roman telescope.",
+   "tag": "NATURE",
+   "place": "Alfred Wegener Institute, Germany",
+   "headline": "A thin pantry of tiny animals lives just under Arctic sea ice, even through the polar night",
+   "headline_spoken": "A thin pantry of tiny animals lives just under Arctic sea ice, even through the polar night.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Hubble view of a dense star field in the Milky Way bulge; NASA, ESA, program led by S. Terry, University of Maryland",
-    "The bulge holds nearly a quarter of the galaxy's stars; the earlier SWEEPS survey looked at about 180,000 stars",
-    "An image release, not a new discovery; published 25 November 2026"
+    "First eight-month record of the habitat directly under Arctic sea ice; three seasonal communities",
+    "Alfred Wegener Institute (Astrid Cornils, Hauke Flores), MOSAiC expedition, Nature Ecology and Evolution",
+    "Net mesh 0.15 mm towed by a robot submarine; limit: no species totals in the release"
    ],
-   "sources_checked": "NASA Hubble release 25 Nov 2026 (primary, opened); ScienceDaily summary; facts as of 26 Dec 2026 06:25 IST",
-   "body": "This new Hubble picture packs hundreds of thousands of suns into one frame. It shows a dense field of stars in the Milky Way's central bulge, the crowded bar of stars around the middle of our galaxy. The bulge alone holds nearly a quarter of all the stars in the galaxy. A team led by S. Terry of the University of Maryland used red visible light and near infrared light, with processing by G. Kober at NASA. The aim is not a discovery. It is groundwork for NASA's Roman Space Telescope, which will look at the same region later. By using the same kinds of light, astronomers can compare Hubble's data with what Roman will see. An earlier Hubble survey of this region, called Sweeps, looked at about one hundred and eighty thousand stars. Roman is designed to hunt for planets and stars toward the centre of the galaxy, where the crowd is thickest. So this is a rehearsal frame, published in November, that shows how much there is to count.",
+   "sources_checked": "AWI release via EurekAlert (opened 27 Dec 2026, 06:55 IST, primary; journal page not opened); report on the paper (opened); release 4 Dec 2026, borderline fresh",
+   "body": "Just beneath Arctic sea ice, in a thin layer of water, a year-round community of tiny animals keeps living, even in the polar night. Researchers at Germany's Alfred Wegener Institute found it using a robot submarine that towed a fine net, with mesh only point one five millimetres wide. The net worked beneath the drifting ice of the MOSAiC expedition. It gave the first eight-month record of this habitat. The animals form three seasonal communities, peaking in August and September and staying near autumn levels through winter. The ice underside is a winter refuge, an autumn feeding zone and a spring nursery, so findings feed talks on fisheries agreements. The limit: the report gives no species totals, and more seasons need study.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "This new Hubble picture packs",
-     "image": "pictures/sci26_20_1.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
+     "line": "Just beneath Arctic sea ice",
+     "image": "pictures/sci27_12_6.jpg",
+     "credit": "Alfred Wegener Institute • Hauke Flores, polar cod in Arctic sea ice"
     },
     {
-     "line": "It shows a dense field",
-     "image": "pictures/sci26_20_v1.mp4",
-     "credit": "NASA Goddard • File footage (Roman telescope view of the Milky Way centre)",
-     "start": 0.0
+     "line": "Researchers at Germany's Alfred Wegener",
+     "image": "pictures/sci27_12_7.jpg",
+     "credit": "Alfred Wegener Institute • Esther Horvath, RV Polarstern during the expedition (File picture)"
     },
     {
-     "line": "The bulge alone holds nearly",
-     "image": "pictures/sci26_20_2.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
+     "line": "It gave the first eight-month",
+     "image": "pictures/sci27_12_1.jpg",
+     "credit": "Alfred Wegener Institute • Hauke Flores, polar cod"
     },
     {
-     "line": "A team led by S.",
-     "image": "pictures/sci26_20_3.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
+     "line": "The animals form three seasonal",
+     "image": "pictures/sci27_12_3.jpg",
+     "credit": "Alfred Wegener Institute • Mario Hoppmann, comb jelly Beroe"
     },
     {
-     "line": "The aim is not a",
-     "image": "pictures/sci26_20_1.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
+     "line": "The ice underside is a",
+     "image": "pictures/sci27_12_2.jpg",
+     "credit": "Alfred Wegener Institute • Hauke Flores, sea angel Clione"
     },
     {
-     "line": "By using the same kinds",
-     "image": "pictures/sci26_20_v1.mp4",
-     "credit": "NASA Goddard • File footage (Roman telescope view of the Milky Way centre)",
-     "start": 0.0
-    },
-    {
-     "line": "An earlier Hubble survey of",
-     "image": "pictures/sci26_20_2.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
-    },
-    {
-     "line": "Roman is designed to hunt",
-     "image": "pictures/sci26_20_3.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
-    },
-    {
-     "line": "So this is a rehearsal",
-     "image": "pictures/sci26_20_1.jpg",
-     "credit": "NASA, ESA, S. Terry (University of Maryland); processing G. Kober (NASA/CUA) • Hubble view of the Milky Way bulge"
+     "line": "The limit: the report gives",
+     "image": "pictures/sci27_12_5.jpg",
+     "credit": "Alfred Wegener Institute • Kim Vane, shrimp Hymenodora"
     }
    ],
    "strips": [
     {
-     "line": "The bulge alone holds nearly",
-     "title": "Milky Way bulge",
+     "line": "The net worked beneath the",
+     "title": "Under-ice net",
      "items": [
       [
-       "~1/4",
-       "of the galaxy's stars",
+       "0.15 mm",
+       "mesh size",
+       "white"
+      ],
+      [
+       "8 months",
+       "first record",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Best-matched story of the day: AWI's own release photos of the animals that live under the ice (credited to the photographers); Polarstern in the ice is a File picture of the expedition ship. NASA sea-ice animation was rejected as not MOSAiC and not animals."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "MIT, Cambridge, USA",
+   "headline": "Making fertiliser's key ingredient with electricity: MIT finds many safer liquids can do the job",
+   "headline_spoken": "Making fertiliser's key ingredient with electricity: MIT finds many safer liquids can do the job.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Two electrolytes reached close to 100% Faradaic efficiency in lithium-mediated ammonia making",
+    "Ammonia making uses about 1.4% of world energy and about 2% of greenhouse emissions; about 80% goes to fertiliser",
+    "MIT (Haldrian Iriawan, Yang Shao-Horn), Nature Communications; lab scale only"
+   ],
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); Nature Communications paper (not opened); release 21 Dec 2026",
+   "body": "Ammonia is the base of most fertiliser, and making it uses about one point four percent of the world's energy and two percent of greenhouse emissions. MIT chemists have now shown a cleaner route can work with many liquids, not only flammable ones. In it, electricity makes lithium metal, which breaks the tough bonds in nitrogen gas. Ethanol then supplies the hydrogen to form ammonia. By tuning the nitrogen flow and the ethanol level for each liquid, two of them reached close to a hundred percent efficiency. Safer liquids matter, because the usual ethers can catch fire. The limit: this is lab-scale work, with no industrial demonstration, and the best conditions differ for every liquid.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Ammonia is the base of",
+     "image": "pictures/sci27_17_4.jpg",
+     "credit": "Sharon Loxton / geograph.org.uk (CC BY-SA 2.0) • File picture, fertiliser works"
+    },
+    {
+     "line": "MIT chemists have now shown",
+     "image": "pictures/sci27_17_1.jpg",
+     "credit": "MIT • Courtesy of the researchers, schematic of lithium-mediated ammonia synthesis",
+     "textimg": true
+    },
+    {
+     "line": "Safer liquids matter, because the",
+     "image": "pictures/sci27_17_3.jpg",
+     "credit": "Michael Trolove / geograph.org.uk (CC BY-SA 2.0) • File picture, fertiliser being used on a farm"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Ammonia is the base of",
+     "title": "Ammonia's footprint",
+     "items": [
+      [
+       "1.4%",
+       "of world energy",
+       "white"
+      ],
+      [
+       "2%",
+       "of emissions",
        "gold"
       ]
      ]
     },
     {
-     "line": "An earlier Hubble survey of",
-     "title": "SWEEPS survey",
+     "line": "By tuning the nitrogen flow",
+     "title": "Efficiency",
      "items": [
       [
-       "~180,000",
-       "stars looked at",
-       "white"
+       "~100%",
+       "Faradaic, 2 liquids",
+       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "Hubble images are from the exact NASA release; the video is Roman telescope material of the Milky Way centre, labelled File footage. No stock."
+   "visual_check": "MIT's own schematic of the reaction is the exact-subject picture (has chemical labels, so no overlay on it). Fertiliser works and farm pictures are labelled File pictures; two are small (640 px) and shown whole."
   },
   {
    "section": "National and International News",
    "tag": "SCIENCE",
-   "place": "Queen Mary University of London, UK",
-   "headline": "Two marine worms keep an ancient chromosome layout almost unchanged, a genetic time capsule from 540 million years ago",
-   "headline_spoken": "Two marine worms keep an ancient chromosome layout almost unchanged, a genetic time capsule from 540 million years ago.",
+   "place": "MIT, Cambridge, USA",
+   "headline": "A signal a thousand times longer than a spike may let adult brains learn from just a few experiences",
+   "headline_spoken": "A signal a thousand times longer than a spike may let adult brains learn from just a few experiences.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Genomes of Halicryptus spinulosus (13 chromosomes) and Priapulus caudatus (14), from Swedish waters; Queen Mary University of London, Nature 2026",
-    "8 chromosome groups match one-to-one although the two lines split about 450 million years ago; the group dates back about 540 million years",
-    "Only two species; why they stayed stable is unknown"
+    "Plateau signals last tens of milliseconds to 1.5 s, against about 1 ms for an ordinary spike",
+    "MIT (Mark Harnett, Courtney Yaeger, Raúl Mojica Soto-Albors), Nature; blocking plateaus stopped new learning",
+    "Limit: mice only; one area (visual cortex) and one layer (layer 5)"
    ],
-   "sources_checked": "Nature 2026, DOI 10.1038/s41586-026-11425-3 (primary, journal page not opened); Queen Mary University of London release (opened); ScienceDaily; facts as of 26 Dec 2026 11:00 IST",
-   "body": "Two worms from Swedish waters carry one of the oldest chromosome layouts known in animals, almost unchanged. They are priapulids, marine worms that live buried in mud, and a team at Queen Mary University of London studied two species. The researchers, including Chema Martin-Duran and Alexandre de Mendoza, with Ferdinand Marletaz as first author, sequenced both genomes to chromosome level. One species has thirteen chromosomes and the other fourteen. Yet eight groups of linked genes sit in the same places in both, although the two lines split about four hundred and fifty million years ago. The group itself goes back about five hundred and forty million years, so these worms work like a reference copy of an early animal genome. Comparing it with insects and roundworms shows how their genomes were reshaped, and the data also carry signs of an old whole-genome duplication. Both species come from Swedish waters, and both were sequenced from real animals. Only two species were studied, the duplication is inferred rather than seen, and why these worms changed so little is still unknown.",
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); Nature paper (not opened); release 23 Dec 2026",
+   "body": "Adults can often learn from a few experiences, though most brain models say learning needs about a hundred repeats. MIT researchers, including Raúl Mojica Soto-Albors and led by Mark Harnett, report a fast mechanism in the adult mouse cortex, seen before only in the memory centre. Single neurons in the visual cortex were recorded while mice watched video clips, one tied to a reward and then switched. The neurons produced long plateau signals, lasting from tens of milliseconds to one and a half seconds. An ordinary spike lasts about one millisecond. When light was used to block the plateaus, the mice stopped learning the new rule. This may inform learning disorders and more brain-like computing. The limits: mice only, one brain area and one layer.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Two worms from Swedish waters",
-     "image": "pictures/sci26_11_1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
+     "line": "Adults can often learn from",
+     "image": "pictures/sci27_14_1.jpg",
+     "credit": "Dimitra Vardalaki and Mark Harnett / MIT • File picture (neuron dendrite with spines, 2022)"
     },
     {
-     "line": "They are priapulids, marine worms",
-     "image": "pictures/sci26_11_1_z1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
+     "line": "MIT researchers, including Raúl Mojica",
+     "image": "pictures/sci27_14_2.jpg",
+     "credit": "Gretchen Ertl / MIT • File picture (co-author Raúl Mojica Soto-Albors, 2022)"
     },
     {
-     "line": "The researchers, including Chema Martin-Duran",
-     "image": "pictures/sci26_11_1_z2.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
+     "line": "The neurons produced long plateau",
+     "image": "pictures/sci27_14_1.jpg",
+     "credit": "Dimitra Vardalaki and Mark Harnett / MIT • File picture (neuron dendrite with spines, 2022)"
     },
     {
-     "line": "One species has thirteen chromosomes",
-     "image": "pictures/sci26_11_1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
-    },
-    {
-     "line": "Yet eight groups of linked",
-     "image": "pictures/sci26_11_1_z1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
-    },
-    {
-     "line": "The group itself goes back",
-     "image": "pictures/sci26_11_1_z2.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
-    },
-    {
-     "line": "Comparing it with insects and",
-     "image": "pictures/sci26_11_1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
-    },
-    {
-     "line": "Both species come from Swedish",
-     "image": "pictures/sci26_11_1_z1.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
-    },
-    {
-     "line": "Only two species were studied,",
-     "image": "pictures/sci26_11_1_z2.jpg",
-     "credit": "Bruno Vellutini, Wikimedia Commons, CC BY-SA 3.0 • File picture (the priapulid Priapulus caudatus)"
+     "line": "This may inform learning disorders",
+     "image": "pictures/sci27_14_2.jpg",
+     "credit": "Gretchen Ertl / MIT • File picture (co-author Raúl Mojica Soto-Albors, 2022)"
     }
    ],
    "strips": [
     {
-     "line": "One species has thirteen chromosomes",
-     "title": "Chromosomes",
+     "line": "The neurons produced long plateau",
+     "title": "Signal length",
      "items": [
       [
-       "13",
-       "one species",
+       "10 ms - 1.5 s",
+       "plateau",
+       "gold"
+      ],
+      [
+       "~1 ms",
+       "ordinary spike",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "MIT's lead picture for this story is licensed stock and was not used. Both shots come from older MIT News articles on the same lab and are labelled File picture: a neuron-dendrite image and a portrait of a named co-author on the line that names him."
+  },
+  {
+   "section": "National and International News",
+   "tag": "INNOVATION",
+   "place": "MIT, Cambridge, USA",
+   "headline": "Plastic bag in, vitamin out: engineers turn plastic waste into vitamin B two, beta-carotene and a protein",
+   "headline_spoken": "Plastic bag in, vitamin out: engineers turn plastic waste into vitamin B two, beta-carotene and a protein.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Bacteria taught to eat 5- and 7-carbon acids (as well as 6-carbon ones) from plastic breakdown; 5 genes make riboflavin, 14 make beta-carotene",
+    "MIT (Daniel Yoo, now at Texas Tech; Christopher Voigt), Nature Chemical Engineering",
+    "Limits: bacterium not approved for food; purification needed; no scale-up shown"
+   ],
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:00 IST, primary); Nature Chemical Engineering paper (not opened); release 24 Dec 2026",
+   "body": "MIT engineers have turned a breakdown product of plastic waste into vitamin B two, beta-carotene and a cow protein. First, plastic is broken down in strong acid into small acids. Then a bacterium, Acinetobacter baylyi, eats them, and added genes make the vitamins. Five genes make riboflavin, which is vitamin B two, and fourteen make beta-carotene. The team also made demonstration protein bars, though they are not for eating. The United States alone makes over forty million tonnes of plastic waste a year. Portable units might one day help in disaster zones. The limits: the bacterium is not approved for food, dyes and metals must be removed, and no scale-up is shown.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "MIT engineers have turned a",
+     "image": "pictures/sci27_04_1.jpg",
+     "credit": "NOAA / PIFSC CRED • File picture (plastic waste)"
+    },
+    {
+     "line": "First, plastic is broken down",
+     "image": "pictures/sci27_04_3.jpg",
+     "credit": "NOAA Marine Debris Program • File picture (plastic waste on a lake shore)"
+    },
+    {
+     "line": "The United States alone makes",
+     "image": "pictures/sci27_04_2.jpg",
+     "credit": "NOAA Marine Debris Program • File picture (plastic waste on a river shore)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Five genes make riboflavin, which",
+     "title": "Genes added",
+     "items": [
+      [
+       "5",
+       "for riboflavin",
        "white"
       ],
       [
        "14",
-       "the other",
+       "for beta-carotene",
        "gold"
       ]
      ]
     },
     {
-     "line": "The group itself goes back",
-     "title": "Age of the group",
+     "line": "The United States alone makes",
+     "title": "Plastic waste",
      "items": [
       [
-       "~540 m yr",
-       "old",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Real photo of the priapulid Priapulus caudatus by Bruno Vellutini (Wikimedia, CC BY-SA 3.0), shown whole and in two crops; the QMUL press photos were only 640 px wide and were not used. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'priapulid worm genome Queen Mary University of London chromosomes Martin-Duran' (youtube.com): results were general priapulid explainers from other channels and a QMUL channel page; no video of this genome paper appeared."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "University of Colorado Boulder and Harvard, USA",
-   "headline": "Mars may have had more than a dozen kinds of possibly habitable places for two billion years, a review says",
-   "headline_spoken": "Mars may have had more than a dozen kinds of possibly habitable places for two billion years, a review says.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Review by Bethany Ehlmann (CU Boulder) and Robin Wordsworth (Harvard): more than a dozen types of possibly habitable places for at least 2 billion years",
-    "Mars tilts by 10-15 degrees on its axis, against about 1 degree for Earth; possible snowmelt as recent as 500,000 years ago",
-    "A review of 60 years of data, not a discovery; it does not say life exists"
-   ],
-   "sources_checked": "Science vol 394 issue 6828 p 1072, 3 Dec 2026, DOI 10.1126/science.adp0865 (primary, journal page not opened); CU Boulder release via EurekAlert (opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "A major review says Mars had more than a dozen kinds of possibly habitable places for at least two billion years. It was written by Bethany Ehlmann of the University of Colorado Boulder and Robin Wordsworth of Harvard, and it appears in the journal Science. There is no new data. They pulled together sixty years of orbiter, rover, laboratory and climate-model work. One reason Mars's climate swings is its tilt, which varies by ten to fifteen degrees, while Earth's varies by only about one degree. Those swings play out over tens of thousands to millions of years, and could flip the planet between cold and wetter spells. The review says some water might still appear in ice deposits today, and possible snowmelt may be as recent as five hundred thousand years ago. That tells future missions where to search for signs of past life. But this is a review, not a discovery. Present-day habitability is a possibility only, and the review does not say that life exists. Next come more measurements on the ground, and the return of samples collected by the Perseverance rover.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A major review says Mars",
-     "image": "pictures/sci26_19_1.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS • Northern ice cap of Mars"
-    },
-    {
-     "line": "It was written by Bethany",
-     "image": "pictures/sci26_19_v1.mp4",
-     "credit": "NASA/JPL-Caltech • File footage (Perseverance view of Jezero crater)",
-     "start": 0.0
-    },
-    {
-     "line": "There is no new data.",
-     "image": "pictures/sci26_19_2.jpg",
-     "credit": "NASA/JPL/MSSS • File picture (Mars north polar cap, Mars Global Surveyor)"
-    },
-    {
-     "line": "One reason Mars's climate swings",
-     "image": "pictures/sci26_19_3.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS/ASU • File picture (Jezero crater panorama, Perseverance)"
-    },
-    {
-     "line": "Those swings play out over",
-     "image": "pictures/sci26_19_1.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS • Northern ice cap of Mars"
-    },
-    {
-     "line": "The review says some water",
-     "image": "pictures/sci26_19_2.jpg",
-     "credit": "NASA/JPL/MSSS • File picture (Mars north polar cap, Mars Global Surveyor)"
-    },
-    {
-     "line": "That tells future missions where",
-     "image": "pictures/sci26_19_v1.mp4",
-     "credit": "NASA/JPL-Caltech • File footage (Perseverance view of Jezero crater)",
-     "start": 0.0
-    },
-    {
-     "line": "But this is a review,",
-     "image": "pictures/sci26_19_3.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS/ASU • File picture (Jezero crater panorama, Perseverance)"
-    },
-    {
-     "line": "Next come more measurements on",
-     "image": "pictures/sci26_19_1.jpg",
-     "credit": "NASA/JPL-Caltech/MSSS • Northern ice cap of Mars"
-    }
-   ],
-   "strips": [
-    {
-     "line": "One reason Mars's climate swings",
-     "title": "Axis tilt swing",
-     "items": [
-      [
-       "10-15°",
-       "Mars",
-       "gold"
-      ],
-      [
-       "~1°",
-       "Earth",
+       ">40 million t",
+       "a year, USA",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "NASA/JPL images named in the release (northern ice cap), a Mars polar cap picture, a Perseverance panorama and a Perseverance clip of Jezero crater, all NASA and labelled File picture / File footage where not the exact subject. No stock."
+   "visual_check": "MIT's lead picture is credited to Getty and was rejected. No MIT lab picture was available, so shots are NOAA File pictures of plastic waste, which is the input the lines speak of; none claims to show the lab. A NASA space-yeast picture was rejected as not this work."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "University of Copenhagen, Denmark",
+   "headline": "A simple antibiotic rinse saved implants in breast reconstruction, a large Danish trial finds",
+   "headline_spoken": "A simple antibiotic rinse saved implants in breast reconstruction, a large Danish trial finds.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Implant loss within 6 months: 7.4% vs 11.0% per breast; 1,007 women, 1,476 breasts; about one implant saved per 20 women",
+    "BREAST-AB trial, University of Copenhagen and six Danish hospitals; The Lancet",
+    "Limits: 6 months of follow-up; antibiotic resistance not studied"
+   ],
+   "sources_checked": "University of Copenhagen release (opened 27 Dec 2026, 07:10 IST, primary); EurekAlert release (opened); The Lancet, 16 Dec 2026 (page not opened)",
+   "body": "Breast reconstruction with an implant after cancer surgery can fail when infection sets in, and the implant must be removed. A large Danish trial, led from the University of Copenhagen, tested a simple fix: rinsing the implant pocket with antibiotic. It included one thousand and seven women and one thousand four hundred seventy-six breasts, each compared with a placebo rinse. Within six months, implant loss was seven point four percent with the antibiotic, against eleven percent with placebo. That is about one implant saved for every twenty women. Infections needing antibiotics also fell, from seventeen to eleven percent. The limits: only six months of follow-up, and effects on antibiotic resistance are not studied. This is research news, not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Breast reconstruction with an implant",
+     "image": "pictures/sci27_11_4.jpg",
+     "credit": "Docteur Spitalier Philippe / Wikimedia Commons (CC BY-SA 2.0) • File picture, breast implants",
+     "textimg": true
+    },
+    {
+     "line": "A large Danish trial, led",
+     "image": "pictures/sci27_11_2.jpg",
+     "credit": "Nelle Renberg/Rigshospitalet • University of Copenhagen release photo, rinsing an implant"
+    },
+    {
+     "line": "It included one thousand and",
+     "image": "pictures/sci27_11_3.jpg",
+     "credit": "Wikimedia Commons • File picture, Rigshospitalet, Copenhagen"
+    },
+    {
+     "line": "Infections needing antibiotics also fell",
+     "image": "pictures/sci27_11_1.jpg",
+     "credit": "Nelle Renberg/Rigshospitalet • University of Copenhagen release photo, surgeon with an implant"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Within six months, implant loss",
+     "title": "Implant loss, 6 months",
+     "items": [
+      [
+       "7.4%",
+       "antibiotic rinse",
+       "gold"
+      ],
+      [
+       "11.0%",
+       "placebo",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "It included one thousand and",
+     "title": "Trial size",
+     "items": [
+      [
+       "1,007",
+       "women",
+       "white"
+      ],
+      [
+       "1,476",
+       "breasts",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Release photos credited to Nelle Renberg/Rigshospitalet show an implant being rinsed and a surgeon with an implant (no patients, no faces). Implants on a cloth and the hospital exterior are labelled File pictures. Licence of release photos not stated: flagged."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "Kindai University, Japan",
+   "headline": "A hidden world beyond Neptune? Computer models point to a planet up to twice Earth's mass",
+   "headline_spoken": "A hidden world beyond Neptune? Computer models point to a planet up to twice Earth's mass.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Suspected planet: 1.5 to 2 Earth masses, orbit about 350-500 times Earth-Sun distance across, never closer than about 200",
+    "Patryk Sofia Lykawka (Kindai University) with Pedro Bernardinelli and Jonti Horner; Monthly Notices of the Royal Astronomical Society",
+    "Limit: nothing observed; the model does not fit all observations"
+   ],
+   "sources_checked": "Royal Astronomical Society release / MNRAS paper DOI 10.1093/mnras/stag2033 (primary, not opened); report on the study (opened 27 Dec 2026, 07:00 IST); paper Nov 2026, not fresh",
+   "body": "Computer models suggest that an unseen planet, one and a half to two times Earth's mass, may lie far beyond Neptune. A team led from Kindai University in Japan simulated four and a half billion years of Solar System history, with and without such a planet. They compared the results with the odd orbits of distant icy bodies such as Sedna. Its orbit would be about three hundred fifty to five hundred times Earth's distance from the Sun across, and never closer than two hundred. The Kuiper Belt, by comparison, spans only thirty-eight to fifty times that distance. Rubin Observatory's sky survey could test the idea. The limits: nothing has been seen, the model does not fit every observation, and it is a simulation, not a sighting.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Computer models suggest that an",
+     "image": "pictures/sci27_10_4.jpg",
+     "credit": "NSF-DOE Rubin Observatory/NOIRLab • Visualisation of trans-Neptunian objects (CC BY 4.0), File picture"
+    },
+    {
+     "line": "They compared the results with",
+     "image": "pictures/sci27_10_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept of Sedna, File picture (not the hypothetical planet)"
+    },
+    {
+     "line": "Rubin Observatory's sky survey could",
+     "image": "pictures/sci27_10_3.jpg",
+     "credit": "NSF-DOE Vera C. Rubin Observatory • File picture (CC BY 4.0)"
+    },
+    {
+     "line": "The limits: nothing has been",
+     "image": "pictures/sci27_10_5.jpg",
+     "credit": "NSF-DOE Vera C. Rubin Observatory • File picture (CC BY 4.0)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Its orbit would be about",
+     "title": "Suspected orbit",
+     "items": [
+      [
+       "350-500",
+       "x Earth-Sun distance",
+       "gold"
+      ],
+      [
+       ">=200",
+       "closest approach",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "The Kuiper Belt, by comparison",
+     "title": "Kuiper Belt",
+     "items": [
+      [
+       "38-50",
+       "x Earth-Sun distance",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the hypothetical planet exists (artwork by the authors is not licensed). Shots: Rubin's own visualisation of distant bodies, NASA's artist's concept of Sedna (labelled, not the planet) and Rubin Observatory pictures for the survey line, all File pictures."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENERGY",
+   "place": "AIST, Tsukuba, Japan",
+   "headline": "Controlling tiny amounts of oxygen turns waste heat into electricity at six percent efficiency",
+   "headline_spoken": "Controlling tiny amounts of oxygen turns waste heat into electricity at six percent efficiency.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Prototype converted about 6.1% of heat to electricity across a 220 C difference (about 240 C hot side, 20 C cold side)",
+    "AIST Global Zero Emission Research Center (Piyawat Piyasin, Kazuki Imasato, Michihiro Ohta); Materials Today Physics",
+    "Limit: lab prototype; material not new; figure valid only for that gap"
+   ],
+   "sources_checked": "AIST release (opened 27 Dec 2026, 07:20 IST, primary); EurekAlert release (opened); paper Materials Today Physics DOI 10.1016/j.mtphys.2026.102313; release 24 Dec 2026",
+   "body": "Factories and exhaust pipes throw away huge amounts of heat, and thermoelectric materials can turn some of it into electricity. Researchers at Japan's AIST institute found that a tiny amount of oxygen decides how well one such material works. The material is bismuth telluride, which is not new. They controlled how long the powder sat in air, so oxygen rose gradually, and managed oxidation again at the electrodes and in the final build. Their prototype converted about six point one percent of heat into electricity across a two hundred twenty degree gap. So process control, not a new material, was the lever, like salting a dish: too little or too much ruins it. The limit: a lab prototype, and the figure holds only for that temperature gap.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Factories and exhaust pipes throw",
+     "image": "pictures/sci27_09_2.jpg",
+     "credit": "NASA/JPL • File picture (a thermoelectric generator, not the AIST device)"
+    },
+    {
+     "line": "The material is bismuth telluride",
+     "image": "pictures/sci27_09_1.jpg",
+     "credit": "AIST • Thermoelectric module from the release figure"
+    },
+    {
+     "line": "So process control, not a",
+     "image": "pictures/sci27_09_2.jpg",
+     "credit": "NASA/JPL • File picture (a thermoelectric generator, not the AIST device)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Their prototype converted about six",
+     "title": "Prototype",
+     "items": [
+      [
+       "6.1%",
+       "heat to power",
+       "gold"
+      ],
+      [
+       "220 C",
+       "temperature gap",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "AIST's module photo is cropped from the release figure (text-free crop, soft because the source is small). The generator picture is NASA's RTG, labelled File picture and not the AIST device."
   },
   {
    "section": "National and International News",
    "tag": "ENVIRONMENT",
-   "place": "MARUM, University of Bremen, Germany",
-   "headline": "Potato-sized rocks on the Pacific deep-sea floor carry their own tiny animal communities, up to 245 on one stone",
-   "headline_spoken": "Potato-sized rocks on the Pacific deep-sea floor carry their own tiny animal communities, up to 245 on one stone.",
+   "place": "Virginia Institute of Marine Science, USA",
+   "headline": "Rising seas turned twenty-five thousand acres of Atlantic coast farmland into marsh in four decades",
+   "headline_spoken": "Rising seas turned twenty-five thousand acres of Atlantic coast farmland into marsh in four decades.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "globe",
+   "icon": "thermo",
    "facts": [
-    "244 polymetallic nodules from 4,000-6,000 m depth in the Clarion-Clipperton Zone; 4,139 animals in total, 17 per nodule on average",
-    "MARUM, University of Bremen, Germany: communities looked alike across sites up to 1,000 km apart",
-    "Animals under about 1 mm only; mining-risk conclusions are not settled; release dated 11 November"
+    "About 25,000 acres of farmland lost to marsh in the Chesapeake and Delaware Bay watersheds, 1984-2022",
+    "William and Mary Batten School / VIMS (Grace Molino, Matthew Kirwan), Nature Sustainability",
+    "Marsh advance into farmland about twice the rate into forest; limit: six field sites"
    ],
-   "sources_checked": "Scientific Reports 2026, DOI 10.1038/s41598-026-76737-w (primary, journal page not opened); MARUM release via idw (opened); ScienceDaily 14 Nov 2026; facts as of 26 Dec 2026 11:00 IST",
-   "body": "Lumps of metal-rich rock lying on the deep Pacific floor turn out to carry tiny animal communities of their own. They are called polymetallic nodules, and a team at MARUM in Bremen, Germany, led by Tanja Stratmann and Sabine Gollner, examined two hundred and forty-four of them. The nodules came from four to six kilometres deep in the Clarion-Clipperton Zone of the Pacific. The team counted the animals living on and in them, mostly smaller than a millimetre, and found four thousand one hundred and thirty-nine. That is about seventeen per nodule on average, and the busiest stone held two hundred and forty-five. The communities looked alike even at sites up to one thousand kilometres apart, and differed from those in the mud around them. Nodules take millions of years to form, so taking them away for deep-sea mining would erase this habitat. The authors say this matters when planning protected areas, though nodules hold fewer animals than mud, so the value lies in distinct species. The mining-risk question is not settled, and the next step is to check whether nodule-dependent species live anywhere else.",
+   "sources_checked": "Nature Sustainability DOI 10.1038/s41893-026-01835-6 (primary, not opened); university release as reported 19 Dec 2026 (opened 27 Dec 2026, 07:15 IST, PROVISIONAL)",
+   "body": "On the American Mid-Atlantic coast, rising seas have turned about twenty-five thousand acres of farmland into salt marsh. Researchers at William and Mary's Virginia Institute of Marine Science studied satellite images from nineteen eighty-four to twenty twenty-two. They checked six farm sites on the ground in the Chesapeake and Delaware Bay areas. Marsh advanced into farmland at nearly twice the rate at which it advanced into forest. Levees only slowed the loss. Planners often assume farmland is safe, yet low coasts everywhere, including India's, face similar questions. There is a twist: marsh moving inland can help marshes themselves survive, so the lesson is to plan for marsh migration. The limits: only the Mid-Atlantic and six field sites were studied.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Lumps of metal-rich rock lying",
-     "image": "pictures/sci26_18_1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
+     "line": "On the American Mid-Atlantic coast",
+     "image": "pictures/sci27_19_1.jpg",
+     "credit": "William & Mary VIMS • Grace Molino, tidal marsh between farm fields, Maryland"
     },
     {
-     "line": "They are called polymetallic nodules,",
-     "image": "pictures/sci26_18_1_z1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
+     "line": "Researchers at William and Mary's",
+     "image": "pictures/sci27_19_2.jpg",
+     "credit": "NASA Earth Observatory • Landsat 5 image of Blackwater, Maryland, 1984 (File picture)"
     },
     {
-     "line": "The nodules came from four",
-     "image": "pictures/sci26_18_1_z2.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
+     "line": "They checked six farm sites",
+     "image": "pictures/sci27_19_3.jpg",
+     "credit": "NASA Earth Observatory • Landsat 5 image of Blackwater, Maryland, 2011 (File picture)"
     },
     {
-     "line": "The team counted the animals",
-     "image": "pictures/sci26_18_1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
+     "line": "Marsh advanced into farmland at",
+     "image": "pictures/sci27_19_4.jpg",
+     "credit": "U.S. Fish and Wildlife Service • File picture (tidal marsh)"
     },
     {
-     "line": "That is about seventeen per",
-     "image": "pictures/sci26_18_1_z1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
-    },
-    {
-     "line": "The communities looked alike even",
-     "image": "pictures/sci26_18_1_z2.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
-    },
-    {
-     "line": "Nodules take millions of years",
-     "image": "pictures/sci26_18_1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
-    },
-    {
-     "line": "The authors say this matters",
-     "image": "pictures/sci26_18_1_z1.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
-    },
-    {
-     "line": "The mining-risk question is not",
-     "image": "pictures/sci26_18_1_z2.jpg",
-     "credit": "Ifremer / Lucie Lautredou, CC BY 4.0 • File picture (polymetallic nodules on trays, Brest)"
+     "line": "There is a twist: marsh",
+     "image": "pictures/sci27_19_5.jpg",
+     "credit": "NC Wetlands / Wikimedia Commons (CC BY 2.0) • File picture, ghost forest in North Carolina"
     }
    ],
    "strips": [
     {
-     "line": "The team counted the animals",
-     "title": "Animals on 244 nodules",
+     "line": "On the American Mid-Atlantic coast",
+     "title": "Farmland lost",
      "items": [
       [
-       "4,139",
-       "animals",
+       "~25,000",
+       "acres",
        "gold"
       ],
       [
-       "17",
-       "average per nodule",
+       "1984-2022",
+       "four decades",
        "white"
-      ],
+      ]
+     ]
+    },
+    {
+     "line": "Marsh advanced into farmland at",
+     "title": "Marsh advance",
+     "items": [
       [
-       "245",
-       "busiest nodule",
+       "~2x",
+       "faster into farmland than forest",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "Ifremer picture of real nodules from another campaign (CC BY 4.0), labelled File picture, shown whole and in two crops; the study's own pictures were not available. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'polymetallic nodules animals meiofauna MARUM Bremen Clarion-Clipperton' (youtube.com): results were deep-sea mining explainers and shorts from other channels, including one on 244 nodules from an unidentified channel; no video from MARUM or the University of Bremen appeared."
+   "visual_check": "The VIMS aerial credited to Grace Molino is the exact-subject picture. Two NASA Landsat images of Blackwater, Maryland are the same Mid-Atlantic coast (labelled File pictures); the ghost-forest picture is from North Carolina and says so."
   },
   {
    "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Center for Astrophysics, Harvard and Smithsonian, USA",
-   "headline": "Sound-like waves above the Sun's surface may give the solar wind an early push, seen during the 2024 eclipse",
-   "headline_spoken": "Sound-like waves above the Sun's surface may give the solar wind an early push, seen during the 2024 eclipse.",
+   "tag": "SCIENCE",
+   "place": "Physical Research Laboratory, Ahmedabad",
+   "headline": "Sand layers hint that a seasonal river once gave the Harappan city Dholavira a road towards the sea",
+   "headline_spoken": "Sand layers hint that a seasonal river once gave the Harappan city Dholavira a road towards the sea.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "globe",
+   "icon": "pin",
    "facts": [
-    "Eight telescopes watched one solar-wind stream during the 8 April 2024 total eclipse; Harvard and Smithsonian Center for Astrophysics",
-    "Corona wind reaches about 3 million degrees Celsius and over 1 million miles per hour",
-    "One stream only; wave speeds and energy transfer rates are still being worked out"
+    "Dholavira is over 250 km east of today's Indus; terraces 2-6 m high; zircon dating on six samples",
+    "Physical Research Laboratory with Presidency University, IIT Gandhinagar, IIT Kharagpur, IIT Bombay and NCESS",
+    "Limit: smaller, less permanent channel than the Indus; boat travel is inferred; unclear it fully reached the sea"
    ],
-   "sources_checked": "Astrophysical Journal, DOI 10.3847/1538-4357/aeb260 (primary, journal page not opened); CfA release via EurekAlert (opened); Smithsonian Astrophysical Observatory blog 14 Dec 2026; facts as of 26 Dec 2026 06:25 IST",
-   "body": "Waves much like sound, travelling just above the Sun's surface, may give the solar wind an early push. Astronomers at the Center for Astrophysics, Harvard and Smithsonian, led by Yeimy Rivera, used the total solar eclipse of the eighth of April twenty twenty-four. During those few minutes of totality, eight telescopes watched a single stream of solar wind. The team also used a twenty twenty-two alignment of two spacecraft that tracked a stream fifty-one million miles out. The wind in the Sun's outer atmosphere reaches about three million degrees Celsius and moves at over one million miles an hour. For comparison, sound in air travels at about seven hundred and sixty miles an hour. The waves seem to help early on, and then a different kind, called Alfven waves, take over farther out. This may help explain a fifty-year puzzle, why the Sun's atmosphere is so much hotter than its surface, and it matters for space weather. It was one stream only, and wave speeds are still being worked out, so the team plans another campaign around the July twenty twenty-eight eclipse.",
+   "sources_checked": "Research Matters report on the PRL study (opened 27 Dec 2026, 07:00 IST; paper DOI 10.1016/j.quascirev.2026.11030 not opened); news 17 Dec 2026; one report page only",
+   "body": "Dholavira, a Harappan city in Gujarat, stood in a dry salt desert, more than two hundred fifty kilometres east of today's Indus. How could it reach the sea? Researchers at the Physical Research Laboratory studied sand on islands in the Great Rann of Kutch. They separated river-laid sand from wind-blown sand by grain size, and dated it by luminescence. Strontium and neodymium isotopes traced the sand's source. The picture is of a seasonal river and estuary corridor, with terraces two to six metres high. A weaker monsoon about four thousand two hundred years ago probably cut the flow. The limits: the channel was smaller than the Indus, boat travel is inferred and not seen, and it is unclear whether it fully reached the sea.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Waves much like sound, travelling",
-     "image": "pictures/sci26_13_v1.mp4",
-     "credit": "NASA • File footage (totality time-lapse, 8 April 2024)",
-     "start": 0.0
+     "line": "Dholavira, a Harappan city in",
+     "image": "pictures/sci27_08_2.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA 4.0) • File picture, stone discs at the Dholavira site"
     },
     {
-     "line": "Astronomers at the Center for",
-     "image": "pictures/sci26_13_1.jpg",
-     "credit": "NASA/Joel Kowsky • File picture (total solar eclipse, 8 April 2024)"
+     "line": "How could it reach the",
+     "image": "pictures/sci27_08_1.jpg",
+     "credit": "Physical Research Laboratory • Institute building, Ahmedabad (File picture)",
+     "textimg": true
     },
     {
-     "line": "During those few minutes of",
-     "image": "pictures/sci26_13_2.jpg",
-     "credit": "NASA • File picture (eclipse broadcast frame, 8 April 2024)"
-    },
-    {
-     "line": "The team also used a",
-     "image": "pictures/sci26_13_3.jpg",
-     "credit": "NASA • File picture (total solar eclipse seen from Texas, 8 April 2024)"
-    },
-    {
-     "line": "The wind in the Sun's",
-     "image": "pictures/sci26_13_v1.mp4",
-     "credit": "NASA • File footage (totality time-lapse, 8 April 2024)",
-     "start": 0.0
-    },
-    {
-     "line": "For comparison, sound in air",
-     "image": "pictures/sci26_13_1.jpg",
-     "credit": "NASA/Joel Kowsky • File picture (total solar eclipse, 8 April 2024)"
-    },
-    {
-     "line": "The waves seem to help",
-     "image": "pictures/sci26_13_2.jpg",
-     "credit": "NASA • File picture (eclipse broadcast frame, 8 April 2024)"
-    },
-    {
-     "line": "This may help explain a",
-     "image": "pictures/sci26_13_3.jpg",
-     "credit": "NASA • File picture (total solar eclipse seen from Texas, 8 April 2024)"
-    },
-    {
-     "line": "It was one stream only,",
-     "image": "pictures/sci26_13_v1.mp4",
-     "credit": "NASA • File footage (totality time-lapse, 8 April 2024)",
-     "start": 0.0
+     "line": "The picture is of a",
+     "image": "pictures/sci27_08_2.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA 4.0) • File picture, stone discs at the Dholavira site"
     }
    ],
    "strips": [
     {
-     "line": "The wind in the Sun's",
-     "title": "Solar wind",
+     "line": "Dholavira, a Harappan city in",
+     "title": "Dholavira",
      "items": [
       [
-       "~3 million °C",
-       "corona",
-       "gold"
-      ],
-      [
-       ">1 million mph",
-       "wind speed",
+       ">250 km",
+       "east of the Indus",
        "white"
+      ]
+     ]
+    },
+    {
+     "line": "The picture is of a",
+     "title": "Terraces",
+     "items": [
+      [
+       "2-6 m",
+       "high",
+       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "NASA's own pictures and time-lapse of the 8 April 2024 total eclipse, the event the study used, labelled File picture / File footage (the study's own photos belong to private photographers). No stock."
+   "visual_check": "Only two pictures: the PRL building (carries its own sign, no overlay) and a Commons photo from the Dholavira site, both labelled File pictures. The report's own photo is credited to a private lab and was not used."
   },
   {
    "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Oregon State University, USA",
-   "headline": "Potatoes grew as well as in Earth soil in pretend Moon soil, once thirty percent worm compost was mixed in",
-   "headline_spoken": "Potatoes grew as well as in Earth soil in pretend Moon soil, once thirty percent worm compost was mixed in.",
+   "tag": "MANUFACTURING",
+   "place": "Nagoya Institute of Technology, Japan",
+   "headline": "A mixing blade that builds its own bubble trap removes trapped air without a separate step",
+   "headline_spoken": "A mixing blade that builds its own bubble trap removes trapped air without a separate step.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Oregon State University (David Handy, Aymeric Goyer), NASA-funded: five Moon-soil simulants against Oregon farm soil",
-    "30 percent vermicompost matched Earth soil yields; 5-15 percent gave only partial growth; pure simulant gave stunted plants",
-    "Simulants, not real Moon dust; one variety only; some tubers had higher copper and zinc"
+    "Over 98% of bubbles removed after 10 minutes at 600 rpm, against about 90% for ordinary blades",
+    "Nagoya Institute of Technology (Haruki Furukawa) with Nippon Sosey Kogyo and Hongik University",
+    "Limit: lab tests on a stand-in polymer; no factory trial; bubbles leave only after mixing stops"
    ],
-   "sources_checked": "npj Microgravity 12:100, 2026, DOI 10.1038/s41526-026-00668-z (primary, not opened); Oregon State University release 19 Nov 2026 (summary opened); facts as of 26 Dec 2026 06:25 IST",
-   "body": "Worm compost may be the key to growing food on the Moon, because potatoes grew about as well in pretend Moon soil as in Earth soil. Researchers at Oregon State University, David Handy and Aymeric Goyer, with NASA funding, tested five kinds of Moon-soil simulant. These simulants imitate soil from both the dark plains and the bright highlands of the Moon. They compared them with fertile Oregon farm soil, and with simulant mixed with different amounts of vermicompost, which is worm compost. Pure simulant gave stunted plants, and five to fifteen percent compost gave only partial growth. But at thirty percent vermicompost, the yields matched those in Earth soil. That points to food for future Moon bases, from local soil plus waste. The limits are clear. These are simulants, not real Moon dust, only one potato variety was grown, and some tubers had more copper and zinc. Next, the team will test ten potato varieties, and the idea of composting waste on the spot is still untested.",
+   "sources_checked": "Nagoya Institute of Technology release (opened 27 Dec 2026, 07:10 IST, primary); engineering report (opened); Journal of the Taiwan Institute of Chemical Engineers DOI 10.1016/j.jtice.2026.107084; release 21 Dec 2026",
+   "body": "Trapped air bubbles ruin thick liquids such as battery slurries, coatings, adhesives and cosmetics. Engineers at the Nagoya Institute of Technology in Japan, with two partners, redesigned the mixing blade itself. Spinning blades leave low-pressure air pockets behind them. Bubbles are drawn into these pockets and merge. When the mixer stops, the pockets float up and carry the bubbles out. After ten minutes at six hundred revolutions a minute, over ninety-eight percent of bubbles were removed, against about ninety with ordinary blades. No separate de-gassing step is needed, which saves time and equipment. The limit: tests used a stand-in polymer solution, with no factory trial yet. Next come designs that scale up.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Worm compost may be the",
-     "image": "pictures/sci26_21_1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
+     "line": "Trapped air bubbles ruin thick",
+     "image": "pictures/sci27_21_2.jpg",
+     "credit": "Nagoya Institute of Technology • Release graphic",
+     "textimg": true
     },
     {
-     "line": "Researchers at Oregon State University,",
-     "image": "pictures/sci26_21_1_z1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
+     "line": "Engineers at the Nagoya Institute",
+     "image": "pictures/sci27_21_1.jpg",
+     "credit": "Nagoya Institute of Technology • Campus (File picture)"
     },
     {
-     "line": "These simulants imitate soil from",
-     "image": "pictures/sci26_21_1_z2.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
+     "line": "Spinning blades leave low-pressure air",
+     "image": "pictures/sci27_21_4.jpg",
+     "credit": "Nagoya Institute of Technology • Figure of the stacked blade, from the study",
+     "textimg": true
     },
     {
-     "line": "They compared them with fertile",
-     "image": "pictures/sci26_21_1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
-    },
-    {
-     "line": "Pure simulant gave stunted plants,",
-     "image": "pictures/sci26_21_1_z1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
-    },
-    {
-     "line": "But at thirty percent vermicompost,",
-     "image": "pictures/sci26_21_1_z2.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
-    },
-    {
-     "line": "That points to food for",
-     "image": "pictures/sci26_21_1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
-    },
-    {
-     "line": "The limits are clear. These",
-     "image": "pictures/sci26_21_1_z1.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
-    },
-    {
-     "line": "Next, the team will test",
-     "image": "pictures/sci26_21_1_z2.jpg",
-     "credit": "Oregon State University • Researcher with harvested potato roots in the greenhouse"
+     "line": "After ten minutes at six",
+     "image": "pictures/sci27_21_3.jpg",
+     "credit": "Nagoya Institute of Technology • Figure from the study, bubble removal over time"
     }
    ],
    "strips": [
     {
-     "line": "But at thirty percent vermicompost,",
-     "title": "Vermicompost mixed in",
+     "line": "After ten minutes at six",
+     "title": "Bubble removal",
      "items": [
       [
-       "30%",
-       "matched Earth yield",
+       ">98%",
+       "new blade",
        "gold"
       ],
       [
-       "5-15%",
-       "only partial",
+       "~90%",
+       "ordinary blades",
+       "white"
+      ],
+      [
+       "10 min",
+       "600 rpm",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "One Oregon State University photo of the researcher with harvested roots in the greenhouse, shown whole and in two crops; the photo credit is not printed on the release page. No stock.",
-   "video_checked": "YouTube search 26 Dec 2026, query 'Oregon State University potatoes simulated lunar soil vermicompost Handy Goyer' (youtube.com): results were TV-news and university feature videos on potatoes in moon-like soil; none was identified as an Oregon State release for this 2026 study, and the Oregon State release page carries no video file."
+   "visual_check": "NITech's own figures are the only pictures (charts and a blade diagram, all with labels, so no overlay on them); the campus photo is a File picture. No real mixing photo exists; the blade diagram is low resolution (472 px)."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "McGovern Institute, MIT",
+   "headline": "A gene therapy improves behaviour in animal models of a rare autism-linked disorder",
+   "headline_spoken": "A gene therapy improves behaviour in animal models of a rare autism-linked disorder.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Working SHANK3 gene delivered to two animal species; one animal followed 4 years with no major safety concern",
+    "MIT McGovern Institute (William Menegas, Xian Gao, Robert Desimone, Guoping Feng), Nature",
+    "Licensed to Jaguar Gene Therapy, which began human testing in 2025; limit: animal results only"
+   ],
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:10 IST, primary); Nature paper (not opened); release 17 Dec 2026",
+   "body": "Phelan-McDermid syndrome is a rare condition linked to autism, caused by changes in a gene called SHANK three. Researchers at MIT's McGovern Institute delivered a working copy of that gene to two animal species, including marmosets. They then checked behaviour, touch-screen tasks and brain scans. Social behaviour and brain activity improved. One animal was followed for four years after the injection, with no major safety concern. The therapy is licensed to a company, Jaguar Gene Therapy, which began human testing in twenty twenty-five. There is no cure today for the condition. The limits: these are animal results, the hardest thinking tasks were not rescued, and the effect in people is unknown. This is not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Phelan-McDermid syndrome is a rare",
+     "image": "pictures/sci27_20_5.jpg",
+     "credit": "Susan Lesch / Wikimedia Commons (CC BY-SA 2.0) • File picture, MIT Building 46 (McGovern Institute)"
+    },
+    {
+     "line": "Researchers at MIT's McGovern Institute",
+     "image": "pictures/sci27_20_1.jpg",
+     "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0) • File picture, common marmoset"
+    },
+    {
+     "line": "Social behaviour and brain activity",
+     "image": "pictures/sci27_20_v1.mp4",
+     "start": 0.0,
+     "credit": "Redeemer / Wikimedia Commons (CC BY 4.0) • File footage, common marmosets"
+    },
+    {
+     "line": "One animal was followed for",
+     "image": "pictures/sci27_20_3.jpg",
+     "credit": "Mike Peel / Wikimedia Commons (CC BY-SA 4.0) • File picture, common marmoset"
+    },
+    {
+     "line": "The therapy is licensed to",
+     "image": "pictures/sci27_20_2.jpg",
+     "credit": "Ian Kirk / Wikimedia Commons (CC BY 2.0) • File picture, common marmoset"
+    }
+   ],
+   "strips": [
+    {
+     "line": "One animal was followed for",
+     "title": "Follow-up",
+     "items": [
+      [
+       "4 years",
+       "one animal",
+       "gold"
+      ],
+      [
+       "2",
+       "species tested",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "MIT's page picture is stock and was not used. Marmoset pictures and a short marmoset clip are open-licence File material of the same species; the McGovern building is a File picture. No study footage was available."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Zanzibar, Tanzania",
+   "headline": "An elephant's small cousin on Zanzibar may be its own species, and fewer than two hundred are left",
+   "headline_spoken": "An elephant's small cousin on Zanzibar may be its own species, and fewer than two hundred are left.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Fewer than 200 mature animals estimated on Unguja island; suitable forest under 100 hectares",
+    "Over 5,500 calls in a night on Kilimanjaro against at most 120 on Zanzibar",
+    "Hanna Rosti and colleagues, Annales Zoologici Fennici 2026; species split is a proposal"
+   ],
+   "sources_checked": "Annales Zoologici Fennici 2026 vol 63 no 1 (primary paper, not opened); conservation news report (opened 27 Dec 2026, 07:00 IST, PROVISIONAL); reported 25 Dec 2026",
+   "body": "The Zanzibar tree hyrax is a small furry animal, a distant relative of the elephant. Researchers led by Hanna Rosti argue it is a species of its own, and critically rare. They compared its calls, museum skull shapes and old records. On Unguja island, they estimate fewer than two hundred adults survive, in suitable forest of under a hundred hectares. On Kilimanjaro, researchers recorded over five thousand five hundred calls in one night, against at most a hundred twenty on Zanzibar. DNA from museum skins could confirm the split, and night-walk tourism and artificial refuges are suggested. The limits: the new species is a proposal, and the warning that it could vanish within about ten years is one scientist's view.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The Zanzibar tree hyrax is",
+     "image": "pictures/sci27_23_1.jpg",
+     "credit": "Wikimedia Commons (CC BY 2.5) • File picture, tree hyrax (not the Zanzibar animal)"
+    },
+    {
+     "line": "They compared its calls, museum",
+     "image": "pictures/sci27_23_2.jpg",
+     "credit": "Valentin Moser / iNaturalist (CC BY) • File picture, tree hyrax, Tanzania"
+    },
+    {
+     "line": "On Unguja island, they estimate",
+     "image": "pictures/sci27_23_3.jpg",
+     "credit": "Fabio Olmos / iNaturalist (CC BY) • File picture, tree hyrax, Uganda"
+    },
+    {
+     "line": "DNA from museum skins could",
+     "image": "pictures/sci27_23_1.jpg",
+     "credit": "Wikimedia Commons (CC BY 2.5) • File picture, tree hyrax (not the Zanzibar animal)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "On Unguja island, they estimate",
+     "title": "Unguja island",
+     "items": [
+      [
+       "<200",
+       "adult animals",
+       "gold"
+      ],
+      [
+       "<100 ha",
+       "suitable forest",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "On Kilimanjaro, researchers recorded over",
+     "title": "Calls in a night",
+     "items": [
+      [
+       ">5,500",
+       "Kilimanjaro",
+       "white"
+      ],
+      [
+       "<=120",
+       "Zanzibar",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture of the Zanzibar animal exists in an open source (the report's photos are the authors' and were not used). All three shots are File pictures of tree hyraxes from Tanzania and Uganda, each labelled; the first says it is not the Zanzibar animal."
+  },
+  {
+   "section": "National and International News",
+   "tag": "DESIGN",
+   "place": "MIT Media Lab, Cambridge, USA",
+   "headline": "A building skin lighter than paper: a seaweed-fibre dome that dissolves in water and can be reused",
+   "headline_spoken": "A building skin lighter than paper: a seaweed-fibre dome that dissolves in water and can be reused.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Dome 3.25 m wide; membrane about 2 g per square metre, about 175 times lighter than ETFE foil; under 1 W of power",
+    "MIT Media Lab Critical Matter group (Behnaz Farahi); presented at ACADIA 2026",
+    "Limit: fragile, dissolves in water; a design prototype, not a journal paper"
+   ],
+   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); ACADIA 2026 proceedings (not opened); release 17 Dec 2026",
+   "body": "Buildings cause about thirty-seven percent of global emissions, so lighter materials matter. At MIT's Media Lab, the Critical Matter group led by Behnaz Farahi built a three point two five metre dome. Its walls are ultralight membranes spun from nanofibres made from seaweed. A robot arm with a high-voltage tip spins the fibres, and electric fields pull them across a reusable aluminium frame. The shape forms as it is made. The membrane weighs about two grams per square metre, around a hundred seventy-five times less than a common plastic foil, and the process uses under one watt of power. The limits: it is fragile and dissolves in water, so it suits interiors and exhibitions, and it is a design prototype, not a journal result.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Buildings cause about thirty-seven percent",
+     "image": "pictures/sci27_24_1.jpg",
+     "credit": "MIT Media Lab Critical Matter group • Courtesy of the Critical Matter group"
+    },
+    {
+     "line": "At MIT's Media Lab, the",
+     "image": "pictures/sci27_24_2.jpg",
+     "credit": "Wikimedia Commons (CC BY 4.0) • File picture, MIT Media Lab building"
+    },
+    {
+     "line": "A robot arm with a",
+     "image": "pictures/sci27_24_1.jpg",
+     "credit": "MIT Media Lab Critical Matter group • Courtesy of the Critical Matter group"
+    },
+    {
+     "line": "The limits: it is fragile",
+     "image": "pictures/sci27_24_3.jpg",
+     "credit": "Wikimedia Commons (CC BY-SA 3.0) • File picture, MIT Media Lab"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The membrane weighs about two",
+     "title": "The membrane",
+     "items": [
+      [
+       "~2 g/m2",
+       "weight",
+       "gold"
+      ],
+      [
+       "~175x",
+       "lighter than foil",
+       "white"
+      ],
+      [
+       "<1 W",
+       "power",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "MIT's own photo of the dome with the robot arm is the exact-subject picture (credited to the group). Media Lab exteriors are labelled File pictures. The MIT video is on YouTube only and could not be downloaded."
+  },
+  {
+   "section": "National and International News",
+   "tag": "INNOVATION",
+   "place": "NIT Rourkela, Odisha",
+   "headline": "Students at NIT Rourkela help build a patented device that lifts elderly people from a chair and walks with them",
+   "headline_spoken": "Students at NIT Rourkela help build a patented device that lifts elderly people from a chair and walks with them.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Sit-to-stand and walking support: two pantograph mechanisms, four electric actuators, a safety harness and a wheeled base",
+    "NIT Rourkela Industrial Design (Prof Mohammed Rajik Khan) with master's students; patented prototype",
+    "Limit: prototype only; no trial data; no cost, weight or load figures published"
+   ],
+   "sources_checked": "Trade-press report on the NIT Rourkela device (opened 27 Dec 2026, 07:00 IST; no institute release found, PROVISIONAL); news agency report (opened, partly paywalled); reported 22-23 Dec 2026",
+   "body": "Standing up from a chair is hard for many elderly and disabled people, and falls while walking are a real risk. A team at the National Institute of Technology Rourkela in Odisha has patented a working prototype to help. It is led by Professor Mohammed Rajik Khan of industrial design, with master's students. Two pantograph mechanisms, folding frames like those on some lamps, lift the user. Four electric actuators, a safety harness and a wheeled base follow, all run by a microcontroller. It supports the person while walking too. It could help in elder care and in recovery after surgery. The limits: it is a prototype with no trial data, and no cost, weight or load figures are published. Next are refinements, user trials and safety assessment.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Standing up from a chair",
+     "image": "pictures/sci27_25_3.jpg",
+     "credit": "NIT Rourkela • Institute website banner, campus (File picture)"
+    },
+    {
+     "line": "A team at the National",
+     "image": "pictures/sci27_25_1.jpg",
+     "credit": "NIT Rourkela • Institute gallery picture, main gate (File picture)"
+    },
+    {
+     "line": "It supports the person while",
+     "image": "pictures/sci27_25_3.jpg",
+     "credit": "NIT Rourkela • Institute website banner, campus (File picture)"
+    }
+   ],
+   "strips": [],
+   "visual_check": "No picture of the device is available from an institute or open source (the only photo was on a trade outlet and was not used). Shots are NIT Rourkela's own campus pictures, labelled File pictures. Student names are not given because the institute did not publish them."
   }
  ]
 }

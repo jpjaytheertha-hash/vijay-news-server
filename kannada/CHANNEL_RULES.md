@@ -358,3 +358,7 @@ Common sense first: if a story says Stalin called a meeting, Stalin must appear 
 
 ## BLOCKER NOTIFY (Vijay, 23 Dec 21:05) - applies to EVERY posting/upload/sourcing task
 If anything stops the run that only Vijay can fix or approve - Mac folders/device not attached (FOLDERS missing, "One touch" or Downloads not mounted), a folder-access or permission prompt, a sign-in/verification wall, an Instagram/Facebook/YouTube error that repeats - do NOT skip silently. Within the first 2 minutes call PushNotification (load via ToolSearch): "VNN needs your approval: <task name> - <exact step, e.g. attach One Touch + Downloads folders in Claude desktop app>". Also write one line to the task log (BLOCKED <time> <reason>). Then continue with whatever still works. Send once per blocker per run.
+
+- **AI with the F5 (IndicF5) voice (Vijay, 28 Dec 2026 00:21, Japan robot-AI story: "AI is pronounced wrong")**: IndicF5 drops commas, so the comma pause in "ಎ, ಐ" was lost and the two letters glided into one sound. `tts.f5_text()` now writes "ಎ... ಐ" (IndicF5 keeps a ~0.2 s gap at "..."). Edge/Gemini keep "ಎ, ಐ". Clips that contain AI get a new cache name, so they are voiced again at the next render.
+
+- F5 voice respellings (Vijay, 28 Dec 2026 11:37): IndicF5 swallowed the inner ರ of "ಸಾವಿರದ" and the ಲ of "ಮಂಡಲದ". `F5_WORDS` in `kannada/tts.py` now respells ಸಾವಿರ -> "ಸಾವಿ ರ" and ಮಂಡಲ -> "ಮಂಡ ಲ" for the F5 voice only (Edge/Gemini unchanged). Not yet heard on air; if another word loses a letter, add it to `F5_WORDS`.

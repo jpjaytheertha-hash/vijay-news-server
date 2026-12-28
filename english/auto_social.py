@@ -102,7 +102,16 @@ def main():
     sha = re.search(r"commit:\s*(\w+)", status).group(1)
     bj = json.loads(subprocess.check_output(["git", "-C", os.path.join(HERE, ".."), "show", f"{sha}:english/bulletin.json"]))
     stories = bj["stories"]; json.dump(bj, open("bulletin_render.json", "w"))
-    todo = [i for i, s in enumerate(stories[:-1]) if key(s) not in done and (a.only is None or i + 1 == a.only)]
+    # ORIGINAL-VISUALS GATE (Vijay, 14 Dec + 27 Dec 2026): post only stories with the story's OWN official visuals. status.txt lists each story's
+    # visuals: shot_*.mp4 = official clip, shot_*.jpg = official photo (both ok), pxv_/pxp_ = stock (not original), cardv* = VNN cards only (never).
+    vis = {}
+    for m in re.finditer(r"visual for story (\d+)\s*:\s*(.+)", status):
+        fl = [x.strip() for x in m.group(2).split(",")]
+        vid = any(f.startswith("shot_") and f.endswith(".mp4") for f in fl); pho = any(f.startswith("shot_") and f.endswith(".jpg") for f in fl)
+        vis[int(m.group(1))] = 2 if vid else (1 if pho else 0)
+    print("original-video stories:", [k for k, v in vis.items() if v == 2], "| photo only:", [k for k, v in vis.items() if v == 1], "| HELD (no original):", [k for k, v in vis.items() if v == 0])
+    todo = [i for i, s in enumerate(stories[:-1]) if key(s) not in done and (a.only is None or i + 1 == a.only) and vis.get(i + 1, 1) > 0]
+    todo.sort(key=lambda i: -vis.get(i + 1, 1))   # official video first, then official photo
     print("render", sha, "stories", len(stories), "to post:", [i + 1 for i in todo])
     if not todo: return
     src = Y.fetch(Y.REL + "/bulletin.mp4", "bulletin.mp4"); cards = Y.find_cards(src, len(stories))

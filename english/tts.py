@@ -106,6 +106,17 @@ PRON += [
     (r"\bSLAC\b", "Slack"), (r"\bSPARC\b", "Spark"), (r"\bTESS\b", "Tess"), (r"\bMARUM\b", "Ma-room"), (r"\bpriapulids?\b", "pry-ah-pyoo-lids"),
     (r"\bAlfven\b", "Alf-vain"), (r"\bBRP3\b", "B R P three"), (r"\bGPR65\b", "G P R sixty-five"),
 ]
+# science 27 Dec 2026
+PRON += [
+    (r"\bDAVINCI\b", "Da Vinchi"), (r"\bVERITAS\b", "Verri-tass"), (r"\bEnVision\b", "En-Vision"), (r"\bMOSAiC\b", "Mo-zay-ik"),
+    (r"\bAIST\b", "A I S T"), (r"\bNIT\b", "N I T"), (r"\bMcDermid\b", "Mac-Dermid"), (r"\bMcGovern\b", "Mac-Guvern"),
+    (r"\bSHANK\b", "Shank"), (r"\bPhelan\b", "Fay-lan"), (r"\bDholavira\b", "Dholaa-veera"), (r"\bRydberg\b", "Rid-berg"),
+    (r"\bpolaritons?\b", "po-lari-tons"), (r"\bSedna\b", "Sed-na"), (r"\bRourkela\b", "Roor-kay-la"), (r"\bhyrax\b", "high-racks"),
+    (r"\bmarmosets?\b", "mar-mo-sets"), (r"\badipic\b", "ah-dip-ik"), (r"\bFaradaic\b", "fa-ra-day-ik"), (r"\bKindai\b", "Kin-dye"),
+    (r"\bAcinetobacter\b", "Ah-sin-ee-toh-bacter"), (r"\bbaylyi\b", "bay-lee-eye"), (r"\bAtsena\b", "At-seena"),
+    (r"\bKaziranga\b", "Kaazi-rangaa"), (r"\bBhattacharjya\b", "Bhattaa-charjya"), (r"\bNagoya\b", "Na-goy-a"),
+    (r"\bRigshospitalet\b", "Rigs-hospitalet"), (r"\bGreenland\b", "Green-land"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}

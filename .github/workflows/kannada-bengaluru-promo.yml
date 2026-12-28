@@ -1,0 +1,49 @@
+# BENGALURU NEWS promo with Kannada voice (Vijay, 27 Dec 2026 14:58: "promo about the Bengaluru News should play in between, around 45-60 minutes once,
+# saying watch out for Bengaluru News on VNN Kannada, in Kannada"). kannada/bengaluru/promo.mp4 (12 s, music) + Puck voice line -> bnpromo.mp4 in kannada-live.
+# server/stream.sh plays bnpromo.mp4 once per 55-minute window.
+name: Kannada Bengaluru promo voice
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/bengaluru/promo.mp4', 'kannada/bengaluru/promo_line.txt', '.github/workflows/kannada-bengaluru-promo.yml']
+permissions:
+  contents: write
+concurrency:
+  group: kannada-render
+  cancel-in-progress: false
+jobs:
+  promo:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
+      - name: Voice + mix
+        env: { GEMINI: "${{ secrets.GEMINI_KEY }}" }
+        run: |
+          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
+          cd kannada; mkdir -p bnp
+          python3 -c "
+          import tts
+          l=[x.strip() for x in open('bengaluru/promo_line.txt') if x.strip()][0]
+          tts.synth_batch([('bnp_L01', l)], 'bnp', groups=[['bnp_L01']]); print('voice ok')
+          " || {
+            echo "Google voice quota used up - fallback: free Microsoft neural Kannada voice (kn-IN-GaganNeural)"
+            python3 -c "
+          import asyncio,edge_tts
+          l=[x.strip() for x in open('bengaluru/promo_line.txt') if x.strip()][0]
+          asyncio.run(edge_tts.Communicate(l,'kn-IN-GaganNeural',rate='-5%').save('bnp/bnp_L01.mp3'))
+          "; }
+          ls bnp; V=$(ls bnp/bnp_L01.* | head -1); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "voice $D s"
+          # music ducked under the voice, voice from 1.2 s; video length unchanged (12.1 s)
+          ffmpeg -y -loglevel error -i bengaluru/promo.mp4 -i "$V" -filter_complex "[0:a]volume=0.45[m];[1:a]adelay=1200|1200,volume=1.6,aformat=sample_rates=44100:channel_layouts=stereo[v];[m][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -ar 44100 -ac 2 -movflags +faststart bnpromo.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 bnpromo.mp4
+          python3 - <<'P'
+          import re,subprocess
+          o=subprocess.run(['ffmpeg','-i','bnpromo.mp4','-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr
+          print(re.findall(r'(mean_volume|max_volume): (.*)',o))
+          P
+          gh release upload kannada-live bnpromo.mp4 --clobber

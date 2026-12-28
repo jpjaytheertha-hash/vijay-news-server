@@ -8,3 +8,11 @@ facts_as_of: 27 Dec 2026 09:15 IST (KN breaking desk)
 - No CM/PM statement or ex gratia as of 09:15 IST - check next run.
 Sources: IANS/thehansindia.com 08:45 IST; ANI/newsable.asianetnews.com 08:30; deccanherald.com 08:08; thebengalurulive.com 07:58.
 Media (official, file): @nitin_gadkari X posts 1619693398751068161 (4 drone photos of the expressway) and 1633100433987104768 (2 photos) - pbs.twimg.com FnpI9HdaEAE0dRZ, FnpI9HSacAAFZk7, FnpI9HbacAIz2T_, FnpI9HcaEAAauuk, Fqnv5-yWAAInLLB, Fqnv5-oWwAQoy0A. No victims, no crash pictures. No official video found.
+
+## UPDATE Research Desk 27 Dec 11:50 IST (cloud run)
+- TOLL NOW 10 (DH updated: 4 died on the spot, rest on way to hospital; one person critically injured). KN breaking 11:25 IST also says 10 (child died in hospital). ANI/firstindia still say 9 - use 10, attribute to police/DH.
+- Victims: two families from Siddalingapura, Mysuru (Kiran's family 4 incl. wife Meenakshi + 1-yr-old daughter; Madhu's family 6). Trip: Tirupati hair-offering vow, also Srikalahasti. (Victim names: do not air minors' names.)
+- Central Range IGP Girish S: preliminary - possible driver negligence and speeding; fatigue/driver dozing being examined (now attributed - may air as "police are examining whether the driver fell asleep"). Car hit median, then roadside structure; no other vehicle involved.
+- PM Modi ex gratia (PMNRF): Rs 2 lakh to next of kin of each deceased, Rs 50,000 to injured. OFFICIAL: @PMOIndia https://x.com/PMOIndia/status/2137058331017826508 (27 Dec 10:59 IST, read with xpost.py; text only, no media -> quote card, credit PMO India).
+- CM D.K. Shivakumar and ex-CM Siddaramaiah condoled (ANI 09:53, thebengalurulive). No state ex gratia found yet.
+Sources: deccanherald.com/india/karnataka/10-killed-as-tirupati-trip-ends-in-tragedy-on-mysuru-bengaluru-expressway-4268830 ; thebengalurulive.com/pm-modi-announces-2-lakh-ex-gratia-bidadi-accident-victims/ ; aninews.in (CM mourns, 09:53).

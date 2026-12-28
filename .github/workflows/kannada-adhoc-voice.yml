@@ -1,0 +1,26 @@
+# One-off Kannada voice (free Microsoft neural voice) for a hand-made Short: kannada/adhoc/voice_text.txt -> release kannada-voice as adhoc_voice.mp3
+name: Kannada adhoc voice
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/adhoc/voice_text.txt', '.github/workflows/kannada-adhoc-voice.yml']
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q edge-tts
+      - run: |
+          python3 -c "
+          import asyncio,edge_tts
+          t=open('kannada/adhoc/voice_text.txt').read().strip()
+          asyncio.run(edge_tts.Communicate(t,'kn-IN-GaganNeural',rate='+6%').save('adhoc_voice.mp3'))
+          "
+          gh release view kannada-voice >/dev/null 2>&1 || gh release create kannada-voice --title "Kannada voice clips" --notes "voice clips" --latest=false
+          gh release upload kannada-voice adhoc_voice.mp3 --clobber
