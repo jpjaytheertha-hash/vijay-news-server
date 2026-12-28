@@ -678,6 +678,11 @@ while true; do
     start_stream; cleanup_old
   elif [ "$B|$P|$P2|$WC|$CV|$C1|$C2|$C3|$A1|$A2|$A3|$EH|$SP|$BNP|$SC1|$SC2|$SC3|${FT[*]}" != "$CUR" ] && boundary_wait; then
     echo "$(date '+%F %H:%M') new video – switching"; stop_for_switch; start_stream; cleanup_old
+  elif [ "$CH" = kannada ] && [ "${VN_BENGALURU_SLOT:-9}" != 0 ] && [ -n "$BN_WIN" ] && [ $(( $(date +%s) / ${VN_BENGALURU_WINDOW:-7200} )) -gt "$BN_WIN" ] && boundary_wait; then
+    # Vijay, 28 Dec 2026 11:46: Bengaluru News had not aired since 06:24. The playlist loops unchanged until a video file changes, so
+    # the once-per-window Bengaluru rule was only evaluated at a rebuild. A new window has begun: rebuild at a slot end so it is
+    # evaluated again and the Special goes in after the next news slot.
+    echo "$(date '+%F %H:%M') new Bengaluru News window – rebuilding the playlist"; stop_for_switch; start_stream; cleanup_old
   elif [ "$CH" = kannada ] && [ -n "$KS_START_ACT" ] && [ "$(date +%s)" -ge "$KS_START_ACT" ]; then
     # Vijay, 15 Dec 22:00: the scroller was still announcing "at 7:47 PM" WHILE that very Special was airing. The PNG
     # text and its show/hide window are both baked into the ffmpeg filter once at encoder start and then repeat on a
