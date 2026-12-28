@@ -177,4 +177,11 @@ def make_short(cfg, voices, here, work, header="Top Stories Today", out_name=Non
         ff.stdin.write(fr.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
     os.replace(out + ".part.mp4", out)
+    # STRICT picture gate (Vijay, 28 Dec 2026): a Short whose picture has no visible subject is NOT published (renamed .QCFAIL)
+    try:
+        import sys as _s; _s.path.insert(0, os.path.join(here, "..", "common")); import short_qc
+        _ok, _rep = short_qc.check(out); print("short_qc", os.path.basename(out), _rep)
+        if not _ok: os.replace(out, out + ".QCFAIL"); print("SHORT QC FAIL - not published:", out)
+    except Exception as _e:
+        print("short_qc could not run:", _e)
     return out

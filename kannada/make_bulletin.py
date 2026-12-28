@@ -1835,7 +1835,7 @@ def main(cfg_path, out_mp4):
             except Exception as e: print("special voice: Google failed, Microsoft used:", str(e)[:80], flush=True); _t.synth(spec["script"], os.path.join(sw, "h0.wav"), "edge")
             out = shorts.make_short({"stories": [st]}, {"h0": load(os.path.join(sw, "h0.wav"))}, HERE, sw,
                                     header=spec.get("header", "ವಿಶೇಷ ಸುದ್ದಿ"), out_name="special_" + spec["id"] + ".mp4")
-            open(done, "w").write(out + "\n"); print("special short:", out, flush=True)
+            (open(done, "w").write(out + "\n") if os.path.exists(out) else print("special short failed picture QC - not marked done", flush=True)); print("special short:", out, flush=True)
     except Exception as e: print("special short skipped:", e, flush=True)
     print("done", out_mp4, f"{total:.1f}s", "voice:", engine)
 
