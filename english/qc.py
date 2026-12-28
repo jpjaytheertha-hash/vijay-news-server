@@ -235,7 +235,7 @@ if stories and all(any((sh or {}).get("image") for sh in s.get("shots", [])) for
 # the original video of the news." Vijay, 20 Dec 2026 16:14 (tightened): every story needs a real video. The ONLY
 # exception is a story where an original video never existed at all for that news point - proven by a documented
 # search (English: "no_official"; Kannada: "video_checked"), not just an empty field. For a genuinely video-less
-# story the fallback order is: (1) image, (2) AI-generated video/image. Anything else - a story with no video and
+# story the fallback order (Vijay, 28 Dec 2026 17:18) is: (1) original image of the event, (2) a relevant old video/image of the person/body/place (File video/File photo). Never AI. Anything else - a story with no video and
 # no documented proof that none exists - must be patched with a real video before this can pass; there is no quota
 # and no aggregate average any more (originally a QUOTA'd check per original-media-rule.md 0b-i/0b-ii, replaced by
 # Vijay's explicit zero-exceptions instruction). A "query" shot (a stock/AI fetch) is never counted as original video
