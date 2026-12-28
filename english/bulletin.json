@@ -655,6 +655,67 @@
    "visual_check": "White House exterior, Mogadishu street and a US federal courthouse: the White House decision, the Somali families receiving money, and the court action named in each line"
   },
   {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Washington, United States",
+   "headline": "US chip curbs on China to become law without Trump",
+   "headline_spoken": "New American curbs on selling advanced chips to China will become law, even though President Donald Trump says he will not sign them.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "topic_id": "2026-12-22-us-congress-ai-chip-export-controls-china",
+   "scope": "common",
+   "event_time_ist": "28 Dec early morning IST (27 Dec US time)",
+   "sources_checked": "PBS/AP https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him ; NBC News https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142 ; ABC News https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507 ; SiliconANGLE 24 Dec (said he would sign) ; Sidley summary (Blackwell ban, location verification) ; research file common/research/2026-12-22-us-congress-ai-chip-export-controls-china.md",
+   "body": "United States President Donald Trump says he will not sign a new law tightening curbs on selling advanced American computer chips to China, but he will not block it either. Only days earlier, he had said he would sign the bill, which Congress passed without a single vote against. The law, which takes effect at the start of the new year, bars sales of Nvidia's top Blackwell chips to China. It also requires checks on where exported advanced chips finally end up, to stop them being diverted. Mr Trump said the measure hurt ties with Beijing and blamed it for China backing away from a pledge to buy American farm goods, while China has warned of retaliation.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "United States President Donald Trump says",
+     "image": "../common/media/2026-12-25/whitehouse_trump_podium_24dec.jpg",
+     "credit": "The White House (X) • File photo",
+     "shows": [
+      "Trump"
+     ]
+    },
+    {
+     "line": "Only days earlier, he had said",
+     "image": "https://video.twimg.com/amplify_video/2132970942598991872/vid/avc1/1280x720/Gesq4ZEt_EUSz95Z.mp4",
+     "credit": "Rapid Response 47 - The White House (X) • File video",
+     "start": 3,
+     "shows": [
+      "Trump"
+     ]
+    },
+    {
+     "line": "The law, which takes effect",
+     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/technologies/blackwell-architecture/nvidia-blackwell-architecture-og.jpg",
+     "credit": "NVIDIA (official website) • File photo"
+    },
+    {
+     "line": "It also requires checks on",
+     "image": "https://iprsoftwaremedia.com/219/files/20242/202403180530/65f7d1913d633238713719f6_NVIDIA-GB200-NVL72/NVIDIA-GB200-NVL72_2d8a95f6-4371-4a15-8353-bbce62fcf1d1-prv.jpg?v=2d8a95f6-4371-4a15-8353-bbce62fcf1d1",
+     "credit": "NVIDIA Newsroom • File photo"
+    },
+    {
+     "line": "Mr Trump said the measure",
+     "image": "../common/media/2026-12-25/whitehouse_farm_bill_signing_24dec.mp4",
+     "credit": "The White House (X) • File video",
+     "start": 2,
+     "shows": [
+      "Trump"
+     ]
+    }
+   ],
+   "video_checked": [
+    "site:x.com searches 28 Dec 07:40 IST for @WhiteHouse / Rapid Response 47 posts on the Export Controls Modernization Act: no clip of the announcement (his statement was a text post); used White House file clips (Gesq4 Miami remarks, farm-bill event) and NVIDIA newsroom stills; @RepHuizenga and @SenSchumer posts on the bill checked: text only, no media"
+   ]
+  },
+  {
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
@@ -870,6 +931,71 @@
    "event_time_ist": "27 Dec 2026, day (List A, Ahmedabad)",
    "scope": "own",
    "topic_id": "2026-12-28-uday-saharan-196-record-18-sixes-vht"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Alur, Karnataka",
+   "headline": "Hyderabad beat Jharkhand in Super Over after 388 tie",
+   "headline_spoken": "Hyderabad have beaten Jharkhand in a Super Over, after both teams scored exactly 388 in the Vijay Hazare Trophy.",
+   "data_card": true,
+   "stat": "388",
+   "stat_label": "Both teams' total at Alur",
+   "icon": "trophy",
+   "facts": [
+    "Jharkhand 388 all out: Utkarsh 150, Kushagra 127",
+    "Hyderabad 388: Abhirath Reddy 120, Aman Rao 105",
+    "Super Over: Hyderabad 14 for 0, Jharkhand 7"
+   ],
+   "topic_id": "2026-12-28-vht-hyderabad-beat-jharkhand-super-over-388-tie",
+   "scope": "common",
+   "event_time_ist": "27 Dec day match (result)",
+   "sources_checked": "Telangana Today https://telanganatoday.com/hyderabad-beat-jharkhand-in-super-over (scores, Super Over 14/0 v 7/0, Alur) ; Rajasthan Royals site https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-aman-rao-century-hyderabad-jharkhand-report (388 ao 49.2, last-ball run out, Himateja 13) ; indianopinion.org (both all out 388, Alur) ; newsminimalist/The Hindu ; BCCI Domestic X https://x.com/BCCIdomestic/status/2137115906639843504 (Abhirath 100 off 62)",
+   "body": "Hyderabad have beaten Jharkhand in a Super Over in the Vijay Hazare Trophy, after both teams made exactly 388 runs at Alur near Bengaluru. Batting first, Jharkhand were powered by a brilliant 150 from opener Utkarsh Singh. Captain Kumar Kushagra added 127 off just 89 balls, and in reply Hyderabad openers Abhirath Reddy and Aman Rao both scored hundreds, before the last batter was run out off the final ball with the scores level. Kodimela Himateja then hit 13 of Hyderabad's 14 runs in the Super Over, and Jharkhand could manage only seven.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Hyderabad have beaten Jharkhand in",
+     "image": "https://video.twimg.com/amplify_video/1999476529915658242/vid/avc1/1920x1080/vzOM5VYi-gZN40RJ.mp4",
+     "credit": "BCCI Domestic (X) • File video",
+     "start": 4,
+     "shows": [
+      "Aman Rao"
+     ]
+    },
+    {
+     "line": "Batting first, Jharkhand were powered",
+     "image": "https://video.twimg.com/ext_tw_video/2006323040616103936/pu/vid/avc1/1920x1080/rIOkFoG1K1i5lI3S.mp4",
+     "credit": "BCCI Domestic (X) • File video",
+     "start": 17,
+     "shows": [
+      "Utkarsh Singh"
+     ]
+    },
+    {
+     "line": "Captain Kumar Kushagra added 127",
+     "image": "https://video.twimg.com/amplify_video/2096838674071896064/vid/avc1/1920x1080/xXbJjJ3sFIiKgyu3.mp4",
+     "credit": "BCCI Domestic (X) • File video",
+     "start": 1,
+     "shows": [
+      "Kumar Kushagra"
+     ]
+    },
+    {
+     "line": "Kodimela Himateja then hit 13",
+     "image": "https://pbs.twimg.com/media/HZqb7psbUAAiamf?format=jpg&name=large",
+     "credit": "Rajasthan Royals (X) • File picture",
+     "textimg": true,
+     "shows": [
+      "Kodimela Himateja"
+     ]
+    }
+   ],
+   "video_checked": [
+    "site:x.com searches 28 Dec 07:35 IST for @BCCIdomestic HYDvJHA, 'Super Over', Utkarsh Singh 150, Himateja, Abhirath Reddy: only the text live post 2137115906639843504 (Abhirath 100), no match-day photo or video; file clips from @BCCIdomestic (1999478177467629701 Aman Rao, 2006323097243427274 Utkarsh Singh, 2096838829340868626 Kushagra) used, @rajasthanroyals 2133188941616713779 Himateja photo"
+   ]
   },
   {
    "section": "Sports News",
