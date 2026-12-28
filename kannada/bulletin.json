@@ -3,232 +3,143 @@
  "channel_en": "VNN",
  "byline": "A Vijaymelpal Production",
  "date_kn": "ಡಿಸೆಂಬರ್ 28, 2026 | ಸೋಮವಾರ",
- "intro": "ನಮಸ್ಕಾರ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
+ "intro": "ಶುಭ ಸಂಜೆ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ.",
  "outro": "ಇವು ಈಗಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು. ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳೊಂದಿಗೆ ಶೀಘ್ರದಲ್ಲೇ ಮತ್ತೆ ಬರುತ್ತೇವೆ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
  "stories": [
   {
-   "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
-   "tag": "ಅಮೆರಿಕ-ಕ್ಯೂಬಾ",
-   "place": "ಹವಾನಾ",
-   "icon": "pin",
-   "headline": "ಕ್ಯೂಬಾ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ: ಹವಾನಾ ಹಡಗುಕಟ್ಟೆ ಗುರಿ",
-   "headline_spoken": "ಅಮೆರಿಕ ಕ್ಯೂಬಾದ ಮೇಲೆ ಸೇನಾ ದಾಳಿ ನಡೆಸಿದ್ದು, ಹವಾನಾ ಬಂದರಿನ ಸೇನಾ ಘಟಕ ಹಾಗೂ ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ಗುರಿಯಾಗಿಸಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಹವಾನಾ ಹಡಗುಕಟ್ಟೆ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ",
-    "ಡ್ರೋನ್ ಘಟಕ ನಾಶ: ಟ್ರಂಪ್",
-    "ಸೇನಾ ಆಕ್ರಮಣ ಎಂದ ಕ್ಯೂಬಾ"
+   "topic_id": "2026-12-28-hasina-return-day-dhaka-vows-arrest",
+   "scope": "common",
+   "video_checked": [
+    "Awami League Telegram channel t.me/s/albd1949 read 28 Dec 03:30 IST: posts 24746 (video, Hasina at her father's grave, archive footage - used), 24747 (crowd video Jashore, partisan claim - not used), 24750 (audio card of Hasina speech - slogan graphic, not used)",
+    "@albd1971 posts 2136494094700650676 (text only) and 2136445548865704311 (xpost.py returned no post data); site:x.com searches for Border Guard Bangladesh and @BSF_India Petrapole posts: photos only, no video",
+    "10:05 IST: @albd1971 post 2137315336626315774 (crowd video with burned-in partisan slogan text 'SPONTANEOUS PARTICIPATION' - not used); @ANI 2137359577490596251 (Petrapole stage video - news agency, banned); site:x.com searches for @albd1971 Petrapole and @BSF_SOUTHBENGAL Petrapole 28 Dec: no official video of today",
+    "11:55 IST: Awami League Telegram t.me/s/albd1949 read to post 24760 (10:34 IST, crowd videos with partisan claims - not used; no Petrapole speech video); site:x.com albd1971 Petrapole Sheikh Hasina search: no official video of the 11:12 IST media remarks; file video kept",
+    "14:05 IST: Awami League Telegram t.me/s/albd1949 read: last post 24760 (10:34 IST), no video of her turnaround remarks; site:x.com searches for @albd1971 Petrapole Sheikh Hasina: no official video of the remarks; file video kept"
    ],
-   "source": "common/research/2026-12-28-us-strikes-havana-shipyard-cuba-drones.md + 28 Dec 15:15 IST: Cuban FM Bruno Rodriguez 'military aggression', right to self-defence (cubaheadlines, ANI/Oneindia); casualties unconfirmed",
-   "body": "ಅಮೆರಿಕ ಕ್ಯೂಬಾದ ಮೇಲೆ ಸೇನಾ ದಾಳಿ ನಡೆಸಿದ್ದು, ರಾಜಧಾನಿ ಹವಾನಾ ಬಂದರಿನಲ್ಲಿರುವ ಸೇನಾ ಘಟಕ ಹಾಗೂ ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯನ್ನು ಗುರಿಯಾಗಿಸಿದೆ. ಕ್ಯೂಬಾದ ಡ್ರೋನ್ ಹಾಗೂ ಕ್ಷಿಪಣಿ ಕಾರ್ಯಕ್ರಮವನ್ನು ನಾಶಮಾಡಲು ತಾವೇ ದಾಳಿಗೆ ಆದೇಶಿಸಿದ್ದಾಗಿ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹೇಳಿದ್ದು, ದಾಳಿ ಸಂಪೂರ್ಣ ಯಶಸ್ವಿಯಾಗಿದೆ ಎಂದು ಘೋಷಿಸಿದ್ದಾರೆ. ಅಮೆರಿಕದ ದಕ್ಷಿಣ ಕಮಾಂಡ್ ನೇತೃತ್ವದಲ್ಲಿ ಎಫ್ ಮೂವತ್ತೈದು ಯುದ್ಧವಿಮಾನಗಳು ದಾಳಿ ನಡೆಸಿ, ಆಕಾಶ ಹಾಗೂ ಸಮುದ್ರದಲ್ಲಿ ದಾಳಿ ಮಾಡಬಲ್ಲ ಡ್ರೋನ್‌ಗಳನ್ನು ನಾಶಪಡಿಸಿವೆ ಎಂದು ಅಮೆರಿಕದ ರಕ್ಷಣಾ ಮುಖ್ಯಸ್ಥ ಪೀಟ್ ಹೆಗ್ಸೆತ್ ತಿಳಿಸಿದ್ದಾರೆ. ಆ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳದ್ದು ಎನ್ನಲಾದ ಚಿತ್ರಗಳನ್ನು ಶ್ವೇತಭವನ ಬಿಡುಗಡೆ ಮಾಡಿದ್ದು, ಕ್ಯೂಬಾ ಪ್ರತಿದಾಳಿ ನಡೆಸಿದರೆ ಇನ್ನಷ್ಟು ಭೀಕರ ದಾಳಿ ನಡೆಸುವುದಾಗಿ ಎಚ್ಚರಿಸಿದೆ. ಇದು ಸೇನಾ ಆಕ್ರಮಣ, ತನ್ನನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳುವ ಹಕ್ಕು ಕ್ಯೂಬಾಕ್ಕಿದೆ ಎಂದು ಅಲ್ಲಿನ ವಿದೇಶಾಂಗ ಸಚಿವ ಬ್ರೂನೊ ರೊಡ್ರಿಗೆಸ್ ಖಂಡಿಸಿದ್ದಾರೆ. ಹವಾನಾ ಮಾತುಕತೆಗೆ ಸಿದ್ಧ, ಆದರೆ ಸಾರ್ವಭೌಮತ್ವವನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳುತ್ತೇವೆ ಎಂದು ವಿಶ್ವಸಂಸ್ಥೆಯಲ್ಲಿ ಕ್ಯೂಬಾದ ರಾಯಭಾರಿ ಎರ್ನೆಸ್ಟೊ ಸೊಬೆರಾನ್ ಈ ಹಿಂದೆ ಹೇಳಿದ್ದರು. ಸಾವುನೋವಿನ ಬಗ್ಗೆ ಇನ್ನೂ ಯಾವುದೇ ಅಧಿಕೃತ ಮಾಹಿತಿ ಲಭ್ಯವಾಗಿಲ್ಲ.",
-   "shots": [
-    {
-     "line": "ಅಮೆರಿಕ ಕ್ಯೂಬಾದ ಮೇಲೆ",
-     "image": "https://pbs.twimg.com/media/HanB3-qXQAER0iH?format=jpg&name=large",
-     "credit": "Pete Hegseth (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಕ್ಯೂಬಾದ ಡ್ರೋನ್ ಹಾಗೂ",
-     "image": "../common/media/2026-12-25/whitehouse_trump_podium_24dec.jpg",
-     "credit": "The White House (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "shows": [
-      "Donald Trump"
-     ]
-    },
-    {
-     "line": "ಅಮೆರಿಕದ ದಕ್ಷಿಣ ಕಮಾಂಡ್",
-     "image": "https://pbs.twimg.com/media/HanB3-qWQAA8SZ4?format=jpg&name=large",
-     "credit": "Pete Hegseth (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಆ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳದ್ದು ಎನ್ನಲಾದ",
-     "image": "https://pbs.twimg.com/media/Ham-nDFWAAAQvL2?format=jpg&name=large",
-     "credit": "The White House (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಇದು ಸೇನಾ ಆಕ್ರಮಣ,",
-     "image": "https://pbs.twimg.com/media/HanB3-mX0AA1RbG?format=jpg&name=large",
-     "credit": "Pete Hegseth (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಹವಾನಾ ಮಾತುಕತೆಗೆ ಸಿದ್ಧ,",
-     "image": "https://video.twimg.com/amplify_video/2133975331530780672/vid/avc1/478x850/fl2R41pJKn7yGoMm.mp4?tag=29",
-     "credit": "Ernesto Soberón (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 3,
-     "shows": [
-      "Ernesto Soberón Guzmán"
-     ]
-    }
-   ],
+   "sources_checked": "UPDATE 28 Dec 14:05 IST (turned back): Business Today 28 Dec https://www.businesstoday.in/world/story/they-arent-letting-me-home-tearful-hasina-turned-back-at-border-vows-fresh-return-date-575908-2026-12-28 (completed Indian immigration, went to zero line, escorted back to Indian territory; 'I only want to return home, but they aren't letting me'; 'I will try again, again and again'; fresh date next month; Dhaka: only via extradition treaty; India examining request, advisory to nationals) ; Varthabharati (PTI) 13:20 IST https://english.varthabharati.in/india/sheikh-hasina-denied-entry-into-bangladesh-says-she-will-keep-trying-to-return-2302118 ('I was not allowed to enter my country'; returned to Petrapole side more than an hour after going in; will announce new dates; MEA advised nationals to limit movement, avoid protest sites; extradition request being processed) ; Metro Vaartha https://english.metrovaartha.com/news/national/not-allowed-to-enter-my-country-says-ex-bangladesh-pm-sheikh-hasina ; Tribune live blog. Stone-throwing/explosion and casualty counts differ between sources - NOT used. EARLIER: UPDATE 28 Dec 11:55 IST: NewsDrum 11:45 IST https://www.newsdrum.in/international/sheikh-hasina-petrapole-i-will-return-today-bangladesh-seals-benapole-12955969 (at Petrapole, spoke to media, went into Immigration Centre, not crossed; container trucks block Benapole gate; passport revoked, arrest warning; 3 arrested in Bongaon with 2 firearms, 15 rounds, alleged plot) ; ETV Bharat live 11:24 IST https://www.etvbharat.com/en/international/live-blog--sheikh-hasina-bangladesh-return-live-updates-december-28-kolkata-security-tightened-at-petrapole-benapole-border-clash-awami-league-enn26122800818 (11:12-11:24 media remarks: wants to return despite death sentence, people being shot, false propaganda; lorries, tankers block road 500 ft from Benapole checkpost; 3 arrested Basakpara Road Bongaon, Arms Act). UPDATE 28 Dec 10:10 IST: The Week 08:57 IST https://www.theweek.in/news/india/2026/12/28/sheikh-hasina-petrapole-border-tension-security.html (in Kolkata, convoy of 10+ buses left Akankha More ~6 AM, barricades ~200 m before border, shops closed, Beating Retreat cancelled, not crossed) ; The Week 08:01 IST https://www.theweek.in/news/india/2026/12/28/sheikh-hasina-awami-league-leaders-head-to-petrapole-border.html (arrived Kolkata early Monday; Dhaka refused passport renewal, official: detained immediately if she crosses; WB CM: state police security to zero point) ; The Wire live blog (Petrapole virtual shutdown, market closed, no vehicles; Hasina heading in VVIP convoy per AL; no crossing) https://m.thewire.in/article/south-asia/live-updates-sheikh-hasina-bangladesh-crossing-west-bengal-petrapole-benapole-awami-league ; The Federal live https://thefederal.com/category/news/hasina-return-bangladesh-petrapole-benapole-live-updates-latest-news-267661 ; ANI headline 07:42 'Sheikh Hasina in Kolkata, heading towards Petrapole: Awami League announces'. AL claim of Army firing in Narail NOT used (party claim only). EARLIER: The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-for-bangla-entry-today-1156564 (Awami League video of her call 'everyone has to come towards Benapole'; 12-member ICT team inspected Benapole; chief prosecutor Aminul Islam: convicted person must be arrested immediately and taken to Dhaka; Dhaka says extradition only route) ; India Today via KhanList https://khanlist.com/story/cop-shot-dead-clashes-vehicles-torched-bangladesh-on-edge-b7e7c38f (27 Dec: DB SI killed in Jashore ~6 pm; due to leave Kolkata 6 AM with 600-800 supporters) ; ANI https://www.aninews.in/news/world/asia/bangladesh-steps-up-security-at-beenapole-border-crime-tribunal-prosecutors-to-seek-hasina-arrest-if-she-returns20261227083116/ ; Particle https://particle.news/story/hasina-says-she-will-cross-petrapolebenapole-on-december-28-as-dhaka-seeks-her-arrest (BSF high alert; India examining extradition request; BGB platoons, bunkers, drones) ; Awami League Telegram https://t.me/s/albd1949 posts 24742-24751 (27 Dec). NEW vs yesterday's Benapole-trade story: return day itself, ICT arrest team at border, Hasina's call to supporters.",
+   "event_time_ist": "28 Dec 2026, early afternoon IST at Petrapole: turned back after more than an hour at the crossing",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
-   "topic_id": "2026-12-28-us-strikes-havana-shipyard-cuba-drones",
-   "scope": "common",
-   "video_checked": [
-    "@WhiteHouse post 2137449081597247667 (statement + 1 photo, no video) and @PeteHegseth post 2137452676585775348 (4 photos, no video) read with common/xpost.py 15:12 IST; site:x.com searches for @Southcom, @DiazCanelB, @CubaMINREX, @BrunoRguezP strike posts: no strike video; @SoberonGuzman UN video (18 Dec) used as file video; White House 2135497339443851264 file clip skipped (shows Israel PM, not this story)"
-   ]
-  },
-  {
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
    "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
    "tag": "ಬಾಂಗ್ಲಾದೇಶ",
    "place": "ಪೆಟ್ರಾಪೋಲ್",
-   "icon": "pin",
-   "headline": "ಹಸೀನಾಗೆ ಪ್ರವೇಶ ನಿರಾಕರಣೆ: ಮತ್ತೆ ಯತ್ನ",
-   "headline_spoken": "ಬಾಂಗ್ಲಾದೇಶದ ಮಾಜಿ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಅವರಿಗೆ ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ತಾಯ್ನಾಡಿಗೆ ಪ್ರವೇಶ ನಿರಾಕರಿಸಲಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುವುದಾಗಿ ಅವರು ಹೇಳಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
+   "headline": "ಗಡಿಯಿಂದ ಹಿಂದಿರುಗಿದ ಹಸೀನಾ: ಮತ್ತೆ ಯತ್ನ",
+   "headline_spoken": "ತಾಯ್ನಾಡಿಗೆ ಪ್ರವೇಶ ಸಿಗದೆ ಗಡಿಯಿಂದ ಭಾರತಕ್ಕೆ ಹಿಂದಿರುಗಿದ ಶೇಖ್ ಹಸೀನಾ, ಶೀಘ್ರದಲ್ಲೇ ಹೊಸ ದಿನಾಂಕ ಪ್ರಕಟಿಸುವುದಾಗಿ ಹೇಳಿದ್ದಾರೆ.",
    "facts": [
     "ಬೆನಾಪೋಲ್ ಗಡಿಯಲ್ಲಿ ಪ್ರವೇಶ ನಿರಾಕರಣೆ",
-    "ಕಲ್ಲು ತೂರಾಟದ ಬಳಿಕ ಭಾರತಕ್ಕೆ ವಾಪಸ್",
-    "ಮತ್ತೆ ಮತ್ತೆ ಯತ್ನಿಸುತ್ತೇನೆ: ಹಸೀನಾ"
+    "ಹೊಸ ದಿನಾಂಕ ಶೀಘ್ರ ಪ್ರಕಟ: ಹಸೀನಾ",
+    "ಪೆಟ್ರಾಪೋಲ್"
    ],
-   "source": "28 Dec 13:00 IST: Hasina at Petrapole denied entry, 'will try again' (3+ reports); WB police arrest 3 with firearms near Petrapole (3 reports)",
-   "body": "ಬಾಂಗ್ಲಾದೇಶದ ಮಾಜಿ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ತಾಯ್ನಾಡಿಗೆ ಮರಳುವ ಯತ್ನ ಇಂದು ಫಲ ನೀಡಲಿಲ್ಲ. ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಗಡಿಗೆ ಬಂದ ಅವರು ಶೂನ್ಯ ರೇಖೆಯವರೆಗೆ ತೆರಳಿದರೂ ಬಾಂಗ್ಲಾದೇಶದ ಅಧಿಕಾರಿಗಳು ಪ್ರವೇಶ ನೀಡಲಿಲ್ಲ. ಬೆನಾಪೋಲ್ ಗೇಟ್‌ಗೆ ಕಂಟೇನರ್ ಲಾರಿಗಳನ್ನು ಅಡ್ಡ ನಿಲ್ಲಿಸಲಾಗಿತ್ತು, ಕಲ್ಲು ತೂರಾಟ ನಡೆದ ಬಳಿಕ ಅವರು ಭಾರತದ ಕಡೆಗೆ ಹಿಂದಿರುಗಿದರು. ಇದು ನನ್ನ ದೇಶ, ಮತ್ತೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ, ಮುಂದಿನ ದಿನಾಂಕವನ್ನು ಪ್ರಕಟಿಸುತ್ತೇವೆ ಎಂದು ಹಸೀನಾ ಹೇಳಿದ್ದಾರೆ. ನಿನ್ನೆ ಕಾರ್ಯಕರ್ತರೊಂದಿಗೆ ನಡೆಸಿದ ಸಂವಾದದಲ್ಲಿ ಎಲ್ಲರೂ ಬೆನಾಪೋಲ್ ಕಡೆಗೆ ಹೊರಡುವಂತೆ ಅವರು ಕರೆ ನೀಡಿದ್ದರು. ಹಸ್ತಾಂತರ ಒಪ್ಪಂದದ ಮೂಲಕವೇ ಅವರು ಮರಳಬೇಕು, ಗಡಿ ದಾಟಿದರೆ ಬಂಧಿಸಲಾಗುವುದು ಎಂದು ಬಾಂಗ್ಲಾದೇಶ ಸರ್ಕಾರ ಹೇಳಿದೆ. ವಿದ್ಯಾರ್ಥಿ ಪ್ರತಿಭಟನೆ ದಮನ ಪ್ರಕರಣದಲ್ಲಿ ಅಲ್ಲಿನ ನ್ಯಾಯಾಧಿಕರಣ ಅವರ ಗೈರುಹಾಜರಿಯಲ್ಲೇ ಮರಣದಂಡನೆ ವಿಧಿಸಿದೆ. ಪೆಟ್ರಾಪೋಲ್ ಬಳಿ ಶಸ್ತ್ರಾಸ್ತ್ರ ಸಹಿತ ಮೂವರನ್ನು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪೊಲೀಸರು ಬಂಧಿಸಿ ತನಿಖೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ.",
+   "body": "ಬಾಂಗ್ಲಾದೇಶದ ಮಾಜಿ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ತಾಯ್ನಾಡಿಗೆ ಪ್ರವೇಶ ಸಿಗದೆ ಭಾರತ ಬಾಂಗ್ಲಾ ಗಡಿಯಿಂದ ಹಿಂದಿರುಗಿದ್ದಾರೆ. ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್ ಕಡೆಯಿಂದ ಬೆನಾಪೋಲ್ ಗಡಿ ದ್ವಾರದತ್ತ ತೆರಳಿದ ಅವರು, ಒಂದು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಕಾಲ ಕಾದು ಭಾರತದ ನೆಲಕ್ಕೆ ಮರಳಿದರು. ತಮ್ಮದೇ ದೇಶಕ್ಕೆ ಪ್ರವೇಶ ನೀಡಲಿಲ್ಲ, ಮನೆಗೆ ಮರಳುವವರೆಗೂ ಪ್ರಯತ್ನ ನಿಲ್ಲಿಸುವುದಿಲ್ಲ ಎಂದು ಹಸೀನಾ ಮಾಧ್ಯಮದ ಎದುರು ಹೇಳಿದ್ದಾರೆ. ಮರಳುವ ಹೊಸ ದಿನಾಂಕವನ್ನು ಶೀಘ್ರದಲ್ಲೇ ಪ್ರಕಟಿಸುವುದಾಗಿ ಅವರು ತಿಳಿಸಿದ್ದಾರೆ. ಹಸ್ತಾಂತರದ ಮೂಲಕ ಮಾತ್ರ ಅವರು ಮರಳಬಹುದು, ಗೈರುಹಾಜರಿಯಲ್ಲಿ ವಿಧಿಸಿದ ಮರಣದಂಡನೆ ಪ್ರಕರಣ ಎದುರಿಸಬೇಕು ಎಂದು ಢಾಕಾ ಸರ್ಕಾರ ಹೇಳುತ್ತಿದೆ. ಹಸ್ತಾಂತರ ಮನವಿ ಇನ್ನೂ ಪರಿಶೀಲನೆಯಲ್ಲಿದೆ ಎಂದಿರುವ ಭಾರತ, ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿರುವ ಭಾರತೀಯರು ಪ್ರತಿಭಟನಾ ಸ್ಥಳಗಳಿಂದ ದೂರ ಇರುವಂತೆ ಸಲಹೆ ನೀಡಿದೆ.",
    "shots": [
     {
      "line": "ಬಾಂಗ್ಲಾದೇಶದ ಮಾಜಿ ಪ್ರಧಾನಿ",
-     "image": "../common/media/2026-12-24/pib_hasina_delhi_file.mp4",
-     "credit": "PIB India (ಯೂಟ್ಯೂಬ್) • ಕಡತ ದೃಶ್ಯ",
+     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Sheikh_Hasina%2C_Honourable_Prime_Minister_of_Bangladesh_%28cropped%29.jpg/960px-Sheikh_Hasina%2C_Honourable_Prime_Minister_of_Bangladesh_%28cropped%29.jpg",
+     "credit": "UK Department for International Development (Wikimedia Commons) • ಕಡತ ಚಿತ್ರ",
      "shows": [
       "Sheikh Hasina"
      ]
     },
     {
-     "line": "ನಿನ್ನೆ ಕಾರ್ಯಕರ್ತರೊಂದಿಗೆ ನಡೆಸಿದ",
-     "image": "https://video.twimg.com/amplify_video/2137134906769858560/vid/avc1/480x854/BMbszexVMCnmFKku.mp4?tag=29",
-     "credit": "Bangladesh Awami League (ಎಕ್ಸ್)",
-     "shows": [
-      "Sheikh Hasina"
-     ],
-     "start": 0
+     "line": "ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಪೆಟ್ರಾಪೋಲ್",
+     "image": "../common/media/2026-12-28/awami_league_benapole_call_poster_tg24742.jpg",
+     "credit": "Bangladesh Awami League (Telegram)"
     },
     {
-     "line": "ವಿದ್ಯಾರ್ಥಿ ಪ್ರತಿಭಟನೆ ದಮನ",
+     "line": "ತಮ್ಮದೇ ದೇಶಕ್ಕೆ ಪ್ರವೇಶ",
+     "image": "../common/media/2026-12-28/awami_league_hasina_father_grave_tg24746.mp4",
+     "credit": "Bangladesh Awami League (Telegram) • ಕಡತ ದೃಶ್ಯ",
+     "start": 8,
+     "shows": [
+      "Sheikh Hasina"
+     ]
+    },
+    {
+     "line": "ಮರಳುವ ಹೊಸ ದಿನಾಂಕವನ್ನು",
+     "image": "https://pbs.twimg.com/media/HaYt5L9bUAAOEo0?format=jpg&name=large",
+     "credit": "Bangladesh Awami League (ಎಕ್ಸ್)"
+    },
+    {
      "image": "../common/media/2026-12-24/pmo_hasina_bilateral_file.jpg",
      "credit": "Narendra Modi (ಯೂಟ್ಯೂಬ್) • ಕಡತ ಚಿತ್ರ",
      "shows": [
       "Sheikh Hasina"
      ],
-     "textimg": true
+     "textimg": true,
+     "line": "ಹಸ್ತಾಂತರದ ಮೂಲಕ ಮಾತ್ರ"
+    },
+    {
+     "image": "../common/media/2026-12-24/pib_hasina_delhi_file.mp4",
+     "credit": "PIB India (ಯೂಟ್ಯೂಬ್) • ಕಡತ ದೃಶ್ಯ",
+     "shows": [
+      "Sheikh Hasina"
+     ],
+     "line": "ಹಸ್ತಾಂತರ ಮನವಿ ಇನ್ನೂ"
     }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-24-hasina-return-bangladesh",
-   "scope": "common",
-   "video_checked": [
-    "@albd1971 (27 Dec Gopalganj address video used; 28 Dec Petrapole post not available)",
-    "@MEAIndia (no post)",
-    "@bdgovt",
-    "Awami League YouTube live 4lPXtY7Ad90 (sign-in wall from this server)"
    ]
   },
   {
-   "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
-   "tag": "ಅಪಘಾತ",
-   "place": "ಬಿಡದಿ",
-   "icon": "pin",
-   "headline": "ಬಿಡದಿ ಅಪಘಾತ: 10 ಸಾವು, ಪ್ರಧಾನಿ ಪರಿಹಾರ",
-   "headline_spoken": "ಬಿಡದಿ ಬಳಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇ ಅಪಘಾತದಲ್ಲಿ ಮೃತಪಟ್ಟವರ ಸಂಖ್ಯೆ ಹತ್ತಕ್ಕೆ ಏರಿದ್ದು, ಪ್ರಧಾನಿ ಮೋದಿ ಪರಿಹಾರ ಘೋಷಿಸಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "10 ಮಂದಿ ಸಾವು, ಒಂದು ಮಗುವಿಗೆ ಚಿಕಿತ್ಸೆ",
-    "ಪ್ರಧಾನಿ ಪರಿಹಾರ ತಲಾ ರೂ. 2 ಲಕ್ಷ",
-    "ಬಿಡದಿ"
+   "topic_id": "2026-12-28-us-strikes-havana-shipyard-cuba-drones",
+   "scope": "common",
+   "video_checked": [
+    "@WhiteHouse post 2137449081597247667 (statement + 1 photo, no video) and @PeteHegseth posts 2137452257545207871 (text) / 2137452676585775348 (4 photos, no video) read with xpost.py; site:x.com searches for @Southcom Havana strike and @DiazCanelB / @CubaMINREX / @BrunoRguezP reaction: no strike video posted; White House file video of Trump (X) and Cuba UN envoy @SoberonGuzman file video used"
    ],
-   "source": "deccanherald.com 27 Dec 09:53 IST (10 dead, IG Girish S quote); kannada.asianetnews.com 09:52 IST (10 dead, child died at BGS hospital); eesanje.com 11:04 IST; CM @CMofKarnataka post via ANI/newsable 10:30 IST; earlier IANS/ANI 08:30-08:45 IST; pool 27 Dec 16:50 (PMNRF Rs 2 lakh / Rs 50,000, PMO post 2137058331017826508); pool 27 Dec 16:50 (PMNRF Rs 2 lakh / Rs 50,000, PMO post 2137058331017826508)",
-   "body": "ಬೆಂಗಳೂರು ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇಯಲ್ಲಿ ಬಿಡದಿ ಬಳಿ ಭಾನುವಾರ ನಸುಕಿನ ಜಾವ ಸಂಭವಿಸಿದ ಭೀಕರ ಅಪಘಾತದಲ್ಲಿ ಮೃತಪಟ್ಟವರ ಸಂಖ್ಯೆ ಹತ್ತಕ್ಕೆ ಏರಿದೆ. ತಿರುಪತಿಯಿಂದ ಮೈಸೂರಿಗೆ ಹಿಂತಿರುಗುತ್ತಿದ್ದ ಯಾತ್ರಾರ್ಥಿಗಳ ಕಾರು ಕೇತಗಾನಹಳ್ಳಿ ಬಳಿ ನಿಯಂತ್ರಣ ತಪ್ಪಿ ರಸ್ತೆ ವಿಭಜಕಕ್ಕೆ ಡಿಕ್ಕಿ ಹೊಡೆದಿದೆ. ಕಾರಿನಲ್ಲಿ ಒಟ್ಟು ಹನ್ನೊಂದು ಮಂದಿ ಪ್ರಯಾಣಿಸುತ್ತಿದ್ದರು. ಗಂಭೀರವಾಗಿ ಗಾಯಗೊಂಡಿದ್ದ ಇಬ್ಬರು ಮಕ್ಕಳಲ್ಲಿ ಒಂದು ಮಗು ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಫಲಕಾರಿಯಾಗದೆ ಮೃತಪಟ್ಟಿದೆ. ಮೃತರು ಮೈಸೂರಿನ ಸಿದ್ದಲಿಂಗಪುರದ ಕುಟುಂಬಗಳಿಗೆ ಸೇರಿದವರು. ಇನ್ನೊಂದು ಮಗುವಿಗೆ ಬೆಂಗಳೂರಿನ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಮುಂದುವರಿದಿದೆ. ಅತಿ ವೇಗ ಹಾಗೂ ಚಾಲಕನ ನಿರ್ಲಕ್ಷ್ಯ ಅಪಘಾತಕ್ಕೆ ಕಾರಣವಾಗಿರಬಹುದು ಎಂದು ಪ್ರಾಥಮಿಕ ತನಿಖೆಯಲ್ಲಿ ಕಂಡುಬಂದಿದೆ ಎಂದು ಕೇಂದ್ರ ವಲಯ ಐಜಿಪಿ ಗಿರೀಶ್ ತಿಳಿಸಿದ್ದಾರೆ. ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಮೃತರ ಕುಟುಂಬಗಳಿಗೆ ತಲಾ ಎರಡು ಲಕ್ಷ ರೂಪಾಯಿ ಹಾಗೂ ಗಾಯಾಳುವಿಗೆ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಪರಿಹಾರ ಘೋಷಿಸಿದ್ದಾರೆ. ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಘಟನೆಗೆ ಆಘಾತ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಬಿಡದಿ ಪೊಲೀಸರು ಪ್ರಕರಣ ದಾಖಲಿಸಿಕೊಂಡು ತನಿಖೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ.",
-   "shots": [
-    {
-     "image": "https://pbs.twimg.com/media/FnpI9HdaEAE0dRZ?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಬೆಂಗಳೂರು ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್‌ವೇಯಲ್ಲಿ ಬಿಡದಿ"
-    },
-    {
-     "image": "../common/media/2026-12-27/bidadi_expressway_single_vehicle_barrier_ai.mp4",
-     "line": "ಕೇತಗಾನಹಳ್ಳಿ ಬಳಿ ನಿಯಂತ್ರಣ ತಪ್ಪಿ",
-     "shows": []
-    },
-    {
-     "image": "https://pbs.twimg.com/media/FnpI9HbacAIz2T_?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ತಿರುಪತಿಯಿಂದ ಮೈಸೂರಿಗೆ ಹಿಂತಿರುಗುತ್ತಿದ್ದ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/Fqnv5-oWwAQoy0A?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಕಾರಿನಲ್ಲಿ ಒಟ್ಟು ಹನ್ನೊಂದು"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/FnpI9HcaEAAauuk?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಮೃತರು ಮೈಸೂರಿನ ಸಿದ್ದಲಿಂಗಪುರದ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/FnpI9HSacAAFZk7?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಅತಿ ವೇಗ ಹಾಗೂ ಚಾಲಕನ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
-     "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಮೃತರ",
-     "shows": [
-      "Narendra Modi"
-     ]
-    },
-    {
-     "image": "https://pbs.twimg.com/media/Fqnv5-yWAAInLLB?format=jpg&name=large",
-     "credit": "ನಿತಿನ್ ಗಡ್ಕರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಬಿಡದಿ ಪೊಲೀಸರು ಪ್ರಕರಣ"
-    }
-   ],
+   "sources_checked": "28 Dec 14:05 IST: Euronews 08:31 CET https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba (military facility and naval shipyard in Port of Havana, drones; 'much more powerful and severe attack' warning) ; ABC (Australia) live https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404 (Trump post ~07:24 UTC; Hegseth: F-35s, air and sea attack drones; no casualties reported; Díaz-Canel: does not want war, will defend sovereignty) ; Al Jazeera https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba ('completely successful'; no immediate Cuban comment) ; defence-blog https://defence-blog.com/u-s-used-f-35-fighter-jets-in-cuba-strike-hegseth-says/ (Cuba denies posing threat). Official: @WhiteHouse https://x.com/WhiteHouse/status/2137449081597247667 (presidential statement text + photo) ; @PeteHegseth https://x.com/PeteHegseth/status/2137452257545207871 and /2137452676585775348 (4 photos). Unconfirmed, NOT used: '4 warehouse units', 'no further strikes planned' (officials via one outlet), casualty claims.",
+   "event_time_ist": "28 Dec 2026: strike overnight in Cuba; White House statement 12:52 IST, Hegseth posts 13:05-13:06 IST",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
-   "topic_id": "2026-12-27-bengaluru-mysuru-expressway-crash-9-dead",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಕಾರಿನಲ್ಲಿ ಒಟ್ಟು ಹನ್ನೊಂದು",
-     "title": "ಬಿಡದಿ ಅಪಘಾತ",
-     "items": [
-      [
-       "10",
-       "ಮಂದಿ ಸಾವು",
-       "red"
-      ],
-      [
-       "1",
-       "ಮಗುವಿಗೆ ಚಿಕಿತ್ಸೆ",
-       "gold"
-      ],
-      [
-       "11",
-       "ಕಾರಿನಲ್ಲಿದ್ದವರು",
-       "white"
-      ],
-      [
-       "2 ಲಕ್ಷ",
-       "ಪ್ರಧಾನಿ ಪರಿಹಾರ (ರೂ.)",
-       "gold"
-      ]
-     ]
-    }
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ಬ್ರೇಕಿಂಗ್ ನ್ಯೂಸ್",
+   "tag": "ಕ್ಯೂಬಾ",
+   "place": "ಹವಾನಾ",
+   "headline": "ಕ್ಯೂಬಾ ಮೇಲೆ ಅಮೆರಿಕ ದಾಳಿ: ಹವಾನಾ ಹಡಗುಕಟ್ಟೆ ಗುರಿ",
+   "headline_spoken": "ಕ್ಯೂಬಾದ ಡ್ರೋನ್ ಕಾರ್ಯಕ್ರಮವನ್ನು ಗುರಿಯಾಗಿಸಿ ಅಮೆರಿಕ ಹವಾನಾ ಬಂದರಿನ ಸೇನಾ ನೆಲೆ ಹಾಗೂ ಹಡಗುಕಟ್ಟೆಯ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿದೆ.",
+   "facts": [
+    "ಹವಾನಾ ಬಂದರಿನ ಹಡಗುಕಟ್ಟೆ ಮೇಲೆ ದಾಳಿ",
+    "ಎಫ್ 35 ಯುದ್ಧ ವಿಮಾನಗಳ ಬಳಕೆ",
+    "ಹವಾನಾ"
    ],
-   "video_checked": [
-    "X search 'site:x.com Bengaluru Mysuru expressway accident Bidadi' (27 Dec 09:10 IST): only agency/outlet posts, no official police or government video post of the crash",
-    "@nitin_gadkari expressway posts 1619693398751068161 and 1633100433987104768 read with common/xpost.py: photos only",
-    "@PMOIndia / @narendramodi expressway video search: no post link found",
-    "27 Dec 11:20 IST update: 'site:x.com CMofKarnataka Bidadi' search – CM condolence post found only embedded in ANI copy, no direct link/video; no official police video",
-    "27 Dec ~20:15 IST: Vijay supplied a Gemini AI-generated symbolic recreation (single vehicle losing control, hitting the road divider/barrier at night near Bidadi/NH275 signage, no second vehicle, no people shown) — an earlier version (two-vehicle collision) was flagged as not matching the confirmed single-vehicle, no-other-vehicle police account, so this corrected version was used on the crash-description line instead, labelled on-screen as AI (no credit field set, automatic AI label)."
+   "body": "ಕ್ಯೂಬಾದ ರಾಜಧಾನಿ ಹವಾನಾ ಬಂದರಿನಲ್ಲಿರುವ ಸೇನಾ ನೆಲೆ ಹಾಗೂ ನೌಕಾ ಹಡಗುಕಟ್ಟೆಯ ಮೇಲೆ ಅಮೆರಿಕ ವಾಯುದಾಳಿ ನಡೆಸಿದೆ. ಕ್ಯೂಬಾದ ದಾಳಿ ಡ್ರೋನ್ ಹಾಗೂ ಕ್ಷಿಪಣಿ ಕಾರ್ಯಕ್ರಮವನ್ನು ನಾಶ ಮಾಡಲು ತಾವೇ ಆದೇಶ ನೀಡಿದ್ದಾಗಿ ಹೇಳಿರುವ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್, ಕಾರ್ಯಾಚರಣೆ ಸಂಪೂರ್ಣ ಯಶಸ್ವಿ ಎಂದಿದ್ದಾರೆ. ಎಫ್ ಮೂವತ್ತೈದು ಯುದ್ಧ ವಿಮಾನಗಳು ದಾಳಿ ನಡೆಸಿ, ರಹಸ್ಯವಾಗಿ ಜೋಡಿಸಲಾಗುತ್ತಿದ್ದ ವಾಯು ಹಾಗೂ ಸಮುದ್ರ ಡ್ರೋನ್‌ಗಳನ್ನು ಧ್ವಂಸ ಮಾಡಿವೆ ಎಂದು ಅಮೆರಿಕದ ರಕ್ಷಣಾ ಅಧಿಕಾರಿಗಳು ಹೇಳಿದ್ದಾರೆ. ಆ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳದ್ದು ಎನ್ನಲಾದ ಚಿತ್ರಗಳನ್ನು ಶ್ವೇತಭವನ ಬಿಡುಗಡೆ ಮಾಡಿದ್ದು, ಅಮೆರಿಕದ ವಿರುದ್ಧ ಯಾವುದೇ ಕ್ರಮಕ್ಕೆ ಇನ್ನಷ್ಟು ತೀವ್ರ ದಾಳಿ ಎದುರಾಗಲಿದೆ ಎಂದು ಎಚ್ಚರಿಸಿದೆ. ತಾವು ಯಾರಿಗೂ ಬೆದರಿಕೆ ಅಲ್ಲ, ಸಾರ್ವಭೌಮತೆಯನ್ನು ರಕ್ಷಿಸಿಕೊಳ್ಳುತ್ತೇವೆ ಎಂದು ಕ್ಯೂಬಾ ಹೇಳಿದ್ದು, ಸಾವು ನೋವಿನ ಬಗ್ಗೆ ಇನ್ನೂ ಮಾಹಿತಿ ಬಂದಿಲ್ಲ.",
+   "shots": [
+    {
+     "line": "ಕ್ಯೂಬಾದ ರಾಜಧಾನಿ ಹವಾನಾ",
+     "image": "https://pbs.twimg.com/media/Ham-nDFWAAAQvL2?format=jpg&name=large",
+     "credit": "The White House (ಎಕ್ಸ್)"
+    },
+    {
+     "line": "ಕ್ಯೂಬಾದ ದಾಳಿ ಡ್ರೋನ್",
+     "image": "https://video.twimg.com/amplify_video/2135497339443851264/vid/avc1/1280x720/WXGnn1YlAqTPAuNq.mp4",
+     "credit": "The White House (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "shows": [
+      "Donald Trump"
+     ]
+    },
+    {
+     "line": "ಎಫ್ ಮೂವತ್ತೈದು ಯುದ್ಧ",
+     "image": "https://pbs.twimg.com/media/HanB3-qWQAA8SZ4?format=jpg&name=large",
+     "credit": "Pete Hegseth (ಎಕ್ಸ್)"
+    },
+    {
+     "line": "ಆ ಶಸ್ತ್ರಾಸ್ತ್ರಗಳದ್ದು ಎನ್ನಲಾದ",
+     "image": "https://pbs.twimg.com/media/HanB3-mX0AA1RbG?format=jpg&name=large",
+     "credit": "Pete Hegseth (ಎಕ್ಸ್)"
+    },
+    {
+     "line": "ತಾವು ಯಾರಿಗೂ ಬೆದರಿಕೆ",
+     "image": "https://video.twimg.com/amplify_video/2133975331530780672/vid/avc1/478x850/fl2R41pJKn7yGoMm.mp4?tag=29",
+     "credit": "Ernesto Soberón, Cuba's UN envoy (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0
+    }
    ]
   },
   {
@@ -328,78 +239,36 @@
    ]
   },
   {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಗೋವಾ ಚುನಾವಣೆ",
-   "place": "ಪಣಜಿ",
-   "icon": "pin",
-   "headline": "ಗೋವಾ ಚುನಾವಣೆ: ಕಾಂಗ್ರೆಸ್ ಸೇರಿ 3 ಪಕ್ಷ ಮೈತ್ರಿ",
-   "headline_spoken": "ಗೋವಾ ವಿಧಾನಸಭಾ ಚುನಾವಣೆಗೆ ಕಾಂಗ್ರೆಸ್, ಗೋವಾ ಫಾರ್ವರ್ಡ್ ಪಕ್ಷ ಹಾಗೂ ಆರ್‌ಜಿಪಿ ಮೈತ್ರಿ ಅಂತಿಮಗೊಂಡಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಕಾಂಗ್ರೆಸ್-ಜಿಎಫ್‌ಪಿ-ಆರ್‌ಜಿಪಿ ಮೈತ್ರಿ",
-    "ಪಣಜಿ ಸಭೆಗೆ ಡಿಕೆಶಿ ಅಧ್ಯಕ್ಷತೆ",
-    "2027 ಗೋವಾ ಚುನಾವಣೆ"
+   "topic_id": "2026-12-28-pm-chief-secretaries-export-desks",
+   "scope": "common",
+   "video_checked": [
+    "pmindia.gov.in release for the sixth conference (27 Dec): text only, no photo or video embedded",
+    "WebSearch allowed_domains x.com 'PMOIndia Chief Secretaries conference Team India Viksit Bharat', 'Narendra Modi Chief Secretaries conference December 2026 Nasha Mukt Bharat Jan Andolan exports', 'sixth National Conference of Chief Secretaries x.com narendramodi' (28 Dec 03:30 IST): no @PMOIndia or @narendramodi post of the 2026 sessions indexed yet",
+    "@narendramodi 2004953732547744169 (previous Chief Secretaries conference, 27 Dec 2025) read with common/xpost.py: 4 photos (group, hall, dais), used as file pictures; PM podium photo G9RD4U_aoAAtZ-3 (@narendramodi, same venue) on the PM line",
+    "Refresh: look for @PMOIndia / @narendramodi post with conference photos or video from 27 Dec 2026"
    ],
-   "source": "DKShivakumar X 27 Dec 21:55; INCGoa 17:42/20:28",
-   "body": "ಮುಂದಿನ ವರ್ಷ ನಡೆಯಲಿರುವ ಗೋವಾ ವಿಧಾನಸಭಾ ಚುನಾವಣೆಗೆ ಕಾಂಗ್ರೆಸ್, ಗೋವಾ ಫಾರ್ವರ್ಡ್ ಪಕ್ಷ ಹಾಗೂ ರೆವಲ್ಯೂಷನರಿ ಗೋವನ್ಸ್ ಪಕ್ಷದ ನಡುವೆ ಮೈತ್ರಿ ಅಂತಿಮಗೊಂಡಿದೆ. ಪಣಜಿಯಲ್ಲಿ ಕರ್ನಾಟಕದ ಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನಡೆದ ಸಭೆಯಲ್ಲಿ ಈ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳಲಾಗಿದೆ. ಎಐಸಿಸಿ ಸ್ಕ್ರೀನಿಂಗ್ ಸಮಿತಿ ಅಧ್ಯಕ್ಷ ಕೆ.ಜೆ. ಜಾರ್ಜ್, ಗೋವಾ ಉಸ್ತುವಾರಿ ಮಾಣಿಕ್‌ರಾವ್ ಠಾಕ್ರೆ ಹಾಗೂ ಅಂಜಲಿ ನಿಂಬಾಳ್ಕರ್ ಸಭೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿದ್ದರು. ಗೋವಾ ಫಾರ್ವರ್ಡ್ ಅಧ್ಯಕ್ಷ ವಿಜಯ್ ಸರ್ದೇಸಾಯಿ ಹಾಗೂ ಆರ್‌ಜಿಪಿ ಅಧ್ಯಕ್ಷ ವೀರೇಶ್ ಬೋರ್ಕರ್ ಕೂಡ ಹಾಜರಿದ್ದರು. ಸುಮಾರು ಹನ್ನೊಂದು ಕ್ಷೇತ್ರಗಳ ಅಭ್ಯರ್ಥಿಗಳ ಬಗ್ಗೆ ಈಗಾಗಲೇ ಚರ್ಚೆ ನಡೆದಿದೆ ಎಂದು ಶಿವಕುಮಾರ್ ತಿಳಿಸಿದ್ದಾರೆ. ಒಗ್ಗಟ್ಟಾಗಿ ಚುನಾವಣೆ ಎದುರಿಸುವುದಾಗಿ ಮೂರೂ ಪಕ್ಷಗಳು ಘೋಷಿಸಿವೆ.",
-   "shots": [
-    {
-     "line": "ಮುಂದಿನ ವರ್ಷ ನಡೆಯಲಿರುವ",
-     "image": "https://pbs.twimg.com/media/HajxPO2b0AABjPD?format=jpg&name=large",
-     "credit": "DK Shivakumar (ಎಕ್ಸ್)",
-     "shows": [
-      "D. K. Shivakumar"
-     ]
-    },
-    {
-     "line": "ಎಐಸಿಸಿ ಸ್ಕ್ರೀನಿಂಗ್ ಸಮಿತಿ",
-     "image": "https://pbs.twimg.com/media/HajxPOyagAA9EKE?format=jpg&name=large",
-     "credit": "DK Shivakumar (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಗೋವಾ ಫಾರ್ವರ್ಡ್ ಅಧ್ಯಕ್ಷ",
-     "image": "https://pbs.twimg.com/media/Hai2TFlaQAA_ha7?format=jpg&name=large",
-     "credit": "Goa Congress (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಸುಮಾರು ಹನ್ನೊಂದು ಕ್ಷೇತ್ರಗಳ",
-     "image": "https://pbs.twimg.com/media/HajxPOybYAAG4u8?format=jpg&name=large",
-     "credit": "DK Shivakumar (ಎಕ್ಸ್)"
-    }
-   ],
+   "sources_checked": "PMIndia release https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/ (PM chaired sixth National Conference of Chief Secretaries, 26-27 Dec; Nasha Mukt Bharat Jan Andolan, whole-of-society approach; district-level product-specific FTA strategies; one international-standard tourism destination per state; Viksit Bharat collective resolve) ; The Hindu https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece (27 Dec 23:09 IST: dedicated facilitation desks, FTAs with Canada, US, EU this month, SHG products, $1 trillion export goal) ; Hindustan Times https://www.hindustantimes.com/india-news/pm-modi-chairs-sixth-national-conference-of-chief-secretaries-calls-for-collective-push-towards-viksit-bharat-101798391140206.html",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
-   "topic_id": "2026-12-28-kn-goa-congress-gfp-rgp-alliance",
-   "scope": "own",
-   "video_checked": [
-    "@INCGoa video 20:28 rejected: carries a news-outlet (Prudent) watermark",
-    "@DKShivakumar 27 Dec (photos only)",
-    "@INCGoa 17:42 (photos only)"
-   ]
-  },
-  {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ",
-   "place": "ನವದೆಹಲಿ",
    "icon": "pin",
-   "headline": "ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಸಮಾರೋಪ",
-   "headline_spoken": "ರಾಜ್ಯವಾರು ಅಭಿವೃದ್ಧಿ ಮಾರ್ಗಸೂಚಿ ಸಿದ್ಧಪಡಿಸುವ ಕರೆ ನೀಡಿ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಮುಕ್ತಾಯಗೊಂಡಿದೆ.",
-   "data_story": false,
    "stat": "",
    "stat_label": "",
+   "data_story": false,
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ರಫ್ತು",
+   "place": "ನವದೆಹಲಿ",
+   "headline": "ಪ್ರತಿ ರಾಜ್ಯದಲ್ಲೂ ರಫ್ತು ಸಹಾಯ ಕೇಂದ್ರ: ಪ್ರಧಾನಿ",
+   "headline_spoken": "ಹೊಸ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳ ಲಾಭ ಪಡೆಯಲು ಪ್ರತಿ ರಾಜ್ಯವೂ ರಫ್ತು ಸಹಾಯ ಕೇಂದ್ರ ತೆರೆಯಬೇಕು ಎಂದು ಪ್ರಧಾನಿ ಮೋದಿ ಸೂಚಿಸಿದ್ದಾರೆ.",
    "facts": [
-    "ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಸಮ್ಮೇಳನ ಮುಕ್ತಾಯ",
-    "ರಾಜ್ಯವಾರು ಅಭಿವೃದ್ಧಿ ಮಾರ್ಗಸೂಚಿ",
-    "ರಫ್ತು, ಎಫ್‌ಟಿಎ ಅವಕಾಶ"
+    "ಪ್ರತಿ ರಾಜ್ಯದಲ್ಲೂ ರಫ್ತು ಸಹಾಯ ಕೇಂದ್ರ",
+    "ಜಿಲ್ಲಾವಾರು ರಫ್ತು ಯೋಜನೆಗೆ ಸಲಹೆ",
+    "ನವದೆಹಲಿ"
    ],
-   "source": "narendramodi X 27 Dec 21:47; PIB_India 21:38",
-   "body": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಆರನೇ ರಾಷ್ಟ್ರೀಯ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ಸಮ್ಮೇಳನ ಭಾನುವಾರ ಮುಕ್ತಾಯಗೊಂಡಿದೆ. ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನದಲ್ಲಿ ಕೇಂದ್ರ, ರಾಜ್ಯಗಳು ಹಾಗೂ ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶಗಳ ಹಿರಿಯ ಅಧಿಕಾರಿಗಳು ಭಾಗವಹಿಸಿದ್ದರು. ವಿಕಸಿತ ಭಾರತದ ಗುರಿಗೆ ಪ್ರತಿ ರಾಜ್ಯವೂ ತನ್ನದೇ ಅಭಿವೃದ್ಧಿ ಮಾರ್ಗಸೂಚಿ ಸಿದ್ಧಪಡಿಸಬೇಕು ಎಂಬುದು ಪ್ರಮುಖ ಚರ್ಚೆಯಾಗಿತ್ತು. ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳಿಂದ ಸಿಗುವ ಅವಕಾಶಗಳನ್ನು ಬಳಸಿಕೊಳ್ಳುವುದು ಹಾಗೂ ರಫ್ತು ಹೆಚ್ಚಿಸುವ ಬಗ್ಗೆಯೂ ಚರ್ಚಿಸಲಾಯಿತು. ಎರಡು ದಿನಗಳ ಚರ್ಚೆ ಫಲಪ್ರದವಾಗಿತ್ತು ಎಂದು ಪ್ರಧಾನಿ ಮೋದಿ ಹೇಳಿದ್ದಾರೆ. ಕರ್ನಾಟಕ ಸೇರಿದಂತೆ ಎಲ್ಲ ರಾಜ್ಯಗಳ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳು ಸಮ್ಮೇಳನದಲ್ಲಿ ಪಾಲ್ಗೊಂಡಿದ್ದರು.",
+   "body": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಪ್ರತಿ ರಾಜ್ಯವೂ ಉದ್ಯಮಗಳಿಗೆ ವಿದೇಶಿ ಮಾರುಕಟ್ಟೆಯ ದಾರಿ ತೋರಿಸುವ ರಫ್ತು ಸಹಾಯ ಕೇಂದ್ರಗಳನ್ನು ತೆರೆಯಬೇಕು ಎಂದು ಸೂಚಿಸಿದ್ದಾರೆ. ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಎರಡು ದಿನಗಳ ಮುಖ್ಯ ಕಾರ್ಯದರ್ಶಿಗಳ ರಾಷ್ಟ್ರೀಯ ಸಮ್ಮೇಳನದ ಸಮಾರೋಪದಲ್ಲಿ ಅವರು ಮಾತನಾಡಿದರು. ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಉತ್ಪನ್ನವಾರು ರಫ್ತು ಯೋಜನೆ ರೂಪಿಸಬೇಕು, ಮಹಿಳಾ ಸ್ವಸಹಾಯ ಸಂಘಗಳ ಉತ್ಪನ್ನಗಳು ಜಾಗತಿಕ ಖರೀದಿದಾರರನ್ನು ತಲುಪಬೇಕು ಎಂದು ಅವರು ಹೇಳಿದರು. ಪ್ರತಿ ರಾಜ್ಯವೂ ಕನಿಷ್ಠ ಒಂದು ಪ್ರವಾಸಿ ತಾಣವನ್ನು ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಟ್ಟಕ್ಕೆ ಅಭಿವೃದ್ಧಿಪಡಿಸಬೇಕು ಎಂದೂ ಅವರು ಸಲಹೆ ನೀಡಿದರು. ಮಾದಕ ವಸ್ತುಗಳ ವಿರುದ್ಧದ ಹೋರಾಟವನ್ನು ಪೊಲೀಸರಿಗೆ ಮಾತ್ರ ಬಿಡುವಂತಿಲ್ಲ, ನಶಾ ಮುಕ್ತ ಭಾರತಕ್ಕಾಗಿ ಜನಾಂದೋಲನ ಬೇಕು ಎಂದು ಪ್ರಧಾನಿ ಕರೆ ನೀಡಿದರು.",
    "shots": [
     {
-     "line": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ",
+     "line": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ",
      "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
      "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
      "shows": [
@@ -407,908 +276,1044 @@
      ]
     },
     {
-     "line": "ಎರಡು ದಿನಗಳ ಸಮ್ಮೇಳನದಲ್ಲಿ",
-     "image": "https://pbs.twimg.com/media/HajsC_cb0AApkuC?format=jpg&name=large",
-     "credit": "PIB India (ಎಕ್ಸ್)",
-     "textimg": true
+     "line": "ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಎರಡು",
+     "image": "https://pbs.twimg.com/media/G9MGewSbcAIoVp0?format=jpg&name=large",
+     "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
-     "line": "ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳಿಂದ",
+     "line": "ಜಿಲ್ಲಾ ಮಟ್ಟದಲ್ಲಿ ಉತ್ಪನ್ನವಾರು",
+     "image": "https://pbs.twimg.com/media/G9MGk16bgAUQqYv?format=jpg&name=large",
+     "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಪ್ರತಿ ರಾಜ್ಯವೂ ಕನಿಷ್ಠ",
      "image": "https://pbs.twimg.com/media/G9MGOA1bcAAfZ0-?format=jpg&name=large",
      "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
-     "line": "ಕರ್ನಾಟಕ ಸೇರಿದಂತೆ ಎಲ್ಲ",
+     "line": "ಮಾದಕ ವಸ್ತುಗಳ ವಿರುದ್ಧದ",
      "image": "https://pbs.twimg.com/media/G9MGwVnbwAAoJHU?format=jpg&name=large",
      "credit": "Narendra Modi (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-25-pm-sixth-chief-secretaries-conference",
-   "scope": "common",
-   "video_checked": [
-    "Video: X search (from:PMOIndia OR from:narendramodi) \"Chief Secretaries\" filter:videos, 25 Dec 13:35 IST - no video of any orientation; @PIB_India post of 25 Dec has only a text card",
-    "@narendramodi 27 Dec 21:47 post (text only)",
-    "@PIB_India 21:38 (card)"
    ]
   },
   {
-   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಕಾಶ್ಮೀರ ಹಿಮಪಾತ",
-   "place": "ಶ್ರೀನಗರ",
+   "topic_id": "2026-12-28-president-murmu-national-water-awards",
+   "scope": "common",
+   "video_checked": "site:x.com searches for @rashtrapatibhvn National Water Awards and @MoJSDoWRRDGR / @CRPatil water awards ceremony (28 Dec 16:40 IST): no video post indexed yet, only older years' releases; used the five PIB photos of today's ceremony (President lighting the lamp, speaking, receiving the minister, two group photos)",
+   "sources_checked": "PIB release 2355911 President's Secretariat 28 Dec 16:07 (speech: water budgets, water discipline, water literacy, satellite/AI local plans) ; Business Upturn (69 winners, UP best state, TN Jal Jeevan, AP Jal Sanchay Jan Bhagidari, announced by C R Patil) ; common/research/2026-12-15-national-water-awards-2025.md (PIB 2349455, ANI) ; perivis.com 28 Dec summary | URLs: https://pib.gov.in/PressReleasePage.aspx?PRID=2355911 ; https://businessupturn.com/nation/president-murmu-to-confer-7th-national-water-awards-on-december-28/ ; https://blog.perivis.com/2026/12/28/president-of-india-presents-seventh-national-water-awards/",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
    "icon": "pin",
-   "headline": "ಭಾರೀ ಹಿಮದ ನಡುವೆಯೂ ಕಾಶ್ಮೀರದಲ್ಲಿ ರೈಲು ಸಂಚಾರ",
-   "headline_spoken": "ಕಾಶ್ಮೀರದಲ್ಲಿ ಭಾರೀ ಹಿಮಪಾತದ ನಡುವೆಯೂ ರೈಲುಗಳು ಸಂಚರಿಸಿ ಇಪ್ಪತ್ತೈದು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರಯಾಣಿಕರನ್ನು ತಲುಪಿಸಿವೆ.",
-   "data_story": true,
    "stat": "",
    "stat_label": "",
-   "facts": [
-    "25,000ಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರಯಾಣಿಕರು",
-    "3 ಜೋಡಿ ವಂದೇ ಭಾರತ್ ಸಂಚಾರ",
-    "ಹಳಿಗಳ ಹಿಮ ತೆರವು"
-   ],
-   "source": "RailMinIndia X 27 Dec 22:12; AshwiniVaishnaw 17:24; PIB PRID 2355719",
-   "body": "ಕಾಶ್ಮೀರ ಕಣಿವೆಯಲ್ಲಿ ಭಾರೀ ಹಿಮಪಾತದಿಂದ ರಸ್ತೆ ಹಾಗೂ ವಿಮಾನ ಸಂಚಾರಕ್ಕೆ ಅಡ್ಡಿಯಾಗಿದ್ದರೂ ರೈಲು ಸೇವೆ ಮುಂದುವರಿದಿದೆ. ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತಾರು ಹಾಗೂ ಇಪ್ಪತ್ತೇಳರಂದು ಇಪ್ಪತ್ತೈದು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಪ್ರಯಾಣಿಕರು ರೈಲಿನಲ್ಲಿ ಸಂಚರಿಸಿದ್ದಾರೆ ಎಂದು ರೈಲ್ವೆ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ತಿಳಿಸಿದ್ದಾರೆ. ಶ್ರೀನಗರ, ಕಟ್ರಾ ಹಾಗೂ ನವದೆಹಲಿ ನಡುವೆ ವಿಶೇಷ ರೈಲುಗಳನ್ನು ಓಡಿಸಲಾಗಿದ್ದು, ಮೂರು ಜೋಡಿ ವಂದೇ ಭಾರತ್ ರೈಲುಗಳು ಸಂಚಾರ ಮುಂದುವರಿಸಿವೆ. ಬಾರಾಮುಲ್ಲಾ, ಬಡಗಾಂ ಹಾಗೂ ಶ್ರೀನಗರದ ಹಳಿಗಳ ಮೇಲೆ ಹಿಮ ಸಂಗ್ರಹವಾಗುತ್ತಲೇ ಇದ್ದು, ಸಿಬ್ಬಂದಿ ಹಗಲು ರಾತ್ರಿ ತೆರವು ಮಾಡುತ್ತಿದ್ದಾರೆ. ಇದೇ ವಾರಾಂತ್ಯ ಕಾಶ್ಮೀರ ಹಾಗೂ ಲಡಾಖ್‌ನಲ್ಲಿ ಹಿಮಕುಸಿತ ಮತ್ತು ಕೆಟ್ಟ ಹವಾಮಾನಕ್ಕೆ ಒಂಬತ್ತು ಮಂದಿ ಬಲಿಯಾಗಿದ್ದರು. ಎತ್ತರದ ಪ್ರದೇಶಗಳಿಗೆ ತೆರಳದಂತೆ ಆಡಳಿತ ಎಚ್ಚರಿಕೆ ನೀಡಿದೆ.",
-   "shots": [
-    {
-     "line": "ಕಾಶ್ಮೀರ ಕಣಿವೆಯಲ್ಲಿ ಭಾರೀ",
-     "image": "https://pbs.twimg.com/media/Haj1Q3ObQAACC0a?format=jpg&name=large",
-     "credit": "Ministry of Railways (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಶ್ರೀನಗರ, ಕಟ್ರಾ ಹಾಗೂ",
-     "image": "https://pbs.twimg.com/media/Haj1Q3QbAAA6vzG?format=jpg&name=large",
-     "credit": "Ministry of Railways (ಎಕ್ಸ್)"
-    },
-    {
-     "line": "ಬಾರಾಮುಲ್ಲಾ, ಬಡಗಾಂ ಹಾಗೂ",
-     "image": "https://pbs.twimg.com/media/Haj1Q3SboAAGA-B?format=jpg&name=large",
-     "credit": "Ministry of Railways (ಎಕ್ಸ್)"
-    },
-    {
-     "image": "https://video.twimg.com/amplify_video/2136452705703051264/vid/avc1/720x720/RAGN0m8_3B0_nuM8.mp4?tag=29",
-     "credit": "District Police Kulgam (ಎಕ್ಸ್)",
-     "start": 35,
-     "line": "ಇದೇ ವಾರಾಂತ್ಯ ಕಾಶ್ಮೀರ ಹಾಗೂ"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-jk-ladakh-avalanches-weather-deaths",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತಾರು ಹಾಗೂ",
-     "title": "ಹಿಮದ ನಡುವೆ ರೈಲು",
-     "items": [
-      [
-       "25,000+",
-       "ಪ್ರಯಾಣಿಕರು (2 ದಿನ)",
-       "gold"
-      ],
-      [
-       "3",
-       "ಜೋಡಿ ವಂದೇ ಭಾರತ್",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "video_checked": [
-    "@RailMinIndia (photos only)",
-    "@AshwiniVaishnaw (text post)",
-    "@lg_ladakh 2136710298681921685 (26 Dec 11:56 IST, read with common/xpost.py): text only, no media",
-    "WebSearch 'site:x.com DrassPolice OR Ladakh_Police avalanche Minamarg rescue', 'site:x.com firefurycorps OR ChinarcorpsIA avalanche rescue December 2026', 'site:x.com Gurez avalanche Bandipora police rescue', 'site:x.com CM_JnK OR OfficeOfLGJandK Gurez avalanche grief', 'x.com Ramban boulder Odisha tourists killed Banihal' (27 Dec 12:00 IST): no post with video/photo of these avalanches from @DrassPolice, @Ladakh_Police, @firefurycorps, @ChinarcorpsIA, @bandiporapolice, @dcbandipora, @SdmGurez, @CM_JnK, @OfficeOfLGJandK",
-    "@airnewsalerts 2136788890522624474 and @airnewskargil 2136649951774126502 have Drass videos but are media accounts - not used (no outlet video rule)",
-    "Used: District Police Kulgam (X) snow-rescue video 2136452705703051264 and IMD (X) warning video 2136374592788967424"
-   ]
-  },
-  {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ರಷ್ಯಾ-ಉಕ್ರೇನ್",
-   "place": "ಕೀವ್",
-   "icon": "pin",
-   "headline": "ರಷ್ಯಾ ಘಟಕಕ್ಕೆ ಸ್ವದೇಶಿ ಕ್ಷಿಪಣಿ ದಾಳಿ: ಉಕ್ರೇನ್",
-   "headline_spoken": "ಸ್ವದೇಶಿ ಕ್ಷಿಪಣಿಗಳಿಂದಲೇ ರಷ್ಯಾದ ಶಸ್ತ್ರ ಘಟಕದ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿರುವುದಾಗಿ ಉಕ್ರೇನ್ ಅಧ್ಯಕ್ಷ ಜೆಲೆನ್‌ಸ್ಕಿ ಹೇಳಿದ್ದಾರೆ.",
    "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಬ್ರಿಯಾನ್ಸ್ಕ್ ಘಟಕದ ಮೇಲೆ ದಾಳಿ",
-    "ಸ್ವದೇಶಿ ಕ್ಷಿಪಣಿಗಳ ಬಳಕೆ",
-    "ದುರಸ್ತಿ ಕಾರ್ಯ ಮುಂದುವರಿಕೆ"
-   ],
-   "source": "ZelenskyyUa X 27 Dec 18:23, 18:34",
-   "body": "ರಷ್ಯಾದ ಬ್ರಿಯಾನ್ಸ್ಕ್ ಪ್ರದೇಶದಲ್ಲಿರುವ ಎಲೆಕ್ಟ್ರೋಡೆಟಲ್ ಕಾರ್ಖಾನೆಯ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿರುವುದಾಗಿ ಉಕ್ರೇನ್ ಅಧ್ಯಕ್ಷ ವೊಲೊಡಿಮಿರ್ ಜೆಲೆನ್‌ಸ್ಕಿ ತಿಳಿಸಿದ್ದಾರೆ. ಈ ಘಟಕ ಇಸ್ಕಂದರ್ ಹಾಗೂ ಕಿಂಜಾಲ್ ಕ್ಷಿಪಣಿಗಳ ಬಿಡಿಭಾಗಗಳನ್ನು ತಯಾರಿಸುತ್ತಿತ್ತು ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ. ಮೊದಲ ಬಾರಿಗೆ ಉಕ್ರೇನ್ ತನ್ನದೇ ಕ್ಷಿಪಣಿಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ ರಷ್ಯಾ ನೆಲದ ಗುರಿಯನ್ನು ಹೊಡೆದಿದೆ ಎಂದು ಜೆಲೆನ್‌ಸ್ಕಿ ಹೇಳಿದ್ದು, ನೆಪ್ಚೂನ್ ಸೇರಿ ನಾಲ್ಕು ಬಗೆಯ ಕ್ಷಿಪಣಿಗಳು ಬಳಕೆಯಾಗಿವೆ. ಈ ಹೇಳಿಕೆಗೆ ರಷ್ಯಾ ಇನ್ನೂ ಪ್ರತಿಕ್ರಿಯಿಸಿಲ್ಲ. ಇತ್ತ ರಷ್ಯಾ ದಾಳಿಯಿಂದ ಹಾನಿಯಾದ ವಿದ್ಯುತ್ ಹಾಗೂ ಮೂಲಸೌಕರ್ಯ ದುರಸ್ತಿಗೆ ತಂಡಗಳು ಹಗಲು ರಾತ್ರಿ ದುಡಿಯುತ್ತಿವೆ ಎಂದು ಜೆಲೆನ್‌ಸ್ಕಿ ತಿಳಿಸಿದ್ದಾರೆ. ವರ್ಷಾಂತ್ಯದ ವೇಳೆಗೆ ರಷ್ಯಾ ದೊಡ್ಡ ದಾಳಿಗೆ ಸಜ್ಜಾಗುತ್ತಿದೆ ಎಂದು ಅವರು ಈಗಾಗಲೇ ಎಚ್ಚರಿಸಿದ್ದಾರೆ.",
-   "shots": [
-    {
-     "line": "ರಷ್ಯಾದ ಬ್ರಿಯಾನ್ಸ್ಕ್ ಪ್ರದೇಶದಲ್ಲಿರುವ",
-     "image": "../common/media/2026-12-24/zelensky_truce_address_23dec.mp4",
-     "credit": "Volodymyr Zelenskyy (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "shows": [
-      "Volodymyr Zelenskyy"
-     ]
-    },
-    {
-     "line": "ಮೊದಲ ಬಾರಿಗೆ ಉಕ್ರೇನ್",
-     "image": "https://pbs.twimg.com/media/HajAzK0XYAEhFBT?format=jpg&name=large",
-     "credit": "Volodymyr Zelenskyy (ಎಕ್ಸ್)",
-     "textimg": true
-    },
-    {
-     "line": "ಇತ್ತ ರಷ್ಯಾ ದಾಳಿಯಿಂದ",
-     "image": "https://pbs.twimg.com/media/HajDSqMWEAA5Cz3?format=jpg&name=large",
-     "credit": "Volodymyr Zelenskyy (ಎಕ್ಸ್)",
-     "shows": [
-      "Volodymyr Zelenskyy"
-     ]
-    },
-    {
-     "line": "ವರ್ಷಾಂತ್ಯದ ವೇಳೆಗೆ ರಷ್ಯಾ",
-     "image": "https://pbs.twimg.com/media/HajDTKtXwAAXFid?format=jpg&name=large",
-     "credit": "Volodymyr Zelenskyy (ಎಕ್ಸ್)"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-26-kyiv-hit-after-christmas-truce",
-   "scope": "common",
-   "video_checked": [
-    "@ZelenskyyUa 27 Dec posts (photos only; truce address video file used)",
-    "@DefenceU",
-    "@GeneralStaffUA"
-   ]
-  },
-  {
-   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
-   "tag": "ಸರ್ಬಿಯಾ ಚುನಾವಣೆ",
-   "place": "ಬೆಲ್‌ಗ್ರೇಡ್",
-   "icon": "pin",
-   "headline": "ಸರ್ಬಿಯಾ ಅಧ್ಯಕ್ಷ ಚುನಾವಣೆ: ಸಾಯಿಚಿಚ್ ಜಯ",
-   "headline_spoken": "ಸರ್ಬಿಯಾ ಅಧ್ಯಕ್ಷೀಯ ಚುನಾವಣೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಚಳವಳಿ ಬೆಂಬಲಿತ ಪ್ರಾಧ್ಯಾಪಕ ರಾಡೊಮಿರ್ ಸಾಯಿಚಿಚ್ ಭಾರೀ ಅಂತರದಿಂದ ಗೆಲುವು ಸಾಧಿಸಿದ್ದಾರೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಸಾಯಿಚಿಚ್‌ಗೆ ಶೇ 86.6 ಮತ (ಪ್ರಾಥಮಿಕ)",
-    "ದಾಚಿಚ್ ಶೇ 9, ಕಾರಿಚ್ ಶೇ 4.4",
-    "ಮತದಾನ ಸುಮಾರು ಶೇ 33"
-   ],
-   "source": "yahoo/AP, albeu.com (CRTA 83.7%), poliwave; research file",
-   "body": "ಸರ್ಬಿಯಾದ ಅವಧಿಪೂರ್ವ ಅಧ್ಯಕ್ಷೀಯ ಚುನಾವಣೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಚಳವಳಿ ಬೆಂಬಲಿತ ರಸಾಯನಶಾಸ್ತ್ರ ಪ್ರಾಧ್ಯಾಪಕ ರಾಡೊಮಿರ್ ಸಾಯಿಚಿಚ್ ಗೆಲುವು ಘೋಷಿಸಿಕೊಂಡಿದ್ದಾರೆ. ಪ್ರಾಥಮಿಕ ಫಲಿತಾಂಶದ ಪ್ರಕಾರ ಅವರು ಶೇಕಡಾ ಎಂಬತ್ತಾರಕ್ಕೂ ಹೆಚ್ಚು ಮತ ಪಡೆದಿದ್ದು, ಮರುಮತದಾನದ ಅಗತ್ಯ ಬೀಳುವುದಿಲ್ಲ. ಮಾಜಿ ಗೃಹ ಸಚಿವ ಇವಿತ್ಸಾ ದಾಚಿಚ್ ಸುಮಾರು ಶೇಕಡಾ ಒಂಬತ್ತು ಹಾಗೂ ಉದ್ಯಮಿ ಬೊಗೊಲ್ಯುಬ್ ಕಾರಿಚ್ ಸುಮಾರು ಶೇಕಡಾ ನಾಲ್ಕು ಮತ ಪಡೆದಿದ್ದಾರೆ. ಆದರೆ ಮತದಾನ ಪ್ರಮಾಣ ಕೇವಲ ಶೇಕಡಾ ಮೂವತ್ತಮೂರರಷ್ಟಿತ್ತು. ಅಧಿಕೃತ ಎಣಿಕೆ ಇನ್ನೂ ಮುಂದುವರಿದಿದ್ದು, ಮತದಾನ ಶಾಂತಿಯುತವಾಗಿ ನಡೆದಿದೆ ಎಂದು ಚುನಾವಣಾ ವೀಕ್ಷಕ ಸಂಸ್ಥೆ ತಿಳಿಸಿದೆ. ಎಲ್ಲ ನಾಗರಿಕರ ಅಧ್ಯಕ್ಷನಾಗಿ ಕೆಲಸ ಮಾಡುವುದಾಗಿ ಸಾಯಿಚಿಚ್ ಭರವಸೆ ನೀಡಿದ್ದಾರೆ.",
-   "shots": [
-    {
-     "line": "ಸರ್ಬಿಯಾದ ಅವಧಿಪೂರ್ವ ಅಧ್ಯಕ್ಷೀಯ",
-     "image": "../common/media/2026-12-27/serbia_polling_station_ballot_box.jpg",
-     "credit": "Government of Serbia - srbija.gov.rs (official website)"
-    },
-    {
-     "line": "ಮಾಜಿ ಗೃಹ ಸಚಿವ",
-     "image": "../common/media/2026-12-27/serbia_national_assembly_chamber.jpg",
-     "credit": "National Assembly of Serbia (official website) • ಕಡತ ಚಿತ್ರ"
-    },
-    {
-     "line": "ಅಧಿಕೃತ ಎಣಿಕೆ ಇನ್ನೂ",
-     "image": "../common/media/2026-12-27/serbia_speaker_cupic_parliament.jpg",
-     "credit": "National Assembly of Serbia (official website)",
-     "shows": [
-      "Aleksandar Cupic"
-     ]
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-serbia-presidential-election-vote",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಪ್ರಾಥಮಿಕ ಫಲಿತಾಂಶದ ಪ್ರಕಾರ",
-     "title": "ಪ್ರಾಥಮಿಕ ಫಲಿತಾಂಶ",
-     "items": [
-      [
-       "86.6%",
-       "ಸಾಯಿಚಿಚ್",
-       "gold"
-      ],
-      [
-       "9%",
-       "ದಾಚಿಚ್",
-       "white"
-      ],
-      [
-       "4.4%",
-       "ಕಾರಿಚ್",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "video_checked": "srbija.gov.rs election-day news page (photo only), parlament.gov.rs photo gallery (photos only), site:x.com searches for Serbian election posts by RIK, @ParlamentSrbije, Ivica Dacic and Radomir Saicic: no video of any orientation surfaced."
-  },
-  {
-   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ",
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ಜಲ ಪ್ರಶಸ್ತಿ",
    "place": "ನವದೆಹಲಿ",
-   "icon": "pin",
-   "headline": "ಸೈಬರ್ ವಂಚನೆ: 66 ಲಕ್ಷ ದೂರು, 55 ಸಾವಿರ ಕೋಟಿ ನಷ್ಟ",
-   "headline_spoken": "ಐದು ವರ್ಷಗಳಲ್ಲಿ ಸೈಬರ್ ವಂಚನೆಯಿಂದ ಸುಮಾರು ಐವತ್ತೈದು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ನಷ್ಟವಾಗಿದೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಹೇಳಿದ್ದಾರೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
+   "headline": "ರಾಷ್ಟ್ರೀಯ ಜಲ ಪ್ರಶಸ್ತಿ: ಉತ್ತರ ಪ್ರದೇಶ ಅತ್ಯುತ್ತಮ",
+   "headline_spoken": "ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ಏಳನೇ ರಾಷ್ಟ್ರೀಯ ಜಲ ಪ್ರಶಸ್ತಿಗಳನ್ನು ಪ್ರದಾನ ಮಾಡಿದ್ದು, ಉತ್ತರ ಪ್ರದೇಶ ಅತ್ಯುತ್ತಮ ರಾಜ್ಯ ಪ್ರಶಸ್ತಿ ಪಡೆದಿದೆ.",
    "facts": [
-    "66 ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ದೂರು",
-    "ರೂ. 55,000 ಕೋಟಿ ನಷ್ಟ",
-    "ಮೂರು ಹಂತದ ದೂರು ವ್ಯವಸ್ಥೆ"
+    "69 ವಿಜೇತರಿಗೆ ರಾಷ್ಟ್ರೀಯ ಜಲ ಪ್ರಶಸ್ತಿ",
+    "ಉತ್ತರ ಪ್ರದೇಶ ಅತ್ಯುತ್ತಮ ರಾಜ್ಯ",
+    "ನವದೆಹಲಿ"
    ],
-   "source": "PIB_India X 27 Dec 15:42-21:48 (NCRB data cited by minister)",
-   "body": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಹಾಗೂ ಸೈಬರ್ ವಂಚನೆಗೆ ಸಂಬಂಧಿಸಿ ಕಳೆದ ಐದು ವರ್ಷಗಳಲ್ಲಿ ಅರವತ್ತಾರು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ದೂರುಗಳು ದಾಖಲಾಗಿವೆ. ಜನರು ಸುಮಾರು ಐವತ್ತೈದು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ಕಳೆದುಕೊಂಡಿದ್ದಾರೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ತಿಳಿಸಿದ್ದಾರೆ. ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ತೊಂದರೆಗೊಳಗಾದ ನಾಗರಿಕರಿಗೆ ದೂರು ನೀಡಲು ಪರಿಣಾಮಕಾರಿ ವ್ಯವಸ್ಥೆ ಇರಬೇಕು ಎಂದು ಅವರು ಹೇಳಿದ್ದಾರೆ. ನಾಗರಿಕರ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ ಸಮಾಲೋಚನಾ ಪತ್ರದಲ್ಲಿ ಮೂರು ಹಂತದ ದೂರು ಪರಿಹಾರ ವ್ಯವಸ್ಥೆ ಪ್ರಸ್ತಾಪಿಸಲಾಗಿದೆ. ಡೀಪ್‌ಫೇಕ್, ಮಹಿಳೆಯರ ಮೇಲಿನ ಆನ್‌ಲೈನ್ ಕಿರುಕುಳ ಹಾಗೂ ಮಕ್ಕಳ ಸುರಕ್ಷತೆಗೆ ಹೆಚ್ಚಿನ ರಕ್ಷಣೆ ಹಾಗೂ ವೇದಿಕೆಗಳ ಹೊಣೆಗಾರಿಕೆ ಇದರ ಮುಖ್ಯ ಅಂಶಗಳು. ಸಾರ್ವಜನಿಕರು ಮೈಗವ್ ಜಾಲತಾಣದಲ್ಲಿ ತಮ್ಮ ಸಲಹೆಗಳನ್ನು ಸಲ್ಲಿಸಬಹುದು.",
+   "body": "ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು ನವದೆಹಲಿಯಲ್ಲಿ ನಡೆದ ಸಮಾರಂಭದಲ್ಲಿ ಏಳನೇ ರಾಷ್ಟ್ರೀಯ ಜಲ ಪ್ರಶಸ್ತಿಗಳನ್ನು ಪ್ರದಾನ ಮಾಡಿದ್ದಾರೆ. ಒಟ್ಟು ಅರವತ್ತೊಂಬತ್ತು ವಿಜೇತರನ್ನು ಗೌರವಿಸಲಾಗಿದ್ದು, ಜಲ ಸಂಪನ್ಮೂಲ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಉತ್ತರ ಪ್ರದೇಶ ಅತ್ಯುತ್ತಮ ರಾಜ್ಯ ಎನಿಸಿಕೊಂಡಿದೆ. ಜಲ ಜೀವನ್ ಮಿಷನ್ ನಳ ನೀರು ಯೋಜನೆಗೆ ತಮಿಳುನಾಡು, ಸಮುದಾಯ ಜಲ ಸಂರಕ್ಷಣೆಗೆ ಆಂಧ್ರಪ್ರದೇಶ ಪ್ರಶಸ್ತಿ ಪಡೆದಿವೆ. ಸರ್ಕಾರಗಳು ಹಣಕಾಸು ಬಜೆಟ್ ಸಿದ್ಧಪಡಿಸುವಂತೆಯೇ ದೇಶದಲ್ಲಿ ನೀರಿನ ಬಜೆಟ್ ಸಂಸ್ಕೃತಿ ಬೆಳೆಯಬೇಕು ಎಂದು ರಾಷ್ಟ್ರಪತಿ ಹೇಳಿದರು. ಚಿಕ್ಕ ವಯಸ್ಸಿನಿಂದಲೇ ನೀರು ಉಳಿಸುವುದನ್ನು ಕಲಿಯಲು ಶಾಲೆಗಳಲ್ಲಿ ಜಲ ಪಾಠಗಳು ಇರಬೇಕು ಎಂದು ಅವರು ಕರೆ ನೀಡಿದರು. ಸ್ಥಳೀಯ ಜಲ ಯೋಜನೆಗಳಿಗೆ ಉಪಗ್ರಹ, ಡಿಜಿಟಲ್ ಜಲ ಲೆಕ್ಕ ಹಾಗೂ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯನ್ನು ಬಳಸಬೇಕು ಎಂದೂ ಅವರು ಸಲಹೆ ನೀಡಿದರು.",
    "shots": [
     {
-     "line": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಹಾಗೂ",
-     "image": "https://video.twimg.com/amplify_video/2137134254471643136/vid/avc1/1080x1920/HQ68DgEGJe4ENMyq.mp4?tag=29",
-     "credit": "PIB India (ಎಕ್ಸ್)",
+     "line": "ರಾಷ್ಟ್ರಪತಿ ದ್ರೌಪದಿ ಮುರ್ಮು",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR228122026_20261228160936_feba85.JPG",
+     "credit": "President's Secretariat (PIB)",
      "shows": [
-      "Ashwini Vaishnaw"
-     ],
-     "start": 0
+      "Droupadi Murmu"
+     ]
     },
     {
-     "line": "ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ತೊಂದರೆಗೊಳಗಾದ ನಾಗರಿಕರಿಗೆ",
-     "image": "https://video.twimg.com/amplify_video/2137132347464253440/vid/avc1/1080x1920/QVMKcgVbZCC_5Loc.mp4?tag=29",
-     "credit": "PIB India (ಎಕ್ಸ್)",
+     "line": "ಒಟ್ಟು ಅರವತ್ತೊಂಬತ್ತು ವಿಜೇತರನ್ನು",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR428122026_20261228161009_ce9b9f.JPG",
+     "credit": "President's Secretariat (PIB)"
+    },
+    {
+     "line": "ಜಲ ಜೀವನ್ ಮಿಷನ್",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR528122026_20261228161026_032512.JPG",
+     "credit": "President's Secretariat (PIB)"
+    },
+    {
+     "line": "ಸರ್ಕಾರಗಳು ಹಣಕಾಸು ಬಜೆಟ್",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR128122026_20261228160920_be5db6.JPG",
+     "credit": "President's Secretariat (PIB)",
      "shows": [
-      "Ashwini Vaishnaw"
-     ],
-     "start": 10
+      "Droupadi Murmu"
+     ]
     },
     {
-     "line": "ನಾಗರಿಕರ ಆನ್‌ಲೈನ್ ಸುರಕ್ಷತೆ ಕುರಿತ",
-     "image": "https://pbs.twimg.com/media/HajnmMxaYAErkiH?format=jpg&name=large",
-     "credit": "PIB India (ಎಕ್ಸ್)",
-     "textimg": true
-    },
-    {
-     "line": "ಡೀಪ್‌ಫೇಕ್, ಮಹಿಳೆಯರ ಮೇಲಿನ",
-     "image": "https://video.twimg.com/amplify_video/2137160744437534721/vid/avc1/1080x1920/l1u1FkIe1GyLXO4Y.mp4?tag=29",
-     "credit": "PIB India (ಎಕ್ಸ್)",
-     "start": 0
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-26-online-safety-ai-rules-public-views",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಹಾಗೂ",
-     "title": "ಐದು ವರ್ಷಗಳಲ್ಲಿ",
-     "items": [
-      [
-       "66 ಲಕ್ಷ",
-       "ದೂರುಗಳು",
-       "gold"
-      ],
-      [
-       "ರೂ. 55,000 ಕೋಟಿ",
-       "ನಷ್ಟ",
-       "red"
-      ]
+     "line": "ಚಿಕ್ಕ ವಯಸ್ಸಿನಿಂದಲೇ ನೀರು",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR328122026_20261228160949_c021a7.JPG",
+     "credit": "President's Secretariat (PIB)",
+     "shows": [
+      "Droupadi Murmu"
      ]
     }
-   ],
-   "video_checked": [
-    "@PIB_India videos (used)",
-    "@AshwiniVaishnaw",
-    "@MIB_India"
    ]
   },
   {
+   "topic_id": "2026-12-28-tirumala-vip-darshan-cancelled-rush",
+   "scope": "common",
+   "video_checked": [
+    "@TTDevasthanams 1877334986879021435 (Vaikunta Ekadasi, SVBC, portrait 60 s) read with common/xpost.py: official video, frames checked (temple at night from 12 s), used as file video",
+    "WebSearch allowed_domains x.com 'TTDevasthanams Vaikunta Dwara Darshanam December 2026', 'TTDevasthanams devotees queue lines Tirumala rush compartments', 'TTDevasthanams Vaikunta Dwara darshan devotees queue photos Tirumala 2026' (28 Dec 03:35 IST): no 2026 rush video from @TTDevasthanams indexed; posters 1993547480391458924, 1990729436044402810, 1889676140735840756, 2114947691444842609 used as file pictures"
+   ],
+   "sources_checked": "Indian Express https://indianexpress.com/article/india/tirumala-rush-ttd-cancels-vip-darshans-december-27-28-29-halts-queues-ten-lakh-laddus-buffer-stock-11022972/ (27 Dec 18:16 IST: TTD Addl EO C Venkaiah Chowdary: unprecedented rush, 5.05 lakh Vaikunta Dwara darshan in first six days, VIP slots cancelled for first time ever; ~2 lakh arrived in 28-30 hours on 25-26 Dec; police stopped private four-wheelers; 48+ hour wait; Sunday ~78,000 darshan till 5 pm, wait down to 15-18 hours; 10 lakh extra laddus) ; Deccan Herald https://www.deccanherald.com/india/andhra-pradesh/heavy-rush-at-tirumala-pushes-darshan-waiting-time-to-48-hours-ttd-urges-devotees-to-delay-temple-visits-4267559 (48-hour wait, TTD urges devotees to delay visits) ; Asianet https://www.asianetnews.com/india-news/tirumala-tirupati-temple-vaikuntha-dwara-darshan-rush-vip-break-darshan-cancelled-articleshow-l4ayiet",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ತಿರುಮಲ",
+   "place": "ತಿರುಪತಿ",
+   "headline": "ತಿರುಮಲದಲ್ಲಿ ಭಕ್ತಸಾಗರ: ವಿಐಪಿ ದರ್ಶನ ರದ್ದು",
+   "headline_spoken": "ತಿರುಮಲದಲ್ಲಿ ದಾಖಲೆಯ ಭಕ್ತರ ದಟ್ಟಣೆಯಿಂದಾಗಿ ಇದೇ ಮೊದಲ ಬಾರಿಗೆ ವಿಐಪಿ ದರ್ಶನವನ್ನು ರದ್ದುಪಡಿಸಲಾಗಿದೆ.",
+   "facts": [
+    "ಮೊದಲ ಬಾರಿಗೆ ವಿಐಪಿ ದರ್ಶನ ರದ್ದು",
+    "ಆರು ದಿನದಲ್ಲಿ ಐದು ಲಕ್ಷ ಭಕ್ತರು",
+    "ತಿರುಪತಿ"
+   ],
+   "body": "ತಿರುಮಲ ವೆಂಕಟೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ ಅಭೂತಪೂರ್ವ ಭಕ್ತರ ದಟ್ಟಣೆಯ ಕಾರಣ ತಿರುಮಲ ತಿರುಪತಿ ದೇವಸ್ಥಾನಂ ಇದೇ ಮೊದಲ ಬಾರಿಗೆ ವಿಐಪಿ ದರ್ಶನ ರದ್ದುಪಡಿಸಿದೆ. ವೈಕುಂಠ ಏಕಾದಶಿ ಅವಧಿಯ ಮೊದಲ ಆರು ದಿನಗಳಲ್ಲಿ ಐದು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಭಕ್ತರು ವೈಕುಂಠ ದ್ವಾರ ದರ್ಶನ ಪಡೆದಿದ್ದಾರೆ. ವಾರಾಂತ್ಯದ ರಜೆಯಲ್ಲಿ ಸುಮಾರು ಮೂವತ್ತು ಗಂಟೆಗಳಲ್ಲಿ ಎರಡು ಲಕ್ಷದಷ್ಟು ಯಾತ್ರಿಗಳು ತಿರುಪತಿಗೆ ಬಂದಿದ್ದು, ಕರ್ನಾಟಕದ ಭಕ್ತರೂ ಭಾರೀ ಸಂಖ್ಯೆಯಲ್ಲಿದ್ದಾರೆ. ಬೆಟ್ಟಕ್ಕೆ ಖಾಸಗಿ ವಾಹನಗಳನ್ನು ಪೊಲೀಸರು ತಡೆದಿದ್ದು, ನಲವತ್ತೆಂಟು ಗಂಟೆ ದಾಟಿದ್ದ ಕಾಯುವ ಸಮಯ ನಿನ್ನೆ ಹದಿನೈದರಿಂದ ಹದಿನೆಂಟು ಗಂಟೆಗೆ ಇಳಿದಿದೆ. ಭಕ್ತರಿಗಾಗಿ ಹತ್ತು ಲಕ್ಷ ಹೆಚ್ಚುವರಿ ಲಡ್ಡುಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ಇಡಲಾಗಿದೆ ಎಂದು ದೇವಸ್ಥಾನ ಮಂಡಳಿ ತಿಳಿಸಿದೆ.",
+   "shots": [
+    {
+     "line": "ತಿರುಮಲ ವೆಂಕಟೇಶ್ವರ ದೇವಾಲಯದಲ್ಲಿ",
+     "image": "https://video.twimg.com/ext_tw_video/1877334905526562818/pu/vid/avc1/640x1136/_okziOiLniwliNr0.mp4?tag=12",
+     "credit": "Tirumala Tirupati Devasthanams (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12
+    },
+    {
+     "line": "ವೈಕುಂಠ ಏಕಾದಶಿ ಅವಧಿಯ",
+     "image": "https://pbs.twimg.com/media/G6qA3O7aoAAisIZ?format=jpg&name=large",
+     "credit": "Tirumala Tirupati Devasthanams (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ವಾರಾಂತ್ಯದ ರಜೆಯಲ್ಲಿ ಸುಮಾರು",
+     "image": "https://pbs.twimg.com/media/G6B93kXaUAAsaSn?format=jpg&name=large",
+     "credit": "Tirumala Tirupati Devasthanams (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಬೆಟ್ಟಕ್ಕೆ ಖಾಸಗಿ ವಾಹನಗಳನ್ನು",
+     "image": "https://pbs.twimg.com/media/Gjl6Z_EaIAAMT7s?format=jpg&name=large",
+     "credit": "Tirumala Tirupati Devasthanams (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಭಕ್ತರಿಗಾಗಿ ಹತ್ತು ಲಕ್ಷ",
+     "image": "https://pbs.twimg.com/media/HVnNtgzboAAsZyU?format=jpg&name=large",
+     "credit": "Tirumala Tirupati Devasthanams (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-lok-sabha-tribal-rights-debate",
+   "scope": "common",
+   "video_checked": [
+    "WebSearch allowed_domains x.com 'sansad_tv Lok Sabha winter session 2026 tribal', 'sansad_tv WinterSession2026 Lok Sabha', 'sansad_tv Jual Oram Lok Sabha reply' (28 Dec 03:30 IST): only older Sansad TV adjournment cards and live-stream links, no clip of this debate yet (it starts at 11 am)",
+    "@TribalAffairsIn posts 2034291228918092137 (Bharat Tribes Fest, Jual Oram inaugurates, 4 photos) and 2074783232986681764 (TRI workshop) read with common/xpost.py: photos only, used as file pictures",
+    "@sansad_tv 2079080164588445914: Lok Sabha adjournment card photo, used on the disruption line; @RijijuOffice 2000438596474663054: YouTube live link only",
+    "16:30 IST re-check: site:x.com searches for @sansad_tv and @LokSabhaSectt clips of the 28 Dec tribal debate returned only older posts; Sansad TV adjournment card and Tribal Affairs file pictures kept"
+   ],
+   "sources_checked": "The Hindu https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece (27 Dec 19:58 IST: Lok Sabha discussion on tribal rights on 28 Dec, only business listed, Rule 193 short-duration, initiated by Faggan Singh Kulaste and Gaurav Gogoi, Tribal Affairs Minister to reply, BJP three-line whip by chief whip Sanjay Jaiswal, govt agreed after opposition disrupted first two days of Winter Session, follows Chhattisgarh Assembly storming) ; Hindustan Times https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html and https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html (whip also to Rajya Sabha MPs; debate in both Houses) ; Indian Express https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/ ; 16:30 update: ETV Bharat Parliament live blog 28 Dec (adjournment till noon, slogans over Udaybhan Karwariya reservation remark, Priyanka Gandhi remarks to reporters) ; Archynewsy 28 Dec (Kulaste opened, Gaurav Gogoi for opposition, Rule 193, RS on 29 Dec) ; MENAFN/ANI 28 Dec (Priyanka quotes, Rijiju at Makar Dwar)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ಸಂಸತ್",
+   "place": "ನವದೆಹಲಿ",
+   "headline": "ಲೋಕಸಭೆಯಲ್ಲಿ ಬುಡಕಟ್ಟು ಹಕ್ಕುಗಳ ಚರ್ಚೆ",
+   "headline_spoken": "ಪ್ರತಿಪಕ್ಷಗಳ ಗದ್ದಲದ ನಡುವೆ ಲೋಕಸಭೆಯಲ್ಲಿ ಬುಡಕಟ್ಟು ಸಮುದಾಯಗಳ ಹಕ್ಕುಗಳ ಕುರಿತು ದಿನವಿಡೀ ಚರ್ಚೆ ನಡೆದಿದೆ.",
+   "facts": [
+    "ಬುಡಕಟ್ಟು ಹಕ್ಕುಗಳ ಕುರಿತು ದಿನವಿಡೀ ಚರ್ಚೆ",
+    "ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಡಿಸೆಂಬರ್ 29ಕ್ಕೆ ಚರ್ಚೆ",
+    "ನವದೆಹಲಿ"
+   ],
+   "body": "ಲೋಕಸಭೆಯಲ್ಲಿ ಇಂದು ಬುಡಕಟ್ಟು ಸಮುದಾಯಗಳ ಹಕ್ಕುಗಳ ಕುರಿತು ದಿನವಿಡೀ ಚರ್ಚೆ ನಡೆಯಿತು. ಮೀಸಲಾತಿ ಕುರಿತು ಆಡಳಿತ ಪಕ್ಷದ ಮಾಜಿ ಶಾಸಕರೊಬ್ಬರ ಹೇಳಿಕೆ ವಿರುದ್ಧ ಪ್ರತಿಪಕ್ಷಗಳು ಘೋಷಣೆ ಕೂಗಿದ್ದರಿಂದ ಕಲಾಪ ಸ್ವಲ್ಪ ಹೊತ್ತು ಮುಂದೂಡಲ್ಪಟ್ಟಿತ್ತು. ಬಿಜೆಪಿಯ ಫಗ್ಗನ್ ಸಿಂಗ್ ಕುಲಸ್ತೆ ಚರ್ಚೆ ಆರಂಭಿಸಿದರೆ, ಪ್ರತಿಪಕ್ಷದ ಪರವಾಗಿ ಕಾಂಗ್ರೆಸ್ ಉಪನಾಯಕ ಗೌರವ್ ಗೊಗೊಯ್ ಮೊದಲು ಮಾತನಾಡಿದರು. ಬುಡಕಟ್ಟು ಜನರ ಭೂಮಿಯನ್ನು ಕಿತ್ತುಕೊಂಡು ದೊಡ್ಡ ಉದ್ಯಮಿಗಳಿಗೆ ನೀಡಲಾಗುತ್ತಿದೆ ಎಂದು ಪ್ರತಿಪಕ್ಷ ನಾಯಕರು ಆರೋಪಿಸಿದರು. ಕಾಂಗ್ರೆಸ್ ಆರು ದಶಕಗಳ ಕಾಲ ಬುಡಕಟ್ಟು ಸಮುದಾಯಗಳನ್ನು ವಂಚಿತರನ್ನಾಗಿ ಇಟ್ಟಿತ್ತು ಎಂದು ಆಡಳಿತ ಪಕ್ಷ ತಿರುಗೇಟು ನೀಡಿತು. ಇದೇ ವಿಷಯವನ್ನು ರಾಜ್ಯಸಭೆ ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೊಂಬತ್ತರಂದು ಕೈಗೆತ್ತಿಕೊಳ್ಳಲಿದೆ.",
+   "shots": [
+    {
+     "line": "ಲೋಕಸಭೆಯಲ್ಲಿ ಇಂದು ಬುಡಕಟ್ಟು",
+     "image": "https://pbs.twimg.com/media/HDtAT2baMAAewE-?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಮೀಸಲಾತಿ ಕುರಿತು ಆಡಳಿತ",
+     "image": "https://pbs.twimg.com/media/HNpgOPVbEAAI9g_?format=jpg&name=large",
+     "credit": "SansadTV (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಬಿಜೆಪಿಯ ಫಗ್ಗನ್ ಸಿಂಗ್",
+     "image": "https://pbs.twimg.com/media/HDtAaStbIAA3q1n?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಬುಡಕಟ್ಟು ಜನರ ಭೂಮಿಯನ್ನು",
+     "image": "https://pbs.twimg.com/media/HMscVb5acAAi5O5?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಕಾಂಗ್ರೆಸ್ ಆರು ದಶಕಗಳ",
+     "image": "https://pbs.twimg.com/media/HDtAcBtaYAAs16P?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇದೇ ವಿಷಯವನ್ನು ರಾಜ್ಯಸಭೆ",
+     "image": "https://pbs.twimg.com/media/HDtAXDLaUAE3gbI?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-rafale-114-talks-dassault-team",
+   "scope": "common",
+   "video_checked": [
+    "@IAF_MCC 1303942259478376448 (Rafale induction, 86 s) and 1806213315372388663 (Rafales back from Red Flag, 13 s) read with common/xpost.py: official videos, frames checked (Rafale taxiing ~56-60 s; Rafale on apron 2-9 s), used as file video",
+    "@IAF_MCC 1413686736434077699 (Rafale line-up) and 1990345576781615298 (Exercise Garuda 25 with French Rafales): photos, file pictures",
+    "WebSearch allowed_domains x.com 'IAF_MCC Rafale video' (28 Dec 03:40 IST): no new Defence Ministry post on the talks"
+   ],
+   "sources_checked": "The Hindu https://www.thehindu.com/news/national/french-team-to-return-in-january-for-another-round-of-rafale-negotiations/article71861832.ece (27 Dec 18:23 IST: senior Defence Ministry official: Dassault team visited in December, expected back second week of January; 114 Rafale for IAF; G2G deal ~Rs 3.25 lakh crore; could take a couple of months; then to CCS; announced only after clearance) ; Business Today https://www.businesstoday.in/india/story/indias-rs3-25-lakh-crore-rafale-deal-114-jets-80-local-contribution-indian-weapons-and-more-575474-2026-12-24 (24 Dec: Rs 3.25 lakh crore deal for 114 jets, high local content) ; Swarajya https://swarajyamag.com/news-brief/astra-rudram-and-114-rafales-indias-rs-325-lakh-crore-fighter-deal-enters-final-lap-report",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ರಕ್ಷಣೆ",
+   "place": "ನವದೆಹಲಿ",
+   "headline": "114 ರಫೇಲ್ ಒಪ್ಪಂದ: ಮತ್ತೆ ಮಾತುಕತೆ",
+   "headline_spoken": "ನೂರ ಹದಿನಾಲ್ಕು ರಫೇಲ್ ಯುದ್ಧ ವಿಮಾನಗಳ ಒಪ್ಪಂದದ ಮುಂದಿನ ಸುತ್ತಿನ ಮಾತುಕತೆಗೆ ಫ್ರಾನ್ಸ್‌ನ ಡಸಾಲ್ಟ್ ತಂಡ ಮುಂದಿನ ತಿಂಗಳು ಭಾರತಕ್ಕೆ ಬರಲಿದೆ.",
+   "facts": [
+    "114 ರಫೇಲ್ ವಿಮಾನಗಳ ಒಪ್ಪಂದ",
+    "ಅಂದಾಜು ರೂ. 3.25 ಲಕ್ಷ ಕೋಟಿ",
+    "ನವದೆಹಲಿ"
+   ],
+   "body": "ಭಾರತೀಯ ವಾಯುಪಡೆಗೆ ನೂರ ಹದಿನಾಲ್ಕು ರಫೇಲ್ ಯುದ್ಧ ವಿಮಾನಗಳ ಒಪ್ಪಂದದ ಮಾತುಕತೆಗೆ ಫ್ರಾನ್ಸ್‌ನ ಡಸಾಲ್ಟ್ ಏವಿಯೇಷನ್ ತಂಡ ಮುಂದಿನ ತಿಂಗಳು ಮತ್ತೆ ಭಾರತಕ್ಕೆ ಬರಲಿದೆ. ಕಂಪನಿಯ ತಂಡ ಈ ತಿಂಗಳ ಆರಂಭದಲ್ಲಿ ಭೇಟಿ ನೀಡಿತ್ತು, ಬಾಕಿ ಉಳಿದ ವಿಷಯಗಳನ್ನು ಮುಂದಿನ ಸುತ್ತಿನಲ್ಲಿ ಚರ್ಚಿಸಲಾಗುವುದು ಎಂದು ರಕ್ಷಣಾ ಸಚಿವಾಲಯದ ಹಿರಿಯ ಅಧಿಕಾರಿ ತಿಳಿಸಿದ್ದಾರೆ. ಸರ್ಕಾರದಿಂದ ಸರ್ಕಾರಕ್ಕೆ ನಡೆಯುವ ಈ ಒಪ್ಪಂದದ ಮೌಲ್ಯ ಸುಮಾರು ಮೂರು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ಎಂದು ಅಂದಾಜಿಸಲಾಗಿದೆ. ಮಾತುಕತೆಯನ್ನು ಬೇಗ ಮುಗಿಸಲು ಎರಡೂ ಕಡೆ ಉತ್ಸುಕವಾಗಿದ್ದರೂ ಪ್ರಕ್ರಿಯೆಗೆ ಒಂದೆರಡು ತಿಂಗಳು ಬೇಕಾಗಬಹುದು. ಬಳಿಕ ಪ್ರಸ್ತಾವ ಭದ್ರತಾ ವಿಷಯಗಳ ಸಂಪುಟ ಸಮಿತಿಯ ಮುಂದೆ ಹೋಗಲಿದ್ದು, ಅದರ ಅನುಮೋದನೆಯ ನಂತರವೇ ಒಪ್ಪಂದ ಪ್ರಕಟವಾಗಲಿದೆ.",
+   "shots": [
+    {
+     "line": "ಭಾರತೀಯ ವಾಯುಪಡೆಗೆ ನೂರ",
+     "image": "https://video.twimg.com/ext_tw_video/1303942140771184643/pu/vid/640x352/XXZzNhFHd_aTM8UX.mp4?tag=10",
+     "credit": "Indian Air Force (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 58
+    },
+    {
+     "line": "ಕಂಪನಿಯ ತಂಡ ಈ",
+     "image": "https://video.twimg.com/ext_tw_video/1806213251879051264/pu/vid/avc1/848x480/sqjq-3TK9DImtkh9.mp4?tag=12",
+     "credit": "Indian Air Force (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2
+    },
+    {
+     "line": "ಸರ್ಕಾರದಿಂದ ಸರ್ಕಾರಕ್ಕೆ ನಡೆಯುವ",
+     "image": "https://pbs.twimg.com/media/E55smBXVUAMkycB?format=jpg&name=large",
+     "credit": "Indian Air Force (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಮಾತುಕತೆಯನ್ನು ಬೇಗ ಮುಗಿಸಲು",
+     "image": "https://pbs.twimg.com/media/G58VGO_aQAA502w?format=jpg&name=large",
+     "credit": "Indian Air Force (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಬಳಿಕ ಪ್ರಸ್ತಾವ ಭದ್ರತಾ",
+     "image": "https://pbs.twimg.com/media/G58VpABaEAE-2ot?format=jpg&name=large",
+     "credit": "Indian Air Force (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-russian-strikes-kill-13-ukraine",
+   "scope": "common",
+   "video_checked": [
+    "@ZelenskyyUa posts 2136805350246371579 (26 Dec coordination call, photo) and 2135828517015241108 (video address, used as file video) read with common/xpost.py",
+    "site:x.com searches for @ZelenskyyUa, @SESU_UA / DSNS and Kremenchuk / Mykolaiv posts on the 27 Dec strikes: no new official post surfaced in search; aftermath shots are @andrii_sybiha's 26 Dec DSNS photos, labelled file"
+   ],
+   "sources_checked": "Al Jazeera https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine (13 dead: Donetsk 4 (Gov Filashkin), Kharkiv 4 (Gov Syniehubov), Mykolaiv pregnant woman + tram (Mayor Senkevych), Kremenchuk 1 dead 26 hurt (Gov Diakivnych), Kyiv/Zaporizhzhia/Ivano-Frankivsk 1 each; Zelensky: 1,750+ drones, ~1,000 guided bombs in week; Red Cross warehouse Odesa region) ; Arab News/AP https://www.arabnews.com/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-incursions-3017960 (12 dead, 20:19 update) ; TVP World https://tvpworld.com/97245077/zelenskyy-russian-strikes-kill-four-in-ukraine-after-ceasfire-ends",
+   "event_time_ist": "27 Dec daytime",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸುದ್ದಿ",
+   "tag": "ಉಕ್ರೇನ್",
+   "place": "ಉಕ್ರೇನ್",
+   "headline": "ಕದನ ವಿರಾಮದ ಬಳಿಕ ರಷ್ಯಾ ದಾಳಿ: 13 ಸಾವು",
+   "headline_spoken": "ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಮುಗಿದ ಬೆನ್ನಲ್ಲೇ ಉಕ್ರೇನ್‌ನ ವಿವಿಧೆಡೆ ರಷ್ಯಾ ನಡೆಸಿದ ದಾಳಿಯಲ್ಲಿ ಕನಿಷ್ಠ ಹದಿಮೂರು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ.",
+   "facts": [
+    "ಕನಿಷ್ಠ 13 ಮಂದಿ ಸಾವು",
+    "ವಾರದಲ್ಲಿ 1,700ಕ್ಕೂ ಹೆಚ್ಚು ಡ್ರೋನ್",
+    "ಉಕ್ರೇನ್"
+   ],
+   "body": "ಎರಡು ದಿನಗಳ ಕ್ರಿಸ್‌ಮಸ್ ಕದನ ವಿರಾಮ ಮುಗಿದ ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ರಷ್ಯಾ ನಡೆಸಿದ ದಾಳಿಗಳಲ್ಲಿ ಉಕ್ರೇನ್‌ನಾದ್ಯಂತ ಕನಿಷ್ಠ ಹದಿಮೂರು ಮಂದಿ ಮೃತಪಟ್ಟಿದ್ದಾರೆ. ಡೊನೆಟ್ಸ್ಕ್ ಹಾಗೂ ಖಾರ್ಕಿವ್‌ನಲ್ಲಿ ತಲಾ ನಾಲ್ವರು ಮೃತಪಟ್ಟರೆ, ಕ್ರೆಮೆನ್‌ಚುಕ್ ಮೇಲಿನ ದಾಳಿಯಲ್ಲಿ ಒಬ್ಬರು ಸಾವನ್ನಪ್ಪಿ ಇಪ್ಪತ್ತಾರು ಮಂದಿ ಗಾಯಗೊಂಡಿದ್ದಾರೆ. ಮೈಕೊಲೈವ್‌ನಲ್ಲಿ ಗರ್ಭಿಣಿಯೊಬ್ಬರು ಮೃತಪಟ್ಟಿದ್ದು ಪ್ರಯಾಣಿಕರ ಟ್ರಾಮ್ ಹಾನಿಗೊಂಡಿದೆ ಎಂದು ಮೇಯರ್ ತಿಳಿಸಿದ್ದಾರೆ. ಕಳೆದ ಒಂದು ವಾರದಲ್ಲಿ ರಷ್ಯಾ ಒಂದು ಸಾವಿರದ ಏಳು ನೂರಕ್ಕೂ ಹೆಚ್ಚು ದಾಳಿ ಡ್ರೋನ್‌ಗಳು ಹಾಗೂ ಸುಮಾರು ಒಂದು ಸಾವಿರ ಗೈಡೆಡ್ ಬಾಂಬ್‌ಗಳನ್ನು ಹಾರಿಸಿದೆ ಎಂದು ಅಧ್ಯಕ್ಷ ವೊಲೊಡಿಮಿರ್ ಝೆಲೆನ್ಸ್ಕಿ ಹೇಳಿದ್ದಾರೆ. ಒಡೆಸಾ ಪ್ರದೇಶದಲ್ಲಿ ರೆಡ್ ಕ್ರಾಸ್ ಗೋದಾಮಿಗೂ ಡ್ರೋನ್ ಅಪ್ಪಳಿಸಿದೆ, ದುರಸ್ತಿ ತಂಡಗಳು ಹಗಲು ರಾತ್ರಿ ಕೆಲಸ ಮಾಡುತ್ತಿವೆ ಎಂದು ಅವರು ತಿಳಿಸಿದ್ದಾರೆ.",
+   "shots": [
+    {
+     "line": "ಎರಡು ದಿನಗಳ ಕ್ರಿಸ್‌ಮಸ್",
+     "image": "https://pbs.twimg.com/media/HadXVplXwAA7oCf?format=jpg&name=large",
+     "credit": "Andrii Sybiha (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಡೊನೆಟ್ಸ್ಕ್ ಹಾಗೂ ಖಾರ್ಕಿವ್‌ನಲ್ಲಿ",
+     "image": "https://pbs.twimg.com/media/HadXVpjXcAAD9iP?format=jpg&name=large",
+     "credit": "Andrii Sybiha (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಮೈಕೊಲೈವ್‌ನಲ್ಲಿ ಗರ್ಭಿಣಿಯೊಬ್ಬರು ಮೃತಪಟ್ಟಿದ್ದು",
+     "image": "https://pbs.twimg.com/media/HadXVpnW8AE91sQ?format=jpg&name=large",
+     "credit": "Andrii Sybiha (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಕಳೆದ ಒಂದು ವಾರದಲ್ಲಿ",
+     "image": "https://video.twimg.com/amplify_video/2135828058753925120/vid/avc1/1920x1080/GiYbuaf_QdPdPdxk.mp4?tag=29",
+     "credit": "Volodymyr Zelensky (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 20,
+     "shows": [
+      "Volodymyr Zelensky"
+     ]
+    },
+    {
+     "line": "ಒಡೆಸಾ ಪ್ರದೇಶದಲ್ಲಿ ರೆಡ್",
+     "image": "https://pbs.twimg.com/media/Hady_FKW0AAZTq9?format=jpg&name=large",
+     "credit": "Volodymyr Zelensky (ಎಕ್ಸ್)",
+     "shows": [
+      "Volodymyr Zelensky"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-22-us-congress-ai-chip-export-controls-china",
+   "scope": "common",
+   "video_checked": [
+    "site:x.com searches 28 Dec 07:40 IST for @WhiteHouse / Rapid Response 47 posts on the Export Controls Modernization Act: no clip of the announcement (his statement was a text post); used White House file clips (Gesq4 Miami remarks, farm-bill event) and NVIDIA newsroom stills; @RepHuizenga and @SenSchumer posts on the bill checked: text only, no media"
+   ],
+   "sources_checked": "PBS/AP https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him ; NBC News https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142 ; ABC News https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507 ; SiliconANGLE 24 Dec (said he would sign) ; Sidley summary (Blackwell ban, location verification) ; research file common/research/2026-12-22-us-congress-ai-chip-export-controls-china.md",
+   "event_time_ist": "28 Dec early morning IST (27 Dec US time)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
+   "tag": "ಚಿಪ್ ನಿರ್ಬಂಧ",
+   "place": "ವಾಷಿಂಗ್ಟನ್",
+   "headline": "ಚೀನಾಗೆ ಚಿಪ್ ನಿರ್ಬಂಧ: ಜನವರಿ 1ರಿಂದ ಕಾನೂನು",
+   "headline_spoken": "ಚೀನಾಗೆ ಸುಧಾರಿತ ಚಿಪ್ ಮಾರಾಟ ನಿರ್ಬಂಧಿಸುವ ಮಸೂದೆಗೆ ಟ್ರಂಪ್ ಸಹಿ ಹಾಕದಿದ್ದರೂ ಅದು ಹೊಸ ವರ್ಷದಿಂದ ಕಾನೂನಾಗಲಿದೆ.",
+   "facts": [
+    "ಎನ್‌ವಿಡಿಯಾ ಬ್ಲ್ಯಾಕ್‌ವೆಲ್ ಚಿಪ್ ಮಾರಾಟಕ್ಕೆ ತಡೆ",
+    "ಜನವರಿ 1ರಿಂದ ಜಾರಿ",
+    "ವಾಷಿಂಗ್ಟನ್"
+   ],
+   "body": "ಚೀನಾಗೆ ಅಮೆರಿಕದ ಸುಧಾರಿತ ಕಂಪ್ಯೂಟರ್ ಚಿಪ್ ಮಾರಾಟ ನಿರ್ಬಂಧಿಸುವ ಹೊಸ ಕಾನೂನಿಗೆ ತಾವು ಸಹಿ ಹಾಕುವುದಿಲ್ಲ, ಆದರೆ ತಡೆಯುವುದೂ ಇಲ್ಲ ಎಂದು ಅಧ್ಯಕ್ಷ ಟ್ರಂಪ್ ಹೇಳಿದ್ದಾರೆ. ಕೆಲವೇ ದಿನಗಳ ಹಿಂದೆ ಸಹಿ ಹಾಕುವುದಾಗಿ ಹೇಳಿದ್ದ ಈ ಮಸೂದೆಯನ್ನು ಕಾಂಗ್ರೆಸ್ ಒಂದೂ ವಿರೋಧ ಮತವಿಲ್ಲದೆ ಅಂಗೀಕರಿಸಿತ್ತು. ಹೊಸ ವರ್ಷದ ಆರಂಭದಿಂದ ಜಾರಿಗೆ ಬರುವ ಈ ಕಾನೂನು ಎನ್‌ವಿಡಿಯಾದ ಅತ್ಯಾಧುನಿಕ ಬ್ಲ್ಯಾಕ್‌ವೆಲ್ ಚಿಪ್‌ಗಳನ್ನು ಚೀನಾಗೆ ಮಾರುವುದನ್ನು ನಿಷೇಧಿಸುತ್ತದೆ. ರಫ್ತಾದ ಚಿಪ್‌ಗಳು ಕೊನೆಗೆ ಎಲ್ಲಿ ತಲುಪುತ್ತವೆ ಎಂಬುದನ್ನೂ ಪರಿಶೀಲಿಸುವುದು ಕಡ್ಡಾಯವಾಗಲಿದೆ. ಈ ಕ್ರಮ ಬೀಜಿಂಗ್ ಜೊತೆಗಿನ ಸಂಬಂಧಕ್ಕೆ ಧಕ್ಕೆ ತಂದಿದೆ ಎಂದು ಟ್ರಂಪ್ ದೂರಿದ್ದು, ಪ್ರತೀಕಾರ ಕ್ರಮದ ಎಚ್ಚರಿಕೆಯನ್ನು ಚೀನಾ ನೀಡಿದೆ.",
+   "shots": [
+    {
+     "line": "ಚೀನಾಗೆ ಅಮೆರಿಕದ ಸುಧಾರಿತ",
+     "image": "../common/media/2026-12-25/whitehouse_trump_podium_24dec.jpg",
+     "credit": "The White House (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Trump"
+     ]
+    },
+    {
+     "line": "ಕೆಲವೇ ದಿನಗಳ ಹಿಂದೆ",
+     "image": "https://video.twimg.com/amplify_video/2132970942598991872/vid/avc1/1280x720/Gesq4ZEt_EUSz95Z.mp4",
+     "credit": "Rapid Response 47 - The White House (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "shows": [
+      "Trump"
+     ]
+    },
+    {
+     "line": "ಹೊಸ ವರ್ಷದ ಆರಂಭದಿಂದ",
+     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/data-center/technologies/blackwell-architecture/nvidia-blackwell-architecture-og.jpg",
+     "credit": "NVIDIA (ಅಧಿಕೃತ ಜಾಲತಾಣ) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ರಫ್ತಾದ ಚಿಪ್‌ಗಳು ಕೊನೆಗೆ",
+     "image": "https://iprsoftwaremedia.com/219/files/20242/202403180530/65f7d1913d633238713719f6_NVIDIA-GB200-NVL72/NVIDIA-GB200-NVL72_2d8a95f6-4371-4a15-8353-bbce62fcf1d1-prv.jpg?v=2d8a95f6-4371-4a15-8353-bbce62fcf1d1",
+     "credit": "NVIDIA Newsroom • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಈ ಕ್ರಮ ಬೀಜಿಂಗ್",
+     "image": "../common/media/2026-12-25/whitehouse_farm_bill_signing_24dec.mp4",
+     "credit": "The White House (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "shows": [
+      "Trump"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-axis-bank-cyber-incident-eight-banks",
+   "scope": "common",
+   "video_checked": "site:x.com searches for @AxisBank cybersecurity incident and @RBI bank cyber incidents (28 Dec): Axis disclosure was an exchange filing, no video; used @Cyberdost (I4C, Home Ministry) awareness videos already registered for VNN Special 8 (bank cyber attacks)",
+   "sources_checked": "Business Today 28 Dec 15:28 (8 banks 14-27 Dec: Kotak, Bank of Maharashtra Rs 92.54 cr, Punjab & Sind, Indian Bank 1.2 cr users 3-day outage, Bank of India, CSB, Axis 27 Dec filing, Saraswat; no evidence of coordinated attack; 1930 helpline) ; Newsgram 28 Dec (Axis latest, 8 banks in 14 days) ; ETV Bharat 28 Dec (Axis detects incident, no impact on operations) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%) ; topic 2026-12-28-bank-cyber-attacks-special research | URLs: https://businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28 ; https://newsgram.com/finance/2026/12/28/axis-bank-cyberattack-incident-india ; https://www.etvbharat.com/en/bharat/axis-bank-detects-cybersecurity-incident-claims-no-impact-on-operations-enn26122802644 ; https://www.marketscreener.com/news/indian-shares-edge-lower-as-banks-slip-on-cybersecurity-incidents-ce7959dbdc8ef226",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "8",
+   "stat_label": "ಬ್ಯಾಂಕ್‌ಗಳು",
+   "data_story": true,
+   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
+   "tag": "ಸೈಬರ್ ಭದ್ರತೆ",
+   "place": "ಮುಂಬೈ",
+   "headline": "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಸೈಬರ್ ಘಟನೆ: ಎರಡು ವಾರದಲ್ಲಿ 8ನೇ ಬ್ಯಾಂಕ್",
+   "headline_spoken": "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ಸೈಬರ್ ಭದ್ರತಾ ಘಟನೆಯನ್ನು ವರದಿ ಮಾಡಿದ್ದು, ಎರಡು ವಾರಗಳಲ್ಲಿ ಇಂತಹ ಸಮಸ್ಯೆ ಎದುರಿಸಿದ ಎಂಟನೇ ಬ್ಯಾಂಕ್ ಇದಾಗಿದೆ.",
+   "facts": [
+    "ಎರಡು ವಾರದಲ್ಲಿ 8 ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಸೈಬರ್ ಘಟನೆ",
+    "ವಂಚನೆ ದೂರು: ಸಹಾಯವಾಣಿ 1930",
+    "ಮುಂಬೈ"
+   ],
+   "body": "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ತನ್ನಲ್ಲಿ ಸೈಬರ್ ಭದ್ರತಾ ಘಟನೆ ಪತ್ತೆಯಾಗಿದ್ದು ಸರಿಪಡಿಸುವ ಕ್ರಮ ಆರಂಭಿಸಿರುವುದಾಗಿ ಷೇರುಪೇಟೆಗೆ ತಿಳಿಸಿದೆ. ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಬ್ಯಾಂಕಿನ ಕಾರ್ಯಾಚರಣೆ ಅಥವಾ ವಹಿವಾಟಿನ ಮೇಲೆ ಯಾವುದೇ ಪರಿಣಾಮ ಕಂಡುಬಂದಿಲ್ಲ ಎಂದು ಬ್ಯಾಂಕ್ ಹೇಳಿದೆ. ಕೋಟಕ್ ಮಹೀಂದ್ರಾ, ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ, ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್, ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಸೇರಿ ಎರಡು ವಾರಗಳಲ್ಲಿ ಸೈಬರ್ ಸಮಸ್ಯೆ ವರದಿ ಮಾಡಿದ ಎಂಟನೇ ಬ್ಯಾಂಕ್ ಆಕ್ಸಿಸ್ ಆಗಿದೆ. ಮುಂಬೈನ ಸಾರಸ್ವತ್ ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ ಕೂಡ ಮುನ್ನೆಚ್ಚರಿಕೆಯಾಗಿ ಮೊಬೈಲ್ ಹಾಗೂ ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಅನ್ನು ಸ್ವಲ್ಪ ಕಾಲ ಸ್ಥಗಿತಗೊಳಿಸಿತ್ತು. ಈ ಘಟನೆಗಳ ನಡುವೆ ಸಂಬಂಧ ಇರುವ ಬಗ್ಗೆ ಇದುವರೆಗೆ ಯಾವುದೇ ಪುರಾವೆ ಸಿಕ್ಕಿಲ್ಲ. ಗ್ರಾಹಕರು ಒಟಿಪಿ ಅಥವಾ ಯುಪಿಐ ಪಿನ್ ಯಾರಿಗೂ ಹಂಚಿಕೊಳ್ಳಬಾರದು, ವಂಚನೆಯಾದರೆ ಸಹಾಯವಾಣಿ ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ಕರೆ ಮಾಡಬೇಕು.",
+   "shots": [
+    {
+     "line": "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ತನ್ನಲ್ಲಿ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ"
+    },
+    {
+     "line": "ಪ್ರಾಥಮಿಕ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಬ್ಯಾಂಕಿನ",
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true
+    },
+    {
+     "line": "ಕೋಟಕ್ ಮಹೀಂದ್ರಾ, ಬ್ಯಾಂಕ್",
+     "image": "https://pbs.twimg.com/media/HGmgKmkbgAAMMmp?format=jpg&name=large",
+     "credit": "Ministry of Finance (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • Meeting with banks"
+    },
+    {
+     "line": "ಮುಂಬೈನ ಸಾರಸ್ವತ್ ಸಹಕಾರಿ",
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • Governor Sanjay Malhotra"
+    },
+    {
+     "line": "ಈ ಘಟನೆಗಳ ನಡುವೆ",
+     "image": "https://pbs.twimg.com/media/HLBikiJboAA9Y6m?format=jpg&name=large",
+     "credit": "Amit Shah (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • 1930 helpline review"
+    },
+    {
+     "line": "ಗ್ರಾಹಕರು ಒಟಿಪಿ ಅಥವಾ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sp.mp4",
+     "credit": "CyberDost I4C (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ"
+    }
+   ],
+   "strips": [
+    {
+     "line": "ಕೋಟಕ್ ಮಹೀಂದ್ರಾ, ಬ್ಯಾಂಕ್",
+     "title": "ಬ್ಯಾಂಕ್ ಸೈಬರ್ ಘಟನೆಗಳು",
+     "items": [
+      [
+       "8",
+       "ಬ್ಯಾಂಕ್‌ಗಳು",
+       "red"
+      ],
+      [
+       "2",
+       "ವಾರಗಳಲ್ಲಿ",
+       "gold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-rajasthan-police-ai-voice-fake-boss-scam",
+   "scope": "common",
+   "video_checked": [
+    "WebSearch allowed_domains x.com 'PoliceRajasthan AI voice impersonating senior officials advisory cyber' and 'PoliceRajasthan साइबर ठगी 1930 सावधान' (28 Dec 03:40 IST): @PoliceRajasthan advisory posters 2091714761226703196, 2093526552424104302, 2108384895714341019 read with common/xpost.py: photos only, no video; used as file pictures"
+   ],
+   "sources_checked": "Hindustan Times https://www.hindustantimes.com/india-news/rajasthan-police-warns-against-cybercriminals-impersonating-senior-officials-colleagues-using-ai-generated-voices-101798389149848.html (27 Dec 22:09 IST: ADGP Cyber Crime V.K. Singh: fraudsters gather officials' names, photos, contacts from websites/social media, impersonate seniors or colleagues seeking urgent money for medical or other emergencies, may use AI-generated voices; verify via official numbers, avoid suspicious payment links) ; Lokmat Times https://www.lokmattimes.com/national/rajasthan-police-warn-of-boss-impersonation-fraud-targeting-employees/ (Rajasthan Police warn of 'boss' impersonation fraud) ; @PoliceRajasthan 2091714761226703196 ('Say No Boss' advisory, helpline 1930)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ತಂತ್ರಜ್ಞಾನ ಸುದ್ದಿ",
+   "tag": "ಎಐ ವಂಚನೆ",
+   "place": "ಜೈಪುರ",
+   "headline": "ಎಐ ಧ್ವನಿಯಲ್ಲಿ ನಕಲಿ ಬಾಸ್ ಕರೆ: ಎಚ್ಚರಿಕೆ",
+   "headline_spoken": "ಹಿರಿಯ ಅಧಿಕಾರಿಗಳಂತೆ ನಟಿಸಿ ಎಐ ಧ್ವನಿ ಬಳಸಿ ಹಣ ಕೇಳುವ ಸೈಬರ್ ವಂಚಕರ ಬಗ್ಗೆ ರಾಜಸ್ಥಾನ ಪೊಲೀಸರು ಎಚ್ಚರಿಕೆ ನೀಡಿದ್ದಾರೆ.",
+   "facts": [
+    "ಹಿರಿಯ ಅಧಿಕಾರಿಯಂತೆ ನಟಿಸಿ ಹಣಕ್ಕೆ ಬೇಡಿಕೆ",
+    "ವಂಚನೆ ದೂರು: ಸಹಾಯವಾಣಿ 1930",
+    "ಜೈಪುರ"
+   ],
+   "body": "ಹಿರಿಯ ಅಧಿಕಾರಿಗಳು ಅಥವಾ ಸಹೋದ್ಯೋಗಿಗಳಂತೆ ನಟಿಸಿ ತುರ್ತಾಗಿ ಹಣ ವರ್ಗಾಯಿಸುವಂತೆ ಕೇಳುವ ಸೈಬರ್ ವಂಚಕರ ಬಗ್ಗೆ ರಾಜಸ್ಥಾನ ಪೊಲೀಸರು ನೌಕರರಿಗೆ ಎಚ್ಚರಿಕೆ ನೀಡಿದ್ದಾರೆ. ವಂಚಕರು ವೆಬ್‌ಸೈಟ್ ಹಾಗೂ ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಿಂದ ಅಧಿಕಾರಿಗಳ ಹೆಸರು, ಫೋಟೋ, ಫೋನ್ ಸಂಖ್ಯೆ ಸಂಗ್ರಹಿಸಿ ನಂಬಿಕೆ ಗಳಿಸುತ್ತಾರೆ ಎಂದು ಸೈಬರ್ ಅಪರಾಧ ವಿಭಾಗದ ಎಡಿಜಿಪಿ ವಿ ಕೆ ಸಿಂಗ್ ಹೇಳಿದ್ದಾರೆ. ವೈದ್ಯಕೀಯ ತುರ್ತು ಎಂದು ಹೇಳಿಕೊಂಡು, ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ಸೃಷ್ಟಿಸಿದ ಧ್ವನಿಯನ್ನೂ ಬಳಸುತ್ತಾರೆ ಎಂದು ಅವರು ತಿಳಿಸಿದ್ದಾರೆ. ಪ್ರತಿ ಹಣದ ಬೇಡಿಕೆಯನ್ನು ಗೊತ್ತಿರುವ ಅಧಿಕೃತ ಸಂಖ್ಯೆಗೆ ಕರೆ ಮಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಬೇಕು, ಅಪರಿಚಿತ ಪಾವತಿ ಲಿಂಕ್‌ಗಳನ್ನು ಒತ್ತಬಾರದು ಎಂದು ಪೊಲೀಸರು ಸಲಹೆ ನೀಡಿದ್ದಾರೆ. ಇಂತಹ ವಂಚನೆಗೆ ಒಳಗಾದವರು ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ದೂರು ನೀಡಬಹುದು.",
+   "shots": [
+    {
+     "line": "ಹಿರಿಯ ಅಧಿಕಾರಿಗಳು ಅಥವಾ",
+     "image": "https://pbs.twimg.com/media/HQdDe_Yb0AAYaNn?format=jpg&name=large",
+     "credit": "Rajasthan Police (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ವಂಚಕರು ವೆಬ್‌ಸೈಟ್ ಹಾಗೂ",
+     "image": "https://pbs.twimg.com/media/HUJ84lQawAE3ovo?format=jpg&name=large",
+     "credit": "Rajasthan Police (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ವೈದ್ಯಕೀಯ ತುರ್ತು ಎಂದು",
+     "image": "https://pbs.twimg.com/media/HQ0rkftaMAMhxRp?format=jpg&name=large",
+     "credit": "Rajasthan Police (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಪ್ರತಿ ಹಣದ ಬೇಡಿಕೆಯನ್ನು",
+     "image": "https://pbs.twimg.com/media/HQ0rkgBb0AAEF3C?format=jpg&name=large",
+     "credit": "Rajasthan Police (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಇಂತಹ ವಂಚನೆಗೆ ಒಳಗಾದವರು",
+     "image": "https://pbs.twimg.com/media/HQ0rkgRboAAXvK6?format=jpg&name=large",
+     "credit": "Rajasthan Police (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-nifty-first-yearly-loss-since-2015-iip-due",
+   "scope": "common",
+   "video_checked": [
+    "site:x.com NSEIndia search run 28 Dec ~03:45 IST: no new Monday post yet; used @NSEIndia market-floor video from its listing-ceremony post (x.com status with amplify_video 2135977267637657600) as file footage",
+    "@NSEIndia #DailyMarketUpdate cards for the 24 Dec close (Nifty 25,280.40) and 22 Dec, and @BSEIndia building photos, taken as file pictures; site:x.com BSEIndia searched"
+   ],
+   "sources_checked": "Business Today Nifty negative year https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25 (Nifty -3.31% in 2026, 7 straight weekly losses, crude ~$90, analysts Ankur Punj/Ajit Mishra) ; National Herald https://www.nationalheraldindia.com/business/crude-oil-geopolitical-tensions-drag-nifty-towards-first-annual-loss-since-2015 ; HDFC Sky https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday (24 Dec close: Sensex -786.12 at 82,179.20, Nifty -245.60 at 25,280.40; rupee 92.93; Brent $90.49; flat open expected Monday) ; Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP due 28 Dec). NOTE: GIFT Nifty Monday-morning level not yet available at 03:50 IST - update at 07:00. ; 16:30 update: IndustryWired closing bell 28 Dec (Sensex -241.23 at 81,937.97) ; Punjab Kesari 28 Dec (Sensex -267, Nifty -105 to 25,182 intraday, PSU bank index -1.42%) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%, Nifty -3.6% for 2026, first annual loss in 11 years)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "241",
+   "stat_label": "ಅಂಕ ಇಳಿಕೆ",
+   "data_story": true,
    "section": "ವಾಣಿಜ್ಯ ಸುದ್ದಿ",
    "tag": "ಷೇರುಪೇಟೆ",
    "place": "ಮುಂಬೈ",
-   "icon": "pin",
-   "headline": "ವರ್ಷದ ಕೊನೆಯ ವಾರದ ವಹಿವಾಟು ಇಂದಿನಿಂದ",
-   "headline_spoken": "ಸತತ ಎರಡು ವಾರಗಳ ಇಳಿಕೆಯ ಬಳಿಕ ಷೇರುಪೇಟೆ ಇಂದು ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಕೊನೆಯ ವಾರದ ವಹಿವಾಟು ಆರಂಭಿಸಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
+   "headline": "ಸೆನ್ಸೆಕ್ಸ್ 241 ಅಂಕ ಇಳಿಕೆ; ಕೈಗಾರಿಕಾ ಬೆಳವಣಿಗೆ 2.8%",
+   "headline_spoken": "ಬ್ಯಾಂಕ್‌ಗಳ ಸೈಬರ್ ಆತಂಕದಿಂದ ಸೆನ್ಸೆಕ್ಸ್ ಇನ್ನೂರ ನಲವತ್ತೊಂದು ಅಂಕ ಇಳಿಕೆ ಕಂಡಿದ್ದು, ನವೆಂಬರ್‌ನ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ ಬೆಳವಣಿಗೆ ಶೇಕಡ ಎರಡು ದಶಮಾಂಶ ಎಂಟಕ್ಕೆ ಕುಸಿದಿದೆ.",
    "facts": [
-    "ಸೆನ್ಸೆಕ್ಸ್ 82,179 (1,475 ಅಂಕ ಇಳಿಕೆ)",
-    "ನಿಫ್ಟಿ 25,280 (448 ಅಂಕ ಇಳಿಕೆ)",
-    "ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರ ಮಾರಾಟ"
-   ],
-   "source": "EN research file markets week ahead",
-   "body": "ದೇಶದ ಷೇರುಪೇಟೆಗಳು ಇಂದಿನಿಂದ ಈ ವರ್ಷದ ಕೊನೆಯ ವಾರದ ವಹಿವಾಟು ಆರಂಭಿಸಿವೆ. ಕ್ರಿಸ್ಮಸ್ ರಜೆಯಿಂದ ಕಡಿಮೆಯಾದ ಕಳೆದ ವಾರ ಸೆನ್ಸೆಕ್ಸ್ ಒಂದು ಸಾವಿರದ ನಾನೂರ ಎಪ್ಪತ್ತೈದು ಅಂಕ ಇಳಿಕೆಯಾಗಿ ಎಂಬತ್ತೆರಡು ಸಾವಿರದ ನೂರಾ ಎಪ್ಪತ್ತೊಂಬತ್ತಕ್ಕೆ ತಲುಪಿತ್ತು. ನಿಫ್ಟಿ ನಾನೂರ ನಲವತ್ತೆಂಟು ಅಂಕ ಇಳಿಕೆಯಾಗಿ ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಇನ್ನೂರ ಎಂಬತ್ತರಲ್ಲಿ ಮುಕ್ತಾಯಗೊಂಡಿತ್ತು. ಅಮೆರಿಕದ ಹಣದುಬ್ಬರ, ಬಡ್ಡಿದರ ಏರಿಕೆಯ ಆತಂಕ ಹಾಗೂ ಕಚ್ಚಾ ತೈಲ ಬೆಲೆ ಏರಿಕೆ ಮಾರುಕಟ್ಟೆಯ ಮೇಲೆ ಒತ್ತಡ ಹೇರಿವೆ. ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರು ಷೇರು ಮಾರಾಟ ಮಾಡಿದರೆ, ದೇಶೀಯ ಸಂಸ್ಥೆಗಳು ಖರೀದಿಸಿ ಕುಸಿತಕ್ಕೆ ತಡೆಯೊಡ್ಡಿವೆ. ಐಟಿ ಹಾಗೂ ಗ್ರಾಹಕ ಉತ್ಪನ್ನ ಕಂಪನಿಗಳ ಷೇರುಗಳತ್ತ ಹೂಡಿಕೆದಾರರ ಗಮನ ನೆಟ್ಟಿದೆ.",
-   "shots": [
-    {
-     "line": "ದೇಶದ ಷೇರುಪೇಟೆಗಳು ಇಂದಿನಿಂದ",
-     "image": "https://video.twimg.com/amplify_video/2135977267637657600/vid/avc1/1920x1080/1kee-QL1qevJ4-Da.mp4?tag=29",
-     "credit": "NSE India (ಎಕ್ಸ್)",
-     "start": 0
-    },
-    {
-     "line": "ನಿಫ್ಟಿ ನಾನೂರ ನಲವತ್ತೆಂಟು",
-     "image": "https://pbs.twimg.com/media/HaTesJeboAAmM58?format=jpg&name=large",
-     "credit": "NSE India (ಎಕ್ಸ್)",
-     "textimg": true
-    },
-    {
-     "line": "ವಿದೇಶಿ ಹೂಡಿಕೆದಾರರು ಷೇರು",
-     "image": "https://pbs.twimg.com/media/HaTes1obMAArZMr?format=jpg&name=large",
-     "credit": "NSE India (ಎಕ್ಸ್)",
-     "textimg": true
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-markets-week-ahead-final-week-2026",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಕ್ರಿಸ್ಮಸ್ ರಜೆಯಿಂದ ಕಡಿಮೆಯಾದ",
-     "title": "ಕಳೆದ ವಾರ",
-     "items": [
-      [
-       "82,179",
-       "ಸೆನ್ಸೆಕ್ಸ್ (-1,475)",
-       "red"
-      ],
-      [
-       "25,280",
-       "ನಿಫ್ಟಿ (-448)",
-       "red"
-      ]
-     ]
-    }
-   ],
-   "video_checked": "NSE India X timeline (syndication) 23-26 Dec: used Carlsberg India listing ceremony video at NSE (24 Dec 11:25 IST). Checked @BSEIndia timeline: no recent posts returned."
-  },
-  {
-   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ಕ್ರಿಕೆಟ್",
-   "place": "ಪುಣೆ",
-   "icon": "pin",
-   "headline": "ಪುಣೆ ಟಿ20: 17 ರನ್ ಜಯ, ಸರಣಿ 3-0 ಕ್ಲೀನ್ ಸ್ವೀಪ್",
-   "headline_spoken": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಶ್ರೀಲಂಕಾವನ್ನು ಹದಿನೇಳು ರನ್‌ಗಳಿಂದ ಸೋಲಿಸಿದ ಭಾರತ, ಸರಣಿಯನ್ನು ಮೂರು-ಸೊನ್ನೆಯಿಂದ ಗೆದ್ದುಕೊಂಡಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಭಾರತ 259/6, ಶ್ರೀಲಂಕಾ 242 ಆಲೌಟ್ (19.4 ಓವರ್)",
-    "ಸೂರ್ಯವಂಶಿ 66 (25 ಎಸೆತ), ತಿಲಕ್ 54, ಅಯ್ಯರ್ 51",
-    "ವರ್ಷದ 29ನೇ ಟಿ20 ಜಯ – ದಾಖಲೆ"
-   ],
-   "source": "Result 27 Dec ~22:35 IST: thehawk.in (IND 259/6, SL 242 all out 19.4 ov, India win by 17, 3-0; Shanaka 76) ; english.bombaysamachar.com (same scores, 29th T20 win record, Brar dismissed Kusal Mendis) ; English desk research (ANI, myKhel, India TV) ; clips: BCCI bcci.tv cut in common/media/2026-12-27",
-   "body": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಹಾಗೂ ಕೊನೆಯ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಶ್ರೀಲಂಕಾವನ್ನು ಹದಿನೇಳು ರನ್‌ಗಳಿಂದ ಮಣಿಸಿದ ಭಾರತ, ಸರಣಿಯನ್ನು ಮೂರು-ಸೊನ್ನೆ ಅಂತರದಿಂದ ಕ್ಲೀನ್ ಸ್ವೀಪ್ ಮಾಡಿದೆ. ಯುವ ಆರಂಭಿಕ ಆಟಗಾರ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಇಪ್ಪತ್ತೈದು ಎಸೆತಗಳಲ್ಲಿ ಅರವತ್ತಾರು ರನ್ ಸಿಡಿಸಿ ಭರ್ಜರಿ ಆರಂಭ ನೀಡಿದರು. ತಿಲಕ್ ವರ್ಮಾ ಹಾಗೂ ನಾಯಕ ಶ್ರೇಯಸ್ ಅಯ್ಯರ್ ಅರ್ಧಶತಕ ಬಾರಿಸಿ, ಭಾರತ ಇಪ್ಪತ್ತು ಓವರ್‌ಗಳಲ್ಲಿ ಆರು ವಿಕೆಟ್‌ಗೆ ಇನ್ನೂರ ಐವತ್ತೊಂಬತ್ತು ರನ್ ಪೇರಿಸಲು ನೆರವಾದರು. ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಆರಂಭದಲ್ಲೇ ಪಾಥುಮ್ ನಿಸ್ಸಂಕ ಅವರನ್ನು ಬೌಲ್ಡ್ ಮಾಡಿದರೆ, ಪದಾರ್ಪಣೆ ಪಂದ್ಯ ಆಡಿದ ಗುರ್ನೂರ್ ಬ್ರಾರ್ ನಾಯಕ ಕುಸಾಲ್ ಮೆಂಡಿಸ್ ವಿಕೆಟ್ ಪಡೆದರು. ದಸುನ್ ಶನಕ ಎಪ್ಪತ್ತಾರು ರನ್ ಗಳಿಸಿ ಹೋರಾಟ ನಡೆಸಿದರೂ, ಶ್ರೀಲಂಕಾ ಕೊನೆಯ ಓವರ್‌ನಲ್ಲಿ ಇನ್ನೂರ ನಲವತ್ತೆರಡು ರನ್‌ಗೆ ಆಲೌಟ್ ಆಯಿತು. ಇದು ಈ ವರ್ಷ ಭಾರತದ ಇಪ್ಪತ್ತೊಂಬತ್ತನೇ ಟಿ ಟ್ವೆಂಟಿ ಜಯವಾಗಿದ್ದು, ಒಂದೇ ವರ್ಷದಲ್ಲಿ ಇಷ್ಟು ಜಯ ಗಳಿಸಿದ ದಾಖಲೆ ಬರೆದಿದೆ.",
-   "shots": [
-    {
-     "image": "../common/media/2026-12-27/bcci_pune_t20i_iyer_fifty_4.mp4",
-     "credit": "BCCI (ಬಿಸಿಸಿಐ.ಟಿವಿ)",
-     "start": 0,
-     "shows": [
-      "Shreyas Iyer"
-     ],
-     "line": "ಪುಣೆಯಲ್ಲಿ ನಡೆದ ಮೂರನೇ ಹಾಗೂ"
-    },
-    {
-     "image": "../common/media/2026-12-27/bcci_pune_t20i_sooryavanshi_batting_1.mp4",
-     "credit": "BCCI (ಬಿಸಿಸಿಐ.ಟಿವಿ)",
-     "start": 0,
-     "shows": [
-      "Vaibhav Sooryavanshi"
-     ],
-     "line": "ಯುವ ಆರಂಭಿಕ ಆಟಗಾರ"
-    },
-    {
-     "image": "../common/media/2026-12-27/bcci_pune_t20i_tilak_fifty_3.mp4",
-     "credit": "BCCI (ಬಿಸಿಸಿಐ.ಟಿವಿ)",
-     "start": 0,
-     "shows": [
-      "Tilak Varma"
-     ],
-     "line": "ತಿಲಕ್ ವರ್ಮಾ ಹಾಗೂ"
-    },
-    {
-     "image": "../common/media/2026-12-27/bcci_pune_t20i_siraj_bowls_nissanka_5.mp4",
-     "credit": "BCCI (ಬಿಸಿಸಿಐ.ಟಿವಿ)",
-     "start": 0,
-     "shows": [
-      "Mohammed Siraj"
-     ],
-     "line": "ಮೊಹಮ್ಮದ್ ಸಿರಾಜ್ ಆರಂಭದಲ್ಲೇ"
-    },
-    {
-     "image": "../common/media/2026-12-27/bcci_pune_t20i_gurnoor_brar_debut_wicket_6.mp4",
-     "credit": "BCCI (ಬಿಸಿಸಿಐ.ಟಿವಿ)",
-     "start": 0,
-     "shows": [
-      "Gurnoor Brar"
-     ],
-     "line": "ದಸುನ್ ಶನಕ ಎಪ್ಪತ್ತಾರು"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-india-sri-lanka-3rd-t20i-pune-preview",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ದಸುನ್ ಶನಕ ಎಪ್ಪತ್ತಾರು",
-     "title": "ಫಲಿತಾಂಶ",
-     "items": [
-      [
-       "259/6",
-       "ಭಾರತ",
-       "gold"
-      ],
-      [
-       "242",
-       "ಶ್ರೀಲಂಕಾ ಆಲೌಟ್",
-       "white"
-      ],
-      [
-       "17",
-       "ರನ್ ಜಯ, ಸರಣಿ 3-0",
-       "red"
-      ]
-     ]
-    }
-   ],
-   "video_checked": [
-    "BCCI official match clips from bcci.tv/videos (3rd T20I highlights, Siraj bowls Nissanka, Brar wicket maiden), cut once into common/media/2026-12-27 by the 21:38 sourcing run – reused, not re-downloaded"
-   ]
-  },
-  {
-   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ಮಹಿಳಾ ಕ್ರಿಕೆಟ್",
-   "place": "ಬೆನೋನಿ, ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
-   "icon": "pin",
-   "headline": "ಮೊದಲ ಟಿ20: ಭಾರತಕ್ಕೆ 5 ವಿಕೆಟ್ ಜಯ",
-   "headline_spoken": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ವಿರುದ್ಧದ ಮೊದಲ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡ ಐದು ವಿಕೆಟ್‌ಗಳಿಂದ ಗೆದ್ದು ಸರಣಿಯಲ್ಲಿ ಮುನ್ನಡೆ ಪಡೆದಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಭಾರತಕ್ಕೆ 5 ವಿಕೆಟ್ ಜಯ",
-    "ಶಫಾಲಿ ಔಟಾಗದೆ 61",
-    "ಬೆನೋನಿ"
-   ],
-   "source": "outlookindia.com match report 26 Dec; cricketworld.com 'Ghosh and Verma secure win'",
-   "body": "ಬೆನೋನಿಯಲ್ಲಿ ನಡೆದ ಮೊದಲ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತ ಮಹಿಳಾ ತಂಡ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾವನ್ನು ಐದು ವಿಕೆಟ್‌ಗಳಿಂದ ಮಣಿಸಿ ಮೂರು ಪಂದ್ಯಗಳ ಸರಣಿಯಲ್ಲಿ ಒಂದು ಸೊನ್ನೆ ಮುನ್ನಡೆ ಪಡೆದಿದೆ. ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ ಒಂಬತ್ತು ವಿಕೆಟ್‌ಗೆ ನೂರ ಐವತ್ತೇಳು ರನ್ ಗಳಿಸಿತು, ತಾಜ್ಮಿನ್ ಬ್ರಿಟ್ಸ್ ಐವತ್ತೊಂದು ರನ್ ಹೊಡೆದರು. ರೇಣುಕಾ ಸಿಂಗ್ ಇಪ್ಪತ್ತಮೂರು ರನ್‌ಗೆ ಎರಡು ವಿಕೆಟ್ ಪಡೆದು ಭಾರತದ ಯಶಸ್ವಿ ಬೌಲರ್ ಎನಿಸಿದರು. ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಭಾರತಕ್ಕೆ ಶಫಾಲಿ ವರ್ಮಾ ನಲವತ್ತೈದು ಎಸೆತಗಳಲ್ಲಿ ಔಟಾಗದೆ ಅರವತ್ತೊಂದು ರನ್ ಗಳಿಸಿ ಆಧಾರವಾದರು. ತಮ್ಮ ನೂರನೇ ಟಿ ಟ್ವೆಂಟಿ ಪಂದ್ಯ ಆಡಿದ ರಿಚಾ ಘೋಷ್ ಸಿಕ್ಸರ್ ಬಾರಿಸಿ ಇನ್ನೂ ಹದಿನೈದು ಎಸೆತ ಬಾಕಿ ಇರುವಾಗಲೇ ಗೆಲುವು ತಂದುಕೊಟ್ಟರು. ಸರಣಿಯ ಎರಡನೇ ಪಂದ್ಯ ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೊಂಬತ್ತರಂದು ಪಾಚೆಫ್‌ಸ್ಟ್ರೂಮ್‌ನಲ್ಲಿ ನಡೆಯಲಿದೆ.",
-   "shots": [
-    {
-     "image": "../common/media/2026-12-22/bcciwomen_bloemfontein_matchday_22dec.mp4",
-     "credit": "BCCI Women (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 12,
-     "line": "ಬೆನೋನಿಯಲ್ಲಿ ನಡೆದ ಮೊದಲ ಟಿ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaTxYqrWcAAMDrb?format=jpg&name=large",
-     "credit": "Proteas Women (ಎಕ್ಸ್)",
-     "line": "ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ದಕ್ಷಿಣ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaTYUkSbYAA3VZH?format=jpg&name=large",
-     "credit": "BCCI Women (ಎಕ್ಸ್)",
-     "line": "ರೇಣುಕಾ ಸಿಂಗ್ ಇಪ್ಪತ್ತಮೂರು ರನ್‌ಗೆ"
-    },
-    {
-     "image": "../common/media/2026-12-11/bcci_harmanpreet_richa_gqeberha.jpg",
-     "shows": [
-      "Richa Ghosh"
-     ],
-     "credit": "BCCI Women (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ತಮ್ಮ ನೂರನೇ ಟಿ ಟ್ವೆಂಟಿ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaTYN2XagAA22_8?format=jpg&name=large",
-     "credit": "BCCI Women (ಎಕ್ಸ್)",
-     "line": "ಸರಣಿಯ ಎರಡನೇ ಪಂದ್ಯ ಡಿಸೆಂಬರ್"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-india-women-win-1st-t20i-benoni",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ದಕ್ಷಿಣ",
-     "title": "ದಕ್ಷಿಣ ಆಫ್ರಿಕಾ",
-     "items": [
-      [
-       "157/9",
-       "20 ಓವರ್",
-       "white"
-      ],
-      [
-       "51",
-       "ಬ್ರಿಟ್ಸ್",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "ಗುರಿ ಬೆನ್ನಟ್ಟಿದ ಭಾರತಕ್ಕೆ ಶಫಾಲಿ",
-     "title": "ಭಾರತದ ಚೇಸ್",
-     "items": [
-      [
-       "61*",
-       "ಶಫಾಲಿ (45 ಎಸೆತ)",
-       "gold"
-      ],
-      [
-       "1-0",
-       "ಸರಣಿ ಮುನ್ನಡೆ",
-       "white"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
-   "tag": "ವಿಶ್ವ ರ‍್ಯಾಪಿಡ್ ಚೆಸ್",
-   "place": "ಇಸ್ತಾಂಬುಲ್",
-   "icon": "pin",
-   "headline": "ರ‍್ಯಾಪಿಡ್ ಚೆಸ್: ಅರ್ಜುನ್, ಪ್ರಜ್ಞಾ ಅಗ್ರಸ್ಥಾನ",
-   "headline_spoken": "ವಿಶ್ವ ರ‍್ಯಾಪಿಡ್ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಅರ್ಜುನ್ ಎರಿಗೈಸಿ ಹಾಗೂ ಪ್ರಜ್ಞಾನಂದ ಜಂಟಿ ಅಗ್ರಸ್ಥಾನದಲ್ಲಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "9 ಸುತ್ತುಗಳ ಬಳಿಕ 7 ಅಂಕ",
-    "ಆರು ಆಟಗಾರರ ಜಂಟಿ ಮುನ್ನಡೆ",
-    "ಹಂಪಿ ಅರ್ಧ ಅಂಕ ಹಿಂದೆ"
-   ],
-   "source": "EN research world rapid day 2",
-   "body": "ಇಸ್ತಾಂಬುಲ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ವಿಶ್ವ ರ‍್ಯಾಪಿಡ್ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನಲ್ಲಿ ಒಂಬತ್ತು ಸುತ್ತುಗಳ ಬಳಿಕ ಭಾರತದ ಅರ್ಜುನ್ ಎರಿಗೈಸಿ ಹಾಗೂ ಆರ್ ಪ್ರಜ್ಞಾನಂದ ಏಳು ಅಂಕಗಳೊಂದಿಗೆ ಜಂಟಿ ಅಗ್ರಸ್ಥಾನದಲ್ಲಿದ್ದಾರೆ. ಒಟ್ಟು ಆರು ಆಟಗಾರರು ಏಳು ಅಂಕ ಹೊಂದಿದ್ದು, ಟೈಬ್ರೇಕ್ ಆಧಾರದಲ್ಲಿ ಅಜರ್‌ಬೈಜಾನ್‌ನ ಖಗನ್ ಅಹ್ಮದ್ ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿದ್ದಾರೆ. ಹಾಲಿ ಚಾಂಪಿಯನ್ ಮ್ಯಾಗ್ನಸ್ ಕಾರ್ಲ್‌ಸನ್, ಅಮೆರಿಕದ ಫ್ಯಾಬಿಯಾನೊ ಕರುವಾನಾ ಹಾಗೂ ಫ್ರಾನ್ಸ್‌ನ ಮಾರ್ಕ್ ಆಂಡ್ರಿಯಾ ಮೌರಿಜಿ ಕೂಡ ಏಳು ಅಂಕ ಗಳಿಸಿದ್ದಾರೆ. ಮಹಿಳಾ ವಿಭಾಗದಲ್ಲಿ ಕೊನೇರು ಹಂಪಿ ಆರೂವರೆ ಅಂಕಗಳೊಂದಿಗೆ ಅಗ್ರಸ್ಥಾನದ ಕ್ಯಾಟರೀನಾ ಲಾಗ್ನೊಗಿಂತ ಅರ್ಧ ಅಂಕ ಹಿಂದಿದ್ದಾರೆ. ಅಂತಿಮ ಸುತ್ತುಗಳು ಇಂದು ನಡೆಯಲಿದ್ದು, ಬಳಿಕ ವಿಶ್ವ ಬ್ಲಿಟ್ಜ್ ಚಾಂಪಿಯನ್‌ಶಿಪ್ ಆರಂಭವಾಗಲಿದೆ.",
-   "shots": [
-    {
-     "line": "ಇಸ್ತಾಂಬುಲ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ವಿಶ್ವ",
-     "image": "https://pbs.twimg.com/media/HaOHxlnXcAEANzO?format=jpg&name=large",
-     "credit": "International Chess Federation – FIDE (ಎಕ್ಸ್)",
-     "textimg": true,
-     "shows": [
-      "Arjun Erigaisi"
-     ]
-    },
-    {
-     "line": "ಒಟ್ಟು ಆರು ಆಟಗಾರರು",
-     "image": "https://static.tildacdn.net/tila3362-3139-4137-a263-643862666133/55729025285_d1b785ab.jpg",
-     "credit": "FIDE World Rapid & Blitz Championships (official website)"
-    },
-    {
-     "line": "ಹಾಲಿ ಚಾಂಪಿಯನ್ ಮ್ಯಾಗ್ನಸ್",
-     "image": "https://video.twimg.com/ext_tw_video/2131878552412815360/pu/vid/avc1/406x720/ZxoW52spxq1aSwtg.mp4?tag=12",
-     "credit": "International Chess Federation – FIDE (ಎಕ್ಸ್)",
-     "shows": [
-      "Magnus Carlsen"
-     ],
-     "start": 0
-    },
-    {
-     "line": "ಅಂತಿಮ ಸುತ್ತುಗಳು ಇಂದು",
-     "image": "https://pbs.twimg.com/media/HaT2-a5WUAANYk_?format=jpg&name=large",
-     "credit": "International Chess Federation – FIDE (ಎಕ್ಸ್)",
-     "textimg": true
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-world-rapid-day2-arjun-pragg-joint-lead",
-   "scope": "common",
-   "video_checked": "@FIDE_chess X posts surfaced via site:x.com searches (2131878627692138781 Carlsen/Assaubayeva trophy selfie clip – used; countdown/schedule posters 2136103677672767895, 2135699938822529104, 2131442347481133542). No day-one game video from @FIDE_chess surfaced in searches; FIDE Flickr day-one album (photos by Michal Walusza) exists but its image server returned rate-limit errors, so not used."
-  },
-  {
-   "section": "ಸಿನಿಮಾ ಸುದ್ದಿ",
-   "tag": "ಬಾಲಿವುಡ್",
-   "place": "ಮುಂಬೈ",
-   "icon": "pin",
-   "headline": "ಕಿಂಗ್: ದುರ್ಗಾ ಪೂಜೆ ದೃಶ್ಯ ಕತ್ತರಿ",
-   "headline_spoken": "ವಿವಾದದ ಬಳಿಕ ಕಿಂಗ್ ಚಿತ್ರದಿಂದ ದುರ್ಗಾ ಪೂಜೆಯ ಹಿನ್ನೆಲೆಯ ಹೊಡೆದಾಟದ ದೃಶ್ಯವನ್ನು ತೆಗೆದುಹಾಕಿರುವುದಾಗಿ ಶಾರುಖ್ ಖಾನ್ ತಿಳಿಸಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ದುರ್ಗಾ ಪೂಜೆ ಹೊಡೆದಾಟದ ದೃಶ್ಯ ಕಟ್",
-    "ಯಾರ ಭಾವನೆಗೂ ನೋವಾಗಬಾರದು",
+    "ಸೆನ್ಸೆಕ್ಸ್ 241 ಅಂಕ ಇಳಿಕೆ, 81,938",
+    "ನವೆಂಬರ್ ಐಐಪಿ ಶೇ 2.8 (ಅಕ್ಟೋಬರ್ ಶೇ 13.2)",
     "ಮುಂಬೈ"
    ],
-   "source": "common/research/2026-12-27-king-durga-puja-scene-removed.md",
-   "body": "ತಮ್ಮ ಹೊಸ ಚಿತ್ರ ಕಿಂಗ್‌ನಿಂದ ದುರ್ಗಾ ಪೂಜೆಯ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಚಿತ್ರಿಸಲಾದ ಹೊಡೆದಾಟದ ದೃಶ್ಯವನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ ಎಂದು ನಟ ಶಾರುಖ್ ಖಾನ್ ಖಚಿತಪಡಿಸಿದ್ದಾರೆ. ಈ ದೃಶ್ಯಕ್ಕೆ ಕೆಲವು ಸಂಘಟನೆಗಳು ಆಕ್ಷೇಪ ವ್ಯಕ್ತಪಡಿಸಿದ್ದು, ಗ್ವಾಲಿಯರ್‌ನ ಮಲ್ಟಿಪ್ಲೆಕ್ಸ್‌ನಲ್ಲಿ ಪೋಸ್ಟರ್‌ಗಳನ್ನು ಹರಿದುಹಾಕಲಾಗಿತ್ತು. ಚಿತ್ರ ಕೇವಲ ಮನರಂಜನೆಗಾಗಿ ಮಾಡಿದ್ದು, ಅದರ ಯಾವುದೇ ಭಾಗದಿಂದ ಯಾರಿಗಾದರೂ ನೋವಾದರೆ ಅದೇ ಮುಖ್ಯ ಎಂದು ಶಾರುಖ್ ಎಕ್ಸ್‌ನಲ್ಲಿ ಬರೆದಿದ್ದಾರೆ. ಯಾರ ಭಾವನೆಗಳಿಗೂ ಧಕ್ಕೆ ತರುವ ಉದ್ದೇಶ ತಂಡಕ್ಕೆ ಇರಲಿಲ್ಲ ಎಂದು ನಿರ್ದೇಶಕ ಸಿದ್ಧಾರ್ಥ್ ಆನಂದ್ ಹೇಳಿದ್ದಾರೆ. ವರ್ಷಾಂತ್ಯದ ರಜೆಯಲ್ಲಿ ಚಿತ್ರಮಂದಿರಗಳಿಗೆ ಬಂದು ಸಿನಿಮಾ ಆನಂದಿಸುವಂತೆ ಶಾರುಖ್ ಪ್ರೇಕ್ಷಕರನ್ನು ಕೋರಿದ್ದಾರೆ.",
+   "body": "ಕ್ರಿಸ್‌ಮಸ್ ವಾರಾಂತ್ಯದ ಬಳಿಕದ ಮೊದಲ ವಹಿವಾಟಿನಲ್ಲಿ ಬ್ಯಾಂಕ್‌ಗಳ ಸೈಬರ್ ಘಟನೆಗಳ ಆತಂಕದಿಂದ ಷೇರುಪೇಟೆ ಇಳಿಕೆಯೊಂದಿಗೆ ಅಂತ್ಯಗೊಂಡಿದೆ. ಸೆನ್ಸೆಕ್ಸ್ ಇನ್ನೂರ ನಲವತ್ತೊಂದು ಅಂಕ ಕುಸಿದು ಎಂಬತ್ತೊಂದು ಸಾವಿರದ ಒಂಬತ್ತು ನೂರ ಮೂವತ್ತೆಂಟಕ್ಕೆ ತಲುಪಿದ್ದು, ನಿಫ್ಟಿ ಕೂಡ ಇಳಿಕೆ ಕಂಡಿದೆ. ಸೈಬರ್ ಘಟನೆ ಬಹಿರಂಗಪಡಿಸಿದ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಹಾಗೂ ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್ ಷೇರುಗಳು ನಷ್ಟ ಅನುಭವಿಸಿದವು. ಈ ವರ್ಷ ನಿಫ್ಟಿ ಸುಮಾರು ಶೇಕಡ ಮೂರು ದಶಮಾಂಶ ಆರರಷ್ಟು ಕುಸಿದಿದ್ದು, ಎರಡು ಸಾವಿರದ ಹದಿನೈದರ ಬಳಿಕ ಮೊದಲ ವಾರ್ಷಿಕ ನಷ್ಟದತ್ತ ಸಾಗಿದೆ. ಇದೇ ವೇಳೆ ನವೆಂಬರ್‌ನಲ್ಲಿ ದೇಶದ ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ ಬೆಳವಣಿಗೆ ಶೇಕಡ ಎರಡು ದಶಮಾಂಶ ಎಂಟಕ್ಕೆ ಇಳಿದಿದೆ, ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಇದು ಶೇಕಡ ಹದಿಮೂರು ದಶಮಾಂಶ ಎರಡು ಇತ್ತು. ವರ್ಷ ಮುಗಿಯಲು ಇನ್ನು ಕೇವಲ ಮೂರು ವಹಿವಾಟು ದಿನಗಳು ಬಾಕಿ ಇವೆ.",
    "shots": [
     {
-     "image": "https://video.twimg.com/amplify_video/2128026398317236224/vid/avc1/1080x1920/q7SFR8kqMhSVMT4D.mp4?tag=29",
-     "credit": "Red Chillies Entertainment (ಎಕ್ಸ್)",
-     "start": 1,
-     "shows": [
-      "Shah Rukh Khan"
-     ],
-     "line": "ತಮ್ಮ ಹೊಸ ಚಿತ್ರ"
+     "line": "ಕ್ರಿಸ್‌ಮಸ್ ವಾರಾಂತ್ಯದ ಬಳಿಕದ",
+     "image": "https://video.twimg.com/amplify_video/2135977267637657600/vid/avc1/1920x1080/1kee-QL1qevJ4-Da.mp4?tag=29",
+     "credit": "NSE India (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ"
     },
     {
-     "image": "https://pbs.twimg.com/media/HSaOfPbakAAj4no?format=jpg&name=large",
-     "credit": "Red Chillies Entertainment (ಎಕ್ಸ್)",
-     "textimg": true,
-     "line": "ಈ ದೃಶ್ಯಕ್ಕೆ ಕೆಲವು"
+     "line": "ಸೆನ್ಸೆಕ್ಸ್ ಇನ್ನೂರ ನಲವತ್ತೊಂದು",
+     "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
+     "credit": "BSE India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
-     "image": "https://pbs.twimg.com/media/HWD9jQnbAAEKPcQ?format=jpg&name=large",
-     "credit": "Red Chillies Entertainment (ಎಕ್ಸ್)",
-     "line": "ಚಿತ್ರ ಕೇವಲ ಮನರಂಜನೆಗಾಗಿ"
+     "line": "ಸೈಬರ್ ಘಟನೆ ಬಹಿರಂಗಪಡಿಸಿದ",
+     "image": "https://pbs.twimg.com/media/HaTesJeboAAmM58?format=jpg&name=large",
+     "credit": "NSE India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     },
     {
-     "image": "https://video.twimg.com/amplify_video/2015019672651837440/vid/avc1/1920x1080/oJJ67ou28O3HndsN.mp4?tag=21",
-     "credit": "Red Chillies Entertainment (ಎಕ್ಸ್)",
-     "start": 34,
-     "line": "ಯಾರ ಭಾವನೆಗಳಿಗೂ ಧಕ್ಕೆ"
+     "line": "ಈ ವರ್ಷ ನಿಫ್ಟಿ",
+     "image": "https://pbs.twimg.com/media/HaJLeZvaoAICJ_L.jpg?name=large",
+     "credit": "NSE India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZlCRFFawAAhyGM?format=jpg&name=large",
+     "credit": "Ministry of Statistics (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "line": "ಇದೇ ವೇಳೆ ನವೆಂಬರ್‌ನಲ್ಲಿ"
+    },
+    {
+     "line": "ವರ್ಷ ಮುಗಿಯಲು ಇನ್ನು",
+     "image": "https://pbs.twimg.com/media/HUVu8WRaYAAG6go?format=jpg&name=large",
+     "credit": "BSE India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ"
     }
    ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-king-durga-puja-scene-removed",
-   "scope": "common",
-   "video_checked": [
-    "@RedChilliesEnt X posts 2128027052536180833 (advance-booking clip, SRK shots, used) and 2015019831503052888 (date announcement clip with 'A Siddharth Anand film' card, used); @iamsrk post 2136833783710306807 is text only."
-   ]
-  },
-  {
-   "section": "ಸಿನಿಮಾ ಸುದ್ದಿ",
-   "tag": "ಹಾಲಿವುಡ್",
-   "place": "ಅಮೆರಿಕ",
-   "icon": "pin",
-   "headline": "ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ: 1.2 ಶತಕೋಟಿ ಡಾಲರ್ ಗಳಿಕೆ",
-   "headline_spoken": "ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರ ವಿಶ್ವದಾದ್ಯಂತ ಒಂದು ದಶಮಾಂಶ ಎರಡು ಶತಕೋಟಿ ಡಾಲರ್ ಗಳಿಕೆ ದಾಟಿದೆ.",
-   "data_story": true,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ವಿಶ್ವದಾದ್ಯಂತ 1.2 ಶತಕೋಟಿ ಡಾಲರ್",
-    "ಭಾರತದಲ್ಲಿ ರೂ. 400 ಕೋಟಿಗೂ ಹೆಚ್ಚು",
-    "ಅಮೆರಿಕ"
-   ],
-   "source": "common/research/2026-12-27-avengers-doomsday-christmas-box-office.md",
-   "body": "ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಚಿತ್ರ ಕ್ರಿಸ್ಮಸ್ ದಿನ ಉತ್ತರ ಅಮೆರಿಕದ ಬಾಕ್ಸ್ ಆಫೀಸ್‌ನಲ್ಲಿ ಸುಮಾರು ನಾಲ್ಕು ಕೋಟಿ ಡಾಲರ್ ಗಳಿಸಿ ಅಗ್ರಸ್ಥಾನದಲ್ಲಿ ಮುಂದುವರಿದಿದೆ. ಬಿಡುಗಡೆಯಾದ ಆರೇ ದಿನಗಳಲ್ಲಿ ಚಿತ್ರ ವಿಶ್ವದಾದ್ಯಂತ ಒಂದು ಶತಕೋಟಿ ಡಾಲರ್ ದಾಟಿದ್ದು, ಈಗ ಒಟ್ಟು ಗಳಿಕೆ ಒಂದು ದಶಮಾಂಶ ಎರಡು ಶತಕೋಟಿ ಡಾಲರ್ ಮೀರಿದೆ ಎಂದು ಡಿಸ್ನಿ ತಿಳಿಸಿದೆ. ಅಮೆರಿಕದ ಚಿತ್ರಮಂದಿರಗಳಲ್ಲಿ ಇದು ಅತ್ಯಂತ ಬಿಡುವಿಲ್ಲದ ಕ್ರಿಸ್ಮಸ್ ದಿನಗಳಲ್ಲಿ ಒಂದಾಗಿದ್ದು, ಅಗ್ರ ಐದು ಚಿತ್ರಗಳು ಒಂಬತ್ತು ಕೋಟಿ ಡಾಲರ್‌ಗೂ ಹೆಚ್ಚು ಗಳಿಸಿವೆ. ಹೊಸ ಚಿತ್ರ ಜುಮಾಂಜಿ ಓಪನ್ ವರ್ಲ್ಡ್ ಎರಡನೇ ಸ್ಥಾನದಲ್ಲಿದೆ. ಭಾರತದಲ್ಲಿ ಈ ಚಿತ್ರ ಮೊದಲ ವಾರದಲ್ಲೇ ನಾಲ್ಕು ನೂರು ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ನಿವ್ವಳ ಗಳಿಕೆ ಕಂಡು, ಹಾಲಿವುಡ್ ಚಿತ್ರವೊಂದರ ಅತಿ ದೊಡ್ಡ ಮೊದಲ ವಾರದ ದಾಖಲೆ ಬರೆದಿದೆ.",
-   "shots": [
-    {
-     "image": "https://thewaltdisneycompany.com/app/uploads/2026/09/Avengers_TrailerPull-1024x430.jpg",
-     "credit": "The Walt Disney Company (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ"
-    },
-    {
-     "image": "https://thewaltdisneycompany.com/app/uploads/2026/12/Screenshot-2026-12-20-at-10.32.39%E2%80%AFAM-768x393.png",
-     "credit": "The Walt Disney Company (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಬಿಡುಗಡೆಯಾದ ಆರೇ ದಿನಗಳಲ್ಲಿ"
-    },
-    {
-     "image": "https://thewaltdisneycompany.com/app/uploads/2026/12/XEC1440_comp_WTA_v0650.1048-1024x523.jpg",
-     "credit": "The Walt Disney Company (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಅಮೆರಿಕದ ಚಿತ್ರಮಂದಿರಗಳಲ್ಲಿ ಇದು"
-    },
-    {
-     "image": "https://img.youtube.com/vi/yaZ1pGA6ZTg/maxresdefault.jpg",
-     "credit": "The Walt Disney Company (ಯೂಟ್ಯೂಬ್)",
-     "line": "ಭಾರತದಲ್ಲಿ ಈ ಚಿತ್ರ"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-avengers-doomsday-christmas-box-office",
-   "scope": "common",
    "strips": [
     {
-     "line": "ಬಿಡುಗಡೆಯಾದ ಆರೇ ದಿನಗಳಲ್ಲಿ",
-     "title": "ಬಾಕ್ಸ್ ಆಫೀಸ್",
+     "line": "ಸೆನ್ಸೆಕ್ಸ್ ಇನ್ನೂರ ನಲವತ್ತೊಂದು",
+     "title": "ಷೇರುಪೇಟೆ",
      "items": [
       [
-       "1.2",
-       "ಶತಕೋಟಿ ಡಾಲರ್ (ವಿಶ್ವ)",
-       "gold"
+       "241",
+       "ಅಂಕ ಇಳಿಕೆ",
+       "red"
       ],
       [
-       "6",
-       "ದಿನದಲ್ಲಿ 1 ಶತಕೋಟಿ",
+       "81,938",
+       "ಸೆನ್ಸೆಕ್ಸ್",
        "white"
       ]
      ]
     },
     {
-     "line": "ಭಾರತದಲ್ಲಿ ಈ ಚಿತ್ರ",
-     "title": "ಭಾರತದಲ್ಲಿ",
+     "line": "ಇದೇ ವೇಳೆ ನವೆಂಬರ್‌ನಲ್ಲಿ",
+     "title": "ಕೈಗಾರಿಕಾ ಉತ್ಪಾದನೆ (ಐಐಪಿ)",
      "items": [
       [
-       "400+",
-       "ಕೋಟಿ ರೂ. ನಿವ್ವಳ",
+       "2.8%",
+       "ನವೆಂಬರ್",
+       "red"
+      ],
+      [
+       "13.2%",
+       "ಅಕ್ಟೋಬರ್",
        "gold"
       ]
      ]
     }
-   ],
-   "video_checked": [
-    "@MarvelStudios, @Avengers, @MarvelStudiosIN, @Disney via site:x.com searches; Disney newsroom article (has only a YouTube embed 'The Power of Avengers Beyond the Big Screen')."
    ]
   },
   {
-   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ",
-   "place": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣ",
-   "icon": "pin",
-   "headline": "ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣಕ್ಕೆ ಹೊಸ ಪಂಪ್ ಅಳವಡಿಕೆ ಯಶಸ್ವಿ",
-   "headline_spoken": "ಅನಿಲ್ ಮೆನನ್ ಹಾಗೂ ಜೋಶುವಾ ಕುಟ್ರಿಕ್ ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ ನಡೆಸಿ ಹೊಸ ಪಂಪ್ ಘಟಕವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಳವಡಿಸಿದ್ದಾರೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "6 ಗಂಟೆ 9 ನಿಮಿಷ ನಡಿಗೆ",
-    "ಹೊಸ ಪಂಪ್ ಮೋಟಾರು ಪರೀಕ್ಷೆ ಯಶಸ್ವಿ",
-    "ಡಿ.29ರ ನಂತರ ಮೂರನೇ ನಡಿಗೆ"
+   "topic_id": "2026-12-28-uday-saharan-196-record-18-sixes-vht",
+   "scope": "common",
+   "video_checked": [
+    "BCCIdomestic post 2137116664873496637 (record graphic, photo only, used)",
+    "site:x.com searches for @BCCIdomestic, @LucknowIPL and 'Uday Saharan sixes': no official video clip of the innings found; fan clip @AbhiChoudhary_7 2137083873419047145 not used",
+    "IPL post 2133119093855449360 auction video (1920x1080, 127s, Saharan bid card visible 20-110s) used for the auction line",
+    "LSG post 2133524797007020283 (3 profile photos, used as file pictures)"
    ],
-   "source": "NASA X 28 Dec 00:19/00:37 IST; Space_Station 00:34; nasa.gov blog 27 Dec",
-   "body": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣದ ತಂಪಾಗಿಸುವ ವ್ಯವಸ್ಥೆಗೆ ಹೊಸ ಪಂಪ್ ಘಟಕ ಅಳವಡಿಕೆ ಯಶಸ್ವಿಯಾಗಿದೆ. ನಾಸಾ ಗಗನಯಾತ್ರಿ ಅನಿಲ್ ಮೆನನ್ ಹಾಗೂ ಕೆನಡಾದ ಜೋಶುವಾ ಕುಟ್ರಿಕ್ ಆರು ಗಂಟೆ ಒಂಬತ್ತು ನಿಮಿಷಗಳ ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆಯಲ್ಲಿ ಈ ಕೆಲಸ ಮಾಡಿದ್ದಾರೆ. ಹೊಸ ಘಟಕದ ಮೋಟಾರುಗಳನ್ನು ಭೂಮಿಯ ನಿಯಂತ್ರಣ ಕೇಂದ್ರ ಪರೀಕ್ಷಿಸಿದ್ದು, ಅವು ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿವೆ ಎಂದು ನಾಸಾ ತಿಳಿಸಿದೆ. ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನದ ಮೊದಲ ನಡಿಗೆಯಲ್ಲಿ ಸಿಲುಕಿಕೊಂಡಿದ್ದ ಕ್ಲ್ಯಾಂಪ್‌ನಿಂದ ಕೆಲಸ ವಿಳಂಬವಾಗಿತ್ತು. ಅಳವಡಿಕೆ ಪೂರ್ಣಗೊಳಿಸಲು ಹಾಗೂ ಹಾಳಾದ ಪಂಪ್ ಅನ್ನು ಶಾಶ್ವತ ಸ್ಥಳಕ್ಕೆ ಸಾಗಿಸಲು ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೊಂಬತ್ತರ ನಂತರ ಮೂರನೇ ನಡಿಗೆ ನಡೆಯಲಿದೆ. ಭಾರತೀಯ ಮೂಲದ ಅನಿಲ್ ಮೆನನ್ ಅವರ ಈ ಕಾರ್ಯ ವಿಶೇಷ ಗಮನ ಸೆಳೆದಿದೆ.",
+   "sources_checked": "BCCI Domestic https://x.com/BCCIdomestic/status/2137116664873496637 (27 Dec 14:51 IST: 18 sixes most in a VHT innings, 196 off 107 highest for Punjab in the tournament, v Goa in Ahmedabad) ; The Tribune https://www.tribuneindia.com/news/chandigarh/vijay-hazare-trophy-uday-saharan-powers-punjab-into-knockouts (196 off 107, 7 fours 18 sixes, Punjab 410/6, Goa 133 in 28.4 ov, won by 277, win confirmed knockout place, Markande 3/15) ; IANS https://ianslive.in/uday-saharan-smashes-record-breaking-196-in-vht-as-rich-vein-of-form-continues--20261227153718 (breaks Sameer Rizvi's 17; earlier 117 v Delhi, 162 v Maharashtra) ; Crictoday https://crictoday.com/news/7-fours-18-sixes-lsg-signing-uday-saharan-turns-heads-with-record-breaking-batting-performance-12953479 (out in 48th over, LSG 6.40 crore) ; India.com https://www.india.com/sports/cricket/new-lsg-recruit-uday-saharan-smashes-18-sixes-to-break-samer-rizvis-vijay-hazare-trophy-record-watch-8557182/ (Narendra Modi Stadium) ; LSG price: @IPL https://x.com/IPL/status/2133111980403925019",
+   "event_time_ist": "27 Dec 2026, day (List A, Ahmedabad)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "196",
+   "stat_label": "ರನ್",
+   "data_story": true,
+   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
+   "tag": "ಕ್ರಿಕೆಟ್",
+   "place": "ಅಹಮದಾಬಾದ್",
+   "headline": "ಉದಯ್ ಸಹರನ್ 196: ದಾಖಲೆಯ 18 ಸಿಕ್ಸರ್",
+   "headline_spoken": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿಯಲ್ಲಿ ಪಂಜಾಬ್ ನಾಯಕ ಉದಯ್ ಸಹರನ್ ಒಂದೇ ಇನಿಂಗ್ಸ್‌ನಲ್ಲಿ ಹದಿನೆಂಟು ಸಿಕ್ಸರ್ ಸಿಡಿಸಿ ದಾಖಲೆ ಬರೆದಿದ್ದಾರೆ.",
+   "facts": [
+    "107 ಎಸೆತಗಳಲ್ಲಿ 196 ರನ್",
+    "ದಾಖಲೆಯ 18 ಸಿಕ್ಸರ್",
+    "ಅಹಮದಾಬಾದ್"
+   ],
+   "body": "ಪಂಜಾಬ್ ನಾಯಕ ಉದಯ್ ಸಹರನ್ ಗೋವಾ ವಿರುದ್ಧ ಒಂದೇ ಇನಿಂಗ್ಸ್‌ನಲ್ಲಿ ಹದಿನೆಂಟು ಸಿಕ್ಸರ್ ಬಾರಿಸಿ ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿಯಲ್ಲಿ ಹೊಸ ದಾಖಲೆ ನಿರ್ಮಿಸಿದ್ದಾರೆ. ಭಾರತ ಹತ್ತೊಂಬತ್ತು ವರ್ಷದೊಳಗಿನವರ ತಂಡದ ಮಾಜಿ ನಾಯಕ ಕೇವಲ ನೂರ ಏಳು ಎಸೆತಗಳಲ್ಲಿ ನೂರ ತೊಂಬತ್ತಾರು ರನ್ ಗಳಿಸಿ ದ್ವಿಶತಕದಿಂದ ಸ್ವಲ್ಪದರಲ್ಲೇ ವಂಚಿತರಾದರು. ಪಂಜಾಬ್ ಆರು ವಿಕೆಟ್‌ಗೆ ನಾಲ್ಕು ನೂರ ಹತ್ತು ರನ್ ಪೇರಿಸಿದರೆ, ಗೋವಾ ನೂರ ಮೂವತ್ತಮೂರು ರನ್‌ಗೆ ಆಲೌಟ್ ಆಯಿತು. ಇನ್ನೂರ ಎಪ್ಪತ್ತೇಳು ರನ್‌ಗಳ ಗೆಲುವಿನೊಂದಿಗೆ ಪಂಜಾಬ್ ನಾಕೌಟ್ ಹಂತ ತಲುಪಿದ್ದು, ಕೆಲವೇ ದಿನಗಳ ಹಿಂದೆ ಸಮೀರ್ ರಿಜ್ವಿ ಹೊಡೆದಿದ್ದ ಹದಿನೇಳು ಸಿಕ್ಸರ್ ದಾಖಲೆ ಮುರಿದಿದೆ. ಈ ತಿಂಗಳ ಹರಾಜಿನಲ್ಲಿ ಲಖನೌ ಸೂಪರ್ ಜೈಂಟ್ಸ್ ಇಪ್ಪತ್ತೆರಡು ವರ್ಷದ ಈ ಆಟಗಾರನನ್ನು ಆರು ಕೋಟಿ ನಲವತ್ತು ಲಕ್ಷ ರೂಪಾಯಿಗೆ ಖರೀದಿಸಿತ್ತು. ಈ ಟೂರ್ನಿಯಲ್ಲಿ ಇದು ಅವರ ಮೂರನೇ ಶತಕ.",
    "shots": [
     {
-     "line": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣದ",
-     "image": "https://video.twimg.com/amplify_video/2137259382278598656/vid/avc1/3840x2160/NjQW0-tpANaEDCUT.mp4?tag=29",
-     "credit": "NASA (ಎಕ್ಸ್)",
+     "line": "ಪಂಜಾಬ್ ನಾಯಕ ಉದಯ್",
+     "image": "https://pbs.twimg.com/media/HaiQPg7aMAAKGwC?format=jpg&name=large",
+     "credit": "BCCI Domestic (ಎಕ್ಸ್)",
+     "shows": [
+      "Uday Saharan"
+     ]
+    },
+    {
+     "line": "ಭಾರತ ಹತ್ತೊಂಬತ್ತು ವರ್ಷದೊಳಗಿನವರ",
+     "image": "https://pbs.twimg.com/media/HZvNfBkawAAruGk?format=jpg&name=large",
+     "credit": "Lucknow Super Giants (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Uday Saharan"
+     ]
+    },
+    {
+     "line": "ಪಂಜಾಬ್ ಆರು ವಿಕೆಟ್‌ಗೆ",
+     "image": "https://pbs.twimg.com/media/HZvNeUibUAApzls?format=jpg&name=large",
+     "credit": "Lucknow Super Giants (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Uday Saharan"
+     ]
+    },
+    {
+     "line": "ಇನ್ನೂರ ಎಪ್ಪತ್ತೇಳು ರನ್‌ಗಳ",
+     "image": "https://pbs.twimg.com/media/HZvNdnHa4AAyddA?format=jpg&name=large",
+     "credit": "Lucknow Super Giants (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Uday Saharan"
+     ]
+    },
+    {
+     "line": "ಈ ತಿಂಗಳ ಹರಾಜಿನಲ್ಲಿ",
+     "image": "https://video.twimg.com/amplify_video/2133118887399198720/vid/avc1/1920x1080/VQLeDAoRPO9gj-ls.mp4?tag=29",
+     "credit": "IndianPremierLeague (ಎಕ್ಸ್)",
+     "start": 20,
+     "shows": [
+      "Uday Saharan"
+     ]
+    },
+    {
+     "line": "ಈ ಟೂರ್ನಿಯಲ್ಲಿ ಇದು",
+     "image": "https://pbs.twimg.com/media/HZpWBfSbwAED9nj?format=jpg&name=large",
+     "credit": "IndianPremierLeague (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Uday Saharan"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-vht-hyderabad-beat-jharkhand-super-over-388-tie",
+   "scope": "common",
+   "video_checked": [
+    "site:x.com searches 28 Dec 07:35 IST for @BCCIdomestic HYDvJHA, 'Super Over', Utkarsh Singh 150, Himateja, Abhirath Reddy: only the text live post 2137115906639843504 (Abhirath 100), no match-day photo or video; file clips from @BCCIdomestic (1999478177467629701 Aman Rao, 2006323097243427274 Utkarsh Singh, 2096838829340868626 Kushagra) used, @rajasthanroyals 2133188941616713779 Himateja photo"
+   ],
+   "sources_checked": "Telangana Today https://telanganatoday.com/hyderabad-beat-jharkhand-in-super-over (scores, Super Over 14/0 v 7/0, Alur) ; Rajasthan Royals site https://www.rajasthanroyals.com/latest-news/vijay-hazare-trophy-2026-27-aman-rao-century-hyderabad-jharkhand-report (388 ao 49.2, last-ball run out, Himateja 13) ; indianopinion.org (both all out 388, Alur) ; newsminimalist/The Hindu ; BCCI Domestic X https://x.com/BCCIdomestic/status/2137115906639843504 (Abhirath 100 off 62)",
+   "event_time_ist": "27 Dec day match (result)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "388",
+   "stat_label": "ರನ್ ಟೈ",
+   "data_story": true,
+   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
+   "tag": "ಕ್ರಿಕೆಟ್",
+   "place": "ಆಲೂರು",
+   "headline": "ಆಲೂರಿನಲ್ಲಿ 388 ರನ್ ಟೈ: ಸೂಪರ್ ಓವರ್‌ನಲ್ಲಿ ಹೈದರಾಬಾದ್ ಜಯ",
+   "headline_spoken": "ಬೆಂಗಳೂರು ಸಮೀಪದ ಆಲೂರಿನಲ್ಲಿ ಎರಡೂ ತಂಡಗಳು ಮುನ್ನೂರ ಎಂಬತ್ತೆಂಟು ರನ್ ಗಳಿಸಿದ ಪಂದ್ಯದಲ್ಲಿ ಹೈದರಾಬಾದ್ ಸೂಪರ್ ಓವರ್‌ನಲ್ಲಿ ಜಾರ್ಖಂಡ್ ಮಣಿಸಿದೆ.",
+   "facts": [
+    "ಎರಡೂ ತಂಡಗಳು 388 ರನ್",
+    "ಸೂಪರ್ ಓವರ್: 14 ವಿರುದ್ಧ 7",
+    "ಆಲೂರು"
+   ],
+   "body": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿಯಲ್ಲಿ ಬೆಂಗಳೂರು ಸಮೀಪದ ಆಲೂರಿನಲ್ಲಿ ಎರಡೂ ತಂಡಗಳು ತಲಾ ಮುನ್ನೂರ ಎಂಬತ್ತೆಂಟು ರನ್ ಗಳಿಸಿದ ಪಂದ್ಯದಲ್ಲಿ ಹೈದರಾಬಾದ್ ಸೂಪರ್ ಓವರ್‌ನಲ್ಲಿ ಜಾರ್ಖಂಡ್ ವಿರುದ್ಧ ಗೆದ್ದಿದೆ. ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ ಜಾರ್ಖಂಡ್ ಪರ ಆರಂಭಿಕ ಉತ್ಕರ್ಷ್ ಸಿಂಗ್ ನೂರ ಐವತ್ತು ರನ್ ಸಿಡಿಸಿದರು. ನಾಯಕ ಕುಮಾರ್ ಕುಶಾಗ್ರ ಎಂಬತ್ತೊಂಬತ್ತು ಎಸೆತಗಳಲ್ಲಿ ನೂರ ಇಪ್ಪತ್ತೇಳು ರನ್ ಸೇರಿಸಿದರು, ಉತ್ತರವಾಗಿ ಹೈದರಾಬಾದ್‌ನ ಆರಂಭಿಕರಾದ ಅಭಿರಥ್ ರೆಡ್ಡಿ ಹಾಗೂ ಅಮನ್ ರಾವ್ ಇಬ್ಬರೂ ಶತಕ ಬಾರಿಸಿದರು. ಕೊನೆಯ ಎಸೆತದಲ್ಲಿ ಕೊನೆಯ ಬ್ಯಾಟರ್ ರನೌಟ್ ಆದಾಗ ಸ್ಕೋರ್ ಸಮವಾಗಿತ್ತು. ಸೂಪರ್ ಓವರ್‌ನಲ್ಲಿ ಕೊಡಿಮೇಲ ಹಿಮತೇಜ ಹೈದರಾಬಾದ್‌ನ ಹದಿನಾಲ್ಕು ರನ್‌ಗಳಲ್ಲಿ ಹದಿಮೂರು ರನ್ ಬಾರಿಸಿದರೆ, ಜಾರ್ಖಂಡ್ ಕೇವಲ ಏಳು ರನ್ ಗಳಿಸಿತು.",
+   "shots": [
+    {
+     "line": "ವಿಜಯ್ ಹಜಾರೆ ಟ್ರೋಫಿಯಲ್ಲಿ",
+     "image": "https://video.twimg.com/amplify_video/1999476529915658242/vid/avc1/1920x1080/vzOM5VYi-gZN40RJ.mp4",
+     "credit": "BCCI Domestic (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 4,
+     "shows": [
+      "Aman Rao"
+     ]
+    },
+    {
+     "line": "ಮೊದಲು ಬ್ಯಾಟ್ ಮಾಡಿದ",
+     "image": "https://video.twimg.com/ext_tw_video/2006323040616103936/pu/vid/avc1/1920x1080/rIOkFoG1K1i5lI3S.mp4",
+     "credit": "BCCI Domestic (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 17,
+     "shows": [
+      "Utkarsh Singh"
+     ]
+    },
+    {
+     "line": "ನಾಯಕ ಕುಮಾರ್ ಕುಶಾಗ್ರ",
+     "image": "https://video.twimg.com/amplify_video/2096838674071896064/vid/avc1/1920x1080/xXbJjJ3sFIiKgyu3.mp4",
+     "credit": "BCCI Domestic (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "shows": [
+      "Kumar Kushagra"
+     ]
+    },
+    {
+     "line": "ಸೂಪರ್ ಓವರ್‌ನಲ್ಲಿ ಕೊಡಿಮೇಲ",
+     "image": "https://pbs.twimg.com/media/HZqb7psbUAAiamf?format=jpg&name=large",
+     "credit": "Rajasthan Royals (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+     "textimg": true,
+     "shows": [
+      "Kodimela Himateja"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-crystal-palace-1-1-arsenal-lead-cut",
+   "scope": "common",
+   "video_checked": [
+    "site:x.com Arsenal Palace Havertz and site:x.com CPFC Disasi Arsenal searches for @Arsenal, @CPFC and @premierleague: no match post indexed yet",
+    "cpfc.co.uk match report, Thomas Frank reaction, Dean Henderson reaction and player-of-the-match pages: club match photos used; highlights sit in the club's own player only"
+   ],
+   "sources_checked": "ESPN match report https://www.espn.com/soccer/report/_/gameId/401878735 (Havertz 71, Disasi 80, table Arsenal 38 City 34 Brighton 33, Palace 19th) ; Crystal Palace official report https://www.cpfc.co.uk/news/match-reports/report-highlights-crystal-palace-arsenal-december-2026/ (Disasi header from Kamada free-kick, first Palace goal, Havertz after Odegaard pass, six unbeaten) ; Just Arsenal https://www.justarsenal.com/crystal-palace-1-1-arsenal-gunners-surrender-lead-in-frustrating-draw/428526 ; Arteta quotes: Arseblog https://arseblog.news/2026/12/arteta-reacts-to-palace-dec-2026/ ('I'm disappointed with the result', 'far too many unnecessary fouls') ; Crystal Palace reaction https://www.cpfc.co.uk/news/match-reaction/reaction-frank-on-big-point-against-arsenal/ (Frank: first 25 minutes better, lengthy VAR check on Arsenal goal) ; https://www.cpfc.co.uk/news/match-reaction/henderson-the-lads-were-tremendous/ (Henderson big save from Havertz before equaliser)",
+   "event_time_ist": "Kick-off 2pm ET 27 Dec = 00:30 IST 28 Dec; full-time ~02:20 IST 28 Dec",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ಕ್ರೀಡಾ ಸುದ್ದಿ",
+   "tag": "ಫುಟ್‌ಬಾಲ್",
+   "place": "ಲಂಡನ್",
+   "headline": "ಆರ್ಸೆನಲ್‌ಗೆ ಪ್ಯಾಲೇಸ್ ತಡೆ: 1-1 ಡ್ರಾ",
+   "headline_spoken": "ಪ್ರೀಮಿಯರ್ ಲೀಗ್‌ನಲ್ಲಿ ಅಗ್ರಸ್ಥಾನದ ಆರ್ಸೆನಲ್ ತಂಡವನ್ನು ಕ್ರಿಸ್ಟಲ್ ಪ್ಯಾಲೇಸ್ ಒಂದು ಒಂದು ಡ್ರಾಗೆ ಹಿಡಿದಿದೆ.",
+   "facts": [
+    "ಕ್ರಿಸ್ಟಲ್ ಪ್ಯಾಲೇಸ್ 1-1 ಆರ್ಸೆನಲ್",
+    "ಆರ್ಸೆನಲ್ ಮುನ್ನಡೆ ನಾಲ್ಕು ಅಂಕಕ್ಕೆ",
+    "ಲಂಡನ್"
+   ],
+   "body": "ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಅಗ್ರಸ್ಥಾನಿ ಆರ್ಸೆನಲ್ ತಂಡವನ್ನು ಕ್ರಿಸ್ಟಲ್ ಪ್ಯಾಲೇಸ್ ಸೆಲ್‌ಹರ್ಸ್ಟ್ ಪಾರ್ಕ್‌ನಲ್ಲಿ ಒಂದು ಒಂದು ಗೋಲುಗಳ ಡ್ರಾಗೆ ಹಿಡಿದಿದೆ. ಮೊದಲ ಇಪ್ಪತ್ತೈದು ನಿಮಿಷಗಳಲ್ಲಿ ತಮ್ಮ ತಂಡವೇ ಉತ್ತಮವಾಗಿ ಆಡಿತು ಎಂದು ಪ್ಯಾಲೇಸ್ ಮ್ಯಾನೇಜರ್ ಥಾಮಸ್ ಫ್ರಾಂಕ್ ಹೇಳಿದ್ದಾರೆ. ವಿಡಿಯೋ ಪರಿಶೀಲನೆಯ ಬಳಿಕ ಎಪ್ಪತ್ತೊಂದನೇ ನಿಮಿಷದಲ್ಲಿ ಕಾಯ್ ಹಾವರ್ಟ್ಜ್ ಗೋಲಿನೊಂದಿಗೆ ಆರ್ಸೆನಲ್ ಮುನ್ನಡೆ ಪಡೆಯಿತು, ಗೋಲ್‌ಕೀಪರ್ ಡೀನ್ ಹೆಂಡರ್ಸನ್ ಅದ್ಭುತ ತಡೆಯೊಂದಿಗೆ ಪ್ಯಾಲೇಸ್ ಅನ್ನು ಪಂದ್ಯದಲ್ಲಿ ಉಳಿಸಿದರು. ಹತ್ತು ನಿಮಿಷಗಳ ಬಳಿಕ ದೈಚಿ ಕಾಮಡಾ ಅವರ ಫ್ರೀ ಕಿಕ್ ಅನ್ನು ಆಕ್ಸೆಲ್ ಡಿಸಾಸಿ ತಲೆಯಿಂದ ಗೋಲಿಗೆ ಸೇರಿಸಿ ಸಮಬಲ ತಂದರು. ಹದಿನೇಳು ಪಂದ್ಯಗಳಿಂದ ಮೂವತ್ತೆಂಟು ಅಂಕ ಹೊಂದಿರುವ ಆರ್ಸೆನಲ್, ಮ್ಯಾಂಚೆಸ್ಟರ್ ಸಿಟಿಗಿಂತ ನಾಲ್ಕು ಅಂಕ ಮುಂದಿದೆ. ಈ ಡ್ರಾದೊಂದಿಗೆ ಪ್ಯಾಲೇಸ್ ಸತತ ಆರು ಪಂದ್ಯಗಳಲ್ಲಿ ಸೋಲು ಕಂಡಿಲ್ಲ.",
+   "shots": [
+    {
+     "line": "ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಅಗ್ರಸ್ಥಾನಿ",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/0fd6dbe0-b2f0-4e61-b597-2d98a365638f.JPG?width=1920",
+     "credit": "Crystal Palace FC"
+    },
+    {
+     "line": "ಮೊದಲ ಇಪ್ಪತ್ತೈದು ನಿಮಿಷಗಳಲ್ಲಿ",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/4da0d2e1-5ba5-4148-b332-af96829f66c2.jpg?width=1920",
+     "credit": "Crystal Palace FC",
+     "shows": [
+      "Thomas Frank"
+     ]
+    },
+    {
+     "line": "ವಿಡಿಯೋ ಪರಿಶೀಲನೆಯ ಬಳಿಕ",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/21009948-3da5-4e83-8903-2ad52fca109e.jpg?width=1920",
+     "credit": "Crystal Palace FC",
+     "shows": [
+      "Dean Henderson"
+     ]
+    },
+    {
+     "line": "ಹತ್ತು ನಿಮಿಷಗಳ ಬಳಿಕ",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/af0fcdbe-d034-401f-8e45-3ca79206bf4b.JPG?width=1920",
+     "credit": "Crystal Palace FC"
+    },
+    {
+     "line": "ಹದಿನೇಳು ಪಂದ್ಯಗಳಿಂದ ಮೂವತ್ತೆಂಟು",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/021a3311-912e-4a2f-8492-45b26fedbf9c.JPG?width=1920",
+     "credit": "Crystal Palace FC"
+    },
+    {
+     "line": "ಈ ಡ್ರಾದೊಂದಿಗೆ ಪ್ಯಾಲೇಸ್",
+     "image": "https://media-cdn.cortextech.io/6tC8rLfgRb1/1BSdBWIjHIVs0N/e7b6fc05-41cb-4273-90c4-6cf909368b35.JPG?width=1920",
+     "credit": "Crystal Palace FC",
+     "shows": [
+      "Thomas Frank"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-king-box-office-300-crore-opening-weekend",
+   "scope": "common",
+   "video_checked": [
+    "@justSidAnand 2137181034236317821 (38s promo cut, SRK action shots, posted with thank-you, used)",
+    "@iamsrk trailer 2132729277766619468 (224s, used from 55s), advance-booking clip 2133571339231658329, Suhana 'Fight Like a Girl' clip 2133888292399788342, poster 2114937785664844282",
+    "@RedChilliesEnt 2116970616154951697 (handwritten SRK thank-you note), site:x.com searches for @RedChilliesEnt and @iamsrk weekend collection poster: none found"
+   ],
+   "sources_checked": "The Week https://www.theweek.in/news/entertainment/2026/12/27/king-box-office-day-four-200-320.html (Sacnilk: day 4 36.75 cr, India net 168.30, India gross 201.82, overseas 125, worldwide 326.82 cr) ; Pinkvilla https://www.pinkvilla.com/entertainment/box-office/king-worldwide-opening-weekend-box-office-shah-rukh-khan-starrer-hits-rs-314-crore-globally-in-4-days-1407164 (own trade estimate: 314 cr WW, India 198 gross) ; DNA https://www.dnaindia.com/bollywood/report-king-box-office-collection-day-4-shah-rukh-khan-film-crosses-rs-300-crore-worldwide-in-opening-weekend-3226070 ; makers' day-1 figure 102.30 cr: OTTweek https://ottweek.com/news/king-box-office-day-1-shah-rukh-khan-rs-102-crore-worldwide-makers-figure and The Tribune https://www.tribuneindia.com/news/entertainment/shah-rukh-khans-king-collects-rs-102-crore-worldwide-on-opening-day/ ; director post @justSidAnand https://x.com/justSidAnand/status/2137181034236317821 (27 Dec 19:07 IST 'He's unshakable. Thank you audience'). NOTE: 300 cr+ is TRADE ESTIMATES (two trackers agree 314-327 cr); makers have not posted an official weekend figure.",
+   "event_time_ist": "Weekend 24-27 Dec 2026; day-4 figures out 27 Dec night",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "300+",
+   "stat_label": "ಕೋಟಿ ರೂ.",
+   "data_story": true,
+   "section": "ಸಿನಿಮಾ ಸುದ್ದಿ",
+   "tag": "ಬಾಕ್ಸ್ ಆಫೀಸ್",
+   "place": "ಮುಂಬೈ",
+   "headline": "ಕಿಂಗ್: ಮೊದಲ ವಾರಾಂತ್ಯದಲ್ಲೇ 300 ಕೋಟಿ",
+   "headline_spoken": "ಶಾರುಖ್ ಖಾನ್ ಅಭಿನಯದ ಕಿಂಗ್ ಸಿನಿಮಾ ನಾಲ್ಕು ದಿನಗಳ ಮೊದಲ ವಾರಾಂತ್ಯದಲ್ಲೇ ವಿಶ್ವದಾದ್ಯಂತ ಮುನ್ನೂರು ಕೋಟಿ ರೂಪಾಯಿ ದಾಟಿದೆ.",
+   "facts": [
+    "ವಿಶ್ವದಾದ್ಯಂತ ರೂ. 314 ರಿಂದ 327 ಕೋಟಿ",
+    "ಮೊದಲ ದಿನ ರೂ. 102.3 ಕೋಟಿ",
+    "ಮುಂಬೈ"
+   ],
+   "body": "ಶಾರುಖ್ ಖಾನ್ ಅಭಿನಯದ ಆಕ್ಷನ್ ಥ್ರಿಲ್ಲರ್ ಕಿಂಗ್ ನಾಲ್ಕು ದಿನಗಳ ಮೊದಲ ವಾರಾಂತ್ಯದಲ್ಲೇ ವಿಶ್ವದಾದ್ಯಂತ ಮುನ್ನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಗಳಿಕೆ ದಾಟಿದೆ. ಜಾಗತಿಕ ಗಳಿಕೆ ಮುನ್ನೂರ ಹದಿನಾಲ್ಕರಿಂದ ಮುನ್ನೂರ ಇಪ್ಪತ್ತೇಳು ಕೋಟಿ ರೂಪಾಯಿ ಎಂದು ಅಂದಾಜಿಸಲಾಗಿದ್ದು, ಅದರಲ್ಲಿ ಸುಮಾರು ಇನ್ನೂರು ಕೋಟಿ ಭಾರತದಿಂದಲೇ ಬಂದಿದೆ. ಮೊದಲ ದಿನವೇ ವಿಶ್ವದಾದ್ಯಂತ ನೂರ ಎರಡು ದಶಮಾಂಶ ಮೂರು ಕೋಟಿ ರೂಪಾಯಿ ಗಳಿಸಿದೆ ಎಂದು ಚಿತ್ರತಂಡ ಪ್ರಕಟಿಸಿತ್ತು. ಮೊದಲ ಮೂರು ದಿನಗಳ ಇಳಿಕೆಯ ಬಳಿಕ ನಿನ್ನೆ ಭಾರತದಲ್ಲಿ ಗಳಿಕೆ ಸ್ಥಿರವಾಗಿತ್ತು. ಪ್ರೇಕ್ಷಕರಿಗೆ ಧನ್ಯವಾದ ಹೇಳಿದ ನಿರ್ದೇಶಕ ಸಿದ್ಧಾರ್ಥ್ ಆನಂದ್, ತಮ್ಮ ನಾಯಕನಟನನ್ನು ಅಚಲ ಎಂದು ಬಣ್ಣಿಸಿದ್ದಾರೆ. ದೀಪಿಕಾ ಪಡುಕೋಣೆ ಹಾಗೂ ಅಭಿಷೇಕ್ ಬಚ್ಚನ್ ಜೊತೆ ಸುಹಾನಾ ಖಾನ್ ಈ ಚಿತ್ರದ ಮೂಲಕ ಬೆಳ್ಳಿತೆರೆಗೆ ಪಾದಾರ್ಪಣೆ ಮಾಡಿದ್ದಾರೆ.",
+   "shots": [
+    {
+     "line": "ಶಾರುಖ್ ಖಾನ್ ಅಭಿನಯದ",
+     "image": "https://pbs.twimg.com/media/HVnEs6faIAAks8S?format=jpg&name=large",
+     "credit": "Shah Rukh Khan (ಎಕ್ಸ್)",
+     "shows": [
+      "Shah Rukh Khan"
+     ]
+    },
+    {
+     "line": "ಜಾಗತಿಕ ಗಳಿಕೆ ಮುನ್ನೂರ",
+     "image": "https://video.twimg.com/amplify_video/2132729089580806144/vid/avc1/1920x1080/CUtR3cWWhnspxDPb.mp4?tag=29",
+     "credit": "Shah Rukh Khan (ಎಕ್ಸ್)",
+     "start": 55
+    },
+    {
+     "line": "ಮೊದಲ ದಿನವೇ ವಿಶ್ವದಾದ್ಯಂತ",
+     "image": "https://video.twimg.com/amplify_video/2133571261876113408/vid/avc1/2000x2500/0ZPVz789xzAJuLBw.mp4?tag=29",
+     "credit": "Shah Rukh Khan (ಎಕ್ಸ್)",
+     "start": 0,
+     "shows": [
+      "Shah Rukh Khan"
+     ]
+    },
+    {
+     "line": "ಮೊದಲ ಮೂರು ದಿನಗಳ",
+     "image": "https://pbs.twimg.com/media/HWD9jQnbAAEKPcQ?format=jpg&name=large",
+     "credit": "Red Chillies Entertainment (ಎಕ್ಸ್)"
+    },
+    {
+     "line": "ಪ್ರೇಕ್ಷಕರಿಗೆ ಧನ್ಯವಾದ ಹೇಳಿದ",
+     "image": "https://video.twimg.com/amplify_video/2137180699136512000/vid/avc1/1920x1080/3cRu0YrOj6gjtTJa.mp4?tag=29",
+     "credit": "Siddharth Anand (ಎಕ್ಸ್)",
+     "start": 0,
+     "shows": [
+      "Shah Rukh Khan"
+     ]
+    },
+    {
+     "line": "ದೀಪಿಕಾ ಪಡುಕೋಣೆ ಹಾಗೂ",
+     "image": "https://video.twimg.com/amplify_video/2133887529330036736/vid/avc1/2000x2500/iV3OMQ-sYWNHLKAm.mp4?tag=29",
+     "credit": "Shah Rukh Khan (ಎಕ್ಸ್)",
+     "start": 0,
+     "shows": [
+      "Suhana Khan"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-jumanji-open-world-opening-doomsday-1-5-billion",
+   "scope": "common",
+   "video_checked": [
+    "@jumanjimovie trailer 2115428367692370069 (164s, Kevin Hart at 70s), clips 2124550406340755819 (Dwayne Johnson), 2127462673717551498 (Jack Black), poster 2112166882430324741",
+    "@MarvelStudios 'now playing' clips 2133736779928994194 and 2134001873770487913",
+    "site:x.com searches for @jumanjimovie and @MarvelStudios box-office posts: none indexed for the weekend"
+   ],
+   "sources_checked": "Deadline global box office (via khanlist syndication) https://khanlist.com/story/doomsday-rises-to-15b-dune-3-worms-way-to-near-400m-jumanji-28d5a71c (Doomsday 1.54B WW after 12 days, No.15 all-time, 262M global weekend; Jumanji 114M WW opening, 56M dom, 58M intl, franchise 2nd-best domestic start after Next Level 59.2M) ; Seat42F https://seat42f.com/avengers-doomsday-christmas-weekend-box-office-december-27-2026/ (Doomsday 117.86M domestic weekend, Jumanji 56M from 3,757 theatres) ; Deadline https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/ (headline: Doomsday $1.5B WW, Jumanji $114M bow). NEW vs yesterday's 1.2bn story: 1.5bn milestone + Jumanji opening.",
+   "event_time_ist": "Christmas weekend 25-27 Dec 2026, studio figures 27 Dec (US)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "1.5",
+   "stat_label": "ಶತಕೋಟಿ ಡಾಲರ್",
+   "data_story": true,
+   "section": "ಸಿನಿಮಾ ಸುದ್ದಿ",
+   "tag": "ಹಾಲಿವುಡ್",
+   "place": "ಲಾಸ್ ಏಂಜಲೀಸ್",
+   "headline": "ಜುಮಾಂಜಿ ಭರ್ಜರಿ ಆರಂಭ; ಡೂಮ್ಸ್‌ಡೇ 1.5 ಶತಕೋಟಿ ಡಾಲರ್",
+   "headline_spoken": "ಜುಮಾಂಜಿ ಓಪನ್ ವರ್ಲ್ಡ್ ಚಿತ್ರ ನೂರ ಹದಿನಾಲ್ಕು ದಶಲಕ್ಷ ಡಾಲರ್‌ನೊಂದಿಗೆ ಆರಂಭ ಕಂಡರೆ, ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ಒಂದೂವರೆ ಶತಕೋಟಿ ಡಾಲರ್ ದಾಟಿದೆ.",
+   "facts": [
+    "ಜುಮಾಂಜಿ: 114 ದಶಲಕ್ಷ ಡಾಲರ್ ಆರಂಭ",
+    "ಡೂಮ್ಸ್‌ಡೇ: 12 ದಿನದಲ್ಲಿ 1.5 ಶತಕೋಟಿ ಡಾಲರ್",
+    "ಲಾಸ್ ಏಂಜಲೀಸ್"
+   ],
+   "body": "ಹೊಸ ಸಾಹಸ ಚಿತ್ರ ಜುಮಾಂಜಿ ಓಪನ್ ವರ್ಲ್ಡ್ ಕ್ರಿಸ್‌ಮಸ್ ವಾರಾಂತ್ಯದಲ್ಲಿ ವಿಶ್ವದಾದ್ಯಂತ ನೂರ ಹದಿನಾಲ್ಕು ದಶಲಕ್ಷ ಡಾಲರ್ ಗಳಿಸಿ ಎರಡನೇ ಸ್ಥಾನ ಪಡೆದಿದೆ. ಡ್ವೇನ್ ಜಾನ್ಸನ್, ಕೆವಿನ್ ಹಾರ್ಟ್, ಜ್ಯಾಕ್ ಬ್ಲ್ಯಾಕ್ ಹಾಗೂ ಕರೆನ್ ಗಿಲ್ಲನ್ ಮತ್ತೆ ಒಟ್ಟಾಗಿ ನಟಿಸಿದ್ದಾರೆ. ಉತ್ತರ ಅಮೆರಿಕದಲ್ಲಿ ಐವತ್ತಾರು ದಶಲಕ್ಷ ಡಾಲರ್ ಗಳಿಸಿದ್ದು, ಇದು ಸರಣಿಯ ಎರಡನೇ ಅತ್ಯುತ್ತಮ ಆರಂಭವಾಗಿದೆ. ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ ರಜೆಯ ವಾರಾಂತ್ಯದಲ್ಲಿ ಇನ್ನೂರ ಅರವತ್ತೆರಡು ದಶಲಕ್ಷ ಡಾಲರ್ ಸೇರಿಸಿ ಮೊದಲ ಸ್ಥಾನದಲ್ಲೇ ಉಳಿದಿದೆ. ಕೇವಲ ಹನ್ನೆರಡು ದಿನಗಳಲ್ಲಿ ಅದರ ಜಾಗತಿಕ ಗಳಿಕೆ ಒಂದೂವರೆ ಶತಕೋಟಿ ಡಾಲರ್ ದಾಟಿದ್ದು, ಸಾರ್ವಕಾಲಿಕ ಹದಿನೈದನೇ ಅತಿ ದೊಡ್ಡ ಚಿತ್ರವಾಗಿದೆ. ಜುಮಾಂಜಿಯನ್ನು ಸರಣಿಯ ಕೊನೆಯ ಆಟ ಎಂದು ಸ್ಟುಡಿಯೋ ಪ್ರಚಾರ ಮಾಡುತ್ತಿದೆ.",
+   "shots": [
+    {
+     "line": "ಹೊಸ ಸಾಹಸ ಚಿತ್ರ",
+     "image": "https://pbs.twimg.com/media/HU_pIPCbkAAuc9M?format=jpg&name=large",
+     "credit": "Jumanji Movie (ಎಕ್ಸ್)",
+     "shows": [
+      "Dwayne Johnson",
+      "Kevin Hart",
+      "Jack Black",
+      "Karen Gillan"
+     ]
+    },
+    {
+     "line": "ಡ್ವೇನ್ ಜಾನ್ಸನ್, ಕೆವಿನ್",
+     "image": "https://video.twimg.com/amplify_video/2124550293350490112/vid/avc1/1080x1920/Cqgw6zG2ZUx6_xJN.mp4?tag=29",
+     "credit": "Jumanji Movie (ಎಕ್ಸ್)",
+     "start": 0,
+     "shows": [
+      "Dwayne Johnson"
+     ]
+    },
+    {
+     "line": "ಉತ್ತರ ಅಮೆರಿಕದಲ್ಲಿ ಐವತ್ತಾರು",
+     "image": "https://video.twimg.com/amplify_video/2127457002905387008/vid/avc1/1440x1080/w77Xei1n6N2wcqRC.mp4?tag=29",
+     "credit": "Jumanji Movie (ಎಕ್ಸ್)",
+     "start": 0,
+     "shows": [
+      "Jack Black"
+     ]
+    },
+    {
+     "line": "ಮಾರ್ವೆಲ್‌ನ ಅವೆಂಜರ್ಸ್ ಡೂಮ್ಸ್‌ಡೇ",
+     "image": "https://video.twimg.com/amplify_video/2133736658063527936/vid/avc1/1920x1080/dKZpiPiKNJJ_v_FE.mp4?tag=29",
+     "credit": "Marvel Studios (ಎಕ್ಸ್)",
      "start": 0
     },
     {
-     "line": "ನಾಸಾ ಗಗನಯಾತ್ರಿ ಅನಿಲ್",
-     "image": "https://pbs.twimg.com/media/HaU7p7JWcAECjgt?format=jpg&name=large",
-     "credit": "NASA (ಎಕ್ಸ್)",
+     "line": "ಕೇವಲ ಹನ್ನೆರಡು ದಿನಗಳಲ್ಲಿ",
+     "image": "https://video.twimg.com/amplify_video/2134001620916834304/vid/avc1/1080x1350/dPrkecoLx3QB2WAB.mp4?tag=29",
+     "credit": "Marvel Studios (ಎಕ್ಸ್)",
+     "start": 0
+    },
+    {
+     "line": "ಜುಮಾಂಜಿಯನ್ನು ಸರಣಿಯ ಕೊನೆಯ",
+     "image": "https://video.twimg.com/amplify_video/2115217183206948864/vid/avc1/1920x1080/wkr4MDR68YIYuUsP.mp4?tag=29",
+     "credit": "Jumanji Movie (ಎಕ್ಸ್)",
+     "start": 70,
+     "shows": [
+      "Kevin Hart"
+     ]
+    }
+   ]
+  },
+  {
+   "topic_id": "2026-12-28-iss-spare-pump-installed-menon-kutryk",
+   "scope": "common",
+   "video_checked": [
+    "NASA blog 27 Dec (two posts) carry photos and a NASA+ stream link only; @NASA post with 24 Dec pump-disconnect clip (amplify_video 2136123005579247616) used as file video; site:x.com search for @space_station clips of the 27 Dec spacewalk: none surfaced yet"
+   ],
+   "sources_checked": "NASA space station blog https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/ (ended 1:23 pm EST = 23:53 IST 27 Dec, 6 h 9 min; failed module removed & stowed; spare installed, 5 electrical cables; aliveness test OK; Menon's 7th, Kutryk's 4th; 288th station spacewalk; US EVA 104 NET 29 Dec) ; NASA blog https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/ ; Al Jazeera (first EVA) https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment. NEW vs yesterday's 'Menon out on second spacewalk': completed, spare pump installed.",
+   "event_time_ist": "27 Dec 17:44-23:53 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "icon": "pin",
+   "stat": "",
+   "stat_label": "",
+   "data_story": false,
+   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
+   "tag": "ಬಾಹ್ಯಾಕಾಶ",
+   "place": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣ",
+   "headline": "ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ: ಹೊಸ ತಂಪು ಪಂಪ್ ಅಳವಡಿಕೆ",
+   "headline_spoken": "ಭಾರತ ಮೂಲದ ಗಗನಯಾತ್ರಿ ಅನಿಲ್ ಮೆನನ್ ಹಾಗೂ ಜೋಶುವಾ ಕುಟ್ರಿಕ್ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣದಲ್ಲಿ ಕೆಟ್ಟ ಪಂಪ್ ಬದಲಿಸಿ ಹೊಸದನ್ನು ಅಳವಡಿಸಿದ್ದಾರೆ.",
+   "facts": [
+    "ಆರು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ",
+    "ಮೆನನ್ ಅವರ ಏಳನೇ ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ",
+    "ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣ"
+   ],
+   "body": "ಭಾರತ ಮೂಲದ ನಾಸಾ ಗಗನಯಾತ್ರಿ ಅನಿಲ್ ಮೆನನ್ ಹಾಗೂ ಕೆನಡಾದ ಜೋಶುವಾ ಕುಟ್ರಿಕ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಬಾಹ್ಯಾಕಾಶ ನಿಲ್ದಾಣದ ಹೊರಗೆ ಆರು ಗಂಟೆಗೂ ಹೆಚ್ಚು ಕಾಲದ ಎರಡನೇ ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ ಪೂರ್ಣಗೊಳಿಸಿದ್ದಾರೆ. ಮೊದಲ ನಡಿಗೆಯಲ್ಲಿ ಸಿಲುಕಿಕೊಂಡಿದ್ದ ಕೆಟ್ಟ ತಂಪು ಪಂಪ್ ಘಟಕವನ್ನು ಬಿಡಿಸಿ ತೆಗೆದು ನಿಲ್ದಾಣದ ಚೌಕಟ್ಟಿನಲ್ಲಿ ಇರಿಸಿದರು. ಬಳಿಕ ಅದರ ಜಾಗದಲ್ಲಿ ಬಿಡಿ ಪಂಪ್ ಅನ್ನು ಬೋಲ್ಟ್ ಮಾಡಿ ವಿದ್ಯುತ್ ಕೇಬಲ್‌ಗಳನ್ನು ಜೋಡಿಸಿದರು. ಅವರು ಏರ್‌ಲಾಕ್‌ಗೆ ಮರಳುತ್ತಿದ್ದಂತೆ ಭೂ ನಿಯಂತ್ರಣ ತಂಡ ಹೊಸ ಪಂಪ್‌ನ ಮೋಟಾರ್ ಚಾಲೂ ಮಾಡಿ ಪರೀಕ್ಷಿಸಿದ್ದು, ಪರೀಕ್ಷೆ ಯಶಸ್ವಿ ಎಂದು ನಾಸಾ ತಿಳಿಸಿದೆ. ಇದು ಮೆನನ್ ಅವರ ಏಳನೇ ಬಾಹ್ಯಾಕಾಶ ನಡಿಗೆ, ದ್ರವ ಕೊಳವೆಗಳನ್ನು ಜೋಡಿಸಿ ದುರಸ್ತಿ ಮುಗಿಸಲು ಮೂರನೇ ನಡಿಗೆ ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ನಡೆಯಲಿದೆ.",
+   "shots": [
+    {
+     "line": "ಭಾರತ ಮೂಲದ ನಾಸಾ",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg",
+     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
      "shows": [
       "Anil Menon"
      ]
     },
     {
-     "line": "ಹೊಸ ಘಟಕದ ಮೋಟಾರುಗಳನ್ನು",
-     "image": "https://pbs.twimg.com/media/HakU5nTXkAA4OM7?format=jpg&name=large",
-     "credit": "NASA Space Station (ಎಕ್ಸ್)"
+     "line": "ಮೊದಲ ನಡಿಗೆಯಲ್ಲಿ ಸಿಲುಕಿಕೊಂಡಿದ್ದ",
+     "image": "https://video.twimg.com/amplify_video/2136123005579247616/vid/avc1/3840x2160/RL4ufcCTAJjewHWV.mp4?tag=29",
+     "credit": "NASA (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0
     },
     {
-     "line": "ಕ್ರಿಸ್ಮಸ್ ಮುನ್ನಾದಿನದ ಮೊದಲ",
-     "image": "https://video.twimg.com/amplify_video/2136100699146522624/vid/avc1/3840x2160/GT2-tLwU75pjVFHW.mp4?tag=29",
-     "credit": "NASA (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ಬಳಿಕ ಅದರ ಜಾಗದಲ್ಲಿ",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg",
+     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ) • ಕಡತ ಚಿತ್ರ",
+     "shows": [
+      "Joshua Kutryk"
+     ]
+    },
+    {
+     "line": "ಅವರು ಏರ್‌ಲಾಕ್‌ಗೆ ಮರಳುತ್ತಿದ್ದಂತೆ",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926a.jpg",
+     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
      "shows": [
       "Anil Menon",
       "Joshua Kutryk"
      ]
     },
     {
-     "line": "ಅಳವಡಿಕೆ ಪೂರ್ಣಗೊಳಿಸಲು ಹಾಗೂ",
-     "image": "https://pbs.twimg.com/media/Hai1EIWWUAAYc6F?format=jpg&name=large",
-     "credit": "NASA Space Station (ಎಕ್ಸ್)"
+     "line": "ಇದು ಮೆನನ್ ಅವರ",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
+     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)"
     }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-iss-pump-spacewalk-menon-kutryk-second",
-   "scope": "common",
-   "video_checked": [
-    "@NASA video 3840x2160 (used)",
-    "@Space_Station"
-   ]
-  },
-  {
-   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಚಂದ್ರ ಯಾನ",
-   "place": "ಅಮೆರಿಕ",
-   "icon": "pin",
-   "headline": "ಆರ್ಟೆಮಿಸ್ 3 ರಾಕೆಟ್ ಉಡಾವಣಾ ವೇದಿಕೆಯತ್ತ",
-   "headline_spoken": "ನಾಸಾ ತನ್ನ ಮುಂದಿನ ಚಂದ್ರ ರಾಕೆಟ್ ಆರ್ಟೆಮಿಸ್ ಮೂರು ಅನ್ನು ಇಂಧನ ಪರೀಕ್ಷೆಗಾಗಿ ಉಡಾವಣಾ ವೇದಿಕೆಗೆ ಸಾಗಿಸಲು ಸಿದ್ಧತೆ ನಡೆಸಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಇಂಧನ ತುಂಬುವ ಪರೀಕ್ಷೆ",
-    "ಸುಮಾರು 6 ಕಿಮೀ, 12 ಗಂಟೆ ಪಯಣ",
-    "ಫ್ಲೋರಿಡಾ"
-   ],
-   "source": "common/research/2026-12-27-artemis-iii-rocket-rollout-tanking-test.md",
-   "body": "ಅಮೆರಿಕದ ಬಾಹ್ಯಾಕಾಶ ಸಂಸ್ಥೆ ನಾಸಾ ತನ್ನ ಮುಂದಿನ ಚಂದ್ರ ರಾಕೆಟ್ ಅನ್ನು ಪ್ರಮುಖ ಇಂಧನ ಪರೀಕ್ಷೆಗಾಗಿ ಸೋಮವಾರ ಉಡಾವಣಾ ವೇದಿಕೆಗೆ ಸಾಗಿಸಲಿದೆ. ದೈತ್ಯ ಕ್ರಾಲರ್ ವಾಹನ ರಾಕೆಟ್‌ನ ಮುಖ್ಯ ಹಂತ ಹಾಗೂ ಎರಡು ಬೂಸ್ಟರ್‌ಗಳನ್ನು ಫ್ಲೋರಿಡಾದಲ್ಲಿ ಸುಮಾರು ಆರು ಕಿಲೋಮೀಟರ್ ದೂರ ಹನ್ನೆರಡು ಗಂಟೆವರೆಗೆ ಹೊತ್ತೊಯ್ಯಲಿದೆ. ಹಿಂದಿನ ಆರ್ಟೆಮಿಸ್ ಯಾನಗಳಲ್ಲಿ ಹೈಡ್ರೋಜನ್ ಸೋರಿಕೆಯಾಗಿದ್ದ ಜೋಡಣೆಗಳನ್ನು ಮರುವಿನ್ಯಾಸ ಮಾಡಲಾಗಿದ್ದು, ಅತಿ ಶೀತ ಇಂಧನ ತುಂಬಿ ಅವನ್ನು ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ. ಅಂತಿಮ ಕ್ಷಣಗಣನೆಯ ತಾಲೀಮನ್ನೂ ತಂಡ ನಡೆಸಲಿದೆ. ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಗಗನಯಾತ್ರಿಗಳೊಂದಿಗೆ ನಡೆದ ಆರ್ಟೆಮಿಸ್ ಎರಡು ಯಾನದ ಬಳಿಕ ಈ ವರ್ಷ ವೇದಿಕೆಗೆ ತಲುಪುತ್ತಿರುವ ಎರಡನೇ ಚಂದ್ರ ರಾಕೆಟ್ ಇದು. ಮುಂದಿನ ವರ್ಷದ ಆರ್ಟೆಮಿಸ್ ಮೂರು ಯಾನಕ್ಕಾಗಿ ಓರಿಯನ್ ಗಗನಯಾತ್ರಿ ಕೋಶದ ಕೆಲಸವೂ ಮುಂದುವರಿದಿದೆ.",
-   "shots": [
-    {
-     "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಅಮೆರಿಕದ ಬಾಹ್ಯಾಕಾಶ ಸಂಸ್ಥೆ"
-    },
-    {
-     "image": "https://video.twimg.com/amplify_video/2098099268821422082/vid/avc1/1080x1920/PbUSa7zRtVM8bOsW.mp4?tag=29",
-     "credit": "NASA's Kennedy Space Center (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
-     "line": "ಹಿಂದಿನ ಆರ್ಟೆಮಿಸ್ ಯಾನಗಳಲ್ಲಿ"
-    },
-    {
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261223-ph-csh01-0014.jpg?w=2048",
-     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಅಂತಿಮ ಕ್ಷಣಗಣನೆಯ ತಾಲೀಮನ್ನೂ"
-    },
-    {
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261203-ph-csh01-0001.jpg?w=2048",
-     "credit": "NASA (ಅಧಿಕೃತ ಜಾಲತಾಣ)",
-     "line": "ಮುಂದಿನ ವರ್ಷದ ಆರ್ಟೆಮಿಸ್"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-27-artemis-iii-rocket-rollout-tanking-test",
-   "scope": "common",
-   "video_checked": [
-    "@NASAKennedy post 2098115287295881517 (video of the Artemis III core stage RS-25 engines being installed at Kennedy, Sept 2026); site:x.com searches for @NASA, @NASAArtemis and @NASAKennedy rollout posts; NASA release and blog pages checked for embedded video."
-   ]
-  },
-  {
-   "section": "ವಿಜ್ಞಾನ ಸುದ್ದಿ",
-   "tag": "ಪರಮಾಣು ಔಷಧ",
-   "place": "ಮುಂಬೈ",
-   "icon": "pin",
-   "headline": "ಕ್ಯಾನ್ಸರ್ ಐಸೋಟೋಪ್: ಶೇ 90 ಈಗ ಸ್ವದೇಶಿ",
-   "headline_spoken": "ಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆಗೆ ಬಳಸುವ ಲುಟೇಶಿಯಂ ನೂರ ಎಪ್ಪತ್ತೇಳು ಐಸೋಟೋಪ್‌ನ ಶೇಕಡಾ ತೊಂಬತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಅಗತ್ಯವನ್ನು ಭಾರತ ಈಗ ಸ್ವತಃ ಪೂರೈಸುತ್ತಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ಕ್ಯಾನ್ಸರ್ ಐಸೋಟೋಪ್: ಶೇ 90 ಈಗ ಸ್ವದೇಶಿ",
-    "ಪರಮಾಣು ಔಷಧ",
-    "ಮುಂಬೈ"
-   ],
-   "source": "PIB release PRID 2354692 (DAE, 24 Dec 2026 16:30, Dr Jitendra Singh written reply in Rajya Sabha); PIB India (X) 2136068738072154572; India Today 24 Dec 'India meets 90% of key cancer drug demand, okays new isotope reactor at Vizag'; DD India 24 Dec",
-   "body": "ಕ್ಯಾನ್ಸರ್ ರೋಗಿಗಳಿಗೆ ಮಹತ್ವದ ವಿಜ್ಞಾನ ಸುದ್ದಿ ಇದು. ಪ್ರಾಸ್ಟೇಟ್ ಕ್ಯಾನ್ಸರ್ ಹಾಗೂ ಕೆಲವು ಅಪರೂಪದ ಗಡ್ಡೆಗಳ ಚಿಕಿತ್ಸೆಗೆ ಬಳಸುವ ವಿಕಿರಣಶೀಲ ಔಷಧ ಲುಟೇಶಿಯಂ ನೂರ ಎಪ್ಪತ್ತೇಳರ ಅಗತ್ಯದ ಶೇಕಡಾ ತೊಂಬತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಭಾಗವನ್ನು ಭಾರತ ಈಗ ತಾನೇ ತಯಾರಿಸುತ್ತಿದೆ. ಭಾಭಾ ಪರಮಾಣು ಸಂಶೋಧನಾ ಕೇಂದ್ರ ಪ್ರತಿ ವರ್ಷ ಸುಮಾರು ಒಂದು ಸಾವಿರದ ನಾನೂರರಿಂದ ಒಂದು ಸಾವಿರದ ಐನೂರು ಕ್ಯೂರಿ ಉತ್ಪಾದಿಸುತ್ತಿದೆ ಎಂದು ಸಚಿವ ಜಿತೇಂದ್ರ ಸಿಂಗ್ ರಾಜ್ಯಸಭೆಗೆ ತಿಳಿಸಿದ್ದಾರೆ. ಇನ್ನಷ್ಟು ಉತ್ಪಾದನೆಗಾಗಿ ವಿಶಾಖಪಟ್ಟಣದಲ್ಲಿ ಪ್ರತ್ಯೇಕ ಐಸೋಟೋಪ್ ಉತ್ಪಾದನಾ ರಿಯಾಕ್ಟರ್‌ಗೆ ಪರಮಾಣು ಇಂಧನ ಇಲಾಖೆ ಒಪ್ಪಿಗೆ ನೀಡಿದೆ. ಈ ಐಸೋಟೋಪ್ ನೇರವಾಗಿ ಕ್ಯಾನ್ಸರ್ ಕೋಶಗಳನ್ನು ತಲುಪಿ ಒಳಗಿನಿಂದಲೇ ದಾಳಿ ಮಾಡುತ್ತದೆ, ಪರಮಾಣು ವಿಜ್ಞಾನ ಜೀವ ಉಳಿಸುತ್ತಿರುವುದಕ್ಕೆ ಇದು ಉದಾಹರಣೆ.",
-   "shots": [
-    {
-     "image": "https://pbs.twimg.com/media/HaTWZqbaEAAXSRz?format=jpg&name=large",
-     "credit": "PIB India (ಎಕ್ಸ್)",
-     "textimg": true,
-     "line": "ಕ್ಯಾನ್ಸರ್ ರೋಗಿಗಳಿಗೆ ಮಹತ್ವದ ವಿಜ್ಞಾನ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HaEI1RhbgAALeMG?format=jpg&name=large",
-     "credit": "Dr Jitendra Singh (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "shows": [
-      "Jitendra Singh"
-     ],
-     "line": "ಭಾಭಾ ಪರಮಾಣು ಸಂಶೋಧನಾ ಕೇಂದ್ರ"
-    },
-    {
-     "image": "https://pbs.twimg.com/media/HMJEBCqagAEkUKR?format=jpg&name=large",
-     "credit": "DAE India (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
-     "line": "ಈ ಐಸೋಟೋಪ್ ನೇರವಾಗಿ ಕ್ಯಾನ್ಸರ್"
-    }
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "topic_id": "2026-12-25-lu177-90pc-indigenous-vizag-isotope-reactor",
-   "scope": "common",
-   "strips": [
-    {
-     "line": "ಪ್ರಾಸ್ಟೇಟ್ ಕ್ಯಾನ್ಸರ್ ಹಾಗೂ ಕೆಲವು",
-     "title": "ಲುಟೇಶಿಯಂ 177",
-     "items": [
-      [
-       "90%+",
-       "ಸ್ವದೇಶಿ ಉತ್ಪಾದನೆ",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "video_checked": [
-    "Video: @DAEIndia, @DrJitendraSingh, @PIB_India X searched 25 Dec 07:35 IST - no video of the Lu-177 reply; BARC has no isotope video posted"
    ]
   },
   {
@@ -1413,42 +1418,57 @@
    ]
   },
   {
-   "section": "ಶಿಕ್ಷಣ ಸುದ್ದಿ",
-   "tag": "ಸಿಬಿಎಸ್‌ಇ",
-   "place": "ನವದೆಹಲಿ",
-   "icon": "pin",
-   "headline": "ಸಿಬಿಎಸ್‌ಇ 9, 11ನೇ ತರಗತಿ ನೋಂದಣಿ ಆರಂಭ",
-   "headline_spoken": "ಸಿಬಿಎಸ್‌ಇ ಶಾಲೆಗಳಲ್ಲಿ ಒಂಬತ್ತು ಹಾಗೂ ಹನ್ನೊಂದನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗಳ ನೋಂದಣಿ ಇಂದಿನಿಂದ ಆರಂಭವಾಗುತ್ತಿದೆ.",
-   "data_story": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [
-    "ನೋಂದಣಿ ಇಂದಿನಿಂದ ಆರಂಭ",
-    "ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಗೆ ರೂ. 320 ಶುಲ್ಕ",
-    "ದೃಷ್ಟಿಹೀನರಿಗೆ ವಿನಾಯಿತಿ"
+   "topic_id": "2026-12-28-jee-main-record-registrations-city-slip",
+   "scope": "common",
+   "video_checked": [
+    "site:x.com NTA_Exams JEE Main 2027 and site:x.com NTA_Exams 14.8 lakh registrations searched: only coaching/education sites, no NTA X video post",
+    "nta.gov.in homepage carousel and logo used as official file pictures",
+    "X searches for @NTA_Exams and @EduMinOfIndia posts on JEE Main registrations: notices only, no video"
    ],
-   "source": "CBSE notification (EN research)",
-   "body": "ಕೇಂದ್ರೀಯ ಪ್ರೌಢ ಶಿಕ್ಷಣ ಮಂಡಳಿಗೆ ಸೇರಿದ ಶಾಲೆಗಳಲ್ಲಿ ಒಂಬತ್ತು ಹಾಗೂ ಹನ್ನೊಂದನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗಳ ನೋಂದಣಿ ಇಂದಿನಿಂದ ಆರಂಭವಾಗುತ್ತಿದ್ದು, ಈಗ ನೋಂದಾಯಿಸಿದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾತ್ರ ಮುಂದಿನ ವರ್ಷದ ಹತ್ತು ಹಾಗೂ ಹನ್ನೆರಡನೇ ತರಗತಿ ಬೋರ್ಡ್ ಪರೀಕ್ಷೆ ಬರೆಯಲು ಅವಕಾಶ ಸಿಗಲಿದೆ. ಶಾಲೆಗಳು ಮಂಡಳಿಯ ಪರೀಕ್ಷಾ ಸಂಗಮ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರ ಸಲ್ಲಿಸಬೇಕು, ದೇಶದೊಳಗಿನ ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿಗೆ ಮುನ್ನೂರ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಶುಲ್ಕವಿದ್ದು, ಸುಮಾರು ಐದು ವಾರಗಳ ಬಳಿಕ ವಿಳಂಬ ಶುಲ್ಕ ಅನ್ವಯಿಸಲಿದೆ ಹಾಗೂ ದೃಷ್ಟಿಹೀನ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶುಲ್ಕ ವಿನಾಯಿತಿ ಇದೆ. ಹೆಸರು, ಜನ್ಮ ದಿನಾಂಕ ಹಾಗೂ ವಿಷಯಗಳನ್ನು ಪೋಷಕರು ಎಚ್ಚರಿಕೆಯಿಂದ ಪರಿಶೀಲಿಸಬೇಕು ಎಂದು ಮಂಡಳಿ ಸೂಚಿಸಿದ್ದು, ನಂತರ ತಿದ್ದುಪಡಿ ಕಷ್ಟವಾಗಲಿದೆ.",
-   "shots": [
-    {
-     "line": "ಕೇಂದ್ರೀಯ ಪ್ರೌಢ ಶಿಕ್ಷಣ ಮಂಡಳಿಗೆ",
-     "image": "../common/media/2026-12-27/cbse_class9_11_registration_notice.jpg",
-     "credit": "CBSE (official website)",
-     "textimg": true
-    },
-    {
-     "line": "ಶಾಲೆಗಳು ಮಂಡಳಿಯ ಪರೀಕ್ಷಾ",
-     "image": "../common/media/2026-12-27/cbse_class9_11_registration_fees.jpg",
-     "credit": "CBSE (official website)",
-     "textimg": true
-    }
-   ],
+   "sources_checked": "Shiksha https://www.shiksha.com/news/engineering-nta-records-all-time-high-jee-mains-2027-total-registrations-14-80-lakh-apply-for-session-1-blogId-250158 (23 Dec; 14,80,181 registered, figure from nta.gov.in) ; KollegeApply https://news.kollegeapply.com/news/jee-main-2027-session-1-registrations-reach-record-1480-lakh-check-exam-dates ; CareerIndia https://www.careerindia.com/news/jee-main-2027-session-1-city-intimation-slip-admit-card-dates-january-2027-011-70413.html (city slip 30 Dec, admit card 13 Jan, exams 20-24 & 28 Jan) ; ValidCollege https://validcollege.com/news/exams/jee-main-2027-session-1-city-slip-on-december-30-admit-card-on-january-13-exam-from-january-20 . CAUTION: city-slip date from coaching/education sites, not an NTA notice; one site says exam from 22 Jan - body kept vague ('about three weeks').",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
-   "topic_id": "2026-12-27-cbse-class9-11-registration-opens",
-   "scope": "common",
-   "video_checked": "site:x.com searches for @cbseindia29 posts on Class 9/11 registration 2026-27: none surfaced, no video of any orientation; used the CBSE notification itself (cbse.gov.in) - first page and fee table."
+   "icon": "pin",
+   "stat": "14.8",
+   "stat_label": "ಲಕ್ಷ ನೋಂದಣಿ",
+   "data_story": true,
+   "section": "ಶಿಕ್ಷಣ ಸುದ್ದಿ",
+   "tag": "ಜೆಇಇ ಮೇನ್",
+   "place": "ನವದೆಹಲಿ",
+   "headline": "ಜೆಇಇ ಮೇನ್‌ಗೆ ದಾಖಲೆಯ 14.8 ಲಕ್ಷ ನೋಂದಣಿ",
+   "headline_spoken": "ಜೆಇಇ ಮೇನ್ ಮೊದಲ ಅಧಿವೇಶನಕ್ಕೆ ದಾಖಲೆಯ ಹದಿನಾಲ್ಕು ದಶಮಾಂಶ ಎಂಟು ಲಕ್ಷ ಅಭ್ಯರ್ಥಿಗಳು ನೋಂದಾಯಿಸಿದ್ದಾರೆ.",
+   "facts": [
+    "ದಾಖಲೆಯ 14.8 ಲಕ್ಷ ಅಭ್ಯರ್ಥಿಗಳು",
+    "ಪರೀಕ್ಷಾ ನಗರ ಸೂಚನಾ ಪತ್ರ ಈ ವಾರ",
+    "ನವದೆಹಲಿ"
+   ],
+   "body": "ಜಂಟಿ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಜೆಇಇ ಮೇನ್ ಮೊದಲ ಅಧಿವೇಶನಕ್ಕೆ ದಾಖಲೆಯ ಹದಿನಾಲ್ಕು ದಶಮಾಂಶ ಎಂಟು ಲಕ್ಷ ಅಭ್ಯರ್ಥಿಗಳು ನೋಂದಾಯಿಸಿದ್ದಾರೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆಯ ಅಂಕಿಅಂಶ ತಿಳಿಸಿದೆ. ಎನ್ಐಟಿ ಸೇರಿದಂತೆ ಪ್ರಮುಖ ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜುಗಳ ಪ್ರವೇಶಕ್ಕೆ ದಾರಿಯಾಗುವ ಈ ಪರೀಕ್ಷೆಗೆ ಇದುವರೆಗಿನ ಅತಿ ಹೆಚ್ಚು ನೋಂದಣಿ ಇದಾಗಿದೆ. ಪರೀಕ್ಷಾ ಕೇಂದ್ರದ ನಗರ ತಿಳಿಸುವ ಸೂಚನಾ ಪತ್ರ ಈ ವಾರ ಬಿಡುಗಡೆಯಾಗುವ ನಿರೀಕ್ಷೆ ಇದೆ. ನಿಖರ ಕೇಂದ್ರ ಹಾಗೂ ಪಾಳಿಯ ವಿವರವಿರುವ ಪ್ರವೇಶ ಪತ್ರ ಸುಮಾರು ಎರಡು ವಾರಗಳ ನಂತರ ಬರಲಿದೆ. ಕಂಪ್ಯೂಟರ್ ಆಧಾರಿತ ಪರೀಕ್ಷೆ ಸುಮಾರು ಮೂರು ವಾರಗಳಲ್ಲಿ ಆರಂಭವಾಗಲಿದೆ. ವಿದ್ಯಾರ್ಥಿಗಳು ಅಧಿಕೃತ ಜಾಲತಾಣವನ್ನು ಮಾತ್ರ ನೋಡಬೇಕು, ಅನಧಿಕೃತ ಸಂದೇಶಗಳನ್ನು ನಂಬಬಾರದು.",
+   "shots": [
+    {
+     "line": "ಜಂಟಿ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ",
+     "image": "https://nta.gov.in/assets/carousel/student_1.png",
+     "credit": "National Testing Agency (ಅಧಿಕೃತ ಜಾಲತಾಣ) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಪರೀಕ್ಷಾ ಕೇಂದ್ರದ ನಗರ",
+     "image": "https://nta.gov.in/assets/logo/NTA_Logo.png",
+     "credit": "National Testing Agency (ಅಧಿಕೃತ ಜಾಲತಾಣ) • ಕಡತ ಚಿತ್ರ"
+    },
+    {
+     "line": "ಕಂಪ್ಯೂಟರ್ ಆಧಾರಿತ ಪರೀಕ್ಷೆ",
+     "query": "computer based test centre India",
+     "need": [
+      "computer",
+      "exam"
+     ]
+    },
+    {
+     "line": "ವಿದ್ಯಾರ್ಥಿಗಳು ಅಧಿಕೃತ ಜಾಲತಾಣವನ್ನು",
+     "image": "https://nta.gov.in/assets/carousel/student_2.png",
+     "credit": "National Testing Agency (ಅಧಿಕೃತ ಜಾಲತಾಣ) • ಕಡತ ಚಿತ್ರ"
+    }
+   ]
   }
  ]
 }
