@@ -23,3 +23,7 @@ EN breaking watch 14:05 IST. Scope: common (KN may script from this).
 ## Follows
 - Replaces EN story 2026-12-28-caricom-offers-mediate-us-cuba (overtaken). Background: 2026-12-27-us-cuba-warship-standoff.
 - NEXT RUN: Cuban official reaction, casualties, any further strikes, UN/India reaction.
+
+
+## UPDATE 28 Dec 18:15 IST (breaking watch)
+Díaz-Canel (@DiazCanelB 2137504800149278968, 16:33 IST; Infobae, ABC live, ANI): limited but completely unjustified attack on an FAR business-system facility; one injured; small fire put out; defence councils active; UN asked to preserve peace. Not used (single source): Trump "32 precision-guided bombs".
