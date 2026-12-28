@@ -39,3 +39,10 @@ The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-fo
 - Bangladesh side: container trucks, lorries, tankers block the road ~500 ft before the Benapole checkpost; journalists/public barred; army in Jashore; passport revoked, arrest on entry.
 - Bongaon: 3 arrested near Bata crossing, Basakpara Road, Petrapole, with 2 firearms + 15 rounds (Arms Act), alleged plot to kill her – under probe.
 - Sources: https://www.newsdrum.in/international/sheikh-hasina-petrapole-i-will-return-today-bangladesh-seals-benapole-12955969 ; ETV Bharat live blog (link above).
+
+## UPDATE 28 Dec 2026 14:05 IST (EN breaking watch – TURNED BACK)
+- Went into the crossing from Petrapole (Indian immigration done), denied entry at Benapole, returned to Indian side more than an hour later.
+- Quotes: "I was not allowed to enter my country"; "I will again try to go back to my country"; "I will try again, again and again". Will announce new return date (one source: next month).
+- Dhaka: return only via extradition treaty. India: request still being examined; MEA advisory to Indian nationals in Bangladesh to limit movement, avoid protest sites. PM Tarique Rahman called emergency all-party meeting (PTI).
+- NOT aired (sources differ): stones/explosion at convoy, injury counts (8 incl. journalists), 2 killed in clashes Monday.
+- Sources: https://www.businesstoday.in/world/story/they-arent-letting-me-home-tearful-hasina-turned-back-at-border-vows-fresh-return-date-575908-2026-12-28 ; https://english.varthabharati.in/india/sheikh-hasina-denied-entry-into-bangladesh-says-she-will-keep-trying-to-return-2302118 ; https://english.metrovaartha.com/news/national/not-allowed-to-enter-my-country-says-ex-bangladesh-pm-sheikh-hasina
