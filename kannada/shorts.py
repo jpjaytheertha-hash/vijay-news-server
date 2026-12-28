@@ -119,7 +119,17 @@ def make_short(cfg, voices, here, work, header="ಇಂದಿನ ಪ್ರಮು�
                 big = cover(im, SW // 8, SH // 8).filter(ImageFilter.GaussianBlur(3)).resize((SW, SH), Image.BILINEAR)
                 big = Image.eval(big, lambda v: int(v * 0.55)); big.paste(fg, ((SW - fg.width) // 2, (SH - fg.height) // 2))
             else:
-                big = cover(im, int(SW * (1 + ZOOM)), int(SH * (1 + ZOOM)), _face_focus(im))
+                _ff = _face_focus(im)
+                # Vijay, 28 Dec 2026 20:14 (Hasina Reel: a centre crop of a wide two-speaker frame showed only flowers and flags):
+                # a wide (>=1.5:1) frame with no clear face must NOT be centre-cropped to 9:16 - the subject falls outside the slice.
+                # Show it whole on a blurred fill of itself (like a poster) so everyone in the shot stays visible.
+                if _ff is None and im.width / im.height >= 1.5:
+                    fg = im.copy(); sc = SW / fg.width; fg = fg.resize((SW, int(fg.height * sc)), Image.LANCZOS)
+                    big = cover(im, SW // 8, SH // 8).filter(ImageFilter.GaussianBlur(3)).resize((SW, SH), Image.BILINEAR)
+                    big = Image.eval(big, lambda v: int(v * 0.55)); big.paste(fg, (0, (SH - fg.height) // 2 - 120))
+                    txt = True   # same no-zoom treatment as a poster
+                else:
+                    big = cover(im, int(SW * (1 + ZOOM)), int(SH * (1 + ZOOM)), _ff)
             out_.append(dict(f=f_ or 0.0, big=big, text=txt, credit=cr_))
         out_.sort(key=lambda x: x["f"])
         if out_: out_[0]["f"] = 0.0
