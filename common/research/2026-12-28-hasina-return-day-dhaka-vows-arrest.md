@@ -19,3 +19,10 @@ The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-fo
 - Awami League leaders say she reached Kolkata from Delhi on 27 Dec; crossing times given vary (8 am / 11 am) – [TOB News](https://tob.news/hasina-in-kolkata-al-insists-on-monday-return/), [India.com](https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272)
 - Benapole virtually locked down; 43 police checkpoints on the highway; hundreds of AL supporters at Petrapole (WB) on Sunday; Dhaka sent a fresh extradition request, says extradition is "the only option"; India: request being examined legally; Bhomra land port operations suspended Monday – same two sources. India govt/BSF has NOT officially confirmed her travel.
 - DEVELOPING: next desk run must check whether she crossed / was stopped / arrested.
+
+## UPDATE 28 Dec 2026 10:10 IST (EN breaking watch)
+- Hasina in Kolkata since early Monday (AL leader Hasan Mahmud; The Week 08:01, ANI 07:42). Convoy of 10+ buses with hundreds of AL supporters and media left Akankha More, New Town ~6 AM; she was to join midway.
+- Petrapole: BSF barricades ~200 m before the border, shops closed, no vehicles, Beating Retreat cancelled (The Week 08:57; The Wire live: "virtual shutdown").
+- Dhaka: refused passport renewal; official told Reuters she'd be detained immediately if she crossed; extradition sought. WB CM: state police security up to zero point on Centre's instruction.
+- NOT crossed as of ~10:00 IST. AL claims (unverified): Army/BGB fired on marchers in Narail, 1 dead.
+- Sources: theweek.in (2 articles), thewire.in live, thefederal.com live, freepressjournal live.
