@@ -66,47 +66,141 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Kurnool, Andhra Pradesh",
+   "headline": "Six young cricketers killed in Kurnool road crash",
+   "headline_spoken": "Six young cricketers returning home with a trophy were killed in a road crash in Andhra Pradesh's Kurnool district.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "PIB/PMO release 2355802 (PM condolence, 28 Dec 10:32) ; Nation Press 28 Dec (Nalakadoddi, Pathikonda mandal; Toofan with 16 on board hit lorry; 5 died on spot, 1 in Adoni hospital; 10 injured, 5 critical to Kurnool GGH; team from Nandikotkur, Nandyal; won Kampli tournament; SP Vikrant Patil: overspeeding/driver dozing suspected; case registered; Naidu, Pawan Kalyan directions) ; Public TV English 28 Dec (about 3 am, Ballari-Kurnool NH, 6 cricketers, 10 injured, PM, Naidu, Lokesh statements) ; ANI headlines 28 Dec (6 dead 8 injured; Lokesh condoles) | URLs: https://pib.gov.in/PressReleasePage.aspx?PRID=2355802 ; https://www.nationpress.com/national/kurnool-crash-kills-6-young-cricketers ; https://english.publictv.in/six-young-cricketers-killed-in-horrific-accident-on-ballari-kurnool-national-highway-pm-modi-condoles-deaths",
+   "body": "Six young cricketers were killed when their vehicle collided with a lorry on the Ballari-Kurnool highway in Andhra Pradesh early this morning. The players, from Nandikotkur in Nandyal district, were on their way home after winning a cricket tournament in Kampli, Karnataka. Five of them died on the spot and a sixth died in hospital in Adoni, while ten others were injured, five of them critically. Prime Minister Narendra Modi said he was pained by the loss of lives and prayed for the quick recovery of the injured. Chief Minister N Chandrababu Naidu directed officials to give the injured the best possible care. Police suspect overspeeding and the driver dozing off, and have registered a case.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Six young cricketers were killed",
+     "card": {
+      "label": "ROAD ACCIDENT",
+      "title": "Six young cricketers killed",
+      "sub": "Ballari-Kurnool highway, Kurnool district",
+      "facts": [
+       [
+        "Six",
+        "killed"
+       ],
+       [
+        "Ten",
+        "injured"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The players, from Nandikotkur in",
+     "card": {
+      "label": "KURNOOL, ANDHRA PRADESH",
+      "title": "Team was returning home",
+      "sub": "After winning a tournament in Kampli, Karnataka",
+      "facts": [
+       [
+        "Nandikotkur",
+        "Nandyal district"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Five of them died on",
+     "card": {
+      "label": "INJURED",
+      "title": "Five in critical condition",
+      "sub": "Treated in hospitals in Adoni and Kurnool",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Prime Minister Narendra Modi said",
+     "image": "https://pbs.twimg.com/media/G9RD4U_aoAAtZ-3?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "Chief Minister N Chandrababu Naidu",
+     "image": "https://pbs.twimg.com/media/HaZTF8MagAANbMB?format=jpg&name=large",
+     "credit": "N Chandrababu Naidu (X) • File photo",
+     "shows": [
+      "N Chandrababu Naidu"
+     ]
+    },
+    {
+     "line": "Police suspect overspeeding and the",
+     "card": {
+      "label": "POLICE",
+      "title": "Case registered",
+      "sub": "Overspeeding, driver dozing off suspected",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "no_official": "site:x.com searches for @PMOIndia and @narendramodi Kurnool mishap (28 Dec): condolence post is text only, no photo or video; @ncbn and @naralokesh Kurnool cricketers searches: no video post indexed; @APPOLICE100 Kurnool accident search: nothing. No crash-scene pictures used (sensitive story, victims never shown).",
+   "video_checked": "@PMOIndia condolence post (text only, quoted in PIB release 2355802); @ncbn, @naralokesh, @APPOLICE100 searched on X - no video of any kind; story uses VNN cards plus official file photos of PM Modi (@narendramodi) and CM Naidu (@ncbn)",
+   "visual_check": "Cards: accident facts, team, police - text from the body only. Shot 3: PM Modi file photo from @narendramodi (Chief Secretaries conference, already in story 3 - different story). Shot 4: CM Naidu speaking at a podium (Skyroot event, file). No stock, no victims.",
+   "topic_id": "2026-12-28-kurnool-crash-six-young-cricketers-killed",
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
-   "headline": "Lok Sabha takes up tribal rights debate today",
-   "headline_spoken": "The Lok Sabha will hold a special debate on tribal rights today, with the ruling party issuing a strict whip to its members.",
+   "headline": "Lok Sabha debates tribal rights amid protests",
+   "headline_spoken": "The Lok Sabha has taken up a full-day debate on tribal rights, after opposition protests briefly halted the House.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
-   "sources_checked": "The Hindu https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece (27 Dec 19:58 IST: Lok Sabha discussion on tribal rights on 28 Dec, only business listed, Rule 193 short-duration, initiated by Faggan Singh Kulaste and Gaurav Gogoi, Tribal Affairs Minister to reply, BJP three-line whip by chief whip Sanjay Jaiswal, govt agreed after opposition disrupted first two days of Winter Session, follows Chhattisgarh Assembly storming) ; Hindustan Times https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html and https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html (whip also to Rajya Sabha MPs; debate in both Houses) ; Indian Express https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/",
-   "body": "The Lok Sabha will hold a special debate on tribal rights today, the only business listed for the House. The discussion follows protests over land rights and the powers of village councils in Chhattisgarh, where activists stormed the state Assembly earlier this month. It will be held under a rule that allows a short discussion without a vote. The ruling Bharatiya Janata Party has issued a three-line whip, asking all its members in both Houses to stay present all day. The government agreed to the debate after opposition protests disrupted the first two days of the Winter Session. Tribal Affairs Minister Jual Oram is expected to reply at the end.",
+   "sources_checked": "The Hindu https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece (27 Dec 19:58 IST: Lok Sabha discussion on tribal rights on 28 Dec, only business listed, Rule 193 short-duration, initiated by Faggan Singh Kulaste and Gaurav Gogoi, Tribal Affairs Minister to reply, BJP three-line whip by chief whip Sanjay Jaiswal, govt agreed after opposition disrupted first two days of Winter Session, follows Chhattisgarh Assembly storming) ; Hindustan Times https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html and https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html (whip also to Rajya Sabha MPs; debate in both Houses) ; Indian Express https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/ ; 16:30 update: ETV Bharat Parliament live blog 28 Dec (adjournment till noon, slogans over Udaybhan Karwariya reservation remark, Priyanka Gandhi remarks to reporters) ; Archynewsy 28 Dec (Kulaste opened, Gaurav Gogoi for opposition, Rule 193, RS on 29 Dec) ; MENAFN/ANI 28 Dec (Priyanka quotes, Rijiju at Makar Dwar)",
+   "body": "The Lok Sabha has taken up a full-day debate on tribal rights, after opposition protests forced a short adjournment in the morning. Opposition members raised slogans over remarks on reservation by a former ruling party legislator, before the House resumed at noon. Bharatiya Janata Party member Faggan Singh Kulaste opened the discussion, while Congress deputy leader Gaurav Gogoi spoke first for the opposition. Opposition leaders accused the government of taking tribal land and handing it to big industrialists. The ruling side said the Congress had kept tribal communities deprived for six decades. The Rajya Sabha will take up the same issue tomorrow.",
    "image_query": "",
    "image_queries": [],
    "place_query": "Parliament House New Delhi India",
    "shots": [
     {
-     "line": "The Lok Sabha will hold",
+     "line": "The Lok Sabha has taken up",
      "image": "https://pbs.twimg.com/media/HDtAT2baMAAewE-?format=jpg&name=large",
      "credit": "Ministry of Tribal Affairs (X) • file picture"
     },
     {
-     "line": "The discussion follows protests over",
-     "image": "https://pbs.twimg.com/media/HDtAaStbIAA3q1n?format=jpg&name=large",
-     "credit": "Ministry of Tribal Affairs (X) • file picture"
-    },
-    {
-     "line": "It will be held under",
-     "image": "https://pbs.twimg.com/media/HMscVb5acAAi5O5?format=jpg&name=large",
-     "credit": "Ministry of Tribal Affairs (X) • file picture"
-    },
-    {
-     "line": "The ruling Bharatiya Janata Party",
-     "image": "https://pbs.twimg.com/media/HDtAcBtaYAAs16P?format=jpg&name=large",
-     "credit": "Ministry of Tribal Affairs (X) • file picture"
-    },
-    {
-     "line": "The government agreed to the",
+     "line": "Opposition members raised slogans",
      "image": "https://pbs.twimg.com/media/HNpgOPVbEAAI9g_?format=jpg&name=large",
      "credit": "SansadTV (X) • file picture"
     },
     {
-     "line": "Tribal Affairs Minister Jual Oram",
+     "line": "Bharatiya Janata Party member Faggan",
+     "image": "https://pbs.twimg.com/media/HDtAaStbIAA3q1n?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (X) • file picture"
+    },
+    {
+     "line": "Opposition leaders accused the government",
+     "image": "https://pbs.twimg.com/media/HMscVb5acAAi5O5?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (X) • file picture"
+    },
+    {
+     "line": "The ruling side said the",
+     "image": "https://pbs.twimg.com/media/HDtAcBtaYAAs16P?format=jpg&name=large",
+     "credit": "Ministry of Tribal Affairs (X) • file picture"
+    },
+    {
+     "line": "The Rajya Sabha will take",
      "image": "https://pbs.twimg.com/media/HDtAXDLaUAE3gbI?format=jpg&name=large",
      "credit": "Ministry of Tribal Affairs (X) • file picture"
     }
@@ -115,10 +209,11 @@
     "WebSearch allowed_domains x.com 'sansad_tv Lok Sabha winter session 2026 tribal', 'sansad_tv WinterSession2026 Lok Sabha', 'sansad_tv Jual Oram Lok Sabha reply' (28 Dec 03:30 IST): only older Sansad TV adjournment cards and live-stream links, no clip of this debate yet (it starts at 11 am)",
     "@TribalAffairsIn posts 2034291228918092137 (Bharat Tribes Fest, Jual Oram inaugurates, 4 photos) and 2074783232986681764 (TRI workshop) read with common/xpost.py: photos only, used as file pictures",
     "@sansad_tv 2079080164588445914: Lok Sabha adjournment card photo, used on the disruption line; @RijijuOffice 2000438596474663054: YouTube live link only",
-    "Refresh after 11 am: Sansad TV / @LokSabhaSectt clips of the debate opening and the minister's reply"
+    "16:30 IST re-check: site:x.com searches for @sansad_tv and @LokSabhaSectt clips of the 28 Dec tribal debate returned only older posts; Sansad TV adjournment card and Tribal Affairs file pictures kept"
    ],
    "topic_id": "2026-12-28-lok-sabha-tribal-rights-debate",
-   "scope": "own"
+   "scope": "own",
+   "live_as_of": "28 Dec 2026 16:30 IST - debate under way"
   },
   {
    "section": "National News",
@@ -338,6 +433,73 @@
    ],
    "topic_id": "2026-12-28-rafale-114-talks-dassault-team",
    "scope": "own"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "President Murmu presents National Water Awards",
+   "headline_spoken": "President Droupadi Murmu has presented the seventh National Water Awards, calling for water budgets just like financial budgets.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "PIB release 2355911 President's Secretariat 28 Dec 16:07 (speech: water budgets, water discipline, water literacy, satellite/AI local plans) ; Business Upturn (69 winners, UP best state, TN Jal Jeevan, AP Jal Sanchay Jan Bhagidari, announced by C R Patil) ; common/research/2026-12-15-national-water-awards-2025.md (PIB 2349455, ANI) ; perivis.com 28 Dec summary | URLs: https://pib.gov.in/PressReleasePage.aspx?PRID=2355911 ; https://businessupturn.com/nation/president-murmu-to-confer-7th-national-water-awards-on-december-28/ ; https://blog.perivis.com/2026/12/28/president-of-india-presents-seventh-national-water-awards/",
+   "body": "President Droupadi Murmu has presented the seventh National Water Awards at a ceremony in New Delhi. Sixty-nine winners were honoured, with Uttar Pradesh named the best state for water resource management. Tamil Nadu won for the Jal Jeevan Mission tap water programme, and Andhra Pradesh for community-led water conservation. The President said that just as governments prepare financial budgets, India must build a culture of water budgets. She called for water lessons in schools, so that young people learn to save water from an early age. She also urged the use of satellites, digital water accounts and artificial intelligence for local water plans.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has presented",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR228122026_20261228160936_feba85.JPG",
+     "credit": "President's Secretariat (PIB)",
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "Sixty-nine winners were honoured, with",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR428122026_20261228161009_ce9b9f.JPG",
+     "credit": "President's Secretariat (PIB)"
+    },
+    {
+     "line": "Tamil Nadu won for the",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR528122026_20261228161026_032512.JPG",
+     "credit": "President's Secretariat (PIB)"
+    },
+    {
+     "line": "The President said that just",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR128122026_20261228160920_be5db6.JPG",
+     "credit": "President's Secretariat (PIB)",
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "She called for water lessons",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PR328122026_20261228160949_c021a7.JPG",
+     "credit": "President's Secretariat (PIB)",
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "She also urged the use",
+     "card": {
+      "label": "WATER SECURITY",
+      "title": "Water budgets, water literacy",
+      "sub": "Satellites, digital water accounts and AI for local plans",
+      "facts": []
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @rashtrapatibhvn National Water Awards and @MoJSDoWRRDGR / @CRPatil water awards ceremony (28 Dec 16:40 IST): no video post indexed yet, only older years' releases; used the five PIB photos of today's ceremony (President lighting the lamp, speaking, receiving the minister, two group photos)",
+   "visual_check": "Looked at all five PIB photos: 1 President lights lamp beside 7th National Water Awards pots; 2 group photo outdoors with awards banner; 3 group photo indoors with awards backdrop; 4 President speaking at podium; 5 President receiving bouquet from Jal Shakti leaders. Last line VNN card.",
+   "topic_id": "2026-12-28-president-murmu-national-water-awards",
+   "scope": "common"
   },
   {
    "section": "International News",
@@ -727,45 +889,99 @@
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
-   "headline": "Nifty heads for first yearly loss since 2015",
-   "headline_spoken": "Indian markets reopen today with the Nifty on course for its first yearly loss in eleven years.",
+   "headline": "Axis Bank reports cyber incident, eighth bank in two weeks",
+   "headline_spoken": "Axis Bank has disclosed a cybersecurity incident, making it the eighth Indian bank to flag a cyber problem in two weeks.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "sources_checked": "Business Today 28 Dec 15:28 (8 banks 14-27 Dec: Kotak, Bank of Maharashtra Rs 92.54 cr, Punjab & Sind, Indian Bank 1.2 cr users 3-day outage, Bank of India, CSB, Axis 27 Dec filing, Saraswat; no evidence of coordinated attack; 1930 helpline) ; Newsgram 28 Dec (Axis latest, 8 banks in 14 days) ; ETV Bharat 28 Dec (Axis detects incident, no impact on operations) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%) ; topic 2026-12-28-bank-cyber-attacks-special research | URLs: https://businesstoday.in/technology/news/story/cyberattacks-hit-8-indian-banks-in-14-days-what-happened-at-axis-saraswat-boi-and-others-575956-2026-12-28 ; https://newsgram.com/finance/2026/12/28/axis-bank-cyberattack-incident-india ; https://www.etvbharat.com/en/bharat/axis-bank-detects-cybersecurity-incident-claims-no-impact-on-operations-enn26122802644 ; https://www.marketscreener.com/news/indian-shares-edge-lower-as-banks-slip-on-cybersecurity-incidents-ce7959dbdc8ef226",
+   "body": "Axis Bank has told the stock exchanges that it found a cybersecurity incident and has started remedial action. The bank said its first checks show no impact on its operations or business continuity. Axis is the eighth Indian lender to flag a cyber problem in just two weeks, after Kotak Mahindra Bank, Bank of Maharashtra, Indian Bank, Bank of India and others. Mumbai's Saraswat Cooperative Bank also shut its mobile and internet banking for a while as a precaution. So far there is no evidence that the incidents are linked. Customers are advised never to share OTPs or UPI PINs, and to report any fraud on the helpline 1930.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Axis Bank has told the",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video"
+    },
+    {
+     "line": "The bank said its first",
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Axis is the eighth Indian",
+     "image": "https://pbs.twimg.com/media/HGmgKmkbgAAMMmp?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • Meeting with banks"
+    },
+    {
+     "line": "Mumbai's Saraswat Cooperative Bank also",
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "line": "So far there is no",
+     "image": "https://pbs.twimg.com/media/HLBikiJboAA9Y6m?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • 1930 helpline review"
+    },
+    {
+     "line": "Customers are advised never to",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sp.mp4",
+     "credit": "CyberDost I4C (X) • File video"
+    }
+   ],
+   "video_checked": "site:x.com searches for @AxisBank cybersecurity incident and @RBI bank cyber incidents (28 Dec): Axis disclosure was an exchange filing, no video; used @Cyberdost (I4C, Home Ministry) awareness videos already registered for VNN Special 8 (bank cyber attacks)",
+   "visual_check": "1 CyberDost I4C video: senior police officer speaking on cyber fraud (portrait, shown whole). 2 RBI card on financial system resilience (text image). 3 Finance Ministry meeting with bank chiefs. 4 RBI Governor Sanjay Malhotra (file) - line about bank suspending services, regulator shown. 5 Amit Shah chairing 1930 helpline review meeting (file). 6 CyberDost video: SP officer on fraud reporting.",
+   "topic_id": "2026-12-28-axis-bank-cyber-incident-eight-banks",
+   "scope": "common"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Mumbai, Maharashtra",
+   "headline": "Sensex slips 241 as bank cyber scares weigh",
+   "headline_spoken": "The Sensex fell two hundred and forty-one points, as cyber incidents at banks weighed on lenders and the Nifty stayed on course for its first yearly loss since twenty fifteen.",
    "data_card": true,
-   "stat": "-3.3%",
-   "stat_label": "Nifty's fall so far in 2026",
+   "stat": "-241",
+   "stat_label": "Sensex points, closed at 81,938",
    "facts": [
-    "Sensex ended last session at 82,179, down 786",
-    "Nifty closed at 25,280, seventh weekly fall",
-    "Rupee at 92.93 a dollar, Brent near $90"
+    "Sensex closed 241 points lower at 81,938",
+    "Bank of India, Axis Bank fell after cyber incidents",
+    "Nifty on course for first yearly loss in 11 years"
    ],
    "icon": "chart",
-   "sources_checked": "Business Today Nifty negative year https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25 (Nifty -3.31% in 2026, 7 straight weekly losses, crude ~$90, analysts Ankur Punj/Ajit Mishra) ; National Herald https://www.nationalheraldindia.com/business/crude-oil-geopolitical-tensions-drag-nifty-towards-first-annual-loss-since-2015 ; HDFC Sky https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday (24 Dec close: Sensex -786.12 at 82,179.20, Nifty -245.60 at 25,280.40; rupee 92.93; Brent $90.49; flat open expected Monday) ; Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP due 28 Dec). NOTE: GIFT Nifty Monday-morning level not yet available at 03:50 IST - update at 07:00.",
-   "body": "Indian stock markets reopen today after the long Christmas weekend, with just four trading sessions left in the year. The Nifty is down about 3.3 percent so far in 2026 and is on course for its first yearly loss since 2015. In the last session, the Sensex fell 786 points to 82,179, while the Nifty dropped 246 points to 25,280. The Nifty has now fallen for seven weeks in a row, its longest losing run since the Covid crisis. Market experts point to crude oil near 90 dollars a barrel, a weak rupee and tension in West Asia. Investors will also watch government data on factory output, due later today.",
+   "sources_checked": "Business Today Nifty negative year https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25 (Nifty -3.31% in 2026, 7 straight weekly losses, crude ~$90, analysts Ankur Punj/Ajit Mishra) ; National Herald https://www.nationalheraldindia.com/business/crude-oil-geopolitical-tensions-drag-nifty-towards-first-annual-loss-since-2015 ; HDFC Sky https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday (24 Dec close: Sensex -786.12 at 82,179.20, Nifty -245.60 at 25,280.40; rupee 92.93; Brent $90.49; flat open expected Monday) ; Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP due 28 Dec). NOTE: GIFT Nifty Monday-morning level not yet available at 03:50 IST - update at 07:00. ; 16:30 update: IndustryWired closing bell 28 Dec (Sensex -241.23 at 81,937.97) ; Punjab Kesari 28 Dec (Sensex -267, Nifty -105 to 25,182 intraday, PSU bank index -1.42%) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%, Nifty -3.6% for 2026, first annual loss in 11 years)",
+   "body": "Indian shares ended lower in the first session after the Christmas weekend, as bank stocks fell on news of cyber incidents at lenders. The Sensex fell 241 points to close at 81,938, and the Nifty also ended in the red, below 25,200 for much of the day. Bank of India and Axis Bank were among the losers after both disclosed cybersecurity incidents, and the public sector bank index fell the most. The Nifty has lost about 3.6 percent this year and is on course for its first yearly loss since 2015. Market experts point to a strong dollar, high American bond yields and tension in West Asia. Only three trading sessions are left in the year.",
    "image_query": "",
    "image_queries": [],
    "place_query": "Dalal Street Mumbai",
    "shots": [
     {
-     "line": "Indian stock markets reopen today",
+     "line": "Indian shares ended lower in",
      "image": "https://video.twimg.com/amplify_video/2135977267637657600/vid/avc1/1920x1080/1kee-QL1qevJ4-Da.mp4?tag=29",
      "credit": "NSE India (X) • File video"
     },
     {
-     "line": "The Nifty is down about",
+     "line": "The Sensex fell 241 points",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "In the last session, the",
+     "line": "Bank of India and Axis",
      "image": "https://pbs.twimg.com/media/HaTesJeboAAmM58?format=jpg&name=large",
      "credit": "NSE India (X) • File photo"
     },
     {
-     "line": "The Nifty has now fallen",
+     "line": "The Nifty has lost about",
      "image": "https://pbs.twimg.com/media/HaJLeZvaoAICJ_L.jpg?name=large",
      "credit": "NSE India (X) • File photo"
     },
     {
-     "line": "Market experts point to crude",
+     "line": "Market experts point to a",
      "query": "oil tanker crude oil terminal",
      "need": [
       "oil",
@@ -773,7 +989,7 @@
      ]
     },
     {
-     "line": "Investors will also watch government",
+     "line": "Only three trading sessions are",
      "image": "https://pbs.twimg.com/media/HUVu8WRaYAAG6go?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     }
@@ -782,80 +998,8 @@
     "site:x.com NSEIndia search run 28 Dec ~03:45 IST: no new Monday post yet; used @NSEIndia market-floor video from its listing-ceremony post (x.com status with amplify_video 2135977267637657600) as file footage",
     "@NSEIndia #DailyMarketUpdate cards for the 24 Dec close (Nifty 25,280.40) and 22 Dec, and @BSEIndia building photos, taken as file pictures; site:x.com BSEIndia searched"
    ],
-   "visual_check": "Shot 1 NSE video (looked at 8 frames: NSE listing hall, stage, audience - general exchange footage, file). Shot 2 BSE tower at night with ticker. Shot 3 NSE card: Nifty 50 at 25,280.40, down 245.60 on 24 Dec - matches the line. Shot 4 NSE card: Nifty 22 Dec intraday chart. Shot 6 BSE tower lit up. Shot 5 stays stock (oil tanker). No people named.",
+   "visual_check": "Shot 1 NSE video (looked at 8 frames: NSE listing hall, stage, audience - general exchange footage, file). Shot 2 BSE tower at night with ticker. Shot 3 NSE card: Nifty 50 at 25,280.40, down 245.60 on 24 Dec - matches the line. Shot 4 NSE card: Nifty 22 Dec intraday chart. Shot 6 BSE tower lit up. Shot 5 stays stock (oil tanker). No people named. Lines re-timed for the 28 Dec close; shot 3 NSE card is the previous close (file).",
    "topic_id": "2026-12-28-nifty-first-yearly-loss-since-2015-iip-due",
-   "scope": "own"
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "New Delhi",
-   "headline": "Factory output data due today after 13.2% jump",
-   "headline_spoken": "Government data on India's factory output will be released today, after a strong rise in the previous reading.",
-   "data_card": true,
-   "stat": "13.2%",
-   "stat_label": "IIP growth in previous reading",
-   "facts": [
-    "Manufacturing grew 14.3% in that reading",
-    "Core sector growth slowed to 4.5% last month",
-    "Electricity up 12.1%, fertilisers down 20.5%"
-   ],
-   "icon": "chart",
-   "sources_checked": "Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP data due 28 Dec) ; Business Today Oct IIP https://www.businesstoday.in/india/story/indias-factory-output-grows-13-2-in-october-2026-as-manufacturing-rises-14-3-yoy-570344-2026-11-30 ; Deccan Herald https://www.deccanherald.com/business/industrial-production-rises-132-per-cent-in-october-government-data-4236445 ; AIR https://newsonair.gov.in/countrys-industrial-production-growth-surges-to-13-2-in-october-this-year/ ; core sector Nov 4.5% (Oct revised 11.6%, fertilisers -20.5%, cement -3.2%, electricity +12.1%) Policy Edge https://www.policyedge.in/p/indias-core-industry-growth-slows-to-45-in-november-as-cement-output-falls and https://technosports.co.in/core-sector-growth-4-5-percent-november-2026/",
-   "body": "The government will release the latest Index of Industrial Production, or IIP, today. The index measures how much India's factories, mines and power plants are producing. In the previous reading, industrial output grew 13.2 percent from a year earlier, led by a 14.3 percent jump in manufacturing. But early signs point to a slowdown, as growth in the core industries index eased to 4.5 percent last month from 11.6 percent. Fertiliser output fell more than 20 percent and cement output also declined, while electricity generation rose 12.1 percent. Economists will watch the numbers for clues on how strong the economy is going into the new year.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "New Delhi India",
-   "shots": [
-    {
-     "line": "The government will release the",
-     "image": "https://pbs.twimg.com/media/HZlCRFFawAAhyGM?format=jpg&name=large",
-     "credit": "Ministry of Statistics (X) • File photo"
-    },
-    {
-     "line": "The index measures how much",
-     "query": "open cast coal mine India",
-     "need": [
-      "mine",
-      "coal"
-     ]
-    },
-    {
-     "line": "In the previous reading, industrial",
-     "query": "steel plant molten metal workers",
-     "need": [
-      "steel",
-      "plant"
-     ]
-    },
-    {
-     "line": "But early signs point to",
-     "query": "power plant electricity transmission towers",
-     "need": [
-      "power",
-      "towers"
-     ]
-    },
-    {
-     "line": "Fertiliser output fell more than",
-     "query": "cement factory silos",
-     "need": [
-      "cement",
-      "factory"
-     ]
-    },
-    {
-     "line": "Economists will watch the numbers",
-     "image": "https://pbs.twimg.com/media/HYYnzXzbgAACEg8?format=jpg&name=large",
-     "credit": "MoSPI GoIStats (X) • File photo"
-    }
-   ],
-   "video_checked": [
-    "site:x.com MoSPI_India IIP and site:x.com GoIStats Index of Industrial Production October 2026 searched: only mospi.gov.in press-release PDFs came up, no video post",
-    "Used @GoIStats (MoSPI) file graphics: ministry PLFS snapshot card and GDP levels/growth chart"
-   ],
-   "visual_check": "Shot 1 MoSPI/Ministry of Statistics official snapshot card (Government of India branding, labour force figures - generic ministry release visual, file). Shot 6 MoSPI GDP levels and growth bar chart (file) on the economy line. Shots 2-5 stay stock (mine, steel plant, power towers, cement silos). No people.",
-   "topic_id": "2026-12-28-iip-factory-output-data-due",
    "scope": "own"
   },
   {
@@ -1009,25 +1153,25 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "place": "Istanbul, Turkey",
-   "headline": "Humpy takes on leader Lagno on World Rapid final day",
-   "headline_spoken": "Koneru Humpy takes on women's leader Kateryna Lagno as the World Rapid Chess Championship reaches its final day in Istanbul.",
+   "headline": "Humpy plays leader Lagno as World Rapid final day goes on",
+   "headline_spoken": "Koneru Humpy is playing women's leader Kateryna Lagno, as the final day of the World Rapid Chess Championship is under way in Istanbul.",
    "data_card": true,
    "stat": "6.5/8",
    "stat_label": "Humpy, half a point off the lead",
    "facts": [
-    "Lagno leads the women's event alone on 7 from 8",
-    "Arjun and Pragg in a six-way open lead on 7 from 9",
-    "Four open rounds left, the blitz event follows"
+    "Lagno led the women's event alone on 7 from 8",
+    "Arjun and Pragg were joint leaders on 7 from 9",
+    "Titles decided later tonight after four open rounds"
    ],
    "icon": "trophy",
-   "sources_checked": "FIDE official report https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/ (Lagno 7/8 sole lead, won all four on day two on her birthday; Dzagnidze, Muzychuk, Humpy, Shuvalova on 6.5; open six-way tie incl. Pragg, Arjun, Carlsen, Caruana, Maurizzi, Khagan Ahmad) ; Goa Chronicle https://goachronicle.com/praggnanandhaa-arjun-erigaisi-share-world-rapid-chess-lead-with-carlsen-after-day-two/ (six co-leaders on 7/9, four of 13 rounds left, Humpy meets Lagno in the first round of the final day) ; Chess.com https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2 ; schedule @FIDE_chess https://x.com/FIDE_chess/status/2131442347481133542 (Istanbul, games Dec 26-30)",
-   "body": "Koneru Humpy faces women's leader Kateryna Lagno in the opening game of the final day at the World Rapid Chess Championship in Istanbul. Lagno won all four of her games yesterday, on her birthday, to lead alone on seven points from eight rounds. Humpy is just half a point back, in a four-way tie for second place. In the open section, Arjun Erigaisi and R Praggnanandhaa share the lead on seven points from nine rounds. Six players are level at the top, including Magnus Carlsen and fifteen-year-old Khagan Ahmad, with four rounds left. The World Blitz Championship follows from tomorrow at the same venue.",
+   "sources_checked": "FIDE official report https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/ (Lagno 7/8 sole lead, won all four on day two on her birthday; Dzagnidze, Muzychuk, Humpy, Shuvalova on 6.5; open six-way tie incl. Pragg, Arjun, Carlsen, Caruana, Maurizzi, Khagan Ahmad) ; Goa Chronicle https://goachronicle.com/praggnanandhaa-arjun-erigaisi-share-world-rapid-chess-lead-with-carlsen-after-day-two/ (six co-leaders on 7/9, four of 13 rounds left, Humpy meets Lagno in the first round of the final day) ; Chess.com https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2 ; schedule @FIDE_chess https://x.com/FIDE_chess/status/2131442347481133542 (Istanbul, games Dec 26-30) ; 16:30 live: lichess.org official FIDE broadcast rounds (women R9 Lagno-Humpy, open R10 pairings, both in progress) ; chessbase.in day 2 report",
+   "body": "The final day of the World Rapid Chess Championship is under way in Istanbul, and at the last update Koneru Humpy was playing women's leader Kateryna Lagno. Lagno began the day alone in front on seven points from eight rounds, with Humpy just half a point behind. Humpy has the black pieces in this crucial game, with three women's rounds left. In the open section, Arjun Erigaisi is playing fifteen-year-old joint leader Khagan Ahmad, while R Praggnanandhaa takes on Fabiano Caruana. Six players, including Magnus Carlsen, began the day level on seven points, with four rounds to go. The World Blitz Championship follows from tomorrow at the same venue.",
    "image_query": "",
    "image_queries": [],
    "place_query": "WOW Istanbul Hotel Convention Center",
    "shots": [
     {
-     "line": "Koneru Humpy faces women's leader Kateryna",
+     "line": "The final day of the",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Mkrtchian-Koneru.jpg",
      "credit": "FIDE",
      "shows": [
@@ -1035,7 +1179,7 @@
      ]
     },
     {
-     "line": "Lagno won all four of her",
+     "line": "Lagno began the day alone",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Lagno.jpg",
      "credit": "FIDE",
      "shows": [
@@ -1043,17 +1187,17 @@
      ]
     },
     {
-     "line": "Humpy is just half a point",
+     "line": "Humpy has the black pieces",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Hall-01.jpg",
      "credit": "FIDE"
     },
     {
-     "line": "In the open section, Arjun Erigaisi",
+     "line": "In the open section, Arjun",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Standings.png",
      "credit": "FIDE"
     },
     {
-     "line": "Six players are level at the",
+     "line": "Six players, including Magnus Carlsen,",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Ahmad.jpg",
      "credit": "FIDE",
      "shows": [
@@ -1061,7 +1205,7 @@
      ]
     },
     {
-     "line": "The World Blitz Championship follows from",
+     "line": "The World Blitz Championship follows",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Hall.jpg",
      "credit": "FIDE"
     }
@@ -1073,7 +1217,8 @@
    "visual_check": "1: Humpy (purple top, India) moving a piece at women's board 6, Istanbul hall, day one. 2: Lagno in red at the board, day two. 3: wide shot of playing hall with Women's World Rapid backdrop. 4: FIDE standings card after round 9 (Ahmad Khagan, Arjun Erigaisi, Carlsen, Praggnanandhaa R, Caruana on 7) and women after round 8 (Lagno 7, Humpy 6.5). 5: Khagan Ahmad (glasses, grey hoodie) at the board. 6: wide fisheye of the playing hall. NOTE: no FIDE photo of Arjun or Pragg in the day 1/2 reports - they appear only on the standings card (line 4); first three sentences name only Humpy and Lagno, both pictured.",
    "event_time_ist": "28 Dec 2026, final rapid day (rounds resume afternoon Istanbul time; day two started 2pm local = 16:30 IST)",
    "scope": "own",
-   "topic_id": "2026-12-28-world-rapid-final-day-humpy-lagno-arjun-pragg"
+   "topic_id": "2026-12-28-world-rapid-final-day-humpy-lagno-arjun-pragg",
+   "live_as_of": "28 Dec 2026 16:30 IST - women's round 9 (Lagno-Humpy) and open round 10 (Erigaisi-Ahmad, Praggnanandhaa-Caruana) in progress (lichess FIDE broadcast pairings)"
   },
   {
    "section": "Sports News",
