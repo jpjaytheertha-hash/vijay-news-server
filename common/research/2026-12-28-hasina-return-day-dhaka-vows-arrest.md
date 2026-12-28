@@ -14,3 +14,8 @@ The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-fo
 - ../common/media/2026-12-28/awami_league_benapole_call_poster_tg24742.jpg (Bangladesh Awami League (Telegram))
 - ../common/media/2026-12-28/awami_league_hasina_father_grave_tg24746.mp4 (Bangladesh Awami League (Telegram) • File video)
 - https://pbs.twimg.com/media/HaYt5L9bUAAOEo0?format=jpg&name=large (Bangladesh Awami League (X))
+
+## Research Desk update 28 Dec 06:50 IST (no crossing reported yet)
+- Awami League leaders say she reached Kolkata from Delhi on 27 Dec; crossing times given vary (8 am / 11 am) – [TOB News](https://tob.news/hasina-in-kolkata-al-insists-on-monday-return/), [India.com](https://india.com/news/world/sheikh-hasina-bangladesh-return-december-28-former-pm-cross-border-at-benapole-petrapole-awami-league-supporters-gather-near-checkposts-security-tightened-8557272)
+- Benapole virtually locked down; 43 police checkpoints on the highway; hundreds of AL supporters at Petrapole (WB) on Sunday; Dhaka sent a fresh extradition request, says extradition is "the only option"; India: request being examined legally; Bhomra land port operations suspended Monday – same two sources. India govt/BSF has NOT officially confirmed her travel.
+- DEVELOPING: next desk run must check whether she crossed / was stopped / arrested.

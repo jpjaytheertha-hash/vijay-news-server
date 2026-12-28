@@ -41,3 +41,8 @@ myKhel live scorecard/commentary https://www.mykhel.com/cricket/india-vs-sri-lan
 
 ## Video check
 @BCCI posts for Pune surfaced via site:x.com searches: none with match video yet; used BCCI Cuttack clips (celebration incl. Sooryavanshi, Kishan sixes) marked File video; score shown on a VNN card.
+
+## RESULT (Research Desk 28 Dec 06:50 IST)
+- India beat Sri Lanka by 17 runs in Pune on 27 Dec and swept the series 3-0. India 259/6 (Vaibhav Sooryavanshi 66, fifties for Shreyas Iyer and Tilak Varma); Sri Lanka 242 all out in 19.4 overs (Dasun Shanaka 76 off 29, 7 sixes; Chamindu Wickramasinghe 48 off 18). Siraj took Nissanka and Kamindu Mendis; Gurnoor Brar took Kusal Mendis on T20I debut – [Yahoo Sports](https://sports.yahoo.com/cricket/articles/vaibhav-sooryavanshis-carnage-india-survive-230400388.html), [Deccan Herald](https://deccanherald.com/sports/cricket/sooryavanshi-siraj-star-as-india-complete-3-0-sweep-of-sri-lanka-win-3rd-t20i-by-17-runs-4269367), [Onmanorama](https://www.onmanorama.com/sports/cricket/2026/12/27/india-vs-sri-lanka-t20-series-sweep.html)
+- NOT verified this run: the "29th T20I win of 2026" record and player of match/series – check BCCI before saying it.
+- Media: BCCI X post of the win not found by search this run; reuse the registered BCCI assets of this topic.
