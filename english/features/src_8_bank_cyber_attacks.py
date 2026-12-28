@@ -34,8 +34,8 @@ protein powder liver damage (overlaps Special 5), Sheikh Hasina's return (Bangla
 Voices / films (owners' own X uploads, downloaded with common/xpost.py, contact sheets looked at, speech by faster-whisper;
 trimmed, re-encoded and re-hosted unchanged in english/features/films/bc_*.mp4):
  - Narendra Modi (X) 1850506408971669920 – Mann Ki Baat film on 'digital arrest' (Hindi, burnt-in English subtitles):
-   film 276-340 s ("don't share personal information … second step, think … third step, take action: 1930,
-   cybercrime.gov.in, tell family and police"); b-roll 110-236 s and 396-420 s (agencies blocked lakhs of SIMs and accounts).
+   film 278.5-340.5 s (first 2.5 s = a newspaper clipping, cut) ("don't share personal information … second step, think … third step, take action: 1930,
+   cybercrime.gov.in, tell family and police"); b-roll 110-190 s, 207.5-227.5 s and 396-420 s (newspaper-clipping frames ~198-207 s left out) (agencies blocked lakhs of SIMs and accounts).
  - CyberDost I4C (X) 2006674910987604213 – Rajneesh Gupta, Joint Commissioner of Police, IFSO, Delhi Police: 0-56 s (Hindi;
    what to do in the first minutes after a fraud: call 1930, note the account number, date and time; the sooner, the more
    money is stopped).
@@ -58,6 +58,7 @@ MEDIA = {
     # --- films and b-roll (owners' own X videos, trimmed, re-hosted unchanged) ---
     "f_pm": {"image": FILMS.format("bc_pm.mp4"), "credit": "Narendra Modi (X) • File video • Mann Ki Baat"},
     "v_pmgfx": {"image": FILMS.format("bc_pmgfx.mp4"), "credit": "Narendra Modi (X) • File video • Mann Ki Baat"},
+    "v_pmgfx2": {"image": FILMS.format("bc_pmgfx2.mp4"), "credit": "Narendra Modi (X) • File video • Mann Ki Baat"},
     "v_pmblock": {"image": FILMS.format("bc_pmblock.mp4"), "credit": "Narendra Modi (X) • File video • Mann Ki Baat"},
     "f_jcp": {"image": FILMS.format("bc_jcp.mp4"), "credit": "CyberDost I4C (X) • File video"},
     "f_mib": {"image": FILMS.format("bc_mib.mp4"), "credit": "Ministry of Information and Broadcasting (X) • File video"},
@@ -182,7 +183,7 @@ CH = [
    ("The bank told the stock exchanges it had found a cyber security incident, and its share price fell more than six per cent in a day.", "rbi_card"),
    ("The bank says it has put the money back into the accounts that were hit, so those customers are whole.", FX(type="title", kicker="The bank says", text="Money restored to the accounts")),
    ("Pune police have questioned about thirty people, frozen about twenty crore rupees, and made their first two arrests.", FX(type="versus", title="Stolen vs frozen", left=["92.5", "RS CR MOVED"], right=["~20", "RS CR FROZEN"], note="Pune police • first two arrests")),
-   ("But Bank of Maharashtra was not alone.", ("v_pmgfx", 100)),
+   ("But Bank of Maharashtra was not alone.", ("v_pmgfx2", 4.5)),
    ("Within days, more Indian banks had something to disclose.", FX(type="title", kicker="Then", text="One bank, then another")),
  ]),
  ch("INDIA", "Mumbai and Chennai", "A week of alarms", "Act two. A week of alarms.",
@@ -216,7 +217,7 @@ CH = [
    ("In November, the Home Ministry's cyber crime centre warned of attacks run by AI agents against banks and fintech firms.", "hm_cc2"),
    ("Banks must now report an incident to CERT-In, and to the Reserve Bank, within six hours of finding it.", FX(type="number", value=6, label="hours to report a cyber incident", sub="to CERT-In and to the RBI", kicker="The rule")),
    ("On the fourteenth of December, as the Pune heist was under way, the Reserve Bank met top bank executives and asked for specialist cyber teams.", "rbi_gov"),
-   ("But stealing the money is only half of a cyber heist.", ("v_pmgfx", 113)),
+   ("But stealing the money is only half of a cyber heist.", ("v_pmgfx2", 14)),
    ("The other half is making it disappear.", FX(type="title", kicker="The next step", text="Where does the money go?")),
  ]),
  ch("INDIA", "Across India", "Follow the money", "Act four. Follow the money.",
@@ -263,7 +264,7 @@ CH = [
    ("Stop: when the call comes, do not panic, and do not share anything.", ("v_pmgfx", 63)),
    ("Think: no government agency questions people on a video call, or asks for money.", "pmo_3"),
    ("Take action: call nineteen thirty, report at cybercrime dot gov dot in, and tell your family and the police.", FX(type="number", value=1930, label="national cyber fraud helpline", sub="or cybercrime.gov.in", kicker="Dial")),
-   ("If you can, take a screenshot or a recording of the call, because it helps the police.", ("v_pmgfx", 113)),
+   ("If you can, take a screenshot or a recording of the call, because it helps the police.", ("v_pmgfx2", 14)),
    ("Home Minister Amit Shah has asked for that helpline's call centres to be modernised with AI and quicker responses.", "hm_1930b"),
    ("He wants a time-bound response to every call, so that stolen money can be stopped and returned to victims quickly.", "hm_1930"),
    ("His ministry has also been told to spread the Prime Minister's three steps across the country.", "pib_1930"),
@@ -272,7 +273,7 @@ CH = [
    ("Fraud on cards and internet banking is a small share of that value, but it touches far more people.", FX(type="title", kicker="Small value, many victims", text="Cards • UPI • Net banking")),
    ("The Prime Minister's own words are the simplest guide.", ("f_pm", 0)),
  ]),
- film("Mann Ki Baat", "Stop, think, take action", "Prime Minister Narendra Modi's three steps against the digital arrest scam.", "f_pm", 0, 64,
+ film("Mann Ki Baat", "Stop, think, take action", "Prime Minister Narendra Modi's three steps against the digital arrest scam.", "f_pm", 0, 62,
       "In this official video, Prime Minister Narendra Modi tells listeners of Mann Ki Baat not to give personal information to anyone and to take a screenshot or a recording, that no government agency makes such threats on a phone or video call or asks for money, and that the third step is to take action: dial the national cyber helpline nineteen thirty, report on cybercrime dot gov dot in, and tell your family and the police.",
       S_STEPS, tag="IN THEIR OWN WORDS", speaker={"name": "Narendra Modi", "role": "Prime Minister • Mann Ki Baat"}),
  ch("INDIA", "Your bank", "Your money, your rights", "Act seven. Your money, your rights.",
