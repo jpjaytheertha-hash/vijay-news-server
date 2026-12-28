@@ -9,6 +9,78 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Istanbul, Turkey",
+   "headline": "India's Pranav Venkatesh is World Rapid Chess Champion",
+   "headline_spoken": "India's twenty-year-old Pranav Venkatesh has been crowned World Rapid Chess Champion in Istanbul, finishing ahead of Magnus Carlsen.",
+   "data_card": true,
+   "stat": "10/13",
+   "stat_label": "Pranav's score, sole first place",
+   "facts": [
+    "Pranav won the open title alone on 10 from 13",
+    "Magnus Carlsen took silver on 9.5 after a draw",
+    "China's Lei Tingjie won the women's world title"
+   ],
+   "icon": "trophy",
+   "sources_checked": "https://lichess.org/broadcast/wUgQa6Qd/players and https://lichess.org/broadcast/ZgU5O7qM/players ; https://perlenvombodensee.de/2026/12/28/schnellschach-wm-2026-istanbul-weltmeister/ ; https://www.espn.in/espn/story/_/id/50893135 ; https://theprint.in/sport/humpy-misses-medal-as-chinas-lei-stuns-lagno-to-win-world-rapid-title/3138689/ ; https://www.threads.com/@fide_chess/post/Dhf9EngIIZF ; lichess.org official FIDE broadcast player tables (open boards 1-30 tour wUgQa6Qd, all 13 rounds finished: Pranav V IND 10/13 rank 1; Carlsen 9.5 rank 2, Sarana 9.5 rank 3, Abdusattorov, Caruana, Aronian, Giri 9.5; Praggnanandhaa 9; women tour ZgU5O7qM: Lei Tingjie 9/11 rank 1, Lagno 8.5, M. Muzychuk 8 rank 3, Humpy 8 rank 5) ; perlenvombodensee.de 28 Dec (Pranav beat Praggnanandhaa in the last round, seeded 45th, Carlsen held by Abdusattorov in 69 moves; Lei beat Lagno in round 11) ; ESPN India live blog headline 28 Dec ('20-year-old Pranav beats Carlsen, Praggnanandhaa to be crowned FIDE World Rapid Champion') ; ThePrint/PTI headline 'Humpy misses medal as China's Lei stuns Lagno to win World Rapid title' ; @fide_chess Threads post Dhf9EngIIZF ('Pranav V becomes the 2026 FIDE World Rapid Champion') ; Wikipedia Pranav V (born 13 Oct 2006)",
+   "body": "India's Pranav Venkatesh is the new World Rapid Chess Champion, after a stunning final day in Istanbul. The twenty-year-old Grandmaster finished alone at the top with ten points from thirteen rounds, a remarkable run for a player who started as only the forty-fifth seed. Magnus Carlsen needed a win in the last round to catch him, but was held to a draw and settled for silver on tiebreak. Pranav sealed the title by beating fellow Indian R Praggnanandhaa in the decisive final round. In the women's event, China's Lei Tingjie beat leader Kateryna Lagno in the last round to take the crown, while Koneru Humpy finished fifth. The World Blitz Championship begins tomorrow at the same venue.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "WOW Istanbul Hotel Convention Center",
+   "shots": [
+    {
+     "line": "India's Pranav Venkatesh is the",
+     "image": "https://www.fide.com/wp-content/uploads/Pranav-6.jpg",
+     "credit": "FIDE • File photo",
+     "shows": [
+      "Pranav Venkatesh"
+     ]
+    },
+    {
+     "line": "The twenty-year-old Grandmaster finished",
+     "image": "https://www.fide.com/wp-content/uploads/Pranav-5.jpg",
+     "credit": "FIDE • File photo",
+     "shows": [
+      "Pranav Venkatesh"
+     ]
+    },
+    {
+     "line": "Magnus Carlsen needed a win",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Carlsen.jpg",
+     "credit": "FIDE",
+     "shows": [
+      "Magnus Carlsen"
+     ]
+    },
+    {
+     "line": "Pranav sealed the title by",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Top-Boards.jpg",
+     "credit": "FIDE"
+    },
+    {
+     "line": "In the women's event, China's",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Lagno.jpg",
+     "credit": "FIDE",
+     "shows": [
+      "Kateryna Lagno"
+     ]
+    },
+    {
+     "line": "The World Blitz Championship begins",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Hall-01.jpg",
+     "credit": "FIDE"
+    }
+   ],
+   "video_checked": [
+    "site:x.com searches for @FIDE_chess, @GM_Pranav_V and 'Pranav V becomes the 2026 FIDE World Rapid Champion' posts: none indexed yet; FIDE Threads post Dhf9EngIIZF is a champions-list graphic only; fide.com media library has no final-day photo or video yet - official FIDE photos of Pranav (2026) and the Istanbul hall used"
+   ],
+   "visual_check": "1: Pranav in blue blazer at the board (FIDE 2026). 2: Pranav at the board, red shirt, clock visible (FIDE 2026). 3: Carlsen, Istanbul day two. 4: Istanbul top boards with crowd. 5: Lagno in red at the board, day two. 6: wide Istanbul playing hall.",
+   "event_time_ist": "28 Dec 2026, final rapid rounds 10-13 (finished ~21:00 IST)",
+   "scope": "own",
+   "topic_id": "2026-12-28-pranav-venkatesh-world-rapid-champion"
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -162,29 +234,24 @@
    "section": "National News",
    "tag": "NATIONAL",
    "place": "New Delhi, Delhi",
-   "headline": "Lok Sabha debates tribal rights amid protests",
-   "headline_spoken": "The Lok Sabha has taken up a full-day debate on tribal rights, after opposition protests briefly halted the House.",
+   "headline": "Tribal rights debate turns stormy in Lok Sabha",
+   "headline_spoken": "A day-long Lok Sabha debate on tribal rights turned stormy, with sharp exchanges between the opposition and the government.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
    "icon": "calendar",
-   "sources_checked": "The Hindu https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece (27 Dec 19:58 IST: Lok Sabha discussion on tribal rights on 28 Dec, only business listed, Rule 193 short-duration, initiated by Faggan Singh Kulaste and Gaurav Gogoi, Tribal Affairs Minister to reply, BJP three-line whip by chief whip Sanjay Jaiswal, govt agreed after opposition disrupted first two days of Winter Session, follows Chhattisgarh Assembly storming) ; Hindustan Times https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html and https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html (whip also to Rajya Sabha MPs; debate in both Houses) ; Indian Express https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/ ; 16:30 update: ETV Bharat Parliament live blog 28 Dec (adjournment till noon, slogans over Udaybhan Karwariya reservation remark, Priyanka Gandhi remarks to reporters) ; Archynewsy 28 Dec (Kulaste opened, Gaurav Gogoi for opposition, Rule 193, RS on 29 Dec) ; MENAFN/ANI 28 Dec (Priyanka quotes, Rijiju at Makar Dwar); 28 Dec 17:25 IST: @vishnudsai post 2137508429891838229 (Sansad TV clip of Kulaste in today's debate) used",
-   "body": "The Lok Sabha has taken up a full-day debate on tribal rights, after opposition protests forced a short adjournment in the morning. Opposition members raised slogans over remarks on reservation by a former ruling party legislator, before the House resumed at noon. Bharatiya Janata Party member Faggan Singh Kulaste opened the discussion, while Congress deputy leader Gaurav Gogoi spoke first for the opposition. Opposition leaders accused the government of taking tribal land and handing it to big industrialists. The ruling side said the Congress had kept tribal communities deprived for six decades. The Rajya Sabha will take up the same issue tomorrow.",
+   "sources_checked": "The Hindu https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-debate-on-tribal-rights/article71862146.ece (27 Dec 19:58 IST: Lok Sabha discussion on tribal rights on 28 Dec, only business listed, Rule 193 short-duration, initiated by Faggan Singh Kulaste and Gaurav Gogoi, Tribal Affairs Minister to reply, BJP three-line whip by chief whip Sanjay Jaiswal, govt agreed after opposition disrupted first two days of Winter Session, follows Chhattisgarh Assembly storming) ; Hindustan Times https://www.hindustantimes.com/india-news/bjp-issues-3-line-whip-to-rajya-sabha-mps-ahead-of-discussion-on-tribal-issues-in-parliament-101798362656155.html and https://www.hindustantimes.com/india-news/bjp-likely-to-field-only-tribal-mps-for-debate-on-adivasi-issues-in-both-houses-of-parliament-issues-whip-101798383031759.html (whip also to Rajya Sabha MPs; debate in both Houses) ; Indian Express https://indianexpress.com/article/india/parliament-debate-tribal-issues-forest-rights-act-claims-pm-janman-da-jgua-11022046/ ; 16:30 update: ETV Bharat Parliament live blog 28 Dec (adjournment till noon, slogans over Udaybhan Karwariya reservation remark, Priyanka Gandhi remarks to reporters) ; Archynewsy 28 Dec (Kulaste opened, Gaurav Gogoi for opposition, Rule 193, RS on 29 Dec) ; MENAFN/ANI 28 Dec (Priyanka quotes, Rijiju at Makar Dwar); 28 Dec 17:25 IST: @vishnudsai post 2137508429891838229 (Sansad TV clip of Kulaste in today's debate) used ; 22:30 IST update: Daily Pioneer/PTI 28 Dec 14:55 (Rahul: Chhattisgarh unrest 'just the beginning', 1.5 lakh acres to Adani, Vanvasi remark; Birla: unsubstantiated allegations) ; Millennium Post 28 Dec 19:21 (Rijiju: authenticate it right now; Anurag Thakur protest; Birla: cannot make such claims without facts) ; The Federal, Oneindia 28 Dec",
+   "body": "A day-long Lok Sabha debate on tribal rights turned stormy, with sharp exchanges between the opposition and the government. Bharatiya Janata Party member Faggan Singh Kulaste opened the discussion, defending the government's record on tribal welfare. Opposition members accused the government of taking tribal land and handing it to big industrialists. Leader of the Opposition Rahul Gandhi claimed that one and a half lakh acres of tribal land had gone to one business group, and warned that the unrest in Chhattisgarh was only the beginning. Parliamentary Affairs Minister Kiren Rijiju challenged him to authenticate the claim before the House, and Speaker Om Birla said such charges cannot be made without facts. The Rajya Sabha will take up the same issue tomorrow.",
    "image_query": "",
    "image_queries": [],
    "place_query": "Parliament House New Delhi India",
    "shots": [
     {
-     "line": "The Lok Sabha has taken up",
+     "line": "A day-long Lok Sabha debate",
      "image": "https://video.twimg.com/amplify_video/2137508102559907840/vid/avc1/1920x1080/P1BeAI3TKJBgwHov.mp4",
      "credit": "Sansad TV via Vishnu Deo Sai (X)",
      "start": 35
-    },
-    {
-     "line": "Opposition members raised slogans",
-     "image": "https://pbs.twimg.com/media/HNpgOPVbEAAI9g_?format=jpg&name=large",
-     "credit": "SansadTV (X) • file picture"
     },
     {
      "line": "Bharatiya Janata Party member Faggan",
@@ -193,14 +260,39 @@
      "start": 2
     },
     {
-     "line": "Opposition leaders accused the government",
+     "line": "Opposition members accused the government",
      "image": "https://pbs.twimg.com/media/HMscVb5acAAi5O5?format=jpg&name=large",
      "credit": "Ministry of Tribal Affairs (X) • file picture"
     },
     {
-     "line": "The ruling side said the",
-     "image": "https://pbs.twimg.com/media/HDtAcBtaYAAs16P?format=jpg&name=large",
-     "credit": "Ministry of Tribal Affairs (X) • file picture"
+     "line": "Leader of the Opposition Rahul",
+     "card": {
+      "label": "LOK SABHA",
+      "title": "Opposition charge on tribal land",
+      "sub": "Rahul Gandhi, Leader of the Opposition",
+      "facts": [
+       [
+        "Claim",
+        "tribal land given to one business group"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Parliamentary Affairs Minister Kiren Rijiju",
+     "card": {
+      "label": "LOK SABHA",
+      "title": "Government demands proof",
+      "sub": "Kiren Rijiju, Parliamentary Affairs Minister",
+      "facts": [
+       [
+        "Speaker",
+        "charges need facts"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The Rajya Sabha will take",
@@ -209,14 +301,11 @@
     }
    ],
    "video_checked": [
-    "WebSearch allowed_domains x.com 'sansad_tv Lok Sabha winter session 2026 tribal', 'sansad_tv WinterSession2026 Lok Sabha', 'sansad_tv Jual Oram Lok Sabha reply' (28 Dec 03:30 IST): only older Sansad TV adjournment cards and live-stream links, no clip of this debate yet (it starts at 11 am)",
-    "@TribalAffairsIn posts 2034291228918092137 (Bharat Tribes Fest, Jual Oram inaugurates, 4 photos) and 2074783232986681764 (TRI workshop) read with common/xpost.py: photos only, used as file pictures",
-    "@sansad_tv 2079080164588445914: Lok Sabha adjournment card photo, used on the disruption line; @RijijuOffice 2000438596474663054: YouTube live link only",
-    "16:30 IST re-check: site:x.com searches for @sansad_tv and @LokSabhaSectt clips of the 28 Dec tribal debate returned only older posts; Sansad TV adjournment card and Tribal Affairs file pictures kept"
+    "site:x.com searches for @sansad_tv, @RahulGandhi and @KirenRijiju posts of today's speeches: none indexed yet (Rahul's 16 Dec post has no media; his 17 Dec file clip is vertical 720x1280, not usable) - Sansad TV clip of the debate kept"
    ],
    "topic_id": "2026-12-28-lok-sabha-tribal-rights-debate",
-   "scope": "own",
-   "live_as_of": "28 Dec 2026 16:30 IST - debate under way"
+   "scope": "common",
+   "live_as_of": "28 Dec 2026 19:30 IST - debate held through the day; Rahul Gandhi spoke, Rijiju intervened; no closing reply reported at the last update"
   },
   {
    "section": "National News",
@@ -229,8 +318,8 @@
    "stat_label": "",
    "facts": [],
    "icon": "pin",
-   "sources_checked": "PMIndia release https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/ (PM chaired sixth National Conference of Chief Secretaries, 26-27 Dec; Nasha Mukt Bharat Jan Andolan, whole-of-society approach; district-level product-specific FTA strategies; one international-standard tourism destination per state; Viksit Bharat collective resolve) ; The Hindu https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece (27 Dec 23:09 IST: dedicated facilitation desks, FTAs with Canada, US, EU this month, SHG products, $1 trillion export goal) ; Hindustan Times https://www.hindustantimes.com/india-news/pm-modi-chairs-sixth-national-conference-of-chief-secretaries-calls-for-collective-push-towards-viksit-bharat-101798391140206.html; 28 Dec 17:25 IST: @PiyushGoyal post 2137067204462129221 (export visuals, 27 Dec) used as file video; no official video of the conference found",
-   "body": "Prime Minister Narendra Modi has asked every state to set up help desks to guide businesses into foreign markets, following India's new free trade agreements. He was speaking yesterday at the close of the two-day National Conference of Chief Secretaries in New Delhi. The Prime Minister urged states to draw up district-level, product-specific export plans, and to help goods made by women's self-help groups reach global buyers. He also asked every state to develop at least one tourist destination of international standard. On drugs, he said the fight cannot be left to the police alone and called for a people's movement for a drug-free India.",
+   "sources_checked": "PMIndia release https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/ (PM chaired sixth National Conference of Chief Secretaries, 26-27 Dec; Nasha Mukt Bharat Jan Andolan, whole-of-society approach; district-level product-specific FTA strategies; one international-standard tourism destination per state; Viksit Bharat collective resolve) ; The Hindu https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece (27 Dec 23:09 IST: dedicated facilitation desks, FTAs with Canada, US, EU this month, SHG products, $1 trillion export goal) ; Hindustan Times https://www.hindustantimes.com/india-news/pm-modi-chairs-sixth-national-conference-of-chief-secretaries-calls-for-collective-push-towards-viksit-bharat-101798391140206.html; 28 Dec 17:25 IST: @PiyushGoyal post 2137067204462129221 (export visuals, 27 Dec) used as file video; no official video of the conference found ; 22:30 IST: PIB release 2356260 (28 Dec 21:54, PM chairs EAC-PM meeting: FTAs, exports, growth, reforms, investment and jobs) ; @narendramodi post 2137579027573744025 (28 Dec 21:28 IST, photo of the meeting used)",
+   "body": "Prime Minister Narendra Modi has asked every state to set up help desks to guide businesses into foreign markets, following India's new free trade agreements. He was speaking yesterday at the close of the two-day National Conference of Chief Secretaries in New Delhi. The Prime Minister urged states to draw up district-level, product-specific export plans, and to help goods made by women's self-help groups reach global buyers. This evening, he chaired a meeting of his Economic Advisory Council, which focused on using the new trade agreements to boost exports, investment and jobs. On drugs, he said the fight cannot be left to the police alone and called for a people's movement for a drug-free India.",
    "image_query": "",
    "image_queries": [],
    "place_query": "New Delhi India",
@@ -255,9 +344,12 @@
      "start": 8
     },
     {
-     "line": "He also asked every state",
-     "image": "https://pbs.twimg.com/media/G9MGOA1bcAAfZ0-?format=jpg&name=large",
-     "credit": "Narendra Modi (X) • file picture"
+     "line": "This evening, he chaired a",
+     "image": "https://pbs.twimg.com/media/Hao0ranaYAABY4Z?format=jpg&name=large",
+     "credit": "Narendra Modi (X)",
+     "shows": [
+      "Narendra Modi"
+     ]
     },
     {
      "line": "On drugs, he said the",
@@ -272,7 +364,98 @@
     "Refresh: look for @PMOIndia / @narendramodi post with conference photos or video from 27 Dec 2026"
    ],
    "topic_id": "2026-12-28-pm-chief-secretaries-export-desks",
-   "scope": "own"
+   "scope": "common"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi",
+   "headline": "Amit Shah brings Odisha, Chhattisgarh to talks on Mahanadi",
+   "headline_spoken": "Union Home Minister Amit Shah has brought the Chief Ministers of Odisha and Chhattisgarh together for talks on sharing the waters of the Mahanadi river.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "sources_checked": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356170 ; https://www.orissapost.com/discussion-over-mahanadi-water-sharing-in-presence-of-shah-very-productive-cm-majhi/ ; https://www.socialnews.xyz/2026/12/28/odisha-cm-mohan-majhi-describes-mahanadi-water-sharing-meeting-as-productive/ ; https://www.aninews.in/news/national/general-news/amit-shah-chairs-meeting-on-mahanadi-water-sharing-odisha-chhattisgarh-express-confidence-in-tribunal-and-optimal-utilisation-of-available-water20261228220422/ ; PIB release 2356170 (28 Dec 20:33: Amit Shah chaired Mahanadi water-sharing meeting with C R Patil, Mohan Charan Majhi, Vishnu Deo Sai; productive; CWC scientific assessments; both states confident in Mahanadi Water Disputes Tribunal; tenth-dispute background: Kishau, Sone, Narmada payments, Yamuna) ; Orissa Post 28 Dec (Majhi: 'very productive', paved way for cooperation; Odisha presented its position on CWC assessment; chief secretaries' affidavit to tribunal by 1 January on the Jal Shakti final report) ; IANS via SocialNews 28 Dec (Samanwaya Bhavan, Parliament House complex; CWC chairman presentation) ; ANI 28 Dec headline ; @MohanMOdisha post 2137541153016987904 (18:58 IST, text only)",
+   "body": "Union Home Minister Amit Shah has brought the Chief Ministers of Odisha and Chhattisgarh together for talks on sharing the waters of the Mahanadi river. Odisha's Mohan Charan Majhi and Chhattisgarh's Vishnu Deo Sai met him in New Delhi, along with Jal Shakti Minister C R Patil and officials of the Central Water Commission. The government said the talks were productive and a positive step towards better use of the river's water by both states. Both states said they have confidence in the Mahanadi Water Disputes Tribunal, which will now take up the matter further. The two states have been locked in this dispute for about a decade, and farmers on both sides depend on the river.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Union Home Minister Amit Shah",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261228203351_eba922.jpg",
+     "credit": "PIB",
+     "shows": [
+      "Amit Shah",
+      "Mohan Charan Majhi",
+      "Vishnu Deo Sai",
+      "C R Patil"
+     ]
+    },
+    {
+     "line": "Odisha's Mohan Charan Majhi and",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261228203400_73cb69.jpg",
+     "credit": "PIB",
+     "shows": [
+      "Amit Shah",
+      "Mohan Charan Majhi",
+      "Vishnu Deo Sai"
+     ]
+    },
+    {
+     "line": "The government said the talks",
+     "card": {
+      "label": "MAHANADI",
+      "title": "Water-sharing talks in Delhi",
+      "sub": "Odisha and Chhattisgarh, chaired by the Home Minister",
+      "facts": [
+       [
+        "CWC",
+        "scientific assessment"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Both states said they have",
+     "card": {
+      "label": "NEXT STEP",
+      "title": "Tribunal to take it further",
+      "sub": "Mahanadi Water Disputes Tribunal",
+      "facts": [
+       [
+        "Tribunal",
+        "takes the matter further"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The two states have been",
+     "card": {
+      "label": "MAHANADI",
+      "title": "A river two states share",
+      "sub": "Chhattisgarh upstream, Odisha downstream",
+      "facts": [
+       [
+        "Farmers",
+        "on both sides depend on it"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": [
+    "PIB release 2356170 has two meeting photos (used); site:x.com searches for @AmitShah, @HMOIndia, @MohanMOdisha, @vishnudsai Mahanadi posts: Majhi's post 2137541153016987904 is text only, no video found"
+   ],
+   "visual_check": "1: Amit Shah (centre, white kurta, green jacket) with C R Patil, Vishnu Deo Sai and Mohan Majhi on sofas, files on table. 2: wider shot of the same meeting with officials.",
+   "scope": "own",
+   "topic_id": "2026-12-28-amit-shah-mahanadi-water-talks-odisha-chhattisgarh"
   },
   {
    "section": "National News",
@@ -323,7 +506,7 @@
     "WebSearch allowed_domains x.com 'TTDevasthanams Vaikunta Dwara Darshanam December 2026', 'TTDevasthanams devotees queue lines Tirumala rush compartments', 'TTDevasthanams Vaikunta Dwara darshan devotees queue photos Tirumala 2026' (28 Dec 03:35 IST): no 2026 rush video from @TTDevasthanams indexed; posters 1993547480391458924, 1990729436044402810, 1889676140735840756, 2114947691444842609 used as file pictures"
    ],
    "topic_id": "2026-12-28-tirumala-vip-darshan-cancelled-rush",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -433,7 +616,7 @@
     "WebSearch allowed_domains x.com 'IAF_MCC Rafale video' (28 Dec 03:40 IST): no new Defence Ministry post on the talks"
    ],
    "topic_id": "2026-12-28-rafale-114-talks-dassault-team",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -504,7 +687,7 @@
    "icon": "globe",
    "image_query": "",
    "image_queries": [],
-   "scope": "own",
+   "scope": "common",
    "place": "Petrapole, West Bengal",
    "headline": "Hasina turned back at border, vows to try again",
    "headline_spoken": "Former Bangladesh Prime Minister Sheikh Hasina has been turned back at the border after Dhaka refused to let her in, and says she will keep trying to return home.",
@@ -641,7 +824,7 @@
    "icon": "globe",
    "image_query": "",
    "image_queries": [],
-   "scope": "own",
+   "scope": "common",
    "place": "Kyiv, Ukraine",
    "headline": "Thirteen killed as Russia pounds Ukraine after ceasefire",
    "headline_spoken": "Russian strikes have killed at least thirteen people across Ukraine, days after a short Christmas ceasefire ended.",
@@ -699,7 +882,7 @@
    "icon": "globe",
    "image_query": "",
    "image_queries": [],
-   "scope": "own",
+   "scope": "common",
    "place": "Houston, United States",
    "headline": "Anil Menon, Kutryk swap failed ISS cooling pump",
    "headline_spoken": "Indian-origin NASA astronaut Anil Menon and his Canadian crewmate have replaced a failed cooling pump on the International Space Station.",
@@ -948,8 +1131,8 @@
     "Nifty on course for first yearly loss in 11 years"
    ],
    "icon": "chart",
-   "sources_checked": "Business Today Nifty negative year https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25 (Nifty -3.31% in 2026, 7 straight weekly losses, crude ~$90, analysts Ankur Punj/Ajit Mishra) ; National Herald https://www.nationalheraldindia.com/business/crude-oil-geopolitical-tensions-drag-nifty-towards-first-annual-loss-since-2015 ; HDFC Sky https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday (24 Dec close: Sensex -786.12 at 82,179.20, Nifty -245.60 at 25,280.40; rupee 92.93; Brent $90.49; flat open expected Monday) ; Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP due 28 Dec). NOTE: GIFT Nifty Monday-morning level not yet available at 03:50 IST - update at 07:00. ; 16:30 update: IndustryWired closing bell 28 Dec (Sensex -241.23 at 81,937.97) ; Punjab Kesari 28 Dec (Sensex -267, Nifty -105 to 25,182 intraday, PSU bank index -1.42%) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%, Nifty -3.6% for 2026, first annual loss in 11 years)",
-   "body": "Indian shares ended lower in the first session after the Christmas weekend, as bank stocks fell on news of cyber incidents at lenders. The Sensex fell 241 points to close at 81,938, and the Nifty also ended in the red, below 25,200 for much of the day. Bank of India and Axis Bank were among the losers after both disclosed cybersecurity incidents, and the public sector bank index fell the most. The Nifty has lost about 3.6 percent this year and is on course for its first yearly loss since 2015. Market experts point to a strong dollar, high American bond yields and tension in West Asia. Only three trading sessions are left in the year.",
+   "sources_checked": "Business Today Nifty negative year https://www.businesstoday.in/markets/story/nifty-headed-for-first-negative-close-in-11-years-whats-next-575654-2026-12-25 (Nifty -3.31% in 2026, 7 straight weekly losses, crude ~$90, analysts Ankur Punj/Ajit Mishra) ; National Herald https://www.nationalheraldindia.com/business/crude-oil-geopolitical-tensions-drag-nifty-towards-first-annual-loss-since-2015 ; HDFC Sky https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday (24 Dec close: Sensex -786.12 at 82,179.20, Nifty -245.60 at 25,280.40; rupee 92.93; Brent $90.49; flat open expected Monday) ; Business Today week ahead https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24 (IIP due 28 Dec). NOTE: GIFT Nifty Monday-morning level not yet available at 03:50 IST - update at 07:00. ; 16:30 update: IndustryWired closing bell 28 Dec (Sensex -241.23 at 81,937.97) ; Punjab Kesari 28 Dec (Sensex -267, Nifty -105 to 25,182 intraday, PSU bank index -1.42%) ; MarketScreener/Reuters 28 Dec (BoI -2.7%, Axis -1%, Nifty -3.6% for 2026, first annual loss in 11 years) ; 22:30 IST: PIB/MoSPI release 2355902 (28 Dec 16:00: IIP +2.8% Nov 2026 vs 13.2% Oct, mining -4.7%, manufacturing +2.8%, electricity +9.8%) ; Tribune/ANI 16:33 ; Punjab Kesari",
+   "body": "Indian shares ended lower in the first session after the Christmas weekend, as bank stocks fell on news of cyber incidents at lenders. The Sensex fell 241 points to close at 81,938, and the Nifty also ended in the red, below 25,200 for much of the day. Bank of India and Axis Bank were among the losers after both disclosed cybersecurity incidents, and the public sector bank index fell the most. The Nifty has lost about 3.6 percent this year and is on course for its first yearly loss since 2015. Market experts point to a strong dollar, high American bond yields and tension in West Asia. After the market closed, official data showed factory output growth slowed sharply to 2.8 percent in November, from 13.2 percent the month before.",
    "image_query": "",
    "image_queries": [],
    "place_query": "Dalal Street Mumbai",
@@ -983,7 +1166,7 @@
      ]
     },
     {
-     "line": "Only three trading sessions are",
+     "line": "After the market closed, official",
      "image": "https://pbs.twimg.com/media/HUVu8WRaYAAG6go?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     }
@@ -994,7 +1177,7 @@
    ],
    "visual_check": "Shot 1 NSE video (looked at 8 frames: NSE listing hall, stage, audience - general exchange footage, file). Shot 2 BSE tower at night with ticker. Shot 3 NSE card: Nifty 50 at 25,280.40, down 245.60 on 24 Dec - matches the line. Shot 4 NSE card: Nifty 22 Dec intraday chart. Shot 6 BSE tower lit up. Shot 5 stays stock (oil tanker). No people named. Lines re-timed for the 28 Dec close; shot 3 NSE card is the previous close (file).",
    "topic_id": "2026-12-28-nifty-first-yearly-loss-since-2015-iip-due",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "Sports News",
@@ -1075,7 +1258,7 @@
    ],
    "visual_check": "1: BCCI graphic, Saharan in Punjab kit, '18 most sixes in an innings in VHT', '196(107) vs Goa'. 2: Saharan in India U19 kit raising bat, LSG 'Leading from the front' card. 3: Saharan portrait in India kit, LSG profile card. 4: Saharan smiling in India cap, LSG 'Know your Super Giant'. 5: IPL auction broadcast, Uday Saharan bid card 30L to 6.40 Cr. 6: IPL/LSG 'Rs 6.4 CR Uday Saharan SOLD' card.",
    "event_time_ist": "27 Dec 2026, day (List A, Ahmedabad)",
-   "scope": "own",
+   "scope": "common",
    "topic_id": "2026-12-28-uday-saharan-196-record-18-sixes-vht"
   },
   {
@@ -1146,72 +1329,6 @@
   {
    "section": "Sports News",
    "tag": "SPORTS",
-   "place": "Istanbul, Turkey",
-   "headline": "Humpy plays leader Lagno as World Rapid final day goes on",
-   "headline_spoken": "Koneru Humpy is playing women's leader Kateryna Lagno, as the final day of the World Rapid Chess Championship is under way in Istanbul.",
-   "data_card": true,
-   "stat": "6.5/8",
-   "stat_label": "Humpy, half a point off the lead",
-   "facts": [
-    "Lagno led the women's event alone on 7 from 8",
-    "Arjun and Pragg were joint leaders on 7 from 9",
-    "Titles decided later tonight after four open rounds"
-   ],
-   "icon": "trophy",
-   "sources_checked": "FIDE official report https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/ (Lagno 7/8 sole lead, won all four on day two on her birthday; Dzagnidze, Muzychuk, Humpy, Shuvalova on 6.5; open six-way tie incl. Pragg, Arjun, Carlsen, Caruana, Maurizzi, Khagan Ahmad) ; Goa Chronicle https://goachronicle.com/praggnanandhaa-arjun-erigaisi-share-world-rapid-chess-lead-with-carlsen-after-day-two/ (six co-leaders on 7/9, four of 13 rounds left, Humpy meets Lagno in the first round of the final day) ; Chess.com https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2 ; schedule @FIDE_chess https://x.com/FIDE_chess/status/2131442347481133542 (Istanbul, games Dec 26-30) ; 16:30 live: lichess.org official FIDE broadcast rounds (women R9 Lagno-Humpy, open R10 pairings, both in progress) ; chessbase.in day 2 report; 28 Dec 17:25 IST: @FIDE_chess posts 2137511105580720542 and 2137244459687662079 used",
-   "body": "The final day of the World Rapid Chess Championship is under way in Istanbul, and at the last update Koneru Humpy was playing women's leader Kateryna Lagno. Lagno began the day alone in front on seven points from eight rounds, with Humpy just half a point behind. Humpy has the black pieces in this crucial game, with three women's rounds left. In the open section, Arjun Erigaisi is playing fifteen-year-old joint leader Khagan Ahmad, while R Praggnanandhaa takes on Fabiano Caruana. Six players, including Magnus Carlsen, began the day level on seven points, with four rounds to go. The World Blitz Championship follows from tomorrow at the same venue.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "WOW Istanbul Hotel Convention Center",
-   "shots": [
-    {
-     "line": "The final day of the",
-     "image": "https://video.twimg.com/ext_tw_video/2137511010168717312/pu/vid/avc1/720x1280/x5EpgET5gt5FvVI1.mp4",
-     "credit": "International Chess Federation (X)",
-     "start": 0
-    },
-    {
-     "line": "Lagno began the day alone",
-     "image": "https://video.twimg.com/amplify_video/2137244422358065152/vid/avc1/1080x1920/qoqvMKW3Js6IKSGV.mp4",
-     "credit": "International Chess Federation (X)",
-     "start": 0
-    },
-    {
-     "line": "Humpy has the black pieces",
-     "image": "https://video.twimg.com/amplify_video/2137244422358065152/vid/avc1/1080x1920/qoqvMKW3Js6IKSGV.mp4",
-     "credit": "International Chess Federation (X)",
-     "start": 10
-    },
-    {
-     "line": "In the open section, Arjun",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Standings.png",
-     "credit": "FIDE"
-    },
-    {
-     "line": "Six players, including Magnus Carlsen,",
-     "image": "https://video.twimg.com/ext_tw_video/2137511010168717312/pu/vid/avc1/720x1280/x5EpgET5gt5FvVI1.mp4",
-     "credit": "International Chess Federation (X)",
-     "start": 6
-    },
-    {
-     "line": "The World Blitz Championship follows",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D02-Hall.jpg",
-     "credit": "FIDE"
-    }
-   ],
-   "video_checked": [
-    "site:x.com searches for @FIDE_chess World Rapid Istanbul: only countdown posts (2131442347481133542, 2136103677672767895, 2135699938822529104) indexed, no day-two video",
-    "FIDE official day-two report embeds YouTube interviews (Livaic, Sarana) only; official FIDE photographer pictures used"
-   ],
-   "visual_check": "1: Humpy (purple top, India) moving a piece at women's board 6, Istanbul hall, day one. 2: Lagno in red at the board, day two. 3: wide shot of playing hall with Women's World Rapid backdrop. 4: FIDE standings card after round 9 (Ahmad Khagan, Arjun Erigaisi, Carlsen, Praggnanandhaa R, Caruana on 7) and women after round 8 (Lagno 7, Humpy 6.5). 5: Khagan Ahmad (glasses, grey hoodie) at the board. 6: wide fisheye of the playing hall. NOTE: no FIDE photo of Arjun or Pragg in the day 1/2 reports - they appear only on the standings card (line 4); first three sentences name only Humpy and Lagno, both pictured.",
-   "event_time_ist": "28 Dec 2026, final rapid day (rounds resume afternoon Istanbul time; day two started 2pm local = 16:30 IST)",
-   "scope": "own",
-   "topic_id": "2026-12-28-world-rapid-final-day-humpy-lagno-arjun-pragg",
-   "live_as_of": "28 Dec 2026 16:30 IST - women's round 9 (Lagno-Humpy) and open round 10 (Erigaisi-Ahmad, Praggnanandhaa-Caruana) in progress (lichess FIDE broadcast pairings)"
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
    "place": "London, England",
    "headline": "Palace hold leaders Arsenal, lead cut to four points",
    "headline_spoken": "Crystal Palace have held Premier League leaders Arsenal to a one-all draw, cutting the Gunners' lead at the top to four points.",
@@ -1273,7 +1390,7 @@
    ],
    "visual_check": "1: Palace player wins a header against Arsenal's William Saliba (cpfc.co.uk match photo, this game); 2: Palace manager Thomas Frank applauding at Selhurst Park (cpfc.co.uk match photo, this game); 3: Goalkeeper Dean Henderson, arms raised, with a teammate after the match (cpfc.co.uk match photo, this game); 4: Palace players walk back together as home fans celebrate the equaliser (cpfc.co.uk match photo, this game); 5: Arsenal midfielder in red on the ball, pressed by a Palace player (cpfc.co.uk match photo, this game); 6: Thomas Frank raises a fist to the fans beside a Palace player at full time (cpfc.co.uk match photo, this game)",
    "event_time_ist": "Kick-off 2pm ET 27 Dec = 00:30 IST 28 Dec; full-time ~02:20 IST 28 Dec",
-   "scope": "own",
+   "scope": "common",
    "topic_id": "2026-12-28-crystal-palace-1-1-arsenal-lead-cut"
   },
   {
@@ -1347,7 +1464,7 @@
    ],
    "visual_check": "1: official King poster, SRK walking through fire. 2: trailer from 55s - SRK fight in bar / action. 3: SRK aiming pistol, 'Advance bookings open tomorrow' text (promo, old text overlay - consider start 3s+ if text bothers). 4: SRK handwritten 'Thank you all for your wishes and love' note projected on wall. 5: Sid Anand promo: SRK with 'Khadeya oye' title cards, action shots. 6: 'Introducing Suhana Khan' - Suhana with gun.",
    "event_time_ist": "Weekend 24-27 Dec 2026; day-4 figures out 27 Dec night",
-   "scope": "own",
+   "scope": "common",
    "topic_id": "2026-12-28-king-box-office-300-crore-opening-weekend"
   },
   {
@@ -1429,7 +1546,7 @@
    ],
    "visual_check": "1: Jumanji: Open World poster - Johnson, Gillan, Black, Hart with ostriches. 2: portrait clip, Dwayne Johnson shouting in jungle. 3: Jack Black in pith helmet screaming. 4: Marvel clip, burning mansion, DOOMSDAY title. 5: Marvel portrait clip, hero face lit by fire. 6: trailer at 70s, Kevin Hart smiling in jungle.",
    "event_time_ist": "Christmas weekend 25-27 Dec 2026, studio figures 27 Dec (US)",
-   "scope": "own",
+   "scope": "common",
    "topic_id": "2026-12-28-jumanji-open-world-opening-doomsday-1-5-billion"
   },
   {
@@ -1618,7 +1735,7 @@
     "WebSearch allowed_domains x.com 'PoliceRajasthan AI voice impersonating senior officials advisory cyber' and 'PoliceRajasthan साइबर ठगी 1930 सावधान' (28 Dec 03:40 IST): @PoliceRajasthan advisory posters 2091714761226703196, 2093526552424104302, 2108384895714341019 read with common/xpost.py: photos only, no video; used as file pictures"
    ],
    "topic_id": "2026-12-28-rajasthan-police-ai-voice-fake-boss-scam",
-   "scope": "own"
+   "scope": "common"
   },
   {
    "section": "National News",
@@ -1753,7 +1870,7 @@
    ],
    "visual_check": "Shot 1 NTA website carousel picture of uniformed students with books. Shot 3 NTA logo (tick mark). Shot 6 NTA carousel students holding papers. Shots 2,4,5 stock (campus, admit card, test centre). No people named.",
    "topic_id": "2026-12-28-jee-main-record-registrations-city-slip",
-   "scope": "own"
+   "scope": "common"
   }
  ]
 }
