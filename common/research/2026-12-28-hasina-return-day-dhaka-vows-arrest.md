@@ -33,3 +33,9 @@ The Hans India (28 Dec 00:36 IST) https://thehansindia.com/kolkata/hasina-set-fo
 - West Bengal Police arrested 3 in Petrapole/Bongaon, 2 firearms + 15 rounds seized, Arms Act case; police allege a Benapole-based BNP supporter offered money to kill Hasina (ALLEGATION under probe) – ETV Bharat 09:56, [NE News](https://nenews.in/politics/3-arrested-in-west-bengal-over-alleged-bid-to-target-hasina-ahead-of-proposed-bangladesh-return/75797/), India TV headline.
 - UNVERIFIED, do not air as fact: explosions heard near Benapole from ~6:40 (Dhaka Tribune via Sunday Guardian, cause unknown); AL claim 22 members killed in BGB firing at Madhumati Bridge, Narail (earlier AL claim was 1 dead); gunfire Kalna Bridge.
 - No MEA/BSF statement quoted. NEXT RUN: crossed / stopped at zero point / arrested?
+
+## UPDATE 28 Dec 2026 11:55 IST (EN breaking watch – NOT crossed)
+- ~11:12-11:24 IST at Petrapole (Indian side), spoke to media: will return today despite death sentence; people in Bangladesh being shot; target of false propaganda. Then went into the Petrapole Immigration Centre (NewsDrum 11:45).
+- Bangladesh side: container trucks, lorries, tankers block the road ~500 ft before the Benapole checkpost; journalists/public barred; army in Jashore; passport revoked, arrest on entry.
+- Bongaon: 3 arrested near Bata crossing, Basakpara Road, Petrapole, with 2 firearms + 15 rounds (Arms Act), alleged plot to kill her – under probe.
+- Sources: https://www.newsdrum.in/international/sheikh-hasina-petrapole-i-will-return-today-bangladesh-seals-benapole-12955969 ; ETV Bharat live blog (link above).
