@@ -12,3 +12,7 @@ Business Today week ahead https://www.businesstoday.in/markets/stocks/story/mark
 ## Official media
 - https://pbs.twimg.com/media/HZlCRFFawAAhyGM?format=jpg&name=large (Ministry of Statistics (X) • File photo)
 - https://pbs.twimg.com/media/HYYnzXzbgAACEg8?format=jpg&name=large (MoSPI GoIStats (X) • File photo)
+
+## Research Desk update 28 Dec 16:55 IST – DATA OUT (MoSPI, 4 pm)
+- IIP grew 2.8% YoY in Nov 2026 (index 117.8 vs 114.6), sharp slowdown from 13.2% in Oct (quick estimate). Manufacturing +2.8% (120.6), mining -4.7% (101.9), electricity +9.8% (108.4). – [Tribune/ANI 16:33 IST](https://www.tribuneindia.com/news/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026), [Times Indian](https://www.timesindian.com/business/iip-november-2026-industrial-growth-slows-to-2-8-percent-mining-falls-4-7-percent), [Punjab Kesari](https://english.punjabkesari.com/business/indias-index-of-industrial-production-grows-2-8-yoy-in-november-2026). Primary: MoSPI press release (mospi.gov.in) – check Oct revised figure there.
+- Card: text-free bars Oct 13.2 -> Nov 2.8; sector bars. Media: MoSPI X file photos above.
