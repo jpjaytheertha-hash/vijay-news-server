@@ -288,6 +288,9 @@ scroller_update() {
       f="${FTCUR[$(( idx % fnum_ ))]}"; title=$(feature_title "$f"); [ -n "$title" ] || title="ವಿಶೇಷ ವಿಶ್ಲೇಷಣೆ"
       [ -n "${FDUR[$f]}" ] || FDUR[$f]=$(vdur "$f"); KS_DUR=${FDUR[$f]%.*}; KS_DUR=${KS_DUR:-1800}
       KS_TXT="ವಿಎನ್‌ಎನ್ ವಿಶೇಷ   |   “$title”   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಒಂದೇ ವಿಷಯ, ಸಂಪೂರ್ಣ ವಿವರ   |   www.vnn.media      "; KS_NE=$ne
+      # Vijay, 28 Dec 2026 11:47: "run a top scroller … for Bengaluru news slot also, same format same timing" – the Bengaluru News
+      # slot (feature 9) gets its own line, same 30-minute window before it as every Special.
+      case "$f" in feature${VN_BENGALURU_SLOT:-9}_*|feature${VN_BENGALURU_SLOT:-9}.mp4) KS_TXT="ಬೆಂಗಳೂರು ನ್ಯೂಸ್   |   ವಿಎನ್‌ಎನ್ ಕನ್ನಡ   $(kn_daypart "$ne") ಗಂಟೆಗೆ   |   ಬೆಂಗಳೂರು ಮತ್ತು ಕರ್ನಾಟಕದ ಸುದ್ದಿ, ಅಧಿಕೃತ ದೃಶ್ಯಗಳೊಂದಿಗೆ   |   www.vnn.media      ";; esac
     fi
     : > "$DIR/scroller.tmp" && mv -f "$DIR/scroller.tmp" "$DIR/scroller.txt"; return 0
   elif [ "$kind" = now ]; then txt=""
