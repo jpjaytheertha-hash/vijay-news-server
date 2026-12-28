@@ -35,11 +35,19 @@ def _focus_x(im):
             return max(0.0, min(1.0, cx / g.shape[1]))
     except Exception:
         pass
-    return 0.5
+    return None   # no face found: full_bleed shows a wide picture whole instead of centre-cropping it (28 Dec 2026)
 
 def full_bleed(im, fx, u, sw=SW, sh=SH):
     """9:16 window of the picture filling the whole Short: push-in (u 0..1) + a small drift around the subject."""
     iw, ih = im.size; ar = sw / sh
+    if fx is None and iw / ih >= 1.5:
+        # Vijay, 28 Dec 2026 20:14: a centre crop of a wide picture with no face lost the subject (empty wall / cropped headline text).
+        # Show the whole picture over a blurred fill of itself, no zoom, so everything in the shot stays visible.
+        fg = im.resize((sw, int(ih * sw / iw)), Image.LANCZOS)
+        bg = im.resize((sw // 8, sh // 8), Image.BILINEAR).resize((sw, sh), Image.BILINEAR)
+        bg = Image.eval(bg, lambda v: int(v * 0.55)); bg.paste(fg, (0, (sh - fg.height) // 2 - 120))
+        return bg
+    if fx is None: fx = 0.5
     cw, ch = (int(ih * ar), ih) if iw / ih >= ar else (iw, int(iw / ar))
     z = 1 - 0.10 * u; cw, ch = int(cw * z), int(ch * z)
     cx = fx * iw + (u - 0.5) * 0.05 * iw
