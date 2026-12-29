@@ -1,7 +1,22 @@
 {
- "assets": [],
+ "assets": [
+  {
+   "added": "2026-12-29 11:49 IST",
+   "kind": "image",
+   "note": "VIEWED: Pranav portrait at interview, text-free, 1200x768",
+   "path": "https://fide.com/wp-content/uploads/WRB-2026-D03-Pranav.jpg",
+   "source": "FIDE (official, fide.com)"
+  }
+ ],
  "created": "2026-12-28 22:36 IST",
- "jobs": {},
- "scope": "en",
+ "jobs": {
+  "research:shared": {
+   "at": "2026-12-29 11:49 IST",
+   "by": "en",
+   "ref": "common/research/2026-12-28-pranav-venkatesh-world-rapid-champion.md",
+   "state": "done"
+  }
+ },
+ "scope": "common",
  "title": "India's Pranav Venkatesh is World Rapid Chess Champion"
 }
