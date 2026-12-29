@@ -1,0 +1,13 @@
+# Vijay 29 Dec 2026 21:30: upload the Bengaluru News INTRO video only to YouTube (private).
+name: Kannada - Bengaluru intro to YouTube (private, one-off)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 kannada/bengaluru/yt_upload_intro.py
