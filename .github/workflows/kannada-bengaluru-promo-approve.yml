@@ -13,5 +13,4 @@ jobs:
       - run: |
           gh release download vnn-test-kannada -R "$GITHUB_REPOSITORY" -p bnpromo_f5_test.mp4 -D . --clobber
           cp bnpromo_f5_test.mp4 bnpromo.mp4
-          ffprobe -v error -show_entries format=duration -of csv=p=0 bnpromo.mp4
           gh release upload kannada-live bnpromo.mp4 -R "$GITHUB_REPOSITORY" --clobber
