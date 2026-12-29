@@ -42,6 +42,11 @@ def check(text):
         if COLORS_ONLY.fullmatch(body.strip(" .,।-–—|")):  # Vijay 23 Dec: only the show's own channel may be named
             continue
         bad.append(f"information/source line may name ONLY Colors Kannada (never any TV/news outlet): '{ln[:80]}'")
+    # Vijay 29 Dec 2026: spoken lines must be news, never talk about the picture/edit ("video is in the next scene")
+    for pat in (r"ಮುಂದಿನ\s*ದೃಶ್ಯ(ದಲ್ಲಿ|ದಲ್ಲಿದೆ)", r"ವಿಡಿಯೋ\s*ಮುಂದಿನ\s*(ಭಾಗ|ದೃಶ್ಯ)", r"ವೀಡಿಯೊ\s*ಮುಂದಿನ\s*(ಭಾಗ|ದೃಶ್ಯ)", r"(?i)\bvideo (is )?in the next (scene|part|shot)\b"):
+        if re.search(pat, text):
+            bad.append("meta line about the video/edit ('video is in the next scene') - every spoken line must be news")
+            break
     return sorted(set(bad))
 if __name__ == "__main__":
     a = sys.argv[1:]
