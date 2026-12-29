@@ -12,3 +12,6 @@ India-wide defence-technology story; Pinaka is made by DRDO labs (ARDE Pune with
 - OFFICIAL VIDEO 1920x1080, 12.4 s: https://video.twimg.com/amplify_video/2137950469200973824/vid/avc1/1920x1080/TcgqKOiKV4ddnyB5.mp4?tag=29 (fetch with `python3 common/xpost.py https://x.com/DRDO_India/status/2137950546741129640 --dl <dir>`); photo 2048x1366 https://pbs.twimg.com/media/HauGn9WbwAA3HPu?format=jpg&name=large. Credit: "DRDO (X) • File video" / Kannada "ಡಿಆರ್‌ಡಿಒ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ"
 ## Open questions
 Second source (PIB / MoD / Rajnath Singh); place and date of the test; range achieved
+
+## UPDATE 30 Dec 04:00 IST (KN)
+- 2nd official source found: @SpokespersonMoD (RT by @PIBBengaluru 29 Dec 22:00 IST) 'DRDO successfully flight-tested an advanced version of Pinaka LRGR from the Integrated Test Range...'; @PIBBengaluru Kannada post 22:13 IST with video https://video.twimg.com/amplify_video/2137952434278596608/vid/avc1/1280x720/TZLRgfP6mix_0Yeg.mp4 and photo HauIbMObcAY11nw.
