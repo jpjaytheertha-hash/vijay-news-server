@@ -1,0 +1,16 @@
+# Vijay, 29 Dec 2026 14:45/15:05: the Bengaluru News INTRO plays before AND after the segment. The "before" is baked into feature9;
+# the "after" is bnintro.mp4 in kannada-live (same file as kannada/bengaluru/intro.mp4), appended by server/stream.sh after the segment.
+name: Kannada Bengaluru intro asset
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  intro:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cp kannada/bengaluru/intro.mp4 bnintro.mp4; ls -l bnintro.mp4
+          gh release upload kannada-live bnintro.mp4 -R "$GITHUB_REPOSITORY" --clobber
