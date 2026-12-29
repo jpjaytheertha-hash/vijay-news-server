@@ -392,3 +392,6 @@ Vijay: "whenever a number appears on screen a vertical box appears with text 'no
 
 ## STRICT: no news segment is ever missed (Vijay, 29 Dec 2026)
 Regular bulletin and Specials must all air; airing is proved by the server logs, not by a green render. A failed task or unpromoted render is chased and reported in the same slot. Full rule: project doc claude/strict-no-missed-segments-rule-29dec.md.
+
+## STRICT: no duplicate posts, stronger creatives (Vijay, 29 Dec 2026)
+Before ANY post on any platform check what is already live today (page + logs); same story/format already live = do not post. Bigg Boss max 1 Facebook post a day. Fix by editing, never reposting. Any duplicate or double-posting task seen in any chat/task must be reported to Vijay at once (SendUserMessage/PushNotification); duplicates are set private, never deleted. Facebook Reel creative: real face/event first frame, burned-in captions, person in 3 s, 20-35 s, no card-only reels. Full rule: project doc claude/strict-no-duplicate-posts-and-creative-rule-29dec.md.

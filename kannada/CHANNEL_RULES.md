@@ -368,3 +368,6 @@ If anything stops the run that only Vijay can fix or approve - Mac folders/devic
 
 ## STRICT: no news segment is ever missed (Vijay, 29 Dec 2026)
 Regular bulletin, Specials and Bengaluru News (once per 2-h window, first Special slot) must all air. Airing is proved by the server (feature_daycount_<date>, stream.log LIVE + "top scroller" lines), not by a green render. Every Special has its scroller. Old Bengaluru edition max T+1 day. A failed builder/promote is chased and reported in the same slot. Full rule: project doc claude/strict-no-missed-segments-rule-29dec.md.
+
+## STRICT: no duplicate posts, stronger creatives (Vijay, 29 Dec 2026)
+Before ANY post on any platform check what is already live today (page + logs); same story/format already live = do not post. Bigg Boss max 1 Facebook post a day. Fix by editing, never reposting. Any duplicate or double-posting task seen in any chat/task must be reported to Vijay at once (SendUserMessage/PushNotification); duplicates are set private, never deleted. Facebook Reel creative: real face/event first frame, burned-in captions, person in 3 s, 20-35 s, no card-only reels. Full rule: project doc claude/strict-no-duplicate-posts-and-creative-rule-29dec.md.
