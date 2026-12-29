@@ -133,6 +133,13 @@ refresh() {
     # kept OFF AIR until its re-render (newer asset) replaces it; the release itself is not touched.
     fx_=$(jq -r --arg n "feature$n_.mp4" --arg m "$FMIN" '.assets[] | select(.name==$n and .updated_at >= $m) | .id' release.json 2>/dev/null)
     [ -z "$fx_" ] || [ "$fx_" = null ] && continue
+    # Vijay, 29 Dec 2026 13:11: an old Bengaluru News edition may air at most T+1 day (T = the IST day it was rendered); from T+2 the
+    # slot stays off air until a fresh edition replaces it (claude/bengaluru-old-edition-max-1-day-29dec.md).
+    if [ "$CH" = kannada ] && [ "$n_" = "${VN_BENGALURU_SLOT:-9}" ]; then
+      local bua_ bud_; bua_=$(jq -r --arg n "feature$n_.mp4" '.assets[] | select(.name==$n) | .updated_at' release.json 2>/dev/null)
+      bud_=$(TZ=Asia/Kolkata date -d "$bua_" +%F 2>/dev/null)
+      if [ -n "$bud_" ] && [[ "$bud_" < "$(TZ=Asia/Kolkata date -d yesterday +%F)" ]]; then echo "$(date '+%F %H:%M') Bengaluru News edition of $bud_ is older than T+1 day - off air until a fresh one"; continue; fi
+    fi
     # Vijay, 8 Dec 2026: "play these on round rotation mode, as these are good and must show it to all watchers. keep this
     # active for 1 to 2 weeks" – English only: a Special stays in the round rotation for VN_FEATURE_DAYS (14) days from its
     # "made" date (english/features/N_*.json; a facts refresh keeps the date), or until "active": false; then it goes off air
