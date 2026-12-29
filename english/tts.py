@@ -117,6 +117,16 @@ PRON += [
     (r"\bKaziranga\b", "Kaazi-rangaa"), (r"\bBhattacharjya\b", "Bhattaa-charjya"), (r"\bNagoya\b", "Na-goy-a"),
     (r"\bRigshospitalet\b", "Rigs-hospitalet"), (r"\bGreenland\b", "Green-land"),
 ]
+# science 29 Dec 2026
+PRON += [
+    (r"\bDART\b", "Dart"), (r"\bKAIST\b", "Kayst"), (r"\bGABA\b", "Gabba"), (r"\bCOX\b", "Cox"), (r"\bMRI\b", "M R I"),
+    (r"\bHiNa\b", "Hee-Naa"), (r"\bCOVID\b", "Covid"), (r"\bRSV\b", "R S V"), (r"\bMoonFall\b", "Moon-Fall"),
+    (r"\bPFAS\b", "P-fass"), (r"\bVOC\b", "V O C"), (r"\bLEDs\b", "L E Ds"), (r"\bLED\b", "L E D"), (r"\bUK\b", "U K"),
+    (r"\bGLP-1\b", "G L P one"), (r"\bGIP\b", "G I P"), (r"\bGDF15\b", "G D F fifteen"), (r"\bNGC 7027\b", "N G C seven oh two seven"),
+    (r"\bIITs\b", "I I Ts"), (r"\bDidymos\b", "Did-ih-mos"), (r"\bDimorphos\b", "Dye-mor-fos"), (r"\bBenguella\b", "Ben-gwella"),
+    (r"\biridophores?\b", "ih-rid-oh-fores"), (r"\bSriharikota\b", "Sree-harikota"), (r"\bsemaglutide\b", "sem-ah-gloo-tide"),
+    (r"\bTechkriti\b", "Tek-kriti"), (r"\bGuwahati\b", "Gu-waha-ti"),
+]
 SPOKEN.extend(PRON)
 
 SAY_INSTEAD = {}

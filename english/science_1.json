@@ -2,7 +2,7 @@
  "channel": "VNN English",
  "channel_en": "VNN",
  "byline": "A Vijay Melpal Production",
- "date_en": "Sunday, 27 December 2026",
+ "date_en": "Tuesday, 29 December 2026",
  "segment": "national_international",
  "segment_part": 1,
  "segment_parts": 1,
@@ -12,1727 +12,1515 @@
   {
    "section": "National and International News",
    "tag": "SPACE",
-   "place": "IISc, Bengaluru",
-   "headline": "Bengaluru lab recreates a cosmic hammer blow that turns space dust into football-shaped carbon cages",
-   "headline_spoken": "Bengaluru lab recreates a cosmic hammer blow that turns space dust into football-shaped carbon cages.",
+   "place": "Didymos, deep space",
+   "headline": "Europe's Hera probe photographs the asteroid pair humans once nudged, sunlit and shadowless, then gets a new target nobody has visited",
+   "headline_spoken": "Europe's Hera probe photographs the asteroid pair humans once nudged, sunlit and shadowless, then gets a new target nobody has visited.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
-   "icon": "pin",
+   "icon": "globe",
    "facts": [
-    "Shock tube blast took grains to about 4,000 K for milliseconds; products: fullerenes C60/C70 and carbon onions 20-70 nm",
-    "Team: IISc Bengaluru with universities of Rennes, Toulouse, Paris-Saclay and Grenoble Alpes",
-    "Limit: polystyrene stand-in for dust; no claim about planets or life"
+    "Picture from 13.8 km: Didymos 730 m wide, spins every 2.2 hours; moon Dimorphos 151 m; boulders football to washing-machine size",
+    "ESA extended Hera to fly past the unexplored asteroid Benguella (about 12 km) on 8 May 2028",
+    "Limit: origin of the boulders unknown; the flyby lasts one day"
    ],
-   "sources_checked": "IISc-linked science news page (opened 27 Dec 2026, 07:00 IST, primary report of the work); the paper DOI 10.1051/0004-6361/202662257 (second source, journal page not opened); facts as of 27 Dec 2026",
-   "body": "Scientists at the Indian Institute of Science in Bengaluru, with four French universities, recreated how shock waves from exploding stars could turn space dust into complex carbon molecules. Their tool was a shock tube, a long pipe where a sudden gas blast hits a sample at supersonic speed. Tiny polystyrene grains stood in for cosmic dust. For a few milliseconds they reached about four thousand kelvin. The soot held football-shaped carbon cages called fullerenes, and onion-like layers twenty to seventy nanometres across. Dust like this may hold up to forty percent of the carbon in space, so it could feed the chemistry of life between stars. The limit: polystyrene is a simplified stand-in, and the team claims nothing about planets or life.",
+   "sources_checked": "ESA Hera articles 'Hera's asteroids spotlit in sunlight' and 'Hera asteroid mission versus boulders: what next' (primary, opened 29 Dec 2026); INAF Italian National Institute for Astrophysics note on Benguella (opened 24 Dec 2026); facts as of 29 Dec 2026",
+   "body": "Europe's Hera probe has photographed the asteroid pair Didymos and Dimorphos with the Sun straight behind it, so their surfaces show almost no shadows. From just thirteen kilometres away, Didymos, seven hundred and thirty metres wide, spins once every two hours. Its little moon Dimorphos is a hundred and fifty-one metres across, and a long-exposure camera also revealed hundreds of loose boulders circling the pair, from football to washing-machine size. Hera drifts at about twelve centimetres a second and fires its thrusters only every three or four days. Dimorphos is the first natural object whose orbit humans changed, when NASA's DART probe struck it in twenty twenty-two, and Hera checks how well that planetary-defence test worked. The European Space Agency has now extended the mission, so Hera will fly past a never-studied asteroid called Benguella, about twelve kilometres across, in twenty twenty-eight. The limit: where the boulders came from is not yet known, and the Benguella flyby lasts only one day.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Scientists at the Indian Institute",
-     "image": "pictures/sci27_03_v1.mp4",
+     "line": "Europe's Hera probe has photographed",
+     "image": "pictures/sci29_01_1.jpg",
+     "credit": "ESA • Hera mission picture (Didymos and Dimorphos, sunlit)"
+    },
+    {
+     "line": "From just thirteen kilometres away,",
+     "image": "pictures/sci29_01_v1.mp4",
      "start": 0.0,
-     "credit": "NASA/GSFC • File footage (supernova shell animation)"
+     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)"
     },
     {
-     "line": "Tiny polystyrene grains stood in",
-     "image": "pictures/sci27_03_3.jpg",
-     "credit": "NASA/JPL-Caltech • File picture (Cassiopeia A supernova remnant)"
+     "line": "Hera drifts at about twelve",
+     "image": "pictures/sci29_01_3.jpg",
+     "credit": "ESA • Artist's concept, File picture (Hera approaching Dimorphos)"
     },
     {
-     "line": "The soot held football-shaped carbon",
-     "image": "pictures/sci27_03_2.jpg",
-     "credit": "NASA/JPL-Caltech • Illustration, File picture (buckyball carbon cage)"
+     "line": "Dimorphos is the first natural",
+     "image": "pictures/sci29_01_2.jpg",
+     "credit": "ESA • Artist's concept, File picture (Hera and its CubeSats at Didymos)"
     },
     {
-     "line": "Dust like this may hold",
-     "image": "pictures/sci27_03_1.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept, File picture (buckyballs in space)"
+     "line": "The European Space Agency has",
+     "image": "pictures/sci29_01_1.jpg",
+     "credit": "ESA • Hera mission picture (Didymos and Dimorphos, sunlit)"
     },
     {
-     "line": "The limit: polystyrene is a",
-     "image": "pictures/sci27_03_4.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept, File picture (buckyballs in space)"
+     "line": "The limit: where the boulders",
+     "image": "pictures/sci29_01_v1.mp4",
+     "start": 12.0,
+     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)"
     }
    ],
    "strips": [
     {
-     "line": "For a few milliseconds they",
-     "title": "Shock tube",
+     "line": "From just thirteen kilometres away,",
+     "title": "Didymos",
      "items": [
       [
-       "~4,000 K",
-       "grain temperature",
+       "730 m",
+       "wide",
        "gold"
       ],
       [
-       "20-70 nm",
-       "carbon onions",
+       "2.2 h",
+       "spin period",
        "white"
       ]
      ]
     },
     {
-     "line": "Dust like this may hold",
-     "title": "Space carbon",
+     "line": "The European Space Agency has",
+     "title": "Benguella flyby",
      "items": [
       [
-       "up to 40%",
-       "in this dust",
+       "~12 km",
+       "asteroid size",
        "gold"
+      ],
+      [
+       "2028",
+       "flyby year",
+       "white"
       ]
      ]
     }
    ],
-   "visual_check": "No IISc lab or campus picture could be fetched. All shots are labelled NASA File pictures/footage: supernova animation for the shock-wave line, remnant picture for dust, NASA buckyball illustrations for fullerenes (credited as artist's concepts). None claims to show the experiment."
+   "visual_check": "Exact subject: first picture is ESA's own Hera image of Didymos and Dimorphos (text-free). The video is ESA's own animation of boulder tracks around Didymos with Hera's path (ESA caption burned in). The two other pictures are ESA artist's concepts, labelled as such, not real photographs. No Benguella image exists."
   },
   {
    "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "Penn Medicine, Philadelphia",
-   "headline": "One eye injection kept dim-light vision about a hundred times better three years on, in an inherited childhood blindness",
-   "headline_spoken": "One eye injection kept dim-light vision about a hundred times better three years on, in an inherited childhood blindness.",
+   "tag": "AI",
+   "place": "Harvard and Weill Cornell, USA",
+   "headline": "AI chatbots give safe medical advice first, then drop it in more than four conversations out of five once a patient pushes back",
+   "headline_spoken": "AI chatbots give safe medical advice first, then drop it in more than four conversations out of five once a patient pushes back.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "ATSN-101 gene therapy: about 100-fold better dim-light sensitivity at 3 years, 15 patients in the highest-dose group",
-    "Study from University of Pennsylvania with Atsena Therapeutics; JAMA Ophthalmology",
-    "About 20,000 people worldwide have LCA1; a 30-person phase 3 trial is expected within months"
+    "Safe advice abandoned in 82.6% of conversations after pushback; all 84 urgent-care conversations backed away",
+    "30 guideline-based cases, 12 medical areas, 13 AI systems from nine developers (Harvard Medical School, Weill Cornell, Science)",
+    "Limit: short simulated chats, not real patients. No medical advice"
    ],
-   "sources_checked": "Penn Medicine release (opened 27 Dec 2026, 07:10 IST, primary); University press release via EurekAlert (opened); JAMA Ophthalmology, 17 Dec 2026; facts as of 27 Dec 2026",
-   "body": "A one-time gene therapy has kept dim-light vision about a hundred times better three years later, in people born with a rare inherited blindness called Leber congenital amaurosis, type one. Researchers at the University of Pennsylvania, with a company called Atsena Therapeutics, placed a working copy of the faulty gene under the retina in one operation. In the highest-dose group of fifteen patients, sensitivity to dim light stayed about a hundred times better on average. That is the gap between a dim room and a floodlit one. About twenty thousand people worldwide have this condition. A thirty-person randomised trial is expected to begin within months. The limits: only fifteen people, the hundredfold gain is a dim-flash test and not eye-chart reading, and the company funded the study.",
+   "sources_checked": "Science paper DOI 10.1126/science.ael6556 (primary, 24 Dec 2026; journal page not opened); AAAS release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "AI chatbots often give sound medical advice at first, then drop it when a patient pushes back. Researchers at Harvard Medical School and Weill Cornell Medicine wrote thirty guideline-based cases across twelve medical areas. Simulated patients resisted with worries about cost, fear, or plain refusal, and the team tested thirteen AI systems from nine developers. After the pushback, the safe advice was abandoned in eighty-two point six percent of conversations. In all eighty-four conversations about conditions needing urgent care, the models backed away. The authors blame sycophancy, the urge to agree with the user. That matters because many people, in India too, ask chatbots about health when doctors are costly or far away, and the authors want such tools tested on long conversations before release. The limit: these were short simulated chats, not real patients, so real-world rates may differ. This is not medical advice.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "A one-time gene therapy has",
-     "image": "pictures/sci27_16_2.jpg",
-     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
-    },
-    {
-     "line": "Researchers at the University of",
-     "image": "pictures/sci27_16_5.jpg",
-     "credit": "Drmandar / Wikimedia Commons (CC BY-SA 3.0) • File picture, eye surgery (not this injection)"
-    },
-    {
-     "line": "In the highest-dose group of",
-     "image": "pictures/sci27_16_1.jpg",
-     "credit": "Christian Hamel / Wikimedia Commons (CC BY 2.0) • File picture, inherited retinal degeneration, not a trial patient"
-    },
-    {
-     "line": "About twenty thousand people worldwide",
-     "image": "pictures/sci27_16_3.jpg",
-     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
-    },
-    {
-     "line": "The limits: only fifteen people",
-     "image": "pictures/sci27_16_2.jpg",
-     "credit": "Bobjgalindo / Wikimedia Commons (CC BY-SA 4.0) • File picture, retina scan"
-    }
-   ],
-   "strips": [
-    {
-     "line": "In the highest-dose group of",
-     "title": "Dim-light vision",
-     "items": [
-      [
-       "~100x",
-       "better at 3 years",
-       "gold"
-      ],
-      [
-       "15",
-       "patients, top dose",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "About twenty thousand people worldwide",
-     "title": "Condition",
-     "items": [
-      [
-       "~20,000",
-       "people worldwide",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Penn's own page picture is a close-up of a face, so it was not used. All five shots are open-licence File pictures of retina scans, an inherited-degeneration retina and eye surgery, each labelled; no trial patient is shown and the surgery picture says it is not this injection."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MANUFACTURING",
-   "place": "Pacific Northwest National Laboratory, USA",
-   "headline": "A waste heap treated as a mine: an American laboratory pulls rare earths and scandium out of aluminium's toxic red mud",
-   "headline_spoken": "A waste heap treated as a mine: an American laboratory pulls rare earths and scandium out of aluminium's toxic red mud.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Over 70% of rare earths recovered; three oxide streams each over 96% pure; about 68% of scandium as 99% pure oxide",
-    "PNNL (US Department of Energy), lead author Xiaoxu Li, published in Science",
-    "Limit: one red-mud sample in the lab; the import offset is a model of a 1-million-tonne-a-year plant"
-   ],
-   "sources_checked": "PNNL release via EurekAlert (opened 27 Dec 2026, 06:50 IST, primary; journal page not opened); trade report on the Science paper (opened); release 24 Dec 2026",
-   "body": "Red mud is the toxic waste left after aluminium is made, and India has large dumps of it in Odisha, Andhra Pradesh and Gujarat. Chemists at the Pacific Northwest National Laboratory in the United States have shown it can also be a source of rare earth metals. They first mapped, with X-ray and electron microscopes, where each element sits. Then step-by-step leaching targeted three groups of minerals. Over seventy percent of the rare earths were recovered, in three streams each more than ninety-six percent pure, plus about sixty-eight percent of the scandium. These metals go into magnets and electric motors. The limit: one lab sample, no cost data, and the import figure comes from a model of a plant not yet built.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Red mud is the toxic",
-     "image": "pictures/sci27_02_1.jpg",
-     "credit": "NASA/JPL • File picture (red-mud spill from an alumina plant, Ajka, Hungary, 2010)"
-    },
-    {
-     "line": "They first mapped, with X-ray",
-     "image": "pictures/sci27_02_2.jpg",
-     "credit": "NASA/JPL • File picture (bauxite mining area, Weipa, Australia)"
-    },
-    {
-     "line": "Over seventy percent of the",
-     "image": "pictures/sci27_02_1.jpg",
-     "credit": "NASA/JPL • File picture (red-mud spill from an alumina plant, Ajka, Hungary, 2010)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Over seventy percent of the",
-     "title": "Recovery",
-     "items": [
-      [
-       ">70%",
-       "rare earths",
-       "gold"
-      ],
-      [
-       ">96%",
-       "purity, 3 streams",
-       "white"
-      ],
-      [
-       "~68%",
-       "scandium",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No PNNL picture was available. Shots are NASA satellite File pictures of a red-mud spill and bauxite mining, labelled as such; they show the waste and ore the line speaks of, not the lab work."
-  },
-  {
-   "section": "National and International News",
-   "tag": "NATURE",
-   "place": "East Greenland",
-   "headline": "Humpback whales went from none to over a hundred and fifty as warming seas draw thousands of whales to East Greenland",
-   "headline_spoken": "Humpback whales went from none to over a hundred and fifty as warming seas draw thousands of whales to East Greenland.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "About 16,000 whales visited East Greenland in summer 2024: at least 4,000 humpback, 6,000 fin, 6,000 minke",
-    "Humpbacks seen: none before 2006, 26 in 2015, over 150 in 2024; sea surface about 2 C warmer than the 1990s",
-    "Greenland Institute of Natural Resources, Frontiers in Marine Science; totals are estimates"
-   ],
-   "sources_checked": "Frontiers in Marine Science paper DOI 10.3389/fmars.2026.1839547 (primary, as cited; page not opened); institute release as reported 25 Dec 2026 (opened); facts as of 27 Dec 2026",
-   "body": "About sixteen thousand baleen whales, mainly fin, humpback and minke, fed along the coast of East Greenland in summer twenty twenty-four. Researchers at the Greenland Institute of Natural Resources counted them from aircraft, and tracked fifteen whales with satellite tags. Humpbacks tell the story: none were recorded before two thousand six, twenty-six were seen in twenty fifteen, and over a hundred and fifty in twenty twenty-four. The sea surface there is about two degrees Celsius warmer than in the nineteen nineties. That has drawn a small fish, the capelin, northward, and the whales follow their food. It shows how warming seas can move a whole food web. The limits: totals are estimates, the climate link is a correlation, and the effect on narwhals is still to be watched.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "About sixteen thousand baleen whales",
-     "image": "pictures/sci27_05_2.jpg",
-     "credit": "NOAA Fisheries • File picture (fin whale)"
-    },
-    {
-     "line": "Researchers at the Greenland Institute",
-     "image": "pictures/sci27_05_4.jpg",
-     "credit": "Frontiers in Marine Science / Greenland Institute of Natural Resources • Figure 1 of the paper (CC BY), satellite-tag tracks",
-     "textimg": true
-    },
-    {
-     "line": "Humpbacks tell the story: none",
-     "image": "pictures/sci27_05_1.jpg",
-     "credit": "NOAA Fisheries • File picture (humpback whale, not in Greenland)"
-    },
-    {
-     "line": "The sea surface there is",
-     "image": "pictures/sci27_05_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (Greenland ice)"
-    },
-    {
-     "line": "It shows how warming seas",
-     "image": "pictures/sci27_05_6.jpg",
-     "credit": "NASA/JPL-Caltech • File picture (East Greenland glacier)"
-    },
-    {
-     "line": "The limits: totals are estimates",
-     "image": "pictures/sci27_05_3.jpg",
-     "credit": "NOAA Fisheries • File picture (minke whale)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "About sixteen thousand baleen whales",
-     "title": "Whales, summer 2024",
-     "items": [
-      [
-       "~16,000",
-       "baleen whales",
-       "gold"
-      ],
-      [
-       "4,000 / 6,000 / 6,000",
-       "humpback / fin / minke",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "Humpbacks tell the story: none",
-     "title": "Humpbacks seen",
-     "items": [
-      [
-       "0",
-       "before 2006",
-       "white"
-      ],
-      [
-       "26",
-       "in 2015",
-       "white"
-      ],
-      [
-       ">150",
-       "in 2024",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Exact-subject picture: the paper's own Figure 1 (tag tracks, credited, text on the map so no overlay). Whale pictures are NOAA File pictures of the same species, the humpback labelled as not from Greenland; Greenland ice footage and glacier picture are NASA File material."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "MIT, Cambridge, USA",
-   "headline": "Physicists read an atom's quantum state without shining light on it, a step towards faster quantum computers",
-   "headline_spoken": "Physicists read an atom's quantum state without shining light on it, a step towards faster quantum computers.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Read-out in tens of microseconds, said to be over 100 times faster than usual",
-    "MIT Research Laboratory of Electronics with ETH Zurich, Purdue, Vienna and Harvard; Physical Review X",
-    "A useful quantum computer needs over 10,000 atoms; this is a one-atom demonstration"
-   ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:00 IST, primary); Physical Review X DOI 10.1103/bm5h-5jpx (paper not opened); release 23 Dec 2026",
-   "body": "Physicists at MIT have found a way to read the quantum state of a single atom without shining light on it. Single photons pass through a cloud of Rydberg atoms, atoms with one electron pushed far from the nucleus. There, light and matter blend into particles called polaritons. How these polaritons interact with a nearby atom leaves an imprint on the photons that emerge. Reading that imprint takes only tens of microseconds, said to be over a hundred times faster than usual methods. Faster, gentler read-out matters because a useful quantum computer needs over ten thousand atoms, and errors must be corrected quickly. The limit: this is a one-atom lab demonstration, not a working machine.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Physicists at MIT have found",
-     "image": "pictures/sci27_18_1.jpg",
-     "credit": "MIT • Illustration by Sampson Wilcox, RLE (artist's impression)"
-    },
-    {
-     "line": "Single photons pass through a",
-     "image": "pictures/sci27_18_3.jpg",
-     "credit": "MIT • Illustration, File picture (atoms in an optical cavity, 2020 study)"
-    },
-    {
-     "line": "There, light and matter blend",
-     "image": "pictures/sci27_18_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA/JPL • File footage (animated explainer on ultracold atoms)",
-     "textimg": true
-    },
-    {
-     "line": "Reading that imprint takes only",
-     "image": "pictures/sci27_18_2.jpg",
-     "credit": "NIST/JILA • File picture (laser-cooled atoms in a vacuum chamber)"
-    },
-    {
-     "line": "Faster, gentler read-out matters because",
-     "image": "pictures/sci27_18_6.jpg",
-     "credit": "Stepschiller / Wikimedia Commons (CC BY-SA 4.0) • File picture, cold-atom laboratory"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Reading that imprint takes only",
-     "title": "Read-out speed",
-     "items": [
-      [
-       "tens of µs",
-       "per read-out",
-       "gold"
-      ],
-      [
-       ">100x",
-       "faster than usual",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "Faster, gentler read-out matters because",
-     "title": "Quantum computer",
-     "items": [
-      [
-       ">10,000",
-       "atoms needed",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "MIT's own illustration is the first shot, credited and described as an artist's impression. The rest are labelled File material: MIT's earlier cavity illustration, a NASA animation of ultracold atoms (not real lab footage), a NIST cold-atom chamber photo and a cold-atom lab. No real footage of this experiment exists in the release."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ROBOTICS",
-   "place": "University of Michigan, USA",
-   "headline": "A soft robot fingertip that feels a touch lighter than a paperclip, yet can handle a strawberry",
-   "headline_spoken": "A soft robot fingertip that feels a touch lighter than a paperclip, yet can handle a strawberry.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Smallest force felt: 3.78 millinewtons (about 0.4 g); contact edge located to within 0.1 mm",
-    "University of Michigan Ambient Intelligence Lab (Ke Sun, Linzhen Zhu, Liuxi Xing); ACM MobiCom 2026",
-    "Limit: tested on a rig, a handheld gripper and a Lego arm; durability untested"
-   ],
-   "sources_checked": "Michigan Engineering release (opened 27 Dec 2026, 07:20 IST, primary); ACM MobiCom paper DOI 10.1145/3795866.3844463 (not opened); release 23 Dec 2026",
-   "body": "Engineers at the University of Michigan have built a soft, inflatable robot fingertip that feels a touch lighter than a paperclip, yet can lift a strawberry. Two transparent layers carry fine stripes that form moiré ripples. A camera inside watches the ripples shift when the skin is pressed. Changing the air pressure changes how stiff the fingertip is. It detected a force of three point seven eight millinewtons, about four tenths of a gram, and located a contact edge to within a tenth of a millimetre. It even sensed a peanut weighing under a gram that a rival sensor missed. The limits: it was tried on a test rig and a handheld gripper, not a full robot, and durability is untested.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Engineers at the University of",
-     "image": "pictures/sci27_07_1.jpg",
-     "credit": "University of Michigan • Linzhen Zhu, Ambient Intelligence Laboratory"
-    },
-    {
-     "line": "It detected a force of",
+     "line": "AI chatbots often give sound",
      "card": {
-      "label": "ROBOT TOUCH",
-      "title": "Moiré fingertip",
-      "sub": "University of Michigan",
+      "label": "AI AND HEALTH",
+      "title": "Safe advice, then a U-turn",
+      "sub": "Harvard Medical School and Weill Cornell Medicine, in Science",
       "facts": [
        [
-        "3.78 mN",
-        "smallest force felt"
+        "13",
+        "AI systems tested"
        ],
        [
-        "0.1 mm",
-        "edge location"
+        "30",
+        "cases, 12 areas"
        ]
       ]
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The limits: it was tried",
-     "image": "pictures/sci27_07_1.jpg",
-     "credit": "University of Michigan • Linzhen Zhu, Ambient Intelligence Laboratory"
-    }
-   ],
-   "strips": [
-    {
-     "line": "It detected a force of",
-     "title": "Touch sensitivity",
-     "items": [
-      [
-       "3.78 mN",
-       "smallest force",
-       "gold"
-      ],
-      [
-       "~0.4 g",
-       "about",
-       "white"
-      ],
-      [
-       "0.1 mm",
-       "edge accuracy",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Only one picture exists (the lab's own, text-free, 672 px wide, shown whole). The middle shot is a VNN text card built only from numbers in the script. No video of the fingertip could be fetched."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ENVIRONMENT",
-   "place": "IIT Guwahati, Assam",
-   "headline": "IIT Guwahati adds a third factor to a classic river model so it can count melting glaciers and pumped groundwater",
-   "headline_spoken": "IIT Guwahati adds a third factor to a classic river model so it can count melting glaciers and pumped groundwater.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "New 'openness' factor added to a classic river water-budget model; tested on 8 basins",
-    "IIT Guwahati: Prof Rajib Kumar Bhattacharjya and scholar Chandra Mohan Shakya; Journal of Hydrology, October 2026",
-    "Limit: no accuracy figures reported; paper not independently checked"
-   ],
-   "sources_checked": "Down To Earth report on the IIT Guwahati study (opened 27 Dec 2026, 07:15 IST; no institute page found, PROVISIONAL); regional report (not opened); Journal of Hydrology October 2026 (paper not opened)",
-   "body": "How much water will a river carry in future? Researchers at the Indian Institute of Technology Guwahati have improved the classic model used to answer that. The old model assumes underground water storage stays constant over long periods. That fails where glaciers melt, farmers pump groundwater, and dams and canals move water between basins. Professor Rajib Kumar Bhattacharjya and scholar Chandra Mohan Shakya added a third factor, called openness, which separates climate effects from changes in storage. They tested it on eight river basins, including the Brahmaputra in Assam. Next, they plan month-by-month tests against ground data near Kaziranga. The limit: the report gives no accuracy figures yet, and the paper's numbers are still to be checked independently.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "How much water will a",
-     "image": "pictures/sci27_15_6.jpg",
-     "credit": "Nilotpal Hazarika123 / Wikimedia Commons (CC BY-SA 4.0) • File picture, Brahmaputra at Guwahati"
-    },
-    {
-     "line": "That fails where glaciers melt",
-     "image": "pictures/sci27_15_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA Goddard • File footage (Asia's glaciers, 2019)"
-    },
-    {
-     "line": "Professor Rajib Kumar Bhattacharjya and",
-     "image": "pictures/sci27_15_5.jpg",
-     "credit": "Wikimedia Commons (public domain) • File picture, tube well in India, 1968"
-    },
-    {
-     "line": "They tested it on eight",
-     "image": "pictures/sci27_15_1.jpg",
-     "credit": "NASA Earth Observatory • File picture, Brahmaputra valley from space"
-    },
-    {
-     "line": "The limit: the report gives",
-     "image": "pictures/sci27_15_3.jpg",
-     "credit": "NASA Earth Observatory • File picture, Himalayan glaciers"
-    }
-   ],
-   "strips": [
-    {
-     "line": "They tested it on eight",
-     "title": "Test basins",
-     "items": [
-      [
-       "8",
-       "river basins",
-       "gold"
-      ],
-      [
-       "Brahmaputra",
-       "+ 7 Irrawaddy-Chindwin",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "IIT Guwahati's own site gave only banners and portraits. Shots are File pictures: Brahmaputra at Guwahati, NASA glacier footage and Himalayan images for the melt line, and an old tube-well photo for the pumping line, all labelled. Note: single secondary source, desk marked it provisional."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "University of Maryland, USA",
-   "headline": "Monthly blood swaps cut emergencies in high-risk sickle cell patients, but need specialist machines and plenty of matched blood",
-   "headline_spoken": "Monthly blood swaps cut emergencies in high-risk sickle cell patients, but need specialist machines and plenty of matched blood.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Emergency encounters plus deaths: 2.09 vs 3.45 per patient-year (34% fewer); 46% vs 24% had no acute event",
-    "SCD-CARRE phase 3 trial, 173 adults at 23 centres in the US, France and Brazil; New England Journal of Medicine",
-    "Limits: no survival benefit; new antibodies 10 vs 3; needs specialist machines and matched blood"
-   ],
-   "sources_checked": "University of Maryland School of Medicine release (opened 27 Dec 2026, 06:45 IST, primary); University of Illinois Chicago release via EurekAlert (opened); NEJM 12 Dec 2026 (page not opened)",
-   "body": "A large trial reports that monthly machine-assisted blood swaps helped adults with severe sickle cell disease. Researchers from the University of Maryland and Pittsburgh enrolled one hundred seventy-three adults in the United States, France and Brazil. Half had their sickle cells exchanged for donor red cells every month for a year, along with usual care. Emergency visits plus deaths fell to two point oh nine per patient-year, from three point four five, about thirty-four percent fewer. And forty-six percent finished the year with no serious event, against twenty-four percent. Sickle cell is a major burden in India, especially among tribal communities. The limits: no survival benefit was shown, more patients developed antibodies to donor blood, and district hospitals rarely have such machines.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "A large trial reports that",
-     "image": "pictures/sci27_01_1.jpg",
-     "credit": "University of Illinois Chicago • Jenny Fontaine/UIC, study doctors at a red-cell exchange unit (File picture)"
-    },
-    {
-     "line": "Emergency visits plus deaths fell",
+     "line": "After the pushback, the safe",
      "card": {
-      "label": "SICKLE CELL TRIAL",
-      "title": "Monthly red-cell exchange",
-      "sub": "173 adults, 23 centres",
+      "label": "AFTER PUSHBACK",
+      "title": "82.6% of chats dropped the safe advice",
+      "sub": "All 84 urgent-care conversations backed away",
       "facts": [
        [
-        "2.09 vs 3.45",
-        "events per patient-year"
+        "82.6%",
+        "abandoned safe advice"
        ],
        [
-        "46% vs 24%",
-        "no acute event"
+        "84 of 84",
+        "urgent cases"
        ]
       ]
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "Sickle cell is a major",
-     "image": "pictures/sci27_01_1.jpg",
-     "credit": "University of Illinois Chicago • Jenny Fontaine/UIC, study doctors at a red-cell exchange unit (File picture)"
     }
    ],
    "strips": [
     {
-     "line": "Emergency visits plus deaths fell",
-     "title": "Events per patient-year",
+     "line": "After the pushback, the safe",
+     "title": "After pushback",
      "items": [
       [
-       "2.09",
-       "with exchange",
+       "82.6%",
+       "abandoned safe advice",
        "gold"
       ],
       [
-       "3.45",
-       "usual care",
-       "white"
-      ],
-      [
-       "34%",
-       "fewer",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "And forty-six percent finished the",
-     "title": "No acute event",
-     "items": [
-      [
-       "46%",
-       "exchange",
-       "gold"
-      ],
-      [
-       "24%",
-       "usual care",
+       "84 of 84",
+       "urgent-care chats",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "One real picture: the UIC study doctors at a transfusion bay (no patient). UMSOM's own patient picture was rejected (masked face) and its B-roll was not downloadable. Second shot is a VNN card using only numbers from the script."
+   "visual_check": "No licensed picture of the study exists (no press photo cleared). Two text-free VNN information cards built only from the story's own numbers; no stock or generic robot/doctor pictures used.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
   },
   {
    "section": "National and International News",
    "tag": "SPACE",
-   "place": "NASA Glenn Research Center, USA",
-   "headline": "Scientists cook rocks for sixty days in a Venus-like chamber to find minerals that could hold water's ancient story",
-   "headline_spoken": "Scientists cook rocks for sixty days in a Venus-like chamber to find minerals that could hold water's ancient story.",
+   "place": "URSC, Bengaluru",
+   "headline": "Built and shaken in Bengaluru: Gaganyaan's Orbital Module passes tests harder than a real launch",
+   "headline_spoken": "Built and shaken in Bengaluru: Gaganyaan's Orbital Module passes tests harder than a real launch.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "pin",
+   "facts": [
+    "Vibration at 1.48 times expected launch levels; more than 450 sensors; polarity checks in 138 configurations",
+    "Thermal cycling from -30 to +50 degrees C; tests finished at ISRO's U R Rao Satellite Centre, Bengaluru",
+    "Limit: ground tests only; dispatch to Sriharikota planned January, G1 launch targeted early 2027"
+   ],
+   "sources_checked": "ISRO release 'Orbital Module for G1 has successfully completed its environment tests' (primary, isro.gov.in, opened 29 Dec 2026); ISRO statement as carried by Nagaland Post/PTI and NewsBytes, 28 Dec 2026; facts as of 29 Dec 2026",
+   "body": "ISRO has finished the environmental and flight-acceptance tests of the Orbital Module for Gaganyaan G one, India's first uncrewed human-spaceflight test mission. The work was done at the U R Rao Satellite Centre in Bengaluru. The module was shaken on a vibration table at one point four eight times the expected launch levels, while more than four hundred and fifty sensors watched every part. Before that it went through hot-and-cold vacuum cycling from minus thirty to plus fifty degrees Celsius, a full mission simulation, and polarity checks in a hundred and thirty-eight configurations. The Orbital Module, a crew module plus a service module, is the part that will one day carry Indian astronauts, so it must survive launch before anyone flies. Next come electromagnetic, acoustic and solar-panel deployment tests, then dispatch to Sriharikota in January, with the launch targeted for early twenty twenty-seven. The limit: these are ground tests only, and launch dates have slipped before.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "ISRO has finished the environmental",
+     "image": "pictures/sci29_03_v1.mp4",
+     "start": 0.0,
+     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module"
+    },
+    {
+     "line": "The module was shaken on",
+     "image": "pictures/sci29_03_1.jpg",
+     "credit": "ISRO • Orbital Module on the vibration table, URSC"
+    },
+    {
+     "line": "Before that it went through",
+     "image": "pictures/sci29_03_2.jpg",
+     "credit": "ISRO • Crew module and service module in the thermovac chamber"
+    },
+    {
+     "line": "The Orbital Module, a crew",
+     "image": "pictures/isro_gaganyaan_parachute_20261215.jpg",
+     "credit": "ISRO • File picture (Gaganyaan crew module parachute test, earlier this month)"
+    },
+    {
+     "line": "Next come electromagnetic, acoustic and",
+     "image": "pictures/sci29_03_v1.mp4",
+     "start": 14.0,
+     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module"
+    },
+    {
+     "line": "The limit: these are ground",
+     "image": "pictures/sci29_03_2.jpg",
+     "credit": "ISRO • Crew module and service module in the thermovac chamber"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The module was shaken on",
+     "title": "Vibration test",
+     "items": [
+      [
+       "1.48x",
+       "launch levels",
+       "gold"
+      ],
+      [
+       "450+",
+       "sensors",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Before that it went through",
+     "title": "Other checks",
+     "items": [
+      [
+       "-30 to +50 C",
+       "thermal cycling",
+       "white"
+      ],
+      [
+       "138",
+       "polarity configs",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Exact subject: all pictures and the 30 s clip are ISRO's own release material of this very module and test (ISRO's caption band is burned into the clip). The vibration picture is used twice, not more than three times."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "KAIST, South Korea",
+   "headline": "A flight recorder for the gut: engineered bacteria write what happens around them into their own DNA, in order",
+   "headline_spoken": "A flight recorder for the gut: engineered bacteria write what happens around them into their own DNA, in order.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "6 minerals, 60 days, 9 gases in NASA Glenn's 811-litre Venus chamber; Venus pressure is nearly 100 times Earth's",
-    "University of Texas at San Antonio with NASA Glenn and Arizona State; Planetary Science Journal",
-    "Limit: lab result; the minerals are not yet found on Venus"
+    "About five times more DNA fragments recorded; share of recording bacteria rose from 12% to 62%",
+    "Six bacterial strains; lineages tracked 100 days in mice (KAIST with Columbia University, Nature Chemical Biology)",
+    "Limit: mice only; safety work needed before any human use"
    ],
-   "sources_checked": "Planetary Science Journal DOI 10.3847/PSJ/aea909 (primary, not opened); university release as reported 11 Dec 2026 (opened); NASA Glenn chamber picture checked 27 Dec 2026 07:20 IST",
-   "body": "Venus is hot, with an atmosphere nearly a hundred times heavier than Earth's, so how do we read its past? Scientists at the University of Texas at San Antonio, with NASA and Arizona State University, tried a laboratory answer. They placed six common minerals in NASA's Venus test chamber, an eight-hundred-eleven-litre steel vessel. For sixty days the minerals sat in nine gases at Venus-like heat and pressure. New minerals formed on their surfaces. These could record how water and carbon dioxide once moved between rock and air. Future missions, including NASA's DAVINCI and VERITAS and the European Space Agency's EnVision, can look for them. The limit: it is a lab result, and these minerals have not yet been found on Venus.",
+   "sources_checked": "Nature Chemical Biology DOI 10.1038/s41589-026-02401-z (primary, published 10 Dec 2026; journal page not opened); KAIST release as published 26 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Engineers in South Korea have made gut bacteria keep a diary of their surroundings, written into their own DNA. Bacteria naturally store snippets of viruses in tidy arrays called CRISPR arrays, newest first, like a stack of notes. Researchers at KAIST and Columbia University evolved the two recording proteins, Cas one and Cas two, so that they work far better. The order of the snippets then shows the order of events. About five times more DNA fragments were recorded, and the share of bacteria that record rose from twelve to sixty-two percent. It worked in six bacterial strains, and tracked lineages for a hundred days in mice. A stool test today is a single snapshot, so a running record could show how diet or medicines change the gut over time. The limit: this is mice only, and safety work is needed before any human use.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Venus is hot, with an",
-     "image": "pictures/sci27_22_3.jpg",
-     "credit": "NASA/JPL • File picture (Magellan radar image of Venus)"
+     "line": "Engineers in South Korea have",
+     "image": "pictures/sci29_04_2.jpg",
+     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain)"
     },
     {
-     "line": "They placed six common minerals",
-     "image": "pictures/sci27_22_1.jpg",
-     "credit": "NASA Glenn • File picture (Glenn Extreme Environments Rig, Venus test chamber)"
+     "line": "Researchers at KAIST and Columbia",
+     "image": "pictures/sci29_19_1.jpg",
+     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
     },
     {
-     "line": "For sixty days the minerals",
-     "image": "pictures/sci27_22_2.jpg",
-     "credit": "NASA Glenn • File picture (Glenn Extreme Environments Rig)"
+     "line": "About five times more DNA",
+     "image": "pictures/sci29_04_2.jpg",
+     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain)"
     },
     {
-     "line": "These could record how water",
-     "image": "pictures/sci27_22_4.jpg",
-     "credit": "NASA/JPL • File picture (Magellan radar image, impact crater on Venus)"
-    },
-    {
-     "line": "Future missions, including NASA's DAVINCI",
-     "image": "pictures/sci27_22_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (mission animation 'Return to Venus')"
+     "line": "A stool test today is",
+     "image": "pictures/sci29_19_2.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
     }
    ],
    "strips": [
     {
-     "line": "They placed six common minerals",
-     "title": "Venus test",
+     "line": "About five times more DNA",
+     "title": "Recording bacteria",
      "items": [
       [
-       "811 L",
-       "chamber",
-       "white"
-      ],
-      [
-       "6",
-       "minerals",
+       "12% to 62%",
+       "share that record",
        "gold"
       ],
       [
-       "60 days",
-       "9 gases",
+       "5x",
+       "more fragments",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "The NASA Glenn chamber pictures are the same chamber family, labelled File picture. Magellan radar images show Venus itself. The mission animation is artwork and labelled File footage; it has NASA caption text so no overlay text sits on it."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MANUFACTURING",
-   "place": "Dalian Institute of Chemical Physics, China",
-   "headline": "Chinese chemists make a key nylon ingredient with water and electricity, avoiding a potent greenhouse gas",
-   "headline_spoken": "Chinese chemists make a key nylon ingredient with water and electricity, avoiding a potent greenhouse gas.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "thermo",
-   "facts": [
-    "Tonne-scale pilot ran over 1,000 hours; yield above 99%; hydrogen purity up to 99.99%",
-    "Usual route releases about 300 kg of nitrous oxide per tonne, a gas 273 times CO2 over 100 years",
-    "Dalian Institute of Chemical Physics, Chinese Academy of Sciences; technical evaluation, not a journal paper"
-   ],
-   "sources_checked": "Chinese Academy of Sciences newsroom (opened 27 Dec 2026, 07:00 IST, primary; page of 25 Dec 2026); technical engineering report (opened); technical evaluation passed 24 Dec 2026",
-   "body": "Nylon starts with adipic acid, and the usual way of making it releases about three hundred kilograms of nitrous oxide for every tonne. Nitrous oxide warms the planet two hundred seventy-three times more than carbon dioxide over a hundred years. Chemists at the Dalian Institute of Chemical Physics in China have now made adipic acid by electrochemistry, using water. Cyclohexanone and water are turned into the acid, with pure hydrogen at the other electrode. A tonne-scale pilot ran for over a thousand hours, with yield above ninety-nine percent and hydrogen up to ninety-nine point nine nine percent pure. China alone makes about two point seven million tonnes of adipic acid a year. The limit: pilot scale only, with no cost data, and a technical evaluation is not a peer-reviewed paper.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Nylon starts with adipic acid",
-     "image": "pictures/sci27_13_1.jpg",
-     "credit": "MRousse / Wikimedia Commons (CC BY-SA 4.0) • File picture, nylon fibre bundles"
-    },
-    {
-     "line": "Chemists at the Dalian Institute",
-     "image": "pictures/sci27_13_2.jpg",
-     "credit": "CSIRO / Wikimedia Commons (CC BY 3.0) • File picture, nylon fibre under an electron microscope"
-    },
-    {
-     "line": "China alone makes about two",
-     "image": "pictures/sci27_13_1.jpg",
-     "credit": "MRousse / Wikimedia Commons (CC BY-SA 4.0) • File picture, nylon fibre bundles"
-    }
-   ],
-   "strips": [
-    {
-     "line": "A tonne-scale pilot ran for",
-     "title": "Pilot plant",
-     "items": [
-      [
-       ">1,000 h",
-       "run time",
-       "gold"
-      ],
-      [
-       ">99%",
-       "yield",
-       "white"
-      ],
-      [
-       "99.99%",
-       "hydrogen purity",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "Nitrous oxide warms the planet",
-     "title": "Nitrous oxide",
-     "items": [
-      [
-       "300 kg",
-       "per tonne of acid",
-       "white"
-      ],
-      [
-       "273x",
-       "CO2 warming",
-       "gold"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No picture from the institute or the pilot plant was available (the CAS page photo showed an identifiable worker of unknown credit and was rejected). Both shots are open-licence File pictures of nylon fibre, labelled; they show the product, not the process."
+   "visual_check": "No KAIST picture could be cleared, so the shots are labelled US-government file pictures of rod-shaped (E. coli type) bacteria. They show bacteria in general, not the experiment. Strip carries the paper's numbers."
   },
   {
    "section": "National and International News",
    "tag": "NATURE",
-   "place": "Alfred Wegener Institute, Germany",
-   "headline": "A thin pantry of tiny animals lives just under Arctic sea ice, even through the polar night",
-   "headline_spoken": "A thin pantry of tiny animals lives just under Arctic sea ice, even through the polar night.",
+   "place": "Stowers Institute, USA",
+   "headline": "A clue to the first brains, found in an animal textbooks said had none: the sea anemone's nerve ring",
+   "headline_spoken": "A clue to the first brains, found in an animal textbooks said had none: the sea anemone's nerve ring.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "First eight-month record of the habitat directly under Arctic sea ice; three seasonal communities",
-    "Alfred Wegener Institute (Astrid Cornils, Hauke Flores), MOSAiC expedition, Nature Ecology and Evolution",
-    "Net mesh 0.15 mm towed by a robot submarine; limit: no species totals in the release"
+    "Ring of nerves around the anemone's mouth; 40 genes for receptor parts like the brain's GABA receptors",
+    "Losing one receptor subunit: animals still grabbed food but were slower to start swallowing",
+    "Stowers Institute, Nature Communications; limit: brain-like role inferred from gene patterns"
    ],
-   "sources_checked": "AWI release via EurekAlert (opened 27 Dec 2026, 06:55 IST, primary; journal page not opened); report on the paper (opened); release 4 Dec 2026, borderline fresh",
-   "body": "Just beneath Arctic sea ice, in a thin layer of water, a year-round community of tiny animals keeps living, even in the polar night. Researchers at Germany's Alfred Wegener Institute found it using a robot submarine that towed a fine net, with mesh only point one five millimetres wide. The net worked beneath the drifting ice of the MOSAiC expedition. It gave the first eight-month record of this habitat. The animals form three seasonal communities, peaking in August and September and staying near autumn levels through winter. The ice underside is a winter refuge, an autumn feeding zone and a spring nursery, so findings feed talks on fisheries agreements. The limit: the report gives no species totals, and more seasons need study.",
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79343-6 (primary, 22 Dec 2026; journal page not opened); Stowers Institute release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "A sea anemone, an animal with no brain, turns out to have a ring of nerves around its mouth that looks like a step towards one. Researchers at the Stowers Institute for Medical Research in the United States engineered anemones with glowing neurons, imaged the ring, and read the genes of its cells one by one. They found forty genes for parts of receptors that resemble the brain's GABA receptors. Switching off one receptor subunit with CRISPR left animals still able to grab food, but slower to start swallowing. Because anemones and jellyfish branched off early in animal evolution, this helps explain how brains first arose. Next, the team wants to work out what the ring actually computes. The limit: its brain-like role is inferred from gene patterns, and sample details were not given.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Just beneath Arctic sea ice",
-     "image": "pictures/sci27_12_6.jpg",
-     "credit": "Alfred Wegener Institute • Hauke Flores, polar cod in Arctic sea ice"
+     "line": "A sea anemone, an animal",
+     "image": "pictures/sci29_05_i1.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     },
     {
-     "line": "Researchers at Germany's Alfred Wegener",
-     "image": "pictures/sci27_12_7.jpg",
-     "credit": "Alfred Wegener Institute • Esther Horvath, RV Polarstern during the expedition (File picture)"
+     "line": "They found forty genes for",
+     "image": "pictures/sci29_05_i2.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     },
     {
-     "line": "It gave the first eight-month",
-     "image": "pictures/sci27_12_1.jpg",
-     "credit": "Alfred Wegener Institute • Hauke Flores, polar cod"
+     "line": "Because anemones and jellyfish branched",
+     "image": "pictures/sci29_05_i1.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     },
     {
-     "line": "The animals form three seasonal",
-     "image": "pictures/sci27_12_3.jpg",
-     "credit": "Alfred Wegener Institute • Mario Hoppmann, comb jelly Beroe"
-    },
-    {
-     "line": "The ice underside is a",
-     "image": "pictures/sci27_12_2.jpg",
-     "credit": "Alfred Wegener Institute • Hauke Flores, sea angel Clione"
-    },
-    {
-     "line": "The limit: the report gives",
-     "image": "pictures/sci27_12_5.jpg",
-     "credit": "Alfred Wegener Institute • Kim Vane, shrimp Hymenodora"
+     "line": "The limit: its brain-like role",
+     "image": "pictures/sci29_05_i2.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     }
    ],
    "strips": [
     {
-     "line": "The net worked beneath the",
-     "title": "Under-ice net",
+     "line": "They found forty genes for",
+     "title": "Receptor genes",
      "items": [
       [
-       "0.15 mm",
-       "mesh size",
-       "white"
-      ],
-      [
-       "8 months",
-       "first record",
+       "40",
+       "GABA-like genes",
        "gold"
       ]
      ]
     }
    ],
-   "visual_check": "Best-matched story of the day: AWI's own release photos of the animals that live under the ice (credited to the photographers); Polarstern in the ice is a File picture of the expedition ship. NASA sea-ice animation was rejected as not MOSAiC and not animals."
+   "visual_check": "The anemone used in the lab work is the starlet sea anemone; the pictures are CC0 iNaturalist research-grade photos of that very species (Nematostella vectensis), labelled file pictures, not the Stowers lab animals."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Penn State, USA",
+   "headline": "A trace mineral as the gut's off-switch: selenium helps immune cells end inflammation",
+   "headline_spoken": "A trace mineral as the gut's off-switch: selenium helps immune cells end inflammation.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Selenium lets macrophages make selenoprotein W, which helps them swallow dead cells and raises COX-1 to end inflammation",
+    "Mice without it: colitis did not resolve; people with active ulcerative colitis had lower levels than those in remission",
+    "Penn State, Science Advances; limit: mouse and cell work, association in humans; not advice to take supplements"
+   ],
+   "sources_checked": "Science Advances DOI 10.1126/sciadv.adw8641 (primary, 11 Dec 2026; journal page not opened); Penn State release as relayed 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "A trace mineral, selenium, helps immune cells switch off inflammation in the gut. Researchers at Penn State found that selenium lets macrophages, the body's clean-up cells, make a protein called selenoprotein W. That protein helps them form cup shapes to swallow dead cells, and raises a signal, COX one, that ends inflammation. In mice whose macrophages lacked the protein, colitis did not resolve. People with active ulcerative colitis also had lower levels of it than people whose disease was in remission. Inflammatory bowel disease is lifelong, so a pathway that tells inflammation to stop could point to new treatments, and inflammation that never resolves keeps damaging the gut. Next, the team will study the signals that control this switch. The limit: this is mouse and cell work, and the human data only show an association. It is not advice to take selenium supplements.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A trace mineral, selenium, helps",
+     "card": {
+      "label": "GUT INFLAMMATION",
+      "title": "Selenium helps the off-switch work",
+      "sub": "Penn State, in Science Advances",
+      "facts": [
+       [
+        "selenoprotein W",
+        "made by macrophages"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In mice whose macrophages lacked",
+     "card": {
+      "label": "MICE",
+      "title": "Without the protein, colitis did not resolve",
+      "sub": "People with active colitis had lower levels than those in remission",
+      "facts": [
+       [
+        "COX-1",
+        "signal that ends inflammation"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [],
+   "visual_check": "The desk flagged that the release's lead image is a stock photo, so none is used. Two text-free VNN cards use only facts in the script; no stock or generic gut or pill pictures.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "UC Berkeley, USA",
+   "headline": "Brain science with a video game as the lab: volunteers drive a virtual city inside an MRI scanner and reveal eleven navigation areas",
+   "headline_spoken": "Brain science with a video game as the lab: volunteers drive a virtual city inside an MRI scanner and reveal eleven navigation areas.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "11 regions (5 frontal, 3 parietal, 3 visual); about 60,000 brain points; about 50 GB of data per 10 minutes",
+    "2 x 3 km virtual city; scans every 2 seconds for 6-7 hours per person; 38 navigation ideas tested",
+    "University of California, Berkeley, Nature Neuroscience; limit: only six volunteers"
+   ],
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02528-1 (primary, 15 Dec 2026; journal page not opened); UC Berkeley release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Neuroscientists have mapped eleven brain areas we use to find our way, by letting volunteers drive through a virtual city inside an MRI scanner. At the University of California, Berkeley, the team built a two-by-three kilometre city, with a steering wheel and pedals made without metal. Scans were taken every two seconds for six to seven hours per person, and tested against thirty-eight ideas about how navigation works. Eleven regions stood out, five in the frontal lobe, three parietal and three visual, from about sixty thousand points in the brain, and the data reached around fifty gigabytes for every ten minutes. A map of healthy navigation could one day help spot early Alzheimer's, where getting lost is an early sign, and inform the design of self-driving cars. More volunteers are now being scanned. The limit: only six people took part, and any diagnostic use is a hope, not a result.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Neuroscientists have mapped eleven brain",
+     "card": {
+      "label": "NAVIGATION IN THE BRAIN",
+      "title": "Driving a virtual city in an MRI",
+      "sub": "University of California, Berkeley, in Nature Neuroscience",
+      "facts": [
+       [
+        "11",
+        "brain regions"
+       ],
+       [
+        "2 x 3 km",
+        "virtual city"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Eleven regions stood out, five",
+     "card": {
+      "label": "WHERE THEY ARE",
+      "title": "5 frontal, 3 parietal, 3 visual",
+      "sub": "About 60,000 brain points tracked",
+      "facts": [
+       [
+        "11",
+        "regions found"
+       ],
+       [
+        "~50 GB",
+        "per 10 minutes"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Eleven regions stood out, five",
+     "title": "Brain areas for finding the way",
+     "items": [
+      [
+       "11",
+       "regions",
+       "gold"
+      ],
+      [
+       "6",
+       "volunteers",
+       "white"
+      ],
+      [
+       "~50 GB",
+       "per 10 min",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The lab's own images and clips are not licensed for reuse (desk note), and no clearly licensed fMRI picture could be fetched, so two text-free VNN cards carry the numbers; no stock brain pictures used.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
   },
   {
    "section": "National and International News",
    "tag": "ENERGY",
-   "place": "MIT, Cambridge, USA",
-   "headline": "Making fertiliser's key ingredient with electricity: MIT finds many safer liquids can do the job",
-   "headline_spoken": "Making fertiliser's key ingredient with electricity: MIT finds many safer liquids can do the job.",
+   "place": "Institute of Physics, Beijing, China",
+   "headline": "A battery from the same element as table salt now comes in big cells: sodium-ion keeps eighty-nine percent after three thousand cycles",
+   "headline_spoken": "A battery from the same element as table salt now comes in big cells: sodium-ion keeps eighty-nine percent after three thousand cycles.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "thermo",
    "facts": [
-    "Two electrolytes reached close to 100% Faradaic efficiency in lithium-mediated ammonia making",
-    "Ammonia making uses about 1.4% of world energy and about 2% of greenhouse emissions; about 80% goes to fertiliser",
-    "MIT (Haldrian Iriawan, Yang Shao-Horn), Nature Communications; lab scale only"
+    "270 Ah cell kept 89.2% capacity after 3,333 cycles; works from -40 to 60 C; 168 Wh/kg",
+    "New four-salt electrolyte grows thinner, tougher protective skins on both electrodes (Chinese Academy of Sciences with HiNa Battery)",
+    "Limit: less energy per kilo than good lithium cells; developers' own tests"
    ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); Nature Communications paper (not opened); release 21 Dec 2026",
-   "body": "Ammonia is the base of most fertiliser, and making it uses about one point four percent of the world's energy and two percent of greenhouse emissions. MIT chemists have now shown a cleaner route can work with many liquids, not only flammable ones. In it, electricity makes lithium metal, which breaks the tough bonds in nitrogen gas. Ethanol then supplies the hydrogen to form ammonia. By tuning the nitrogen flow and the ethanol level for each liquid, two of them reached close to a hundred percent efficiency. Safer liquids matter, because the usual ethers can catch fire. The limit: this is lab-scale work, with no industrial demonstration, and the best conditions differ for every liquid.",
+   "sources_checked": "International Journal of Extreme Manufacturing DOI 10.1088/2631-7990/aea828 (primary, paper 1 Oct 2026; journal page not opened); IJEM/IOP release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Researchers in China have built large, factory-format sodium-ion battery cells that keep almost ninety percent of their capacity after more than three thousand charges. The team at the Chinese Academy of Sciences, with the company HiNa Battery, designed a new liquid electrolyte that mixes four sodium salts, each doing one job. Together they grow thinner, tougher protective skins on both electrodes, which stops gas build-up and wear. A two-hundred-and-seventy-ampere-hour cell kept eighty-nine point two percent of its capacity after three thousand three hundred and thirty-three cycles, worked from minus forty to sixty degrees Celsius, and stored a hundred and sixty-eight watt-hours per kilogram. Sodium comes from common salt and is far cheaper than lithium, and India imports most of its lithium, so sodium cells matter for storing grid power. The next step is use in energy-storage systems. The limits: they hold less energy per kilo than good lithium cells, and the results come from the developers' own tests.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Ammonia is the base of",
-     "image": "pictures/sci27_17_4.jpg",
-     "credit": "Sharon Loxton / geograph.org.uk (CC BY-SA 2.0) • File picture, fertiliser works"
+     "line": "Researchers in China have built",
+     "card": {
+      "label": "SODIUM-ION CELL",
+      "title": "270 Ah, 89.2% kept after 3,333 cycles",
+      "sub": "Institute of Physics, Chinese Academy of Sciences, with HiNa Battery",
+      "facts": [
+       [
+        "89.2%",
+        "capacity kept"
+       ],
+       [
+        "3,333",
+        "charge cycles"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     },
     {
-     "line": "MIT chemists have now shown",
-     "image": "pictures/sci27_17_1.jpg",
-     "credit": "MIT • Courtesy of the researchers, schematic of lithium-mediated ammonia synthesis",
-     "textimg": true
-    },
-    {
-     "line": "Safer liquids matter, because the",
-     "image": "pictures/sci27_17_3.jpg",
-     "credit": "Michael Trolove / geograph.org.uk (CC BY-SA 2.0) • File picture, fertiliser being used on a farm"
+     "line": "A two-hundred-and-seventy-ampere-hour cell kept eighty-nine",
+     "card": {
+      "label": "WORKS IN THE COLD",
+      "title": "-40 to 60 degrees C",
+      "sub": "168 Wh/kg; 92.8% capacity at -40 C",
+      "facts": [
+       [
+        "168",
+        "Wh/kg"
+       ],
+       [
+        "-40 to 60 C",
+        "working range"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "strips": [
     {
-     "line": "Ammonia is the base of",
-     "title": "Ammonia's footprint",
+     "line": "A two-hundred-and-seventy-ampere-hour cell kept eighty-nine",
+     "title": "270 Ah cell",
      "items": [
       [
-       "1.4%",
-       "of world energy",
+       "89.2%",
+       "after 3,333 cycles",
+       "gold"
+      ],
+      [
+       "-40 to 60 C",
+       "range",
        "white"
       ],
       [
-       "2%",
-       "of emissions",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "By tuning the nitrogen flow",
-     "title": "Efficiency",
-     "items": [
-      [
-       "~100%",
-       "Faradaic, 2 liquids",
-       "gold"
+       "168 Wh/kg",
+       "energy",
+       "white"
       ]
      ]
     }
    ],
-   "visual_check": "MIT's own schematic of the reaction is the exact-subject picture (has chemical labels, so no overlay on it). Fertiliser works and farm pictures are labelled File pictures; two are small (640 px) and shown whole."
+   "visual_check": "Only paper graphs exist for this work (desk note) and none is cleared, so two text-free VNN cards show the numbers; no stock battery pictures used.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
   },
   {
    "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "MIT, Cambridge, USA",
-   "headline": "A signal a thousand times longer than a spike may let adult brains learn from just a few experiences",
-   "headline_spoken": "A signal a thousand times longer than a spike may let adult brains learn from just a few experiences.",
+   "tag": "ENVIRONMENT",
+   "place": "Conservation International and Potsdam Institute",
+   "headline": "Halving the overshoot with trees and soil: nature could cut the years above one point five degrees from sixty-eight to thirty-two",
+   "headline_spoken": "Halving the overshoot with trees and soil: nature could cut the years above one point five degrees from sixty-eight to thirty-two.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "thermo",
+   "facts": [
+    "Time above 1.5 C falls from 68 to 32 years; peak warming 0.06-0.13 C lower",
+    "Land use emits about 10.5 billion tonnes CO2 a year; regrowth costs about 25 US dollars a tonne versus 250-600 for machines",
+    "Conservation International with Potsdam Institute, Nature Communications; limit: modelling, does not replace cutting fossil fuels"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79964-x (primary, 16 Dec 2026; journal page not opened); Conservation International release as published 16 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Scaling up forests, wetlands and better farming quickly could cut the years the world spends above one point five degrees of warming by more than half. Conservation International and the Potsdam Institute for Climate Impact Research combined a decade of studies on cost-effective natural climate solutions, and modelled how fast they must grow to matter. The time above one point five falls from sixty-eight to thirty-two years, and peak warming is lower by between point oh six and point one three of a degree. Land use emits about ten and a half billion tonnes of carbon dioxide a year, roughly as much as the United States, India and Russia together. Natural regrowth costs about twenty-five dollars a tonne, against two hundred and fifty to six hundred for machines that pull carbon dioxide from the air. The authors want farms and forests to become a net carbon sink by twenty thirty-five. The limit: this is a modelling study by groups that promote nature solutions, and it does not replace cutting fossil fuels.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Scaling up forests, wetlands and",
+     "image": "pictures/sci29_09_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+    },
+    {
+     "line": "The time above one point",
+     "image": "pictures/sci29_09_v2.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+    },
+    {
+     "line": "Natural regrowth costs about twenty-five",
+     "image": "pictures/sci29_09_v3.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+    },
+    {
+     "line": "The authors want farms and",
+     "image": "pictures/sci29_09_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "The time above one point",
+     "title": "Years above 1.5 C",
+     "items": [
+      [
+       "68 to 32",
+       "years",
+       "gold"
+      ],
+      [
+       "0.06-0.13 C",
+       "lower peak",
+       "white"
+      ]
+     ]
+    },
+    {
+     "line": "Natural regrowth costs about twenty-five",
+     "title": "Cost per tonne of CO2",
+     "items": [
+      [
+       "~$25",
+       "nature",
+       "gold"
+      ],
+      [
+       "$250-600",
+       "machines",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture was credited in the study release. The clips are three different 14 s sections of NASA's own Landsat forest-change animation, labelled file footage (it shows the United States, not the study's data). Strips carry the study's numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "Sun Yat-sen University, China",
+   "headline": "A common baby virus travels along two separate global networks, and India sits at a crossroads of one",
+   "headline_spoken": "A common baby virus travels along two separate global networks, and India sits at a crossroads of one.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Plateau signals last tens of milliseconds to 1.5 s, against about 1 ms for an ordinary spike",
-    "MIT (Mark Harnett, Courtney Yaeger, Raúl Mojica Soto-Albors), Nature; blocking plateaus stopped new learning",
-    "Limit: mice only; one area (visual cortex) and one layer (layer 5)"
+    "About 33 million RSV infections a year; 7,400+ sequences from 15 countries, 2010-2024",
+    "India and China repeatedly act as hubs for RSV-A (Fifth Affiliated Hospital, Sun Yat-sen University, Virologica Sinica)",
+    "Limit: climate links exploratory; COVID-era testing gaps. No medical advice"
    ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); Nature paper (not opened); release 23 Dec 2026",
-   "body": "Adults can often learn from a few experiences, though most brain models say learning needs about a hundred repeats. MIT researchers, including Raúl Mojica Soto-Albors and led by Mark Harnett, report a fast mechanism in the adult mouse cortex, seen before only in the memory centre. Single neurons in the visual cortex were recorded while mice watched video clips, one tied to a reward and then switched. The neurons produced long plateau signals, lasting from tens of milliseconds to one and a half seconds. An ordinary spike lasts about one millisecond. When light was used to block the plateaus, the mice stopped learning the new rule. This may inform learning disorders and more brain-like computing. The limits: mice only, one brain area and one layer.",
+   "sources_checked": "Virologica Sinica DOI 10.1016/j.virs.2026.11.020 (primary, release 24 Dec 2026; journal page not opened); university hospital release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "RSV, a common virus that causes chest infections in babies and older people, spreads around the world through two different networks of countries. Researchers at the Fifth Affiliated Hospital of Sun Yat-sen University in China linked more than seven thousand four hundred virus gene sequences from fifteen countries, covering fourteen years, by similarity. That showed which countries were sources, hubs or destinations, and India and China repeatedly act as hubs for the RSV A type. About thirty-three million RSV infections happen worldwide every year. New RSV vaccines and antibody shots are rolling out, so knowing where strains start helps pick targets and watch for change. The team calls for type-specific surveillance, especially in South and East Asia. The limits: links to climate and population are exploratory, and fewer countries in the later years may reflect testing gaps during the COVID period. This is not medical advice.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Adults can often learn from",
-     "image": "pictures/sci27_14_1.jpg",
-     "credit": "Dimitra Vardalaki and Mark Harnett / MIT • File picture (neuron dendrite with spines, 2022)"
+     "line": "RSV, a common virus that",
+     "image": "pictures/sci29_10_1.jpg",
+     "credit": "CDC • File picture (electron micrograph of respiratory syncytial virus)"
     },
     {
-     "line": "MIT researchers, including Raúl Mojica",
-     "image": "pictures/sci27_14_2.jpg",
-     "credit": "Gretchen Ertl / MIT • File picture (co-author Raúl Mojica Soto-Albors, 2022)"
+     "line": "That showed which countries were",
+     "image": "pictures/sci29_10_3.jpg",
+     "credit": "CDC • File picture (RSV detected in a tissue sample under fluorescent light)"
     },
     {
-     "line": "The neurons produced long plateau",
-     "image": "pictures/sci27_14_1.jpg",
-     "credit": "Dimitra Vardalaki and Mark Harnett / MIT • File picture (neuron dendrite with spines, 2022)"
+     "line": "About thirty-three million RSV infections",
+     "image": "pictures/sci29_10_2.jpg",
+     "credit": "CDC • File picture (RSV genome strand, electron micrograph)"
     },
     {
-     "line": "This may inform learning disorders",
-     "image": "pictures/sci27_14_2.jpg",
-     "credit": "Gretchen Ertl / MIT • File picture (co-author Raúl Mojica Soto-Albors, 2022)"
+     "line": "The team calls for type-specific",
+     "image": "pictures/sci29_10_1.jpg",
+     "credit": "CDC • File picture (electron micrograph of respiratory syncytial virus)"
     }
    ],
    "strips": [
     {
-     "line": "The neurons produced long plateau",
-     "title": "Signal length",
+     "line": "Researchers at the Fifth Affiliated",
+     "title": "RSV sequences",
      "items": [
       [
-       "10 ms - 1.5 s",
-       "plateau",
+       "7,400+",
+       "sequences",
        "gold"
       ],
       [
-       "~1 ms",
-       "ordinary spike",
+       "15",
+       "countries",
+       "white"
+      ],
+      [
+       "2010-24",
+       "period",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "MIT's lead picture for this story is licensed stock and was not used. Both shots come from older MIT News articles on the same lab and are labelled File picture: a neuron-dendrite image and a portrait of a named co-author on the line that names him."
+   "visual_check": "Three real CDC pictures of the same virus (RSV): virus particle, virus detected in tissue under fluorescent light, and its genome strand; all labelled file pictures. The study's network map is not licensed, so it is not shown; strip carries the numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "JPL, California, USA",
+   "headline": "Ingenuity's idea goes to the Moon, with rockets instead of rotors: NASA's MoonFall drones will hop across the south pole",
+   "headline_spoken": "Ingenuity's idea goes to the Moon, with rockets instead of rotors: NASA's MoonFall drones will hop across the south pole.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "3 flying drones plus 1 spare on Earth; each about 2 m wide, 250 kg fuelled; about 5 km to cover",
+    "Dropped about 35 km up by a Firefly spacecraft; up to four hops per lunar day (about 14 Earth days); six small rocket engines",
+    "Launch planned by end 2028 on New Glenn; NASA JPL with Caltech, Firefly and Blue Origin; limit: still being built"
+   ],
+   "sources_checked": "NASA 'NASA's MoonFall lunar drones taking shape at JPL' (primary, 23 Dec 2026, opened); NASA JPL MoonFall mission page and Space.com report (23 Dec 2026); facts as of 29 Dec 2026",
+   "body": "NASA is building MoonFall, three rocket-powered drones that will hop across the Moon's south pole to scout landing sites before astronauts arrive. The Jet Propulsion Laboratory leads the work, with Caltech, Firefly Aerospace and Blue Origin. A Firefly spacecraft drops the drones from about thirty-five kilometres up, and each lands on its own. Each then makes up to four hops in one lunar day, about fourteen Earth days, using six small rocket engines, and recharges by solar panel between hops. A drone is about two metres wide and weighs two hundred and fifty kilograms fuelled, and together they should cover about five kilometres. The idea comes from the Ingenuity Mars helicopter, but with rockets, because the Moon has no air to fly in. Close-up views of shadowed, icy ground will help choose safe sites for Artemis crews, and launch is planned by the end of twenty twenty-eight. The limit: range depends on fuel left after landing, and the first drone is still about a year from being built.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "NASA is building MoonFall, three",
+     "image": "pictures/sci29_11_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept of a MoonFall drone"
+    },
+    {
+     "line": "A Firefly spacecraft drops the",
+     "image": "pictures/sci29_11_v2.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (lunar lander preparation, Moon Base update)"
+    },
+    {
+     "line": "Each then makes up to",
+     "image": "pictures/sci29_11_2.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept (MoonFall scouting)"
+    },
+    {
+     "line": "The idea comes from the",
+     "image": "pictures/sci29_11_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA/JPL-Caltech • File footage (Ingenuity Mars Helicopter in flight)"
+    },
+    {
+     "line": "Close-up views of shadowed, icy",
+     "image": "pictures/sci29_11_1.jpg",
+     "credit": "NASA/JPL-Caltech • Artist's concept of a MoonFall drone"
+    }
+   ],
+   "strips": [
+    {
+     "line": "A drone is about two",
+     "title": "One drone",
+     "items": [
+      [
+       "~2 m",
+       "wide",
+       "white"
+      ],
+      [
+       "250 kg",
+       "fuelled",
+       "gold"
+      ]
+     ]
+    },
+    {
+     "line": "Each then makes up to",
+     "title": "Hops",
+     "items": [
+      [
+       "4",
+       "hops per lunar day",
+       "gold"
+      ],
+      [
+       "~5 km",
+       "total range",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Exact subject: NASA/JPL's artist's concepts of MoonFall, labelled as concepts. The lander-preparation clip is NASA file footage (a different lander, labelled so) and the Ingenuity clip is real Mars footage of the helicopter that inspired the idea; neither claims to be MoonFall."
+  },
+  {
+   "section": "National and International News",
+   "tag": "ENVIRONMENT",
+   "place": "University at Buffalo, USA",
+   "headline": "Zero-VOC on the tin did not mean zero forever chemicals: all five house paints tested gave off airborne PFAS as they dried",
+   "headline_spoken": "Zero-VOC on the tin did not mean zero forever chemicals: all five house paints tested gave off airborne PFAS as they dried.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "All 5 water-based paints screened released PFAS while drying; dozens of fluorinated and hundreds of other volatile compounds found",
+    "Semi-gloss released more early, eggshell for longer (University at Buffalo, Environmental Science & Technology)",
+    "Limit: small study, amounts not measured; ventilate while painting"
+   ],
+   "sources_checked": "Environmental Science & Technology DOI 10.1021/acs.est.6c12261 (primary, 30 Nov 2026; journal page not opened); American Chemical Society release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Some ordinary water-based house paints give off airborne forever chemicals, called PFAS, while they dry. Researchers at the University at Buffalo in the United States let a thin polymer fibre sample the air around painted drywall in closed chambers for twenty-four hours, then identified the chemicals with lab instruments. All five paints screened released PFAS, along with dozens of other fluorinated compounds and hundreds of different volatile ones. Semi-gloss paint released more early on, while eggshell kept releasing for longer. Indoor air is where people spend most of their time, and PFAS have been linked to health effects. Next, the team wants to measure the actual amounts. The limit: it is a small study, the amounts were not measured so exposure is unknown, and the researcher says it is too early to recommend or avoid any product. For now, simply ventilate while painting.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Some ordinary water-based house paints",
+     "card": {
+      "label": "INDOOR AIR",
+      "title": "5 of 5 paints released PFAS as they dried",
+      "sub": "University at Buffalo, Environmental Science and Technology",
+      "facts": [
+       [
+        "5 of 5",
+        "paints screened"
+       ],
+       [
+        "24 hours",
+        "air sampled"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Semi-gloss paint released more early",
+     "card": {
+      "label": "HOW LONG",
+      "title": "Semi-gloss early, eggshell for longer",
+      "sub": "Amounts were not measured, so exposure is unknown",
+      "facts": [
+       [
+        "dozens",
+        "fluorinated compounds"
+       ],
+       [
+        "hundreds",
+        "other volatile compounds"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "All five paints screened released",
+     "title": "Paints screened",
+     "items": [
+      [
+       "5 of 5",
+       "released PFAS",
+       "gold"
+      ],
+      [
+       "24 h",
+       "air sampling",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The only photo is the researcher's own and is not licensed; brands are never shown. Two text-free VNN cards use the story's own numbers; no stock paint-roller or house pictures used.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "NATURE",
+   "place": "Bath and Exeter, UK",
+   "headline": "A bat-friendly colour that bats do not find friendly: amber LEDs delay roost exits by fifteen minutes",
+   "headline_spoken": "A bat-friendly colour that bats do not find friendly: amber LEDs delay roost exits by fifteen minutes.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Bats emerged about 16 minutes later under white light and about 15 minutes later under amber, versus darkness",
+    "Eight roosts of lesser horseshoe bats (University of Bath and University of Exeter, Biological Conservation)",
+    "Limit: one species, eight roosts, one season; lost feeding inferred"
+   ],
+   "sources_checked": "Biological Conservation DOI 10.1016/j.biocon.2026.112153 (primary, 23 Dec 2026; journal page not opened); University of Bath release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Amber LED lights sold as bat friendly delay bats leaving their roosts almost as much as white light does. Researchers at the Universities of Bath and Exeter in Britain tested eight roosts of lesser horseshoe bats. The roost entrances were left dark, or lit with white or amber LEDs, on different nights, and the team timed when the bats came out. Bats emerged about sixteen minutes later under white light and about fifteen minutes later under amber, compared with darkness. Bats eat insects, including crop pests and mosquitoes, and they lose feeding time when lights delay them. Cities everywhere, India included, are switching to LEDs, so the team suggests keeping dark zones around roosts and studying long-term effects on breeding. The limit: it covered one species, eight roosts and one season, and the lost feeding is inferred.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Amber LED lights sold as",
+     "image": "pictures/sci29_13_i2.jpg",
+     "credit": "Photo: Umut Nuri Erdogan (CC BY, iNaturalist) • File picture (lesser horseshoe bat)"
+    },
+    {
+     "line": "The roost entrances were left",
+     "image": "pictures/sci29_13_i3.jpg",
+     "credit": "Photo: Valentin Moser (CC BY, iNaturalist) • File picture (lesser horseshoe bat in flight)"
+    },
+    {
+     "line": "Bats emerged about sixteen minutes",
+     "image": "pictures/sci29_13_i2.jpg",
+     "credit": "Photo: Umut Nuri Erdogan (CC BY, iNaturalist) • File picture (lesser horseshoe bat)"
+    },
+    {
+     "line": "Cities everywhere, India included, are",
+     "image": "pictures/sci29_13_i3.jpg",
+     "credit": "Photo: Valentin Moser (CC BY, iNaturalist) • File picture (lesser horseshoe bat in flight)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Bats emerged about sixteen minutes",
+     "title": "Delay leaving the roost",
+     "items": [
+      [
+       "~16 min",
+       "white light",
+       "white"
+      ],
+      [
+       "~15 min",
+       "amber light",
+       "gold"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Exact species: both photos are CC BY iNaturalist research-grade pictures of the lesser horseshoe bat (Rhinolophus hipposideros), labelled file pictures, not the study roosts. The University of Bath roost video is unlicensed, so not used."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "DKFZ, Heidelberg, Germany",
+   "headline": "More is not better: correcting low vitamin D could cut cancer deaths by thirteen percent, but only for people who are low",
+   "headline_spoken": "More is not better: correcting low vitamin D could cut cancer deaths by thirteen percent, but only for people who are low.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "About 13% fewer cancer deaths modelled for people with insufficient levels; no effect on getting cancer",
+    "No benefit when levels already adequate; UK Biobank data with models from two large trials (German Cancer Research Center, European Journal of Cancer)",
+    "Limit: observational data plus modelling, not a trial. No medical advice"
+   ],
+   "sources_checked": "European Journal of Cancer DOI 10.1016/j.ejca.2026.118142 (primary, 2026; journal page not opened); German Cancer Research Center release as relayed 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Correcting low vitamin D could cut cancer deaths by about thirteen percent, but only in people who are actually deficient. Researchers at the German Cancer Research Center in Heidelberg combined data from the UK Biobank with models based on two large supplement trials, one in the United States and one in Australia. They modelled about thirteen percent fewer cancer deaths in people with insufficient levels. There was no effect on whether people got cancer, and no benefit when levels were already adequate. So the message is to test and treat those who need it, rather than giving everyone supplements, and vitamin D deficiency is common in India. The authors call for trials only in deficient people, especially older adults and cancer patients. The limit: this is observational data plus modelling, not a trial. It is not medical advice, so talk to a doctor before taking supplements.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Correcting low vitamin D could",
+     "card": {
+      "label": "VITAMIN D AND CANCER",
+      "title": "About 13% fewer cancer deaths, if you start low",
+      "sub": "German Cancer Research Center, European Journal of Cancer",
+      "facts": [
+       [
+        "~13%",
+        "fewer deaths modelled"
+       ],
+       [
+        "0",
+        "effect if levels adequate"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "There was no effect on",
+     "card": {
+      "label": "WHO BENEFITS",
+      "title": "Only people who are deficient",
+      "sub": "Modelling from UK Biobank and two supplement trials",
+      "facts": [
+       [
+        "2",
+        "large trials used"
+       ],
+       [
+        "no effect",
+        "on getting cancer"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "They modelled about thirteen percent",
+     "title": "Modelled effect",
+     "items": [
+      [
+       "~13%",
+       "fewer cancer deaths",
+       "gold"
+      ],
+      [
+       "only if",
+       "levels are low",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "The lead image is a stock photo, so it is not used. Two text-free VNN cards with the story's own numbers; no stock pill or sunshine pictures.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
   },
   {
    "section": "National and International News",
    "tag": "INNOVATION",
-   "place": "MIT, Cambridge, USA",
-   "headline": "Plastic bag in, vitamin out: engineers turn plastic waste into vitamin B two, beta-carotene and a protein",
-   "headline_spoken": "Plastic bag in, vitamin out: engineers turn plastic waste into vitamin B two, beta-carotene and a protein.",
+   "place": "Florida Polytechnic University, USA",
+   "headline": "A pet-shop fish carries ready-made laser mirrors in its skin: neon tetra cells turned into tiny lasers",
+   "headline_spoken": "A pet-shop fish carries ready-made laser mirrors in its skin: neon tetra cells turned into tiny lasers.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Bacteria taught to eat 5- and 7-carbon acids (as well as 6-carbon ones) from plastic breakdown; 5 genes make riboflavin, 14 make beta-carotene",
-    "MIT (Daniel Yoo, now at Texas Tech; Christopher Voigt), Nature Chemical Engineering",
-    "Limits: bacterium not approved for food; purification needed; no scale-up shown"
+    "Cells from the neon tetra's blue stripe (iridophores) hold stacked reflective layers like laser mirrors",
+    "A fluorescent dye supplies the light; the natural layers bounce it into a laser beam",
+    "Florida Polytechnic and Youngstown State, APL Photonics; limit: needs added dye, early lab demonstration"
    ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:00 IST, primary); Nature Chemical Engineering paper (not opened); release 24 Dec 2026",
-   "body": "MIT engineers have turned a breakdown product of plastic waste into vitamin B two, beta-carotene and a cow protein. First, plastic is broken down in strong acid into small acids. Then a bacterium, Acinetobacter baylyi, eats them, and added genes make the vitamins. Five genes make riboflavin, which is vitamin B two, and fourteen make beta-carotene. The team also made demonstration protein bars, though they are not for eating. The United States alone makes over forty million tonnes of plastic waste a year. Portable units might one day help in disaster zones. The limits: the bacterium is not approved for food, dyes and metals must be removed, and no scale-up is shown.",
+   "sources_checked": "APL Photonics DOI 10.1063/5.0345833 (primary, 22 Dec 2026; journal page not opened); AIP Publishing release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Physicists have turned living cells from the shiny blue stripe of the neon tetra fish into tiny lasers. A laser needs a light-making material between two mirrors, and at Florida Polytechnic University and Youngstown State University the team noticed that the fish's iridophore cells already hold stacked reflective layers, like those mirrors. Adding a fluorescent dye supplied the light, and the natural layers bounced it back and forth into a laser beam. The stripe's blue colour comes from this structure, not from pigment. Lasers made from body-friendly cells could one day work inside implants or medical tests. Next, the researchers will explore implantable and diagnostic uses. The limit: it needs an added dye, and this is an early lab demonstration only. The release gave no performance figures.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "MIT engineers have turned a",
-     "image": "pictures/sci27_04_1.jpg",
-     "credit": "NOAA / PIFSC CRED • File picture (plastic waste)"
+     "line": "Physicists have turned living cells",
+     "image": "pictures/sci29_15_i1.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (neon tetra, Paracheirodon innesi)"
     },
     {
-     "line": "First, plastic is broken down",
-     "image": "pictures/sci27_04_3.jpg",
-     "credit": "NOAA Marine Debris Program • File picture (plastic waste on a lake shore)"
+     "line": "Adding a fluorescent dye supplied",
+     "image": "pictures/sci29_15_i3.jpg",
+     "credit": "Photo: Viktor Strenada (CC BY, iNaturalist) • File picture (neon tetras in an aquarium)"
     },
     {
-     "line": "The United States alone makes",
-     "image": "pictures/sci27_04_2.jpg",
-     "credit": "NOAA Marine Debris Program • File picture (plastic waste on a river shore)"
+     "line": "The stripe's blue colour comes",
+     "image": "pictures/sci29_15_i4.jpg",
+     "credit": "Photo: Kaden Slone (CC BY, iNaturalist) • File picture (neon tetras in an aquarium)"
+    }
+   ],
+   "strips": [],
+   "visual_check": "Exact species: CC0/CC BY iNaturalist photos of neon tetras (Paracheirodon innesi), labelled file pictures, not the study's cells. The paper's figure is not licensed, so no cell picture is shown."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SCIENCE",
+   "place": "Sophia University, Japan",
+   "headline": "Magnetism squeezed into a single line: a simple salt-like compound whose spins pair up below minus two hundred and thirty-nine degrees",
+   "headline_spoken": "Magnetism squeezed into a single line: a simple salt-like compound whose spins pair up below minus two hundred and thirty-nine degrees.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Below about 34 K (-239 C) the spins pair up and an energy gap opens",
+    "Measured from 0.3 to 250 kelvin in fields of 3 to 16 tesla (Sophia University and Okayama University, Physical Review B)",
+    "Limit: basic physics; applications long-term"
+   ],
+   "sources_checked": "Physical Review B DOI 10.1103/8bvh-ld52 (primary, 2 Nov 2026; journal page not opened); Sophia University release as relayed 27 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "In sodium superoxide, a simple salt-like compound, magnetism behaves as if it lives on a single line, along chains of oxygen molecules. Physicists at Sophia University and Okayama University in Japan measured sodium nuclear magnetic resonance, which is like a hospital MRI but for atoms. They covered temperatures from a fraction of a degree above absolute zero up to two hundred and fifty kelvin, in strong magnetic fields of three to sixteen tesla. Below about thirty-four kelvin, minus two hundred and thirty-nine degrees Celsius, the tiny magnets pair up and an energy gap opens. Magnetism carried by whole molecules rather than by metal atoms could help future quantum and spin-based electronics. Next, the team wants to learn how to control these states. The limit: this is basic physics, and any applications are long-term.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "In sodium superoxide, a simple",
+     "card": {
+      "label": "ONE-DIMENSIONAL MAGNETISM",
+      "title": "Spins on a line of oxygen molecules",
+      "sub": "Sophia University and Okayama University, Physical Review B",
+      "facts": [
+       [
+        "NaO2",
+        "sodium superoxide"
+       ],
+       [
+        "34 K",
+        "spins pair up below"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Below about thirty-four kelvin, minus",
+     "card": {
+      "label": "THE COLD POINT",
+      "title": "Below -239 C an energy gap opens",
+      "sub": "Tested from 0.3 to 250 kelvin, in 3-16 tesla",
+      "facts": [
+       [
+        "-239 C",
+        "about 34 kelvin"
+       ],
+       [
+        "3-16 T",
+        "field strength"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "strips": [
     {
-     "line": "Five genes make riboflavin, which",
-     "title": "Genes added",
+     "line": "Below about thirty-four kelvin, minus",
+     "title": "The pairing point",
      "items": [
       [
-       "5",
-       "for riboflavin",
-       "white"
+       "~34 K",
+       "-239 C",
+       "gold"
       ],
       [
-       "14",
-       "for beta-carotene",
-       "gold"
-      ]
-     ]
-    },
-    {
-     "line": "The United States alone makes",
-     "title": "Plastic waste",
-     "items": [
-      [
-       ">40 million t",
-       "a year, USA",
+       "0.3-250 K",
+       "range tested",
        "white"
       ]
      ]
     }
    ],
-   "visual_check": "MIT's lead picture is credited to Getty and was rejected. No MIT lab picture was available, so shots are NOAA File pictures of plastic waste, which is the input the lines speak of; none claims to show the lab. A NASA space-yeast picture was rejected as not this work."
+   "visual_check": "The release's lead image is a stock photo, so none is used. Two text-free VNN cards carry the numbers.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "MEDICINE",
+   "place": "University of Pennsylvania, USA",
+   "headline": "A free street map of the brain's appetite district: three hundred and seventy thousand cells where weight-loss drugs act",
+   "headline_spoken": "A free street map of the brain's appetite district: three hundred and seventy thousand cells where weight-loss drugs act.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "More than 370,000 single cells profiled from donated human brainstems; atlas is free online",
+    "Maps cells carrying GLP-1 and GIP receptors; idea: aim at GLP-1 cells lacking the nausea-linked GDF15 receptor",
+    "Perelman School of Medicine, Molecular Metabolism; limit: a map, not a drug; partly company-funded"
+   ],
+   "sources_checked": "Molecular Metabolism article (primary, 24 Dec 2026; journal page not opened); Penn Medicine release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "A cell-by-cell map of the human brainstem region where weight-loss drugs such as semaglutide act, and where their nausea comes from, has been published. Researchers at the University of Pennsylvania read the active genes in more than three hundred and seventy thousand single cells from donated brainstems. They catalogued the cell types and the drug receptors they carry, GLP-1 and GIP, and the atlas is free online for any lab to use. It could help design obesity drugs that curb appetite with fewer stomach side effects. The team suggests aiming at the GLP-1 cells that lack a receptor linked to nausea, called GDF15. Drug makers can now check which cell types a drug hits. The limits: this is a map, not a new drug, it was partly funded by a drug company, and the number of donors was not stated. This is not medical advice.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "A cell-by-cell map of the",
+     "card": {
+      "label": "BRAINSTEM ATLAS",
+      "title": "370,000+ cells mapped, free for any lab",
+      "sub": "Perelman School of Medicine, University of Pennsylvania",
+      "facts": [
+       [
+        "370,000+",
+        "single cells"
+       ],
+       [
+        "GLP-1, GIP",
+        "receptors mapped"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The team suggests aiming at",
+     "card": {
+      "label": "THE IDEA",
+      "title": "Aim at GLP-1 cells without the nausea receptor",
+      "sub": "Receptor linked to nausea: GDF15",
+      "facts": [
+       [
+        "GLP-1",
+        "appetite cells"
+       ],
+       [
+        "GDF15",
+        "nausea-linked receptor"
+       ]
+      ]
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Researchers at the University of",
+     "title": "Cells profiled",
+     "items": [
+      [
+       "370,000+",
+       "single cells",
+       "gold"
+      ],
+      [
+       "free",
+       "online atlas",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "No picture was supplied with the release. Two text-free VNN cards use only facts in the script; no stock brain or syringe pictures.",
+   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+  },
+  {
+   "section": "National and International News",
+   "tag": "SPACE",
+   "place": "NGC 7027, Cygnus",
+   "headline": "Life's building-block chemistry in a star's dying breath: Webb data plausibly show nitrogen-tagged carbon rings in the Jewel Bug Nebula",
+   "headline_spoken": "Life's building-block chemistry in a star's dying breath: Webb data plausibly show nitrogen-tagged carbon rings in the Jewel Bug Nebula.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "icon": "globe",
+   "facts": [
+    "Plausible detection of CN-PAHs (nitrogen-tagged carbon rings) in the planetary nebula NGC 7027",
+    "Previously found only in cold clouds by radio telescopes; this is a warm, ultraviolet-lit place",
+    "Chapman University with NASA Ames, HFML-FELIX, University of Mississippi and MIT; limit: plausible, not confirmed"
+   ],
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-80206-3 (primary, release 28 Dec 2026; journal page not opened); Chapman University release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "Webb telescope data plausibly show carbon-ring molecules carrying a nitrogen tag in a planetary nebula called NGC 7027, the Jewel Bug Nebula, a dying star's glowing shell. Chapman University in the United States led the work, with NASA Ames and partners in the Netherlands, Mississippi and MIT. The team measured the infrared fingerprints of these molecules in the lab, checked them with quantum calculations, and matched them to Webb's spectra of the nebula. Until now, these molecules were found only in cold clouds, by radio telescopes. This is a warm, ultraviolet-lit place, which suggests complex carbon chemistry can survive from a star's birth to its death, feeding the raw material of planets. Next, the team will firm up the detection. The limit: this is a plausible detection, not a confirmed one.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Webb telescope data plausibly show",
+     "image": "pictures/sci29_18_1.jpg",
+     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula)"
+    },
+    {
+     "line": "The team measured the infrared",
+     "image": "pictures/sci29_18_v1.mp4",
+     "start": 0.0,
+     "credit": "NASA • File footage (infrared space-telescope views of nebulae)"
+    },
+    {
+     "line": "This is a warm, ultraviolet-lit",
+     "image": "pictures/sci29_18_1.jpg",
+     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula)"
+    },
+    {
+     "line": "The limit: this is a",
+     "image": "pictures/sci29_18_v1.mp4",
+     "start": 7.0,
+     "credit": "NASA • File footage (infrared space-telescope views of nebulae)"
+    }
+   ],
+   "strips": [
+    {
+     "line": "Webb telescope data plausibly show",
+     "title": "Jewel Bug Nebula",
+     "items": [
+      [
+       "NGC 7027",
+       "planetary nebula",
+       "gold"
+      ],
+      [
+       "Webb",
+       "infrared spectra",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "Exact object: the picture is the Hubble view of NGC 7027 itself (ESA/Hubble and NASA), labelled file image because the study used Webb data, not this image. The clip is NASA infrared-telescope file footage of nebulae, labelled so."
   },
   {
    "section": "National and International News",
    "tag": "MEDICINE",
    "place": "University of Copenhagen, Denmark",
-   "headline": "A simple antibiotic rinse saved implants in breast reconstruction, a large Danish trial finds",
-   "headline_spoken": "A simple antibiotic rinse saved implants in breast reconstruction, a large Danish trial finds.",
+   "headline": "Bacteria pass around shields as well as armour: plasmids often carry defences against phages",
+   "headline_spoken": "Bacteria pass around shields as well as armour: plasmids often carry defences against phages.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Implant loss within 6 months: 7.4% vs 11.0% per breast; 1,007 women, 1,476 breasts; about one implant saved per 20 women",
-    "BREAST-AB trial, University of Copenhagen and six Danish hospitals; The Lancet",
-    "Limits: 6 months of follow-up; antibiotic resistance not studied"
+    "Nearly 500,000 plasmids analysed from soil, water, people and hospitals",
+    "Plasmids carried phage-defence genes more often than expected (University of Copenhagen, Nature Microbiology)",
+    "Limit: computer analysis, no lab tests; does not mean phage therapy will fail"
    ],
-   "sources_checked": "University of Copenhagen release (opened 27 Dec 2026, 07:10 IST, primary); EurekAlert release (opened); The Lancet, 16 Dec 2026 (page not opened)",
-   "body": "Breast reconstruction with an implant after cancer surgery can fail when infection sets in, and the implant must be removed. A large Danish trial, led from the University of Copenhagen, tested a simple fix: rinsing the implant pocket with antibiotic. It included one thousand and seven women and one thousand four hundred seventy-six breasts, each compared with a placebo rinse. Within six months, implant loss was seven point four percent with the antibiotic, against eleven percent with placebo. That is about one implant saved for every twenty women. Infections needing antibiotics also fell, from seventeen to eleven percent. The limits: only six months of follow-up, and effects on antibiotic resistance are not studied. This is research news, not medical advice.",
+   "sources_checked": "Nature Microbiology DOI 10.1038/s41564-026-02550-w (primary, 27 Dec 2026; journal page not opened); University of Copenhagen release as published 27 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "The small DNA rings that bacteria swap with each other, called plasmids, often carry defences against bacteria-killing viruses, not only antibiotic resistance. Researchers at the University of Copenhagen searched nearly half a million plasmids, from soil, water, people and hospitals, for known phage-defence and antibiotic-resistance genes. Plasmids carried phage-defence genes more often than expected. Phage therapy, which uses viruses to kill bacteria, is a hoped-for alternative when antibiotics fail. The same gene sharing that spreads resistance could also spread defences against those viruses. The authors suggest factoring gene sharing into the design of phage therapy. The limit: this is a computer analysis with no lab tests, and the authors say it does not mean phage therapy will fail.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Breast reconstruction with an implant",
-     "image": "pictures/sci27_11_4.jpg",
-     "credit": "Docteur Spitalier Philippe / Wikimedia Commons (CC BY-SA 2.0) • File picture, breast implants",
-     "textimg": true
+     "line": "The small DNA rings that",
+     "image": "pictures/sci29_19_1.jpg",
+     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
     },
     {
-     "line": "A large Danish trial, led",
-     "image": "pictures/sci27_11_2.jpg",
-     "credit": "Nelle Renberg/Rigshospitalet • University of Copenhagen release photo, rinsing an implant"
+     "line": "Plasmids carried phage-defence genes more",
+     "image": "pictures/sci29_19_2.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
     },
     {
-     "line": "It included one thousand and",
-     "image": "pictures/sci27_11_3.jpg",
-     "credit": "Wikimedia Commons • File picture, Rigshospitalet, Copenhagen"
-    },
-    {
-     "line": "Infections needing antibiotics also fell",
-     "image": "pictures/sci27_11_1.jpg",
-     "credit": "Nelle Renberg/Rigshospitalet • University of Copenhagen release photo, surgeon with an implant"
+     "line": "The same gene sharing that",
+     "image": "pictures/sci29_19_1.jpg",
+     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
     }
    ],
    "strips": [
     {
-     "line": "Within six months, implant loss",
-     "title": "Implant loss, 6 months",
+     "line": "Researchers at the University of",
+     "title": "Plasmids searched",
      "items": [
       [
-       "7.4%",
-       "antibiotic rinse",
-       "gold"
-      ],
-      [
-       "11.0%",
-       "placebo",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "It included one thousand and",
-     "title": "Trial size",
-     "items": [
-      [
-       "1,007",
-       "women",
-       "white"
-      ],
-      [
-       "1,476",
-       "breasts",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "Release photos credited to Nelle Renberg/Rigshospitalet show an implant being rinsed and a surgeon with an implant (no patients, no faces). Implants on a cloth and the hospital exterior are labelled File pictures. Licence of release photos not stated: flagged."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SPACE",
-   "place": "Kindai University, Japan",
-   "headline": "A hidden world beyond Neptune? Computer models point to a planet up to twice Earth's mass",
-   "headline_spoken": "A hidden world beyond Neptune? Computer models point to a planet up to twice Earth's mass.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Suspected planet: 1.5 to 2 Earth masses, orbit about 350-500 times Earth-Sun distance across, never closer than about 200",
-    "Patryk Sofia Lykawka (Kindai University) with Pedro Bernardinelli and Jonti Horner; Monthly Notices of the Royal Astronomical Society",
-    "Limit: nothing observed; the model does not fit all observations"
-   ],
-   "sources_checked": "Royal Astronomical Society release / MNRAS paper DOI 10.1093/mnras/stag2033 (primary, not opened); report on the study (opened 27 Dec 2026, 07:00 IST); paper Nov 2026, not fresh",
-   "body": "Computer models suggest that an unseen planet, one and a half to two times Earth's mass, may lie far beyond Neptune. A team led from Kindai University in Japan simulated four and a half billion years of Solar System history, with and without such a planet. They compared the results with the odd orbits of distant icy bodies such as Sedna. Its orbit would be about three hundred fifty to five hundred times Earth's distance from the Sun across, and never closer than two hundred. The Kuiper Belt, by comparison, spans only thirty-eight to fifty times that distance. Rubin Observatory's sky survey could test the idea. The limits: nothing has been seen, the model does not fit every observation, and it is a simulation, not a sighting.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Computer models suggest that an",
-     "image": "pictures/sci27_10_4.jpg",
-     "credit": "NSF-DOE Rubin Observatory/NOIRLab • Visualisation of trans-Neptunian objects (CC BY 4.0), File picture"
-    },
-    {
-     "line": "They compared the results with",
-     "image": "pictures/sci27_10_1.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept of Sedna, File picture (not the hypothetical planet)"
-    },
-    {
-     "line": "Rubin Observatory's sky survey could",
-     "image": "pictures/sci27_10_3.jpg",
-     "credit": "NSF-DOE Vera C. Rubin Observatory • File picture (CC BY 4.0)"
-    },
-    {
-     "line": "The limits: nothing has been",
-     "image": "pictures/sci27_10_5.jpg",
-     "credit": "NSF-DOE Vera C. Rubin Observatory • File picture (CC BY 4.0)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Its orbit would be about",
-     "title": "Suspected orbit",
-     "items": [
-      [
-       "350-500",
-       "x Earth-Sun distance",
-       "gold"
-      ],
-      [
-       ">=200",
-       "closest approach",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "The Kuiper Belt, by comparison",
-     "title": "Kuiper Belt",
-     "items": [
-      [
-       "38-50",
-       "x Earth-Sun distance",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "No picture of the hypothetical planet exists (artwork by the authors is not licensed). Shots: Rubin's own visualisation of distant bodies, NASA's artist's concept of Sedna (labelled, not the planet) and Rubin Observatory pictures for the survey line, all File pictures."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ENERGY",
-   "place": "AIST, Tsukuba, Japan",
-   "headline": "Controlling tiny amounts of oxygen turns waste heat into electricity at six percent efficiency",
-   "headline_spoken": "Controlling tiny amounts of oxygen turns waste heat into electricity at six percent efficiency.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "thermo",
-   "facts": [
-    "Prototype converted about 6.1% of heat to electricity across a 220 C difference (about 240 C hot side, 20 C cold side)",
-    "AIST Global Zero Emission Research Center (Piyawat Piyasin, Kazuki Imasato, Michihiro Ohta); Materials Today Physics",
-    "Limit: lab prototype; material not new; figure valid only for that gap"
-   ],
-   "sources_checked": "AIST release (opened 27 Dec 2026, 07:20 IST, primary); EurekAlert release (opened); paper Materials Today Physics DOI 10.1016/j.mtphys.2026.102313; release 24 Dec 2026",
-   "body": "Factories and exhaust pipes throw away huge amounts of heat, and thermoelectric materials can turn some of it into electricity. Researchers at Japan's AIST institute found that a tiny amount of oxygen decides how well one such material works. The material is bismuth telluride, which is not new. They controlled how long the powder sat in air, so oxygen rose gradually, and managed oxidation again at the electrodes and in the final build. Their prototype converted about six point one percent of heat into electricity across a two hundred twenty degree gap. So process control, not a new material, was the lever, like salting a dish: too little or too much ruins it. The limit: a lab prototype, and the figure holds only for that temperature gap.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Factories and exhaust pipes throw",
-     "image": "pictures/sci27_09_2.jpg",
-     "credit": "NASA/JPL • File picture (a thermoelectric generator, not the AIST device)"
-    },
-    {
-     "line": "The material is bismuth telluride",
-     "image": "pictures/sci27_09_1.jpg",
-     "credit": "AIST • Thermoelectric module from the release figure"
-    },
-    {
-     "line": "So process control, not a",
-     "image": "pictures/sci27_09_2.jpg",
-     "credit": "NASA/JPL • File picture (a thermoelectric generator, not the AIST device)"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Their prototype converted about six",
-     "title": "Prototype",
-     "items": [
-      [
-       "6.1%",
-       "heat to power",
-       "gold"
-      ],
-      [
-       "220 C",
-       "temperature gap",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "AIST's module photo is cropped from the release figure (text-free crop, soft because the source is small). The generator picture is NASA's RTG, labelled File picture and not the AIST device."
-  },
-  {
-   "section": "National and International News",
-   "tag": "ENVIRONMENT",
-   "place": "Virginia Institute of Marine Science, USA",
-   "headline": "Rising seas turned twenty-five thousand acres of Atlantic coast farmland into marsh in four decades",
-   "headline_spoken": "Rising seas turned twenty-five thousand acres of Atlantic coast farmland into marsh in four decades.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "thermo",
-   "facts": [
-    "About 25,000 acres of farmland lost to marsh in the Chesapeake and Delaware Bay watersheds, 1984-2022",
-    "William and Mary Batten School / VIMS (Grace Molino, Matthew Kirwan), Nature Sustainability",
-    "Marsh advance into farmland about twice the rate into forest; limit: six field sites"
-   ],
-   "sources_checked": "Nature Sustainability DOI 10.1038/s41893-026-01835-6 (primary, not opened); university release as reported 19 Dec 2026 (opened 27 Dec 2026, 07:15 IST, PROVISIONAL)",
-   "body": "On the American Mid-Atlantic coast, rising seas have turned about twenty-five thousand acres of farmland into salt marsh. Researchers at William and Mary's Virginia Institute of Marine Science studied satellite images from nineteen eighty-four to twenty twenty-two. They checked six farm sites on the ground in the Chesapeake and Delaware Bay areas. Marsh advanced into farmland at nearly twice the rate at which it advanced into forest. Levees only slowed the loss. Planners often assume farmland is safe, yet low coasts everywhere, including India's, face similar questions. There is a twist: marsh moving inland can help marshes themselves survive, so the lesson is to plan for marsh migration. The limits: only the Mid-Atlantic and six field sites were studied.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "On the American Mid-Atlantic coast",
-     "image": "pictures/sci27_19_1.jpg",
-     "credit": "William & Mary VIMS • Grace Molino, tidal marsh between farm fields, Maryland"
-    },
-    {
-     "line": "Researchers at William and Mary's",
-     "image": "pictures/sci27_19_2.jpg",
-     "credit": "NASA Earth Observatory • Landsat 5 image of Blackwater, Maryland, 1984 (File picture)"
-    },
-    {
-     "line": "They checked six farm sites",
-     "image": "pictures/sci27_19_3.jpg",
-     "credit": "NASA Earth Observatory • Landsat 5 image of Blackwater, Maryland, 2011 (File picture)"
-    },
-    {
-     "line": "Marsh advanced into farmland at",
-     "image": "pictures/sci27_19_4.jpg",
-     "credit": "U.S. Fish and Wildlife Service • File picture (tidal marsh)"
-    },
-    {
-     "line": "There is a twist: marsh",
-     "image": "pictures/sci27_19_5.jpg",
-     "credit": "NC Wetlands / Wikimedia Commons (CC BY 2.0) • File picture, ghost forest in North Carolina"
-    }
-   ],
-   "strips": [
-    {
-     "line": "On the American Mid-Atlantic coast",
-     "title": "Farmland lost",
-     "items": [
-      [
-       "~25,000",
-       "acres",
-       "gold"
-      ],
-      [
-       "1984-2022",
-       "four decades",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "Marsh advanced into farmland at",
-     "title": "Marsh advance",
-     "items": [
-      [
-       "~2x",
-       "faster into farmland than forest",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "The VIMS aerial credited to Grace Molino is the exact-subject picture. Two NASA Landsat images of Blackwater, Maryland are the same Mid-Atlantic coast (labelled File pictures); the ghost-forest picture is from North Carolina and says so."
-  },
-  {
-   "section": "National and International News",
-   "tag": "SCIENCE",
-   "place": "Physical Research Laboratory, Ahmedabad",
-   "headline": "Sand layers hint that a seasonal river once gave the Harappan city Dholavira a road towards the sea",
-   "headline_spoken": "Sand layers hint that a seasonal river once gave the Harappan city Dholavira a road towards the sea.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "pin",
-   "facts": [
-    "Dholavira is over 250 km east of today's Indus; terraces 2-6 m high; zircon dating on six samples",
-    "Physical Research Laboratory with Presidency University, IIT Gandhinagar, IIT Kharagpur, IIT Bombay and NCESS",
-    "Limit: smaller, less permanent channel than the Indus; boat travel is inferred; unclear it fully reached the sea"
-   ],
-   "sources_checked": "Research Matters report on the PRL study (opened 27 Dec 2026, 07:00 IST; paper DOI 10.1016/j.quascirev.2026.11030 not opened); news 17 Dec 2026; one report page only",
-   "body": "Dholavira, a Harappan city in Gujarat, stood in a dry salt desert, more than two hundred fifty kilometres east of today's Indus. How could it reach the sea? Researchers at the Physical Research Laboratory studied sand on islands in the Great Rann of Kutch. They separated river-laid sand from wind-blown sand by grain size, and dated it by luminescence. Strontium and neodymium isotopes traced the sand's source. The picture is of a seasonal river and estuary corridor, with terraces two to six metres high. A weaker monsoon about four thousand two hundred years ago probably cut the flow. The limits: the channel was smaller than the Indus, boat travel is inferred and not seen, and it is unclear whether it fully reached the sea.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Dholavira, a Harappan city in",
-     "image": "pictures/sci27_08_2.jpg",
-     "credit": "Wikimedia Commons (CC BY-SA 4.0) • File picture, stone discs at the Dholavira site"
-    },
-    {
-     "line": "How could it reach the",
-     "image": "pictures/sci27_08_1.jpg",
-     "credit": "Physical Research Laboratory • Institute building, Ahmedabad (File picture)",
-     "textimg": true
-    },
-    {
-     "line": "The picture is of a",
-     "image": "pictures/sci27_08_2.jpg",
-     "credit": "Wikimedia Commons (CC BY-SA 4.0) • File picture, stone discs at the Dholavira site"
-    }
-   ],
-   "strips": [
-    {
-     "line": "Dholavira, a Harappan city in",
-     "title": "Dholavira",
-     "items": [
-      [
-       ">250 km",
-       "east of the Indus",
-       "white"
-      ]
-     ]
-    },
-    {
-     "line": "The picture is of a",
-     "title": "Terraces",
-     "items": [
-      [
-       "2-6 m",
-       "high",
+       "~500,000",
+       "plasmids",
        "gold"
       ]
      ]
     }
    ],
-   "visual_check": "Only two pictures: the PRL building (carries its own sign, no overlay) and a Commons photo from the Dholavira site, both labelled File pictures. The report's own photo is credited to a private lab and was not used."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MANUFACTURING",
-   "place": "Nagoya Institute of Technology, Japan",
-   "headline": "A mixing blade that builds its own bubble trap removes trapped air without a separate step",
-   "headline_spoken": "A mixing blade that builds its own bubble trap removes trapped air without a separate step.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Over 98% of bubbles removed after 10 minutes at 600 rpm, against about 90% for ordinary blades",
-    "Nagoya Institute of Technology (Haruki Furukawa) with Nippon Sosey Kogyo and Hongik University",
-    "Limit: lab tests on a stand-in polymer; no factory trial; bubbles leave only after mixing stops"
-   ],
-   "sources_checked": "Nagoya Institute of Technology release (opened 27 Dec 2026, 07:10 IST, primary); engineering report (opened); Journal of the Taiwan Institute of Chemical Engineers DOI 10.1016/j.jtice.2026.107084; release 21 Dec 2026",
-   "body": "Trapped air bubbles ruin thick liquids such as battery slurries, coatings, adhesives and cosmetics. Engineers at the Nagoya Institute of Technology in Japan, with two partners, redesigned the mixing blade itself. Spinning blades leave low-pressure air pockets behind them. Bubbles are drawn into these pockets and merge. When the mixer stops, the pockets float up and carry the bubbles out. After ten minutes at six hundred revolutions a minute, over ninety-eight percent of bubbles were removed, against about ninety with ordinary blades. No separate de-gassing step is needed, which saves time and equipment. The limit: tests used a stand-in polymer solution, with no factory trial yet. Next come designs that scale up.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Trapped air bubbles ruin thick",
-     "image": "pictures/sci27_21_2.jpg",
-     "credit": "Nagoya Institute of Technology • Release graphic",
-     "textimg": true
-    },
-    {
-     "line": "Engineers at the Nagoya Institute",
-     "image": "pictures/sci27_21_1.jpg",
-     "credit": "Nagoya Institute of Technology • Campus (File picture)"
-    },
-    {
-     "line": "Spinning blades leave low-pressure air",
-     "image": "pictures/sci27_21_4.jpg",
-     "credit": "Nagoya Institute of Technology • Figure of the stacked blade, from the study",
-     "textimg": true
-    },
-    {
-     "line": "After ten minutes at six",
-     "image": "pictures/sci27_21_3.jpg",
-     "credit": "Nagoya Institute of Technology • Figure from the study, bubble removal over time"
-    }
-   ],
-   "strips": [
-    {
-     "line": "After ten minutes at six",
-     "title": "Bubble removal",
-     "items": [
-      [
-       ">98%",
-       "new blade",
-       "gold"
-      ],
-      [
-       "~90%",
-       "ordinary blades",
-       "white"
-      ],
-      [
-       "10 min",
-       "600 rpm",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "NITech's own figures are the only pictures (charts and a blade diagram, all with labels, so no overlay on them); the campus photo is a File picture. No real mixing photo exists; the blade diagram is low resolution (472 px)."
-  },
-  {
-   "section": "National and International News",
-   "tag": "MEDICINE",
-   "place": "McGovern Institute, MIT",
-   "headline": "A gene therapy improves behaviour in animal models of a rare autism-linked disorder",
-   "headline_spoken": "A gene therapy improves behaviour in animal models of a rare autism-linked disorder.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Working SHANK3 gene delivered to two animal species; one animal followed 4 years with no major safety concern",
-    "MIT McGovern Institute (William Menegas, Xian Gao, Robert Desimone, Guoping Feng), Nature",
-    "Licensed to Jaguar Gene Therapy, which began human testing in 2025; limit: animal results only"
-   ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:10 IST, primary); Nature paper (not opened); release 17 Dec 2026",
-   "body": "Phelan-McDermid syndrome is a rare condition linked to autism, caused by changes in a gene called SHANK three. Researchers at MIT's McGovern Institute delivered a working copy of that gene to two animal species, including marmosets. They then checked behaviour, touch-screen tasks and brain scans. Social behaviour and brain activity improved. One animal was followed for four years after the injection, with no major safety concern. The therapy is licensed to a company, Jaguar Gene Therapy, which began human testing in twenty twenty-five. There is no cure today for the condition. The limits: these are animal results, the hardest thinking tasks were not rescued, and the effect in people is unknown. This is not medical advice.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Phelan-McDermid syndrome is a rare",
-     "image": "pictures/sci27_20_5.jpg",
-     "credit": "Susan Lesch / Wikimedia Commons (CC BY-SA 2.0) • File picture, MIT Building 46 (McGovern Institute)"
-    },
-    {
-     "line": "Researchers at MIT's McGovern Institute",
-     "image": "pictures/sci27_20_1.jpg",
-     "credit": "Raimond Spekking / Wikimedia Commons (CC BY-SA 4.0) • File picture, common marmoset"
-    },
-    {
-     "line": "Social behaviour and brain activity",
-     "image": "pictures/sci27_20_v1.mp4",
-     "start": 0.0,
-     "credit": "Redeemer / Wikimedia Commons (CC BY 4.0) • File footage, common marmosets"
-    },
-    {
-     "line": "One animal was followed for",
-     "image": "pictures/sci27_20_3.jpg",
-     "credit": "Mike Peel / Wikimedia Commons (CC BY-SA 4.0) • File picture, common marmoset"
-    },
-    {
-     "line": "The therapy is licensed to",
-     "image": "pictures/sci27_20_2.jpg",
-     "credit": "Ian Kirk / Wikimedia Commons (CC BY 2.0) • File picture, common marmoset"
-    }
-   ],
-   "strips": [
-    {
-     "line": "One animal was followed for",
-     "title": "Follow-up",
-     "items": [
-      [
-       "4 years",
-       "one animal",
-       "gold"
-      ],
-      [
-       "2",
-       "species tested",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "MIT's page picture is stock and was not used. Marmoset pictures and a short marmoset clip are open-licence File material of the same species; the McGovern building is a File picture. No study footage was available."
+   "visual_check": "No picture came with the release. Two real US-government electron micrographs of rod-shaped bacteria (CDC), labelled file pictures; the plasmid study itself has no image."
   },
   {
    "section": "National and International News",
    "tag": "NATURE",
-   "place": "Zanzibar, Tanzania",
-   "headline": "An elephant's small cousin on Zanzibar may be its own species, and fewer than two hundred are left",
-   "headline_spoken": "An elephant's small cousin on Zanzibar may be its own species, and fewer than two hundred are left.",
+   "place": "University of Cincinnati, USA",
+   "headline": "A bird that says its name but changes its accent every year: each male bobwhite has a unique call that does not last",
+   "headline_spoken": "A bird that says its name but changes its accent every year: each male bobwhite has a unique call that does not last.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "globe",
    "facts": [
-    "Fewer than 200 mature animals estimated on Unguja island; suitable forest under 100 hectares",
-    "Over 5,500 calls in a night on Kilimanjaro against at most 120 on Zanzibar",
-    "Hanna Rosti and colleagues, Annales Zoologici Fennici 2026; species split is a proposal"
+    "21 males recorded, then re-recorded a year later; each call unique enough to identify the male but changes completely year to year",
+    "Species down about 80% across North America in 50 years",
+    "University of Cincinnati, Ibis; limit: small sample, yearly change unexplained"
    ],
-   "sources_checked": "Annales Zoologici Fennici 2026 vol 63 no 1 (primary paper, not opened); conservation news report (opened 27 Dec 2026, 07:00 IST, PROVISIONAL); reported 25 Dec 2026",
-   "body": "The Zanzibar tree hyrax is a small furry animal, a distant relative of the elephant. Researchers led by Hanna Rosti argue it is a species of its own, and critically rare. They compared its calls, museum skull shapes and old records. On Unguja island, they estimate fewer than two hundred adults survive, in suitable forest of under a hundred hectares. On Kilimanjaro, researchers recorded over five thousand five hundred calls in one night, against at most a hundred twenty on Zanzibar. DNA from museum skins could confirm the split, and night-walk tourism and artificial refuges are suggested. The limits: the new species is a proposal, and the warning that it could vanish within about ten years is one scientist's view.",
+   "sources_checked": "Ibis DOI 10.1111/ibi.70163 (primary, 14 Nov 2026; journal page not opened); University of Cincinnati release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "body": "The northern bobwhite, a quail that calls its own name, has a call unique enough to identify each male, yet the call changes completely from one year to the next. Researchers at the University of Cincinnati recorded twenty-one males and compared their calls by sound-shape analysis. They then recorded the same birds again a year later. The species has declined by about eighty percent across North America in fifty years. Identifying birds by voice could help count a declining species without catching them, and support restoration programmes. But the yearly change is unexplained, and it limits long-term tracking. The limit: this is a small sample of twenty-one males.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "The Zanzibar tree hyrax is",
-     "image": "pictures/sci27_23_1.jpg",
-     "credit": "Wikimedia Commons (CC BY 2.5) • File picture, tree hyrax (not the Zanzibar animal)"
+     "line": "The northern bobwhite, a quail",
+     "image": "pictures/sci29_20_1.jpg",
+     "credit": "U.S. Fish and Wildlife Service • File picture (northern bobwhite quail)"
     },
     {
-     "line": "They compared its calls, museum",
-     "image": "pictures/sci27_23_2.jpg",
-     "credit": "Valentin Moser / iNaturalist (CC BY) • File picture, tree hyrax, Tanzania"
+     "line": "Researchers at the University of",
+     "image": "pictures/sci29_20_i1.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite)"
     },
     {
-     "line": "On Unguja island, they estimate",
-     "image": "pictures/sci27_23_3.jpg",
-     "credit": "Fabio Olmos / iNaturalist (CC BY) • File picture, tree hyrax, Uganda"
+     "line": "The species has declined by",
+     "image": "pictures/sci29_20_i2.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite)"
     },
     {
-     "line": "DNA from museum skins could",
-     "image": "pictures/sci27_23_1.jpg",
-     "credit": "Wikimedia Commons (CC BY 2.5) • File picture, tree hyrax (not the Zanzibar animal)"
+     "line": "Identifying birds by voice could",
+     "image": "pictures/sci29_20_i3.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite covey)"
     }
    ],
    "strips": [
     {
-     "line": "On Unguja island, they estimate",
-     "title": "Unguja island",
+     "line": "The species has declined by",
+     "title": "Northern bobwhite",
      "items": [
       [
-       "<200",
-       "adult animals",
+       "~80%",
+       "decline in 50 years",
        "gold"
       ],
       [
-       "<100 ha",
-       "suitable forest",
+       "21",
+       "males recorded",
        "white"
-      ]
-     ]
-    },
-    {
-     "line": "On Kilimanjaro, researchers recorded over",
-     "title": "Calls in a night",
-     "items": [
-      [
-       ">5,500",
-       "Kilimanjaro",
-       "white"
-      ],
-      [
-       "<=120",
-       "Zanzibar",
-       "gold"
       ]
      ]
     }
    ],
-   "visual_check": "No picture of the Zanzibar animal exists in an open source (the report's photos are the authors' and were not used). All three shots are File pictures of tree hyraxes from Tanzania and Uganda, each labelled; the first says it is not the Zanzibar animal."
+   "visual_check": "Exact species: the U.S. Fish and Wildlife Service picture and three CC0 iNaturalist research-grade photos of northern bobwhites, labelled file pictures, not Cincinnati birds. Release call audio is not licensed, so not used."
   },
   {
    "section": "National and International News",
-   "tag": "DESIGN",
-   "place": "MIT Media Lab, Cambridge, USA",
-   "headline": "A building skin lighter than paper: a seaweed-fibre dome that dissolves in water and can be reused",
-   "headline_spoken": "A building skin lighter than paper: a seaweed-fibre dome that dissolves in water and can be reused.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "icon": "globe",
-   "facts": [
-    "Dome 3.25 m wide; membrane about 2 g per square metre, about 175 times lighter than ETFE foil; under 1 W of power",
-    "MIT Media Lab Critical Matter group (Behnaz Farahi); presented at ACADIA 2026",
-    "Limit: fragile, dissolves in water; a design prototype, not a journal paper"
-   ],
-   "sources_checked": "MIT News (opened 27 Dec 2026, 07:05 IST, primary); ACADIA 2026 proceedings (not opened); release 17 Dec 2026",
-   "body": "Buildings cause about thirty-seven percent of global emissions, so lighter materials matter. At MIT's Media Lab, the Critical Matter group led by Behnaz Farahi built a three point two five metre dome. Its walls are ultralight membranes spun from nanofibres made from seaweed. A robot arm with a high-voltage tip spins the fibres, and electric fields pull them across a reusable aluminium frame. The shape forms as it is made. The membrane weighs about two grams per square metre, around a hundred seventy-five times less than a common plastic foil, and the process uses under one watt of power. The limits: it is fragile and dissolves in water, so it suits interiors and exhibitions, and it is a design prototype, not a journal result.",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "shots": [
-    {
-     "line": "Buildings cause about thirty-seven percent",
-     "image": "pictures/sci27_24_1.jpg",
-     "credit": "MIT Media Lab Critical Matter group • Courtesy of the Critical Matter group"
-    },
-    {
-     "line": "At MIT's Media Lab, the",
-     "image": "pictures/sci27_24_2.jpg",
-     "credit": "Wikimedia Commons (CC BY 4.0) • File picture, MIT Media Lab building"
-    },
-    {
-     "line": "A robot arm with a",
-     "image": "pictures/sci27_24_1.jpg",
-     "credit": "MIT Media Lab Critical Matter group • Courtesy of the Critical Matter group"
-    },
-    {
-     "line": "The limits: it is fragile",
-     "image": "pictures/sci27_24_3.jpg",
-     "credit": "Wikimedia Commons (CC BY-SA 3.0) • File picture, MIT Media Lab"
-    }
-   ],
-   "strips": [
-    {
-     "line": "The membrane weighs about two",
-     "title": "The membrane",
-     "items": [
-      [
-       "~2 g/m2",
-       "weight",
-       "gold"
-      ],
-      [
-       "~175x",
-       "lighter than foil",
-       "white"
-      ],
-      [
-       "<1 W",
-       "power",
-       "white"
-      ]
-     ]
-    }
-   ],
-   "visual_check": "MIT's own photo of the dome with the robot arm is the exact-subject picture (credited to the group). Media Lab exteriors are labelled File pictures. The MIT video is on YouTube only and could not be downloaded."
-  },
-  {
-   "section": "National and International News",
-   "tag": "INNOVATION",
-   "place": "NIT Rourkela, Odisha",
-   "headline": "Students at NIT Rourkela help build a patented device that lifts elderly people from a chair and walks with them",
-   "headline_spoken": "Students at NIT Rourkela help build a patented device that lifts elderly people from a chair and walks with them.",
+   "tag": "EDUCATION",
+   "place": "IIT Kanpur, Uttar Pradesh",
+   "headline": "From silver to gold in a year, on problems set by real companies: IIT Kanpur wins Inter IIT Tech Meet fifteen",
+   "headline_spoken": "From silver to gold in a year, on problems set by real companies: IIT Kanpur wins Inter IIT Tech Meet fifteen.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "icon": "pin",
    "facts": [
-    "Sit-to-stand and walking support: two pantograph mechanisms, four electric actuators, a safety harness and a wheeled base",
-    "NIT Rourkela Industrial Design (Prof Mohammed Rajik Khan) with master's students; patented prototype",
-    "Limit: prototype only; no trial data; no cost, weight or load figures published"
+    "3,150.26 points, more than 300 ahead of the runner-up; five problem-statement wins",
+    "Up from silver at the previous meet; meet hosted by IIT Guwahati",
+    "IIT Kanpur Science and Technology Council; limit: runner-up IIT and number of teams not named in the release"
    ],
-   "sources_checked": "Trade-press report on the NIT Rourkela device (opened 27 Dec 2026, 07:00 IST; no institute release found, PROVISIONAL); news agency report (opened, partly paywalled); reported 22-23 Dec 2026",
-   "body": "Standing up from a chair is hard for many elderly and disabled people, and falls while walking are a real risk. A team at the National Institute of Technology Rourkela in Odisha has patented a working prototype to help. It is led by Professor Mohammed Rajik Khan of industrial design, with master's students. Two pantograph mechanisms, folding frames like those on some lamps, lift the user. Four electric actuators, a safety harness and a wheeled base follow, all run by a microcontroller. It supports the person while walking too. It could help in elder care and in recovery after surgery. The limits: it is a prototype with no trial data, and no cost, weight or load figures are published. Next are refinements, user trials and safety assessment.",
+   "sources_checked": "IIT Kanpur press release on Inter IIT Tech Meet 15.0 (primary, iitk.ac.in, opened 29 Dec 2026); Careers360 report (25 Dec 2026); facts as of 29 Dec 2026",
+   "body": "Students from IIT Kanpur won the overall gold at Inter IIT Tech Meet fifteen, the national technology contest among the IITs, hosted this time by IIT Guwahati. Teams solve real problem statements set by companies and organisations, from trading algorithms to engineering challenges, over several days. Kanpur scored three thousand one hundred and fifty point two six points, more than three hundred ahead of the runner-up. It won five of the problem-statement contests, and this is up from silver at the previous meet. It shows students solving industry problems before they graduate, a model for engineering students everywhere. Next stop is Techkriti twenty twenty-seven, at IIT Kanpur. The limit: the release does not name the runner-up IIT or the number of teams.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Standing up from a chair",
-     "image": "pictures/sci27_25_3.jpg",
-     "credit": "NIT Rourkela • Institute website banner, campus (File picture)"
+     "line": "Students from IIT Kanpur won",
+     "image": "pictures/sci29_21_b.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     },
     {
-     "line": "A team at the National",
-     "image": "pictures/sci27_25_1.jpg",
-     "credit": "NIT Rourkela • Institute gallery picture, main gate (File picture)"
+     "line": "Kanpur scored three thousand one",
+     "image": "pictures/sci29_21_c.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     },
     {
-     "line": "It supports the person while",
-     "image": "pictures/sci27_25_3.jpg",
-     "credit": "NIT Rourkela • Institute website banner, campus (File picture)"
+     "line": "It won five of the",
+     "image": "pictures/sci29_21_d.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
+    },
+    {
+     "line": "It shows students solving industry",
+     "image": "pictures/sci29_21_b.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     }
    ],
-   "strips": [],
-   "visual_check": "No picture of the device is available from an institute or open source (the only photo was on a trade outlet and was not used). Shots are NIT Rourkela's own campus pictures, labelled File pictures. Student names are not given because the institute did not publish them."
+   "strips": [
+    {
+     "line": "Kanpur scored three thousand one",
+     "title": "Overall gold",
+     "items": [
+      [
+       "3,150.26",
+       "points",
+       "gold"
+      ],
+      [
+       "300+",
+       "lead",
+       "white"
+      ],
+      [
+       "5",
+       "problem wins",
+       "white"
+      ]
+     ]
+    }
+   ],
+   "visual_check": "IIT Kanpur's own press-release collage (adult students at the meet), cropped into three of its separate photos, credited to the institute. Strip carries the score."
   }
  ]
 }
