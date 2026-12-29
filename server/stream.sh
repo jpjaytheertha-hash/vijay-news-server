@@ -700,7 +700,10 @@ while true; do
     # stale pre-show banner can resurface on a later playlist cycle even during the special's own airtime. Restart the
     # instant the announced start time arrives (no boundary_wait, same reasoning as the end-time fix below): the fresh
     # encoder recomputes kind=now → no scroller text at all → nothing stale can show during the airing.
-    echo "$(date '+%F %H:%M') Kannada Special starting now – clearing the top scroller for the airing"; stop_stream; sleep 0.3; start_stream; cleanup_old
+    # Vijay, 29 Dec 2026 13:57: this restart rebuilt the playlist from the top (bulletin intro + promos) at the very moment the Special was
+    # due, so the Special (Bengaluru News) never aired (13:48 today). NEVER restart at a Special's start: log it once and keep playing.
+    # The pre-show scroller may stay visible during the airing; that is cosmetic, a cut Special is an on-air miss.
+    echo "$(date '+%F %H:%M') Kannada Special starting now – NOT restarting (the Special must play); scroller may linger"; KS_START_ACT=""
   elif [ "$CH" = kannada ] && [ -n "$KS_END_ACT" ] && [ "$(date +%s)" -gt "$KS_END_ACT" ]; then
     # Vijay, 9 Dec 22:16: the Special was over but the top scroller still said "8:23 PM" – the strip's text and window are fixed
     # when the encoder starts and repeat every playlist cycle. Once the Special it announces has finished, rebuild (new time).
