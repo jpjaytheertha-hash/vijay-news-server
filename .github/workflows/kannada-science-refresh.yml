@@ -1,0 +1,22 @@
+# Vijay, 29 Dec 2026 17:40 ("yes"): the Kannada science part stopped airing on 27 Dec (no new compliant part: strict gate, media shortfall).
+# Re-air the last compliant part (science1.mp4, built 26 Dec) one more day: re-upload the SAME file so its release-asset age restarts
+# (server/stream.sh plays a part only while its asset is < 36 h old). Nothing is re-rendered or changed. Use only on Vijay's OK.
+name: Kannada science refresh (re-air last part)
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: 'science part number to re-air', default: '1' }
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          P="${{ inputs.part }}"
+          gh release download kannada-live -R "$GITHUB_REPOSITORY" -p "science${P}.mp4" -D . --clobber
+          ls -l "science${P}.mp4"
+          gh release upload kannada-live "science${P}.mp4" -R "$GITHUB_REPOSITORY" --clobber
+          date -u > "science${P}_stamp.txt"
+          gh release upload kannada-live "science${P}_stamp.txt" -R "$GITHUB_REPOSITORY" --clobber
