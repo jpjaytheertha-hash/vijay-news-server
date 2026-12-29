@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install pillow
+      - name: ffmpeg (needed for the thumbnail frame)
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - name: Upload the edition that is on air
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
