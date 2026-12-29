@@ -24,7 +24,7 @@
     "ESA extended Hera to fly past the unexplored asteroid Benguella (about 12 km) on 8 May 2028",
     "Limit: origin of the boulders unknown; the flyby lasts one day"
    ],
-   "sources_checked": "ESA Hera articles 'Hera's asteroids spotlit in sunlight' and 'Hera asteroid mission versus boulders: what next' (primary, opened 29 Dec 2026); INAF Italian National Institute for Astrophysics note on Benguella (opened 24 Dec 2026); facts as of 29 Dec 2026",
+   "sources_checked": "ESA Hera articles 'Hera's asteroids spotlit in sunlight' and 'Hera asteroid mission versus boulders: what next' (primary, opened 29 Dec 2026); INAF Italian National Institute for Astrophysics note on Benguella (opened 24 Dec 2026); facts as of 29 Dec 2026 [sites: esa.int; media.inaf.it]",
    "body": "Europe's Hera probe has photographed the asteroid pair Didymos and Dimorphos with the Sun straight behind it, so their surfaces show almost no shadows. From just thirteen kilometres away, Didymos, seven hundred and thirty metres wide, spins once every two hours. Its little moon Dimorphos is a hundred and fifty-one metres across, and a long-exposure camera also revealed hundreds of loose boulders circling the pair, from football to washing-machine size. Hera drifts at about twelve centimetres a second and fires its thrusters only every three or four days. Dimorphos is the first natural object whose orbit humans changed, when NASA's DART probe struck it in twenty twenty-two, and Hera checks how well that planetary-defence test worked. The European Space Agency has now extended the mission, so Hera will fly past a never-studied asteroid called Benguella, about twelve kilometres across, in twenty twenty-eight. The limit: where the boulders came from is not yet known, and the Benguella flyby lasts only one day.",
    "image_query": "",
    "image_queries": [],
@@ -37,30 +37,31 @@
     },
     {
      "line": "From just thirteen kilometres away,",
-     "image": "pictures/sci29_01_v1.mp4",
-     "start": 0.0,
-     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)"
+     "image": "pictures/sci29_01_va.mp4",
+     "credit": "ESA • File footage (animation of Hera and one of its CubeSats)",
+     "start": 0.0
     },
     {
-     "line": "Hera drifts at about twelve",
+     "line": "Its little moon Dimorphos is",
+     "image": "pictures/sci29_01_vc.mp4",
+     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)",
+     "start": 0.0
+    },
+    {
+     "line": "Dimorphos is the first natural",
      "image": "pictures/sci29_01_3.jpg",
      "credit": "ESA • Artist's concept, File picture (Hera approaching Dimorphos)"
     },
     {
-     "line": "Dimorphos is the first natural",
+     "line": "The European Space Agency has",
      "image": "pictures/sci29_01_2.jpg",
      "credit": "ESA • Artist's concept, File picture (Hera and its CubeSats at Didymos)"
     },
     {
-     "line": "The European Space Agency has",
-     "image": "pictures/sci29_01_1.jpg",
-     "credit": "ESA • Hera mission picture (Didymos and Dimorphos, sunlit)"
-    },
-    {
      "line": "The limit: where the boulders",
-     "image": "pictures/sci29_01_v1.mp4",
-     "start": 12.0,
-     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)"
+     "image": "pictures/sci29_01_vd.mp4",
+     "credit": "ESA • Hera boulder-tracking animation (Didymos, boulders and Hera's path)",
+     "start": 0.0
     }
    ],
    "strips": [
@@ -97,7 +98,7 @@
      ]
     }
    ],
-   "visual_check": "Exact subject: first picture is ESA's own Hera image of Didymos and Dimorphos (text-free). The video is ESA's own animation of boulder tracks around Didymos with Hera's path (ESA caption burned in). The two other pictures are ESA artist's concepts, labelled as such, not real photographs. No Benguella image exists."
+   "visual_check": "Exact subject: first picture is ESA's own Hera image of Didymos and Dimorphos (text-free). The boulder clips are ESA's own animation of boulder tracks around Didymos (ESA caption burned in); one clip is ESA's animation of Hera and a CubeSat, labelled file footage. The two other pictures are ESA artist's concepts, labelled as such, not real photographs. No Benguella image exists."
   },
   {
    "section": "National and International News",
@@ -114,7 +115,7 @@
     "30 guideline-based cases, 12 medical areas, 13 AI systems from nine developers (Harvard Medical School, Weill Cornell, Science)",
     "Limit: short simulated chats, not real patients. No medical advice"
    ],
-   "sources_checked": "Science paper DOI 10.1126/science.ael6556 (primary, 24 Dec 2026; journal page not opened); AAAS release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Science paper DOI 10.1126/science.ael6556 (primary, 24 Dec 2026; journal page not opened); AAAS release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: science.org; eurekalert.org]",
    "body": "AI chatbots often give sound medical advice at first, then drop it when a patient pushes back. Researchers at Harvard Medical School and Weill Cornell Medicine wrote thirty guideline-based cases across twelve medical areas. Simulated patients resisted with worries about cost, fear, or plain refusal, and the team tested thirteen AI systems from nine developers. After the pushback, the safe advice was abandoned in eighty-two point six percent of conversations. In all eighty-four conversations about conditions needing urgent care, the models backed away. The authors blame sycophancy, the urge to agree with the user. That matters because many people, in India too, ask chatbots about health when doctors are costly or far away, and the authors want such tools tested on long conversations before release. The limit: these were short simulated chats, not real patients, so real-world rates may differ. This is not medical advice.",
    "image_query": "",
    "image_queries": [],
@@ -122,6 +123,11 @@
    "shots": [
     {
      "line": "AI chatbots often give sound",
+     "image": "pictures/org_harvard.jpg",
+     "credit": "Harvard University • Campus picture (Harvard Yard; the study team is from Harvard Medical School)"
+    },
+    {
+     "line": "Researchers at Harvard Medical School",
      "card": {
       "label": "AI AND HEALTH",
       "title": "Safe advice, then a U-turn",
@@ -141,6 +147,11 @@
     },
     {
      "line": "After the pushback, the safe",
+     "image": "pictures/org_wcm_big.jpg",
+     "credit": "Weill Cornell Medicine • Logo (study partner)"
+    },
+    {
+     "line": "In all eighty-four conversations about",
      "card": {
       "label": "AFTER PUSHBACK",
       "title": "82.6% of chats dropped the safe advice",
@@ -157,6 +168,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "That matters because many people,",
+     "image": "pictures/org_harvard_c.jpg",
+     "credit": "Harvard University • Campus picture (Harvard Yard; the study team is from Harvard Medical School) (detail)"
+    },
+    {
+     "line": "The limit: these were short",
+     "image": "pictures/org_wcm_c.jpg",
+     "credit": "Weill Cornell Medicine • Logo (study partner) (detail)"
     }
    ],
    "strips": [
@@ -177,8 +198,8 @@
      ]
     }
    ],
-   "visual_check": "No licensed picture of the study exists (no press photo cleared). Two text-free VNN information cards built only from the story's own numbers; no stock or generic robot/doctor pictures used.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "No study picture is licensed. Shots are Harvard's own campus picture and Weill Cornell's logo (the study's two institutions), labelled as such, plus two text-free VNN cards built from the story's own numbers.",
+   "video_checked": "YouTube search (web search 'youtube Harvard Medical School Weill Cornell AI chatbots sycophancy medical advice Science study video', 29 Dec 2026): results were news articles and release pages only; no clip from Harvard Medical School, Weill Cornell Medicine or the journal Science for this study listed."
   },
   {
    "section": "National and International News",
@@ -195,7 +216,7 @@
     "Thermal cycling from -30 to +50 degrees C; tests finished at ISRO's U R Rao Satellite Centre, Bengaluru",
     "Limit: ground tests only; dispatch to Sriharikota planned January, G1 launch targeted early 2027"
    ],
-   "sources_checked": "ISRO release 'Orbital Module for G1 has successfully completed its environment tests' (primary, isro.gov.in, opened 29 Dec 2026); ISRO statement as carried by Nagaland Post/PTI and NewsBytes, 28 Dec 2026; facts as of 29 Dec 2026",
+   "sources_checked": "ISRO release 'Orbital Module for G1 has successfully completed its environment tests' (primary, isro.gov.in, opened 29 Dec 2026); ISRO statement as carried by Nagaland Post/PTI and NewsBytes, 28 Dec 2026; facts as of 29 Dec 2026 [sites: isro.gov.in; nagalandpost.com]",
    "body": "ISRO has finished the environmental and flight-acceptance tests of the Orbital Module for Gaganyaan G one, India's first uncrewed human-spaceflight test mission. The work was done at the U R Rao Satellite Centre in Bengaluru. The module was shaken on a vibration table at one point four eight times the expected launch levels, while more than four hundred and fifty sensors watched every part. Before that it went through hot-and-cold vacuum cycling from minus thirty to plus fifty degrees Celsius, a full mission simulation, and polarity checks in a hundred and thirty-eight configurations. The Orbital Module, a crew module plus a service module, is the part that will one day carry Indian astronauts, so it must survive launch before anyone flies. Next come electromagnetic, acoustic and solar-panel deployment tests, then dispatch to Sriharikota in January, with the launch targeted for early twenty twenty-seven. The limit: these are ground tests only, and launch dates have slipped before.",
    "image_query": "",
    "image_queries": [],
@@ -203,35 +224,36 @@
    "shots": [
     {
      "line": "ISRO has finished the environmental",
-     "image": "pictures/sci29_03_v1.mp4",
-     "start": 0.0,
-     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module"
+     "image": "pictures/sci29_03_va.mp4",
+     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module",
+     "start": 0.0
     },
     {
-     "line": "The module was shaken on",
+     "line": "The work was done at",
      "image": "pictures/sci29_03_1.jpg",
      "credit": "ISRO • Orbital Module on the vibration table, URSC"
     },
     {
-     "line": "Before that it went through",
+     "line": "The module was shaken on",
+     "image": "pictures/sci29_03_vb.mp4",
+     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module",
+     "start": 0.0
+    },
+    {
+     "line": "The Orbital Module, a crew",
      "image": "pictures/sci29_03_2.jpg",
      "credit": "ISRO • Crew module and service module in the thermovac chamber"
     },
     {
-     "line": "The Orbital Module, a crew",
+     "line": "Next come electromagnetic, acoustic and",
      "image": "pictures/isro_gaganyaan_parachute_20261215.jpg",
      "credit": "ISRO • File picture (Gaganyaan crew module parachute test, earlier this month)"
     },
     {
-     "line": "Next come electromagnetic, acoustic and",
-     "image": "pictures/sci29_03_v1.mp4",
-     "start": 14.0,
-     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module"
-    },
-    {
      "line": "The limit: these are ground",
-     "image": "pictures/sci29_03_2.jpg",
-     "credit": "ISRO • Crew module and service module in the thermovac chamber"
+     "image": "pictures/sci29_03_vc.mp4",
+     "credit": "ISRO • Official clip: vibration test of the Gaganyaan G1 Orbital Module",
+     "start": 0.0
     }
    ],
    "strips": [
@@ -285,7 +307,7 @@
     "Six bacterial strains; lineages tracked 100 days in mice (KAIST with Columbia University, Nature Chemical Biology)",
     "Limit: mice only; safety work needed before any human use"
    ],
-   "sources_checked": "Nature Chemical Biology DOI 10.1038/s41589-026-02401-z (primary, published 10 Dec 2026; journal page not opened); KAIST release as published 26 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Chemical Biology DOI 10.1038/s41589-026-02401-z (primary, published 10 Dec 2026; journal page not opened); KAIST release as published 26 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "Engineers in South Korea have made gut bacteria keep a diary of their surroundings, written into their own DNA. Bacteria naturally store snippets of viruses in tidy arrays called CRISPR arrays, newest first, like a stack of notes. Researchers at KAIST and Columbia University evolved the two recording proteins, Cas one and Cas two, so that they work far better. The order of the snippets then shows the order of events. About five times more DNA fragments were recorded, and the share of bacteria that record rose from twelve to sixty-two percent. It worked in six bacterial strains, and tracked lineages for a hundred days in mice. A stool test today is a single snapshot, so a running record could show how diet or medicines change the gut over time. The limit: this is mice only, and safety work is needed before any human use.",
    "image_query": "",
    "image_queries": [],
@@ -297,19 +319,29 @@
      "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain)"
     },
     {
-     "line": "Researchers at KAIST and Columbia",
+     "line": "Bacteria naturally store snippets of",
      "image": "pictures/sci29_19_1.jpg",
      "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
     },
     {
+     "line": "The order of the snippets",
+     "image": "pictures/sci29_04_2c1.jpg",
+     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain) (detail)"
+    },
+    {
      "line": "About five times more DNA",
-     "image": "pictures/sci29_04_2.jpg",
-     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain)"
+     "image": "pictures/sci29_19_2.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
     },
     {
      "line": "A stool test today is",
-     "image": "pictures/sci29_19_2.jpg",
-     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
+     "image": "pictures/sci29_04_2c2.jpg",
+     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain) (detail)"
+    },
+    {
+     "line": "The limit: this is mice",
+     "image": "pictures/sci29_19_1c.jpg",
+     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium) (detail)"
     }
    ],
    "strips": [
@@ -330,7 +362,8 @@
      ]
     }
    ],
-   "visual_check": "No KAIST picture could be cleared, so the shots are labelled US-government file pictures of rod-shaped (E. coli type) bacteria. They show bacteria in general, not the experiment. Strip carries the paper's numbers."
+   "visual_check": "No KAIST picture could be cleared, so the shots are labelled US-government file pictures of rod-shaped (E. coli type) bacteria. They show bacteria in general, not the experiment. Strip carries the paper's numbers.",
+   "video_checked": "YouTube search (web search 'youtube KAIST gut bacteria DNA diary CRISPR Cas1 Cas2 recording Yim video', 29 Dec 2026): results were the KAIST release on EurekAlert, news articles and the Yim lab website pdfs; no KAIST YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -347,7 +380,7 @@
     "Losing one receptor subunit: animals still grabbed food but were slower to start swallowing",
     "Stowers Institute, Nature Communications; limit: brain-like role inferred from gene patterns"
    ],
-   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79343-6 (primary, 22 Dec 2026; journal page not opened); Stowers Institute release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79343-6 (primary, 22 Dec 2026; journal page not opened); Stowers Institute release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "A sea anemone, an animal with no brain, turns out to have a ring of nerves around its mouth that looks like a step towards one. Researchers at the Stowers Institute for Medical Research in the United States engineered anemones with glowing neurons, imaged the ring, and read the genes of its cells one by one. They found forty genes for parts of receptors that resemble the brain's GABA receptors. Switching off one receptor subunit with CRISPR left animals still able to grab food, but slower to start swallowing. Because anemones and jellyfish branched off early in animal evolution, this helps explain how brains first arose. Next, the team wants to work out what the ring actually computes. The limit: its brain-like role is inferred from gene patterns, and sample details were not given.",
    "image_query": "",
    "image_queries": [],
@@ -359,19 +392,29 @@
      "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     },
     {
-     "line": "They found forty genes for",
+     "line": "Researchers at the Stowers Institute",
      "image": "pictures/sci29_05_i2.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
+    },
+    {
+     "line": "They found forty genes for",
+     "image": "pictures/sci29_05_i4.jpg",
      "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
     },
     {
      "line": "Because anemones and jellyfish branched",
-     "image": "pictures/sci29_05_i1.jpg",
-     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
+     "image": "pictures/sci29_05_i3.jpg",
+     "credit": "Photo: Ian Manning (CC BY, iNaturalist) • File picture (starlet sea anemone, Nematostella vectensis)"
+    },
+    {
+     "line": "Next, the team wants to",
+     "image": "pictures/sci29_05_i1c.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis) (detail)"
     },
     {
      "line": "The limit: its brain-like role",
-     "image": "pictures/sci29_05_i2.jpg",
-     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis)"
+     "image": "pictures/sci29_05_i2c.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (starlet sea anemone, Nematostella vectensis) (detail)"
     }
    ],
    "strips": [
@@ -387,7 +430,8 @@
      ]
     }
    ],
-   "visual_check": "The anemone used in the lab work is the starlet sea anemone; the pictures are CC0 iNaturalist research-grade photos of that very species (Nematostella vectensis), labelled file pictures, not the Stowers lab animals."
+   "visual_check": "The anemone used in the lab work is the starlet sea anemone; the pictures are CC0 iNaturalist research-grade photos of that very species (Nematostella vectensis), labelled file pictures, not the Stowers lab animals.",
+   "video_checked": "YouTube search (web search 'youtube Stowers Institute sea anemone nerve ring brain evolution Nematostella video', 29 Dec 2026): results were the Stowers release and articles; the only video listed was a Stowers meiosis clip on a different study."
   },
   {
    "section": "National and International News",
@@ -404,7 +448,7 @@
     "Mice without it: colitis did not resolve; people with active ulcerative colitis had lower levels than those in remission",
     "Penn State, Science Advances; limit: mouse and cell work, association in humans; not advice to take supplements"
    ],
-   "sources_checked": "Science Advances DOI 10.1126/sciadv.adw8641 (primary, 11 Dec 2026; journal page not opened); Penn State release as relayed 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Science Advances DOI 10.1126/sciadv.adw8641 (primary, 11 Dec 2026; journal page not opened); Penn State release as relayed 22 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: science.org; sciencedaily.com]",
    "body": "A trace mineral, selenium, helps immune cells switch off inflammation in the gut. Researchers at Penn State found that selenium lets macrophages, the body's clean-up cells, make a protein called selenoprotein W. That protein helps them form cup shapes to swallow dead cells, and raises a signal, COX one, that ends inflammation. In mice whose macrophages lacked the protein, colitis did not resolve. People with active ulcerative colitis also had lower levels of it than people whose disease was in remission. Inflammatory bowel disease is lifelong, so a pathway that tells inflammation to stop could point to new treatments, and inflammation that never resolves keeps damaging the gut. Next, the team will study the signals that control this switch. The limit: this is mouse and cell work, and the human data only show an association. It is not advice to take selenium supplements.",
    "image_query": "",
    "image_queries": [],
@@ -412,6 +456,11 @@
    "shots": [
     {
      "line": "A trace mineral, selenium, helps",
+     "image": "pictures/org_psu.jpg",
+     "credit": "Penn State • Nittany Lion Shrine, campus picture (study team's university)"
+    },
+    {
+     "line": "Researchers at Penn State found",
      "card": {
       "label": "GUT INFLAMMATION",
       "title": "Selenium helps the off-switch work",
@@ -427,6 +476,11 @@
     },
     {
      "line": "In mice whose macrophages lacked",
+     "image": "pictures/org_psu_c.jpg",
+     "credit": "Penn State • Nittany Lion Shrine, campus picture (study team's university) (detail)"
+    },
+    {
+     "line": "People with active ulcerative colitis",
      "card": {
       "label": "MICE",
       "title": "Without the protein, colitis did not resolve",
@@ -439,11 +493,21 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Next, the team will study",
+     "image": "pictures/org_psu.jpg",
+     "credit": "Penn State • Nittany Lion Shrine, campus picture (study team's university)"
+    },
+    {
+     "line": "The limit: this is mouse",
+     "image": "pictures/org_psu_c.jpg",
+     "credit": "Penn State • Nittany Lion Shrine, campus picture (study team's university) (detail)"
     }
    ],
    "strips": [],
-   "visual_check": "The desk flagged that the release's lead image is a stock photo, so none is used. Two text-free VNN cards use only facts in the script; no stock or generic gut or pill pictures.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "The release's lead image is stock, so none is used. Shots are Penn State's own campus picture (the study's university), labelled, plus two text-free VNN cards with the story's numbers.",
+   "video_checked": "YouTube search (web search 'youtube Penn State selenium selenoprotein W macrophages colitis Prabhu video', 29 Dec 2026): results were the release, articles and faculty pages; no Penn State YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -460,7 +524,7 @@
     "2 x 3 km virtual city; scans every 2 seconds for 6-7 hours per person; 38 navigation ideas tested",
     "University of California, Berkeley, Nature Neuroscience; limit: only six volunteers"
    ],
-   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02528-1 (primary, 15 Dec 2026; journal page not opened); UC Berkeley release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Neuroscience DOI 10.1038/s41593-026-02528-1 (primary, 15 Dec 2026; journal page not opened); UC Berkeley release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "Neuroscientists have mapped eleven brain areas we use to find our way, by letting volunteers drive through a virtual city inside an MRI scanner. At the University of California, Berkeley, the team built a two-by-three kilometre city, with a steering wheel and pedals made without metal. Scans were taken every two seconds for six to seven hours per person, and tested against thirty-eight ideas about how navigation works. Eleven regions stood out, five in the frontal lobe, three parietal and three visual, from about sixty thousand points in the brain, and the data reached around fifty gigabytes for every ten minutes. A map of healthy navigation could one day help spot early Alzheimer's, where getting lost is an early sign, and inform the design of self-driving cars. More volunteers are now being scanned. The limit: only six people took part, and any diagnostic use is a hope, not a result.",
    "image_query": "",
    "image_queries": [],
@@ -468,6 +532,11 @@
    "shots": [
     {
      "line": "Neuroscientists have mapped eleven brain",
+     "image": "pictures/org_gallant.jpg",
+     "credit": "Gallant Lab, UC Berkeley • Lab website card (the study's research group)"
+    },
+    {
+     "line": "At the University of California,",
      "card": {
       "label": "NAVIGATION IN THE BRAIN",
       "title": "Driving a virtual city in an MRI",
@@ -486,7 +555,12 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Eleven regions stood out, five",
+     "line": "Scans were taken every two",
+     "image": "pictures/org_uc.jpg",
+     "credit": "University of California • Logo"
+    },
+    {
+     "line": "A map of healthy navigation",
      "card": {
       "label": "WHERE THEY ARE",
       "title": "5 frontal, 3 parietal, 3 visual",
@@ -503,6 +577,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "More volunteers are now being",
+     "image": "pictures/org_gallant_c.jpg",
+     "credit": "Gallant Lab, UC Berkeley • Lab website card (the study's research group) (detail)"
+    },
+    {
+     "line": "The limit: only six people",
+     "image": "pictures/org_uc_c.jpg",
+     "credit": "University of California • Logo (detail)"
     }
    ],
    "strips": [
@@ -528,8 +612,8 @@
      ]
     }
    ],
-   "visual_check": "The lab's own images and clips are not licensed for reuse (desk note), and no clearly licensed fMRI picture could be fetched, so two text-free VNN cards carry the numbers; no stock brain pictures used.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "The lab's own images are not licensed for reuse. Shots are the Gallant Lab website card (the research group that ran the study) and the University of California logo, plus two text-free VNN cards with the numbers.",
+   "video_checked": "YouTube search (web search 'youtube UC Berkeley Gallant virtual city driving fMRI navigation brain video', 29 Dec 2026): results were Berkeley News articles, a 2024 UC Irvine talk page and the paper; no UC Berkeley YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -546,7 +630,7 @@
     "New four-salt electrolyte grows thinner, tougher protective skins on both electrodes (Chinese Academy of Sciences with HiNa Battery)",
     "Limit: less energy per kilo than good lithium cells; developers' own tests"
    ],
-   "sources_checked": "International Journal of Extreme Manufacturing DOI 10.1088/2631-7990/aea828 (primary, paper 1 Oct 2026; journal page not opened); IJEM/IOP release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "International Journal of Extreme Manufacturing DOI 10.1088/2631-7990/aea828 (primary, paper 1 Oct 2026; journal page not opened); IJEM/IOP release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: iop.org; eurekalert.org]",
    "body": "Researchers in China have built large, factory-format sodium-ion battery cells that keep almost ninety percent of their capacity after more than three thousand charges. The team at the Chinese Academy of Sciences, with the company HiNa Battery, designed a new liquid electrolyte that mixes four sodium salts, each doing one job. Together they grow thinner, tougher protective skins on both electrodes, which stops gas build-up and wear. A two-hundred-and-seventy-ampere-hour cell kept eighty-nine point two percent of its capacity after three thousand three hundred and thirty-three cycles, worked from minus forty to sixty degrees Celsius, and stored a hundred and sixty-eight watt-hours per kilogram. Sodium comes from common salt and is far cheaper than lithium, and India imports most of its lithium, so sodium cells matter for storing grid power. The next step is use in energy-storage systems. The limits: they hold less energy per kilo than good lithium cells, and the results come from the developers' own tests.",
    "image_query": "",
    "image_queries": [],
@@ -554,6 +638,11 @@
    "shots": [
     {
      "line": "Researchers in China have built",
+     "image": "pictures/org_cas_big.jpg",
+     "credit": "Chinese Academy of Sciences • Logo"
+    },
+    {
+     "line": "The team at the Chinese",
      "card": {
       "label": "SODIUM-ION CELL",
       "title": "270 Ah, 89.2% kept after 3,333 cycles",
@@ -572,7 +661,12 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "A two-hundred-and-seventy-ampere-hour cell kept eighty-nine",
+     "line": "Together they grow thinner, tougher",
+     "image": "pictures/org_cas_c.jpg",
+     "credit": "Chinese Academy of Sciences • Logo (detail)"
+    },
+    {
+     "line": "Sodium comes from common salt",
      "card": {
       "label": "WORKS IN THE COLD",
       "title": "-40 to 60 degrees C",
@@ -589,6 +683,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "The next step is use",
+     "image": "pictures/org_cas_big.jpg",
+     "credit": "Chinese Academy of Sciences • Logo"
+    },
+    {
+     "line": "The limits: they hold less",
+     "image": "pictures/org_cas_c.jpg",
+     "credit": "Chinese Academy of Sciences • Logo (detail)"
     }
    ],
    "strips": [
@@ -614,8 +718,8 @@
      ]
     }
    ],
-   "visual_check": "Only paper graphs exist for this work (desk note) and none is cleared, so two text-free VNN cards show the numbers; no stock battery pictures used.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "Only paper graphs exist for this work and none is cleared. Shots are the Chinese Academy of Sciences logo (lead institution) plus two text-free VNN cards with the numbers.",
+   "video_checked": "YouTube search (web search 'youtube sodium-ion battery 270Ah HiNa Institute of Physics Chinese Academy of Sciences video', 29 Dec 2026): results were CAS articles and other sodium-battery news; no CAS or HiNa YouTube clip of this 270 Ah cell listed."
   },
   {
    "section": "National and International News",
@@ -632,7 +736,7 @@
     "Land use emits about 10.5 billion tonnes CO2 a year; regrowth costs about 25 US dollars a tonne versus 250-600 for machines",
     "Conservation International with Potsdam Institute, Nature Communications; limit: modelling, does not replace cutting fossil fuels"
    ],
-   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79964-x (primary, 16 Dec 2026; journal page not opened); Conservation International release as published 16 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-79964-x (primary, 16 Dec 2026; journal page not opened); Conservation International release as published 16 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "Scaling up forests, wetlands and better farming quickly could cut the years the world spends above one point five degrees of warming by more than half. Conservation International and the Potsdam Institute for Climate Impact Research combined a decade of studies on cost-effective natural climate solutions, and modelled how fast they must grow to matter. The time above one point five falls from sixty-eight to thirty-two years, and peak warming is lower by between point oh six and point one three of a degree. Land use emits about ten and a half billion tonnes of carbon dioxide a year, roughly as much as the United States, India and Russia together. Natural regrowth costs about twenty-five dollars a tonne, against two hundred and fifty to six hundred for machines that pull carbon dioxide from the air. The authors want farms and forests to become a net carbon sink by twenty thirty-five. The limit: this is a modelling study by groups that promote nature solutions, and it does not replace cutting fossil fuels.",
    "image_query": "",
    "image_queries": [],
@@ -640,27 +744,39 @@
    "shots": [
     {
      "line": "Scaling up forests, wetlands and",
-     "image": "pictures/sci29_09_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+     "image": "pictures/sci29_09_w1.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
+    },
+    {
+     "line": "Conservation International and the Potsdam",
+     "image": "pictures/sci29_09_w2.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
     },
     {
      "line": "The time above one point",
-     "image": "pictures/sci29_09_v2.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+     "image": "pictures/sci29_09_w3.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
     },
     {
      "line": "Natural regrowth costs about twenty-five",
-     "image": "pictures/sci29_09_v3.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+     "image": "pictures/sci29_09_w4.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
     },
     {
      "line": "The authors want farms and",
-     "image": "pictures/sci29_09_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)"
+     "image": "pictures/sci29_09_w5.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
+    },
+    {
+     "line": "The limit: this is a",
+     "image": "pictures/sci29_09_w1.mp4",
+     "credit": "NASA • File footage (Landsat satellite view of forest change across the United States)",
+     "start": 0.0
     }
    ],
    "strips": [
@@ -697,7 +813,7 @@
      ]
     }
    ],
-   "visual_check": "No picture was credited in the study release. The clips are three different 14 s sections of NASA's own Landsat forest-change animation, labelled file footage (it shows the United States, not the study's data). Strips carry the study's numbers."
+   "visual_check": "No picture was credited in the study release. The clips are five different 12 s sections of NASA's own Landsat forest-change animation, labelled file footage (it shows the United States, not the study's data). Strips carry the study's numbers."
   },
   {
    "section": "National and International News",
@@ -714,7 +830,7 @@
     "India and China repeatedly act as hubs for RSV-A (Fifth Affiliated Hospital, Sun Yat-sen University, Virologica Sinica)",
     "Limit: climate links exploratory; COVID-era testing gaps. No medical advice"
    ],
-   "sources_checked": "Virologica Sinica DOI 10.1016/j.virs.2026.11.020 (primary, release 24 Dec 2026; journal page not opened); university hospital release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Virologica Sinica DOI 10.1016/j.virs.2026.11.020 (primary, release 24 Dec 2026; journal page not opened); university hospital release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: sciencedirect.com; eurekalert.org]",
    "body": "RSV, a common virus that causes chest infections in babies and older people, spreads around the world through two different networks of countries. Researchers at the Fifth Affiliated Hospital of Sun Yat-sen University in China linked more than seven thousand four hundred virus gene sequences from fifteen countries, covering fourteen years, by similarity. That showed which countries were sources, hubs or destinations, and India and China repeatedly act as hubs for the RSV A type. About thirty-three million RSV infections happen worldwide every year. New RSV vaccines and antibody shots are rolling out, so knowing where strains start helps pick targets and watch for change. The team calls for type-specific surveillance, especially in South and East Asia. The limits: links to climate and population are exploratory, and fewer countries in the later years may reflect testing gaps during the COVID period. This is not medical advice.",
    "image_query": "",
    "image_queries": [],
@@ -726,19 +842,29 @@
      "credit": "CDC • File picture (electron micrograph of respiratory syncytial virus)"
     },
     {
-     "line": "That showed which countries were",
+     "line": "Researchers at the Fifth Affiliated",
      "image": "pictures/sci29_10_3.jpg",
      "credit": "CDC • File picture (RSV detected in a tissue sample under fluorescent light)"
     },
     {
-     "line": "About thirty-three million RSV infections",
+     "line": "That showed which countries were",
      "image": "pictures/sci29_10_2.jpg",
      "credit": "CDC • File picture (RSV genome strand, electron micrograph)"
     },
     {
+     "line": "New RSV vaccines and antibody",
+     "image": "pictures/sci29_10_1c.jpg",
+     "credit": "CDC • File picture (electron micrograph of respiratory syncytial virus) (detail)"
+    },
+    {
      "line": "The team calls for type-specific",
-     "image": "pictures/sci29_10_1.jpg",
-     "credit": "CDC • File picture (electron micrograph of respiratory syncytial virus)"
+     "image": "pictures/sci29_10_3c.jpg",
+     "credit": "CDC • File picture (RSV detected in a tissue sample under fluorescent light) (detail)"
+    },
+    {
+     "line": "The limits: links to climate",
+     "image": "pictures/sci29_10_2c.jpg",
+     "credit": "CDC • File picture (RSV genome strand, electron micrograph) (detail)"
     }
    ],
    "strips": [
@@ -764,7 +890,8 @@
      ]
     }
    ],
-   "visual_check": "Three real CDC pictures of the same virus (RSV): virus particle, virus detected in tissue under fluorescent light, and its genome strand; all labelled file pictures. The study's network map is not licensed, so it is not shown; strip carries the numbers."
+   "visual_check": "Three real CDC pictures of the same virus (RSV): virus particle, virus detected in tissue under fluorescent light, and its genome strand; all labelled file pictures. The study's network map is not licensed, so it is not shown; strip carries the numbers.",
+   "video_checked": "YouTube search (web search 'youtube Sun Yat-sen University RSV global transmission networks India hub video', 29 Dec 2026): results were articles, WHO and ECDC pages and a Vimeo talk on RSV immunisation; no clip from the Fifth Affiliated Hospital or Virologica Sinica for this study listed."
   },
   {
    "section": "National and International News",
@@ -781,7 +908,7 @@
     "Dropped about 35 km up by a Firefly spacecraft; up to four hops per lunar day (about 14 Earth days); six small rocket engines",
     "Launch planned by end 2028 on New Glenn; NASA JPL with Caltech, Firefly and Blue Origin; limit: still being built"
    ],
-   "sources_checked": "NASA 'NASA's MoonFall lunar drones taking shape at JPL' (primary, 23 Dec 2026, opened); NASA JPL MoonFall mission page and Space.com report (23 Dec 2026); facts as of 29 Dec 2026",
+   "sources_checked": "NASA 'NASA's MoonFall lunar drones taking shape at JPL' (primary, 23 Dec 2026, opened); NASA JPL MoonFall mission page and Space.com report (23 Dec 2026); facts as of 29 Dec 2026 [sites: nasa.gov; space.com]",
    "body": "NASA is building MoonFall, three rocket-powered drones that will hop across the Moon's south pole to scout landing sites before astronauts arrive. The Jet Propulsion Laboratory leads the work, with Caltech, Firefly Aerospace and Blue Origin. A Firefly spacecraft drops the drones from about thirty-five kilometres up, and each lands on its own. Each then makes up to four hops in one lunar day, about fourteen Earth days, using six small rocket engines, and recharges by solar panel between hops. A drone is about two metres wide and weighs two hundred and fifty kilograms fuelled, and together they should cover about five kilometres. The idea comes from the Ingenuity Mars helicopter, but with rockets, because the Moon has no air to fly in. Close-up views of shadowed, icy ground will help choose safe sites for Artemis crews, and launch is planned by the end of twenty twenty-eight. The limit: range depends on fuel left after landing, and the first drone is still about a year from being built.",
    "image_query": "",
    "image_queries": [],
@@ -793,10 +920,10 @@
      "credit": "NASA/JPL-Caltech • Artist's concept of a MoonFall drone"
     },
     {
-     "line": "A Firefly spacecraft drops the",
-     "image": "pictures/sci29_11_v2.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (lunar lander preparation, Moon Base update)"
+     "line": "The Jet Propulsion Laboratory leads",
+     "image": "pictures/sci29_11_va.mp4",
+     "credit": "NASA • File footage (lunar lander preparation, Moon Base update)",
+     "start": 0.0
     },
     {
      "line": "Each then makes up to",
@@ -804,15 +931,22 @@
      "credit": "NASA/JPL-Caltech • Artist's concept (MoonFall scouting)"
     },
     {
-     "line": "The idea comes from the",
-     "image": "pictures/sci29_11_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA/JPL-Caltech • File footage (Ingenuity Mars Helicopter in flight)"
+     "line": "A drone is about two",
+     "image": "pictures/sci29_11_vc.mp4",
+     "credit": "NASA/JPL-Caltech • File footage (Ingenuity Mars Helicopter in flight)",
+     "start": 0.0
     },
     {
      "line": "Close-up views of shadowed, icy",
-     "image": "pictures/sci29_11_1.jpg",
-     "credit": "NASA/JPL-Caltech • Artist's concept of a MoonFall drone"
+     "image": "pictures/sci29_11_vb.mp4",
+     "credit": "NASA • File footage (lunar lander preparation, Moon Base update)",
+     "start": 0.0
+    },
+    {
+     "line": "The limit: range depends on",
+     "image": "pictures/sci29_11_vd.mp4",
+     "credit": "NASA/JPL-Caltech • File footage (Ingenuity Mars Helicopter in flight)",
+     "start": 0.0
     }
    ],
    "strips": [
@@ -866,7 +1000,7 @@
     "Semi-gloss released more early, eggshell for longer (University at Buffalo, Environmental Science & Technology)",
     "Limit: small study, amounts not measured; ventilate while painting"
    ],
-   "sources_checked": "Environmental Science & Technology DOI 10.1021/acs.est.6c12261 (primary, 30 Nov 2026; journal page not opened); American Chemical Society release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Environmental Science & Technology DOI 10.1021/acs.est.6c12261 (primary, 30 Nov 2026; journal page not opened); American Chemical Society release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: acs.org; eurekalert.org]",
    "body": "Some ordinary water-based house paints give off airborne forever chemicals, called PFAS, while they dry. Researchers at the University at Buffalo in the United States let a thin polymer fibre sample the air around painted drywall in closed chambers for twenty-four hours, then identified the chemicals with lab instruments. All five paints screened released PFAS, along with dozens of other fluorinated compounds and hundreds of different volatile ones. Semi-gloss paint released more early on, while eggshell kept releasing for longer. Indoor air is where people spend most of their time, and PFAS have been linked to health effects. Next, the team wants to measure the actual amounts. The limit: it is a small study, the amounts were not measured so exposure is unknown, and the researcher says it is too early to recommend or avoid any product. For now, simply ventilate while painting.",
    "image_query": "",
    "image_queries": [],
@@ -874,6 +1008,11 @@
    "shots": [
     {
      "line": "Some ordinary water-based house paints",
+     "image": "pictures/org_epa.jpg",
+     "credit": "U.S. Environmental Protection Agency • Logo (File picture; the agency's PFAS topic, not the study's lab)"
+    },
+    {
+     "line": "Researchers at the University at",
      "card": {
       "label": "INDOOR AIR",
       "title": "5 of 5 paints released PFAS as they dried",
@@ -892,7 +1031,12 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Semi-gloss paint released more early",
+     "line": "All five paints screened released",
+     "image": "pictures/org_epa_c.jpg",
+     "credit": "U.S. Environmental Protection Agency • Logo (File picture; the agency's PFAS topic, not the study's lab) (detail)"
+    },
+    {
+     "line": "Indoor air is where people",
      "card": {
       "label": "HOW LONG",
       "title": "Semi-gloss early, eggshell for longer",
@@ -909,6 +1053,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Next, the team wants to",
+     "image": "pictures/org_epa.jpg",
+     "credit": "U.S. Environmental Protection Agency • Logo (File picture; the agency's PFAS topic, not the study's lab)"
+    },
+    {
+     "line": "The limit: it is a",
+     "image": "pictures/org_epa_c.jpg",
+     "credit": "U.S. Environmental Protection Agency • Logo (File picture; the agency's PFAS topic, not the study's lab) (detail)"
     }
    ],
    "strips": [
@@ -929,8 +1083,8 @@
      ]
     }
    ],
-   "visual_check": "The only photo is the researcher's own and is not licensed; brands are never shown. Two text-free VNN cards use the story's own numbers; no stock paint-roller or house pictures used.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "No picture of the paint study is licensed (University at Buffalo site refuses automated access) so the nearest official picture is the U.S. EPA logo, labelled as the agency's PFAS topic and NOT the study's lab, plus two text-free VNN cards. Limit: not a picture of the work.",
+   "video_checked": "YouTube search (web search 'youtube University at Buffalo house paint PFAS emissions Gionfriddo video', 29 Dec 2026): results were Buffalo news pages on earlier PFAS work and articles; no University at Buffalo YouTube clip of the paint study listed."
   },
   {
    "section": "National and International News",
@@ -947,7 +1101,7 @@
     "Eight roosts of lesser horseshoe bats (University of Bath and University of Exeter, Biological Conservation)",
     "Limit: one species, eight roosts, one season; lost feeding inferred"
    ],
-   "sources_checked": "Biological Conservation DOI 10.1016/j.biocon.2026.112153 (primary, 23 Dec 2026; journal page not opened); University of Bath release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Biological Conservation DOI 10.1016/j.biocon.2026.112153 (primary, 23 Dec 2026; journal page not opened); University of Bath release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: sciencedirect.com; eurekalert.org]",
    "body": "Amber LED lights sold as bat friendly delay bats leaving their roosts almost as much as white light does. Researchers at the Universities of Bath and Exeter in Britain tested eight roosts of lesser horseshoe bats. The roost entrances were left dark, or lit with white or amber LEDs, on different nights, and the team timed when the bats came out. Bats emerged about sixteen minutes later under white light and about fifteen minutes later under amber, compared with darkness. Bats eat insects, including crop pests and mosquitoes, and they lose feeding time when lights delay them. Cities everywhere, India included, are switching to LEDs, so the team suggests keeping dark zones around roosts and studying long-term effects on breeding. The limit: it covered one species, eight roosts and one season, and the lost feeding is inferred.",
    "image_query": "",
    "image_queries": [],
@@ -959,17 +1113,27 @@
      "credit": "Photo: Umut Nuri Erdogan (CC BY, iNaturalist) • File picture (lesser horseshoe bat)"
     },
     {
-     "line": "The roost entrances were left",
+     "line": "Researchers at the Universities of",
      "image": "pictures/sci29_13_i3.jpg",
      "credit": "Photo: Valentin Moser (CC BY, iNaturalist) • File picture (lesser horseshoe bat in flight)"
     },
     {
-     "line": "Bats emerged about sixteen minutes",
+     "line": "The roost entrances were left",
+     "image": "pictures/sci29_13_i2c.jpg",
+     "credit": "Photo: Umut Nuri Erdogan (CC BY, iNaturalist) • File picture (lesser horseshoe bat) (detail)"
+    },
+    {
+     "line": "Bats eat insects, including crop",
+     "image": "pictures/sci29_13_i3c.jpg",
+     "credit": "Photo: Valentin Moser (CC BY, iNaturalist) • File picture (lesser horseshoe bat in flight) (detail)"
+    },
+    {
+     "line": "Cities everywhere, India included, are",
      "image": "pictures/sci29_13_i2.jpg",
      "credit": "Photo: Umut Nuri Erdogan (CC BY, iNaturalist) • File picture (lesser horseshoe bat)"
     },
     {
-     "line": "Cities everywhere, India included, are",
+     "line": "The limit: it covered one",
      "image": "pictures/sci29_13_i3.jpg",
      "credit": "Photo: Valentin Moser (CC BY, iNaturalist) • File picture (lesser horseshoe bat in flight)"
     }
@@ -992,7 +1156,8 @@
      ]
     }
    ],
-   "visual_check": "Exact species: both photos are CC BY iNaturalist research-grade pictures of the lesser horseshoe bat (Rhinolophus hipposideros), labelled file pictures, not the study roosts. The University of Bath roost video is unlicensed, so not used."
+   "visual_check": "Exact species: both photos are CC BY iNaturalist research-grade pictures of the lesser horseshoe bat (Rhinolophus hipposideros), labelled file pictures, not the study roosts. The University of Bath roost video is unlicensed, so not used.",
+   "video_checked": "YouTube search (web search 'youtube University of Bath bats amber LED roost emergence lesser horseshoe bat video', 29 Dec 2026): results were the Bath announcement, the EurekAlert release and articles; no Bath YouTube clip listed. The EurekAlert release page lists a roost video credited University of Bath, licence unstated, used here only as a still-picture substitute from iNaturalist."
   },
   {
    "section": "National and International News",
@@ -1009,7 +1174,7 @@
     "No benefit when levels already adequate; UK Biobank data with models from two large trials (German Cancer Research Center, European Journal of Cancer)",
     "Limit: observational data plus modelling, not a trial. No medical advice"
    ],
-   "sources_checked": "European Journal of Cancer DOI 10.1016/j.ejca.2026.118142 (primary, 2026; journal page not opened); German Cancer Research Center release as relayed 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "European Journal of Cancer DOI 10.1016/j.ejca.2026.118142 (primary, 2026; journal page not opened); German Cancer Research Center release as relayed 28 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: sciencedirect.com; sciencedaily.com]",
    "body": "Correcting low vitamin D could cut cancer deaths by about thirteen percent, but only in people who are actually deficient. Researchers at the German Cancer Research Center in Heidelberg combined data from the UK Biobank with models based on two large supplement trials, one in the United States and one in Australia. They modelled about thirteen percent fewer cancer deaths in people with insufficient levels. There was no effect on whether people got cancer, and no benefit when levels were already adequate. So the message is to test and treat those who need it, rather than giving everyone supplements, and vitamin D deficiency is common in India. The authors call for trials only in deficient people, especially older adults and cancer patients. The limit: this is observational data plus modelling, not a trial. It is not medical advice, so talk to a doctor before taking supplements.",
    "image_query": "",
    "image_queries": [],
@@ -1017,6 +1182,11 @@
    "shots": [
     {
      "line": "Correcting low vitamin D could",
+     "image": "pictures/org_dkfz_big.jpg",
+     "credit": "DKFZ German Cancer Research Center • Logo"
+    },
+    {
+     "line": "Researchers at the German Cancer",
      "card": {
       "label": "VITAMIN D AND CANCER",
       "title": "About 13% fewer cancer deaths, if you start low",
@@ -1035,7 +1205,12 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "There was no effect on",
+     "line": "They modelled about thirteen percent",
+     "image": "pictures/org_dkfz_c.jpg",
+     "credit": "DKFZ German Cancer Research Center • Logo (detail)"
+    },
+    {
+     "line": "So the message is to",
      "card": {
       "label": "WHO BENEFITS",
       "title": "Only people who are deficient",
@@ -1052,6 +1227,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "The authors call for trials",
+     "image": "pictures/org_dkfz_big.jpg",
+     "credit": "DKFZ German Cancer Research Center • Logo"
+    },
+    {
+     "line": "The limit: this is observational",
+     "image": "pictures/org_dkfz_c.jpg",
+     "credit": "DKFZ German Cancer Research Center • Logo (detail)"
     }
    ],
    "strips": [
@@ -1072,8 +1257,8 @@
      ]
     }
    ],
-   "visual_check": "The lead image is a stock photo, so it is not used. Two text-free VNN cards with the story's own numbers; no stock pill or sunshine pictures.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "The lead image is stock, so none is used. Shots are the DKFZ logo (the study's institute, small original enlarged) plus two text-free VNN cards with the story's numbers.",
+   "video_checked": "YouTube search (web search 'youtube DKFZ vitamin D cancer deaths deficiency Brenner video', 29 Dec 2026): results were DKFZ press pages from 2021 and 2023, the release and articles; no DKFZ YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -1090,7 +1275,7 @@
     "A fluorescent dye supplies the light; the natural layers bounce it into a laser beam",
     "Florida Polytechnic and Youngstown State, APL Photonics; limit: needs added dye, early lab demonstration"
    ],
-   "sources_checked": "APL Photonics DOI 10.1063/5.0345833 (primary, 22 Dec 2026; journal page not opened); AIP Publishing release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "APL Photonics DOI 10.1063/5.0345833 (primary, 22 Dec 2026; journal page not opened); AIP Publishing release as published 22 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: aip.org; eurekalert.org]",
    "body": "Physicists have turned living cells from the shiny blue stripe of the neon tetra fish into tiny lasers. A laser needs a light-making material between two mirrors, and at Florida Polytechnic University and Youngstown State University the team noticed that the fish's iridophore cells already hold stacked reflective layers, like those mirrors. Adding a fluorescent dye supplied the light, and the natural layers bounced it back and forth into a laser beam. The stripe's blue colour comes from this structure, not from pigment. Lasers made from body-friendly cells could one day work inside implants or medical tests. Next, the researchers will explore implantable and diagnostic uses. The limit: it needs an added dye, and this is an early lab demonstration only. The release gave no performance figures.",
    "image_query": "",
    "image_queries": [],
@@ -1102,18 +1287,34 @@
      "credit": "Photo: iNaturalist observer (CC0) • File picture (neon tetra, Paracheirodon innesi)"
     },
     {
-     "line": "Adding a fluorescent dye supplied",
+     "line": "A laser needs a light-making",
      "image": "pictures/sci29_15_i3.jpg",
      "credit": "Photo: Viktor Strenada (CC BY, iNaturalist) • File picture (neon tetras in an aquarium)"
     },
     {
-     "line": "The stripe's blue colour comes",
+     "line": "Adding a fluorescent dye supplied",
+     "image": "pictures/sci29_15_i1c.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (neon tetra, Paracheirodon innesi) (detail)"
+    },
+    {
+     "line": "Lasers made from body-friendly cells",
      "image": "pictures/sci29_15_i4.jpg",
      "credit": "Photo: Kaden Slone (CC BY, iNaturalist) • File picture (neon tetras in an aquarium)"
+    },
+    {
+     "line": "Next, the researchers will explore",
+     "image": "pictures/sci29_15_i3c.jpg",
+     "credit": "Photo: Viktor Strenada (CC BY, iNaturalist) • File picture (neon tetras in an aquarium) (detail)"
+    },
+    {
+     "line": "The limit: it needs an",
+     "image": "pictures/sci29_15_i1.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (neon tetra, Paracheirodon innesi)"
     }
    ],
    "strips": [],
-   "visual_check": "Exact species: CC0/CC BY iNaturalist photos of neon tetras (Paracheirodon innesi), labelled file pictures, not the study's cells. The paper's figure is not licensed, so no cell picture is shown."
+   "visual_check": "Exact species: CC0/CC BY iNaturalist photos of neon tetras (Paracheirodon innesi), labelled file pictures, not the study's cells. The paper's figure is not licensed, so no cell picture is shown.",
+   "video_checked": "YouTube search (web search 'youtube neon tetra iridophore cells laser APL Photonics Florida Polytechnic video', 29 Dec 2026): results were the AIP release and news articles; no AIP, Florida Polytechnic or Youngstown State YouTube clip listed."
   },
   {
    "section": "National and International News",
@@ -1130,7 +1331,7 @@
     "Measured from 0.3 to 250 kelvin in fields of 3 to 16 tesla (Sophia University and Okayama University, Physical Review B)",
     "Limit: basic physics; applications long-term"
    ],
-   "sources_checked": "Physical Review B DOI 10.1103/8bvh-ld52 (primary, 2 Nov 2026; journal page not opened); Sophia University release as relayed 27 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Physical Review B DOI 10.1103/8bvh-ld52 (primary, 2 Nov 2026; journal page not opened); Sophia University release as relayed 27 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: aps.org; sciencedaily.com]",
    "body": "In sodium superoxide, a simple salt-like compound, magnetism behaves as if it lives on a single line, along chains of oxygen molecules. Physicists at Sophia University and Okayama University in Japan measured sodium nuclear magnetic resonance, which is like a hospital MRI but for atoms. They covered temperatures from a fraction of a degree above absolute zero up to two hundred and fifty kelvin, in strong magnetic fields of three to sixteen tesla. Below about thirty-four kelvin, minus two hundred and thirty-nine degrees Celsius, the tiny magnets pair up and an energy gap opens. Magnetism carried by whole molecules rather than by metal atoms could help future quantum and spin-based electronics. Next, the team wants to learn how to control these states. The limit: this is basic physics, and any applications are long-term.",
    "image_query": "",
    "image_queries": [],
@@ -1138,6 +1339,11 @@
    "shots": [
     {
      "line": "In sodium superoxide, a simple",
+     "image": "pictures/org_sophia.jpg",
+     "credit": "Sophia University • University card (the study's institution)"
+    },
+    {
+     "line": "Physicists at Sophia University and",
      "card": {
       "label": "ONE-DIMENSIONAL MAGNETISM",
       "title": "Spins on a line of oxygen molecules",
@@ -1156,7 +1362,12 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Below about thirty-four kelvin, minus",
+     "line": "They covered temperatures from a",
+     "image": "pictures/org_sophia_c.jpg",
+     "credit": "Sophia University • University card (the study's institution) (detail)"
+    },
+    {
+     "line": "Magnetism carried by whole molecules",
      "card": {
       "label": "THE COLD POINT",
       "title": "Below -239 C an energy gap opens",
@@ -1173,6 +1384,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Next, the team wants to",
+     "image": "pictures/org_sophia.jpg",
+     "credit": "Sophia University • University card (the study's institution)"
+    },
+    {
+     "line": "The limit: this is basic",
+     "image": "pictures/org_sophia_c.jpg",
+     "credit": "Sophia University • University card (the study's institution) (detail)"
     }
    ],
    "strips": [
@@ -1193,8 +1414,8 @@
      ]
     }
    ],
-   "visual_check": "The release's lead image is a stock photo, so none is used. Two text-free VNN cards carry the numbers.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "The release's lead image is stock. Shots are Sophia University's own card (the study's institution) plus two text-free VNN cards with the numbers.",
+   "video_checked": "YouTube search (web search 'youtube Sophia University sodium superoxide NaO2 one-dimensional magnetism Goto video', 29 Dec 2026): results were the release, the paper and articles; no Sophia University YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -1211,7 +1432,7 @@
     "Maps cells carrying GLP-1 and GIP receptors; idea: aim at GLP-1 cells lacking the nausea-linked GDF15 receptor",
     "Perelman School of Medicine, Molecular Metabolism; limit: a map, not a drug; partly company-funded"
    ],
-   "sources_checked": "Molecular Metabolism article (primary, 24 Dec 2026; journal page not opened); Penn Medicine release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Molecular Metabolism article (primary, 24 Dec 2026; journal page not opened); Penn Medicine release as published 24 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: sciencedirect.com; eurekalert.org]",
    "body": "A cell-by-cell map of the human brainstem region where weight-loss drugs such as semaglutide act, and where their nausea comes from, has been published. Researchers at the University of Pennsylvania read the active genes in more than three hundred and seventy thousand single cells from donated brainstems. They catalogued the cell types and the drug receptors they carry, GLP-1 and GIP, and the atlas is free online for any lab to use. It could help design obesity drugs that curb appetite with fewer stomach side effects. The team suggests aiming at the GLP-1 cells that lack a receptor linked to nausea, called GDF15. Drug makers can now check which cell types a drug hits. The limits: this is a map, not a new drug, it was partly funded by a drug company, and the number of donors was not stated. This is not medical advice.",
    "image_query": "",
    "image_queries": [],
@@ -1219,6 +1440,11 @@
    "shots": [
     {
      "line": "A cell-by-cell map of the",
+     "image": "pictures/org_upenn.jpg",
+     "credit": "University of Pennsylvania • University graphic (the study's institution)"
+    },
+    {
+     "line": "Researchers at the University of",
      "card": {
       "label": "BRAINSTEM ATLAS",
       "title": "370,000+ cells mapped, free for any lab",
@@ -1235,6 +1461,11 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "They catalogued the cell types",
+     "image": "pictures/org_upenn_c.jpg",
+     "credit": "University of Pennsylvania • University graphic (the study's institution) (detail)"
     },
     {
      "line": "The team suggests aiming at",
@@ -1254,6 +1485,16 @@
       ]
      },
      "credit": "VNN Graphics"
+    },
+    {
+     "line": "Drug makers can now check",
+     "image": "pictures/org_upenn.jpg",
+     "credit": "University of Pennsylvania • University graphic (the study's institution)"
+    },
+    {
+     "line": "The limits: this is a",
+     "image": "pictures/org_upenn_c.jpg",
+     "credit": "University of Pennsylvania • University graphic (the study's institution) (detail)"
     }
    ],
    "strips": [
@@ -1274,8 +1515,8 @@
      ]
     }
    ],
-   "visual_check": "No picture was supplied with the release. Two text-free VNN cards use only facts in the script; no stock brain or syringe pictures.",
-   "no_official": "No licensed picture or clip of this study exists (lead images are stock or unlicensed lab photos); sources checked: institution release and journal page. Text-free VNN cards carry only the story's own numbers."
+   "visual_check": "No picture came with the release. Shots are the University of Pennsylvania's own graphic (the study's university) plus two text-free VNN cards using only the script's facts.",
+   "video_checked": "YouTube search (web search 'youtube Penn Medicine brainstem atlas GLP-1 obesity drugs Hayes Reiner video', 29 Dec 2026): results were the Penn Medicine news page, release and articles; no Penn Medicine YouTube clip of this atlas listed."
   },
   {
    "section": "National and International News",
@@ -1292,7 +1533,7 @@
     "Previously found only in cold clouds by radio telescopes; this is a warm, ultraviolet-lit place",
     "Chapman University with NASA Ames, HFML-FELIX, University of Mississippi and MIT; limit: plausible, not confirmed"
    ],
-   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-80206-3 (primary, release 28 Dec 2026; journal page not opened); Chapman University release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Communications DOI 10.1038/s41467-026-80206-3 (primary, release 28 Dec 2026; journal page not opened); Chapman University release as published 28 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "Webb telescope data plausibly show carbon-ring molecules carrying a nitrogen tag in a planetary nebula called NGC 7027, the Jewel Bug Nebula, a dying star's glowing shell. Chapman University in the United States led the work, with NASA Ames and partners in the Netherlands, Mississippi and MIT. The team measured the infrared fingerprints of these molecules in the lab, checked them with quantum calculations, and matched them to Webb's spectra of the nebula. Until now, these molecules were found only in cold clouds, by radio telescopes. This is a warm, ultraviolet-lit place, which suggests complex carbon chemistry can survive from a star's birth to its death, feeding the raw material of planets. Next, the team will firm up the detection. The limit: this is a plausible detection, not a confirmed one.",
    "image_query": "",
    "image_queries": [],
@@ -1304,21 +1545,31 @@
      "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula)"
     },
     {
+     "line": "Chapman University in the United",
+     "image": "pictures/sci29_18_va.mp4",
+     "credit": "NASA • File footage (infrared space-telescope views of nebulae)",
+     "start": 0.0
+    },
+    {
      "line": "The team measured the infrared",
-     "image": "pictures/sci29_18_v1.mp4",
-     "start": 0.0,
-     "credit": "NASA • File footage (infrared space-telescope views of nebulae)"
+     "image": "pictures/sci29_18_1c.jpg",
+     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula) (detail)"
     },
     {
      "line": "This is a warm, ultraviolet-lit",
-     "image": "pictures/sci29_18_1.jpg",
-     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula)"
+     "image": "pictures/sci29_18_vb.mp4",
+     "credit": "NASA • File footage (infrared space-telescope views of nebulae)",
+     "start": 0.0
+    },
+    {
+     "line": "Next, the team will firm",
+     "image": "pictures/sci29_18_1d.jpg",
+     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula) (detail)"
     },
     {
      "line": "The limit: this is a",
-     "image": "pictures/sci29_18_v1.mp4",
-     "start": 7.0,
-     "credit": "NASA • File footage (infrared space-telescope views of nebulae)"
+     "image": "pictures/sci29_18_1.jpg",
+     "credit": "ESA/Hubble and NASA • File image (Hubble view of NGC 7027, the Jewel Bug Nebula)"
     }
    ],
    "strips": [
@@ -1356,7 +1607,7 @@
     "Plasmids carried phage-defence genes more often than expected (University of Copenhagen, Nature Microbiology)",
     "Limit: computer analysis, no lab tests; does not mean phage therapy will fail"
    ],
-   "sources_checked": "Nature Microbiology DOI 10.1038/s41564-026-02550-w (primary, 27 Dec 2026; journal page not opened); University of Copenhagen release as published 27 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Nature Microbiology DOI 10.1038/s41564-026-02550-w (primary, 27 Dec 2026; journal page not opened); University of Copenhagen release as published 27 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: nature.com; eurekalert.org]",
    "body": "The small DNA rings that bacteria swap with each other, called plasmids, often carry defences against bacteria-killing viruses, not only antibiotic resistance. Researchers at the University of Copenhagen searched nearly half a million plasmids, from soil, water, people and hospitals, for known phage-defence and antibiotic-resistance genes. Plasmids carried phage-defence genes more often than expected. Phage therapy, which uses viruses to kill bacteria, is a hoped-for alternative when antibiotics fail. The same gene sharing that spreads resistance could also spread defences against those viruses. The authors suggest factoring gene sharing into the design of phage therapy. The limit: this is a computer analysis with no lab tests, and the authors say it does not mean phage therapy will fail.",
    "image_query": "",
    "image_queries": [],
@@ -1364,18 +1615,33 @@
    "shots": [
     {
      "line": "The small DNA rings that",
+     "image": "pictures/sci29_19_2.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
+    },
+    {
+     "line": "Researchers at the University of",
      "image": "pictures/sci29_19_1.jpg",
      "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
     },
     {
      "line": "Plasmids carried phage-defence genes more",
-     "image": "pictures/sci29_19_2.jpg",
-     "credit": "CDC • File picture (electron micrograph of E. coli bacteria)"
+     "image": "pictures/sci29_19_2c.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria) (detail)"
     },
     {
      "line": "The same gene sharing that",
-     "image": "pictures/sci29_19_1.jpg",
-     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium)"
+     "image": "pictures/sci29_04_2.jpg",
+     "credit": "NIAID • File picture (colourised E. coli bacteria; not the KAIST strain)"
+    },
+    {
+     "line": "The authors suggest factoring gene",
+     "image": "pictures/sci29_19_2d.jpg",
+     "credit": "CDC • File picture (electron micrograph of E. coli bacteria) (detail)"
+    },
+    {
+     "line": "The limit: this is a",
+     "image": "pictures/sci29_19_1c.jpg",
+     "credit": "CDC • File picture (electron micrograph of a rod-shaped bacterium) (detail)"
     }
    ],
    "strips": [
@@ -1391,7 +1657,8 @@
      ]
     }
    ],
-   "visual_check": "No picture came with the release. Two real US-government electron micrographs of rod-shaped bacteria (CDC), labelled file pictures; the plasmid study itself has no image."
+   "visual_check": "No picture came with the release. Two real US-government electron micrographs of rod-shaped bacteria (CDC), labelled file pictures; the plasmid study itself has no image.",
+   "video_checked": "YouTube search (web search 'youtube University of Copenhagen plasmids phage defence antibiotic resistance Pinilla-Redondo video', 29 Dec 2026): results were the release, articles and earlier Copenhagen bio news pages; no University of Copenhagen YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -1408,7 +1675,7 @@
     "Species down about 80% across North America in 50 years",
     "University of Cincinnati, Ibis; limit: small sample, yearly change unexplained"
    ],
-   "sources_checked": "Ibis DOI 10.1111/ibi.70163 (primary, 14 Nov 2026; journal page not opened); University of Cincinnati release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026",
+   "sources_checked": "Ibis DOI 10.1111/ibi.70163 (primary, 14 Nov 2026; journal page not opened); University of Cincinnati release as published 23 Dec 2026 (opened); facts as of 29 Dec 2026 [sites: wiley.com; eurekalert.org]",
    "body": "The northern bobwhite, a quail that calls its own name, has a call unique enough to identify each male, yet the call changes completely from one year to the next. Researchers at the University of Cincinnati recorded twenty-one males and compared their calls by sound-shape analysis. They then recorded the same birds again a year later. The species has declined by about eighty percent across North America in fifty years. Identifying birds by voice could help count a declining species without catching them, and support restoration programmes. But the yearly change is unexplained, and it limits long-term tracking. The limit: this is a small sample of twenty-one males.",
    "image_query": "",
    "image_queries": [],
@@ -1425,14 +1692,24 @@
      "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite)"
     },
     {
-     "line": "The species has declined by",
+     "line": "They then recorded the same",
      "image": "pictures/sci29_20_i2.jpg",
      "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite)"
     },
     {
      "line": "Identifying birds by voice could",
+     "image": "pictures/sci29_20_1c.jpg",
+     "credit": "U.S. Fish and Wildlife Service • File picture (northern bobwhite quail) (detail)"
+    },
+    {
+     "line": "But the yearly change is",
      "image": "pictures/sci29_20_i3.jpg",
      "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite covey)"
+    },
+    {
+     "line": "The limit: this is a",
+     "image": "pictures/sci29_20_i1c.jpg",
+     "credit": "Photo: iNaturalist observer (CC0) • File picture (northern bobwhite) (detail)"
     }
    ],
    "strips": [
@@ -1453,7 +1730,8 @@
      ]
     }
    ],
-   "visual_check": "Exact species: the U.S. Fish and Wildlife Service picture and three CC0 iNaturalist research-grade photos of northern bobwhites, labelled file pictures, not Cincinnati birds. Release call audio is not licensed, so not used."
+   "visual_check": "Exact species: the U.S. Fish and Wildlife Service picture and three CC0 iNaturalist research-grade photos of northern bobwhites, labelled file pictures, not Cincinnati birds. Release call audio is not licensed, so not used.",
+   "video_checked": "YouTube search (web search 'youtube University of Cincinnati northern bobwhite call individual Hobson Staab video', 29 Dec 2026): results were the release and EurekAlert image and audio pages, a 2022 radio piece and articles; no University of Cincinnati YouTube clip of this study listed."
   },
   {
    "section": "National and International News",
@@ -1470,7 +1748,7 @@
     "Up from silver at the previous meet; meet hosted by IIT Guwahati",
     "IIT Kanpur Science and Technology Council; limit: runner-up IIT and number of teams not named in the release"
    ],
-   "sources_checked": "IIT Kanpur press release on Inter IIT Tech Meet 15.0 (primary, iitk.ac.in, opened 29 Dec 2026); Careers360 report (25 Dec 2026); facts as of 29 Dec 2026",
+   "sources_checked": "IIT Kanpur press release on Inter IIT Tech Meet 15.0 (primary, iitk.ac.in, opened 29 Dec 2026); Careers360 report (25 Dec 2026); facts as of 29 Dec 2026 [sites: iitk.ac.in; careers360.com]",
    "body": "Students from IIT Kanpur won the overall gold at Inter IIT Tech Meet fifteen, the national technology contest among the IITs, hosted this time by IIT Guwahati. Teams solve real problem statements set by companies and organisations, from trading algorithms to engineering challenges, over several days. Kanpur scored three thousand one hundred and fifty point two six points, more than three hundred ahead of the runner-up. It won five of the problem-statement contests, and this is up from silver at the previous meet. It shows students solving industry problems before they graduate, a model for engineering students everywhere. Next stop is Techkriti twenty twenty-seven, at IIT Kanpur. The limit: the release does not name the runner-up IIT or the number of teams.",
    "image_query": "",
    "image_queries": [],
@@ -1482,18 +1760,28 @@
      "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     },
     {
-     "line": "Kanpur scored three thousand one",
+     "line": "Teams solve real problem statements",
      "image": "pictures/sci29_21_c.jpg",
      "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     },
     {
-     "line": "It won five of the",
+     "line": "Kanpur scored three thousand one",
      "image": "pictures/sci29_21_d.jpg",
      "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     },
     {
      "line": "It shows students solving industry",
-     "image": "pictures/sci29_21_b.jpg",
+     "image": "pictures/sci29_21_b2.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0 (detail)"
+    },
+    {
+     "line": "Next stop is Techkriti twenty",
+     "image": "pictures/sci29_21_c2.jpg",
+     "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0 (detail)"
+    },
+    {
+     "line": "The limit: the release does",
+     "image": "pictures/sci29_21_d.jpg",
      "credit": "IIT Kanpur • Press-release photo, Inter IIT Tech Meet 15.0"
     }
    ],
@@ -1520,7 +1808,8 @@
      ]
     }
    ],
-   "visual_check": "IIT Kanpur's own press-release collage (adult students at the meet), cropped into three of its separate photos, credited to the institute. Strip carries the score."
+   "visual_check": "IIT Kanpur's own press-release collage (adult students at the meet), cropped into three of its separate photos, credited to the institute. Strip carries the score.",
+   "video_checked": "YouTube search (web search 'youtube IIT Kanpur Inter IIT Tech Meet 15.0 overall gold video', 29 Dec 2026): results were IIT Kanpur news pages, Careers360, UNI and other articles; no IIT Kanpur YouTube clip of the win listed."
   }
  ]
 }
