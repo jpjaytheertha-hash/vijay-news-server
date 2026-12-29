@@ -1,0 +1,17 @@
+# Vijay 29 Dec 2026 14:59 approved the F5-voice Bengaluru promo ("this is good, use this promo"):
+# copy exactly that approved test file (vnn-test-kannada/bnpromo_f5_test.mp4) to kannada-live/bnpromo.mp4. No re-voicing.
+name: Kannada Bengaluru promo approve
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  approve:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          gh release download vnn-test-kannada -R "$GITHUB_REPOSITORY" -p bnpromo_f5_test.mp4 -D . --clobber
+          cp bnpromo_f5_test.mp4 bnpromo.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 bnpromo.mp4
+          gh release upload kannada-live bnpromo.mp4 -R "$GITHUB_REPOSITORY" --clobber
