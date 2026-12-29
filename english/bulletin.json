@@ -749,6 +749,74 @@
   {
    "section": "International News",
    "tag": "INTERNATIONAL",
+   "place": "Gaza Strip",
+   "headline": "Gaza war death toll reaches 75,000, ministry says",
+   "headline_spoken": "The death toll in the war in Gaza has reached seventy-five thousand, the territory's health ministry says.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "globe",
+   "body": "The death toll in the war in Gaza has reached 75,000, according to the territory's health ministry. The ministry says more than 1,800 Palestinians have been killed even after the ceasefire took effect fourteen months ago. Its count leaves out deaths from cold, hunger, disease and collapsing buildings, and thousands of people are still missing under the rubble. The United Nations considers the ministry's figures reliable, though they do not separate civilians from fighters. About two million people live crowded into the part of Gaza not held by Israeli forces, short of water, fuel and shelter. The World Health Organization warns that fuel shortages threaten to shut down life-saving hospital services.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "The death toll in the war in Gaza",
+     "card": {
+      "label": "GAZA",
+      "title": "75,000 killed",
+      "sub": "Health ministry count since the war began"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The ministry says more than 1,800",
+     "card": {
+      "label": "SINCE THE CEASEFIRE",
+      "title": "1,800+ killed",
+      "sub": "Deaths have continued despite the truce"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its count leaves out deaths",
+     "image": "https://pbs.twimg.com/media/HZuJW4wW8AEUbtU?format=jpg&name=large",
+     "credit": "UNRWA (X) • File photo"
+    },
+    {
+     "line": "The United Nations considers the ministry's",
+     "card": {
+      "label": "UNITED NATIONS",
+      "title": "Figures seen as reliable",
+      "sub": "Count does not separate civilians and fighters"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "About two million people live",
+     "image": "https://pbs.twimg.com/media/HZuJW4cWQAAmti4?format=jpg&name=large",
+     "credit": "UNRWA (X) • File photo"
+    },
+    {
+     "line": "The World Health Organization warns",
+     "image": "https://pbs.twimg.com/media/HYe6M5gXgAAu7fh?format=jpg&name=large",
+     "credit": "Tedros Adhanom Ghebreyesus (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "no_official": "Gaza Health Ministry has no verified X account we use; site:x.com searches for @UNRWA, @DrTedros, @WHO and @antonioguterres Gaza posts (Dec 2026): photos only, no video; used UNRWA water-truck photos (adults only) and the WHO chief's fuel-shortage poster.",
+   "video_checked": "site:x.com searches for @UNRWA Gaza winter, @DrTedros and @WHO Gaza December 2026, @antonioguterres Gaza flooding: UNRWA 26 Dec (infant-warmer photo with a baby - not used), UNRWA water-truck post (4 photos, 2 show children - not used), Tedros 2 Dec fuel poster (used), Guterres 4 Dec text only. No video of any orientation in those posts.",
+   "visual_check": "1,2,4: VNN cards with the ministry and UN figures.\n3: UNRWA photo - a man carrying jerrycans past a UN water truck among tents in the Gaza Strip; fits the line on hardship and missing.\n5: UNRWA photo - aid worker filling water cans from a truck; fits shortages of water, fuel and shelter.\n6: WHO chief's poster 'Fuel shortages threaten to shut down critical life-saving health operations in Gaza' (textimg); fits the WHO warning line.",
+   "sources_checked": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says (AP, 28 Dec): 75,000, 1,850 since Oct 2025 ceasefire, ~2 million in ~40% of Gaza. https://www.khaleejtimes.com/world/mena/gaza-war-death-toll-reaches-75000-israel-october-7-attacks (AFP, 29 Dec): 75,000, at least 1,849 since ceasefire, excludes cold/malnutrition/disease/collapses, thousands missing under rubble, UN considers figures reliable. Also France24, SCMP, Japan Times headlines 29 Dec.",
+   "event_time_ist": "28 Dec 2026 evening (ministry statement); in bulletin 29 Dec 13:21",
+   "topic_id": "2026-12-29-gaza-death-toll-75000",
+   "scope": "common"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
    "place": "Khartoum, Sudan",
    "headline": "Sudan recalls envoy, brands Ethiopia aggressor state",
    "headline_spoken": "Sudan has recalled its ambassador to Ethiopia and declared its neighbour an aggressor state.",
@@ -1049,75 +1117,72 @@
    "section": "Business News",
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra",
-   "headline": "Sensex up 340, Nifty ends at 25,391 before expiry",
-   "headline_spoken": "Sensex and Nifty bounce back from early losses, and traders now turn to today's expiry.",
+   "headline": "Sensex falls 500 points as defence stocks slide",
+   "headline_spoken": "Indian shares fell on expiry day, with the Sensex down about five hundred points at the last update.",
    "data_card": true,
-   "stat": "82,519",
-   "stat_label": "Sensex close, up 340 points",
+   "stat": "-506",
+   "stat_label": "Sensex, at the last update",
    "facts": [
-    "Nifty 50 closed at 25,390.65, up 110 points",
-    "Bank Nifty gained 0.66 percent to 63,391.75",
-    "Nifty recovered 227 points from its day's low"
+    "Sensex at 82,013, down 506 points",
+    "Nifty 50 slipped 179 points to 25,211",
+    "HAL fell over 3% as defence stocks slid"
    ],
    "icon": "calendar",
-   "body": "Indian shares bounced back from early losses to close higher in the last session. The Sensex rose 340 points to end at 82,519. The Nifty gained 110 points to settle at 25,391, recovering 227 points from its day's low. Information technology and realty stocks led the rebound, with Max Healthcare, Dr Reddy's and Adani Ports among the top gainers. Today, traders will watch the Nifty's monthly derivatives expiry, with resistance seen near 25,500 and support near 25,200. A weak rupee, crude oil near 88 dollars and soft overnight cues from Wall Street are also in focus.",
+   "body": "Indian shares turned lower on expiry day as worries over tension around the world weighed on investors. At the last update, the Sensex was down about 506 points at 82,013, and the Nifty had slipped 179 points to 25,211. Public sector bank, realty and information technology shares fell the most, while auto stocks held up. Defence shares were hit hard, with Hindustan Aeronautics down more than three percent and Bharat Electronics among the top losers. Shares of Bandhan Bank also slipped after it disclosed a cybersecurity incident. Traders are watching the Nifty's monthly derivatives expiry, crude oil and the weak rupee.",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "shots": [
     {
-     "line": "Indian shares bounced back from early",
+     "line": "Indian shares turned lower on expiry",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "The Sensex rose 340 points",
+     "line": "At the last update, the Sensex",
      "card": {
-      "label": "MARKET CLOSE",
-      "title": "Sensex 82,519",
-      "sub": "Up 340 points, or 0.41 percent"
+      "label": "AT THE LAST UPDATE",
+      "title": "Sensex 82,013",
+      "sub": "Down 506 points; Nifty 25,211, down 179"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The Nifty gained 110 points",
-     "card": {
-      "label": "MARKET CLOSE",
-      "title": "Nifty 25,391",
-      "sub": "Up 110 points after a 227-point rebound"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Information technology and realty stocks led",
+     "line": "Public sector bank, realty and",
      "image": "https://pbs.twimg.com/media/HUVu8WRaYAAG6go?format=jpg&name=large",
      "credit": "BSE India (X) • File photo"
     },
     {
-     "line": "Today, traders will watch the",
+     "line": "Defence shares were hit hard",
      "card": {
-      "label": "WHAT TO WATCH",
-      "title": "Expiry day",
-      "sub": "Resistance near 25,500, support near 25,200"
+      "label": "DEFENCE STOCKS",
+      "title": "HAL down over 3%",
+      "sub": "Bharat Electronics among top Nifty losers"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "A weak rupee, crude oil",
+     "line": "Shares of Bandhan Bank also slipped",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-29/bandhan_bank_md_podium_file.jpg",
+     "credit": "Bandhan Bank (official website) • File photo"
+    },
+    {
+     "line": "Traders are watching the Nifty's",
      "card": {
       "label": "WHAT TO WATCH",
-      "title": "Cues to watch",
-      "sub": "Rupee at 93.50, Brent near 88 dollars"
+      "title": "Expiry day",
+      "sub": "Crude oil and the weak rupee in focus"
      },
      "credit": "VNN Graphics"
     }
    ],
    "video_checked": "Searched site:x.com NSEIndia and site:x.com BSEIndia for posts on the latest close; newest NSE posts found were the 2026 Wrapped infographics and old daily-update cards with earlier index levels, so those were left out. Used two @BSEIndia file photos of the BSE building (one with the live ticker). Skipped the @NSEIndia Carlsberg India listing-ceremony clip because it carries liquor branding and shows an old event.",
-   "visual_check": "1: BSE building at night with HCLTech and Sensex ticker running below - fits markets closing higher.\n2: card with Sensex close.\n3: card with Nifty close.\n4: BSE tower lit up in teal at night - generic exchange visual for the sector move line.\n5: card on expiry levels.\n6: card on rupee and crude cues.",
-   "sources_checked": "https://www.marketcalls.in/futures-and-options/post-market-report-28-december-2026.html (28 Dec ~16:40 IST): Nifty 25,390.65 +110.25, Sensex 82,519.08 +339.88, Bank Nifty 63,391.75 +0.66%, rebound 227 pts from low 25,163.55, IT +0.92% Realty +0.91%, rupee 93.495, expiry 29 Dec levels 25,500/25,200.\nhttps://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/ (28 Dec): Sensex 82,519.08 +0.41%, Nifty 25,390.65 +0.44%, gainers Max Healthcare, Dr Reddy's, Adani Ports; Brent $88.60.\nhttps://insights.dsij.in/dsijarticledetail/gift-nifty-signals-higher-opening-november-iip-data-and-december-29-expiry-in-focus-61223: monthly derivatives contracts expire 29 Dec.\nhttps://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html: S&P 500 -0.16%, Dow -0.11%, Nasdaq -0.38% overnight.",
-   "event_time_ist": "28 Dec 2026, 15:30 IST market close; Nifty expiry 29 Dec",
+   "visual_check": "1: BSE building at night with ticker - fits markets turning lower.\n2: card with Sensex/Nifty at the last update.\n3: BSE tower lit at night - exchange visual for the sector line.\n4: card on defence stocks.\n5: Bandhan Bank official photo, MD at podium with logo - fits the Bandhan line.\n6: card on expiry and cues.",
+   "sources_checked": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html (29 Dec 13:00 IST): Sensex 82,013.23 -505.85, Nifty 25,211.35 -179.30; PSU Bank, Realty, IT worst, Auto best; HAL ~-4%, BEL among losers. https://businessupturn.com/finance/stock-market/defence-stocks-today-december-29-premier-explosives-surges-10-15-c2c-advanced-systems-gains-3-86-hal-falls-3-63/ (29 Dec): HAL -3.63%; https://businessupturn.com/finance/stock-market/psu-stocks-today-december-29-hudco-surges-5-11-ireda-jumps-3-41-bharat-electronics-falls-2-75 : BEL -2.75%. https://english.punjabkesari.com/business/stock-market-29-dec : Sensex and Nifty fall on US-Cuba tension.",
+   "event_time_ist": "29 Dec 2026, intraday 13:00 IST (expiry day)",
    "topic_id": "2026-12-29-sensex-nifty-close-expiry",
-   "scope": "common"
+   "scope": "common",
+   "live_as_of": "29 Dec 2026 13:00 IST: Sensex 82,013.23 (-505.85), Nifty 25,211.35 (-179.30)"
   },
   {
    "section": "Business News",
@@ -1343,6 +1408,74 @@
    "sources_checked": "https://www.etvbharat.com/en/business/bank-gross-npas-declines-to-multi-decadal-low-at-end-sep-2026-says-rbi-enn26122805552 (PTI, 28 Dec 18:32: GNPA 1.5% end-Sep 2026, 1.7% end-Mar; CRAR 17.7%/17.6%; RoE 13.2% FY26, 13.6% H1) | https://bfsi.eletsonline.com/rbi-trend-progress-report/ (29 Dec: same figures, AI-amplified cyber threats, quantum risk to cryptography) | https://www.thehansindia.com/business/banks-gross-npas-declines-to-multi-decadal-low-of-15-pc-at-end-sep-2026-rbi-1156865 | https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61902 (previous year: 2.1% end-Sep 2025)",
    "event_time_ist": "28 Dec 2026 evening (report released)",
    "topic_id": "2026-12-29-rbi-trend-progress-bank-npa-1-5",
+   "scope": "common"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "Kolkata, West Bengal",
+   "headline": "Bandhan Bank flags cyber incident, shares slip",
+   "headline_spoken": "Bandhan Bank has disclosed a cybersecurity incident, and its shares slipped in trade.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "icon": "pin",
+   "body": "Bandhan Bank has become the latest Indian lender to disclose a cybersecurity incident. In a filing to the stock exchanges, the Kolkata-based bank said it detected the incident and immediately took the necessary steps. Its first assessment shows no impact on operations, and its branch, digital banking and payment services are running normally. Bandhan Bank shares fell nearly two percent to around 148 rupees in morning trade. The bank joins Axis Bank, Kotak Mahindra Bank, Bank of Maharashtra and several other lenders that disclosed cyber incidents this month. Customers are advised never to share OTPs or UPI PINs, and to report any fraud on the helpline 1930.",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "shots": [
+    {
+     "line": "Bandhan Bank has become the latest",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-29/bandhan_bank_md_podium_file.jpg",
+     "credit": "Bandhan Bank (official website) • File photo"
+    },
+    {
+     "line": "In a filing to the stock exchanges",
+     "card": {
+      "label": "EXCHANGE FILING",
+      "title": "Incident detected",
+      "sub": "Bank says it took immediate steps"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its first assessment shows no impact",
+     "card": {
+      "label": "BANDHAN BANK",
+      "title": "Services running",
+      "sub": "Branch, digital and payment services normal"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Bandhan Bank shares fell nearly",
+     "card": {
+      "label": "MARKETS",
+      "title": "Share near ₹148",
+      "sub": "Down nearly 2% in morning trade"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bank joins Axis Bank",
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "line": "Customers are advised never to share",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video"
+    }
+   ],
+   "no_official": "Bandhan Bank's disclosure was an exchange filing only; site:x.com search for bandhanbank_in found no post on the incident; picture taken from the bank's own website (event page). Searched @RBI and @Cyberdost for bank cyber posts.",
+   "video_checked": "site:x.com bandhanbank_in (no incident post, no video); used @Cyberdost (I4C, Home Ministry) cyber-fraud awareness video already registered for the bank-cyber Special (portrait, shown whole) on the advice line.",
+   "visual_check": "1: Bandhan Bank official photo - managing director speaking at a podium in front of the Bandhan Bank logo; fits the bank's name line.\n2-4: VNN cards from the filing and share price.\n5: RBI poster on the financial system (banks, resilience) - fits the line on several lenders.\n6: CyberDost I4C officials' awareness video - fits the customer advice and 1930 helpline line.",
+   "sources_checked": "https://www.tribuneindia.com/news/business/bandhan-bank-detects-cybersecurity-incident-says-banking-operations-remain-unaffected (ANI, 29 Dec): detected 28 Dec, no impact, services uninterrupted, ~Rs 148. https://www.business-standard.com/amp/markets/news/bandhan-bank-shares-plunge-over-2-after-cybersecurity-incident-disclosure-126122900301_1.html (29 Dec 11:00): Rs 147.80 -1.79%, list of Axis, Kotak, BoM, BoI, PSB, Indian Bank, CSB, KVB, Saraswat. Kotak Neo 29 Dec headline 'Bandhan Bank shares fall 2%'.",
+   "event_time_ist": "Incident detected 28 Dec; filing and share fall 29 Dec morning",
+   "topic_id": "2026-12-29-bandhan-bank-cyber-incident",
    "scope": "common"
   },
   {
