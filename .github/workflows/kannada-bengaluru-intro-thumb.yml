@@ -1,0 +1,21 @@
+# Vijay 29 Dec 2026 21:38: custom thumbnail for the Bengaluru News INTRO video on YouTube (tIwckzAV7F4).
+name: Kannada - Bengaluru intro thumbnail (one-off)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  th:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          c = json.loads(os.environ["YT_CLIENT_JSON"]); c = c.get("installed") or c.get("web") or c
+          q = urllib.parse.urlencode({"client_id": c["client_id"], "client_secret": c.get("client_secret", ""), "grant_type": "refresh_token", "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip()}).encode()
+          at = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", q, {"Content-Type": "application/x-www-form-urlencoded"})))["access_token"]
+          r = urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=tIwckzAV7F4", open("kannada/bengaluru/intro_thumb.jpg", "rb").read(), {"Authorization": "Bearer " + at, "Content-Type": "image/jpeg"}), timeout=120)
+          print("THUMBNAIL SET", r.status)
+          PY
