@@ -1,0 +1,69 @@
+# VNN support promos (Vijay, 29 Dec 2026 18:45: "publish this on the vnn.media site, youtube, and also on the 2 chnnels as promo once in 3 hrs").
+# Builds to the TEST release only; support-promo-approve.yml copies the checked files to the live releases.
+name: Support promo voice
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['kannada/support/**', '.github/workflows/support-promo.yml']
+permissions:
+  contents: write
+jobs:
+  kn:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.10' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-indicf5-v1 }
+      - name: Install IndicF5 (same news-reading voice as the bulletins)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy scipy requests edge-tts
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice (news-reading voice) + mix
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+        run: |
+          cd kannada; mkdir -p sup f5_voice
+          python3 -c "
+          import tts,json
+          l=open('support/line_kn.txt').read().strip()
+          json.dump([p for p,_ in tts.f5_pieces(l)], open('sup/chunk.json','w'), ensure_ascii=False)
+          "
+          python3 f5_voice.py gen sup/chunk.json f5_voice
+          python3 -c "
+          import tts
+          r=tts.synth(open('support/line_kn.txt').read().strip(),'sup/kn.wav',engine='f5'); assert r=='f5', r
+          "
+          python3 support/build.py support/slide_kn.png sup/kn.wav audio2/bed.wav support_kn_test.mp4
+          gh release upload vnn-test-kannada support_kn_test.mp4 --clobber
+  en:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Voice (Puck) + mix
+        env:
+          GEMINI_EN: ${{ secrets.GEMINI_EN_KEY }}
+          GEMINI_EN2: ${{ secrets.GEMINI_EN_KEY2 }}
+          GEMINI_EN3: ${{ secrets.GEMINI_EN_KEY3 }}
+          GEMINI_EN4: ${{ secrets.GEMINI_EN_KEY4 }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r english/requirements.txt
+          printf %s "$GEMINI_EN" > ~/.vijaynews_en_gemini_key
+          for n in 2 3 4; do v="GEMINI_EN$n"; [ -n "${!v}" ] && printf %s "${!v}" > ~/.vijaynews_en_gemini_key$n; done
+          cd english; mkdir -p sup
+          python3 -c "
+          import tts
+          r=tts.synth(open('../kannada/support/line_en.txt').read().strip(),'sup/en.wav',engine='gemini'); assert r=='gemini', r
+          "
+          python3 ../kannada/support/build.py ../kannada/support/slide_en.png sup/en.wav audio2/bed.wav ../support_en_test.mp4
+          gh release upload vnn-test-kannada ../support_en_test.mp4 --clobber -R "$GITHUB_REPOSITORY"
