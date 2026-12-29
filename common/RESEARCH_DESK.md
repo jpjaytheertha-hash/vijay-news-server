@@ -4,7 +4,7 @@
 Today each channel's task repeats the same expensive steps: X trending + official accounts in Chrome (~10 min), web research with 2 sources per fact, collecting official pictures/clips. Language-neutral work is done twice. The desk does it ONCE and both channels read it.
 
 ## What the desk does (language-neutral, English notes only)
-1. Every run: read X trending + the official handles list (union of both channels' lists) in ONE Chrome session; WebSearch the day's news.
+1. Every run: read X trending + the official handles list (union of both channels' lists plus common/OFFICIAL_HANDLES.md, all categories) in ONE Chrome session; WebSearch the day's news.
 2. Write/refresh `common/research/pool.md`: ≤30 leads, each = topic-id, one-line fact, section (state/India/world/sport/business/tech/science-edu/cinema), `facts_as_of`, ≥2 sources (private, never on air), importance 1-5, Karnataka angle y/n, official media (image/mp4 URL + owner), `kn_priority` / `en_priority`.
 3. For leads with importance ≥4 or a Special candidate: full `common/research/<topic-id>.md` (template) + `registry.py topic/claim/done research` + `asset` for each official picture/clip (text-free, licence = official owner).
 4. Special queue: English Special first; `registry.py gaps special` lists what Kannada still has to translate (9 topics on 10 Dec).
