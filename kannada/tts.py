@@ -240,7 +240,7 @@ def normalize(text, spell=True, latin=True):
     # A dot (optionally + space) OR a bare space now both count as the separator between initials.
     _ISEP = r"(?:\.\s?|\s)"
     text = re.sub(rf"(?<![{KN}])({INIT}{_ISEP}(?:{INIT}{_ISEP}){{1,3}})",
-                  lambda m: _join([g for g in re.split(r"\.\s?|\s", m.group(1)) if g]) + "\x01 ", text)
+                  lambda m: (_join if latin else " ".join)([g for g in re.split(r"\.\s?|\s", m.group(1)) if g]) + "\x01 ", text)
     # acronyms letter by letter (ಐಸಿಎಂಆರ್ -> ಐ ಸಿ ಎಂ ಆರ್); joined initials (marked \x01 above) are kept as one word.
     # Vijay, 16 Dec 2026: this checked for "\x00" but the marker written above is "\x01" - the joined initials were
     # silently re-split back into separate letters by _spell() right here, undoing the fuse every time (dotted or not).
@@ -640,6 +640,36 @@ F5_GAP_COMMA = 0.25 # s between the halves of a long sentence
 F5_TEMPO = float(os.environ.get("VN_F5_TEMPO", "0.90"))   # slow each take 10 % (pitch kept) so every word is fully spoken
 
 
+# Vijay, 29 Dec 2026 21:35: "Narendra" | "Modi" and "ಜಂಟಿ" | "ಆಯುಕ್ತ" were heard as separate words. Cause: a long sentence was cut
+# at the last space before 110 characters, even inside a name or a title, and the two takes were joined with a gap.
+# Rule: cut only where a phrase ends (comma, "...", a case/verb ending, or before a joining word), never at a bare space.
+F5_GAP_JOIN = 0.06   # s between two takes of one sentence when there is no comma
+F5_PIECE_HARD = 150  # a take may run this long to reach the end of a phrase
+_PHRASE_END = re.compile(r"(?:ಲ್ಲಿ|ದಿಂದ|ಯಿಂದ|ನಿಂದ|ಗಳಿಂದ|ಕ್ಕೆ|ಗೆ|ನ್ನು|ದ್ದು|ದರೂ|ಎಂದು|ಅವರು|ಬಗ್ಗೆ|ಮಾಡಿ|ಲಾಗಿ|ಯಾಗಿ|ಂತೆ|ದೆ|ರೆ|ಲು)$")
+_JOINERS = {"ಹಾಗೂ", "ಆದರೆ", "ಅಲ್ಲದೆ", "ಇದರಿಂದ", "ಜೊತೆಗೆ"}
+_STICKS_BACK = {"ಎಂದು", "ಎಂಬ", "ಅವರ", "ಅವರು", "ಅವರಿಗೆ", "ಅವರನ್ನು", "ಅನ್ನು", "ಬಗ್ಗೆ", "ಮೇಲೆ", "ನೀಡಿದೆ", "ಮಾಡಿದೆ", "ಇದೆ"}
+
+
+def _f5_cut(sent):
+    """Index where the next take of a long sentence starts, or None to keep the sentence whole."""
+    spaces = [m.start() for m in re.finditer(" ", sent)]
+    def words(i):
+        return sent[:i].rsplit(" ", 1)[-1], sent[i + 1:].split(" ", 1)[0]
+    def good(i):
+        a, b = words(i)
+        if b in _STICKS_BACK: return False
+        if a.endswith(",") or a.endswith("..."): return True
+        return b in _JOINERS or (a not in _JOINERS and bool(_PHRASE_END.search(a)))
+    ok = [i for i in spaces if i >= 30 and len(sent) - i >= 20 and good(i)]
+    near = [i for i in ok if i < F5_PIECE_MAX]
+    if near: return near[-1] + 1
+    far = [i for i in ok if i < F5_PIECE_HARD]
+    if far: return far[0] + 1
+    if len(sent) <= F5_PIECE_HARD: return None
+    last = [i for i in spaces if 30 <= i < F5_PIECE_MAX]
+    return (last[len(last) // 2] + 1) if last else None
+
+
 def f5_pieces(text):
     """The text for F5 as short takes: [(piece_text, gap_after_seconds), …]. Pieces are already normalised F5 text."""
     t = f5_text(text)
@@ -649,18 +679,13 @@ def f5_pieces(text):
         if not sent: continue
         parts = []
         while len(sent) > F5_PIECE_MAX:
-            cut = max(sent.rfind(", ", 0, F5_PIECE_MAX), sent.rfind(" ", 0, F5_PIECE_MAX - 25) if sent.rfind(", ", 0, F5_PIECE_MAX) < 40 else -1)
-            if cut < 30: cut = sent.rfind(" ", 0, F5_PIECE_MAX)
-            # Vijay 25 Dec 2026: the opening list was cut as "...ತಂತ್ರಜ್ಞಾನ | ಲೋಕದ..." (a 0.25 s gap inside a phrase). When the cut would fall on a plain
-            # space (no comma), cut at the last list pause "... " instead - a natural break - so a phrase is never split.
-            if sent.rfind(", ", 0, F5_PIECE_MAX) < 40:
-                lp = sent.rfind("... ", 0, F5_PIECE_MAX)
-                if lp >= 30: cut = lp + 3
-            if cut < 30: break
-            parts.append(sent[:cut + 1].strip()); sent = sent[cut + 1:].strip()
+            cut = _f5_cut(sent)
+            if not cut: break
+            parts.append(sent[:cut].strip()); sent = sent[cut:].strip()
         if sent: parts.append(sent)
         for i, p in enumerate(parts):
-            out.append((p, F5_GAP if i == len(parts) - 1 else F5_GAP_COMMA))
+            gap = F5_GAP if i == len(parts) - 1 else (F5_GAP_COMMA if p.endswith((",", "...")) else F5_GAP_JOIN)
+            out.append((p, gap))
     return out
 
 
