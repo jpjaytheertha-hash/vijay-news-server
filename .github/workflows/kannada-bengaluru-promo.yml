@@ -19,24 +19,34 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q numpy scipy requests edge-tts
-      - name: Voice + mix
-        env: { GEMINI: "${{ secrets.GEMINI_KEY }}" }
+        with: { python-version: '3.10' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-indicf5-v1 }
+      - name: Install IndicF5 (same news-reading voice as the bulletins)
         run: |
-          umask 077; printf %s "$GEMINI" > ~/.vijaynews_gemini_key
-          cd kannada; mkdir -p bnp
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy scipy requests edge-tts
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "git+https://github.com/ai4bharat/IndicF5.git"
+          pip install -q transformers==4.50.0 accelerate "huggingface_hub>=0.26,<1.0" "datasets<3.3" soundfile numpy
+          pip install -q --force-reinstall --no-deps torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Voice + mix
+        env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+        run: |
+          # Vijay, 29 Dec 2026 14:45: "the audio should be the same as what we have currently on news reading" -> the F5 Puck clone,
+          # exactly like the bulletins (no Gemini/Edge fallback: a wrong voice must fail here, not air).
+          cd kannada; mkdir -p bnp f5_voice
+          python3 -c "
+          import tts,json
+          l=[x.strip() for x in open('bengaluru/promo_line.txt') if x.strip()][0]
+          json.dump([p for p,_ in tts.f5_pieces(l)], open('bnp/chunk.json','w'), ensure_ascii=False)
+          "
+          python3 f5_voice.py gen bnp/chunk.json f5_voice
           python3 -c "
           import tts
           l=[x.strip() for x in open('bengaluru/promo_line.txt') if x.strip()][0]
-          tts.synth_batch([('bnp_L01', l)], 'bnp', groups=[['bnp_L01']]); print('voice ok')
-          " || {
-            echo "Google voice quota used up - fallback: free Microsoft neural Kannada voice (kn-IN-GaganNeural)"
-            python3 -c "
-          import asyncio,edge_tts
-          l=[x.strip() for x in open('bengaluru/promo_line.txt') if x.strip()][0]
-          asyncio.run(edge_tts.Communicate(l,'kn-IN-GaganNeural',rate='-5%').save('bnp/bnp_L01.mp3'))
-          "; }
+          r=tts.synth(l,'bnp/bnp_L01.wav',engine='f5'); print('voice engine:',r); assert r=='f5', r
+          "
           ls bnp; V=$(ls bnp/bnp_L01.* | head -1); D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V"); echo "voice $D s"
           # music ducked under the voice, voice from 1.2 s; video length unchanged (12.1 s)
           ffmpeg -y -loglevel error -i bengaluru/promo.mp4 -i "$V" -filter_complex "[0:a]volume=0.45[m];[1:a]adelay=1200|1200,volume=1.6,aformat=sample_rates=44100:channel_layouts=stereo[v];[m][v]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -ar 44100 -ac 2 -movflags +faststart bnpromo.mp4
@@ -46,4 +56,5 @@ jobs:
           o=subprocess.run(['ffmpeg','-i','bnpromo.mp4','-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr
           print(re.findall(r'(mean_volume|max_volume): (.*)',o))
           P
-          gh release upload kannada-live bnpromo.mp4 --clobber
+          # TEST first (Vijay hears it before it goes on air): copy to kannada-live only after his OK
+          cp bnpromo.mp4 bnpromo_f5_test.mp4; gh release upload vnn-test-kannada bnpromo_f5_test.mp4 --clobber
