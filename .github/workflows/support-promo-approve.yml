@@ -1,0 +1,19 @@
+# Vijay 29 Dec 2026 18:45: air the support promos on both channels. Copies exactly the checked test files to the live releases; no re-voicing.
+name: Support promo approve
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/support-promo-approve.yml']
+permissions:
+  contents: write
+jobs:
+  approve:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - run: |
+          for l in kn:kannada-live en:english-live; do
+            gh release download vnn-test-kannada -R "$GITHUB_REPOSITORY" -p support_${l%%:*}_test.mp4 -O supportpromo.mp4 --clobber
+            gh release upload ${l##*:} supportpromo.mp4 -R "$GITHUB_REPOSITORY" --clobber
+          done
