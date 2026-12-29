@@ -1,0 +1,36 @@
+# Vijay 29 Dec 2026: failures must heal themselves. When a key render/upload/post/marketing workflow fails
+# on its first attempt, re-run only its failed jobs once (after a pause for rate limits). Second failure stays
+# failed and is picked up by the audit task, which pushes ONE notification to Vijay.
+name: Auto-retry failed key workflows (once)
+on:
+  workflow_run:
+    workflows:
+      - "Kannada - Bengaluru News YouTube upload"
+      - "Kannada - marketing agent"
+      - "Kannada bulletin render"
+      - "Kannada VNN Specials render"
+      - "Kannada National and International (science) bulletin render"
+      - "Kannada promote to live"
+      - "Kannada science promote to live"
+      - "Kannada story thumbnails"
+      - "Bengaluru News promote"
+      - "English bulletin render"
+      - "English VNN Specials render"
+      - "English National and International (science) bulletin render"
+      - "English – automatic YouTube story videos + Shorts"
+      - "English – automatic Facebook + Instagram reels (Graph API)"
+    types: [completed]
+permissions:
+  actions: write
+  contents: read
+jobs:
+  retry:
+    if: ${{ github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt == 1 }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait (rate limits), then re-run failed jobs once
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 120
+          gh run rerun ${{ github.event.workflow_run.id }} --failed -R ${{ github.repository }} || echo "rerun refused (newer run or too old)"
