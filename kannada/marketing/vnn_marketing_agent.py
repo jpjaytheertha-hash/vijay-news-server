@@ -39,11 +39,27 @@ T = dict(
 )
 
 
+def _open(req, timeout=30, tries=5):
+    """urlopen with backoff on 429/5xx/timeouts (permanent fix for 'HTTP Error 429' failures)."""
+    import time, urllib.error
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or i == tries - 1:
+                raise
+            time.sleep(min(90, 8 * 2 ** i))
+        except (urllib.error.URLError, TimeoutError):
+            if i == tries - 1:
+                raise
+            time.sleep(8 * 2 ** i)
+
+
 def get(url, params=None):
     if params:
         url += "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "vnn-mkt/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with _open(req) as r:
         return r.read()
 
 
@@ -66,7 +82,7 @@ def yt(path, method="GET", body=None, **p):
     url = f"https://www.googleapis.com/youtube/v3/{path}?" + urllib.parse.urlencode(p)
     req = urllib.request.Request(url, json.dumps(body).encode() if body else None, method=method,
                                  headers={"Authorization": "Bearer " + token(), "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with _open(req) as r:
         return json.loads(r.read())
 
 
@@ -233,8 +249,15 @@ def ai_titles(flagged):
     url = ("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="
            + os.environ["GEMINI_API_KEY"])
     req = urllib.request.Request(url, body, {"Content-Type": "application/json"})
-    out = json.loads(urllib.request.urlopen(req, timeout=60).read())
-    return json.loads(out["candidates"][0]["content"]["parts"][0]["text"])
+    try:
+        out = json.loads(_open(req, timeout=60, tries=3).read())
+        txt = out["candidates"][0]["content"]["parts"][0]["text"].strip()
+        if txt.startswith("```"):
+            txt = txt.strip("`").split("\n", 1)[-1].rsplit("```", 1)[0]
+        return json.JSONDecoder().raw_decode(txt[txt.index("{"):])[0]
+    except Exception as e:  # AI retitle is optional: never fail the whole run for it
+        print("::warning::ai_titles skipped:", repr(e)[:200])
+        return {}
 
 
 # ---------- optional apply (safe fixes + capped AI retitles) ----------
@@ -315,7 +338,10 @@ def main():
     chstats, vids = fetch_videos()
     rows = score(vids)
     gaps, per_day = cadence(rows)
-    tgaps = trend_gaps(fetch_trends(), rows)
+    try:
+        tgaps = trend_gaps(fetch_trends(), rows)
+    except Exception as e:
+        print("::warning::trends skipped:", repr(e)[:200]); tgaps = []
     under = [r for r in rows if r["flag"] == "UNDER"]
     winners = [r for r in rows if r["flag"] == "WINNER"]
     fixable = [r for r in rows if r["safe"]]
