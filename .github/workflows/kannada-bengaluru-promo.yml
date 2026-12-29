@@ -56,5 +56,5 @@ jobs:
           o=subprocess.run(['ffmpeg','-i','bnpromo.mp4','-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr
           print(re.findall(r'(mean_volume|max_volume): (.*)',o))
           P
-          # TEST first (Vijay hears it before it goes on air): copy to kannada-live only after his OK
-          cp bnpromo.mp4 bnpromo_f5_test.mp4; gh release upload vnn-test-kannada bnpromo_f5_test.mp4 --clobber
+          # F5 voice approved by Vijay 29 Dec 2026 14:59 ("this is good, use this promo")
+          gh release upload kannada-live bnpromo.mp4 --clobber
