@@ -29,6 +29,9 @@ Handles are checked in ONE pass per run (Chrome, or WebSearch `site:x.com <handl
 ## Entertainment (production houses and artists' own verified handles only; Kannada film news first)
 @hombalefilms (verify) · @KRG_Studios (verify) · artists and studios named in a story: their own verified handle, same check
 
+## Lead tip-off pages (news outlets - Vijay adds them as story LEADS, 30 Dec 2026 17:17)
+- **Yahoo Finance (Facebook page, verified)** - https://www.facebook.com/share/1FsVnEjQUN/ - business/tech/markets headlines. It is a news outlet, so under the outlet-credit rule it is a TIP-OFF only: never credit it, never use its graphics/Getty photos/video; confirm every fact against the primary source (company blog, SEC filing, ministry) plus one more report, then use the primary source's own pictures or VNN Graphics cards.
+
 ## Adding handles
 Vijay or any run may add a handle here after opening it and seeing the verified badge and an official bio. Keep this file the single list: both TASK_PROMPT files and the Research Desk point here.
 
