@@ -1,0 +1,11 @@
+# Iran says six tankers ablaze in Hormuz after mine blasts
+Researched by EN 6 AM edition, 31 Dec 2026 03:20-03:50 IST (cloud).
+
+Iran Army navy: four tankers hit mines and caught fire east of Strait of Hormuz, 22:30 Tue to early Wed 30 Dec, in 'prohibited area', AIS/navigation off.
+IRGC Navy: two tankers exploded early 30 Dec, one near Musandam (east), one west; 'unauthorised routes'. Total six per Iran; no ship names, unverified.
+US (Bessent) earlier called IRGC mine claims lies.
+UKMTO 280-26: tanker hit by unknown projectile at Jizan refinery, Saudi Arabia, 01:46 UTC 30 Dec, crew safe.
+UKMTO 281-26: vehicle carrier hit by projectile, fire, 5 nm east of Fujairah, 07:00 UTC 30 Dec.
+US naval blockade of Iranian ports continues.
+
+Sources checked: https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/ (Iran navy: four tankers hit mines east of strait overnight, restricted zone, AIS off; IRGC: two tankers exploded; US rejects claims) | https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html (six 'violating' tankers ablaze) | https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah (UKMTO 281-26: vehicle carrier hit, fire, 0700 UTC 30 Dec off Fujairah) | https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto (Jizan refinery tanker hit 01:46 UTC, crew safe) | https://x.com/UK_MTO/status/2138117207531847761
