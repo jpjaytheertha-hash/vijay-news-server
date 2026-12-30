@@ -1011,7 +1011,19 @@ def main(cfg_path, out_mp4):
     # Vijay, 30 Dec 2026: "whenever in the news, if the video has audio let it play for 3-5 seconds and then continue the narration"
     # (e.g. traffic police video on wheeling). For each story whose official video shot has a real audio track, the loudest 3-5 s window
     # plays FULL SCREEN with its OWN SOUND (credited) right before the narration. No audio / silent / fetch failure = nothing changes.
-    # Per story: "sot": false switches it off; "sot": {"start": s, "dur": 3-5} picks the moment. VN_SOT=0 switches it off for a render.
+    # Per story: "sot": false switches it off; "sot": {"start": s, "dur": 5-10} picks the moment. VN_SOT=0 switches it off for a render.
+    # Vijay, 30 Dec 2026 08:35: "videos from government handles or the police play the video with audio for a good 5-10 seconds, then the narration.
+    # Do not play audio for a channel like sports or entertainment ones" -> 5-10 s (default 7 s), official owners only.
+    _SOT_NO = ("ಕ್ರೀಡ", "ಕ್ರಿಕೆಟ್", "ಬಿಸಿಸಿಐ", "ಐಸಿಸಿ", "ಐಪಿಎಲ್", "ಫುಟ್‌ಬಾಲ್", "ಫುಟ್ಬಾಲ್", "ಹಾಕಿ", "ಒಲಿಂಪಿಕ್", "ಫಿಡೆ", "ಆರ್‌ಸಿಬಿ", "ಲೀಗ್", "ಫೆಡರೇಶನ್", "ಕ್ಲಬ್",
+               "ಫಿಲ್ಮ್", "ಸಿನಿಮಾ", "ಚಿತ್ರರಂಗ", "ಸ್ಟುಡಿಯೋ", "ಪ್ರೊಡಕ್ಷನ್", "ಹೊಂಬಾಳೆ", "ಕಲರ್ಸ್", "ಬಿಗ್ ಬಾಸ್", "ಹಾಟ್‌ಸ್ಟಾರ್", "ನೆಟ್‌ಫ್ಲಿಕ್ಸ್", "ಮ್ಯೂಸಿಕ್", "ಸಂಗೀತ", "ಟಿವಿ", "ವಾಹಿನಿ",
+               "bcci", "icc", "ipl", "fifa", "fide", "films", "studio", "production", "music", "sports", "cricket")
+    _SOT_YES = ("ಪೊಲೀಸ್", "ಪೋಲೀಸ್", "ಸಂಚಾರ", "ಮುಖ್ಯಮಂತ್ರಿ", "ಉಪಮುಖ್ಯಮಂತ್ರಿ", "ಸರ್ಕಾರ", "ಪ್ರಾಧಿಕಾರ", "ಪಾಲಿಕೆ", "ಬಿಬಿಎಂಪಿ", "ಜಿಲ್ಲಾ", "ಇಲಾಖೆ", "ಸಚಿವ", "ಪಿಐಬಿ",
+                "ಪ್ರಧಾನ", "ರಾಷ್ಟ್ರಪತಿ", "ಇಸ್ರೊ", "ಇಸ್ರೋ", "ಡಿಆರ್‌ಡಿಒ", "ಸೇನೆ", "ನೌಕಾ", "ವಾಯುಪಡೆ", "ಅಗ್ನಿಶಾಮಕ", "ರೈಲ್ವೆ", "ಮೆಟ್ರೋ", "ಬಿಎಂಆರ್‌ಸಿಎಲ್", "ಬೆಸ್ಕಾಂ", "ಜಲಮಂಡಳಿ",
+                "ವಿಮಾನ ನಿಲ್ದಾಣ", "ಆರ್‌ಬಿಐ", "ಆಯೋಗ", "ನ್ಯಾಯಾಲಯ", "ಲೋಕಾಯುಕ್ತ", "ಆಯುಕ್ತ", "ಅಧಿಕಾರಿ", "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು", "ಸಿಆರ್‌ಪಿಎಫ್", "ಬಿಎಸ್‌ಎಫ್", "ಜಿಬಿಎ", "ಕಾರ್ಪೊರೇಷನ್",
+                "ವಿಶ್ವವಿದ್ಯಾಲಯ", "ಆರೋಗ್ಯ", "ಶಿಕ್ಷಣ", "police", "government", "ministry", "corporation", "authority", "nasa", "isro", "drdo")
+    def _sot_owner_ok(credit):
+        o = re.sub(r"\s*•.*$", "", credit or "").lower()
+        return any(k in o for k in _SOT_YES) and not any(k in o for k in _SOT_NO)
     if os.environ.get("VN_SOT", "1") == "1":
         import hashlib as _hs
         _cd = os.path.dirname(os.path.abspath(cfg_path)); _bd = os.path.join(_cd, "broll"); os.makedirs(_bd, exist_ok=True)
@@ -1021,6 +1033,7 @@ def main(cfg_path, out_mp4):
             for _sh in (_s.get("shots") or [])[:6]:
                 _img = (_sh or {}).get("image") or ""
                 if not (_img.split("?")[0].endswith(".mp4") and _sh.get("credit")): continue
+                if not _sot_owner_ok(_sh.get("credit", "")): continue   # Vijay 30 Dec 08:35: own sound ONLY for government/police/official videos, never sports/entertainment
                 try:
                     if _img.startswith("https://"):
                         _src = os.path.join(_bd, "shot_" + _hs.md5(_img.split("?")[0].encode()).hexdigest()[:12] + ".mp4")
@@ -1035,7 +1048,7 @@ def main(cfg_path, out_mp4):
                     _raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "90", "-i", _src, "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                                           capture_output=True).stdout
                     _a = np.frombuffer(_raw, np.int16).astype(np.float32) / 32768.0
-                    _du = min(5.0, max(3.0, float(_pk.get("dur") or 4.0)))
+                    _du = min(10.0, max(5.0, float(_pk.get("dur") or 7.0)))
                     if "start" in _pk: _ss = float(_pk["start"])
                     else:
                         _w = int(_du * 16000); _h = 8000
