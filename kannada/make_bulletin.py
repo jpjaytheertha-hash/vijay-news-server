@@ -1285,7 +1285,7 @@ def main(cfg_path, out_mp4):
     stories = cfg["stories"]
     tick_txt = "   •   ".join(s["headline"] for s in stories) + "   •   "
     tw = int(text_w(tick_txt, 36)) + 10
-    TICK_PX = 4   # Vijay, 27 Dec: "scroll smooth, no cut cut n move, and a bit slow" - exactly 4 px every frame (100 px/s; was 140 px/s from float time = 5/6 px judder)
+    TICK_PX = 3   # Vijay, 30 Dec 18:03 "stuck for a fraction of a second … smooth, easy for eyes": 3 px per frame (75 px/s, smaller steps = less judder, easier to read). Rendered file measured 30 Dec: constant motion every frame, so any remaining hitch is live-encode side. Vijay, 27 Dec: "scroll smooth, no cut cut n move, and a bit slow" - exactly 4 px every frame (100 px/s; was 140 px/s from float time = 5/6 px judder)
     tick = Image.new("RGB", (tw * 2 + 10, 64), (255, 255, 255)); td = ImageDraw.Draw(tick)
     for k in range(2): draw_text(td, k * tw, 46, tick_txt, 36, fill=NAVY)
 
