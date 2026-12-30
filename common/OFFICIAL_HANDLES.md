@@ -37,3 +37,16 @@ Vijay or any run may add a handle here after opening it and seeing the verified 
 
 ## Single-source rule for government/official bodies (Vijay, 30 Dec 2026 16:48)
 A post from the OFFICIAL handle of a government body (DRDO is the R&D wing of the Ministry of Defence, Govt of India; also ISRO, PIB, ministries, armed forces, state police) is itself the primary source. It does NOT need a second source to air. Use: research file with the post link and time, credit "<owner> (X) • File video", say "according to <owner>" in the text, no invented extra details. Second source is only needed for non-official handles.
+
+## Handles Vijay shared 31 Dec 2026 00:48-01:07 IST (CHECK THESE EVERY SWEEP; he sends X links as news leads)
+Official / verified (post is a primary source, add without asking, credit "<owner> (X) • File video"; Vijay said for his own Reels just "X Account • post"):
+- @adgpi - ADG PI, Indian Army (official). 79th Army Day Parade, Bhopal, 15 Jan 2027.
+- @DCPWestBCP - DCP West Division, Bengaluru City Police (official; Bengaluru edition first).
+- @HQ_DG_NCC - National Cadet Corps (official). RDC 2027 / DG's word of the day.
+- @AshwiniVaishnaw - Union Minister of Railways, I&B, Electronics & IT (verified).
+- @VSOMANNA_BJP - V. Somanna, Union MoS Jal Shakti and Railways (verified).
+- @smritiirani - Smriti Irani, former Union Cabinet Minister, BJP National General Secretary (verified public figure; politics: neutral wording, facts only).
+Lead tip-off X accounts (NOT official: use as leads only, verify the fact with an official source or a second report; never credit by name in Kannada captions, Vijay: "just say X Account • post"):
+- @sanatan_kannada - campaign/advocacy account (e.g. #JusticeForShivakumar). Treat claims as the account's demand, not our stance.
+- @major_pawan - Major Pawan Kumar (Retd), patriotic/Army clips; clips carry third-party creator credits, rights unknown.
+Method for downloading X videos: claude/x-video-to-instagram-reel-31dec.md.
