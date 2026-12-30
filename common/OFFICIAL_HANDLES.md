@@ -24,7 +24,7 @@ Handles are checked in ONE pass per run (Chrome, or WebSearch `site:x.com <handl
 @BCCI · @BCCIWomen · @ICC · @IPL · @Media_SAI (verify) · @IndiaSports (verify) · @TheHockeyIndia (verify) · @IndianFootball (verify) · @WeAreTeamIndia (verify) · @RCBTweets (verify) · @FIFAWorldCup (verify)
 
 ## Karnataka and Bengaluru (Kannada channel first, English only for India-wide stories)
-@CMofKarnataka · @siddaramaiah · @DKShivakumar · @DgpKarnataka · @BlrCityPolice · @blrcitytraffic · @OfficialBMRCL · @GBA_office · @GBAChiefComm · @comm_blr_south · @KarnatakaVarthe (verify) · @KSRTC_Journeys (verify) · @NammaBESCOM (verify)
+@CMofKarnataka · @siddaramaiah · @DKShivakumar · @DgpKarnataka · @BlrCityPolice · @blrcitytraffic · @OfficialBMRCL · @GBA_office · @GBAChiefComm · @cpeastblr (East Bengaluru police, verified by Vijay 30 Dec 2026) · @comm_blr_south · @KarnatakaVarthe (verify) · @KSRTC_Journeys (verify) · @NammaBESCOM (verify)
 
 ## Entertainment (production houses and artists' own verified handles only; Kannada film news first)
 @hombalefilms (verify) · @KRG_Studios (verify) · artists and studios named in a story: their own verified handle, same check
