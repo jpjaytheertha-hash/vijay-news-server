@@ -50,6 +50,7 @@ Official / verified (post is a primary source, add without asking, credit "<owne
 - @diprjk - Information & PR Department, J&K (official).
 - @MPTourism - Madhya Pradesh Tourism, Govt of MP (official).
 - @DrSJaishankar - Dr S Jaishankar, External Affairs Minister (verified).
+- @nitin_gadkari - Nitin Gadkari, Union Minister of Road Transport & Highways (verified).
 - @smritiirani - Smriti Irani, former Union Cabinet Minister, BJP National General Secretary (verified public figure; politics: neutral wording, facts only).
 Lead tip-off X accounts (NOT official: use as leads only, verify the fact with an official source or a second report; never credit by name in Kannada captions, Vijay: "just say X Account • post"):
 - @sanatan_kannada - campaign/advocacy account (e.g. #JusticeForShivakumar). Treat claims as the account's demand, not our stance.
