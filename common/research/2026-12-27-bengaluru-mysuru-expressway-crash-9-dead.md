@@ -16,3 +16,9 @@ Media (official, file): @nitin_gadkari X posts 1619693398751068161 (4 drone phot
 - PM Modi ex gratia (PMNRF): Rs 2 lakh to next of kin of each deceased, Rs 50,000 to injured. OFFICIAL: @PMOIndia https://x.com/PMOIndia/status/2137058331017826508 (27 Dec 10:59 IST, read with xpost.py; text only, no media -> quote card, credit PMO India).
 - CM D.K. Shivakumar and ex-CM Siddaramaiah condoled (ANI 09:53, thebengalurulive). No state ex gratia found yet.
 Sources: deccanherald.com/india/karnataka/10-killed-as-tirupati-trip-ends-in-tragedy-on-mysuru-bengaluru-expressway-4268830 ; thebengalurulive.com/pm-modi-announces-2-lakh-ex-gratia-bidadi-accident-victims/ ; aninews.in (CM mourns, 09:53).
+
+## UPDATE Research Desk 30 Dec 11:55 IST (cloud run)
+- Toll now 10 (Deccan Herald 30 Dec: 10 Mysuru residents named - Kiran 34, Meenakshi 52, Vasantha 25, Paaranika 1.5 of Siddalingapura; Madhu, Vijayamma, Nidhishree, Tanu, Anjan, Chinnamma of K R Mill colony). A child, Pareekshith, critical. (Do not air victims' faces/photos; names only if channel rules allow.)
+- CM D K Shivakumar (post on X, reported by ANI 30 Dec 10:33): Rs 3 lakh to each deceased's family, Rs 1 lakh for medical costs of the injured. Earlier PM Modi: Rs 2 lakh PMNRF per next of kin, Rs 50,000 injured.
+- ANI body still says "at least nine" while CM says 10 - say "10, the Chief Minister said".
+Sources: deccanherald.com/india/karnataka/mysuru/10-killed-in-accident-near-badadi-are-mysuru-residents-4268821 ; newsable.asianetnews.com (ANI) karnataka-cm-announces-compensation...57gqr9q ; aninews.in 20261230103340.

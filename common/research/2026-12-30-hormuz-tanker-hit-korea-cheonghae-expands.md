@@ -16,3 +16,9 @@ facts_as_of: 2026-12-30 06:45 IST    owner: en (Research Desk)
 - None official found (UKMTO posts text advisories only). Use a map card (Hormuz, Al Faw, Gulf of Oman). Do not use outlet footage.
 ## Open questions
 - Name/flag of the 29 Dec tanker; attacker not identified – do not attribute.
+
+## UPDATE Research Desk 30 Dec 11:55 IST (cloud run)
+- IRGC Navy claim (via AA/Nation, 30 Dec): three tankers caught fire after hitting sea mines while using "unauthorized routes" - one north of Oman's Khasab, two in the western strait; IRGC says they had US air cover. Only Iranian claim, no names/flags/casualties - attribute as "Iran says".
+- Gulf News live (30 Dec, GST): 12:33 Iran navy says tanker hit mine in eastern strait and caught fire; 03:16 UKMTO: tanker struck by unknown projectile in Hormuz, crew safe (= 29 Dec 20:30 GMT item); 08:00 item on Jazan (Saudi) tanker hit - date unclear (devdiscourse says "Sunday"), do NOT air until UKMTO confirms date.
+- US issued a Middle East security advisory (heightened threat from Iran and Houthis).
+Sources: nation.com.pk/30-Dec-2026/iran-s-revolutionary-guard-navy-says-3-tankers-hit-sea-mines-strait-hormuz ; gulfnews.com ...1.500800076 ; trend.az/iran/4262798.html (IRGC: explosions on two tankers).
