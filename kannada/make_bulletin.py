@@ -464,10 +464,33 @@ def fit_lab_size(lab, w_, ls0=30):
     if lab:
         while ils > 18 and max((text_w(wd, ils) for wd in lab.split(" ")), default=0) > w_ - 36: ils -= 2
     return ils
+def _strap_layer(title, item):
+    """Vijay, 30 Dec 2026 16:18 (screenshot of VNN English "14 states, 3 UTs" over the story picture): the English-channel look for ONE key figure -
+    red label chip, wide navy strap with a gold edge bar, big white headline figure and a gold one-line sub text. item = [big, sub, colour]."""
+    GAPY, PADX, Wd = 30, 40, 1560
+    big = item[0]; sub = item[1] if len(item) > 1 else ""
+    bs = 76
+    while bs > 44 and _big_w(big, bs) > Wd - 2 * PADX - 14: bs -= 4
+    ss = 38
+    while ss > 24 and sub and text_w(sub, ss) > Wd - 2 * PADX - 14: ss -= 2
+    TH = 46 if title else 0; Hp = 24 + bs + (14 + ss if sub else 0) + 26
+    im = Image.new("RGBA", (Wd, TH + Hp - (14 if title else 0) + 6), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    y0 = TH - (14 if title else 0)
+    d.rounded_rectangle((0, y0, Wd, y0 + Hp), 14, fill=(8, 18, 48, 238), outline=(255, 255, 255, 40), width=2)
+    d.rounded_rectangle((0, y0, 10, y0 + Hp), 4, fill=GOLD)
+    if title:
+        cw = int(text_w(title, 28) + 44)
+        d.rounded_rectangle((26, 0, 26 + cw, TH), 9, fill=(226, 40, 58, 255))
+        draw_text(d, 26 + 22, TH - 11, title, 28, fill=WHITE)
+    draw_text(d, PADX + 4, y0 + 24 + bs - 12, big, bs, fill=WHITE)
+    if sub: draw_text(d, PADX + 4, y0 + 24 + bs + 14 + ss - 8, sub, ss, fill=GOLD)
+    return im
 def strip_layer(title, items):
     """small RGBA: heading tab on top, number blocks below (opaque enough to read over any picture)"""
     key = json.dumps([title, items], ensure_ascii=False)
     if key in _stc: return _stc[key]
+    if len(items) == 1 and os.environ.get("VN_STRAP", "1") == "1":     # ONE key figure -> the English-channel strap look
+        _stc[key] = _strap_layer(title, items[0]); return _stc[key]
     GAP, PAD, BH, MAXW = 22, 36, 172, W - 180
     bs, ls = 78, 30
     while True:
