@@ -1,17 +1,17 @@
-# VNN Kannada - marketing check 30 Dec 2026 08:18
-Subscribers 971 | views 136535 | videos 644 | uploads/day (7d) 6.9
+# VNN Kannada - marketing check 30 Dec 2026 20:18
+Subscribers 1020 | views 137822 | videos 649 | uploads/day (7d) 6.9
 
-## 1. Winners - repurpose now (7)
-- Bengaluru News Intro: ಬೆಂಗಳೂರು ನ್ಯೂಸ್ – ವಿಎನ್‌ಎನ್ ಕನ್ನಡದಲ್ಲಿ ಬೆಂಗಳೂರು ಮತ್ತು ಕರ್ನಾಟಕದ ಸುದ್ದಿ (short, 9 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
-- ಸ್ವತಂತ್ರ ಪತ್ರಿಕೋದ್ಯಮವನ್ನು ಬೆಂಬಲಿಸಿ | Support VNN Kannada (short, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
-- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (long, 1 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
-- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 28 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | VNN Kannada (long, 1 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
+## 1. Winners - repurpose now (8)
+- ಸಮವಸ್ತ್ರದಲ್ಲಿ ಹನುಮ ಗೀತೆ: ಮೈಸೂರು ಪೊಲೀಸ್ ಕಾನ್‌ಸ್ಟೇಬಲ್ ಅಮಾನತು #Shorts (short, 2 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
+- Bengaluru News Intro: ಬೆಂಗಳೂರು ನ್ಯೂಸ್ – ವಿಎನ್‌ಎನ್ ಕನ್ನಡದಲ್ಲಿ ಬೆಂಗಳೂರು ಮತ್ತು ಕರ್ನಾಟಕದ ಸುದ್ದಿ (short, 11 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
+- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (long, 2 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
+- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 28 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (long, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
+- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 28 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | VNN Kannada (long, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
 - ತಾಂಡವ್ ರಾಮ್ ಹೊರಕ್ಕೆ | BBK 13 ಫಿನಾಲೆ #Shorts (short, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
 - Kohli Video: ಕಾರು ತಡೆದ ಅಭಿಮಾನಿಗಳು, ಕೊಹ್ಲಿ ಮನವಿ ವಿಡಿಯೋ #Shorts (short, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
 - ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 27 ಡಿಸೆಂಬರ್ 2026 – ಮಧ್ಯಾಹ್ನದ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (long, 0 views/h vs median 0) -> cut a Short / FB+IG reel, pin on community tab, add to playlist
 
-## 2. Underperformers - retitle/thumbnail (19)
-- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (0.0/h vs 0.2) https://youtu.be/xbO0XiM8k4o
+## 2. Underperformers - retitle/thumbnail (16)
 - ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (0.1/h vs 0.2) https://youtu.be/HtYOqQwKR5U
 - ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ ಸುದ್ದಿ | VNN Kannada (0.0/h vs 0.2) https://youtu.be/bKB5OscuSww
 - ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 28 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | VNN Kannada (0.1/h vs 0.2) https://youtu.be/RKU_BblY9xc
@@ -28,37 +28,40 @@ Subscribers 971 | views 136535 | videos 644 | uploads/day (7d) 6.9
 - ಇಂದು ಪ್ರೀ-ಫಿನಾಲೆ! TOP 5ಗೆ ಪ್ರೇಕ್ಷಕರ ಸರ್ಪ್ರೈಸ್ – ನಿಮ್ಮ ತೀರ್ಪು? | ಬಿಗ್ ಬಾಸ್ ಕನ್ನಡ 13 #Shorts (0.0/h vs 0.1) https://youtu.be/kmw_rzim4-Y
 - ಹರಾಜಿನ ಟಾಪ್ ವಿದೇಶಿ ಖರೀದಿಗಳು | TATA IPL 2027 Auction #Shorts (0.0/h vs 0.1) https://youtu.be/F6_wAOrspaA
 - ಮುಂಬೈಗೆ ಪಥಿರಾನ್ ಬೆಲೆ: ಖಾಲಿ ಪರ್ಸ್, ಖಾಲಿ ಸ್ಥಾನ! | IPL 2027 ಹರಾಜು (0.0/h vs 0.1) https://youtu.be/wjmdJX45SIM
-- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 26 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ | VNN Kannada (0.1/h vs 0.2) https://youtu.be/la2GHtWh31A
-- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 25 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | VNN Kannada (0.1/h vs 0.2) https://youtu.be/_gnf2RlUgGA
 
 ## 3. Trending, not covered in last 24 h (15) - feed to the next bulletin/Shorts
-- lok sabha 8th cpc pension
-- bandhan bank
-- shah rukh khan king box office
-- ivana
-- why market is down today
-- nse sagar defence engineering
-- jio finance share
+- malam tahun baru
+- mammootty
+- india women's national cricket team vs south africa women's national cricket team
+- premier league
+- calvin bassey
+- premier league standings
+- werewulf
+- marcus rashford
 - సిమ్‌ బైండింగ్‌.. SMS అలర్ట్స్‌.. జనవరి 1 నుంచి కొత్త రూల్స్ - TV9
-- "২০ জন পড়ুয়া গাড়িতে ছিল...", জানালেন টিচার ইনচার্জ রচনা সরকার | Nadia | #shorts #abpananda
 - “Supernova Tower se chal raha tha ₹50 Lakh ka international scam!
-- Devanshi Rana wants to speak Gujarati with PM Modi, his unexpected reply leaves everyone smiling
 - தமிழ்நாட்டில் பிடிபட்ட வெளிநாட்டு நபர் யார்?😳😑 #TamilNadu #PoliceArrest #Lucifer #arrest #trump
+- Devanshi Rana wants to speak Gujarati with PM Modi, his unexpected reply leaves everyone smiling
 - Shehzad Poonawalla |लखनऊ चाहिए या लयारी? | Youth Summit | Reels
-- వంద సం ల చరిత్ర ఉన్న తిరుమలలో మొట్టమొదటిసారి అలిపిరి గేట్లు మూసారు #abnvenkatakrishna #tirumala #abn
-- #Decode | दुनिया के बैंकों पर साइबर हमले, आपको क्या करना है? | Sudhir Chaudhary | #Shorts
+- Prayagraj में लाठीचार्ज में के बाद PGT-TGT छात्र ने कहा- पहला डिटेंशन है सर…मोबाइल दे दीजिए
+- Bolero Accident | क्षणात घडलं असं काही… अन् बोलेरो थेट दरीत! | Zee24Taas
 
 ## 4. Upload gaps > 3 h (daytime)
-- 25 Dec 19:58 -> 07:28 IST (11.5 h)
-- 26 Dec 10:38 -> 15:37 IST (5.0 h)
 - 26 Dec 20:28 -> 09:14 IST (12.8 h)
 - 28 Dec 22:29 -> 11:26 IST (12.9 h)
 - 29 Dec 15:41 -> 19:53 IST (4.2 h)
+- 30 Dec 09:15 -> 19:00 IST (9.7 h)
+- 30 Dec 20:36 -> 00:17 IST (3.7 h)
 
-## 5. Metadata issues (34 videos; 18 auto-fixable, 16 applied)
-- 2026 ಅಂತ್ಯ: ಐಪಿಎಲ್ 2027 ಹರಾಜಿನ ಪ್ರಮುಖ ಅಂಕಿ ಅಂಶ | TATA IPL Au - title length 80 (want 35-60); short without #shorts; 0 tags (want 8+); handle missing in description
-- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ |  - title length 71 (want 35-70); 2 hashtags (want 3-5); 4 tags (want 8+)
-- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ | ಕರ್ನಾಟ - title length 82 (want 35-70); 6 tags (want 8+)
+## 5. Metadata issues (36 videos; 20 auto-fixable, 17 applied)
+- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ | ಕರ್ನಾಟ - title length 82 (want 35-70)
+- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ - title length 81 (want 35-70); 6 tags (want 8+)
+- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | V - 2 hashtags (want 3-5); 4 tags (want 8+)
+- ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು? ನಗದು ಬಿಕ್ಕಟ್ಟು | Bank Cash C - title length 75 (want 35-70)
+- ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ - title length 81 (want 35-70); 6 tags (want 8+)
+- ಸಮವಸ್ತ್ರದಲ್ಲಿ ಹನುಮ ಗೀತೆ: ಮೈಸೂರು ಪೊಲೀಸ್ ಕಾನ್‌ಸ್ಟೇಬಲ್ ಅಮಾನತು # - title length 66 (want 35-60); 4 tags (want 8+); handle missing in description
+- 2026 ಅಂತ್ಯ: ಐಪಿಎಲ್ 2027 ಹರಾಜಿನ ಪ್ರಮುಖ ಅಂಕಿ ಅಂಶ | TATA IPL Au - title length 80 (want 35-60); short without #shorts; 7 tags (want 8+)
+- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 30 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ |  - title length 71 (want 35-70)
 - ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ - title length 81 (want 35-70)
 - Bengaluru News Intro: ಬೆಂಗಳೂರು ನ್ಯೂಸ್ – ವಿಎನ್‌ಎನ್ ಕನ್ನಡದಲ್ಲಿ - title length 91 (want 35-60); engagement 0.0% (<2%): end the description with one question
 - ಬೆಂಗಳೂರು ನ್ಯೂಸ್ | 29 ಡಿಸೆಂಬರ್ 2026 – ಸಂಜೆಯ ಆವೃತ್ತಿ | ಕರ್ನಾಟಕ - title length 81 (want 35-70)
@@ -87,8 +90,5 @@ Subscribers 971 | views 136535 | videos 644 | uploads/day (7d) 6.9
 - ಇಂದು ಪ್ರೀ-ಫಿನಾಲೆ! TOP 5ಗೆ ಪ್ರೇಕ್ಷಕರ ಸರ್ಪ್ರೈಸ್ – ನಿಮ್ಮ ತೀರ್ಪು - title length 90 (want 35-60); 6 hashtags (want 3-5); 7 tags (want 8+)
 - ಹರಾಜಿನ ಟಾಪ್ ವಿದೇಶಿ ಖರೀದಿಗಳು | TATA IPL 2027 Auction #Shorts - 7 hashtags (want 3-5); 7 tags (want 8+)
 - ಮುಂಬೈಗೆ ಪಥಿರಾನ್ ಬೆಲೆ: ಖಾಲಿ ಪರ್ಸ್, ಖಾಲಿ ಸ್ಥಾನ! | IPL 2027 ಹರಾ - title length 62 (want 35-60); first 160 chars of description miss the title keywords; 6 hashtags (want 3-5); 7 tags (want 8+)
-- ಕನ್ನಡ ಸುದ್ದಿ ಬುಲೆಟಿನ್ | 26 ಡಿಸೆಂಬರ್ 2026 – ಬೆಳಗಿನ ಆವೃತ್ತಿ |  - title length 71 (want 35-70)
-- ಫಿನಾಲೆಗೆ 2 ದಿನ! TOP 5ಗೆ ಅಭಿಮಾನದ ಅಲೆ – ನಿಮ್ಮ ತೀರ್ಪು? | ಬಿಗ್ ಬ - title length 80 (want 35-60); 7 tags (want 8+)
-- UN chief: ವಿಶ್ವಸಂಸ್ಥೆಗೆ ಇತಿಹಾಸದಲ್ಲೇ ಮೊದಲ ಮಹಿಳಾ ಮುಖ್ಯಸ್ಥೆ! - first 160 chars of description miss the title keywords
 
 ## 6. Playlist filing: 0 added
