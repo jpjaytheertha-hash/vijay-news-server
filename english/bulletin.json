@@ -826,7 +826,7 @@
    "icon": "globe",
    "headline": "Ukraine braces for strike before New Year truce",
    "headline_spoken": "A 48-hour New Year truce between Russia and Ukraine begins tonight, as Kyiv warns Moscow may launch a massive missile strike first.",
-   "body": "A 48-hour New Year ceasefire between Russia and Ukraine is due to begin at one minute past eleven tonight, Kyiv time. It is the second of three holiday pauses brokered by the United States. President Volodymyr Zelensky has warned that Russia is preparing a massive strike before the truce, with around 70 missiles aimed at energy, water and transport. He says Moscow wants to wipe out the meaning of the pause, as it did over Christmas. During the Christmas truce, Ukraine recorded more than 7,000 Russian violations, while Russia accused Ukraine of nearly 6,000. Kyiv had sought an unbroken ceasefire of at least two weeks.",
+   "body": "A 48-hour New Year ceasefire between Russia and Ukraine is due to begin at one minute past eleven tonight, Kyiv time. It is the second of three holiday pauses brokered by the United States. President Volodymyr Zelensky has warned that Russia is preparing a massive strike before the truce, with around 70 missiles aimed at energy, water and transport. He says Moscow wants to wipe out the meaning of the pause, as it did over Christmas. During the Christmas truce, Ukraine recorded more than 7,000 Russian violations, while Russia accused Ukraine of nearly 6,000. Before the pause, the two sides are set to swap 1,400 prisoners of war, 700 each, over two days.",
    "shots": [
     {
      "line": "A 48-hour New Year ceasefire",
@@ -873,20 +873,90 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Kyiv had sought an unbroken",
+     "line": "Before the pause, the two",
+     "image": "https://video.twimg.com/amplify_video/2132874602665713664/vid/avc1/1920x1080/ZnJdIcFFz30lsPVz.mp4",
+     "credit": "Volodymyr Zelenskyy (X) • File video"
+    }
+   ],
+   "video_checked": "site:x.com searches for @ZelenskyyUa and @KremlinRussia_E posts on the New Year truce: newest Zelensky posts with media are his 26 Dec evening address (x.com/ZelenskyyUa/status/2136862250333852063, 349 s video, frame viewed at 250 s) and his 26 Dec coordination-call photo post (2136805350246371579) - used both as file; his 28 Dec 70-missile warning was text/Telegram only; no Kremlin media on the truce.",
+   "visual_check": "1 Zelensky video frame at 250 s: Zelensky in a dark sweater speaking to camera in his office, wall of military patches behind, English subtitle on screen (file) - opens the truce story with the Ukrainian leader.\n2 card.\n3 Zelensky X photo: Zelensky at his desk writing during a video coordination call, screen showing officials (file) - line names him.\n4 card with his claim.\n5 card.\n6 Zelensky X file video (16 Dec swap): freed Ukrainian soldiers looking out of a bus window at night, fits the prisoner-swap line.",
+   "sources_checked": "https://www.kyivpost.com/post/94109 (28 Dec: New Year ceasefire 11:01 p.m. Kyiv time 30 Dec to 11:01 p.m. 1 Jan, second of three, Orthodox Christmas 5-7 Jan; Ukraine recorded 7,383 Russian violations, Russia alleged 5,924; Kyiv proposed at least two weeks uninterrupted) | https://www.aol.co.uk/articles/russian-overnight-strikes-kill-least-145656000.html (Euronews 28 Dec: Zelensky 'around 70 missiles... energy sector, water supply facilities and transport', 'nullify the significance of the second phase of the ceasefire, just as they did with the first') | https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/ (29 Dec: 48-hour truce, US-brokered, ~70 missiles) | https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31 (Reuters: 1,400 POWs 30-31 Dec) | https://en.interfax.com.ua/news/general/1259411.html",
+   "event_time_ist": "Truce starts 31 Dec 2026, 02:31 IST (23:01 Kyiv, 30 Dec); Zelensky warning 28 Dec",
+   "topic_id": "2026-12-30-ukraine-new-year-truce-strike-warning"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "Strait of Hormuz",
+   "icon": "globe",
+   "headline": "Another tanker hit in Hormuz as South Korea widens navy role",
+   "headline_spoken": "Another oil tanker has been hit in the Strait of Hormuz, as South Korea votes to send its navy unit closer to the strait.",
+   "body": "Another oil tanker has been struck while sailing into the Strait of Hormuz, the world's busiest oil route. A British maritime security agency says an unidentified projectile hit the ship late at night, but the crew is safe and there was no spill. Hours earlier, a projectile exploded about 42 nautical miles south of Iraq's Al Faw port, close to another tanker. A day before that, United States forces said they destroyed an Iranian sea drone suspected of laying mines in the strait. Now South Korea's parliament has voted, by 215 to 14, to move its Cheonghae naval unit's patrols closer to Hormuz. Iran's foreign ministry says the move violates international law.",
+   "shots": [
+    {
+     "line": "Another oil tanker has been",
      "card": {
-      "label": "KYIV'S PROPOSAL",
-      "title": "Two-week ceasefire",
-      "sub": "Ukraine wanted an unbroken pause of at least two weeks"
+      "label": "STRAIT OF HORMUZ",
+      "title": "Another tanker hit",
+      "sub": "Struck by an unidentified projectile on its way in"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A British maritime security agency",
+     "card": {
+      "label": "CREW SAFE",
+      "title": "No spill reported",
+      "sub": "Attacker not identified"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Hours earlier, a projectile exploded",
+     "card": {
+      "label": "NEAR AL FAW, IRAQ",
+      "title": "Blast near a tanker",
+      "sub": "About 42 nautical miles south of the port"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "A day before that, United",
+     "image": "https://video.twimg.com/amplify_video/2137677294319575040/vid/avc1/1280x720/xG_T3J7qBYO3MblH.mp4?tag=29",
+     "credit": "U.S. Central Command (X) • File video"
+    },
+    {
+     "line": "Now South Korea's parliament has",
+     "card": {
+      "label": "SOUTH KOREA",
+      "title": "Vote: 215 to 14",
+      "sub": "Cheonghae unit to patrol closer to Hormuz"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Iran's foreign ministry says the",
+     "card": {
+      "label": "IRAN",
+      "title": "\"Violates international law\"",
+      "sub": "Tehran's reply to Seoul's decision"
      },
      "credit": "VNN Graphics"
     }
    ],
-   "video_checked": "site:x.com searches for @ZelenskyyUa and @KremlinRussia_E posts on the New Year truce: newest Zelensky posts with media are his 26 Dec evening address (x.com/ZelenskyyUa/status/2136862250333852063, 349 s video, frame viewed at 250 s) and his 26 Dec coordination-call photo post (2136805350246371579) - used both as file; his 28 Dec 70-missile warning was text/Telegram only; no Kremlin media on the truce.",
-   "visual_check": "1 Zelensky video frame at 250 s: Zelensky in a dark sweater speaking to camera in his office, wall of military patches behind, English subtitle on screen (file) - opens the truce story with the Ukrainian leader.\n2 card.\n3 Zelensky X photo: Zelensky at his desk writing during a video coordination call, screen showing officials (file) - line names him.\n4 card with his claim.\n5 card.\n6 card.",
-   "sources_checked": "https://www.kyivpost.com/post/94109 (28 Dec: New Year ceasefire 11:01 p.m. Kyiv time 30 Dec to 11:01 p.m. 1 Jan, second of three, Orthodox Christmas 5-7 Jan; Ukraine recorded 7,383 Russian violations, Russia alleged 5,924; Kyiv proposed at least two weeks uninterrupted) | https://www.aol.co.uk/articles/russian-overnight-strikes-kill-least-145656000.html (Euronews 28 Dec: Zelensky 'around 70 missiles... energy sector, water supply facilities and transport', 'nullify the significance of the second phase of the ceasefire, just as they did with the first') | https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/ (29 Dec: 48-hour truce, US-brokered, ~70 missiles)",
-   "event_time_ist": "Truce starts 31 Dec 2026, 02:31 IST (23:01 Kyiv, 30 Dec); Zelensky warning 28 Dec",
-   "topic_id": "2026-12-30-ukraine-new-year-truce-strike-warning"
+   "video_checked": "site:x.com searches for @UK_MTO (text advisories only, no picture of the 29 Dec tanker), South Korea's defence ministry/navy posts on the Cheonghae vote (none with media found) and Iran foreign ministry spokesperson posts (text only); used @CENTCOM's 28 Dec sea-drone strike video (post 2137692876062515306, frame viewed) on the line about that strike, rest VNN cards.",
+   "visual_check": "1-3 cards with body facts. 4 CENTCOM thermal aerial video: grey sea with a crosshair on a small craft and an UNCLASSIFIED tag, the US strike on the Iranian sea drone named in that line. 5-6 cards.",
+   "sources_checked": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-in-strait-of-hormuz-ukmto/4175143 (29 Dec ~20:30 GMT, crew safe, no environmental impact) | https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235 | https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033 (Al Faw 42 nm) | https://www.arabnews.com/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire-3018232 (215-14-5, south of Oman, Iran: violates international law) | https://theprint.in/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire/3139769/ | CENTCOM X 2137692876062515306",
+   "event_time_ist": "30 Dec 2026, ~02:00 IST (tanker hit); Korea vote 29 Dec",
+   "topic_id": "2026-12-30-hormuz-tanker-hit-korea-cheonghae-expands"
   },
   {
    "section": "International News",
@@ -1266,6 +1336,80 @@
    "sources_checked": "https://www.thehawk.in/news/economy-and-business/indias-services-sector-clocks-99-per-cent-growth-in-october (29 Dec 18:32 IST: MoSPI ISP, 9.9% in Oct vs 8.6% in Sept, 14 of 22 sub-sectors double-digit, admin & support 20.8%, water transport 19%, road 18.8%, coverage ~78.4% of services GVA) | https://ddindia.co.in/2026/12/services-sector-output-grows-9-9-pc-in-october-14-sub-sectors-record-double-digit-growth/ (29 Dec 21:27 IST, PIB text: trial ISP base 2024-25, index 128.5 vs 116.9, air transport -8.8%, public administration & defence -4.2%)",
    "event_time_ist": "29 Dec 2026, ~17:30-18:00 IST (MoSPI release)",
    "topic_id": "2026-12-30-services-production-index-9-9-percent"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "New Delhi, India",
+   "icon": "pin",
+   "headline": "Fraud refunds, SMS alerts: new bank rules from January 1",
+   "headline_spoken": "New rules for bank customers and phone users kick in on the first of January, from fraud compensation to fewer SMS alerts.",
+   "body": "New rules for bank customers and phone users start on the first of January. Under the Reserve Bank of India's new scheme, a victim of a small digital fraud can recover 85 percent of the loss, up to 25,000 rupees, once in a lifetime. Banks must send an instant SMS for electronic payments above 500 rupees, while alerts for smaller amounts become optional. Loan recovery agents may call borrowers only between 8 in the morning and 7 in the evening. New accounts on messaging apps such as WhatsApp will need the registered SIM inside the phone. And revising last year's tax return after the 31st of December will cost 1,000 or 5,000 rupees.",
+   "shots": [
+    {
+     "line": "New rules for bank customers",
+     "card": {
+      "label": "FROM JANUARY 1",
+      "title": "New bank and phone rules",
+      "sub": "Fraud relief, SMS alerts, recovery calls, SIM binding"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Under the Reserve Bank of",
+     "image": "https://pbs.twimg.com/media/HDm_60wbEAMWQKh?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • file picture"
+    },
+    {
+     "line": "Banks must send an instant",
+     "card": {
+      "label": "SMS ALERTS",
+      "title": "Above ₹500: compulsory",
+      "sub": "Alerts for smaller payments become optional"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Loan recovery agents may call",
+     "card": {
+      "label": "RECOVERY AGENTS",
+      "title": "Calls only 8 am to 7 pm",
+      "sub": "New limit on loan recovery calls"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "New accounts on messaging apps",
+     "card": {
+      "label": "SIM BINDING",
+      "title": "SIM must be in the phone",
+      "sub": "For new accounts on apps like WhatsApp"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "And revising last year's tax",
+     "card": {
+      "label": "INCOME TAX",
+      "title": "Late revision fee",
+      "sub": "₹1,000 or ₹5,000 after 31 December"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @RBI posts on the digital fraud compensation scheme, SMS alerts and recovery-agent rules (newest RBI posts with media are policy and awareness posters, no video on these rules); @DoT_India and the PIB SIM-binding release (PRID 2197146) have no picture or video; used @RBI file photo of RBI officials at the central bank's office, rest VNN cards. No video of any orientation from the owner accounts.",
+   "visual_check": "1 card. 2 @RBI file photo: RBI officials in a central bank office under the RBI emblem with an RBI desk flag (17 Mar 2026 post), fits the line on the Reserve Bank's scheme. 3-6 cards with body figures only.",
+   "sources_checked": "https://www.businesstoday.in/personal-finance/news/story/rbis-new-digital-fraud-compensation-rules-from-january-2027-how-victims-can-recover-up-to-rs25000-539435-2026-06-26 (85% or Rs 25,000, total fraud up to Rs 50,000, once per lifetime, from 1 Jan 2027) | https://bharatsamachar.com/explainers/new-rules-from-1-january-2027/ (21 Dec: SMS above Rs 500, fraud 85%/25,000, recovery 8am-7pm, DoT SIM binding, Section 234-I Rs 1,000/5,000) | https://english.dainikjagranmpcg.com/national/new-year-new-rules-what-changes-in-2027-for-you/article-53654 (23 Dec: same list) | https://www.deccanherald.com/india/india-set-to-enforce-sim-binding-for-messaging-apps-from-2027-to-curb-cyber-fraud-4191850 (DoT SIM binding from 1 Jan 2027) | ianslive 30 Dec 'What changes from Jan 1' headline",
+   "event_time_ist": "Rules take effect 1 Jan 2027 00:00 IST (round-up 30 Dec)",
+   "topic_id": "2026-12-30-new-money-phone-rules-january-1"
   },
   {
    "section": "Sports News",
