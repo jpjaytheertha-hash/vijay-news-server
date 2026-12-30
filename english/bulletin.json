@@ -19,9 +19,9 @@
    "scope": "common",
    "place": "Kyiv, Ukraine",
    "icon": "globe",
-   "headline": "Russia pounds Ukraine before truce; 146 miners still trapped",
-   "headline_spoken": "Russia has struck Ukraine with missiles and drones just hours before a New Year truce, leaving hundreds of miners trapped underground in Kryvyi Rih.",
-   "body": "Russia has struck Ukraine with missiles and drones just hours before a 48-hour New Year truce is due to begin. Explosions shook Kyiv after midnight, with hits on the eastern bank of the Dnipro river. In nearby Boryspil, one person was killed and another wounded when a warehouse caught fire. In Kryvyi Rih, the strikes cut all power, trapping 223 miners underground. By late morning, 77 had been brought to the surface, while 146 were still below as rescue work went on. Emergency power cuts hit Kyiv and several other regions. The truce begins at one minute past eleven tonight, Kyiv time, and the two sides are set to exchange 700 prisoners of war each.",
+   "headline": "Russia pounds Ukraine before truce; all 223 miners rescued",
+   "headline_spoken": "Russia has struck Ukraine with missiles and drones just hours before a New Year truce, and all 223 miners trapped underground in Kryvyi Rih have now been rescued.",
+   "body": "Russia has struck Ukraine with missiles and drones just hours before a 48-hour New Year truce is due to begin. Explosions shook Kyiv after midnight, injuring at least four people, including a teenage girl. In nearby Boryspil, one person was killed and another wounded when a warehouse caught fire. In Kryvyi Rih, the strikes cut all power, trapping 223 miners underground. All of them have now been brought to the surface, one by one, after a long rescue. Emergency power cuts hit Kyiv and several other regions. The truce begins at one minute past eleven tonight, Kyiv time, and the two sides are set to exchange 700 prisoners of war each.",
    "shots": [
     {
      "line": "Russia has struck Ukraine with",
@@ -37,7 +37,7 @@
      "card": {
       "label": "KYIV",
       "title": "Blasts after midnight",
-      "sub": "Hits on the eastern bank of the Dnipro"
+      "sub": "At least four injured, including a teenage girl"
      },
      "credit": "VNN Graphics"
     },
@@ -57,11 +57,11 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "By late morning, 77 had",
+     "line": "All of them have now",
      "card": {
-      "label": "RESCUE UNDER WAY",
-      "title": "146 still underground",
-      "sub": "77 miners brought to the surface"
+      "label": "KRYVYI RIH",
+      "title": "All 223 miners rescued",
+      "sub": "Brought to the surface one by one"
      },
      "credit": "VNN Graphics"
     },
@@ -79,7 +79,7 @@
    ],
    "video_checked": "site:x.com searches for @ZelenskyyUa, Kyiv mayor Klitschko, @NPCUkrenergo and Kryvyi Rih posts on the pre-truce strikes: no readable official post with media from this morning found; used @ZelenskyyUa 26 Dec address video (2136862250333852063, frame at 250 s) as file, @ZelenskyyUa 11 Dec strike-aftermath photos (2131318762439630938, SES firefighter and blaze) as file pictures, and his 16 Dec swap video as file.",
    "visual_check": "1 Zelensky file video frame: Zelensky speaking to camera in his office (file) - opens the Ukraine story. 2 card. 3 file photo: SES firefighter in helmet inside a smoke-filled burnt doorway, fits fire line (file). 4 card. 5 card. 6 file photo: house blazing at night with SES Rivne logo, fits strikes/power line (file). 7 file video: freed Ukrainian soldiers in a bus at night, fits prisoner-swap line.",
-   "sources_checked": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground (30 Dec AFP: Kyiv explosions, two sites east bank, Boryspil 1 killed 1 wounded warehouse fire, 223 miners trapped Kryvyi Rih blackout, Ukrenergo emergency cuts Kyiv + 9 regions, truce 21:01 GMT, 700 POWs each) | https://english.nv.ua/nation/blackout-hits-kryvyi-rih-as-rescue-of-trapped-miners-continues-50671960.html (30 Dec 11:15 Kyiv: Vilkul 77 brought up, 146 underground) | https://dailydispatch.co.za/news/world-news/2026-12-30-russia-fires-missiles-on-kyiv-killing-one-hours-before-new-year-truce/ (AFP: Vilkul 'out of 223 ... 146 remaining', truce 11:01pm) | https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce | https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
+   "sources_checked": "https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932 (30 Dec: Vilkul - miners brought up one by one, all rescued; Klitschko - at least 4 injured in Kyiv incl. teenage girl; Kyiv region 1 killed; truce 11 pm local) | https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/ (trapped miners all brought up) | https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground (30 Dec AFP: Kyiv explosions, two sites east bank, Boryspil 1 killed 1 wounded warehouse fire, 223 miners trapped Kryvyi Rih blackout, Ukrenergo emergency cuts Kyiv + 9 regions, truce 21:01 GMT, 700 POWs each) | https://english.nv.ua/nation/blackout-hits-kryvyi-rih-as-rescue-of-trapped-miners-continues-50671960.html (30 Dec 11:15 Kyiv: Vilkul 77 brought up, 146 underground) | https://dailydispatch.co.za/news/world-news/2026-12-30-russia-fires-missiles-on-kyiv-killing-one-hours-before-new-year-truce/ (AFP: Vilkul 'out of 223 ... 146 remaining', truce 11:01pm) | https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce | https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
    "event_time_ist": "Truce starts 31 Dec 2026, 02:31 IST (23:01 Kyiv, 30 Dec); Zelensky warning 28 Dec",
    "topic_id": "2026-12-30-ukraine-new-year-truce-strike-warning"
   },
