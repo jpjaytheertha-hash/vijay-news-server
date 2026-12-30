@@ -8,7 +8,7 @@ on:
       only: { description: "only story number N (optional)", default: "" }
       max:  { description: "max stories this run", default: "6" }
   schedule:
-    - cron: '47 0-17/2 * * *'    # every 2 h, 06:17-22:17 IST
+    - cron: '47 0-17 * * *'      # hourly 06:17-23:17 IST (30 Dec: GitHub dropped most 2-hourly runs, 5 h gap with no reels; the posted log stops duplicates, concurrency stops overlap)
 permissions:
   contents: write
 concurrency:
