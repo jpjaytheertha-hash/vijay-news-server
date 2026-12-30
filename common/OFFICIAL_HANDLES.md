@@ -31,3 +31,6 @@ Handles are checked in ONE pass per run (Chrome, or WebSearch `site:x.com <handl
 
 ## Adding handles
 Vijay or any run may add a handle here after opening it and seeing the verified badge and an official bio. Keep this file the single list: both TASK_PROMPT files and the Research Desk point here.
+
+## Single-source rule for government/official bodies (Vijay, 30 Dec 2026 16:48)
+A post from the OFFICIAL handle of a government body (DRDO is the R&D wing of the Ministry of Defence, Govt of India; also ISRO, PIB, ministries, armed forces, state police) is itself the primary source. It does NOT need a second source to air. Use: research file with the post link and time, credit "<owner> (X) • File video", say "according to <owner>" in the text, no invented extra details. Second source is only needed for non-official handles.
