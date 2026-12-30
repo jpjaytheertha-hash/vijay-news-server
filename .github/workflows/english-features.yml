@@ -144,7 +144,7 @@ jobs:
       # success"; length 15-18 min chosen): cold open – no presenter greeting, title animation cut, the spoken hook
       # starts at once – and only 3 "coming up" teasers instead of reading every chapter title.
       VN_COLD_OPEN: '1'
-      VN_ROLL_MAX: '3'
+      VN_ROLL_MAX: '7'
       VN_SARVAM_PACE: '0.95'
       # documentary narration: same Kore voice and accent rules as the bulletin (tts.py VOICE_BRIEF), a little slower
       VN_GEMINI_STYLE: >-

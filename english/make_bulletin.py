@@ -1517,7 +1517,7 @@ def main(cfg_path, out_mp4):
             if lt > OPEN_LEN - .4: fr.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (lt - OPEN_LEN + .4) / 0.4))))
 
         elif kind == "list" and SPEC:
-            fr = _sfx.prog_list(lt, [x["headline"] for x in stories if not x.get("film")][:int(os.environ.get("VN_ROLL_MAX", "3")) or 3], SPEC_TITLE, LIST_BG)
+            fr = _sfx.prog_list(lt, [x["headline"] for x in stories if not x.get("film")][:int(os.environ.get("VN_ROLL_MAX", "7")) or 7], SPEC_TITLE, LIST_BG)
             fr.alpha_composite(chrome)
 
         elif kind == "list":

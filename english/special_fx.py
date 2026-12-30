@@ -509,16 +509,20 @@ def prog_list(lt, items, title="", backdrop=None):
         im = background(lt + 20)
     d = ImageDraw.Draw(im)
     kicker(d, "In this VNN Special", lt, 150, 250)
+    items = list(items[:7]); many = len(items) > 3     # Vijay, 30 Dec 2026: 6-7 pointers, not 3
     if title:
-        for j, l in enumerate(wrap(d, title, F("bebas", 96), 1600)[:2]):
-            text(d, (150, 380 + j * 96), l, F("bebas", 96), WHITE, "lm", ease((lt - 0.3) / 0.6))
-    y0 = 600 if title else 420
-    for j, it in enumerate(items[:3]):
-        a = ease((lt - 1.2 - j * 0.9) / 0.5); y = y0 + j * 110
+        tf = F("bebas", 64 if many else 96)
+        for j, l in enumerate(wrap(d, title, tf, 1600)[:1 if many else 2]):
+            text(d, (150, (330 if many else 380) + j * 96), l, tf, WHITE, "lm", ease((lt - 0.3) / 0.6))
+    y0 = (430 if many else 600) if title else 420
+    step, fs, nf = (86, 40, 62) if many else (110, 46, 84)
+    dly = 0.55 if many else 0.9
+    for j, it in enumerate(items):
+        a = ease((lt - 1.2 - j * dly) / 0.5); y = y0 + j * step
         if a <= 0: continue
-        text(d, (150 + int(40 * (1 - a)), y), f"{j + 1:02d}", F("bebas", 84), GOLD, "lm", a)
-        text(d, (270 + int(40 * (1 - a)), y), it, F("600", 46), WHITE, "lm", a)
-        d.rectangle((270, y + 38, 270 + int(80 * a), y + 41), fill=RED + (255,))
+        text(d, (150 + int(40 * (1 - a)), y), f"{j + 1:02d}", F("bebas", nf), GOLD, "lm", a)
+        text(d, (270 + int(40 * (1 - a)), y), it, F("600", fs), WHITE, "lm", a)
+        d.rectangle((270, y + (32 if many else 38), 270 + int(80 * a), y + (34 if many else 41)), fill=RED + (255,))
     return im
 
 
