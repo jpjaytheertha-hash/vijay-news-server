@@ -1,0 +1,1262 @@
+{
+ "id": "9_bank_cash_crunch",
+ "source_lang": "en",
+ "source_file": "english/features/9_bank_cash_crunch.json",
+ "src_title": "Where did the money go? India's bank cash crunch",
+ "src_intro": "A few months ago, India's banks had eleven lakh crore rupees more cash than they needed. Within weeks, that turned into a shortfall of nearly four lakh crore, the tightest squeeze in almost seventeen years. In this VNN Special: where the money really went, how the Reserve Bank is pumping cash back in, and what it means for your deposits, your loans and your EMI.",
+ "src_outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
+ "src_youtube": {
+  "title": "Bank Cash Crunch Explained: Worst Since 2010, Where Did the Money Go? RBI's Rs 1.5 Lakh Crore | VNN Special",
+  "hook": "WHERE DID THE MONEY GO?",
+  "hook2": "RS 3.8 LAKH CRORE SHORT",
+  "first": "Indian banks went from an Rs 11 lakh crore cash surplus to a Rs 3.4-3.8 lakh crore shortfall in December 2026, the worst since 2010. We explain advance tax and GST outflows, government cash balances, RBI's repo auctions (Rs 1.5 lakh crore on 30 December), rate hikes to 6%, and what it means for your FD, home loan EMI and deposit insurance.",
+  "tags": [
+   "bank cash crunch",
+   "liquidity crisis India",
+   "banking liquidity deficit",
+   "RBI liquidity",
+   "worst cash crunch since 2010",
+   "RBI VRR auction",
+   "RBI repo rate 6%",
+   "advance tax liquidity",
+   "is my money safe in bank",
+   "deposit insurance 5 lakh",
+   "FD rates hike SBI",
+   "home loan EMI increase",
+   "credit deposit gap",
+   "Sanjay Malhotra",
+   "cash crunch explained"
+  ],
+  "hashtags": [
+   "#CashCrunch",
+   "#RBI",
+   "#VNNSpecial"
+  ],
+  "playlist": "VNN Specials",
+  "playlist2": "RBI & your money",
+  "trend_signal": "YouTube search, this week, by views (30 Dec 2026): bank cash crunch ≈ 4.7M – Nayi Parakh Clips 'Cash Crunch in Indian Banks' 1.21M/4 d; StudyIQ IAS 'Worst Cash Crunch since 2010 in Indian Banks' 787K/6 d; Vijay Sardana INSIGHTS 'Where did the money disappear from the banks?' 683K/4 d; Ulta Chasma 630K/6 d; Indian Express Hindi 534K + 360K/6 d; NewsBook 'Is Your Money Safe?' 516K/4 d"
+ },
+ "template": {
+  "feature": {
+   "slot": 9,
+   "name": "bank_cash_crunch",
+   "title": "Where did the money go? India's bank cash crunch",
+   "series": "VNN Special",
+   "active": true,
+   "made": "30 Dec 2026",
+   "facts_as_of": "30 Dec 2026 (RBI 14-day VRR of Rs 1.5 lakh crore on 30 Dec, reversal 13 Jan 2027; deficit Rs 3.4 lakh crore on 21 Dec, net injection ~Rs 3.84 lakh crore on 23 Dec; repo 6.00% from 4 Dec 2026; bank health Sep 2026; SBI/HDFC FD rates from 15-16 Dec 2026)",
+   "look": "special-v3"
+  },
+  "channel": "VNN English",
+  "channel_en": "VNN",
+  "byline": "A Vijay Melpal Production",
+  "date_en": "",
+  "intro": "A few months ago, India's banks had eleven lakh crore rupees more cash than they needed. Within weeks, that turned into a shortfall of nearly four lakh crore, the tightest squeeze in almost seventeen years. In this VNN Special: where the money really went, how the Reserve Bank is pumping cash back in, and what it means for your deposits, your loans and your EMI.",
+  "youtube": {
+   "title": "Bank Cash Crunch Explained: Worst Since 2010, Where Did the Money Go? RBI's Rs 1.5 Lakh Crore | VNN Special",
+   "hook": "WHERE DID THE MONEY GO?",
+   "hook2": "RS 3.8 LAKH CRORE SHORT",
+   "first": "Indian banks went from an Rs 11 lakh crore cash surplus to a Rs 3.4-3.8 lakh crore shortfall in December 2026, the worst since 2010. We explain advance tax and GST outflows, government cash balances, RBI's repo auctions (Rs 1.5 lakh crore on 30 December), rate hikes to 6%, and what it means for your FD, home loan EMI and deposit insurance.",
+   "tags": [
+    "bank cash crunch",
+    "liquidity crisis India",
+    "banking liquidity deficit",
+    "RBI liquidity",
+    "worst cash crunch since 2010",
+    "RBI VRR auction",
+    "RBI repo rate 6%",
+    "advance tax liquidity",
+    "is my money safe in bank",
+    "deposit insurance 5 lakh",
+    "FD rates hike SBI",
+    "home loan EMI increase",
+    "credit deposit gap",
+    "Sanjay Malhotra",
+    "cash crunch explained"
+   ],
+   "hashtags": [
+    "#CashCrunch",
+    "#RBI",
+    "#VNNSpecial"
+   ],
+   "playlist": "VNN Specials",
+   "playlist2": "RBI & your money",
+   "trend_signal": "YouTube search, this week, by views (30 Dec 2026): bank cash crunch ≈ 4.7M – Nayi Parakh Clips 'Cash Crunch in Indian Banks' 1.21M/4 d; StudyIQ IAS 'Worst Cash Crunch since 2010 in Indian Banks' 787K/6 d; Vijay Sardana INSIGHTS 'Where did the money disappear from the banks?' 683K/4 d; Ulta Chasma 630K/6 d; Indian Express Hindi 534K + 360K/6 d; NewsBook 'Is Your Money Safe?' 516K/4 d"
+  },
+  "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network."
+ },
+ "chapters": [
+  {
+   "src": {
+    "headline": "The week the cash ran short",
+    "headline_spoken": "Act one. The week the cash ran short.",
+    "tag": "INDIA",
+    "place": "Mumbai",
+    "stat": "Rs 3.4 LAKH CR",
+    "stat_label": "short, worst since 2010",
+    "facts": [
+     "Tax week",
+     "Worst since 2010",
+     "RBI lends"
+    ],
+    "sentences": [
+     "In the middle of December, India's banks woke up to find their cash drawers lighter than they had been in almost seventeen years.",
+     "Not the notes in your local branch, but the money banks keep to settle with each other, every single day.",
+     "On the fifteenth and sixteenth of December, companies paid about two lakh crore rupees in advance tax.",
+     "Days later, a large round of GST payments followed.",
+     "By the twenty-first, banks as a whole were short by three point four lakh crore rupees.",
+     "That was the biggest shortfall since March twenty ten.",
+     "Two days later, the Reserve Bank had to lend the system close to three point eight four lakh crore rupees, net, in a single day.",
+     "Banks then started paying each other more for overnight money than the Reserve Bank's own policy rate.",
+     "The overnight call rate, which sat at five point eight four per cent on the fourteenth, rose to six point one five.",
+     "On social media, the headlines were alarming: cash crunch, banking crisis, where did the money go?",
+     "Millions of people watched those videos in a week.",
+     "So, has India's money vanished?",
+     "The short answer is no.",
+     "To see why, you have to follow the money out of your bank account, and into one very special account in Mumbai."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HY746-QaoAABvML?format=jpg&name=large",
+     "credit": "Punjab National Bank (X) • File photo"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_strengths.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 4
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZvsCGNaQAAM1K4?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Meeting with bankers"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_strengths.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 12
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 3.4 LAKH CR",
+    "sources_checked": "RBI money market operations data as reported, Moneylife 23 Dec 2026 (deficit Rs 3.4 lakh crore on 21 Dec per a Bloomberg Economics index, largest since March 2010; ~Rs 2.85 lakh crore on 16 Dec; advance tax ~Rs 2 lakh crore on 15-16 Dec; RBI's comfort zone about plus or minus 1% of NDTL), Business Today 22 Dec 2026 (Rs 3.4 lakh crore on 21 Dec, up from Rs 2.5 lakh crore on 16 Dec; call rate 6.21% on 16 Dec), Startup Originals 28 Dec 2026 from RBI data (net injection Rs 3.84 lakh crore on 23 Dec, Rs 3.55 lakh crore on 26 Dec; call rate 6.15% on 23 Dec; 14-day VRR 16 Dec Rs 2 lakh crore notified, Rs 1,83,708 crore allotted), Shankar IAS 25 Dec 2026 (call rate 5.84% on 14 Dec, 6.15% on 23 Dec), https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html, https://www.businesstoday.in/latest/economy/story/bt-explainer-indias-banking-liquidity-deficit-hits-17-year-high-of-rs-3-4-lakh-crore-whats-behind-the-cash-crunch-574971-2026-12-22, https://startuporiginals.substack.com/p/indian-banks-went-from-a-1116-lakh, https://www.shankariasparliament.com/current-affairs/indias-banking-system-liquidity-crunch"
+   }
+  },
+  {
+   "src": {
+    "headline": "Where did the money go?",
+    "headline_spoken": "Act two. Where did the money go?",
+    "tag": "INDIA",
+    "place": "Mumbai and New Delhi",
+    "stat": "Rs 6 LAKH CR",
+    "stat_label": "sitting with the government",
+    "facts": [
+     "Tax to the treasury",
+     "Cash in pockets",
+     "Dollars sold"
+    ],
+    "sentences": [
+     "Picture a company in Pune paying its advance tax, the instalment it pays every quarter on the profit it expects to make.",
+     "The money leaves its bank, and lands in the government's account, which is kept at the Reserve Bank.",
+     "For the banks, that money is gone, until the government spends it again on salaries, roads and contracts.",
+     "This year, the government was slower to spend, so the money paid in was not flowing back out to the banks as quickly.",
+     "In early December, the Governor said about six lakh crore rupees of the system's cash was effectively sitting with the government.",
+     "The second leak was in our own pockets.",
+     "During the festive months, people took out far more cash than usual.",
+     "Every note that leaves a bank is money that bank can no longer lend.",
+     "The third leak was the rupee.",
+     "To stop the rupee from falling too fast, the Reserve Bank sold dollars, and every dollar it sells pulls rupees out of the system.",
+     "The State Bank's chief economist, Soumya Kanti Ghosh, points out that if the government's cash is counted, the system is still in surplus.",
+     "So the money has not vanished.",
+     "It has moved, and some of it is waiting in a government account.",
+     "But that is only half the story, because a few months ago, the banks had the opposite problem."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HNa_L37acAAjaQc?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • Credit outreach, Andhra Pradesh"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 6
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZWWASZbwAIvPKr?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • PSB review, Sikkim"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZpP03LbcAEgSy1?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • Customer outreach"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaN8cWOaUAA7IQ-?format=jpg&name=large",
+     "credit": "Punjab National Bank (X) • File photo • Amritsar"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HVkpK1taAAAkDL7?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • RBI Data Centre, Bhubaneswar"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIE8bsAEffiE?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 6 LAKH CR",
+    "sources_checked": "Moneylife 23 Dec 2026 (advance tax, GST, government cash balances ~Rs 5 lakh crore, currency demand, RBI forex sales), Business Standard 4 Dec 2026 (Governor: government cash balances about Rs 6 trillion; currency in circulation +Rs 58,153 crore Oct, +Rs 72,314 crore Nov), Business Today 25 Dec 2026 (SBI's Soumya Kanti Ghosh: counting government balances, system surplus ~Rs 5.3 lakh crore; advance tax collections +14.3%), Shankar IAS 25 Dec 2026 (GST payments above Rs 2 lakh crore from 20 Dec), https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html, https://www.business-standard.com/finance/news/rbi-to-use-liquidity-tools-to-keep-call-rate-close-to-repo-rate-malhotra-126120401159_1.html, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25, https://www.shankariasparliament.com/current-affairs/indias-banking-system-liquidity-crunch"
+   }
+  },
+  {
+   "src": {
+    "headline": "Too much money",
+    "headline_spoken": "Act three. Too much money.",
+    "tag": "INDIA",
+    "place": "Mumbai",
+    "stat": "Rs 11 LAKH CR",
+    "stat_label": "surplus a few months ago",
+    "facts": [
+     "A flood of dollars",
+     "Mopping up",
+     "Rates go up"
+    ],
+    "sentences": [
+     "Go back to the summer, when the problem was the very opposite of today.",
+     "A war in the Gulf had pushed oil prices up and the rupee down, and the Reserve Bank opened a special window to pull in dollars from Indians abroad.",
+     "It worked, and billions of dollars poured in.",
+     "Those dollars became rupees, and the banks were suddenly flooded with cash.",
+     "By early September, banks had about eleven lakh crore rupees more than they needed.",
+     "Too much cash chasing too few goods can push prices up, and prices were already rising.",
+     "Retail inflation hit six point one per cent in October, above the Reserve Bank's upper limit for the first time in two years.",
+     "So the Reserve Bank started mopping up the extra money.",
+     "It ran dozens of auctions to soak up the extra cash, and sold government bonds worth a lakh crore rupees.",
+     "It told banks to keep almost all of their required cash reserve with it every day, not just on average.",
+     "Then it raised interest rates, twice.",
+     "The repo rate went from five point two five per cent to five point five in October, and to six per cent in December.",
+     "The plan was to cool things down slowly.",
+     "Then the tax week arrived, and the two forces collided."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed",
+     "start": 2
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZP8iv6bQAAP9dB?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • New branch, Odisha"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed",
+     "start": 12
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYkmKONakAAtMcr?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Monetary policy, 4 December 2026",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed",
+     "start": 24
+    },
+    {
+     "credit": "VNN Graphics"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 11 LAKH CR",
+    "sources_checked": "RBI (X) 5 Jun and 5 Aug 2026 policy summaries (repo 5.25%) and 4 Dec 2026 summary (repo 6.00%, SDF 5.75%, MSF 6.25%), RBI Governor's Statement 4 Dec 2026 (CPI 6.1% in October, above the upper tolerance level for the first time in two years; average daily surplus Rs 1.4 lakh crore since the October meeting), Startup Originals 28 Dec 2026 (swap window 8 Jun; surplus Rs 11.16 lakh crore early Sep; 55 reverse repo auctions and OMO sales of Rs 1 lakh crore Aug-Oct; daily CRR 99% from 16 Oct; repo 5.50% on 7 Oct), Business Today 25 Dec 2026 (surplus ~Rs 11 lakh crore in August; swing of over 5 percentage points of NDTL), Daily Financial 17 Dec 2026 (repo 5.50% on 7 Oct, 6.00% on 4 Dec), https://x.com/RBI/status/2128721086288453795, https://x.com/RBI/status/2084877195152093200, https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf, https://startuporiginals.substack.com/p/indian-banks-went-from-a-1116-lakh, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25, https://flattrade.in/kosh/rbi-delivers-a-decisive-50-bps-rate-hike-to-6-0-key-takeaways-from-governor-sanjay-malhotras-december-2026-policy-statement/"
+   }
+  },
+  {
+   "src": {
+    "headline": "Growth and prices",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on growth and food inflation.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman tells the Lok Sabha that India is now one of the biggest economies growing at the fastest rate, that when food inflation rises the government acts quickly, selling Bharat dal, atta and rice at affordable prices, and that results come with a lag."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed",
+     "start": 0,
+     "dur": 40.5
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed",
+     "start": 0,
+     "dur": 40.5
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "RBI (X) 5 Jun and 5 Aug 2026 policy summaries (repo 5.25%) and 4 Dec 2026 summary (repo 6.00%, SDF 5.75%, MSF 6.25%), RBI Governor's Statement 4 Dec 2026 (CPI 6.1% in October, above the upper tolerance level for the first time in two years; average daily surplus Rs 1.4 lakh crore since the October meeting), Startup Originals 28 Dec 2026 (swap window 8 Jun; surplus Rs 11.16 lakh crore early Sep; 55 reverse repo auctions and OMO sales of Rs 1 lakh crore Aug-Oct; daily CRR 99% from 16 Oct; repo 5.50% on 7 Oct), Business Today 25 Dec 2026 (surplus ~Rs 11 lakh crore in August; swing of over 5 percentage points of NDTL), Daily Financial 17 Dec 2026 (repo 5.50% on 7 Oct, 6.00% on 4 Dec), https://x.com/RBI/status/2128721086288453795, https://x.com/RBI/status/2084877195152093200, https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf, https://startuporiginals.substack.com/p/indian-banks-went-from-a-1116-lakh, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25, https://flattrade.in/kosh/rbi-delivers-a-decisive-50-bps-rate-hike-to-6-0-key-takeaways-from-governor-sanjay-malhotras-december-2026-policy-statement/"
+   }
+  },
+  {
+   "src": {
+    "headline": "Loans racing deposits",
+    "headline_spoken": "Act four. Loans racing deposits.",
+    "tag": "INDIA",
+    "place": "Across India",
+    "stat": "20.3%",
+    "stat_label": "credit growth",
+    "facts": [
+     "Loans at 20%",
+     "Deposits at 17%",
+     "Costlier money"
+    ],
+    "sentences": [
+     "There is a deeper reason the squeeze bites, and it has been building all year.",
+     "Indians are borrowing much faster than they are saving in banks.",
+     "In the year to November, bank loans grew by twenty point three per cent.",
+     "Deposits grew by sixteen point eight per cent.",
+     "When loans outrun deposits, banks must fill the gap with borrowed money, and borrowed money costs more.",
+     "The rating agency India Ratings expects loan growth to cool from about twenty per cent in the second half of this financial year, because funds are now tighter and dearer.",
+     "Many savers have also moved money into mutual funds and shares, chasing higher returns.",
+     "The Finance Minister has repeatedly asked banks to go back to their core business: collecting deposits and lending them well.",
+     "Banks now have to roll over a mountain of short-term borrowing.",
+     "Certificates of deposit worth about six point six five lakh crore rupees fall due between December and March.",
+     "And that money has become dearer.",
+     "For the banks, it all points one way: they have to win back the ordinary saver.",
+     "The rate banks paid on three-month certificates of deposit jumped from about six point three to seven point three per cent after the October policy.",
+     "In her own words, the Finance Minister has said what she expects from banks in this race for funds."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HP51TUlbIAAkYx2?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • PSB Confluence 2026"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 14
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5UhIUaEAAGG2F?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • Vadodara district"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZUokCPaIAAxsAz?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • PSB review, Sikkim"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HQAY24jbcAATGKQ?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • PSB Confluence 2026"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZvsCGNaQAAM1K4?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Meeting with bankers"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaN8cWOaUAA7IQ-?format=jpg&name=large",
+     "credit": "Punjab National Bank (X) • File photo • Amritsar"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZpP03LbcAEgSy1?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • Customer outreach"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "20.3%",
+    "sources_checked": "Startup Originals 28 Dec 2026 from RBI data (credit growth 20.3%, deposit growth 16.8% in the year to 30 Nov; CD rates 7.33% after the October policy vs 6.34% before), Shankar IAS 25 Dec 2026 (credit 20.3%, deposits 16.8%), Business Today 22 Dec 2026 (credit 19.3%, deposits 16.4% to 15 Nov), Business Today 25 Dec 2026 and Moneylife 23 Dec 2026 (certificates of deposit worth Rs 6.65 lakh crore mature Dec 2026-Mar 2027, India Ratings), Business Standard 4 Dec 2026 (CD 7.33%, CP 7.70%), The Federal (FM urged bankers to focus on core banking and deposits), https://startuporiginals.substack.com/p/indian-banks-went-from-a-1116-lakh, https://www.shankariasparliament.com/current-affairs/indias-banking-system-liquidity-crunch, https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html, https://www.business-standard.com/finance/news/rbi-to-use-liquidity-tools-to-keep-call-rate-close-to-repo-rate-malhotra-126120401159_1.html, https://newsonair.gov.in/fm-nirmala-sitharaman-urges-banks-to-introduce-innovative-nri-deposit-products/"
+   }
+  },
+  {
+   "src": {
+    "headline": "Credit that is timely",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on what banks are for.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman says public sector banks have historically ensured the flow of credit to the priority sector and financial inclusion, that credit to farmers, small businesses and weaker sections remains a top priority, and that success should be judged by whether credit is timely, adequate and productive."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0,
+     "dur": 55.6
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_history.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0,
+     "dur": 55.6
+    },
+    "speaker": {
+     "name": "Nirmala Sitharaman",
+     "role": "Union Finance Minister • PSB Confluence 2026"
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Startup Originals 28 Dec 2026 from RBI data (credit growth 20.3%, deposit growth 16.8% in the year to 30 Nov; CD rates 7.33% after the October policy vs 6.34% before), Shankar IAS 25 Dec 2026 (credit 20.3%, deposits 16.8%), Business Today 22 Dec 2026 (credit 19.3%, deposits 16.4% to 15 Nov), Business Today 25 Dec 2026 and Moneylife 23 Dec 2026 (certificates of deposit worth Rs 6.65 lakh crore mature Dec 2026-Mar 2027, India Ratings), Business Standard 4 Dec 2026 (CD 7.33%, CP 7.70%), The Federal (FM urged bankers to focus on core banking and deposits), https://startuporiginals.substack.com/p/indian-banks-went-from-a-1116-lakh, https://www.shankariasparliament.com/current-affairs/indias-banking-system-liquidity-crunch, https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html, https://www.business-standard.com/finance/news/rbi-to-use-liquidity-tools-to-keep-call-rate-close-to-repo-rate-malhotra-126120401159_1.html, https://newsonair.gov.in/fm-nirmala-sitharaman-urges-banks-to-introduce-innovative-nri-deposit-products/"
+   }
+  },
+  {
+   "src": {
+    "headline": "The Reserve Bank steps in",
+    "headline_spoken": "Act five. The Reserve Bank steps in.",
+    "tag": "INDIA",
+    "place": "Mumbai",
+    "stat": "Rs 1.5 LAKH CR",
+    "stat_label": "14-day loan to banks",
+    "facts": [
+     "Sufficient liquidity",
+     "Auctions",
+     "Critics speak"
+    ],
+    "sentences": [
+     "On the fourth of December, Governor Sanjay Malhotra made the central bank's promise in plain words.",
+     "We shall continue to provide sufficient liquidity to the banking system, he said.",
+     "He also said the Reserve Bank would try to keep the overnight rate as close as possible to the repo rate of six per cent.",
+     "From the first of December, banks were again allowed more room on their daily cash reserve.",
+     "On the sixteenth, the Reserve Bank offered two lakh crore rupees for fourteen days, and banks took almost all of it.",
+     "In the days that followed, it ran overnight auctions, again and again.",
+     "And on the thirtieth, it offered another one and a half lakh crore rupees, to be repaid on the thirteenth of January.",
+     "These are loans, not gifts: banks pledge government bonds and pay interest.",
+     "The Reserve Bank has not yet bought bonds outright, which would add cash for good.",
+     "That is a deliberate choice, because with inflation above six per cent, permanent cash could stoke prices further.",
+     "Not everyone agrees.",
+     "The American economist Steve Hanke says the central bank has left India with both an inflation problem and a cash problem.",
+     "Rating agency India Ratings and many market economists want bond purchases to bring durable relief.",
+     "Others, like Professor Prasanna Tantri of the Indian School of Business, say this is a temporary, tax-driven squeeze that will ease when the government spends."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_transform.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 4
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC1agAAMNZP?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • State Level Bankers' Committee"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_transform.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 14
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HVkpK1jboAAccVV?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • RBI Data Centre, Bhubaneswar"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 1.5 LAKH CR",
+    "sources_checked": "RBI press release 2026-2027/1805 (14-day VRR on 30 Dec 2026, notified Rs 1,50,000 crore, 9:30-10:00 am, reversal 13 Jan 2027), Tulsian 29 Dec 2026 and Best Current Affairs (same release), RBI Governor's Statement 4 Dec 2026 ('We shall continue to provide sufficient liquidity to the banking system'), Business Standard 4 Dec 2026 (Governor: endeavour to keep the operating target as closely as possible to the repo rate), Startup Originals 28 Dec 2026 (daily CRR back to 90% from 1 Dec; 16 Dec VRR), Moneylife 23 Dec 2026 (overnight VRRs; Steve Hanke's criticism; analysts favour OMO purchases; India Ratings), Business Today 25 Dec 2026 (Prasanna Tantri, ISB: temporary; Karan Gupta, India Ratings), https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283, https://news.tulsian.ai/news/macro/rbi-announces-1-50-000-crore-14-day-vrr-auction.html, https://bestcurrentaffairs.com/rbi-to-conduct-14-day-variable-rate-repo-vrr-auction-under-laf-on-december-30-2026/, https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf, https://www.business-standard.com/finance/news/rbi-to-use-liquidity-tools-to-keep-call-rate-close-to-repo-rate-malhotra-126120401159_1.html, https://www.moneylife.in/article/explainer-what-does-the-worst-cash-crunch-for-banks-since-2010-mean/82547.html, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25"
+   }
+  },
+  {
+   "src": {
+    "headline": "Is your money safe?",
+    "headline_spoken": "Act six. Is your money safe?",
+    "tag": "INDIA",
+    "place": "Your bank",
+    "stat": "1.52%",
+    "stat_label": "bad loans, multi-decade low",
+    "facts": [
+     "Liquidity, not solvency",
+     "Strong buffers",
+     "Rs 5 lakh cover"
+    ],
+    "sentences": [
+     "If you have an FD or a savings account, here is the question that matters most.",
+     "A cash crunch is not a bank failure.",
+     "It is like a healthy family waiting for salary day: rich on paper, short of cash for a few days.",
+     "The banks' own health is the strongest in decades.",
+     "Bad loans were just one point five two per cent of all loans in September.",
+     "A year earlier, they were two point zero five per cent.",
+     "Banks hold capital of seventeen point six three per cent of their risk-weighted loans, far above the rule book.",
+     "And they hold enough easy-to-sell assets to cover a month of heavy withdrawals, one point three times over.",
+     "Some banks even had more than a lakh crore rupees spare, parked with the Reserve Bank overnight.",
+     "In other words, this squeeze is about timing, not about whether your bank can pay you back.",
+     "And if a bank ever did fail, your deposits are insured.",
+     "The Deposit Insurance and Credit Guarantee Corporation covers up to five lakh rupees per depositor, per bank.",
+     "That covers the full balance of the vast majority of Indian depositors.",
+     "The Finance Minister has made the same point about the health of Indian banks."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HZpP03LbcAEgSy1?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • Customer outreach"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5UhIUaEAAGG2F?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • Vadodara district"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC1agAAMNZP?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • State Level Bankers' Committee"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZvsCGNaQAAM1K4?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Meeting with bankers"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HY746-QaoAABvML?format=jpg&name=large",
+     "credit": "Punjab National Bank (X) • File photo"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZP8iv6bQAAP9dB?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • New branch, Odisha"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_health.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Toronto",
+     "start": 3
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "1.52%",
+    "sources_checked": "RBI Governor's Statement 4 Dec 2026 (GNPA 1.52% and CRAR 17.63% in September 2026; LCR 132.20% end-September), RBI Report on Trend and Progress of Banking in India 2025-26, 28 Dec 2026, via PTI/ETV Bharat and Elets BFSI (GNPA 1.5% end-September 2026, multi-decadal low; CRAR 17.6%), DICGC (deposit insurance Rs 5 lakh per depositor per bank, since 4 Feb 2020), Business Today 25 Dec 2026 (banks parking over Rs 1 lakh crore in the SDF), https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf, https://bfsi.eletsonline.com/, https://dicgc.org.in/FAQs, https://www.dicgc.org.in/node/120, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25"
+   }
+  },
+  {
+   "src": {
+    "headline": "The healthiest in years",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on the state of Indian banks.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Toronto, Canada",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman says not a single Indian bank now has net bad loans above one per cent, that Indian banks are in their healthiest position, and that this came from years of government effort to reform them and bring professional management."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_health.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Toronto",
+     "start": 0,
+     "dur": 42
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_health.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Toronto",
+     "start": 0,
+     "dur": 42
+    },
+    "speaker": {
+     "name": "Nirmala Sitharaman",
+     "role": "Union Finance Minister • Toronto"
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "RBI Governor's Statement 4 Dec 2026 (GNPA 1.52% and CRAR 17.63% in September 2026; LCR 132.20% end-September), RBI Report on Trend and Progress of Banking in India 2025-26, 28 Dec 2026, via PTI/ETV Bharat and Elets BFSI (GNPA 1.5% end-September 2026, multi-decadal low; CRAR 17.6%), DICGC (deposit insurance Rs 5 lakh per depositor per bank, since 4 Feb 2020), Business Today 25 Dec 2026 (banks parking over Rs 1 lakh crore in the SDF), https://images.assettype.com/banco-news/2026-12-04/8nwp4z5s/Governor_s_Statement__December_4__2026.pdf, https://bfsi.eletsonline.com/, https://dicgc.org.in/FAQs, https://www.dicgc.org.in/node/120, https://www.businesstoday.in/india/story/whats-driving-the-deep-liquidity-squeeze-in-the-banking-sector-should-one-worry-575662-2026-12-25"
+   }
+  },
+  {
+   "src": {
+    "headline": "What it means for you",
+    "headline_spoken": "Act seven. What it means for you.",
+    "tag": "INDIA",
+    "place": "Your home",
+    "stat": "6.65%",
+    "stat_label": "SBI two-year FD",
+    "facts": [
+     "Better FDs",
+     "Dearer EMIs",
+     "What to watch"
+    ],
+    "sentences": [
+     "So what does the cash crunch mean for your money?",
+     "For savers, it is good news.",
+     "Banks are competing for deposits again, and fixed deposit rates are rising.",
+     "State Bank of India raised its two-to-three-year rate from six point four to six point six five per cent.",
+     "HDFC Bank now pays up to seven and a half per cent to senior citizens.",
+     "For borrowers, the news is harder.",
+     "Most new home loans are linked to the repo rate, which has risen by three-quarters of a percentage point since October.",
+     "On a fifty lakh rupee, twenty-year home loan, that adds more than two thousand three hundred rupees to the monthly EMI.",
+     "Small businesses and companies that borrow for a few weeks or months at a time are already paying more for that money.",
+     "Here is what to watch next.",
+     "If the government spends faster in January, cash will flow back to the banks, and the squeeze should ease.",
+     "If not, the Reserve Bank has said it will keep stepping in.",
+     "A few months ago, banks had eleven lakh crore rupees too much; in December, nearly four lakh crore too little, and not a rupee of it has vanished.",
+     "The Finance Minister sums up what India's banks bring to that test."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HNa_L37acAAjaQc?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • Credit outreach, Andhra Pradesh"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaN8cWOaUAA7IQ-?format=jpg&name=large",
+     "credit": "Punjab National Bank (X) • File photo • Amritsar"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZP8iv6bQAAP9dB?format=jpg&name=large",
+     "credit": "Bank of Baroda (X) • File photo • New branch, Odisha"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HNa_L37acAAjaQc?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • Credit outreach, Andhra Pradesh"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZWWASZbwAIvPKr?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • PSB review, Sikkim"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_strengths.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "6.65%",
+    "sources_checked": "Upstox 16 Dec 2026 and BW Businessworld (SBI FD rates from 15 Dec 2026: 1-2 years 6.25% to 6.50%, 2-3 years 6.40% to 6.65%, seniors 2-3 years 7.15%), Daily Financial 17 Dec 2026 (HDFC Bank from 16 Dec: 2 years 1 day-3 years 6.55% to 6.90%, seniors 7.50%), RBI repo 5.25% to 6.00% since October (RBI X), EMI maths: Rs 50 lakh, 20 years, 8.00% = Rs 41,822; 8.75% = Rs 44,186 (standard formula, VNN calculation), Moneylife 23 Dec 2026 and Business Today 25 Dec 2026 (relief depends on government spending; RBI may step in further in Jan-Mar), https://upstox.com/news/personal-finance/investing/state-bank-of-india-hikes-fixed-deposit-rates-by-up-to-30-bps-check-revised-sbi-fd-interest-rates-for-general-and-senior-citizens-effective-15-december-2026/article-205028/, https://www.businessworld.in/article/sbi-raises-fd-rates-by-up-to-30-bps-from-december-15-638317, https://dailyfinancial.in/fd-rates-after-the-sbi-and-hdfc-bank-hikes-which-tenure-pays-most-now-and-does-it-beat-6-inflation/, https://x.com/RBI/status/2128721086288453795, https://www.businesstoday.in/latest/economy/story/bt-explainer-indias-banking-liquidity-deficit-hits-17-year-high-of-rs-3-4-lakh-crore-whats-behind-the-cash-crunch-574971-2026-12-22"
+   }
+  },
+  {
+   "src": {
+    "headline": "What few can copy",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on the strengths of public sector banks.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman says public sector banks have advantages few institutions can replicate: a vast customer base, a wide branch network, presence everywhere, long experience and growing digital capabilities, which should turn into stronger competitive positions."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_strengths.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0,
+     "dur": 34
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bk_strengths.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026",
+     "start": 0,
+     "dur": 34
+    },
+    "speaker": {
+     "name": "Nirmala Sitharaman",
+     "role": "Union Finance Minister • PSB Confluence 2026"
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Upstox 16 Dec 2026 and BW Businessworld (SBI FD rates from 15 Dec 2026: 1-2 years 6.25% to 6.50%, 2-3 years 6.40% to 6.65%, seniors 2-3 years 7.15%), Daily Financial 17 Dec 2026 (HDFC Bank from 16 Dec: 2 years 1 day-3 years 6.55% to 6.90%, seniors 7.50%), RBI repo 5.25% to 6.00% since October (RBI X), EMI maths: Rs 50 lakh, 20 years, 8.00% = Rs 41,822; 8.75% = Rs 44,186 (standard formula, VNN calculation), Moneylife 23 Dec 2026 and Business Today 25 Dec 2026 (relief depends on government spending; RBI may step in further in Jan-Mar), https://upstox.com/news/personal-finance/investing/state-bank-of-india-hikes-fixed-deposit-rates-by-up-to-30-bps-check-revised-sbi-fd-interest-rates-for-general-and-senior-citizens-effective-15-december-2026/article-205028/, https://www.businessworld.in/article/sbi-raises-fd-rates-by-up-to-30-bps-from-december-15-638317, https://dailyfinancial.in/fd-rates-after-the-sbi-and-hdfc-bank-hikes-which-tenure-pays-most-now-and-does-it-beat-6-inflation/, https://x.com/RBI/status/2128721086288453795, https://www.businesstoday.in/latest/economy/story/bt-explainer-indias-banking-liquidity-deficit-hits-17-year-high-of-rs-3-4-lakh-crore-whats-behind-the-cash-crunch-574971-2026-12-22"
+   }
+  }
+ ],
+ "tx": {
+  "lang": "kn",
+  "title": "ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು? ಭಾರತದ ನಗದು ಬಿಕ್ಕಟ್ಟಿನ ಪೂರ್ಣ ಕಥೆ",
+  "intro": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಕೆಲವು ತಿಂಗಳ ಹಿಂದೆ ಭಾರತದ ಬ್ಯಾಂಕ್‌ಗಳ ಬಳಿ ಬೇಕಾದಕ್ಕಿಂತ ಹನ್ನೊಂದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಹೆಚ್ಚು ನಗದು ಇತ್ತು. ಕೆಲವೇ ವಾರಗಳಲ್ಲಿ ಅದು ಸುಮಾರು ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿಯ ಕೊರತೆಯಾಗಿ ಬದಲಾಯಿತು, ಹದಿನೇಳು ವರ್ಷಗಳಲ್ಲೇ ಅತಿ ಬಿಗಿ ಸ್ಥಿತಿ. ಈ ವಿಶೇಷದಲ್ಲಿ: ಹಣ ನಿಜವಾಗಿ ಎಲ್ಲಿ ಹೋಯಿತು, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಹೇಗೆ ನಗದನ್ನು ಮತ್ತೆ ಹರಿಸುತ್ತಿದೆ, ಮತ್ತು ನಿಮ್ಮ ಠೇವಣಿ, ನಿಮ್ಮ ಸಾಲ, ನಿಮ್ಮ ಇಎಂಐಗೆ ಇದರ ಅರ್ಥವೇನು.",
+  "outro": "ಇದು ಬ್ಯಾಂಕ್‌ಗಳ ನಗದು ಬಿಕ್ಕಟ್ಟಿನ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಹೂಡಿಕೆ ಸಲಹೆ ಅಲ್ಲ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
+  "youtube": {
+   "title": "ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು? ನಗದು ಬಿಕ್ಕಟ್ಟು | Bank Cash Crunch Explained",
+   "title_alt": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಠೇವಣಿ ಸುರಕ್ಷಿತವೇ? ಹದಿನೇಳು ವರ್ಷಗಳ ಅತಿ ದೊಡ್ಡ ನಗದು ಕೊರತೆ | Bank Cash Crunch Kannada",
+   "title_alt2": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಒಂದೂವರೆ ಲಕ್ಷ ಕೋಟಿ ಸಾಲ: ಇಎಂಐ ಮತ್ತು ಎಫ್‌ಡಿಗೆ ಏನು? | RBI Liquidity",
+   "description": "ಕೆಲವು ತಿಂಗಳ ಹಿಂದೆ ಭಾರತದ ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಹನ್ನೊಂದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಹೆಚ್ಚುವರಿ ನಗದು ಇತ್ತು; ಡಿಸೆಂಬರ್ ಇಪ್ಪತ್ತೊಂದರ ವೇಳೆಗೆ ಮೂರು ಪಾಯಿಂಟ್ ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಕೊರತೆ, ಎರಡು ಸಾವಿರದ ಹತ್ತರ ನಂತರ ಅತಿ ದೊಡ್ಡದು. ಹಣ ಮಾಯವಾಗಿಲ್ಲ, ಮುಂಗಡ ತೆರಿಗೆ, ಜಿಎಸ್‌ಟಿ, ಸರ್ಕಾರದ ನಗದು ಬಾಕಿ, ಹಬ್ಬದ ನಗದು ಮತ್ತು ಡಾಲರ್ ಮಾರಾಟದಿಂದ ಜಾಗ ಬದಲಾಗಿದೆ. ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ಒಂದೂವರೆ ಲಕ್ಷ ಕೋಟಿಯ ಹದಿನಾಲ್ಕು ದಿನದ ಸಾಲ, ನಿಮ್ಮ ಠೇವಣಿ ಸುರಕ್ಷತೆ, ಎಫ್‌ಡಿ ದರ ಮತ್ತು ಗೃಹ ಸಾಲದ ಇಎಂಐ ಬಗ್ಗೆ ಇಲ್ಲಿ ತಿಳಿಯಿರಿ.\nIndia's banks swung from an Rs 11 lakh crore cash surplus to a Rs 3.4 lakh crore shortfall in December 2026, the worst since 2010. Bank cash crunch explained in Kannada: advance tax, GST, government balances, RBI repo auctions, rate hikes to 6%, deposit insurance, FD rates and home-loan EMIs.\n\n{CHAPTERS}\n\nಈ ವಿಡಿಯೋದಲ್ಲಿ ನೀವು ತಿಳಿಯುವುದು:\n• ಬ್ಯಾಂಕ್‌ಗಳ ನಗದು ಕೊರತೆ ಎಂದರೇನು ಮತ್ತು ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು\n• ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಏನು ಮಾಡುತ್ತಿದೆ, ತಜ್ಞರ ಭಿನ್ನ ಅಭಿಪ್ರಾಯ\n• ನಿಮ್ಮ ಠೇವಣಿ, ಎಫ್‌ಡಿ ಮತ್ತು ಇಎಂಐಗೆ ಇದರ ಅರ್ಥ\n\nಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಖರೀದಿ ಅಥವಾ ಮಾರಾಟದ ಸಲಹೆ ಅಲ್ಲ.\nಲೈವ್ ವೀಕ್ಷಿಸಿ: https://www.youtube.com/@VNNKannada/live\nಈ ವಿಡಿಯೋದ ಸ್ಕ್ರಿಪ್ಟ್, ಧ್ವನಿ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ರೂಪಿತವಾಗಿವೆ.\n\n{CREDITS}\n\n#VNNKannada #BankCashCrunch #RBI #ಷೇರುಮಾರುಕಟ್ಟೆ",
+   "tags": [
+    "ಬ್ಯಾಂಕ್ ನಗದು ಬಿಕ್ಕಟ್ಟು",
+    "bank cash crunch",
+    "cash crunch kannada",
+    "banking liquidity deficit",
+    "liquidity crisis india",
+    "worst cash crunch since 2010",
+    "rbi liquidity",
+    "rbi vrr auction",
+    "rbi repo rate 6",
+    "ರೆಪೋ ದರ",
+    "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್",
+    "reserve bank of india",
+    "sanjay malhotra",
+    "advance tax",
+    "ಮುಂಗಡ ತೆರಿಗೆ",
+    "gst",
+    "is my money safe in bank",
+    "ಬ್ಯಾಂಕ್ ಠೇವಣಿ ಸುರಕ್ಷಿತ",
+    "deposit insurance 5 lakh",
+    "fd rates hike",
+    "sbi fd rate",
+    "hdfc bank fd senior citizens",
+    "home loan emi increase",
+    "ಇಎಂಐ",
+    "credit deposit gap",
+    "ಎಫ್‌ಡಿ ದರ",
+    "bank kannada",
+    "arthikate",
+    "hana ellihoyitu",
+    "share market kannada",
+    "ಷೇರು ಮಾರುಕಟ್ಟೆ",
+    "VNN Kannada",
+    "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+    "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ"
+   ],
+   "playlist": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಷೇರು ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಆರ್ಥಿಕತೆ",
+   "category": "News & Politics",
+   "language": "kn",
+   "altered_content": true,
+   "title_en": "Bank Cash Crunch Explained: Worst Since 2010, Where Did the Money Go? | VNN Kannada",
+   "description_en": "India's banks swung from an Rs 11 lakh crore cash surplus to a Rs 3.4 lakh crore shortfall in December 2026, the worst since 2010. Where the money went, how the RBI is lending cash back, and what it means for your deposits, FDs and EMIs. Information only, not investment advice.",
+   "thumbnail": {
+    "hook": "ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು?",
+    "sub": "ಮೂರು ಪಾಯಿಂಟ್ ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿ ಕೊರತೆ",
+    "color": "gold"
+   }
+  },
+  "credits": {
+   "Punjab National Bank (X) • File photo": "ಪಂಜಾಬ್ ನ್ಯಾಷನಲ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "Nirmala Sitharaman Office (X) • File video • PSB Confluence 2026": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕ್‌ಗಳ ಸಮ್ಮೇಳನ",
+   "VNN Graphics": "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+   "Reserve Bank of India (X) • File photo • Meeting with bankers": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕರ್‌ಗಳೊಂದಿಗೆ ಸಭೆ",
+   "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ",
+   "Reserve Bank of India (X) • File photo": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "Nirmala Sitharaman Office (X) • File photo • Credit outreach, Andhra Pradesh": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸಾಲ ಸಂಪರ್ಕ ಕಾರ್ಯಕ್ರಮ, ಆಂಧ್ರಪ್ರದೇಶ",
+   "Ministry of Finance (X) • File photo • PSB review, Sikkim": "ಹಣಕಾಸು ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕ್‌ಗಳ ಪರಿಶೀಲನೆ, ಸಿಕ್ಕಿಂ",
+   "Bank of Baroda (X) • File photo • Customer outreach": "ಬ್ಯಾಂಕ್ ಆಫ್ ಬರೋಡಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಗ್ರಾಹಕ ಸಂಪರ್ಕ",
+   "Punjab National Bank (X) • File photo • Amritsar": "ಪಂಜಾಬ್ ನ್ಯಾಷನಲ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಅಮೃತಸರ",
+   "Reserve Bank of India (X) • File photo • Investors in Singapore": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸಿಂಗಾಪುರದಲ್ಲಿ ಹೂಡಿಕೆದಾರರೊಂದಿಗೆ",
+   "Reserve Bank of India (X) • File photo • RBI Data Centre, Bhubaneswar": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಭುವನೇಶ್ವರದ ದತ್ತಾಂಶ ಕೇಂದ್ರ",
+   "Nirmala Sitharaman Office (X) • File video • Sansad TV feed": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಸಂಸತ್ ಟಿವಿ ಪ್ರಸಾರ",
+   "Bank of Baroda (X) • File photo • New branch, Odisha": "ಬ್ಯಾಂಕ್ ಆಫ್ ಬರೋಡಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಒಡಿಶಾದಲ್ಲಿ ಹೊಸ ಶಾಖೆ",
+   "Reserve Bank of India (X) • File photo • Monetary policy, 4 December 2026": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಡಿಸೆಂಬರ್ ನಾಲ್ಕರ ಹಣಕಾಸು ನೀತಿ",
+   "Nirmala Sitharaman Office (X) • File photo • PSB Confluence 2026": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕ್‌ಗಳ ಸಮ್ಮೇಳನ",
+   "Bank of Baroda (X) • File photo • Vadodara district": "ಬ್ಯಾಂಕ್ ಆಫ್ ಬರೋಡಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ವಡೋದರಾ ಜಿಲ್ಲೆ",
+   "Nirmala Sitharaman Office (X) • File photo • PSB review, Sikkim": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕ್‌ಗಳ ಪರಿಶೀಲನೆ, ಸಿಕ್ಕಿಂ",
+   "Reserve Bank of India (X) • File photo • State Level Bankers' Committee": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ರಾಜ್ಯಮಟ್ಟದ ಬ್ಯಾಂಕರ್‌ಗಳ ಸಮಿತಿ",
+   "Nirmala Sitharaman Office (X) • File video • Toronto": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಟೊರಾಂಟೊ"
+  },
+  "chapters": [
+   {
+    "headline": "ನಗದು ಕಡಿಮೆಯಾದ ವಾರ",
+    "headline_spoken": "ಮೊದಲ ಭಾಗ. ನಗದು ಕಡಿಮೆಯಾದ ವಾರ.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ",
+    "stat_label": "ಕೊರತೆ, ಎರಡು ಸಾವಿರದ ಹತ್ತರ ನಂತರ ಅತಿ ದೊಡ್ಡದು",
+    "facts": [
+     "ತೆರಿಗೆ ವಾರ",
+     "ಎರಡು ಸಾವಿರದ ಹತ್ತರ ನಂತರ ಅತಿ ದೊಡ್ಡದು",
+     "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಸಾಲ ನೀಡಿತು"
+    ],
+    "sentences": [
+     "ಡಿಸೆಂಬರ್ ಮಧ್ಯದಲ್ಲಿ ಭಾರತದ ಬ್ಯಾಂಕ್‌ಗಳ ನಗದು ಪೆಟ್ಟಿಗೆ ಸುಮಾರು ಹದಿನೇಳು ವರ್ಷಗಳಲ್ಲೇ ಅತಿ ಹಗುರವಾಯಿತು.",
+     "ಅದು ನಿಮ್ಮ ಶಾಖೆಯ ನೋಟುಗಳಲ್ಲ, ಬ್ಯಾಂಕ್‌ಗಳು ಪ್ರತಿದಿನ ಪರಸ್ಪರ ಲೆಕ್ಕ ತೀರಿಸಲು ಇಟ್ಟುಕೊಳ್ಳುವ ಹಣ.",
+     "ಡಿಸೆಂಬರ್ ಹದಿನೈದು ಮತ್ತು ಹದಿನಾರರಂದು ಕಂಪನಿಗಳು ಸುಮಾರು ಎರಡು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಮುಂಗಡ ತೆರಿಗೆ ಕಟ್ಟಿದವು.",
+     "ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಜಿಎಸ್‌ಟಿ ಪಾವತಿಗಳ ದೊಡ್ಡ ಸುತ್ತು ಬಂತು.",
+     "ಇಪ್ಪತ್ತೊಂದನೇ ತಾರೀಖಿಗೆ ಬ್ಯಾಂಕ್‌ಗಳ ಒಟ್ಟು ಕೊರತೆ ಮೂರು ಪಾಯಿಂಟ್ ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಆಯಿತು.",
+     "ಇದು ಎರಡು ಸಾವಿರದ ಹತ್ತರ ಮಾರ್ಚ್ ನಂತರದ ಅತಿ ದೊಡ್ಡ ಕೊರತೆ.",
+     "ಎರಡು ದಿನದ ನಂತರ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಒಂದೇ ದಿನ ನಿವ್ವಳ ಸುಮಾರು ಮೂರು ಪಾಯಿಂಟ್ ಎಂಟು ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿ ಸಾಲ ನೀಡಿತು.",
+     "ನಂತರ ಬ್ಯಾಂಕ್‌ಗಳು ರಾತ್ರಿಯ ಸಾಲಕ್ಕೆ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ನೀತಿ ದರಕ್ಕಿಂತಲೂ ಹೆಚ್ಚು ಬಡ್ಡಿ ಕೊಡತೊಡಗಿದವು.",
+     "ಹದಿನಾಲ್ಕರಂದು ಐದು ಪಾಯಿಂಟ್ ಎಂಟು ನಾಲ್ಕು ಪ್ರತಿಶತ ಇದ್ದ ರಾತ್ರಿಯ ಕಾಲ್ ದರ, ಆರು ಪಾಯಿಂಟ್ ಒಂದೈದಕ್ಕೆ ಏರಿತು.",
+     "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಶೀರ್ಷಿಕೆಗಳು ಭಯ ಹುಟ್ಟಿಸಿದವು: ನಗದು ಬಿಕ್ಕಟ್ಟು, ಬ್ಯಾಂಕಿಂಗ್ ಸಂಕಷ್ಟ, ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು?",
+     "ಒಂದೇ ವಾರದಲ್ಲಿ ಲಕ್ಷಾಂತರ ಜನ ಅಂತಹ ವಿಡಿಯೋಗಳನ್ನು ನೋಡಿದರು.",
+     "ಹಾಗಾದರೆ ಭಾರತದ ಹಣ ಮಾಯವಾಯಿತೇ?",
+     "ಚುಟುಕು ಉತ್ತರ: ಇಲ್ಲ.",
+     "ಕಾರಣ ತಿಳಿಯಲು ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹೊರಟ ಹಣವನ್ನು ಮುಂಬೈಯ ಒಂದು ವಿಶೇಷ ಖಾತೆಯವರೆಗೆ ಹಿಂಬಾಲಿಸಬೇಕು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು?",
+    "headline_spoken": "ಎರಡನೇ ಭಾಗ. ಹಣ ಎಲ್ಲಿ ಹೋಯಿತು?",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ ಮತ್ತು ನವದೆಹಲಿ",
+    "stat_label": "ಸರ್ಕಾರದ ಬಳಿ ನಿಂತಿರುವುದು",
+    "facts": [
+     "ತೆರಿಗೆ ಖಜಾನೆಗೆ",
+     "ಜೇಬಿನಲ್ಲಿ ನಗದು",
+     "ಡಾಲರ್ ಮಾರಾಟ"
+    ],
+    "sentences": [
+     "ಪುಣೆಯ ಒಂದು ಕಂಪನಿ ಮುಂಗಡ ತೆರಿಗೆ ಕಟ್ಟುತ್ತದೆ ಎಂದುಕೊಳ್ಳಿ; ಅದು ನಿರೀಕ್ಷಿತ ಲಾಭದ ಮೇಲೆ ಪ್ರತಿ ತ್ರೈಮಾಸಿಕ ಕಟ್ಟುವ ಕಂತು.",
+     "ಹಣ ಅದರ ಬ್ಯಾಂಕ್‌ನಿಂದ ಹೊರಟು, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿರುವ ಸರ್ಕಾರದ ಖಾತೆಗೆ ಬಂದು ಬೀಳುತ್ತದೆ.",
+     "ಬ್ಯಾಂಕ್‌ಗಳ ಪಾಲಿಗೆ ಆ ಹಣ ಹೋದಂತೆಯೇ, ಸರ್ಕಾರ ಸಂಬಳ, ರಸ್ತೆ, ಗುತ್ತಿಗೆಗಳಿಗೆ ಮತ್ತೆ ಖರ್ಚು ಮಾಡುವವರೆಗೆ.",
+     "ಈ ವರ್ಷ ಸರ್ಕಾರ ಖರ್ಚು ಮಾಡುವುದು ನಿಧಾನವಾಯಿತು, ಹಾಗಾಗಿ ಬಂದ ಹಣ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಬೇಗ ಹಿಂದಿರುಗಲಿಲ್ಲ.",
+     "ಡಿಸೆಂಬರ್ ಆರಂಭದಲ್ಲಿ ವ್ಯವಸ್ಥೆಯ ಸುಮಾರು ಆರು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ನಗದು ಸರ್ಕಾರದ ಬಳಿ ಇದೆ ಎಂದು ಗವರ್ನರ್ ಹೇಳಿದರು.",
+     "ಎರಡನೇ ಸೋರಿಕೆ ನಮ್ಮದೇ ಜೇಬುಗಳಲ್ಲಿ.",
+     "ಹಬ್ಬದ ತಿಂಗಳುಗಳಲ್ಲಿ ಜನ ಎಂದಿಗಿಂತ ಬಹಳ ಹೆಚ್ಚು ನಗದು ಹಿಂಪಡೆದರು.",
+     "ಬ್ಯಾಂಕ್ ಬಿಟ್ಟು ಹೊರಹೋದ ಪ್ರತಿ ನೋಟೂ, ಆ ಬ್ಯಾಂಕ್ ಇನ್ನು ಸಾಲ ಕೊಡಲಾಗದ ಹಣ.",
+     "ಮೂರನೇ ಸೋರಿಕೆ ರೂಪಾಯಿ.",
+     "ರೂಪಾಯಿ ತೀವ್ರವಾಗಿ ಕುಸಿಯದಂತೆ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಡಾಲರ್ ಮಾರಿತು; ಮಾರಿದ ಪ್ರತಿ ಡಾಲರ್ ವ್ಯವಸ್ಥೆಯಿಂದ ರೂಪಾಯಿಗಳನ್ನು ಹೊರಗೆಳೆಯುತ್ತದೆ.",
+     "ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್‌ನ ಅರ್ಥಶಾಸ್ತ್ರಜ್ಞ ಸೌಮ್ಯ ಕಾಂತಿ ಘೋಷ್ ಹೇಳುತ್ತಾರೆ: ಸರ್ಕಾರದ ನಗದು ಸೇರಿಸಿದರೆ ವ್ಯವಸ್ಥೆ ಹೆಚ್ಚುವರಿಯಲ್ಲಿದೆ.",
+     "ಹಾಗಾಗಿ ಹಣ ಮಾಯವಾಗಿಲ್ಲ.",
+     "ಅದು ಜಾಗ ಬದಲಿಸಿದೆ, ಸ್ವಲ್ಪ ಭಾಗ ಸರ್ಕಾರದ ಖಾತೆಯಲ್ಲಿ ಕಾಯುತ್ತಿದೆ.",
+     "ಆದರೆ ಅದು ಅರ್ಧ ಕಥೆ ಮಾತ್ರ, ಏಕೆಂದರೆ ಕೆಲವು ತಿಂಗಳ ಹಿಂದೆ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಇದಕ್ಕೆ ವಿರುದ್ಧ ಸಮಸ್ಯೆ ಇತ್ತು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಅತಿಯಾದ ಹಣ",
+    "headline_spoken": "ಮೂರನೇ ಭಾಗ. ಅತಿಯಾದ ಹಣ.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ",
+    "stat_label": "ಕೆಲವು ತಿಂಗಳ ಹಿಂದಿನ ಹೆಚ್ಚುವರಿ ಹಣ",
+    "facts": [
+     "ಡಾಲರ್‌ಗಳ ಪ್ರವಾಹ",
+     "ಹೆಚ್ಚುವರಿ ಹಣ ಹೀರಿಕೆ",
+     "ದರ ಏರಿಕೆ"
+    ],
+    "sentences": [
+     "ಬೇಸಿಗೆಗೆ ಹೋಗೋಣ, ಆಗ ಸಮಸ್ಯೆ ಇಂದಿನದಕ್ಕೆ ತದ್ವಿರುದ್ಧವಾಗಿತ್ತು.",
+     "ಕೊಲ್ಲಿಯ ಯುದ್ಧ ತೈಲ ಬೆಲೆ ಏರಿಸಿ ರೂಪಾಯಿ ಇಳಿಸಿತ್ತು; ವಿದೇಶದ ಭಾರತೀಯರ ಡಾಲರ್ ಸೆಳೆಯಲು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ವಿಶೇಷ ಕಿಟಕಿ ತೆರೆಯಿತು.",
+     "ಅದು ಫಲ ನೀಡಿತು, ಶತಕೋಟಿಗಟ್ಟಲೆ ಡಾಲರ್ ಹರಿದುಬಂತು.",
+     "ಆ ಡಾಲರ್‌ಗಳು ರೂಪಾಯಿಗಳಾದವು, ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಇದ್ದಕ್ಕಿದ್ದಂತೆ ನಗದು ತುಂಬಿತು.",
+     "ಸೆಪ್ಟೆಂಬರ್ ಆರಂಭದ ಹೊತ್ತಿಗೆ ಬ್ಯಾಂಕ್‌ಗಳ ಬಳಿ ಬೇಕಾದದ್ದಕ್ಕಿಂತ ಸುಮಾರು ಹನ್ನೊಂದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಹೆಚ್ಚು ಇತ್ತು.",
+     "ಕಡಿಮೆ ವಸ್ತುಗಳ ಹಿಂದೆ ಹೆಚ್ಚು ಹಣ ಓಡಿದರೆ ಬೆಲೆ ಏರಬಹುದು, ಅಂದು ಈಗಾಗಲೇ ಬೆಲೆ ಏರುತ್ತಿತ್ತು.",
+     "ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಚಿಲ್ಲರೆ ಹಣದುಬ್ಬರ ಆರು ಪಾಯಿಂಟ್ ಒಂದು ಪ್ರತಿಶತ ತಲುಪಿತು. ಎರಡು ವರ್ಷಗಳಲ್ಲಿ ಮೊದಲ ಬಾರಿ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ಮೇಲಿನ ಮಿತಿ ದಾಟಿತು.",
+     "ಆದ್ದರಿಂದ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಹೆಚ್ಚುವರಿ ಹಣವನ್ನು ಹೀರಲು ತೊಡಗಿತು.",
+     "ಹೆಚ್ಚುವರಿ ನಗದು ಹೀರಲು ಹತ್ತಾರು ಹರಾಜು ನಡೆಸಿತು, ಒಂದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಮೌಲ್ಯದ ಸರ್ಕಾರಿ ಬಾಂಡ್ ಮಾರಿತು.",
+     "ಬ್ಯಾಂಕ್‌ಗಳು ಕಡ್ಡಾಯ ನಗದು ಮೀಸಲಿನ ಬಹುತೇಕ ಎಲ್ಲವನ್ನೂ ಪ್ರತಿದಿನ ತನ್ನ ಬಳಿ ಇಡಬೇಕೆಂದು ಹೇಳಿತು, ಸರಾಸರಿಯಲ್ಲ.",
+     "ನಂತರ ಬಡ್ಡಿ ದರವನ್ನು ಎರಡು ಬಾರಿ ಏರಿಸಿತು.",
+     "ರೆಪೋ ದರ ಐದು ಪಾಯಿಂಟ್ ಎರಡೈದರಿಂದ ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಐದೂವರೆಗೆ, ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಆರು ಪ್ರತಿಶತಕ್ಕೆ ಏರಿತು.",
+     "ಯೋಜನೆ ಇದ್ದದ್ದು ನಿಧಾನವಾಗಿ ತಣ್ಣಗಾಗಿಸುವುದು.",
+     "ಅಷ್ಟರಲ್ಲಿ ತೆರಿಗೆ ವಾರ ಬಂತು, ಈ ಎರಡು ಶಕ್ತಿಗಳು ಒಟ್ಟಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದವು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಲೆಗಳು",
+    "headline_spoken": "ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಬೆಳವಣಿಗೆ ಮತ್ತು ಆಹಾರ ಹಣದುಬ್ಬರದ ಕುರಿತು.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಲೋಕಸಭೆಯಲ್ಲಿ ಹೇಳುತ್ತಾರೆ: ಭಾರತ ಈಗ ಅತಿ ವೇಗವಾಗಿ ಬೆಳೆಯುತ್ತಿರುವ ದೊಡ್ಡ ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಒಂದು; ಆಹಾರ ಹಣದುಬ್ಬರ ಏರಿದಾಗ ಸರ್ಕಾರ ಭಾರತ್ ಬೇಳೆ, ಅಟ್ಟಾ ಮತ್ತು ಅಕ್ಕಿಯನ್ನು ಕೈಗೆಟುಕುವ ಬೆಲೆಗೆ ಮಾರಿ ತ್ವರಿತವಾಗಿ ಕ್ರಮ ಕೈಗೊಳ್ಳುತ್ತದೆ; ಫಲಿತಾಂಶಗಳು ಸ್ವಲ್ಪ ತಡವಾಗಿ ಬರುತ್ತವೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಸಾಲ ಮತ್ತು ಠೇವಣಿಯ ಓಟ",
+    "headline_spoken": "ನಾಲ್ಕನೇ ಭಾಗ. ಸಾಲ ಮತ್ತು ಠೇವಣಿಯ ಓಟ.",
+    "tag": "ಭಾರತ",
+    "place": "ದೇಶಾದ್ಯಂತ",
+    "stat_label": "ಸಾಲ ಬೆಳವಣಿಗೆ",
+    "facts": [
+     "ಸಾಲ ಇಪ್ಪತ್ತು ಪ್ರತಿಶತ",
+     "ಠೇವಣಿ ಹದಿನೇಳು ಪ್ರತಿಶತ",
+     "ದುಬಾರಿ ಹಣ"
+    ],
+    "sentences": [
+     "ಈ ಒತ್ತಡ ಇಷ್ಟು ನೋಯಿಸಲು ಇನ್ನೂ ಆಳವಾದ ಕಾರಣವಿದೆ, ಅದು ವರ್ಷವಿಡೀ ಬೆಳೆಯುತ್ತಿತ್ತು.",
+     "ಭಾರತೀಯರು ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಉಳಿಸುವುದಕ್ಕಿಂತ ಬಹಳ ವೇಗವಾಗಿ ಸಾಲ ಮಾಡುತ್ತಿದ್ದಾರೆ.",
+     "ನವೆಂಬರ್‌ವರೆಗಿನ ವರ್ಷದಲ್ಲಿ ಬ್ಯಾಂಕ್ ಸಾಲ ಇಪ್ಪತ್ತು ಪಾಯಿಂಟ್ ಮೂರು ಪ್ರತಿಶತ ಬೆಳೆಯಿತು.",
+     "ಠೇವಣಿಗಳು ಬೆಳೆದದ್ದು ಹದಿನಾರು ಪಾಯಿಂಟ್ ಎಂಟು ಪ್ರತಿಶತ.",
+     "ಸಾಲ ಠೇವಣಿಯನ್ನು ಮೀರಿದರೆ ಬ್ಯಾಂಕ್‌ಗಳು ಆ ಅಂತರವನ್ನು ಎರವಲು ಹಣದಿಂದ ತುಂಬಬೇಕು, ಅದಕ್ಕೆ ಬಡ್ಡಿ ಹೆಚ್ಚು.",
+     "ಇಂಡಿಯಾ ರೇಟಿಂಗ್ಸ್ ಸಂಸ್ಥೆ ನಿರೀಕ್ಷಿಸುತ್ತದೆ: ವರ್ಷದ ದ್ವಿತೀಯಾರ್ಧದಲ್ಲಿ ಸಾಲ ಬೆಳವಣಿಗೆ ಸುಮಾರು ಇಪ್ಪತ್ತು ಪ್ರತಿಶತದಿಂದ ಇಳಿಯಲಿದೆ.",
+     "ಹೆಚ್ಚಿನ ಲಾಭದ ಆಸೆಯಿಂದ ಅನೇಕ ಉಳಿತಾಯದಾರರು ಹಣವನ್ನು ಮ್ಯೂಚುವಲ್ ಫಂಡ್ ಮತ್ತು ಷೇರುಗಳತ್ತ ಸರಿಸಿದ್ದಾರೆ.",
+     "ಠೇವಣಿ ಸಂಗ್ರಹಿಸಿ ಅದನ್ನು ಚೆನ್ನಾಗಿ ಸಾಲ ನೀಡುವ ಮೂಲ ಕೆಲಸಕ್ಕೆ ಮರಳಿ ಎಂದು ಹಣಕಾಸು ಸಚಿವೆ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಪದೇ ಪದೇ ಹೇಳಿದ್ದಾರೆ.",
+     "ಈಗ ಬ್ಯಾಂಕ್‌ಗಳು ಅಲ್ಪಾವಧಿಯ ಎರವಲಿನ ದೊಡ್ಡ ರಾಶಿಯನ್ನು ಮತ್ತೆ ನವೀಕರಿಸಬೇಕಾಗಿದೆ.",
+     "ಡಿಸೆಂಬರ್ ಮತ್ತು ಮಾರ್ಚ್ ನಡುವೆ ಸುಮಾರು ಆರು ಪಾಯಿಂಟ್ ಆರೈದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ಠೇವಣಿ ಪ್ರಮಾಣಪತ್ರಗಳ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ.",
+     "ಮತ್ತು ಆ ಹಣ ಈಗ ದುಬಾರಿಯಾಗಿದೆ.",
+     "ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಎಲ್ಲವೂ ಒಂದೇ ಕಡೆ ಕೈ ತೋರಿಸುತ್ತದೆ: ಸಾಮಾನ್ಯ ಉಳಿತಾಯದಾರರನ್ನು ಮತ್ತೆ ಗೆಲ್ಲಬೇಕು.",
+     "ಅಕ್ಟೋಬರ್ ನೀತಿಯ ನಂತರ ಮೂರು ತಿಂಗಳ ಠೇವಣಿ ಪ್ರಮಾಣಪತ್ರಗಳ ಮೇಲಿನ ದರ ಸುಮಾರು ಆರು ಪಾಯಿಂಟ್ ಮೂರರಿಂದ ಏಳು ಪಾಯಿಂಟ್ ಮೂರಕ್ಕೆ ಜಿಗಿಯಿತು.",
+     "ಈ ಹಣದ ಓಟದಲ್ಲಿ ಬ್ಯಾಂಕ್‌ಗಳಿಂದ ತಾವು ಏನು ನಿರೀಕ್ಷಿಸುತ್ತೇವೆ ಎಂದು ಹಣಕಾಸು ಸಚಿವೆ ಸ್ವತಃ ಹೇಳಿದ್ದಾರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಸಕಾಲದ ಸಾಲ",
+    "headline_spoken": "ಬ್ಯಾಂಕ್‌ಗಳು ಏತಕ್ಕಾಗಿ ಇವೆ ಎಂಬುದರ ಕುರಿತು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಹೇಳುತ್ತಾರೆ: ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕ್‌ಗಳು ಮೊದಲಿನಿಂದಲೂ ಆದ್ಯತಾ ವಲಯಕ್ಕೆ ಸಾಲ ಹರಿವು ಮತ್ತು ಹಣಕಾಸು ಸೇರ್ಪಡೆ ಖಚಿತಪಡಿಸಿವೆ; ರೈತರು, ಸಣ್ಣ ಉದ್ಯಮಗಳು ಮತ್ತು ದುರ್ಬಲ ವರ್ಗಗಳಿಗೆ ಸಾಲ ಮೊದಲ ಆದ್ಯತೆ; ಸಾಲ ಸಕಾಲಿಕ, ಸಾಕಷ್ಟು ಮತ್ತು ಉತ್ಪಾದಕವಾಗಿದೆಯೇ ಎಂಬುದರಿಂದ ಯಶಸ್ಸನ್ನು ಅಳೆಯಬೇಕು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮಧ್ಯಪ್ರವೇಶ",
+    "headline_spoken": "ಐದನೇ ಭಾಗ. ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮಧ್ಯಪ್ರವೇಶಿಸುತ್ತದೆ.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ",
+    "stat_label": "ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಹದಿನಾಲ್ಕು ದಿನದ ಸಾಲ",
+    "facts": [
+     "ಸಾಕಷ್ಟು ನಗದು ಭರವಸೆ",
+     "ಹರಾಜುಗಳು",
+     "ಟೀಕಾಕಾರರ ಮಾತು"
+    ],
+    "sentences": [
+     "ಡಿಸೆಂಬರ್ ನಾಲ್ಕರಂದು ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ ಕೇಂದ್ರ ಬ್ಯಾಂಕ್‌ನ ಭರವಸೆಯನ್ನು ಸರಳ ಮಾತಿನಲ್ಲಿ ಹೇಳಿದರು.",
+     "ಬ್ಯಾಂಕಿಂಗ್ ವ್ಯವಸ್ಥೆಗೆ ಸಾಕಷ್ಟು ನಗದನ್ನು ನಾವು ಮುಂದೆಯೂ ಒದಗಿಸುತ್ತೇವೆ ಎಂದು ಅವರು ಹೇಳಿದರು.",
+     "ರಾತ್ರಿಯ ದರವನ್ನು ಆದಷ್ಟು ರೆಪೋ ದರವಾದ ಆರು ಪ್ರತಿಶತದ ಹತ್ತಿರ ಇಡಲು ಪ್ರಯತ್ನಿಸುವುದಾಗಿಯೂ ಹೇಳಿದರು.",
+     "ಡಿಸೆಂಬರ್ ಒಂದರಿಂದ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ದೈನಂದಿನ ನಗದು ಮೀಸಲಿನಲ್ಲಿ ಮತ್ತೆ ಹೆಚ್ಚಿನ ಅವಕಾಶ ನೀಡಲಾಯಿತು.",
+     "ಹದಿನಾರರಂದು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಹದಿನಾಲ್ಕು ದಿನಕ್ಕೆ ಎರಡು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿ ನೀಡಿತು, ಬ್ಯಾಂಕ್‌ಗಳು ಬಹುತೇಕ ಎಲ್ಲವನ್ನೂ ತೆಗೆದುಕೊಂಡವು.",
+     "ಆ ಬಳಿಕದ ದಿನಗಳಲ್ಲಿ ಮತ್ತೆ ಮತ್ತೆ ರಾತ್ರಿಯ ಹರಾಜುಗಳನ್ನು ನಡೆಸಿತು.",
+     "ಮತ್ತು ಮೂವತ್ತರಂದು ಇನ್ನೊಂದು ಒಂದೂವರೆ ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿಯನ್ನು ನೀಡಿತು, ಅದು ಜನವರಿ ಹದಿಮೂರರಂದು ಮರುಪಾವತಿಯಾಗಬೇಕು.",
+     "ಇವು ಸಾಲಗಳು, ಉಡುಗೊರೆಯಲ್ಲ: ಬ್ಯಾಂಕ್‌ಗಳು ಸರ್ಕಾರಿ ಬಾಂಡ್‌ಗಳನ್ನು ಅಡಮಾನ ಇಟ್ಟು ಬಡ್ಡಿ ಕೊಡುತ್ತವೆ.",
+     "ಶಾಶ್ವತವಾಗಿ ನಗದು ಸೇರಿಸುವ ಬಾಂಡ್ ಖರೀದಿಯನ್ನು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಇನ್ನೂ ಮಾಡಿಲ್ಲ.",
+     "ಅದು ಉದ್ದೇಶಪೂರ್ವಕ ಆಯ್ಕೆ, ಏಕೆಂದರೆ ಹಣದುಬ್ಬರ ಆರು ಪ್ರತಿಶತ ದಾಟಿರುವಾಗ ಶಾಶ್ವತ ನಗದು ಬೆಲೆಗಳನ್ನು ಇನ್ನಷ್ಟು ಏರಿಸಬಹುದು.",
+     "ಎಲ್ಲರೂ ಒಪ್ಪುವುದಿಲ್ಲ.",
+     "ಅಮೆರಿಕದ ಅರ್ಥಶಾಸ್ತ್ರಜ್ಞ ಸ್ಟೀವ್ ಹ್ಯಾಂಕೆ ಹೇಳುತ್ತಾರೆ: ಭಾರತಕ್ಕೆ ಹಣದುಬ್ಬರ ಮತ್ತು ನಗದು ಕೊರತೆ, ಎರಡೂ ಸಮಸ್ಯೆಗಳಿವೆ.",
+     "ರೇಟಿಂಗ್ ಸಂಸ್ಥೆ ಇಂಡಿಯಾ ರೇಟಿಂಗ್ಸ್ ಹಾಗೂ ಅನೇಕ ಮಾರುಕಟ್ಟೆ ಅರ್ಥಶಾಸ್ತ್ರಜ್ಞರು ದೀರ್ಘ ಪರಿಹಾರಕ್ಕೆ ಬಾಂಡ್ ಖರೀದಿ ಬೇಕೆನ್ನುತ್ತಾರೆ.",
+     "ಇಂಡಿಯನ್ ಸ್ಕೂಲ್ ಆಫ್ ಬಿಸಿನೆಸ್‌ನ ಪ್ರಸನ್ನ ತಂತ್ರಿ ಹೇಳುತ್ತಾರೆ: ಇದು ತೆರಿಗೆಯಿಂದ ಬಂದ ತಾತ್ಕಾಲಿಕ ಒತ್ತಡ, ಸರ್ಕಾರ ಖರ್ಚು ಮಾಡಿದಾಗ ಸರಾಗವಾಗುತ್ತದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ?",
+    "headline_spoken": "ಆರನೇ ಭಾಗ. ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ?",
+    "tag": "ಭಾರತ",
+    "place": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್",
+    "stat_label": "ಅನುತ್ಪಾದಕ ಸಾಲ, ದಶಕಗಳಲ್ಲೇ ಕನಿಷ್ಠ",
+    "facts": [
+     "ನಗದು ಸಮಸ್ಯೆ, ದಿವಾಳಿಯಲ್ಲ",
+     "ಬಲವಾದ ಬಫರ್",
+     "ಐದು ಲಕ್ಷ ರಕ್ಷಣೆ"
+    ],
+    "sentences": [
+     "ನಿಮ್ಮ ಬಳಿ ಎಫ್‌ಡಿ ಅಥವಾ ಉಳಿತಾಯ ಖಾತೆ ಇದ್ದರೆ, ಅತಿ ಮುಖ್ಯ ಪ್ರಶ್ನೆ ಇದು.",
+     "ನಗದು ಬಿಕ್ಕಟ್ಟು ಎಂದರೆ ಬ್ಯಾಂಕ್ ವೈಫಲ್ಯ ಅಲ್ಲ.",
+     "ಇದು ಸಂಬಳದ ದಿನಕ್ಕಾಗಿ ಕಾಯುವ ಆರೋಗ್ಯವಂತ ಕುಟುಂಬದಂತೆ: ಕಾಗದದಲ್ಲಿ ಶ್ರೀಮಂತ, ಕೆಲವು ದಿನ ಕೈಯಲ್ಲಿ ನಗದು ಕಡಿಮೆ.",
+     "ಬ್ಯಾಂಕ್‌ಗಳ ಸ್ವಂತ ಆರೋಗ್ಯ ದಶಕಗಳಲ್ಲೇ ಅತ್ಯುತ್ತಮ.",
+     "ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಅನುತ್ಪಾದಕ ಸಾಲಗಳು ಒಟ್ಟು ಸಾಲದ ಕೇವಲ ಒಂದು ಪಾಯಿಂಟ್ ಐದೆರಡು ಪ್ರತಿಶತ ಇದ್ದವು.",
+     "ಒಂದು ವರ್ಷದ ಹಿಂದೆ ಅದು ಎರಡು ಪಾಯಿಂಟ್ ಸೊನ್ನೆ ಐದು ಪ್ರತಿಶತ ಆಗಿತ್ತು.",
+     "ಬ್ಯಾಂಕ್‌ಗಳ ಬಂಡವಾಳ ಅಪಾಯ-ತೂಕದ ಸಾಲದ ಹದಿನೇಳು ಪಾಯಿಂಟ್ ಆರು ಮೂರು ಪ್ರತಿಶತ, ನಿಯಮ ಪುಸ್ತಕ ಕೇಳುವುದಕ್ಕಿಂತ ಬಹಳ ಹೆಚ್ಚು.",
+     "ಒಂದು ತಿಂಗಳ ಭಾರೀ ಹಿಂಪಡೆತವನ್ನು ಒಂದು ಪಾಯಿಂಟ್ ಮೂರು ಪಟ್ಟು ತಡೆಯುವಷ್ಟು ಸುಲಭವಾಗಿ ಮಾರಬಹುದಾದ ಆಸ್ತಿಗಳೂ ಅವುಗಳ ಬಳಿ ಇವೆ.",
+     "ಕೆಲವು ಬ್ಯಾಂಕ್‌ಗಳ ಬಳಿ ಒಂದು ಲಕ್ಷ ಕೋಟಿ ರೂಪಾಯಿಗಿಂತ ಹೆಚ್ಚು ಹಣ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ರಾತ್ರಿಯ ಠೇವಣಿಯಾಗಿ ಇತ್ತು.",
+     "ಅಂದರೆ ಈ ಒತ್ತಡ ಸಮಯದ ವಿಷಯ, ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ನಿಮಗೆ ಹಣ ಹಿಂತಿರುಗಿಸಬಲ್ಲದೇ ಎಂಬುದರ ವಿಷಯವಲ್ಲ.",
+     "ಮತ್ತು ಯಾವುದೇ ಬ್ಯಾಂಕ್ ವಿಫಲವಾದರೂ ನಿಮ್ಮ ಠೇವಣಿಗಳಿಗೆ ವಿಮೆ ಇದೆ.",
+     "ಠೇವಣಿ ವಿಮೆ ಮತ್ತು ಸಾಲ ಖಾತರಿ ನಿಗಮ ಪ್ರತಿ ಠೇವಣಿದಾರನಿಗೆ, ಪ್ರತಿ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಐದು ಲಕ್ಷ ರೂಪಾಯಿವರೆಗೆ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ.",
+     "ಅದು ಹೆಚ್ಚಿನ ಭಾರತೀಯ ಠೇವಣಿದಾರರ ಪೂರ್ಣ ಬಾಕಿಯನ್ನು ಒಳಗೊಳ್ಳುತ್ತದೆ.",
+     "ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳ ಆರೋಗ್ಯದ ಬಗ್ಗೆ ಹಣಕಾಸು ಸಚಿವೆಯೂ ಇದೇ ಮಾತನ್ನು ಹೇಳಿದ್ದಾರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಹಲವು ವರ್ಷಗಳಲ್ಲೇ ಆರೋಗ್ಯಕರ",
+    "headline_spoken": "ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳ ಸ್ಥಿತಿಯ ಕುರಿತು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಟೊರಾಂಟೊ, ಕೆನಡಾ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಹೇಳುತ್ತಾರೆ: ಈಗ ಯಾವ ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ನ ನಿವ್ವಳ ಅನುತ್ಪಾದಕ ಸಾಲವೂ ಒಂದು ಪ್ರತಿಶತ ಮೀರಿಲ್ಲ; ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳು ಅತ್ಯಂತ ಆರೋಗ್ಯಕರ ಸ್ಥಿತಿಯಲ್ಲಿವೆ; ಇದು ಅವುಗಳನ್ನು ಸುಧಾರಿಸಲು ಮತ್ತು ವೃತ್ತಿಪರ ನಿರ್ವಹಣೆ ತರಲು ಸರ್ಕಾರ ವರ್ಷಗಳ ಕಾಲ ಮಾಡಿದ ಪ್ರಯತ್ನದ ಫಲ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಿಮಗೇನು ಅರ್ಥ?",
+    "headline_spoken": "ಏಳನೇ ಭಾಗ. ನಿಮಗೇನು ಅರ್ಥ?",
+    "tag": "ಭಾರತ",
+    "place": "ನಿಮ್ಮ ಮನೆ",
+    "stat_label": "ಎಸ್‌ಬಿಐ ಎರಡು ವರ್ಷದ ಎಫ್‌ಡಿ",
+    "facts": [
+     "ಉತ್ತಮ ಎಫ್‌ಡಿ ದರ",
+     "ದುಬಾರಿ ಇಎಂಐ",
+     "ಗಮನಿಸಬೇಕಾದದ್ದು"
+    ],
+    "sentences": [
+     "ಹಾಗಾದರೆ ಈ ನಗದು ಬಿಕ್ಕಟ್ಟು ನಿಮ್ಮ ಹಣಕ್ಕೆ ಏನು ಅರ್ಥ?",
+     "ಉಳಿತಾಯ ಮಾಡುವವರಿಗೆ ಇದು ಒಳ್ಳೆಯ ಸುದ್ದಿ.",
+     "ಬ್ಯಾಂಕ್‌ಗಳು ಮತ್ತೆ ಠೇವಣಿಗಾಗಿ ಪೈಪೋಟಿ ನಡೆಸುತ್ತಿವೆ, ಸ್ಥಿರ ಠೇವಣಿ ದರಗಳು ಏರುತ್ತಿವೆ.",
+     "ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಎರಡರಿಂದ ಮೂರು ವರ್ಷದ ದರವನ್ನು ಆರು ಪಾಯಿಂಟ್ ನಾಲ್ಕರಿಂದ ಆರು ಪಾಯಿಂಟ್ ಆರೈದು ಪ್ರತಿಶತಕ್ಕೆ ಏರಿಸಿದೆ.",
+     "ಎಚ್‌ಡಿಎಫ್‌ಸಿ ಬ್ಯಾಂಕ್ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಈಗ ಏಳೂವರೆ ಪ್ರತಿಶತದವರೆಗೆ ನೀಡುತ್ತಿದೆ.",
+     "ಸಾಲ ಪಡೆದವರಿಗೆ ಸುದ್ದಿ ಕಠಿಣ.",
+     "ಹೆಚ್ಚಿನ ಹೊಸ ಗೃಹ ಸಾಲಗಳು ರೆಪೋ ದರಕ್ಕೆ ಜೋಡಣೆಯಾಗಿವೆ, ಅದು ಅಕ್ಟೋಬರ್ ನಂತರ ಮುಕ್ಕಾಲು ಪ್ರತಿಶತ ಪಾಯಿಂಟ್ ಏರಿದೆ.",
+     "ಐವತ್ತು ಲಕ್ಷ ರೂಪಾಯಿಯ, ಇಪ್ಪತ್ತು ವರ್ಷದ ಗೃಹ ಸಾಲದಲ್ಲಿ ಇದು ತಿಂಗಳ ಇಎಂಐಗೆ ಎರಡು ಸಾವಿರದ ಮುನ್ನೂರಕ್ಕೂ ಹೆಚ್ಚು ರೂಪಾಯಿ ಸೇರಿಸುತ್ತದೆ.",
+     "ಕೆಲವು ವಾರ ಅಥವಾ ತಿಂಗಳಿಗೆ ಸಾಲ ಪಡೆಯುವ ಸಣ್ಣ ಉದ್ಯಮಗಳು ಮತ್ತು ಕಂಪನಿಗಳು ಈಗಾಗಲೇ ಆ ಹಣಕ್ಕೆ ಹೆಚ್ಚು ಕೊಡುತ್ತಿವೆ.",
+     "ಮುಂದೆ ಏನನ್ನು ಗಮನಿಸಬೇಕು ಎಂಬುದು ಇಲ್ಲಿದೆ.",
+     "ಜನವರಿಯಲ್ಲಿ ಸರ್ಕಾರ ವೇಗವಾಗಿ ಖರ್ಚು ಮಾಡಿದರೆ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ನಗದು ಮರಳಿ ಹರಿದು ಒತ್ತಡ ಸರಾಗವಾಗಬೇಕು.",
+     "ಇಲ್ಲದಿದ್ದರೆ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮಧ್ಯಪ್ರವೇಶಿಸುತ್ತಲೇ ಇರುತ್ತದೆ ಎಂದು ಹೇಳಿದೆ.",
+     "ಕೆಲವು ತಿಂಗಳ ಹಿಂದೆ ಹನ್ನೊಂದು ಲಕ್ಷ ಕೋಟಿ ಹೆಚ್ಚು, ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಸುಮಾರು ನಾಲ್ಕು ಲಕ್ಷ ಕೋಟಿ ಕಡಿಮೆ, ಆದರೆ ಒಂದು ರೂಪಾಯಿಯೂ ಮಾಯವಾಗಿಲ್ಲ.",
+     "ಆ ಪರೀಕ್ಷೆಗೆ ಭಾರತದ ಬ್ಯಾಂಕ್‌ಗಳು ತರುವ ಬಲವನ್ನು ಹಣಕಾಸು ಸಚಿವೆ ಸಾರಾಂಶ ಮಾಡುತ್ತಾರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಕೆಲವರಿಗೆ ಮಾತ್ರ ಸಾಧ್ಯವಾಗುವುದು",
+    "headline_spoken": "ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕ್‌ಗಳ ಬಲದ ಕುರಿತು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಹೇಳುತ್ತಾರೆ: ಸಾರ್ವಜನಿಕ ವಲಯದ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಕೆಲವೇ ಸಂಸ್ಥೆಗಳು ಅನುಕರಿಸಬಲ್ಲ ಅನುಕೂಲಗಳಿವೆ: ವಿಶಾಲ ಗ್ರಾಹಕ ನೆಲೆ, ದೊಡ್ಡ ಶಾಖಾ ಜಾಲ, ಎಲ್ಲೆಡೆ ಇರುವಿಕೆ, ಸುದೀರ್ಘ ಅನುಭವ ಮತ್ತು ಬೆಳೆಯುತ್ತಿರುವ ಡಿಜಿಟಲ್ ಸಾಮರ್ಥ್ಯ; ಇವು ಬಲವಾದ ಸ್ಪರ್ಧಾತ್ಮಕ ಸ್ಥಾನಗಳಾಗಿ ಬದಲಾಗಬೇಕು."
+    ],
+    "fx": {},
+    "strips": []
+   }
+  ]
+ }
+}
