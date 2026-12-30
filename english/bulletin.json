@@ -516,6 +516,75 @@
    "topic_id": "2026-12-30-winter-session-ends-pm-council-of-ministers-trade"
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "Kargil, Ladakh",
+   "icon": "pin",
+   "headline": "IAF airlifts injured as avalanches cut off Kashmir, Ladakh",
+   "headline_spoken": "The Indian Air Force has stepped up rescue flights as avalanches and heavy snow cut off parts of Kashmir and Ladakh.",
+   "body": "The Indian Air Force has stepped up rescue and relief flights as avalanches and heavy snow cut off parts of Kashmir and Ladakh. A heavy-lift Chinook helicopter has flown 28 stranded civilians to safety, and Cheetal helicopters evacuated six critically injured personnel from avalanche-hit Minamarg, near Drass. Around 125 kilograms of rations and medicines were also air-dropped. At Kargil, teams are clearing the snow-covered runway round the clock, with transport aircraft on standby. The Air Force also flew a survey from Kargil to Zojila with Power Grid engineers, to help restore Ladakh's power. In Kashmir, the toll from avalanches and the severe weather has risen to 24.",
+   "shots": [
+    {
+     "line": "The Indian Air Force has stepped",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PIC2_20261229202003_74e2ec.jpeg",
+     "credit": "PIB (Ministry of Defence)",
+     "shows": []
+    },
+    {
+     "line": "A heavy-lift Chinook helicopter has flown",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PIC3_20261229202015_4ef954.jpeg",
+     "credit": "PIB (Ministry of Defence)",
+     "shows": []
+    },
+    {
+     "line": "Around 125 kilograms of rations",
+     "card": {
+      "label": "AIR-DROP",
+      "title": "125 kg of supplies",
+      "sub": "Rations and medicines dropped at Minamarg"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "At Kargil, teams are clearing",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/PIC1_20261229201947_6123a0.jpeg",
+     "credit": "PIB (Ministry of Defence)",
+     "shows": []
+    },
+    {
+     "line": "The Air Force also flew a",
+     "card": {
+      "label": "POWER SUPPLY",
+      "title": "Kargil to Zojila survey",
+      "sub": "With Power Grid engineers, to restore Ladakh's power"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In Kashmir, the toll from",
+     "card": {
+      "label": "KASHMIR",
+      "title": "Toll rises to 24",
+      "sub": "Deaths from avalanches and severe weather"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @IAF_MCC, @adgpi and @ChinarcorpsIA posts on the Minamarg/Kargil avalanche relief: no video of this operation found; used the three Ministry of Defence photos released with the PIB note of 29 Dec (Chinook evacuating civilians on a snow helipad, patients inside the Chinook, Chinook loading civilians in snow).",
+   "visual_check": "No stock. 1 PIB photo: civilians with bags walking from an IAF Chinook on a snowy helipad, fits rescue-flights line. 2 PIB photo: inside the Chinook, elderly men and a patient on a stretcher under a blanket, fits evacuation line. 3 card. 4 PIB photo: Chinook on a snow-covered strip with civilians queuing, fits snow-clearance/air-ops line. 5 card. 6 card.",
+   "sources_checked": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356753 (MoD, 29 Dec 20:19 IST: Cheetal evacuated 6 from Mughalpura/Minamarg, Chinook airlifted 28 civilians, 125 kg air-dropped, Kargil runway clearance, Task Force, Kargil-Zojila recce with PGCIL) | https://www.tribuneindia.com/news/j-k/iaf-clears-kargil-runway-steps-up-ladakh-relief/amp/ (30 Dec 01:45 IST, same facts) | https://www.indiablooms.com/health/helicopters-rush-aid-to-snowbound-gurez-as-kashmir-avalanche-death-toll-rises-to-24/details (toll 24)",
+   "event_time_ist": "29 Dec 2026, 20:19 IST (MoD release)",
+   "topic_id": "2026-12-30-iaf-hadr-kashmir-ladakh-avalanche-airlift"
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "data_card": false,
@@ -897,6 +966,78 @@
   {
    "section": "Business News",
    "tag": "BUSINESS",
+   "data_card": true,
+   "stat": "11,864",
+   "stat_label": "public EV chargers sanctioned",
+   "facts": [
+    "Chargers worth ₹1,177 crore under PM E-DRIVE",
+    "14 states, 3 UTs and IOCL, BPCL, HPCL outlets",
+    "₹2,000 crore set aside for public charging"
+   ],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "New Delhi, India",
+   "icon": "pin",
+   "headline": "Centre sanctions 11,864 public EV chargers",
+   "headline_spoken": "The Centre has sanctioned 11,864 public charging points for electric vehicles, worth 1,177 crore rupees.",
+   "body": "Charging an electric vehicle should soon get easier, with the Centre sanctioning 11,864 public charging points worth 1,177 crore rupees. They will come up in 14 states, including Karnataka, Tamil Nadu, Maharashtra and Uttar Pradesh, three Union Territories, and fuel stations of Indian Oil, Bharat Petroleum and Hindustan Petroleum. Union Minister of State for Heavy Industries Bhupathiraju Srinivasa Varma shared the figures while reviewing the PM E-DRIVE scheme with five Union Territories. He asked them to name nodal agencies and send proposals to claim the subsidy. The scheme has an outlay of 11,900 crore rupees, with 2,000 crore set aside for public charging, and runs until March 2028.",
+   "shots": [
+    {
+     "line": "Charging an electric vehicle should soon",
+     "card": {
+      "label": "PM E-DRIVE",
+      "title": "11,864 public chargers",
+      "sub": "Sanctioned at a cost of 1,177 crore rupees"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "They will come up in 14",
+     "card": {
+      "label": "WHERE THEY GO",
+      "title": "14 states, 3 UTs",
+      "sub": "Plus Indian Oil, Bharat Petroleum and Hindustan Petroleum outlets"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Union Minister of State for Heavy",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261229172640_187342.jpg",
+     "credit": "PIB (Ministry of Heavy Industries)",
+     "shows": [
+      "Bhupathiraju Srinivasa Varma"
+     ]
+    },
+    {
+     "line": "He asked them to name nodal",
+     "card": {
+      "label": "UNION TERRITORIES",
+      "title": "Send proposals",
+      "sub": "Name nodal agencies to claim the charging subsidy"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The scheme has an outlay of",
+     "card": {
+      "label": "PM E-DRIVE",
+      "title": "11,900 crore rupees",
+      "sub": "2,000 crore for public charging, until March 2028"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @MHI_GoI, @PIB_India and @bhupatirajusv posts on the 29 Dec PM E-DRIVE review: no video found; used the Ministry of Heavy Industries photo of the review meeting released with the PIB note (MoS Varma chairing, ministry emblem behind).",
+   "visual_check": "No stock. 3 PIB photo: Bhupathiraju Srinivasa Varma chairing a meeting at a long table under the Ministry of Heavy Industries emblem with officials, fits the minister's review line. Other lines are VNN cards built only from the script.",
+   "sources_checked": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356543 (MHI, 29 Dec 17:25 IST: 11,864 chargers, 1,177 crore, 14 states, 3 UTs, 3 OMCs, outlay 11,900 crore to 31 Mar 2028, 2,000 crore for charging, UT review) | https://dailypioneer.com/automobile/govt-sanctions-rs-1177-crore-for-installation-of-11864-ev-chargers-across-india (29 Dec 15:29) | https://www.tribuneindia.com/news/business/centre-reviews-pm-e-drive-scheme-rollout-in-five-union-territories-highlights-rs-1177-crore-sanction-for-ev-chargers",
+   "event_time_ist": "29 Dec 2026, 17:25 IST (MHI release)",
+   "topic_id": "2026-12-30-pm-e-drive-11864-ev-chargers-1177-crore"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -1189,12 +1330,15 @@
     },
     {
      "line": "The series decider will be played",
-     "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2F0cf890b36949ae293e60bf0c.webp&w=1920&q=75",
-     "credit": "BCCI (website)",
-     "shows": []
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/pictures/bcci_shafali_presser_potchefstroom_3.mp4",
+     "start": 0,
+     "credit": "BCCI (bcci.tv) • file video",
+     "shows": [
+      "Shafali Verma"
+     ]
     }
    ],
-   "video_checked": "site:x.com searches for @BCCIWomen, @BCCI and @ProteasWomenCSA posts on the 2nd T20I at Potchefstroom: no match video post found, so used four official photos from the bcci.tv match gallery of this game; no stock, no outlet footage.",
+   "video_checked": "site:x.com searches for @BCCIWomen, @BCCI and @ProteasWomenCSA posts on the 2nd T20I at Potchefstroom: no match video post found, so used four official photos from the bcci.tv match gallery of this game; no stock, no outlet footage. | 30 Dec 07:30 IST: BCCI's own Potchefstroom press-conference video (Shafali Verma, file) added on the series-decider line; no post-match video of the 2nd T20I on bcci.tv yet.",
    "visual_check": "1: BCCI 2nd T20I gallery - Mandhana (India captain) with the South Africa captain at the toss, Potchefstroom, fits result opener. 2: card. 3: India batter in blue playing a shot under floodlights at Senwes Park pavilion, fits the chase line. 4: card. 5: India players huddle, SMRITI 18 jersey visible, fits India's fight line. 6: Potchefstroom ground at dusk with floodlights and scoreboard, fits the decider-at-same-ground line.",
    "sources_checked": "https://www.espn.com/cricket/series/24559/report/1548869/south-africa-women-vs-india-women-2nd-t20i-24559 (SA 179/6 beat India 150/9 by 29 runs; Kapp 71 off 39 and 2/32; Tryon 5/16 career-best, first T20I five-for, PoM; Amanjot 39*, Mandhana 27; series 1-1, decider Wednesday at Potchefstroom) | https://www.cricketworld.com/south-africa-women-vs-india-women-2nd-t20i-kapp-guides-south-africa-to-29-run-win-to-level-series-1-1/115016.htm (Kapp guides SA to 29-run win, series level 1-1) | https://www.lokmattimes.com/cricket/news/ind-w-vs-sa-w-2nd-t20i-smriti-mandhana-wins-toss-india-opt-to-bowl-against-south-africa-check-playing-xis-a507/ (Mandhana captain, won toss, bowled first) | official photos: https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
    "event_time_ist": "29 Dec 2026, evening (match ended ~00:30 IST 30 Dec)",
@@ -1223,21 +1367,22 @@
    "shots": [
     {
      "line": "India's Praggnanandhaa has beaten world number",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D03-Pranav-Pragg.jpg",
-     "credit": "FIDE (website) • file picture",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_pragg_beats_carlsen_1.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
      "shows": [
       "R Praggnanandhaa",
-      "Pranav Venkatesh"
+      "Magnus Carlsen"
      ]
     },
     {
      "line": "Playing with the black pieces, he",
-     "card": {
-      "label": "WORLD BLITZ",
-      "title": "Pragg beats Carlsen",
-      "sub": "Nine points from 13 rounds after day one"
-     },
-     "credit": "VNN Graphics"
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_carlsen_after_pragg_loss_2.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
+     "shows": [
+      "Magnus Carlsen"
+     ]
     },
     {
      "line": "Arjun Erigaisi is the best-placed Indian,",
@@ -1273,7 +1418,7 @@
      ]
     }
    ],
-   "video_checked": "site:x.com searches for @FIDE_chess and @chess_world posts on Praggnanandhaa v Carlsen in the World Blitz: no official clip of the game found; used official FIDE photos from the fide.com Day 1 blitz report (29 Dec) and earlier Istanbul rapid reports (file); skipped news-outlet and chess-site photos.",
+   "video_checked": "FIDE's own X video of Praggnanandhaa v Carlsen at board 1 in Istanbul (29 Dec, 720x1280, shown whole over blurred fill; two parts: the game and handshake, then Carlsen resetting the board) used on the first two lines; site:x.com searches for @FIDE_chess and @chess_world found no other clip; official FIDE photos from the fide.com Day 1 blitz report for the other lines.",
    "visual_check": "1: Praggnanandhaa (maroon blazer) facing Pranav on board 2, Istanbul 2026 FIDE hall (rapid, file), shows Pragg for his win line. 2: card. 3: FIDE blitz day-one first-move ceremony, Carlsen seated at the board, fits the 'level with Carlsen' line. 4: Hans Niemann at FIDE mixed-zone microphone, Freedom/FIDE backdrop, fits leader line. 5: Koneru Humpy (purple top) at women's board 6, Istanbul (rapid, file), fits women's line. 6: Carlsen and Niemann shake hands at the board with crowd watching, Istanbul blitz day one, fits the rounds-to-come line.",
    "sources_checked": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Niemann 10.5/13 leads, Gurel and Xiong 10, Carlsen and Arjun 9.5, Praggnanandhaa and Pranav among 17 on 9; women Song Yuxin 9/10 leads, Bodhana 8.5; Vaishali lost to Song, Humpy lost to Bodhana; day 2: six more open rounds, then top-four semi-finals and final) | https://telanganatoday.com/praggnanandhaa-beats-carlsen-in-world-blitz (30 Dec 00:14 IST: Pragg beat Carlsen with black in the Catalan, 9 points; Arjun 9.5; Humpy and Vaishali 7.5 after 10) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (Niemann sole lead 10.5, Gurel and Xiong half a point behind; Song leads women; day 2 starts 16:35 IST) | https://www.aninews.in/news/sports/others/praggnanandhaa-stuns-world-no-1-carlsen-in-seventh-round-of-world-blitz-championship20261230002741/ (Pragg stuns Carlsen)",
    "event_time_ist": "29 Dec 2026, 16:35 IST to ~23:00 IST (rounds 1-13 open)",
@@ -1876,18 +2021,21 @@
     },
     {
      "line": "England's Bodhana Sivanandan finished the day",
-     "card": {
-      "label": "WOMEN'S WORLD BLITZ",
-      "title": "8.5 points, unbeaten",
-      "sub": "Bodhana Sivanandan, aged 11, after day one"
-     },
-     "credit": "VNN Graphics"
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_bodhana_beats_humpy_2.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
+     "shows": [
+      "Bodhana Sivanandan",
+      "Koneru Humpy"
+     ]
     },
     {
      "line": "Among her victims were three-time world",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Assaubayeva.jpg",
-     "credit": "FIDE (website) • file picture",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_bodhana_beats_bibisara_1.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
      "shows": [
+      "Bodhana Sivanandan",
       "Bibisara Assaubayeva"
      ]
     },
@@ -1915,7 +2063,7 @@
      "shows": []
     }
    ],
-   "video_checked": "site:x.com searches for @FIDE_chess and @chess_world posts on Bodhana Sivanandan's day one: no official game clip found; used official FIDE photos from the fide.com Day 1 blitz report (29 Dec) and Istanbul rapid reports (file).",
+   "video_checked": "FIDE's own X videos (29 Dec, 720x1280): Bodhana beating Koneru Humpy and Bodhana beating Bibisara Assaubayeva, used on lines 2 and 3; skipped a 2024 @FIDE_chess Olympiad interview (old); official FIDE photos from fide.com for the other lines.",
    "visual_check": "1: Bodhana Sivanandan (pink headband, glasses, English Chess Federation jacket) at the board, FIDE Istanbul backdrop, fits the opener. 2: card. 3: Bibisara Assaubayeva thinking at the board (rapid, file), fits the 'victims' line. 4: Song Yuxin (glasses, pink cardigan) at FIDE mixed-zone backdrop, fits leader line. 5: card. 6: wide view of the Istanbul playing hall with rows of boards and big screens (file), fits rounds-to-come line.",
    "sources_checked": "https://www.chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship (29 Dec: 8.5/10 unbeaten, 7 wins 3 draws, second behind Song Yuxin; beat Assaubayeva, Mariya Muzychuk, Humpy Koneru; drew Tan Zhongyi and Song; youngest female IM in history, Oct 2026, breaking Judit Polgar's 38-year record) | https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Song Yuxin leads 9/10, Bodhana 8.5 second; Humpy lost to Bodhana; five more women's rounds then top-four semi-finals) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (IM Bodhana Sivanandan, age 11, half a point behind Song)",
    "event_time_ist": "29 Dec 2026, 16:35-22:30 IST (women's rounds 1-10)",
