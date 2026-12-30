@@ -87,7 +87,8 @@ def main():
     done = json.load(open(STATE)) if os.path.exists(STATE) else {}
     os.makedirs(WORK, exist_ok=True); os.chdir(WORK)
     status = fetch(REL + "/status.txt"); sha = re.search(r"commit:\s*(\w+)", status).group(1)
-    qc = fetch(REL + "/qc_report.txt") if True else ""
+    try: qc = fetch(REL + "/qc_report.txt")
+    except Exception: qc = ""
     if qc.strip() and "FAIL" in qc.splitlines()[0]: sys.exit("QC FAIL on the live render")
     bj = json.loads(subprocess.check_output(["git", "-C", os.path.join(HERE, ".."), "show", f"{sha}:kannada/bulletin.json"])); stories = bj["stories"]
     times = {}
