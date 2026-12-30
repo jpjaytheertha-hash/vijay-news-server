@@ -787,7 +787,9 @@ def main(cfg_path, out_mp4):
                 print(f"lead for story {i + 1} skipped:", str(e)[:150], flush=True)
     # timeline: (kind, start, length, data)
     tl, t = [], 0.0
-    tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
+    # Vijay, 30 Dec 2026 08:33: the VNN network slide is not shown before the news (it stays at the end). A Specials programme title card (SPEC) is kept.
+    SKIP_OPEN = not (os.environ.get("VN_FEATURE") == "1" and os.environ.get("VN_SPECIAL_LOOK", "1") == "1")
+    if not SKIP_OPEN: tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
     # Vijay, 3 Dec 2026: "so many pointers, approx 20 pointers one by one makes user bored … only few top points …
     # waiting for the detailed news is so long people lose interest" – the headline roll reads only the TOP few stories
@@ -825,14 +827,14 @@ def main(cfg_path, out_mp4):
         tl = [("wish", 0.0, WL, 0)]; t_voice = {"wish0": 0.6}; t = WL; CLOSE = ("close", -999.0, 0.0, None)
     total = t
     CLOSE_HIT = CLOSE[2] - 7.5 + 8 * 60 / 140  # outro music final impact (music2)
-    HITS = [HIT1, HIT2] + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
+    HITS = ([] if SKIP_OPEN else [HIT1, HIT2]) + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
            [st + 1.0 for k, st, ln, d in tl if k == "credit"]
 
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
     def put(sig, at, g):
         if at < 0: sig = sig[int(-at * SR):]; at = 0
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
-    if not WISH_ONLY: put(intro_m, 0, 0.95)
+    if not WISH_ONLY and not SKIP_OPEN: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
         if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
         if kind == "sting" and SPEC_AUD and not os.environ.get("VN_NOVOICE"):

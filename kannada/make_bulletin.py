@@ -1174,7 +1174,9 @@ def main(cfg_path, out_mp4):
     tl, t = [], 0.0; SPAUD = {}; SOTAUD = {}
     # Vijay, 30 Dec 2026: BENGALURU NEWS has its own video intro; the VNN network/promo-style slide (10 s "open") that followed it is removed
     # (the VNN lockup still closes the programme). Its music hits (HIT1/HIT2) go with it. Headline pointers: 7 (feature.roll_max, default 7).
-    SKIP_OPEN = os.environ.get("VN_FEATURE") == "1" and bool((cfg.get("feature") or {}).get("intro_video"))
+    # Vijay, 30 Dec 2026 08:33: "wherever this VNN Vijay News Network slide comes before any news should be removed; fine at the end" - so NO render
+    # (regular bulletin, Specials, science, Bengaluru) opens with the 10 s VNN network slide any more; the VNN lockup still closes the programme.
+    SKIP_OPEN = True
     if not SKIP_OPEN: tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
     _f_ = cfg.get("feature") or {}
