@@ -1,0 +1,24 @@
+# One-off diagnostic (Vijay 31 Dec 2026 00:45): which Facebook Pages / Instagram accounts can the existing FB_PAGE_TOKEN reach? Prints names and ids only, never the token.
+name: Meta pages reachable (diagnostic)
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  chk:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          KN_FB_PAGE_TOKEN: ${{ secrets.KN_FB_PAGE_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          for name in ("FB_PAGE_TOKEN", "KN_FB_PAGE_TOKEN"):
+              t = os.environ.get(name, "").strip()
+              if not t: print(name, "-> secret not set"); continue
+              try:
+                  d = json.load(urllib.request.urlopen("https://graph.facebook.com/v21.0/me/accounts?fields=id,name,instagram_business_account{id,username}&limit=50&access_token=" + t, timeout=60))
+                  print(name, "-> pages:")
+                  for p in d.get("data", []): print("  ", p["id"], p["name"], "| IG:", (p.get("instagram_business_account") or {}).get("username"))
+              except Exception as e:
+                  print(name, "-> error", str(e)[:120])
+          PY
