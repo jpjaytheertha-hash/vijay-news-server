@@ -1008,6 +1008,54 @@ def main(cfg_path, out_mp4):
             print(f"film for chapter {_i + 1}: {os.path.basename(_src)} {_ss:g}s +{_du:g}s with its own sound", flush=True)
         except Exception as e:
             print(f"film for chapter {_i + 1} failed - narration only:", str(e)[:150], flush=True)
+    # Vijay, 30 Dec 2026: "whenever in the news, if the video has audio let it play for 3-5 seconds and then continue the narration"
+    # (e.g. traffic police video on wheeling). For each story whose official video shot has a real audio track, the loudest 3-5 s window
+    # plays FULL SCREEN with its OWN SOUND (credited) right before the narration. No audio / silent / fetch failure = nothing changes.
+    # Per story: "sot": false switches it off; "sot": {"start": s, "dur": 3-5} picks the moment. VN_SOT=0 switches it off for a render.
+    if os.environ.get("VN_SOT", "1") == "1":
+        import hashlib as _hs
+        _cd = os.path.dirname(os.path.abspath(cfg_path)); _bd = os.path.join(_cd, "broll"); os.makedirs(_bd, exist_ok=True)
+        for _i, _s in enumerate(cfg["stories"]):
+            if _s.get("special_clip") or _s.get("sot") is False: continue
+            _pk = _s.get("sot") if isinstance(_s.get("sot"), dict) else {}
+            for _sh in (_s.get("shots") or [])[:6]:
+                _img = (_sh or {}).get("image") or ""
+                if not (_img.split("?")[0].endswith(".mp4") and _sh.get("credit")): continue
+                try:
+                    if _img.startswith("https://"):
+                        _src = os.path.join(_bd, "shot_" + _hs.md5(_img.split("?")[0].encode()).hexdigest()[:12] + ".mp4")
+                        if not os.path.exists(_src):
+                            subprocess.run(["curl", "-sSfL", "-m", "120", "-A", "Mozilla/5.0", "-o", _src + ".part", _img], check=True)
+                            os.replace(_src + ".part", _src)
+                    else:
+                        _src = _img if os.path.isabs(_img) else os.path.join(_cd, _img)
+                        if not os.path.exists(_src): _src = os.path.join(HERE, _img)
+                    if subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=codec_type", "-of", "csv=p=0", _src],
+                                      capture_output=True, text=True).stdout.strip() != "audio": continue
+                    _raw = subprocess.run(["ffmpeg", "-v", "error", "-t", "90", "-i", _src, "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                                          capture_output=True).stdout
+                    _a = np.frombuffer(_raw, np.int16).astype(np.float32) / 32768.0
+                    _du = min(5.0, max(3.0, float(_pk.get("dur") or 4.0)))
+                    if "start" in _pk: _ss = float(_pk["start"])
+                    else:
+                        _w = int(_du * 16000); _h = 8000
+                        if len(_a) < _w: continue
+                        _rm = [float(np.sqrt(np.mean(_a[k:k + _h] ** 2))) for k in range(0, len(_a) - _h + 1, _h)]
+                        _n = int(_du * 2); _best = max(range(0, max(1, len(_rm) - _n + 1)), key=lambda k: sum(_rm[k:k + _n]))
+                        if sum(_rm[_best:_best + _n]) / _n < 0.012: continue    # about -38 dBFS: silent/near-silent track, not worth airing
+                        _ss = _best / 2.0
+                    _cut = os.path.join(_bd, "sot_" + _hs.md5(f"{_src}|{_ss}|{_du}".encode()).hexdigest()[:12] + ".mp4")
+                    if not os.path.exists(_cut):
+                        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{_ss:.2f}", "-i", _src, "-t", f"{_du:.2f}", "-vf", f"fps={FPS}",
+                                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                                        "-af", "loudnorm=I=-18:TP=-2:LRA=11", "-c:a", "aac", "-ar", "44100", "-ac", "2", _cut + ".part.mp4"], check=True)
+                        os.replace(_cut + ".part.mp4", _cut)
+                    _s["sot_cut"] = _cut
+                    _s["sot_credit"] = sanitize_credit("ವಿಡಿಯೋ ಕೃಪೆ: " + re.sub(r"\s*•.*$", "", _sh.get("credit", "")).strip())
+                    print(f"own-sound opener for story {_i + 1}: {os.path.basename(_src)} {_ss:g}s +{_du:g}s", flush=True)
+                    break
+                except Exception as e:
+                    print(f"own-sound opener for story {_i + 1} skipped:", str(e)[:120], flush=True)
     # Vijay, 25 Nov 2026: "never ask for subscribe" – drop any subscribe / bell request from the spoken outro
     o = re.sub(r",?\s*(ಚಾನೆಲ್\s*)?ಸಬ್‌?ಸ್ಕ್ರೈಬ್ ಮಾಡಿ", "", cfg.get("outro", ""))          # "…ನೋಡುತ್ತಿರಿ, ಚಾನೆಲ್ ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ." -> "…ನೋಡುತ್ತಿರಿ."
     o = re.sub(r"[^.]*(ಸಬ್‌?ಸ್ಕ್ರೈಬ್|ಬೆಲ್ ಐಕಾನ್)[^.]*\.", " ", o)                            # any other subscribe/bell sentence
@@ -1123,7 +1171,7 @@ def main(cfg_path, out_mp4):
     dur = lambda x: len(x) / SR
 
     # timeline: (kind, start, length, data)
-    tl, t = [], 0.0; SPAUD = {}
+    tl, t = [], 0.0; SPAUD = {}; SOTAUD = {}
     # Vijay, 30 Dec 2026: BENGALURU NEWS has its own video intro; the VNN network/promo-style slide (10 s "open") that followed it is removed
     # (the VNN lockup still closes the programme). Its music hits (HIT1/HIT2) go with it. Headline pointers: 7 (feature.roll_max, default 7).
     SKIP_OPEN = os.environ.get("VN_FEATURE") == "1" and bool((cfg.get("feature") or {}).get("intro_video"))
@@ -1135,6 +1183,10 @@ def main(cfg_path, out_mp4):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     for i, s in enumerate(cfg["stories"]):
         STING = float(os.environ.get("VN_STING", "3.7")); tl.append(("sting", t, STING, i)); t += STING
+        if s.get("sot_cut"):   # 3-5 s of the video's own sound, then the narration
+            _wav = os.path.join(work, f"sot{i}.wav")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", s["sot_cut"], "-vn", "-ar", str(SR), "-ac", "2", _wav], check=True)
+            SOTAUD[i] = load(_wav); tl.append(("sotclip", t, len(SOTAUD[i]) / SR, i)); t += tl[-1][2]
         tl.append(("story", t, dur(voices[f"s{i}"]) + 1.0, i)); t_voice[f"s{i}"] = t + 0.35; t += tl[-1][2]
         if s.get("special_clip"):
             _wav = os.path.join(work, f"spclip{i}.wav")
@@ -1172,6 +1224,9 @@ def main(cfg_path, out_mp4):
     put(outro_m, CLOSE[1] + CLOSE[2] - 7.0 + CLOSE_SHIFT, 0.9)
     for kind, st, ln, d in tl:
         if kind == "credit": put(sig_m, st, 1.0)
+        if kind == "sotclip":   # 3-5 s of the story video's own sound, short fades
+            a_ = SOTAUD[d].copy(); n_ = len(a_); f_ = np.minimum(1, np.minimum(np.arange(n_), n_ - np.arange(n_)) / (0.2 * SR))[:, None]
+            put(a_ * f_, st, 1.0)
         if kind == "spclip":   # the clip's own sound (singing), gently faded in/out
             a_ = SPAUD[d].copy(); n_ = len(a_); f_ = np.minimum(1, np.minimum(np.arange(n_), n_ - np.arange(n_)) / (0.3 * SR))[:, None]
             put(a_ * f_, st, 1.0)
@@ -1730,6 +1785,12 @@ def main(cfg_path, out_mp4):
                 d = ImageDraw.Draw(fr)
                 if data in FXS: d.rectangle((0, H - 116, int(W * min(1, lt / ln)), H - 112), fill=GOLD)
                 else: d.rectangle((90, 912, 90 + 630 * min(1, lt / ln), 918), fill=GOLD)
+
+        elif kind == "sotclip":   # the story video's own sound for 3-5 s, full screen, credit label, then the narration
+            if ("sot", data) not in SPR: SPR[("sot", data)] = BRoll(stories[data]["sot_cut"], ln, (W, H))
+            fr = SPR[("sot", data)].at(lt).convert("RGBA")
+            fr.alpha_composite(BUG_AT(t), BUG_XY)
+            _lb = sp_label(None, stories[data].get("sot_credit")); fr.alpha_composite(_lb, (W - 60 - _lb.width, H - 150 - _lb.height))
 
         elif kind == "spclip":   # special: the real clip full screen with its own sound, headline strip + credit
             if data not in SPR: SPR[data] = BRoll(stories[data]["special_clip"], ln, (W, H))
