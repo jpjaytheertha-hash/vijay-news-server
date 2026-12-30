@@ -17,6 +17,83 @@
    "image_queries": [],
    "place_query": "",
    "scope": "common",
+   "place": "Kyiv, Ukraine",
+   "icon": "globe",
+   "headline": "Russia pounds Ukraine before truce; 146 miners still trapped",
+   "headline_spoken": "Russia has struck Ukraine with missiles and drones just hours before a New Year truce, leaving hundreds of miners trapped underground in Kryvyi Rih.",
+   "body": "Russia has struck Ukraine with missiles and drones just hours before a 48-hour New Year truce is due to begin. Explosions shook Kyiv after midnight, with hits on the eastern bank of the Dnipro river. In nearby Boryspil, one person was killed and another wounded when a warehouse caught fire. In Kryvyi Rih, the strikes cut all power, trapping 223 miners underground. By late morning, 77 had been brought to the surface, while 146 were still below as rescue work went on. Emergency power cuts hit Kyiv and several other regions. The truce begins at one minute past eleven tonight, Kyiv time, and the two sides are set to exchange 700 prisoners of war each.",
+   "shots": [
+    {
+     "line": "Russia has struck Ukraine with",
+     "image": "https://video.twimg.com/amplify_video/2136861808564568064/vid/avc1/1920x1080/_NciA8jfFUJf9Gen.mp4?tag=29",
+     "start": 250,
+     "credit": "Volodymyr Zelenskyy (X) • file video",
+     "shows": [
+      "Volodymyr Zelensky"
+     ]
+    },
+    {
+     "line": "Explosions shook Kyiv after midnight,",
+     "card": {
+      "label": "KYIV",
+      "title": "Blasts after midnight",
+      "sub": "Hits on the eastern bank of the Dnipro"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In nearby Boryspil, one person",
+     "image": "https://pbs.twimg.com/media/HZP1oORXoAARD5J?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X) • file picture",
+     "shows": []
+    },
+    {
+     "line": "In Kryvyi Rih, the strikes",
+     "card": {
+      "label": "KRYVYI RIH",
+      "title": "223 miners trapped",
+      "sub": "Strikes cut all power to the city"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "By late morning, 77 had",
+     "card": {
+      "label": "RESCUE UNDER WAY",
+      "title": "146 still underground",
+      "sub": "77 miners brought to the surface"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Emergency power cuts hit Kyiv",
+     "image": "https://pbs.twimg.com/media/HZP1qIUXkAAwBNX?format=jpg&name=large",
+     "credit": "Volodymyr Zelenskyy (X) • file picture",
+     "shows": []
+    },
+    {
+     "line": "The truce begins at one",
+     "image": "https://video.twimg.com/amplify_video/2132874602665713664/vid/avc1/1920x1080/ZnJdIcFFz30lsPVz.mp4",
+     "credit": "Volodymyr Zelenskyy (X) • File video"
+    }
+   ],
+   "video_checked": "site:x.com searches for @ZelenskyyUa, Kyiv mayor Klitschko, @NPCUkrenergo and Kryvyi Rih posts on the pre-truce strikes: no readable official post with media from this morning found; used @ZelenskyyUa 26 Dec address video (2136862250333852063, frame at 250 s) as file, @ZelenskyyUa 11 Dec strike-aftermath photos (2131318762439630938, SES firefighter and blaze) as file pictures, and his 16 Dec swap video as file.",
+   "visual_check": "1 Zelensky file video frame: Zelensky speaking to camera in his office (file) - opens the Ukraine story. 2 card. 3 file photo: SES firefighter in helmet inside a smoke-filled burnt doorway, fits fire line (file). 4 card. 5 card. 6 file photo: house blazing at night with SES Rivne logo, fits strikes/power line (file). 7 file video: freed Ukrainian soldiers in a bus at night, fits prisoner-swap line.",
+   "sources_checked": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground (30 Dec AFP: Kyiv explosions, two sites east bank, Boryspil 1 killed 1 wounded warehouse fire, 223 miners trapped Kryvyi Rih blackout, Ukrenergo emergency cuts Kyiv + 9 regions, truce 21:01 GMT, 700 POWs each) | https://english.nv.ua/nation/blackout-hits-kryvyi-rih-as-rescue-of-trapped-miners-continues-50671960.html (30 Dec 11:15 Kyiv: Vilkul 77 brought up, 146 underground) | https://dailydispatch.co.za/news/world-news/2026-12-30-russia-fires-missiles-on-kyiv-killing-one-hours-before-new-year-truce/ (AFP: Vilkul 'out of 223 ... 146 remaining', truce 11:01pm) | https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce | https://thedefensepost.com/2026/12/30/russian-strikes-before-new-year-truce-leave-223-miners-underground-ukraine-says/",
+   "event_time_ist": "Truce starts 31 Dec 2026, 02:31 IST (23:01 Kyiv, 30 Dec); Zelensky warning 28 Dec",
+   "topic_id": "2026-12-30-ukraine-new-year-truce-strike-warning"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
    "place": "Chandipur, Odisha, India",
    "icon": "pin",
    "headline": "India tests advanced Pinaka guided rocket at full range",
@@ -887,79 +964,6 @@
    "sources_checked": "https://www.taiwannews.com.tw/news/6493649 and https://spectrumlocalnews.com/us/snplus/international/2026/12/29/taiwan-rejects-trump-suggestions-it-is-part-of-china (AP, 29 Dec: MOFA spokesperson Hsiao Kuang-wei 'wrongful remarks... not helping... democratic semiconductor supply chain'; Lai met Young Kim, his office said Lai stressed 'Taiwan is Taiwan', democracy and freedom prerequisite for high-tech and AI; Trump post 'almost all Chips are made in China (Taiwan!)' while letting export control bill become law) | https://focustaiwan.tw/politics/202612290011 (CNA 29 Dec 15:50 Taipei: Lai conferred Order of Brilliant Star with Grand Cordon on Kim; Kim: bipartisan support, commitment 'must go beyond statements, comments, or rhetoric') | https://latintimes.com/lai-rejects-trump-taiwan-china-claim-603612",
    "event_time_ist": "29 Dec 2026, ~11:30-13:30 IST (Taipei afternoon)",
    "topic_id": "2026-12-30-taiwan-lai-taiwan-is-taiwan-trump"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "place": "Kyiv, Ukraine",
-   "icon": "globe",
-   "headline": "Ukraine braces for strike before New Year truce",
-   "headline_spoken": "A 48-hour New Year truce between Russia and Ukraine begins tonight, as Kyiv warns Moscow may launch a massive missile strike first.",
-   "body": "A 48-hour New Year ceasefire between Russia and Ukraine is due to begin at one minute past eleven tonight, Kyiv time. It is the second of three holiday pauses brokered by the United States. President Volodymyr Zelensky has warned that Russia is preparing a massive strike before the truce, with around 70 missiles aimed at energy, water and transport. He says Moscow wants to wipe out the meaning of the pause, as it did over Christmas. During the Christmas truce, Ukraine recorded more than 7,000 Russian violations, while Russia accused Ukraine of nearly 6,000. Before the pause, the two sides are set to swap 1,400 prisoners of war, 700 each, over two days.",
-   "shots": [
-    {
-     "line": "A 48-hour New Year ceasefire",
-     "image": "https://video.twimg.com/amplify_video/2136861808564568064/vid/avc1/1920x1080/_NciA8jfFUJf9Gen.mp4?tag=29",
-     "start": 250,
-     "credit": "Volodymyr Zelenskyy (X) • file video",
-     "shows": [
-      "Volodymyr Zelensky"
-     ]
-    },
-    {
-     "line": "It is the second of",
-     "card": {
-      "label": "HOLIDAY PAUSES",
-      "title": "Second of three",
-      "sub": "Holiday pauses brokered by the United States"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "President Volodymyr Zelensky has warned",
-     "image": "https://pbs.twimg.com/media/Hady_FKW0AAZTq9?format=jpg&name=large",
-     "credit": "Volodymyr Zelenskyy (X) • file picture",
-     "shows": [
-      "Volodymyr Zelensky"
-     ]
-    },
-    {
-     "line": "He says Moscow wants to",
-     "card": {
-      "label": "ZELENSKY",
-      "title": "Pause undermined",
-      "sub": "Moscow did the same over Christmas, he says"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "During the Christmas truce, Ukraine",
-     "card": {
-      "label": "CHRISTMAS TRUCE",
-      "title": "7,000+ violations",
-      "sub": "Recorded by Ukraine; Russia alleges nearly 6,000"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Before the pause, the two",
-     "image": "https://video.twimg.com/amplify_video/2132874602665713664/vid/avc1/1920x1080/ZnJdIcFFz30lsPVz.mp4",
-     "credit": "Volodymyr Zelenskyy (X) • File video"
-    }
-   ],
-   "video_checked": "site:x.com searches for @ZelenskyyUa and @KremlinRussia_E posts on the New Year truce: newest Zelensky posts with media are his 26 Dec evening address (x.com/ZelenskyyUa/status/2136862250333852063, 349 s video, frame viewed at 250 s) and his 26 Dec coordination-call photo post (2136805350246371579) - used both as file; his 28 Dec 70-missile warning was text/Telegram only; no Kremlin media on the truce.",
-   "visual_check": "1 Zelensky video frame at 250 s: Zelensky in a dark sweater speaking to camera in his office, wall of military patches behind, English subtitle on screen (file) - opens the truce story with the Ukrainian leader.\n2 card.\n3 Zelensky X photo: Zelensky at his desk writing during a video coordination call, screen showing officials (file) - line names him.\n4 card with his claim.\n5 card.\n6 Zelensky X file video (16 Dec swap): freed Ukrainian soldiers looking out of a bus window at night, fits the prisoner-swap line.",
-   "sources_checked": "https://www.kyivpost.com/post/94109 (28 Dec: New Year ceasefire 11:01 p.m. Kyiv time 30 Dec to 11:01 p.m. 1 Jan, second of three, Orthodox Christmas 5-7 Jan; Ukraine recorded 7,383 Russian violations, Russia alleged 5,924; Kyiv proposed at least two weeks uninterrupted) | https://www.aol.co.uk/articles/russian-overnight-strikes-kill-least-145656000.html (Euronews 28 Dec: Zelensky 'around 70 missiles... energy sector, water supply facilities and transport', 'nullify the significance of the second phase of the ceasefire, just as they did with the first') | https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/ (29 Dec: 48-hour truce, US-brokered, ~70 missiles) | https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31 (Reuters: 1,400 POWs 30-31 Dec) | https://en.interfax.com.ua/news/general/1259411.html",
-   "event_time_ist": "Truce starts 31 Dec 2026, 02:31 IST (23:01 Kyiv, 30 Dec); Zelensky warning 28 Dec",
-   "topic_id": "2026-12-30-ukraine-new-year-truce-strike-warning"
   },
   {
    "section": "International News",

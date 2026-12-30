@@ -12,3 +12,12 @@ https://www.kyivpost.com/post/94109 (28 Dec: New Year ceasefire 11:01 p.m. Kyiv 
 - https://pbs.twimg.com/media/Hady_FKW0AAZTq9?format=jpg&name=large | Volodymyr Zelenskyy (X) • file picture
 
 Video check: site:x.com searches for @ZelenskyyUa and @KremlinRussia_E posts on the New Year truce: newest Zelensky posts with media are his 26 Dec evening address (x.com/ZelenskyyUa/status/2136862250333852063, 349 s video, frame viewed at 250 s) and his 26 Dec coordination-call photo post (2136805350246371579) - used both as file; his 28 Dec 70-missile warning was text/Telegram only; no Kremlin media on the truce.
+
+## UPDATE 30 Dec 2026 15:58 IST (EN breaking watch) – strike happened
+- Russian missile + drone strike overnight 29/30 Dec, hours before the 48-h truce (starts 23:01 Kyiv 30 Dec = 02:31 IST 31 Dec).
+- Kyiv: explosions after midnight, hits at two sites on Dnipro east bank (Klitschko). Boryspil: 1 killed, 1 wounded, warehouse fire, 3 homes damaged (Gov. Tkachenko). Kyiv city 3-4 injured (AJ: incl. 14-year-old girl).
+- Kryvyi Rih: full blackout, 223 miners trapped; by ~11:00 Kyiv 77 brought up, 146 still underground (Vilkul) – NV + AFP/Dispatch.
+- Ukrenergo: emergency outages Kyiv + nine regions; Kharkiv total outage.
+- POW swap 700 for 700 on 30-31 Dec (Abu Dhabi deal); Belarusian media say it began at Gomel (single source, not aired).
+- Sources: aljazeera.com 2026/12/30 russian-attacks-on-ukraine...; english.nv.ua 50671960; dailydispatch.co.za AFP; euronews 2026/12/30; thedefensepost 2026/12/30.
+- Official media: no readable official post with media from 30 Dec found (searched @ZelenskyyUa, Klitschko, @NPCUkrenergo); file media: @ZelenskyyUa 2136862250333852063 video, 2131318762439630938 SES photos.
