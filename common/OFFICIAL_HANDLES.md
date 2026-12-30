@@ -43,6 +43,7 @@ Official / verified (post is a primary source, add without asking, credit "<owne
 - @adgpi - ADG PI, Indian Army (official). 79th Army Day Parade, Bhopal, 15 Jan 2027.
 - @DCPWestBCP - DCP West Division, Bengaluru City Police (official; Bengaluru edition first).
 - @HQ_DG_NCC - National Cadet Corps (official). RDC 2027 / DG's word of the day.
+- @IAF_MCC - Indian Air Force Media Co-ordination Centre (official). HADR Kashmir/Ladakh.
 - @AshwiniVaishnaw - Union Minister of Railways, I&B, Electronics & IT (verified).
 - @VSOMANNA_BJP - V. Somanna, Union MoS Jal Shakti and Railways (verified).
 - @smritiirani - Smriti Irani, former Union Cabinet Minister, BJP National General Secretary (verified public figure; politics: neutral wording, facts only).
