@@ -1124,9 +1124,13 @@ def main(cfg_path, out_mp4):
 
     # timeline: (kind, start, length, data)
     tl, t = [], 0.0; SPAUD = {}
-    tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
+    # Vijay, 30 Dec 2026: BENGALURU NEWS has its own video intro; the VNN network/promo-style slide (10 s "open") that followed it is removed
+    # (the VNN lockup still closes the programme). Its music hits (HIT1/HIT2) go with it. Headline pointers: 7 (feature.roll_max, default 7).
+    SKIP_OPEN = os.environ.get("VN_FEATURE") == "1" and bool((cfg.get("feature") or {}).get("intro_video"))
+    if not SKIP_OPEN: tl.append(("open", t, OPEN_LEN, None)); t += OPEN_LEN
     tl.append(("list", t, dur(voices["intro"]) + 1.2, None)); t_voice = {"intro": t + 0.4}; t += tl[-1][2]
-    ROLL_MAX = int(os.environ.get("VN_ROLL_MAX", "99")) or len(cfg["stories"])   # Specials: only the top few chapter titles
+    _f_ = cfg.get("feature") or {}
+    ROLL_MAX = int(_f_.get("roll_max") or (7 if _f_.get("intro_video") else 0) or os.environ.get("VN_ROLL_MAX", "99")) or len(cfg["stories"])   # Specials: only the top few chapter titles
     for i, s in enumerate(cfg["stories"][:ROLL_MAX]):
         tl.append(("roll", t, dur(voices[f"h{i}"]) + float(os.environ.get("VN_ROLL_HOLD", "2.0")), i)); t_voice[f"h{i}"] = t + 0.18; t += tl[-1][2]
     for i, s in enumerate(cfg["stories"]):
@@ -1148,13 +1152,13 @@ def main(cfg_path, out_mp4):
     BIGCLOSE_T = CLOSE[1] + CLOSE[2] - 7.5 + 8 * 60 / 140
     total = t
     CLOSE_HIT = CLOSE[2] - 7.5 + 0.6 + 8 * 60 / 140  # outro music final impact (music2; +0.6 = CLOSE_SHIFT below)
-    HITS = [HIT1, HIT2] + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
+    HITS = ([] if SKIP_OPEN else [HIT1, HIT2]) + [st + 0.05 for k, st, ln, d in tl if k in ('sting', 'roll')] + [CLOSE[1] + CLOSE_HIT] + \
            [st + 1.0 for k, st, ln, d in tl if k == "credit"]
 
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
     def put(sig, at, g):
         i = int(at * SR); j = min(len(mix), i + len(sig)); mix[i:j] += sig[:j - i] * g
-    put(intro_m, 0, 0.95)
+    if not SKIP_OPEN: put(intro_m, 0, 0.95)
     for kind, st, ln, d in tl:
         if kind == "sting": put(breaking_m if _isbrk(cfg["stories"][d]) else sting_m, st - 0.6, 0.75)
         if kind == "roll": put(sting_m, st - 0.62, 0.55)
@@ -1551,7 +1555,7 @@ def main(cfg_path, out_mp4):
             a = ease(lt / 0.5)
             draw_text(d, 120 - (1 - a) * 80, 270, "ಈ ವಿಶೇಷದಲ್ಲಿ ಮುಂದೆ" if os.environ.get("VN_FEATURE") == "1" else "ಈ ಹೊತ್ತಿನ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು", 64, fill=GOLD)
             d.rectangle((120, 300, 120 + 300 * a, 306), fill=RED)
-            NL_ = min(10, int(os.environ.get("VN_ROLL_MAX", "99")), len(stories)); per = max(0.5, (ln - 1.5) / NL_)
+            NL_ = min(10, ROLL_MAX, len(stories)); per = max(0.5, (ln - 1.5) / NL_)
             for j, s in enumerate(stories[:NL_]):
                 b = ease((lt - 0.6 - j * per * 0.6) / 0.4)
                 if b <= 0: continue
