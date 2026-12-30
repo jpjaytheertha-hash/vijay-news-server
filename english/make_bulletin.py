@@ -752,6 +752,16 @@ def main(cfg_path, out_mp4):
     # (no voice-over, no music bed, no captions), then the narration starts and the pictures carry on. s["_lead"] = seconds,
     # s["_lead_audio"] = the clip's own audio. A clip with no audible sound, a slowed clip, or one shorter than 3 s gets no lead.
     # Nothing here can fail the render.
+    # Vijay, 30 Dec 2026 08:35 (+08:38 "same for English too"): government / police / official-body videos play with their own sound for a good
+    # 5-10 s (default 7, VN_LEAD_SECS), then the narration; NEVER for sports or entertainment owners (BCCI, ICC, IPL, clubs, films, studios, channels ...).
+    _LEAD_NO = re.compile(r"(?i)\b(bcci|icc|ipl|fifa|fide|cricket|football|hockey|kabaddi|olympic\w*|club|league|federation|sports?|films?|movies?|cinema|studios?|"
+                          r"productions?|music|records|colou?rs|hotstar|netflix|prime video|bigg boss|tv|channel|entertainment|rcb|csk|mi)\b")
+    _LEAD_YES = re.compile(r"(?i)(police|government|govt|ministry|minister|chief minister|\bcm\b|prime minister|\bpmo\b|\bpib\b|authority|corporation|municipal|\bbbmp\b|\bgba\b|"
+                           r"greater bengaluru|district|department|commissioner|army|navy|air force|coast guard|\bdrdo\b|\bisro\b|\bnasa\b|\besa\b|\bwho\b|\bun\b|\brbi\b|\bsebi\b|"
+                           r"election commission|court|metro|railway|airport|\bbmrcl\b|fire|health|council|secretariat|president|governor|embassy|\bmea\b|\bnhai\b|\bdgca\b|\bcbi\b|\bed\b|\bniti\b|\biisc\b|\biit\b|\bcsir\b|\bicmr\b)")
+    def _lead_owner_ok(credit):
+        o = re.sub(r"\s*[•|].*$", "", credit or "")
+        return bool(_LEAD_YES.search(o)) and not _LEAD_NO.search(o)
     if os.environ.get("VN_LEAD", "1") == "1" and not HAS_A and os.environ.get("VN_WISH_ONLY") != "1":
         import hashlib as _hl
         for i, s in enumerate(cfg["stories"]):
@@ -760,6 +770,7 @@ def main(cfg_path, out_mp4):
                 sh = institution_shot(s.get("body", ""), s["shots"][0]); img = (sh or {}).get("image") or ""
                 cr = (sh or {}).get("credit") or ""
                 if not img.startswith("https://") or ".mp4" not in img.split("?")[0] or not cr or cr.startswith("VNN"): continue
+                if not _lead_owner_ok(cr): print(f"lead for story {i + 1}: owner '{cr[:50]}' is not government/police/official - no own-sound lead", flush=True); continue
                 if float(sh.get("slow") or 1) != 1: continue
                 cdir_ = os.path.dirname(os.path.abspath(cfg_path)); os.makedirs(os.path.join(cdir_, "broll"), exist_ok=True)
                 dest = os.path.join(cdir_, "broll", "shot_" + _hl.md5((img if "?image=" in img else img.split("?")[0]).encode()).hexdigest()[:12] + ".mp4")
@@ -773,7 +784,7 @@ def main(cfg_path, out_mp4):
                 pd = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", dest], capture_output=True, text=True)
                 avail = float(pd.stdout.strip() or 0) - ss_
                 if sh.get("dur"): avail = min(avail, float(sh["dur"]))
-                lead = min(5.0, max(3.0, float(os.environ.get("VN_LEAD_SECS", "4"))), avail - 0.2)
+                lead = min(10.0, max(5.0, float(os.environ.get("VN_LEAD_SECS", "7"))), avail - 0.2)
                 if lead < 3.0: continue
                 lw = os.path.join(work, f"lead{i}.wav")
                 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ss_:.2f}", "-i", dest, "-vn", "-t", f"{lead:.2f}",
