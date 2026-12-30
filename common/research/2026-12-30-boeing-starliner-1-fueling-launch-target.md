@@ -1,3 +1,0 @@
-# EN reuse of 2026-12-30-starliner-1-fueling-jan-19 (KN file) – see that file. EN facts as aired:
-- NASA commercial crew blog 29 Dec 2026 "NASA's Boeing Starliner-1 spacecraft fueling begins"; orbital-wire; flightglobal: multi-day loading of MMH + NTO at KSC C3PF; NET 2:35 pm EST 19 Jan 2027, Atlas V, SLC-41; uncrewed, propulsion stressed beyond normal profile; lands western US; crew rotations as early as 2028; 2024 CFT helium leaks/thruster issues, 8-day flight became ~9 months, Williams & Wilmore returned on Crew Dragon March 2025.
-- Media: NASA (X) still Hau0ct2W0AAqt9W; nasa.gov starliner.jpg (file); NASA images KSC-20240605-PH-CSH01_0001 (CFT launch, file), KSC-20221214-PH-BOE01_0001 (Williams & Wilmore in Starliner simulator, file).
