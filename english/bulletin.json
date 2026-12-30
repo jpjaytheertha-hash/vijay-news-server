@@ -154,7 +154,8 @@
      ]
     }
    ],
-   "sources_checked": "thestatesman.com, freepressjournal.in"
+   "sources_checked": "thestatesman.com, freepressjournal.in",
+   "topic_id": "2026-12-30-mysuru-constable-suspended-hanuman-song"
   },
   {
    "section": "National News",
@@ -584,6 +585,88 @@
    "sources_checked": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356753 (MoD, 29 Dec 20:19 IST: Cheetal evacuated 6 from Mughalpura/Minamarg, Chinook airlifted 28 civilians, 125 kg air-dropped, Kargil runway clearance, Task Force, Kargil-Zojila recce with PGCIL) | https://www.tribuneindia.com/news/j-k/iaf-clears-kargil-runway-steps-up-ladakh-relief/amp/ (30 Dec 01:45 IST, same facts) | https://www.indiablooms.com/health/helicopters-rush-aid-to-snowbound-gurez-as-kashmir-avalanche-death-toll-rises-to-24/details (toll 24)",
    "event_time_ist": "29 Dec 2026, 20:19 IST (MoD release)",
    "topic_id": "2026-12-30-iaf-hadr-kashmir-ladakh-avalanche-airlift"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": true,
+   "stat": "38",
+   "stat_label": "districts declared drought-hit",
+   "facts": [
+    "Rain about 29% below normal this monsoon",
+    "Rs 6,000 crore relief: crops, water and jobs",
+    "Chennai water supply on alternate days"
+   ],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-30-tamil-nadu-all-38-districts-drought-6000-crore",
+   "place": "Chennai, Tamil Nadu",
+   "icon": "thermo",
+   "headline": "Tamil Nadu declares all 38 districts drought-hit",
+   "headline_spoken": "Tamil Nadu has declared all thirty-eight of its districts drought-hit, with a six thousand crore rupee relief package.",
+   "body": "Tamil Nadu has declared all 38 of its districts drought-hit after a weak northeast monsoon. The state has received about 310 millimetres of rain this season, nearly 29 per cent below normal, with Chengalpattu and Kancheepuram short by more than half. Chief Minister C Joseph Vijay has announced a relief package of 6,000 crore rupees. Half of it goes to crop relief and drinking water, and the other half to rural jobs such as desilting canals and restoring ponds and lakes. Short-term crop loans of eligible farmers may be turned into medium-term loans. Departments have ten days to send in their needs, while Chennai already gets piped water only on alternate days.",
+   "shots": [
+    {
+     "line": "Tamil Nadu has declared all 38",
+     "card": {
+      "label": "DROUGHT",
+      "title": "All 38 districts",
+      "sub": "Tamil Nadu, after a weak northeast monsoon"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The state has received about",
+     "card": {
+      "label": "NORTHEAST MONSOON",
+      "title": "29% below normal",
+      "sub": "Chengalpattu and Kancheepuram short by more than half"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Minister C Joseph Vijay has",
+     "image": "https://video.twimg.com/amplify_video/2135000336578629632/vid/avc1/1920x1080/8TD3knL9yKKjNIvp.mp4?tag=29",
+     "start": 28,
+     "credit": "CMOTamilNadu (X) • File video",
+     "shows": [
+      "Joseph Vijay"
+     ]
+    },
+    {
+     "line": "Half of it goes to crop",
+     "card": {
+      "label": "RELIEF PACKAGE",
+      "title": "₹6,000 crore",
+      "sub": "Half for crops and water, half for rural jobs"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Short-term crop loans of eligible",
+     "card": {
+      "label": "FARMERS",
+      "title": "Loans can be rescheduled",
+      "sub": "Short-term crop loans to medium-term, not a waiver"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Departments have ten days to",
+     "card": {
+      "label": "CHENNAI",
+      "title": "Water on alternate days",
+      "sub": "Departments to send needs within ten days"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @CMOTamilnadu and @TNDIPRNEWS posts on the 29 Dec all-district drought declaration and the 6,000 crore package: no post with photo or video found; used @CMOTamilnadu's own file video of Chief Minister C Joseph Vijay (StartupTN event, Chennai, 21 Dec, 1920x1080) on his line; VNN cards with the story's own figures for the rest.",
+   "no_official": "@CMOTamilnadu and @TNDIPRNEWS searched for a drought-declaration photo/video: none found; CM shown from @CMOTamilnadu file video.",
+   "visual_check": "1, 2: cards with the declaration and rainfall figures. 3: CMOTamilNadu video - Chief Minister C Joseph Vijay (brown jacket) handing a certificate to an elderly woman at a state event, Tamil Nadu emblem on the wall, start 28 s, fits his announcement line (file). 4, 5, 6: cards with the package, loan and Chennai water facts from the body. No stock.",
+   "sources_checked": "https://www.business-standard.com/india-news/all-38-tamil-nadu-districts-declared-drought-hit-what-s-behind-the-crisis-126123000188_1.html (all 38 declared 29 Dec adding 14 to 24; CM C Joseph Vijay; 310 mm, 29% below normal; Chengalpattu 63%, Kancheepuram 58%; Rs 6,000 cr = 3,000 mitigation + 3,000 VB-G RAM G; loans short- to medium-term; proposals within 10 days; Chennai alternate-day supply since 10 Dec) | https://www.thequint.com/news/breaking-news/tamil-nadu-declares-statewide-drought-announces-major-relief-package (29 Dec 16:51 IST: same package and figures) | https://www.orissapost.com/tamil-nadu-declares-all-38-districts-drought-hit-announces-rs-6000-crore-package/ (headline confirms)"
   },
   {
    "section": "International News",
@@ -1097,12 +1180,12 @@
    "section": "Sports News",
    "tag": "SPORTS",
    "data_card": true,
-   "stat": "29",
-   "stat_label": "runs: SA level series 1-1",
+   "stat": "75/4",
+   "stat_label": "India after 12 overs (last update)",
    "facts": [
-    "South Africa 179/6, India 150/9 in 20 overs",
-    "Kapp 71 off 39 balls; Tryon five for 16",
-    "Series decider under way: South Africa opt to field"
+    "India put in to bat in the decider at Potchefstroom",
+    "Mandhana 37 before Tryon traps her leg before",
+    "Series level 1-1 after South Africa won by 29 runs"
    ],
    "image_query": "",
    "image_queries": [],
@@ -1110,12 +1193,30 @@
    "scope": "common",
    "place": "Potchefstroom, South Africa",
    "icon": "trophy",
-   "headline": "South Africa beat India women by 29 runs, level series",
-   "headline_spoken": "South Africa have beaten India by 29 runs in the second women's T20 International to level the series.",
-   "body": "South Africa have beaten India by 29 runs in the second women's T20 International at Potchefstroom, levelling the three-match series 1-1. Marizanne Kapp powered the hosts to 179 for six with a blistering 71 off 39 balls. Chasing 180, India never got on terms and finished on 150 for nine. Chloe Tryon starred with the ball, taking a career-best five for 16, her first five-wicket haul in the format. Amanjot Kaur fought on with an unbeaten 39, while captain Smriti Mandhana made 27. The series decider is under way at the same ground, with South Africa electing to field as of this report.",
+   "headline": "South Africa reduce India to 75 for 4 in decider",
+   "headline_spoken": "India are seventy-five for four in the women's series decider against South Africa, at the last update.",
+   "body": "India are under pressure in the series decider against South Africa at Potchefstroom. At the last update, India were 75 for four after 12 overs, having been put in to bat. Smriti Mandhana made a brisk 37 before Chloe Tryon trapped her leg before wicket. Seamer Tumi Sekhukhune has taken two wickets, while Shafali Verma and Jemimah Rodrigues also fell early. Amanjot Kaur and Deepti Sharma are now trying to rebuild the innings. South Africa levelled the three-match series by winning the second game by 29 runs.",
    "shots": [
     {
-     "line": "South Africa have beaten India by",
+     "line": "India are under pressure in",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/pictures/bcci_shafali_presser_potchefstroom_3.mp4",
+     "start": 0,
+     "credit": "BCCI (bcci.tv) • file video",
+     "shows": [
+      "Shafali Verma"
+     ]
+    },
+    {
+     "line": "At the last update, India",
+     "card": {
+      "label": "INDIA AT THE LAST UPDATE",
+      "title": "75 for 4",
+      "sub": "After 12 overs, put in to bat"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Smriti Mandhana made a brisk",
      "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2F6a12f0083cc47b0935bcee1d.webp&w=1920&q=75",
      "credit": "BCCI (website)",
      "shows": [
@@ -1123,63 +1224,46 @@
      ]
     },
     {
-     "line": "Marizanne Kapp powered the hosts to",
+     "line": "Seamer Tumi Sekhukhune has taken",
      "card": {
       "label": "SOUTH AFRICA",
-      "title": "179 for 6",
-      "sub": "Marizanne Kapp 71 off 39 balls"
+      "title": "Sekhukhune 2 wickets",
+      "sub": "Shafali Verma and Jemimah Rodrigues also out"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Chasing 180, India never got on",
+     "line": "Amanjot Kaur and Deepti Sharma",
      "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2Fbaade7bc74f0f44b9c69f68e.webp&w=1920&q=75",
      "credit": "BCCI (website)",
      "shows": []
     },
     {
-     "line": "Chloe Tryon starred with the ball,",
-     "card": {
-      "label": "BEST BOWLING",
-      "title": "Tryon 5 for 16",
-      "sub": "Career-best, first five-wicket haul in the format"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Amanjot Kaur fought on with an",
+     "line": "South Africa levelled the three-match",
      "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2Fdf2b05dd8e171b7a7006c1dd.webp&w=1920&q=75",
      "credit": "BCCI (website)",
      "shows": [
       "Smriti Mandhana"
      ]
-    },
-    {
-     "line": "The series decider is at",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/pictures/bcci_shafali_presser_potchefstroom_3.mp4",
-     "start": 0,
-     "credit": "BCCI (bcci.tv) • file video",
-     "shows": [
-      "Shafali Verma"
-     ]
     }
    ],
    "video_checked": "site:x.com searches for @BCCIWomen, @BCCI and @ProteasWomenCSA posts on the 2nd T20I at Potchefstroom: no match video post found, so used four official photos from the bcci.tv match gallery of this game; no stock, no outlet footage. | 30 Dec 07:30 IST: BCCI's own Potchefstroom press-conference video (Shafali Verma, file) added on the series-decider line; no post-match video of the 2nd T20I on bcci.tv yet.",
-   "visual_check": "1: BCCI 2nd T20I gallery - Mandhana (India captain) with the South Africa captain at the toss, Potchefstroom, fits result opener. 2: card. 3: India batter in blue playing a shot under floodlights at Senwes Park pavilion, fits the chase line. 4: card. 5: India players huddle, SMRITI 18 jersey visible, fits India's fight line. 6: Potchefstroom ground at dusk with floodlights and scoreboard, fits the decider-at-same-ground line.",
-   "sources_checked": "https://www.espn.com/cricket/series/24559/report/1548869/south-africa-women-vs-india-women-2nd-t20i-24559 (SA 179/6 beat India 150/9 by 29 runs; Kapp 71 off 39 and 2/32; Tryon 5/16 career-best, first T20I five-for, PoM; Amanjot 39*, Mandhana 27; series 1-1, decider Wednesday at Potchefstroom) | https://www.cricketworld.com/south-africa-women-vs-india-women-2nd-t20i-kapp-guides-south-africa-to-29-run-win-to-level-series-1-1/115016.htm (Kapp guides SA to 29-run win, series level 1-1) | https://www.lokmattimes.com/cricket/news/ind-w-vs-sa-w-2nd-t20i-smriti-mandhana-wins-toss-india-opt-to-bowl-against-south-africa-check-playing-xis-a507/ (Mandhana captain, won toss, bowled first) | official photos: https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
+   "visual_check": "1: BCCI file video, Shafali Verma at the Potchefstroom press conference, fits the decider opener. 2: card. 3: BCCI 2nd T20I gallery - Mandhana with the South Africa captain at the toss, fits Mandhana's line. 4: card. 5: India batter in blue playing a shot under floodlights at Senwes Park, fits the rebuild line. 6: India players huddle, SMRITI 18 jersey visible, Potchefstroom, fits the series-level line.",
+   "sources_checked": "https://www.crictracker.com/live-scores/sa-w-vs-ind-w-3rd-match-woment20-india-women-tour-of-south-africa-30-dec-2026/ (30 Dec ~22:20 IST: SA won toss, bowled; India 75/4 in 12 ov; FoW Shafali 33-1, Jemimah 53-2, Harmanpreet 55-3, Mandhana 58-4 lbw b Tryon 37(28); Sekhukhune 2-0-8-2; Amanjot 9*, Deepti 7*) | https://www.outlookindia.com/sports/cricket/india-women-vs-south-africa-women-3rd-t20i-live-score-ind-w-vs-sa-w-liveblog-latest-commentary-runs-pitch-wicket-scorecard-december-30 (live blog: 'Deepti Sharma walks in as Mandhana, Harmanpreet leave IND reeling'; SA opted to field) | https://www.espn.com/cricket/series/24559/report/1548869/south-africa-women-vs-india-women-2nd-t20i-24559 (SA 179/6 beat India 150/9 by 29 runs; Kapp 71 off 39 and 2/32; Tryon 5/16 career-best, first T20I five-for, PoM; Amanjot 39*, Mandhana 27; series 1-1, decider Wednesday at Potchefstroom) | https://www.cricketworld.com/south-africa-women-vs-india-women-2nd-t20i-kapp-guides-south-africa-to-29-run-win-to-level-series-1-1/115016.htm (Kapp guides SA to 29-run win, series level 1-1) | https://www.lokmattimes.com/cricket/news/ind-w-vs-sa-w-2nd-t20i-smriti-mandhana-wins-toss-india-opt-to-bowl-against-south-africa-check-playing-xis-a507/ (Mandhana captain, won toss, bowled first) | official photos: https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
    "event_time_ist": "29 Dec 2026, evening (match ended ~00:30 IST 30 Dec)",
-   "topic_id": "2026-12-30-south-africa-beat-india-women-2nd-t20i-series-level"
+   "topic_id": "2026-12-30-south-africa-beat-india-women-2nd-t20i-series-level",
+   "live_as_of": "30 Dec 22:20 IST: India 75/4 in 12 overs (Mandhana 37, Sekhukhune 2 wickets); 3rd T20I, Potchefstroom"
   },
   {
    "section": "Sports News",
    "tag": "SPORTS",
    "data_card": true,
-   "stat": "9.5",
-   "stat_label": "Arjun Erigaisi, joint 4th",
+   "stat": "1-0",
+   "stat_label": "Carlsen v Gurel, final (last update)",
    "facts": [
-    "Praggnanandhaa beats Carlsen, ends day on 9/13",
-    "Hans Niemann leads open with 10.5 from 13",
-    "Top four reach knockouts after round 19"
+    "Gurel beats Swiss leader Niemann in the semi-final",
+    "Carlsen gets past Yu Yangyi after a level semi",
+    "Arjun Erigaisi 6th, Praggnanandhaa 9th in Swiss"
    ],
    "image_query": "",
    "image_queries": [],
@@ -1187,12 +1271,46 @@
    "scope": "common",
    "place": "Istanbul, Turkey",
    "icon": "trophy",
-   "headline": "Pragg stuns Carlsen at World Blitz, Arjun joint fourth",
-   "headline_spoken": "Praggnanandhaa has beaten Magnus Carlsen on the first day of the World Blitz Chess Championship in Istanbul.",
-   "body": "India's Praggnanandhaa has beaten world number one Magnus Carlsen on the opening day of the World Blitz Chess Championship in Istanbul. Playing with the black pieces, he outplayed the Norwegian and finished the day on nine points from 13 rounds. Arjun Erigaisi is the best-placed Indian, joint fourth on nine and a half points, level with Carlsen. American Hans Niemann leads on ten and a half, half a point clear of Turkey's Ediz Gurel and Jeffery Xiong. In the women's event, China's Song Yuxin leads, with Koneru Humpy and Vaishali in the chasing pack. The final day is now under way, with six more rounds before the top four meet in knockouts tonight.",
+   "headline": "Carlsen leads Gurel in World Blitz final, Indians miss out",
+   "headline_spoken": "Magnus Carlsen leads Turkey's Ediz Gurel in the World Blitz final in Istanbul, at the last update.",
+   "body": "Magnus Carlsen leads Turkey's Ediz Gurel in the final of the World Blitz Chess Championship in Istanbul. Hans Niemann, who topped the 19-round qualifying stage, lost his semi-final to the home player. At the last update, Carlsen had won the opening game of the four-game final. The Norwegian reached the final past China's Yu Yangyi, after their four semi-final games ended level. No Indian made the top four, though Praggnanandhaa's win over Carlsen on the opening day was one of the event's big upsets. Arjun Erigaisi finished sixth, Praggnanandhaa ninth and world rapid champion Pranav twelfth.",
    "shots": [
     {
-     "line": "India's Praggnanandhaa has beaten world number",
+     "line": "Magnus Carlsen leads Turkey's Ediz",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_carlsen_after_pragg_loss_2.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
+     "shows": [
+      "Magnus Carlsen"
+     ]
+    },
+    {
+     "line": "Hans Niemann, who topped the",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Niemann.jpg",
+     "credit": "FIDE (website)",
+     "shows": [
+      "Hans Niemann"
+     ]
+    },
+    {
+     "line": "At the last update, Carlsen",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Carlsen-Niemann-1.jpg",
+     "credit": "FIDE (website)",
+     "shows": [
+      "Magnus Carlsen",
+      "Hans Niemann"
+     ]
+    },
+    {
+     "line": "The Norwegian reached the final",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-First-Move.jpg",
+     "credit": "FIDE (website)",
+     "shows": [
+      "Magnus Carlsen"
+     ]
+    },
+    {
+     "line": "No Indian made the top",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_pragg_beats_carlsen_1.mp4",
      "start": 0,
      "credit": "FIDE (X)",
@@ -1202,53 +1320,21 @@
      ]
     },
     {
-     "line": "Playing with the black pieces, he",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_carlsen_after_pragg_loss_2.mp4",
-     "start": 0,
-     "credit": "FIDE (X)",
-     "shows": [
-      "Magnus Carlsen"
-     ]
-    },
-    {
-     "line": "Arjun Erigaisi is the best-placed Indian,",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-First-Move.jpg",
-     "credit": "FIDE (website)",
-     "shows": [
-      "Magnus Carlsen"
-     ]
-    },
-    {
-     "line": "American Hans Niemann leads on ten",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Niemann.jpg",
-     "credit": "FIDE (website)",
-     "shows": [
-      "Hans Niemann"
-     ]
-    },
-    {
-     "line": "In the women's event, China's Song",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Mkrtchian-Koneru.jpg",
-     "credit": "FIDE (website) • file picture",
-     "shows": [
-      "Koneru Humpy"
-     ]
-    },
-    {
-     "line": "The final day is now",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Carlsen-Niemann-1.jpg",
-     "credit": "FIDE (website)",
-     "shows": [
-      "Magnus Carlsen",
-      "Hans Niemann"
-     ]
+     "line": "Arjun Erigaisi finished sixth, Praggnanandhaa",
+     "card": {
+      "label": "INDIANS IN ISTANBUL",
+      "title": "Arjun 6th, Pragg 9th",
+      "sub": "World rapid champion Pranav twelfth"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "video_checked": "FIDE's own X video of Praggnanandhaa v Carlsen at board 1 in Istanbul (29 Dec, 720x1280, shown whole over blurred fill; two parts: the game and handshake, then Carlsen resetting the board) used on the first two lines; site:x.com searches for @FIDE_chess and @chess_world found no other clip; official FIDE photos from the fide.com Day 1 blitz report for the other lines.",
-   "visual_check": "1: Praggnanandhaa (maroon blazer) facing Pranav on board 2, Istanbul 2026 FIDE hall (rapid, file), shows Pragg for his win line. 2: card. 3: FIDE blitz day-one first-move ceremony, Carlsen seated at the board, fits the 'level with Carlsen' line. 4: Hans Niemann at FIDE mixed-zone microphone, Freedom/FIDE backdrop, fits leader line. 5: Koneru Humpy (purple top) at women's board 6, Istanbul (rapid, file), fits women's line. 6: Carlsen and Niemann shake hands at the board with crowd watching, Istanbul blitz day one, fits the rounds-to-come line.",
-   "sources_checked": "https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Niemann 10.5/13 leads, Gurel and Xiong 10, Carlsen and Arjun 9.5, Praggnanandhaa and Pranav among 17 on 9; women Song Yuxin 9/10 leads, Bodhana 8.5; Vaishali lost to Song, Humpy lost to Bodhana; day 2: six more open rounds, then top-four semi-finals and final) | https://telanganatoday.com/praggnanandhaa-beats-carlsen-in-world-blitz (30 Dec 00:14 IST: Pragg beat Carlsen with black in the Catalan, 9 points; Arjun 9.5; Humpy and Vaishali 7.5 after 10) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (Niemann sole lead 10.5, Gurel and Xiong half a point behind; Song leads women; day 2 starts 16:35 IST) | https://www.aninews.in/news/sports/others/praggnanandhaa-stuns-world-no-1-carlsen-in-seventh-round-of-world-blitz-championship20261230002741/ (Pragg stuns Carlsen)",
+   "visual_check": "1: FIDE (X) video - Carlsen at the board in Istanbul (file, day one), fits Carlsen-in-final line. 2: Hans Niemann at the FIDE mixed-zone backdrop, fits the Swiss-leader/semi-final line. 3: Carlsen and Niemann shake hands at the board with crowd watching (Istanbul), fits the semi-final line naming both. 4: FIDE blitz first-move ceremony with Carlsen seated, fits the line on his own semi-final. 5: FIDE (X) video of Praggnanandhaa beating Carlsen on day one (file), fits the line recalling that win. 6: card.",
+   "sources_checked": "https://s3.chess-results.com/tnr1576578.aspx?lan=1&art=2&rd=5 (FIDE official pairings server, Blitz Open Finals: semis Niemann 0-1, 1/2, 0-1 v Gurel; Carlsen-Yu 1/2 x4; final game 1 Carlsen 1-0 Gurel) | https://s3.chess-results.com/tnr1562609.aspx?lan=1&art=1 (final Swiss after 19 rounds: Niemann 15, Carlsen 14, Yu 13.5, Gurel 13.5; Arjun 6th 13, Pragg 9th 12.5, Pranav 12th 12.5, Nihal 16th 12) | https://worldchess.com/watch/fide-world-blitz-championship-2026-playoff (FIDE platform: qualifiers Carlsen, Yu, Niemann, Gurel; SF Carlsen v Yu, Niemann v Gurel) | https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Niemann 10.5/13 leads, Gurel and Xiong 10, Carlsen and Arjun 9.5, Praggnanandhaa and Pranav among 17 on 9; women Song Yuxin 9/10 leads, Bodhana 8.5; Vaishali lost to Song, Humpy lost to Bodhana; day 2: six more open rounds, then top-four semi-finals and final) | https://telanganatoday.com/praggnanandhaa-beats-carlsen-in-world-blitz (30 Dec 00:14 IST: Pragg beat Carlsen with black in the Catalan, 9 points; Arjun 9.5; Humpy and Vaishali 7.5 after 10) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (Niemann sole lead 10.5, Gurel and Xiong half a point behind; Song leads women; day 2 starts 16:35 IST) | https://www.aninews.in/news/sports/others/praggnanandhaa-stuns-world-no-1-carlsen-in-seventh-round-of-world-blitz-championship20261230002741/ (Pragg stuns Carlsen)",
    "event_time_ist": "29 Dec 2026, 16:35 IST to ~23:00 IST (rounds 1-13 open)",
-   "topic_id": "2026-12-30-praggnanandhaa-beats-carlsen-world-blitz-day-one"
+   "topic_id": "2026-12-30-praggnanandhaa-beats-carlsen-world-blitz-day-one",
+   "live_as_of": "30 Dec ~22:30 IST (chess-results.com KO table): final Carlsen 1-0 Gurel after game 1 of 4; semis Gurel beat Niemann 2.5-0.5, Carlsen-Yu 2-2 then Carlsen through"
   },
   {
    "section": "Sports News",
@@ -1544,8 +1630,8 @@
    "topic_id": "2026-12-30-anil-menon-spacewalk-iss-cooling-restored"
   },
   {
-   "section": "People",
-   "tag": "VIRAL",
+   "section": "Science News",
+   "tag": "SCIENCE",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -1554,14 +1640,81 @@
    "image_queries": [],
    "place_query": "",
    "scope": "common",
-   "place": "Istanbul, Turkey",
-   "icon": "star",
-   "headline": "11-year-old Bodhana stuns chess greats at World Blitz",
-   "headline_spoken": "Eleven-year-old Bodhana Sivanandan has beaten former world champions, including Koneru Humpy, at the World Blitz in Istanbul.",
-   "body": "An 11-year-old girl is the talk of the chess world after a stunning first day at the Women's World Blitz Championship in Istanbul. England's Bodhana Sivanandan finished the day on eight and a half points without losing a single game. Among her victims were three-time world blitz champion Bibisara Assaubayeva, former world champion Mariya Muzychuk and India's Koneru Humpy. She is second, just half a point behind China's Song Yuxin, whom she held to a draw. Earlier this year, she became the youngest female International Master in history, breaking a record held by Judit Polgar for 38 years. The final day is now under way, with five more rounds before the top four play the knockouts.",
+   "topic_id": "2026-12-30-starliner-1-fueling-jan-19",
+   "place": "Florida, USA",
+   "icon": "rocket",
+   "headline": "Boeing's Starliner fuelled for return to space next month",
+   "headline_spoken": "Boeing has begun fuelling its Starliner spacecraft for its first flight since the troubled mission of 2024.",
+   "body": "Boeing has begun fuelling its Starliner spacecraft for its first flight since a troubled test mission in 2024. NASA says the capsule, flying without a crew, is targeted to lift off next month on an Atlas V rocket from Cape Canaveral in Florida. On the way to the International Space Station, engineers will deliberately push its thrusters harder than on a normal flight to prove the fixes. The 2024 crewed test was hit by helium leaks and thruster failures, turning astronauts Sunita Williams and Butch Wilmore's eight-day trip into a nine-month stay. The two finally came home on a SpaceX capsule, while Starliner returned empty. If this flight goes well, Starliner could begin carrying crews to the station from 2028.",
    "shots": [
     {
-     "line": "An 11-year-old girl is the talk",
+     "line": "Boeing has begun fuelling its",
+     "image": "https://pbs.twimg.com/media/Hau0ct2W0AAqt9W?format=png&name=large",
+     "credit": "NASA (X) • file picture",
+     "shows": []
+    },
+    {
+     "line": "NASA says the capsule, flying",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/09/starliner.jpg?w=1536",
+     "credit": "NASA (official website) • file picture",
+     "shows": []
+    },
+    {
+     "line": "On the way to the",
+     "card": {
+      "label": "STARLINER-1",
+      "title": "Thrusters stress-tested",
+      "sub": "Uncrewed flight to the space station to prove the fixes"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The 2024 crewed test was",
+     "image": "https://images-assets.nasa.gov/image/KSC-20221214-PH-BOE01_0001/KSC-20221214-PH-BOE01_0001~large.jpg",
+     "credit": "NASA (official website) • file picture",
+     "shows": [
+      "Sunita Williams",
+      "Butch Wilmore"
+     ]
+    },
+    {
+     "line": "The two finally came home",
+     "card": {
+      "label": "2024 TEST FLIGHT",
+      "title": "8 days became 9 months",
+      "sub": "Crew returned on a SpaceX capsule, Starliner came back empty"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "If this flight goes well,",
+     "image": "https://images-assets.nasa.gov/image/KSC-20240605-PH-CSH01_0001/KSC-20240605-PH-CSH01_0001~large.jpg",
+     "credit": "NASA (official website) • file picture",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @NASA, @Commercial_Crew, @BoeingSpace and @ulalaunch posts on Starliner-1 fuelling: only a still photo posted by @NASA; NASA image library Starliner videos checked - only 2019-2024 file clips of 40+ minutes (crew-flight-test undocking), not used; official NASA photos used.",
+   "visual_check": "1: NASA (X) - Starliner capsule in orbit above Earth's horizon (file), fits the fuelling/return line. 2: NASA - close view of the Starliner capsule with NASA logo over clouds (file), fits the launch-plan line. 3: card. 4: NASA - Sunita Williams (purple top) and Butch Wilmore at the Starliner simulator with a Boeing engineer (file), fits the line naming them. 5: card. 6: NASA - photographers watching the 2024 Starliner Atlas V launch at Cape Canaveral (file), fits the future-flights line.",
+   "sources_checked": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins (NASA, 29 Dec: fuelling begun, NET 19 Jan 2027 2:35 pm EST, Atlas V, SLC-41; uncrewed; propulsion stressed beyond normal profile; crew rotations as early as 2028) | https://orbital-wire.com/launch-mission-tracking/boeing-starliner-1-fueling-ahead-january-launch/ (2024 CFT helium leaks/thrusters, 8 days became ~9 months; Williams and Wilmore home on Crew Dragon March 2025; Starliner returned uncrewed Sept 2024) | https://www.flightglobal.com/space/2026/12/fuelling-of-starliner-spacecraft-commences-as-january-launch-window-nears/ (fuelling started, 19 Jan earliest, Atlas V)"
+  },
+  {
+   "section": "People",
+   "tag": "VIRAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "Istanbul, Turkey",
+   "icon": "star",
+   "headline": "11-year-old Bodhana reaches Women's World Blitz final",
+   "headline_spoken": "Eleven-year-old Bodhana Sivanandan has reached the final of the Women's World Blitz Championship in Istanbul.",
+   "body": "Eleven-year-old Bodhana Sivanandan has reached the final of the Women's World Blitz Championship in Istanbul. The English schoolgirl swept aside China's Lu Miaoyi in the semi-finals, winning two games and drawing one. In the final she faces China's Zhu Jiner, who topped the 15-round qualifying stage and beat Tan Zhongyi. On her way, Bodhana beat top names including India's Koneru Humpy, who finished seventh. At the last update, Zhu led the four-game final by one and a half points to a half. Earlier this year, Bodhana became the youngest female International Master in history.",
+   "shots": [
+    {
+     "line": "Eleven-year-old Bodhana Sivanandan has reached",
      "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Bodhana.jpg",
      "credit": "FIDE (website)",
      "shows": [
@@ -1569,17 +1722,7 @@
      ]
     },
     {
-     "line": "England's Bodhana Sivanandan finished the day",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_bodhana_beats_humpy_2.mp4",
-     "start": 0,
-     "credit": "FIDE (X)",
-     "shows": [
-      "Bodhana Sivanandan",
-      "Koneru Humpy"
-     ]
-    },
-    {
-     "line": "Among her victims were three-time world",
+     "line": "The English schoolgirl swept aside",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_bodhana_beats_bibisara_1.mp4",
      "start": 0,
      "credit": "FIDE (X)",
@@ -1589,34 +1732,47 @@
      ]
     },
     {
-     "line": "She is second, just half a",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Yuxin.jpg",
-     "credit": "FIDE (website)",
+     "line": "In the final she faces",
+     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Hall.jpg",
+     "credit": "FIDE (website) • file picture",
+     "shows": []
+    },
+    {
+     "line": "On her way, Bodhana beat",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-30/fide_blitz_bodhana_beats_humpy_2.mp4",
+     "start": 0,
+     "credit": "FIDE (X)",
      "shows": [
-      "Song Yuxin"
+      "Bodhana Sivanandan",
+      "Koneru Humpy"
      ]
     },
     {
-     "line": "Earlier this year, she became the",
+     "line": "At the last update, Zhu",
      "card": {
-      "label": "RECORD",
-      "title": "Youngest female IM ever",
-      "sub": "Broke a record held by Judit Polgar for 38 years"
+      "label": "WOMEN'S WORLD BLITZ",
+      "title": "Zhu Jiner leads",
+      "sub": "Four-game final, at the last update"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "The final day is now",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D01-Hall.jpg",
-     "credit": "FIDE (website) • file picture",
-     "shows": []
+     "line": "Earlier this year, Bodhana became",
+     "card": {
+      "label": "RECORD",
+      "title": "Youngest female IM ever",
+      "sub": "Bodhana set the record earlier this year"
+     },
+     "credit": "VNN Graphics"
     }
    ],
    "video_checked": "FIDE's own X videos (29 Dec, 720x1280): Bodhana beating Koneru Humpy and Bodhana beating Bibisara Assaubayeva, used on lines 2 and 3; skipped a 2024 @FIDE_chess Olympiad interview (old); official FIDE photos from fide.com for the other lines.",
-   "visual_check": "1: Bodhana Sivanandan (pink headband, glasses, English Chess Federation jacket) at the board, FIDE Istanbul backdrop, fits the opener. 2: card. 3: Bibisara Assaubayeva thinking at the board (rapid, file), fits the 'victims' line. 4: Song Yuxin (glasses, pink cardigan) at FIDE mixed-zone backdrop, fits leader line. 5: card. 6: wide view of the Istanbul playing hall with rows of boards and big screens (file), fits rounds-to-come line.",
-   "sources_checked": "https://www.chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship (29 Dec: 8.5/10 unbeaten, 7 wins 3 draws, second behind Song Yuxin; beat Assaubayeva, Mariya Muzychuk, Humpy Koneru; drew Tan Zhongyi and Song; youngest female IM in history, Oct 2026, breaking Judit Polgar's 38-year record) | https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Song Yuxin leads 9/10, Bodhana 8.5 second; Humpy lost to Bodhana; five more women's rounds then top-four semi-finals) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (IM Bodhana Sivanandan, age 11, half a point behind Song)",
+   "visual_check": "1: Bodhana Sivanandan at the board, FIDE Istanbul backdrop, fits the final opener. 2: FIDE (X) video - Bodhana beating Bibisara Assaubayeva (day one), fits her knockout run line. 3: wide view of the Istanbul playing hall (file), fits the semi-final line. 4: FIDE (X) video - Bodhana beating Koneru Humpy (day one), fits the line naming Humpy. 5: card. 6: record card.",
+   "sources_checked": "https://s3.chess-results.com/tnr1576577.aspx?lan=1&art=2&rd=6 (FIDE official pairings server, Women's Blitz Finals: SF Bodhana 1-0, 1-0, 1/2 v Lu Miaoyi; Zhu v Tan 1/2,0,1,1; final g1 1/2, g2 Zhu 1-0) | https://s3.chess-results.com/tnr1562612.aspx?lan=1&art=1 (final Swiss 15 rounds: Zhu Jiner 12, Bodhana 11.5, Lu Miaoyi 11.5, Tan Zhongyi 11; Humpy 7th 10.5, Vaishali 9th, Vantika 10th) | https://worldchess.com/watch/fide-womens-world-blitz-championship-2026 (FIDE platform standings) | https://www.chessbase.in/news/11-year-old-bodhana-stunning-day-1-at-the-2026-fide-womens-world-blitz-championship (29 Dec: 8.5/10 unbeaten, 7 wins 3 draws, second behind Song Yuxin; beat Assaubayeva, Mariya Muzychuk, Humpy Koneru; drew Tan Zhongyi and Song; youngest female IM in history, Oct 2026, breaking Judit Polgar's 38-year record) | https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/ (Song Yuxin leads 9/10, Bodhana 8.5 second; Humpy lost to Bodhana; five more women's rounds then top-four semi-finals) | https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1 (IM Bodhana Sivanandan, age 11, half a point behind Song)",
    "event_time_ist": "29 Dec 2026, 16:35-22:30 IST (women's rounds 1-10)",
-   "topic_id": "2026-12-30-bodhana-sivanandan-11-world-blitz-day-one"
+   "topic_id": "2026-12-30-bodhana-sivanandan-11-world-blitz-day-one",
+   "live_as_of": "30 Dec ~22:30 IST (chess-results.com KO table): final Zhu Jiner 1.5-0.5 Bodhana after 2 of 4 games; SF Bodhana 2.5-0.5 Lu Miaoyi, Zhu 2.5-1.5 Tan Zhongyi",
+   "facts": []
   }
  ]
 }
