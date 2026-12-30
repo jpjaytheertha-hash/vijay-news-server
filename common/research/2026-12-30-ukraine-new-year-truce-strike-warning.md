@@ -21,3 +21,8 @@ Video check: site:x.com searches for @ZelenskyyUa and @KremlinRussia_E posts on 
 - POW swap 700 for 700 on 30-31 Dec (Abu Dhabi deal); Belarusian media say it began at Gomel (single source, not aired).
 - Sources: aljazeera.com 2026/12/30 russian-attacks-on-ukraine...; english.nv.ua 50671960; dailydispatch.co.za AFP; euronews 2026/12/30; thedefensepost 2026/12/30.
 - Official media: no readable official post with media from 30 Dec found (searched @ZelenskyyUa, Klitschko, @NPCUkrenergo); file media: @ZelenskyyUa 2136862250333852063 video, 2131318762439630938 SES photos.
+
+## UPDATE 30 Dec 2026 16:55 IST (Research Desk) – all Kryvyi Rih miners out
+- All 223 miners trapped by the Kryvyi Rih blackout were brought to the surface one by one and rescued (Oleksandr Vilkul, head of the city defence council, Telegram) – [ABC News 30 Dec 05:56 ET](https://abcnews.com/International/russia-bombards-kyiv-missiles-hours-2nd-holiday-ceasefire/story?id=139255932), [JBizNews 30 Dec](https://jbiznews.com/kryvyi-rih-miners-rescued-russian-strikes-blackout/). Replace "146 still trapped" on air. Blackout began 02:47 local; power stabilising later in the morning.
+- Kyiv: at least 4 injured incl. a teenage girl (Klitschko); Kyiv region 1 killed, 1 injured (Tkachenko) – ABC.
+- POW swap: 1,400 (700 each) due Wed-Thu in Belarus; >3,400 exchanged in December – ABC.
