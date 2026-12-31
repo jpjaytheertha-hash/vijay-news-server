@@ -88,6 +88,82 @@
    "place_query": "",
    "scope": "common",
    "icon": "pin",
+   "place": "New Delhi, India",
+   "topic_id": "2026-12-31-pm-modi-council-of-ministers-export-strategy-zero-defect",
+   "headline": "PM Modi asks ministries for export plans on trade deals",
+   "headline_spoken": "Prime Minister Narendra Modi has asked every ministry to draw up plans to sell more Indian goods abroad using the new trade deals.",
+   "body": "Prime Minister Narendra Modi has asked every Union ministry to draw up a plan to sell more Indian goods abroad, using the country's new trade deals. He gave the direction at a meeting of his full Council of Ministers, held as Parliament's winter session ended. Ministries must now prepare detailed, time-bound plans for each sector. The Prime Minister stressed zero-defect manufacturing, so that Indian products meet world-class standards. Ministers were briefed on the free trade agreements with the European Union and Canada, and the interim deal with the United States. States have also been urged to promote their own distinctive products in global markets.",
+   "shots": [
+    {
+     "line": "Prime Minister Narendra Modi has asked",
+     "image": "https://pbs.twimg.com/media/Hao0ranaYAABY4Z?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File picture",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "He gave the direction at",
+     "card": {
+      "label": "COUNCIL OF MINISTERS",
+      "title": "Export push on trade deals",
+      "sub": "Meeting held as the winter session ended"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ministries must now prepare detailed,",
+     "card": {
+      "label": "THE TASK",
+      "title": "Sector-wise export plans",
+      "sub": "Detailed and time-bound, for every ministry"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Prime Minister stressed zero-defect",
+     "image": "https://pbs.twimg.com/media/G9RD7KOaUAM4q3e?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File picture",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "Ministers were briefed on the",
+     "image": "https://video.twimg.com/amplify_video/2133235698899763203/vid/avc1/1920x1080/6WXKtBAYo8wGB48P.mp4",
+     "start": 0,
+     "credit": "PIB India (X) • File video",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "States have also been urged",
+     "card": {
+      "label": "STATES",
+      "title": "Take local products global",
+      "sub": "Promote distinctive products, help exporters"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @narendramodi and @PMOIndia posts on the 30 Dec Council of Ministers meeting: no photo or video posted for the meeting (closed-door), so used @narendramodi file photos (Economic Advisory Council meeting on trade deals, 28 Dec; Chief Secretaries' conference) and the @PIB_India file video of the India-EU trade agreement signing in Brussels (Modi with EU leaders) on the trade-deals line.",
+   "visual_check": "1 PM Modi at head of a long conference table with Economic Advisory Council members (trade-deal meeting), fits asked-ministries line. 2-3 cards. 4 PM Modi seated in a conference hall among officials, fits PM stressed line. 5 PIB video from 0 s: Modi with Antonio Costa and Ursula von der Leyen handshake at the India-EU signing, fits briefed on trade agreements line. 6 card.",
+   "sources_checked": "https://www.dailyexcelsior.com/pm-modi-asks-ministers-to-craft-export-strategy-for-world-class-products-for-global-markets/ (PTI, New Delhi 30 Dec: Council of Ministers meeting on 30 Dec as winter session ended; time-bound sector plans; zero defective products; Vaishnaw AI presentation; Commerce Secretary on EU/US/Canada deals) | https://news24online.com/india/zero-defective-products-pm-modi-urges-maximum-benefit-from-trade-deals-directs-council-of-ministers-to-craft-export-strategy/967357 (30 Dec 23:37) | https://www.freepressjournal.in/india/pm-narendra-modi-urges-states-to-take-indian-products-to-global-markets (FTAs with Canada and EU, interim deal with US; states to promote distinctive products)",
+   "event_time_ist": "30 Dec 2026, evening"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "icon": "pin",
    "place": "New Delhi, Delhi, India",
    "headline": "Law Commission hands over report on sentencing policy",
    "headline_spoken": "The Law Commission has handed the government its report on a sentencing policy for India, with principles and guidelines for courts.",
@@ -958,16 +1034,16 @@
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra, India",
    "icon": "calendar",
-   "headline": "Sensex heads into final session of 2026 down 4%",
-   "headline_spoken": "Indian shares enter the last trading day of the year with the Sensex about four percent lower for the year.",
-   "body": "Indian shares enter the last trading session of the year today, with both main indices on course for a yearly loss. The Sensex closed last evening at 81,546, down 636 points, while the Nifty ended at 25,079. That leaves the Sensex about 4.3 percent below the 85,221 level where it ended last year, and the Nifty roughly four percent lower. Foreign investors had pulled out a net 1.12 lakh crore rupees this year by early this month. The rupee also weakened sharply, trading near 93.65 to the United States dollar. Analysts see support for the Nifty around 25,000, while Wall Street losses may weigh this morning.",
+   "headline": "Sensex starts final session of 2026 slightly higher",
+   "headline_spoken": "Indian shares opened slightly higher on the last trading day of the year, with the Sensex still about four percent down for 2026.",
+   "body": "Indian shares opened slightly higher on the last trading day of the year, but both main indices remain on course for a yearly loss. The Sensex closed last evening at 81,546, down 636 points, while the Nifty ended at 25,079. That leaves the Sensex about 4.3 percent below the 85,221 level where it ended last year, and the Nifty roughly four percent lower. Foreign investors had pulled out a net 1.12 lakh crore rupees this year by early this month. The rupee also weakened sharply, slipping past 93.8 to the United States dollar this morning. Analysts see support for the Nifty around 25,000 as the year draws to a close.",
    "data_card": true,
    "stat": "-4.3%",
-   "stat_label": "Sensex in 2026, before last day",
+   "stat_label": "Sensex in 2026, before final close",
    "facts": [
     "Sensex closed at 81,546, down 636 points",
     "Nifty ended at 25,079, about 4% lower this year",
-    "Rupee near 93.65 to the US dollar"
+    "Rupee slips past 93.8 to the US dollar"
    ],
    "image_query": "",
    "image_queries": [],
@@ -976,7 +1052,7 @@
    "topic_id": "2026-12-31-sensex-nifty-head-into-last-session-of-2026-down-4-percent",
    "shots": [
     {
-     "line": "Indian shares enter the last",
+     "line": "Indian shares opened slightly higher",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo",
      "shows": []
@@ -1007,8 +1083,8 @@
      "line": "The rupee also weakened sharply,",
      "card": {
       "label": "RUPEE",
-      "title": "Near 93.65 per dollar",
-      "sub": "Weaker as US yields rise"
+      "title": "Past 93.8 per dollar",
+      "sub": "Down about 4% this year"
      },
      "credit": "VNN Graphics"
     },
@@ -1021,8 +1097,9 @@
    ],
    "video_checked": "site:x.com searches for @BSEIndia and @NSEIndia posts on the year-end session: no new video posted by @BSEIndia or @NSEIndia for this close, so used three @BSEIndia file photos of the BSE tower and one @NSEIndia file video (registered earlier this week) of the NSE building entrance; no outlet footage.",
    "visual_check": "1 BSE photo: BSE building at night with a stock ticker board showing Sensex quotes, fits last-session opener. 2 card. 3 BSE photo: BSE tower lit teal at night, fits the yearly-loss line. 4 NSE video frame at ~4 s: executives walking past the NSE sign at the exchange entrance, fits the foreign investors line. 5 card. 6 BSE photo: BSE tower lit purple with ticker at night, fits the outlook line.",
-   "sources_checked": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30 (30 Dec: Sensex 81,546.42, -635.56; Nifty 25,078.65, -196.20; rupee ~93.65; Nifty support 25,000-24,950) | https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains (Sensex falls 636, Nifty drops 196) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025: Sensex 85,220.60, Nifty 26,129.60) | https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery (FPIs net withdrew ~1.12 lakh crore in 2026 up to 11 Dec; record ~$16.7 bn inflows in November)",
-   "event_time_ist": "31 Dec 2026, 09:15 IST market open (last session of 2026); previous close 30 Dec 15:30 IST"
+   "sources_checked": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30 (30 Dec: Sensex 81,546.42, -635.56; Nifty 25,078.65, -196.20; rupee ~93.65; Nifty support 25,000-24,950) | https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains (Sensex falls 636, Nifty drops 196) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025: Sensex 85,220.60, Nifty 26,129.60) | https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery (FPIs net withdrew ~1.12 lakh crore in 2026 up to 11 Dec; record ~$16.7 bn inflows in November) | UPDATE 31 Dec ~10:30 IST: https://psuwatch.com/newsupdates/market-updates/indian-stock-market-opens-flat-on-final-trading-day-of-2026-sensex-gains-marginally-nifty-slips (Sensex 81,623.11 +76.69 at 09:26) | https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-31-december-gift-nifty-signals-muted-start-on-2026s-final-trading-day-12966834 (Sensex opened higher; rupee 93.83 at 09:49, ~4% annual fall)",
+   "event_time_ist": "31 Dec 2026, 09:15 IST market open (last session of 2026); previous close 30 Dec 15:30 IST",
+   "live_as_of": "31 Dec 2026 09:30-10:00 IST: Sensex opened slightly higher (81,623 at 09:26, +77), Nifty ~25,070-25,100; rupee 93.83 at 09:49"
   },
   {
    "section": "Business News",
@@ -1164,6 +1241,87 @@
    "visual_check": "1 Patanjali Foods website banner: row of the company's edible-oil cans (Ruchi Gold, Nutrela, Mahakosh, Sunrich), fits company opener. 2 card. 3 Patanjali Foods website picture: Patanjali atta, jawar atta and honey packs, fits buyback/investors line. 4 BSE photo: BSE building at night with stock ticker, fits the exchange filing line. 5 Patanjali Foods website banner: rows of oil-palm trees in a plantation, fits board/next-steps line. 6 card.",
    "sources_checked": "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30 (30 Dec: low 222.75 vs prev close 301, -26%, steepest single-session drop, earlier biggest -15% on 11 Dec; buyback up to 965 crore at max 400 approved 16 Dec, put on hold; company cited volatility, min utilisation rule, terms not in shareholders' interest; board 4 Jan 2027) | https://upstox.com/news/market-news/stocks/patanjali-foods-shares-crash-26-to-hit-lower-circuit-here-s-what-investors-need-to-know/article-205826/ (lower circuit 219.70; 220.3 at 2:44 pm, -25.82%; down 60% YTD; m-cap 23,905.75 crore; board meeting Monday 4 Jan 2027 per filing; promoters 68.25%) | https://dailypioneer.com/business/57-bse-500-stocks-hit-52-week-lows-as-market-sell-off-deepens-patanjali-foods-crashes-26",
    "event_time_ist": "30 Dec 2026, afternoon session (lower circuit by ~14:44 IST)"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "data_card": true,
+   "stat": "27",
+   "stat_label": "Places Sooryavanshi climbed",
+   "icon": "trophy",
+   "facts": [
+    "Abhishek Sharma shares No. 1 with Sahibzada Farhan",
+    "Sooryavanshi climbs 27 places to a best-ever 14th",
+    "India swept Sri Lanka 3-0 in the T20 series"
+   ],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "place": "Dubai, United Arab Emirates",
+   "topic_id": "2026-12-31-icc-t20i-rankings-abhishek-joint-no1-sooryavanshi-14th",
+   "headline": "Abhishek shares T20 No. 1, Sooryavanshi jumps 27 places",
+   "headline_spoken": "Abhishek Sharma now shares the number one spot among Twenty20 batters, while teenager Vaibhav Sooryavanshi has jumped twenty-seven places.",
+   "body": "India's Abhishek Sharma now shares the number one spot in the men's Twenty20 International batting rankings. He is level with Pakistan opener Sahibzada Farhan at the top of the International Cricket Council's latest list. The big mover is fifteen-year-old Vaibhav Sooryavanshi, who jumps 27 places to a career-best 14th. He blasted 66 off just 25 balls, with seven sixes, in the final match against Sri Lanka in Pune. That knock helped India win by 17 runs and sweep the series three-nil. In the one-day rankings, Indian batters hold the top two places after big centuries against Sri Lanka.",
+   "shots": [
+    {
+     "line": "India's Abhishek Sharma now shares",
+     "image": "https://pbs.twimg.com/media/HVtib7oa4AAqE2Q?format=jpg&name=large",
+     "credit": "ICC (X) • File picture",
+     "textimg": true,
+     "shows": [
+      "Abhishek Sharma"
+     ]
+    },
+    {
+     "line": "He is level with Pakistan",
+     "card": {
+      "label": "ICC T20I BATTING",
+      "title": "Joint No. 1",
+      "sub": "Abhishek Sharma and Sahibzada Farhan"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The big mover is fifteen-year-old",
+     "image": "https://pbs.twimg.com/media/HX42SxpbYAAXWzj?format=jpg&name=large",
+     "credit": "BCCI (X) • File picture",
+     "shows": [
+      "Vaibhav Sooryavanshi"
+     ]
+    },
+    {
+     "line": "He blasted 66 off just",
+     "card": {
+      "label": "PUNE, FINAL T20I",
+      "title": "Sooryavanshi 66 off 25",
+      "sub": "Seven sixes, five fours"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "That knock helped India win",
+     "image": "https://video.twimg.com/amplify_video/2137246757985882112/vid/avc1/1920x1080/1mj81WrMt5Z6Zajj.mp4",
+     "start": 55,
+     "credit": "BCCI (X)",
+     "shows": [
+      "Shreyas Iyer"
+     ]
+    },
+    {
+     "line": "In the one-day rankings, Indian",
+     "card": {
+      "label": "ICC ODI BATTING",
+      "title": "Indians at No. 1 and 2",
+      "sub": "After big centuries against Sri Lanka"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @BCCI and @ICC posts: used the @BCCI trophy-celebration video from Pune (27 Dec 23:29 IST, 1920x1080, 111 s, India team on the WINNERS stage at ~55 s); the @ICC Abhishek Sharma No. 1 graphic (28 Oct) and a @BCCI photo of Sooryavanshi (Rising Stars Asia Cup) as file pictures; no @ICC video on this ranking update found.",
+   "visual_check": "1 ICC poster: Abhishek Sharma smiling, '#1 ranked T20I batter' (file, text image), fits Abhishek line. 2 card. 3 BCCI photo: Sooryavanshi, shirt 'Sooryavanshi 03', raising his bat to the crowd, fits big mover line. 4 card. 5 BCCI video at ~55 s: India squad lined up behind the WINNERS board with the trophy in Pune, fits series sweep line. 6 card.",
+   "sources_checked": "https://crictoday.com/news/vaibhav-sooryavanshi-jumps-27-places-in-icc-t20i-rankings-12964679 (30 Dec 21:40 IST: 14th, 678 pts, 66 off 25 in Pune, 7 sixes) | https://sports.yahoo.com/cricket/articles/vaibhav-sooryavanshi-storms-t20i-top-151900281.html (30 Dec: Abhishek shares No.1 with Farhan; Gill ODI No.1, Kohli 2nd) | https://crex.com/cricket-news/sahibzada-farhan-on-top-with-abhishek-sri-lanka-squad-december-30-cricket-highlights-6b35b018013c1be656a721f4 (both on 883 points) | https://x.com/BCCI/status/2137247033904005484",
+   "event_time_ist": "30 Dec 2026 (ICC weekly rankings update)"
   },
   {
    "section": "Sports News",
