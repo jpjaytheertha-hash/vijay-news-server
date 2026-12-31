@@ -43,12 +43,15 @@ def prod_layer(p):
 # ---------- fireworks
 random.seed(11)
 bursts=[]
-for k in range(16):
-    t0=0.4+k*0.55+random.random()*0.2; cx=random.choice([random.randint(180,620),random.randint(1300,1760),random.randint(620,1300)]); cy=random.randint(160,520)
+for k in range(22):
+    t0=0.9+k*0.4+random.random()*0.2; cx=random.choice([random.randint(180,620),random.randint(1300,1760),random.randint(620,1300)]); cy=random.randint(160,520)
     col=random.choice([(255,210,90),(255,110,110),(120,200,255),(140,255,170),(255,160,230),(255,245,200)])
     parts=[(random.random()*6.283,random.uniform(120,430)) for _ in range(70)]
     bursts.append((t0,cx,cy,col,parts))
 stars=[(random.randint(0,W),random.randint(0,H),random.random()*6.28,random.uniform(.4,1)) for _ in range(120)]
+random.seed(5)
+RC=[(225,29,46),(245,183,10),(40,110,255),(255,255,255),(60,220,140),(255,110,200)]
+ribbons=[(random.randint(60,1860),random.uniform(0.8,6.5),random.random()*6.28,random.choice(RC),random.uniform(190,330),random.uniform(30,70)) for _ in range(30)]
 def ease_back(t): c1=1.70158;c3=c1+1; return 1+c3*(t-1)**3+c1*(t-1)**2
 def ease(t): t=min(1,max(0,t)); return t*t*(3-2*t)
 def theta(t):
@@ -71,6 +74,11 @@ for n in range(N):
         sd.ellipse([x-1.5*sz,y-1.5*sz,x+1.5*sz,y+1.5*sz],fill=(255,255,255,int(150*k*sz)))
     for (t0,cx,cy,col,parts) in bursts:
         u=t-t0
+        if -0.7<u<=0:
+            q=(u+0.7)/0.7; ry=H-(H-cy)*(1-(1-q)**2); rx=cx+math.sin(q*9)*6
+            for k in range(14):
+                yy=ry+k*13; al=int(230*(1-k/14)); sd.ellipse([rx-3+k*0.2,yy-3,rx+3,yy+3],fill=(255,200,90,al))
+            sd.ellipse([rx-6,ry-6,rx+6,ry+6],fill=(255,255,220,255))
         if 0<u<2.2:
             if u<0.25: r=int(8+u*200); sd.ellipse([cx-r,cy-r,cx+r,cy+r],fill=col+(int(120*(1-u/.25)),))
             for (a,v) in parts:
@@ -81,6 +89,33 @@ for n in range(N):
                 sd.line([(tx,ty),(x,y)],fill=col+(int(al*.5),),width=2)
     spark=spark.filter(ImageFilter.GaussianBlur(0.8))
     cv.alpha_composite(spark)
+
+    # ground fire-cracker fountains (bottom corners)
+    fl=clear(W,H); fd=ImageDraw.Draw(fl)
+    if 2.6<t<8.2:
+        ka=min(1,(t-2.6)/0.4)*min(1,(8.2-t)/0.6)
+        for fx in (150,1770):
+            for j in range(55):
+                rr=random.Random(n*131+j+fx); ang=-math.pi/2+rr.uniform(-0.55,0.55); v=rr.uniform(260,640); tt=rr.uniform(0,0.9)
+                px=fx+math.cos(ang)*v*tt; py=H-10+math.sin(ang)*v*tt+520*tt*tt
+                c=rr.choice([(255,220,120),(255,170,60),(255,255,230)]); fd.ellipse([px-3,py-3,px+3,py+3],fill=c+(int(230*ka*(1-tt/1.0)),))
+    cv.alpha_composite(fl.filter(ImageFilter.GaussianBlur(0.6)))
+    # ribbons / streamers
+    rb=clear(W,H); rd=ImageDraw.Draw(rb)
+    for (x0,st,ph,col,spd,A) in ribbons:
+        if t<st: continue
+        head=-40+(t-st)*spd; tail=head-420
+        pts=[]
+        y=tail
+        while y<=head:
+            if -20<=y<=H+20:
+                xx=x0+A*math.sin(y/85+ph+(t-st)*2.2)+30*math.sin((t-st)*1.3+ph)
+                wd=3+15*abs(math.sin(y/46+ph*2+t*3)); sh=0.65+0.35*abs(math.sin(y/46+ph*2+t*3))
+                c=tuple(int(v*sh) for v in col)
+                al=int(235*min(1,(head-y)/80+0.15)*min(1,(H+60-y)/120))
+                rd.line([(xx,y),(xx+ (A*math.cos(y/85+ph+(t-st)*2.2)/85*8),y+8)],fill=c+(al,),width=int(wd))
+            y+=6
+    cv.alpha_composite(rb)
     # logo
     lt=ease_back(min(1,max(0,(t-0.3)/0.9)))
     if t>0.3:
