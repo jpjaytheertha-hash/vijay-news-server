@@ -1,0 +1,1209 @@
+{
+ "id": "8_bank_cyber_attacks",
+ "source_lang": "en",
+ "source_file": "english/features/8_bank_cyber_attacks.json",
+ "src_title": "Under attack: is your money safe in India's banks?",
+ "src_intro": "In just four days, someone moved ninety-two crore rupees out of a government bank, in more than a thousand transfers, to accounts at fifty-seven banks. Within days, more Indian banks disclosed cyber incidents of their own. In this VNN Special: how the heist worked, how the government and the Reserve Bank are fighting back, and the new five-day rule that decides who pays when your money is stolen.",
+ "src_outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
+ "src_youtube": {
+  "title": "Bank Cyber Attacks Explained: Rs 92 Crore Bank of Maharashtra Heist, Is Your Money Safe? | VNN Special",
+  "hook": "IS YOUR MONEY SAFE?",
+  "hook2": "RS 92 CRORE IN 4 DAYS",
+  "first": "Rs 92.54 crore moved out of Bank of Maharashtra in four days through 1,113 transfers; Bank of India, Indian Bank, CSB Bank and others then reported cyber incidents. We explain how the heist worked, mule accounts, CERT-In and RBI action, digital arrest scams, and RBI's new five-day zero-liability rule from 1 January 2027.",
+  "tags": [
+   "bank cyber attack",
+   "Bank of Maharashtra cyber fraud",
+   "Rs 92 crore fraud",
+   "Bank of India cyber attack",
+   "Indian Bank outage",
+   "SBI data leak",
+   "cyber attack on Indian banks",
+   "RBI new rules fraud",
+   "zero liability RBI",
+   "Rs 25000 compensation RBI",
+   "digital arrest scam",
+   "1930 cyber helpline",
+   "mule accounts",
+   "CERT-In",
+   "is my money safe in bank",
+   "cyber fraud India explained"
+  ],
+  "hashtags": [
+   "#BankCyberAttack",
+   "#CyberFraud",
+   "#VNNSpecial"
+  ],
+  "playlist": "VNN Specials",
+  "playlist2": "Business & Economy",
+  "trend_signal": "YouTube search, this week, by views (28 Dec 2026): bank cyber attacks ≈ 13M – Ravish Kumar Official 3.25M/3 d; Pushkar Raj Thakur 1.89M/1 d; CryptoWala 'Bank of India Under Attack: 6 Indian Banks Hit in 1 Month' 1.52M/3 d; The Deshbhakt 'AI-powered Cyberattacks Being Used To Rob Banks?' 1.35M/1 d; NDTV India 1.22M/5 d; Pudhari 'Bank of Maharashtra Cyber Attack' 0.95M/6 d"
+ },
+ "template": {
+  "feature": {
+   "slot": 8,
+   "name": "bank_cyber_attacks",
+   "title": "Under attack: is your money safe in India's banks?",
+   "series": "VNN Special",
+   "active": true,
+   "made": "28 Dec 2026",
+   "facts_as_of": "28 Dec 2026 (Bank of Maharashtra case: first arrests 27 Dec 2026; Bank of India filing 24 Dec; Indian Bank restored 23 Dec; RBI customer-liability directions for transactions from 1 Jan 2027; I4C/PIB data to 30 Jun 2026; CERT-In data Jan 2025-Jun 2026)",
+   "look": "special-v3"
+  },
+  "channel": "VNN English",
+  "channel_en": "VNN",
+  "byline": "A Vijay Melpal Production",
+  "date_en": "",
+  "intro": "In just four days, someone moved ninety-two crore rupees out of a government bank, in more than a thousand transfers, to accounts at fifty-seven banks. Within days, more Indian banks disclosed cyber incidents of their own. In this VNN Special: how the heist worked, how the government and the Reserve Bank are fighting back, and the new five-day rule that decides who pays when your money is stolen.",
+  "youtube": {
+   "title": "Bank Cyber Attacks Explained: Rs 92 Crore Bank of Maharashtra Heist, Is Your Money Safe? | VNN Special",
+   "hook": "IS YOUR MONEY SAFE?",
+   "hook2": "RS 92 CRORE IN 4 DAYS",
+   "first": "Rs 92.54 crore moved out of Bank of Maharashtra in four days through 1,113 transfers; Bank of India, Indian Bank, CSB Bank and others then reported cyber incidents. We explain how the heist worked, mule accounts, CERT-In and RBI action, digital arrest scams, and RBI's new five-day zero-liability rule from 1 January 2027.",
+   "tags": [
+    "bank cyber attack",
+    "Bank of Maharashtra cyber fraud",
+    "Rs 92 crore fraud",
+    "Bank of India cyber attack",
+    "Indian Bank outage",
+    "SBI data leak",
+    "cyber attack on Indian banks",
+    "RBI new rules fraud",
+    "zero liability RBI",
+    "Rs 25000 compensation RBI",
+    "digital arrest scam",
+    "1930 cyber helpline",
+    "mule accounts",
+    "CERT-In",
+    "is my money safe in bank",
+    "cyber fraud India explained"
+   ],
+   "hashtags": [
+    "#BankCyberAttack",
+    "#CyberFraud",
+    "#VNNSpecial"
+   ],
+   "playlist": "VNN Specials",
+   "playlist2": "Business & Economy",
+   "trend_signal": "YouTube search, this week, by views (28 Dec 2026): bank cyber attacks ≈ 13M – Ravish Kumar Official 3.25M/3 d; Pushkar Raj Thakur 1.89M/1 d; CryptoWala 'Bank of India Under Attack: 6 Indian Banks Hit in 1 Month' 1.52M/3 d; The Deshbhakt 'AI-powered Cyberattacks Being Used To Rob Banks?' 1.35M/1 d; NDTV India 1.22M/5 d; Pudhari 'Bank of Maharashtra Cyber Attack' 0.95M/6 d"
+  },
+  "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network."
+ },
+ "chapters": [
+  {
+   "src": {
+    "headline": "Ninety-two crore in four days",
+    "headline_spoken": "Act one. Ninety-two crore in four days.",
+    "tag": "INDIA",
+    "place": "Pune",
+    "stat": "Rs 92.54 CR",
+    "stat_label": "moved out in four days",
+    "facts": [
+     "A government bank",
+     "1,113 transfers",
+     "57 banks"
+    ],
+    "sentences": [
+     "For four days, money kept leaving a set of accounts at a government bank in Pune, and nobody inside the bank pressed stop.",
+     "The bank was Bank of Maharashtra, and the accounts belonged to big institutional customers.",
+     "Police say the attackers got into the bank's corporate payment platform.",
+     "They got past the two safety locks every big payment must clear: a second officer's approval, and a one-time password.",
+     "Then they made one thousand one hundred and thirteen transfers, into accounts at fifty-seven different banks.",
+     "The total was ninety-two crore and fifty-four lakh rupees.",
+     "Police say about fifty-one crore rupees of it was pulled out as cash, across thirteen states and union territories.",
+     "Most of it came from the account of Maharashtra's rural roads scheme, more than eighty-six crore rupees.",
+     "About three and a half crore rupees came from an account of the cricket board, the BCCI.",
+     "The bank told the stock exchanges it had found a cyber security incident, and its share price fell more than six per cent in a day.",
+     "The bank says it has put the money back into the accounts that were hit, so those customers are whole.",
+     "Pune police have questioned about thirty people, frozen about twenty crore rupees, and made their first two arrests.",
+     "But Bank of Maharashtra was not alone.",
+     "Within days, more Indian banks had something to disclose."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 25
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 63
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx2.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 4.5
+    },
+    {
+     "credit": "VNN Graphics"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 92.54 CR",
+    "sources_checked": "AIR News 22 Dec 2026 (Pune Police Commissioner Amitesh Kumar: six detained; about Rs 15 crore frozen; bank restored the full Rs 92.54 crore to the affected accounts; Gram Sadak Yojana and BCCI accounts; nodal officers of 57 banks), The Pioneer 23 Dec 2026 (Rs 92.52 crore, 14-17 Dec, 1,113 transactions to accounts across 57 banks; OTP and maker-checker weaknesses), Outlook India 27 Dec 2026 (couple arrested; MahaPay corporate payment platform; about Rs 21 crore frozen; 65,000 accounts traced), India TV 27 Dec 2026 (Pune couple arrested), common/research/2026-12-20-bank-of-maharashtra-cyber-fraud.md (exchange filing 19 Dec; Rs 88 crore road-scheme account, Rs 3.5 crore BCCI), BeInCrypto 25 Dec 2026 (stock fell more than 6% on 21 Dec; BCCI reported no loss), https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra/, https://dailypioneer.com/business/bank-of-maharashtra-cyber-fraud-rbi-steps-up-alert-asks-banks-to-fix-software-vulnerabilities, https://www.outlookindia.com/national/pune-couple-arrested-in-rs-9254-crore-bank-of-maharashtra-cyber-fraud, https://www.indiatvnews.com/maharashtra/pune-couple-arrested-in-rs-92-crore-bank-of-maharashtra-cyber-fraud-case-2026-12-27-1062965, https://beincrypto.com/indian-banks-cyberattacks-rbi-fraud-rules/"
+   }
+  },
+  {
+   "src": {
+    "headline": "A week of alarms",
+    "headline_spoken": "Act two. A week of alarms.",
+    "tag": "INDIA",
+    "place": "Mumbai and Chennai",
+    "stat": "6+ BANKS",
+    "stat_label": "disclosed incidents",
+    "facts": [
+     "Bank of India",
+     "Indian Bank",
+     "Not one attack"
+    ],
+    "sentences": [
+     "On Christmas Eve, Bank of India filed a short notice with the stock exchanges.",
+     "It had detected an attempted cyber incident in its internet banking, and suspected that some customers' login details were stolen.",
+     "So it stopped online fund transfers, new payees and QR payments, while customers could still log in and see their money.",
+     "The bank said its operations were not materially affected, and that it was treating the matter with the utmost seriousness.",
+     "At Indian Bank, internet banking went dark for several days, before it came back on the twenty-third.",
+     "The bank called it a precautionary security maintenance exercise, and said it had upgraded its firewalls.",
+     "Punjab and Sind Bank disclosed an attempted attack, and said its first checks found no money lost.",
+     "CSB Bank found unauthorised transactions in some accounts, and paused some digital services.",
+     "Earlier, Kotak Mahindra Bank had found suspicious activity in its cloud systems.",
+     "And in October, State Bank of India said three thousand eight hundred and ninety-seven customer records had turned up on the dark web.",
+     "That makes at least six lenders with some kind of cyber incident in about two months.",
+     "So far, nothing shows that one group is behind all of them.",
+     "For customers, the result felt the same: apps that would not send money, and a nagging question about whether their savings were safe.",
+     "But the people who guard India's banks had been warning about this kind of attack for months."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HZvsCGNaQAAM1K4?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Meeting with bankers"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmblock.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 12
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmkbgAAMMmp?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • Meeting with banks"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmpbwAAfryf?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • Meeting with banks"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 12
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_mib.mp4",
+     "credit": "Ministry of Information and Broadcasting (X) • File video",
+     "start": 34
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sbi.mp4",
+     "credit": "State Bank of India (X) • File video",
+     "start": 0
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmfbYAAXnil?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • 23 April 2026"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "6+ BANKS",
+    "sources_checked": "Outlook Money 27 Dec 2026 (eight lenders: Bank of India, Bank of Maharashtra, Bank of Baroda claim unverified, Indian Bank, Kotak 14 Dec, CSB Bank, Punjab & Sind Bank 22 Dec, SBI 3,897 records; no evidence of one coordinated attack), News24 25 Dec 2026 (Bank of India filing 24 Dec: attempted incident, fund transfers, beneficiary additions and QR payments suspended, no material impact), Free Press Journal 23 Dec 2026 (Indian Bank restored internet banking; 'precautionary security maintenance'; IndSMART app kept working), India TV 25 Dec 2026 (Punjab & Sind Bank 22 Dec; CSB Bank; SBI Life), Business Standard 21 Oct 2026 (SBI: 3,897 customer records on the dark web), https://www.outlookmoney.com/banking/cyberattacks-hit-sbi-bank-of-india-and-six-other-banks-is-your-bank-among-them, https://news24online.com/india/bank-of-india-suspends-online-fund-transfers-qr-payments-after-suspected-cyberattack-which-services-are-affected/966029/, https://freepressjournal.in/business/indian-bank-restores-internet-banking-after-days-of-disruption-know-what-forced-the-lender-to-suspend-services, https://www.indiatvnews.com/business/news/cyberattacks-rock-banks-in-december-money-up-to-rs-200-crore-at-risk-know-how-to-protect-your-account-2026-12-25-1062851, https://business-standard.com/industry/banking/sbi-customer-data-dark-web-cybersecurity-pii-cert-in-126102100304_1.html"
+   }
+  },
+  {
+   "src": {
+    "headline": "The machine that hacks",
+    "headline_spoken": "Act three. The machine that hacks.",
+    "tag": "INDIA",
+    "place": "New Delhi and Pune",
+    "stat": "9.18 LAKH",
+    "stat_label": "attacks on banks in 18 months",
+    "facts": [
+     "The April meeting",
+     "AI-assisted attacks",
+     "Six hours to report"
+    ],
+    "sentences": [
+     "Rewind to April.",
+     "Finance Minister Nirmala Sitharaman and Electronics and IT Minister Ashwini Vaishnaw called in the heads of India's banks.",
+     "The worry was new artificial intelligence models that could find weak spots in software, and be misused to attack them.",
+     "India's cyber agency, CERT-In, the Reserve Bank and the payments body NPCI were in the room.",
+     "The next day, at a State Bank office in Pune, the Finance Minister said it plainly.",
+     "What we have done so far to protect customers may not be sufficient, she said, and banks need something new and far more versatile.",
+     "The numbers explain the worry.",
+     "CERT-In detected and stopped more than nine lakh cyber incidents aimed at Indian banks in eighteen months.",
+     "That was five point seven lakh in twenty twenty-five, and three point four eight lakh in just the first half of twenty twenty-six.",
+     "In November, the Home Ministry's cyber crime centre warned of attacks run by AI agents against banks and fintech firms.",
+     "Banks must now report an incident to CERT-In, and to the Reserve Bank, within six hours of finding it.",
+     "On the fourteenth of December, as the Pune heist was under way, the Reserve Bank met top bank executives and asked for specialist cyber teams.",
+     "But stealing the money is only half of a cyber heist.",
+     "The other half is making it disappear."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmfbYAAXnil?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • 23 April 2026"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmkbgAAMMmp?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • Meeting with banks"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGmgKmpbwAAfryf?format=jpg&name=large",
+     "credit": "Ministry of Finance (X) • File photo • Meeting with banks"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_fm.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Pune",
+     "start": 14
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGp_irFbIAA35on?format=jpg&name=large",
+     "credit": "Nirmala Sitharaman Office (X) • File photo • SBI, Pune"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/GjfwqAJbYAAZZKu?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • Consultative Committee on cyber security"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx2.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 14
+    },
+    {
+     "credit": "VNN Graphics"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "9.18 LAKH",
+    "sources_checked": "Ministry of Finance (X) 23 Apr 2026 (FM and MeitY minister chair meeting with banks, CERT-In, RBI, NPCI on AI models weaponising software vulnerabilities), Zee Business / Business Today 24 Apr 2026 (FM in Pune: 'may not be sufficient … something far more versatile'), Free Press Journal 17 Dec 2026 (RBI 14 Dec meeting with executive directors: specialist teams; CERT-In 9.18 lakh incidents against banks Jan 2025-Jun 2026: 5.70 lakh in 2025, 3.48 lakh in H1 2026, government data in Parliament), AIR News 5 Nov 2026 (I4C advisory: AI agents; report to CERT-In within six hours; banks also to RBI's DAKSH portal), The Pioneer 23 Dec 2026 (RBI asked banks to plug software vulnerabilities; Finance Ministry working with RBI and IBA), https://x.com/FinMinIndia/status/2047345379667235043, https://www.zeebiz.com/personal-finance/banking/news-banks-need-something-new-far-more-versatile-nirmala-sitharaman-on-ai-cyber-threats-394253, https://www.businesstoday.in/technology/story/we-need-something-far-more-versatile-nirmala-sitharaman-flags-anthropic-mythos-ai-as-new-risk-to-banks-527335-2026-04-24, https://www.freepressjournal.in/business/rbi-directs-banks-to-strengthen-cybersecurity-hire-specialised-teams-amid-rising-cyberattacks-report, https://newsonair.gov.in/i4c-cautions-banks-and-fintech-firms-against-ai-driven-cyberattacks/, https://dailypioneer.com/business/bank-of-maharashtra-cyber-fraud-rbi-steps-up-alert-asks-banks-to-fix-software-vulnerabilities"
+   }
+  },
+  {
+   "src": {
+    "headline": "Follow the money",
+    "headline_spoken": "Act four. Follow the money.",
+    "tag": "INDIA",
+    "place": "Across India",
+    "stat": "32 LAKH",
+    "stat_label": "mule accounts flagged",
+    "facts": [
+     "Mule accounts",
+     "A suspect registry",
+     "AI against AI"
+    ],
+    "sentences": [
+     "Follow the ninety-two crore, and it does not go to one account.",
+     "It is split and split again, through accounts at dozens of banks, and much of it is pulled out as cash.",
+     "Those in-between accounts are called mule accounts.",
+     "Many belong to ordinary people who rent out their account, or sell their bank details, for a small fee.",
+     "That is why the police in Pune had to trace tens of thousands of accounts to freeze just a part of the money.",
+     "Since twenty twenty-four, the Home Ministry's cyber crime centre has run a suspect registry with the banks.",
+     "By the middle of this year, it had shared more than thirty-two lakh suspected mule accounts with banks and payment firms.",
+     "Payments worth twenty-five thousand six hundred and ninety-eight crore rupees were declined because of it.",
+     "In May, the centre signed an agreement with the Reserve Bank's innovation hub to use AI to spot hidden mule accounts.",
+     "Home Minister Amit Shah called mule accounts a big hurdle in curbing cyber crime.",
+     "In December, the centre and state police raided thirty-eight places in eight states, and arrested forty-nine people.",
+     "Agencies have blocked lakhs of SIM cards, phones and bank accounts used in fraud.",
+     "Yet for most Indians, the bigger danger is not a hacked bank.",
+     "It is a phone call."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 0
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 22
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/GjfwlCAasAAf9X_?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • Consultative Committee on cyber security"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmblock.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 4.8
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HLBikiJaAAA5w8t?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • 1930 helpline review"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmblock.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 14.4
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 0
+    },
+    {
+     "credit": "VNN Graphics"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "32 LAKH",
+    "sources_checked": "PIB 22 Jul 2026 'National Cybercrime Response Mechanism' (Suspect Registry since 10 Sep 2024: 30.48 lakh suspect identifiers, 32.08 lakh Layer-1 mule accounts, Rs 25,698 crore declined), Amit Shah (X) 12 May 2026 (I4C-RBIH MoU, AI to cull mule accounts), Amit Shah (X) 10 Dec 2026 (I4C operations at 38 locations in 8 states, 49 arrested), AIR News 12 May 2026 (MoU), AIR News 22 Dec 2026 and Outlook India 27 Dec 2026 (BoM money spread to accounts at 57 banks; ~Rs 15 crore, then ~Rs 21 crore frozen), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2, https://x.com/AmitShah/status/2054148037451333948, https://x.com/AmitShah/status/2130946813264032113, https://newsonair.gov.in/cyber-crime-coordination-sign-mou-with-rbi-to-curtail-mule-accounts/, https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra/"
+   }
+  },
+  {
+   "src": {
+    "headline": "The bigger theft",
+    "headline_spoken": "Act five. The bigger theft.",
+    "tag": "INDIA",
+    "place": "Across India",
+    "stat": "Rs 56,087 CR",
+    "stat_label": "lost in 3 years",
+    "facts": [
+     "53 lakh complaints",
+     "Money saved",
+     "Digital arrest"
+    ],
+    "sentences": [
+     "The bank heists make headlines, but most cyber fraud in India happens one person at a time.",
+     "In three years, the national cyber crime portal received nearly fifty-four lakh complaints of cyber fraud.",
+     "That is nearly five thousand complaints every single day.",
+     "The money lost in those complaints came to fifty-six thousand and eighty-seven crore rupees.",
+     "About nine thousand crore rupees of it was frozen in time, but only about two hundred crore had actually been returned to victims.",
+     "Quick reporting does work: the system linked to the helpline has saved more than eleven thousand crore rupees from going to fraudsters.",
+     "The cruellest trick is what police call the digital arrest.",
+     "A caller on a video call poses as a police officer, a CBI officer or even a Reserve Bank official.",
+     "He says your phone or your Aadhaar was used in a crime, and that you are now under arrest, on camera.",
+     "Victims are kept on the call for hours, scared into silence, until they transfer their savings.",
+     "Some are told not to speak to anyone, not even their own family, until the so-called investigation is over.",
+     "People of every age and every background have lost lakhs of rupees this way.",
+     "There is no such thing in Indian law as a digital arrest.",
+     "The government's own explainer puts it simply."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HaOf9zObsAE6LzX?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 0
+    },
+    {
+     "image": "https://pbs.twimg.com/media/Ga38_LPWgAAuejI?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo • Mann Ki Baat",
+     "textimg": true
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 12.6
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HMn6nl1aYAAoEB3?format=jpg&name=large",
+     "credit": "CBI (X) • File photo",
+     "textimg": true
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_mib.mp4",
+     "credit": "Ministry of Information and Broadcasting (X) • File video",
+     "start": 30
+    },
+    {
+     "image": "https://pbs.twimg.com/media/Ga39BdsXsAApXcO?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo • Mann Ki Baat",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_mib.mp4",
+     "credit": "Ministry of Information and Broadcasting (X) • File video",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 56,087 CR",
+    "sources_checked": "PIB 22 Jul 2026 (NCRP FY 2023-24 to 2025-26: 53,87,905 complaints, 1,81,271 FIRs, Rs 56,087 crore reported, Rs 9,079 crore lien, Rs 206 crore refunded; CFCFRMS to 30 Jun 2026: Rs 11,158 crore saved, 32.80 lakh complaints), PIB 21 Jul 2026 (MoS Home Bandi Sanjay Kumar, Lok Sabha: 2021-2025 more than 65.89 lakh complaints, Rs 55,050 crore reported), Sarkaritel 24 Jul 2026 (same MHA/I4C figures), Narendra Modi (X) and PMO India (X) 27 Oct 2024 Mann Ki Baat on digital arrest, Ministry of Information and Broadcasting (X) 5 Dec 2026 ('no legal process known as digital arrest'), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287039&reg=48&lang=2, https://www.sarkaritel.com/national-cyber-crime-reporting-portal-saves-11158-crore/, https://x.com/PMOIndia/status/1850414995655340415, https://x.com/MIB_India/status/2129191559510048994"
+   }
+  },
+  {
+   "src": {
+    "headline": "There is no digital arrest",
+    "headline_spoken": "The Information and Broadcasting Ministry explains how the digital arrest scam works.",
+    "tag": "OFFICIAL FILM",
+    "place": "New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, the Ministry of Information and Broadcasting explains how fraudsters on a video call pose as police or CBI officers, show fake documents and keep victims isolated, and says that digital arrest is not a legal procedure in India, that police never arrest anyone or ask for money on a video call, and that victims should call nineteen thirty or report at cybercrime dot gov dot in."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_mib.mp4",
+     "credit": "Ministry of Information and Broadcasting (X) • File video",
+     "start": 0,
+     "dur": 72
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_mib.mp4",
+     "credit": "Ministry of Information and Broadcasting (X) • File video",
+     "start": 0,
+     "dur": 72
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "PIB 22 Jul 2026 (NCRP FY 2023-24 to 2025-26: 53,87,905 complaints, 1,81,271 FIRs, Rs 56,087 crore reported, Rs 9,079 crore lien, Rs 206 crore refunded; CFCFRMS to 30 Jun 2026: Rs 11,158 crore saved, 32.80 lakh complaints), PIB 21 Jul 2026 (MoS Home Bandi Sanjay Kumar, Lok Sabha: 2021-2025 more than 65.89 lakh complaints, Rs 55,050 crore reported), Sarkaritel 24 Jul 2026 (same MHA/I4C figures), Narendra Modi (X) and PMO India (X) 27 Oct 2024 Mann Ki Baat on digital arrest, Ministry of Information and Broadcasting (X) 5 Dec 2026 ('no legal process known as digital arrest'), https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674&reg=48&lang=2, https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287039&reg=48&lang=2, https://www.sarkaritel.com/national-cyber-crime-reporting-portal-saves-11158-crore/, https://x.com/PMOIndia/status/1850414995655340415, https://x.com/MIB_India/status/2129191559510048994"
+   }
+  },
+  {
+   "src": {
+    "headline": "Stop. Think. Take action.",
+    "headline_spoken": "Act six. Stop. Think. Take action.",
+    "tag": "INDIA",
+    "place": "New Delhi",
+    "stat": "1930",
+    "stat_label": "cyber fraud helpline",
+    "facts": [
+     "The PM's three steps",
+     "A faster helpline",
+     "Banks' own record"
+    ],
+    "sentences": [
+     "Prime Minister Narendra Modi took the digital arrest scam to his monthly radio programme, Mann Ki Baat.",
+     "He played a recording of a real scam call, and then gave the country three steps.",
+     "Stop: when the call comes, do not panic, and do not share anything.",
+     "Think: no government agency questions people on a video call, or asks for money.",
+     "Take action: call nineteen thirty, report at cybercrime dot gov dot in, and tell your family and the police.",
+     "If you can, take a screenshot or a recording of the call, because it helps the police.",
+     "Home Minister Amit Shah has asked for that helpline's call centres to be modernised with AI and quicker responses.",
+     "He wants a time-bound response to every call, so that stolen money can be stopped and returned to victims quickly.",
+     "His ministry has also been told to spread the Prime Minister's three steps across the country.",
+     "The banks' own records show where the big money goes.",
+     "In the last financial year, banks declared frauds worth forty-eight thousand crore rupees, mostly in loans, and much of it from cases years old.",
+     "Fraud on cards and internet banking is a small share of that value, but it touches far more people.",
+     "The Prime Minister's own words are the simplest guide."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/Ga39ABJWgAI6oU3?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo • Mann Ki Baat",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 63
+    },
+    {
+     "image": "https://pbs.twimg.com/media/Ga39BdsXsAApXcO?format=jpg&name=large",
+     "credit": "PMO India (X) • File photo • Mann Ki Baat",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pmgfx2.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 14
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HLBikiJboAA9Y6m?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • 1930 helpline review"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HLBikiJaAAA5w8t?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo • 1930 helpline review"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HLEgWSLbAAA58Q8?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo • 1930 helpline review"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIE8bsAEffiE?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pm.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "1930",
+    "sources_checked": "Narendra Modi (X) 27 Oct 2024 (Mann Ki Baat: 'Stop, think, take action'; no agency questions people on phone or video calls; 1930), PMO India (X) 27 Oct 2024 cards, Amit Shah (X) 11 Feb 2025 (Consultative Committee: use AI to shut mule accounts; PM's mantra) and 17 Jun 2026 (1930 review: AI and IVR call centres, time-bound SOP, cull mule accounts), PIB India (X) 18 Jun 2026, RBI Annual Report 2025-26 via Business Standard and Outlook Business (FY26 bank frauds 10,114 cases, Rs 48,021 crore; legacy cases Rs 30,199 crore), https://x.com/narendramodi/status/1850506408971669920, https://x.com/AmitShah/status/2067260616524607861, https://x.com/AmitShah/status/1889256368986902552, https://x.com/PIB_India/status/2067469305550348742, https://www.business-standard.com/industry/banking/bank-fraud-cases-halve-but-value-climbs-to-48-000-crore-rbi-data-126052900631_1.html, https://www.outlookbusiness.com/news/financial-institutions-report-over-10000-cases-of-fraud-involving-48000-cr-in-fy26-rbi-data"
+   }
+  },
+  {
+   "src": {
+    "headline": "Stop, think, take action",
+    "headline_spoken": "Prime Minister Narendra Modi's three steps against the digital arrest scam.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Mann Ki Baat",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Prime Minister Narendra Modi tells listeners of Mann Ki Baat not to give personal information to anyone and to take a screenshot or a recording, that no government agency makes such threats on a phone or video call or asks for money, and that the third step is to take action: dial the national cyber helpline nineteen thirty, report on cybercrime dot gov dot in, and tell your family and the police."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pm.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 0,
+     "dur": 62
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_pm.mp4",
+     "credit": "Narendra Modi (X) • File video • Mann Ki Baat",
+     "start": 0,
+     "dur": 62
+    },
+    "speaker": {
+     "name": "Narendra Modi",
+     "role": "Prime Minister • Mann Ki Baat"
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Narendra Modi (X) 27 Oct 2024 (Mann Ki Baat: 'Stop, think, take action'; no agency questions people on phone or video calls; 1930), PMO India (X) 27 Oct 2024 cards, Amit Shah (X) 11 Feb 2025 (Consultative Committee: use AI to shut mule accounts; PM's mantra) and 17 Jun 2026 (1930 review: AI and IVR call centres, time-bound SOP, cull mule accounts), PIB India (X) 18 Jun 2026, RBI Annual Report 2025-26 via Business Standard and Outlook Business (FY26 bank frauds 10,114 cases, Rs 48,021 crore; legacy cases Rs 30,199 crore), https://x.com/narendramodi/status/1850506408971669920, https://x.com/AmitShah/status/2067260616524607861, https://x.com/AmitShah/status/1889256368986902552, https://x.com/PIB_India/status/2067469305550348742, https://www.business-standard.com/industry/banking/bank-fraud-cases-halve-but-value-climbs-to-48-000-crore-rbi-data-126052900631_1.html, https://www.outlookbusiness.com/news/financial-institutions-report-over-10000-cases-of-fraud-involving-48000-cr-in-fy26-rbi-data"
+   }
+  },
+  {
+   "src": {
+    "headline": "Your money, your rights",
+    "headline_spoken": "Act seven. Your money, your rights.",
+    "tag": "INDIA",
+    "place": "Your bank",
+    "stat": "5 DAYS",
+    "stat_label": "to report a fraud",
+    "facts": [
+     "Zero liability",
+     "Up to Rs 25,000",
+     "Report fast"
+    ],
+    "sentences": [
+     "So, if a bank is hacked, or you are tricked, who pays?",
+     "New Reserve Bank rules answer that, for transactions from the first of January twenty twenty-seven.",
+     "If the bank is at fault, for example its systems were breached, you pay nothing, even if you never complained.",
+     "If the breach was somewhere else, and neither you nor the bank was careless, you pay nothing if you report within five days.",
+     "Even if you were tricked into sharing an OTP, there is now some help.",
+     "For losses up to fifty thousand rupees, you can get back eighty-five per cent, up to twenty-five thousand rupees, once in your lifetime.",
+     "Banks must settle a fraud complaint within forty-five days, half the old limit.",
+     "Governor Sanjay Malhotra first announced the compensation plan in February.",
+     "Not everyone is satisfied with how banks have handled the breaches.",
+     "A Rajya Sabha member, A A Rahim, has asked for an independent probe into the SBI data leak.",
+     "And digital rights groups ask why customers were not told directly that their data was exposed.",
+     "Here is what you can do today: turn on SMS alerts, never share an OTP, PIN or password, and never install an app from a link.",
+     "And if money leaves your account, every minute counts.",
+     "A senior officer from the Delhi Police cyber unit explains why."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_sbi.mp4",
+     "credit": "State Bank of India (X) • File video",
+     "start": 20
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIE8bsAEffiE?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HGv1dZRaQAE_Fec?format=jpg&name=large",
+     "credit": "PIB India (X) • File photo • SEBI Foundation Day"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HMn6nl1aYAAoEB3?format=jpg&name=large",
+     "credit": "CBI (X) • File photo",
+     "textimg": true
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 10
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "5 DAYS",
+    "sources_checked": "RBI press release 24 Jun 2026 / Responsible Business Conduct Third Amendment Directions 2026 as summarised by PKS Legal and Cause and Clause (transactions from 1 Jan 2027: bank at fault – zero liability; third-party breach – zero if reported within five calendar days; compensation 85% of net loss up to Rs 25,000 for losses up to Rs 50,000, once in a lifetime; 45 days to resolve), BeInCrypto 25 Dec 2026 (framework from 1 Jan 2027; 45 days vs 90; December thefts under the old rules), UNI (X) and businessline 6 Feb 2026 (Governor Sanjay Malhotra announced the up to Rs 25,000 compensation), Outlook India and ThePrint Oct 2026 (CPI(M) MP A A Rahim seeks independent probe into SBI data leak), Moneylife / Internet Freedom Foundation (customers not informed), https://www.pkslegalfirm.com/guides/rbi-online-fraud-refund-rules-2027/, https://www.causeandclause.com/rbi-digital-payment-fraud-liability-rules-january-2027-india/, https://beincrypto.com/indian-banks-cyberattacks-rbi-fraud-rules/, https://x.com/uniindianews/status/2019712686343508242, https://www.outlookindia.com/national/cpi-m-mp-seeks-probe-into-alleged-sbi-data-leak, https://theprint.in/india/cpim-mp-seeks-probe-into-alleged-sbi-data-leak/3078716/, https://www.moneylife.in/article/sbi-data-leak-3897-customer-records-found-in-preliminary-analysis-iff-says-customers-not-informed/81988.html"
+   }
+  },
+  {
+   "src": {
+    "headline": "The first minutes",
+    "headline_spoken": "A Delhi Police cyber crime officer on what to do right after a fraud.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Joint Commissioner of Police Rajneesh Gupta of the Delhi Police cyber unit says that after a cyber fraud you should immediately call nineteen thirty, note the suspect's account number, the date and the time of the transaction, and report it, because the sooner the complaint is made, the more of the money can be stopped."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 0,
+     "dur": 56
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/bc_jcp.mp4",
+     "credit": "CyberDost I4C (X) • File video",
+     "start": 0,
+     "dur": 56
+    },
+    "speaker": {
+     "name": "Rajneesh Gupta",
+     "role": "Joint Commissioner of Police, IFSO, Delhi Police"
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "CyberDost I4C (X) 1 Jan 2026 (Joint CP Rajneesh Gupta, IFSO Delhi Police: first steps after a fraud, 1930), State Bank of India (X) 1 Jun 2026 ('jumped deposit' scam advisory), CBI (X) 7 Jul 2026 alert, RBI framework (five days) as above, https://x.com/Cyberdost/status/2006674910987604213, https://x.com/TheOfficialSBI/status/2061421832197321124, https://x.com/CBIHeadquarters/status/2074466399880364509, https://www.pkslegalfirm.com/guides/rbi-online-fraud-refund-rules-2027/, https://newsonair.gov.in/pune-police-detains-6-persons-in-connection-with-cyberattack-on-bank-of-maharashtra/"
+   }
+  }
+ ],
+ "tx": {
+  "lang": "kn",
+  "title": "ಬ್ಯಾಂಕ್‌ಗಳ ಮೇಲೆ ಸೈಬರ್ ದಾಳಿ: ತೊಂಬತ್ತೆರಡು ಕೋಟಿ ದರೋಡೆಯ ಪೂರ್ಣ ಕಥೆ, ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ?",
+  "intro": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಕೇವಲ ನಾಲ್ಕು ದಿನಗಳಲ್ಲಿ, ಒಂದು ಸರ್ಕಾರಿ ಬ್ಯಾಂಕ್‌ನಿಂದ ತೊಂಬತ್ತೆರಡು ಕೋಟಿ ರೂಪಾಯಿ ಹೊರಹೋಯಿತು, ಒಂದು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ವರ್ಗಾವಣೆಗಳಲ್ಲಿ, ಐವತ್ತೇಳು ಬ್ಯಾಂಕ್‌ಗಳ ಖಾತೆಗಳಿಗೆ. ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇನ್ನೂ ಹಲವು ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳು ತಮ್ಮದೇ ಸೈಬರ್ ಘಟನೆಗಳನ್ನು ಪ್ರಕಟಿಸಿದವು. ಈ ವಿಶೇಷದಲ್ಲಿ: ದರೋಡೆ ಹೇಗೆ ನಡೆಯಿತು, ಸರ್ಕಾರ ಮತ್ತು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಹೇಗೆ ಹೋರಾಡುತ್ತಿವೆ, ಮತ್ತು ನಿಮ್ಮ ಹಣ ಕಳುವಾದರೆ ಯಾರು ಭರಿಸುತ್ತಾರೆ ಎಂದು ನಿರ್ಧರಿಸುವ ಜನವರಿ ಒಂದರ ಹೊಸ ನಿಯಮ.",
+  "outro": "ಇದು ಬ್ಯಾಂಕ್‌ಗಳ ಮೇಲಿನ ಸೈಬರ್ ದಾಳಿಯ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಹೂಡಿಕೆ ಅಥವಾ ಕಾನೂನು ಸಲಹೆ ಅಲ್ಲ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
+  "youtube": {
+   "title": "ಬ್ಯಾಂಕ್ ಸೈಬರ್ ದಾಳಿ: ₹92 ಕೋಟಿ ದರೋಡೆ, ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ? | Bank Cyber Attack",
+   "title_alt": "ಜನವರಿ ಒಂದರಿಂದ ಹೊಸ ನಿಯಮ: ಬ್ಯಾಂಕ್ ವಂಚನೆಯಲ್ಲಿ ಹಣ ಯಾರಿಗೆ? | RBI Zero Liability",
+   "title_alt2": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂದರೇನು? ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆ | Digital Arrest Kannada",
+   "description": "ನಾಲ್ಕು ದಿನಗಳಲ್ಲಿ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರದಿಂದ ₹92.54 ಕೋಟಿ ಹೊರಹೋಯಿತು: ಒಂದು ಸಾವಿರದ ನೂರ ಹದಿಮೂರು ವರ್ಗಾವಣೆ, ಐವತ್ತೇಳು ಬ್ಯಾಂಕ್‌ಗಳ ಖಾತೆಗಳಿಗೆ. ನಂತರ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ, ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್, ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್ ಸೇರಿ ಹಲವು ಬ್ಯಾಂಕ್‌ಗಳು ಸೈಬರ್ ಘಟನೆ ಪ್ರಕಟಿಸಿದವು. ದರೋಡೆ ಹೇಗೆ ನಡೆಯಿತು, ಮ್ಯೂಲ್ ಖಾತೆಗಳು, ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆ, ಸರ್ಟ್-ಇನ್ ಮತ್ತು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಕ್ರಮ, ಮತ್ತು ಜನವರಿ ಒಂದರಿಂದ ಜಾರಿಗೆ ಬರುವ ಹೊಸ ಶೂನ್ಯ ಹೊಣೆಗಾರಿಕೆ ನಿಯಮ ಇಲ್ಲಿ ತಿಳಿಯಿರಿ.\nIndia's banks faced a wave of cyber incidents in December 2026: Rs 92.54 crore moved out of Bank of Maharashtra through 1,113 transfers to 57 banks. Bank cyber attack explained in Kannada: mule accounts, digital arrest scams, helpline 1930, and the RBI's new zero-liability and compensation rules from 1 January 2027.\n\n{CHAPTERS}\n\nಈ ವಿಡಿಯೋದಲ್ಲಿ ನೀವು ತಿಳಿಯುವುದು:\n• ದರೋಡೆ ಹೇಗೆ ನಡೆಯಿತು, ಹಣ ಎಲ್ಲಿಗೆ ಹೋಯಿತು\n• ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮತ್ತು ಮ್ಯೂಲ್ ಖಾತೆ ಎಂದರೇನು\n• ಜನವರಿ ಒಂದರ ಹೊಸ ನಿಯಮ ಮತ್ತು ಹಣ ಕಳೆದರೆ ಮೊದಲ ಹೆಜ್ಜೆ\n\nಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಕಾನೂನು ಅಥವಾ ಹೂಡಿಕೆ ಸಲಹೆ ಅಲ್ಲ.\nಲೈವ್ ವೀಕ್ಷಿಸಿ: https://www.youtube.com/@VNNKannada/live\nಈ ವಿಡಿಯೋದ ಸ್ಕ್ರಿಪ್ಟ್, ಧ್ವನಿ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ರೂಪಿತವಾಗಿವೆ.\n\n{CREDITS}\n\n#VNNKannada #BankCyberAttack #CyberFraud #ಡಿಜಿಟಲ್ಅರೆಸ್ಟ್",
+   "tags": [
+    "ಬ್ಯಾಂಕ್ ಸೈಬರ್ ದಾಳಿ",
+    "bank cyber attack",
+    "bank cyber attack kannada",
+    "Bank of Maharashtra cyber fraud",
+    "Rs 92 crore fraud",
+    "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ",
+    "Bank of India cyber attack",
+    "Indian Bank outage",
+    "SBI data leak",
+    "digital arrest",
+    "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್",
+    "digital arrest scam kannada",
+    "1930 cyber helpline",
+    "mule account",
+    "ಮ್ಯೂಲ್ ಖಾತೆ",
+    "CERT-In",
+    "RBI zero liability",
+    "RBI new rules 1 january 2027",
+    "RBI compensation 25000",
+    "is my money safe in bank",
+    "ಬ್ಯಾಂಕ್ ಹಣ ಸುರಕ್ಷಿತವೇ",
+    "cyber fraud india",
+    "ಸೈಬರ್ ವಂಚನೆ",
+    "OTP fraud",
+    "UPI fraud kannada",
+    "cyber crime kannada",
+    "bank hack kannada",
+    "Shivamogga Canara Bank",
+    "VNN Kannada",
+    "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+    "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ"
+   ],
+   "playlist": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಸಂಪುಟ ಮತ್ತು ಸರ್ಕಾರದ ನಿರ್ಧಾರ",
+   "category": "News & Politics",
+   "language": "kn",
+   "altered_content": true,
+   "title_en": "Bank Cyber Attacks Explained: Rs 92 Crore Heist, Is Your Money Safe? | VNN Kannada",
+   "description_en": "Rs 92.54 crore moved out of Bank of Maharashtra in four days through 1,113 transfers to 57 banks, and more Indian banks reported cyber incidents. How the heist worked, mule accounts, digital arrest scams, the 1930 helpline and the RBI's new zero-liability rules from 1 January 2027. Information only.",
+   "thumbnail": {
+    "hook": "ನಿಮ್ಮ ಹಣ ಸುರಕ್ಷಿತವೇ?",
+    "sub": "ನಾಲ್ಕು ದಿನದಲ್ಲಿ ₹92 ಕೋಟಿ",
+    "color": "gold"
+   }
+  },
+  "credits": {
+   "Narendra Modi (X) • File video • Mann Ki Baat": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಮನ್ ಕಿ ಬಾತ್",
+   "VNN Graphics": "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+   "Reserve Bank of India (X) • File photo": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "Reserve Bank of India (X) • File photo • Meeting with bankers": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕರ್‌ಗಳ ಸಭೆ",
+   "Ministry of Finance (X) • File photo • Meeting with banks": "ಹಣಕಾಸು ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕ್‌ಗಳ ಜೊತೆ ಸಭೆ",
+   "Ministry of Information and Broadcasting (X) • File video": "ಮಾಹಿತಿ ಮತ್ತು ಪ್ರಸಾರ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ",
+   "State Bank of India (X) • File video": "ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ",
+   "Ministry of Finance (X) • File photo • 23 April 2026": "ಹಣಕಾಸು ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಏಪ್ರಿಲ್ ಇಪ್ಪತ್ತಮೂರು, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರು",
+   "Nirmala Sitharaman Office (X) • File video • Pune": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಪುಣೆ",
+   "Nirmala Sitharaman Office (X) • File photo • SBI, Pune": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್, ಪುಣೆ",
+   "Amit Shah (X) • File photo • Consultative Committee on cyber security": "ಅಮಿತ್ ಶಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸೈಬರ್ ಭದ್ರತೆಯ ಸಲಹಾ ಸಮಿತಿ",
+   "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ",
+   "CyberDost I4C (X) • File video": "ಸೈಬರ್‌ದೋಸ್ತ್ ಐ ಫೋರ್ ಸಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ",
+   "Amit Shah (X) • File photo • 1930 helpline review": "ಅಮಿತ್ ಶಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸೈಬರ್ ಸಹಾಯವಾಣಿ ಪರಿಶೀಲನೆ",
+   "PIB India (X) • File photo": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "PMO India (X) • File photo • Mann Ki Baat": "ಪ್ರಧಾನಮಂತ್ರಿ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಮನ್ ಕಿ ಬಾತ್",
+   "CBI (X) • File photo": "ಸಿಬಿಐ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "PIB India (X) • File photo • 1930 helpline review": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸೈಬರ್ ಸಹಾಯವಾಣಿ ಪರಿಶೀಲನೆ",
+   "PIB India (X) • File photo • SEBI Foundation Day": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸೆಬಿ ಸ್ಥಾಪನಾ ದಿನ"
+  },
+  "chapters": [
+   {
+    "headline": "ನಾಲ್ಕು ದಿನದಲ್ಲಿ ತೊಂಬತ್ತೆರಡು ಕೋಟಿ",
+    "headline_spoken": "ಮೊದಲ ಭಾಗ. ನಾಲ್ಕು ದಿನದಲ್ಲಿ ತೊಂಬತ್ತೆರಡು ಕೋಟಿ.",
+    "tag": "ಭಾರತ",
+    "place": "ಪುಣೆ",
+    "stat_label": "ನಾಲ್ಕು ದಿನದಲ್ಲಿ ಹೊರಹೋದ ಹಣ",
+    "facts": [
+     "ಒಂದು ಸರ್ಕಾರಿ ಬ್ಯಾಂಕ್",
+     "ಒಂದು ಸಾವಿರದ ನೂರ ಹದಿಮೂರು ವರ್ಗಾವಣೆ",
+     "ಐವತ್ತೇಳು ಬ್ಯಾಂಕ್‌ಗಳು"
+    ],
+    "sentences": [
+     "ನಾಲ್ಕು ದಿನ ಪುಣೆಯ ಒಂದು ಸರ್ಕಾರಿ ಬ್ಯಾಂಕ್‌ನ ಕೆಲವು ಖಾತೆಗಳಿಂದ ಹಣ ಹೊರಹೋಗುತ್ತಲೇ ಇತ್ತು, ಬ್ಯಾಂಕ್‌ನೊಳಗೆ ಯಾರೂ ತಡೆಯಲಿಲ್ಲ.",
+     "ಆ ಬ್ಯಾಂಕ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ, ಆ ಖಾತೆಗಳು ದೊಡ್ಡ ಸಂಸ್ಥೆಗಳ ಗ್ರಾಹಕರದ್ದು.",
+     "ಬ್ಯಾಂಕ್‌ನ ಕಂಪನಿ ಪಾವತಿ ವೇದಿಕೆಯೊಳಗೆ ದಾಳಿಕೋರರು ನುಗ್ಗಿದರು ಎನ್ನುತ್ತಾರೆ ಪೊಲೀಸರು.",
+     "ಪ್ರತಿ ದೊಡ್ಡ ಪಾವತಿ ದಾಟಬೇಕಾದ ಎರಡು ಭದ್ರತಾ ಬೀಗಗಳನ್ನು ಅವರು ದಾಟಿದರು: ಎರಡನೇ ಅಧಿಕಾರಿಯ ಅನುಮೋದನೆ, ಮತ್ತು ಒಟಿಪಿ.",
+     "ಅದಾದ ಮೇಲೆ ಒಂದು ಸಾವಿರದ ನೂರ ಹದಿಮೂರು ವರ್ಗಾವಣೆಗಳನ್ನು ಐವತ್ತೇಳು ವಿವಿಧ ಬ್ಯಾಂಕ್‌ಗಳ ಖಾತೆಗಳಿಗೆ ಮಾಡಲಾಯಿತು.",
+     "ಒಟ್ಟು ಮೊತ್ತ ತೊಂಬತ್ತೆರಡು ಕೋಟಿ ಐವತ್ತನಾಲ್ಕು ಲಕ್ಷ ರೂಪಾಯಿ.",
+     "ಅದರಲ್ಲಿ ಸುಮಾರು ಐವತ್ತೊಂದು ಕೋಟಿ ರೂಪಾಯಿ ಹದಿಮೂರು ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರಾಡಳಿತಗಳಲ್ಲಿ ನಗದಾಗಿ ಹೊರಬಂತು ಎನ್ನುತ್ತಾರೆ ಪೊಲೀಸರು.",
+     "ಹೆಚ್ಚಿನ ಹಣ ಮಹಾರಾಷ್ಟ್ರದ ಗ್ರಾಮೀಣ ರಸ್ತೆ ಯೋಜನೆಯ ಖಾತೆಯಿಂದ ಬಂತು, ಎಂಭತ್ತಾರು ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು.",
+     "ಸುಮಾರು ಮೂರೂವರೆ ಕೋಟಿ ರೂಪಾಯಿ ಕ್ರಿಕೆಟ್ ಮಂಡಳಿ ಬಿಸಿಸಿಐಯ ಒಂದು ಖಾತೆಯಿಂದ ಬಂತು.",
+     "ಬ್ಯಾಂಕ್ ಷೇರು ವಿನಿಮಯ ಕೇಂದ್ರಗಳಿಗೆ ಸೈಬರ್ ಭದ್ರತಾ ಘಟನೆಯ ಮಾಹಿತಿ ನೀಡಿತು, ಒಂದೇ ದಿನದಲ್ಲಿ ಅದರ ಷೇರು ಬೆಲೆ ಆರು ಪ್ರತಿಶತಕ್ಕೂ ಹೆಚ್ಚು ಕುಸಿಯಿತು.",
+     "ಹಾನಿಗೊಳಗಾದ ಖಾತೆಗಳಿಗೆ ಹಣ ಮರಳಿಸಿದ್ದೇವೆ, ಆ ಗ್ರಾಹಕರಿಗೆ ನಷ್ಟವಿಲ್ಲ ಎಂದು ಬ್ಯಾಂಕ್ ಹೇಳುತ್ತದೆ.",
+     "ಪುಣೆ ಪೊಲೀಸರು ಹಲವರನ್ನು ವಿಚಾರಣೆ ಮಾಡಿದ್ದಾರೆ, ಕೋಟಿಗಟ್ಟಲೆ ಹಣ ತಡೆಹಿಡಿದಿದ್ದಾರೆ, ಇದುವರೆಗೆ ನಾಲ್ವರನ್ನು ಬಂಧಿಸಿದ್ದಾರೆ.",
+     "ಆದರೆ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ ಒಂದೇ ಅಲ್ಲ.",
+     "ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಇನ್ನೂ ಕೆಲವು ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳು ತಮ್ಮದೇ ಘಟನೆಗಳನ್ನು ಪ್ರಕಟಿಸಬೇಕಾಯಿತು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಎಚ್ಚರಿಕೆಯ ಒಂದು ವಾರ",
+    "headline_spoken": "ಎರಡನೇ ಭಾಗ. ಎಚ್ಚರಿಕೆಯ ಒಂದು ವಾರ.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ ಮತ್ತು ಚೆನ್ನೈ",
+    "stat_label": "ಘಟನೆ ಪ್ರಕಟಿಸಿದ ಬ್ಯಾಂಕ್‌ಗಳು",
+    "facts": [
+     "ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ",
+     "ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್",
+     "ಒಂದೇ ದಾಳಿಯಲ್ಲ"
+    ],
+    "sentences": [
+     "ಕ್ರಿಸ್‌ಮಸ್ ಹಿಂದಿನ ದಿನ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ ಷೇರು ವಿನಿಮಯ ಕೇಂದ್ರಗಳಿಗೆ ಒಂದು ಸಣ್ಣ ಸೂಚನೆ ಸಲ್ಲಿಸಿತು.",
+     "ತನ್ನ ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್‌ನಲ್ಲಿ ಸೈಬರ್ ದಾಳಿಯ ಯತ್ನ ಪತ್ತೆಯಾಗಿದೆ, ಕೆಲವು ಗ್ರಾಹಕರ ಲಾಗಿನ್ ವಿವರಗಳು ಕದಿಯಲ್ಪಟ್ಟಿರಬಹುದು ಎಂದು ಅದು ಹೇಳಿತು.",
+     "ಹಾಗಾಗಿ ಆನ್‌ಲೈನ್ ಹಣ ವರ್ಗಾವಣೆ, ಹೊಸ ಫಲಾನುಭವಿಗಳ ಸೇರ್ಪಡೆ ಮತ್ತು ಕ್ಯೂಆರ್ ಪಾವತಿಗಳನ್ನು ನಿಲ್ಲಿಸಿತು, ಲಾಗಿನ್ ಆಗಿ ಹಣ ನೋಡುವುದು ಮಾತ್ರ ಸಾಧ್ಯವಿತ್ತು.",
+     "ಕಾರ್ಯಾಚರಣೆಗೆ ಗಮನಾರ್ಹ ಧಕ್ಕೆಯಾಗಿಲ್ಲ, ವಿಷಯವನ್ನು ಅತ್ಯಂತ ಗಂಭೀರವಾಗಿ ಪರಿಗಣಿಸಿದ್ದೇವೆ ಎಂದು ಬ್ಯಾಂಕ್ ಹೇಳಿತು.",
+     "ಇಂಡಿಯನ್ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಹಲವು ದಿನ ಸ್ಥಗಿತವಾಗಿ, ಇಪ್ಪತ್ತಮೂರರಂದು ಮರಳಿತು.",
+     "ಅದು ಮುನ್ನೆಚ್ಚರಿಕೆಯ ಭದ್ರತಾ ನಿರ್ವಹಣೆ ಎಂದು ಬ್ಯಾಂಕ್ ಕರೆಯಿತು, ಮತ್ತು ಫೈರ್‌ವಾಲ್‌ಗಳನ್ನು ಉನ್ನತೀಕರಿಸಿದ್ದೇವೆ ಎಂದಿತು.",
+     "ಪಂಜಾಬ್ ಅಂಡ್ ಸಿಂಧ್ ಬ್ಯಾಂಕ್ ದಾಳಿಯ ಯತ್ನವನ್ನು ಪ್ರಕಟಿಸಿ, ಮೊದಲ ಪರಿಶೀಲನೆಯಲ್ಲಿ ಹಣ ನಷ್ಟ ಕಂಡುಬಂದಿಲ್ಲ ಎಂದಿತು.",
+     "ಸಿಎಸ್‌ಬಿ ಬ್ಯಾಂಕ್ ಕೆಲವು ಖಾತೆಗಳಲ್ಲಿ ಅನಧಿಕೃತ ವಹಿವಾಟುಗಳನ್ನು ಕಂಡು, ಕೆಲವು ಡಿಜಿಟಲ್ ಸೇವೆಗಳನ್ನು ತಡೆಹಿಡಿಯಿತು.",
+     "ಅದಕ್ಕೂ ಮೊದಲು ಕೋಟಕ್ ಮಹೀಂದ್ರಾ ಬ್ಯಾಂಕ್ ತನ್ನ ಕ್ಲೌಡ್ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಅನುಮಾನಾಸ್ಪದ ಚಟುವಟಿಕೆ ಕಂಡಿತ್ತು.",
+     "ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ, ಮೂರು ಸಾವಿರದ ಎಂಟುನೂರ ತೊಂಬತ್ತೇಳು ಗ್ರಾಹಕರ ದಾಖಲೆಗಳು ಡಾರ್ಕ್ ವೆಬ್‌ನಲ್ಲಿ ಸಿಕ್ಕವು ಎಂದು ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಹೇಳಿತು.",
+     "ಹೀಗೆ ಸುಮಾರು ಎರಡು ತಿಂಗಳಲ್ಲಿ ಕನಿಷ್ಠ ಆರು ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಸೈಬರ್ ಘಟನೆ ನಡೆದಿದೆ.",
+     "ಇವೆಲ್ಲದರ ಹಿಂದೆ ಒಂದೇ ಗುಂಪಿದೆ ಎಂದು ಸದ್ಯಕ್ಕೆ ಯಾವ ಸಾಕ್ಷ್ಯವೂ ತೋರಿಸುವುದಿಲ್ಲ.",
+     "ಗ್ರಾಹಕರಿಗೆ ಅನುಭವ ಒಂದೇ: ಹಣ ಕಳುಹಿಸದ ಆ್ಯಪ್‌ಗಳು, ಮತ್ತು ನಮ್ಮ ಉಳಿತಾಯ ಸುರಕ್ಷಿತವೇ ಎಂಬ ಚಿಂತೆ.",
+     "ಆದರೆ ಭಾರತದ ಬ್ಯಾಂಕ್‌ಗಳನ್ನು ಕಾಯುವವರು ಇಂತಹ ದಾಳಿಯ ಬಗ್ಗೆ ತಿಂಗಳುಗಳಿಂದ ಎಚ್ಚರಿಸುತ್ತಲೇ ಇದ್ದರು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಹ್ಯಾಕ್ ಮಾಡುವ ಯಂತ್ರ",
+    "headline_spoken": "ಮೂರನೇ ಭಾಗ. ಹ್ಯಾಕ್ ಮಾಡುವ ಯಂತ್ರ.",
+    "tag": "ಭಾರತ",
+    "place": "ನವದೆಹಲಿ ಮತ್ತು ಪುಣೆ",
+    "stat_label": "ಹದಿನೆಂಟು ತಿಂಗಳಲ್ಲಿ ಬ್ಯಾಂಕ್‌ಗಳ ಮೇಲೆ ದಾಳಿ",
+    "facts": [
+     "ಏಪ್ರಿಲ್ ಸಭೆ",
+     "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ದಾಳಿ",
+     "ಆರು ಗಂಟೆಯ ವರದಿ"
+    ],
+    "sentences": [
+     "ಏಪ್ರಿಲ್‌ಗೆ ಹಿಂದಿರುಗೋಣ.",
+     "ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಹಾಗೂ ಮಾಹಿತಿ ತಂತ್ರಜ್ಞಾನ ಸಚಿವ ಅಶ್ವಿನಿ ವೈಷ್ಣವ್ ಬ್ಯಾಂಕ್‌ಗಳ ಮುಖ್ಯಸ್ಥರನ್ನು ಕರೆಸಿದರು.",
+     "ತಂತ್ರಾಂಶದ ದೌರ್ಬಲ್ಯ ಹುಡುಕಬಲ್ಲ, ದುರ್ಬಳಕೆಯಾದರೆ ಅವುಗಳ ಮೇಲೆ ದಾಳಿ ಮಾಡಬಲ್ಲ ಹೊಸ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮಾದರಿಗಳು ಆತಂಕಕ್ಕೆ ಕಾರಣ.",
+     "ಭಾರತದ ಸೈಬರ್ ಸಂಸ್ಥೆ ಸರ್ಟ್-ಇನ್, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಮತ್ತು ಪಾವತಿ ಸಂಸ್ಥೆ ಎನ್‌ಪಿಸಿಐ ಆ ಸಭೆಯಲ್ಲಿ ಇದ್ದವು.",
+     "ಮರುದಿನ ಪುಣೆಯ ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಕಚೇರಿಯಲ್ಲಿ ಹಣಕಾಸು ಸಚಿವೆ ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳಿದರು.",
+     "ಗ್ರಾಹಕರ ರಕ್ಷಣೆಗೆ ಇದುವರೆಗೆ ಮಾಡಿದ್ದು ಸಾಕಾಗದಿರಬಹುದು, ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಹೊಸದಾದ, ಇನ್ನೂ ಹೆಚ್ಚು ಬಹುಮುಖ ವ್ಯವಸ್ಥೆ ಬೇಕು ಎಂದರು.",
+     "ಅಂಕಿಗಳು ಈ ಆತಂಕವನ್ನು ವಿವರಿಸುತ್ತವೆ.",
+     "ಹದಿನೆಂಟು ತಿಂಗಳಲ್ಲಿ ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ಗಳ ಮೇಲಿನ ಒಂಬತ್ತು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಸೈಬರ್ ಘಟನೆಗಳನ್ನು ಸರ್ಟ್-ಇನ್ ಪತ್ತೆ ಮಾಡಿ ತಡೆಯಿತು.",
+     "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದರಲ್ಲಿ ಐದು ಪಾಯಿಂಟ್ ಏಳು ಲಕ್ಷ, ಇಪ್ಪತ್ತಾರರ ಮೊದಲ ಆರು ತಿಂಗಳಲ್ಲೇ ಮೂರು ಪಾಯಿಂಟ್ ನಾಲ್ಕು ಎಂಟು ಲಕ್ಷ.",
+     "ನವೆಂಬರ್‌ನಲ್ಲಿ ಗೃಹ ಸಚಿವಾಲಯದ ಸೈಬರ್ ಅಪರಾಧ ಕೇಂದ್ರ, ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಏಜೆಂಟ್‌ಗಳ ದಾಳಿಯ ಬಗ್ಗೆ ಬ್ಯಾಂಕ್‌ಗಳಿಗೆ ಎಚ್ಚರಿಕೆ ನೀಡಿತು.",
+     "ಈಗ ಬ್ಯಾಂಕ್‌ಗಳು ಘಟನೆ ಪತ್ತೆಯಾದ ಆರು ಗಂಟೆಯೊಳಗೆ ಸರ್ಟ್-ಇನ್ ಮತ್ತು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ಗೆ ವರದಿ ಮಾಡಬೇಕು.",
+     "ಡಿಸೆಂಬರ್ ಹದಿನಾಲ್ಕರಂದು, ಪುಣೆಯ ದರೋಡೆ ನಡೆಯುತ್ತಿರುವಾಗಲೇ, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಬ್ಯಾಂಕ್ ಮುಖ್ಯಸ್ಥರನ್ನು ಭೇಟಿಯಾಗಿ ವಿಶೇಷ ಸೈಬರ್ ತಂಡಗಳನ್ನು ಕೇಳಿತು.",
+     "ಆದರೆ ಹಣ ಕದಿಯುವುದು ಸೈಬರ್ ದರೋಡೆಯ ಅರ್ಧ ಭಾಗ ಮಾತ್ರ.",
+     "ಉಳಿದರ್ಧ, ಆ ಹಣವನ್ನು ಮಾಯ ಮಾಡುವುದು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಹಣದ ಜಾಡು ಹಿಡಿಯೋಣ",
+    "headline_spoken": "ನಾಲ್ಕನೇ ಭಾಗ. ಹಣದ ಜಾಡು ಹಿಡಿಯೋಣ.",
+    "tag": "ಭಾರತ",
+    "place": "ದೇಶದಾದ್ಯಂತ",
+    "stat_label": "ಶಂಕಿತ ಮ್ಯೂಲ್ ಖಾತೆಗಳು",
+    "facts": [
+     "ಮ್ಯೂಲ್ ಖಾತೆಗಳು",
+     "ಶಂಕಿತರ ದಾಖಲೆ",
+     "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ವಿರುದ್ಧ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ"
+    ],
+    "sentences": [
+     "ತೊಂಬತ್ತೆರಡು ಕೋಟಿಯ ಜಾಡು ಹಿಡಿದರೆ, ಅದು ಒಂದೇ ಖಾತೆಗೆ ಹೋಗುವುದಿಲ್ಲ.",
+     "ಅದು ಹಲವು ಬ್ಯಾಂಕ್‌ಗಳ ಖಾತೆಗಳ ಮೂಲಕ ಒಡೆದು ಒಡೆದು ಹೋಗುತ್ತದೆ, ಬಹಳಷ್ಟು ನಗದಾಗಿ ಹೊರಬರುತ್ತದೆ.",
+     "ಈ ನಡುವಿನ ಖಾತೆಗಳಿಗೆ ಮ್ಯೂಲ್ ಖಾತೆಗಳು ಎನ್ನುತ್ತಾರೆ.",
+     "ಅನೇಕವು ಸಾಮಾನ್ಯ ಜನರದ್ದು; ಸ್ವಲ್ಪ ಹಣಕ್ಕಾಗಿ ತಮ್ಮ ಖಾತೆಯನ್ನು ಬಾಡಿಗೆಗೆ ಕೊಡುತ್ತಾರೆ, ಇಲ್ಲವೇ ಬ್ಯಾಂಕ್ ವಿವರಗಳನ್ನು ಮಾರುತ್ತಾರೆ.",
+     "ಅದಕ್ಕೇ ಒಂದಷ್ಟು ಹಣ ತಡೆಯಲು ಪುಣೆ ಪೊಲೀಸರು ಹತ್ತಾರು ಸಾವಿರ ಖಾತೆಗಳ ಜಾಡು ಹಿಡಿಯಬೇಕಾಯಿತು.",
+     "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತನಾಲ್ಕರಿಂದ ಗೃಹ ಸಚಿವಾಲಯದ ಸೈಬರ್ ಅಪರಾಧ ಕೇಂದ್ರ, ಬ್ಯಾಂಕ್‌ಗಳ ಜೊತೆ ಶಂಕಿತರ ದಾಖಲೆ ನಡೆಸುತ್ತಿದೆ.",
+     "ಈ ವರ್ಷದ ಮಧ್ಯದ ವೇಳೆಗೆ ಮೂವತ್ತೆರಡು ಲಕ್ಷಕ್ಕೂ ಹೆಚ್ಚು ಶಂಕಿತ ಮ್ಯೂಲ್ ಖಾತೆಗಳನ್ನು ಬ್ಯಾಂಕ್ ಮತ್ತು ಪಾವತಿ ಕಂಪನಿಗಳಿಗೆ ಹಂಚಲಾಗಿತ್ತು.",
+     "ಅದರಿಂದ ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಆರುನೂರ ತೊಂಬತ್ತೆಂಟು ಕೋಟಿ ರೂಪಾಯಿ ಮೌಲ್ಯದ ಪಾವತಿಗಳು ತಿರಸ್ಕೃತವಾದವು.",
+     "ಮೇ ತಿಂಗಳಲ್ಲಿ, ಅಡಗಿರುವ ಮ್ಯೂಲ್ ಖಾತೆಗಳನ್ನು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ಗುರುತಿಸಲು ಕೇಂದ್ರ, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ನಾವೀನ್ಯ ವಿಭಾಗದ ಜೊತೆ ಒಪ್ಪಂದ ಮಾಡಿಕೊಂಡಿತು.",
+     "ಮ್ಯೂಲ್ ಖಾತೆಗಳು ಸೈಬರ್ ಅಪರಾಧ ತಡೆಯಲು ದೊಡ್ಡ ಅಡೆತಡೆ ಎಂದು ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ ಕರೆದಿದ್ದಾರೆ.",
+     "ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಪೊಲೀಸರು ಎಂಟು ರಾಜ್ಯಗಳ ಮೂವತ್ತೆಂಟು ಸ್ಥಳಗಳಲ್ಲಿ ದಾಳಿ ಮಾಡಿ, ನಲವತ್ತೊಂಬತ್ತು ಜನರನ್ನು ಬಂಧಿಸಿದರು.",
+     "ವಂಚನೆಗೆ ಬಳಕೆಯಾದ ಲಕ್ಷಗಟ್ಟಲೆ ಸಿಮ್ ಕಾರ್ಡ್, ಫೋನ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆಗಳನ್ನು ಸಂಸ್ಥೆಗಳು ತಡೆದಿವೆ.",
+     "ಆದರೂ ಹೆಚ್ಚಿನ ಭಾರತೀಯರಿಗೆ ದೊಡ್ಡ ಅಪಾಯ, ಹ್ಯಾಕ್ ಆದ ಬ್ಯಾಂಕ್ ಅಲ್ಲ.",
+     "ಅದು ಒಂದು ಫೋನ್ ಕರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ದೊಡ್ಡ ಕಳ್ಳತನ",
+    "headline_spoken": "ಐದನೇ ಭಾಗ. ಇನ್ನೂ ದೊಡ್ಡ ಕಳ್ಳತನ.",
+    "tag": "ಭಾರತ",
+    "place": "ದೇಶದಾದ್ಯಂತ",
+    "stat_label": "ಮೂರು ವರ್ಷಗಳಲ್ಲಿ ಕಳೆದುಕೊಂಡ ಹಣ",
+    "facts": [
+     "ಐವತ್ತನಾಲ್ಕು ಲಕ್ಷ ದೂರುಗಳು",
+     "ಉಳಿಸಿದ ಹಣ",
+     "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್"
+    ],
+    "sentences": [
+     "ಬ್ಯಾಂಕ್ ದರೋಡೆಗಳು ಸುದ್ದಿಯಾಗುತ್ತವೆ, ಆದರೆ ಭಾರತದ ಹೆಚ್ಚಿನ ಸೈಬರ್ ವಂಚನೆ ಒಬ್ಬೊಬ್ಬರ ಮೇಲೆ ನಡೆಯುತ್ತದೆ.",
+     "ಮೂರು ವರ್ಷಗಳಲ್ಲಿ ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಪೋರ್ಟಲ್‌ಗೆ ಸುಮಾರು ಐವತ್ತನಾಲ್ಕು ಲಕ್ಷ ಸೈಬರ್ ವಂಚನೆ ದೂರುಗಳು ಬಂದಿವೆ.",
+     "ಅಂದರೆ ಪ್ರತಿದಿನ ಸುಮಾರು ಐದು ಸಾವಿರ ದೂರುಗಳು.",
+     "ಆ ದೂರುಗಳಲ್ಲಿನ ನಷ್ಟ ಐವತ್ತಾರು ಸಾವಿರದ ಎಂಬತ್ತೇಳು ಕೋಟಿ ರೂಪಾಯಿ.",
+     "ಅದರಲ್ಲಿ ಸುಮಾರು ಒಂಬತ್ತು ಸಾವಿರ ಕೋಟಿ ಸಮಯಕ್ಕೆ ತಡೆಹಿಡಿಯಲಾಯಿತು, ಆದರೆ ಸಂತ್ರಸ್ತರಿಗೆ ಮರಳಿದ್ದು ಸುಮಾರು ಇನ್ನೂರು ಕೋಟಿ ಮಾತ್ರ.",
+     "ಬೇಗ ದೂರು ನೀಡಿದರೆ ಫಲ ಸಿಗುತ್ತದೆ: ಸಹಾಯವಾಣಿಗೆ ಜೋಡಿಸಿದ ವ್ಯವಸ್ಥೆ ಹನ್ನೊಂದು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿಗೂ ಹೆಚ್ಚು ವಂಚಕರ ಪಾಲಾಗುವುದನ್ನು ತಪ್ಪಿಸಿದೆ.",
+     "ಅತ್ಯಂತ ಕ್ರೂರ ತಂತ್ರವನ್ನು ಪೊಲೀಸರು ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎನ್ನುತ್ತಾರೆ.",
+     "ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ಒಬ್ಬ ವ್ಯಕ್ತಿ ಪೊಲೀಸ್, ಸಿಬಿಐ ಅಥವಾ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಅಧಿಕಾರಿಯಂತೆ ನಟಿಸುತ್ತಾನೆ.",
+     "ನಿಮ್ಮ ಫೋನ್ ಅಥವಾ ಆಧಾರ್ ಅಪರಾಧಕ್ಕೆ ಬಳಕೆಯಾಗಿದೆ, ಈಗ ಕ್ಯಾಮೆರಾ ಮುಂದೆಯೇ ನಿಮ್ಮನ್ನು ಬಂಧಿಸಲಾಗಿದೆ ಎನ್ನುತ್ತಾನೆ.",
+     "ಸಂತ್ರಸ್ತರನ್ನು ಗಂಟೆಗಟ್ಟಲೆ ಕರೆಯಲ್ಲಿ ಇರಿಸಿ, ಹೆದರಿಸಿ ಮೌನವಾಗಿಸಿ, ಉಳಿತಾಯವನ್ನು ವರ್ಗಾಯಿಸುವವರೆಗೆ ಬಿಡುವುದಿಲ್ಲ.",
+     "ಕೆಲವರಿಗೆ, ತನಿಖೆ ಮುಗಿಯುವವರೆಗೆ ಕುಟುಂಬದವರ ಜೊತೆಯೂ ಮಾತನಾಡಬೇಡಿ ಎಂದು ಹೇಳಲಾಗುತ್ತದೆ.",
+     "ಎಲ್ಲ ವಯಸ್ಸಿನ, ಎಲ್ಲ ಹಿನ್ನೆಲೆಯ ಜನರು ಹೀಗೆ ಲಕ್ಷಗಟ್ಟಲೆ ರೂಪಾಯಿ ಕಳೆದುಕೊಂಡಿದ್ದಾರೆ.",
+     "ಭಾರತದ ಕಾನೂನಿನಲ್ಲಿ ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂಬುದೇ ಇಲ್ಲ.",
+     "ಸರ್ಕಾರದ ಸ್ವಂತ ವಿವರಣೆಯೇ ಅದನ್ನು ಸರಳವಾಗಿ ಹೇಳುತ್ತದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂಬುದೇ ಇಲ್ಲ",
+    "headline_spoken": "ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಎಂಬುದೇ ಇಲ್ಲ. ಅಧಿಕೃತ ವಿಡಿಯೋ.",
+    "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಮಾಹಿತಿ ಮತ್ತು ಪ್ರಸಾರ ಸಚಿವಾಲಯ, ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ವಂಚಕರು ಪೊಲೀಸ್ ಅಥವಾ ಸಿಬಿಐ ಅಧಿಕಾರಿಗಳಂತೆ ನಟಿಸಿ, ನಕಲಿ ದಾಖಲೆಗಳನ್ನು ತೋರಿಸಿ, ಸಂತ್ರಸ್ತರನ್ನು ಏಕಾಂಗಿಯಾಗಿಸುವ ರೀತಿಯನ್ನು ವಿವರಿಸುತ್ತದೆ; ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಭಾರತದಲ್ಲಿ ಕಾನೂನು ಪ್ರಕ್ರಿಯೆಯಲ್ಲ, ಪೊಲೀಸರು ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ಯಾರನ್ನೂ ಬಂಧಿಸುವುದಿಲ್ಲ, ಹಣ ಕೇಳುವುದಿಲ್ಲ ಎನ್ನುತ್ತದೆ; ಮತ್ತು ಸಂತ್ರಸ್ತರು ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ಕರೆ ಮಾಡಬೇಕು, ಅಥವಾ ಸೈಬರ್‌ಕ್ರೈಮ್ ಡಾಟ್ ಜಿಒವಿ ಡಾಟ್ ಇನ್‌ನಲ್ಲಿ ದೂರು ನೀಡಬೇಕು ಎಂದು ಹೇಳುತ್ತದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಿಲ್ಲಿ, ಯೋಚಿಸಿ, ಕ್ರಮ ಕೈಗೊಳ್ಳಿ",
+    "headline_spoken": "ಆರನೇ ಭಾಗ. ನಿಲ್ಲಿ, ಯೋಚಿಸಿ, ಕ್ರಮ ಕೈಗೊಳ್ಳಿ.",
+    "tag": "ಭಾರತ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಸೈಬರ್ ವಂಚನೆ ಸಹಾಯವಾಣಿ",
+    "facts": [
+     "ಪ್ರಧಾನಿಯ ಮೂರು ಹೆಜ್ಜೆಗಳು",
+     "ವೇಗದ ಸಹಾಯವಾಣಿ",
+     "ಬ್ಯಾಂಕ್‌ಗಳ ಸ್ವಂತ ದಾಖಲೆ"
+    ],
+    "sentences": [
+     "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ವಂಚನೆಯನ್ನು ತಮ್ಮ ಮಾಸಿಕ ರೇಡಿಯೊ ಕಾರ್ಯಕ್ರಮ ಮನ್ ಕಿ ಬಾತ್‌ನಲ್ಲಿ ಪ್ರಸ್ತಾಪಿಸಿದರು.",
+     "ನಿಜವಾದ ವಂಚನೆಯ ಕರೆಯ ಧ್ವನಿಮುದ್ರಣವನ್ನು ಕೇಳಿಸಿ, ದೇಶಕ್ಕೆ ಮೂರು ಹೆಜ್ಜೆಗಳನ್ನು ಹೇಳಿದರು.",
+     "ನಿಲ್ಲಿ: ಕರೆ ಬಂದಾಗ ಗಾಬರಿಯಾಗಬೇಡಿ, ಏನನ್ನೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.",
+     "ಯೋಚಿಸಿ: ಯಾವ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಯೂ ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ವಿಚಾರಣೆ ಮಾಡುವುದಿಲ್ಲ, ಹಣ ಕೇಳುವುದಿಲ್ಲ.",
+     "ಕ್ರಮ ಕೈಗೊಳ್ಳಿ: ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ಕರೆ ಮಾಡಿ, ಸೈಬರ್‌ಕ್ರೈಮ್ ಡಾಟ್ ಜಿಒವಿ ಡಾಟ್ ಇನ್‌ನಲ್ಲಿ ದೂರು ನೀಡಿ, ಕುಟುಂಬ ಮತ್ತು ಪೊಲೀಸರಿಗೆ ತಿಳಿಸಿ.",
+     "ಸಾಧ್ಯವಾದರೆ ಕರೆಯ ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅಥವಾ ರೆಕಾರ್ಡಿಂಗ್ ತೆಗೆದುಕೊಳ್ಳಿ, ಅದು ಪೊಲೀಸರಿಗೆ ನೆರವಾಗುತ್ತದೆ.",
+     "ಆ ಸಹಾಯವಾಣಿಯ ಕರೆ ಕೇಂದ್ರಗಳನ್ನು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ತ್ವರಿತ ಸ್ಪಂದನೆಯೊಂದಿಗೆ ಆಧುನೀಕರಿಸಬೇಕು ಎಂದು ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ ಸೂಚಿಸಿದ್ದಾರೆ.",
+     "ಪ್ರತಿ ಕರೆಗೂ ಸಮಯಬದ್ಧ ಸ್ಪಂದನೆ ಬೇಕು, ಆಗ ಕದ್ದ ಹಣವನ್ನು ತಡೆದು ಸಂತ್ರಸ್ತರಿಗೆ ಬೇಗ ಮರಳಿಸಬಹುದು ಎಂಬುದು ಅವರ ಆಶಯ.",
+     "ಪ್ರಧಾನಿಯವರ ಈ ಮೂರು ಹೆಜ್ಜೆಗಳನ್ನು ದೇಶದಾದ್ಯಂತ ಹರಡಲು ಅವರ ಸಚಿವಾಲಯಕ್ಕೂ ಸೂಚನೆ ನೀಡಲಾಗಿದೆ.",
+     "ದೊಡ್ಡ ಹಣ ಎಲ್ಲಿ ಹೋಗುತ್ತದೆ ಎಂಬುದನ್ನು ಬ್ಯಾಂಕ್‌ಗಳ ಸ್ವಂತ ದಾಖಲೆಗಳು ತೋರಿಸುತ್ತವೆ.",
+     "ಕಳೆದ ಹಣಕಾಸು ವರ್ಷ ಬ್ಯಾಂಕ್‌ಗಳು ನಲವತ್ತೆಂಟು ಸಾವಿರ ಕೋಟಿ ರೂಪಾಯಿ ವಂಚನೆ ಘೋಷಿಸಿದವು, ಹೆಚ್ಚಿನದು ಹಳೆಯ ಸಾಲ ಪ್ರಕರಣಗಳು.",
+     "ಕಾರ್ಡ್ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ವಂಚನೆ ಮೌಲ್ಯದಲ್ಲಿ ಸಣ್ಣ ಪಾಲು, ಆದರೆ ಅದು ಇನ್ನೂ ಹೆಚ್ಚು ಜನರನ್ನು ತಟ್ಟುತ್ತದೆ.",
+     "ಪ್ರಧಾನಿಯವರ ಸ್ವಂತ ಮಾತುಗಳೇ ಅತ್ಯಂತ ಸರಳ ದಾರಿದೀಪ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಪ್ರಧಾನಿಯ ಮೂರು ಹೆಜ್ಜೆಗಳು",
+    "headline_spoken": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿಯವರ ಮೂರು ಹೆಜ್ಜೆಗಳು. ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ.",
+    "tag": "ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ",
+    "place": "ಮನ್ ಕಿ ಬಾತ್",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ, ಮನ್ ಕಿ ಬಾತ್ ಕೇಳುಗರಿಗೆ ಯಾರಿಗೂ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ನೀಡಬೇಡಿ, ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಅಥವಾ ರೆಕಾರ್ಡಿಂಗ್ ತೆಗೆದುಕೊಳ್ಳಿ ಎನ್ನುತ್ತಾರೆ; ಯಾವ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆಯೂ ಫೋನ್ ಅಥವಾ ವಿಡಿಯೋ ಕರೆಯಲ್ಲಿ ಇಂತಹ ಬೆದರಿಕೆ ಹಾಕುವುದಿಲ್ಲ, ಹಣ ಕೇಳುವುದಿಲ್ಲ ಎನ್ನುತ್ತಾರೆ; ಮತ್ತು ಮೂರನೇ ಹೆಜ್ಜೆ ಕ್ರಮ ಕೈಗೊಳ್ಳುವುದು ಎಂದು ಹೇಳುತ್ತಾರೆ: ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಸಹಾಯವಾಣಿ ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ಕರೆ ಮಾಡಿ, ಸೈಬರ್‌ಕ್ರೈಮ್ ಡಾಟ್ ಜಿಒವಿ ಡಾಟ್ ಇನ್‌ನಲ್ಲಿ ದೂರು ನೀಡಿ, ಕುಟುಂಬ ಮತ್ತು ಪೊಲೀಸರಿಗೆ ತಿಳಿಸಿ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಿಮ್ಮ ಹಣ, ನಿಮ್ಮ ಹಕ್ಕು",
+    "headline_spoken": "ಏಳನೇ ಭಾಗ. ನಿಮ್ಮ ಹಣ, ನಿಮ್ಮ ಹಕ್ಕು.",
+    "tag": "ಭಾರತ",
+    "place": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್",
+    "stat_label": "ವಂಚನೆ ವರದಿ ಮಾಡಲು ದಿನಗಳು",
+    "facts": [
+     "ಶೂನ್ಯ ಹೊಣೆಗಾರಿಕೆ",
+     "ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ರೂಪಾಯಿವರೆಗೆ",
+     "ಬೇಗ ವರದಿ ಮಾಡಿ"
+    ],
+    "sentences": [
+     "ಹಾಗಾದರೆ ಬ್ಯಾಂಕ್ ಹ್ಯಾಕ್ ಆದರೆ, ಅಥವಾ ನೀವು ಮೋಸ ಹೋದರೆ, ನಷ್ಟವನ್ನು ಯಾರು ಭರಿಸುತ್ತಾರೆ?",
+     "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಜನವರಿ ಒಂದರಿಂದ ನಡೆಯುವ ವಹಿವಾಟುಗಳಿಗೆ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ಹೊಸ ನಿಯಮಗಳು ಇದಕ್ಕೆ ಉತ್ತರ ನೀಡುತ್ತವೆ.",
+     "ತಪ್ಪು ಬ್ಯಾಂಕ್‌ನದ್ದಾದರೆ, ಉದಾಹರಣೆಗೆ ಅದರ ವ್ಯವಸ್ಥೆಗೆ ಕನ್ನ ಹಾಕಿದರೆ, ನೀವು ದೂರು ನೀಡದಿದ್ದರೂ ಒಂದು ರೂಪಾಯಿಯನ್ನೂ ಭರಿಸಬೇಕಿಲ್ಲ.",
+     "ಉಲ್ಲಂಘನೆ ಬೇರೆಲ್ಲೋ ನಡೆದು, ನೀವೂ ಬ್ಯಾಂಕ್ ಕೂಡ ನಿರ್ಲಕ್ಷ್ಯ ತೋರದಿದ್ದರೆ, ಐದು ದಿನದೊಳಗೆ ವರದಿ ಮಾಡಿದರೆ ನೀವು ಏನನ್ನೂ ಭರಿಸಬೇಕಿಲ್ಲ.",
+     "ಒಟಿಪಿ ಹಂಚಿಕೊಂಡು ಮೋಸ ಹೋದರೂ ಈಗ ಸ್ವಲ್ಪ ನೆರವು ಇದೆ.",
+     "ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿವರೆಗಿನ ನಷ್ಟದಲ್ಲಿ ಎಂಬತ್ತೈದು ಪ್ರತಿಶತ, ಗರಿಷ್ಠ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ರೂಪಾಯಿ, ಜೀವಿತಾವಧಿಯಲ್ಲಿ ಒಮ್ಮೆ ಹಿಂದಕ್ಕೆ ಪಡೆಯಬಹುದು.",
+     "ವಂಚನೆ ದೂರನ್ನು ಬ್ಯಾಂಕ್‌ಗಳು ನಲವತ್ತೈದು ದಿನಗಳಲ್ಲಿ ಇತ್ಯರ್ಥ ಮಾಡಬೇಕು, ಅಂದರೆ ಹಳೆಯ ಮಿತಿಯ ಅರ್ಧ.",
+     "ಪರಿಹಾರ ಯೋಜನೆಯನ್ನು ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ ಫೆಬ್ರವರಿಯಲ್ಲೇ ಮೊದಲು ಘೋಷಿಸಿದ್ದರು.",
+     "ಉಲ್ಲಂಘನೆಗಳನ್ನು ಬ್ಯಾಂಕ್‌ಗಳು ನಿಭಾಯಿಸಿದ ರೀತಿಯಿಂದ ಎಲ್ಲರೂ ತೃಪ್ತರಾಗಿಲ್ಲ.",
+     "ಎಸ್‌ಬಿಐ ದತ್ತಾಂಶ ಸೋರಿಕೆಯ ಬಗ್ಗೆ ಸ್ವತಂತ್ರ ತನಿಖೆ ಬೇಕು ಎಂದು ರಾಜ್ಯಸಭಾ ಸದಸ್ಯ ಎ ಎ ರಹೀಂ ಕೇಳಿದ್ದಾರೆ.",
+     "ತಮ್ಮ ವಿವರಗಳು ಬಹಿರಂಗವಾದದ್ದನ್ನು ಗ್ರಾಹಕರಿಗೆ ನೇರವಾಗಿ ಏಕೆ ತಿಳಿಸಲಿಲ್ಲ ಎಂದು ಡಿಜಿಟಲ್ ಹಕ್ಕುಗಳ ಗುಂಪುಗಳು ಪ್ರಶ್ನಿಸುತ್ತವೆ.",
+     "ಇಂದೇ ನೀವು ಮಾಡಬಹುದಾದದ್ದು: ಎಸ್‌ಎಂಎಸ್ ಎಚ್ಚರಿಕೆ ಆನ್ ಮಾಡಿ, ಒಟಿಪಿ, ಪಿನ್, ಪಾಸ್‌ವರ್ಡ್ ಯಾರಿಗೂ ಹೇಳಬೇಡಿ, ಲಿಂಕ್ ಮೂಲಕ ಯಾವ ಆ್ಯಪ್ ಅನ್ನೂ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬೇಡಿ.",
+     "ಮತ್ತು ಖಾತೆಯಿಂದ ಹಣ ಹೋದರೆ, ಪ್ರತಿ ನಿಮಿಷವೂ ಮುಖ್ಯ.",
+     "ದೆಹಲಿ ಪೊಲೀಸ್ ಸೈಬರ್ ವಿಭಾಗದ ಹಿರಿಯ ಅಧಿಕಾರಿಯೊಬ್ಬರು ಏಕೆಂದು ವಿವರಿಸುತ್ತಾರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಮೊದಲ ನಿಮಿಷಗಳು",
+    "headline_spoken": "ಮೊದಲ ನಿಮಿಷಗಳಲ್ಲಿ ಏನು ಮಾಡಬೇಕು. ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ.",
+    "tag": "ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ದೆಹಲಿ ಪೊಲೀಸ್ ಸೈಬರ್ ವಿಭಾಗದ ಜಂಟಿ ಪೊಲೀಸ್ ಆಯುಕ್ತ ರಜನೀಶ್ ಗುಪ್ತಾ ಹೇಳುತ್ತಾರೆ: ಸೈಬರ್ ವಂಚನೆಯ ನಂತರ ತಕ್ಷಣ ಒಂದು ಒಂಬತ್ತು ಮೂರು ಸೊನ್ನೆಗೆ ಕರೆ ಮಾಡಿ, ಶಂಕಿತನ ಖಾತೆ ಸಂಖ್ಯೆ, ವಹಿವಾಟಿನ ದಿನಾಂಕ ಮತ್ತು ಸಮಯವನ್ನು ಬರೆದಿಟ್ಟುಕೊಂಡು ದೂರು ನೀಡಿ, ಏಕೆಂದರೆ ಎಷ್ಟು ಬೇಗ ದೂರು ನೀಡುತ್ತೀರೋ ಅಷ್ಟು ಹೆಚ್ಚು ಹಣವನ್ನು ತಡೆಯಬಹುದು."
+    ],
+    "fx": {},
+    "strips": []
+   }
+  ]
+ }
+}
