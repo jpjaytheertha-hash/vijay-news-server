@@ -6,3 +6,5 @@ The District Administration Bandipora has facilitated airdropping of essential r
 Official X account of Information & PR, J&K (@diprjk), 30 Dec 2026
 ## Media (credit "Information & PR, J&K (X) • File video")
 - Official 24 s helicopter/relief video: not downloaded yet (check faces of residents/children first).
+
+- DOWNLOADED: common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4 (854x480 landscape, 25 s, own sound; official J&K DIPR video, helicopter airdrop; crop to 9:16 for a Reel; credit "Information & PR J&K (X) • File video")
