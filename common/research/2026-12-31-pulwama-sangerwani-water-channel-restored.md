@@ -5,6 +5,6 @@ Per the J&K Information & PR Department: District Administration Pulwama and the
 ## Sources
 Official X account of Information & PR, J&K (@diprjk), 31 Dec 2026
 ## Media (credit "Information & PR J&K (X) • File video")
-- Official snow-clearing video: not downloaded yet.
+- DOWNLOADED: common/media/2026-12-31/pulwama_sangerwani_water_channel.mp4 (478x850 portrait, low-res, 1 min 50 s, own sound; official J&K DIPR video; adult workers clearing snow, a GPS stamp "Forest Block" appears on screen at ~20 s, so cut a clip from the first 15 s; credit "Information & PR J&K (X) • File video")
 ## Notes
 imp 2, J&K winter relief (goes with the Gurez airdrop item 43).
