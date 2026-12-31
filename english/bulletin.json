@@ -7,8 +7,83 @@
  "outro": "Those were the top stories right now. We will be back shortly with the latest updates. You're watching VNN, Vijay News Network.",
  "stories": [
   {
-   "section": "National News",
+   "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Erzurum, Turkey",
+   "icon": "globe",
+   "headline": "23 killed as tour bus plunges into ravine in Turkey",
+   "headline_spoken": "Twenty-three people have been killed after a tour bus plunged into a ravine in eastern Turkey.",
+   "data_card": true,
+   "stat": "23",
+   "stat_label": "Killed, Turkey's Interior Minister",
+   "facts": [
+    "Bus fell about 50 metres off Erzurum-Tortum highway",
+    "25 injured, being treated in hospitals",
+    "Was going from Diyarbakir to Tbilisi, Georgia"
+   ],
+   "body": "A tour bus has plunged into a ravine in eastern Turkey's Erzurum province, killing 23 people. Turkey's Interior Minister Mustafa Ciftci said 25 others were injured and are being treated in hospitals. The bus was carrying 45 passengers and three crew members from Diyarbakir in the south-east to Tbilisi, the capital of Georgia. It went off the Erzurum to Tortum highway in Tortum district early this morning and fell about 50 metres, Erzurum's governor said. Ambulances, police, gendarmerie and disaster teams rushed to the site to pull out the injured. The cause of the crash is being investigated.",
+   "shots": [
+    {
+     "line": "A tour bus has plunged",
+     "image": "https://pbs.twimg.com/profile_banners/1017145210701303810/1771146632/1500x500",
+     "credit": "Mustafa Ciftci (X)",
+     "shows": []
+    },
+    {
+     "line": "Turkey's Interior Minister Mustafa Ciftci",
+     "image": "https://pbs.twimg.com/profile_images/2022961418987868160/YdhrFkJM_400x400.jpg",
+     "credit": "Mustafa Ciftci (X) • File photo",
+     "shows": [
+      "Mustafa Ciftci"
+     ]
+    },
+    {
+     "line": "The bus was carrying 45",
+     "card": {
+      "label": "ON BOARD",
+      "title": "45 passengers, 3 crew",
+      "sub": "Diyarbakir to Tbilisi, Georgia"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It went off the Erzurum",
+     "card": {
+      "label": "ERZURUM-TORTUM HIGHWAY",
+      "title": "Fell about 50 metres",
+      "sub": "Tortum district, Erzurum province"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Ambulances, police, gendarmerie and",
+     "card": {
+      "label": "RESCUE",
+      "title": "23 killed, 25 injured",
+      "sub": "Injured being treated in hospitals"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The cause of the crash",
+     "image": "https://pbs.twimg.com/profile_banners/1017145210701303810/1771146632/1500x500",
+     "credit": "Mustafa Ciftci (X)",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @mustafaciftcitr (Interior Minister, gave the toll), @ErzurumValiligi and @AFADBaskanlik and an X search for \"Tortum\" kaza on the 31 Dec Erzurum bus crash: none of these official accounts has a post with scene photos or video in search results; Turkish government sites erzurum.gov.tr, tortum.gov.tr and iletisim.gov.tr carry no scene media (text condolence only). Disaster story: official minister photo and ministry flag banner, cards carry the facts; no other outlet's footage used.",
+   "visual_check": "1 and 6 Turkish flag banner of the Interior Minister's official X account (ministry emblem bottom right) fits a Turkey story opener and close. 2 Interior Minister Mustafa Ciftci official profile photo (File photo) on the line naming him. 3-5 VNN cards with facts from the body only. Nothing graphic, no victims shown.",
+   "sources_checked": "https://www.trtworld.com/article/079811a68a38 (Ciftci on X: 23 killed, 25 injured; Governor Barus: fell 50 m; Diyarbakir-Tbilisi; 45 passengers + 3 crew) | https://www.bostonglobe.com/2026/12/31/world/turkey-bus-crash/ (23 killed, 25 injured, eastern Turkey highway) | https://dogruhaber.com.tr/diyarbakirdan-yola-cikmisti-erzurumdaki-kaza-faciasina-iliskin-bakanlardan-art-arda-aciklamalar (Ciftci and Kurum statements 23/25) | https://1news.az/en/news/20261231082507142-All-victims-and-injured-in-the-traffic-accident-in-Turkey-are-citizens-of-the-country-VIDEO-UPDATED (02:24 local, km 52, rescue teams)",
+   "event_time_ist": "31 Dec 2026 about 04:54 IST (02:24 local)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-turkey-erzurum-tortum-tour-bus-ravine-23-killed"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "data_card": false,
    "stat": "",
    "stat_label": "",
