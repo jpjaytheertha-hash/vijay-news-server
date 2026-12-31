@@ -37,3 +37,7 @@ The poster's unconfirmed claims (entire village and an Army cantonment unit repo
 ## Update - EN 19:21 run (31 Dec 19:45 IST)
 - J&K Police advance team (18:23 IST): 31 bodies recovered, 25 still missing; child (Suhail) rescued alive from GG Sheikh; several victims from the same families. - [freepressjournal](https://www.freepressjournal.in/india/gurez-avalanche-death-toll-rises-to-31-child-rescued-alive-as-search-operation-continues), [newsdrum/PTI](https://www.newsdrum.in/national/child-rescued-alive-kashmir-gurez-avalanche-death-toll-31-rescue-operation-12971357)
 - Note: KN bulletin uses topic_id 2026-12-31-gurez-gg-sheikh-avalanche-31-dead (not registered); this file is the one research file.
+
+## Update - EN 22:21 run (31 Dec 22:40 IST)
+- Official @IAF_MCC 19:44 IST (see 2026-12-31-gurez-iaf-chinook-evacuation-67.md): Chinook evacuated 67 stranded from Gurez/Sonarwein; NDRF + 1,000+ kg relief airlifted. EN bulletin now uses iaf_chinook_gurez_clip1/2.mp4 (credit "Indian Air Force (X)").
+- Union Minister Jitendra Singh (ANI, 15:30 IST; AP via NPR): "more than 65" feared dead - an estimate; confirmed police count still 31 bodies, 25 missing (no newer official count found by 22:40).

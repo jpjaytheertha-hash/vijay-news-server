@@ -11,20 +11,20 @@
    "tag": "BREAKING",
    "place": "Gurez, Bandipora, Jammu and Kashmir, India",
    "icon": "pin",
-   "headline": "Kashmir avalanche toll rises to 31, child pulled out alive",
-   "headline_spoken": "The death toll from the avalanche that buried a village in Kashmir's Gurez valley has risen to thirty-one, but rescuers have pulled a child out alive.",
+   "headline": "Kashmir avalanche toll 31 as IAF airlifts 67 stranded",
+   "headline_spoken": "Thirty-one people are now confirmed dead in the avalanche in Kashmir's Gurez valley, as an Air Force Chinook flies out sixty-seven stranded people.",
    "data_card": true,
    "stat": "31",
    "stat_label": "Bodies recovered, police say",
    "facts": [
-    "GG Sheikh village in Tulail, Gurez, near the LoC",
     "25 people still missing, police team says",
+    "IAF Chinook evacuates 67 stranded people",
     "PM announces 2 lakh rupees for each victim's family"
    ],
-   "body": "The toll from the avalanche that buried a village in Kashmir's Gurez valley has risen to 31. A Jammu and Kashmir Police team says 31 bodies have been recovered from GG Sheikh village near the Line of Control, and 25 people are still missing. In a moment of hope, rescuers pulled a young boy out of the snow alive. Chief Minister Omar Abdullah has warned that the toll could rise to about 60. Heavy snow has cut off roads and phone lines, slowing Army and Air Force helicopters. Prime Minister Narendra Modi announced 2 lakh rupees for each family that lost someone and 50,000 rupees for the injured.",
+   "body": "The toll from the avalanche that buried a village in Kashmir's Gurez valley stands at 31, with 25 people still missing. A Jammu and Kashmir Police team says the bodies were recovered from GG Sheikh village near the Line of Control, and a young boy was pulled out of the snow alive. Chief Minister Omar Abdullah has warned that the toll could rise to about 60. An Indian Air Force Chinook helicopter has evacuated 67 stranded people from Gurez and nearby Sonarwein in difficult weather. The Air Force also flew in disaster response teams and more than a tonne of relief supplies. Prime Minister Narendra Modi announced 2 lakh rupees for each family that lost someone.",
    "shots": [
     {
-     "line": "A massive avalanche has buried",
+     "line": "The toll from the avalanche",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4",
      "start": 17,
      "credit": "Information & PR, J&K (X) • File video",
@@ -34,22 +34,13 @@
      "line": "A Jammu and Kashmir Police",
      "card": {
       "label": "GG SHEIKH, TULAIL",
-      "title": "31 dead, 25 missing",
-      "sub": "Police team on the ground, latest count"
+      "title": "31 dead, boy rescued alive",
+      "sub": "25 still missing, police team says"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "In a moment of hope,",
-     "card": {
-      "label": "RESCUE",
-      "title": "Boy pulled out alive",
-      "sub": "Search goes on in heavy snow"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Chief Minister Omar Abdullah warned",
+     "line": "Chief Minister Omar Abdullah has",
      "image": "https://pbs.twimg.com/media/HZA-U29akAAwDoj?format=jpg&name=large",
      "credit": "Office of CM J&K (X) • File photo",
      "shows": [
@@ -57,10 +48,17 @@
      ]
     },
     {
-     "line": "Heavy snow has cut off",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4",
-     "start": 1,
-     "credit": "Information & PR, J&K (X) • File video",
+     "line": "An Indian Air Force Chinook",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/iaf_chinook_gurez_clip1.mp4",
+     "start": 0,
+     "credit": "Indian Air Force (X)",
+     "shows": []
+    },
+    {
+     "line": "The Air Force also flew",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/iaf_chinook_gurez_clip2.mp4",
+     "start": 2,
+     "credit": "Indian Air Force (X)",
      "shows": []
     },
     {
@@ -72,16 +70,16 @@
      ]
     }
    ],
-   "video_checked": "site:x.com searches for @CM_JnK, @OmarAbdullah, @ChinarcorpsIA, @IAF_MCC, @diprjk and @PMOIndia on the Gurez GG Sheikh avalanche: PMO post is text only, no official scene video or photo of the village found; used the @diprjk Gurez helicopter relief video from 30 Dec (File video), the CM office photo of Omar Abdullah and a PM Modi file picture.",
-   "visual_check": "1 diprjk video at ~17 s: helicopter flying over deep snow dropping relief, Gurez area, fits the avalanche opener (marked File video). 2 card. 3 Omar Abdullah seated at an official meeting, on the line naming him. 4 diprjk video at ~1 s: Army helicopter on a snow-cleared helipad with officials, fits helicopters line. 5 PM Modi seated at a conference, on the line naming him. Nothing graphic, no victims. 19:21 run: lines 2-3 are cards with the updated police count and the rescue; the X scene clip shared with Vijay is portrait 1320x2456 and not official, so not used in the bulletin.",
-   "sources_checked": "https://www.freepressjournal.in/india/gurez-avalanche-death-toll-rises-to-31-child-rescued-alive-as-search-operation-continues (J&K Police advance team: 31 bodies, 25 missing, child Suhail rescued alive; 18:23 IST) | https://www.newsdrum.in/national/child-rescued-alive-kashmir-gurez-avalanche-death-toll-31-rescue-operation-12971357 (PTI: toll 31, child rescued) | https://www.millenniumpost.in/big-stories/28-dead-63-missing-as-massive-avalanche-hits-jks-gurez-omar-abdullah-fears-toll-may-reach-60-689019 (28 bodies, 15 injured, ~40 missing; Omar: could reach 60; NDRF mobilised; IGP: village buried) | https://madhyamamonline.com/india/massive-avalanche-buries-kashmir-village-over-60-feared-dead-1587035 (PTI: 28 killed, 63 missing, GG Sheikh, Tulail) | https://news.webindia123.com/news/Articles/India/20261231/4538959.html (ANI: IAF, NDRF, LG Sinha) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357652 (PMO: Rs 2 lakh ex-gratia, Rs 50,000 injured)",
+   "video_checked": "site:x.com searches for @CM_JnK, @OmarAbdullah, @ChinarcorpsIA, @IAF_MCC, @diprjk and @PMOIndia on the Gurez GG Sheikh avalanche: PMO post is text only, no official scene video or photo of the village found; used the @diprjk Gurez helicopter relief video from 30 Dec (File video), the CM office photo of Omar Abdullah and a PM Modi file picture. 22:21 run: official @IAF_MCC post 2138640025206337821 (31 Dec 19:44 IST) has the Chinook evacuation videos; clips 1 and 2 used on the IAF lines.",
+   "visual_check": "1 diprjk video ~17 s: helicopter over deep snow dropping relief, Gurez (File video). 2 card with police count and rescue. 3 Omar Abdullah photo on his line. 4 IAF clip1 0 s: Chinook on a snow field, long queue of stranded people walking to it, fits Chinook evacuation line. 5 IAF clip2 ~2 s: IAF helicopter on a snowy helipad, people with bags boarding, fits relief line. 6 PM Modi file picture on his line. Nothing graphic.",
+   "sources_checked": "https://www.freepressjournal.in/india/gurez-avalanche-death-toll-rises-to-31-child-rescued-alive-as-search-operation-continues (J&K Police advance team: 31 bodies, 25 missing, child Suhail rescued alive; 18:23 IST) | https://www.newsdrum.in/national/child-rescued-alive-kashmir-gurez-avalanche-death-toll-31-rescue-operation-12971357 (PTI: toll 31, child rescued) | https://www.millenniumpost.in/big-stories/28-dead-63-missing-as-massive-avalanche-hits-jks-gurez-omar-abdullah-fears-toll-may-reach-60-689019 (28 bodies, 15 injured, ~40 missing; Omar: could reach 60; NDRF mobilised; IGP: village buried) | https://madhyamamonline.com/india/massive-avalanche-buries-kashmir-village-over-60-feared-dead-1587035 (PTI: 28 killed, 63 missing, GG Sheikh, Tulail) | https://news.webindia123.com/news/Articles/India/20261231/4538959.html (ANI: IAF, NDRF, LG Sinha) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357652 (PMO: Rs 2 lakh ex-gratia, Rs 50,000 injured) | https://x.com/IAF_MCC/status/2138640025206337821 (IAF 19:44 IST: Chinook evacuated 67 from Gurez/Sonarwein over Razdan Pass, NDRF airlifted, 1,000+ kg relief) | https://particle.news/story/avalanche-buries-gurez-village-as-rescue-teams-recover-31-bodies (31 bodies)",
    "event_time_ist": "reported 31 Dec 2026 (avalanche may have struck days earlier, per local MLA)",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "scope": "common",
    "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead",
-   "live_as_of": "31 Dec 2026 18:30 IST: 31 bodies, 25 missing, child rescued alive (J&K Police advance team)"
+   "live_as_of": "31 Dec 2026 19:44 IST: 31 bodies, 25 missing, boy rescued alive (J&K Police); IAF Chinook evacuated 67, NDRF + 1,000 kg relief airlifted (@IAF_MCC)"
   },
   {
    "section": "Breaking News",
@@ -635,6 +633,83 @@
    "topic_id": "2026-12-31-delhi-2-8-cold-wave-fog-western-disturbance"
   },
   {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "New Delhi, Delhi, India",
+   "icon": "thermo",
+   "headline": "Delhi's air in 2026 best since 2018, barring Covid year",
+   "headline_spoken": "Delhi has had its cleanest air in years, with an average air quality index of 187 in 2026, the best since 2018 apart from the Covid year.",
+   "data_card": true,
+   "stat": "187",
+   "stat_label": "Delhi's average AQI in 2026",
+   "facts": [
+    "Lowest yearly average since 2018, except 2020",
+    "226 days of good to moderate air this year",
+    "Only 2 severe days, fewest since 2018"
+   ],
+   "body": "Delhi has had its cleanest year for air since 2018, leaving out the Covid lockdown year. The Commission for Air Quality Management says the capital's average air quality index for 2026 was 187, down from 201 last year. October, November and December were the cleanest for those months since 2018, even better than in 2020. Delhi saw 226 days of good to moderate air, and only two days in the severe category. Fine dust, known as PM 2.5, averaged 83 micrograms per cubic metre, its lowest level in that period. The commission credits year-round action on dust, vehicles and waste, and expects gradual improvement every year.",
+   "shots": [
+    {
+     "line": "Delhi has had its",
+     "image": "https://pbs.twimg.com/media/HYX_tJSbgAAJM1x?format=jpg&name=large",
+     "credit": "CAQM (X) • File picture",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "The Commission for Air Quality",
+     "image": "https://pbs.twimg.com/media/HYdWqdMaYAEMwdA?format=jpg&name=large",
+     "credit": "CAQM (X) • File photo",
+     "shows": []
+    },
+    {
+     "line": "October, November and December",
+     "card": {
+      "label": "BEST WINTER MONTHS",
+      "title": "Cleanest Oct, Nov and Dec",
+      "sub": "Lowest for these months since 2018"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Delhi saw 226 days",
+     "card": {
+      "label": "2026 IN NUMBERS",
+      "title": "226 clean days, 2 severe",
+      "sub": "Good to moderate air on 226 days"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Fine dust, known as",
+     "card": {
+      "label": "PM 2.5",
+      "title": "83 micrograms on average",
+      "sub": "Lowest since 2018, below 2020 too"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The commission credits year-round",
+     "card": {
+      "label": "WHAT WORKED",
+      "title": "Action on dust, vehicles, waste",
+      "sub": "Further gradual gains expected, CAQM says"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @CAQM_Official, @CPCB_OFFICIAL and @PIB_India posts on the 2026 Delhi annual air quality figures: PIB release (31 Dec 19:14 IST) is text and tables only, no official video found; used CAQM's own file photos and its clean-air poster.",
+   "visual_check": "1 CAQM poster (Hindi): metro and electric bus, 'Saaf hawa' message, fits cleaner-air opener (textimg). 2 CAQM meeting room with commission logo and officials at a table, fits the commission line. 3-5 cards with the official numbers. 6 card. No stock.",
+   "sources_checked": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357856 (MoEFCC/CAQM 31 Dec 19:14 IST: avg AQI 187 vs 201 in 2025; Oct 166, Nov 299, Dec 270 lowest since 2018; 226 good-moderate days, 137 poor-very poor, 2 severe; PM2.5 83, PM10 185 to 29 Dec) | https://thepatriot.in/delhi-ncr/delhi-records-average-aqi-of-187-in-2026-lowest-since-2018-barring-pandemic-year-93900 | https://theprint.in/india/delhi-recorded-average-aqi-of-187-in-2026-lowest-since-2018-except-covid-year-2020-caqm/3141195/ (PTI)",
+   "event_time_ist": "31 Dec 2026 19:14 IST (CAQM release)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-delhi-2026-average-aqi-187-best-since-2018"
+  },
+  {
    "section": "International News",
    "tag": "INTERNATIONAL",
    "data_card": false,
@@ -647,9 +722,9 @@
    "scope": "common",
    "icon": "globe",
    "place": "Auckland, New Zealand",
-   "headline": "World begins welcoming 2027 as Auckland, Sydney light up",
-   "headline_spoken": "The world has begun welcoming 2027, with the Pacific islands first and big fireworks shows lighting up Auckland and Sydney.",
-   "body": "The world has started welcoming 2027, hours before India rings in the New Year at midnight. Kiritimati in the Pacific nation of Kiribati was among the very first places to enter the New Year, at half past three in the afternoon, Indian time. An hour later, New Zealand's biggest city, Auckland, celebrated with fireworks from its Sky Tower, firing about 500 kilograms of fireworks. Sydney followed with what organisers called its biggest-ever harbour show with more than nine tonnes of fireworks, as armed police kept watch over the crowds. Celebrations will now roll west across Asia, Europe and the Americas.",
+   "headline": "World welcomes 2027 as Sydney, Hong Kong light up",
+   "headline_spoken": "The world is welcoming 2027, with dazzling fireworks from Auckland and Sydney to a record show in Hong Kong.",
+   "body": "The world has started welcoming 2027, hours before India rings in the New Year at midnight. Kiritimati in the Pacific nation of Kiribati was among the very first places to enter the New Year, at half past three in the afternoon, Indian time. An hour later, New Zealand's biggest city, Auckland, celebrated with fireworks from its Sky Tower, firing about 500 kilograms of fireworks. Sydney followed with what organisers called its biggest-ever harbour show with more than nine tonnes of fireworks, as armed police kept watch over the crowds. Hong Kong then lit up Victoria Harbour with its biggest-ever fireworks show, a fifteen-minute display of more than 50,000 shells, its first New Year fireworks after a one-year pause. Celebrations are now rolling west across Asia, Europe and the Americas.",
    "shots": [
     {
      "line": "The world has started welcoming",
@@ -685,7 +760,16 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "Celebrations will now roll west",
+     "line": "Hong Kong then lit up",
+     "card": {
+      "label": "HONG KONG",
+      "title": "Biggest-ever harbour fireworks",
+      "sub": "15 minutes, over 50,000 shells"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Celebrations are now rolling",
      "card": {
       "label": "COUNTDOWN",
       "title": "Asia, Europe, the Americas next",
@@ -694,9 +778,9 @@
      "credit": "VNN Graphics"
     }
    ],
-   "video_checked": "site:x.com searches for @aucklandnz, @cityofsydney and Auckland Sky Tower 2027 fireworks posts, plus the SkyCity newsroom and the Sydney New Year's Eve media centre: no official 2027 video or photo found; used SkyCity's own Sky Tower fireworks file photo from its newsroom.",
+   "video_checked": "site:x.com searches for @aucklandnz, @cityofsydney and Auckland Sky Tower 2027 fireworks posts, plus the SkyCity newsroom and the Sydney New Year's Eve media centre: no official 2027 video or photo found; used SkyCity's own Sky Tower fireworks file photo from its newsroom. 22:21 run: site:x.com and web searches for Hong Kong Tourism Board (@discoverhk) and news.gov.hk 2027 countdown posts: no official 2027 photo or video surfaced yet, Hong Kong line is a card.",
    "visual_check": "3 SkyCity photo: Auckland Sky Tower lit purple with fireworks bursting at the top over the night skyline, fits the Auckland line (marked File photo). Other lines are text cards from the body; no crowd close-ups, nothing violent.",
-   "sources_checked": "https://www.wral.com/news/ap/8c087-south-pacific-islands-first-to-welcome-2027-as-fireworks-set-to-light-up-auckland-and-sydney/ (AP: Kiritimati first, Auckland Sky Tower, Sydney 9+ tonnes, 12 min, armed police) | https://www.freepressjournal.in/world/hello-2027-auckland-welcomes-new-year-with-dazzling-fireworks-at-sky-tower (Auckland welcomes 2027, 18:25 IST) | https://skycityentertainmentgroup.com/news-media/news-media/sky-tower-to-set-the-stage-for-2027/ (SkyCity: 500 kg, 3,500 shots, 320 m) | desk pool N4 (Kiritimati 15:30 IST, Auckland 16:30 IST, Sydney 18:30 IST)",
+   "sources_checked": "https://www.wral.com/news/ap/8c087-south-pacific-islands-first-to-welcome-2027-as-fireworks-set-to-light-up-auckland-and-sydney/ (AP: Kiritimati first, Auckland Sky Tower, Sydney 9+ tonnes, 12 min, armed police) | https://www.freepressjournal.in/world/hello-2027-auckland-welcomes-new-year-with-dazzling-fireworks-at-sky-tower (Auckland welcomes 2027, 18:25 IST) | https://skycityentertainmentgroup.com/news-media/news-media/sky-tower-to-set-the-stage-for-2027/ (SkyCity: 500 kg, 3,500 shots, 320 m) | desk pool N4 (Kiritimati 15:30 IST, Auckland 16:30 IST, Sydney 18:30 IST) | https://www.dimsumdaily.hk/hong-kong-welcomes-2027-with-largest-ever-15-minute-fireworks-display-over-victoria-harbour/ (HK show held at midnight, 15 min, 50,000+ shells, HKTB) | https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return (first fireworks since one-year pause)",
    "event_time_ist": "31 Dec 2026, Kiritimati 15:30 IST, Auckland 16:30 IST, Sydney 18:30 IST",
    "topic_id": "2026-12-31-world-enters-2027-kiribati-first"
   },
@@ -1035,7 +1119,7 @@
      "credit": "VNN Graphics"
     },
     {
-     "line": "American warships continue to patrol",
+     "line": "American warships still patrol",
      "image": "https://pbs.twimg.com/media/HZ05I84WwAArK8M?format=jpg&name=large",
      "credit": "U.S. Central Command (X)",
      "shows": []
@@ -1440,8 +1524,9 @@
     },
     {
      "line": "She told the young players",
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/ASS_2930_20261231180640_af1981.JPG",
-     "credit": "PIB (website)",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/pictures/murmu_janjati_sports_bhubaneswar_1.mp4",
+     "start": 0,
+     "credit": "President of India (YouTube) • File video",
      "shows": [
       "Droupadi Murmu"
      ]
@@ -1454,13 +1539,14 @@
     },
     {
      "line": "The opening ceremony came alive",
-     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/ASS_2986_20261231180737_ba50aa.JPG",
-     "credit": "PIB (website)",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/pictures/murmu_janjati_sports_bhubaneswar_2.mp4",
+     "start": 0,
+     "credit": "President of India (YouTube) • File video",
      "shows": []
     }
    ],
-   "video_checked": "site:x.com searches for @rashtrapatibhvn and @CMO_Odisha posts on the Janjati National Sports Competition: no video found; used the five official photos of the President's Secretariat release on pib.gov.in (PRID 2357799).",
-   "visual_check": "1 President speaking at a lectern with the Hindi event banner, on the line naming her. 2 CM Majhi hands the President a bouquet on arrival, on the line naming him. 3 stage with the President and dignitaries under the event banner. 4 tribal dance troupe with flags on the stadium track, athletes behind. 5 tribal dancers with drums on the athletics track, fits the ceremony line.",
+   "video_checked": "site:x.com searches for @rashtrapatibhvn and @CMO_Odisha posts on the Janjati National Sports Competition: no video found; used the five official photos of the President's Secretariat release on pib.gov.in (PRID 2357799). 22:21 run: President of India YouTube upload of the inaugural function (https://www.youtube.com/watch?v=mv0ZkS4hwns) used on two lines.",
+   "visual_check": "1 President speaking at a lectern with the Hindi event banner, on the line naming her. 2 CM Majhi hands the President a bouquet on arrival, on the line naming him. 3 stage with the President and dignitaries under the event banner. 4 tribal dance troupe with flags on the stadium track, athletes behind. 5 tribal dancers with drums on the athletics track, fits the ceremony line. 22:21: clips viewed - President Murmu at the lectern before the Janjati Khelkud backdrop; wide Kalinga Stadium shot with athletes and flags.",
    "sources_checked": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357799 (President's Secretariat, 18:02 IST) | https://sambadenglish.com/latest-news/president-droupadi-murmu-inaugurates-25th-janjati-national-sports-competition-in-bhubaneswar-12971761 | https://odishabytes.com/youth-form-cornerstone-of-progress-president-murmu-at-25th-national-tribal-sports-meet-in-bhubaneswar/",
    "event_time_ist": "31 Dec 2026, afternoon (PIB 18:02 IST)",
    "topic_id": "2026-12-31-president-murmu-janjati-national-sports-bhubaneswar"
@@ -1587,9 +1673,12 @@
     },
     {
      "line": "Smriti Mandhana top-scored with 37,",
-     "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2F2190a430e79ab5a41cbc33ad.webp&w=1920&q=75",
-     "credit": "BCCI (website) • File photo",
-     "shows": []
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/bcci_smriti_presser_series_decider_1.mp4",
+     "start": 1,
+     "credit": "BCCI (bcci.tv) • File video",
+     "shows": [
+      "Smriti Mandhana"
+     ]
     },
     {
      "line": "Seamer Tumi Sekhukhune was the",
@@ -1608,13 +1697,16 @@
     },
     {
      "line": "India had won the opening",
-     "image": "https://www.bcci.tv/_next/image?url=%2Fcms%2Fphotos%2Fgalleries%2Fmaster%2F45qKiFwLto2lDTFVz5WU03%2Fe5fc4c345bc80299b0b44698.webp&w=1920&q=75",
-     "credit": "BCCI (website) • File photo",
-     "shows": []
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/bcci_smriti_presser_series_decider_2.mp4",
+     "start": 1,
+     "credit": "BCCI (bcci.tv) • File video",
+     "shows": [
+      "Smriti Mandhana"
+     ]
     }
    ],
-   "video_checked": "site:x.com searches for @BCCIWomen, @BCCI and @ProteasWomenCSA posts on the 3rd T20I at Potchefstroom: no match video post found and the bcci.tv gallery for this game is not up yet, so used four official bcci.tv photos from the 2nd T20I at the same ground (Senwes Park) as file photos; no stock, no outlet footage.",
-   "visual_check": "1 BCCI file photo: Smriti Mandhana with South Africa captain Laura Wolvaardt at the toss at Senwes Park, fits the series result opener. 2 card. 3 BCCI file photo: two India batters in blue touching gloves mid-pitch, fits the partnership line. 4 card. 5 BCCI file photo: Senwes Park at dusk under floodlights with the scoreboard, fits the chase line. 6 BCCI file photo: India squad lined up for the anthems with the tricolour at Potchefstroom, fits the series wrap line.",
+   "video_checked": "site:x.com searches for @BCCIWomen, @BCCI and @ProteasWomenCSA posts on the 3rd T20I at Potchefstroom: no match video post found and the bcci.tv gallery for this game is not up yet, so used four official bcci.tv photos from the 2nd T20I at the same ground (Senwes Park) as file photos; no stock, no outlet footage. 22:21 run: bcci.tv post-match video of captain Smriti Mandhana after the decider (https://www.bcci.tv/videos/s-lot-of-takeaways-on-how-we-can-get-better-in-t20is-smriti-mandhana-jqn83r) used on her line and the closing line.",
+   "visual_check": "1 BCCI file photo: Smriti Mandhana with South Africa captain Laura Wolvaardt at the toss at Senwes Park, fits the series result opener. 2 card. 3 BCCI file photo: two India batters in blue touching gloves mid-pitch, fits the partnership line. 4 card. 5 BCCI file photo: Senwes Park at dusk under floodlights with the scoreboard, fits the chase line. 6 BCCI file photo: India squad lined up for the anthems with the tricolour at Potchefstroom, fits the series wrap line. 22:21: Mandhana presser clips viewed (India kit, BCCI strap \"Smriti Mandhana, Captain, India\" and \"On the takeaways from the tour\").",
    "sources_checked": "https://crickettimes.com/2026/12/sa-w-vs-ind-w-3rd-t20i-sune-luus-laura-wolvaardt-and-bowlers-shine-in-south-africas-series-clinching-win/ (SA won by 7 wkts with 16 balls left, series 2-1; India 134/7, Mandhana 37 off 28, Deepti 29, Amanjot 23; SA 136/3 in 17.2; Luus 66*, Wolvaardt 54 off 37; Sekhukhune 4/20) | https://www.india.com/sports/cricket/smriti-mandhanas-team-india-end-2026-with-heartbreak-south-africa-women-bounce-back-from-0-1-to-seal-t20i-series-2-1-8558338/ (same scores; Deepti-Amanjot stand 49; India won 1st T20I; SA bounce back from 0-1) | https://www.aninews.in/news/sports/cricket/3rd-t20i-south-africa-women-clinch-t20i-series-2-1-with-7-wicket-victory-over-india20261231010014/ (headline: SA clinch series 2-1 with 7-wicket win) | official photos: https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i",
    "event_time_ist": "30 Dec 2026, evening (match ended ~00:45 IST 31 Dec)",
    "topic_id": "2026-12-31-south-africa-beat-india-women-t20-series-2-1"
@@ -1631,16 +1723,18 @@
    "shots": [
     {
      "line": "Magnus Carlsen has won the",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Carlsen-Niemann-1.jpg",
-     "credit": "FIDE (website) • File photo",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/fide_carlsen_world_blitz_champion_1.mp4",
+     "start": 0,
+     "credit": "FIDE (YouTube) • File video",
      "shows": [
       "Magnus Carlsen"
      ]
     },
     {
      "line": "The Norwegian won the first",
-     "image": "https://www.fide.com/wp-content/uploads/WRB-2026-D04-Carlsen-Niemann.jpg",
-     "credit": "FIDE (website) • File photo",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/fide_carlsen_world_blitz_champion_2.mp4",
+     "start": 0,
+     "credit": "FIDE (YouTube) • File video",
      "shows": [
       "Magnus Carlsen"
      ]
@@ -1676,8 +1770,8 @@
      ]
     }
    ],
-   "video_checked": "site:x.com searches for @FIDE_chess World Blitz 2026 final posts: no FIDE final-day video post found; fide.com final-day report not yet published, so used six official FIDE photographs from the fide.com World Blitz 2026 reports (Istanbul, blitz day one and rapid day one) as file photos; no stock, no outlet media.",
-   "visual_check": "1 FIDE photo: Carlsen at board 1 under the FREEDOM/Istanbul banner, hand to head, crowd behind, fits title line. 2 FIDE photo: Carlsen shaking hands across the board with a crowd watching, fits the final-score line. 3 FIDE photo: Zhu Jiner (dark jacket, right) reaching to move a piece against Song Yuxin in Istanbul, fits women's final line. 4 FIDE photo: Bodhana Sivanandan in pink headband and English Chess Federation jacket at the board, fits silver line. 5 FIDE photo: wide shot of Gurel's board in the Istanbul playing hall with spectators at the rope, fits semi-final line. 6 FIDE photo: Hans Niemann in an interview in front of FIDE/Freedom backdrop, fits bronze line.",
+   "video_checked": "site:x.com searches for @FIDE_chess World Blitz 2026 final posts: no FIDE final-day video post found; fide.com final-day report not yet published, so used six official FIDE photographs from the fide.com World Blitz 2026 reports (Istanbul, blitz day one and rapid day one) as file photos; no stock, no outlet media. 22:21 run: FIDE YouTube champion interview (https://www.youtube.com/watch?v=5RbuRr1fKT0) used on the first two lines.",
+   "visual_check": "1 FIDE photo: Carlsen at board 1 under the FREEDOM/Istanbul banner, hand to head, crowd behind, fits title line. 2 FIDE photo: Carlsen shaking hands across the board with a crowd watching, fits the final-score line. 3 FIDE photo: Zhu Jiner (dark jacket, right) reaching to move a piece against Song Yuxin in Istanbul, fits women's final line. 4 FIDE photo: Bodhana Sivanandan in pink headband and English Chess Federation jacket at the board, fits silver line. 5 FIDE photo: wide shot of Gurel's board in the Istanbul playing hall with spectators at the rope, fits semi-final line. 6 FIDE photo: Hans Niemann in an interview in front of FIDE/Freedom backdrop, fits bronze line. 22:21: FIDE clips viewed - Carlsen walking to the interviewer in the Istanbul hall, then interviewed before the FIDE backdrop.",
    "sources_checked": "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships (Carlsen beat Gurel 2.5-0.5; Zhu beat Bodhana 3-1; Carlsen 70,000 euros, Zhu 40,000; Zhu's first blitz title) | https://www.tribuneindia.com/news/sports/carlsen-retains-world-blitz-chess-crown-in-turkiye-zhu-jiner-wins-womens-title/ (Carlsen won first two, drew third; 10th blitz title, fifth straight; semis: Carlsen beat Yu Yangyi in sudden death after four draws, Gurel beat Niemann 2.5-0.5; bronze Niemann and Yu; Zhu beat England's Bodhana 3-1) | https://www.cp24.com/news/sports/2026/12/30/norways-carlsen-claims-10th-world-blitz-title-with-dominant-win-over-gurel/ | https://ianslive.in/zhu-jiner-wins-world-blitz-championship-11-year-old-bodhana-sivanandan-makes-history-by-claiming-silver--20261230232807 (11-year-old Bodhana silver) | official photos: https://www.fide.com/fide-world-blitz-championship-2026-day-1-hans-niemann-and-song-yuxin-surprise-leaders/",
    "event_time_ist": "30 Dec 2026, evening IST (finals in Istanbul)",
    "topic_id": "2026-12-31-carlsen-10th-world-blitz-title-zhu-jiner-women",
@@ -1912,9 +2006,9 @@
    "tag": "TECH",
    "place": "New Delhi, Delhi, India",
    "icon": "calendar",
-   "headline": "Fake online discounts banned under rules from tomorrow",
-   "headline_spoken": "New rules for online shopping come into force tomorrow, targeting fake discounts, hidden charges and misleading search results.",
-   "body": "New rules for online shopping come into force tomorrow, aimed at ending fake discounts and hidden charges. Every sale price must now be shown next to the lowest price charged in the previous 30 days. Sponsored products must be labelled as advertisements, and platforms cannot rig search results to mislead buyers. Sellers must also show expiry dates, return and refund terms, warranties and, for imported goods, the country of origin. Platforms must follow the rules against deceptive design tricks, known as dark patterns, and audit themselves every year. Consumer Affairs Secretary Nidhi Khare said the changes will help prevent online fraud; the helpline logged over five lakh shopping complaints last year.",
+   "headline": "Fake online discounts banned as new rules kick in",
+   "headline_spoken": "New rules for online shopping come into force with the New Year, targeting fake discounts, hidden charges and misleading search results.",
+   "body": "New rules for online shopping come into force with the New Year, aimed at ending fake discounts and hidden charges. Every sale price must now be shown next to the lowest price charged in the previous 30 days. Sponsored products must be labelled as advertisements, and platforms cannot rig search results to mislead buyers. Sellers must also show expiry dates, return and refund terms, warranties and, for imported goods, the country of origin. Platforms must follow the rules against deceptive design tricks, known as dark patterns, and audit themselves every year. Consumer Affairs Secretary Nidhi Khare said the changes will help prevent online fraud; the helpline logged over five lakh shopping complaints last year.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
@@ -1934,7 +2028,7 @@
     {
      "line": "Every sale price must now",
      "card": {
-      "label": "FROM TOMORROW",
+      "label": "FROM JANUARY 1",
       "title": "Show the 30-day lowest price",
       "sub": "Discounts must sit next to the real prior price"
      },
@@ -1972,6 +2066,78 @@
    "visual_check": "1 Amazon India newsroom photo: Amazon fulfilment centre wall with the Amazon logo and Kannada lettering, fits online-shopping opener. 2 card. 3 Flipkart Stories banner: laptop under a magnifying glass with 'Spot Fake Offers' and 'Offer!' megaphone, fits sponsored/misleading listings line. 4 Flipkart Stories picture: Big Billion Days sale badge over a market street scene, fits sellers' disclosures line. 5 card. 6 National Consumer Helpline banner: Jago Grahak Jago mascot on purple, fits helpline complaints line.",
    "sources_checked": "https://deccanherald.com/india/amended-e-commerce-rules-to-take-effect-from-january-1-aim-to-curb-online-fraud-consumers-affairs-secretary-4266384 (24 Dec: Secretary Nidhi Khare: rules effective 1 Jan, will help prevent online fraud; prior price = lowest in preceding 30 days; no search manipulation; sponsored disclosures; dark-pattern self-audits; NCH 17,71,622 grievances in 2025, 5,11,196 e-commerce) | https://www.livelaw.in/consumer-cases/government-amends-e-commerce-rules-to-strengthen-consumer-protection-550184 (Consumer Protection (E-Commerce) (Amendment) Rules 2026 in force 1 Jan 2027; full list of provisions) | https://www.freepressjournal.in/business/online-shopping-rules-tighten-from-january-1-heres-what-sellers-can-no-longer-hide (effective 1 Jan 2027; expiry dates, returns, warranty, country of origin, hidden charges, consent)",
    "event_time_ist": "Rules take effect 1 Jan 2027, 00:00 IST (notified 9 Sep 2026)"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "New Delhi, India",
+   "icon": "globe",
+   "headline": "SIM binding for WhatsApp, Telegram begins with New Year",
+   "headline_spoken": "From the New Year, messaging apps like WhatsApp and Telegram must link every account to the SIM card in your phone.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Messaging apps such as WhatsApp, Telegram and Signal must now tie every account to a working SIM card in the phone, under a Department of Telecommunications rule that takes effect with the New Year. From now on, new accounts can be opened only with SIM binding. For existing users, the apps will check automatically whether the registered number's SIM is in the device, with in-app alerts and help first. Accounts that still cannot be linked may face step-by-step limits and finally be logged out, until the user meets the rule. Web versions on laptops will keep working once linked to the phone. The government says criminals were running app accounts without the SIM to commit cyber fraud.",
+   "shots": [
+    {
+     "line": "Messaging apps such as WhatsApp,",
+     "image": "https://pbs.twimg.com/media/HaMoYFibMAAu0At?format=jpg&name=large",
+     "credit": "DoT India (X)",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "From now on, new accounts",
+     "image": "https://pbs.twimg.com/media/HZMe7Yna8AASPz3?format=jpg&name=large",
+     "credit": "PIB India (X)",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "For existing users, the apps",
+     "card": {
+      "label": "EXISTING ACCOUNTS",
+      "title": "Automatic SIM check",
+      "sub": "In-app alerts and help before any limits"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Accounts that still cannot",
+     "image": "https://pbs.twimg.com/media/HZWZUv2a8AAqeNZ?format=jpg&name=large",
+     "credit": "DoT India (X)",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "Web versions on laptops",
+     "card": {
+      "label": "WEB AND DESKTOP",
+      "title": "Keeps working once linked",
+      "sub": "No SIM needed in the computer"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The government says criminals",
+     "card": {
+      "label": "WHY IT MATTERS",
+      "title": "Curbing cyber fraud",
+      "sub": "Accounts used without the SIM were hard to trace"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @DoT_India, @PIB_India and @JM_Scindia posts on SIM binding: DoT post 2131778591276843514 (12 Dec), PIB post 2131081528646234131 (10 Dec) and DoT post 2135595433741422992 (23 Dec) carry photos/posters only, no video.",
+   "visual_check": "1 DoT poster: phone with messaging app and SIM, red flag/green flag on using an account without its SIM (textimg). 2 PIB title card 'Messaging app providers to ensure graded implementation of SIM binding' (textimg). 3 card. 4 DoT image of the PIB release 'SIM binding directions to messaging app providers effective from 1.1.2027' (textimg). 5-6 cards.",
+   "sources_checked": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812 (Ministry of Communications 12 Dec: effective 1 Jan 2027, new accounts only with SIM binding, existing accounts automated, phased restrictions, logout of non-compliant, web versions continue) | https://www.business-standard.com/india-news/whatsapp-telegram-to-enforce-sim-binding-for-new-accounts-from-jan-1-dot-126121200831_1.html | https://dailypioneer.com/technology/sim-binding-from-january-1-whatsapp-telegram-among-eight-messaging-apps-covered-by-dot-order (29 Dec: WhatsApp, Telegram, Snapchat, Signal, Arattai, ShareChat, Josh, JioChat)",
+   "event_time_ist": "takes effect 1 Jan 2027 00:00 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-sim-binding-messaging-apps-from-january-1"
   },
   {
    "section": "Tech News",
@@ -2045,9 +2211,9 @@
    "tag": "TECH",
    "place": "New Delhi, Delhi, India",
    "icon": "calendar",
-   "headline": "New cars get costlier from tomorrow as prices rise",
-   "headline_spoken": "Buying a new car gets costlier from tomorrow, as most big carmakers raise prices for the new year.",
-   "body": "Buying a new car will cost more from tomorrow, as most big carmakers raise prices at the start of the new year. Maruti Suzuki and Hyundai have announced increases of up to 30,000 rupees next month, depending on the model. Mahindra and Renault will raise prices by up to 3.5 percent, BMW by up to three percent, and Kia and Audi by up to two percent. JSW MG Motor has announced the steepest increase, of five percent. The companies blame higher costs of steel, copper and other raw materials, which means a 20 lakh rupee car could cost up to one lakh rupees more.",
+   "headline": "New cars get costlier as January price hikes kick in",
+   "headline_spoken": "Buying a new car gets costlier with the New Year, as most big carmakers raise prices for the new year.",
+   "body": "Buying a new car will cost more with the New Year, as most big carmakers raise prices at the start of the new year. Maruti Suzuki and Hyundai have announced increases of up to 30,000 rupees from January, depending on the model. Mahindra and Renault will raise prices by up to 3.5 percent, BMW by up to three percent, and Kia and Audi by up to two percent. JSW MG Motor has announced the steepest increase, of five percent. The companies blame higher costs of steel, copper and other raw materials, which means a 20 lakh rupee car could cost up to one lakh rupees more.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
