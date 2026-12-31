@@ -411,3 +411,6 @@ No code change needed: the opener keeps its greeting and the `intro` field of bu
 
 ## X (@VNNmedia) language (Vijay, 31 Dec 2026 20:32)
 X posts are always in English (same rule as the Kannada channel).
+
+## New Year 2027 greeting extended to 1 Jan 18:00 IST (Vijay, 31 Dec 2026 23:23 "Run this new year until tomorrow 6pm")
+Keep the Happy New Year intro/outro on air until 18:00 IST on 1 Jan; normal greeting from the first edition after 18:00. 3D "Happy New Year 2027" overlay asset: common/overlays/ny2027_overlay_7s.webm (Kannada text; an English version can be made on request).

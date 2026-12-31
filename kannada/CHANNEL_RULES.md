@@ -391,3 +391,6 @@ No code change needed: the presenter greeting stays "ನಮಸ್ಕಾರ, ವ�
 
 ## X (@VNNmedia) language (Vijay, 31 Dec 2026 20:32 "On X always post in English")
 Every X post from @VNNmedia is written in English only (text, hashtags, "CC @source" tags), even for Kannada-channel stories. Burned-in video captions follow the video's own channel rules; this rule is about the X post text. Instagram, Facebook and YouTube keep Kannada captions.
+
+## New Year 2027 greeting: extended to 1 Jan 18:00 IST + 3D text overlay (Vijay, 31 Dec 2026 23:23)
+"Run this new year until tomorrow 6pm": the New Year greeting intro/outro stays on air from 00:00 until 18:00 IST on 1 Jan (do not switch back to the normal greeting before 18:00; the 1 Jan morning/noon editions keep it, the first edition after 18:00 goes back to normal). Also Vijay asked for "Happy New Year 2027" text in 3D in the middle of the screen once every minute, with animation, in Kannada ("ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು 2027"). Asset ready: common/overlays/ny2027_overlay_7s.webm (1920x1080, 25 fps, alpha, 7 s: 3D gold text spins in, shine sweep, sway, confetti, sparkles, spins out); preview ny_preview.mp4; generator ny2027_build.py. Compositing every 60 s into the stream/bulletin still needs Vijay's OK on where (stream-level on the Oracle server = server/ change, or burned into the render).
