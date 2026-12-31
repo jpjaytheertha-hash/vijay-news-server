@@ -5,6 +5,6 @@ External Affairs Minister S Jaishankar posted (31 Dec 2026, #MEA2026): "For frie
 ## Sources
 Official X account of Dr S Jaishankar, External Affairs Minister (@DrSJaishankar), 31 Dec 2026
 ## Media (credit "Dr S Jaishankar (X) • File video")
-- Official video of relief loading: not downloaded yet.
+- DOWNLOADED: common/media/2026-12-31/jaishankar_operation_amistad.mp4 (1080x1920 true 9:16, 59 s, own sound; official MEA video, opens with an "INDIA STANDS READY" title card; credit "Dr S Jaishankar (X) • File video")
 ## Notes
 imp 3 (foreign relief, MEA year-end). Exact dates/size of the Venezuela deployment not in the post: do not invent them; add the date of the quake only from a second report.
