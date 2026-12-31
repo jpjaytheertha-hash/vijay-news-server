@@ -8,3 +8,5 @@ Official X account of the Ministry of Jal Shakti, DoWR RD&GR (@DoWRRDGR_MoJS), 3
 - Official vertical aerial video of the confluence: not downloaded yet.
 ## Notes
 Feature / explainer, imp 2 (use as Vishesha/filler or Reel, not hard news).
+
+- DOWNLOADED: common/media/2026-12-31/jalshakti_devprayag_confluence.mp4 (1080x1920 true 9:16, 45 s, own sound; official Jal Shakti ministry video; credit "Ministry of Jal Shakti (X) • File video")
