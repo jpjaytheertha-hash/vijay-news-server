@@ -7,7 +7,7 @@ Official post by the Indian Air Force (@IAF_MCC, X post 2138640025206337821, 7:4
 - A Chinook heavy-lift helicopter operated across Gurez and Sonarwein over Razdan Pass in difficult weather and safely evacuated 67 stranded passengers.
 - With the NDRF and civil administration, the IAF airlifted NDRF personnel and moved over 1,000 kg of essential relief load.
 - Snowfall and low cloud over Drass; IAF aircrew and assets on high readiness.
-Earlier Air Force update (afternoon, 3:01 PM, relayed in a DD News post, so use only as background, never credit or show it): Kargil task force doing relief; 36 evacuated from Gurez to Sonarwein; rescue paused for weather; NDRF team being positioned; helicopters on standby for nearby Gurez helipads. The 67 figure from the 7:44 PM IAF post is the newer official number.
+Earlier Air Force update (afternoon, 3:01 PM, relayed by a news outlet, so use only as background, never credit or show it): Kargil task force doing relief; 36 evacuated from Gurez to Sonarwein; rescue paused for weather; NDRF team being positioned; helicopters on standby for nearby Gurez helipads. The 67 figure from the 7:44 PM IAF post is the newer official number.
 
 ## Rules for use
 - Use official IAF figures; the outlet post is not used for credit, picture or video.
