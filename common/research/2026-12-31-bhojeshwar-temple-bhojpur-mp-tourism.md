@@ -8,3 +8,5 @@ Official X account of Madhya Pradesh Tourism, Govt of MP (@MPTourism), 30 Dec 20
 - Official vertical 14 s drone video: not downloaded yet.
 ## Notes
 Heritage/travel feature, imp 2 (Vishesha or Reel, not hard news).
+
+- DOWNLOADED: common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4 (1080x1920 true 9:16, 14 s, own sound; official MP Tourism drone video; opens with a Ministry of Tourism / Incredible India logo card; credit "MP Tourism (X) • File video")
