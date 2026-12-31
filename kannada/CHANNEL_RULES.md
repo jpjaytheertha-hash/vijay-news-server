@@ -388,3 +388,6 @@ Before ANY post on any platform check what is already live today (page + logs); 
 
 ## New Year 2027 greeting (Vijay, 31 Dec 2026 19:27 "Only once in a year, so do it") - on air from 1 Jan 2027 00:00 IST, until the 1 Jan evening edition
 No code change needed: the presenter greeting stays "ನಮಸ್ಕಾರ, ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ." (built from the intro by make_bulletin.py) and the `intro` field of bulletin.json becomes: "ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು! ರಾಜ್ಯ, ದೇಶ, ವಿದೇಶ, ಕ್ರೀಡೆ, ಸಿನಿಮಾ, ವಾಣಿಜ್ಯ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಲೋಕದ ಪ್ರಮುಖ ಸುದ್ದಿಗಳು ಇಲ್ಲಿವೆ." (it does not start with ನಮಸ್ಕಾರ/ಶುಭೋದಯ/ಶುಭ ಸಂಜೆ, so the code keeps it as spoken text after the greeting; no year digits are spoken, to avoid a wrong number pronunciation). The `outro` becomes the normal outro with "ಹೊಸ ವರ್ಷ ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಶುಭ ತರಲಿ." added before "ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ." The 11:00 "ನಮಸ್ಕಾರ" switch task must not overwrite this intro on 1 Jan. Back to the normal greeting from the first edition on 2 Jan. No new music, no voice change.
+
+## X (@VNNmedia) language (Vijay, 31 Dec 2026 20:32 "On X always post in English")
+Every X post from @VNNmedia is written in English only (text, hashtags, "CC @source" tags), even for Kannada-channel stories. Burned-in video captions follow the video's own channel rules; this rule is about the X post text. Instagram, Facebook and YouTube keep Kannada captions.

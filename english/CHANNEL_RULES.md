@@ -408,3 +408,6 @@ Before ANY post on any platform check what is already live today (page + logs); 
 
 ## New Year 2027 greeting (Vijay, 31 Dec 2026 19:27 "Only once in a year, so do it") - on air from 1 Jan 2027 00:00 IST, until the 1 Jan evening edition
 No code change needed: the opener keeps its greeting and the `intro` field of bulletin.json becomes: "Happy New Year, twenty twenty-seven, from all of us at VNN English. Here are the top stories from India and around the world, with business, sports, cinema and technology." (it does not start with Hello/Good morning, so spoken_intro keeps it; no date or weekday, rule unchanged). The `outro` gets "Wishing you a happy and safe New Year." before "You're watching VNN, Vijay News Network." Specials keep their cold open. Back to the normal intro from the first edition on 2 Jan. No new music, no voice change.
+
+## X (@VNNmedia) language (Vijay, 31 Dec 2026 20:32)
+X posts are always in English (same rule as the Kannada channel).
