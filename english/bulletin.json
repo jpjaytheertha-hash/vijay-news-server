@@ -11,17 +11,17 @@
    "tag": "BREAKING",
    "place": "Gurez, Bandipora, Jammu and Kashmir, India",
    "icon": "pin",
-   "headline": "Avalanche buries Kashmir village, 28 dead, dozens missing",
-   "headline_spoken": "A massive avalanche has buried a village in Kashmir's Gurez valley, killing at least twenty-eight people, with dozens still missing.",
+   "headline": "Kashmir avalanche toll rises to 31, child pulled out alive",
+   "headline_spoken": "The death toll from the avalanche that buried a village in Kashmir's Gurez valley has risen to thirty-one, but rescuers have pulled a child out alive.",
    "data_card": true,
-   "stat": "28",
-   "stat_label": "Bodies recovered, officials say",
+   "stat": "31",
+   "stat_label": "Bodies recovered, police say",
    "facts": [
     "GG Sheikh village in Tulail, Gurez, near the LoC",
-    "15 injured, around 40 still missing, officials say",
+    "25 people still missing, police team says",
     "PM announces 2 lakh rupees for each victim's family"
    ],
-   "body": "A massive avalanche has buried a remote village in the Gurez valley of north Kashmir. Officials say 28 bodies have been recovered from GG Sheikh village in the Tulail area near the Line of Control, 15 people are injured and around 40 are still missing. Chief Minister Omar Abdullah warned that the toll could rise to about 60, and disaster response teams are being rushed in. Heavy snow has cut off roads and phone lines, and Army and Air Force helicopters are struggling to reach the village. Prime Minister Narendra Modi announced 2 lakh rupees for the family of each person killed and 50,000 rupees for the injured.",
+   "body": "The toll from the avalanche that buried a village in Kashmir's Gurez valley has risen to 31. A Jammu and Kashmir Police team says 31 bodies have been recovered from GG Sheikh village near the Line of Control, and 25 people are still missing. In a moment of hope, rescuers pulled a young boy out of the snow alive. Chief Minister Omar Abdullah has warned that the toll could rise to about 60. Heavy snow has cut off roads and phone lines, slowing Army and Air Force helicopters. Prime Minister Narendra Modi announced 2 lakh rupees for each family that lost someone and 50,000 rupees for the injured.",
    "shots": [
     {
      "line": "A massive avalanche has buried",
@@ -31,11 +31,20 @@
      "shows": []
     },
     {
-     "line": "Officials say 28 bodies have",
+     "line": "A Jammu and Kashmir Police",
      "card": {
       "label": "GG SHEIKH, TULAIL",
-      "title": "28 dead, 15 injured",
-      "sub": "Around 40 still missing, officials say"
+      "title": "31 dead, 25 missing",
+      "sub": "Police team on the ground, latest count"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "In a moment of hope,",
+     "card": {
+      "label": "RESCUE",
+      "title": "Boy pulled out alive",
+      "sub": "Search goes on in heavy snow"
      },
      "credit": "VNN Graphics"
     },
@@ -64,14 +73,15 @@
     }
    ],
    "video_checked": "site:x.com searches for @CM_JnK, @OmarAbdullah, @ChinarcorpsIA, @IAF_MCC, @diprjk and @PMOIndia on the Gurez GG Sheikh avalanche: PMO post is text only, no official scene video or photo of the village found; used the @diprjk Gurez helicopter relief video from 30 Dec (File video), the CM office photo of Omar Abdullah and a PM Modi file picture.",
-   "visual_check": "1 diprjk video at ~17 s: helicopter flying over deep snow dropping relief, Gurez area, fits the avalanche opener (marked File video). 2 card. 3 Omar Abdullah seated at an official meeting, on the line naming him. 4 diprjk video at ~1 s: Army helicopter on a snow-cleared helipad with officials, fits helicopters line. 5 PM Modi seated at a conference, on the line naming him. Nothing graphic, no victims.",
-   "sources_checked": "https://www.millenniumpost.in/big-stories/28-dead-63-missing-as-massive-avalanche-hits-jks-gurez-omar-abdullah-fears-toll-may-reach-60-689019 (28 bodies, 15 injured, ~40 missing; Omar: could reach 60; NDRF mobilised; IGP: village buried) | https://madhyamamonline.com/india/massive-avalanche-buries-kashmir-village-over-60-feared-dead-1587035 (PTI: 28 killed, 63 missing, GG Sheikh, Tulail) | https://news.webindia123.com/news/Articles/India/20261231/4538959.html (ANI: IAF, NDRF, LG Sinha) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357652 (PMO: Rs 2 lakh ex-gratia, Rs 50,000 injured)",
+   "visual_check": "1 diprjk video at ~17 s: helicopter flying over deep snow dropping relief, Gurez area, fits the avalanche opener (marked File video). 2 card. 3 Omar Abdullah seated at an official meeting, on the line naming him. 4 diprjk video at ~1 s: Army helicopter on a snow-cleared helipad with officials, fits helicopters line. 5 PM Modi seated at a conference, on the line naming him. Nothing graphic, no victims. 19:21 run: lines 2-3 are cards with the updated police count and the rescue; the X scene clip shared with Vijay is portrait 1320x2456 and not official, so not used in the bulletin.",
+   "sources_checked": "https://www.freepressjournal.in/india/gurez-avalanche-death-toll-rises-to-31-child-rescued-alive-as-search-operation-continues (J&K Police advance team: 31 bodies, 25 missing, child Suhail rescued alive; 18:23 IST) | https://www.newsdrum.in/national/child-rescued-alive-kashmir-gurez-avalanche-death-toll-31-rescue-operation-12971357 (PTI: toll 31, child rescued) | https://www.millenniumpost.in/big-stories/28-dead-63-missing-as-massive-avalanche-hits-jks-gurez-omar-abdullah-fears-toll-may-reach-60-689019 (28 bodies, 15 injured, ~40 missing; Omar: could reach 60; NDRF mobilised; IGP: village buried) | https://madhyamamonline.com/india/massive-avalanche-buries-kashmir-village-over-60-feared-dead-1587035 (PTI: 28 killed, 63 missing, GG Sheikh, Tulail) | https://news.webindia123.com/news/Articles/India/20261231/4538959.html (ANI: IAF, NDRF, LG Sinha) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357652 (PMO: Rs 2 lakh ex-gratia, Rs 50,000 injured)",
    "event_time_ist": "reported 31 Dec 2026 (avalanche may have struck days earlier, per local MLA)",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "scope": "common",
-   "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead"
+   "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead",
+   "live_as_of": "31 Dec 2026 18:30 IST: 31 bodies, 25 missing, child rescued alive (J&K Police advance team)"
   },
   {
    "section": "Breaking News",
@@ -636,13 +646,79 @@
    "place_query": "",
    "scope": "common",
    "icon": "globe",
-   "place": "Kyiv, Ukraine",
-   "headline": "New Year truce begins after strikes black out Ukraine",
-   "headline_spoken": "A two-day New Year ceasefire between Russia and Ukraine is now in force, hours after massive Russian strikes cut power across Ukraine.",
-   "body": "A two-day New Year ceasefire between Russia and Ukraine is now in force, after one of the heaviest Russian attacks on Ukraine's power grid this winter. The truce, brokered by the United States, began late last night and runs until late on New Year's Day. President Volodymyr Zelenskyy said Russia fired about 55 missiles and 350 attack drones, leaving more than 420,000 families without power. Seven of Kyiv's ten districts lost electricity, and repair crews are working around the clock. On the same day, 350 Ukrainian prisoners of war came home in exchange for 350 Russian soldiers. Mr Zelenskyy thanked American mediators and said the exchanges must continue.",
+   "place": "Auckland, New Zealand",
+   "headline": "World begins welcoming 2027 as Auckland, Sydney light up",
+   "headline_spoken": "The world has begun welcoming 2027, with the Pacific islands first and big fireworks shows lighting up Auckland and Sydney.",
+   "body": "The world has started welcoming 2027, hours before India rings in the New Year at midnight. Kiritimati in the Pacific nation of Kiribati was among the very first places to enter the New Year, at half past three in the afternoon, Indian time. An hour later, New Zealand's biggest city, Auckland, celebrated with fireworks from its Sky Tower, firing about 500 kilograms of fireworks. Sydney followed with what organisers called its biggest-ever harbour show with more than nine tonnes of fireworks, as armed police kept watch over the crowds. Celebrations will now roll west across Asia, Europe and the Americas.",
    "shots": [
     {
-     "line": "A two-day New Year ceasefire",
+     "line": "The world has started welcoming",
+     "card": {
+      "label": "HAPPY NEW YEAR",
+      "title": "The world enters 2027",
+      "sub": "Pacific islands first, India at midnight"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Kiritimati in the Pacific nation",
+     "card": {
+      "label": "FIRST TO 2027",
+      "title": "Kiritimati, Kiribati",
+      "sub": "Among the first places into the New Year"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "An hour later, New Zealand's",
+     "image": "https://skycityentertainmentgroup.com/media/1lqngoun/celebrate-2025-with-skycity-s-iconic-fireworks-display-thumbnail.jpg?width=1430&height=600",
+     "credit": "SkyCity (website) • File photo",
+     "shows": []
+    },
+    {
+     "line": "Sydney followed with what organisers",
+     "card": {
+      "label": "SYDNEY HARBOUR",
+      "title": "Over 9 tonnes of fireworks",
+      "sub": "Biggest-ever show, organisers say"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Celebrations will now roll west",
+     "card": {
+      "label": "COUNTDOWN",
+      "title": "Asia, Europe, the Americas next",
+      "sub": "India welcomes 2027 at midnight"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @aucklandnz, @cityofsydney and Auckland Sky Tower 2027 fireworks posts, plus the SkyCity newsroom and the Sydney New Year's Eve media centre: no official 2027 video or photo found; used SkyCity's own Sky Tower fireworks file photo from its newsroom.",
+   "visual_check": "3 SkyCity photo: Auckland Sky Tower lit purple with fireworks bursting at the top over the night skyline, fits the Auckland line (marked File photo). Other lines are text cards from the body; no crowd close-ups, nothing violent.",
+   "sources_checked": "https://www.wral.com/news/ap/8c087-south-pacific-islands-first-to-welcome-2027-as-fireworks-set-to-light-up-auckland-and-sydney/ (AP: Kiritimati first, Auckland Sky Tower, Sydney 9+ tonnes, 12 min, armed police) | https://www.freepressjournal.in/world/hello-2027-auckland-welcomes-new-year-with-dazzling-fireworks-at-sky-tower (Auckland welcomes 2027, 18:25 IST) | https://skycityentertainmentgroup.com/news-media/news-media/sky-tower-to-set-the-stage-for-2027/ (SkyCity: 500 kg, 3,500 shots, 320 m) | desk pool N4 (Kiritimati 15:30 IST, Auckland 16:30 IST, Sydney 18:30 IST)",
+   "event_time_ist": "31 Dec 2026, Kiritimati 15:30 IST, Auckland 16:30 IST, Sydney 18:30 IST",
+   "topic_id": "2026-12-31-world-enters-2027-kiribati-first"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "icon": "globe",
+   "place": "Kyiv, Ukraine",
+   "headline": "Ukraine truce largely holds as 1,400 prisoners swapped",
+   "headline_spoken": "The two-day New Year ceasefire between Russia and Ukraine is largely holding, as the two sides complete a swap of fourteen hundred prisoners.",
+   "body": "The two-day New Year ceasefire between Russia and Ukraine is largely holding, a day after heavy Russian strikes on Ukraine's power grid. The truce, brokered by the United States, runs until late on New Year's Day, though Moscow accuses Ukraine of hundreds of violations. President Volodymyr Zelenskyy said Russia fired about 55 missiles and 350 attack drones before the truce, leaving more than 420,000 families without power. Seven of Kyiv's ten districts lost electricity, and repair crews are still at work. Over two days, 700 prisoners of war from each side have now come home, and another exchange is planned next week. Mr Zelenskyy thanked American mediators and said the exchanges must continue.",
+   "shots": [
+    {
+     "line": "The two-day New Year ceasefire",
      "image": "https://pbs.twimg.com/media/HaxvLRGWUAAMdYm?format=jpg&name=large",
      "credit": "Volodymyr Zelenskyy (X)",
      "shows": []
@@ -651,8 +727,8 @@
      "line": "The truce, brokered by the",
      "card": {
       "label": "NEW YEAR TRUCE",
-      "title": "48-hour ceasefire in force",
-      "sub": "Brokered by the US, runs until late on New Year's Day"
+      "title": "Ceasefire largely holding",
+      "sub": "Moscow alleges violations; runs until late on New Year's Day"
      },
      "credit": "VNN Graphics"
     },
@@ -671,7 +747,7 @@
      "shows": []
     },
     {
-     "line": "On the same day, 350",
+     "line": "Over two days, 700 prisoners",
      "image": "https://video.twimg.com/amplify_video/2138305507752361984/vid/avc1/1920x1080/uPU4TeO6MKB2gnli.mp4?tag=29",
      "start": 20,
      "credit": "Volodymyr Zelenskyy (X)",
@@ -686,9 +762,10 @@
    ],
    "video_checked": "Timeline of @ZelenskyyUa, @mfa_russia and @KremlinRussia_E checked plus site:x.com ZelenskyyUa searches: used @ZelenskyyUa 'Home' video of freed prisoners (21:37 IST, 59 s), his attack-recovery post photos (15:08 IST), coordination call photo (18:47 IST) and POW exchange photos (19:45 IST).",
    "visual_check": "1 Zelenskyy post photo: Kyiv emergency service image of a collapsed brick building on fire, fits heavy attack line. 2 card. 3 Zelenskyy post photo: Zelenskyy at his desk on a video coordination call with officials, fits his statement on the attack. 4 Zelenskyy post photo: firefighter hosing smoking debris at night, fits Kyiv outage and repair line. 5 Zelenskyy 'Home' video frame: freed soldier wrapped in Ukrainian flag talking on phone at dusk, fits prisoners coming home. 6 Zelenskyy POW post photo: two freed men in Ukrainian flags smiling by buses, fits thanks and exchanges continuing.",
-   "sources_checked": "https://www.kyivpost.com/post/94256 (truce 23:01 Kyiv 30 Dec to 23:01 1 Jan; 7 of 10 Kyiv districts dark; 350 POWs each; 700-for-700 over two days) | https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect (two-day truce from 00:01 Moscow 31 Dec) | https://x.com/ZelenskyyUa/status/2138208049613459953 (15 ballistic + up to 40 cruise missiles, ~350 drones, 420,000+ families without power) | https://x.com/ZelenskyyUa/status/2138277886259872134 (350 Ukrainians home, thanks US mediation) | https://x.com/mfa_russia/status/2138352330349412534 (350 Russian servicemen returned, UAE and US mediation)",
+   "sources_checked": "https://www.kyivpost.com/post/94256 (truce 23:01 Kyiv 30 Dec to 23:01 1 Jan; 7 of 10 Kyiv districts dark; 350 POWs each; 700-for-700 over two days) | https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect (two-day truce from 00:01 Moscow 31 Dec) | https://x.com/ZelenskyyUa/status/2138208049613459953 (15 ballistic + up to 40 cruise missiles, ~350 drones, 420,000+ families without power) | https://x.com/ZelenskyyUa/status/2138277886259872134 (350 Ukrainians home, thanks US mediation) | https://x.com/mfa_russia/status/2138352330349412534 (350 Russian servicemen returned, UAE and US mediation) | https://sg.news.yahoo.com/russia-ukraine-years-truce-appears-105358265.html (AFP: truce largely holding, Russia alleges 420 violations; 700 each over two days; 500-for-500 ~7 Jan) | https://www.usnews.com/news/world/articles/2026-12-31/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged (Reuters)",
    "event_time_ist": "Truce from 02:31 IST 31 Dec; strikes and swap 30 Dec",
-   "topic_id": "2026-12-31-russia-ukraine-new-year-truce-begins-after-blackout"
+   "topic_id": "2026-12-31-russia-ukraine-new-year-truce-begins-after-blackout",
+   "live_as_of": "31 Dec 2026 16:55 IST: truce largely holding; second 350-for-350 swap done (1,400 total)"
   },
   {
    "section": "International News",
@@ -914,27 +991,27 @@
    "scope": "common",
    "icon": "globe",
    "place": "Strait of Hormuz",
-   "headline": "Iran claims tanker fires as US weighs new strikes",
-   "headline_spoken": "Iran says six oil tankers have caught fire in the Strait of Hormuz, as the United States weighs a new round of strikes on Iran.",
-   "body": "Iran says six oil tankers have caught fire in the Strait of Hormuz after hitting naval mines. Iran's regular navy said four tankers were struck in a restricted zone east of the strait, and the Revolutionary Guards said two more exploded. Neither force named the ships, and the United States has rejected earlier Iranian mine claims as false. Separately, the United Kingdom Maritime Trade Operations centre said a vehicle carrier was on fire off the Emirati port of Fujairah. In Washington, American officials say a new round of strikes on Iran is being weighed after a security meeting, though no decision has been made. American warships continue to patrol the region under the naval blockade of Iranian ports.",
+   "headline": "Iran now claims seven tankers ablaze, US yet to decide",
+   "headline_spoken": "Iran now says seven oil tankers caught fire overnight in the Strait of Hormuz, while the United States says no decision has been made on new strikes.",
+   "body": "Iran's army now claims that seven oil tankers caught fire overnight in the Strait of Hormuz after hitting naval mines. Tehran says the ships entered a prohibited zone east of the strait without permission, and that thirteen vessels have been hit in two nights. None of the ships has been named, and the United States has rejected earlier Iranian mine claims as false. Separately, the United Kingdom Maritime Trade Operations centre said a vehicle carrier was on fire off Fujairah. In Washington, a United States official says President Donald Trump has not yet decided on new strikes, and Iran's foreign minister warned the region to be careful. American warships still patrol the region, and oil prices rose sharply.",
    "shots": [
     {
-     "line": "Iran says six oil tankers",
+     "line": "Iran's army now claims",
      "card": {
       "label": "STRAIT OF HORMUZ",
-      "title": "Iran: six tankers ablaze",
+      "title": "Iran: seven tankers ablaze",
       "sub": "Tehran says the ships hit naval mines"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Iran's regular navy said four",
+     "line": "Tehran says the ships",
      "image": "https://pbs.twimg.com/media/HavTU8BXMAAWsvV?format=jpg&name=large",
      "credit": "UKMTO (X)",
      "shows": []
     },
     {
-     "line": "Neither force named the ships,",
+     "line": "None of the ships has",
      "card": {
       "label": "UNVERIFIED CLAIMS",
       "title": "Ships not named",
@@ -949,11 +1026,11 @@
      "shows": []
     },
     {
-     "line": "In Washington, American officials say",
+     "line": "In Washington, a United",
      "card": {
       "label": "WASHINGTON",
-      "title": "New strikes on Iran weighed",
-      "sub": "Officials say no decision has been made"
+      "title": "No decision yet on strikes",
+      "sub": "Iran warns the region to be careful"
      },
      "credit": "VNN Graphics"
     },
@@ -966,9 +1043,10 @@
    ],
    "video_checked": "site:x.com searches for @CENTCOM and @UK_MTO Hormuz posts: used @UK_MTO warning 279-26 (Hormuz tanker, 30 Dec 03:40 IST) and 280-26 (Jizan refinery, 30 Dec 09:07 IST) graphics and @CENTCOM photo of USS Chosin replenishing in the Arabian Sea (30 Dec 23:05 IST); no video posted by @CENTCOM or @UK_MTO on these incidents.",
    "visual_check": "1 card. 2 UKMTO warning graphic: satellite map of the Strait of Hormuz with red incident circle, tanker struck report, fits Iranian navy claim line. 3 card. 4 UKMTO warning 280-26 graphic: map of Jizan refinery on Saudi Red Sea coast with incident marker, fits separate attacks line. 5 CENTCOM photo: US Navy supply ship 206 replenishing cruiser 65 on open sea, fits American warships patrol line. 5 (new) card: Washington weighing strikes, no decision; text only from the body.",
-   "sources_checked": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/ (Iran navy: four tankers hit mines east of strait overnight, restricted zone, AIS off; IRGC: two tankers exploded; US rejects claims) | https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html (six 'violating' tankers ablaze) | https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah (UKMTO 281-26: vehicle carrier hit, fire, 0700 UTC 30 Dec off Fujairah) | https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto (Jizan refinery tanker hit 01:46 UTC, crew safe) | https://x.com/UK_MTO/status/2138117207531847761 | https://wjla.com/news/nation-world/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears (30 Dec 22:42 ET: Mar-a-Lago meeting with Hegseth, Caine; no decision; Pickaxe Mountain option; Hormuz, tanker attacks discussed) | https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429 / thehill.com trump-weighing-iran-strikes",
+   "sources_checked": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/ (Iran navy: four tankers hit mines east of strait overnight, restricted zone, AIS off; IRGC: two tankers exploded; US rejects claims) | https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html (six 'violating' tankers ablaze) | https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah (UKMTO 281-26: vehicle carrier hit, fire, 0700 UTC 30 Dec off Fujairah) | https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto (Jizan refinery tanker hit 01:46 UTC, crew safe) | https://x.com/UK_MTO/status/2138117207531847761 | https://wjla.com/news/nation-world/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears (30 Dec 22:42 ET: Mar-a-Lago meeting with Hegseth, Caine; no decision; Pickaxe Mountain option; Hormuz, tanker attacks discussed) | https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429 / thehill.com trump-weighing-iran-strikes | https://www.newarab.com/news/trump-mulls-new-iran-strikes-more-tankers-hit-hormuz (Iran army: seven tankers, prohibited zone; Araghchi warning) | https://www.fxstreet.com/analysis/iran-claims-seven-tankers-struck-mines-as-trump-weighs-fresh-attacks-202612311103 (seven tankers, 13 in two nights, Trump hasn't decided; Brent up)",
    "event_time_ist": "Night of 29-30 Dec and 30 Dec 2026 (Fujairah 12:30 IST); US security meeting at Mar-a-Lago 30 Dec (ET), reported 31 Dec 09:00-12:00 IST",
-   "topic_id": "2026-12-31-iran-says-six-tankers-ablaze-hormuz-fujairah-jizan"
+   "topic_id": "2026-12-31-iran-says-six-tankers-ablaze-hormuz-fujairah-jizan",
+   "live_as_of": "31 Dec 2026 16:55 IST: Iran army claims 7 tankers ablaze overnight, 13 ships in two nights; US says no decision on strikes"
   },
   {
    "section": "International News",
@@ -1118,77 +1196,6 @@
    "sources_checked": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/ (30 Dec 13:18 ET; US + 13 signatories, Chile not signed; call on Cuban regime not to escalate violence) | https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/ (Bukele, Milei, Persad-Bissessar, Abinader quotes) | https://www.aninews.in/news/world/us/trump-and-shield-of-the-americas-leaders-sign-joint-declaration-on-cuba-citing-drone-and-missile-concerns20261230135014/ | https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders (Cuba's UN envoy: claims false and slanderous) | https://x.com/WhiteHouse/status/2138374777844703329",
    "event_time_ist": "Meeting night of 29 Dec ET; declaration published 23:48 IST 30 Dec",
    "topic_id": "2026-12-31-shield-of-the-americas-joint-declaration-cuba"
-  },
-  {
-   "section": "Business News",
-   "tag": "BUSINESS",
-   "place": "New York, United States",
-   "icon": "globe",
-   "headline": "Wall Street falls third day as Fed signals more hikes",
-   "headline_spoken": "American shares fell for a third straight day overnight after Federal Reserve minutes pointed to more interest rate increases.",
-   "body": "Stocks on Wall Street fell for a third straight session overnight. The Standard and Poor's 500 index dropped 0.8 percent to about 7,331, and the Dow Jones index lost about one percent, slipping back below 50,000. The Nasdaq also fell 0.8 percent, with chipmakers led by Nvidia among the biggest drags. Minutes of the United States Federal Reserve's last policy meeting showed almost all officials expect more interest rate increases. The Fed raised its key rate by a quarter point at that meeting, to a range of 4 to 4.25 percent. Traders now see a strong chance of another hike next month, with one trading session left in the year.",
-   "data_card": true,
-   "stat": "7,331",
-   "stat_label": "S&P 500 close, down 0.8%",
-   "facts": [
-    "Dow down about 1%, back below the 50,000 mark",
-    "Nasdaq Composite falls 0.8% as chip stocks slide",
-    "Fed minutes: almost all officials see more hikes"
-   ],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "topic_id": "2026-12-31-wall-street-third-day-loss-fed-minutes-more-hikes",
-   "shots": [
-    {
-     "line": "Stocks on Wall Street fell",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-24/nyse_closing_bell_floor_file.mp4",
-     "start": 2,
-     "credit": "NYSE (YouTube) • File video",
-     "shows": []
-    },
-    {
-     "line": "The Standard and Poor's 500",
-     "card": {
-      "label": "WALL STREET CLOSE",
-      "title": "S&P 500 down 0.8% at 7,331",
-      "sub": "Dow down about 1%, back below 50,000"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Nasdaq also fell 0.8",
-     "image": "https://pbs.twimg.com/media/HYJRtFEXEAAX2vt?format=jpg&name=large",
-     "credit": "NYSE (X) • File photo",
-     "shows": []
-    },
-    {
-     "line": "Minutes of the United States",
-     "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
-     "credit": "Federal Reserve (official website)",
-     "shows": []
-    },
-    {
-     "line": "The Fed raised its key",
-     "card": {
-      "label": "US FEDERAL RESERVE",
-      "title": "Key rate: 4% to 4.25%",
-      "sub": "Almost all officials expect more rate increases"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Traders now see a strong",
-     "image": "https://pbs.twimg.com/media/HYZnNolXsAA9nG2?format=jpg&name=large",
-     "credit": "NYSE (X) • File photo",
-     "shows": []
-    }
-   ],
-   "video_checked": "site:x.com searches for @NYSE and @federalreserve posts on the session: no new video posted by @NYSE or @federalreserve for this close, so used the NYSE's own closing-bell floor file video (registered in common/media 24 Dec), two @NYSE file photos of the exchange and the Federal Reserve seal from federalreserve.gov; no outlet footage.",
-   "visual_check": "1 NYSE file video frame at 2 s: bell podium on the NYSE balcony with US flag backdrop and NYSE logo, fits Wall Street opener. 2 card. 3 NYSE photo: New York Stock Exchange facade with US flags, fits Nasdaq/chips line as a market shot. 4 Federal Reserve website image: Board of Governors seal, fits the Fed minutes line. 5 card. 6 NYSE photo: crowds and Christmas tree outside the exchange on Wall Street, fits the year-end last-session line.",
-   "sources_checked": "https://pro.thestreet.com/stock-market-today/2026-12-30 (S&P 500 closed 7,331, down 0.8%; Dow down 1.0%, back below 50,000; Nasdaq down 0.8%; Russell 2000 down 1.5%; all 11 sectors lower; Nvidia led chip losses; Fed minutes: almost all officials expect more hikes) | https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026 (Fed minutes at 2 pm ET; Fed raised rate a quarter point to 4-4.25% at 8-9 Dec meeting; CME FedWatch 85% odds of January hike; Nvidia -3%, Meta -3%) | https://www.local10.com/business/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/ (US stocks fall for third straight day)",
-   "event_time_ist": "30 Dec 2026 US session, closed 02:30 IST 31 Dec"
   },
   {
    "section": "Business News",
@@ -1396,6 +1403,67 @@
    "visual_check": "1 Patanjali Foods website banner: row of the company's edible-oil cans (Ruchi Gold, Nutrela, Mahakosh, Sunrich), fits company opener. 2 card. 3 Patanjali Foods website picture: Patanjali atta, jawar atta and honey packs, fits buyback/investors line. 4 BSE photo: BSE building at night with stock ticker, fits the exchange filing line. 5 Patanjali Foods website banner: rows of oil-palm trees in a plantation, fits board/next-steps line. 6 card.",
    "sources_checked": "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-plunge-26-as-buyback-uncertainty-weighs-on-investor-sentiment-576409-2026-12-30 (30 Dec: low 222.75 vs prev close 301, -26%, steepest single-session drop, earlier biggest -15% on 11 Dec; buyback up to 965 crore at max 400 approved 16 Dec, put on hold; company cited volatility, min utilisation rule, terms not in shareholders' interest; board 4 Jan 2027) | https://upstox.com/news/market-news/stocks/patanjali-foods-shares-crash-26-to-hit-lower-circuit-here-s-what-investors-need-to-know/article-205826/ (lower circuit 219.70; 220.3 at 2:44 pm, -25.82%; down 60% YTD; m-cap 23,905.75 crore; board meeting Monday 4 Jan 2027 per filing; promoters 68.25%) | https://dailypioneer.com/business/57-bse-500-stocks-hit-52-week-lows-as-market-sell-off-deepens-patanjali-foods-crashes-26",
    "event_time_ist": "30 Dec 2026, afternoon session (lower circuit by ~14:44 IST)"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "icon": "pin",
+   "place": "Bhubaneswar, Odisha, India",
+   "headline": "President Murmu opens national tribal sports meet in Odisha",
+   "headline_spoken": "President Droupadi Murmu has opened the twenty-fifth Janjati National Sports Competition for tribal athletes in Bhubaneswar.",
+   "body": "President Droupadi Murmu has opened the 25th Janjati National Sports Competition, a national meet for tribal athletes, in Bhubaneswar. Odisha Chief Minister Mohan Charan Majhi welcomed the President to the event. She told the young players that sport builds self-confidence, discipline and teamwork, and teaches us to stay humble in victory and accept defeat with a positive mind. The President said schemes such as Khelo India and the new Khelo India Tribal Games are helping talented children reach the world stage. The opening ceremony came alive with tribal dance troupes and drummers on the stadium track.",
+   "shots": [
+    {
+     "line": "President Droupadi Murmu has opened",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/SH9_8969_20261231180652_973460.JPG",
+     "credit": "PIB (website)",
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "Odisha Chief Minister Mohan Charan",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/HNM_1442_20261231180721_d0a3db.JPG",
+     "credit": "PIB (website)",
+     "shows": [
+      "Droupadi Murmu",
+      "Mohan Charan Majhi"
+     ]
+    },
+    {
+     "line": "She told the young players",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/ASS_2930_20261231180640_af1981.JPG",
+     "credit": "PIB (website)",
+     "shows": [
+      "Droupadi Murmu"
+     ]
+    },
+    {
+     "line": "The President said schemes such",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/SH9_8897_20261231180707_8090a7.JPG",
+     "credit": "PIB (website)",
+     "shows": []
+    },
+    {
+     "line": "The opening ceremony came alive",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/ASS_2986_20261231180737_ba50aa.JPG",
+     "credit": "PIB (website)",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @rashtrapatibhvn and @CMO_Odisha posts on the Janjati National Sports Competition: no video found; used the five official photos of the President's Secretariat release on pib.gov.in (PRID 2357799).",
+   "visual_check": "1 President speaking at a lectern with the Hindi event banner, on the line naming her. 2 CM Majhi hands the President a bouquet on arrival, on the line naming him. 3 stage with the President and dignitaries under the event banner. 4 tribal dance troupe with flags on the stadium track, athletes behind. 5 tribal dancers with drums on the athletics track, fits the ceremony line.",
+   "sources_checked": "https://pib.gov.in/PressReleasePage.aspx?PRID=2357799 (President's Secretariat, 18:02 IST) | https://sambadenglish.com/latest-news/president-droupadi-murmu-inaugurates-25th-janjati-national-sports-competition-in-bhubaneswar-12971761 | https://odishabytes.com/youth-form-cornerstone-of-progress-president-murmu-at-25th-national-tribal-sports-meet-in-bhubaneswar/",
+   "event_time_ist": "31 Dec 2026, afternoon (PIB 18:02 IST)",
+   "topic_id": "2026-12-31-president-murmu-janjati-national-sports-bhubaneswar"
   },
   {
    "section": "Sports News",
@@ -1620,80 +1688,6 @@
    "stat": "",
    "stat_label": "",
    "facts": []
-  },
-  {
-   "section": "Sports News",
-   "tag": "SPORTS",
-   "data_card": true,
-   "stat": "27/1",
-   "stat_label": "NZ chasing 201 when rain ended play",
-   "facts": [
-    "Australia 228 and 346, New Zealand 374 and 27/1",
-    "Nathan Smith took six for 77 in the second innings",
-    "New Zealand lead the series 1-0 going to Sydney"
-   ],
-   "place": "Melbourne, Victoria, Australia",
-   "icon": "trophy",
-   "headline": "Rain halts New Zealand's push as MCG Test ends in a draw",
-   "headline_spoken": "Rain has denied New Zealand victory at the Melbourne Cricket Ground, with the Boxing Day Test against Australia ending in a draw.",
-   "body": "Rain has denied New Zealand a first Test win at the Melbourne Cricket Ground, with the Boxing Day Test against Australia ending in a draw. Chasing 201, New Zealand were 27 for one when a downpour ended play two balls into the final session. Earlier, Steve Smith made a fighting 84 to lift Australia to 346 second time round. Seamer Nathan Smith took six for 77, taking his series tally to 14 wickets. Tom Blundell's century had given the visitors a first-innings lead of 146. New Zealand lead the series 1-0 and head to Sydney for the final Test, chasing their first series win in Australia in four decades.",
-   "shots": [
-    {
-     "line": "Rain has denied New Zealand",
-     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/30/3d982cf8-bd48-4e29-8b50-b904587ae802/MCG-final.jpg",
-     "credit": "Cricket Australia (cricket.com.au)",
-     "shows": []
-    },
-    {
-     "line": "Chasing 201, New Zealand were",
-     "card": {
-      "label": "NEW ZEALAND CHASE",
-      "title": "27 for 1",
-      "sub": "Chasing 201 when rain ended play at the MCG"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Earlier, Steve Smith made a",
-     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/29/fe0d2405-890a-45f9-8547-cc7dbfc696e0/Smith-matchy-2.jpg",
-     "credit": "Cricket Australia (cricket.com.au)",
-     "shows": [
-      "Steve Smith"
-     ]
-    },
-    {
-     "line": "Seamer Nathan Smith took six",
-     "card": {
-      "label": "NEW ZEALAND BOWLING",
-      "title": "Nathan Smith 6 for 77",
-      "sub": "14 wickets in the series so far"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Tom Blundell's century had given",
-     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/28/3e86abb4-b2f9-4716-90c3-5192ae843852/Blundell-towell-main.jpg",
-     "credit": "Cricket Australia (cricket.com.au)",
-     "shows": [
-      "Tom Blundell"
-     ]
-    },
-    {
-     "line": "New Zealand lead the series",
-     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/30/569bf349-d3c1-4215-90a0-73d24d4724be/NZ-fans-cele.jpg",
-     "credit": "Cricket Australia (cricket.com.au)",
-     "shows": []
-    }
-   ],
-   "video_checked": "site:x.com searches for @BLACKCAPS and @CricketAus posts on the MCG Test draw: no usable post found, so used four official photos from Cricket Australia's own cricket.com.au day-three, day-four and day-five match reports and series preview (29-30 Dec); no stock, no outlet footage.",
-   "visual_check": "1 cricket.com.au day-five report photo: three Australian players in whites talking at the MCG, fits the draw opener. 2 card. 3 cricket.com.au day-four photo: Steve Smith driving through the off side at the MCG, keeper crouching, fits Smith's 84 line. 4 card. 5 cricket.com.au day-three photo: Tom Blundell raising a towel over his head in celebration at the MCG, fits century line. 6 cricket.com.au photo: New Zealand squad posing in front of cheering fans under the 'Australia v New Zealand' banner at the MCG, fits series lead line.",
-   "sources_checked": "https://www.cricket.com.au/news/4629240/match-report-australia-v-new-zealand-day-five-mcg-boxing-day-test-series-stats-highlights-latest-news (third Test drawn; NZ 1-27 after 6.2 of 45 overs chasing 201; play called off two balls into final session at 5pm; Smith 84, Aus 346; Nathan Smith 14 series wickets; NZ 1-0 up, SCG New Year's Test; first series win in Australia in four decades possible) | https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468 (Aus 228 & 346, NZ 374 & 1/27; Nathan Smith 6-77) | https://www.nationpress.com/all/rain-robs-nz-of-historic-mcg-triumph (Blundell 112, NZ lead 146; Nathan Smith 6/77; NZ lead series 1-0 after Adelaide win)",
-   "event_time_ist": "30 Dec 2026, ~11:30 IST (play called off 5pm Melbourne time)",
-   "topic_id": "2026-12-31-australia-new-zealand-mcg-test-drawn-rain",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common"
   },
   {
    "section": "Cinema News",
@@ -2244,81 +2238,6 @@
    "topic_id": "2026-12-31-hydrogen-train-sonipat-delhi-trial-crs"
   },
   {
-   "section": "National News",
-   "tag": "EDUCATION",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "icon": "pin",
-   "place": "Berhampur, Odisha, India",
-   "headline": "Be job creators, President Murmu tells Odisha graduates",
-   "headline_spoken": "President Droupadi Murmu has urged graduates of Khallikote Unitary University in Odisha to become job creators rather than job seekers.",
-   "body": "President Droupadi Murmu has urged young graduates to become job creators rather than job seekers. She was speaking at the first convocation of Khallikote Unitary University in Berhampur, in Odisha's Ganjam district. The President asked students to draw on Berhampur's spirit of enterprise and help build a self-reliant India through startups and new ideas. In an age shaped by artificial intelligence and biotechnology, she said curiosity and a willingness to learn new skills would be their greatest strengths. She also asked them to link ambition with ethics and empathy, and to uphold constitutional values. This morning, the President opens the National Tribal Sports Competition in Bhubaneswar.",
-   "shots": [
-    {
-     "line": "President Droupadi Murmu has urged",
-     "image": "https://pbs.twimg.com/media/Hax9MmWa4AARbPA?format=jpg&name=large",
-     "credit": "President of India (X)",
-     "shows": [
-      "Droupadi Murmu"
-     ]
-    },
-    {
-     "line": "She was speaking at the",
-     "image": "https://pbs.twimg.com/media/Hax9Uxfa0AEo7yV?format=jpg&name=large",
-     "credit": "President of India (X)",
-     "shows": [
-      "Droupadi Murmu"
-     ]
-    },
-    {
-     "line": "The President asked students to",
-     "image": "https://pbs.twimg.com/media/Hax9T4PawAA1MiD?format=jpg&name=large",
-     "credit": "President of India (X)",
-     "shows": [
-      "Droupadi Murmu"
-     ]
-    },
-    {
-     "line": "In an age shaped by",
-     "image": "https://video.twimg.com/amplify_video/2138233322933526528/vid/avc1/1920x1080/n_1VgBE5EPpVAYMy.mp4?tag=29",
-     "credit": "President of India (X)",
-     "shows": [
-      "Droupadi Murmu"
-     ],
-     "start": 12
-    },
-    {
-     "line": "She also asked them to",
-     "image": "https://video.twimg.com/amplify_video/2138281696927858688/vid/avc1/1920x1080/86Dp5zjgW38_n3nE.mp4?tag=29",
-     "credit": "President of India (X)",
-     "shows": [
-      "Droupadi Murmu"
-     ],
-     "start": 57
-    },
-    {
-     "line": "This morning, the President opens",
-     "card": {
-      "label": "TODAY IN BHUBANESWAR",
-      "title": "National Tribal Sports Competition",
-      "sub": "President to open the 25th edition at Kalinga Stadium"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "video_checked": "Timeline check of @rashtrapatibhvn: used three photos from its Khallikote convocation post (30 Dec 16:04 IST), its 24-second speech video (30 Dec 17:22 IST) and the 115-second Hindi speech video (30 Dec 20:10 IST).",
-   "visual_check": "1 President Murmu on the convocation stage with officials, welcome banner with her picture behind, fits job creators line. 2 large group photo of graduates and dignitaries with the President seated centre before the 'first convocation' banner, fits convocation line. 3 President handing a degree certificate to a woman graduate in a KUU stole, fits students line. 4 video at ~12 s: President speaking at a lectern with the national emblem, fits AI line. 5 Hindi speech video at ~57 s: President at the lectern, fits ethics line. 6 card.",
-   "sources_checked": "https://x.com/rashtrapatibhvn/status/2138222101362614686 (30 Dec 16:04 IST: first convocation of Khallikote Unitary University, Berhampur, Ganjam; job creators not job seekers; local enterprise and heritage; Atmanirbhar Bharat via startups) | https://x.com/rashtrapatibhvn/status/2138241795641528572 (30 Dec 17:22 IST: AI, biotechnology, curiosity and new skills) | https://x.com/rashtrapatibhvn/status/2138284078839578919 (30 Dec 20:10 IST: link ambition with ethics and empathy, uphold constitutional values) | https://odishabytes.com/convocations-tribal-sports-new-train-president-murmus-packed-5-day-odisha-itinerary/ (itinerary: 30 Dec Khallikote convocation; 31 Dec forenoon 25th National Tribal Sports Competition at Kalinga Stadium, Bhubaneswar)",
-   "event_time_ist": "30 Dec 2026, afternoon (convocation ~14:30-16:00 IST)",
-   "topic_id": "2026-12-31-president-murmu-khallikote-university-convocation"
-  },
-  {
    "section": "Tech News",
    "tag": "SCIENCE",
    "place": "Greenbelt, Maryland, United States",
@@ -2380,72 +2299,6 @@
    "visual_check": "1 NASA ISS photo: half Moon above the thin blue band of Earth's atmosphere, fits the countdown-from-space opener. 2 Earth Observatory crop: turquoise Lake Skadar with a light sediment swirl shaped like a 2, fits the Lake Skadar line. 3 full ISS photo with labels Lake Skadar, Montenegro, Albania, Moraca and Drin rivers, fits the astronaut/snowmelt line. 4 Landsat 8 false-colour scene: cyan ice cap edge curving like a 3 below a red-orange lava vent and steam plume, fits the Iceland line. 5 Landsat 9 false-colour: bright green river valley shaped like a 4 among brown hills, fits Bear River line. 6 card.",
    "sources_checked": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/ (Image of the Day 30 Dec 2026: sediment swirl shaped like 2 in Lake Skadar, Montenegro-Albania border; astronaut photo ISS062-E-40353; sediment from snowmelt/mountain runoff, Moraca River) | https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/ (29 Dec: Vatnajokull ice cap edge curves like 3 beside Holuhraun lava, Landsat 8 OLI false colour) | https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/ (28 Dec: Bear River valley shaped like 4, Utah-Wyoming border, Landsat 9 OLI 25 Sep 2026, false colour bands 7-5-4) | https://www.spacelaunchschedule.com/astronomy/space-images-december-30-2026/ (lists NASA Earth Observatory 'Counting Down to 2027: Two', 30 Dec)",
    "event_time_ist": "30 Dec 2026 (NASA Image of the Day, US morning; ~20:30 IST)"
-  },
-  {
-   "section": "National News",
-   "tag": "VIRAL",
-   "data_card": false,
-   "place": "Greater Noida, Uttar Pradesh, India",
-   "icon": "pin",
-   "headline": "'I am your sister': Noida DM gives jacket to shivering man",
-   "headline_spoken": "A district magistrate in Greater Noida has won hearts after giving her own jacket to a shivering young man on a cold winter night.",
-   "body": "A district magistrate in Uttar Pradesh has won hearts after giving her own jacket to a shivering young man on a bitterly cold night. Gautam Buddh Nagar District Magistrate Medha Roopam was making a late-night round in Greater Noida to check on homeless people during the cold wave. When the young man hesitated to take the jacket, she told him, I am your sister, it is very cold, please take care of yourself. She also handed out blankets to families living in shanties in Tughlakpur village near Pari Chowk. The district administration said no homeless or needy person should have to spend the night out in the cold.",
-   "shots": [
-    {
-     "line": "A district magistrate in Uttar",
-     "image": "https://pbs.twimg.com/media/HaucomfbMAAREEe?format=jpg&name=large",
-     "credit": "DM Gautam Buddh Nagar (X)",
-     "shows": [
-      "Medha Roopam"
-     ]
-    },
-    {
-     "line": "Gautam Buddh Nagar District Magistrate",
-     "image": "https://pbs.twimg.com/media/HaucmKzaUAA0y_o?format=jpg&name=large",
-     "credit": "DM Gautam Buddh Nagar (X)",
-     "shows": [
-      "Medha Roopam"
-     ]
-    },
-    {
-     "line": "When the young man hesitated",
-     "card": {
-      "label": "DM MEDHA ROOPAM",
-      "title": "\"I am your sister\"",
-      "sub": "It is very cold, please take care of yourself"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "She also handed out blankets",
-     "image": "https://pbs.twimg.com/media/HaucndVa4AE1KwS?format=jpg&name=large",
-     "credit": "DM Gautam Buddh Nagar (X)",
-     "shows": [
-      "Medha Roopam"
-     ]
-    },
-    {
-     "line": "The district administration said no",
-     "card": {
-      "label": "COLD WAVE • GAUTAM BUDDH NAGAR",
-      "title": "No one to sleep in the open",
-      "sub": "Night shelters checked, blankets handed out"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "video_checked": "site:x.com searches for @dmgbnagar posts on the late-night cold-wave round: used the official @dmgbnagar post (29 Dec 23:41 IST) with three photos, including the moment she puts her jacket on the young man; no video posted by @dmgbnagar; skipped outlet clips.",
-   "visual_check": "1 @dmgbnagar photo 3: at night, Medha Roopam (dark top, jacket off) putting a dark jacket on a young man in a checked shirt, officials around, fits the jacket line. 2 @dmgbnagar photo 1: Medha Roopam in a maroon puffer jacket handing a blanket to an elderly woman under trees at night, fits the late-night round line. 3 card with her words. 4 @dmgbnagar photo 2: Medha Roopam handing a folded blanket to a young man as others wait, fits the blankets line. 5 card.",
-   "sources_checked": "https://x.com/dmgbnagar/status/2137974727427887579 (29 Dec 23:41 IST: at 10 pm visited shanties near Pari Chowk, Tugalpur, distributed blankets to needy families; administration committed that no needy person is affected by cold) | https://itdcindia.com/noida-dm-offers-jacket-shivering-youth-calls-him-brother/ (30 Dec 10:37 IST: put jacket on shivering youth, 'I am your sister. It is very cold, take care of yourself'; inspected Pari Chowk night shelter; officials told no homeless person should spend the night in the open) | https://indianmasterminds.com/news/noida-dm-ias-medha-roopam-gives-jacket-to-shivering-youth-262781/ (30 Dec: inspection on 29 Dec night around Pari Chowk and Tugalpur, blankets, cold wave) | https://khanlist.com/story/im-your-sister-greater-noida-dm-medha-roopam-gives-her-5298e1db (30 Dec 23:50 IST: video went viral; shelters at Pari Chowk and Work Circle-1) | https://samaylive.com/greater-noida-dm-medha-roopam-gives-her-jacket-to-shivering-youth-inspects-night-shelters-distributes-blankets/",
-   "event_time_ist": "29 Dec 2026, ~22:00 IST (went viral through 30 Dec)",
-   "topic_id": "2026-12-31-noida-dm-medha-roopam-jacket-shivering-youth",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "stat": "",
-   "stat_label": "",
-   "facts": []
   }
  ]
 }

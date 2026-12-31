@@ -33,3 +33,7 @@ Text of the X post may be used as an attributed lead ("a post on X said ..."), n
 
 ## RULE UPDATE 19:25 IST (Vijay: "Speculation can be mentioned")
 The poster's unconfirmed claims (entire village and an Army cantonment unit reportedly wiped out; about 780 families affected) MAY be mentioned, but always labelled: "unconfirmed reports on social media say ...", "not confirmed by officials". Never stated as fact, never in the headline, official figures first (28 bodies, about 40 missing, CM feared about 60). Paraphrase, do not copy the post.
+
+## Update - EN 19:21 run (31 Dec 19:45 IST)
+- J&K Police advance team (18:23 IST): 31 bodies recovered, 25 still missing; child (Suhail) rescued alive from GG Sheikh; several victims from the same families. - [freepressjournal](https://www.freepressjournal.in/india/gurez-avalanche-death-toll-rises-to-31-child-rescued-alive-as-search-operation-continues), [newsdrum/PTI](https://www.newsdrum.in/national/child-rescued-alive-kashmir-gurez-avalanche-death-toll-31-rescue-operation-12971357)
+- Note: KN bulletin uses topic_id 2026-12-31-gurez-gg-sheikh-avalanche-31-dead (not registered); this file is the one research file.
