@@ -1,0 +1,26 @@
+# Vijay, 31 Dec 2026 23:35: New Year 2027 card on air until 1 Jan 18:00 IST. action=on uploads the card as nycard.mp4 to release kannada-live
+# (stream.sh plays it before every news slot while the asset exists); action=off deletes it.
+name: Kannada New Year card
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'on | off'
+        required: true
+permissions:
+  contents: write
+jobs:
+  card:
+    runs-on: ubuntu-24.04
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if [ "${{ inputs.action }}" = on ]; then
+            cp common/overlays/ny2027_intro_vnn.mp4 nycard.mp4
+            gh release upload kannada-live nycard.mp4 --clobber
+          else
+            gh release delete-asset kannada-live nycard.mp4 -y || true
+          fi
