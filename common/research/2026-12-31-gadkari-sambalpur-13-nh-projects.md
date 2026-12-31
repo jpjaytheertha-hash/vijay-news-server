@@ -5,6 +5,6 @@ Union Road Transport and Highways Minister Nitin Gadkari's post (in Hindi, trans
 ## Sources
 Official X account of Nitin Gadkari (@nitin_gadkari), 31 Dec 2026
 ## Media (credit "Nitin Gadkari (X) • File video")
-- Official highway video: not downloaded yet.
+- DOWNLOADED: common/media/2026-12-31/gadkari_sambalpur_13_nh_projects.mp4 (1080x1920 true 9:16, 31 s, own sound; official Gadkari video, shows the minister himself; credit "Nitin Gadkari (X) • File video")
 ## Notes
 imp 3, today's event (31 Dec). Look for the PIB release for the Rs figure and project list before airing numbers.
