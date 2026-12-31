@@ -6,3 +6,5 @@ The NCC Republic Day Camp (RDC) 2027 began with the traditional Sarva Dharma Puj
 Official X account of the National Cadet Corps (@HQ_DG_NCC), 30 Dec 2026
 ## Media (credit "National Cadet Corps (X) • File photo")
 - Official video/photos of the Sarva Dharma Puja and parade ground: not downloaded; no close-ups of cadets (many are minors): wide shots or VNN Graphics cards only.
+
+- DOWNLOADED: common/media/2026-12-31/ncc_rdc2027_begins.mp4 (1280x720, 57 s, own sound; official NCC video of the RDC2027 opening, Sarva Dharma Puja + parade ground; many cadets possibly minors: wide shots only; credit "NCC (X) • File video")
