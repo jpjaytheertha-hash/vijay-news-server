@@ -5,6 +5,6 @@ NHSRCL's #Recap2026 post says one of the defining highlights of 2026 was India's
 ## Sources
 Official X account of NHSRCL (@nhsrcl), 31 Dec 2026
 ## Media (credit "NHSRCL (X) • File video")
-- Official 0:41 assembly-floor video: not downloaded yet.
+- DOWNLOADED: common/media/2026-12-31/nhsrcl_swadeshi_bullet_train_bengaluru.mp4 (1080x1920 true 9:16, 41 s, own sound; official NHSRCL video; workers in protective suits, no face close-ups; credit "NHSRCL (X) • File video")
 ## Notes
 imp 3, BENGALURU suddi angle (assembly at Bengaluru) + national pride. Good for the Bengaluru edition and Kannada/English specials.
