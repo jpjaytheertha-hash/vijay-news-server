@@ -60,3 +60,4 @@ Lead tip-off X accounts (NOT official: use as leads only, verify the fact with a
 Method for downloading X videos: claude/x-video-to-instagram-reel-31dec.md.
 - @KarnatakaWorld — Karnataka Tourism (official; Vijay 31 Dec: for the India tourism special, club state-level tourism videos)
 - @DCPCentralBCP — DCP Central Division, Bengaluru City Police (covers Brigade Road, MG Road, Church Street)
+- @tourismbengal — West Bengal Tourism (official; Vijay 31 Dec, India tourism special)
