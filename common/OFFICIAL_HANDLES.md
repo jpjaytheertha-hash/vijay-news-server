@@ -58,3 +58,5 @@ Lead tip-off X accounts (NOT official: use as leads only, verify the fact with a
 - @sanatan_kannada - campaign/advocacy account (e.g. #JusticeForShivakumar). Treat claims as the account's demand, not our stance.
 - @major_pawan - Major Pawan Kumar (Retd), patriotic/Army clips; clips carry third-party creator credits, rights unknown.
 Method for downloading X videos: claude/x-video-to-instagram-reel-31dec.md.
+- @KarnatakaWorld — Karnataka Tourism (official; Vijay 31 Dec: for the India tourism special, club state-level tourism videos)
+- @DCPCentralBCP — DCP Central Division, Bengaluru City Police (covers Brigade Road, MG Road, Church Street)
