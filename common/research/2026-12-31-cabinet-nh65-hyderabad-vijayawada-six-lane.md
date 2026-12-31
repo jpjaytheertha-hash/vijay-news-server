@@ -5,6 +5,6 @@ NHAI says the Union Cabinet has approved six-laning of the 226.3 km Hyderabad-Vi
 ## Sources
 Official X account of NHAI (@NHAI_Official), 31 Dec 2026
 ## Media (credit "NHAI (X) • File video")
-- Official farm-fields video: not downloaded yet.
+- DOWNLOADED: common/media/2026-12-31/nhai_nh65_hyd_vij.mp4 (1280x720, 42 s, own sound; official NHAI video, farm fields + highway; credit "NHAI (X) • File video")
 ## Notes
 imp 3 (Cabinet decision, Telangana + Andhra Pradesh). Check PIB for the Rs crore figure.
