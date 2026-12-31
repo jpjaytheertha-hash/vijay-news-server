@@ -842,9 +842,9 @@
    "scope": "common",
    "icon": "globe",
    "place": "Strait of Hormuz",
-   "headline": "Iran says six tankers ablaze in Hormuz after mine blasts",
-   "headline_spoken": "Iran says six oil tankers have caught fire in the Strait of Hormuz after hitting naval mines, as attacks on Gulf shipping spread.",
-   "body": "Iran says six oil tankers have caught fire in the Strait of Hormuz after hitting naval mines. Iran's regular navy said four tankers were struck overnight in a restricted zone east of the strait, while the Revolutionary Guards said two more exploded on unauthorised routes. Neither force named the ships, and the United States has rejected earlier Iranian mine claims as false. Separately, the United Kingdom Maritime Trade Operations centre said a vehicle carrier caught fire off the Emirati port of Fujairah, and a tanker was hit at a Saudi refinery on the Red Sea. American warships continue to patrol the region under the US naval blockade of Iranian ports.",
+   "headline": "Iran claims tanker fires as US weighs new strikes",
+   "headline_spoken": "Iran says six oil tankers have caught fire in the Strait of Hormuz, as the United States weighs a new round of strikes on Iran.",
+   "body": "Iran says six oil tankers have caught fire in the Strait of Hormuz after hitting naval mines. Iran's regular navy said four tankers were struck in a restricted zone east of the strait, and the Revolutionary Guards said two more exploded. Neither force named the ships, and the United States has rejected earlier Iranian mine claims as false. Separately, the United Kingdom Maritime Trade Operations centre said a vehicle carrier was on fire off the Emirati port of Fujairah. In Washington, American officials say a new round of strikes on Iran is being weighed after a security meeting, though no decision has been made. American warships continue to patrol the region under the naval blockade of Iranian ports.",
    "shots": [
     {
      "line": "Iran says six oil tankers",
@@ -877,6 +877,15 @@
      "shows": []
     },
     {
+     "line": "In Washington, American officials say",
+     "card": {
+      "label": "WASHINGTON",
+      "title": "New strikes on Iran weighed",
+      "sub": "Officials say no decision has been made"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
      "line": "American warships continue to patrol",
      "image": "https://pbs.twimg.com/media/HZ05I84WwAArK8M?format=jpg&name=large",
      "credit": "U.S. Central Command (X)",
@@ -884,10 +893,90 @@
     }
    ],
    "video_checked": "site:x.com searches for @CENTCOM and @UK_MTO Hormuz posts: used @UK_MTO warning 279-26 (Hormuz tanker, 30 Dec 03:40 IST) and 280-26 (Jizan refinery, 30 Dec 09:07 IST) graphics and @CENTCOM photo of USS Chosin replenishing in the Arabian Sea (30 Dec 23:05 IST); no video posted by @CENTCOM or @UK_MTO on these incidents.",
-   "visual_check": "1 card. 2 UKMTO warning graphic: satellite map of the Strait of Hormuz with red incident circle, tanker struck report, fits Iranian navy claim line. 3 card. 4 UKMTO warning 280-26 graphic: map of Jizan refinery on Saudi Red Sea coast with incident marker, fits separate attacks line. 5 CENTCOM photo: US Navy supply ship 206 replenishing cruiser 65 on open sea, fits American warships patrol line.",
-   "sources_checked": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/ (Iran navy: four tankers hit mines east of strait overnight, restricted zone, AIS off; IRGC: two tankers exploded; US rejects claims) | https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html (six 'violating' tankers ablaze) | https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah (UKMTO 281-26: vehicle carrier hit, fire, 0700 UTC 30 Dec off Fujairah) | https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto (Jizan refinery tanker hit 01:46 UTC, crew safe) | https://x.com/UK_MTO/status/2138117207531847761",
-   "event_time_ist": "Night of 29-30 Dec and 30 Dec 2026 (Fujairah 12:30 IST)",
+   "visual_check": "1 card. 2 UKMTO warning graphic: satellite map of the Strait of Hormuz with red incident circle, tanker struck report, fits Iranian navy claim line. 3 card. 4 UKMTO warning 280-26 graphic: map of Jizan refinery on Saudi Red Sea coast with incident marker, fits separate attacks line. 5 CENTCOM photo: US Navy supply ship 206 replenishing cruiser 65 on open sea, fits American warships patrol line. 5 (new) card: Washington weighing strikes, no decision; text only from the body.",
+   "sources_checked": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/ (Iran navy: four tankers hit mines east of strait overnight, restricted zone, AIS off; IRGC: two tankers exploded; US rejects claims) | https://english.news.cn/20261230/8acd5709e5ec4d73997377262b593bb1/c.html (six 'violating' tankers ablaze) | https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah (UKMTO 281-26: vehicle carrier hit, fire, 0700 UTC 30 Dec off Fujairah) | https://tribune.com.pk/story/2648109/tanker-struck-by-unknown-projectile-at-saudi-arabias-jizan-refinery-ukmto (Jizan refinery tanker hit 01:46 UTC, crew safe) | https://x.com/UK_MTO/status/2138117207531847761 | https://wjla.com/news/nation-world/trump-weighs-striking-iran-again-as-showdown-over-war-powers-nears (30 Dec 22:42 ET: Mar-a-Lago meeting with Hegseth, Caine; no decision; Pickaxe Mountain option; Hormuz, tanker attacks discussed) | https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429 / thehill.com trump-weighing-iran-strikes",
+   "event_time_ist": "Night of 29-30 Dec and 30 Dec 2026 (Fujairah 12:30 IST); US security meeting at Mar-a-Lago 30 Dec (ET), reported 31 Dec 09:00-12:00 IST",
    "topic_id": "2026-12-31-iran-says-six-tankers-ablaze-hormuz-fujairah-jizan"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "East Java, Indonesia",
+   "icon": "globe",
+   "headline": "Strong quake off Java damages buildings, halts trains",
+   "headline_spoken": "A strong undersea earthquake has shaken Indonesia's East Java, damaging some buildings and halting train services.",
+   "data_card": true,
+   "stat": "6.8",
+   "stat_label": "Magnitude, Indonesia's agency",
+   "facts": [
+    "Quake struck 178 km off Trenggalek, East Java",
+    "Felt in Malang, Blitar, Yogyakarta and Bali",
+    "Fifteen train services halted for track checks"
+   ],
+   "body": "A strong undersea earthquake has shaken Indonesia's East Java province this morning. Indonesia's weather and geophysics agency put the magnitude at 6.8, with the centre about 178 kilometres south of Trenggalek, at a shallow depth of 10 kilometres. The United States Geological Survey measured it lower, at magnitude six. Tremors were felt across Malang, Blitar and Yogyakarta, and lightly as far as the holiday island of Bali. Local disaster officials said several government buildings were damaged but no casualties were found so far, and the agency ruled out a tsunami. Indonesia's state railway stopped 15 train services to inspect tracks and bridges during the busy holiday season.",
+   "shots": [
+    {
+     "line": "A strong undersea earthquake has",
+     "image": "https://pbs.twimg.com/tweet_video_thumb/Ha1WGd2aEAAa8vd.jpg",
+     "credit": "BMKG (X)",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "Indonesia's weather and geophysics agency",
+     "card": {
+      "label": "EAST JAVA QUAKE",
+      "title": "Magnitude 6.8",
+      "sub": "178 km south of Trenggalek, 10 km deep"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The United States Geological Survey",
+     "card": {
+      "label": "MEASUREMENTS DIFFER",
+      "title": "US survey: magnitude 6",
+      "sub": "Indonesia's agency: 6.8"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Tremors were felt across Malang,",
+     "card": {
+      "label": "FELT IN",
+      "title": "Malang, Blitar, Yogyakarta",
+      "sub": "Light shaking reached Bali"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Local disaster officials said several",
+     "card": {
+      "label": "DAMAGE",
+      "title": "No casualties reported",
+      "sub": "Some government buildings damaged; no tsunami"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Indonesia's state railway stopped 15",
+     "card": {
+      "label": "RAILWAYS",
+      "title": "15 train services halted",
+      "sub": "Tracks and bridges being inspected"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @infoBMKG, @BNPB_Indonesia and @KAI121 posts on the 31 Dec East Java quake: used the @infoBMKG epicentre map (31 Dec 07:49 IST, the post's only media is a 332x349 animated map); BMKG, BNPB and KAI posted no video of any orientation of this quake. Disaster story: no stock used, cards carry the facts.",
+   "visual_check": "1 BMKG map: Java island map with epicentre circle marked 6.8 off the south coast, BMKG logo, text poster (textimg), fits quake opener. 2-6 VNN cards with facts from the body only.",
+   "sources_checked": "https://x.com/infoBMKG/status/2138460074708525508 (BMKG: M6.8, 31-Des-26 09:16:57 WIB, 178 km S Trenggalek, 10 km) | https://data.bmkg.go.id/DataMKG/TEWS/autogempa.json (felt IV Blitar/Malang/Madiun, III Bali) | https://bnonews.com/index.php/2026/12/6-8-magnitude-earthquake-strikes-off-indonesias-java-island/ (6.8, no tsunami) | https://newscord.org/article/earthquake-damages-east-java-offices-halts-15-train-services--Story_20261231_Magnitude60earthquak5f13b020 (USGS 6.0, offices damaged, no casualties, KAI 15 trains Daop 8)",
+   "event_time_ist": "31 Dec 2026 07:46 IST (09:16 WIB)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-java-earthquake-6-8-trenggalek-trains-halted"
   },
   {
    "section": "International News",
@@ -1034,15 +1123,15 @@
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra, India",
    "icon": "calendar",
-   "headline": "Sensex starts final session of 2026 slightly higher",
-   "headline_spoken": "Indian shares opened slightly higher on the last trading day of the year, with the Sensex still about four percent down for 2026.",
-   "body": "Indian shares opened slightly higher on the last trading day of the year, but both main indices remain on course for a yearly loss. The Sensex closed last evening at 81,546, down 636 points, while the Nifty ended at 25,079. That leaves the Sensex about 4.3 percent below the 85,221 level where it ended last year, and the Nifty roughly four percent lower. Foreign investors had pulled out a net 1.12 lakh crore rupees this year by early this month. The rupee also weakened sharply, slipping past 93.8 to the United States dollar this morning. Analysts see support for the Nifty around 25,000 as the year draws to a close.",
+   "headline": "Sensex flat in final session, set for yearly loss",
+   "headline_spoken": "Indian shares are trading flat on the last trading day of the year, with the Sensex set to end 2026 about four percent lower.",
+   "body": "Indian shares gave up early gains and were trading flat on the last trading day of the year, at the last update. The Sensex was at about 81,506, down 40 points around midday, while the Nifty hovered near 25,069. That leaves the Sensex about 4.3 percent below the 85,221 level where it ended last year, and the Nifty roughly four percent lower. Rising crude oil prices, fresh foreign fund outflows and fears of another American interest rate hike weighed on buyers. The rupee also weakened sharply, slipping past 93.8 to the United States dollar. Analysts see support for the Nifty around 25,000 as the year draws to a close.",
    "data_card": true,
    "stat": "-4.3%",
-   "stat_label": "Sensex in 2026, before final close",
+   "stat_label": "Sensex in 2026, final session",
    "facts": [
-    "Sensex closed at 81,546, down 636 points",
-    "Nifty ended at 25,079, about 4% lower this year",
+    "Sensex near 81,506 at midday, down 40 points",
+    "Nifty hovers near 25,069, about 4% lower this year",
     "Rupee slips past 93.8 to the US dollar"
    ],
    "image_query": "",
@@ -1052,17 +1141,17 @@
    "topic_id": "2026-12-31-sensex-nifty-head-into-last-session-of-2026-down-4-percent",
    "shots": [
     {
-     "line": "Indian shares opened slightly higher",
+     "line": "Indian shares gave up early",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo",
      "shows": []
     },
     {
-     "line": "The Sensex closed last evening",
+     "line": "The Sensex was at about",
      "card": {
-      "label": "LAST CLOSE",
-      "title": "Sensex 81,546 (-636)",
-      "sub": "Nifty 25,079, down 196 points"
+      "label": "MIDDAY",
+      "title": "Sensex 81,506 (-40)",
+      "sub": "Nifty near 25,069 at the last update"
      },
      "credit": "VNN Graphics"
     },
@@ -1073,7 +1162,7 @@
      "shows": []
     },
     {
-     "line": "Foreign investors had pulled out",
+     "line": "Rising crude oil prices, fresh",
      "image": "https://video.twimg.com/amplify_video/2135688509063323648/vid/avc1/1920x1080/WytcW-O3gv49Xq14.mp4",
      "start": 3,
      "credit": "NSE India (X) • File video",
@@ -1096,10 +1185,10 @@
     }
    ],
    "video_checked": "site:x.com searches for @BSEIndia and @NSEIndia posts on the year-end session: no new video posted by @BSEIndia or @NSEIndia for this close, so used three @BSEIndia file photos of the BSE tower and one @NSEIndia file video (registered earlier this week) of the NSE building entrance; no outlet footage.",
-   "visual_check": "1 BSE photo: BSE building at night with a stock ticker board showing Sensex quotes, fits last-session opener. 2 card. 3 BSE photo: BSE tower lit teal at night, fits the yearly-loss line. 4 NSE video frame at ~4 s: executives walking past the NSE sign at the exchange entrance, fits the foreign investors line. 5 card. 6 BSE photo: BSE tower lit purple with ticker at night, fits the outlook line.",
-   "sources_checked": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30 (30 Dec: Sensex 81,546.42, -635.56; Nifty 25,078.65, -196.20; rupee ~93.65; Nifty support 25,000-24,950) | https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains (Sensex falls 636, Nifty drops 196) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025: Sensex 85,220.60, Nifty 26,129.60) | https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery (FPIs net withdrew ~1.12 lakh crore in 2026 up to 11 Dec; record ~$16.7 bn inflows in November) | UPDATE 31 Dec ~10:30 IST: https://psuwatch.com/newsupdates/market-updates/indian-stock-market-opens-flat-on-final-trading-day-of-2026-sensex-gains-marginally-nifty-slips (Sensex 81,623.11 +76.69 at 09:26) | https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-31-december-gift-nifty-signals-muted-start-on-2026s-final-trading-day-12966834 (Sensex opened higher; rupee 93.83 at 09:49, ~4% annual fall)",
+   "visual_check": "1 BSE photo: BSE building at night with a stock ticker board showing Sensex quotes, fits the flat final-session opener. 2 card. 3 BSE photo: BSE tower lit teal at night, fits the yearly-loss line. 4 NSE video frame at ~4 s: executives walking past the NSE sign at the exchange entrance, fits the crude/outflows/Fed line. 5 card. 6 BSE photo: BSE tower lit purple with ticker at night, fits the outlook line.",
+   "sources_checked": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30 (30 Dec: Sensex 81,546.42, -635.56; Nifty 25,078.65, -196.20; rupee ~93.65; Nifty support 25,000-24,950) | https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains (Sensex falls 636, Nifty drops 196) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025: Sensex 85,220.60, Nifty 26,129.60) | https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery (FPIs net withdrew ~1.12 lakh crore in 2026 up to 11 Dec; record ~$16.7 bn inflows in November) | UPDATE 31 Dec ~10:30 IST: https://psuwatch.com/newsupdates/market-updates/indian-stock-market-opens-flat-on-final-trading-day-of-2026-sensex-gains-marginally-nifty-slips (Sensex 81,623.11 +76.69 at 09:26) | https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-31-december-gift-nifty-signals-muted-start-on-2026s-final-trading-day-12966834 (Sensex opened higher; rupee 93.83 at 09:49, ~4% annual fall) | https://upstox.com/news/market-news/stocks/nifty-sensex-trade-flat-in-afternoon-deals-hindustan-copper-yes-bank-cupid-among-buzzing-stocks/article-205881/ (12:13 IST Sensex -40 at 81,506, Nifty 25,069; crude, FPI outflows, Fed hike fears) | https://upstox.com/news/market-news/stocks/nifty-50-sensex-in-red-on-december-31-set-to-snap-decade-long-year-end-winning-streak/article-205867",
    "event_time_ist": "31 Dec 2026, 09:15 IST market open (last session of 2026); previous close 30 Dec 15:30 IST",
-   "live_as_of": "31 Dec 2026 09:30-10:00 IST: Sensex opened slightly higher (81,623 at 09:26, +77), Nifty ~25,070-25,100; rupee 93.83 at 09:49"
+   "live_as_of": "31 Dec 2026 12:13 IST: Sensex 81,506 (-40), Nifty 25,069 (-0.04%), flat after higher open"
   },
   {
    "section": "Business News",
@@ -1697,6 +1786,70 @@
   {
    "section": "Tech News",
    "tag": "TECH",
+   "place": "Badarpur, Delhi-Haryana border, India",
+   "icon": "pin",
+   "headline": "Barrier-free tolling starts at Delhi's Badarpur plaza",
+   "headline_spoken": "Vehicles between Delhi and Faridabad can now cross the Badarpur toll plaza without stopping, under a new barrier-free tolling system.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Drivers between Delhi and Faridabad can now cross the Badarpur toll plaza without stopping. The National Highways Authority of India has switched on a barrier-free, multi-lane free flow system at the plaza on the Delhi-Agra highway. Overhead cameras read number plates while FASTag readers collect the toll as vehicles drive through at speed. It is the 10th such toll plaza in the country, after similar launches in Gujarat, Rajasthan and Haryana. The authority says it will cut queues, travel time, fuel use and pollution. Drivers must keep a valid FASTag with enough balance and a high-security number plate, or an electronic notice follows.",
+   "shots": [
+    {
+     "line": "Drivers between Delhi and Faridabad",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261230181231_e3ef6d.jpg",
+     "credit": "PIB (website)",
+     "shows": []
+    },
+    {
+     "line": "The National Highways Authority of",
+     "image": "https://video.twimg.com/amplify_video/2069299272005361664/vid/avc1/1920x1080/5BqFk5QcWsE0HaQG.mp4?tag=28",
+     "start": 14,
+     "credit": "NHAI (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Overhead cameras read number plates",
+     "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image002_20261230181243_dbb6c9.jpg",
+     "credit": "PIB (website)",
+     "shows": []
+    },
+    {
+     "line": "It is the 10th such",
+     "card": {
+      "label": "BARRIER-FREE TOLLING",
+      "title": "10th plaza in India",
+      "sub": "After Gujarat, Rajasthan and Haryana"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The authority says it will",
+     "image": "https://pbs.twimg.com/media/HLqC79PaIAAjqTE?format=jpg&name=large",
+     "credit": "NHAI (X) • File photo",
+     "shows": []
+    },
+    {
+     "line": "Drivers must keep a valid",
+     "image": "https://pbs.twimg.com/media/HLqC79PboAA32zu?format=jpg&name=large",
+     "credit": "NHAI (X) • File photo",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @NHAI_Official, @MORTHIndia and @nitin_gadkari posts on the Badarpur MLFF launch: no new video found for Badarpur; used the two PIB release photos of the Badarpur gantries (30 Dec), the @NHAI_Official MLFF explainer video (23 Jun 2026, clean aerial of a toll plaza at 14-21 s, before its Hindi captions) as file video, and two @NHAI_Official Gharaunda MLFF photos as file photos.",
+   "visual_check": "1 PIB photo: steel MLFF gantries with 'Welcome to Badarpur fee plaza, multi-lane free flow' banner over a road with cars, fits opener. 2 NHAI video at 14 s: drone shot of a highway and a toll plaza from above, fits NHAI system line. 3 PIB photo: MLFF gantry with camera rig over the Badarpur road beside the metro viaduct, fits cameras/FASTag line. 4 card. 5 NHAI photo: aerial of Gharaunda plaza and highway with traffic, fits queues/pollution line. 6 NHAI photo: bare gantry with cameras over an empty highway lane, fits the FASTag and number plate rule line.",
+   "sources_checked": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357236 (30 Dec 18:11: NHAI MLFF at Badarpur, Delhi-Agra NH-44, Delhi/Haryana border, 10th MLFF plaza, ANPR + FASTag, Delhi-Faridabad without stopping) | https://x.com/NHAI_Official/status/2050419067077726318 (missed MLFF payment -> e-Notice) | https://x.com/NHAI_Official/status/2070111169000423614 (Gharaunda NH-44 MLFF, valid FASTag and HSRP advised) | https://x.com/NHAI_Official/status/2069337162357907933 (Daulatpura Rajasthan) | newsonair.gov.in NHAI MLFF Chorayasi Gujarat (May 2026)",
+   "event_time_ist": "Announced 30 Dec 2026 18:11 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-nhai-mlff-badarpur-barrier-free-toll"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
    "place": "New Delhi, Delhi, India",
    "icon": "calendar",
    "headline": "Fake online discounts banned under rules from tomorrow",
@@ -1887,6 +2040,75 @@
    "sources_checked": "https://x.com/NASAArtemis/status/2138371040136884392 (31 Dec 01:55 IST: short stack at pad, teams will practise loading core stage with propellants, then return to VAB to resume stacking) | https://x.com/NASA/status/2138297002676863173 (30 Dec 21:01 IST: 2027 plans, Artemis III will test two commercial lunar landers) | https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/ (arrived ~4 pm EST 28 Dec, ~10-hour 4-mile trip, core stage plus boosters, test checks redesigned LH2 quick disconnects that leaked on Artemis I and II) | https://www.karmactive.com/artemis-iii-short-stack-rollout-launch-pad-39b-december-2026/ (tanking test 6 Jan 2027 7 am ET, countdown rehearsal to T-30 s)",
    "event_time_ist": "NASA update 31 Dec 2026 01:55 IST (rocket reached Pad 39B 29 Dec ~02:30 IST); year-ahead video 30 Dec 21:01 IST",
    "topic_id": "2026-12-31-nasa-artemis-iii-rocket-pad-fuelling-test"
+  },
+  {
+   "section": "Tech News",
+   "tag": "SCIENCE",
+   "place": "Sonipat and Jind, Haryana, India",
+   "icon": "pin",
+   "headline": "Hydrogen train ends Delhi trials, awaits safety nod",
+   "headline_spoken": "India's first hydrogen train has finished its trial runs on the Sonipat to Delhi stretch and now awaits a safety inspection before running to Delhi.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "India's first hydrogen-powered train has finished its trial runs between Sonipat and Delhi. Railway Minister Ashwini Vaishnaw told the Lok Sabha that the matter is now with the Commissioner of Railway Safety, and the train will run between Delhi and Jind after that inspection. Called the NaMo Green Rail, it was flagged off by Prime Minister Narendra Modi in July on the 89-kilometre Jind to Sonipat route. It has since covered nearly 30,000 kilometres in passenger service. With 10 coaches and 2,400 kilowatts of power, the railways call it the longest and most powerful hydrogen train on broad gauge. Its only exhaust is water vapour, a simple lesson in clean energy for students.",
+   "shots": [
+    {
+     "line": "India's first hydrogen-powered train has",
+     "image": "https://video.twimg.com/amplify_video/1955253251021930496/vid/avc1/1280x720/HqEA4VByikRcQjIa.mp4?tag=21",
+     "start": 1,
+     "credit": "Ashwini Vaishnaw (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Railway Minister Ashwini Vaishnaw told",
+     "image": "https://video.twimg.com/amplify_video/1877399720869400576/vid/avc1/1920x1080/4WSzsqinzJzciKN0.mp4?tag=16",
+     "start": 3,
+     "credit": "Ashwini Vaishnaw (X) • File video",
+     "shows": [
+      "Ashwini Vaishnaw"
+     ]
+    },
+    {
+     "line": "Called the NaMo Green Rail,",
+     "image": "https://pbs.twimg.com/media/HNaj72laAAAH6vw?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo",
+     "shows": [
+      "Narendra Modi"
+     ]
+    },
+    {
+     "line": "It has since covered nearly",
+     "image": "https://pbs.twimg.com/media/HNWAW-lbwAAi8j1?format=jpg&name=large",
+     "credit": "Ministry of Railways (X) • File photo",
+     "shows": []
+    },
+    {
+     "line": "With 10 coaches and 2,400",
+     "card": {
+      "label": "HYDROGEN TRAIN",
+      "title": "10 coaches, 2,400 kW",
+      "sub": "Nearly 30,000 km in passenger service"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Its only exhaust is water",
+     "image": "https://pbs.twimg.com/media/HNWAW-obgAAV2-m?format=jpg&name=large",
+     "credit": "Ministry of Railways (X) • File photo",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @RailMinIndia, @AshwiniVaishnaw, @narendramodi and @PIB_India posts on the hydrogen train: no new video for the Sonipat-Delhi trials; used @AshwiniVaishnaw file videos (12 Aug 2025 train walk-through in the shed; 9 Jan 2025 Vaishnaw speaking on stage), @narendramodi flag-off photo (17 Jul 2026) and two @RailMinIndia photos (16 Jul 2026). Skipped the @RailMinIndia vertical promo (text titles).",
+   "visual_check": "1 Vaishnaw video at ~1 s: blue and white NaMo Green Rail hydrogen engine with H2 logo standing in a train shed, fits trials opener. 2 Vaishnaw video at ~3 s: Ashwini Vaishnaw speaking at a podium with flowers, fits his line. 3 Modi photo: PM Modi waving beside the decorated blue Indian Railways hydrogen train on a red-carpet platform at Jind, fits the flag-off line. 4 RailMinIndia photo: blue hydrogen train running on track through greenery, fits service line. 5 card. 6 RailMinIndia photo: train interior with blue seats, fits clean-energy closing line.",
+   "sources_checked": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357079 (30 Dec 16:30: Lok Sabha reply by Vaishnaw; Sonipat-Delhi testing complete, before CRS, then Delhi-Jind; launched 17 Jul 2026; 29,946 km by 23 Dec; 10 coaches, 2,400 kW; water vapour only) | https://x.com/narendramodi/status/2078029494770909535 (17 Jul 2026 flag-off Jind-Sonipat) | https://x.com/RailMinIndia/status/2077707955915706741 (16 Jul 2026 first hydrogen train)",
+   "event_time_ist": "Lok Sabha reply 30 Dec 2026, PIB 16:30 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-hydrogen-train-sonipat-delhi-trial-crs"
   },
   {
    "section": "National News",
