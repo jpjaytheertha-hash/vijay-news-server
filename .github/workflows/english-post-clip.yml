@@ -20,6 +20,10 @@ jobs:
         with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
+      - name: Tools
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 libfribidi0 > /dev/null
+          python -m pip install -q -r english/requirements.txt
       - run: |
           ARGS=""; [ "${{ inputs.post }}" = "true" ] && ARGS="--post"
           python3 english/post_clip.py $ARGS
