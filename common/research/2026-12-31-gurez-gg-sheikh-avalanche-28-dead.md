@@ -30,3 +30,6 @@ Use: Reel/Short 9:16 true full-bleed (source is portrait, crop to 9:16 is fine),
 
 ## UPDATE 19:25 IST (Vijay: "the link post has text")
 Text of the X post may be used as an attributed lead ("a post on X said ..."), never as fact. Cross-check: "around 60 feared dead" matches CM Omar Abdullah's statement (official, see above), so that line may be said as "the Chief Minister feared about 60". "780 families affected", "entire village and an Army cantonment unit wiped out" have NO official source yet: say "unconfirmed reports" or leave out until officials confirm. Poster's own words are not to be copied; paraphrase.
+
+## RULE UPDATE 19:25 IST (Vijay: "Speculation can be mentioned")
+The poster's unconfirmed claims (entire village and an Army cantonment unit reportedly wiped out; about 780 families affected) MAY be mentioned, but always labelled: "unconfirmed reports on social media say ...", "not confirmed by officials". Never stated as fact, never in the headline, official figures first (28 bodies, about 40 missing, CM feared about 60). Paraphrase, do not copy the post.
