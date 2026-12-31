@@ -405,3 +405,6 @@ Before ANY post on any platform check what is already live today (page + logs); 
 - **Specials: 7 headline pointers (Vijay, 30 Dec 2026 10:47):** the opening list slide shows 7 pointers (not 3) and the headline voices read all 7 before the detailed news, for every Special and Bengaluru News (Kannada and English). Order stories so the 7 most important come first. `VN_ROLL_MAX=7` in kannada-features.yml and english-features.yml; Kannada code default 7 for Bengaluru; English list layout in special_fx.prog_list handles up to 7.
 
 - **Official government handle = enough on its own (Vijay, 30 Dec 2026 16:48):** DRDO/ISRO/PIB/ministry/armed-forces/police official X posts are primary sources; no second source is required to air them (overrides the "hold if no 2nd source" part of the 29 Dec official-handle rule). See `common/OFFICIAL_HANDLES.md`.
+
+## New Year 2027 greeting (Vijay, 31 Dec 2026 19:25 IST) - applies 1 Jan 2027 00:00 to 23:59 IST
+Every English edition and Special rendered on 1 Jan greets "Happy New Year 2027, and welcome to VNN English." instead of "Hello and welcome to VNN English." (the greeting is fixed in make_bulletin.py: change it for 1 Jan only, back on 2 Jan). Add a "Happy New Year 2027" VNN card as the first slide. Specials keep their cold open; add the greeting as the first on-screen card only. No new music.
