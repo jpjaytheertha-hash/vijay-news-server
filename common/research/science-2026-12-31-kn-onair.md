@@ -1,0 +1,5 @@
+# Kannada science 2026-12-31 - NO PART PRODUCED (gate cannot pass honestly)
+Run 08:27 IST by the Kannada writer. Desk file science-2026-12-31.md has 12 verified items (1 part); the English writer (07:52) produced no part either (see science-2026-12-31-en-onair.md).
+Not written/pushed: kannada/science_1.json. The existing kannada/science_1.json (older edition) and its archive were left untouched; the 36 h rule decides its air time. No render, no promote, no registry claims.
+Why: science_gate.py needs >= 18 story-equivalents (12 items, no FEATURE video = 12) and >= 4 stories with a real video clip; no official video was found for any of the 12 items, and the Kannada writer may swap at most 3 items per part, so the count cannot be reached without padding (forbidden by SCIENCE_SEGMENT.md "never pad").
+Options for Vijay: (a) allow 12-story 1-part runs with picture/card stories, (b) give the workspace a way to fetch official videos (nasa.gov/jpl, isro.gov.in, YouTube), (c) accept no part on days with < 18 items.
