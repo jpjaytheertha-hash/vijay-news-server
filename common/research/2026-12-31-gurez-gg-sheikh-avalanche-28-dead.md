@@ -17,3 +17,8 @@ facts_as_of: 2026-12-31 16:30 IST (EN 16:21 bulletin run)
 - common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4 (Information & PR J&K (X) • File video, 30 Dec Gurez airdrop)
 - Omar Abdullah: https://pbs.twimg.com/media/HZA-U29akAAwDoj?format=jpg&name=large (Office of CM J&K (X) • File photo)
 - No official scene video of GG Sheikh found (site:x.com searches @CM_JnK @OmarAbdullah @ChinarcorpsIA @IAF_MCC @diprjk @PMOIndia).
+
+## Update - Research Desk 31 Dec 16:55 IST
+- Official @CM_JnK (Office of CM J&K, 31 Dec 13:01 IST, text only, no media): CM closely monitoring the massive avalanche at GG Sheikh village, Gurez; CMO in constant coordination with ground teams for rescue/relief - https://x.com/CM_JnK/status/2138538419097829542
+- Bandipora DC Indu Kanwal Chib: 12 died in earlier avalanches in the district over several days (separate from GG Sheikh); 26 people from Gurez needing emergency care airlifted to Bandipora - [thenewsmill 14:07](https://thenewsmill.com/2026/12/j-ks-gurez-avalanche-death-toll-nears-60-ndrf-teams-deployed/), [kashmirlife 13:56](https://kashmirlife.net/gurez-avalanche-around-60-feared-dead-in-gg-sheikh-village-says-omar-abdullah-468091/) (earlier 11 = Badugam 5, Angaikote 4, Manzgund 2).
+- Still no official scene picture/video of GG Sheikh found.
