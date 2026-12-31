@@ -8,3 +8,5 @@ Official X account of the National Cadet Corps (@HQ_DG_NCC), 31 Dec 2026
 - Official video on the post (DG speaking in uniform; cadets): NOT downloaded yet. Use only frames showing the DG (adult). Check cadets' faces: minors' faces never. If unsure, use VNN Graphics cards.
 ## Notes
 Low-importance human-interest/defence-youth item (imp 2). Pair with the Republic Day / Army Day items.
+
+- DOWNLOADED: common/media/2026-12-31/ncc_dg_word_of_the_day_diversity.mp4 (1080x1920 true 9:16, 64 s, own sound; official NCC video, DG + cadets speaking in their own languages; cadets may include minors: no close-up Reel without a check; credit "NCC (X) • File video")
