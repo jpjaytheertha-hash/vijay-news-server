@@ -397,3 +397,5 @@ Every X post from @VNNmedia is written in English only (text, hashtags, "CC @sou
 
 ## New Year 2027 animated card (Vijay, 31 Dec 2026 23:30): common/overlays/ny2027_intro_vnn.mp4
 10 s, 1920x1080, 25 fps, silent: fireworks, VNN Kannada logo drops in, 3D gold "ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು 2027" spins in with shine, "A VIJAY MELPAL PRODUCTION" letter-by-letter with gold rule, fade out. Generator: common/overlays/ny2027_intro_build.py (arg `alpha` for a transparent version). No music added. Where/when it airs is Vijay's decision.
+
+- **New Year 2027 card on air (Vijay, 31 Dec 2026 23:35):** `nycard.mp4` (= `common/overlays/ny2027_intro_vnn.mp4`, 10 s, ribbons + fire crackers) plays before every news slot from 1 Jan 00:00 until 18:00 IST. `server/stream.sh` plays it whenever the asset `nycard.mp4` is on release `kannada-live`: upload at 00:00 IST, delete the asset at 18:00 IST (scheduled task). It starts at the first segment boundary after the upload (no mid-segment cut).
