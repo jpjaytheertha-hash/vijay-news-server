@@ -1,5 +1,9 @@
 """VNN English – vertical (9:16) layout for Shorts, Reels and every vertical post. (copy of project doc claude/vertical.py)
 
+v5.4 (31 Dec 2026, Vijay: "Some reels are not cropped well. Texts and footage going out of frame", IG reel of the 30 Dec
+Tamil Nadu drought story): the bulletin's VNN graphic cards put a 1520 px lower-third strap over the picture and the 9:16 slice cut its words
+in half. Card scenes are now detected (gold edge bar, card_strap) and re-laid: background = 9:16 slice ABOVE the strap, the whole
+strap (words + number panels + chip, still animating) laid over it inside the phone-safe width 120-960, never cropped.
 v5 (7 Dec 2026 13:09, Vijay: "on instagram reels and youtube shorts the video should be cropped vertical, currently it is showing
 horizontal … a full vertical length video occupying the entire vertical space"): the news picture now FILLS THE WHOLE
 1080x1920 FRAME (full bleed). Bug, section chip + place and the headline sit on a top scrim over the picture; the
@@ -402,14 +406,65 @@ def window_filter(cw, x, masks=(), y0=0):
             f"[b]scale={WIN_W}:-2[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1")
 
 
+CARD_PLAN = []                                 # per scene: None, or (y_top, y_bot) of a VNN card strap (cards.make_card_video) in the source frame
+
+
+def card_strap(imgs):
+    """v5.4 (Vijay, 31 Dec 2026: "Some reels are not cropped well. Texts and footage going out of frame"): the bulletin's VNN
+    graphic cards (cards.make_card_video, Vijay 8/17 Dec) put a 1520 px wide lower-third strap (gold edge bar at x 200-210,
+    red label chip, optional number panels above it) over the picture. A 9:16 slice cut the strap's words in half
+    ("Loans" -> "Loans s", "Rs 6,000" -> "Rs 6,00"). Detect it on the settled (last) frame of the scene: the gold bar
+    column. Returns (y_top, y_bot) of the whole strap group (number panels + chip + strap) or None."""
+    for img in reversed(list(imgs or [])):
+        if img is None: continue
+        col = img[300:900, 200:211].astype(np.int16)              # BGR
+        b, g, r = col[..., 0].mean(1), col[..., 1].mean(1), col[..., 2].mean(1)
+        gold = (r > 185) & (g > 115) & (b < 120) & (r - b > 110)
+        ys = np.flatnonzero(gold)
+        if len(ys) < 70: continue
+        top, bot = 300 + int(ys.min()), 300 + int(ys.max())
+        if bot - top < 70 or bot - top > 340 or len(ys) < 0.8 * (bot - top): continue
+        nav = img[max(0, top - 100):max(1, top - 60), 205:240].astype(np.int16)   # navy number panels above the chip?
+        facts = nav.size and (nav[..., 0].mean() - nav[..., 2].mean() > 25) and nav.mean() < 140
+        y0_ = max(120, top - (140 if facts else 56)); y1_ = min(1000, bot + 14)
+        reg = img[y0_:y1_, 200:1760].astype(np.int16)
+        ink = (reg.min(2) > 228) | ((reg[..., 2] > 200) & (reg[..., 1] > 140) & (reg[..., 0] < 90))   # white words / gold sub line
+        xs = np.flatnonzero(ink.sum(0) >= 3)
+        xr = 200 + int(xs.max()) if len(xs) else 1720
+        return (y0_, y1_, min(1730, xr + 36))
+    return None
+
+
+def card_filter(cw, x, strap, masks=()):
+    """A card scene -> full-bleed 9:16 WITHOUT cutting a word: the background is the 9:16 slice of the picture ABOVE the strap
+    (softened, it is upscaled), and the whole strap group (x 160-1760, still animating) is laid over it at full phone width
+    inside the safe area, just above the caption band."""
+    pre = DELOGO
+    if masks:
+        pre = ",".join([DELOGO] + [f"delogo=x={bx}:y={by}:w={bw}:h={bh}" for (bx, by, bw, bh) in masks])
+    ytop, ybot, xr = strap
+    bh = max(200, ytop - 6); bw = int(bh * WIN_W / WIN_H)
+    bx = int(min(max(x + cw / 2 - bw / 2, 0), 1920 - bw))
+    # the words (x 190 .. xr) fill the phone-safe width 120..960 (never enlarged past 1:1); the strap panel itself runs on to the
+    # right edge of the screen like a normal lower third, so no cut-off box edge shows
+    k = min(1.0, (W - 2 * SAFE) / float(xr - 190))
+    cwid = int(min(1760 - 190, (W - SAFE) / k)) // 2 * 2
+    sw, sh_ = int(cwid * k) // 2 * 2, int((ybot - ytop) * k) // 2 * 2
+    sy = min(CRED_Y - 24, 1420) - sh_
+    return (f"{pre},split[a][b];[a]crop={bw}:{bh}:{bx}:0,scale={WIN_W}:{WIN_H},boxblur=4:1,setsar=1[bg];"
+            f"[b]crop={cwid}:{ybot - ytop}:190:{ytop},scale={sw}:{sh_},setsar=1[st];[bg][st]overlay={SAFE}:{sy}")
+
+
 def picture_track(src, t0, cuts, plans, out):
     """Render the 1080x810 window video scene by scene (each scene its own crop) and join them."""
     tdir = os.path.dirname(out); parts = []
     for i, ((a, b), (cw, x, _, _, masks, y0)) in enumerate(zip(zip(cuts[:-1], cuts[1:]), plans)):
         n = max(1, int(round((b - a) * 25)))
         p = os.path.join(tdir, f"win{i:02d}.mp4")
+        strap = CARD_PLAN[i] if i < len(CARD_PLAN) and WIN_H >= 1800 else None
+        vf = card_filter(cw, x, strap, masks) if strap else window_filter(cw, x, masks, y0)
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0 + a:.3f}", "-i", src, "-frames:v", str(n), "-an",
-             "-filter_complex", f"[0:v]fps=25,{window_filter(cw, x, masks, y0)}[o]", "-map", "[o]",
+             "-filter_complex", f"[0:v]fps=25,{vf}[o]", "-map", "[o]",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", p])
         if not os.path.exists(p) or os.path.getsize(p) < 1000:
             raise SystemExit(f"picture window scene {i} failed")
@@ -482,14 +537,16 @@ def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, p
 
 def scene_plans(src, t0, t1):
     cuts = scene_cuts(src, t0, t1)
-    plans = []; ZONE_PLAN[:] = []
+    plans = []; ZONE_PLAN[:] = []; CARD_PLAN[:] = []
     for c0, c1 in zip(cuts[:-1], cuts[1:]):
         d = c1 - c0
         ts = [c0 + d / 2] if d < 0.8 else [c0 + 0.15 * d, c0 + 0.5 * d, c0 + 0.85 * d]
         imgs = [i for i in (_frame(src, t0 + t) for t in ts) if i is not None]
         pl = plan(imgs) if imgs else (1920, 0, "none", (0, 1920), [], 0)
         plans.append(pl)
-        ZONE_PLAN.append(choose_zone(pl, imgs) if (imgs and WIN_H >= 1800) else "top")
+        st_ = card_strap(imgs) if imgs else None
+        CARD_PLAN.append(st_)
+        ZONE_PLAN.append("top" if st_ else (choose_zone(pl, imgs) if (imgs and WIN_H >= 1800) else "top"))
     return cuts, plans
 
 
@@ -507,8 +564,8 @@ def main():
     t0 = a.start; t1 = a.end or duration(a.src)
     if a.mode == "probe":
         cuts, plans = scene_plans(a.src, t0, t1)
-        for (c0, c1), p in zip(zip(cuts[:-1], cuts[1:]), plans):
-            print(f"{c0:6.2f}-{c1:6.2f}s  crop {p[0]:4d} px @ x {p[1]:4d}  ({p[2]}, subject {p[3][0]}-{p[3][1]}, soften {len(p[4])} tag(s))")
+        for (c0, c1), p, k in zip(zip(cuts[:-1], cuts[1:]), plans, CARD_PLAN):
+            print(f"{c0:6.2f}-{c1:6.2f}s  crop {p[0]:4d} px @ x {p[1]:4d}  ({p[2]}, subject {p[3][0]}-{p[3][1]}, soften {len(p[4])} tag(s))" + (f"  CARD strap y {k[0]}-{k[1]}" if k else ""))
         return
     tdir = tempfile.mkdtemp(prefix="vert_")
     tmpl = os.path.join(tdir, "tmpl.png")
@@ -553,8 +610,8 @@ def main():
             for i, (st, en, lab) in enumerate(json.load(open(os.environ["VNN_CREDITS"]))):
                 p = os.path.join(tdir, f"credx{i}.png"); text_png(lab, p, "cred"); creds.append((st, min(en, t1 - t0), p))
         cuts, plans = scene_plans(a.src, t0, t1)
-        for (c0, c1), p, z in zip(zip(cuts[:-1], cuts[1:]), plans, ZONE_PLAN):
-            print(f"scene {c0:6.2f}-{c1:6.2f}s crop {p[0]} @ {p[1]} ({p[2]} {p[3]})  headline: {z}")
+        for (c0, c1), p, z, k in zip(zip(cuts[:-1], cuts[1:]), plans, ZONE_PLAN, CARD_PLAN):
+            print(f"scene {c0:6.2f}-{c1:6.2f}s crop {p[0]} @ {p[1]} ({p[2]} {p[3]})  headline: {z}" + (f"  CARD strap y {k[0]}-{k[1]}, words to x {k[2]} (re-laid, not cropped)" if k else ""))
         zones = list(zip(zip(cuts[:-1], cuts[1:]), ZONE_PLAN))
         if any(z == "low" for _, z in zones):
             tmpl_low = os.path.join(tdir, "tmpl_low.png"); template(s["headline"], chip, s.get("place", ""), tmpl_low, low=True)
