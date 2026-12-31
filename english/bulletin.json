@@ -9,6 +9,73 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Gurez, Bandipora, Jammu and Kashmir, India",
+   "icon": "pin",
+   "headline": "Avalanche buries Kashmir village, 28 dead, dozens missing",
+   "headline_spoken": "A massive avalanche has buried a village in Kashmir's Gurez valley, killing at least twenty-eight people, with dozens still missing.",
+   "data_card": true,
+   "stat": "28",
+   "stat_label": "Bodies recovered, officials say",
+   "facts": [
+    "GG Sheikh village in Tulail, Gurez, near the LoC",
+    "15 injured, around 40 still missing, officials say",
+    "PM announces 2 lakh rupees for each victim's family"
+   ],
+   "body": "A massive avalanche has buried a remote village in the Gurez valley of north Kashmir. Officials say 28 bodies have been recovered from GG Sheikh village in the Tulail area near the Line of Control, 15 people are injured and around 40 are still missing. Chief Minister Omar Abdullah warned that the toll could rise to about 60, and disaster response teams are being rushed in. Heavy snow has cut off roads and phone lines, and Army and Air Force helicopters are struggling to reach the village. Prime Minister Narendra Modi announced 2 lakh rupees for the family of each person killed and 50,000 rupees for the injured.",
+   "shots": [
+    {
+     "line": "A massive avalanche has buried",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4",
+     "start": 17,
+     "credit": "Information & PR, J&K (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Officials say 28 bodies have",
+     "card": {
+      "label": "GG SHEIKH, TULAIL",
+      "title": "28 dead, 15 injured",
+      "sub": "Around 40 still missing, officials say"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Minister Omar Abdullah warned",
+     "image": "https://pbs.twimg.com/media/HZA-U29akAAwDoj?format=jpg&name=large",
+     "credit": "Office of CM J&K (X) • File photo",
+     "shows": [
+      "Omar Abdullah"
+     ]
+    },
+    {
+     "line": "Heavy snow has cut off",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4",
+     "start": 1,
+     "credit": "Information & PR, J&K (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Prime Minister Narendra Modi announced",
+     "image": "https://pbs.twimg.com/media/G9RD7KOaUAM4q3e?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File picture",
+     "shows": [
+      "Narendra Modi"
+     ]
+    }
+   ],
+   "video_checked": "site:x.com searches for @CM_JnK, @OmarAbdullah, @ChinarcorpsIA, @IAF_MCC, @diprjk and @PMOIndia on the Gurez GG Sheikh avalanche: PMO post is text only, no official scene video or photo of the village found; used the @diprjk Gurez helicopter relief video from 30 Dec (File video), the CM office photo of Omar Abdullah and a PM Modi file picture.",
+   "visual_check": "1 diprjk video at ~17 s: helicopter flying over deep snow dropping relief, Gurez area, fits the avalanche opener (marked File video). 2 card. 3 Omar Abdullah seated at an official meeting, on the line naming him. 4 diprjk video at ~1 s: Army helicopter on a snow-cleared helipad with officials, fits helicopters line. 5 PM Modi seated at a conference, on the line naming him. Nothing graphic, no victims.",
+   "sources_checked": "https://www.millenniumpost.in/big-stories/28-dead-63-missing-as-massive-avalanche-hits-jks-gurez-omar-abdullah-fears-toll-may-reach-60-689019 (28 bodies, 15 injured, ~40 missing; Omar: could reach 60; NDRF mobilised; IGP: village buried) | https://madhyamamonline.com/india/massive-avalanche-buries-kashmir-village-over-60-feared-dead-1587035 (PTI: 28 killed, 63 missing, GG Sheikh, Tulail) | https://news.webindia123.com/news/Articles/India/20261231/4538959.html (ANI: IAF, NDRF, LG Sinha) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357652 (PMO: Rs 2 lakh ex-gratia, Rs 50,000 injured)",
+   "event_time_ist": "reported 31 Dec 2026 (avalanche may have struck days earlier, per local MLA)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead"
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
    "place": "Erzurum, Turkey",
    "icon": "globe",
    "headline": "23 killed as tour bus plunges into ravine in Turkey",
@@ -96,7 +163,7 @@
    "place": "New Delhi, Delhi, India",
    "headline": "Centre sets up Delimitation Commission to redraw seats",
    "headline_spoken": "The Centre has set up a Delimitation Commission to redraw Lok Sabha and Assembly constituencies, paving the way for women's reservation.",
-   "body": "The Centre has set up a Delimitation Commission to redraw Lok Sabha and Assembly constituencies. The Law Ministry's Legislative Department has issued the notification under the Delimitation Act. The exercise paves the way for reserving one-third of seats in the Lok Sabha and state Assemblies for women. Former Supreme Court judge Satish Chandra Sharma will head the commission, with Chief Election Commissioner Gyanesh Kumar and the state election commissioners as ex officio members. Under the amended Constitution, the Lok Sabha can grow from 550 to as many as 850 seats. The commission has a two-year term, and Law Minister Arjun Ram Meghwal called it an important step for women's empowerment.",
+   "body": "The Centre has set up a Delimitation Commission to redraw Lok Sabha and Assembly constituencies. The Law Ministry's Legislative Department has issued the notification under the Delimitation Act. The exercise paves the way for reserving one-third of seats in the Lok Sabha and state Assemblies for women. Former Supreme Court judge Satish Chandra Sharma took charge as its chairman this afternoon at the Election Commission's headquarters in New Delhi, with Chief Election Commissioner Gyanesh Kumar and the state election commissioners as ex officio members. Under the amended Constitution, the Lok Sabha can grow from 550 to as many as 850 seats. The commission has a two-year term, and Law Minister Arjun Ram Meghwal called it an important step for women's empowerment.",
    "shots": [
     {
      "line": "The Centre has set up",
@@ -147,7 +214,7 @@
    ],
    "video_checked": "Timeline checks of @arjunrammeghwal, @MLJ_GoI and @ECISVEEP: used the two Gazette notification pages posted by @arjunrammeghwal (31 Dec 00:29 IST), an @ECISVEEP photo of the Chief Election Commissioner (30 Dec 11:09 IST, file) and an @arjunrammeghwal photo of the minister (30 Dec 22:48 IST, file); no video posted by @MLJ_GoI or @arjunrammeghwal on the notification.",
    "visual_check": "1 Gazette of India Extraordinary front page in Hindi, Legislative Department notification dated 30 Dec 2026 constituting the commission, fits setup line. 2 card. 3 English Gazette page: Justice Satish Chandra Sharma chairperson, Gyanesh Kumar CEC and state election commissioners ex officio, two-year term, fits reservation line. 4 ECI review meeting: CEC Gyanesh Kumar seated centre on dais between the two election commissioners, fits members line. 5 card. 6 Law Minister Arjun Ram Meghwal in orange turban and white shawl holding a report in his drawing room, fits minister line.",
-   "sources_checked": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece (30 Dec: Law Ministry constituted commission under Delimitation Act 2026, Justice Satish Chandra Sharma chair, CEC Gyanesh Kumar and SEC ex officio, two-year tenure, 107th Amendment raises Lok Sabha max 550 to 850, seats up 50%, inter-state proportion frozen till 2051) | https://x.com/arjunrammeghwal/status/2138349287662924095 (31 Dec 00:29 IST: notification under Section 3, chaired by Justice Sharma, paves way for one-third women's reservation; Gazette S.O. 7024(E) dated 30 Dec attached)",
+   "sources_checked": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece (30 Dec: Law Ministry constituted commission under Delimitation Act 2026, Justice Satish Chandra Sharma chair, CEC Gyanesh Kumar and SEC ex officio, two-year tenure, 107th Amendment raises Lok Sabha max 550 to 850, seats up 50%, inter-state proportion frozen till 2051) | https://x.com/arjunrammeghwal/status/2138349287662924095 (31 Dec 00:29 IST: notification under Section 3, chaired by Justice Sharma, paves way for one-third women's reservation; Gazette S.O. 7024(E) dated 30 Dec attached) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357681 (31 Dec 15:53: Justice Sharma assumed Chairship at Nirvachan Sadan)",
    "event_time_ist": "30 Dec 2026 (Gazette notification; announced by Law Minister 00:29 IST 31 Dec)",
    "topic_id": "2026-12-31-delimitation-commission-satish-chandra-sharma"
   },
@@ -358,76 +425,6 @@
    "sources_checked": "https://x.com/IAF_MCC/status/2138300113575370884 (30 Dec 21:14 IST: Chinook, Mi-17 V5, ALH, Cheetah sorties in forward areas; 195 civilians evacuated; 580 kg rations; IAF Task Force Kargil coordinating; PIB release linked) | https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece (31 Dec: avalanche toll in J&K and Ladakh 23, three missing) | https://www.thehindu.com/news/national/jammu-and-kashmir/icy-weather-conditions-grip-kashmir-govt-issues-advisories-on-night-flights-frozen-lakes-slippery-roads-offline-classes/article71873634.ece (icy conditions, advisories)",
    "event_time_ist": "30 Dec 2026, update posted 21:14 IST",
    "topic_id": "2026-12-31-iaf-hadr-kashmir-ladakh-195-rescued"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "icon": "pin",
-   "place": "Sambalpur, Odisha, India",
-   "headline": "Gadkari to launch 13 highway projects in Odisha today",
-   "headline_spoken": "Union Minister Nitin Gadkari will launch thirteen National Highway projects worth over three thousand five hundred crore rupees in Odisha today.",
-   "body": "Union Road Transport Minister Nitin Gadkari will launch 13 National Highway projects in Odisha this afternoon. The projects are worth more than 3,500 crore rupees, his office said. Some will be inaugurated, while foundation stones will be laid for others at an event in Sambalpur, with Chief Minister Mohan Charan Majhi expected to attend. Recent works in the area include a 35-kilometre greenfield bypass around Sambalpur city, costing over 1,500 crore rupees. Odisha's MPs met the minister in Parliament on the last day of the winter session to push more road projects for the state.",
-   "shots": [
-    {
-     "line": "Union Road Transport Minister Nitin",
-     "image": "https://video.twimg.com/amplify_video/2138281313169997826/vid/avc1/1080x1920/VQI1vXFcGR0gDbqT.mp4?tag=29",
-     "credit": "Nitin Gadkari (X)",
-     "shows": [
-      "Nitin Gadkari"
-     ],
-     "start": 15
-    },
-    {
-     "line": "The projects are worth more",
-     "card": {
-      "label": "ODISHA",
-      "title": "13 highway projects",
-      "sub": "Worth over 3,500 crore rupees"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Some will be inaugurated, while",
-     "image": "https://video.twimg.com/amplify_video/2138308572631191553/vid/avc1/1080x1350/NrSEzK37l2doNxtB.mp4?tag=29",
-     "credit": "Office of Nitin Gadkari (X)",
-     "shows": [
-      "Nitin Gadkari",
-      "Mohan Charan Majhi"
-     ],
-     "start": 6
-    },
-    {
-     "line": "Recent works in the area",
-     "card": {
-      "label": "SAMBALPUR BYPASS",
-      "title": "35 km greenfield highway",
-      "sub": "1,521 crore rupees, due by April 2029"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Odisha's MPs met the minister",
-     "image": "https://pbs.twimg.com/media/HaxoZ7VbAAA1XAM?format=jpg&name=large",
-     "credit": "Dharmendra Pradhan (X)",
-     "shows": [
-      "Nitin Gadkari",
-      "Dharmendra Pradhan"
-     ]
-    }
-   ],
-   "video_checked": "Timeline checks of @nitin_gadkari, @OfficeOfNG, @dpradhanbjp and @CMO_Odisha: used the @nitin_gadkari announcement video (30 Dec 20:03 IST, 30 s), the @OfficeOfNG event video (30 Dec 21:48 IST, 12 s) and the @dpradhanbjp photo of Odisha MPs with Gadkari (30 Dec 14:31 IST); no event video yet (event at 2 PM today).",
-   "visual_check": "1 Gadkari video at ~15 s: Nitin Gadkari in a blue kurta standing before a decorated backdrop, fits minister line. 2 card. 3 OfficeOfNG video at ~6 s: event poster with highway aerials and photos of Gadkari and CM Majhi, 31 December, Sambalpur, fits inauguration/foundation line. 4 card. 5 Pradhan photo: Gadkari with Dharmendra Pradhan and Odisha MPs holding papers in an office in Parliament, fits MPs line.",
-   "sources_checked": "https://x.com/OfficeOfNG/status/2138308659403010339 (30 Dec 21:48 IST: Gadkari to inaugurate and lay foundation of 13 NH projects worth over Rs 3,500 crore in Odisha on 31 Dec, 2 PM, Ainthapali, Sambalpur; tags CM Majhi) | https://x.com/nitin_gadkari/status/2138282224571359350 (30 Dec 20:03 IST: 13 NH projects inauguration and foundation in Sambalpur on 31 Dec) | https://pib.gov.in/PressReleasePage.aspx?PRID=2349272 (14 Dec: NHAI started 35.384 km Sambalpur Bypass greenfield, Rs 1,521.19 crore, completion April 2029) | https://x.com/dpradhanbjp/status/2138198726933983319 (30 Dec 14:31 IST: Pradhan and Odisha MPs met Gadkari at Parliament on road infrastructure)",
-   "event_time_ist": "31 Dec 2026, 14:00 IST (scheduled)",
-   "topic_id": "2026-12-31-gadkari-sambalpur-13-nh-projects"
   },
   {
    "section": "National News",
@@ -1198,16 +1195,16 @@
    "tag": "BUSINESS",
    "place": "Mumbai, Maharashtra, India",
    "icon": "calendar",
-   "headline": "Sensex flat in final session, set for yearly loss",
-   "headline_spoken": "Indian shares are trading flat on the last trading day of the year, with the Sensex set to end 2026 about four percent lower.",
-   "body": "Indian shares gave up early gains and were trading flat on the last trading day of the year, at the last update. The Sensex was at about 81,506, down 40 points around midday, while the Nifty hovered near 25,069. That leaves the Sensex about 4.3 percent below the 85,221 level where it ended last year, and the Nifty roughly four percent lower. Rising crude oil prices, fresh foreign fund outflows and fears of another American interest rate hike weighed on buyers. The rupee also weakened sharply, slipping past 93.8 to the United States dollar. Analysts see support for the Nifty around 25,000 as the year draws to a close.",
+   "headline": "Sensex jumps 703 points but ends 2026 in the red",
+   "headline_spoken": "The Sensex jumped seven hundred points on the last trading day of the year, but still ended 2026 with a loss.",
+   "body": "Indian shares ended the year on a strong note, but 2026 still goes down as a losing year. The Sensex jumped 703 points, or 0.86 percent, to close at 82,249, while the Nifty gained 231 points to end at 25,310. Metal, realty and auto shares led the rally, with the BSE, Bajaj Auto, Hindalco and TCS among the top gainers, while pharma was the only sector to fall. Even so, the Sensex finished about 3.5 percent below where it began the year, and the Nifty about three percent lower. That breaks a ten-year run of yearly gains, as high oil prices, foreign fund outflows and global tensions weighed on markets.",
    "data_card": true,
-   "stat": "-4.3%",
-   "stat_label": "Sensex in 2026, final session",
+   "stat": "-3.5%",
+   "stat_label": "Sensex in 2026, after final session",
    "facts": [
-    "Sensex near 81,506 at midday, down 40 points",
-    "Nifty hovers near 25,069, about 4% lower this year",
-    "Rupee slips past 93.8 to the US dollar"
+    "Sensex closes at 82,249, up 703 points",
+    "Nifty ends at 25,310, up 231 points",
+    "Ten-year run of yearly gains comes to an end"
    ],
    "image_query": "",
    "image_queries": [],
@@ -1216,54 +1213,48 @@
    "topic_id": "2026-12-31-sensex-nifty-head-into-last-session-of-2026-down-4-percent",
    "shots": [
     {
-     "line": "Indian shares gave up early",
+     "line": "Indian shares ended the year",
      "image": "https://pbs.twimg.com/media/HWX3S2laQAAQsLZ?format=jpg&name=large",
      "credit": "BSE India (X) • File photo",
      "shows": []
     },
     {
-     "line": "The Sensex was at about",
+     "line": "The Sensex jumped 703 points,",
      "card": {
-      "label": "MIDDAY",
-      "title": "Sensex 81,506 (-40)",
-      "sub": "Nifty near 25,069 at the last update"
+      "label": "CLOSING BELL",
+      "title": "Sensex 82,249 (+703)",
+      "sub": "Nifty 25,310, up 231 points"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "That leaves the Sensex about",
+     "line": "Metal, realty and auto shares",
      "image": "https://pbs.twimg.com/media/HUVu8WRaYAAG6go?format=jpg&name=large",
      "credit": "BSE India (X) • File photo",
      "shows": []
     },
     {
-     "line": "Rising crude oil prices, fresh",
+     "line": "Even so, the Sensex finished",
      "image": "https://video.twimg.com/amplify_video/2135688509063323648/vid/avc1/1920x1080/WytcW-O3gv49Xq14.mp4",
      "start": 3,
      "credit": "NSE India (X) • File video",
      "shows": []
     },
     {
-     "line": "The rupee also weakened sharply,",
+     "line": "That breaks a ten-year run",
      "card": {
-      "label": "RUPEE",
-      "title": "Past 93.8 per dollar",
-      "sub": "Down about 4% this year"
+      "label": "2026",
+      "title": "Sensex down about 3.5%",
+      "sub": "First yearly loss in ten years"
      },
      "credit": "VNN Graphics"
-    },
-    {
-     "line": "Analysts see support for the",
-     "image": "https://pbs.twimg.com/media/HYilKUOaUAAqEhV?format=jpg&name=large",
-     "credit": "BSE India (X) • File photo",
-     "shows": []
     }
    ],
    "video_checked": "site:x.com searches for @BSEIndia and @NSEIndia posts on the year-end session: no new video posted by @BSEIndia or @NSEIndia for this close, so used three @BSEIndia file photos of the BSE tower and one @NSEIndia file video (registered earlier this week) of the NSE building entrance; no outlet footage.",
    "visual_check": "1 BSE photo: BSE building at night with a stock ticker board showing Sensex quotes, fits the flat final-session opener. 2 card. 3 BSE photo: BSE tower lit teal at night, fits the yearly-loss line. 4 NSE video frame at ~4 s: executives walking past the NSE sign at the exchange entrance, fits the crude/outflows/Fed line. 5 card. 6 BSE photo: BSE tower lit purple with ticker at night, fits the outlook line.",
-   "sources_checked": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-key-things-to-know-before-2026s-last-trading-session-576471-2026-12-30 (30 Dec: Sensex 81,546.42, -635.56; Nifty 25,078.65, -196.20; rupee ~93.65; Nifty support 25,000-24,950) | https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains (Sensex falls 636, Nifty drops 196) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025: Sensex 85,220.60, Nifty 26,129.60) | https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery (FPIs net withdrew ~1.12 lakh crore in 2026 up to 11 Dec; record ~$16.7 bn inflows in November) | UPDATE 31 Dec ~10:30 IST: https://psuwatch.com/newsupdates/market-updates/indian-stock-market-opens-flat-on-final-trading-day-of-2026-sensex-gains-marginally-nifty-slips (Sensex 81,623.11 +76.69 at 09:26) | https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-31-december-gift-nifty-signals-muted-start-on-2026s-final-trading-day-12966834 (Sensex opened higher; rupee 93.83 at 09:49, ~4% annual fall) | https://upstox.com/news/market-news/stocks/nifty-sensex-trade-flat-in-afternoon-deals-hindustan-copper-yes-bank-cupid-among-buzzing-stocks/article-205881/ (12:13 IST Sensex -40 at 81,506, Nifty 25,069; crude, FPI outflows, Fed hike fears) | https://upstox.com/news/market-news/stocks/nifty-50-sensex-in-red-on-december-31-set-to-snap-decade-long-year-end-winning-streak/article-205867",
+   "sources_checked": "https://www.thedailyjagran.com/business/news/stock-market-on-december-31-2026-sensex-rallies-702-points-yet-annual-decline-breaks-decade-long-winning-streak-10342030 (close Sensex 82,249.19 +702.77, Nifty 25,309.90 +231.25; yearly decline ends decade streak) | https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html (same close; gainers BSE, Bajaj Auto, Hindalco, TCS; metal/realty/auto up, pharma only loser) | https://www.businesstoday.in/markets/stocks/story/sensex-rises-545-pts-nifty-tops-26100-in-2025s-final-session-markets-outlook-for-2026-508903-2025-12-31 (end-2025 Sensex 85,220.6, Nifty ~26,130)",
    "event_time_ist": "31 Dec 2026, 09:15 IST market open (last session of 2026); previous close 30 Dec 15:30 IST",
-   "live_as_of": "31 Dec 2026 12:13 IST: Sensex 81,506 (-40), Nifty 25,069 (-0.04%), flat after higher open"
+   "live_as_of": "31 Dec 2026 15:30 IST close: Sensex 82,249.19 (+702.77, +0.86%), Nifty 25,309.90 (+231.25, +0.92%)"
   },
   {
    "section": "Business News",
@@ -1987,6 +1978,73 @@
    "visual_check": "1 Amazon India newsroom photo: Amazon fulfilment centre wall with the Amazon logo and Kannada lettering, fits online-shopping opener. 2 card. 3 Flipkart Stories banner: laptop under a magnifying glass with 'Spot Fake Offers' and 'Offer!' megaphone, fits sponsored/misleading listings line. 4 Flipkart Stories picture: Big Billion Days sale badge over a market street scene, fits sellers' disclosures line. 5 card. 6 National Consumer Helpline banner: Jago Grahak Jago mascot on purple, fits helpline complaints line.",
    "sources_checked": "https://deccanherald.com/india/amended-e-commerce-rules-to-take-effect-from-january-1-aim-to-curb-online-fraud-consumers-affairs-secretary-4266384 (24 Dec: Secretary Nidhi Khare: rules effective 1 Jan, will help prevent online fraud; prior price = lowest in preceding 30 days; no search manipulation; sponsored disclosures; dark-pattern self-audits; NCH 17,71,622 grievances in 2025, 5,11,196 e-commerce) | https://www.livelaw.in/consumer-cases/government-amends-e-commerce-rules-to-strengthen-consumer-protection-550184 (Consumer Protection (E-Commerce) (Amendment) Rules 2026 in force 1 Jan 2027; full list of provisions) | https://www.freepressjournal.in/business/online-shopping-rules-tighten-from-january-1-heres-what-sellers-can-no-longer-hide (effective 1 Jan 2027; expiry dates, returns, warranty, country of origin, hidden charges, consent)",
    "event_time_ist": "Rules take effect 1 Jan 2027, 00:00 IST (notified 9 Sep 2026)"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Washington, United States",
+   "icon": "globe",
+   "headline": "Trump signs law banning Chinese cars from US until 2042",
+   "headline_spoken": "President Donald Trump has signed a law that bans Chinese cars from the American market until at least 2042.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Chinese car makers have been shut out of the American market for years to come. President Donald Trump has signed a law that bars cars designed or built by Chinese companies from being imported, made or sold in the United States until at least 2042. The Commerce Department can extend the ban indefinitely, and limits on Chinese heavy trucks and buses now run until 2032. Lawmakers say connected cars could collect data on American drivers and threaten factory jobs. The bill passed the Senate unanimously and the House by 405 votes to 7, while Beijing has strongly objected.",
+   "shots": [
+    {
+     "line": "Chinese car makers have been",
+     "card": {
+      "label": "UNITED STATES",
+      "title": "Chinese cars banned",
+      "sub": "Until at least 2042"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "President Donald Trump has signed",
+     "image": "https://www.whitehouse.gov/wp-content/uploads/2026/01/President-Donald-Trump-Official-Presidential-Portrait.png-1-1.jpg",
+     "credit": "The White House (website) • file picture",
+     "shows": [
+      "Donald Trump"
+     ]
+    },
+    {
+     "line": "The Commerce Department can extend",
+     "card": {
+      "label": "THE NEW LAW",
+      "title": "Trucks, buses curbed to 2032",
+      "sub": "Commerce Department can extend car ban"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Lawmakers say connected cars could",
+     "card": {
+      "label": "WHY",
+      "title": "Driver data and jobs",
+      "sub": "Security fears over connected cars"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The bill passed the Senate",
+     "card": {
+      "label": "US CONGRESS",
+      "title": "Senate: unanimous",
+      "sub": "House: 405 votes to 7"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @WhiteHouse, @SenatorSlotkin and @berniemoreno posts on the Connected Vehicle Security Act signing: Slotkin's 31 Dec post and Moreno's 17 Dec post are text only, no White House signing photo or video found; used the official White House presidential photo.",
+   "visual_check": "2 official White House presidential photo of Donald Trump on the line naming him; 1, 3, 4, 5 VNN cards with facts from the body only.",
+   "sources_checked": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260 (ban to 2042, Commerce may extend, trucks/buses 2032, Beijing objected) | https://www.businesstoday.com.my/2026/12/31/trump-signs-law-to-keep-chinese-cars-out-of-us-until-at-least-2042/ | https://x.com/SenatorSlotkin/status/2138497459533836608 (signed; Senate unanimous, House 405-7)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-us-law-bans-chinese-cars-2042"
   },
   {
    "section": "Tech News",
