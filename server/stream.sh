@@ -343,6 +343,12 @@ start_stream() {
   local CE; case "$CH" in english) CE=${VN_CIVIC_EVERY:-2} ;; *) CE=${VN_CIVIC_EVERY:-5} ;; esac   # Kannada: 5 slots ≈ every 2h20 (Vijay 9 Dec 22:32 "not less than 2 hours frequency"; 4 slots ≈ 1h53 is under 2 h; was 3 ≈ 85 min)
   local now cvoff=0 cvmid=0 cvset=0 cvlast cvnext cvslot d; now=$(date +%s)
   local db dp dp2 cyc=0 k=0 PB PA blk=0 tot=0 ns=0 sl=0 a
+  # Vijay, 1 Jan 2027 11:59 ("yes go ahead the fix"): every restart reconnects to YouTube and the first ~12 s of the first file were lost (the bulletin
+  # greeting on 1 Jan 11:36, the civic video when it sat at the top). A 15 s silent VNN brand card (kannada/branding/leadin.mp4, from the repo clone)
+  # now opens the playlist, so the reconnect gap eats the card and never news or civic. Kannada only; a missing file = no lead-in (as before).
+  if [ "$CH" = kannada ] && [ -s "$HOME/vijay-news-server/kannada/branding/leadin.mp4" ]; then
+    printf "file '%s'\n" "$HOME/vijay-news-server/kannada/branding/leadin.mp4" >> playlist.txt; tot=$((tot + 15))
+  fi
   local AIS=(); for a in "$A1" "$A2" "$A3"; do [ -n "$a" ] && AIS+=("$a"); done
   # Kannada (Vijay, 9 Dec 2026: "News and one special every 1 hour"): FE defaults to 1 = news slot, then one Special (~hourly).
   # VNN Specials (Vijay, 2 Dec 2026: "one in every 2 hours"): one feature after every FE news slots (FE=3: 3 slots ≈ 88 min + the 30-min feature ≈ every 2 h),
