@@ -28,6 +28,43 @@
  "outro": "ಇದು VNN ವಿಶೇಷ. ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ನೀವು ನೋಡುತ್ತಿರುವುದು VNN, ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್.",
  "stories": [
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+    "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಭಾರತ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಭಾರತ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "13",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
@@ -51,7 +88,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
      "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಇಂದು ಭಾರತದಲ್ಲಿ ಒಂದೊಂದು ರಾಜ್ಯದ ಮೂಲಕ"
     },
     {
@@ -90,6 +127,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+    "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Karnataka Tourism, IISc Western Ghats river study",
+   "headline": "ಕರ್ನಾಟಕ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಕರ್ನಾಟಕ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕರ್ನಾಟಕ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕರ್ನಾಟಕ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "128 KM",
    "sources_checked": "Official X post of the state tourism department, Karnataka Tourism, IISc Western Ghats river study",
@@ -113,13 +187,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
      "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 0,
+     "start": 8,
      "line": "ನಮ್ಮ ಪ್ರವಾಸ ಶುರುವಾಗುವುದು ನಮ್ಮದೇ ಕರ್ನಾಟಕದಲ್ಲಿ."
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
      "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ಶಿವಗಂಗೆಯ ಸೂರ್ಯೋದಯವನ್ನು ತೋರಿಸಿದೆ:"
     },
     {
@@ -166,6 +240,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+    "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, West Bengal Tourism, UNESCO, IUCN",
+   "headline": "ಸುಂದರಬನ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಸುಂದರಬನ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸುಂದರಬನ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸುಂದರಬನ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "1987",
    "sources_checked": "Official X post of the state tourism department, West Bengal Tourism, UNESCO, IUCN",
@@ -189,13 +300,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಪಶ್ಚಿಮ ಬಂಗಾಳದಲ್ಲಿ, ಸುಂದರಬನ."
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿ ಮುಕ್ತವಾಗಿ ತಿರುಗುವ"
     },
     {
@@ -230,6 +341,43 @@
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 37,
      "line": "ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರವಾಸಿಗರು ದೋಣಿಯಲ್ಲಿ ಜಲಮಾರ್ಗಗಳಲ್ಲಿ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+    "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Rajasthan Tourism",
+   "headline": "ಲೋಂಗೇವಾಲಾ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಲೋಂಗೇವಾಲಾ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಲೋಂಗೇವಾಲಾ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಲೋಂಗೇವಾಲಾ ಅನ್ನು"
     }
    ]
   },
@@ -287,6 +435,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+    "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ladakh Tourism",
+   "headline": "ಲಡಾಖ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಲಡಾಖ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಲಡಾಖ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಲಡಾಖ್ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "365",
    "sources_checked": "Official X post of the state tourism department, Ladakh Tourism",
@@ -310,13 +495,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
      "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಲಡಾಖ್‌ನಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ಇಲಾಖೆ ತನ್ನ ವರ್ಷದತ್ತ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
      "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಅದರ ವಿಡಿಯೋ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರನ್ನು"
     },
     {
@@ -345,6 +530,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+    "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Jharkhand Tourism",
+   "headline": "ಜಾರ್ಖಂಡ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಜಾರ್ಖಂಡ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಜಾರ್ಖಂಡ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಜಾರ್ಖಂಡ್ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "2027",
    "sources_checked": "Official X post of the state tourism department, Jharkhand Tourism",
@@ -368,13 +590,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
      "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ ತನ್ನದೇ ಆದ ಆಹ್ವಾನ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
      "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಅದರ ಚಿತ್ರದಲ್ಲಿ ಜಲಪಾತಗಳು, ಹಸಿರು ಬೆಟ್ಟಗಳು"
     },
     {
@@ -394,6 +616,43 @@
      "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 24,
      "line": "ಅದರ ಮಾತು: ಬನ್ನಿ, ಜಾರ್ಖಂಡ್‌ನ ಹಲವು"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+    "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Madhya Pradesh Tourism, UNESCO tentative list, Incredible India",
+   "headline": "ಭೋಜಪುರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಭೋಜಪುರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭೋಜಪುರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭೋಜಪುರ ಅನ್ನು"
     }
    ]
   },
@@ -421,7 +680,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
      "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 3,
+     "start": 11,
      "line": "ಮಧ್ಯಪ್ರದೇಶದಲ್ಲಿ ಭೋಜೇಶ್ವರ ದೇವಾಲಯ ಶಾಂತ ಹಳ್ಳಿ"
     },
     {
@@ -460,6 +719,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+    "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Bihar Dept of Environment, Forest and Climate Change, Bihar Tourism",
+   "headline": "ರೋಹ್ಟಾಸ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ರೋಹ್ಟಾಸ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ರೋಹ್ಟಾಸ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ರೋಹ್ಟಾಸ್ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "ROHTAS",
    "sources_checked": "Official X post of the state tourism department, Bihar Dept of Environment, Forest and Climate Change, Bihar Tourism",
@@ -483,7 +779,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
      "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಬಿಹಾರದಲ್ಲಿ ಅರಣ್ಯ ಇಲಾಖೆ ರೋಹ್ಟಾಸ್‌ಗೆ ಬರುವಂತೆ"
     },
     {
@@ -513,6 +809,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+    "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Jal Shakti",
+   "headline": "ದೇವಪ್ರಯಾಗ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ದೇವಪ್ರಯಾಗ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ದೇವಪ್ರಯಾಗ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ದೇವಪ್ರಯಾಗ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "2 RIVERS",
    "sources_checked": "Official X post of the state tourism department, Ministry of Jal Shakti",
@@ -536,7 +869,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
      "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಉತ್ತರಾಖಂಡದಲ್ಲಿ ದೇವಪ್ರಯಾಗ ಎರಡು ನದಿಗಳು ಸೇರಿ"
     },
     {
@@ -566,6 +899,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+    "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Statue of Unity, Gujarat Tourism, Incredible India",
+   "headline": "ಏಕತಾ ನಗರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಏಕತಾ ನಗರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಏಕತಾ ನಗರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಏಕತಾ ನಗರ"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "182 M",
    "sources_checked": "Official X post of the state tourism department, Statue of Unity, Gujarat Tourism, Incredible India",
@@ -589,13 +959,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
      "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಗುಜರಾತ್ ಪ್ರವಾಸಿಗರನ್ನು ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯುವಂತೆ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
      "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಏಕತಾ ನಗರಕ್ಕೆ ಒಂದು ದಿನ ಸಾಲದು"
     },
     {
@@ -630,6 +1000,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
+   "headline": "ಖೋನೋಮಾ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಖೋನೋಮಾ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಖೋನೋಮಾ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಖೋನೋಮಾ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "1998",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
@@ -653,13 +1060,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಖೋನೋಮಾ ಭಾರತದ ಮೊದಲ ಹಸಿರು"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಪ್ರಕೃತಿ ರಕ್ಷಣೆ ಮತ್ತು ಕಾಡು ಸಂರಕ್ಷಣೆಗೆ"
     },
     {
@@ -682,6 +1089,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 14,
      "line": "ಅಲ್ಲಿ ಬೇಟೆಯನ್ನು ನಿಷೇಧಿಸಲಾಯಿತು, ಅಭಯಾರಣ್ಯ ನಾಗಾಲ್ಯಾಂಡ್‌ನ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+    "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Tamil Nadu Tourism",
+   "headline": "ಮಾಮಲ್ಲಪುರಂ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಮಾಮಲ್ಲಪುರಂ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಾಮಲ್ಲಪುರಂ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಾಮಲ್ಲಪುರಂ ಅನ್ನು"
     }
    ]
   },
@@ -709,7 +1153,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
      "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 3,
+     "start": 11,
      "line": "ತಮಿಳುನಾಡಿನಲ್ಲಿ ಮಾಮಲ್ಲಪುರಂನ ಶೋರ್ ದೇವಾಲಯ ವೇದಿಕೆಯಾಯಿತು."
     },
     {
@@ -729,6 +1173,43 @@
      "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 35,
      "line": "ಪ್ರದರ್ಶನಗಳು ಶೋರ್ ದೇವಾಲಯದ ಕಾಲಾತೀತ ಹಿನ್ನೆಲೆಯಲ್ಲಿ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+    "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Haryana Tourism",
+   "headline": "ಸೂರಜ್‌ಕುಂಡ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಸೂರಜ್‌ಕುಂಡ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸೂರಜ್‌ಕುಂಡ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸೂರಜ್‌ಕುಂಡ್ ಅನ್ನು"
     }
    ]
   },
@@ -756,7 +1237,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
      "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 3,
+     "start": 11,
      "line": "ಹರಿಯಾಣದಲ್ಲಿ ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳಕ್ಕೆ ನಲವತ್ತು"
     },
     {
@@ -785,6 +1266,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+    "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Kerala Tourism",
+   "headline": "ಕೇರಳ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಕೇರಳ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕೇರಳ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕೇರಳ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "KERALA",
    "sources_checked": "Official X post of the state tourism department, Kerala Tourism",
@@ -808,13 +1326,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
      "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಮುಂದೆ ಕೇರಳ, ಹಬ್ಬದ ಕಾಲ ಹೊಳೆಯುವ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
      "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಹಬ್ಬದ ದೀಪಗಳನ್ನು ಸವಿಯುವುದಕ್ಕಾಗಿಯೇ ಮನೆಗೆ ಉದ್ದದ"
     },
     {
@@ -828,6 +1346,43 @@
      "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 15,
      "line": "ಕತ್ತಲಾದ ಮೇಲೆ ಚರ್ಚ್‌ಗಳು ಮತ್ತು ಬೀದಿಗಳು"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Goa Tourism",
+   "headline": "ಗೋವಾ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಗೋವಾ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಗೋವಾ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಗೋವಾ ಅನ್ನು"
     }
    ]
   },
@@ -855,13 +1410,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಗೋವಾದ ಜನಪ್ರಿಯ ಕಡಲ ತೀರಗಳ ಆಚೆಗೆ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ತಂಬ್ಡಿ ಸುರ್ಲಾ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಂದ ಸುತ್ತುವರಿದ,"
     },
     {
@@ -881,6 +1436,43 @@
      "credit": "ಗೋವಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 14,
      "line": "ನೇರ ಪ್ರದರ್ಶನಗಳು, ಆಹಾರ ಮತ್ತು ಒಟ್ಟಿಗೆ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Maharashtra Tourism",
+   "headline": "ಮಹಾರಾಷ್ಟ್ರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಮಹಾರಾಷ್ಟ್ರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಹಾರಾಷ್ಟ್ರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಹಾರಾಷ್ಟ್ರ ಅನ್ನು"
     }
    ]
   },
@@ -908,7 +1500,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಕೃಷ್ಣಾ ನದಿಯ ದಡದಲ್ಲಿ ಮೇನವಲಿ ಘಾಟ್"
     },
     {
@@ -938,6 +1530,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಪರಾಶರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಪರಾಶರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪರಾಶರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪರಾಶರ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "PRASHAR",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
@@ -961,13 +1590,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಹಿಮಾಚಲ ಪ್ರದೇಶದ ಧೌಲಾಧಾರ್ ಶ್ರೇಣಿಯಲ್ಲಿ ಪರಾಶರ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 4,
+     "start": 12,
      "line": "ಸುಂದರ ಪರ್ವತ ಪರಿಸರಕ್ಕೆ ಇದು ಪ್ರಸಿದ್ಧ."
     },
     {
@@ -981,6 +1610,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 10,
      "line": "ನೀರಿನ ಮೇಲೆ ನೋಡುವಂತೆ ಪಗೋಡಾ ಶೈಲಿಯ,"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಇಟಾನಗರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಇಟಾನಗರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಇಟಾನಗರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಇಟಾನಗರ ಅನ್ನು"
     }
    ]
   },
@@ -1008,13 +1674,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಅರುಣಾಚಲ ಪ್ರದೇಶದ ಇಟಾನಗರದ ಬಳಿ ಗೇಕರ್"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಸುತ್ತಲೂ ಹಚ್ಚ ಹಸಿರು, ಸ್ಥಳೀಯ ಸಸ್ಯವರ್ಗ"
     },
     {
@@ -1022,6 +1688,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 9,
      "line": "ಅದರ ಶಾಂತ ನೀರು ಮತ್ತು ಕಾಡಿನ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
+   "headline": "ಮಿನಿಕಾಯ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಮಿನಿಕಾಯ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಿನಿಕಾಯ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಿನಿಕಾಯ್ ಅನ್ನು"
     }
    ]
   },
@@ -1049,13 +1752,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಮಿನಿಕಾಯ್ ಲಕ್ಷದ್ವೀಪದ ದಕ್ಷಿಣದ ತುದಿಯ ದ್ವೀಪ."
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 4,
+     "start": 12,
      "line": "ಅರ್ಧಚಂದ್ರಾಕಾರ, ಲಗೂನ್ ಮತ್ತು ತೆಂಗಿನ ತೋಪುಗಳಿಗೆ"
     },
     {
@@ -1069,6 +1772,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 10,
      "line": "ಕಯಾಕಿಂಗ್, ಸೈಲಿಂಗ್ ಮತ್ತು ಈಜನ್ನೂ ಮಾಡಬಹುದು."
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಅಂಡಮಾನ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಅಂಡಮಾನ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಅಂಡಮಾನ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಅಂಡಮಾನ್ ಅನ್ನು"
     }
    ]
   },
@@ -1096,7 +1836,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ನಿಮ್ಮ ಅಂಡಮಾನ್ ಪ್ರವಾಸದಲ್ಲಿ ಶಹೀದ್ ದ್ವೀಪ"
     },
     {
@@ -1116,6 +1856,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 20,
      "line": "ಸೂರ್ಯನ ಮೊದಲ ಕಿರಣಗಳು ಬಂಗಾಳ ಕೊಲ್ಲಿಯನ್ನು"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_chabimura_tripura.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Tripura Tourism",
+   "headline": "ತ್ರಿಪುರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ತ್ರಿಪುರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ತ್ರಿಪುರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_chabimura_tripura.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ತ್ರಿಪುರ ಅನ್ನು"
     }
    ]
   },
@@ -1167,6 +1944,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Telangana Tourism",
+   "headline": "ತೆಲಂಗಾಣ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ತೆಲಂಗಾಣ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ತೆಲಂಗಾಣ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ತೆಲಂಗಾಣ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "KAKATIYA",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Telangana Tourism",
@@ -1190,13 +2004,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ತೆಲಂಗಾಣದಲ್ಲಿ ರಾಮಪ್ಪ ದೇವಾಲಯ ಕಾಕತೀಯರ ವಾಸ್ತುಶಿಲ್ಪದ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಪಾಂಡವುಲ ಗುಟ್ಟ ಈ ಪ್ರದೇಶದ ಅದಕ್ಕಿಂತ"
     },
     {
@@ -1210,6 +2024,43 @@
      "credit": "ತೆಲಂಗಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 60,
      "line": "ಅದರ ಸಂದೇಶ: ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
+    "credit": "ಕಾಶ್ಮೀರ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Directorate of Tourism Kashmir",
+   "headline": "ಗುಲ್ಮರ್ಗ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಗುಲ್ಮರ್ಗ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಗುಲ್ಮರ್ಗ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
+     "credit": "ಕಾಶ್ಮೀರ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಗುಲ್ಮರ್ಗ್ ಅನ್ನು"
     }
    ]
   },
@@ -1237,7 +2088,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
      "credit": "ಕಾಶ್ಮೀರ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಕಾಶ್ಮೀರದಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ ದಟ್ಟ ಹಿಮದ"
     },
     {
@@ -1245,6 +2096,43 @@
      "credit": "ಕಾಶ್ಮೀರ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 10,
      "line": "ವಿಡಿಯೋ ಚಿಕ್ಕದು, ಸರಳ, ಉಳಿದದ್ದನ್ನು ಹಿಮವೇ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಮೇಘಾಲಯ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಮೇಘಾಲಯ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮೇಘಾಲಯ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮೇಘಾಲಯ ಅನ್ನು"
     }
    ]
   },
@@ -1272,7 +2160,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಮೇಘಾಲಯದಲ್ಲಿ ನೂರು ಡ್ರಮ್ಸ್ ವಂಗಾಲಾ ಉತ್ಸವಕ್ಕೆ"
     },
     {
@@ -1286,6 +2174,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 20,
      "line": "ವಿಡಿಯೋದಲ್ಲಿ ಡ್ರಮ್ಸ್, ವೇಷಭೂಷಣ ಮತ್ತು ಸಂಭ್ರಮ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
+    "credit": "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Incredible India",
+   "headline": "ವಾರಾಣಸಿ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ವಾರಾಣಸಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ವಾರಾಣಸಿ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
+     "credit": "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ವಾರಾಣಸಿ ಅನ್ನು"
     }
    ]
   },
@@ -1313,7 +2238,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
      "credit": "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ವಾರಾಣಸಿಯ ಪೂರ್ಣ ವೈಭವವನ್ನು ನೋಡುವಂತೆ ಇನ್‌ಕ್ರೆಡಿಬಲ್"
     },
     {
@@ -1327,6 +2252,43 @@
      "credit": "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 16,
      "line": "ವಿಡಿಯೋದಲ್ಲಿ ನದಿಯ ಉದ್ದಕ್ಕೂ ದೀಪಗಳು, ಪಟಾಕಿ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಕರ್ನಾಟಕ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಕರ್ನಾಟಕ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕರ್ನಾಟಕ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕರ್ನಾಟಕ ಅನ್ನು"
     }
    ]
   },
@@ -1354,13 +2316,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಕರ್ನಾಟಕ ಮತ್ತೆ, ಈ ಬಾರಿ ಪ್ರವಾಸೋದ್ಯಮ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 4,
+     "start": 12,
      "line": "ಬಾದಾಮಿ ಕೆಂಪು ಮರಳುಗಲ್ಲಿನ ಆಕರ್ಷಕ ಬಂಡೆಗಳ"
     },
     {
@@ -1380,6 +2342,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 6,
      "line": "ಬೆಟ್ಟದಲ್ಲಿ ಹಲವು ದೇವಾಲಯಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಪುಷ್ಕರ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಪುಷ್ಕರ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪುಷ್ಕರ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪುಷ್ಕರ ಅನ್ನು"
     }
    ]
   },
@@ -1407,7 +2406,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಪುಷ್ಕರಕ್ಕೆ ಹೋಗುತ್ತಿದ್ದೀರಾ? ರಂಗ್‌ಜಿ ದೇವಾಲಯಕ್ಕೆ ಸಮಯ"
     },
     {
@@ -1437,6 +2436,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಕಹ್ನಾಕುಂಡ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಕಹ್ನಾಕುಂಡ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕಹ್ನಾಕುಂಡ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕಹ್ನಾಕುಂಡ್ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "KAHNAKUND",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
@@ -1460,13 +2496,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಕಹ್ನಾಕುಂಡ್‌ನಲ್ಲಿ ಪ್ರಕೃತಿಯ ಕಲಾಕೃತಿ ಪ್ರದರ್ಶನದಲ್ಲಿದೆ."
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಜೇನುಗೂಡಿನಂತಹ ಮಾದರಿಯ ಆಕರ್ಷಕ ಬಂಡೆಯ ರಚನೆಗಳಿವೆ."
     },
     {
@@ -1474,6 +2510,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 10,
      "line": "ಕಡಿದಾದ ಬಂಡೆಗಳು ಮತ್ತು ಆಳವಾದ ಕಣಿವೆಗಳನ್ನೂ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಉತ್ತರಾಖಂಡ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಉತ್ತರಾಖಂಡ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಉತ್ತರಾಖಂಡ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಉತ್ತರಾಖಂಡ ಅನ್ನು"
     }
    ]
   },
@@ -1501,13 +2574,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಋಷಿಕೇಶದಿಂದ ಸ್ವಲ್ಪ ಮುಂದೆ ಗಂಗೆ ನಿಮ್ಮನ್ನು"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಸುಮಾರು ನಲವತ್ತು ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿ ಕೌಡಿಯಾಲಾದಲ್ಲಿ"
     },
     {
@@ -1521,6 +2594,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 3,
      "line": "ಕುಮಾವೂನ್ ಪ್ರದೇಶದ ಬೇರಿನಾಗ್ ವಿಶಾಲ ಪರ್ವತ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಸುರು ಕಣಿವೆ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಸುರು ಕಣಿವೆ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸುರು ಕಣಿವೆ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಸುರು ಕಣಿವೆ"
     }
    ]
   },
@@ -1548,13 +2658,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಲಡಾಖ್ ಪೂರ್ತಿ ನೋಡಿದ್ದೀರಿ ಎಂದುಕೊಂಡಿದ್ದೀರಾ? ಇನ್ನೊಂದು"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಕಾರ್ಗಿಲ್‌ನ ಆಚೆಗೆ ಸುರು ಕಣಿವೆಯಲ್ಲಿ ಹಸಿರು"
     },
     {
@@ -1574,6 +2684,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 7,
      "line": "ಅದು ಲಡಾಖ್‌ನ ನೈಸರ್ಗಿಕ ಸೌಂದರ್ಯದ ಅದ್ಭುತ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಪಿಚ್ಚಾವರಂ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಪಿಚ್ಚಾವರಂ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪಿಚ್ಚಾವರಂ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಪಿಚ್ಚಾವರಂ ಅನ್ನು"
     }
    ]
   },
@@ -1601,13 +2748,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಚಿದಂಬರಂನ ಸ್ವಲ್ಪ ಆಚೆಗೆ ಪಿಚ್ಚಾವರಂ ಇದೆ."
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 4,
+     "start": 12,
      "line": "ಇದನ್ನು ವಿಶ್ವದ ಎರಡನೇ ಅತಿ ದೊಡ್ಡ"
     },
     {
@@ -1621,6 +2768,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 9,
      "line": "ಮೀನುಗಾರ ಹಕ್ಕಿಗಳು ಮತ್ತು ಪೆಲಿಕನ್‌ಗಳು ಅಲ್ಲಿನ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಮಲುತಿ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಮಲುತಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಲುತಿ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಮಲುತಿ ಅನ್ನು"
     }
    ]
   },
@@ -1648,13 +2832,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ದುಮ್ಕಾ ಜಿಲ್ಲೆಯ ಮಲುತಿ ಗ್ರಾಮ ಟೆರಾಕೋಟಾ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
+     "start": 13,
      "line": "ಇವನ್ನು ಬಾಜ್ ಬಸಂತ ರಾಜವಂಶದ ಆಡಳಿತಗಾರರು"
     },
     {
@@ -1662,6 +2846,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 9,
      "line": "ಸೂಕ್ಷ್ಮ ಕೆತ್ತನೆಗಳು ಪುರಾಣ ಮತ್ತು ದೈನಂದಿನ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಉತ್ತರ ಕೇರಳ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಉತ್ತರ ಕೇರಳ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಉತ್ತರ ಕೇರಳ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಉತ್ತರ ಕೇರಳ"
     }
    ]
   },
@@ -1689,13 +2910,13 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ಡ್ರಮ್ಸ್‌ನ ಬಡಿತದೊಂದಿಗೆ ತೆಯ್ಯಂ ಉತ್ತರ ಕೇರಳದ"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
+     "start": 14,
      "line": "ಕಲಾವಿದರು ಸಾಂಪ್ರದಾಯಿಕ ವೇಷಭೂಷಣ ಮತ್ತು ಮುಖದ"
     },
     {
@@ -1703,6 +2924,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 12,
      "line": "ಕೇರಳ ಭೇಟಿಯಲ್ಲಿ ತೆಯ್ಯಂ ನೋಡಿ ಎಂದು"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ನಾಗಾಲ್ಯಾಂಡ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ನಾಗಾಲ್ಯಾಂಡ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ನಾಗಾಲ್ಯಾಂಡ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ನಾಗಾಲ್ಯಾಂಡ್ ಅನ್ನು"
     }
    ]
   },
@@ -1730,7 +2988,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಹಾರ್ನ್‌ಬಿಲ್ ಉತ್ಸವದಲ್ಲಿ ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಉತ್ಸಾಹಭರಿತ ಚೈತನ್ಯವನ್ನು"
     },
     {
@@ -1744,6 +3002,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 14,
      "line": "ನೃತ್ಯ, ಸಂಗೀತ, ಕರಕುಶಲ ಮತ್ತು ಆಹಾರದ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಧೋರ್ಡೊ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಧೋರ್ಡೊ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಧೋರ್ಡೊ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಧೋರ್ಡೊ ಅನ್ನು"
     }
    ]
   },
@@ -1771,7 +3066,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಕಚ್ಛದ ರಣ್‌ನ ಮಾಯೆ ಅನುಭವಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?"
     },
     {
@@ -1791,6 +3086,43 @@
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 40,
      "line": "ಜೊತೆಗೆ ಬಿಳಿ ಮರುಭೂಮಿಯ ಉಸಿರುಗಟ್ಟಿಸುವ ಸೌಂದರ್ಯ."
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
+    "credit": "ಒಡಿಶಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Odisha Tourism",
+   "headline": "ಕೋನಾರ್ಕ್: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಕೋನಾರ್ಕ್",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕೋನಾರ್ಕ್ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
+     "credit": "ಒಡಿಶಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಕೋನಾರ್ಕ್ ಅನ್ನು"
     }
    ]
   },
@@ -1818,7 +3150,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
      "credit": "ಒಡಿಶಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಒಡಿಶಾದಲ್ಲಿ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಮೂವತ್ತೇಳನೇ"
     },
     {
@@ -1838,6 +3170,43 @@
      "credit": "ಒಡಿಶಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
      "start": 50,
      "line": "ನಾಲ್ಕು ದಿನಗಳ ಕಲೆ ಮತ್ತು ಪರಂಪರೆಯ"
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
+    "credit": "ಅವೆಸಮ್ ಅಸ್ಸಾಂ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Awesome Assam",
+   "headline": "ಅಸ್ಸಾಂ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಅಸ್ಸಾಂ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಅಸ್ಸಾಂ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
+     "credit": "ಅವೆಸಮ್ ಅಸ್ಸಾಂ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಅಸ್ಸಾಂ ಅನ್ನು"
     }
    ]
   },
@@ -1865,7 +3234,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
      "credit": "ಅವೆಸಮ್ ಅಸ್ಸಾಂ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 1,
+     "start": 9,
      "line": "ದಿಮಾ ಹಸಾವೋದ ತುಮ್ಜಂಗ್ ಬಳಿಯ ಸಿಯೆಲ್ಕಲ್"
     },
     {
@@ -1895,6 +3264,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
+    "credit": "ದೆಹಲಿ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Delhi Tourism",
+   "headline": "ದೆಹಲಿ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ದೆಹಲಿ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ದೆಹಲಿ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
+     "credit": "ದೆಹಲಿ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ದೆಹಲಿ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "RED FORT",
    "sources_checked": "Official X post of the state tourism department, Delhi Tourism",
@@ -1918,7 +3324,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
      "credit": "ದೆಹಲಿ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಕಲೆ ಮತ್ತು ಕಲ್ಪನೆ ಐತಿಹಾಸಿಕ ಕೆಂಪುಕೋಟೆಯನ್ನು"
     },
     {
@@ -1948,6 +3354,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಭಾರತ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಭಾರತ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "103",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
@@ -1971,7 +3414,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಭಾರತದ ನೈಸರ್ಗಿಕ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆಗೆ"
     },
     {
@@ -2007,6 +3450,43 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
+    "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "section": "VNN Special",
+   "stat": "FILM",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಭಾರತ: ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "headline_spoken": "",
+   "tag": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "place": "ಭಾರತ",
+   "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "facts": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "highlights": [
+    "ಮೂಲ ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+    "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+   ],
+   "body": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು ತೋರಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "dur": 8,
+     "line": "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋ ಭಾರತ ಅನ್ನು"
+    }
+   ]
+  },
+  {
    "section": "VNN Special",
    "stat": "2027",
    "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
@@ -2030,7 +3510,7 @@
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 2,
+     "start": 10,
      "line": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ ವರ್ಷ ಶುರು ಮಾಡಿದಂತೆಯೇ"
     },
     {

@@ -6,7 +6,7 @@ Sharavathi ~128 km / Jog Falls 253 m, Bhojeshwar lingam ~2.3 m / 11th century / 
 Facts as of 1 Jan 2027. Not used: Goa (festival posters), Telangana (year review montage), Tripura (ramp show), Maharashtra (tourist's
 own captions), J&K Gulmarg (478 px), UP/Odisha/Assam/Himachal/Andhra (no recent official video found)."""
 import json
-from _lib import ch, feature
+from _lib import ch, feature, film
 
 U = "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/{}"
 def m(f, owner): return {"image": U.format(f), "credit": owner + " (X) • File video"}
@@ -336,6 +336,33 @@ ch('NEW YEAR', 'India', 'A new year, new journeys', 'Act forty. A new year.', '2
  )),
 ]
 
+
+# Vijay, 1 Jan 2027 11:40: every chapter opens with the ORIGINAL official video played full screen (own sound, audio "replace" = keep
+# only speech, rest our bed) for FILM_SECS, then the narration starts. The narrated shots of the same clip continue after that point.
+import subprocess as _sp, os as _os
+FILM_SECS = 8
+_MD = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "common", "media", "2026-12-31")
+def _clip_len(key):
+    f = MEDIA[key]["image"].rsplit("/", 1)[-1]
+    try: return float(_sp.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", _os.path.join(_MD, f)]).decode().strip())
+    except Exception: return 0.0
+def _expand(chs):
+    out = []
+    for c in chs:
+        key = next((sp[0] for _, sp in c["sentences"] if isinstance(sp, tuple)), None)
+        L = _clip_len(key) if key else 0
+        if key and L >= 5:
+            d = min(FILM_SECS, int(L) - 1)
+            owner = MEDIA[key]["credit"].split(" (X)")[0]
+            out.append(film(c["place"], c["place"] + ": the official video", "", key, 0, d,
+                            "This official video from " + owner + " shows " + c["place"] + ".", c["sources"], tag="OFFICIAL FILM",
+                            facts=["Original official video", "Shown with its original sound", "Source credited on screen"]))
+            if L > d + 4:   # narrated shots of the same clip continue where the film stopped
+                c["sentences"] = [(t, (sp[0], (sp[1] if sp[1] >= d else sp[1] + d) if sp[1] + d < L - 1 or sp[1] >= d else sp[1])) if isinstance(sp, tuple) and sp[0] == key else (t, sp) for t, sp in c["sentences"]]
+        out.append(c)
+    return out
+CH = _expand(CH)
+
 if __name__ == "__main__":
     d = feature(10, "india_tourism", "India Tourism: state by state", "VNN Special",
                 "A journey through India, one state at a time, told with official videos from the tourism departments and the Ministry of Tourism themselves.",
@@ -347,5 +374,7 @@ if __name__ == "__main__":
                     'hashtags': ['#IncredibleIndia', '#IndiaTourism', '#VNNSpecial'],
                     'playlist': 'VNN Specials', 'playlist2': 'Travel',
                     'trend_signal': "Vijay's order, 1 Jan 2027: a Special on India tourism from official state videos."})
+    for _s in d["stories"]:
+        if _s.get("film"): _s["film"]["audio"] = "replace"
     d["feature"].update(made="1 Jan 2027", facts_as_of="1 Jan 2027", look="special-v3")
     json.dump(d, open(__file__.replace("src_10_india_tourism.py", "10_india_tourism.json"), "w"), ensure_ascii=False, indent=1)

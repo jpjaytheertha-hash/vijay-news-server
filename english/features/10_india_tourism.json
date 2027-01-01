@@ -46,6 +46,38 @@
  "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
  "stories": [
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+    "credit": "Karnataka Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "India: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Karnataka Tourism shows India.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Karnataka",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "Karnataka Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "TOURISM",
    "section": "VNN Special",
    "place": "India",
@@ -65,7 +97,7 @@
      "line": "Today, a journey through India,",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
      "credit": "Karnataka Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Every video you will see",
@@ -103,6 +135,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+    "credit": "Karnataka Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Karnataka",
+   "headline": "Karnataka: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Karnataka Tourism shows Karnataka.",
+   "sources_checked": "Official X post of the state tourism department, Karnataka Tourism, IISc Western Ghats river study",
+   "shots": [
+    {
+     "line": "This official video from Karnataka",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "credit": "Karnataka Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "KARNATAKA",
    "section": "VNN Special",
    "place": "Karnataka",
@@ -122,13 +186,13 @@
      "line": "We begin at home, in",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
      "credit": "Karnataka Tourism (X) • File video",
-     "start": 0
+     "start": 8
     },
     {
      "line": "Karnataka Tourism shows Shivagange at",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
      "credit": "Karnataka Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "The post calls it a",
@@ -174,6 +238,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+    "credit": "West Bengal Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Sundarbans",
+   "headline": "Sundarbans: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from West Bengal Tourism shows Sundarbans.",
+   "sources_checked": "Official X post of the state tourism department, West Bengal Tourism, UNESCO, IUCN",
+   "shots": [
+    {
+     "line": "This official video from West",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "West Bengal Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "WEST BENGAL",
    "section": "VNN Special",
    "place": "Sundarbans",
@@ -193,13 +289,13 @@
      "line": "In West Bengal, the Sundarbans.",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
      "credit": "West Bengal Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "West Bengal Tourism calls it",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
      "credit": "West Bengal Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "Rivers meet ancient forests here,",
@@ -233,6 +329,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
      "credit": "West Bengal Tourism (X) • File video",
      "start": 37
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+    "credit": "Rajasthan Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Longewala",
+   "headline": "Longewala: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Rajasthan Tourism shows Longewala.",
+   "sources_checked": "Official X post of the state tourism department, Rajasthan Tourism",
+   "shots": [
+    {
+     "line": "This official video from Rajasthan",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "Rajasthan Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -285,6 +413,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+    "credit": "Ladakh Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Ladakh",
+   "headline": "Ladakh: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ladakh Tourism shows Ladakh.",
+   "sources_checked": "Official X post of the state tourism department, Ladakh Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ladakh",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "Ladakh Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "LADAKH",
    "section": "VNN Special",
    "place": "Ladakh",
@@ -304,13 +464,13 @@
      "line": "In Ladakh, the tourism department",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
      "credit": "Ladakh Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Its video follows twenty twenty-six",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
      "credit": "Ladakh Tourism (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "The film moves through peaks,",
@@ -338,6 +498,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+    "credit": "Jharkhand Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Jharkhand",
+   "headline": "Jharkhand: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Jharkhand Tourism shows Jharkhand.",
+   "sources_checked": "Official X post of the state tourism department, Jharkhand Tourism",
+   "shots": [
+    {
+     "line": "This official video from Jharkhand",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "Jharkhand Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "JHARKHAND",
    "section": "VNN Special",
    "place": "Jharkhand",
@@ -357,13 +549,13 @@
      "line": "Jharkhand Tourism has its own",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
      "credit": "Jharkhand Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Its film shows waterfalls, green",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
      "credit": "Jharkhand Tourism (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "The department also points to",
@@ -382,6 +574,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
      "credit": "Jharkhand Tourism (X) • File video",
      "start": 24
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+    "credit": "Madhya Pradesh Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Bhojpur",
+   "headline": "Bhojpur: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Madhya Pradesh Tourism shows Bhojpur.",
+   "sources_checked": "Official X post of the state tourism department, Madhya Pradesh Tourism, UNESCO tentative list, Incredible India",
+   "shots": [
+    {
+     "line": "This official video from Madhya",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "Madhya Pradesh Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -405,7 +629,7 @@
      "line": "In Madhya Pradesh, Bhojeshwar Temple",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
      "credit": "Madhya Pradesh Tourism (X) • File video",
-     "start": 3
+     "start": 11
     },
     {
      "line": "It is known for a",
@@ -443,6 +667,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+    "credit": "Dept of Environment, Forest & Climate Change, Bihar (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Rohtas",
+   "headline": "Rohtas: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Dept of Environment, Forest & Climate Change, Bihar shows Rohtas.",
+   "sources_checked": "Official X post of the state tourism department, Bihar Dept of Environment, Forest and Climate Change, Bihar Tourism",
+   "shots": [
+    {
+     "line": "This official video from Dept",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "Dept of Environment, Forest & Climate Change, Bihar (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "BIHAR",
    "section": "VNN Special",
    "place": "Rohtas",
@@ -462,7 +718,7 @@
      "line": "In Bihar, the forest department",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
      "credit": "Dept of Environment, Forest & Climate Change, Bihar (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "Its eco-tourism spots include hills,",
@@ -491,6 +747,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+    "credit": "Ministry of Jal Shakti (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Devprayag",
+   "headline": "Devprayag: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Jal Shakti shows Devprayag.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Jal Shakti",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "Ministry of Jal Shakti (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "UTTARAKHAND",
    "section": "VNN Special",
    "place": "Devprayag",
@@ -510,7 +798,7 @@
      "line": "In Uttarakhand, Devprayag is where",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
      "credit": "Ministry of Jal Shakti (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "The Bhagirathi and the Alaknanda",
@@ -539,6 +827,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+    "credit": "Statue of Unity (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Ekta Nagar",
+   "headline": "Ekta Nagar: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Statue of Unity shows Ekta Nagar.",
+   "sources_checked": "Official X post of the state tourism department, Statue of Unity, Gujarat Tourism, Incredible India",
+   "shots": [
+    {
+     "line": "This official video from Statue",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "Statue of Unity (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "GUJARAT",
    "section": "VNN Special",
    "place": "Ekta Nagar",
@@ -558,13 +878,13 @@
      "line": "Gujarat is asking visitors to",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
      "credit": "Statue of Unity (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "The Statue of Unity's official",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
      "credit": "Statue of Unity (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "The statue is one hundred",
@@ -598,6 +918,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Khonoma",
+   "headline": "Khonoma: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Khonoma.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "NAGALAND",
    "section": "VNN Special",
    "place": "Khonoma",
@@ -617,13 +969,13 @@
      "line": "In Nagaland, Khonoma is known",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "The Ministry of Tourism says",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "The film shows cloud over",
@@ -649,6 +1001,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+    "credit": "Tamil Nadu Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Mamallapuram",
+   "headline": "Mamallapuram: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Tamil Nadu Tourism shows Mamallapuram.",
+   "sources_checked": "Official X post of the state tourism department, Tamil Nadu Tourism",
+   "shots": [
+    {
+     "line": "This official video from Tamil",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "Tamil Nadu Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "TAMIL NADU",
    "section": "VNN Special",
    "place": "Mamallapuram",
@@ -668,7 +1052,7 @@
      "line": "In Tamil Nadu, the Shore",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
      "credit": "Tamil Nadu Tourism (X) • File video",
-     "start": 3
+     "start": 11
     },
     {
      "line": "Tamil Nadu Tourism reports day",
@@ -687,6 +1071,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
      "credit": "Tamil Nadu Tourism (X) • File video",
      "start": 35
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+    "credit": "Haryana Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Surajkund",
+   "headline": "Surajkund: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Haryana Tourism shows Surajkund.",
+   "sources_checked": "Official X post of the state tourism department, Haryana Tourism",
+   "shots": [
+    {
+     "line": "This official video from Haryana",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "Haryana Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -710,7 +1126,7 @@
      "line": "In Haryana, the Surajkund Crafts",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
      "credit": "Haryana Tourism (X) • File video",
-     "start": 3
+     "start": 11
     },
     {
      "line": "Haryana Tourism announces the fortieth",
@@ -738,6 +1154,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+    "credit": "Kerala Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Kerala",
+   "headline": "Kerala: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Kerala Tourism shows Kerala.",
+   "sources_checked": "Official X post of the state tourism department, Kerala Tourism",
+   "shots": [
+    {
+     "line": "This official video from Kerala",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "Kerala Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "KERALA",
    "section": "VNN Special",
    "place": "Kerala",
@@ -757,13 +1205,13 @@
      "line": "Next, Kerala, where the festive",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
      "credit": "Kerala Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "Kerala Tourism's video is about",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
      "credit": "Kerala Tourism (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "It is tagged Green Christmas",
@@ -776,6 +1224,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
      "credit": "Kerala Tourism (X) • File video",
      "start": 15
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Goa",
+   "headline": "Goa: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Goa.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Goa Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -799,13 +1279,13 @@
      "line": "Go beyond Goa's popular beaches,",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Tambdi Surla is a lesser-known",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_tambdi_surla_goa.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "The ministry says it offers",
@@ -824,6 +1304,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoa_madani_festival.mp4",
      "credit": "Goa Tourism (X) • File video",
      "start": 14
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Maharashtra",
+   "headline": "Maharashtra: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Maharashtra.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Maharashtra Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -847,7 +1359,7 @@
      "line": "On the banks of the",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_menavali_ghat_maharashtra.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It was built in the",
@@ -876,6 +1388,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Himachal Pradesh",
+   "headline": "Himachal Pradesh: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Himachal Pradesh.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "HIMACHAL",
    "section": "VNN Special",
    "place": "Himachal Pradesh",
@@ -895,13 +1439,13 @@
      "line": "In Himachal Pradesh, Prashar Lake",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It is known for its",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 4
+     "start": 12
     },
     {
      "line": "A floating island shifts position",
@@ -914,6 +1458,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 10
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Itanagar",
+   "headline": "Itanagar: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Itanagar.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -937,19 +1513,51 @@
      "line": "In Arunachal Pradesh, near Itanagar,",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It is surrounded by lush",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "Its calm waters and forest",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 9
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Minicoy",
+   "headline": "Minicoy: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Minicoy.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -973,13 +1581,13 @@
      "line": "Minicoy is the southernmost island",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It is known for its",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 4
+     "start": 12
     },
     {
      "line": "Visitors can explore villages and",
@@ -992,6 +1600,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 10
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Andaman",
+   "headline": "Andaman: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Andaman.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1015,7 +1655,7 @@
      "line": "If Shaheed Dweep is on",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "It is popularly known as",
@@ -1034,6 +1674,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 20
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_chabimura_tripura.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Tripura",
+   "headline": "Tripura: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Tripura.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Tripura Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_chabimura_tripura.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1080,6 +1752,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Telangana",
+   "headline": "Telangana: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Telangana.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Telangana Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "TELANGANA",
    "section": "VNN Special",
    "place": "Telangana",
@@ -1099,13 +1803,13 @@
      "line": "In Telangana, Ramappa Temple shows",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Pandavula Gutta, says the Ministry",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pandavula_gutta_telangana.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "Telangana Tourism looked back on",
@@ -1118,6 +1822,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/traveltelangana_2026_review.mp4",
      "credit": "Telangana Tourism (X) • File video",
      "start": 60
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
+    "credit": "Directorate of Tourism Kashmir (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Gulmarg",
+   "headline": "Gulmarg: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Directorate of Tourism Kashmir shows Gulmarg.",
+   "sources_checked": "Official X post of the state tourism department, Directorate of Tourism Kashmir",
+   "shots": [
+    {
+     "line": "This official video from Directorate",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
+     "credit": "Directorate of Tourism Kashmir (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1141,13 +1877,45 @@
      "line": "In Kashmir, the tourism directorate",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
      "credit": "Directorate of Tourism Kashmir (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "The video is short and",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
      "credit": "Directorate of Tourism Kashmir (X) • File video",
      "start": 10
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Meghalaya",
+   "headline": "Meghalaya: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Meghalaya.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1171,7 +1939,7 @@
      "line": "In Meghalaya, the hundred drums",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "The Ministry of Tourism calls",
@@ -1184,6 +1952,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 20
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
+    "credit": "Incredible India (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Varanasi",
+   "headline": "Varanasi: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Incredible India shows Varanasi.",
+   "sources_checked": "Official X post of the state tourism department, Incredible India",
+   "shots": [
+    {
+     "line": "This official video from Incredible",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
+     "credit": "Incredible India (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1207,7 +2007,7 @@
      "line": "Incredible India invited viewers to",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
      "credit": "Incredible India (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "On Dev Deepawali, the ghats",
@@ -1220,6 +2020,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
      "credit": "Incredible India (X) • File video",
      "start": 16
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Karnataka",
+   "headline": "Karnataka: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Karnataka.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1243,13 +2075,13 @@
      "line": "Karnataka again, this time with",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Badami is set against striking",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_badami_karnataka.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 4
+     "start": 12
     },
     {
      "line": "It is known for sixth",
@@ -1268,6 +2100,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_shivagange_karnataka.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 6
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Pushkar",
+   "headline": "Pushkar: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Pushkar.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1291,7 +2155,7 @@
      "line": "Visiting Pushkar, the Ministry of",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rangji_temple_pushkar.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It stands apart for a",
@@ -1320,6 +2184,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Kahnakund",
+   "headline": "Kahnakund: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Kahnakund.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "MADHYA PRADESH",
    "section": "VNN Special",
    "place": "Kahnakund",
@@ -1339,19 +2235,51 @@
      "line": "At Kahnakund, nature's artistry is",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "There are striking rock formations",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "The ministry also points to",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 10
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Uttarakhand",
+   "headline": "Uttarakhand: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Uttarakhand.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1375,13 +2303,13 @@
      "line": "Let the Ganga lead you",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Around forty kilometres away, Kaudiyala",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kaudiyala_uttarakhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "It opens up to sandy",
@@ -1394,6 +2322,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_berinag_uttarakhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 3
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Ladakh",
+   "headline": "Ladakh: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Ladakh.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1417,13 +2377,13 @@
      "line": "Think you have seen all",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "Just beyond Kargil, Suru Valley",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_suru_valley_ladakh.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "It is a refreshing contrast",
@@ -1442,6 +2402,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_gumbok_rangan_ladakh.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 7
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Pichavaram",
+   "headline": "Pichavaram: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Pichavaram.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1465,13 +2457,13 @@
      "line": "Just beyond Chidambaram lies Pichavaram.",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "The ministry calls it home",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 4
+     "start": 12
     },
     {
      "line": "Its backwaters weave through a",
@@ -1484,6 +2476,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 9
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Maluti",
+   "headline": "Maluti: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Maluti.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1507,19 +2531,51 @@
      "line": "In Dumka district, Maluti is",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "They were built by the",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 5
+     "start": 13
     },
     {
      "line": "The intricate carvings depict scenes",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 9
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Kerala",
+   "headline": "Kerala: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Kerala.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1543,19 +2599,51 @@
      "line": "With the beat of drums,",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "The performers wear traditional costumes",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 6
+     "start": 14
     },
     {
      "line": "The Ministry of Tourism invites",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 12
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Nagaland",
+   "headline": "Nagaland: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Nagaland.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1579,7 +2667,7 @@
      "line": "Experience the vibrant spirit of",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "It is a celebration of",
@@ -1592,6 +2680,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 14
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Dhordo",
+   "headline": "Dhordo: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows Dhordo.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1615,7 +2735,7 @@
      "line": "Ready for the magic of",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "From the first of November",
@@ -1634,6 +2754,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
      "credit": "Ministry of Tourism (X) • File video",
      "start": 40
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
+    "credit": "Odisha Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Konark",
+   "headline": "Konark: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Odisha Tourism shows Konark.",
+   "sources_checked": "Official X post of the state tourism department, Odisha Tourism",
+   "shots": [
+    {
+     "line": "This official video from Odisha",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
+     "credit": "Odisha Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1657,7 +2809,7 @@
      "line": "In Odisha, the thirty-seventh Konark",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
      "credit": "Odisha Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "Odisha Tourism describes an evening",
@@ -1676,6 +2828,38 @@
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
      "credit": "Odisha Tourism (X) • File video",
      "start": 50
+    }
+   ]
+  },
+  {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
+    "credit": "Awesome Assam (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Assam",
+   "headline": "Assam: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Awesome Assam shows Assam.",
+   "sources_checked": "Official X post of the state tourism department, Awesome Assam",
+   "shots": [
+    {
+     "line": "This official video from Awesome",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
+     "credit": "Awesome Assam (X) • File video",
+     "start": 0,
+     "dur": 8
     }
    ]
   },
@@ -1699,7 +2883,7 @@
      "line": "Awesome Assam shares a magical",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/aweassam_sielkal_peak.mp4",
      "credit": "Awesome Assam (X) • File video",
-     "start": 1
+     "start": 9
     },
     {
      "line": "It is one of the",
@@ -1728,6 +2912,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
+    "credit": "Delhi Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "Delhi",
+   "headline": "Delhi: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Delhi Tourism shows Delhi.",
+   "sources_checked": "Official X post of the state tourism department, Delhi Tourism",
+   "shots": [
+    {
+     "line": "This official video from Delhi",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
+     "credit": "Delhi Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "DELHI",
    "section": "VNN Special",
    "place": "Delhi",
@@ -1747,7 +2963,7 @@
      "line": "Delhi Tourism shows how art",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/delhitourism_red_fort_biennale.mp4",
      "credit": "Delhi Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "That was the India Biennale",
@@ -1776,6 +2992,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "India: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows India.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "HERITAGE",
    "section": "VNN Special",
    "place": "India",
@@ -1795,7 +3043,7 @@
      "line": "India's natural and cultural heritage",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_heritage_recognition.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "As highlighted by the Prime",
@@ -1830,6 +3078,38 @@
    ]
   },
   {
+   "film": {
+    "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
+    "credit": "Ministry of Tourism (X) • File video",
+    "start": 0,
+    "dur": 8,
+    "audio": "replace"
+   },
+   "tag": "OFFICIAL FILM",
+   "section": "VNN Special",
+   "place": "India",
+   "headline": "India: the official video",
+   "headline_spoken": "",
+   "stat": "FILM",
+   "stat_label": "official video",
+   "facts": [
+    "Original official video",
+    "Shown with its original sound",
+    "Source credited on screen"
+   ],
+   "body": "This official video from Ministry of Tourism shows India.",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "shots": [
+    {
+     "line": "This official video from Ministry",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
+     "credit": "Ministry of Tourism (X) • File video",
+     "start": 0,
+     "dur": 8
+    }
+   ]
+  },
+  {
    "tag": "NEW YEAR",
    "section": "VNN Special",
    "place": "India",
@@ -1849,7 +3129,7 @@
      "line": "We end as the Ministry",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
      "credit": "Ministry of Tourism (X) • File video",
-     "start": 2
+     "start": 10
     },
     {
      "line": "A new year brings new",
