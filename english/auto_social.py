@@ -57,8 +57,10 @@ def publish_asset(path, name):
     return f"https://github.com/{REPO}/releases/download/{REL_TAG}/{name}"
 
 
-def post_ig(ig, tok, url, cap):
-    c = call("POST", f"{GRAPH}/{ig}/media", {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true", "access_token": tok})
+def post_ig(ig, tok, url, cap, cover_url=None):
+    p = {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true", "access_token": tok}
+    if cover_url: p["cover_url"] = cover_url                      # designed cover with headline block (rule 4u)
+    c = call("POST", f"{GRAPH}/{ig}/media", p)
     cid = c["id"]
     for _ in range(60):
         st = call("GET", f"{GRAPH}/{cid}?fields=status_code,status&access_token={tok}")
@@ -130,8 +132,16 @@ def main():
         try: Y.sh(cmd)
         except Exception as e: print("  reel build failed:", e); continue
         if not a.post: n += 1; continue
+        cover_url = None                                    # rule 4u: every upload gets a designed cover (headline block) + measured safe-area check
+        try:
+            import cover as CV
+            cr = CV.make_cover(f"{tag}_body.mp4", s.get("cover") or s["headline"], f"{tag}_cover.jpg", shape="9x16", t=3.0,
+                               chip=s.get("tag") or s.get("section", ""), crop_top=860)
+            if cr["ok"]: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg")
+            else: print("  COVER CHECK FAILED (text outside safe area):", cr["outside"])
+        except Exception as e: print("  COVER FAILED:", e)
         name = f"{sha[:7]}_{tag}.mp4"; url = publish_asset(f"{tag}_reel.mp4", name); rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": s["headline"]}
-        try: rec["ig"] = post_ig(ig, tok, url, caption(s, True)); print("  IG ok", rec["ig"])
+        try: rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
         except Exception as e: print("  IG failed:", e); rec["ig_error"] = str(e)[:200]
         try: rec["fb"] = post_fb(page, tok, url, caption(s, False)); print("  FB ok", rec["fb"])
         except Exception as e: print("  FB failed:", e); rec["fb_error"] = str(e)[:200]
