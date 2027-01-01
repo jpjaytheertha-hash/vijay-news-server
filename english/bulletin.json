@@ -87,6 +87,77 @@
   {
    "section": "National News",
    "tag": "NATIONAL",
+   "place": "Gurez, Bandipora, Jammu and Kashmir, India",
+   "icon": "pin",
+   "headline": "Gurez avalanche: 25 still missing as rescue goes on",
+   "headline_spoken": "Rescuers in Kashmir's Gurez valley are still searching for twenty-five people missing after an avalanche buried a village.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Rescue teams in Kashmir's Gurez valley are still searching for 25 people missing after an avalanche buried a village. Police say 31 bodies have been recovered from GG Sheikh village, and a young boy was pulled out alive. Chief Minister Omar Abdullah has asked the Centre for more disaster response teams, machinery and helicopters. Union Home Minister Amit Shah, who met him in New Delhi, said the Centre stands firmly with Jammu and Kashmir. The Army and Air Force are helping, but bad weather keeps helicopters from landing near the village. The weather office has warned of more avalanches, with fresh snow expected in the coming days.",
+   "shots": [
+    {
+     "line": "Rescue teams in Kashmir's Gurez",
+     "image": "https://video.twimg.com/amplify_video/2138584790723092480/vid/avc1/1276x720/8aa-jcPYS1oiYPQb.mp4?tag=29",
+     "start": 0,
+     "credit": "Office of Deputy CM J&K (X)",
+     "shows": []
+    },
+    {
+     "line": "Police say 31 bodies have",
+     "card": {
+      "label": "GG SHEIKH, TULAIL",
+      "title": "31 dead, 25 still missing",
+      "sub": "A young boy was pulled out of the snow alive"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Chief Minister Omar Abdullah has",
+     "image": "https://pbs.twimg.com/media/HZA-U29akAAwDoj?format=jpg&name=large",
+     "credit": "Office of CM J&K (X) • File photo",
+     "shows": [
+      "Omar Abdullah"
+     ]
+    },
+    {
+     "line": "Union Home Minister Amit Shah,",
+     "image": "https://pbs.twimg.com/media/Hae-Bh-bYAAzUkL?format=jpg&name=large",
+     "credit": "Amit Shah (X) • File photo",
+     "shows": [
+      "Amit Shah"
+     ]
+    },
+    {
+     "line": "The Army and Air Force",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/iaf_chinook_gurez_clip1.mp4",
+     "start": 0,
+     "credit": "Indian Air Force (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "The weather office has warned",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/diprjk_gurez_relief_airdrop.mp4",
+     "start": 17,
+     "credit": "Information & PR, J&K (X) • File video",
+     "shows": []
+    }
+   ],
+   "video_checked": "site:x.com searches for @OfficeofDYCMJK, @OfficeOfLGJandK, @CM_JnK, @OmarAbdullah, @AmitShah, @IAF_MCC and @diprjk posts on the Gurez GG Sheikh avalanche: @OfficeofDYCMJK post 2138584899926032672 (31 Dec 16:05 IST) has an official video of the buried village and rescuers, used as the opening shot; @OfficeOfLGJandK post is text only; Amit Shah's post on the meeting not found as a link, so his official file photo of a review meeting is used; IAF Chinook evacuation clip and @diprjk Gurez helicopter video (file) on the rescue and weather lines.",
+   "visual_check": "1 Deputy CM office video 0 s: snow-buried houses of GG Sheikh, rescuers digging in deep snow, nothing graphic. 2 VNN card with police count. 3 Omar Abdullah photo on his line. 4 Amit Shah in an official review meeting (file) on his line. 5 IAF Chinook on snow field with stranded people (file) on the Army/Air Force line. 6 helicopter over deep snow in Gurez (file) on the snow warning line.",
+   "sources_checked": "https://www.dailyexcelsior.com/31-bodies-recovered-14-rescued-25-still-trapped-in-gurez-avalanche/ (1 Jan 04:15 IST: 31 bodies, 25 trapped, boy Suhail rescued, helicopters cannot land, Met Centre warns of more avalanches, snow from 3 Jan) | https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing (updated 1 Jan 07:13 IST: 31 bodies, 25 missing, Shah assurance) | https://www.thehansindia.com/news/cities/new-delhi/jk-cm-omar-abdullah-meets-amit-shah-seeks-additional-ndrf-teams-helicopters-for-avalanche-rescue-operations-1157958 (PTI: Omar met Shah in New Delhi, sought NDRF teams, machinery, helicopters) | https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960 (Shah: Centre stands firmly with J&K people) | https://x.com/OfficeofDYCMJK/status/2138584899926032672",
+   "event_time_ist": "31 Dec 2026 16:15 IST (Omar-Shah meeting); toll as of 1 Jan 2027 07:13 IST",
+   "live_as_of": "1 Jan 2027 07:13 IST: 31 bodies recovered, 25 missing (Kashmir Zonal Police)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
    "place": "New Delhi, Delhi, India",
    "icon": "thermo",
    "headline": "Leh freezes at minus 15.9 as north India shivers into 2027",
@@ -1094,6 +1165,82 @@
    "place_query": "",
    "scope": "common",
    "topic_id": "2027-01-01-sir-alex-ferguson-85"
+  },
+  {
+   "section": "Sports News",
+   "tag": "SPORTS",
+   "place": "Melbourne, Australia",
+   "icon": "globe",
+   "headline": "Australia want Smith and Lyon for India Test tour",
+   "headline_spoken": "Australia want veterans Steve Smith and Nathan Lyon for this month's Test tour of India.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Australia want two of their most experienced players for this month's five-Test tour of India. The team's head coach has urged thirty-seven-year-old Steve Smith to put off any farewell, calling him a fine player of spin. Smith has hinted the Melbourne Test may have been his last, and the coach says the call is his alone. Off-spinner Nathan Lyon, who has more Test wickets in India than any other visiting bowler, is firmly in the plans. Pace bowler Mitchell Starc is doubtful for the final home Test in Sydney. The squad is expected in the coming days, with the series starting in Nagpur later this month.",
+   "shots": [
+    {
+     "line": "Australia want two of their",
+     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/31/9bad13a8-11e8-4d01-971b-683d17420726/SmithLyon.jpg",
+     "credit": "Cricket Australia (cricket.com.au)",
+     "shows": [
+      "Steve Smith",
+      "Nathan Lyon"
+     ]
+    },
+    {
+     "line": "The team's head coach has",
+     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/29/fe0d2405-890a-45f9-8547-cc7dbfc696e0/Smith-matchy-2.jpg",
+     "credit": "Cricket Australia (cricket.com.au) • File photo",
+     "shows": [
+      "Steve Smith"
+     ]
+    },
+    {
+     "line": "Smith has hinted the Melbourne",
+     "card": {
+      "label": "STEVE SMITH, 37",
+      "title": "Final call is his alone",
+      "sub": "The Melbourne Test may have been his last, Smith has hinted"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Off-spinner Nathan Lyon, who has",
+     "card": {
+      "label": "NATHAN LYON",
+      "title": "Firmly in the plans",
+      "sub": "More Test wickets in India than any other visiting bowler"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Pace bowler Mitchell Starc is",
+     "image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/31/688b65f7-e264-4f31-90b4-623c4c7a5af2/renshawstarc.jpg",
+     "credit": "Cricket Australia (cricket.com.au)",
+     "shows": [
+      "Mitchell Starc"
+     ]
+    },
+    {
+     "line": "The squad is expected in",
+     "card": {
+      "label": "AUSTRALIA IN INDIA",
+      "title": "Five Tests, starting in Nagpur",
+      "sub": "Squad expected in the coming days"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @CricketAus posts on the coach's Smith/Lyon India-tour comments and for @BCCI posts on the Australia Test series (1 Jan 07:50 IST): no official post with video of the comments or the tour found, only reporters' and fan posts (not used). Research desk note: the coach's press-conference clip is shown only inside Cricket Australia's own article player on cricket.com.au. Used Cricket Australia's own article photos (Smith and Lyon, Smith batting at the MCG, Starc) and VNN cards.",
+   "visual_check": "1 Cricket Australia photo: Smith in helmet and Lyon with ball in Test whites, fits the two veterans. 2 Smith batting at the MCG (file) on his line. 3-4 VNN cards with body text only. 5 Cricket Australia photo of Renshaw and Starc in Test whites on the Starc line. 6 VNN card on squad and series.",
+   "sources_checked": "https://www.cricket.com.au/news/4629578/andrew-mcdonald-wants-steve-smith-nathan-lyon-for-india-tour-australia-v-new-zealand-test-series-predicted-xi-stats-highlights-latest-news (coach's plea to Smith, Lyon in the plans, first Test Nagpur) | https://www.cricket.com.au/news/4629653/andrew-mcdonald-talks-matthew-renshaw-fitness-mitchell-starc-hamstring-fourth-test-new-zealand-sydney-scg-india-tour-squad-announcement (Starc touch and go for Sydney) | https://sports.yahoo.com/cricket/articles/ind-vs-aus-2027-test-041435822.html (Smith may have batted at MCG for last time, final call his, Lyon recalled, squad around Sydney Test) | https://www.thedailyjagran.com/cricket/news/border-gavaskar-trophy-2027-nathan-lyon-set-for-india-tour-andrew-mcdonald-makes-big-request-to-steve-smith-10341990",
+   "event_time_ist": "coach's comments 31 Dec 2026 about 07:30 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-01-mcdonald-wants-smith-lyon-india-tour"
   },
   {
    "section": "Cinema News",

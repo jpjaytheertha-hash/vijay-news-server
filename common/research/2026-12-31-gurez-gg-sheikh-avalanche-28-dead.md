@@ -41,3 +41,10 @@ The poster's unconfirmed claims (entire village and an Army cantonment unit repo
 ## Update - EN 22:21 run (31 Dec 22:40 IST)
 - Official @IAF_MCC 19:44 IST (see 2026-12-31-gurez-iaf-chinook-evacuation-67.md): Chinook evacuated 67 stranded from Gurez/Sonarwein; NDRF + 1,000+ kg relief airlifted. EN bulletin now uses iaf_chinook_gurez_clip1/2.mp4 (credit "Indian Air Force (X)").
 - Union Minister Jitendra Singh (ANI, 15:30 IST; AP via NPR): "more than 65" feared dead - an estimate; confirmed police count still 31 bodies, 25 missing (no newer official count found by 22:40).
+
+## UPDATE 1 Jan 2027 07:40 IST (EN 07:21 run)
+- Police (Kashmir Zonal Police HQ): 31 bodies retrieved, 25 still missing; boy Suhail rescued alive (dailyexcelsior 1 Jan 04:15 IST; thehawk/IANS updated 1 Jan 07:13 IST).
+- CM Omar Abdullah met Union Home Minister Amit Shah in New Delhi 31 Dec; sought more NDRF teams, machinery, helicopters (CMO post on X; PTI via thehansindia 31 Dec 16:15 IST; tribuneindia).
+- Shah on X: took stock, "the Centre stands firmly with the people of Jammu & Kashmir"; NDRF, Army, IAF, BSF mobilised (greaterkashmir 31 Dec 17:22 IST).
+- Helicopters cannot land near the village (weather; rotor downdraft risk). Srinagar Met Centre: high chance of further avalanches in higher reaches; WD from 3 Jan, moderate-heavy snow in higher reaches (dailyexcelsior).
+- Media: official scene video @OfficeofDYCMJK https://x.com/OfficeofDYCMJK/status/2138584899926032672 (31 Dec 16:05 IST, 1276x720, 9.9 s, with sound): snow-buried houses of GG Sheikh, rescuers digging - VIEWED, nothing graphic. Amit Shah file photo (review meeting) https://pbs.twimg.com/media/Hae-Bh-bYAAzUkL?format=jpg&name=large (Amit Shah (X) • File photo) - VIEWED.
