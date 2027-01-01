@@ -79,10 +79,13 @@
      "line": "ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಹಸಿರು ಹಳ್ಳಿಯಿಂದ ಮಧ್ಯಪ್ರದೇಶದ ಎಂದೂ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_new_year_2027_film.mp4",
-     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
-     "line": "ಹದಿಮೂರು ತಾಣಗಳು, ಹದಿಮೂರು ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು,"
+     "line": "ಹದಿಮೂರು ತಾಣಗಳು, ಹದಿಮೂರು ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು,",
+     "fx": {
+      "type": "title",
+      "kicker": "VNN ವಿಶೇಷ",
+      "text": "೧೩ ತಾಣಗಳು • ೧೩ ಅಧಿಕೃತ ವಿಡಿಯೋ"
+     },
+     "credit": "VNN Graphics"
     }
    ]
   },
@@ -144,10 +147,15 @@
      "line": "ನದಿ ಸಮುದ್ರವನ್ನು ಸೇರುವ ಮರಳ ತೀರದಲ್ಲಿ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
-     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 10,
-     "line": "ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+     "line": "ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್",
+     "fx": {
+      "type": "number",
+      "value": 128,
+      "suffix": " ಕಿಮೀ",
+      "label": "ಶರಾವತಿ ನದಿ",
+      "sub": "ಜೋಗ ಜಲಪಾತ ೨೫೩ ಮೀ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
@@ -197,10 +205,13 @@
      "line": "ಇಲ್ಲಿ ನದಿಗಳು ಪುರಾತನ ಕಾಡುಗಳನ್ನು ಸೇರುತ್ತವೆ,"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
-     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 28,
-     "line": "ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ"
+     "line": "ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ",
+     "fx": {
+      "type": "title",
+      "kicker": "ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆ • ೧೯೮೭",
+      "text": "ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
@@ -315,10 +326,15 @@
      "line": "ಚಿತ್ರ ಶಿಖರಗಳು, ನದಿಗಳು ಮತ್ತು ಹಳೆಯ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
-     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 22,
-     "line": "ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ,"
+     "line": "ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ,",
+     "fx": {
+      "type": "number",
+      "value": 365,
+      "suffix": " ದಿನ",
+      "label": "ಲಡಾಖ್‌ನ ೨೦೨೬",
+      "sub": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮದ ವರ್ಷದ ಹಿನ್ನೋಟ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
@@ -409,10 +425,13 @@
      "line": "ಮಧ್ಯಪ್ರದೇಶದಲ್ಲಿ ಭೋಜೇಶ್ವರ ದೇವಾಲಯ ಶಾಂತ ಹಳ್ಳಿ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
-     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 6,
-     "line": "ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ"
+     "line": "ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ",
+     "fx": {
+      "type": "title",
+      "kicker": "ಭೋಜೇಶ್ವರ ದೇವಾಲಯ",
+      "text": "ಲಿಂಗ ಸುಮಾರು ೨.೩ ಮೀ • ೧೧ನೇ ಶತಮಾನ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
@@ -580,10 +599,15 @@
      "line": "ಏಕತಾ ನಗರಕ್ಕೆ ಒಂದು ದಿನ ಸಾಲದು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
-     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 12,
-     "line": "ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ,"
+     "line": "ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ,",
+     "fx": {
+      "type": "number",
+      "value": 182,
+      "suffix": " ಮೀ",
+      "label": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ",
+      "sub": "ಅಕ್ಟೋಬರ್ ೩೧, ೨೦೧೮ರಂದು ಉದ್ಘಾಟನೆ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
@@ -645,10 +669,13 @@
      "line": "ಚಿತ್ರದಲ್ಲಿ ಬೆಟ್ಟಗಳ ಮೇಲೆ ಮೋಡ, ಹಳ್ಳಿಯ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
-     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 12,
-     "line": "ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು"
+     "line": "ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು",
+     "fx": {
+      "type": "title",
+      "kicker": "ಖೋನೋಮಾ ಅಭಯಾರಣ್ಯ ಸ್ಥಾಪನೆ",
+      "text": "೧೯೯೮ • ಬೇಟೆ ನಿಷೇಧ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
@@ -733,10 +760,15 @@
      "line": "ಹರಿಯಾಣದಲ್ಲಿ ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳಕ್ಕೆ ನಲವತ್ತು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
-     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 8,
-     "line": "ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ"
+     "line": "ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ",
+     "fx": {
+      "type": "number",
+      "value": 40,
+      "suffix": "ನೇ",
+      "label": "ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳ",
+      "sub": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",

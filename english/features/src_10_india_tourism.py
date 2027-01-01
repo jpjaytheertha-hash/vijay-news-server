@@ -29,7 +29,8 @@ MEDIA = {
     "har": m("haryanatourism_surajkund_40th.mp4", "Haryana Tourism"),
     "ker": m("keralatourism_christmas_lights.mp4", "Kerala Tourism"),
 }
-def S(*rows): return [(t, (k, s)) for t, k, s in rows]
+def FX(**k): return {"fx": k}
+def S(*rows): return [(r[0], r[1] if isinstance(r[1], dict) else (r[1], r[2])) for r in rows]
 SRC = "Official X post of the state tourism department ; "
 
 CH = [
@@ -39,7 +40,7 @@ CH = [
   ("From a river meeting the sea in Karnataka, to the last road in Rajasthan.", "lon", 2),
   ("From the mountains of Ladakh, to the mangroves of West Bengal.", "lad", 8),
   ("From a green village in Nagaland, to a temple in Madhya Pradesh that was never finished.", "kho", 3),
-  ("Thirteen places, thirteen official videos, one VNN Special.", "mp", 6),
+  ("Thirteen places, thirteen official videos, one VNN Special.", FX(type="title", kicker="VNN Special", text="13 places • 13 official videos")),
  )),
  ch("KARNATAKA", "Karnataka", "Karnataka: cloud, hill and river", "Act two. Karnataka.", "128 KM", "Sharavathi river", ["Shivagange sunrise", "Honnavara river mouth", "Jog Falls 253 m"], SRC + "Karnataka Tourism ; IISc Western Ghats river study", S(
   ("We begin at home, in Karnataka.", "shiv", 0),
@@ -48,14 +49,14 @@ CH = [
   ("On the coast, the Sharavathi river flows from the Western Ghats into the Arabian Sea at Honnavara.", "hon", 3),
   ("Karnataka Tourism describes backwaters, wide coastal landscapes and a haven for seabirds.", "hon", 22),
   ("Seabirds gather on the sand where the river meets the sea.", "hon", 30),
-  ("The river runs about one hundred and twenty-eight kilometres, and on the way it forms Jog Falls, which drops two hundred and fifty-three metres.", "hon", 10),
+  ("The river runs about one hundred and twenty-eight kilometres, and on the way it forms Jog Falls, which drops two hundred and fifty-three metres.", FX(type="number", value=128, suffix=" KM", label="Sharavathi river", sub="Jog Falls drops 253 m")),
   ("Karnataka Tourism's line for the place: nature flows at its own pace.", "hon", 38),
  )),
  ch("WEST BENGAL", "Sundarbans", "West Bengal: the Sundarbans", "Act three. West Bengal, the Sundarbans.", "1987", "UNESCO World Heritage", ["Royal Bengal Tiger", "Largest mangrove forest", "UNESCO site"], SRC + "West Bengal Tourism ; UNESCO ; IUCN", S(
   ("In West Bengal, the Sundarbans.", "sun", 1),
   ("West Bengal Tourism calls it a world of its own, where the Royal Bengal Tiger roams free.", "sun", 5),
   ("Rivers meet ancient forests here, and mangroves stretch as far as the eye can see.", "sun", 22),
-  ("The Indian Sundarbans National Park is a UNESCO World Heritage Site, inscribed in nineteen eighty-seven.", "sun", 28),
+  ("The Indian Sundarbans National Park is a UNESCO World Heritage Site, inscribed in nineteen eighty-seven.", FX(type="title", kicker="UNESCO World Heritage • 1987", text="Sundarbans National Park")),
   ("The Sundarbans is the largest mangrove forest in the world, and the only mangrove habitat where tigers live.", "sun", 33),
   ("West Bengal Tourism says communities here live in harmony with nature, and that every ecosystem matters.", "sun", 12),
   ("The official video shows visitors travelling by boat through the waterways.", "sun", 37),
@@ -71,7 +72,7 @@ CH = [
   ("In Ladakh, the tourism department looked back on its year.", "lad", 1),
   ("Its video follows twenty twenty-six from the first light over the mountains to a Himalayan sunset.", "lad", 6),
   ("The film moves through peaks, rivers and old landmarks.", "lad", 14),
-  ("Ladakh Tourism says the year gave three hundred and sixty-five days of landscapes, encounters and timeless traditions.", "lad", 22),
+  ("Ladakh Tourism says the year gave three hundred and sixty-five days of landscapes, encounters and timeless traditions.", FX(type="number", value=365, suffix=" DAYS", label="of Ladakh in 2026", sub="Ladakh Tourism year in review")),
   ("Its message for twenty twenty-seven is simple: there is more to discover.", "lad", 30),
  )),
  ch("JHARKHAND", "Jharkhand", "Jharkhand: many shades", "Act six. Jharkhand.", "2027", "Dekho Hamara Jharkhand", ["Waterfalls", "Green hills", "Tribal heritage"], SRC + "Jharkhand Tourism", S(
@@ -83,7 +84,7 @@ CH = [
  )),
  ch("MADHYA PRADESH", "Bhojpur", "Madhya Pradesh: the temple that was never finished", "Act seven. Madhya Pradesh.", "11TH C.", "Bhojeshwar Temple", ["Paramara king Bhoja", "Shiva lingam 2.3 m", "28 km from Bhopal"], SRC + "Madhya Pradesh Tourism ; UNESCO tentative list ; Incredible India", S(
   ("In Madhya Pradesh, Bhojeshwar Temple rises above the quiet village of Bhojpur.", "bho", 3),
-  ("It is known for a massive Shiva lingam, about two point three metres tall.", "bho", 6),
+  ("It is known for a massive Shiva lingam, about two point three metres tall.", FX(type="title", kicker="Bhojeshwar Temple", text="Lingam about 2.3 m • 11th century")),
   ("It was built in the eleventh century under the Paramara king Bhoja, and it was never finished.", "bho", 9),
   ("Bhojpur is about twenty-eight kilometres from Bhopal.", "bho", 11),
   ("Madhya Pradesh Tourism's New Year film invites you to historic towns, sacred places, wildlife and regional flavours.", "mp", 3),
@@ -106,7 +107,7 @@ CH = [
  ch("GUJARAT", "Ekta Nagar", "Gujarat: one day is not enough", "Act ten. Gujarat.", "182 M", "Statue of Unity", ["Ekta Nagar", "Three day stay", "Inaugurated 2018"], SRC + "Statue of Unity ; Gujarat Tourism ; Incredible India", S(
   ("Gujarat is asking visitors to stay longer.", "sou", 2),
   ("The Statue of Unity's official account says one day is not enough for Ekta Nagar.", "sou", 6),
-  ("The statue is one hundred and eighty-two metres tall, and was inaugurated on the thirty-first of October, twenty eighteen.", "sou", 12),
+  ("The statue is one hundred and eighty-two metres tall, and was inaugurated on the thirty-first of October, twenty eighteen.", FX(type="number", value=182, suffix=" M", label="Statue of Unity", sub="Inaugurated 31 October 2018")),
   ("Visitors are invited to choose a stay and plan a three day getaway of attractions, culture, nature and adventure.", "sou", 30),
   ("Gujarat Tourism's New Year film promises more travel, adventure and festivals in twenty twenty-seven.", "guj", 3),
   ("It ranges from temples and old streets to the sea.", "guj", 12),
@@ -115,7 +116,7 @@ CH = [
   ("In Nagaland, Khonoma is known as India's first green village.", "kho", 1),
   ("The Ministry of Tourism says it is recognised for community-led efforts to protect nature and conserve its forests.", "kho", 5),
   ("The film shows cloud over the hills, a village path, terraced fields and a stone gate.", "kho", 9),
-  ("In nineteen ninety-eight, the village council created the Khonoma Nature Conservation and Tragopan Sanctuary.", "kho", 12),
+  ("In nineteen ninety-eight, the village council created the Khonoma Nature Conservation and Tragopan Sanctuary.", FX(type="title", kicker="Khonoma sanctuary created", text="1998 • Hunting banned")),
   ("Hunting was banned there, and the sanctuary protects the Blyth's tragopan, Nagaland's state bird.", "kho", 14),
  )),
  ch("TAMIL NADU", "Mamallapuram", "Tamil Nadu: a dance festival at the Shore Temple", "Act twelve. Tamil Nadu.", "DAY 13", "Indian Dance Festival", ["Shore Temple", "Mamallapuram", "Twenty twenty-six"], SRC + "Tamil Nadu Tourism", S(
@@ -126,7 +127,7 @@ CH = [
  )),
  ch("HARYANA", "Surajkund", "Haryana: Surajkund turns forty", "Act thirteen. Haryana.", "40TH", "Surajkund Crafts Festival", ["Art and culture", "Craftsmanship", "Twenty twenty-seven"], SRC + "Haryana Tourism", S(
   ("In Haryana, the Surajkund Crafts Festival turns forty.", "har", 3),
-  ("Haryana Tourism announces the fortieth Surajkund International Atmanirbhar Crafts Festival, twenty twenty-seven.", "har", 8),
+  ("Haryana Tourism announces the fortieth Surajkund International Atmanirbhar Crafts Festival, twenty twenty-seven.", FX(type="number", value=40, suffix="TH", label="Surajkund Crafts Festival", sub="Haryana Tourism")),
   ("It says the festival celebrates art, culture and craftsmanship that bring India together.", "har", 14),
   ("The official film shows performers and handmade crafts.", "har", 19),
  )),

@@ -93,9 +93,12 @@
     },
     {
      "line": "Thirteen places, thirteen official videos,",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_new_year_2027_film.mp4",
-     "credit": "Madhya Pradesh Tourism (X) • File video",
-     "start": 6
+     "fx": {
+      "type": "title",
+      "kicker": "VNN Special",
+      "text": "13 places • 13 official videos"
+     },
+     "credit": "VNN Graphics"
     }
    ]
   },
@@ -153,9 +156,14 @@
     },
     {
      "line": "The river runs about one",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
-     "credit": "Karnataka Tourism (X) • File video",
-     "start": 10
+     "fx": {
+      "type": "number",
+      "value": 128,
+      "suffix": " KM",
+      "label": "Sharavathi river",
+      "sub": "Jog Falls drops 253 m"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Karnataka Tourism's line for the",
@@ -201,9 +209,12 @@
     },
     {
      "line": "The Indian Sundarbans National Park",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
-     "credit": "West Bengal Tourism (X) • File video",
-     "start": 28
+     "fx": {
+      "type": "title",
+      "kicker": "UNESCO World Heritage • 1987",
+      "text": "Sundarbans National Park"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "The Sundarbans is the largest",
@@ -309,9 +320,14 @@
     },
     {
      "line": "Ladakh Tourism says the year",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
-     "credit": "Ladakh Tourism (X) • File video",
-     "start": 22
+     "fx": {
+      "type": "number",
+      "value": 365,
+      "suffix": " DAYS",
+      "label": "of Ladakh in 2026",
+      "sub": "Ladakh Tourism year in review"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Its message for twenty twenty-seven",
@@ -393,9 +409,12 @@
     },
     {
      "line": "It is known for a",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
-     "credit": "Madhya Pradesh Tourism (X) • File video",
-     "start": 6
+     "fx": {
+      "type": "title",
+      "kicker": "Bhojeshwar Temple",
+      "text": "Lingam about 2.3 m • 11th century"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "It was built in the",
@@ -549,9 +568,14 @@
     },
     {
      "line": "The statue is one hundred",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
-     "credit": "Statue of Unity (X) • File video",
-     "start": 12
+     "fx": {
+      "type": "number",
+      "value": 182,
+      "suffix": " M",
+      "label": "Statue of Unity",
+      "sub": "Inaugurated 31 October 2018"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Visitors are invited to choose",
@@ -609,9 +633,12 @@
     },
     {
      "line": "In nineteen ninety-eight, the village",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
-     "credit": "Ministry of Tourism (X) • File video",
-     "start": 12
+     "fx": {
+      "type": "title",
+      "kicker": "Khonoma sanctuary created",
+      "text": "1998 • Hunting banned"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "Hunting was banned there, and",
@@ -687,9 +714,14 @@
     },
     {
      "line": "Haryana Tourism announces the fortieth",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
-     "credit": "Haryana Tourism (X) • File video",
-     "start": 8
+     "fx": {
+      "type": "number",
+      "value": 40,
+      "suffix": "TH",
+      "label": "Surajkund Crafts Festival",
+      "sub": "Haryana Tourism"
+     },
+     "credit": "VNN Graphics"
     },
     {
      "line": "It says the festival celebrates",
