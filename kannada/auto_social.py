@@ -68,6 +68,28 @@ def post_fb(page, tok, url, cap):
     return vid
 
 
+def find_cards(mp4):
+    """start times (s) of each story's red number card (flat red, ~3–4.6 s) found in the video itself."""
+    import numpy as np
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", mp4, "-vf", "fps=10,scale=32:18", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    fl = []; sz = 32 * 18 * 3
+    while True:
+        b = p.stdout.read(sz)
+        if len(b) < sz: break
+        a = np.frombuffer(b, np.uint8).reshape(-1, 3).astype(int)
+        fl.append(float(((a[:, 0] > 150) & (a[:, 1] < 90) & (a[:, 2] < 100)).mean()) > 0.6)
+    runs = []; i = 0
+    while i < len(fl):
+        if fl[i]:
+            j = i
+            while j < len(fl) and fl[j]: j += 1
+            if 28 <= j - i <= 46: runs.append(i / 10.0)
+            i = j
+        else: i += 1
+    print("number cards found:", len(runs), flush=True)
+    return runs
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--post", action="store_true"); ap.add_argument("--max", type=int, default=3); ap.add_argument("--only", type=int); a = ap.parse_args()
     tok = os.environ.get("KN_FB_PAGE_TOKEN", "").strip(); page = ig = None
@@ -103,6 +125,13 @@ def main():
     todo.sort(key=lambda i: -vis.get(i + 1, 1)); print("render", sha[:7], "stories", len(stories), "to post:", [i + 1 for i in todo])
     if not todo: return
     src = fetch(REL + "/bulletin.mp4", "bulletin.mp4"); n = 0
+    # 1 Jan 2027: bulletin_story_times.txt lags the mp4 by ~4 s on later stories (reels started in the previous story and lost their last seconds) -> locate each story from its own red number card, like english/auto_yt.py
+    cards = find_cards(src)
+    if len(cards) < len(stories): sys.exit(f"card detection mismatch: {len(cards)} cards for {len(stories)} stories – stopping (never cut by the times file)")
+    cards = cards[-len(stories):]
+    for k in list(times):
+        a_, b_ = times[k]; c0 = cards[k - 1]
+        times[k] = (c0, (cards[k] - 0.15) if k < len(cards) else c0 + (b_ - a_))
     for i in todo:
         if n >= a.max: break
         s = stories[i]; t0, t1 = times[i + 1]; tag = f"k{i + 1:02d}"

@@ -70,6 +70,21 @@ def scene_cuts(src, t0, t1):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(t0), "-to", str(t1), "-i", src, "-vf",
                         "scale=480:-1,select='gt(scene,0.28)',showinfo", "-an", "-f", "null", "-"], capture_output=True, text=True)
     ts = [float(m) for m in re.findall(r"pts_time:([0-9.]+)", r.stderr)]
+    # 1 Jan 2027: a headline card leaves/enters through a slow wipe that the scene filter misses -> the card and the next picture became ONE scene and the card was cropped.
+    # Also cut where a frame turns flat-colour <-> picture (sampled 8x a second).
+    try:
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(t0), "-to", str(t1), "-i", src, "-vf", "fps=8,scale=96:54", "-an", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        sz = 96 * 54 * 3; i = 0; prev = None
+        while True:
+            b = p.stdout.read(sz)
+            if len(b) < sz: break
+            fr = np.frombuffer(b, np.uint8).reshape(54, 96, 3)
+            flat = dominant(fr[:int(54 * (1 - TRIM))])[1] >= 0.80
+            if prev is not None and flat != prev and not flat: ts.append(i / 8.0)        # card -> picture: the card ends here
+            if prev is not None and flat != prev and flat: ts.append(i / 8.0)
+            prev = flat; i += 1
+        ts = sorted(ts)
+    except Exception as e: print("flat-scan skipped:", e)
     cuts = [0.0] + [t for t in ts if t > 0.5] + [t1 - t0]
     out = [cuts[0]]
     for c in cuts[1:]:
@@ -93,7 +108,8 @@ def dominant(fr):
 
 def is_card(frames):
     s = [dominant(f[:int(len(f) * (1 - TRIM))])[1] for f in frames]
-    return min(s) >= 0.78                      # flat colour + sparse text; a photo on a dark fill has far less flat area
+    s = sorted(s)                              # 1 Jan 2027: a wipe/transition frame in the sample (yellow stripe) made min() miss the red headline card -> it was cropped and its words cut
+    return s[len(s) // 2] >= 0.78 and s[-1] >= 0.85   # flat colour + sparse text; a photo on a dark fill has far less flat area
 
 
 def groups(flags, gap):
@@ -215,7 +231,7 @@ def subject_span(frames, sw, sh):
     for fr in frames:
         g = np.array(Image.fromarray(fr[:sh]).convert("L")).astype(np.float32)
         allf += faces_in(g.astype(np.uint8))
-        e = np.abs(np.diff(g[int(.26 * sh):], axis=1)) > 40
+        e = np.abs(np.diff(g[int(.26 * sh):int(.80 * sh)], axis=1)) > 40   # 1 Jan 2027: below .80 is the bulletin's own lower-third strap (full width) – it must not widen the subject span
         prof = np.convolve(e.sum(0).astype(float), np.ones(max(3, int(41 * f))) / max(3, int(41 * f)), "same")
         on = np.where(prof > 0.18 * np.percentile(prof, 95))[0] if prof.max() > 0 else []
         if len(on): dls.append(int(on[0])); drs.append(int(on[-1]))
@@ -237,10 +253,23 @@ def plan_picture(frames, sw, sh_full):
     cw = cw0                                    # ALWAYS a full-bleed cover crop – no blurred strips (Vijay 7 Dec 22:08)
     cx = (l + r) / 2
     x = int(round(min(max(cx - cw / 2, 0), sw - cw)))
-    return dict(kind=kind, cw=cw, x=x, sh=sh, cw0=cw0, span=(l, r), cut=(r - l) / KEEP > cw0 * 1.05)
+    cut = (r - l) / KEEP > cw0 * 1.05
+    if cut:                                     # 1 Jan 2027 (Vijay: text going out of frame): a portrait clip with its own burned-in text is wider than a 9:16 slice.
+        m = int(0.02 * sw); a = max(0, int(l) - m); b = min(sw, int(r) + m)     # Show the WHOLE span large (up to 960 px wide) over a blurred copy, never crop it.
+        fw = min(W - 120, 1500 * (b - a) / sh)
+        if sh * fw / (b - a) >= 1000:           # only when that leaves a big picture (portrait clips); a wide landscape photo stays a full-bleed crop
+            return dict(kind=kind, cw=b - a, x=a, sh=sh, cw0=cw0, span=(l, r), cut=True, fit=True)
+    sh2 = int(0.72 * sh_full)                   # 1 Jan 2027: the bulletin's lower-third strap starts at ~0.73 of the frame on two-line straps -> a plain crop must stop above it (else a navy band shows at the bottom of the reel)
+    cw2 = int(sh2 * 9 / 16); x2 = int(round(min(max(cx - cw2 / 2, 0), sw - cw2)))
+    return dict(kind=kind, cw=cw2, x=x2, sh=sh2, cw0=cw2, span=(l, r), cut=False, fit=False)
 
 
 def pic_filter(p):
+    if p.get("fit"):
+        cw, sh = p["cw"] // 2 * 2, p["sh"] // 2 * 2
+        fw = min(W - 120, int(1500 * cw / sh)) // 2 * 2
+        return (f"crop={cw}:{sh}:{p['x']}:0,split[fa][fb];[fa]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                f"boxblur=40:4,eq=brightness=-0.10:saturation=1.3,noise=alls=10:allf=t[fbg];[fb]scale={fw}:-2:flags=lanczos[ffg];[fbg][ffg]overlay=(W-w)/2:(H-h)/2-60,setsar=1")
     return f"crop={p['cw0']}:{p['sh']}:{p['x']}:0,scale={W}:{H}:flags=lanczos,setsar=1"
 
 
@@ -283,7 +312,7 @@ def describe(cuts, plans):
     for (a, b), p in zip(zip(cuts[:-1], cuts[1:]), plans):
         if p["type"] == "card": print(f"{a:6.2f}-{b:6.2f}s  CARD  -> re-flowed native 9:16 (flat colour full frame)")
         elif p["type"] == "pic": print(f"{a:6.2f}-{b:6.2f}s  PICTURE {p['kind']:12s} crop {p['cw']} px @ x {p['x']} -> full-bleed 9:16"
-                                       + ("  ⚠ subject wider than a 9:16 slice – look at this scene; if it matters rebuild from the story's own pictures (vertical.py story / vertical_story.py)" if p["cut"] else ""))
+                                       + ("  -> FIT: portrait clip with text wider than a 9:16 slice, shown whole over a blurred copy (nothing cropped)" if p.get("fit") else ("  ⚠ wide subject, cropped to a 9:16 slice – check the frames" if p["cut"] else "")))
 
 
 def cut(src, out, t0, t1, ai_tag):
@@ -337,7 +366,7 @@ def audit_frame(arr):
         # scrims, caption bars and the edges of objects in a real picture are neither that straight nor that long
         if max(full[yt], full[yb]) >= 0.9 and min(abs(m[yt]), abs(m[yb])) > 6 and max(abs(m[yt]), abs(m[yb])) > 15 and (yb - yt) / h > 0.2:
             probs.append(f"a full-width band edge at y≈{yt * 4} and y≈{yb * 4}: the picture is a slab with strips above/below")
-    if np.abs(g[:int(.05 * h)] - g[:int(.05 * h)].mean()).max() < 2 and g[:int(.05 * h)].mean() < 14 and g[-int(.05 * h):].mean() < 14 and g[int(.4 * h):int(.6 * h)].std() > 25:
+    if np.abs(g[:int(.05 * h)] - g[:int(.05 * h)].mean()).max() < 2 and g[:int(.05 * h)].mean() < 14 and g[-int(.05 * h):].mean() < 14 and np.abs(g[-int(.05 * h):] - g[-int(.05 * h):].mean()).max() < 2 and g[int(.4 * h):int(.6 * h)].std() > 25:
         probs.append("black bars top and bottom")
     return probs
 
@@ -348,7 +377,7 @@ def plain_frame(arr):
     g = np.array(Image.fromarray(arr).convert("RGB").resize((270, 480), Image.BILINEAR)).astype(np.float32)
     band = g[int(.27 * 480):int(.68 * 480)].reshape(-1, 3)
     med = np.median(band, axis=0)
-    near = (np.abs(band - med).max(axis=1) < 26).mean()      # share of pixels within a gradient's width of the middle colour
+    near = (np.abs(band - med).max(axis=1) < 16).mean()      # share of pixels within a gradient's width of the middle colour
     return near > 0.88
 
 
