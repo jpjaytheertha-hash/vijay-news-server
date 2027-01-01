@@ -140,6 +140,7 @@ def main():
             if cr["ok"]: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg")
             else: print("  COVER CHECK FAILED (text outside safe area):", cr["outside"])
         except Exception as e: print("  COVER FAILED:", e)
+        if not cover_url: print("  NO COVER – posting held (rule 4u/4v)"); continue
         name = f"{sha[:7]}_{tag}.mp4"; url = publish_asset(f"{tag}_reel.mp4", name); rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": s["headline"]}
         try: rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
         except Exception as e: print("  IG failed:", e); rec["ig_error"] = str(e)[:200]
