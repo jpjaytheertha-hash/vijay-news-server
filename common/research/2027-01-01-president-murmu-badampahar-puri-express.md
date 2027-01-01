@@ -1,0 +1,7 @@
+# President Murmu opens Badampahar, Rairangpur stations, flags off Puri express
+as_of: 1 Jan 2027 22:40 IST | researched by EN 22:21 run
+- 1 Jan 2027, Mayurbhanj district, Odisha (President's home district): President Droupadi Murmu inaugurated redeveloped Badampahar (Badampahad) and Rairangpur stations under the Amrit Bharat Station Scheme and flagged off a new daily express Badampahar-Puri; she rode the inaugural train from Badampahar to Rairangpur (reached ~4 pm).
+- Inaugural run left Badampahar 3:10 pm; regular service from 2 Jan. 18432 Badampahar-Puri dep 16:40 arr Puri 06:00; 18431 Puri dep 23:45 arr Badampahar 13:30. Stops incl. Rairangpur, Tatanagar, Kendujhar, Cuttack, Bhubaneswar, Khurda Road. Links Jagannath Temple with tribal north Odisha and parts of Jharkhand.
+- At Rairangpur she also met people with sickle cell anaemia; five-day Odisha visit since 29 Dec. Governor Braj Mohan Ram attended.
+Sources: https://x.com/rashtrapatibhvn/status/2139007720686825717 (20:05 IST, video) | https://www.orissapost.com/president-inaugurates-two-amrit-bharat-railway-stations-in-odisha-flags-off-train-to-puri/ | https://ommcomnews.com/odisha-news/prez-murmu-flags-off-badampahar-puri-daily-express-travels-to-rairangpur/
+Media (viewed): https://video.twimg.com/amplify_video/2139006945394909184/vid/avc1/1920x1080/0j0NA3rST4YLDN2E.mp4?tag=29 (92 s, has sound: 0-10 station entrance, ~12 greeting, ~25 green flag, ~40 coach windows with flags, ~55 Murmu waving from coach door, ~70 plaque unveiling, ~85 before/after photo boards) - credit President of India (X)
