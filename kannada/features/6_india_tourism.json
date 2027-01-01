@@ -1,0 +1,804 @@
+{
+ "feature": {
+  "slot": 6,
+  "name": "india_tourism",
+  "series": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ",
+  "active": true,
+  "made": "1 Jan 2027",
+  "facts_as_of": "1 Jan 2027",
+  "look": "special-v3",
+  "status": "built from the EN master english/features/10_india_tourism.json via common/special_adapt.py (same research, same media, own language)",
+  "title_kn": "ಭಾರತ ಪ್ರವಾಸೋದ್ಯಮ: ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ",
+  "youtube": {
+   "title": "ಭಾರತ ಪ್ರವಾಸೋದ್ಯಮ 2027: ಹದಿಮೂರು ತಾಣಗಳು, ಅಧಿಕೃತ ವಿಡಿಯೋಗಳಲ್ಲಿ | VNN ವಿಶೇಷ",
+   "description": "ಕರ್ನಾಟಕದ ಶಿವಗಂಗೆ ಮತ್ತು ಹೊನ್ನಾವರ, ಸುಂದರಬನ, ಲೋಂಗೇವಾಲಾ, ಲಡಾಖ್, ಜಾರ್ಖಂಡ್, ಭೋಜೇಶ್ವರ ದೇವಾಲಯ, ರೋಹ್ಟಾಸ್, ದೇವಪ್ರಯಾಗ, ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ, ಖೋನೋಮಾ, ಮಾಮಲ್ಲಪುರಂ, ಸೂರಜ್‌ಕುಂಡ್ ಮತ್ತು ಕೇರಳ: ಆಯಾ ರಾಜ್ಯಗಳ ಅಧಿಕೃತ ಪ್ರವಾಸೋದ್ಯಮ ವಿಡಿಯೋಗಳಲ್ಲಿ ಭಾರತ ಪ್ರವಾಸ. India tourism 2027 in Kannada: official state tourism videos.",
+   "hook": "ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ",
+   "hook2": "ಹದಿಮೂರು ತಾಣಗಳು • ಅಧಿಕೃತ ವಿಡಿಯೋ",
+   "hashtags": [
+    "#IncredibleIndia",
+    "#ಭಾರತಪ್ರವಾಸ",
+    "#VNNವಿಶೇಷ"
+   ]
+  }
+ },
+ "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+ "channel_en": "VNN",
+ "byline": "A Vijay Melpal Production",
+ "intro": "ಹದಿಮೂರು ತಾಣಗಳು, ಹದಿಮೂರು ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು. ಈ VNN ವಿಶೇಷದಲ್ಲಿ ಕರ್ನಾಟಕದಿಂದ ನಾಗಾಲ್ಯಾಂಡ್‌ವರೆಗೆ, ಪ್ರವಾಸೋದ್ಯಮ ಇಲಾಖೆಗಳೇ ಹಂಚಿಕೊಂಡ ದೃಶ್ಯಗಳಲ್ಲಿ ಭಾರತದ ಪ್ರವಾಸ.",
+ "outro": "ಇದು VNN ವಿಶೇಷ. ನೋಡಿದ್ದಕ್ಕೆ ಧನ್ಯವಾದಗಳು. ನೀವು ನೋಡುತ್ತಿರುವುದು VNN, ವಿಜಯ್ ನ್ಯೂಸ್ ನೆಟ್‌ವರ್ಕ್.",
+ "stories": [
+  {
+   "section": "VNN Special",
+   "stat": "13",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism",
+   "headline": "ಭಾರತ, ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ",
+   "headline_spoken": "ಒಂದನೇ ಅಂಕ. ಭಾರತ, ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ.",
+   "tag": "ಪ್ರವಾಸೋದ್ಯಮ",
+   "place": "ಭಾರತ",
+   "stat_label": "ತಾಣಗಳು",
+   "facts": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು",
+    "ರಾಜ್ಯಗಳ ಪ್ರವಾಸೋದ್ಯಮ ಖಾತೆಗಳು",
+    "ಒಂದೇ ವಿಶೇಷ"
+   ],
+   "highlights": [
+    "ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು",
+    "ರಾಜ್ಯಗಳ ಪ್ರವಾಸೋದ್ಯಮ ಖಾತೆಗಳು",
+    "ಒಂದೇ ವಿಶೇಷ"
+   ],
+   "body": "ಇಂದು ಭಾರತದಲ್ಲಿ ಒಂದೊಂದು ರಾಜ್ಯದ ಮೂಲಕ ಒಂದು ಪ್ರವಾಸ. ನೀವು ನೋಡುವ ಪ್ರತಿ ವಿಡಿಯೋ ಆಯಾ ರಾಜ್ಯದ ಅಥವಾ ಕೇಂದ್ರ ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯದ ಅಧಿಕೃತ ಖಾತೆಯದ್ದು. ಕರ್ನಾಟಕದಲ್ಲಿ ಸಮುದ್ರ ಸೇರುವ ನದಿಯಿಂದ ರಾಜಸ್ಥಾನದ ಕೊನೆಯ ರಸ್ತೆಯವರೆಗೆ. ಲಡಾಖ್‌ನ ಪರ್ವತಗಳಿಂದ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಕಾಂಡ್ಲಾ ಕಾಡುಗಳವರೆಗೆ. ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಹಸಿರು ಹಳ್ಳಿಯಿಂದ ಮಧ್ಯಪ್ರದೇಶದ ಎಂದೂ ಮುಗಿಯದ ದೇವಾಲಯದವರೆಗೆ. ಹದಿಮೂರು ತಾಣಗಳು, ಹದಿಮೂರು ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು, ಒಂದು VNN ವಿಶೇಷ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ಇಂದು ಭಾರತದಲ್ಲಿ ಒಂದೊಂದು ರಾಜ್ಯದ ಮೂಲಕ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 5,
+     "line": "ನೀವು ನೋಡುವ ಪ್ರತಿ ವಿಡಿಯೋ ಆಯಾ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಕರ್ನಾಟಕದಲ್ಲಿ ಸಮುದ್ರ ಸೇರುವ ನದಿಯಿಂದ ರಾಜಸ್ಥಾನದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 8,
+     "line": "ಲಡಾಖ್‌ನ ಪರ್ವತಗಳಿಂದ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಕಾಂಡ್ಲಾ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಹಸಿರು ಹಳ್ಳಿಯಿಂದ ಮಧ್ಯಪ್ರದೇಶದ ಎಂದೂ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_new_year_2027_film.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಹದಿಮೂರು ತಾಣಗಳು, ಹದಿಮೂರು ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು,"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "128 KM",
+   "sources_checked": "Official X post of the state tourism department, Karnataka Tourism, IISc Western Ghats river study",
+   "headline": "ಕರ್ನಾಟಕ: ಮೋಡ, ಬೆಟ್ಟ ಮತ್ತು ನದಿ",
+   "headline_spoken": "ಎರಡನೇ ಅಂಕ. ಕರ್ನಾಟಕ.",
+   "tag": "ಕರ್ನಾಟಕ",
+   "place": "ಕರ್ನಾಟಕ",
+   "stat_label": "ಶರಾವತಿ ನದಿ",
+   "facts": [
+    "ಶಿವಗಂಗೆ ಸೂರ್ಯೋದಯ",
+    "ಹೊನ್ನಾವರ ನದಿ ಮುಖ",
+    "ಜೋಗ ಜಲಪಾತ"
+   ],
+   "highlights": [
+    "ಶಿವಗಂಗೆ ಸೂರ್ಯೋದಯ",
+    "ಹೊನ್ನಾವರ ನದಿ ಮುಖ",
+    "ಜೋಗ ಜಲಪಾತ"
+   ],
+   "body": "ನಮ್ಮ ಪ್ರವಾಸ ಶುರುವಾಗುವುದು ನಮ್ಮದೇ ಕರ್ನಾಟಕದಲ್ಲಿ. ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ಶಿವಗಂಗೆಯ ಸೂರ್ಯೋದಯವನ್ನು ತೋರಿಸಿದೆ: ಮೋಡಗಳ ಕಡಲ ಮೇಲೆ ಬಂಗಾರದ ಬೆಳಕು, ಅದರ ಮೇಲೆ ಎದ್ದು ನಿಂತ ಬೆಟ್ಟ. ಇದು ಸೂರ್ಯೋದಯದ ಚಾರಣ, ಮೋಡಗಳ ಮೇಲೆ ಬೆಟ್ಟ ಎಂದು ಪೋಸ್ಟ್ ಹೇಳುತ್ತದೆ. ಕರಾವಳಿಯಲ್ಲಿ ಶರಾವತಿ ನದಿ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಂದ ಹರಿದು ಹೊನ್ನಾವರದಲ್ಲಿ ಅರಬ್ಬಿ ಸಮುದ್ರವನ್ನು ಸೇರುತ್ತದೆ. ಹಿನ್ನೀರು, ವಿಶಾಲ ಕರಾವಳಿ ನೋಟ ಮತ್ತು ಸಮುದ್ರ ಪಕ್ಷಿಗಳ ತಾಣ ಎಂದು ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ವಿವರಿಸಿದೆ. ನದಿ ಸಮುದ್ರವನ್ನು ಸೇರುವ ಮರಳ ತೀರದಲ್ಲಿ ಸಮುದ್ರ ಪಕ್ಷಿಗಳು ಗುಂಪುಗೂಡುತ್ತವೆ. ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್ ಹರಿಯುತ್ತದೆ, ದಾರಿಯಲ್ಲಿ ಜೋಗ ಜಲಪಾತವಾಗಿ ಇನ್ನೂರ ಐವತ್ತಮೂರು ಮೀಟರ್ ಧುಮುಕುತ್ತದೆ. ಪ್ರಕೃತಿ ತನ್ನದೇ ವೇಗದಲ್ಲಿ ಹರಿಯುವ ತಾಣ ಎಂದು ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ಬಣ್ಣಿಸಿದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 0,
+     "line": "ನಮ್ಮ ಪ್ರವಾಸ ಶುರುವಾಗುವುದು ನಮ್ಮದೇ ಕರ್ನಾಟಕದಲ್ಲಿ."
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 5,
+     "line": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ ಶಿವಗಂಗೆಯ ಸೂರ್ಯೋದಯವನ್ನು ತೋರಿಸಿದೆ:"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 13,
+     "line": "ಇದು ಸೂರ್ಯೋದಯದ ಚಾರಣ, ಮೋಡಗಳ ಮೇಲೆ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಕರಾವಳಿಯಲ್ಲಿ ಶರಾವತಿ ನದಿ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಂದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 22,
+     "line": "ಹಿನ್ನೀರು, ವಿಶಾಲ ಕರಾವಳಿ ನೋಟ ಮತ್ತು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 30,
+     "line": "ನದಿ ಸಮುದ್ರವನ್ನು ಸೇರುವ ಮರಳ ತೀರದಲ್ಲಿ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 10,
+     "line": "ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 38,
+     "line": "ಪ್ರಕೃತಿ ತನ್ನದೇ ವೇಗದಲ್ಲಿ ಹರಿಯುವ ತಾಣ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "1987",
+   "sources_checked": "Official X post of the state tourism department, West Bengal Tourism, UNESCO, IUCN",
+   "headline": "ಪಶ್ಚಿಮ ಬಂಗಾಳ: ಸುಂದರಬನ",
+   "headline_spoken": "ಮೂರನೇ ಅಂಕ. ಪಶ್ಚಿಮ ಬಂಗಾಳ, ಸುಂದರಬನ.",
+   "tag": "ಪಶ್ಚಿಮ ಬಂಗಾಳ",
+   "place": "ಸುಂದರಬನ",
+   "stat_label": "ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆ",
+   "facts": [
+    "ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿ",
+    "ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಕಾಂಡ್ಲಾ ಕಾಡು",
+    "ಯುನೆಸ್ಕೋ ತಾಣ"
+   ],
+   "highlights": [
+    "ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿ",
+    "ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಕಾಂಡ್ಲಾ ಕಾಡು",
+    "ಯುನೆಸ್ಕೋ ತಾಣ"
+   ],
+   "body": "ಪಶ್ಚಿಮ ಬಂಗಾಳದಲ್ಲಿ, ಸುಂದರಬನ. ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿ ಮುಕ್ತವಾಗಿ ತಿರುಗುವ ತನ್ನದೇ ಒಂದು ಪ್ರಪಂಚ ಎಂದು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ ಕರೆದಿದೆ. ಇಲ್ಲಿ ನದಿಗಳು ಪುರಾತನ ಕಾಡುಗಳನ್ನು ಸೇರುತ್ತವೆ, ಕಾಂಡ್ಲಾ ಮರಗಳು ಕಣ್ಣು ಹರಿಯುವಷ್ಟು ದೂರ ಹರಡಿವೆ. ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆಯ ತಾಣ; ಸಾವಿರದ ಒಂಬೈನೂರ ಎಂಬತ್ತೇಳರಲ್ಲಿ ಅದನ್ನು ಸೇರಿಸಲಾಯಿತು. ಸುಂದರಬನ ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಕಾಂಡ್ಲಾ ಕಾಡು, ಹುಲಿಗಳು ವಾಸಿಸುವ ಏಕೈಕ ಕಾಂಡ್ಲಾ ಆವಾಸ. ಇಲ್ಲಿ ಸಮುದಾಯಗಳು ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯದಿಂದ ಬದುಕುತ್ತವೆ, ಪ್ರತಿ ಪರಿಸರ ವ್ಯವಸ್ಥೆಯೂ ಮುಖ್ಯ ಎಂದು ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ ಹೇಳುತ್ತದೆ. ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರವಾಸಿಗರು ದೋಣಿಯಲ್ಲಿ ಜಲಮಾರ್ಗಗಳಲ್ಲಿ ಸಾಗುವುದು ಕಾಣುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ಪಶ್ಚಿಮ ಬಂಗಾಳದಲ್ಲಿ, ಸುಂದರಬನ."
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 5,
+     "line": "ರಾಯಲ್ ಬೆಂಗಾಲ್ ಹುಲಿ ಮುಕ್ತವಾಗಿ ತಿರುಗುವ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 22,
+     "line": "ಇಲ್ಲಿ ನದಿಗಳು ಪುರಾತನ ಕಾಡುಗಳನ್ನು ಸೇರುತ್ತವೆ,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 28,
+     "line": "ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 33,
+     "line": "ಸುಂದರಬನ ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಕಾಂಡ್ಲಾ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12,
+     "line": "ಇಲ್ಲಿ ಸಮುದಾಯಗಳು ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯದಿಂದ ಬದುಕುತ್ತವೆ,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 37,
+     "line": "ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರವಾಸಿಗರು ದೋಣಿಯಲ್ಲಿ ಜಲಮಾರ್ಗಗಳಲ್ಲಿ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "JAISALMER",
+   "sources_checked": "Official X post of the state tourism department, Rajasthan Tourism",
+   "headline": "ರಾಜಸ್ಥಾನ: ಭಾರತದ ಕೊನೆಯ ರಸ್ತೆ",
+   "headline_spoken": "ನಾಲ್ಕನೇ ಅಂಕ. ರಾಜಸ್ಥಾನ, ಕೊನೆಯ ರಸ್ತೆ.",
+   "tag": "ರಾಜಸ್ಥಾನ",
+   "place": "ಲೋಂಗೇವಾಲಾ",
+   "stat_label": "ಗಡಿ ಪ್ರವಾಸೋದ್ಯಮ",
+   "facts": [
+    "ಲೋಂಗೇವಾಲಾ",
+    "ಗಡಿ ಪ್ರವಾಸೋದ್ಯಮ",
+    "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "highlights": [
+    "ಲೋಂಗೇವಾಲಾ",
+    "ಗಡಿ ಪ್ರವಾಸೋದ್ಯಮ",
+    "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "body": "ಈಗ ರಾಜಸ್ಥಾನದ ಪಶ್ಚಿಮ ಅಂಚಿಗೆ. ಜೈಸಲ್ಮೇರ್ ಜಿಲ್ಲೆಯ ಲೋಂಗೇವಾಲಾವನ್ನು ಗಡಿ ಪ್ರವಾಸೋದ್ಯಮದ ತಾಣವಾಗಿ ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ ಪ್ರಚಾರ ಮಾಡುತ್ತಿದೆ. ಅಲ್ಲಿನ ರಸ್ತೆಯನ್ನು ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ ಭಾರತದ ಕೊನೆಯ ರಸ್ತೆ ಎಂದು ಕರೆದಿದೆ. ಅಲ್ಲಿನ ಪ್ರಯಾಣ ನಮ್ಮ ಗಡಿಗಳನ್ನು ರೂಪಿಸಿದ ಭೂದೃಶ್ಯ, ಇತಿಹಾಸ ಮತ್ತು ಧೈರ್ಯದ ಕತೆಗಳನ್ನು ತೋರಿಸುತ್ತದೆ ಎಂದು ಇಲಾಖೆ ಹೇಳುತ್ತದೆ. ಗಡಿಯನ್ನೂ ಅದರ ಪರಂಪರೆಯನ್ನೂ ನೋಡಲು ಅದು ಪ್ರವಾಸಿಗರನ್ನು ಆಹ್ವಾನಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ಈಗ ರಾಜಸ್ಥಾನದ ಪಶ್ಚಿಮ ಅಂಚಿಗೆ."
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಜೈಸಲ್ಮೇರ್ ಜಿಲ್ಲೆಯ ಲೋಂಗೇವಾಲಾವನ್ನು ಗಡಿ ಪ್ರವಾಸೋದ್ಯಮದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 5,
+     "line": "ಅಲ್ಲಿನ ರಸ್ತೆಯನ್ನು ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ ಭಾರತದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 7,
+     "line": "ಅಲ್ಲಿನ ಪ್ರಯಾಣ ನಮ್ಮ ಗಡಿಗಳನ್ನು ರೂಪಿಸಿದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 9,
+     "line": "ಗಡಿಯನ್ನೂ ಅದರ ಪರಂಪರೆಯನ್ನೂ ನೋಡಲು ಅದು"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "365",
+   "sources_checked": "Official X post of the state tourism department, Ladakh Tourism",
+   "headline": "ಲಡಾಖ್: ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳು",
+   "headline_spoken": "ಐದನೇ ಅಂಕ. ಲಡಾಖ್.",
+   "tag": "ಲಡಾಖ್",
+   "place": "ಲಡಾಖ್",
+   "stat_label": "ಲಡಾಖ್‌ನ ದಿನಗಳು",
+   "facts": [
+    "ವರ್ಷದ ಹಿನ್ನೋಟ",
+    "ಹಿಮಾಲಯದ ನೋಟಗಳು",
+    "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "highlights": [
+    "ವರ್ಷದ ಹಿನ್ನೋಟ",
+    "ಹಿಮಾಲಯದ ನೋಟಗಳು",
+    "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "body": "ಲಡಾಖ್‌ನಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ಇಲಾಖೆ ತನ್ನ ವರ್ಷದತ್ತ ಹಿಂತಿರುಗಿ ನೋಡಿದೆ. ಅದರ ವಿಡಿಯೋ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರನ್ನು ಪರ್ವತಗಳ ಮೇಲಿನ ಮೊದಲ ಬೆಳಕಿನಿಂದ ಹಿಮಾಲಯದ ಸೂರ್ಯಾಸ್ತದವರೆಗೆ ಅನುಸರಿಸುತ್ತದೆ. ಚಿತ್ರ ಶಿಖರಗಳು, ನದಿಗಳು ಮತ್ತು ಹಳೆಯ ಹೆಗ್ಗುರುತುಗಳ ಮೂಲಕ ಸಾಗುತ್ತದೆ. ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ, ಭೇಟಿಗಳು ಮತ್ತು ಕಾಲಾತೀತ ಸಂಪ್ರದಾಯಗಳನ್ನು ನೀಡಿತು ಎಂದು ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ ಹೇಳಿದೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಸಂದೇಶ ಸರಳ: ಇನ್ನೂ ಸಾಕಷ್ಟು ಕಂಡುಕೊಳ್ಳಲಿದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ಲಡಾಖ್‌ನಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ಇಲಾಖೆ ತನ್ನ ವರ್ಷದತ್ತ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಅದರ ವಿಡಿಯೋ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರನ್ನು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 14,
+     "line": "ಚಿತ್ರ ಶಿಖರಗಳು, ನದಿಗಳು ಮತ್ತು ಹಳೆಯ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 22,
+     "line": "ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 30,
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಸಂದೇಶ ಸರಳ:"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "2027",
+   "sources_checked": "Official X post of the state tourism department, Jharkhand Tourism",
+   "headline": "ಜಾರ್ಖಂಡ್: ಹಲವು ಛಾಯೆಗಳು",
+   "headline_spoken": "ಆರನೇ ಅಂಕ. ಜಾರ್ಖಂಡ್.",
+   "tag": "ಜಾರ್ಖಂಡ್",
+   "place": "ಜಾರ್ಖಂಡ್",
+   "stat_label": "ದೇಖೋ ಹಮಾರಾ ಜಾರ್ಖಂಡ್",
+   "facts": [
+    "ಜಲಪಾತಗಳು",
+    "ಹಸಿರು ಬೆಟ್ಟಗಳು",
+    "ಬುಡಕಟ್ಟು ಪರಂಪರೆ"
+   ],
+   "highlights": [
+    "ಜಲಪಾತಗಳು",
+    "ಹಸಿರು ಬೆಟ್ಟಗಳು",
+    "ಬುಡಕಟ್ಟು ಪರಂಪರೆ"
+   ],
+   "body": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ ತನ್ನದೇ ಆದ ಆಹ್ವಾನ ನೀಡಿದೆ. ಅದರ ಚಿತ್ರದಲ್ಲಿ ಜಲಪಾತಗಳು, ಹಸಿರು ಬೆಟ್ಟಗಳು ಮತ್ತು ಮಂಜು ಮುಸುಕಿದ ಪರ್ವತಗಳು ಕಾಣುತ್ತವೆ. ಶ್ರೀಮಂತ ಬುಡಕಟ್ಟು ಪರಂಪರೆ, ಉತ್ಸಾಹದ ಹಬ್ಬಗಳು ಮತ್ತು ಆತ್ಮೀಯ ಆತಿಥ್ಯವನ್ನೂ ಇಲಾಖೆ ಎತ್ತಿ ತೋರಿಸುತ್ತದೆ. ಆಕಾಶದಿಂದ ತೆಗೆದ ದೃಶ್ಯಗಳು ಪಟ್ಟಣಗಳು, ಕಣಿವೆಗಳು ಮತ್ತು ಕಾಡನ್ನು ಹಿಂಬಾಲಿಸುತ್ತವೆ. ಅದರ ಮಾತು: ಬನ್ನಿ, ಜಾರ್ಖಂಡ್‌ನ ಹಲವು ಛಾಯೆಗಳನ್ನು ಕಂಡುಕೊಳ್ಳಿ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ ತನ್ನದೇ ಆದ ಆಹ್ವಾನ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಅದರ ಚಿತ್ರದಲ್ಲಿ ಜಲಪಾತಗಳು, ಹಸಿರು ಬೆಟ್ಟಗಳು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12,
+     "line": "ಶ್ರೀಮಂತ ಬುಡಕಟ್ಟು ಪರಂಪರೆ, ಉತ್ಸಾಹದ ಹಬ್ಬಗಳು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 18,
+     "line": "ಆಕಾಶದಿಂದ ತೆಗೆದ ದೃಶ್ಯಗಳು ಪಟ್ಟಣಗಳು, ಕಣಿವೆಗಳು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 24,
+     "line": "ಅದರ ಮಾತು: ಬನ್ನಿ, ಜಾರ್ಖಂಡ್‌ನ ಹಲವು"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "11TH C.",
+   "sources_checked": "Official X post of the state tourism department, Madhya Pradesh Tourism, UNESCO tentative list, Incredible India",
+   "headline": "ಮಧ್ಯಪ್ರದೇಶ: ಎಂದೂ ಮುಗಿಯದ ದೇವಾಲಯ",
+   "headline_spoken": "ಏಳನೇ ಅಂಕ. ಮಧ್ಯಪ್ರದೇಶ.",
+   "tag": "ಮಧ್ಯಪ್ರದೇಶ",
+   "place": "ಭೋಜಪುರ",
+   "stat_label": "ಭೋಜೇಶ್ವರ ದೇವಾಲಯ",
+   "facts": [
+    "ಪರಮಾರ ರಾಜ ಭೋಜ",
+    "ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ ಮೀಟರ್",
+    "ಭೋಪಾಲ್‌ನಿಂದ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+   ],
+   "highlights": [
+    "ಪರಮಾರ ರಾಜ ಭೋಜ",
+    "ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ ಮೀಟರ್",
+    "ಭೋಪಾಲ್‌ನಿಂದ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+   ],
+   "body": "ಮಧ್ಯಪ್ರದೇಶದಲ್ಲಿ ಭೋಜೇಶ್ವರ ದೇವಾಲಯ ಶಾಂತ ಹಳ್ಳಿ ಭೋಜಪುರದ ಮೇಲೆ ಎದ್ದು ನಿಂತಿದೆ. ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ ಮೀಟರ್ ಎತ್ತರ, ಅದಕ್ಕೆ ಇದು ಪ್ರಸಿದ್ಧ. ಇದನ್ನು ಹನ್ನೊಂದನೇ ಶತಮಾನದಲ್ಲಿ ಪರಮಾರ ರಾಜ ಭೋಜನ ಕಾಲದಲ್ಲಿ ಕಟ್ಟಲಾಯಿತು, ಆದರೆ ಇದು ಎಂದೂ ಪೂರ್ಣಗೊಳ್ಳಲಿಲ್ಲ. ಭೋಜಪುರ ಭೋಪಾಲ್‌ನಿಂದ ಸುಮಾರು ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್ ದೂರದಲ್ಲಿದೆ. ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮದ ಹೊಸ ವರ್ಷದ ಚಿತ್ರ ಐತಿಹಾಸಿಕ ಪಟ್ಟಣಗಳು, ಪವಿತ್ರ ತಾಣಗಳು, ವನ್ಯಜೀವಿ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ರುಚಿಗಳಿಗೆ ಆಹ್ವಾನಿಸುತ್ತದೆ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಸಂದೇಶ: ಕಡಿಮೆ ಮಿತಿದಾಟಿದ ದಾರಿಗಳನ್ನು ಹಿಡಿಯಿರಿ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಮಧ್ಯಪ್ರದೇಶದಲ್ಲಿ ಭೋಜೇಶ್ವರ ದೇವಾಲಯ ಶಾಂತ ಹಳ್ಳಿ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 9,
+     "line": "ಇದನ್ನು ಹನ್ನೊಂದನೇ ಶತಮಾನದಲ್ಲಿ ಪರಮಾರ ರಾಜ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 11,
+     "line": "ಭೋಜಪುರ ಭೋಪಾಲ್‌ನಿಂದ ಸುಮಾರು ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_new_year_2027_film.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮದ ಹೊಸ ವರ್ಷದ ಚಿತ್ರ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_new_year_2027_film.mp4",
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 14,
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಸಂದೇಶ: ಕಡಿಮೆ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "ROHTAS",
+   "sources_checked": "Official X post of the state tourism department, Bihar Dept of Environment, Forest and Climate Change, Bihar Tourism",
+   "headline": "ಬಿಹಾರ: ರೋಹ್ಟಾಸ್ ಮತ್ತು ಪಟನಾ",
+   "headline_spoken": "ಎಂಟನೇ ಅಂಕ. ಬಿಹಾರ.",
+   "tag": "ಬಿಹಾರ",
+   "place": "ರೋಹ್ಟಾಸ್",
+   "stat_label": "ಪರಿಸರ ಪ್ರವಾಸೋದ್ಯಮ",
+   "facts": [
+    "ಬೆಟ್ಟ ಮತ್ತು ಜಲಪಾತಗಳು",
+    "ಹಸಿರು ಕಣಿವೆಗಳು",
+    "ನೈಸರ್ಗಿಕ ಪರಂಪರೆ"
+   ],
+   "highlights": [
+    "ಬೆಟ್ಟ ಮತ್ತು ಜಲಪಾತಗಳು",
+    "ಹಸಿರು ಕಣಿವೆಗಳು",
+    "ನೈಸರ್ಗಿಕ ಪರಂಪರೆ"
+   ],
+   "body": "ಬಿಹಾರದಲ್ಲಿ ಅರಣ್ಯ ಇಲಾಖೆ ರೋಹ್ಟಾಸ್‌ಗೆ ಬರುವಂತೆ ಪ್ರವಾಸಿಗರನ್ನು ಆಹ್ವಾನಿಸಿದೆ. ಅದರ ಪರಿಸರ ಪ್ರವಾಸೋದ್ಯಮ ತಾಣಗಳಲ್ಲಿ ಬೆಟ್ಟಗಳು, ಜಲಪಾತಗಳು ಮತ್ತು ಹಸಿರು ಕಣಿವೆಗಳಿವೆ. ಆಕಾಶದಿಂದ ತೆಗೆದ ದೃಶ್ಯಗಳಲ್ಲಿ ಕಾಡಿನ ಪ್ರಸ್ಥಭೂಮಿ, ಜಲಪಾತವಿರುವ ಕಂದರ ಮತ್ತು ದೋಣಿಯಿರುವ ಜಲಾಶಯ ಕಾಣುತ್ತವೆ. ಇದು ಬಿಹಾರದ ನೈಸರ್ಗಿಕ ಪರಂಪರೆಯ ಭಾಗ ಎಂದು ಇಲಾಖೆ ಹೇಳುತ್ತದೆ. ಹೊಸ ವರ್ಷದ ಬೆಳಿಗ್ಗೆ ಬಿಹಾರ ಪ್ರವಾಸೋದ್ಯಮ ಪಟನಾದ ಮಹಾವೀರ ಮಂದಿರಕ್ಕೆ ಭಕ್ತರನ್ನು ಆಹ್ವಾನಿಸಿತು.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಬಿಹಾರದಲ್ಲಿ ಅರಣ್ಯ ಇಲಾಖೆ ರೋಹ್ಟಾಸ್‌ಗೆ ಬರುವಂತೆ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 8,
+     "line": "ಅದರ ಪರಿಸರ ಪ್ರವಾಸೋದ್ಯಮ ತಾಣಗಳಲ್ಲಿ ಬೆಟ್ಟಗಳು,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 14,
+     "line": "ಆಕಾಶದಿಂದ ತೆಗೆದ ದೃಶ್ಯಗಳಲ್ಲಿ ಕಾಡಿನ ಪ್ರಸ್ಥಭೂಮಿ,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/defcc_rohtas_eco_tourism.mp4",
+     "credit": "ಪರಿಸರ, ಅರಣ್ಯ ಮತ್ತು ಹವಾಮಾನ ಬದಲಾವಣೆ ಇಲಾಖೆ, ಬಿಹಾರ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 22,
+     "line": "ಇದು ಬಿಹಾರದ ನೈಸರ್ಗಿಕ ಪರಂಪರೆಯ ಭಾಗ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbihargov_mahavir_mandir_patna.mp4",
+     "credit": "ಬಿಹಾರ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಹೊಸ ವರ್ಷದ ಬೆಳಿಗ್ಗೆ ಬಿಹಾರ ಪ್ರವಾಸೋದ್ಯಮ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "2 RIVERS",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Jal Shakti",
+   "headline": "ಉತ್ತರಾಖಂಡ: ಗಂಗೆ ಹುಟ್ಟುವ ಸ್ಥಳ",
+   "headline_spoken": "ಒಂಬತ್ತನೇ ಅಂಕ. ಉತ್ತರಾಖಂಡ, ದೇವಪ್ರಯಾಗ.",
+   "tag": "ಉತ್ತರಾಖಂಡ",
+   "place": "ದೇವಪ್ರಯಾಗ",
+   "stat_label": "ಒಂದೇ ಗಂಗೆ",
+   "facts": [
+    "ಭಾಗೀರಥಿ ಮತ್ತು ಅಲಕನಂದಾ",
+    "ಗಢವಾಲ್ ಹಿಮಾಲಯ",
+    "ಪಂಚ ಪ್ರಯಾಗ"
+   ],
+   "highlights": [
+    "ಭಾಗೀರಥಿ ಮತ್ತು ಅಲಕನಂದಾ",
+    "ಗಢವಾಲ್ ಹಿಮಾಲಯ",
+    "ಪಂಚ ಪ್ರಯಾಗ"
+   ],
+   "body": "ಉತ್ತರಾಖಂಡದಲ್ಲಿ ದೇವಪ್ರಯಾಗ ಎರಡು ನದಿಗಳು ಸೇರಿ ಪವಿತ್ರ ಗಂಗೆಯಾಗುವ ತಾಣ. ಗಢವಾಲ್ ಹಿಮಾಲಯದಲ್ಲಿ ಭಾಗೀರಥಿ ಮತ್ತು ಅಲಕನಂದಾ ಇಲ್ಲಿ ಸೇರುತ್ತವೆ. ಇದು ಪೂಜ್ಯ ಪಂಚ ಪ್ರಯಾಗಗಳಲ್ಲಿ, ಪವಿತ್ರ ಸಂಗಮಗಳಲ್ಲಿ, ಒಂದು. ಇದು ನೈಸರ್ಗಿಕ ಸೊಬಗು, ಆಧ್ಯಾತ್ಮಿಕ ಮಹತ್ವ ಮತ್ತು ಶ್ರೀಮಂತ ಪರಂಪರೆಯ ಸಂಗಮ ಎಂದು ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ ಕರೆದಿದೆ. ಅಧಿಕೃತ ವೈಮಾನಿಕ ವಿಡಿಯೋ ಸಂಗಮವನ್ನು ಮೇಲಿನಿಂದ ಹಿಂಬಾಲಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಉತ್ತರಾಖಂಡದಲ್ಲಿ ದೇವಪ್ರಯಾಗ ಎರಡು ನದಿಗಳು ಸೇರಿ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 10,
+     "line": "ಗಢವಾಲ್ ಹಿಮಾಲಯದಲ್ಲಿ ಭಾಗೀರಥಿ ಮತ್ತು ಅಲಕನಂದಾ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 18,
+     "line": "ಇದು ಪೂಜ್ಯ ಪಂಚ ಪ್ರಯಾಗಗಳಲ್ಲಿ, ಪವಿತ್ರ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 26,
+     "line": "ಇದು ನೈಸರ್ಗಿಕ ಸೊಬಗು, ಆಧ್ಯಾತ್ಮಿಕ ಮಹತ್ವ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 34,
+     "line": "ಅಧಿಕೃತ ವೈಮಾನಿಕ ವಿಡಿಯೋ ಸಂಗಮವನ್ನು ಮೇಲಿನಿಂದ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "182 M",
+   "sources_checked": "Official X post of the state tourism department, Statue of Unity, Gujarat Tourism, Incredible India",
+   "headline": "ಗುಜರಾತ್: ಒಂದು ದಿನ ಸಾಲದು",
+   "headline_spoken": "ಹತ್ತನೇ ಅಂಕ. ಗುಜರಾತ್.",
+   "tag": "ಗುಜರಾತ್",
+   "place": "ಏಕತಾ ನಗರ",
+   "stat_label": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ",
+   "facts": [
+    "ಏಕತಾ ನಗರ",
+    "ಮೂರು ದಿನಗಳ ವಾಸ",
+    "ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರಲ್ಲಿ ಉದ್ಘಾಟನೆ"
+   ],
+   "highlights": [
+    "ಏಕತಾ ನಗರ",
+    "ಮೂರು ದಿನಗಳ ವಾಸ",
+    "ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರಲ್ಲಿ ಉದ್ಘಾಟನೆ"
+   ],
+   "body": "ಗುಜರಾತ್ ಪ್ರವಾಸಿಗರನ್ನು ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯುವಂತೆ ಕೇಳುತ್ತಿದೆ. ಏಕತಾ ನಗರಕ್ಕೆ ಒಂದು ದಿನ ಸಾಲದು ಎಂದು ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿಯ ಅಧಿಕೃತ ಖಾತೆ ಹೇಳುತ್ತದೆ. ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ, ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರ ಅಕ್ಟೋಬರ್ ಮೂವತ್ತೊಂದರಂದು ಉದ್ಘಾಟನೆಯಾಯಿತು. ಆಕರ್ಷಣೆಗಳು, ಸಂಸ್ಕೃತಿ, ಪ್ರಕೃತಿ ಮತ್ತು ಸಾಹಸದ ಮೂರು ದಿನಗಳ ವಾಸವನ್ನು ಆರಿಸಿಕೊಳ್ಳುವಂತೆ ಪ್ರವಾಸಿಗರನ್ನು ಆಹ್ವಾನಿಸಲಾಗಿದೆ. ಗುಜರಾತ್ ಪ್ರವಾಸೋದ್ಯಮದ ಹೊಸ ವರ್ಷದ ಚಿತ್ರ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಹೆಚ್ಚು ಪ್ರವಾಸ, ಸಾಹಸ ಮತ್ತು ಹಬ್ಬಗಳ ಭರವಸೆ ನೀಡುತ್ತದೆ. ಅದು ದೇವಾಲಯಗಳು ಮತ್ತು ಹಳೆಯ ಬೀದಿಗಳಿಂದ ಸಮುದ್ರದವರೆಗೆ ಸಾಗುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಗುಜರಾತ್ ಪ್ರವಾಸಿಗರನ್ನು ಹೆಚ್ಚು ಕಾಲ ಉಳಿಯುವಂತೆ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಏಕತಾ ನಗರಕ್ಕೆ ಒಂದು ದಿನ ಸಾಲದು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12,
+     "line": "ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ,"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 30,
+     "line": "ಆಕರ್ಷಣೆಗಳು, ಸಂಸ್ಕೃತಿ, ಪ್ರಕೃತಿ ಮತ್ತು ಸಾಹಸದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/gujarattourism_new_year_2027.mp4",
+     "credit": "ಗುಜರಾತ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಗುಜರಾತ್ ಪ್ರವಾಸೋದ್ಯಮದ ಹೊಸ ವರ್ಷದ ಚಿತ್ರ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/gujarattourism_new_year_2027.mp4",
+     "credit": "ಗುಜರಾತ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12,
+     "line": "ಅದು ದೇವಾಲಯಗಳು ಮತ್ತು ಹಳೆಯ ಬೀದಿಗಳಿಂದ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "1998",
+   "sources_checked": "Official X post of the state tourism department, Ministry of Tourism, Incredible India",
+   "headline": "ನಾಗಾಲ್ಯಾಂಡ್: ಭಾರತದ ಮೊದಲ ಹಸಿರು ಹಳ್ಳಿ",
+   "headline_spoken": "ಹನ್ನೊಂದನೇ ಅಂಕ. ನಾಗಾಲ್ಯಾಂಡ್, ಖೋನೋಮಾ.",
+   "tag": "ನಾಗಾಲ್ಯಾಂಡ್",
+   "place": "ಖೋನೋಮಾ",
+   "stat_label": "ಅಭಯಾರಣ್ಯ ಸ್ಥಾಪನೆ",
+   "facts": [
+    "ಸಮುದಾಯ ನೇತೃತ್ವ",
+    "ಟ್ರಾಗೋಪನ್ ಅಭಯಾರಣ್ಯ",
+    "ಬೇಟೆ ನಿಷೇಧ"
+   ],
+   "highlights": [
+    "ಸಮುದಾಯ ನೇತೃತ್ವ",
+    "ಟ್ರಾಗೋಪನ್ ಅಭಯಾರಣ್ಯ",
+    "ಬೇಟೆ ನಿಷೇಧ"
+   ],
+   "body": "ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಖೋನೋಮಾ ಭಾರತದ ಮೊದಲ ಹಸಿರು ಹಳ್ಳಿ ಎಂದು ಪ್ರಸಿದ್ಧ. ಪ್ರಕೃತಿ ರಕ್ಷಣೆ ಮತ್ತು ಕಾಡು ಸಂರಕ್ಷಣೆಗೆ ಸಮುದಾಯ ನಡೆಸಿದ ಪ್ರಯತ್ನಕ್ಕಾಗಿ ಅದಕ್ಕೆ ಮನ್ನಣೆ ಸಿಕ್ಕಿದೆ ಎಂದು ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ ಹೇಳುತ್ತದೆ. ಚಿತ್ರದಲ್ಲಿ ಬೆಟ್ಟಗಳ ಮೇಲೆ ಮೋಡ, ಹಳ್ಳಿಯ ದಾರಿ, ಮೆಟ್ಟಿಲು ಗದ್ದೆಗಳು ಮತ್ತು ಕಲ್ಲಿನ ಬಾಗಿಲು ಕಾಣುತ್ತವೆ. ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು ಖೋನೋಮಾ ನಿಸರ್ಗ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಟ್ರಾಗೋಪನ್ ಅಭಯಾರಣ್ಯವನ್ನು ರಚಿಸಿತು. ಅಲ್ಲಿ ಬೇಟೆಯನ್ನು ನಿಷೇಧಿಸಲಾಯಿತು, ಅಭಯಾರಣ್ಯ ನಾಗಾಲ್ಯಾಂಡ್‌ನ ರಾಜ್ಯ ಪಕ್ಷಿ ಬ್ಲೈತ್ಸ್ ಟ್ರಾಗೋಪನ್ ಅನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 1,
+     "line": "ನಾಗಾಲ್ಯಾಂಡ್‌ನ ಖೋನೋಮಾ ಭಾರತದ ಮೊದಲ ಹಸಿರು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 5,
+     "line": "ಪ್ರಕೃತಿ ರಕ್ಷಣೆ ಮತ್ತು ಕಾಡು ಸಂರಕ್ಷಣೆಗೆ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 9,
+     "line": "ಚಿತ್ರದಲ್ಲಿ ಬೆಟ್ಟಗಳ ಮೇಲೆ ಮೋಡ, ಹಳ್ಳಿಯ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 12,
+     "line": "ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 14,
+     "line": "ಅಲ್ಲಿ ಬೇಟೆಯನ್ನು ನಿಷೇಧಿಸಲಾಯಿತು, ಅಭಯಾರಣ್ಯ ನಾಗಾಲ್ಯಾಂಡ್‌ನ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "DAY 13",
+   "sources_checked": "Official X post of the state tourism department, Tamil Nadu Tourism",
+   "headline": "ತಮಿಳುನಾಡು: ಶೋರ್ ದೇವಾಲಯದಲ್ಲಿ ನೃತ್ಯೋತ್ಸವ",
+   "headline_spoken": "ಹನ್ನೆರಡನೇ ಅಂಕ. ತಮಿಳುನಾಡು.",
+   "tag": "ತಮಿಳುನಾಡು",
+   "place": "ಮಾಮಲ್ಲಪುರಂ",
+   "stat_label": "ಭಾರತೀಯ ನೃತ್ಯೋತ್ಸವ",
+   "facts": [
+    "ಶೋರ್ ದೇವಾಲಯ",
+    "ಮಾಮಲ್ಲಪುರಂ",
+    "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರು"
+   ],
+   "highlights": [
+    "ಶೋರ್ ದೇವಾಲಯ",
+    "ಮಾಮಲ್ಲಪುರಂ",
+    "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರು"
+   ],
+   "body": "ತಮಿಳುನಾಡಿನಲ್ಲಿ ಮಾಮಲ್ಲಪುರಂನ ಶೋರ್ ದೇವಾಲಯ ವೇದಿಕೆಯಾಯಿತು. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಭಾರತೀಯ ನೃತ್ಯೋತ್ಸವದ ಹದಿಮೂರನೇ ದಿನವನ್ನು ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ ವರದಿ ಮಾಡಿದೆ. ಆ ಸಂಜೆಯನ್ನು ಲಯ, ಭಾವಾಭಿವ್ಯಕ್ತಿ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಂಪ್ರದಾಯಗಳ ಸಂಭ್ರಮ ಎಂದು ಅದು ಕರೆದಿದೆ. ಪ್ರದರ್ಶನಗಳು ಶೋರ್ ದೇವಾಲಯದ ಕಾಲಾತೀತ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ನಡೆದವು.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ತಮಿಳುನಾಡಿನಲ್ಲಿ ಮಾಮಲ್ಲಪುರಂನ ಶೋರ್ ದೇವಾಲಯ ವೇದಿಕೆಯಾಯಿತು."
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 8,
+     "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಭಾರತೀಯ ನೃತ್ಯೋತ್ಸವದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 20,
+     "line": "ಆ ಸಂಜೆಯನ್ನು ಲಯ, ಭಾವಾಭಿವ್ಯಕ್ತಿ ಮತ್ತು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 35,
+     "line": "ಪ್ರದರ್ಶನಗಳು ಶೋರ್ ದೇವಾಲಯದ ಕಾಲಾತೀತ ಹಿನ್ನೆಲೆಯಲ್ಲಿ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "40TH",
+   "sources_checked": "Official X post of the state tourism department, Haryana Tourism",
+   "headline": "ಹರಿಯಾಣ: ಸೂರಜ್‌ಕುಂಡ್‌ಗೆ ನಲವತ್ತು",
+   "headline_spoken": "ಹದಿಮೂರನೇ ಅಂಕ. ಹರಿಯಾಣ.",
+   "tag": "ಹರಿಯಾಣ",
+   "place": "ಸೂರಜ್‌ಕುಂಡ್",
+   "stat_label": "ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳ",
+   "facts": [
+    "ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ",
+    "ಕರಕುಶಲತೆ",
+    "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳು"
+   ],
+   "highlights": [
+    "ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ",
+    "ಕರಕುಶಲತೆ",
+    "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳು"
+   ],
+   "body": "ಹರಿಯಾಣದಲ್ಲಿ ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳಕ್ಕೆ ನಲವತ್ತು ವರ್ಷ. ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ ಮೇಳ, ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳನ್ನು ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ ಘೋಷಿಸಿದೆ. ಭಾರತವನ್ನು ಒಂದುಗೂಡಿಸುವ ಕಲೆ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಕರಕುಶಲತೆಯನ್ನು ಮೇಳ ಸಂಭ್ರಮಿಸುತ್ತದೆ ಎಂದು ಅದು ಹೇಳುತ್ತದೆ. ಅಧಿಕೃತ ಚಿತ್ರದಲ್ಲಿ ಕಲಾವಿದರು ಮತ್ತು ಕೈಯಿಂದ ಮಾಡಿದ ಕರಕುಶಲ ವಸ್ತುಗಳು ಕಾಣುತ್ತವೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 3,
+     "line": "ಹರಿಯಾಣದಲ್ಲಿ ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳಕ್ಕೆ ನಲವತ್ತು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 8,
+     "line": "ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 14,
+     "line": "ಭಾರತವನ್ನು ಒಂದುಗೂಡಿಸುವ ಕಲೆ, ಸಂಸ್ಕೃತಿ ಮತ್ತು"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 19,
+     "line": "ಅಧಿಕೃತ ಚಿತ್ರದಲ್ಲಿ ಕಲಾವಿದರು ಮತ್ತು ಕೈಯಿಂದ"
+    }
+   ]
+  },
+  {
+   "section": "VNN Special",
+   "stat": "KERALA",
+   "sources_checked": "Official X post of the state tourism department, Kerala Tourism",
+   "headline": "ಕೇರಳ: ಹಬ್ಬದ ದೀಪಗಳು",
+   "headline_spoken": "ಹದಿನಾಲ್ಕನೇ ಅಂಕ. ಕೇರಳ.",
+   "tag": "ಕೇರಳ",
+   "place": "ಕೇರಳ",
+   "stat_label": "ಹಸಿರು ಕ್ರಿಸ್ಮಸ್",
+   "facts": [
+    "ಹಬ್ಬದ ಕಾಲ",
+    "ವರ್ಣೋತ್ಸವಂ",
+    "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "highlights": [
+    "ಹಬ್ಬದ ಕಾಲ",
+    "ವರ್ಣೋತ್ಸವಂ",
+    "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ"
+   ],
+   "body": "ಹಬ್ಬದ ಕಾಲ ಹೊಳೆಯುವ ಕೇರಳದಲ್ಲಿ ನಮ್ಮ ಪ್ರವಾಸ ಮುಗಿಯುತ್ತದೆ. ಹಬ್ಬದ ದೀಪಗಳನ್ನು ಸವಿಯುವುದಕ್ಕಾಗಿಯೇ ಮನೆಗೆ ಉದ್ದದ ದಾರಿ ಹಿಡಿಯುವ ಕುರಿತಾದದ್ದು ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮದ ವಿಡಿಯೋ. ಅದಕ್ಕೆ ಹಸಿರು ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ವರ್ಣೋತ್ಸವಂ ಎಂದು ಟ್ಯಾಗ್ ಮಾಡಲಾಗಿದೆ. ಕತ್ತಲಾದ ಮೇಲೆ ಚರ್ಚ್‌ಗಳು ಮತ್ತು ಬೀದಿಗಳು ಬೆಳಗುತ್ತವೆ.",
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 2,
+     "line": "ಹಬ್ಬದ ಕಾಲ ಹೊಳೆಯುವ ಕೇರಳದಲ್ಲಿ ನಮ್ಮ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 6,
+     "line": "ಹಬ್ಬದ ದೀಪಗಳನ್ನು ಸವಿಯುವುದಕ್ಕಾಗಿಯೇ ಮನೆಗೆ ಉದ್ದದ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 11,
+     "line": "ಅದಕ್ಕೆ ಹಸಿರು ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ವರ್ಣೋತ್ಸವಂ"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "start": 15,
+     "line": "ಕತ್ತಲಾದ ಮೇಲೆ ಚರ್ಚ್‌ಗಳು ಮತ್ತು ಬೀದಿಗಳು"
+    }
+   ]
+  }
+ ],
+ "date_kn": ""
+}
