@@ -414,3 +414,6 @@ X posts are always in English (same rule as the Kannada channel).
 
 ## New Year 2027 greeting extended to 1 Jan 18:00 IST (Vijay, 31 Dec 2026 23:23 "Run this new year until tomorrow 6pm")
 Keep the Happy New Year intro/outro on air until 18:00 IST on 1 Jan; normal greeting from the first edition after 18:00. 3D "Happy New Year 2027" overlay asset: common/overlays/ny2027_overlay_7s.webm (Kannada text; an English version can be made on request).
+
+## SPECIAL-SPOTTING (Vijay, 1 Jan 2027 10:43 - STANDING)
+Do not wait to be told. When 3+ official posts/videos (or a batch Vijay shares) cluster around ONE theme (tourism by state, state-wise schemes, festivals, defence exercises, sports wins, science missions), treat the cluster as a Special: claim topic in registry, collect ALL official video in HD once into common/media/<date>/ (registry asset), build the EN master, adapt KN (special_adapt.py), register `done` for both, and leave a `msg` for the other channel. Single shared video collection, two languages. Example: India Tourism (13 state clips) 1 Jan 2027, EN slot 10 + KN slot 6.
