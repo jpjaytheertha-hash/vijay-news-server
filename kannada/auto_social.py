@@ -30,12 +30,32 @@ def call(method, url, data=None, headers=None, timeout=120):
     except urllib.error.HTTPError as e: raise RuntimeError("HTTP %s %s" % (e.code, e.read().decode()[:300]))
 
 
+TOPIC_TAGS = [  # reach (1 Jan 2027): story-specific hashtags + bilingual search words instead of the same 4 tags on every post
+    (("ಬೆಂಗಳೂರು", "ಬೆಂಗಳೂರಿ", "ಬಿಬಿಎಂಪಿ", "ನಮ್ಮ ಮೆಟ್ರೋ", "ಮೆಟ್ರೋ"), "#Bengaluru #ಬೆಂಗಳೂರು #BengaluruNews #BengaluruUpdates"),
+    (("ಕರ್ನಾಟಕ", "ಸಿದ್ದರಾಮಯ್ಯ", "ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್", "ವಿಧಾನಸೌಧ", "ಮೈಸೂರು", "ಹುಬ್ಬಳ್ಳಿ", "ಮಂಗಳೂರು"), "#Karnataka #KarnatakaNews #ಕರ್ನಾಟಕಸುದ್ದಿ"),
+    (("ಕ್ರಿಕೆಟ್", "ಐಪಿಎಲ್", "ಪಂದ್ಯ", "ಒಲಿಂಪಿಕ್", "ಕ್ರೀಡೆ", "ಚೆಸ್"), "#Cricket #Sports #ಕ್ರೀಡೆ"),
+    (("ಬಿಗ್ ಬಾಸ್", "ಚಿತ್ರ", "ಸಿನಿಮಾ", "ನಟ", "ನಟಿ"), "#Sandalwood #KannadaCinema #ಸಿನಿಮಾ"),
+    (("ಮೋದಿ", "ಕೇಂದ್ರ", "ಭಾರತ", "ಸಂಸತ್", "ಸೇನೆ", "ಸೇನಾ"), "#India #IndiaNews #ಭಾರತ"),
+    (("ಚಿನ್ನ", "ಬೆಳ್ಳಿ", "ಷೇರು", "ಸೆನ್ಸೆಕ್ಸ್", "ರೂಪಾಯಿ", "ಬ್ಯಾಂಕ್", "ತೆರಿಗೆ", "ವ್ಯಾಪಾರ"), "#Business #Economy #ವ್ಯಾಪಾರ"),
+    (("ಹವಾಮಾನ", "ಮಳೆ", "ಹಿಮ", "ಚಳಿ"), "#Weather #ಹವಾಮಾನ"),
+]
+
+
+def hashtags(s):
+    txt = " ".join(str(s.get(k, "")) for k in ("headline", "section", "tag", "place")) + " " + str(s.get("body", ""))[:400]
+    tags = []
+    for keys, t in TOPIC_TAGS:
+        if any(k in txt for k in keys): tags += t.split()[:3]
+        if len(tags) >= 6: break
+    return " ".join(dict.fromkeys(["#VNNKannada", "#ಕನ್ನಡಸುದ್ದಿ"] + tags + ["#KannadaNews", "#ಇಂದಿನಸುದ್ದಿ"]).keys()).split(" ")[:9]
+
+
 def caption(s, ig):
     body = re.sub(r"\s+", " ", s.get("body", "")).strip(); fact = re.split(r"(?<=[.!?।]) ", body)[0] if body else ""
     live = "🔴 ಲೈವ್ ಲಿಂಕ್ ಬಯೋದಲ್ಲಿ 👆" if ig else "🔴 24x7 ಲೈವ್: " + LIVE
     return "\n".join([s["headline"].strip(), "", fact, "", "ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಕಾಮೆಂಟ್‌ನಲ್ಲಿ ತಿಳಿಸಿ 👇", "", live,
-        "VNN ಕನ್ನಡ ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ: AI ಧ್ವನಿ; ಚಿತ್ರಗಳು ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ ಉಲ್ಲೇಖಿಸಿದಂತೆ.", "A Vijay Melpal Production.", "",
-        "#VNNKannada #ಕನ್ನಡಸುದ್ದಿ #ಕರ್ನಾಟಕ #ಇಂದಿನಸುದ್ದಿ"])
+        "VNN ಕನ್ನಡ ಸಂಪೂರ್ಣ AI ನಿರ್ಮಿತ: AI ಧ್ವನಿ; ಚಿತ್ರಗಳು ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ ಉಲ್ಲೇಖಿಸಿದಂತೆ.", "A Vijay Melpal Production.", "Kannada news today • ಕನ್ನಡ ಸುದ್ದಿ • VNN Kannada", "",
+        " ".join(hashtags(s))])
 
 
 def publish_asset(path, name):
