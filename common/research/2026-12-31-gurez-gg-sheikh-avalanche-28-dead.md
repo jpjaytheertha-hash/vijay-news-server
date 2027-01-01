@@ -61,3 +61,7 @@ The poster's unconfirmed claims (entire village and an Army cantonment unit repo
 ## Update 1 Jan 2027 16:05 IST (EN breaking watch)
 - EN story 1 now BREAKING "Gurez avalanche toll rises to at least 41": 41 dead, 11 bodies recovered 1 Jan, "more than 20" missing, Army 163 in area / 107 rescued, Omar: exact toll once all bodies retrieved. Sources: businesstoday 14:31 IST, newsbytes/India Today 15:05 IST, theglobalkashmir.
 - PMNRF ex gratia (Rs 2 lakh / Rs 50,000) seen only in newsbytes - not used in EN (single source). IAF photo https://pbs.twimg.com/media/HazEl8zaQAA_fc2?format=jpg&name=large viewed: relief loaded onto Cheetah on snowy helipad.
+
+## Update - EN 19:21 run (1 Jan 2027 19:45 IST)
+- GG Sheikh toll 47, 8 missing (officials via PTI: theprint, deccanchronicle, siasat).
+- Abdulahan (near LoC, ~500 residents, cut off since 25 Dec, avalanche 28 Dec): Army team + porters reached it, 13 bodies recovered, 1 woman missing; J-K police confirmed 13 (greaterkashmir 17:19 IST, indiatvnews, publictv).
