@@ -61,6 +61,13 @@ MEDIA = {
     "mus": m("tourismgoi_museums.mp4", "Ministry of Tourism"),
     "bie": m("tourismgoi_india_biennale.mp4", "Ministry of Tourism"),
     "ny": m("tourismgoi_new_year_2027_film.mp4", "Ministry of Tourism"),
+    "odi": m("odishatourism_konark_festival_2026.mp4", "Odisha Tourism"),
+    "as_s": m("aweassam_sielkal_peak.mp4", "Awesome Assam"),
+    "as_m": m("aweassam_mahabhairav_tezpur.mp4", "Awesome Assam"),
+    "as_g": m("aweassam_ganesh_devalaya_hajo.mp4", "Awesome Assam"),
+    "del_r": m("delhitourism_red_fort_biennale.mp4", "Delhi Tourism"),
+    "del_c": m("delhitourism_chandni_chowk_food.mp4", "Delhi Tourism"),
+    "del_n": m("delhitourism_new_year_2027.mp4", "Delhi Tourism"),
 }
 def FX(**k): return {"fx": k}
 def S(*rows): return [(r[0], r[1] if isinstance(r[1], dict) else (r[1], r[2])) for r in rows]
@@ -292,7 +299,27 @@ ch('GUJARAT', 'Dhordo', 'Gujarat again: the Rann of Kutch', 'Act thirty-five. Gu
   ('There is folk music, traditional dance and handicrafts.', 'guj_r', 22),
   ('And there is the breathtaking beauty of the White Desert.', 'guj_r', 40),
  )),
-ch('HERITAGE', 'India', "India's heritage, recognised", "Act thirty-six. India's heritage.", '103', 'Ramsar sites', ['Over 60 cheetahs', '45 World Heritage Sites', '17 cultural elements'], SRC + 'Ministry of Tourism', S(
+ch('ODISHA', 'Konark', 'Odisha: the Konark Festival', 'Act thirty-six. Odisha.', '37TH', 'Konark Festival', ['Sun Temple backdrop', 'Four days of performances', 'Art and heritage'], SRC + 'Odisha Tourism', S(
+  ('In Odisha, the thirty-seventh Konark Festival unfolded in twenty twenty-six.', 'odi', 2),
+  ('Odisha Tourism describes an evening of artistic brilliance and captivating performances.', 'odi', 14),
+  ('The backdrop is the magnificent Sun Temple.', 'odi', 30),
+  ('Four days of endless expressions of art and heritage.', 'odi', 50),
+ )),
+ch('ASSAM', 'Assam', 'Assam: peaks, temples and Ahom architecture', 'Act thirty-seven. Assam.', '1744', 'Ganesh Devalaya, Hajo', ['Sielkal Peak', 'Mahabhairav Mandir', 'Ahom era'], SRC + 'Awesome Assam', S(
+  ('Awesome Assam shares a magical view from Sielkal Peak, near Tumjang, in Dima Hasao.', 'as_s', 1),
+  ('It is one of the highest peaks in Assam.', 'as_s', 12),
+  ('In Tezpur, it points to Mahabhairav Mandir, a shrine to Lord Shiva in his fierce Bhairava form.', 'as_m', 3),
+  ('The Ganesh Devalaya in Hajo was built in seventeen forty-four, in the reign of Ahom King Pramatta Singha.', 'as_g', 2),
+  ('It stands very near the famous Hayagriv Madhav Temple.', 'as_g', 25),
+ )),
+ch('DELHI', 'Delhi', 'Delhi: Red Fort, food lanes and a bucket list', 'Act thirty-eight. Delhi.', 'RED FORT', 'India Biennale', ['Dekho Meri Dilli', 'Chandni Chowk', '2027 bucket list'], SRC + 'Delhi Tourism', S(
+  ('Delhi Tourism shows how art and imagination turn the historic Red Fort into a canvas.', 'del_r', 2),
+  ('That was the India Biennale twenty twenty-six.', 'del_r', 15),
+  ('Then follow your taste buds through the lanes of Chandni Chowk.', 'del_c', 3),
+  ('Sizzling parathas, tangy chaat and chole bhature are on the menu.', 'del_c', 20),
+  ('And Delhi Tourism wishes everyone a very Happy New Year, with a twenty twenty-seven Delhi bucket list.', 'del_n', 2),
+ )),
+ch('HERITAGE', 'India', "India's heritage, recognised", "Act thirty-nine. India's heritage.", '103', 'Ramsar sites', ['Over 60 cheetahs', '45 World Heritage Sites', '17 cultural elements'], SRC + 'Ministry of Tourism', S(
   ("India's natural and cultural heritage continues to gain global recognition, says the Ministry of Tourism.", 'her', 2),
   ('As highlighted by the Prime Minister in Mann Ki Baat, India now has one hundred and three Ramsar sites.', 'her', 10),
   ('It has over sixty cheetahs and forty-five UNESCO World Heritage Sites.', 'her', 20),
@@ -300,7 +327,7 @@ ch('HERITAGE', 'India', "India's heritage, recognised", "Act thirty-six. India's
   ('Museums tell the same story: from the Bihar Museum in Patna to the Vadnagar Archaeological Museum in Gujarat.', 'mus', 10),
   ('And the India Biennale brings one hundred and eight days of art, architecture and design to Delhi this December.', 'bie', 10),
  )),
-ch('NEW YEAR', 'India', 'A new year, new journeys', 'Act thirty-seven. A new year.', '2027', 'Happy New Year', ['New journeys', 'Fresh perspectives', 'Places that surprise you'], SRC + 'Ministry of Tourism', S(
+ch('NEW YEAR', 'India', 'A new year, new journeys', 'Act forty. A new year.', '2027', 'Happy New Year', ['New journeys', 'Fresh perspectives', 'Places that surprise you'], SRC + 'Ministry of Tourism', S(
   ('We end as the Ministry of Tourism began the year.', 'ny', 2),
   ('A new year brings new journeys, fresh perspectives and countless stories waiting to unfold.', 'ny', 8),
   ("Here's to a year of discovering places that surprise you.", 'ny', 20),
