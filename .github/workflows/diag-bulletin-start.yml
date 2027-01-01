@@ -6,7 +6,7 @@ jobs:
     steps:
       - name: probe
         run: |
-          set -x
+          set -x; sudo apt-get update -qq >/dev/null; sudo apt-get install -y -qq ffmpeg >/dev/null
           B=https://github.com/${{ github.repository }}/releases/download/kannada-live
           for f in bulletin.mp4 civic.mp4 nycard.mp4; do
             curl -sSfL -r 0-40000000 -o /tmp/$f $B/$f || true
