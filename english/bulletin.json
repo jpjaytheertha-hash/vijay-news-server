@@ -89,13 +89,13 @@
    "tag": "NATIONAL",
    "place": "Gurez, Bandipora, Jammu and Kashmir, India",
    "icon": "pin",
-   "headline": "Gurez avalanche: 25 still missing as rescue goes on",
-   "headline_spoken": "Rescuers in Kashmir's Gurez valley are still searching for twenty-five people missing after an avalanche buried a village.",
+   "headline": "Gurez avalanche: 107 rescued, about 25 still missing",
+   "headline_spoken": "In Kashmir's Gurez valley, the Army has rescued one hundred and seven people, but about twenty-five are still missing after an avalanche buried a village.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "body": "Rescue teams in Kashmir's Gurez valley are still searching for 25 people missing after an avalanche buried a village. Police say 31 bodies have been recovered from GG Sheikh village, and a young boy was pulled out alive. Chief Minister Omar Abdullah has asked the Centre for more disaster response teams, machinery and helicopters. Union Home Minister Amit Shah, who met him in New Delhi, said the Centre stands firmly with Jammu and Kashmir. The Army and Air Force are helping, but bad weather keeps helicopters from landing near the village. The weather office has warned of more avalanches, with fresh snow expected in the coming days.",
+   "body": "Rescue teams in Kashmir's Gurez valley are still searching for about 25 people missing after an avalanche buried a village. The Army says 107 people have been rescued and at least 30 bodies recovered from GG Sheikh village, where about 163 people lived. Chief Minister Omar Abdullah has asked the Centre for more disaster response teams, machinery and helicopters. Union Home Minister Amit Shah, who met him in New Delhi, said the Centre stands firmly with Jammu and Kashmir. Helicopter flights have now resumed, and Air Force Chinooks are flying stranded villagers out to Srinagar. The weather office has warned of more avalanches, with fresh snow expected in the coming days.",
    "shots": [
     {
      "line": "Rescue teams in Kashmir's Gurez",
@@ -105,11 +105,11 @@
      "shows": []
     },
     {
-     "line": "Police say 31 bodies have",
+     "line": "The Army says 107 people",
      "card": {
-      "label": "GG SHEIKH, TULAIL",
-      "title": "31 dead, 25 still missing",
-      "sub": "A young boy was pulled out of the snow alive"
+      "label": "GG SHEIKH, GUREZ",
+      "title": "107 rescued, about 25 missing",
+      "sub": "At least 30 bodies recovered, says the Army"
      },
      "credit": "VNN Graphics"
     },
@@ -130,7 +130,7 @@
      ]
     },
     {
-     "line": "The Army and Air Force",
+     "line": "Helicopter flights have now",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/iaf_chinook_gurez_clip1.mp4",
      "start": 0,
      "credit": "Indian Air Force (X) • File video",
@@ -145,15 +145,79 @@
     }
    ],
    "video_checked": "site:x.com searches for @OfficeofDYCMJK, @OfficeOfLGJandK, @CM_JnK, @OmarAbdullah, @AmitShah, @IAF_MCC and @diprjk posts on the Gurez GG Sheikh avalanche: @OfficeofDYCMJK post 2138584899926032672 (31 Dec 16:05 IST) has an official video of the buried village and rescuers, used as the opening shot; @OfficeOfLGJandK post is text only; Amit Shah's post on the meeting not found as a link, so his official file photo of a review meeting is used; IAF Chinook evacuation clip and @diprjk Gurez helicopter video (file) on the rescue and weather lines.",
-   "visual_check": "1 Deputy CM office video 0 s: snow-buried houses of GG Sheikh, rescuers digging in deep snow, nothing graphic. 2 VNN card with police count. 3 Omar Abdullah photo on his line. 4 Amit Shah in an official review meeting (file) on his line. 5 IAF Chinook on snow field with stranded people (file) on the Army/Air Force line. 6 helicopter over deep snow in Gurez (file) on the snow warning line.",
-   "sources_checked": "https://www.dailyexcelsior.com/31-bodies-recovered-14-rescued-25-still-trapped-in-gurez-avalanche/ (1 Jan 04:15 IST: 31 bodies, 25 trapped, boy Suhail rescued, helicopters cannot land, Met Centre warns of more avalanches, snow from 3 Jan) | https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/gurez-avalanche-tragedy-hm-shah-assures-all-possible-assistance-31-bodies-recovered-25-still-missing (updated 1 Jan 07:13 IST: 31 bodies, 25 missing, Shah assurance) | https://www.thehansindia.com/news/cities/new-delhi/jk-cm-omar-abdullah-meets-amit-shah-seeks-additional-ndrf-teams-helicopters-for-avalanche-rescue-operations-1157958 (PTI: Omar met Shah in New Delhi, sought NDRF teams, machinery, helicopters) | https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960 (Shah: Centre stands firmly with J&K people) | https://x.com/OfficeofDYCMJK/status/2138584899926032672",
+   "visual_check": "1 Deputy CM office video 0 s: snow-buried houses of GG Sheikh, rescuers digging in deep snow, nothing graphic. 2 VNN card with the Army count. 3 Omar Abdullah photo on his line. 4 Amit Shah in an official review meeting (file) on his line. 5 IAF Chinook on snow field with stranded people (file) on the helicopter flights line. 6 helicopter over deep snow in Gurez (file) on the snow warning line.",
+   "sources_checked": "https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1 (1 Jan 10:38 IST Chinar Corps: 107 rescued, 30 bodies, 26 missing of ~163; 12:17 IST IAF airlifted 77 from Gurez to Srinagar, 70 by two Chinooks; helicopter services resumed from Bandipora) | common/research/pool.md desk 11:55 (Army 1 Jan ~11:00: 107 rescued, 30 bodies, 26 missing; police 31 bodies, 25 missing; kashmirhorizon, asianmail, ANI) | https://www.thehansindia.com/news/cities/new-delhi/jk-cm-omar-abdullah-meets-amit-shah-seeks-additional-ndrf-teams-helicopters-for-avalanche-rescue-operations-1157958 | https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960 | https://x.com/OfficeofDYCMJK/status/2138584899926032672",
    "event_time_ist": "31 Dec 2026 16:15 IST (Omar-Shah meeting); toll as of 1 Jan 2027 07:13 IST",
-   "live_as_of": "1 Jan 2027 07:13 IST: 31 bodies recovered, 25 missing (Kashmir Zonal Police)",
+   "live_as_of": "1 Jan 2027 12:17 IST: Army 107 rescued, at least 30 bodies, about 25 missing; IAF Chinook airlift to Srinagar under way",
    "image_query": "",
    "image_queries": [],
    "place_query": "",
    "scope": "common",
    "topic_id": "2026-12-31-gurez-gg-sheikh-avalanche-28-dead"
+  },
+  {
+   "section": "National News",
+   "tag": "NATIONAL",
+   "place": "Minamarg, Drass, Kargil, Ladakh, India",
+   "icon": "pin",
+   "headline": "Minamarg avalanche: search goes on, seven dead so far",
+   "headline_spoken": "In Ladakh, the search goes on at avalanche-hit Minamarg near Drass, where seven people have died so far.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Rescuers are still digging through deep snow at Minamarg near Drass in Ladakh, six days after avalanches buried vehicles near the Zojila road. Seven bodies have been recovered so far, and the search for those still missing goes on. Ladakh Police, Army avalanche rescue teams of the Assam Regiment and the Maratha Light Infantry, and the National Disaster Response Force are working together in continued snowfall. The Army says sixty-three civilians were flown out by helicopter, and the injured are being treated in Drass and Kargil. Road teams are clearing snow from the Zojila tunnel side to reopen the route. Families of the dead have asked for the bodies to be flown home for last rites.",
+   "shots": [
+    {
+     "line": "Rescuers are still digging",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-01/drasspolice_minamarg_rescue_day2_1.mp4",
+     "start": 0,
+     "credit": "District Police Drass (X)",
+     "shows": []
+    },
+    {
+     "line": "Seven bodies have been",
+     "image": "https://pbs.twimg.com/media/Ha4S9QyaMAAstze?format=jpg&name=large",
+     "credit": "District Police Drass (X)",
+     "shows": []
+    },
+    {
+     "line": "Ladakh Police, Army avalanche",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-01/drasspolice_minamarg_rescue_day2_0.mp4",
+     "start": 0,
+     "credit": "District Police Drass (X)",
+     "shows": []
+    },
+    {
+     "line": "The Army says sixty-three",
+     "image": "https://pbs.twimg.com/media/Ha4S7s7aEAA8_P_?format=jpg&name=large",
+     "credit": "District Police Drass (X)",
+     "shows": []
+    },
+    {
+     "line": "Road teams are clearing",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-01/drasspolice_minamarg_rescue_day2_2.mp4",
+     "start": 0,
+     "credit": "District Police Drass (X)",
+     "shows": []
+    },
+    {
+     "line": "Families of the dead",
+     "image": "https://pbs.twimg.com/media/Ha4TCXvbcAARdLL?format=jpg&name=large",
+     "credit": "District Police Drass (X)",
+     "shows": []
+    }
+   ],
+   "video_checked": "@DrassPolice post 2138667847999983795 (31 Dec 21:35 IST, Day 02 of the joint rescue) has 3 official videos (portrait 720x1280) and 12 photos of police, Assam Regiment/Maratha LI avalanche teams and NDRF digging at Minamarg; 3 videos and 3 photos used, each once. site:x.com searches for @DrassPolice, @firefurycorps and @SpokespersonMoD Minamarg posts found no newer day-3 video.",
+   "visual_check": "No stock (sensitive story). 1 Drass Police video: rescuers in orange vests shovelling snow. 2 buried bus roof and searchers, nothing graphic. 3 video: rescuers and NDRF in white suits on snow. 4 photo: rescue team on rope line in snowfield. 5 video: snow-covered road with pylons, team walking. 6 photo: team digging around buried vehicle. No bodies shown.",
+   "sources_checked": "https://kashmirvision.in/2027/01/01/ladakh-minamarg-avalanche-ops-enter-6th-day/ (6th day, 7 bodies, NHIDCL clearing from Zojila tunnel side, Div Com Shurbir Singh) | https://www.greaterkashmir.com/kashmir/rescue-operations-intensify-in-avalanche-hit-minamarg-12974095 (7 dead, 63 evacuated, families ask airlift of bodies, Drass/Kargil hospitals) | https://pib.gov.in/PressReleasePage.aspx?PRID=2357415 (MoD: 63 civilians evacuated by helicopter, Army Hospitals Dras and Kargil) | https://x.com/DrassPolice/status/2138667847999983795 | common/research/2027-01-01-drass-minamarg-avalanche-rescue.md",
+   "event_time_ist": "31 Dec 2026 21:35 IST (Day 2 of joint op); toll as of 1 Jan 2027",
+   "live_as_of": "1 Jan 2027: 7 bodies recovered, search on day 6",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-01-drass-minamarg-avalanche-rescue"
   },
   {
    "section": "National News",
@@ -528,6 +592,80 @@
    "place_query": "",
    "scope": "common",
    "topic_id": "2027-01-01-iran-locked-and-loaded-oil-jumps"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "Washington, United States / Ottawa, Canada",
+   "icon": "globe",
+   "headline": "US raises tariff on Canadian cars to 35%, Canada hits back",
+   "headline_spoken": "The United States is raising its tariff on Canadian cars to thirty-five percent, and Canada says it will hit back.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "The United States is raising import duties on Canadian cars and key auto parts from 25 to 35 percent, deepening a long trade fight between the two neighbours. President Donald Trump signed the order, saying Canada has taken advantage of America for years. The new rate takes effect within a week of its formal notice. Canada's Prime Minister Mark Carney called the move entirely unjustified and a breach of the North American trade agreement. He said the auto industry employs nearly two million people across Canada, Mexico and the United States, and that Canada will not hesitate to respond. Trade talks between the two countries broke down in August, though Mr Trump says a deal is still likely.",
+   "shots": [
+    {
+     "line": "The United States is raising",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-25/whitehouse_trump_podium_24dec.jpg",
+     "credit": "The White House (X) • File photo",
+     "shows": [
+      "Donald Trump"
+     ]
+    },
+    {
+     "line": "President Donald Trump signed",
+     "image": "https://video.twimg.com/amplify_video/2132975130116538368/vid/avc1/1280x720/bTIvBsBarhz7Vcxr.mp4",
+     "start": 4,
+     "credit": "Rapid Response 47 - The White House (X) • File video",
+     "shows": [
+      "Donald Trump"
+     ]
+    },
+    {
+     "line": "The new rate takes",
+     "card": {
+      "label": "US TARIFF ON CANADIAN CARS",
+      "title": "25% to 35%",
+      "sub": "Also on core auto parts"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Canada's Prime Minister Mark",
+     "image": "https://pbs.twimg.com/media/HCZ1m9HaAAA5ctM?format=jpg&name=large",
+     "credit": "Mark Carney (X) • File photo",
+     "shows": [
+      "Mark Carney"
+     ]
+    },
+    {
+     "line": "He said the auto",
+     "image": "https://www.pm.gc.ca/sites/pm/files/media/override_sharing/2025-11/PM_Statement_EN.png",
+     "credit": "Prime Minister of Canada (official website)",
+     "textimg": true,
+     "shows": []
+    },
+    {
+     "line": "Trade talks between the",
+     "card": {
+      "label": "US-CANADA TRADE",
+      "title": "Talks broke down in August",
+      "sub": "Trump says a deal is still likely"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "site:x.com searches for @MarkJCarney, @CanadianPM, @WhiteHouse and @RapidResponse47 posts on the 35% auto tariff: Carney's post 2138782112874471886 (1 Jan 05:09 IST) is text only; the proclamation is a text page on the White House website with no signing video found; a White House (Rapid Response 47) file video of Trump speaking is used on his line, a White House file photo of Trump at a factory podium on the opening line, Carney's own file photo from X on his line, and the Prime Minister of Canada's statement page graphic on the statement line.",
+   "visual_check": "No stock. 1 Trump at a podium in a factory (White House file photo). 2 Trump speaking at a podium (White House file video, G20 backdrop). 3 VNN card 25% to 35%. 4 Carney walking (his own file photo from his India visit). 5 Canada PMO 'Statement' graphic with Canada wordmark, textimg. 6 VNN card on talks.",
+   "sources_checked": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent (proclamation on White House site, 25 to 35%, effective within a week of Federal Register notice, Carney: entirely unjustified, 125,000/800,000/1m jobs, talks collapsed August) | https://www.thedailyjagran.com/world/news/us-canada-trade-war-donald-trump-35-per-cent-auto-duties-mark-carney-vows-fight-back-us-tariffs-2027-10342104 (same; Trump says US will probably make a deal) | https://www.pm.gc.ca/en/news/statements/2026/12/31/statement-prime-minister-carney-proposed-us-auto-tariffs (official statement) | https://x.com/MarkJCarney/status/2138782112874471886",
+   "event_time_ist": "1 Jan 2027 ~05:00 IST (Carney statement 05:09 IST)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-01-us-canada-auto-tariff-35"
   },
   {
    "section": "International News",
@@ -1000,6 +1138,81 @@
    "place_query": "",
    "scope": "common",
    "topic_id": "2027-01-01-sensex-opens-2027-lower-oil-90"
+  },
+  {
+   "section": "Business News",
+   "tag": "BUSINESS",
+   "place": "India",
+   "icon": "calendar",
+   "headline": "Royal Enfield posts record month as December sales jump",
+   "headline_spoken": "Royal Enfield has posted its best month ever as India's vehicle sales jumped in December.",
+   "data_card": true,
+   "stat": "46%",
+   "stat_label": "Royal Enfield sales growth",
+   "facts": [
+    "Royal Enfield sold a record 1,51,474 bikes",
+    "Mahindra sold 1,10,940 vehicles, up 29%",
+    "Royal Enfield bikes above 350cc up 96%"
+   ],
+   "body": "India's vehicle makers closed the year on a strong note, with December sales up sharply from a year ago. Royal Enfield sold a record one lakh fifty-one thousand motorcycles, up 46 percent, its best month ever. Sales of its bigger bikes, above 350 cc, nearly doubled. Mahindra and Mahindra sold about one lakh eleven thousand vehicles, up 29 percent, led by sport utility vehicles and a big jump in exports. Tractors were the weak spot, with Mahindra's domestic tractor sales down about 18 percent. Figures from Maruti Suzuki and the big two-wheeler makers are still to come.",
+   "shots": [
+    {
+     "line": "India's vehicle makers closed",
+     "card": {
+      "label": "DECEMBER VEHICLE SALES",
+      "title": "Royal Enfield +46%, Mahindra +29%",
+      "sub": "Compared with a year ago"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Royal Enfield sold a",
+     "image": "https://video.twimg.com/amplify_video/2117598691414724608/vid/avc1/1666x1080/brkplkg6HIee6hCQ.mp4",
+     "start": 7,
+     "credit": "Royal Enfield (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Sales of its bigger",
+     "image": "https://www.royalenfield.com/content/dam/royal-enfield/motorcycles/himalayan-750/gallery/desktop/gallery-1.jpeg",
+     "credit": "Royal Enfield (official website)",
+     "shows": []
+    },
+    {
+     "line": "Mahindra and Mahindra sold",
+     "image": "https://video.twimg.com/amplify_video/2129106924579020801/vid/avc1/1920x1080/i0zQNzZl-FOchfXY.mp4",
+     "start": 5,
+     "credit": "Mahindra Electric Origin SUVs (X) • File video",
+     "shows": []
+    },
+    {
+     "line": "Tractors were the weak",
+     "card": {
+      "label": "MAHINDRA TRACTORS",
+      "title": "Down about 18%",
+      "sub": "Domestic tractor sales in December"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Figures from Maruti Suzuki",
+     "card": {
+      "label": "STILL TO COME",
+      "title": "Maruti Suzuki, two-wheeler majors",
+      "sub": "December sales later today"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "Checked @royalenfield, @Mahindra_Auto, @MahindraRise and @anandmahindra posts and the mahindra.com and royalenfield.com newsrooms for December 2026 sales: the sales were filed with the exchanges as text, no sales video posted; Royal Enfield's own file video of its motorcycles on the road (X) and its official website photo, and Mahindra's own electric SUV file video (X) are used.",
+   "visual_check": "No stock. 1 VNN card with both growth figures. 2 Royal Enfield file video from 7 s: riders on a mountain road. 3 Royal Enfield Himalayan on a hill road (official website). 4 Mahindra electric SUV side view (own file video, from 5 s). 5 VNN card tractors. 6 VNN card still to come.",
+   "sources_checked": "https://www.autocarpro.in/news/royal-enfield-reports-46-percent-rise-in-december-sales-136943 (1,51,474, +46%; above 350cc 15,898, +96%) | https://businessupturn.com/business/corporates/royal-enfield-posts-record-monthly-sales-of-1-51-474-motorcycles-in-december-2026-up-46-bigger-bikes-nearly-double/ | https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/ (M&M 1,10,940 +29%; Maruti not out by 13:00) | https://blacklitt.com/insights/mahindra-mahindra-sells-1-10-940-vehicles-in-december-2026-up-29 (M&M filing: UV 62,612 +23%, exports 5,214 +85%, domestic tractors 24,850 -17.7%)",
+   "event_time_ist": "1 Jan 2027 11:19-11:46 IST (company filings)",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-01-december-auto-sales-mahindra-royal-enfield"
   },
   {
    "image_query": "",
