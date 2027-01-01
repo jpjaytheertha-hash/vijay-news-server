@@ -19,7 +19,9 @@
     "#ಭಾರತಪ್ರವಾಸ",
     "#VNNವಿಶೇಷ"
    ]
-  }
+  },
+  "short_ok": true,
+  "short_ok_reason": "video-led Special: ~40 official videos play 10 s each plus narration, estimated 20+ min; verify length in the QC report"
  },
  "channel": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
  "channel_en": "VNN",
@@ -92,9 +94,8 @@
      "line": "ಇಂದು ಭಾರತದಲ್ಲಿ ಒಂದೊಂದು ರಾಜ್ಯದ ಮೂಲಕ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismbengal_sundarbans_fr11.jpg",
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 5,
      "line": "ನೀವು ನೋಡುವ ಪ್ರತಿ ವಿಡಿಯೋ ಆಯಾ"
     },
     {
@@ -121,8 +122,10 @@
       "kicker": "VNN ವಿಶೇಷ",
       "text": "ಭಾರತ • ರಾಜ್ಯದಿಂದ ರಾಜ್ಯಕ್ಕೆ • ಅಧಿಕೃತ ವಿಡಿಯೋಗಳು"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ನಮಗೆ ಸಿಕ್ಕ ಪ್ರತಿ ರಾಜ್ಯ ಮತ್ತು"
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ನಮಗೆ ಸಿಕ್ಕ ಪ್ರತಿ ರಾಜ್ಯ ಮತ್ತು",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "start": 8
     }
    ]
   },
@@ -228,13 +231,14 @@
       "label": "ಶರಾವತಿ ನದಿ",
       "sub": "ಜೋಗ ಜಲಪಾತ ೨೫೩ ಮೀ ಎತ್ತರದಿಂದ ಧುಮುಕುತ್ತದೆ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್"
+     "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ನದಿ ಸುಮಾರು ನೂರಾ ಇಪ್ಪತ್ತೆಂಟು ಕಿಲೋಮೀಟರ್",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_shivagange_sunrise.mp4",
+     "start": 8
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/karnatakaworld_honnavara_sharavathi.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/karnatakaworld_honnavara_sharavathi_fx.jpg",
      "credit": "ಕರ್ನಾಟಕ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 38,
      "line": "ಪ್ರಕೃತಿ ತನ್ನದೇ ವೇಗದಲ್ಲಿ ಹರಿಯುವ ತಾಣ"
     }
    ]
@@ -321,8 +325,10 @@
       "kicker": "ಯುನೆಸ್ಕೋ ವಿಶ್ವ ಪರಂಪರೆ • ೧೯೮೭",
       "text": "ಸುಂದರಬನ್ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ"
+     "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ಭಾರತದ ಸುಂದರಬನ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನ ಯುನೆಸ್ಕೋ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "start": 8
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
@@ -331,15 +337,13 @@
      "line": "ಸುಂದರಬನ ವಿಶ್ವದ ಅತಿ ದೊಡ್ಡ ಕಾಂಡ್ಲಾ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismbengal_sundarbans_fx.jpg",
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 12,
      "line": "ಇಲ್ಲಿ ಸಮುದಾಯಗಳು ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯದಿಂದ ಬದುಕುತ್ತವೆ,"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismbengal_sundarbans.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismbengal_sundarbans_f5.jpg",
      "credit": "ಪಶ್ಚಿಮ ಬಂಗಾಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 37,
      "line": "ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಪ್ರವಾಸಿಗರು ದೋಣಿಯಲ್ಲಿ ಜಲಮಾರ್ಗಗಳಲ್ಲಿ"
     }
    ]
@@ -427,9 +431,8 @@
      "line": "ಅಲ್ಲಿನ ಪ್ರಯಾಣ ನಮ್ಮ ಗಡಿಗಳನ್ನು ರೂಪಿಸಿದ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/rajtourism_longewala_last_road.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/rajtourism_longewala_last_road_f7.jpg",
      "credit": "ರಾಜಸ್ಥಾನ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 9,
      "line": "ಗಡಿಯನ್ನೂ ಅದರ ಪರಂಪರೆಯನ್ನೂ ನೋಡಲು ಅದು"
     }
    ]
@@ -518,13 +521,14 @@
       "label": "ಲಡಾಖ್ ೨೦೨೬ರಲ್ಲಿ",
       "sub": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ ವರ್ಷದ ಹಿನ್ನೋಟ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ,"
+     "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ವರ್ಷ ಮುನ್ನೂರ ಅರವತ್ತೈದು ದಿನಗಳ ಭೂದೃಶ್ಯ,",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "start": 8
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/ladakhtourism_2026_review.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/ladakhtourism_2026_review_f9.jpg",
      "credit": "ಲಡಾಖ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 30,
      "line": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೇಳರ ಸಂದೇಶ ಸರಳ:"
     }
    ]
@@ -612,9 +616,8 @@
      "line": "ಆಕಾಶದಿಂದ ತೆಗೆದ ದೃಶ್ಯಗಳು ಪಟ್ಟಣಗಳು, ಕಣಿವೆಗಳು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/visitjharkhand_shades_of_jharkhand.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/visitjharkhand_shades_of_jharkhand_f11.jpg",
      "credit": "ಜಾರ್ಖಂಡ್ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 24,
      "line": "ಅದರ ಮಾತು: ಬನ್ನಿ, ಜಾರ್ಖಂಡ್‌ನ ಹಲವು"
     }
    ]
@@ -689,8 +692,10 @@
       "kicker": "ಭೋಜೇಶ್ವರ ದೇವಾಲಯ",
       "text": "ಲಿಂಗ ಸುಮಾರು ೨.೩ ಮೀ • ೧೧ನೇ ಶತಮಾನ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ"
+     "credit": "ಮಧ್ಯಪ್ರದೇಶ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ಅಲ್ಲಿನ ಬೃಹತ್ ಶಿವಲಿಂಗ ಸುಮಾರು ಎರಡೂವರೆ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
+     "start": 8
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/mptourism_bhojeshwar_temple.mp4",
@@ -891,9 +896,8 @@
      "line": "ಇದು ನೈಸರ್ಗಿಕ ಸೊಬಗು, ಆಧ್ಯಾತ್ಮಿಕ ಮಹತ್ವ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jalshakti_devprayag_confluence.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/jalshakti_devprayag_confluence_f17.jpg",
      "credit": "ಜಲಶಕ್ತಿ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 34,
      "line": "ಅಧಿಕೃತ ವೈಮಾನಿಕ ವಿಡಿಯೋ ಸಂಗಮವನ್ನು ಮೇಲಿನಿಂದ"
     }
    ]
@@ -976,8 +980,10 @@
       "label": "ಏಕತೆಯ ಪ್ರತಿಮೆ",
       "sub": "ಉದ್ಘಾಟನೆ ೩೧ ಅಕ್ಟೋಬರ್ ೨೦೧೮"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ,"
+     "credit": "ಸ್ಟ್ಯಾಚ್ಯೂ ಆಫ್ ಯೂನಿಟಿ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ಪ್ರತಿಮೆ ನೂರಾ ಎಂಬತ್ತೆರಡು ಮೀಟರ್ ಎತ್ತರ,",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
+     "start": 8
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/sou_ekta_nagar_stay.mp4",
@@ -1081,13 +1087,14 @@
       "kicker": "ಖೋನೋಮಾ ಅಭಯಾರಣ್ಯ ಸ್ಥಾಪನೆ",
       "text": "೧೯೯೮ • ಬೇಟೆ ನಿಷೇಧ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು"
+     "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ಸಾವಿರದ ಒಂಬೈನೂರ ತೊಂಬತ್ತೆಂಟರಲ್ಲಿ ಗ್ರಾಮ ಪರಿಷತ್ತು",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "start": 8
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_khonoma_green_village.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_khonoma_green_village_f21.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 14,
      "line": "ಅಲ್ಲಿ ಬೇಟೆಯನ್ನು ನಿಷೇಧಿಸಲಾಯಿತು, ಅಭಯಾರಣ್ಯ ನಾಗಾಲ್ಯಾಂಡ್‌ನ"
     }
    ]
@@ -1169,9 +1176,8 @@
      "line": "ಆ ಸಂಜೆಯನ್ನು ಲಯ, ಭಾವಾಭಿವ್ಯಕ್ತಿ ಮತ್ತು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tntourism_mamallapuram_dance_fest.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tntourism_mamallapuram_dance_fest_f23.jpg",
      "credit": "ತಮಿಳುನಾಡು ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 35,
      "line": "ಪ್ರದರ್ಶನಗಳು ಶೋರ್ ದೇವಾಲಯದ ಕಾಲಾತೀತ ಹಿನ್ನೆಲೆಯಲ್ಲಿ"
     }
    ]
@@ -1248,8 +1254,10 @@
       "label": "ಸೂರಜ್‌ಕುಂಡ್ ಕರಕುಶಲ ಮೇಳ",
       "sub": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ"
      },
-     "credit": "VNN ಗ್ರಾಫಿಕ್ಸ್",
-     "line": "ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ"
+     "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
+     "line": "ನಲವತ್ತನೇ ಸೂರಜ್‌ಕುಂಡ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ಆತ್ಮನಿರ್ಭರ ಕರಕುಶಲ",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "start": 8
     },
     {
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
@@ -1258,9 +1266,8 @@
      "line": "ಭಾರತವನ್ನು ಒಂದುಗೂಡಿಸುವ ಕಲೆ, ಸಂಸ್ಕೃತಿ ಮತ್ತು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/haryanatourism_surajkund_40th.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/haryanatourism_surajkund_40th_f25.jpg",
      "credit": "ಹರಿಯಾಣ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 19,
      "line": "ಅಧಿಕೃತ ಚಿತ್ರದಲ್ಲಿ ಕಲಾವಿದರು ಮತ್ತು ಕೈಯಿಂದ"
     }
    ]
@@ -1342,9 +1349,8 @@
      "line": "ಅದಕ್ಕೆ ಹಸಿರು ಕ್ರಿಸ್ಮಸ್ ಮತ್ತು ವರ್ಣೋತ್ಸವಂ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/keralatourism_christmas_lights.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/keralatourism_christmas_lights_f27.jpg",
      "credit": "ಕೇರಳ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 15,
      "line": "ಕತ್ತಲಾದ ಮೇಲೆ ಚರ್ಚ್‌ಗಳು ಮತ್ತು ಬೀದಿಗಳು"
     }
    ]
@@ -1606,9 +1612,8 @@
      "line": "ಸರೋವರದೊಳಗೆ ತೇಲುವ ದ್ವೀಪ ಸ್ಥಾನ ಬದಲಿಸುತ್ತಿರುತ್ತದೆ."
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_prashar_lake_himachal.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_prashar_lake_himachal_f33.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 10,
      "line": "ನೀರಿನ ಮೇಲೆ ನೋಡುವಂತೆ ಪಗೋಡಾ ಶೈಲಿಯ,"
     }
    ]
@@ -1684,9 +1689,8 @@
      "line": "ಸುತ್ತಲೂ ಹಚ್ಚ ಹಸಿರು, ಸ್ಥಳೀಯ ಸಸ್ಯವರ್ಗ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_geker_sinying_arunachal.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_geker_sinying_arunachal_f35.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 9,
      "line": "ಅದರ ಶಾಂತ ನೀರು ಮತ್ತು ಕಾಡಿನ"
     }
    ]
@@ -1768,9 +1772,8 @@
      "line": "ಪ್ರವಾಸಿಗರು ಹಳ್ಳಿಗಳನ್ನು ನೋಡಬಹುದು, ಸಾವಿರದ ಎಂಟುನೂರ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_minicoy_lakshadweep.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_minicoy_lakshadweep_f37.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 10,
      "line": "ಕಯಾಕಿಂಗ್, ಸೈಲಿಂಗ್ ಮತ್ತು ಈಜನ್ನೂ ಮಾಡಬಹುದು."
     }
    ]
@@ -1852,9 +1855,8 @@
      "line": "ಅದ್ಭುತ ಸೂರ್ಯೋದಯದ ನೋಟಕ್ಕೆ ಅದು ಪ್ರಸಿದ್ಧ."
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_sitapur_beach_andaman.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_sitapur_beach_andaman_f39.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 20,
      "line": "ಸೂರ್ಯನ ಮೊದಲ ಕಿರಣಗಳು ಬಂಗಾಳ ಕೊಲ್ಲಿಯನ್ನು"
     }
    ]
@@ -2092,9 +2094,8 @@
      "line": "ಕಾಶ್ಮೀರದಲ್ಲಿ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ ದಟ್ಟ ಹಿಮದ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/jandktourism_gulmarg_snow.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/jandktourism_gulmarg_snow_f45.jpg",
      "credit": "ಕಾಶ್ಮೀರ ಪ್ರವಾಸೋದ್ಯಮ ನಿರ್ದೇಶನಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 10,
      "line": "ವಿಡಿಯೋ ಚಿಕ್ಕದು, ಸರಳ, ಉಳಿದದ್ದನ್ನು ಹಿಮವೇ"
     }
    ]
@@ -2170,9 +2171,8 @@
      "line": "ಇದನ್ನು ಗಾರೋ ಸಮುದಾಯದ ಪ್ರಸಿದ್ಧ ಸುಗ್ಗಿಯ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_wangala_meghalaya.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_wangala_meghalaya_f47.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 20,
      "line": "ವಿಡಿಯೋದಲ್ಲಿ ಡ್ರಮ್ಸ್, ವೇಷಭೂಷಣ ಮತ್ತು ಸಂಭ್ರಮ"
     }
    ]
@@ -2248,9 +2248,8 @@
      "line": "ದೇವ ದೀಪಾವಳಿಯಂದು ವಾರಾಣಸಿಯ ಘಾಟ್‌ಗಳು ಲೆಕ್ಕವಿಲ್ಲದಷ್ಟು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/incredibleindia_dev_deepawali_varanasi.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/incredibleindia_dev_deepawali_varanasi_f49.jpg",
      "credit": "ಇನ್‌ಕ್ರೆಡಿಬಲ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 16,
      "line": "ವಿಡಿಯೋದಲ್ಲಿ ನದಿಯ ಉದ್ದಕ್ಕೂ ದೀಪಗಳು, ಪಟಾಕಿ"
     }
    ]
@@ -2506,9 +2505,8 @@
      "line": "ಜೇನುಗೂಡಿನಂತಹ ಮಾದರಿಯ ಆಕರ್ಷಕ ಬಂಡೆಯ ರಚನೆಗಳಿವೆ."
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_kahnakund_mp.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_kahnakund_mp_f55.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 10,
      "line": "ಕಡಿದಾದ ಬಂಡೆಗಳು ಮತ್ತು ಆಳವಾದ ಕಣಿವೆಗಳನ್ನೂ"
     }
    ]
@@ -2764,9 +2762,8 @@
      "line": "ಅದರ ಹಿನ್ನೀರು ದಟ್ಟ ಕಾಂಡ್ಲಾ ಮರಗಳಿಂದ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_pichavaram_tamilnadu_f61.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 9,
      "line": "ಮೀನುಗಾರ ಹಕ್ಕಿಗಳು ಮತ್ತು ಪೆಲಿಕನ್‌ಗಳು ಅಲ್ಲಿನ"
     }
    ]
@@ -2842,9 +2839,8 @@
      "line": "ಇವನ್ನು ಬಾಜ್ ಬಸಂತ ರಾಜವಂಶದ ಆಡಳಿತಗಾರರು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_maluti_temples_jharkhand.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_maluti_temples_jharkhand_f63.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 9,
      "line": "ಸೂಕ್ಷ್ಮ ಕೆತ್ತನೆಗಳು ಪುರಾಣ ಮತ್ತು ದೈನಂದಿನ"
     }
    ]
@@ -2920,9 +2916,8 @@
      "line": "ಕಲಾವಿದರು ಸಾಂಪ್ರದಾಯಿಕ ವೇಷಭೂಷಣ ಮತ್ತು ಮುಖದ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_theyyam_kerala.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_theyyam_kerala_f65.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 12,
      "line": "ಕೇರಳ ಭೇಟಿಯಲ್ಲಿ ತೆಯ್ಯಂ ನೋಡಿ ಎಂದು"
     }
    ]
@@ -2998,9 +2993,8 @@
      "line": "ಇದು ರಾಜ್ಯದ ಶ್ರೀಮಂತ ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆಯ"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_hornbill_nagaland.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_hornbill_nagaland_f67.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 14,
      "line": "ನೃತ್ಯ, ಸಂಗೀತ, ಕರಕುಶಲ ಮತ್ತು ಆಹಾರದ"
     }
    ]
@@ -3082,9 +3076,8 @@
      "line": "ಜಾನಪದ ಸಂಗೀತ, ಸಾಂಪ್ರದಾಯಿಕ ನೃತ್ಯ ಮತ್ತು"
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_rann_of_kutch_gujarat.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_rann_of_kutch_gujarat_f69.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 40,
      "line": "ಜೊತೆಗೆ ಬಿಳಿ ಮರುಭೂಮಿಯ ಉಸಿರುಗಟ್ಟಿಸುವ ಸೌಂದರ್ಯ."
     }
    ]
@@ -3166,9 +3159,8 @@
      "line": "ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಭವ್ಯ ಸೂರ್ಯ ದೇವಾಲಯ."
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/odishatourism_konark_festival_2026.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/odishatourism_konark_festival_2026_f71.jpg",
      "credit": "ಒಡಿಶಾ ಪ್ರವಾಸೋದ್ಯಮ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 50,
      "line": "ನಾಲ್ಕು ದಿನಗಳ ಕಲೆ ಮತ್ತು ಪರಂಪರೆಯ"
     }
    ]
@@ -3532,9 +3524,8 @@
      "line": "ಮತ್ತು ನಿಮ್ಮೊಂದಿಗೆ ಉಳಿಯುವ ಅನುಭವಗಳು."
     },
     {
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/tourismgoi_new_year_2027_film.mp4",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tourismgoi_new_year_2027_film_f79.jpg",
      "credit": "ಪ್ರವಾಸೋದ್ಯಮ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ದೃಶ್ಯ",
-     "start": 38,
      "line": "ಹೊಸ ವರ್ಷದ ಶುಭಾಶಯಗಳು, ಎರಡು ಸಾವಿರದ"
     }
    ]

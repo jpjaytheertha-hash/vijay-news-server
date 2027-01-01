@@ -1,3 +1,4 @@
+# Vijay, 1 Jan 2027 23:52: "the special can be used for up to 7 days so later it can go off. The off air specials will go to YouTube uploads as regular videos" -> cap raised 4 -> 7 days (stream window already 7).
 # Vijay, 15 Dec 2026 11:57: "A story can run for max of 3-4 days and per day 3 times only."
 # Lifetime half of that rule: once a VNN Special has been active for more than 4 days (by its
 # feature.made date), retire it automatically (active: false) instead of waiting for Vijay to
@@ -6,14 +7,14 @@
 # push path, which removes the retired slot's assets from the kannada-live release.
 # This is a data/workflow change only — it never touches server/stream.sh directly, so it is
 # NOT subject to the "ask before deploying" rule for server/ changes (claude/stream-deploy-timing-rule-14dec.md).
-name: Kannada VNN Specials auto-retire (3-4 day lifetime cap)
+name: Kannada VNN Specials auto-retire (7 day lifetime cap)
 on:
   schedule:
     - cron: "11 3 * * *"   # 08:41 IST daily
   workflow_dispatch:
     inputs:
       max_age_days:
-        description: 'Override the lifetime cap in days (default 4)'
+        description: 'Override the lifetime cap in days (default 7)'
         type: string
         default: ''
 permissions:
@@ -24,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          MAX_AGE="${{ inputs.max_age_days }}"; MAX_AGE="${MAX_AGE:-4}"
+          MAX_AGE="${{ inputs.max_age_days }}"; MAX_AGE="${MAX_AGE:-7}"
           NOW_EPOCH=$(date -u +%s)
           CHANGED=0
           for f in kannada/features/*.json; do
