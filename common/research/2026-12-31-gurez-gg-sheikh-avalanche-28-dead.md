@@ -52,3 +52,8 @@ The poster's unconfirmed claims (entire village and an Army cantonment unit repo
 ## UPDATE 1 Jan 2027 11:55 IST (Research Desk)
 - Army (Chinar Corps statement, initial assessment, reported 1 Jan 11:13 IST): ~163 people were in the affected area; 107 rescued, 30 bodies recovered, 26 missing; troops moved on foot overnight, coordinating with IAF and civil administration. Police count (same morning): 31 bodies, 25 missing, 107 rescued. Use "at least 30" / "31 bodies recovered, about 25 missing" until one count is final; Jitendra Singh's "over 65" (ANI 31 Dec 16:08) stays an estimate, NOT a confirmed toll. - [kashmirhorizon 11:13](https://thekashmirhorizon.com/2027/01/01/army-intensifies-avalanche-rescue-operations-in-gurez-107-rescued-30-bodies-recovered-26-missing/), [asianmail 1 Jan](https://asianmail.in/2027/01/01/gurez-avalanche-107-rescued-31-bodies-retrieved-25-still-missing-in-gigi-sheikh-village-army-and-police-continue-rescue-operations/), [ANI 31 Dec](https://www.aninews.in/news/national/general-news/over-65-lives-lost-in-jampks-gurez-avalanche-inclement-weather-hampering-rescue-ops-union-minister-jitendra-singh20261231160810/)
 - No Chinar Corps X post link found via search this run (index lag); LG J&K condolence post 31 Dec 14:25 IST (text only) https://x.com/OfficeOfLGJandK/status/2138559551427518797.
+
+## Update 1 Jan 2027 15:10 IST (KN breaking desk)
+- Toll at least 41 (officials; India Today via NewsBytes 15:05 IST, BusinessToday 14:31 IST, Times Now 14:19 IST); 11 more bodies recovered on 1 Jan.
+- Missing: 22 (India Today) / 25-28 (CM Omar Abdullah) -> say "more than 20".
+- Army Chinar Corps: ~163 in area, 107 rescued. Omar: heavy snowfall impeding rescue; exact toll known only once all bodies retrieved.
