@@ -32,9 +32,14 @@ def _cover_crop(im, size):
     return im.crop((x, y, x + w, y + h))
 
 
+STOP = {"AS", "OF", "IN", "TO", "AND", "FOR", "WITH", "THE", "A", "AN", "ON", "AT", "BY", "FROM", "OVER", "AFTER", "AMID", "OR", "IS", "ARE"}
+
+
 def short_words(text, n=6):
     words = re.sub(r"[^A-Za-z0-9₹%$&'.,:\- ]", "", text).upper().split()
-    return " ".join(words[:n])
+    w = words[:n]
+    while len(w) > 3 and w[-1] in STOP: w.pop()          # never end on a dangling word ("... AS IAF")
+    return " ".join(w)
 
 
 def make_cover(src, headline, out, shape="9x16", t=2.0, chip=None, crop_top=None, bug=True, credit=None):
