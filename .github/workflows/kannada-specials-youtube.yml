@@ -1,0 +1,57 @@
+# Vijay, 1 Jan 2027 23:52: Specials stay on air up to 7 days; "the off air specials will go to YouTube uploads as regular videos".
+# Uploads every ACTIVE Kannada Special that is >=6 days old (retires at >7; already-retired ones only by manual dispatch, to avoid duplicates of earlier Mac uploads), whose feature<N>.mp4 is still in release
+# kannada-live, as a PUBLIC regular video + ವಿಎನ್‌ಎನ್ ವಿಶೇಷ playlist. Runs 08:11 IST, 30 min BEFORE the auto-retire job (which lets the video go).
+# Done slots are remembered in kannada/features/yt_uploaded.json (never twice). Secrets: YT_CLIENT_JSON / YT_REFRESH_TOKEN.
+name: Kannada VNN Specials to YouTube (after on-air life)
+on:
+  schedule:
+    - cron: "41 2 * * *"   # 08:11 IST
+  workflow_dispatch:
+    inputs:
+      slots:
+        description: "Space-separated slots to upload now (empty = automatic)"
+        default: ""
+permissions:
+  contents: write
+concurrency: { group: kannada-specials-youtube, cancel-in-progress: false }
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Pick Specials and upload
+        run: |
+          [ -n "$YT_CLIENT_JSON" ] && [ -n "$YT_REFRESH_TOKEN" ] || { echo "::error::YT secrets missing"; exit 1; }
+          printf '%s' "$YT_CLIENT_JSON" > ~/.vijaynews_yt_client.json
+          python3 -c "import json,os;json.dump({'refresh_token':os.environ['YT_REFRESH_TOKEN'].strip()},open(os.path.expanduser('~/.vijaynews_yt_token.json'),'w'))"
+          [ -f kannada/features/yt_uploaded.json ] && cp kannada/features/yt_uploaded.json ~/.vnn_specials_uploaded.json || echo '{}' > ~/.vnn_specials_uploaded.json
+          SLOTS="${{ inputs.slots }}"
+          if [ -z "$SLOTS" ]; then
+            NOW=$(date -u +%s)
+            for f in kannada/features/[0-9]*_*.json; do
+              n=$(jq -r '.feature.slot' "$f"); [ "$n" = 9 ] && continue   # Bengaluru News has its own uploader
+              made=$(jq -r '.feature.made // empty' "$f"); [ -z "$made" ] && continue
+              me=$(date -u -d "$made" +%s 2>/dev/null) || continue
+              age=$(( (NOW-me)/86400 )); act=$(jq -r 'if .feature.active==false then "off" else "on" end' "$f")
+              [ "$act" = on ] && [ "$age" -ge 6 ] && SLOTS="$SLOTS $n"
+            done
+          fi
+          echo "candidate slots: $SLOTS"
+          mkdir -p ~/up; OK=""
+          for n in $SLOTS; do
+            jq -e --arg n "$n" 'has($n)' ~/.vnn_specials_uploaded.json >/dev/null && { echo "slot $n already uploaded"; continue; }
+            gh release download kannada-live -R "${{ github.repository }}" -p "feature$n.mp4" -D ~/up --clobber 2>/dev/null && OK="$OK $n" || echo "slot $n: no video in release - skipped"
+          done
+          [ -n "$OK" ] && python3 kannada/upload_specials.py ~/up $OK || echo "nothing to upload"
+          cp ~/.vnn_specials_uploaded.json kannada/features/yt_uploaded.json
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add kannada/features/yt_uploaded.json
+          git diff --cached --quiet || { git commit -qm "kannada: Specials uploaded to YouTube $OK"; for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && break; sleep 10; done; }
