@@ -9,112 +9,40 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
-   "place": "New Delhi, Delhi, India",
-   "icon": "globe",
-   "headline": "Two Indian sailors missing after tanker hit near Hormuz",
-   "headline_spoken": "Two Indian sailors are missing after an oil tanker was struck by a projectile near the Strait of Hormuz.",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "body": "Two Indian sailors are missing after an oil tanker was struck by a projectile near the Strait of Hormuz on New Year's Eve. The Liberia-flagged supertanker was carrying 13 Indian crew members bound for Fujairah in the United Arab Emirates. Shipping Minister Sarbananda Sonowal said three people remain unaccounted for, including the two Indians. Firefighting and search-and-rescue operations are under way, and the rest of the crew are still on board. The minister said the government is in close touch with the ship's managers and the relevant authorities. It is the latest in a string of attacks on ships in the region that have put Indian seafarers at risk.",
-   "shots": [
-    {
-     "line": "Two Indian sailors are missing",
-     "card": {
-      "label": "STRAIT OF HORMUZ",
-      "title": "Tanker hit by projectile",
-      "sub": "Two Indian sailors missing"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The Liberia-flagged supertanker was carrying",
-     "card": {
-      "label": "MT AL FAYA",
-      "title": "13 Indian crew on board",
-      "sub": "Liberia-flagged supertanker bound for Fujairah"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Shipping Minister Sarbananda Sonowal said",
-     "image": "https://pbs.twimg.com/media/HPM0Aw2aQAAFEYh?format=jpg&name=large",
-     "credit": "Ministry of Ports, Shipping and Waterways (X) • File photo",
-     "shows": [
-      "Sarbananda Sonowal"
-     ],
-     "textimg": true
-    },
-    {
-     "line": "Firefighting and search-and-rescue operations",
-     "card": {
-      "label": "RESCUE UNDER WAY",
-      "title": "Firefighting and search-and-rescue",
-      "sub": "Rest of the crew still on board"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The minister said the government",
-     "card": {
-      "label": "SHIPPING MINISTRY",
-      "title": "In close touch",
-      "sub": "With ship's managers and relevant authorities"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "It is the latest in",
-     "card": {
-      "label": "INDIAN SEAFARERS",
-      "title": "String of attacks",
-      "sub": "On merchant ships in the region"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "video_checked": "Read @sarbanandsonwal incident post (31 Dec 23:38 IST): text only, no photo or video. site:x.com searches for @shipmin_india and @dgshipping_IN posts on MT AL FAYA: none found. Used a @shipmin_india photo of the minister (8 Aug 2026, file). No official video of the incident.",
-   "visual_check": "1 card: incident. 2 card: ship and crew from body. 3 Ministry of Ports, Shipping and Waterways graphic with photos of Sarbananda Sonowal on stage and speaking at a podium (E-Samudra launch, file), fits the minister's statement line. 4 card: rescue. 5 card: coordination. 6 card: context.",
-   "sources_checked": "https://x.com/sarbanandsonwal/status/2138698709290700934 - minister's post: MT AL FAYA, 13 Indian seafarers, struck by projectile heading to Fujairah, 3 unaccounted incl. 2 Indians, firefighting and SAR under way | https://www.tribuneindia.com/news/indian-seafarers-missing/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal - same facts, Liberia-flagged VLCC, published 1 Jan 02:52 IST | https://www.deccanherald.com/world/west-asia/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-4273910 - two Indian seafarers missing after tanker attacked in Hormuz",
-   "event_time_ist": "2026-12-31 23:38",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "topic_id": "2027-01-01-hormuz-tanker-indian-sailors-missing"
-  },
-  {
-   "section": "National News",
-   "tag": "NATIONAL",
    "place": "Gurez, Bandipora, Jammu and Kashmir, India",
    "icon": "pin",
-   "headline": "Gurez avalanche: 107 rescued, about 25 still missing",
-   "headline_spoken": "In Kashmir's Gurez valley, the Army has rescued one hundred and seven people, but about twenty-five are still missing after an avalanche buried a village.",
+   "headline": "Gurez avalanche toll rises to at least 41",
+   "headline_spoken": "The death toll from the avalanche in Kashmir's Gurez valley has risen to at least forty-one.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "body": "Rescue teams in Kashmir's Gurez valley are still searching for about 25 people missing after an avalanche buried a village. The Army says 107 people have been rescued and at least 30 bodies recovered from GG Sheikh village, where about 163 people lived. Chief Minister Omar Abdullah has asked the Centre for more disaster response teams, machinery and helicopters. Union Home Minister Amit Shah, who met him in New Delhi, said the Centre stands firmly with Jammu and Kashmir. Helicopter flights have now resumed, and Air Force Chinooks are flying stranded villagers out to Srinagar. The weather office has warned of more avalanches, with fresh snow expected in the coming days.",
+   "body": "The death toll from the avalanche in Kashmir's Gurez valley has risen to at least 41. Rescuers recovered eleven more bodies from GG Sheikh village, and more than 20 people are still missing. The Army says about 163 people were in the area, and 107 have been rescued, while helicopters fly in relief supplies. Chief Minister Omar Abdullah says heavy snowfall is slowing the search, and the exact toll will be known only when all the bodies are recovered. Air Force Chinooks are flying stranded villagers out to safety. The weather office has warned of more avalanches, with fresh snow expected in the coming days.",
    "shots": [
     {
-     "line": "Rescue teams in Kashmir's Gurez",
+     "line": "The death toll from the avalanche",
      "image": "https://video.twimg.com/amplify_video/2138584790723092480/vid/avc1/1276x720/8aa-jcPYS1oiYPQb.mp4?tag=29",
      "start": 0,
      "credit": "Office of Deputy CM J&K (X)",
      "shows": []
     },
     {
-     "line": "The Army says 107 people",
+     "line": "Rescuers recovered eleven more bodies",
      "card": {
       "label": "GG SHEIKH, GUREZ",
-      "title": "107 rescued, about 25 missing",
-      "sub": "At least 30 bodies recovered, says the Army"
+      "title": "At least 41 dead",
+      "sub": "More than 20 still missing"
      },
      "credit": "VNN Graphics"
     },
     {
-     "line": "Chief Minister Omar Abdullah has",
+     "line": "The Army says about 163",
+     "image": "https://pbs.twimg.com/media/HazEl8zaQAA_fc2?format=jpg&name=large",
+     "credit": "Indian Air Force (X)",
+     "shows": []
+    },
+    {
+     "line": "Chief Minister Omar Abdullah says",
      "image": "https://pbs.twimg.com/media/HZA-U29akAAwDoj?format=jpg&name=large",
      "credit": "Office of CM J&K (X) • File photo",
      "shows": [
@@ -122,15 +50,7 @@
      ]
     },
     {
-     "line": "Union Home Minister Amit Shah,",
-     "image": "https://pbs.twimg.com/media/Hae-Bh-bYAAzUkL?format=jpg&name=large",
-     "credit": "Amit Shah (X) • File photo",
-     "shows": [
-      "Amit Shah"
-     ]
-    },
-    {
-     "line": "Helicopter flights have now",
+     "line": "Air Force Chinooks are flying",
      "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2026-12-31/iaf_chinook_gurez_clip1.mp4",
      "start": 0,
      "credit": "Indian Air Force (X) • File video",
@@ -144,9 +64,9 @@
      "shows": []
     }
    ],
-   "video_checked": "site:x.com searches for @OfficeofDYCMJK, @OfficeOfLGJandK, @CM_JnK, @OmarAbdullah, @AmitShah, @IAF_MCC and @diprjk posts on the Gurez GG Sheikh avalanche: @OfficeofDYCMJK post 2138584899926032672 (31 Dec 16:05 IST) has an official video of the buried village and rescuers, used as the opening shot; @OfficeOfLGJandK post is text only; Amit Shah's post on the meeting not found as a link, so his official file photo of a review meeting is used; IAF Chinook evacuation clip and @diprjk Gurez helicopter video (file) on the rescue and weather lines.",
-   "visual_check": "1 Deputy CM office video 0 s: snow-buried houses of GG Sheikh, rescuers digging in deep snow, nothing graphic. 2 VNN card with the Army count. 3 Omar Abdullah photo on his line. 4 Amit Shah in an official review meeting (file) on his line. 5 IAF Chinook on snow field with stranded people (file) on the helicopter flights line. 6 helicopter over deep snow in Gurez (file) on the snow warning line.",
-   "sources_checked": "https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1 (1 Jan 10:38 IST Chinar Corps: 107 rescued, 30 bodies, 26 missing of ~163; 12:17 IST IAF airlifted 77 from Gurez to Srinagar, 70 by two Chinooks; helicopter services resumed from Bandipora) | common/research/pool.md desk 11:55 (Army 1 Jan ~11:00: 107 rescued, 30 bodies, 26 missing; police 31 bodies, 25 missing; kashmirhorizon, asianmail, ANI) | https://www.thehansindia.com/news/cities/new-delhi/jk-cm-omar-abdullah-meets-amit-shah-seeks-additional-ndrf-teams-helicopters-for-avalanche-rescue-operations-1157958 | https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960 | https://x.com/OfficeofDYCMJK/status/2138584899926032672",
+   "video_checked": "site:x.com searches for @OfficeofDYCMJK, @OfficeOfLGJandK, @CM_JnK, @OmarAbdullah, @AmitShah, @IAF_MCC and @diprjk posts on the Gurez GG Sheikh avalanche: @OfficeofDYCMJK post 2138584899926032672 (31 Dec 16:05 IST) has an official video of the buried village and rescuers, used as the opening shot; @OfficeOfLGJandK post is text only; Amit Shah's post on the meeting not found as a link, so his official file photo of a review meeting is used; IAF Chinook evacuation clip and @diprjk Gurez helicopter video (file) on the rescue and weather lines. 16:00 IST BREAKING update: site:x.com searches for @ChinarcorpsIA, @CM_JnK, @PMOIndia and @IAF_MCC Gurez posts found no newer official video; IAF photo HazEl8zaQAA_fc2 (Cheetah being loaded with relief in snow, viewed) added; Amit Shah line dropped.",
+   "visual_check": "1 Deputy CM office video: buried houses of GG Sheikh, rescuers digging, nothing graphic. 2 VNN card with the new toll. 3 IAF photo: relief loaded onto a Cheetah helicopter on a snowy helipad, no victims. 4 Omar Abdullah photo on his line. 5 IAF Chinook evacuation clip (file). 6 J&K DIPR Gurez helicopter video (file) on the weather line. No bodies shown.",
+   "sources_checked": "https://www.businesstoday.in/india/story/gurez-avalanche-30-bodies-recovered-so-far-jk-cm-omar-abdullah-says-heavy-snowfall-impeding-rescue-ops-576751-2027-01-01 (14:31 IST: at least 41 dead, 11 bodies since 6 am, Omar: 25-28 missing, exact toll once all retrieved) | https://www.newsbytesapp.com/news/india/avalanche-devastates-j-k-village-triggers-warnings/story (15:05 IST: at least 41, 22 missing, Chinar Corps 163 in area/107 rescued) | https://theglobalkashmir.com/gurez-avalanche-tragedy-death-toll-rises-to-41-five-more-bodies-recovered-four-airlifted-27-families-evacuated/ | https://www.outlookindia.com/national/breaking-news-india-live-updates-jammu-and-kashmir-avalanche-gurez-new-year-2027-wishes-imd-up-election-delimitation-commission-jan-1 (1 Jan 10:38 IST Chinar Corps: 107 rescued, 30 bodies, 26 missing of ~163; 12:17 IST IAF airlifted 77 from Gurez to Srinagar, 70 by two Chinooks; helicopter services resumed from Bandipora) | common/research/pool.md desk 11:55 (Army 1 Jan ~11:00: 107 rescued, 30 bodies, 26 missing; police 31 bodies, 25 missing; kashmirhorizon, asianmail, ANI) | https://www.thehansindia.com/news/cities/new-delhi/jk-cm-omar-abdullah-meets-amit-shah-seeks-additional-ndrf-teams-helicopters-for-avalanche-rescue-operations-1157958 | https://www.greaterkashmir.com/national/centre-stands-firm-with-jk-people-will-extend-every-possible-help-amit-shah-tells-omar-abdullah-12970960 | https://x.com/OfficeofDYCMJK/status/2138584899926032672",
    "event_time_ist": "31 Dec 2026 16:15 IST (Omar-Shah meeting); toll as of 1 Jan 2027 07:13 IST",
    "live_as_of": "1 Jan 2027 12:17 IST: Army 107 rescued, at least 30 bodies, about 25 missing; IAF Chinook airlift to Srinagar under way",
    "image_query": "",
@@ -520,6 +440,84 @@
    "place_query": "",
    "scope": "common",
    "topic_id": "2027-01-01-aadhaar-free-email-update-extended"
+  },
+  {
+   "section": "International News",
+   "tag": "INTERNATIONAL",
+   "place": "New Delhi, Delhi, India",
+   "icon": "globe",
+   "headline": "Two Indian sailors missing after tanker hit near Hormuz",
+   "headline_spoken": "Two Indian sailors are missing after an oil tanker was struck by a projectile near the Strait of Hormuz.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Two Indian sailors are missing after an oil tanker was struck by a projectile near the Strait of Hormuz on New Year's Eve. The Liberia-flagged supertanker was carrying 13 Indian crew members bound for Fujairah in the United Arab Emirates. Shipping Minister Sarbananda Sonowal said three people remain unaccounted for, including the two Indians. Firefighting and search-and-rescue operations are under way, and the rest of the crew are still on board. The minister said the government is in close touch with the ship's managers and the relevant authorities. It is the latest in a string of attacks on ships in the region that have put Indian seafarers at risk.",
+   "shots": [
+    {
+     "line": "Two Indian sailors are missing",
+     "card": {
+      "label": "STRAIT OF HORMUZ",
+      "title": "Tanker hit by projectile",
+      "sub": "Two Indian sailors missing"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The Liberia-flagged supertanker was carrying",
+     "card": {
+      "label": "MT AL FAYA",
+      "title": "13 Indian crew on board",
+      "sub": "Liberia-flagged supertanker bound for Fujairah"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Shipping Minister Sarbananda Sonowal said",
+     "image": "https://pbs.twimg.com/media/HPM0Aw2aQAAFEYh?format=jpg&name=large",
+     "credit": "Ministry of Ports, Shipping and Waterways (X) • File photo",
+     "shows": [
+      "Sarbananda Sonowal"
+     ],
+     "textimg": true
+    },
+    {
+     "line": "Firefighting and search-and-rescue operations",
+     "card": {
+      "label": "RESCUE UNDER WAY",
+      "title": "Firefighting and search-and-rescue",
+      "sub": "Rest of the crew still on board"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The minister said the government",
+     "card": {
+      "label": "SHIPPING MINISTRY",
+      "title": "In close touch",
+      "sub": "With ship's managers and relevant authorities"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "It is the latest in",
+     "card": {
+      "label": "INDIAN SEAFARERS",
+      "title": "String of attacks",
+      "sub": "On merchant ships in the region"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "Read @sarbanandsonwal incident post (31 Dec 23:38 IST): text only, no photo or video. site:x.com searches for @shipmin_india and @dgshipping_IN posts on MT AL FAYA: none found. Used a @shipmin_india photo of the minister (8 Aug 2026, file). No official video of the incident.",
+   "visual_check": "1 card: incident. 2 card: ship and crew from body. 3 Ministry of Ports, Shipping and Waterways graphic with photos of Sarbananda Sonowal on stage and speaking at a podium (E-Samudra launch, file), fits the minister's statement line. 4 card: rescue. 5 card: coordination. 6 card: context.",
+   "sources_checked": "https://x.com/sarbanandsonwal/status/2138698709290700934 - minister's post: MT AL FAYA, 13 Indian seafarers, struck by projectile heading to Fujairah, 3 unaccounted incl. 2 Indians, firefighting and SAR under way | https://www.tribuneindia.com/news/indian-seafarers-missing/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal - same facts, Liberia-flagged VLCC, published 1 Jan 02:52 IST | https://www.deccanherald.com/world/west-asia/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-4273910 - two Indian seafarers missing after tanker attacked in Hormuz",
+   "event_time_ist": "2026-12-31 23:38",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-01-hormuz-tanker-indian-sailors-missing"
   },
   {
    "section": "International News",

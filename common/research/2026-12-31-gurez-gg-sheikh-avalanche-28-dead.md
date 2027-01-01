@@ -57,3 +57,7 @@ The poster's unconfirmed claims (entire village and an Army cantonment unit repo
 - Toll at least 41 (officials; India Today via NewsBytes 15:05 IST, BusinessToday 14:31 IST, Times Now 14:19 IST); 11 more bodies recovered on 1 Jan.
 - Missing: 22 (India Today) / 25-28 (CM Omar Abdullah) -> say "more than 20".
 - Army Chinar Corps: ~163 in area, 107 rescued. Omar: heavy snowfall impeding rescue; exact toll known only once all bodies retrieved.
+
+## Update 1 Jan 2027 16:05 IST (EN breaking watch)
+- EN story 1 now BREAKING "Gurez avalanche toll rises to at least 41": 41 dead, 11 bodies recovered 1 Jan, "more than 20" missing, Army 163 in area / 107 rescued, Omar: exact toll once all bodies retrieved. Sources: businesstoday 14:31 IST, newsbytes/India Today 15:05 IST, theglobalkashmir.
+- PMNRF ex gratia (Rs 2 lakh / Rs 50,000) seen only in newsbytes - not used in EN (single source). IAF photo https://pbs.twimg.com/media/HazEl8zaQAA_fc2?format=jpg&name=large viewed: relief loaded onto Cheetah on snowy helipad.
