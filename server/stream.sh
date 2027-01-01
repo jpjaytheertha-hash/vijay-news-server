@@ -369,7 +369,7 @@ start_stream() {
     if [ "$fnum" -ge 4 ]; then FE=1; elif [ "$fnum" -ge 2 ]; then FE=2; else FE=4; fi
   fi
   if [ "$fnum" -gt 0 ]; then
-    # Vijay, 15 Dec 2026 11:57: "A story can run for max of 3-4 days and per day 3 times only."
+    # Vijay, 15 Dec 2026 11:57: "A story can run for max of 3-4 days and per day 3 times only." -> Vijay, 1 Jan 2027 23:46: "one special story can be aired only once in a day" (VN_FEATURE_PER_DAY, default 1).
     # Kannada only: tally each Special that actually aired (elapsed in feature_sched since the last restart,
     # same check as the feature_idx advance just below) into a per-slot, per-IST-day count, used by the
     # 3x/day cap at selection time further down.
@@ -545,7 +545,7 @@ start_stream() {
               cand="${FT[$(( (fi_ + try) % fnum ))]}"; csn=${cand#feature}; csn=${csn%%_*}
               if [ "$bnseg_" -eq 1 ] && [ "$csn" = "${VN_BENGALURU_SLOT:-9}" ]; then try=$((try + 1)); continue; fi
               cc=$(awk -v s="$csn" '$1==s{print $2}' "$DCF" 2>/dev/null); cc=${cc:-0}
-              if [ "$cc" -lt 3 ]; then chosen="$cand"; fi_=$(( fi_ + try + 1 )); break; fi
+              if [ "$cc" -lt "${VN_FEATURE_PER_DAY:-1}" ]; then chosen="$cand"; fi_=$(( fi_ + try + 1 )); break; fi
               try=$((try + 1))
             done
             if [ -n "$chosen" ]; then
