@@ -1,0 +1,1252 @@
+{
+ "id": "7_fragile_five",
+ "source_lang": "en",
+ "source_file": "english/features/7_fragile_five.json",
+ "src_title": "Fragile Five to top five: how strong is India's economy?",
+ "src_intro": "In twenty thirteen, the rupee lost almost four per cent in a single day, and India was named one of the five economies most likely to break. In twenty twenty-six, a war pushed oil towards a hundred and twenty dollars and the rupee to its weakest ever, and India still grew at seven point nine per cent. In this VNN Special: how India left the Fragile Five, how it survived the oil shock, and the honest maths behind the top-five claim.",
+ "src_outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network.",
+ "src_youtube": {
+  "title": "Fragile Five to Top Five Explained: How Strong Is India's Economy? Rupee, Forex, GDP | VNN Special",
+  "hook": "FRAGILE FIVE TO TOP FIVE?",
+  "hook2": "RUPEE 68 TO 93, YET 7.9%",
+  "first": "Jaishankar told Parliament India has moved 'from the Fragile Five to the Top Five'. We check the claim: the 2013 taper tantrum, how India built a $700 billion forex cushion, the 2026 oil shock and the $133 billion NRI deposit window, the IMF ranking, and what the rupee at 93 means for you.",
+  "tags": [
+   "Fragile Five",
+   "Fragile Five to Top Five",
+   "Jaishankar Fragile Five",
+   "Indian economy 2026",
+   "India GDP 7.9%",
+   "rupee record low",
+   "rupee vs dollar",
+   "India forex reserves",
+   "FCNR swap 2026",
+   "taper tantrum 2013",
+   "India fourth largest economy",
+   "IMF India ranking",
+   "India Japan GDP",
+   "RBI repo rate 6%",
+   "inflation 6.17%",
+   "India EU FTA",
+   "Indian economy explained"
+  ],
+  "hashtags": [
+   "#FragileFive",
+   "#IndianEconomy",
+   "#VNNSpecial"
+  ],
+  "playlist": "VNN Specials",
+  "playlist2": "Business & Economy",
+  "trend_signal": "YouTube search, this week, by views (26 Dec 2026): CNN-News18 'The World Treats You Differently: Jaishankar On India's Rise From Fragile Five Economy' 14.95M/4 d; The Deshbhakt 'Who Really Benefits From India's Massive Trade Deals With US & EU?' 1.84M/6 d; Aman Sharma '$1 Trillion Race' 541K/2 d; Hype By Neharika 'Modi or Manmohan: Who handled economy better?' 407K/4 d; ANI, Capital TV, New Indian Express, Republic 'Fragile Five to Top Five' clips"
+ },
+ "template": {
+  "feature": {
+   "slot": 7,
+   "name": "fragile_five",
+   "title": "Fragile Five to top five: how strong is India's economy?",
+   "series": "VNN Special",
+   "active": true,
+   "made": "26 Dec 2026",
+   "facts_as_of": "26 Dec 2026 (Jaishankar statements 21-22 Dec 2026; RBI reserves week to 18 Dec 2026; rupee close 24 Dec 2026; CPI Nov 2026; RBI MPC 4 Dec 2026; IMF WEO Oct 2026)",
+   "look": "special-v3"
+  },
+  "channel": "VNN English",
+  "channel_en": "VNN",
+  "byline": "A Vijay Melpal Production",
+  "date_en": "",
+  "intro": "In twenty thirteen, the rupee lost almost four per cent in a single day, and India was named one of the five economies most likely to break. In twenty twenty-six, a war pushed oil towards a hundred and twenty dollars and the rupee to its weakest ever, and India still grew at seven point nine per cent. In this VNN Special: how India left the Fragile Five, how it survived the oil shock, and the honest maths behind the top-five claim.",
+  "youtube": {
+   "title": "Fragile Five to Top Five Explained: How Strong Is India's Economy? Rupee, Forex, GDP | VNN Special",
+   "hook": "FRAGILE FIVE TO TOP FIVE?",
+   "hook2": "RUPEE 68 TO 93, YET 7.9%",
+   "first": "Jaishankar told Parliament India has moved 'from the Fragile Five to the Top Five'. We check the claim: the 2013 taper tantrum, how India built a $700 billion forex cushion, the 2026 oil shock and the $133 billion NRI deposit window, the IMF ranking, and what the rupee at 93 means for you.",
+   "tags": [
+    "Fragile Five",
+    "Fragile Five to Top Five",
+    "Jaishankar Fragile Five",
+    "Indian economy 2026",
+    "India GDP 7.9%",
+    "rupee record low",
+    "rupee vs dollar",
+    "India forex reserves",
+    "FCNR swap 2026",
+    "taper tantrum 2013",
+    "India fourth largest economy",
+    "IMF India ranking",
+    "India Japan GDP",
+    "RBI repo rate 6%",
+    "inflation 6.17%",
+    "India EU FTA",
+    "Indian economy explained"
+   ],
+   "hashtags": [
+    "#FragileFive",
+    "#IndianEconomy",
+    "#VNNSpecial"
+   ],
+   "playlist": "VNN Specials",
+   "playlist2": "Business & Economy",
+   "trend_signal": "YouTube search, this week, by views (26 Dec 2026): CNN-News18 'The World Treats You Differently: Jaishankar On India's Rise From Fragile Five Economy' 14.95M/4 d; The Deshbhakt 'Who Really Benefits From India's Massive Trade Deals With US & EU?' 1.84M/6 d; Aman Sharma '$1 Trillion Race' 541K/2 d; Hype By Neharika 'Modi or Manmohan: Who handled economy better?' 407K/4 d; ANI, Capital TV, New Indian Express, Republic 'Fragile Five to Top Five' clips"
+  },
+  "outro": "That was a VNN Special. Thank you for watching. You're watching VNN, Vijay News Network."
+ },
+ "chapters": [
+  {
+   "src": {
+    "headline": "Fragile Five to top five",
+    "headline_spoken": "Act one. Fragile Five to top five.",
+    "tag": "INDIA",
+    "place": "New Delhi",
+    "stat": "TOP 5?",
+    "stat_label": "the claim in Parliament",
+    "facts": [
+     "A line in the Lok Sabha",
+     "Three trade deals",
+     "Millions watching"
+    ],
+    "sentences": [
+     "In the Lok Sabha, External Affairs Minister S Jaishankar rose to give a statement.",
+     "It was about Prime Minister Narendra Modi's eight-day tour of four countries.",
+     "Prague, Ottawa, Miami and Brussels.",
+     "In Brussels, India signed a free trade agreement with the European Union.",
+     "In Miami and in Ottawa, it concluded talks on trade deals with America and Canada.",
+     "The minister called it a hat-trick of trade deals.",
+     "Then he said the line that has since been watched by millions.",
+     "When you move from the Fragile Five to the top five, he said, the world treats you very differently.",
+     "One news clip of that moment crossed fourteen million views on YouTube in four days.",
+     "Fragile Five was never a compliment.",
+     "It was a label stuck on India when its currency was falling and foreign money was running for the exit.",
+     "So how did India get off that list, and does the top five claim hold up?",
+     "First, here is how the minister put it."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fragile.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZO0R5ObYAAdbGM?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo • Prague"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZrKFZ9aQAAABpv?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo • Brussels"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZYzsBdaUAEsELc?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo • Ottawa"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fragile.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 30
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYbfJEdbcAE99wN?format=jpg&name=large",
+     "credit": "PIB India (X) • Backgrounder",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fragile.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 44
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "TOP 5?",
+    "sources_checked": "Tribune / ANI 22 Dec 2026 (Jaishankar, Rajya Sabha: 'When you move from the Fragile Five to the Top Five, the world obviously treats you very differently'; hat-trick of FTAs), Millennium Post 23 Dec 2026 (suo motu statement on the 10-17 Dec visit to the Czech Republic, Canada, the US and Belgium), The Federal 21 Dec 2026 (Lok Sabha statement; 'Fragile Five' to 'Top Five'), Eastern Mirror 21 Dec 2026 (EU FTA signed, Canada CEPA negotiations concluded, US interim deal substantially concluded), MEA India (X) Lok Sabha video 21 Dec 2026, YouTube search 26 Dec 2026 (14.95M views in 4 days on one clip), https://www.tribuneindia.com/news/world/hat-trick-of-trade-deals-eam-jaishankar-calls-ftas-landmark-economic-decisions-for-india, https://www.millenniumpost.in/nation/from-fragile-five-to-top-five-world-sees-india-differently-eam-jaishankar-687967, https://thefederal.com/category/news/parliament-winter-session-day-1-live-updates-266866, https://www.easternmirrornagaland.com/winter-session-begins-with-govt-hailing-ftas-cong-uproar-over-tribal-rights-issue, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  },
+  {
+   "src": {
+    "headline": "Betting on India",
+    "headline_spoken": "External Affairs Minister S Jaishankar on why the world is upgrading ties with India.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, External Affairs Minister S Jaishankar tells the Lok Sabha that many nations told India openly they are betting on its growth and transformation, that India is now seen as a trustworthy and reliable partner, and that when you move from the Fragile Five to the top five, the world treats you very differently."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fragile.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 51.6
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fragile.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 51.6
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Tribune / ANI 22 Dec 2026 (Jaishankar, Rajya Sabha: 'When you move from the Fragile Five to the Top Five, the world obviously treats you very differently'; hat-trick of FTAs), Millennium Post 23 Dec 2026 (suo motu statement on the 10-17 Dec visit to the Czech Republic, Canada, the US and Belgium), The Federal 21 Dec 2026 (Lok Sabha statement; 'Fragile Five' to 'Top Five'), Eastern Mirror 21 Dec 2026 (EU FTA signed, Canada CEPA negotiations concluded, US interim deal substantially concluded), MEA India (X) Lok Sabha video 21 Dec 2026, YouTube search 26 Dec 2026 (14.95M views in 4 days on one clip), https://www.tribuneindia.com/news/world/hat-trick-of-trade-deals-eam-jaishankar-calls-ftas-landmark-economic-decisions-for-india, https://www.millenniumpost.in/nation/from-fragile-five-to-top-five-world-sees-india-differently-eam-jaishankar-687967, https://thefederal.com/category/news/parliament-winter-session-day-1-live-updates-266866, https://www.easternmirrornagaland.com/winter-session-begins-with-govt-hailing-ftas-cong-uproar-over-tribal-rights-issue, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  },
+  {
+   "src": {
+    "headline": "The summer the rupee broke",
+    "headline_spoken": "Act two. The summer the rupee broke.",
+    "tag": "INDIA",
+    "place": "Mumbai",
+    "stat": "68.85",
+    "stat_label": "rupees per dollar, 2013",
+    "facts": [
+     "The taper tantrum",
+     "Five fragile economies",
+     "A $34 bn rescue"
+    ],
+    "sentences": [
+     "In twenty thirteen, the head of America's central bank hinted that the era of cheap dollars would soon end.",
+     "Investors pulled money out of emerging markets almost overnight.",
+     "The countries that depended most on foreign money were hit hardest.",
+     "The bank Morgan Stanley grouped five of them under one name: the Fragile Five.",
+     "On the twenty-eighth of August, the rupee fell nearly four per cent in a single day, to a record low of sixty-eight rupees and eighty-five paise to the dollar.",
+     "India was buying far more from the world than it was selling.",
+     "Its current account deficit had reached four point eight per cent of GDP, about eighty-eight billion dollars in one year.",
+     "Oil cost more than a hundred dollars a barrel, and Indians were importing gold in huge amounts.",
+     "Prices at home were rising at close to ten per cent a year.",
+     "Foreign exchange reserves slipped to a three-year low of about two hundred and seventy-five billion dollars.",
+     "The government raised the duty on gold, and the Reserve Bank opened a special window for dollar deposits from Indians abroad.",
+     "That window brought in thirty-four billion dollars, and the rupee steadied.",
+     "The crisis passed, but the label stuck, with a lesson: fix the gaps, build the cushion, tame prices.",
+     "Over the next decade, that is what India set out to do."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HaRz5P2boAA6CBl?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYnobtCacAAmB1G?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_world.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 20
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "68.85",
+    "sources_checked": "ThePrint (28 Aug 2013: rupee fell 3.7% in a day to a record 68.85; CAD 4.8% of GDP, $88 bn in 2012-13; oil basket near $108), Business Standard 12 Mar 2014 (Fragile Five per Morgan Stanley; 68.85 intra-day low on 28 Aug 2013), SCMP (Morgan Stanley coined 'fragile five' – Turkey, South Africa, Brazil, India, Indonesia – during the 2013 taper tantrum), Business Standard 6 Dec 2013 (reserves hit a three-year low of $274.8 bn in early September; swap window opened 4 Sep), PTI / Business Standard 18 Dec 2013 (swap windows mopped up $34 bn), RBI Annual Report / Monetary Policy Report 2014 (forex inflows in excess of US$ 34 billion; import duty on gold), https://theprint.in/opinion/india-is-out-of-the-fragile-five-oil-shock-high-us-yields-cant-hit-it-like-in-2013/3107036/, https://business-standard.com/amp/article/finance/how-india-is-stacked-compared-with-fellow-fragile-economies-114031200016_1.html, https://www.scmp.com/comment/insight-opinion/united-states/article/2162983/why-fragile-five-emerging-market-currencies, https://www.business-standard.com/article/finance/forex-reserves-rise-by-5-bn-to-touch-291-3-bn-113120600761_1.html, https://www.business-standard.com/amp/article/finance/no-plans-to-buy-forex-from-markets-rajan-113121800744_1.html, https://website.rbi.org.in/documents/87730/39710577/0BUN101114_FL.pdf"
+   }
+  },
+  {
+   "src": {
+    "headline": "Building the cushion",
+    "headline_spoken": "Act three. Building the cushion.",
+    "tag": "INDIA",
+    "place": "New Delhi and Mumbai",
+    "stat": "$701 BN",
+    "stat_label": "forex reserves today",
+    "facts": [
+     "An inflation target",
+     "A smaller gap",
+     "Cleaner banks"
+    ],
+    "sentences": [
+     "The first change was in how India fights rising prices.",
+     "Since twenty sixteen, the law has given the Reserve Bank a target: four per cent inflation, with two points either side.",
+     "The second change was the gap with the world.",
+     "In twenty twenty-five twenty-six, the current account deficit was about twenty-five billion dollars, roughly half a per cent of GDP.",
+     "Software, services and money sent home by Indians abroad now pay for much of what India imports.",
+     "The third change was the cushion itself.",
+     "India's foreign exchange reserves now stand at about seven hundred billion dollars.",
+     "That is about two and a half times the cushion of twenty thirteen.",
+     "The fourth change was in the banks, which had been weighed down by bad loans.",
+     "Bad loans at government banks peaked above fourteen per cent in twenty eighteen, and are now below two per cent.",
+     "And growth kept coming, quarter after quarter.",
+     "In the July to September quarter, the economy grew seven point nine per cent.",
+     "Then, in twenty twenty-six, all of this was put to the test."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC1agAAMNZP?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • State Level Bankers' Committee"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYnobtCacAAmB1G?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_world.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 30
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEhaAAAF1UU?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZvsCGNaQAAM1K4?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Meeting with bankers"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYYDCvcbgAAFUAr?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "$701 BN",
+    "sources_checked": "RBI (flexible inflation target 4% +/- 2% under the amended RBI Act, 2016), ThePrint (CAD about $25 bn, ~0.6% of GDP in 2025-26), RBI weekly statistical supplement via ANI 25 Dec 2026 and Hans India (reserves $700.869 bn, week to 18 Dec 2026), PIB 12 Dec 2024 (PSB gross NPA 14.58% in Mar 2018), Finance Ministry 18 Nov 2026 via Business Today (GNPA 1.69% Sept 2026), MoSPI via ANI and DD News 30 Nov 2026 (GDP +7.9% in Q2 2026-27; RBI estimate 7.2%), https://theprint.in/opinion/india-is-out-of-the-fragile-five-oil-shock-high-us-yields-cant-hit-it-like-in-2013/3107036/, https://www.aninews.in/news/business/forex-reserves-decline-usd-117-billion-to-usd-70087-billion-in-week-ended-december-18-rbi20261225184159/, https://www.thehansindia.com/business/forex-reserves-down-117-billion-in-a-week-1155887, https://pib.gov.in/PressReleasePage.aspx?PRID=2083695, https://www.businesstoday.in/industry/banks/story/psu-banks-post-record-rs-1-09-lakh-crore-profit-in-h1-fy27-bad-loans-hit-new-low-568264-2026-11-18, https://www.aninews.in/news/business/indias-gdp-grows-79-in-q2-fy27-nominal-gdp-expands-12520261130161922/, https://ddnews.gov.in/en/indias-gdp-grows-7-9-in-july-september-quarter-beats-estimates-pm-modi-calls-country-a-global-bright-spot/"
+   }
+  },
+  {
+   "src": {
+    "headline": "The storm of twenty twenty-six",
+    "headline_spoken": "Act four. The storm of twenty twenty-six.",
+    "tag": "WORLD",
+    "place": "West Asia",
+    "stat": "$120",
+    "stat_label": "oil at its peak",
+    "facts": [
+     "War in West Asia",
+     "Rupee record lows",
+     "Fertiliser bill"
+    ],
+    "sentences": [
+     "At the end of February, a war involving Iran broke out in West Asia.",
+     "Oil prices jumped, at one point to close to a hundred and twenty dollars a barrel.",
+     "India imports more than eighty-five per cent of its crude, and about half of it comes through the Strait of Hormuz.",
+     "Every rise in oil meant more dollars leaving India each month.",
+     "The rupee slid to one record low after another.",
+     "By late May, it was close to ninety-seven to the dollar.",
+     "Some compared it with the summer of twenty thirteen.",
+     "The war also pushed up the price of fertiliser and gas, which India buys in large amounts from the Gulf.",
+     "The government had to find twenty-one thousand eight hundred crore rupees more for fertiliser subsidies.",
+     "The old question came back: was India fragile again?",
+     "This time, the answer was different, and the reason was the cushion.",
+     "In Parliament, the Finance Minister explained why the government needed more money in the middle of the year."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEsa4AAMzrY?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor in Singapore"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_shock.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 20
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEkaMAAaAqj?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor in Singapore"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_shock.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "$120",
+    "sources_checked": "Wright Research (war involving Iran from late Feb 2026; rupee record low close to 96.96; India imports close to 90% of crude), TIGI (record low of 96.96 per dollar in May 2026; crude above $90 as the US-Iran conflict intensified), India Macro Indicators (oil shock; ~85% crude imported, half via Hormuz), AI Timeline / Multibagg (Brent briefly toward $120; record lows Mar-May), Nirmala Sitharaman Office (X) 22 Dec 2026 (Supplementary Demands: Rs 21,800 crore for fertilisers; prices rising; stocks adequate), https://www.wrightresearch.in/blog/rupee-near-100-what-defending-it-costs-and-how-far-the-rbi-can-go/, https://tigi.global/articles/the-rupee-s-long-slide-why-india-s-currency-keeps-flirting-with-its-record-low, https://indiamacroindicators.co.in/resources/blogs/rupee-record-low-2026-what-indian-investors-should-know, https://aitimeline.in/indian-rupee-timeline-2026-oil-shocks-rbi-defense-5965/, https://x.com/nsitharamanoffc/status/2135405948865020311"
+   }
+  },
+  {
+   "src": {
+    "headline": "The fertiliser bill",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on the extra spending the war made necessary.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman tells the Lok Sabha that twenty-one thousand eight hundred crore rupees more is needed for fertilisers because prices are going up, and that the government made sure stocks are adequate so farmers do not face a shortage this rabi season."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_shock.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 52.2
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_shock.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 52.2
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Wright Research (war involving Iran from late Feb 2026; rupee record low close to 96.96; India imports close to 90% of crude), TIGI (record low of 96.96 per dollar in May 2026; crude above $90 as the US-Iran conflict intensified), India Macro Indicators (oil shock; ~85% crude imported, half via Hormuz), AI Timeline / Multibagg (Brent briefly toward $120; record lows Mar-May), Nirmala Sitharaman Office (X) 22 Dec 2026 (Supplementary Demands: Rs 21,800 crore for fertilisers; prices rising; stocks adequate), https://www.wrightresearch.in/blog/rupee-near-100-what-defending-it-costs-and-how-far-the-rbi-can-go/, https://tigi.global/articles/the-rupee-s-long-slide-why-india-s-currency-keeps-flirting-with-its-record-low, https://indiamacroindicators.co.in/resources/blogs/rupee-record-low-2026-what-indian-investors-should-know, https://aitimeline.in/indian-rupee-timeline-2026-oil-shocks-rbi-defense-5965/, https://x.com/nsitharamanoffc/status/2135405948865020311"
+   }
+  },
+  {
+   "src": {
+    "headline": "A hundred and thirty-three billion dollars",
+    "headline_spoken": "Act five. A hundred and thirty-three billion dollars.",
+    "tag": "INDIA",
+    "place": "Mumbai",
+    "stat": "$133 BN",
+    "stat_label": "from Indians abroad",
+    "facts": [
+     "The June package",
+     "A record cushion",
+     "Growth held"
+    ],
+    "sentences": [
+     "In early June, Reserve Bank Governor Sanjay Malhotra announced a package to pull foreign money in.",
+     "Its centrepiece was the tool used in twenty thirteen: a special swap window for dollar deposits from Indians abroad.",
+     "This time, the Reserve Bank bore the cost of protecting those deposits against currency swings.",
+     "Market estimates were far lower than what actually came.",
+     "By the time the deposit window closed, Indians abroad had put in nearly one hundred and thirty-three billion dollars.",
+     "Counting borrowings by companies and banks, the total crossed one hundred and forty-three billion dollars.",
+     "In the first week of September, India's reserves hit an all-time high of nearly seven hundred and eighty-six billion dollars.",
+     "The rupee came off its lows, and closed at ninety-three to the dollar on Christmas Eve.",
+     "The gap with the world stayed manageable, at two per cent of GDP in the July to September quarter.",
+     "And through it all, growth held up.",
+     "The Reserve Bank now expects the economy to grow seven and a half per cent this financial year.",
+     "Foreign leaders noticed, the minister told Parliament."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIE8bsAEffiE?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIEqaMAA0_bN?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Investors in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYnobszasAA5eGP?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_world.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "$133 BN",
+    "sources_checked": "Business Today 5 Jun 2026 (RBI Governor Sanjay Malhotra's package to attract foreign capital), ANI / Times of Oman 9 Jun 2026 (FCNR(B) swap facility from 8 Jun), Policy Circle (2026 swap at par – RBI bears the hedging cost), Entrepreneur India / Shankar IAS (inflows $143.5 bn by 18 Sep 2026; FCNR(B) nearly $133 bn, above market estimates), IANS via Punjab Kesari (all-time high $785.706 bn, week ended 4 Sep 2026), ETV Bharat / AIR News 24 Dec 2026 (rupee closed at 93.00), RBI via BW Businessworld and Adda247 (CAD $19.2 bn, 2.0% of GDP, Q2 2026-27), The Statesman / Angel One (4 Dec 2026: FY27 GDP forecast raised to 7.5%), https://www.businesstoday.in/latest/economy/story/rbi-monetary-policy-whatever-it-takes-to-defend-the-rupee-and-attract-foreign-capital-535156-2026-06-05, https://timesofoman.com/article/172773-rbi-launches-twin-usd-inr-forex-swap-facilities-to-attract-foreign-currency-inflows, https://www.policycircle.org/opinion/nri-deposits-forex-safety-net/, https://india.entrepreneur.com/business-news/rbis-concessional-forex-swap-window-draws-usd-143-5-bn, https://english.punjabkesari.com/business/indias-forex-reserves-stand-at-70087-billion, https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-24-2026-enn26122401004, https://www.businessworld.in/article/india-s-cad-widens-to-19-2-bn-reaches-2-of-gdp-in-q2-fy27-636168, https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  },
+  {
+   "src": {
+    "headline": "Weathering the storm",
+    "headline_spoken": "External Affairs Minister S Jaishankar on what foreign leaders told the Prime Minister.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, External Affairs Minister S Jaishankar tells the Lok Sabha that the leaders and business heads the Prime Minister met showed enormous interest in India's development, noted the seven point nine per cent growth rate, the fall in poverty and India's ability to weather the storms, and see India as a very important option."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_world.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 64.5
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_world.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 64.5
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Business Today 5 Jun 2026 (RBI Governor Sanjay Malhotra's package to attract foreign capital), ANI / Times of Oman 9 Jun 2026 (FCNR(B) swap facility from 8 Jun), Policy Circle (2026 swap at par – RBI bears the hedging cost), Entrepreneur India / Shankar IAS (inflows $143.5 bn by 18 Sep 2026; FCNR(B) nearly $133 bn, above market estimates), IANS via Punjab Kesari (all-time high $785.706 bn, week ended 4 Sep 2026), ETV Bharat / AIR News 24 Dec 2026 (rupee closed at 93.00), RBI via BW Businessworld and Adda247 (CAD $19.2 bn, 2.0% of GDP, Q2 2026-27), The Statesman / Angel One (4 Dec 2026: FY27 GDP forecast raised to 7.5%), https://www.businesstoday.in/latest/economy/story/rbi-monetary-policy-whatever-it-takes-to-defend-the-rupee-and-attract-foreign-capital-535156-2026-06-05, https://timesofoman.com/article/172773-rbi-launches-twin-usd-inr-forex-swap-facilities-to-attract-foreign-currency-inflows, https://www.policycircle.org/opinion/nri-deposits-forex-safety-net/, https://india.entrepreneur.com/business-news/rbis-concessional-forex-swap-window-draws-usd-143-5-bn, https://english.punjabkesari.com/business/indias-forex-reserves-stand-at-70087-billion, https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-24-2026-enn26122401004, https://www.businessworld.in/article/india-s-cad-widens-to-19-2-bn-reaches-2-of-gdp-in-q2-fy27-636168, https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  },
+  {
+   "src": {
+    "headline": "Top five? The honest maths",
+    "headline_spoken": "Act six. Top five? The honest maths.",
+    "tag": "INDIA",
+    "place": "New Delhi",
+    "stat": "#4 IN 2027",
+    "stat_label": "IMF projection",
+    "facts": [
+     "Dollars or purchasing power",
+     "Fastest growth",
+     "The critics' numbers"
+    ],
+    "sentences": [
+     "So, is India really a top-five economy?",
+     "The answer depends on how you count.",
+     "A year ago, the government's year-end review said India had overtaken Japan to become fourth, at about four point one eight trillion dollars.",
+     "The International Monetary Fund counts in dollars at market rates, so a weaker rupee shrinks India's economy on paper.",
+     "Its latest outlook puts India sixth this year, at about four point zero six trillion dollars, just behind Japan and Britain.",
+     "But the same outlook has India passing both of them next year, to become fourth.",
+     "Measured by what money buys at home, India is already the world's third-largest economy.",
+     "On growth, India is the fastest of the big economies, at about seven per cent, against under one per cent for Japan.",
+     "Critics point to other numbers.",
+     "Retail inflation rose to six point one seven per cent in November, above the Reserve Bank's upper limit, with food prices up nine per cent.",
+     "The Reserve Bank has raised its policy rate to six per cent to fight it.",
+     "And income per person, about two thousand seven hundred and fifty dollars, is still a small fraction of Japan's.",
+     "In Parliament, opposition members asked why the rupee is where it is.",
+     "The Finance Minister answered on growth, and on food prices."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYbfJEdbcAE99wN?format=jpg&name=large",
+     "credit": "PIB India (X) • Backgrounder",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 6
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "#4 IN 2027",
+    "sources_checked": "Government year-end review via AFP / Asharq Al-Awsat and Prothom Alo (30 Dec 2025: 'With GDP valued at $4.18 trillion, India has surpassed Japan'), IMF World Economic Outlook Oct 2026 via Japan Daily Sun, ChartRival and Admiral Markets (2026: Japan $4.34 tn, UK $4.27 tn, India $4.06 tn; 2027: India $4.52 tn, UK $4.49 tn, Japan $4.47 tn; India growth 7.0%, Japan 0.7%, UK 1.3%; India 3rd by PPP, $19.19 tn; per capita $2,750), MoSPI via Angel One and Oneindia (CPI 6.17% Nov 2026, food 9.04%), RBI MPC 4 Dec 2026 via Drishti and Univest (repo raised 50 bps to 6%), Nirmala Sitharaman Office (X) 22 Dec 2026 Lok Sabha reply, https://english.aawsat.com/business/5224873-india-overtakes-japan-worlds-4th-largest-economy, https://en.prothomalo.com/business/global/9z0uojg0j7, https://japandailysun.com/business/u-k-and-indian-economies-set-to-overtake-japan-imf-says, https://chartrival.com/countries/stories/india-vs-japan-economy, https://admiralmarkets.com/education/articles/fundamental-analysys/largest-economies-in-the-world, https://www.angelone.in/news/economy/india-s-retail-inflation-climbs-to-6-17-in-november-2026, https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html, https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026, https://x.com/nsitharamanoffc/status/2135406250703925276"
+   }
+  },
+  {
+   "src": {
+    "headline": "Growth and prices",
+    "headline_spoken": "Finance Minister Nirmala Sitharaman on growth and food inflation.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, Finance Minister Nirmala Sitharaman tells the Lok Sabha that India is now one of the biggest economies growing at the fastest rate, that when food inflation rises the government acts quickly, selling Bharat dal, atta and rice at affordable prices, and that results come with a lag."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 40.5
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_fastest.mp4",
+     "credit": "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 40.5
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "Government year-end review via AFP / Asharq Al-Awsat and Prothom Alo (30 Dec 2025: 'With GDP valued at $4.18 trillion, India has surpassed Japan'), IMF World Economic Outlook Oct 2026 via Japan Daily Sun, ChartRival and Admiral Markets (2026: Japan $4.34 tn, UK $4.27 tn, India $4.06 tn; 2027: India $4.52 tn, UK $4.49 tn, Japan $4.47 tn; India growth 7.0%, Japan 0.7%, UK 1.3%; India 3rd by PPP, $19.19 tn; per capita $2,750), MoSPI via Angel One and Oneindia (CPI 6.17% Nov 2026, food 9.04%), RBI MPC 4 Dec 2026 via Drishti and Univest (repo raised 50 bps to 6%), Nirmala Sitharaman Office (X) 22 Dec 2026 Lok Sabha reply, https://english.aawsat.com/business/5224873-india-overtakes-japan-worlds-4th-largest-economy, https://en.prothomalo.com/business/global/9z0uojg0j7, https://japandailysun.com/business/u-k-and-indian-economies-set-to-overtake-japan-imf-says, https://chartrival.com/countries/stories/india-vs-japan-economy, https://admiralmarkets.com/education/articles/fundamental-analysys/largest-economies-in-the-world, https://www.angelone.in/news/economy/india-s-retail-inflation-climbs-to-6-17-in-november-2026, https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html, https://www.drishtiias.com/daily-updates/daily-news-analysis/rbi-monetary-policy-review-december-2026, https://x.com/nsitharamanoffc/status/2135406250703925276"
+   }
+  },
+  {
+   "src": {
+    "headline": "What it means for you",
+    "headline_spoken": "Act seven. What it means for you.",
+    "tag": "INDIA",
+    "place": "Your home",
+    "stat": "Rs 93",
+    "stat_label": "for one dollar",
+    "facts": [
+     "Your rupee",
+     "Your loan",
+     "What to watch"
+    ],
+    "sentences": [
+     "For a family, the Fragile Five story is not about rankings; it is about prices, jobs and loans.",
+     "A weaker rupee makes imported things dearer, from fuel and phones to fees at a foreign university.",
+     "Higher interest rates mean dearer loans, and new borrowers feel it first.",
+     "For Indians working abroad, the same rupee means every dollar sent home is worth more.",
+     "And the new trade deals aim to open bigger markets for Indian textiles, leather, shoes and farm goods.",
+     "The real difference from twenty thirteen is the cushion, and a smaller gap with the world.",
+     "Watch three numbers in the weeks ahead.",
+     "The first official estimate of this year's growth is due in early January.",
+     "The Union Budget follows on the first of February, and the Reserve Bank reviews rates again that month.",
+     "If inflation cools and the rupee holds, the case that India has left the Fragile Five for good gets stronger.",
+     "Thirteen years ago, sixty-eight to the dollar was a crisis.",
+     "Today the rupee is weaker still, yet the economy grows at nearly eight per cent and the world is signing deals with it.",
+     "The minister summed up how the government sees India's place in the world now."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://pbs.twimg.com/media/HYYDCv1aoAEgFGh?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZ5iGC-bwAAAZ18?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZtiTVhbcAAgAUJ?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo • Brussels"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HYYDCvKagAAupIG?format=jpg&name=large",
+     "credit": "MyGov India (X) • File photo",
+     "textimg": true
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZQJIE8bsAEffiE?format=jpg&name=large",
+     "credit": "Reserve Bank of India (X) • File photo • Governor in Singapore"
+    },
+    {
+     "credit": "VNN Graphics"
+    },
+    {
+     "image": "https://pbs.twimg.com/media/HZiFi1ybsAAL1u5?format=jpg&name=large",
+     "credit": "Narendra Modi (X) • File photo • Miami"
+    },
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_terms.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0
+    }
+   ],
+   "keep": {
+    "section": "VNN Special",
+    "stat": "Rs 93",
+    "sources_checked": "ETV Bharat / Free Press Kashmir 24 Dec 2026 (rupee 93.00), ThePrint (68.85 in Aug 2013), Drishti / Univest (repo 6%, 4 Dec 2026), RBI via ANI 25 Dec 2026 (reserves $700.87 bn), Special 8 facts (next GDP data, first advance estimates, 7 Jan 2027), Union Budget presented on 1 February (convention since 2017), MEA India (X) Lok Sabha video 21 Dec 2026 (closing reflection), https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/, https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-24-2026-enn26122401004, https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html, https://www.nationpress.com/business/forex-reserves-slip-to-dollar70087-billion, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  },
+  {
+   "src": {
+    "headline": "On our terms",
+    "headline_spoken": "External Affairs Minister S Jaishankar's closing words to the Lok Sabha.",
+    "tag": "IN THEIR OWN WORDS",
+    "place": "Lok Sabha, New Delhi",
+    "stat": "FILM",
+    "stat_label": "official video",
+    "facts": [
+     "Official video",
+     "Shown with its original sound",
+     "Source credited on screen"
+    ],
+    "sentences": [
+     "In this official video, External Affairs Minister S Jaishankar tells the Lok Sabha that India engaged with Central Europe, North America, the world's largest economy and the European Union on its own terms, that it did not choose between partners or dilute its autonomy, and that this is what a confident, self-reliant and ambitious nation does."
+    ],
+    "strips": [],
+    "fx": {}
+   },
+   "shots": [
+    {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_terms.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 56.8
+    }
+   ],
+   "keep": {
+    "film": {
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/english/features/films/ff_terms.mp4",
+     "credit": "MEA India (X) • File video • Sansad TV feed • Lok Sabha",
+     "start": 0,
+     "dur": 56.8
+    },
+    "section": "VNN Special",
+    "stat": "FILM",
+    "sources_checked": "ETV Bharat / Free Press Kashmir 24 Dec 2026 (rupee 93.00), ThePrint (68.85 in Aug 2013), Drishti / Univest (repo 6%, 4 Dec 2026), RBI via ANI 25 Dec 2026 (reserves $700.87 bn), Special 8 facts (next GDP data, first advance estimates, 7 Jan 2027), Union Budget presented on 1 February (convention since 2017), MEA India (X) Lok Sabha video 21 Dec 2026 (closing reflection), https://freepresskashmir.news/2026/12/24/indian-rupee-closes-at-93-against-dollar-as-markets-weaken/, https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchange-rate-on-december-24-2026-enn26122401004, https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html, https://www.nationpress.com/business/forex-reserves-slip-to-dollar70087-billion, https://x.com/MEAIndia/status/2135087427694068178"
+   }
+  }
+ ],
+ "tx": {
+  "lang": "kn",
+  "title": "ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ: ಭಾರತದ ಆರ್ಥಿಕತೆ ಎಷ್ಟು ಬಲಿಷ್ಠ?",
+  "intro": "ವಿಎನ್‌ಎನ್ ಕನ್ನಡಕ್ಕೆ ಸ್ವಾಗತ. ಇದು ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ರೂಪಾಯಿ ಒಂದೇ ದಿನ ಸುಮಾರು ನಾಲ್ಕು ಪ್ರತಿಶತ ಕುಸಿಯಿತು, ಭಾರತ ಮುರಿದುಬೀಳಬಹುದಾದ ಐದು ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಒಂದು ಎನಿಸಿತು. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರಲ್ಲಿ ಯುದ್ಧ ತೈಲವನ್ನು ನೂರ ಇಪ್ಪತ್ತು ಡಾಲರ್ ಹತ್ತಿರ ತಳ್ಳಿತು, ರೂಪಾಯಿ ಇತಿಹಾಸದ ಅತಿ ದುರ್ಬಲ ಮಟ್ಟ ತಲುಪಿತು, ಆದರೂ ಭಾರತ ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಪ್ರತಿಶತ ಬೆಳೆಯಿತು. ಈ ವಿಶೇಷದಲ್ಲಿ: ಭಾರತ ದುರ್ಬಲ ಐದರ ಪಟ್ಟಿಯಿಂದ ಹೇಗೆ ಹೊರಬಂತು, ತೈಲ ಆಘಾತವನ್ನು ಹೇಗೆ ಎದುರಿಸಿತು, ಮತ್ತು ಮೊದಲ ಐದರ ಮಾತಿನ ಹಿಂದಿನ ನಿಜವಾದ ಲೆಕ್ಕ.",
+  "outro": "ಇದು ಭಾರತದ ಆರ್ಥಿಕ ಬಲದ ಕುರಿತ ನಮ್ಮ ವಿಶೇಷ ವರದಿ. ಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಹೂಡಿಕೆ ಸಲಹೆ ಅಲ್ಲ. ನೀವು ವೀಕ್ಷಿಸುತ್ತಿರುವುದು ವಿಎನ್‌ಎನ್ ಕನ್ನಡ. ನಮಸ್ಕಾರ.",
+  "youtube": {
+   "title": "ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ: ಭಾರತದ ಆರ್ಥಿಕತೆ ಎಷ್ಟು ಬಲಿಷ್ಠ? | Fragile Five",
+   "title_alt": "ರೂಪಾಯಿ ತೊಂಬತ್ತಮೂರು, ಆದರೂ ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಬೆಳವಣಿಗೆ: ಹೇಗೆ? | Indian Economy",
+   "title_alt2": "ಜೈಶಂಕರ್ ಹೇಳಿದ ಮೊದಲ ಐದು ಆರ್ಥಿಕತೆ ನಿಜವೇ? | India Top 5 Economy Kannada",
+   "description": "ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ಭಾರತ ದುರ್ಬಲ ಐದು ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಒಂದಾಗಿತ್ತು, ರೂಪಾಯಿ ಒಂದೇ ದಿನ ನಾಲ್ಕು ಪ್ರತಿಶತ ಕುಸಿದಿತ್ತು. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರಲ್ಲಿ ಯುದ್ಧ, ನೂರ ಇಪ್ಪತ್ತು ಡಾಲರ್ ತೈಲ ಮತ್ತು ದಾಖಲೆಯ ದುರ್ಬಲ ರೂಪಾಯಿ ನಡುವೆಯೂ ಭಾರತ ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಪ್ರತಿಶತ ಬೆಳೆಯಿತು. ಏಳುನೂರು ಶತಕೋಟಿ ಡಾಲರ್ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ, ನೂರಮೂವತ್ತಮೂರು ಶತಕೋಟಿ ಡಾಲರ್ ಅನಿವಾಸಿ ಠೇವಣಿ, ಮೊದಲ ಐದರ ಲೆಕ್ಕ ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥವನ್ನು ಇಲ್ಲಿ ತಿಳಿಯಿರಿ.\nJaishankar told Parliament India moved from the Fragile Five to the Top Five. The 2013 taper tantrum, the $700 billion forex cushion, the 2026 oil shock, the $133 billion NRI deposit window, the IMF ranking and what the rupee at 93 means for you, explained in Kannada.\n\n{CHAPTERS}\n\nಈ ವಿಡಿಯೋದಲ್ಲಿ ನೀವು ತಿಳಿಯುವುದು:\n• ದುರ್ಬಲ ಐದು ಎಂದರೇನು, ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ಏನಾಯಿತು\n• ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ತೈಲ ಆಘಾತವನ್ನು ಭಾರತ ಹೇಗೆ ಎದುರಿಸಿತು\n• ಮೊದಲ ಐದರ ಮಾತಿನ ಪ್ರಾಮಾಣಿಕ ಲೆಕ್ಕ ಮತ್ತು ನಿಮ್ಮ ಜೇಬಿಗೆ ಇದರ ಅರ್ಥ\n\nಇದು ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ, ಖರೀದಿ ಅಥವಾ ಮಾರಾಟದ ಸಲಹೆ ಅಲ್ಲ.\nಲೈವ್ ವೀಕ್ಷಿಸಿ: https://www.youtube.com/@VNNKannada/live\nಈ ವಿಡಿಯೋದ ಸ್ಕ್ರಿಪ್ಟ್, ಧ್ವನಿ ಮತ್ತು ಗ್ರಾಫಿಕ್ಸ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯಿಂದ ರೂಪಿತವಾಗಿವೆ.\n\n{CREDITS}\n\n#VNNKannada #FragileFive #IndianEconomy #ಭಾರತದಆರ್ಥಿಕತೆ",
+   "tags": [
+    "ದುರ್ಬಲ ಐದು",
+    "fragile five",
+    "fragile five to top five",
+    "jaishankar fragile five",
+    "indian economy kannada",
+    "ಭಾರತದ ಆರ್ಥಿಕತೆ",
+    "rupee record low",
+    "ರೂಪಾಯಿ ಮೌಲ್ಯ",
+    "rupee vs dollar",
+    "forex reserves india",
+    "ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ",
+    "taper tantrum 2013",
+    "india gdp 7.9",
+    "india fourth largest economy",
+    "imf india ranking",
+    "india japan gdp",
+    "fcnr swap",
+    "nri deposits",
+    "oil price india",
+    "hormuz",
+    "rbi repo rate 6",
+    "inflation 6.17",
+    "india eu fta",
+    "arthikate kannada",
+    "rupayi",
+    "ಆರ್ಥಿಕತೆ ವಿವರಣೆ",
+    "VNN Kannada",
+    "ವಿಎನ್‌ಎನ್ ಕನ್ನಡ",
+    "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ"
+   ],
+   "playlist": "ವಿಎನ್‌ಎನ್ ವಿಶೇಷ – ಜಾಗತಿಕ ಬಿಕ್ಕಟ್ಟು",
+   "category": "News & Politics",
+   "language": "kn",
+   "altered_content": true,
+   "title_en": "Fragile Five to Top Five Explained: How Strong Is India's Economy? | VNN Kannada",
+   "description_en": "In 2013 India was called one of the Fragile Five; in 2026 it took a war oil shock and a record-low rupee yet grew 7.9%. The $700 billion cushion, the $133 billion NRI window, the honest top-five maths and what it means for you. Information only, not investment advice.",
+   "thumbnail": {
+    "hook": "ದುರ್ಬಲ ಐದು → ಮೊದಲ ಐದು?",
+    "sub": "ರೂಪಾಯಿ ತೊಂಬತ್ತಮೂರು, ಬೆಳವಣಿಗೆ ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು",
+    "color": "gold"
+   }
+  },
+  "credits": {
+   "MEA India (X) • File video • Sansad TV feed • Lok Sabha": "ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಸಂಸತ್ ಟಿವಿ ಪ್ರಸಾರ • ಲೋಕಸಭೆ",
+   "Narendra Modi (X) • File photo • Prague": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಪ್ರಾಗ್",
+   "VNN Graphics": "ವಿಎನ್‌ಎನ್ ಗ್ರಾಫಿಕ್ಸ್",
+   "Narendra Modi (X) • File photo • Brussels": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ರಸೆಲ್ಸ್",
+   "Narendra Modi (X) • File photo • Ottawa": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಒಟ್ಟಾವಾ",
+   "PIB India (X) • Backgrounder": "ಪಿಐಬಿ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಹಿನ್ನೆಲೆ ಟಿಪ್ಪಣಿ",
+   "Reserve Bank of India (X) • File photo": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "MyGov India (X) • File photo": "ಮೈಗವ್ ಇಂಡಿಯಾ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ",
+   "Reserve Bank of India (X) • File photo • State Level Bankers' Committee": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ರಾಜ್ಯಮಟ್ಟದ ಬ್ಯಾಂಕರ್‌ಗಳ ಸಮಿತಿ",
+   "Reserve Bank of India (X) • File photo • Governor in Singapore": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸಿಂಗಾಪುರದಲ್ಲಿ ಗವರ್ನರ್",
+   "Reserve Bank of India (X) • File photo • Meeting with bankers": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಬ್ಯಾಂಕರ್‌ಗಳೊಂದಿಗೆ ಸಭೆ",
+   "Reserve Bank of India (X) • File photo • Investors in Singapore": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಸಿಂಗಾಪುರದಲ್ಲಿ ಹೂಡಿಕೆದಾರರೊಂದಿಗೆ",
+   "Nirmala Sitharaman Office (X) • File video • Sansad TV feed • Lok Sabha": "ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಕಚೇರಿ (ಎಕ್ಸ್) • ಕಡತ ವಿಡಿಯೋ • ಸಂಸತ್ ಟಿವಿ ಪ್ರಸಾರ • ಲೋಕಸಭೆ",
+   "Reserve Bank of India (X) • File photo • Governor Sanjay Malhotra": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ",
+   "Narendra Modi (X) • File photo • Miami": "ನರೇಂದ್ರ ಮೋದಿ (ಎಕ್ಸ್) • ಕಡತ ಚಿತ್ರ • ಮಿಯಾಮಿ"
+  },
+  "chapters": [
+   {
+    "headline": "ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ",
+    "headline_spoken": "ಮೊದಲ ಭಾಗ. ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ.",
+    "tag": "ಭಾರತ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಸಂಸತ್ತಿನಲ್ಲಿ ಹೇಳಿದ ಮಾತು",
+    "facts": [
+     "ಲೋಕಸಭೆಯ ಒಂದು ಮಾತು",
+     "ಮೂರು ವ್ಯಾಪಾರ ಒಪ್ಪಂದ",
+     "ಲಕ್ಷಾಂತರ ವೀಕ್ಷಕರು"
+    ],
+    "sentences": [
+     "ಲೋಕಸಭೆಯಲ್ಲಿ ವಿದೇಶಾಂಗ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್ ಒಂದು ಹೇಳಿಕೆ ನೀಡಲು ಎದ್ದು ನಿಂತರು.",
+     "ಅದು ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿಯವರ ನಾಲ್ಕು ದೇಶಗಳ ಎಂಟು ದಿನದ ಪ್ರವಾಸದ ಕುರಿತಾಗಿತ್ತು.",
+     "ಪ್ರಾಗ್, ಒಟ್ಟಾವಾ, ಮಿಯಾಮಿ ಮತ್ತು ಬ್ರಸೆಲ್ಸ್.",
+     "ಬ್ರಸೆಲ್ಸ್‌ನಲ್ಲಿ ಭಾರತ ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದ ಜೊತೆ ಮುಕ್ತ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಹಾಕಿತು.",
+     "ಮಿಯಾಮಿ ಮತ್ತು ಒಟ್ಟಾವಾದಲ್ಲಿ ಅಮೆರಿಕ ಹಾಗೂ ಕೆನಡಾದ ಜೊತೆಗಿನ ವ್ಯಾಪಾರ ಮಾತುಕತೆಗಳನ್ನು ಮುಗಿಸಿತು.",
+     "ಸಚಿವರು ಇದನ್ನು ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳ ಹ್ಯಾಟ್ರಿಕ್ ಎಂದು ಕರೆದರು.",
+     "ನಂತರ ಅವರು ಹೇಳಿದ ಒಂದು ಸಾಲನ್ನು ಲಕ್ಷಾಂತರ ಜನ ನೋಡಿದ್ದಾರೆ.",
+     "ನೀವು ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ ಬಂದಾಗ ಜಗತ್ತು ನಿಮ್ಮನ್ನು ಬೇರೆಯೇ ರೀತಿ ನೋಡುತ್ತದೆ ಎಂದರು.",
+     "ಆ ಕ್ಷಣದ ಒಂದು ಸುದ್ದಿ ಕ್ಲಿಪ್ ನಾಲ್ಕೇ ದಿನದಲ್ಲಿ ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಒಂದು ಕೋಟಿ ನಲವತ್ತು ಲಕ್ಷ ವೀಕ್ಷಣೆ ದಾಟಿತು.",
+     "ದುರ್ಬಲ ಐದು ಎಂಬುದು ಎಂದೂ ಹೊಗಳಿಕೆ ಆಗಿರಲಿಲ್ಲ.",
+     "ರೂಪಾಯಿ ಕುಸಿಯುತ್ತಿದ್ದಾಗ, ವಿದೇಶಿ ಹಣ ಹೊರಗೆ ಓಡುತ್ತಿದ್ದಾಗ ಭಾರತಕ್ಕೆ ಅಂಟಿಸಿದ ಹಣೆಪಟ್ಟಿ ಅದು.",
+     "ಹಾಗಾದರೆ ಭಾರತ ಆ ಪಟ್ಟಿಯಿಂದ ಹೇಗೆ ಹೊರಬಂತು, ಮೊದಲ ಐದರ ಮಾತು ನಿಜವೇ?",
+     "ಮೊದಲು, ಸಚಿವರೇ ಅದನ್ನು ಹೇಗೆ ಹೇಳಿದರು ಎಂಬುದನ್ನು ನೋಡೋಣ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಭಾರತದ ಮೇಲೆ ಜಗತ್ತಿನ ನಂಬಿಕೆ",
+    "headline_spoken": "ಜಗತ್ತು ಭಾರತದ ಜೊತೆಗಿನ ಸಂಬಂಧ ಏಕೆ ಉತ್ತಮಪಡಿಸುತ್ತಿದೆ ಎಂಬುದರ ಕುರಿತು ವಿದೇಶಾಂಗ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವ ಜೈಶಂಕರ್ ಲೋಕಸಭೆಗೆ ಹೇಳುತ್ತಾರೆ: ಹಲವು ದೇಶಗಳು ಭಾರತದ ಬೆಳವಣಿಗೆ ಮತ್ತು ಪರಿವರ್ತನೆಯ ಮೇಲೆ ಬಾಜಿ ಕಟ್ಟಿದ್ದೇವೆ ಎಂದು ಬಹಿರಂಗವಾಗಿ ಹೇಳಿವೆ, ಭಾರತ ಈಗ ನಂಬಿಕಸ್ಥ ಪಾಲುದಾರ, ಮತ್ತು ದುರ್ಬಲ ಐದರಿಂದ ಮೊದಲ ಐದಕ್ಕೆ ಬಂದಾಗ ಜಗತ್ತು ಬೇರೆಯೇ ರೀತಿ ನೋಡುತ್ತದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ರೂಪಾಯಿ ಮುರಿದ ಬೇಸಿಗೆ",
+    "headline_spoken": "ಎರಡನೇ ಭಾಗ. ರೂಪಾಯಿ ಮುರಿದ ಬೇಸಿಗೆ.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ",
+    "stat_label": "ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ಒಂದು ಡಾಲರ್‌ಗೆ ರೂಪಾಯಿ",
+    "facts": [
+     "ಟೇಪರ್ ಟ್ಯಾಂಟ್ರಮ್",
+     "ಐದು ದುರ್ಬಲ ಆರ್ಥಿಕತೆ",
+     "ಮೂವತ್ತುನಾಲ್ಕು ಶತಕೋಟಿ ಡಾಲರ್ ರಕ್ಷಣೆ"
+    ],
+    "sentences": [
+     "ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ಅಮೆರಿಕದ ಕೇಂದ್ರ ಬ್ಯಾಂಕ್‌ನ ಮುಖ್ಯಸ್ಥರು, ಅಗ್ಗದ ಡಾಲರ್‌ಗಳ ಕಾಲ ಬೇಗ ಮುಗಿಯಲಿದೆ ಎಂದು ಸುಳಿವು ನೀಡಿದರು.",
+     "ಹೂಡಿಕೆದಾರರು ಬೆಳೆಯುತ್ತಿರುವ ಮಾರುಕಟ್ಟೆಗಳಿಂದ ಹಣವನ್ನು ಒಂದೇ ರಾತ್ರಿಯಲ್ಲಿ ಎಳೆದುಕೊಂಡರು.",
+     "ವಿದೇಶಿ ಹಣವನ್ನು ಹೆಚ್ಚು ಅವಲಂಬಿಸಿದ್ದ ದೇಶಗಳಿಗೆ ಹೆಚ್ಚು ಪೆಟ್ಟು ಬಿತ್ತು.",
+     "ಮಾರ್ಗನ್ ಸ್ಟ್ಯಾನ್ಲಿ ಬ್ಯಾಂಕ್ ಅವುಗಳಲ್ಲಿ ಐದು ದೇಶಗಳನ್ನು ದುರ್ಬಲ ಐದು ಎಂಬ ಹೆಸರಿನಲ್ಲಿ ಗುಂಪು ಮಾಡಿತು.",
+     "ಆಗಸ್ಟ್ ಇಪ್ಪತ್ತೆಂಟರಂದು ರೂಪಾಯಿ ಒಂದೇ ದಿನದಲ್ಲಿ ಸುಮಾರು ನಾಲ್ಕು ಪ್ರತಿಶತ ಕುಸಿದು, ಡಾಲರ್‌ಗೆ ಅರವತ್ತೆಂಟು ರೂಪಾಯಿ ಎಂಬತ್ತೈದು ಪೈಸೆಯ ದಾಖಲೆಯ ಕನಿಷ್ಠಕ್ಕೆ ಇಳಿಯಿತು.",
+     "ಭಾರತ ಜಗತ್ತಿಗೆ ಮಾರುವುದಕ್ಕಿಂತ ಹೆಚ್ಚು ಖರೀದಿಸುತ್ತಿತ್ತು.",
+     "ಚಾಲ್ತಿ ಖಾತೆ ಕೊರತೆ ಜಿಡಿಪಿಯ ನಾಲ್ಕು ಪಾಯಿಂಟ್ ಎಂಟು ಪ್ರತಿಶತ, ಅಂದರೆ ಒಂದೇ ವರ್ಷದಲ್ಲಿ ಸುಮಾರು ಎಂಬತ್ತೆಂಟು ಶತಕೋಟಿ ಡಾಲರ್ ತಲುಪಿತ್ತು.",
+     "ತೈಲ ಬ್ಯಾರೆಲ್‌ಗೆ ನೂರು ಡಾಲರ್‌ಗಿಂತ ಹೆಚ್ಚಿತ್ತು, ಭಾರತೀಯರು ಚಿನ್ನವನ್ನೂ ಭಾರೀ ಪ್ರಮಾಣದಲ್ಲಿ ಆಮದು ಮಾಡುತ್ತಿದ್ದರು.",
+     "ದೇಶದೊಳಗೆ ಬೆಲೆಗಳು ವರ್ಷಕ್ಕೆ ಸುಮಾರು ಹತ್ತು ಪ್ರತಿಶತದಷ್ಟು ಏರುತ್ತಿದ್ದವು.",
+     "ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ ಮೂರು ವರ್ಷದ ಕನಿಷ್ಠವಾದ ಸುಮಾರು ಇನ್ನೂರ ಎಪ್ಪತ್ತೈದು ಶತಕೋಟಿ ಡಾಲರ್‌ಗೆ ಇಳಿಯಿತು.",
+     "ಸರ್ಕಾರ ಚಿನ್ನದ ಮೇಲಿನ ಸುಂಕ ಹೆಚ್ಚಿಸಿತು, ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ವಿದೇಶದಲ್ಲಿರುವ ಭಾರತೀಯರ ಡಾಲರ್ ಠೇವಣಿಗಳಿಗೆ ವಿಶೇಷ ಕಿಟಕಿ ತೆರೆಯಿತು.",
+     "ಆ ಕಿಟಕಿ ಮೂವತ್ತುನಾಲ್ಕು ಶತಕೋಟಿ ಡಾಲರ್ ತಂದಿತು, ರೂಪಾಯಿ ಸ್ಥಿರವಾಯಿತು.",
+     "ಬಿಕ್ಕಟ್ಟು ಮುಗಿಯಿತು, ಆದರೆ ಹಣೆಪಟ್ಟಿ ಉಳಿಯಿತು, ಜೊತೆಗೆ ಒಂದು ಪಾಠ: ಕೊರತೆ ತುಂಬಿ, ಕುಶನ್ ಕಟ್ಟಿ, ಬೆಲೆ ಹಿಡಿದಿಡಿ.",
+     "ಮುಂದಿನ ಒಂದು ದಶಕದಲ್ಲಿ ಭಾರತ ಮಾಡಲು ಹೊರಟದ್ದು ಅದನ್ನೇ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ರಕ್ಷಣಾ ಕುಶನ್ ಕಟ್ಟಿದ್ದು",
+    "headline_spoken": "ಮೂರನೇ ಭಾಗ. ರಕ್ಷಣಾ ಕುಶನ್ ಕಟ್ಟಿದ್ದು.",
+    "tag": "ಭಾರತ",
+    "place": "ನವದೆಹಲಿ ಮತ್ತು ಮುಂಬೈ",
+    "stat_label": "ಇಂದಿನ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ",
+    "facts": [
+     "ಹಣದುಬ್ಬರ ಗುರಿ",
+     "ಚಿಕ್ಕ ಕೊರತೆ",
+     "ಸ್ವಚ್ಛ ಬ್ಯಾಂಕ್‌ಗಳು"
+    ],
+    "sentences": [
+     "ಮೊದಲ ಬದಲಾವಣೆ, ಬೆಲೆ ಏರಿಕೆಯ ವಿರುದ್ಧ ಭಾರತ ಹೋರಾಡುವ ರೀತಿಯಲ್ಲಿ ಆಯಿತು.",
+     "ಎರಡು ಸಾವಿರದ ಹದಿನಾರರಿಂದ ಕಾನೂನು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ಗೆ ಒಂದು ಗುರಿ ನೀಡಿದೆ: ನಾಲ್ಕು ಪ್ರತಿಶತ ಹಣದುಬ್ಬರ, ಎರಡೂ ಕಡೆ ಎರಡು ಪಾಯಿಂಟ್ ಅಂತರ.",
+     "ಎರಡನೇ ಬದಲಾವಣೆ, ಜಗತ್ತಿನ ಜೊತೆಗಿನ ಕೊರತೆಯಲ್ಲಿ.",
+     "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದು-ಇಪ್ಪತ್ತಾರರಲ್ಲಿ ಚಾಲ್ತಿ ಖಾತೆ ಕೊರತೆ ಸುಮಾರು ಇಪ್ಪತ್ತೈದು ಶತಕೋಟಿ ಡಾಲರ್, ಅಂದರೆ ಜಿಡಿಪಿಯ ಸುಮಾರು ಅರ್ಧ ಪ್ರತಿಶತ.",
+     "ಭಾರತ ಆಮದು ಮಾಡುವ ವಸ್ತುಗಳ ಬಹುಪಾಲು ಖರ್ಚನ್ನು ಈಗ ಸಾಫ್ಟ್‌ವೇರ್, ಸೇವೆಗಳು ಮತ್ತು ವಿದೇಶದ ಭಾರತೀಯರು ಕಳುಹಿಸುವ ಹಣ ಭರಿಸುತ್ತವೆ.",
+     "ಮೂರನೇ ಬದಲಾವಣೆ, ಕುಶನ್ ಅಂದರೆ ಸಂಗ್ರಹವೇ.",
+     "ಭಾರತದ ವಿದೇಶಿ ವಿನಿಮಯ ಸಂಗ್ರಹ ಈಗ ಸುಮಾರು ಏಳುನೂರು ಶತಕೋಟಿ ಡಾಲರ್.",
+     "ಅದು ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರ ಕುಶನ್‌ಗಿಂತ ಸುಮಾರು ಎರಡೂವರೆ ಪಟ್ಟು ದೊಡ್ಡದು.",
+     "ನಾಲ್ಕನೇ ಬದಲಾವಣೆ, ಕೆಟ್ಟ ಸಾಲಗಳ ಭಾರ ಹೊತ್ತಿದ್ದ ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ.",
+     "ಸರ್ಕಾರಿ ಬ್ಯಾಂಕ್‌ಗಳ ಕೆಟ್ಟ ಸಾಲ ಎರಡು ಸಾವಿರದ ಹದಿನೆಂಟರಲ್ಲಿ ಹದಿನಾಲ್ಕು ಪ್ರತಿಶತ ದಾಟಿತ್ತು, ಈಗ ಎರಡು ಪ್ರತಿಶತಕ್ಕಿಂತ ಕಡಿಮೆ.",
+     "ಬೆಳವಣಿಗೆಯೂ ತ್ರೈಮಾಸಿಕದ ನಂತರ ತ್ರೈಮಾಸಿಕ ಮುಂದುವರಿಯಿತು.",
+     "ಜುಲೈನಿಂದ ಸೆಪ್ಟೆಂಬರ್ ತ್ರೈಮಾಸಿಕದಲ್ಲಿ ಆರ್ಥಿಕತೆ ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಪ್ರತಿಶತ ಬೆಳೆಯಿತು.",
+     "ನಂತರ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರಲ್ಲಿ ಇದೆಲ್ಲವೂ ಪರೀಕ್ಷೆಗೆ ಒಳಗಾಯಿತು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಚಂಡಮಾರುತ",
+    "headline_spoken": "ನಾಲ್ಕನೇ ಭಾಗ. ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಾರರ ಚಂಡಮಾರುತ.",
+    "tag": "ಜಗತ್ತು",
+    "place": "ಪಶ್ಚಿಮ ಏಷ್ಯಾ",
+    "stat_label": "ತೈಲ ಬೆಲೆ ಅತ್ಯುನ್ನತ ಮಟ್ಟದಲ್ಲಿ",
+    "facts": [
+     "ಪಶ್ಚಿಮ ಏಷ್ಯಾದಲ್ಲಿ ಯುದ್ಧ",
+     "ರೂಪಾಯಿ ದಾಖಲೆಯ ಕನಿಷ್ಠ",
+     "ಗೊಬ್ಬರದ ಖರ್ಚು"
+    ],
+    "sentences": [
+     "ಫೆಬ್ರವರಿ ಕೊನೆಯಲ್ಲಿ ಪಶ್ಚಿಮ ಏಷ್ಯಾದಲ್ಲಿ ಇರಾನ್ ಒಳಗೊಂಡ ಯುದ್ಧ ಶುರುವಾಯಿತು.",
+     "ತೈಲ ಬೆಲೆ ಜಿಗಿದು, ಒಂದು ಹಂತದಲ್ಲಿ ಬ್ಯಾರೆಲ್‌ಗೆ ನೂರ ಇಪ್ಪತ್ತು ಡಾಲರ್ ಹತ್ತಿರ ಹೋಯಿತು.",
+     "ಭಾರತ ತನ್ನ ಕಚ್ಚಾ ತೈಲದ ಎಂಬತ್ತೈದು ಪ್ರತಿಶತಕ್ಕೂ ಹೆಚ್ಚನ್ನು ಆಮದು ಮಾಡುತ್ತದೆ, ಅದರ ಅರ್ಧದಷ್ಟು ಹಾರ್ಮುಜ್ ಜಲಸಂಧಿ ಮೂಲಕ ಬರುತ್ತದೆ.",
+     "ತೈಲ ಏರಿದಂತೆಲ್ಲ ಪ್ರತಿ ತಿಂಗಳು ಹೆಚ್ಚು ಡಾಲರ್ ಭಾರತದಿಂದ ಹೊರಹೋಗುತ್ತಿತ್ತು.",
+     "ರೂಪಾಯಿ ಒಂದರ ನಂತರ ಒಂದು ದಾಖಲೆಯ ಕನಿಷ್ಠಕ್ಕೆ ಜಾರಿತು.",
+     "ಮೇ ಅಂತ್ಯದಲ್ಲಿ ಅದು ಡಾಲರ್‌ಗೆ ಸುಮಾರು ತೊಂಬತ್ತೇಳರ ಹತ್ತಿರ ಬಂತು.",
+     "ಕೆಲವರು ಇದನ್ನು ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರ ಬೇಸಿಗೆಗೆ ಹೋಲಿಸಿದರು.",
+     "ಯುದ್ಧ ಗೊಬ್ಬರ ಮತ್ತು ಅನಿಲದ ಬೆಲೆಯನ್ನೂ ಏರಿಸಿತು, ಭಾರತ ಇವನ್ನು ಗಲ್ಫ್‌ನಿಂದ ಹೆಚ್ಚು ಖರೀದಿಸುತ್ತದೆ.",
+     "ಗೊಬ್ಬರ ಸಬ್ಸಿಡಿಗೆ ಸರ್ಕಾರ ಇನ್ನೂ ಇಪ್ಪತ್ತೊಂದು ಸಾವಿರದ ಎಂಟುನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಹೊಂದಿಸಬೇಕಾಯಿತು.",
+     "ಹಳೆಯ ಪ್ರಶ್ನೆ ಮತ್ತೆ ಎದ್ದಿತು: ಭಾರತ ಮತ್ತೆ ದುರ್ಬಲವಾಯಿತೇ?",
+     "ಈ ಬಾರಿ ಉತ್ತರ ಬೇರೆ, ಅದಕ್ಕೆ ಕಾರಣ ಕುಶನ್.",
+     "ವರ್ಷದ ನಡುವೆ ಸರ್ಕಾರಕ್ಕೆ ಹೆಚ್ಚು ಹಣ ಏಕೆ ಬೇಕಾಯಿತು ಎಂದು ಹಣಕಾಸು ಸಚಿವೆ ಸಂಸತ್ತಿನಲ್ಲಿ ವಿವರಿಸಿದರು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಗೊಬ್ಬರದ ಬಿಲ್",
+    "headline_spoken": "ಯುದ್ಧದಿಂದ ಅಗತ್ಯವಾದ ಹೆಚ್ಚುವರಿ ಖರ್ಚಿನ ಕುರಿತು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಲೋಕಸಭೆಗೆ ಹೇಳುತ್ತಾರೆ: ಬೆಲೆ ಏರುತ್ತಿರುವುದರಿಂದ ಗೊಬ್ಬರಕ್ಕೆ ಇನ್ನೂ ಇಪ್ಪತ್ತೊಂದು ಸಾವಿರದ ಎಂಟುನೂರು ಕೋಟಿ ರೂಪಾಯಿ ಬೇಕು, ಮತ್ತು ಈ ರಬಿ ಹಂಗಾಮಿನಲ್ಲಿ ರೈತರಿಗೆ ಕೊರತೆ ಆಗದಂತೆ ಸಂಗ್ರಹ ಸಾಕಷ್ಟಿದೆ ಎಂದು ಸರ್ಕಾರ ಖಚಿತಪಡಿಸಿದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನೂರಮೂವತ್ತಮೂರು ಶತಕೋಟಿ ಡಾಲರ್",
+    "headline_spoken": "ಐದನೇ ಭಾಗ. ನೂರಮೂವತ್ತಮೂರು ಶತಕೋಟಿ ಡಾಲರ್.",
+    "tag": "ಭಾರತ",
+    "place": "ಮುಂಬೈ",
+    "stat_label": "ವಿದೇಶದ ಭಾರತೀಯರಿಂದ ಬಂದ ಹಣ",
+    "facts": [
+     "ಜೂನ್ ಪ್ಯಾಕೇಜ್",
+     "ದಾಖಲೆಯ ಕುಶನ್",
+     "ಬೆಳವಣಿಗೆ ಉಳಿಯಿತು"
+    ],
+    "sentences": [
+     "ಜೂನ್ ಆರಂಭದಲ್ಲಿ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಗವರ್ನರ್ ಸಂಜಯ್ ಮಲ್ಹೋತ್ರಾ ವಿದೇಶಿ ಹಣ ಸೆಳೆಯುವ ಪ್ಯಾಕೇಜ್ ಘೋಷಿಸಿದರು.",
+     "ಅದರ ಕೇಂದ್ರ ಸಾಧನ ಎರಡು ಸಾವಿರದ ಹದಿಮೂರರಲ್ಲಿ ಬಳಸಿದ್ದೇ: ವಿದೇಶದ ಭಾರತೀಯರ ಡಾಲರ್ ಠೇವಣಿಗೆ ವಿಶೇಷ ಸ್ವಾಪ್ ಕಿಟಕಿ.",
+     "ಈ ಬಾರಿ ಕರೆನ್ಸಿ ಏರಿಳಿತದಿಂದ ಆ ಠೇವಣಿಗಳನ್ನು ಕಾಪಾಡುವ ವೆಚ್ಚವನ್ನು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಭರಿಸಿತು.",
+     "ಮಾರುಕಟ್ಟೆಯ ಅಂದಾಜುಗಳು ನಿಜವಾಗಿ ಬಂದ ಮೊತ್ತಕ್ಕಿಂತ ಬಹಳ ಕಡಿಮೆ ಇದ್ದವು.",
+     "ಠೇವಣಿ ಕಿಟಕಿ ಮುಚ್ಚುವ ವೇಳೆಗೆ ವಿದೇಶದ ಭಾರತೀಯರು ಸುಮಾರು ನೂರಮೂವತ್ತಮೂರು ಶತಕೋಟಿ ಡಾಲರ್ ಹಾಕಿದ್ದರು.",
+     "ಕಂಪನಿಗಳು ಮತ್ತು ಬ್ಯಾಂಕ್‌ಗಳ ಸಾಲವನ್ನು ಸೇರಿಸಿದರೆ ಒಟ್ಟು ನೂರಾನಲವತ್ತಮೂರು ಶತಕೋಟಿ ಡಾಲರ್ ದಾಟಿತು.",
+     "ಸೆಪ್ಟೆಂಬರ್ ಮೊದಲ ವಾರದಲ್ಲಿ ಭಾರತದ ಸಂಗ್ರಹ ಸುಮಾರು ಏಳುನೂರ ಎಂಬತ್ತಾರು ಶತಕೋಟಿ ಡಾಲರ್‌ನ ಸಾರ್ವಕಾಲಿಕ ಗರಿಷ್ಠಕ್ಕೆ ಏರಿತು.",
+     "ರೂಪಾಯಿ ಕನಿಷ್ಠ ಮಟ್ಟದಿಂದ ಚೇತರಿಸಿ, ಡಿಸೆಂಬರ್ ಕೊನೆಯ ವಾರದಲ್ಲಿ ಡಾಲರ್‌ಗೆ ತೊಂಬತ್ತಮೂರರ ಆಸುಪಾಸಿನಲ್ಲಿತ್ತು.",
+     "ಜಗತ್ತಿನ ಜೊತೆಗಿನ ಕೊರತೆ ಜುಲೈನಿಂದ ಸೆಪ್ಟೆಂಬರ್ ತ್ರೈಮಾಸಿಕದಲ್ಲಿ ಜಿಡಿಪಿಯ ಎರಡು ಪ್ರತಿಶತದಲ್ಲಿ ನಿಯಂತ್ರಣದಲ್ಲಿತ್ತು.",
+     "ಇಷ್ಟೆಲ್ಲದರ ನಡುವೆ ಬೆಳವಣಿಗೆ ಉಳಿಯಿತು.",
+     "ಈ ಹಣಕಾಸು ವರ್ಷ ಆರ್ಥಿಕತೆ ಏಳೂವರೆ ಪ್ರತಿಶತ ಬೆಳೆಯಲಿದೆ ಎಂದು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಈಗ ನಿರೀಕ್ಷಿಸುತ್ತಿದೆ.",
+     "ವಿದೇಶಿ ನಾಯಕರು ಇದನ್ನು ಗಮನಿಸಿದ್ದಾರೆ ಎಂದು ಸಚಿವರು ಸಂಸತ್ತಿಗೆ ತಿಳಿಸಿದರು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಚಂಡಮಾರುತವನ್ನು ಎದುರಿಸಿದ್ದು",
+    "headline_spoken": "ವಿದೇಶಿ ನಾಯಕರು ಪ್ರಧಾನಿಗೆ ಏನು ಹೇಳಿದರು ಎಂಬುದರ ಕುರಿತು ವಿದೇಶಾಂಗ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವ ಜೈಶಂಕರ್ ಲೋಕಸಭೆಗೆ ಹೇಳುತ್ತಾರೆ: ಪ್ರಧಾನಿ ಭೇಟಿಯಾದ ನಾಯಕರು ಮತ್ತು ಉದ್ಯಮ ಮುಖ್ಯಸ್ಥರು ಭಾರತದ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಅಪಾರ ಆಸಕ್ತಿ ತೋರಿದರು, ಏಳು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಪ್ರತಿಶತ ಬೆಳವಣಿಗೆ, ಬಡತನದ ಇಳಿಕೆ ಮತ್ತು ಚಂಡಮಾರುತಗಳನ್ನು ಎದುರಿಸುವ ಭಾರತದ ಶಕ್ತಿಯನ್ನು ಗಮನಿಸಿದರು, ಮತ್ತು ಭಾರತವನ್ನು ಬಹಳ ಮುಖ್ಯ ಆಯ್ಕೆಯಾಗಿ ನೋಡುತ್ತಾರೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಮೊದಲ ಐದು? ಪ್ರಾಮಾಣಿಕ ಲೆಕ್ಕ",
+    "headline_spoken": "ಆರನೇ ಭಾಗ. ಮೊದಲ ಐದು? ಪ್ರಾಮಾಣಿಕ ಲೆಕ್ಕ.",
+    "tag": "ಭಾರತ",
+    "place": "ನವದೆಹಲಿ",
+    "stat_label": "ಅಂತರರಾಷ್ಟ್ರೀಯ ಹಣಕಾಸು ನಿಧಿಯ ಅಂದಾಜು",
+    "facts": [
+     "ಡಾಲರ್ ಲೆಕ್ಕ ಅಥವಾ ಖರೀದಿ ಶಕ್ತಿ",
+     "ವೇಗದ ಬೆಳವಣಿಗೆ",
+     "ಟೀಕಾಕಾರರ ಅಂಕಿಗಳು"
+    ],
+    "sentences": [
+     "ಹಾಗಾದರೆ ಭಾರತ ನಿಜವಾಗಿಯೂ ಮೊದಲ ಐದು ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಒಂದೇ?",
+     "ಉತ್ತರ ನೀವು ಹೇಗೆ ಲೆಕ್ಕ ಹಾಕುತ್ತೀರಿ ಎಂಬುದರ ಮೇಲೆ ನಿಂತಿದೆ.",
+     "ಒಂದು ವರ್ಷದ ಹಿಂದೆ ಸರ್ಕಾರದ ವರ್ಷಾಂತ್ಯ ಪರಿಶೀಲನೆ ಭಾರತ ಜಪಾನ್ ಅನ್ನು ಹಿಂದಿಕ್ಕಿ ಸುಮಾರು ನಾಲ್ಕು ಪಾಯಿಂಟ್ ಒಂದೆಂಟು ಟ್ರಿಲಿಯನ್ ಡಾಲರ್‌ನೊಂದಿಗೆ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬಂದಿದೆ ಎಂದು ಹೇಳಿತು.",
+     "ಅಂತರರಾಷ್ಟ್ರೀಯ ಹಣಕಾಸು ನಿಧಿ ಮಾರುಕಟ್ಟೆ ದರದಲ್ಲಿ ಡಾಲರ್‌ನಲ್ಲಿ ಲೆಕ್ಕ ಹಾಕುತ್ತದೆ, ಹಾಗಾಗಿ ರೂಪಾಯಿ ದುರ್ಬಲವಾದರೆ ಕಾಗದದ ಮೇಲೆ ಭಾರತದ ಆರ್ಥಿಕತೆ ಕುಗ್ಗುತ್ತದೆ.",
+     "ಅದರ ಇತ್ತೀಚಿನ ಅಂದಾಜು ಈ ವರ್ಷ ಭಾರತವನ್ನು ಸುಮಾರು ನಾಲ್ಕು ಪಾಯಿಂಟ್ ಸೊನ್ನೆ ಆರು ಟ್ರಿಲಿಯನ್ ಡಾಲರ್‌ನೊಂದಿಗೆ ಆರನೇ ಸ್ಥಾನದಲ್ಲಿ, ಜಪಾನ್ ಮತ್ತು ಬ್ರಿಟನ್ ಹಿಂದೆಯೇ ಇಡುತ್ತದೆ.",
+     "ಆದರೆ ಅದೇ ಅಂದಾಜಿನಲ್ಲಿ ಮುಂದಿನ ವರ್ಷ ಭಾರತ ಎರಡನ್ನೂ ಹಿಂದಿಕ್ಕಿ ನಾಲ್ಕನೇ ಸ್ಥಾನಕ್ಕೆ ಬರುತ್ತದೆ.",
+     "ದೇಶದೊಳಗೆ ಹಣ ಏನನ್ನು ಖರೀದಿಸುತ್ತದೆ ಎಂಬ ಲೆಕ್ಕದಲ್ಲಿ ಭಾರತ ಈಗಾಗಲೇ ಜಗತ್ತಿನ ಮೂರನೇ ದೊಡ್ಡ ಆರ್ಥಿಕತೆ.",
+     "ಬೆಳವಣಿಗೆಯಲ್ಲಿ ದೊಡ್ಡ ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಭಾರತ ಅತಿ ವೇಗ, ಸುಮಾರು ಏಳು ಪ್ರತಿಶತ, ಜಪಾನ್ ಒಂದು ಪ್ರತಿಶತಕ್ಕಿಂತ ಕಡಿಮೆ.",
+     "ಟೀಕಾಕಾರರು ಬೇರೆ ಅಂಕಿಗಳನ್ನು ತೋರಿಸುತ್ತಾರೆ.",
+     "ನವೆಂಬರ್‌ನಲ್ಲಿ ಚಿಲ್ಲರೆ ಹಣದುಬ್ಬರ ಆರು ಪಾಯಿಂಟ್ ಒಂದೇಳು ಪ್ರತಿಶತಕ್ಕೆ ಏರಿ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್‌ನ ಮೇಲಿನ ಮಿತಿ ದಾಟಿತು, ಆಹಾರ ಬೆಲೆ ಒಂಬತ್ತು ಪ್ರತಿಶತ ಏರಿತು.",
+     "ಅದನ್ನು ಎದುರಿಸಲು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ತನ್ನ ನೀತಿ ದರವನ್ನು ಆರು ಪ್ರತಿಶತಕ್ಕೆ ಏರಿಸಿದೆ.",
+     "ತಲಾ ಆದಾಯ, ಸುಮಾರು ಎರಡು ಸಾವಿರದ ಏಳುನೂರ ಐವತ್ತು ಡಾಲರ್, ಜಪಾನ್‌ನದ್ದರ ಸಣ್ಣ ಭಾಗವಷ್ಟೇ.",
+     "ಸಂಸತ್ತಿನಲ್ಲಿ ರೂಪಾಯಿ ಈ ಮಟ್ಟದಲ್ಲಿ ಏಕೆ ಇದೆ ಎಂದು ವಿರೋಧ ಪಕ್ಷದ ಸದಸ್ಯರು ಕೇಳಿದರು.",
+     "ಹಣಕಾಸು ಸಚಿವೆ ಬೆಳವಣಿಗೆ ಮತ್ತು ಆಹಾರ ಬೆಲೆಗಳ ಕುರಿತು ಉತ್ತರಿಸಿದರು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಲೆಗಳು",
+    "headline_spoken": "ಬೆಳವಣಿಗೆ ಮತ್ತು ಆಹಾರ ಹಣದುಬ್ಬರದ ಕುರಿತು ಹಣಕಾಸು ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ಲೋಕಸಭೆಗೆ ಹೇಳುತ್ತಾರೆ: ಭಾರತ ಈಗ ಅತಿ ವೇಗವಾಗಿ ಬೆಳೆಯುತ್ತಿರುವ ದೊಡ್ಡ ಆರ್ಥಿಕತೆಗಳಲ್ಲಿ ಒಂದು, ಆಹಾರ ಹಣದುಬ್ಬರ ಏರಿದಾಗ ಸರ್ಕಾರ ತಕ್ಷಣ ಕ್ರಮ ತೆಗೆದುಕೊಂಡು ಭಾರತ್ ಬೇಳೆ, ಅಟ್ಟಾ ಮತ್ತು ಅಕ್ಕಿಯನ್ನು ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿ ಮಾರುತ್ತದೆ, ಮತ್ತು ಫಲಿತಾಂಶ ಸ್ವಲ್ಪ ತಡವಾಗಿ ಬರುತ್ತದೆ."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಿಮಗೇನು ಅರ್ಥ?",
+    "headline_spoken": "ಏಳನೇ ಭಾಗ. ನಿಮಗೇನು ಅರ್ಥ?",
+    "tag": "ಭಾರತ",
+    "place": "ನಿಮ್ಮ ಮನೆ",
+    "stat_label": "ಒಂದು ಡಾಲರ್‌ಗೆ ರೂಪಾಯಿ",
+    "facts": [
+     "ನಿಮ್ಮ ರೂಪಾಯಿ",
+     "ನಿಮ್ಮ ಸಾಲ",
+     "ಏನು ಗಮನಿಸಬೇಕು"
+    ],
+    "sentences": [
+     "ಒಂದು ಕುಟುಂಬಕ್ಕೆ ದುರ್ಬಲ ಐದರ ಕಥೆ ಶ್ರೇಣಿಯ ಬಗ್ಗೆ ಅಲ್ಲ, ಅದು ಬೆಲೆ, ಉದ್ಯೋಗ ಮತ್ತು ಸಾಲದ ಬಗ್ಗೆ.",
+     "ದುರ್ಬಲ ರೂಪಾಯಿ ಆಮದು ವಸ್ತುಗಳನ್ನು ದುಬಾರಿ ಮಾಡುತ್ತದೆ: ಇಂಧನ, ಫೋನ್‌ಗಳಿಂದ ಹಿಡಿದು ವಿದೇಶಿ ವಿಶ್ವವಿದ್ಯಾಲಯದ ಶುಲ್ಕದವರೆಗೆ.",
+     "ಹೆಚ್ಚು ಬಡ್ಡಿ ದರ ಎಂದರೆ ದುಬಾರಿ ಸಾಲ, ಹೊಸ ಸಾಲಗಾರರಿಗೆ ಮೊದಲು ಅದರ ಬಿಸಿ ತಟ್ಟುತ್ತದೆ.",
+     "ವಿದೇಶದಲ್ಲಿ ದುಡಿಯುವ ಭಾರತೀಯರಿಗೆ ಅದೇ ರೂಪಾಯಿ ಎಂದರೆ ಮನೆಗೆ ಕಳುಹಿಸುವ ಪ್ರತಿ ಡಾಲರ್‌ಗೆ ಹೆಚ್ಚು ಮೌಲ್ಯ.",
+     "ಹೊಸ ವ್ಯಾಪಾರ ಒಪ್ಪಂದಗಳು ಭಾರತದ ಜವಳಿ, ಚರ್ಮ, ಶೂ ಮತ್ತು ಕೃಷಿ ಉತ್ಪನ್ನಗಳಿಗೆ ದೊಡ್ಡ ಮಾರುಕಟ್ಟೆ ತೆರೆಯುವ ಗುರಿ ಹೊಂದಿವೆ.",
+     "ಎರಡು ಸಾವಿರದ ಹದಿಮೂರಕ್ಕಿಂತ ನಿಜವಾದ ವ್ಯತ್ಯಾಸ ಕುಶನ್ ಮತ್ತು ಜಗತ್ತಿನ ಜೊತೆಗಿನ ಚಿಕ್ಕ ಕೊರತೆ.",
+     "ಮುಂದಿನ ವಾರಗಳಲ್ಲಿ ಮೂರು ಸಂಖ್ಯೆಗಳನ್ನು ಗಮನಿಸಿ.",
+     "ಈ ವರ್ಷದ ಬೆಳವಣಿಗೆಯ ಮೊದಲ ಅಧಿಕೃತ ಅಂದಾಜು ಜನವರಿ ಆರಂಭದಲ್ಲಿ ಬರಬೇಕಿದೆ.",
+     "ಫೆಬ್ರವರಿ ಒಂದರಂದು ಕೇಂದ್ರ ಬಜೆಟ್ ಬರುತ್ತದೆ, ಅದೇ ತಿಂಗಳು ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ದರಗಳನ್ನು ಮತ್ತೆ ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+     "ಹಣದುಬ್ಬರ ಇಳಿದು ರೂಪಾಯಿ ನಿಂತರೆ, ಭಾರತ ದುರ್ಬಲ ಐದರಿಂದ ಶಾಶ್ವತವಾಗಿ ಹೊರಬಂದಿದೆ ಎಂಬ ವಾದ ಬಲವಾಗುತ್ತದೆ.",
+     "ಹದಿಮೂರು ವರ್ಷಗಳ ಹಿಂದೆ ಡಾಲರ್‌ಗೆ ಅರವತ್ತೆಂಟು ಎಂದರೆ ಬಿಕ್ಕಟ್ಟು.",
+     "ಇಂದು ರೂಪಾಯಿ ಇನ್ನೂ ದುರ್ಬಲ, ಆದರೂ ಆರ್ಥಿಕತೆ ಸುಮಾರು ಎಂಟು ಪ್ರತಿಶತ ಬೆಳೆಯುತ್ತಿದೆ, ಜಗತ್ತು ಭಾರತದೊಂದಿಗೆ ಒಪ್ಪಂದ ಮಾಡಿಕೊಳ್ಳುತ್ತಿದೆ.",
+     "ಭಾರತ ಜಗತ್ತಿನಲ್ಲಿ ತನ್ನ ಸ್ಥಾನವನ್ನು ಹೇಗೆ ನೋಡುತ್ತದೆ ಎಂಬುದನ್ನು ಸಚಿವರು ಸಾರಾಂಶ ಮಾಡಿದರು."
+    ],
+    "fx": {},
+    "strips": []
+   },
+   {
+    "headline": "ನಮ್ಮದೇ ಷರತ್ತಿನಲ್ಲಿ",
+    "headline_spoken": "ಲೋಕಸಭೆಗೆ ವಿದೇಶಾಂಗ ಸಚಿವ ಎಸ್ ಜೈಶಂಕರ್ ಅವರ ಕೊನೆಯ ಮಾತುಗಳು.",
+    "tag": "ಅವರ ಮಾತಿನಲ್ಲಿ",
+    "place": "ಲೋಕಸಭೆ, ನವದೆಹಲಿ",
+    "stat_label": "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+    "facts": [
+     "ಅಧಿಕೃತ ವಿಡಿಯೋ",
+     "ಮೂಲ ಧ್ವನಿಯೊಂದಿಗೆ",
+     "ಮೂಲ ಪರದೆಯ ಮೇಲೆ ಉಲ್ಲೇಖ"
+    ],
+    "sentences": [
+     "ಈ ಅಧಿಕೃತ ವಿಡಿಯೋದಲ್ಲಿ ಸಚಿವ ಜೈಶಂಕರ್ ಲೋಕಸಭೆಗೆ ಹೇಳುತ್ತಾರೆ: ಭಾರತ ಮಧ್ಯ ಯುರೋಪ್, ಉತ್ತರ ಅಮೆರಿಕ, ಜಗತ್ತಿನ ಅತಿ ದೊಡ್ಡ ಆರ್ಥಿಕತೆ ಮತ್ತು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದ ಜೊತೆ ತನ್ನದೇ ಷರತ್ತುಗಳ ಮೇಲೆ ಮಾತನಾಡಿತು, ಪಾಲುದಾರರ ನಡುವೆ ಆಯ್ಕೆ ಮಾಡಲಿಲ್ಲ, ತನ್ನ ಸ್ವಾಯತ್ತತೆಯನ್ನು ಕುಗ್ಗಿಸಲಿಲ್ಲ, ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸದ, ಸ್ವಾವಲಂಬಿ, ಮಹತ್ವಾಕಾಂಕ್ಷೆಯ ದೇಶ ಮಾಡುವುದು ಇದನ್ನೇ."
+    ],
+    "fx": {},
+    "strips": []
+   }
+  ]
+ }
+}
