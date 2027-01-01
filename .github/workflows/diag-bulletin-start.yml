@@ -1,0 +1,19 @@
+name: diag bulletin start
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe
+        run: |
+          set -x
+          B=https://github.com/${{ github.repository }}/releases/download/kannada-live
+          for f in bulletin.mp4 civic.mp4 nycard.mp4; do
+            curl -sSfL -r 0-40000000 -o /tmp/$f $B/$f || true
+            echo "== $f"; ls -l /tmp/$f
+            ffprobe -v error -show_entries stream=codec_type,codec_name,sample_rate,channels,start_time,duration,time_base -of compact /tmp/$f || true
+            ffprobe -v error -show_entries format=start_time,duration -of compact /tmp/$f || true
+            [ $f = nycard.mp4 ] && continue
+            for s in $(seq 0 1 24); do printf "%s:" $s; ffmpeg -hide_banner -ss $s -t 1 -i /tmp/$f -vn -af astats=metadata=1,ametadata=print:key=lavfi.astats.Overall.RMS_level -f null - 2>&1 | grep RMS_level | tail -1 | sed 's/.*=//' | tr '\n' ' '; done; echo
+            for s in 0 2 4 6 8 10 12 14; do ffmpeg -hide_banner -loglevel error -ss $s -i /tmp/$f -frames:v 1 -vf scale=96:54,format=gray -f rawvideo - | od -An -tu1 | awk -v s=$s '{for(i=1;i<=NF;i++){t+=$i;n++}} END{printf "frame@%s mean=%.0f  ", s, t/n}'; done; echo
+          done
