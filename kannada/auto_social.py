@@ -45,8 +45,10 @@ def publish_asset(path, name):
     sh(["gh", "release", "upload", TAG, dst, "--clobber", "-R", REPO]); return f"https://github.com/{REPO}/releases/download/{TAG}/{name}"
 
 
-def post_ig(ig, tok, url, cap):
-    cid = call("POST", f"{GRAPH}/{ig}/media", {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true", "access_token": tok})["id"]
+def post_ig(ig, tok, url, cap, cover_url=None):
+    p = {"media_type": "REELS", "video_url": url, "caption": cap, "share_to_feed": "true", "access_token": tok}
+    if cover_url: p["cover_url"] = cover_url                      # rule 4u: designed cover (photo + headline block), never an auto-picked frame
+    cid = call("POST", f"{GRAPH}/{ig}/media", p)["id"]
     for _ in range(60):
         st = call("GET", f"{GRAPH}/{cid}?fields=status_code,status&access_token={tok}")
         if st.get("status_code") == "FINISHED": break
@@ -142,8 +144,18 @@ def main():
             sh([sys.executable, os.path.join(HERE, "reelcut.py"), "audit", f"{tag}.mp4"])
         except Exception as e: print("  reel build/audit failed:", e); continue
         if not a.post: n += 1; continue
+        cover_url = None
+        try:                                                  # designed 1080x1920 cover from the story's own picture (reel frame) + headline block; a blank/plain cover is refused
+            import thumbs as TH
+            from PIL import Image as _I
+            import reelcut as _R, numpy as _np
+            _d = _R.duration(f"{tag}.mp4"); fr = _R.grab(f"{tag}.mp4", min(6.0, _d * 0.4))
+            cj = f"{tag}_cover.jpg"; TH.t916(s, _I.fromarray(fr) if fr is not None else None, None, cj)
+            if _R.plain_frame(_np.array(_I.open(cj).convert("RGB"))) and fr is None: raise RuntimeError("plain cover")
+            cover_url = publish_asset(os.path.abspath(cj), f"{sha[:7]}_{tag}_cover.jpg"); print("  cover ok", cover_url)
+        except Exception as e: print("  COVER FAILED – posting held:", e); continue      # no cover, no post (rule 4u)
         url = publish_asset(os.path.abspath(f"{tag}.mp4"), f"{sha[:7]}_{tag}.mp4"); rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": s["headline"]}
-        try: rec["ig"] = post_ig(ig, tok, url, caption(s, True)); print("  IG ok", rec["ig"])
+        try: rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
         except Exception as e: print("  IG failed:", e); rec["ig_error"] = str(e)[:200]
         try: rec["fb"] = post_fb(page, tok, url, caption(s, False)); print("  FB ok", rec["fb"])
         except Exception as e: print("  FB failed:", e); rec["fb_error"] = str(e)[:200]
