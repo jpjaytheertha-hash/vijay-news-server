@@ -1,0 +1,4 @@
+# Drass / Minamarg avalanche rescue (Vijay's news order 1 Jan 2027 12:00 IST)
+Primary (official, read 1 Jan 12:00): @DrassPolice post 2138667847999983795 (31 Dec 21:35 IST): "Day 02 of Rescue Operation Concludes Amid Continued Snowfall" - joint operation of Ladakh Police, Avalanche Rescue Teams of the Assam Regiment and Maratha Light Infantry, NDRF; second day ended without any recovery of mortal remains. 3 videos (12.5/18.5/10.7 s) + 12 photos, saved in common/media/2027-01-01/.
+Background (two+ sources): avalanches hit vehicles parked near Police Post Minamarg towards Drass, about 3 AM on Sat 26 Dec 2026 after heavy snowfall (PTI/ANI); Army/MoD (PIB 2357415): 63 civilians rescued, 6 mortal remains recovered (Dec 30); PTI 30 Dec: toll 7 on the fifth day.
+Note: "Day 02" in the police post is the second day of the joint operation as the police count it; the overall rescue began 26 Dec.
