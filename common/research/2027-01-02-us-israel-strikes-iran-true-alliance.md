@@ -24,3 +24,11 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - Saudi Ministry of Defence (on X, text-only): intercepted and destroyed 5 ballistic missiles launched from Iran toward Al-Kharj Governorate (hosts Prince Sultan Air Base with US personnel). Civil Defence alert then all-clear. Sources: Middle East Eye live blog 02:03 GMT; Times of Israel/AFP liveblog; CBS live updates.
 - IRGC said it was launching heavy missile and drone strikes on US and Israeli targets (CBS live; Business Standard "Tehran retaliates").
 - HOLD (single source / unclear): Kuwait army "responding to missile threats" (AFP via ToI only); explosions in UAE and Iraq; Jordan airspace breach; Mojtaba Khamenei targeted - status unclear.
+
+## Update 2 Jan 2027 10:05 IST (EN breaking watch)
+- Fordo (Shahid Alimohammadi) nuclear site near Qom hit; Atomic Energy Organisation of Iran: no radiation risk – [ABC News live 2:21pm AEDT](https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110), [Ada Derana/BBC 09:03](https://adaderana.lk/news/254253), [Tribune/ANI 09:32 IST](https://www.tribuneindia.com/news/world/us-israel-strike-irans-fordow-nuclear-site-tehran-vows-to-teach-a-lesson)
+- Trump (Fox News / NYT): "It's going to go on a long time, whatever it takes"; possible strike on Pickaxe Mountain; odds Mojtaba Khamenei and IRGC chief killed "50-50, maybe 70-30" – ABC live, Tribune/ANI 09:02 IST, Times of Israel liveblog headline
+- Kuwait military: air defences responding to Iranian missiles (KUNA via Gulf News 06:30; Khaama 02:20 UTC)
+- Emirates (emirates.com travel update 03:01 Dubai time): check-in for Dubai departures temporarily suspended, do not go to the airport until further notice; Dubai Airports: delays/cancellations after temporary partial UAE airspace closure; flydubai cancelled Tel Aviv/Beirut flights, FZ441 to Delhi delayed ~5 h – The National, Gulf Business, Daily Pioneer
+- Air India advisory: some international flights may be delayed, rerouted or cancelled after "fresh escalations in West Asia" – Daily Pioneer, NewsBytes
+- HOLD: Saeed Jalili killed (Press TV only); Bandar Abbas 4 dead (state media only); Iraq PMF HQ hit (unclaimed).
