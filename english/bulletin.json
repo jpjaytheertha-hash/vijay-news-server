@@ -9,6 +9,74 @@
   {
    "section": "Breaking News",
    "tag": "BREAKING",
+   "place": "Tehran, Iran",
+   "icon": "globe",
+   "headline": "US and Israel strike Iran again, Iran fires missiles",
+   "headline_spoken": "The United States and Israel have launched fresh joint strikes on Iran, and Iran has fired missiles at Israel.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "The United States and Israel have launched a fresh wave of joint strikes on Iran, ending months of relative calm. Israel's military called it Operation True Alliance, targeting military commanders, missile launch sites and air defence systems in central and western Iran. President Donald Trump described a missile, air and drone attack, and warned Iran's energy sector would be hit if Tehran targets the region's energy sites. Iran said explosions rocked Tehran, Mashhad and other cities, and it fired waves of ballistic missiles towards Israel. Israel has closed its airspace, and Iraq and Syria have shut theirs. With about nine million Indians in the Gulf, India is watching closely.",
+   "shots": [
+    {
+     "line": "The United States and Israel",
+     "image": "https://video.twimg.com/amplify_video/2139151607661023232/vid/avc1/1920x1080/PrSWIhLiWAJBoE2g.mp4?tag=29",
+     "start": 0,
+     "credit": "Israeli Air Force (X)"
+    },
+    {
+     "line": "Israel's military called it Operation",
+     "image": "https://video.twimg.com/amplify_video/2139140922277306368/vid/avc1/1024x576/uWMlOBgjixQ_gVpj.mp4?tag=29",
+     "start": 5,
+     "credit": "Israel Defense Forces (X)"
+    },
+    {
+     "line": "President Donald Trump described a",
+     "image": "https://pbs.twimg.com/media/Ha5BdfDXkAAsGkR?format=jpg&name=large",
+     "credit": "The White House (X) • File photo",
+     "shows": [
+      "Donald Trump"
+     ]
+    },
+    {
+     "line": "Iran said explosions rocked Tehran,",
+     "card": {
+      "label": "IRAN",
+      "title": "Blasts in many cities",
+      "sub": "Missiles fired towards Israel"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel has closed its airspace",
+     "image": "https://pbs.twimg.com/media/Ha_ObtAWIAAHxQd?format=jpg&name=large",
+     "credit": "Israel Defense Forces (X)"
+    },
+    {
+     "line": "With about nine million Indians",
+     "card": {
+      "label": "INDIA WATCHING",
+      "title": "9 million in the Gulf",
+      "sub": "Flights and oil routes at risk"
+     },
+     "credit": "VNN Graphics"
+    }
+   ],
+   "video_checked": "@IDF post 2 Jan 2027 04:56 IST https://x.com/IDF/status/2139141125348700508 (spokesperson statement, 1024x576, 1:40) used; Israeli Air Force (X) take-off video 1920x1080 59 s (registered asset, frames at 2/20/44 s viewed: jet in hangar, pilot boarding, night take-off) used as first shot; IDF take-off photos Ha_ObtAWIAAHxQd viewed; White House (X) Trump file photo; site:x.com searches for CENTCOM posts on 'True Alliance' found no new CENTCOM video; Iranian state media clips skipped (outlet footage).",
+   "no_official": "",
+   "visual_check": "1: Israeli Air Force video - fighter jet in hangar, pilot boarding, night take-off - fits launch of strikes.\n2: IDF spokesperson at podium announcing the operation - fits Operation True Alliance line.\n3: Donald Trump (White House file photo) - shows Trump named on his line.\n4: VNN card on blasts and missiles.\n5: IDF photo of a fighter jet cockpit at the airbase - Israeli air operations/airspace line.\n6: VNN card - India angle.",
+   "sources_checked": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran | https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities | https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/ | Israel Defense Forces (X) | common/research/2027-01-02-us-israel-strikes-iran-true-alliance.md",
+   "event_time_ist": "2 Jan 2027 ~04:30-06:30 IST",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-02-us-israel-strikes-iran-true-alliance"
+  },
+  {
+   "section": "Breaking News",
+   "tag": "BREAKING",
    "place": "Gurez, Jammu and Kashmir, India",
    "icon": "pin",
    "headline": "Gurez avalanche toll hits 72, probe into delay ordered",
@@ -536,84 +604,6 @@
    "sources_checked": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/ | https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/ | https://www.yahoo.com/news/world/articles/years-ceasefire-between-russia-ukraine-211823548.html | https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/ | https://t.me/GeneralStaffZSU/43353 | https://t.me/mod_russia_en/31468 | https://t.me/V_Zelenskiy_official/22510 | common/research/2027-01-02-ukraine-truce-ends.md",
    "event_time_ist": "Truce ended 02:31 IST 2 Jan (23:01 Kyiv time 1 Jan); tallies 1 Jan",
    "topic_id": "2027-01-02-ukraine-truce-ends"
-  },
-  {
-   "section": "International News",
-   "tag": "INTERNATIONAL",
-   "icon": "globe",
-   "data_card": false,
-   "stat": "",
-   "stat_label": "",
-   "facts": [],
-   "no_official": "",
-   "image_query": "",
-   "image_queries": [],
-   "place_query": "",
-   "scope": "common",
-   "place": "Tehran, Iran",
-   "headline": "Five regional foreign ministers head to Tehran",
-   "headline_spoken": "Foreign ministers of five regional powers, including Pakistan and Saudi Arabia, are heading to Tehran for talks on the Iran crisis.",
-   "body": "Foreign ministers of five regional powers are heading to Tehran for talks to break the deadlock between Iran and the United States. Iran's Foreign Ministry said ministers from Pakistan, Saudi Arabia, Turkiye, Qatar and Egypt will meet Iranian officials tomorrow. A ministry spokesman said they will discuss a framework for independent regional security. The war, now in its eleventh month, remains deadlocked, and Iran's foreign minister says his forces are ready for any attack. President Donald Trump said no decision has been taken on fresh strikes, but accused Tehran of misbehaving. The Strait of Hormuz, a key route for India's oil imports, remains at the heart of the tension.",
-   "shots": [
-    {
-     "line": "Foreign ministers of five regional",
-     "card": {
-      "label": "TEHRAN TALKS",
-      "title": "Five ministers",
-      "sub": "Regional push to end deadlock"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "Iran's Foreign Ministry said ministers",
-     "card": {
-      "label": "TEHRAN",
-      "title": "Who is coming",
-      "sub": "Pakistan, Saudi, Turkiye, Qatar, Egypt"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "A ministry spokesman said they",
-     "card": {
-      "label": "AGENDA",
-      "title": "Regional security",
-      "sub": "Independent framework on the table"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "The war, now in its",
-     "card": {
-      "label": "IRAN WAR",
-      "title": "Eleventh month",
-      "sub": "Tehran says forces ready"
-     },
-     "credit": "VNN Graphics"
-    },
-    {
-     "line": "President Donald Trump said no",
-     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/tehran-regional-fm-meeting_4.jpg",
-     "credit": "The White House (Telegram)",
-     "shows": [
-      "Donald Trump"
-     ]
-    },
-    {
-     "line": "The Strait of Hormuz, a",
-     "card": {
-      "label": "HORMUZ",
-      "title": "India's oil route",
-      "sub": "Strait at heart of tension"
-     },
-     "credit": "VNN Graphics"
-    }
-   ],
-   "video_checked": "site:x.com searches for @araghchi, @IRIMFA_SPOX and @ForeignOfficePk posts on the Tehran meeting found no post with video; t.me/whitehouse photo of President Trump used.",
-   "visual_check": "1-4 VNN cards with facts from body (no official meeting image available). | 5 White House photo of Trump walking past press (posted 1 Jan) – shows Trump on his line. | 6 VNN card on Hormuz.",
-   "sources_checked": "https://www.rferl.org/a/trump-says-nothing-imminent-on-iran-as-regional-powers-prepare-to-meet/33931687.html | https://www.thenews.pk/story/1457789-pakistan-qatar-egypt-saudi-arabia-and-turkey-fms-expected-in-iran-on-sunday | https://www.trend.az/world/4263332.html | https://www.pakistantoday.com.pk/2027/01/01/iran-to-host-foreign-ministers-of-pakistan-turkiye-egypt-saudi-arabia-and-qatar-on-sunday | https://t.me/whitehouse/23787 | common/research/2027-01-02-tehran-regional-fm-meeting.md",
-   "event_time_ist": "Announced 1 Jan; meeting Sun 3 Jan in Tehran",
-   "topic_id": "2027-01-02-tehran-regional-fm-meeting"
   },
   {
    "section": "International News",
@@ -1723,6 +1713,80 @@
    "place_query": "",
    "scope": "common",
    "topic_id": "2027-01-02-ces-2027-preview-robots-tvs"
+  },
+  {
+   "section": "Tech News",
+   "tag": "TECH",
+   "place": "Montreal, Canada",
+   "icon": "globe",
+   "headline": "New flight rules: no power banks above 100 Wh",
+   "headline_spoken": "New global flight rules now ban power banks above one hundred watt-hours and allow only two per passenger.",
+   "data_card": false,
+   "stat": "",
+   "stat_label": "",
+   "facts": [],
+   "body": "Flying abroad with a power bank? New global safety rules for air passengers came into force with the New Year. The International Air Transport Association's updated dangerous goods rules now bar power banks rated above one hundred watt-hours, even with airline approval. Passengers may carry no more than two power banks, only in cabin baggage and never in checked-in bags. Recharging a power bank on board, including from the seat's power socket, is not allowed. The rules aim to cut the risk of fires from overheating lithium batteries in the cabin. Travellers should check the watt-hour rating printed on their device before heading to the airport.",
+   "shots": [
+    {
+     "line": "Flying abroad with a power",
+     "query": "airplane cabin passengers seated flight",
+     "need": [
+      "airplane",
+      "passengers"
+     ]
+    },
+    {
+     "line": "The International Air Transport Association's",
+     "image": "https://raw.githubusercontent.com/jpjaytheertha-hash/vijay-news-server/main/common/media/2027-01-02/iata-power-bank-guidance.jpg",
+     "credit": "IATA (official website)",
+     "textimg": true
+    },
+    {
+     "line": "Passengers may carry no more",
+     "card": {
+      "label": "NEW LIMIT",
+      "title": "Two power banks",
+      "sub": "Cabin bag only, never checked in"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Recharging a power bank on",
+     "card": {
+      "label": "ON BOARD",
+      "title": "No recharging",
+      "sub": "Not even from the seat socket"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "The rules aim to cut",
+     "card": {
+      "label": "WHY",
+      "title": "Lithium fire risk",
+      "sub": "Limit set at 100 watt-hours"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Travellers should check the watt-hour",
+     "query": "airport terminal passengers luggage check in",
+     "need": [
+      "airport",
+      "passengers"
+     ]
+    }
+   ],
+   "video_checked": "IATA website (iata.org dangerous goods / lithium batteries pages) and site:x.com searches for @IATA posts on the 2027 power bank rule: no video of any orientation found; used IATA's official guidance document (page 1) as photo.",
+   "no_official": "",
+   "visual_check": "1: stock airplane cabin with seated passengers - fits 'flying with a power bank' (no airline logo, global story).\n2: IATA official guidance document page with IATA logo - the rule-maker named on the line.\n3-5: VNN cards with the rule figures from the script.\n6: stock airport terminal passengers with luggage at check-in - fits 'before heading to the airport'.",
+   "sources_checked": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf | https://euronews.com/2026/12/30/new-power-bank-rules-for-flights-in-2027-what-travellers-need-to-know | https://www.businesstraveller.com/news/iata-power-bank-rules-100wh/ | common/research/2027-01-02-iata-power-bank-100wh-rules.md",
+   "event_time_ist": "in force 1 Jan 2027",
+   "image_query": "",
+   "image_queries": [],
+   "place_query": "",
+   "scope": "common",
+   "topic_id": "2027-01-02-iata-power-bank-100wh-rules"
   },
   {
    "section": "Education & Science",
