@@ -132,7 +132,6 @@ def main():
         os.environ["VNN_CLEAN_FRAME"] = os.path.abspath(f"{tag}_clean.png")
         try: Y.sh(cmd)
         except Exception as e: print("  reel build failed:", e); continue
-        if not a.post: n += 1; continue
         cover_url = None                                    # rule 4u/4w: every upload gets a designed cover, STRICTLY validated (safe area, real picture, readable, not a repeat)
         try:
             import cover as CV
@@ -147,6 +146,7 @@ def main():
                 print(f"  COVER REJECTED ({label}): " + "; ".join(bad))
         except Exception as e: print("  COVER FAILED:", e)
         if not cover_url: print("  NO COVER – posting held (rule 4u/4v)"); continue
+        if not a.post: print("  QC cover (dry run):", cover_url); n += 1; continue    # dry run now builds + validates the cover too, so it can be looked at before anything is posted
         name = f"{sha[:7]}_{tag}.mp4"; url = publish_asset(f"{tag}_reel.mp4", name); rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": s["headline"]}
         try: rec["cover_hash"] = str(cover_hash); rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
         except Exception as e: print("  IG failed:", e); rec["ig_error"] = str(e)[:200]
