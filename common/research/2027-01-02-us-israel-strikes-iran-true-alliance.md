@@ -79,3 +79,9 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - Trump Mar-a-Lago presser: "We will keep going until all military objectives are completed, and we will have a total victory" = "Iran will never have a nuclear weapon" (OPB/NPR, Times of Israel liveblog, Al Jazeera). Hegseth listed four objectives.
 - IDF: targeted Mojtaba Khamenei in Mashhad, "too early to determine the outcome"; IRGC's Vahidi says he is alive (HNGN; ToI "fate unclear"). Not aired as death.
 - KN story 1 updated (headline "ಅಮೆರಿಕ ರಾಯಭಾರ ಕಚೇರಿಗಳ ಮೇಲೆ ಡ್ರೋನ್ ದಾಳಿ").
+
+## EN breaking watch 22:05 IST, 2 Jan 2027
+- Iran National Emergency Organization (head Jafar Miadfar): at least 161 killed, 765 injured in Iran (up from health ministry 97/389). Sources: CBS News live, IBTimes, Yahoo live.
+- Kuwait Ministry of Defense: 3 Egyptian nationals killed, 3 wounded by falling debris from intercepted Iranian missiles/drones.
+- Trump at Mar-a-Lago, Palm Beach (Sat): "They're just hoping we have to leave. We're not leaving."; war ends only with "total victory" = Iran never having a nuclear weapon.
+- HOLD: Mojtaba Khamenei fate (Israeli officials via NYT believe killed; White House not confirmed; FM Araghchi "confident" he is alive).
