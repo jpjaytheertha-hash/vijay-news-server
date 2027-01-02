@@ -49,3 +49,8 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - Indian national killed, two injured when air-defence interception debris fell on a building in Nad Al Sheba, Dubai (Government of Dubai Media Office on X, 2 Jan 2027). Confirmed: IANS 11:06 IST, ANI, Tribune 12:11 IST.
 - PM Modi chairs Cabinet Committee on Security meeting this afternoon (2 Jan) on West Asia: safety of Indians in the Gulf, food/fertiliser/fuel supply chains. Tribune, India TV.
 - Visual: PMO India website file photo of the 22 Mar 2026 CCS meeting on West Asia (H20260322206343.jpg). No official photo/video of the Dubai incident found.
+
+## Update 16:00 IST (hourly breaking watch, EN)
+- CCS held at 7 Lok Kalyan Marg, 2 Jan 2027 afternoon: Rajnath Singh, Amit Shah, S Jaishankar, Hardeep Puri, NSA Doval present. PM: safety of Indians in West Asia incl. seafarers "highest priority"; missions to stay in touch with community; proactive prep for energy security (diversified procurement, supply networks); missions running round-the-clock help. Sources: IANS (tennews.in 10:05 UTC), ANI/The Tribune 15:12 IST.
+- IRGC bans oil tankers docking at terminals in the Persian Gulf and Gulf of Oman from 17:00 Tehran time (19:00 IST) 2 Jan; violating terminals a "legitimate target". Sources: Iran International (05:05 UTC), The New Arab (09:12 UTC), Washington Examiner.
+- Trump news conference due ~19:30 IST (not yet held at 16:00 IST).
