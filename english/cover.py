@@ -58,7 +58,23 @@ def dhash(path):
     return h
 
 
-def validate(result, headline, recent_hashes=(), plain=False):
+def baked_text(path):
+    """OCR the raw picture: words already burnt into it (screen grabs, banners) get cropped/hidden by the cover, so count confident words."""
+    try:
+        import subprocess, csv, io
+        o = subprocess.run(["tesseract", path, "-", "--psm", "11", "tsv"], capture_output=True, text=True, timeout=60).stdout
+        n = 0
+        for r in csv.DictReader(io.StringIO(o), delimiter="\t", quoting=csv.QUOTE_NONE):
+            t = (r.get("text") or "").strip()
+            try: c = float(r.get("conf") or -1)
+            except Exception: c = -1
+            if c >= 70 and len(t) >= 3 and t.isalpha(): n += 1
+        return n
+    except Exception:
+        return 0
+
+
+def validate(result, headline, recent_hashes=(), plain=False, src=None):
     """STRICT gate (Vijay 2 Jan 2027): a cover is refused if ANY of these is true. Returns the list of problems (empty = pass)."""
     bad = []
     im = Image.open(result["out"]).convert("RGB")
@@ -72,6 +88,7 @@ def validate(result, headline, recent_hashes=(), plain=False):
         if len(words) < 2: bad.append("headline block has fewer than 2 words")
         if result["font"] < 90 and im.height > im.width: bad.append("headline text too small to read on a phone")
         if result["lines"] and len(result["lines"]) > 3: bad.append("headline wraps to more than 3 lines")
+    if src and not plain and baked_text(src) >= 3: bad.append("picture already carries its own text (would be cropped or clash with the headline)")
     h = dhash(result["out"])
     for old in recent_hashes:
         if bin(h ^ int(old)).count("1") <= 9: bad.append("looks the same as a recent cover"); break

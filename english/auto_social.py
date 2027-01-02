@@ -141,7 +141,7 @@ def main():
             if os.path.exists(clean): tries.append(("clean picture", lambda: CV.make_cover(clean, hook, f"{tag}_cover.jpg", shape="9x16", chip=chip), False))
             tries.append(("reel first frame", lambda: CV.make_cover(f"{tag}_reel.mp4", "", f"{tag}_cover.jpg", shape="9x16", t=1.0, bug=False), True))
             for label, fn, plain in tries:
-                cr = fn(); bad = CV.validate(cr, hook, recent, plain)
+                cr = fn(); bad = CV.validate(cr, hook, recent, plain, src=(clean if not plain else None))
                 if not bad: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg"); cover_hash = cr["hash"]; print(f"  cover ok ({label})"); break
                 print(f"  COVER REJECTED ({label}): " + "; ".join(bad))
         except Exception as e: print("  COVER FAILED:", e)

@@ -454,3 +454,5 @@ A reel, clip or video is NOT posted unless its cover passes `cover.validate()`. 
 4. it looks the same as any of the last 30 covers (perceptual hash within 9 of 64 bits): every cover must be visibly different;
 5. (manual, before a first post of any new kind) the `*_guides.jpg` check has been LOOKED at with Read: nothing hidden by the Instagram 3:4 / 4:5 grid crop, nothing cut at the edges.
 The cover's hash is stored in `cloud_posted.json` (`cover_hash`). When the clean-picture cover is rejected the reel's own first frame (logo, chip and headline already on it) is tried once; if that is rejected too the post is held. Never loosen the gate to get a post out: fix the picture or the hook instead. Covers of posts already live are changed by hand by Vijay in the app.
+
+**4w addendum (2 Jan 2027): no burnt-in text in the cover picture.** The cover gate also OCRs the raw picture (tesseract); 3+ confident words already in it (screen grabs, lower-thirds) means the headline block would crop or clash with them, so that picture is refused. Posting is held if no valid cover remains.
