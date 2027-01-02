@@ -13,7 +13,19 @@ import os, re
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np
 
-SENSITIVE = re.compile(r"\b(dies|died|death|dead|dying|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*|killed|kills|murder\w*|stabbed|shot dead|rape\w*|suicide|lynch\w*|stampede|massacre|drown\w*|burnt alive|body found|attack\w*|blast|crash\w*|terror\w*|arrested|arrests?(?!\s+(?:power|powers|provisions?|clause|clauses|law|laws|rules?|threshold|warrants?)))\b", re.I)   # same as qc.py + crime words
+SENSITIVE = re.compile(r"\b(dies|died|death|deaths|dead|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*|killed|kills|murder\w*|stabbed|shot dead|rape\w*|suicide|lynch\w*|stampede|massacre|drown\w*|burnt alive|body found)\b", re.I)   # Vijay 2 Jan 2027: ONLY words for a death / killing / sexual crime. NOT attack, blast, crash, terror, arrest (policy, markets, cyber and legal stories were blurred by mistake)
+
+
+OBIT = re.compile(r"\b(dies|died|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*)\b", re.I)
+
+
+def should_blur(story, shot=None):
+    """Blur only when the story itself is about a death / killing AND the picture can show its victims or bystanders.
+    A named public figure's official photo (shot 'shows' names someone, e.g. the President) is never blurred."""
+    txt = " ".join([story.get("headline", "")] + re.split(r"(?<=[.!?])\s+", story.get("body", ""))[:2])
+    if not SENSITIVE.search(txt): return False
+    if shot and [x for x in (shot.get("shows") or []) if str(x).strip()] and not OBIT.search(txt): return False   # an obituary's own photo stays blurred (Vijay, 8 Dec)
+    return True
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1920, 1080

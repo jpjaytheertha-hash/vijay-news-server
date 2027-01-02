@@ -1023,7 +1023,7 @@ def main(cfg_path, out_mp4):
                         if p_ and p_.lower().endswith((".jpg", ".jpeg", ".png")) and os.environ.get("VN_BLUR_SENSITIVE", "1") == "1":
                             try:   # Vijay, 8 Dec 2026: death / crime stories show the original photo with the face blurred
                                 import cards as _cb
-                                if _cb.SENSITIVE.search(" ".join([s.get("headline", "")] + re.split(r"(?<=[.!?])\s+", s.get("body", ""))[:2])): p_ = _cb.blur_faces(p_)
+                                if _cb.should_blur(s, sh): p_ = _cb.blur_faces(p_)
                             except Exception as e: print("blur skipped:", e, flush=True)
                         # "start": seconds to skip at the head of an official video (studio logo / intro swirl), so the
                         # line opens on the real footage (Vijay, 29 Nov: Ramayana clips opened on DNEG's logo intro)
