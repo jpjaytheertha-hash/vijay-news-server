@@ -11,13 +11,13 @@
    "tag": "BREAKING",
    "place": "Tehran, Iran",
    "icon": "globe",
-   "headline": "US and Israel strike Iran again, Iran fires missiles",
-   "headline_spoken": "The United States and Israel have launched fresh joint strikes on Iran, and Iran has fired missiles at Israel.",
+   "headline": "Iran fires missiles at Saudi Arabia as war widens",
+   "headline_spoken": "Iran has fired ballistic missiles at Saudi Arabia, as the United States and Israel keep up fresh strikes on Iran.",
    "data_card": false,
    "stat": "",
    "stat_label": "",
    "facts": [],
-   "body": "The United States and Israel have launched a fresh wave of joint strikes on Iran, ending months of relative calm. Israel's military called it Operation True Alliance, targeting military commanders, missile launch sites and air defence systems in central and western Iran. President Donald Trump described a missile, air and drone attack, and warned Iran's energy sector would be hit if Tehran targets the region's energy sites. Iran said explosions rocked Tehran, Mashhad and other cities, and it fired waves of ballistic missiles towards Israel. Israel has closed its airspace, and Iraq and Syria have shut theirs. With about nine million Indians in the Gulf, India is watching closely.",
+   "body": "The United States and Israel have launched a fresh wave of joint strikes on Iran, and Iran has hit back across the region. Saudi Arabia said it shot down five ballistic missiles fired from Iran towards Al-Kharj, south of Riyadh, which hosts an air base used by American troops. Iran's Revolutionary Guard said it was launching heavy missile and drone strikes on American and Israeli targets, after firing waves of missiles towards Israel. Israel's military called its attack Operation True Alliance, targeting military commanders, missile launch sites and air defence systems. President Donald Trump warned Iran's energy sector would be hit if Tehran targets the region's energy sites. Israel has closed its airspace, and Iraq and Syria have shut theirs. With about nine million Indians in the Gulf, India is watching closely.",
    "shots": [
     {
      "line": "The United States and Israel",
@@ -26,27 +26,36 @@
      "credit": "Israeli Air Force (X)"
     },
     {
-     "line": "Israel's military called it Operation",
+     "line": "Saudi Arabia said it shot down",
+     "card": {
+      "label": "SAUDI ARABIA",
+      "title": "5 missiles shot down",
+      "sub": "Fired from Iran towards Al-Kharj"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Iran's Revolutionary Guard said",
+     "card": {
+      "label": "IRAN",
+      "title": "Missile and drone strikes",
+      "sub": "Aimed at US and Israeli targets"
+     },
+     "credit": "VNN Graphics"
+    },
+    {
+     "line": "Israel's military called its attack",
      "image": "https://video.twimg.com/amplify_video/2139140922277306368/vid/avc1/1024x576/uWMlOBgjixQ_gVpj.mp4?tag=29",
      "start": 5,
      "credit": "Israel Defense Forces (X)"
     },
     {
-     "line": "President Donald Trump described a",
+     "line": "President Donald Trump warned",
      "image": "https://pbs.twimg.com/media/Ha5BdfDXkAAsGkR?format=jpg&name=large",
      "credit": "The White House (X) • File photo",
      "shows": [
       "Donald Trump"
      ]
-    },
-    {
-     "line": "Iran said explosions rocked Tehran,",
-     "card": {
-      "label": "IRAN",
-      "title": "Blasts in many cities",
-      "sub": "Missiles fired towards Israel"
-     },
-     "credit": "VNN Graphics"
     },
     {
      "line": "Israel has closed its airspace",
@@ -58,16 +67,16 @@
      "card": {
       "label": "INDIA WATCHING",
       "title": "9 million in the Gulf",
-      "sub": "Flights and oil routes at risk"
+      "sub": "Missiles now aimed at Gulf states"
      },
      "credit": "VNN Graphics"
     }
    ],
-   "video_checked": "@IDF post 2 Jan 2027 04:56 IST https://x.com/IDF/status/2139141125348700508 (spokesperson statement, 1024x576, 1:40) used; Israeli Air Force (X) take-off video 1920x1080 59 s (registered asset, frames at 2/20/44 s viewed: jet in hangar, pilot boarding, night take-off) used as first shot; IDF take-off photos Ha_ObtAWIAAHxQd viewed; White House (X) Trump file photo; site:x.com searches for CENTCOM posts on 'True Alliance' found no new CENTCOM video; Iranian state media clips skipped (outlet footage).",
+   "video_checked": "@IDF post 2 Jan 2027 04:56 IST https://x.com/IDF/status/2139141125348700508 (spokesperson statement, 1024x576, 1:40) used; Israeli Air Force (X) take-off video 1920x1080 59 s (registered asset, frames at 2/20/44 s viewed: jet in hangar, pilot boarding, night take-off) used as first shot; IDF take-off photos Ha_ObtAWIAAHxQd viewed; White House (X) Trump file photo; site:x.com searches for CENTCOM posts on 'True Alliance' found no new CENTCOM video; Iranian state media clips skipped (outlet footage). 07:55 IST update: searched site:x.com modgovksa / Saudi MoD 'Al-Kharj' interception post - statement is text-only (no photo/video found), so VNN cards carry the Saudi and IRGC lines.",
    "no_official": "",
-   "visual_check": "1: Israeli Air Force video - fighter jet in hangar, pilot boarding, night take-off - fits launch of strikes.\n2: IDF spokesperson at podium announcing the operation - fits Operation True Alliance line.\n3: Donald Trump (White House file photo) - shows Trump named on his line.\n4: VNN card on blasts and missiles.\n5: IDF photo of a fighter jet cockpit at the airbase - Israeli air operations/airspace line.\n6: VNN card - India angle.",
-   "sources_checked": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran | https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities | https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/ | Israel Defense Forces (X) | common/research/2027-01-02-us-israel-strikes-iran-true-alliance.md",
-   "event_time_ist": "2 Jan 2027 ~04:30-06:30 IST",
+   "visual_check": "1: Israeli Air Force video - fighter jet in hangar, pilot boarding, night take-off - fits the strikes line.\n2: VNN card - Saudi interception of five missiles.\n3: VNN card - Revolutionary Guard strikes claim.\n4: IDF spokesperson at podium announcing the operation - fits Operation True Alliance line.\n5: Donald Trump (White House file photo) - Trump named on his line.\n6: IDF photo of a fighter jet cockpit - Israeli airspace/air operations line.\n7: VNN card - India angle.",
+   "sources_checked": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran | https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities | https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/ | Israel Defense Forces (X) | common/research/2027-01-02-us-israel-strikes-iran-true-alliance.md | https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted | https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-it-shot-down-5-ballistic-missiles-kuwait-says-it-is-responding-to-threats-from-iran | https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "event_time_ist": "2 Jan 2027 ~04:30-07:35 IST",
    "image_query": "",
    "image_queries": [],
    "place_query": "",

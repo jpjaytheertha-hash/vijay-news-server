@@ -19,3 +19,8 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - Video (1:40, 1024x576): IDF spokesperson statement (Hebrew, uniform, flags) – https://video.twimg.com/amplify_video/2139140922277306368/vid/avc1/1024x576/uWMlOBgjixQ_gVpj.mp4?tag=29 – credit "Israel Defense Forces (X)"; viewed (frames 0/20/60 s: spokesperson at podium, no victims). It is a party's statement: attribute clearly.
 ## Open questions
 - Khamenei status; Iranian casualty figures; damage in UAE/Israel; Hormuz shipping; Indian advisories; whether Tehran FM meeting goes ahead.
+
+## Update 2 Jan 2027 07:55 IST (EN breaking watch)
+- Saudi Ministry of Defence (on X, text-only): intercepted and destroyed 5 ballistic missiles launched from Iran toward Al-Kharj Governorate (hosts Prince Sultan Air Base with US personnel). Civil Defence alert then all-clear. Sources: Middle East Eye live blog 02:03 GMT; Times of Israel/AFP liveblog; CBS live updates.
+- IRGC said it was launching heavy missile and drone strikes on US and Israeli targets (CBS live; Business Standard "Tehran retaliates").
+- HOLD (single source / unclear): Kuwait army "responding to missile threats" (AFP via ToI only); explosions in UAE and Iraq; Jordan airspace breach; Mojtaba Khamenei targeted - status unclear.
