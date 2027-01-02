@@ -72,3 +72,10 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - HOLD (one source): Kuwait debris killed 3 Egyptians (CBS only); Iraq toll 28 (AP) vs 42 (Al Jazeera) – conflicting; IDF "extensive strike" on Natanz (CBS + aggregators, no IDF video found).
 - Trump Mar-a-Lago news conference began 19:30 IST (C-SPAN @cspan 2139352407255425140) – remarks not yet in: next run.
 - Media: no official photo/video for the embassy or Riyadh lines (Saudi MoD / Civil Defence / Qatar MoI statements text-only) – VNN cards.
+
+## Update 2 Jan 2027 21:15 IST (KN breaking watch)
+- Embassy drones + Riyadh 12 dead confirmed for 2 Jan 2027 (beware March 2026 look-alike reports): The Defense Post 2 Jan 2027 (Saudi MoD al-Maliki: 2 drones, small fire, minor damage, no injuries; Qatar MoI: material damage, no injuries; Iraq C-in-C office: 5 drone attacks on Baghdad embassy), India TV, Euronews; Riyadh debris 12 dead/13 hurt: Xinhua 20270102, Saudi Gazette, Gulf News.
+- Iran Health Ministry spokesman Hossein Kermanpour: at least 97 killed, 389 wounded (India TV, HNGN).
+- Trump Mar-a-Lago presser: "We will keep going until all military objectives are completed, and we will have a total victory" = "Iran will never have a nuclear weapon" (OPB/NPR, Times of Israel liveblog, Al Jazeera). Hegseth listed four objectives.
+- IDF: targeted Mojtaba Khamenei in Mashhad, "too early to determine the outcome"; IRGC's Vahidi says he is alive (HNGN; ToI "fate unclear"). Not aired as death.
+- KN story 1 updated (headline "ಅಮೆರಿಕ ರಾಯಭಾರ ಕಚೇರಿಗಳ ಮೇಲೆ ಡ್ರೋನ್ ದಾಳಿ").
