@@ -21,6 +21,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       KN_FB_PAGE_TOKEN: ${{ secrets.KN_FB_PAGE_TOKEN }}
+      GEMINI: ${{ secrets.GEMINI_KEY }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -30,6 +31,8 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 libfribidi0 > /dev/null
           python -m pip install -q -r kannada/requirements.txt
+      - name: Gemini key for cover art (optional)
+        run: '[ -n "$GEMINI" ] && printf %s "$GEMINI" > ~/.vijaynews_gemini_key || true'
       - name: Decide live or dry
         id: mode
         run: |

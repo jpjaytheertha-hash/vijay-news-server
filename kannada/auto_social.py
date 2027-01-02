@@ -170,7 +170,10 @@ def main():
             from PIL import Image as _I
             import reelcut as _R, numpy as _np
             _d = _R.duration(f"{tag}.mp4"); fr = _R.grab(f"{tag}.mp4", min(6.0, _d * 0.4))
-            cj = f"{tag}_cover.jpg"; TH.t916(s, _I.fromarray(fr) if fr is not None else None, None, cj)
+            cj = f"{tag}_cover.jpg"; _img = _I.fromarray(fr) if fr is not None else None
+            try:
+                import vivid_cover as VC; VC.t916(s, _img, None, cj)          # colourful per-section cover (+ Gemini art when the key is there), Vijay 2 Jan
+            except Exception as _e: print("  vivid cover failed, classic cover:", _e); TH.t916(s, _img, None, cj)
             if _R.plain_frame(_np.array(_I.open(cj).convert("RGB"))) and fr is None: raise RuntimeError("plain cover")
             cover_url = publish_asset(os.path.abspath(cj), f"{sha[:7]}_{tag}_cover.jpg"); print("  cover ok", cover_url)
         except Exception as e: print("  COVER FAILED – posting held:", e); continue      # no cover, no post (rule 4u)
