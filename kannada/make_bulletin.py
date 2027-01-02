@@ -95,8 +95,8 @@ def punch(fr, k, seed):
     z = 1 + 0.06 * k; w2, h2 = int(W * z), int(H * z)
     big = fr.resize((w2, h2), Image.BILINEAR)
     dx, dy = (r.uniform(-1, 1, 2) * 22 * k).astype(int)
-    x0, y0 = int((w2 - W) // 2 + dx), int((h2 - H) // 2 + dy)
-    out = big.crop((x0, y0, x0 + W, y0 + H))
+    x0, y0 = int((w2 - W) // 2 + int(dx)), int((h2 - H) // 2 + int(dy))
+    out = big.crop((int(x0), int(y0), int(x0) + int(W), int(y0) + int(H)))
     sp = int(12 * k)
     if sp:
         R, G, Bc = out.split()[:3]
