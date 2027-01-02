@@ -54,3 +54,8 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - CCS held at 7 Lok Kalyan Marg, 2 Jan 2027 afternoon: Rajnath Singh, Amit Shah, S Jaishankar, Hardeep Puri, NSA Doval present. PM: safety of Indians in West Asia incl. seafarers "highest priority"; missions to stay in touch with community; proactive prep for energy security (diversified procurement, supply networks); missions running round-the-clock help. Sources: IANS (tennews.in 10:05 UTC), ANI/The Tribune 15:12 IST.
 - IRGC bans oil tankers docking at terminals in the Persian Gulf and Gulf of Oman from 17:00 Tehran time (19:00 IST) 2 Jan; violating terminals a "legitimate target". Sources: Iran International (05:05 UTC), The New Arab (09:12 UTC), Washington Examiner.
 - Trump news conference due ~19:30 IST (not yet held at 16:00 IST).
+
+## Update 16:48 IST (Research Desk)
+- Trump news conference on the Iran operation: Mar-a-Lago, 9 a.m. ET 2 Jan = 19:30 IST, with Secretary of War Hegseth, Gen. Caine (CJCS), CIA's Ratcliffe, DNI Clayton; Trump (1 Jan post): "so far very successful attack" – gsmglobalnews, Trend.az/Kazinform. Not yet held at 16:48 IST.
+- IRGC tanker-docking ban confirmed by a 3rd source: [The National](https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/).
+- MEA advisory/helpline for this round: still none found (helpline lists in search are Mar-Apr 2026).
