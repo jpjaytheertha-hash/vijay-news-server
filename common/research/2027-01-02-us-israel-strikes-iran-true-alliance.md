@@ -59,3 +59,8 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - Trump news conference on the Iran operation: Mar-a-Lago, 9 a.m. ET 2 Jan = 19:30 IST, with Secretary of War Hegseth, Gen. Caine (CJCS), CIA's Ratcliffe, DNI Clayton; Trump (1 Jan post): "so far very successful attack" – gsmglobalnews, Trend.az/Kazinform. Not yet held at 16:48 IST.
 - IRGC tanker-docking ban confirmed by a 3rd source: [The National](https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/).
 - MEA advisory/helpline for this round: still none found (helpline lists in search are Mar-Apr 2026).
+
+## Update 2 Jan 2027 17:55 IST (EN breaking watch)
+- QatarEnergy (X, @qatarenergy, 14:35 IST, https://x.com/qatarenergy/status/2139286934992126248, text-only): "In light of the direct threat to regional ports", all vessels incl. oil and gas carriers told to immediately clear Ras Laffan and Mesaieed Industrial City ports; all port operations suspended until further notice; staff safety highest priority.
+- Confirmed: ANI via Asianet Newsable (16:30 IST), Turkiye Today, IntelliNews, WAM. EN story 1 updated (headline "Qatar shuts gas ports as Iran bans Gulf oil tankers").
+- Still pending: Trump Mar-a-Lago presser 19:30 IST.
