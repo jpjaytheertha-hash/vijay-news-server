@@ -64,3 +64,11 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - QatarEnergy (X, @qatarenergy, 14:35 IST, https://x.com/qatarenergy/status/2139286934992126248, text-only): "In light of the direct threat to regional ports", all vessels incl. oil and gas carriers told to immediately clear Ras Laffan and Mesaieed Industrial City ports; all port operations suspended until further notice; staff safety highest priority.
 - Confirmed: ANI via Asianet Newsable (16:30 IST), Turkiye Today, IntelliNews, WAM. EN story 1 updated (headline "Qatar shuts gas ports as Iran bans Gulf oil tankers").
 - Still pending: Trump Mar-a-Lago presser 19:30 IST.
+
+## Update 2 Jan 2027 19:55 IST (EN breaking watch)
+- Drones hit US embassies: Riyadh – Saudi MoD: two Iranian drones, minor material damage, no injuries (CBS live 6:58 ET; Al Jazeera/Yahoo 14:03 UTC); Doha – drone hit embassy building, material damage, no injuries (Qatar MoI via ABC7/AP, Al Jazeera); Baghdad – Iraq Security Media Cell: five drone attacks on the embassy in the Green Zone (Khaama, ABC7, CBS). No claim of responsibility.
+- Riyadh: Saudi Civil Defence – debris of two intercepted Iranian ballistic missiles killed 12, injured 13 (Gulf News, Xinhua, Tribune.pk, CBS; one CBS bullet says 13 – use 12).
+- Iran Health Ministry: at least 97 killed, 389 wounded, 215 hospitalised (ABC7/AP, CBS "nearly 100", Outlook India).
+- HOLD (one source): Kuwait debris killed 3 Egyptians (CBS only); Iraq toll 28 (AP) vs 42 (Al Jazeera) – conflicting; IDF "extensive strike" on Natanz (CBS + aggregators, no IDF video found).
+- Trump Mar-a-Lago news conference began 19:30 IST (C-SPAN @cspan 2139352407255425140) – remarks not yet in: next run.
+- Media: no official photo/video for the embassy or Riyadh lines (Saudi MoD / Civil Defence / Qatar MoI statements text-only) – VNN cards.
