@@ -129,14 +129,20 @@ def main():
         cmd = [sys.executable, os.path.join(HERE, "vertical.py"), "story", f"{tag}_body.mp4", f"{tag}_reel.mp4", "--index", str(i),
                "--bulletin", os.path.join(Y.WORK, "bulletin_render.json"), "--start", "3.75", "--endcard", ec]
         if w: cmd += ["--words", w]
+        os.environ["VNN_CLEAN_FRAME"] = os.path.abspath(f"{tag}_clean.png")
         try: Y.sh(cmd)
         except Exception as e: print("  reel build failed:", e); continue
         if not a.post: n += 1; continue
         cover_url = None                                    # rule 4u: every upload gets a designed cover (headline block) + measured safe-area check
         try:
             import cover as CV
-            cr = CV.make_cover(f"{tag}_body.mp4", s.get("cover") or s["headline"], f"{tag}_cover.jpg", shape="9x16", t=3.0,
-                               chip=s.get("tag") or s.get("section", ""), crop_top=860)
+            clean = os.path.abspath(f"{tag}_clean.png")
+            if os.path.exists(clean):                       # text-free frame of the story's own picture (from vertical.py)
+                cr = CV.make_cover(clean, s.get("cover") or s["headline"], f"{tag}_cover.jpg", shape="9x16",
+                                   chip=s.get("tag") or s.get("section", ""))
+            else:                                           # fallback: the reel's own opening frame already carries logo, chip and headline
+                print("  (no clean frame: cover from the reel's first frame)")
+                cr = CV.make_cover(f"{tag}_reel.mp4", "", f"{tag}_cover.jpg", shape="9x16", t=1.0, bug=False)
             if cr["ok"]: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg")
             else: print("  COVER CHECK FAILED (text outside safe area):", cr["outside"])
         except Exception as e: print("  COVER FAILED:", e)

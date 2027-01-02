@@ -476,6 +476,10 @@ def picture_track(src, t0, cuts, plans, out):
 
 def build(src, out, tmpl, caps, creds, t0, t1, mode, endcard=None, cover=None, pic=None, still=None, tmpl_low=None, zones=None):
     tdir = os.path.dirname(tmpl)
+    cf = os.environ.get("VNN_CLEAN_FRAME")        # rule 4u: a text-free frame of the story's own picture, for the designed cover
+    if cf and pic and mode == "story":
+        try: run(["ffmpeg", "-v", "error", "-y", "-ss", "1.0", "-i", pic, "-frames:v", "1", cf])
+        except Exception as e: print("  (clean frame failed:", e, ")")
     if mode == "story":
         inputs = ["-i", pic, "-ss", str(t0), "-to", str(t1), "-i", src, "-loop", "1", "-i", tmpl]
         full = WIN_H >= 1800

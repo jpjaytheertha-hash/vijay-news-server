@@ -25,6 +25,12 @@ def _frame(src, t):
     im = Image.open(tmp).convert("RGB"); os.remove(tmp); return im
 
 
+def is_card(im):
+    """True for the red VNN intro/title card (no story picture): many saturated red pixels."""
+    sm = im.resize((96, 54)); px = list(sm.getdata())
+    return sum(1 for r, g, b in px if r > 170 and g < 75 and b < 85) / len(px) > 0.30
+
+
 def _cover_crop(im, size):
     w, h = size; s = max(w / im.width, h / im.height)
     im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
@@ -38,15 +44,24 @@ STOP = {"AS", "OF", "IN", "TO", "AND", "FOR", "WITH", "THE", "A", "AN", "ON", "A
 def short_words(text, n=6):
     words = re.sub(r"[^A-Za-z0-9₹%$&'.,:\- ]", "", text).upper().split()
     w = words[:n]
-    while len(w) > 3 and w[-1] in STOP: w.pop()          # never end on a dangling word ("... AS IAF")
+    if w: w[-1] = w[-1].rstrip(",.:;-")
+    while len(w) > 3 and w[-1] in STOP: w.pop(); w[-1] = w[-1].rstrip(",.:;-")          # never end on a dangling word ("... AS IAF")
     return " ".join(w)
 
 
 def make_cover(src, headline, out, shape="9x16", t=2.0, chip=None, crop_top=None, bug=True, credit=None):
     W, H = SHAPES[shape]; sl, st, sr, sb = SAFE[shape]
     box = (int(W * sl), int(H * st), int(W * (1 - sr)), int(H * (1 - sb)))          # the safe area
-    im = _frame(src, t)
-    if crop_top: im = im.crop((0, 0, im.width, min(crop_top, im.height)))
+    im = None
+    for dt in ((0, 2, 4, 6, 9) if not src.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) else (0,)):
+        try: cand = _frame(src, t + dt)
+        except Exception: break
+        if crop_top: cand = cand.crop((0, 0, cand.width, min(crop_top, cand.height)))
+        im = cand
+        if not is_card(cand): break                        # skip the red title card: the cover must show the story's own picture
+    else: print("  (every sampled frame is a title card)")
+    if im is None: raise RuntimeError("no frame")
+    if is_card(im): raise RuntimeError("cover source is only the red title card")
     im = _cover_crop(im, (W, H)).convert("RGBA")
     boxes = []
     # darken the lower part so the block is readable on any picture
