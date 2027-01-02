@@ -13,7 +13,7 @@ import os, re
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np
 
-SENSITIVE = re.compile(r"\b(dies|died|death|dead|dying|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*|killed|kills|murder\w*|stabbed|shot dead|rape\w*|suicide|lynch\w*|stampede|massacre|drown\w*|burnt alive|body found|attack\w*|blast|crash\w*|terror\w*|arrest\w*)\b", re.I)   # same as qc.py + crime words
+SENSITIVE = re.compile(r"\b(dies|died|death|dead|dying|passes away|passed away|demise|obituar\w*|last respects|funeral|cremat\w*|killed|kills|murder\w*|stabbed|shot dead|rape\w*|suicide|lynch\w*|stampede|massacre|drown\w*|burnt alive|body found|attack\w*|blast|crash\w*|terror\w*|arrested|arrests?(?!\s+(?:power|powers|provisions?|clause|clauses|law|laws|rules?|threshold|warrants?)))\b", re.I)   # same as qc.py + crime words
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1920, 1080
