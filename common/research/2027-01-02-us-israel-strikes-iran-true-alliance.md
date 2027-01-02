@@ -44,3 +44,8 @@ facts_as_of: 2027-01-02 06:55 IST    owner: desk (common)   BREAKING / developin
 - MEDIA: CENTCOM video 22 s, 1280x720, thermal aerial of the island then the blast, "UNCLASSIFIED" label at top (crop/keep), no people – https://video.twimg.com/amplify_video/2139186957519323136/vid/avc1/1280x720/n3mQVc6mcRcF3MuW.mp4?tag=29 – credit "U.S. Central Command (X)"; viewed. Party's footage: attribute.
 
 - 11:55 IST (EN breaking watch): Saeed Jalili named as killed by Iranian state TV/Tasnim, now carried by VOA and IANS (2 sources) - EN says "Iran says ... Saeed Jalili was killed". EN story 1 led on CENTCOM GBU-43 video. Sources: https://www.voanews.com/a/us-confirms-mother-of-all-bombs-strike-on-iranian-island-senior-officials-reportedly-killed-in-separate-attacks/8243046.html , https://www.morungexpress.com/irans-top-hardliner-saeed-jalili-killed-with-family-in-us-israeli-attack-report
+
+## 14:05 IST update (breaking watch)
+- Indian national killed, two injured when air-defence interception debris fell on a building in Nad Al Sheba, Dubai (Government of Dubai Media Office on X, 2 Jan 2027). Confirmed: IANS 11:06 IST, ANI, Tribune 12:11 IST.
+- PM Modi chairs Cabinet Committee on Security meeting this afternoon (2 Jan) on West Asia: safety of Indians in the Gulf, food/fertiliser/fuel supply chains. Tribune, India TV.
+- Visual: PMO India website file photo of the 22 Mar 2026 CCS meeting on West Asia (H20260322206343.jpg). No official photo/video of the Dubai incident found.
