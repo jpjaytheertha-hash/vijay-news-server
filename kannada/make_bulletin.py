@@ -5,6 +5,11 @@ Needs: ffmpeg, Pillow (with raqm), numpy, scipy; music in ./audio (python3 music
 import json, os, sys, subprocess, math, re, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+# 2 Jan 2027: a newer Pillow rejects numpy ints in crop boxes (render crashed in punch()); coerce every crop box to int.
+_pil_crop = Image.Image.crop
+def _crop_int(self, box=None):
+    return _pil_crop(self, None if box is None else tuple(int(v) for v in box))
+Image.Image.crop = _crop_int
 from scipy.io import wavfile
 from tts import synth, synth_batch, GEMINI_KEYFILE
 import brand
@@ -90,7 +95,7 @@ def punch(fr, k, seed):
     z = 1 + 0.06 * k; w2, h2 = int(W * z), int(H * z)
     big = fr.resize((w2, h2), Image.BILINEAR)
     dx, dy = (r.uniform(-1, 1, 2) * 22 * k).astype(int)
-    x0, y0 = (w2 - W) // 2 + dx, (h2 - H) // 2 + dy
+    x0, y0 = int((w2 - W) // 2 + dx), int((h2 - H) // 2 + dy)
     out = big.crop((x0, y0, x0 + W, y0 + H))
     sp = int(12 * k)
     if sp:
