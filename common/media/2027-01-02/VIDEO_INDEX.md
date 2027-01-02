@@ -35,3 +35,11 @@ NOT DONE (this run) – still no downloadable official video; not a no-video pro
   Hockey India League opens in Mohali tomorrow (EN+KN) – site:x.com searches for @TheHockeyIndia, @HockeyIndiaLeag (X) at 16:45 IST surfaced only 2025/2026 posts, no Mohali 2027 video post.
   ಜ.3ರಿಂದ ಕೋಲ್ಕತ್ತಾದಲ್ಲಿ ಗಿರ್ಮಿಟಿಯಾ ಕ್ರೀಡಾಕೂಟ (KN) – site:x.com searches "Girmitiya Games Kolkata", @SuvenduWB (X) surfaced no video post; SAI Mandaviya reuse option above still stands.
   Madhya Pradesh opens Women's Year (EN) – site:x.com search @CMMadhyaPradesh surfaced no Jabalpur post yet. Delhi UCC panel (EN) – site:x.com searches @CMODelhi, @gupta_rekha surfaced no video post. Amrit Bharat 24 trains (EN+KN) – site:x.com search @RailMinIndia surfaced no post on the announcement.
+
+# sourcing run 21:40 IST (2 Jan 2027) – sports first; EN 29 stories + KN 24. Every 0-video story not listed below already passes video_proof or carries a real clip. 0 new clips this run.
+NOT DONE (this run) – no downloadable official post found; these are NOT no-video proofs:
+  Calvert-Lewin hurts old club as Leeds beat Everton 3-1 (EN+KN 2027-01-02-leeds-beat-everton-3-1) – official video EXISTS (Leeds United YouTube highlights https://www.youtube.com/watch?v=iOyIJmzV5JA) but YouTube demands sign-in ("confirm you're not a bot") from this cloud run; site:x.com searches for @LUFC highlights (21:42 IST) surfaced no post link for the X route.
+  Hockey India League opens in Mohali tomorrow (EN+KN 2027-01-02-hockey-india-league-mohali-opens) – site:x.com searches for @HockeyIndiaLeag, @BhagwantMann (X) at 21:45 IST surfaced no 2027 post link. Lead for the writers/next run: CM Bhagwant Mann's HIL press conference (Junior World Cup 2027 logo release, with Hockey India's R.P. Singh, Bhola Nath Singh) per thehawk.in – look for the @BhagwantMann / @CMOPb video post.
+  Jaiswal's 117 powers Mumbai into Hazare semis (EN) – the Vidarbha line is on a card; site:x.com search for @BCCIdomestic Vidarbha quarter-final surfaced no post link.
+  New Kota station opens, two MEMU trains flagged off (EN) – note already passes video_proof; site:x.com search @RailMinIndia / Om Birla surfaced no video post link.
+  India open Zimbabwe ODI series (EN) – bcci.tv/videos list re-checked 21:48 IST: nothing newer than the 4 clips indexed at 16:38 (use them: english/pictures/bcci_eden_nets_zim_odi_1..4.mp4).
