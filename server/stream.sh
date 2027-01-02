@@ -151,7 +151,7 @@ refresh() {
     # Fix 14 Dec: English "made" is "11 Dec 2026"; the old ${fm_%% *} kept only "11" (= today 11:00), so English Specials
     # never expired. ISO dates ("2026-12-09 r1", Kannada) still use the first word; other dates drop a " (...)" note.
     if [ "$CH" = english ] || [ "$CH" = kannada ]; then
-      local fj_ fm_ fa_ fd_; fd_=${VN_FEATURE_DAYS:-7}
+      local fj_ fm_ fa_ fd_; fd_=${VN_FEATURE_DAYS:-$([ "$CH" = kannada ] && echo 6 || echo 7)}   # Vijay, 2 Jan 2027: Kannada Specials expire in 6-7 days (6 + 1 day grace); English unchanged
       fj_=$(ls "$HOME"/vijay-news-server/$CH/features/${n_}_*.json 2>/dev/null | head -1)
       if [ -n "$fj_" ]; then
         fa_=$(jq -r 'if .feature.active == false then "false" else "true" end' "$fj_" 2>/dev/null); fm_=$(jq -r '.feature.made // empty' "$fj_" 2>/dev/null)
