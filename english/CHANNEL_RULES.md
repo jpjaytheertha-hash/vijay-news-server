@@ -445,3 +445,12 @@ Cause of the 1 Jan failures: reels were cropped to 9:16 without checking burned-
 5. STRICT QC STAYS (4u/4v): official credit, caption guard, designed cover (colourful vivid_cover), crop/text-visibility audit, AI label, no minors, no outlet video/pictures. Speed never replaces QC; if QC fails, fix and re-run, do not post flawed.
 6. ALL FORMATS LOGGED: each breaking item gets a line in claude/breaking-log-<date>.md with trigger time, source, and the time each platform/format went live; a missed target is reported to Vijay the same hour with the cause.
 7. SCHEDULER: GitHub cron is unreliable (no social run fired for ~15 h on 2 Jan). The breaking watch therefore runs as a cloud scheduled task that dispatches workflows; if it stops, repair it the same day.
+
+## 4w. STRICT COVER GATE for every future post (Vijay, 2 Jan 2027, after the identical-covers incident)
+A reel, clip or video is NOT posted unless its cover passes `cover.validate()`. A cover is refused (and the post held, with `COVER REJECTED: <reason>` in the log) when ANY of these is true:
+1. any text, VNN bug or credit box is outside the safe area (9:16: 6% sides, 10% top, 15% bottom; 16:9: 5%/6%);
+2. it is the red VNN title card, or the picture area is flat (no real picture of the story);
+3. the headline block has fewer than 2 words, wraps to more than 3 lines or is too small to read on a phone (font under 90 px on 1080 wide);
+4. it looks the same as any of the last 30 covers (perceptual hash within 9 of 64 bits): every cover must be visibly different;
+5. (manual, before a first post of any new kind) the `*_guides.jpg` check has been LOOKED at with Read: nothing hidden by the Instagram 3:4 / 4:5 grid crop, nothing cut at the edges.
+The cover's hash is stored in `cloud_posted.json` (`cover_hash`). When the clean-picture cover is rejected the reel's own first frame (logo, chip and headline already on it) is tried once; if that is rejected too the post is held. Never loosen the gate to get a post out: fix the picture or the hook instead. Covers of posts already live are changed by hand by Vijay in the app.

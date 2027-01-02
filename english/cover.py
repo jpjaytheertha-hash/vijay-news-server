@@ -49,6 +49,36 @@ def short_words(text, n=6):
     return " ".join(w)
 
 
+def dhash(path):
+    """64-bit difference hash of a picture, as an int."""
+    im = Image.open(path).convert("L").resize((9, 8), Image.LANCZOS); px = list(im.get_flattened_data() if hasattr(im, "get_flattened_data") else im.getdata())
+    h = 0
+    for r in range(8):
+        for x in range(8): h = (h << 1) | (1 if px[r * 9 + x] > px[r * 9 + x + 1] else 0)
+    return h
+
+
+def validate(result, headline, recent_hashes=(), plain=False):
+    """STRICT gate (Vijay 2 Jan 2027): a cover is refused if ANY of these is true. Returns the list of problems (empty = pass)."""
+    bad = []
+    im = Image.open(result["out"]).convert("RGB")
+    if not result["ok"]: bad.append("text/logo/credit outside the safe area")
+    if is_card(im): bad.append("cover is the red title card, not the story's picture")
+    top = im.crop((0, 0, im.width, im.height // 2)).convert("L").resize((64, 64))
+    vals = list(top.get_flattened_data() if hasattr(top, "get_flattened_data") else top.getdata()); m = sum(vals) / len(vals)
+    if (sum((v - m) ** 2 for v in vals) / len(vals)) ** 0.5 < 14: bad.append("picture area is flat (no real picture)")
+    if not plain:
+        words = short_words(headline).split()
+        if len(words) < 2: bad.append("headline block has fewer than 2 words")
+        if result["font"] < 90 and im.height > im.width: bad.append("headline text too small to read on a phone")
+        if result["lines"] and len(result["lines"]) > 3: bad.append("headline wraps to more than 3 lines")
+    h = dhash(result["out"])
+    for old in recent_hashes:
+        if bin(h ^ int(old)).count("1") <= 9: bad.append("looks the same as a recent cover"); break
+    result["hash"] = h
+    return bad
+
+
 def make_cover(src, headline, out, shape="9x16", t=2.0, chip=None, crop_top=None, bug=True, credit=None):
     W, H = SHAPES[shape]; sl, st, sr, sb = SAFE[shape]
     box = (int(W * sl), int(H * st), int(W * (1 - sr)), int(H * (1 - sb)))          # the safe area

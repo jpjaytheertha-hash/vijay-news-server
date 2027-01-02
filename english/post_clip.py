@@ -21,12 +21,14 @@ for c in json.load(open(os.path.join(HERE, "social", "clips", "clips.json"))):
     cv = c.get("cover") or {}; cover_url = None                      # rule 4u: designed cover + safe-area check for every clip
     try:
         import cover as CV
+        recent = [int(v["cover_hash"]) for v in list(done.values())[-30:] if isinstance(v, dict) and v.get("cover_hash")]
         cp = os.path.join(HERE, "social", "clips", "cover_" + os.path.splitext(c["file"])[0] + ".jpg")
         cr = CV.make_cover(path, cv.get("text", ""), cp, shape="9x16", t=float(cv.get("t", 2.0)), chip=cv.get("chip"), credit=cv.get("credit"), bug=not cv.get("no_bug"))
-        if cr["ok"]: cover_url = S.publish_asset(cp, "cover_" + os.path.basename(cp))
-        else: print("  COVER CHECK FAILED:", cr["outside"])
-    except Exception as e: print("  COVER FAILED:", e)
-    url = S.publish_asset(path, "clip_" + c["file"]); r = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": c["key"]}
+        bad = CV.validate(cr, cv.get("text", ""), recent, plain=not cv.get("text"))
+        if bad: print("  COVER REJECTED: " + "; ".join(bad)); continue                  # strict: no valid cover, no post
+        cover_url = S.publish_asset(cp, "cover_" + os.path.basename(cp)); cover_hash = cr["hash"]
+    except Exception as e: print("  COVER FAILED:", e); continue
+    url = S.publish_asset(path, "clip_" + c["file"]); r = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": c["key"], "cover_hash": str(cover_hash)}
     for nm, fn, who in (("ig", S.post_ig, ig), ("fb", S.post_fb, page)):
         try: r[nm] = fn(who, tok, url, c["caption"], cover_url) if nm == "ig" else fn(who, tok, url, c["caption"]); print("  ", nm, "ok", r[nm])
         except Exception as e: print("  ", nm, "FAILED", str(e)[:300])

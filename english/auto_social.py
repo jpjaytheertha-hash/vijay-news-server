@@ -133,22 +133,22 @@ def main():
         try: Y.sh(cmd)
         except Exception as e: print("  reel build failed:", e); continue
         if not a.post: n += 1; continue
-        cover_url = None                                    # rule 4u: every upload gets a designed cover (headline block) + measured safe-area check
+        cover_url = None                                    # rule 4u/4w: every upload gets a designed cover, STRICTLY validated (safe area, real picture, readable, not a repeat)
         try:
             import cover as CV
-            clean = os.path.abspath(f"{tag}_clean.png")
-            if os.path.exists(clean):                       # text-free frame of the story's own picture (from vertical.py)
-                cr = CV.make_cover(clean, s.get("cover") or s["headline"], f"{tag}_cover.jpg", shape="9x16",
-                                   chip=s.get("tag") or s.get("section", ""))
-            else:                                           # fallback: the reel's own opening frame already carries logo, chip and headline
-                print("  (no clean frame: cover from the reel's first frame)")
-                cr = CV.make_cover(f"{tag}_reel.mp4", "", f"{tag}_cover.jpg", shape="9x16", t=1.0, bug=False)
-            if cr["ok"]: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg")
-            else: print("  COVER CHECK FAILED (text outside safe area):", cr["outside"])
+            recent = [int(v["cover_hash"]) for v in list(done.values())[-30:] if isinstance(v, dict) and v.get("cover_hash")]
+            chip = s.get("tag") or s.get("section", ""); hook = s.get("cover") or s["headline"]; clean = os.path.abspath(f"{tag}_clean.png")
+            tries = []
+            if os.path.exists(clean): tries.append(("clean picture", lambda: CV.make_cover(clean, hook, f"{tag}_cover.jpg", shape="9x16", chip=chip), False))
+            tries.append(("reel first frame", lambda: CV.make_cover(f"{tag}_reel.mp4", "", f"{tag}_cover.jpg", shape="9x16", t=1.0, bug=False), True))
+            for label, fn, plain in tries:
+                cr = fn(); bad = CV.validate(cr, hook, recent, plain)
+                if not bad: cover_url = publish_asset(f"{tag}_cover.jpg", f"{sha[:7]}_{tag}_cover.jpg"); cover_hash = cr["hash"]; print(f"  cover ok ({label})"); break
+                print(f"  COVER REJECTED ({label}): " + "; ".join(bad))
         except Exception as e: print("  COVER FAILED:", e)
         if not cover_url: print("  NO COVER – posting held (rule 4u/4v)"); continue
         name = f"{sha[:7]}_{tag}.mp4"; url = publish_asset(f"{tag}_reel.mp4", name); rec = {"time": time.strftime("%Y-%m-%d %H:%M:%S"), "headline": s["headline"]}
-        try: rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
+        try: rec["cover_hash"] = str(cover_hash); rec["ig"] = post_ig(ig, tok, url, caption(s, True), cover_url); print("  IG ok", rec["ig"])
         except Exception as e: print("  IG failed:", e); rec["ig_error"] = str(e)[:200]
         try: rec["fb"] = post_fb(page, tok, url, caption(s, False)); print("  FB ok", rec["fb"])
         except Exception as e: print("  FB failed:", e); rec["fb_error"] = str(e)[:200]
