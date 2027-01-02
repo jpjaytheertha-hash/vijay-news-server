@@ -90,7 +90,7 @@ def punch(fr, k, seed):
     z = 1 + 0.06 * k; w2, h2 = int(W * z), int(H * z)
     big = fr.resize((w2, h2), Image.BILINEAR)
     dx, dy = (r.uniform(-1, 1, 2) * 22 * k).astype(int)
-    x0, y0 = (w2 - W) // 2 + dx, (h2 - H) // 2 + dy
+    x0, y0 = (w2 - W) // 2 + int(dx), (h2 - H) // 2 + int(dy)   # int(): numpy.int64 breaks Pillow 11+ crop (2 Jan 2027 render failure)
     out = big.crop((x0, y0, x0 + W, y0 + H))
     sp = int(12 * k)
     if sp:
