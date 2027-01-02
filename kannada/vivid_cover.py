@@ -98,7 +98,12 @@ def t916(s, photo, credit, out):
         d.rounded_rectangle((W - 44 - tw_, 48, W - 44, 128), 40, fill=acc); g.text(d, W - 44 - tw_ + 26, 62, sec, 42, (20, 20, 30))
     py, ph = 190, 880
     if photo:
-        hero = T.cover(photo, W - 120, ph)
+        fw = W - 120
+        if photo.width / photo.height > 1.25:          # wide picture: show it WHOLE over a blurred copy, so faces/text are never cropped
+            base = T.cover(photo, fw, ph).filter(ImageFilter.GaussianBlur(28)); base = Image.blend(base, Image.new("RGB", base.size, (0, 0, 0)), 0.25)
+            ph_ = ImageOps.contain(photo, (fw, ph), Image.LANCZOS); base.paste(ph_, ((fw - ph_.width) // 2, (ph - ph_.height) // 2)); hero = base
+        else:
+            hero = T.cover(photo, fw, ph)
         mask = Image.new("L", hero.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, hero.width, hero.height), 46, fill=255)
         sh = Image.new("RGBA", (hero.width + 60, hero.height + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((30, 40, hero.width + 30, hero.height + 40), 46, fill=(0, 0, 0, 130))
         sh = sh.filter(ImageFilter.GaussianBlur(22)); bg.paste(sh, (60 - 30, py - 30), sh)
