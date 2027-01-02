@@ -113,13 +113,11 @@ def find_cards(mp4):
 
 
 def trim_end(src, t0, t1, cap=57.0):
-    """Story longer than a Reel: end the cut at the last narration pause (silence >= 0.3 s) between 35 s and 57 s after the story start,
-    so it finishes on a full sentence (Vijay, 2 Jan 12:58: the Iran war story was skipped for being > 58 s). None if no clean pause."""
-    r = subprocess.run(["ffmpeg", "-nostats", "-ss", str(t0 + 30), "-t", str(cap - 30 + 1), "-i", src, "-af", "silencedetect=n=-32dB:d=0.3", "-vn", "-f", "null", "-"],
-                       capture_output=True, text=True)
-    starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", r.stderr)]
-    ends = [t0 + 30 + x for x in starts if 35 <= 30 + x <= cap]
-    return max(ends) + 0.25 if ends else None
+    """Story longer than a Reel: end the cut at the last picture change (= end of a narration line) between 35 s and 57 s after the story
+    start, so it finishes on a full sentence (Vijay, 2 Jan 12:58: the 97 s Iran war story was skipped for being > 58 s). None if no clean cut."""
+    import reelcut as _R
+    c = [x for x in _R.scene_cuts(src, t0, t0 + cap + 1) if 35 <= x <= cap]
+    return t0 + max(c) if c else None
 
 
 def main():
