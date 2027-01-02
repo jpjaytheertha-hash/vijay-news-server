@@ -1,0 +1,46 @@
+# Vijay, 2 Jan 2027 10:32: "the special segment is not going live with any new stories ... fix it permanently".
+# Root causes found: (1) a render died (runner shutdown / a missing picture) and nothing retried it, so the new Special never reached
+# release kannada-live and the stream had only 4 Specials to rotate (each capped once a day). This watchdog, every 3 h, looks at every
+# ACTIVE Kannada Special whose JSON is < 7 days old and whose feature<N>.mp4 is missing from the release or whose stamp differs from the
+# JSON (= never rendered / render failed) and re-dispatches 'Kannada VNN Specials render' for it, unless a render is already running.
+# It also writes the on-air supply count into the run summary (warning when fewer than 6 Specials are on air).
+name: Kannada VNN Specials watchdog (retry failed renders)
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          REL=kannada-live; NOW=$(date -u +%s); STALE=""; ONAIR=0
+          gh release view $REL --json assets --jq '.assets[].name' > /tmp/assets.txt || { echo "no release list"; exit 0; }
+          for f in kannada/features/[0-9]*_*.json; do
+            n=$(jq -r '.feature.slot' "$f"); [ "$n" = 9 ] && continue; [ "$n" = 20 ] && continue
+            [ "$(jq -r 'if .feature.active==false then "false" else "true" end' "$f")" = false ] && continue
+            made=$(jq -r '.feature.made // empty' "$f"); made=${made%% (*}; [[ $made =~ ^[0-9]{4}- ]] && made=${made%% *}
+            me=$(date -u -d "$made" +%s 2>/dev/null) || continue
+            [ $(( (NOW-me)/86400 )) -gt 7 ] && continue
+            if grep -qx "feature$n.mp4" /tmp/assets.txt; then
+              ONAIR=$((ONAIR+1))
+              st=$(jq -S -c 'del(.feature.youtube)|del(.feature.status)' "$f" | md5sum | cut -c1-12)
+              old=$(gh release download $REL -p "feature${n}_stamp.txt" -O - 2>/dev/null || true)
+              [ "$st" != "$old" ] && STALE="$STALE $n"
+            else STALE="$STALE $n"; fi
+          done
+          echo "on-air Specials (active, <=7 days, rendered): $ONAIR" | tee -a $GITHUB_STEP_SUMMARY
+          [ "$ONAIR" -lt 6 ] && echo "::warning::only $ONAIR Kannada Specials on air - the extra Special build tasks must add more"
+          echo "needs render:${STALE:- none}" | tee -a $GITHUB_STEP_SUMMARY
+          [ -z "$STALE" ] && exit 0
+          BUSY=$(gh api "repos/$GH_REPO/actions/workflows/kannada-features.yml/runs?per_page=5" --jq '[.workflow_runs[]|select(.status=="in_progress" or .status=="queued")]|length')
+          [ "$BUSY" -gt 0 ] && { echo "a render is already running - not starting another" | tee -a $GITHUB_STEP_SUMMARY; exit 0; }
+          gh api -X POST "repos/$GH_REPO/actions/workflows/kannada-features.yml/dispatches" -f ref=main -f "inputs[force]=${STALE# }"
+          echo "re-dispatched render for:$STALE" | tee -a $GITHUB_STEP_SUMMARY
