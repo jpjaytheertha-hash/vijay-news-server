@@ -1,0 +1,31 @@
+# Tests the colourful cover design with the real Gemini key; publishes the sheet to release kannada-social as cover_test.jpg (Vijay 2 Jan 11:41).
+name: Kannada cover test (Gemini art)
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    env: { GH_TOKEN: "${{ github.token }}", GEMINI: "${{ secrets.GEMINI_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libraqm0 libfribidi0 > /dev/null
+          python -m pip install -q -r kannada/requirements.txt
+          [ -n "$GEMINI" ] && printf %s "$GEMINI" > ~/.vijaynews_gemini_key && echo "gemini key present" || echo "NO GEMINI KEY"
+          cd kannada
+          ffmpeg -v error -y -ss 6 -i ../common/media/2026-12-31/tourismgoi_pichavaram_tamilnadu.mp4 -frames:v 1 /tmp/ph.jpg
+          python - <<'P'
+          import json, sys
+          sys.path.insert(0, '.')
+          import vivid_cover as V
+          from PIL import Image
+          ph = Image.open('/tmp/ph.jpg').convert('RGB'); d = json.load(open('bulletin.json'))
+          ims = []
+          for i in (0, 11, 14, 17):
+              V.t916(d['stories'][i], ph, "ಅಧಿಕೃತ ಖಾತೆ (ಎಕ್ಸ್)", f'/tmp/c{i}.jpg'); ims.append(Image.open(f'/tmp/c{i}.jpg').resize((360, 640)))
+              print(i, 'art' if V.gemini_art(d['stories'][i], V.palette(d['stories'][i])) is not None else 'NO ART')
+          s = Image.new('RGB', (1440, 640)); [s.paste(im, (k * 360, 0)) for k, im in enumerate(ims)]; s.save('/tmp/cover_test.jpg')
+          P
+          gh release upload kannada-social /tmp/cover_test.jpg --clobber
