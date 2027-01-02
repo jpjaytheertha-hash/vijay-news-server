@@ -112,6 +112,16 @@ def find_cards(mp4):
     return runs
 
 
+def trim_end(src, t0, t1, cap=57.0):
+    """Story longer than a Reel: end the cut at the last narration pause (silence >= 0.3 s) between 35 s and 57 s after the story start,
+    so it finishes on a full sentence (Vijay, 2 Jan 12:58: the Iran war story was skipped for being > 58 s). None if no clean pause."""
+    r = subprocess.run(["ffmpeg", "-nostats", "-ss", str(t0 + 30), "-t", str(cap - 30 + 1), "-i", src, "-af", "silencedetect=n=-32dB:d=0.3", "-vn", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", r.stderr)]
+    ends = [t0 + 30 + x for x in starts if 35 <= 30 + x <= cap]
+    return max(ends) + 0.25 if ends else None
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--post", action="store_true"); ap.add_argument("--max", type=int, default=3); ap.add_argument("--only", type=int); a = ap.parse_args()
     tok = os.environ.get("KN_FB_PAGE_TOKEN", "").strip(); page = ig = None
@@ -157,7 +167,10 @@ def main():
     for i in todo:
         if n >= a.max: break
         s = stories[i]; t0, t1 = times[i + 1]; tag = f"k{i + 1:02d}"
-        if t1 - t0 > 58: print(f"[{tag}] longer than 58 s, skipped"); continue
+        if t1 - t0 > 58:
+            te = trim_end(src, t0, t1)
+            if te is None: print(f"[{tag}] longer than 58 s and no clean pause to end on, skipped"); continue
+            print(f"[{tag}] {t1 - t0:.0f} s story: cut at the last sentence pause, {te - t0:.1f} s"); t1 = te
         print(f"[{tag}] {s['headline']}", flush=True)
         try:
             sh([sys.executable, os.path.join(HERE, "reelcut.py"), "cut", src, f"{tag}.mp4", "--start", str(t0), "--end", str(t1), "--ai-tag"])
