@@ -418,3 +418,10 @@ Cause of the 1 Jan failures: reels were cropped to 9:16 without checking burned-
 5. **Sanity gates before posting:** official-account credit only, caption guard OK, no minors/private persons, AI label on, no duplicate headline (state file), max 58 s.
 6. **After posting, spot-check the live post** (profile grid + reel) within the hour; a flawed post is hidden (remove from grid / private), never deleted, and re-posted corrected.
 7. **Any new platform or cutter reuses this list**; fixes are mirrored to both channels in the same push.
+
+## 4w. VNN Specials must never run dry (Vijay, 2 Jan 2027 10:45: "repeatedly making this mistake since 2 months ... make sure these special segments air without any blockers")
+1. SUPPLY FLOOR: at least 8 Kannada Specials on air (active, <= 7 days old, feature<N>.mp4 on release kannada-live), each airing once per IST day. Below 8 is an incident, not a note.
+2. Before ANY change that retires, renames, re-slots or re-renders a Special: check (a) the slot number is unique across kannada/features/*.json (a retired file with the same slot deletes the live video), (b) a replacement is already rendered, (c) no render is in progress (a push cancels it).
+3. After every Special push: read the render run to the end, confirm feature<N>.mp4 + stamp on the release, then confirm on the server (stream.log / feature_daycount) that it entered the rotation. "Pushed" is not "on air".
+4. Watchdog `kannada-specials-watchdog.yml` (every 3 h) retries lost renders and warns under 6; the daily build tasks (02:22 and 13:52 IST) add one Special each. If either stops, repair it the same day.
+5. Report to Vijay only facts checked on the release/server, never assumptions.
